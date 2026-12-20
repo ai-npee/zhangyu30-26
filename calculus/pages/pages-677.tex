@@ -1,0 +1,65 @@
+% 原印677：续第二组解28并闭。原首行分子 a^{2/3} 照印，另列校勘。
+\BookBJPage{677}{17.15}{.55}
+ \BookBJCenter{\begin{aligned}
+ \text{原式}&=\frac23\BookBJVar{\frac1{a^{\frac32}\cos z}a^{\frac23}\cos z}z
+ =\frac23\BookBJVar{1}z=\frac23z+C\\[3.8pt]
+ &=\frac23\arcsin\frac{u}{a^{\frac32}}+C
+ =\frac23\arcsin\frac{t^3}{a^{\frac32}}+C
+ =\frac23\arcsin\left(\frac xa\right)^{\frac32}+C\text{．}
+ \end{aligned}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.203}
+\begin{bookBJIntegralAnswer}{029}
+ \BookBJLead{\BookBJInt{\sqrt{\frac{a+bx}{a-bx}}}
+ =\BookBJInt{\sqrt{\frac{(a+bx)^2}{(a-bx)(a+bx)}}}
+ =\BookBJInt{\sqrt{\frac{(a+bx)^2}{a^2-b^2x^2}}}\text{．}}
+ \BookBJGap{4.190}
+ \indent 令 \BookBJM{x=\frac ab\sin t}，\BookBJM{\BookBJd x=\frac ab\cos t\,\BookBJd t}，
+ \BookBJM{t=\arcsin\frac{bx}{a}}，\BookBJM{\cos t=\frac{\sqrt{a^2-b^2x^2}}{a}}，则\par
+ \BookBJGap{4.176}
+ \BookBJCenter{\begin{aligned}
+ \BookBJInt{\sqrt{\frac{(a+bx)^2}{a^2-b^2x^2}}}
+ &=\BookBJVar{\sqrt{\frac{\left(a+b\cdot{\dfrac ab}\sin t\right)^2}{a^2(1-\sin^2t)}}\cdot\frac ab\cos t}t
+ =\BookBJVar{\sqrt{\frac{a^2(1+\sin t)^2}{a^2\cos^2t}}\cdot\frac ab\cos t}t\\[3.7pt]
+ &=\frac ab\BookBJVar{(1+\sin t)}t=\frac ab(t-\cos t)+C\text{．}
+ \end{aligned}}
+ \BookBJGap{3.998}
+ \indent 将 \(t\) 反代回去，得\par
+ \BookBJGap{3.423}
+ \BookBJCenter{\begin{aligned}
+ \text{原式}&=\frac ab\left(\arcsin\frac{bx}a-\frac{\sqrt{a^2-b^2x^2}}a\right)+C\\[3.0pt]
+ &=-\frac1b\sqrt{(a+bx)(a-bx)}+\frac ab\arcsin\frac{bx}a+C\text{．}
+ \end{aligned}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.272}
+\begin{bookBJIntegralAnswer}{030}
+ \BookBJLead{\BookBJInt{\sqrt{\frac{a-bx}{a+bx}}}
+ =\BookBJInt{\sqrt{\frac{(a-bx)^2}{(a+bx)(a-bx)}}}
+ =\BookBJInt{\sqrt{\frac{(a-bx)^2}{a^2-b^2x^2}}}\text{．}}
+ \BookBJGap{4.245}
+ \indent 令 \BookBJM{x=\frac ab\sin t}，\BookBJM{\BookBJd x=\frac ab\cos t\,\BookBJd t}，
+ \BookBJM{t=\arcsin\frac{bx}{a}}，\BookBJM{\cos t=\frac{\sqrt{a^2-b^2x^2}}{a}}，则\par
+ \BookBJGap{4.382}
+ \BookBJCarry[7.15mm]{\BookBJInt{\sqrt{\frac{(a-bx)^2}{a^2-b^2x^2}}}
+ =\BookBJVar{\sqrt{\frac{\left(a-b\cdot{\dfrac ab}\sin t\right)^2}{a^2(1-\sin^2t)}}\cdot\frac ab\cos t}t
+ =\BookBJVar{\sqrt{\frac{a^2(1-\sin t)^2}{a^2\cos^2t}}\cdot\frac ab\cos t}t
+ =\frac ab\BookBJVar{(1-\sin t)}t}
+ \BookBJGap{3.492}
+ \BookBJCarry[25.1mm]{=\frac ab(t+\cos t)+C
+ =\frac ab\left(\arcsin\frac{bx}a+\frac{\sqrt{a^2-b^2x^2}}a\right)+C}
+ \BookBJGap{2.602}
+ \BookBJCarry[25.1mm]{=\frac1b\sqrt{(a+bx)(a-bx)}+\frac ab\arcsin\frac{bx}a+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.148}
+\begin{bookBJIntegralAnswer}{031}
+ \BookBJLead{\BookBJInt{\sqrt{\frac{1+x}{1-x}}}
+ =\BookBJInt{\sqrt{\frac{(1+x)^2}{(1-x)(1+x)}}}
+ =\BookBJInt{\sqrt{\frac{(1+x)^2}{1-x^2}}}\text{．}}
+ \BookBJGap{4.012}
+ \indent 令 \(x=\sin t\)，\BookBJM{\BookBJd x=\cos t\,\BookBJd t}，
+ \(t=\arcsin x\)，\(\cos t=\sqrt{1-x^2}\)，则\par
+ \BookBJGap{3.998}
+ \BookBJCenter{\BookBJInt{\sqrt{\frac{(1+x)^2}{1-x^2}}}
+ =\BookBJVar{\sqrt{\frac{(1+\sin t)^2}{\cos^2t}}\cdot\cos t}t
+ =\BookBJVar{(1+\sin t)}t=t-\cos t+C=\arcsin x-\sqrt{1-x^2}+C\text{．}}
+\end{bookBJIntegralAnswer}

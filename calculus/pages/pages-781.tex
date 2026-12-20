@@ -1,0 +1,64 @@
+% 原印781：例40–42完整，开 f(a_n,S_n) 新小节与例43题干，782才开证明。
+\BookBUPage{781}{17.40}{1.12}{1.040}
+\begin{bookBTseries}{040}
+ 设 \BookBUm{\BookBUone{a_n}} 为收敛的正项级数，常数 \BookBUm{p>\frac12}，
+ 判别级数 \BookBUm{\BookBUone{\frac{\sqrt{a_n}}{n^p}}} 的敛散性．\par
+ \BookBUG{3.02}
+ \begin{bookBTsolution}{040}
+ 当 \(n\to\infty\) 时，\par
+ \BookBUG{2.75}
+ \BookBUd{\frac{\sqrt{a_n}}{n^p}\leqslant\frac12\BookBUP{a_n+\frac1{n^{2p}}}\text{，}}
+ \BookBUG{3.12}
+ \BookBUr{由于 \BookBUm{p>\frac12} 且 \BookBUm{\BookBUone{a_n}} 为收敛的正项级数，
+ 及正项级数的比较判别法知，级数 \BookBUm{\BookBUone{\frac{\sqrt{a_n}}{n^p}}} 收敛．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBUG{3.23}
+\begin{bookBTseries}{041}
+ 设 \BookBUm{\BookBUone{a_n^2}} 收敛，判别级数 \BookBUm{\BookBUone{(-1)^n\frac{a_n}{n}}} 的敛散性．\par
+ \BookBUG{3.03}
+ \begin{bookBTsolution}{041}
+ 当 \(n\to\infty\) 时，\par
+ \BookBUG{2.88}
+ \BookBUd{\BookBUA{(-1)^n\frac{a_n}{n}}=\BookBUA{\frac{a_n}{n}}
+ \leqslant\frac12\BookBUP{\frac1{n^2}+a_n^2}\text{，}}
+ \BookBUG{2.92}
+ \BookBUr{由于 \BookBUm{\BookBUone{\frac1{n^2}},\ \BookBUone{a_n^2}} 均收敛，
+ 及正项级数的比较判别法知，级数 \BookBUm{\BookBUone{(-1)^n\frac{a_n}{n}}} 绝对收敛．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBUG{3.19}
+\begin{bookBTseries}{042}
+ 设常数 \(\alpha>0\)，正项级数 \BookBUm{\BookBUone{a_n}} 收敛，
+ 判别级数 \BookBUm{\BookBUone{(-1)^{n-1}\frac{\sqrt{a_{2n-1}}}{\sqrt{n^2+\alpha}}}} 的敛散性．\par
+ \BookBUG{2.94}
+ \begin{bookBTsolution}{042}
+ 当 \(n\to\infty\) 时，\par
+ \BookBUG{2.77}
+ \BookBUd{\BookBUA{(-1)^{n-1}\frac{\sqrt{a_{2n-1}}}{\sqrt{n^2+\alpha}}}
+ \leqslant\frac12\BookBUP{a_{2n-1}+\frac1{n^2+\alpha}}\text{，}}
+ \BookBUG{2.78}
+ \BookBUr{由于 \BookBUm{\BookBUone{a_n},\ \BookBUone{\frac1{n^2+\alpha}}} 均收敛，
+ 及正项级数的比较判别法知，级数
+ \BookBUm{\BookBUone{(-1)^{n-1}\frac{\sqrt{a_{2n-1}}}{\sqrt{n^2+\alpha}}}} 绝对收敛．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBUG{3.21}
+\BookBTKind{08}{\(f(a_n,S_n)\)}{f(aₙ,Sₙ)}
+\BookBUG{3.22}
+\BookBUt{\BookCirc{1}引入“\(a_n=S_n-S_{n-1}(n>1)\)”（定义）．}
+\BookBUG{2.60}
+\BookBUd{f(a_n,S_n)\to g(S_{n-1},S_n)\text{．}}
+\BookBUG{2.71}
+\BookBUt{\BookCirc{2}有 \(S_n\)，考虑写 \BookBUm{\sum_{k=1}^{n}a_k}，相互抵消，化简．}
+\BookBUG{2.83}
+\BookBUt{\BookCirc{3}\BookBUm{\BookBUone{a_n}} 收敛是 \(S_n\) 有界的充分非必要条件
+ （反例：\BookBUm{\BookBUone{(-1)^n}}）．}
+\BookBUG{2.85}
+\BookBUt{\BookCirc{4}\BookBUm{\BookBUone{a_n}} 收敛是 \(S_n\) 有界且 \BookBUm{\BookBUL a_n=0} 的充分非必要条件．}
+\BookBUG{3.19}
+\begin{bookBTseries}{043}
+ 设 \(\{a_n\}\) 是正项数列，记 \BookBUm{S_n=\sum_{k=1}^{n}a_k}，
+ 证明 \BookBUm{\BookBUtwo{\frac{a_n}{S_n^2}}} 收敛．\par
+% 原印782真证未在本叶开始；仅保留外层例43。
+

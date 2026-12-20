@@ -1,0 +1,23 @@
+% Original folio 4, PDF page 12. The four cases share one open transformation owner.
+\LinGap{3.6mm}
+\LinPart{lin-transform-example}{线性变换举例．}
+\LinGap{2.0mm}
+\LinCanvasBegin{70.5}
+\LinIntroTransform
+\LinCanvasEnd
+\LinGap{1.4mm}
+\LinCanvasBegin{128.5}
+\node[anchor=base west]at(6.65,2.3){\LinScenario{lin-reflection}{对称变换．}};
+\node[anchor=west]at(6.65,12.15){\LinAlpha{lin-reflect-x}{\LinMat{1&0\\0&-1}}};
+\LinTransformArt{8.2}{1&0\\0&-1}{0&1&1&0\\-1&-1&0&0}{1/0/0/-1}{overlay}{x}
+\LinOriginalNotes{31.4}{x}{关于\(x\)轴对称}
+\node[anchor=west]at(6.65,47.4){\LinAlpha{lin-reflect-y}{\LinMat{-1&0\\0&1}}};
+\LinTransformArt{44.3}{-1&0\\0&1}{0&-1&-1&0\\1&1&0&0}{-1/0/0/1}{overlay}{y}
+\LinOriginalNotes{67.5}{y}{关于\(y\)轴对称}
+\node[anchor=west]at(6.65,89.6){\LinAlpha{lin-reflect-origin}{\LinMat{-1&0\\0&-1}}};
+\LinTransformArt{86.2}{-1&0\\0&-1}{0&-1&-1&0\\-1&-1&0&0}{-1/0/0/-1}{overlay}{o}
+\LinOriginalNotes{109.4}{o}{关于原点对称}
+\LinTransformBrace{142.5}{8.5}{124.8}{对称\\变换}
+\LinCanvasEnd
+% Reflection d/e continue on folio 5.
+

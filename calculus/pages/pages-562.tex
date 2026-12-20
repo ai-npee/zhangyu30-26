@@ -1,0 +1,47 @@
+% 原印562：续性质3，第二型曲线积分“对称性”青注与Fig18-14，末基本方法“如”。
+\BookAZPage{562}{16.95}{.38}
+\BookAYProp{curve-second-add}{积分的可加性}
+ 当 \(\BookAZArc{AC}=\BookAZArc{AB}+\BookAZArc{BC}\) 时，
+ \(\displaystyle\BookAZs{\BookAZArc{AC}}{\BookAZV F\cdot\BookAZvds}
+ =\BookAZs{\BookAZArc{AB}}{\BookAZV F\cdot\BookAZvds}+\BookAZs{\BookAZArc{BC}}{\BookAZV F\cdot\BookAZvds}\)．\par
+\begin{booknote}[before skip=2.0mm,after skip=2.9mm,top=2.33mm,bottom=2.5mm]
+ \BookAZK{note-l18-curve-second-symmetry}\BookAYPanelSpace{17.35}{.49}{2}
+ \BookNUnder{az562-physical}{\BookAZJ{def-l18-curve-second-plane}{第二型曲线积分}}的“对称性”．\par
+ \BookAPPoint{az562-physical}{18.9}{4.45}{south west}{north east}{37}{物理背景下}
+ \indent 若 \(L\) 为从起点 \(A\) 到终点 \(B\) 的有向曲线，如\BookAZSubRef{014}{14}{a} 所示．
+ 由于 \(L\) 是有向曲线，故它并不关于 \(y\) 轴对称．如\BookAZJ{fig-l18-014-a}{图\,18-14(a)} 中的点 \((x,y)\) 处的
+ \(\BookAZvds\) 与点 \((-x,y)\) 处的 \(\BookAZvds\) 并不对称．细致看来，将两处的 \(\BookAZvds\) 作水平、垂直分解，
+ 就会发现，两处的 \(\BookAZvx\) 同向，均为 \(\BookAZvx\BookAZV i\)；\(\BookAZvy\) 反向，分别为
+ \(\BookAZvy\BookAZV j\) 与 \(-\BookAZvy\BookAZV j\)．此时，若有力 \(\BookAZV F=x^2y\BookAZV j\) 沿 \(L\) 做功，
+ 则两处的功的微元分别为 \(x^2y\BookAZvy\) 与 \(-x^2y\BookAZvy\)，加起来即为零，故
+ \(\displaystyle\BookAZs L{x^2y\BookAZvy}=0\)．这与数量积分（如第一型曲线积分）完全不同．因为若
+ \(f(x,y)=x^2y,L\) 是如\BookAZSubRef{014}{14}{b} 所示的关于 \(y\) 轴对称的曲线，则
+ \(\displaystyle\BookAZs L{f(x,y)\BookAZds}=\BookAZs L{x^2y\BookAZds}=2\BookAZs{L_1}{x^2y\BookAZds}\)．
+ 究其原因，数量积分的对称性是基于几何背景的，而向量积分（第二型曲线、曲面积分）没有几何背景，它们是物理问题的数学表达，
+ 多了“方向”这个重要因素．所以严格来讲，第二型曲线、曲面积分没有几何上的对称性，而是“在物理概念的基础上，
+ 得出数学表达式并确定好方向后，在数量大小上看是否相等”．记住上面这段话，就可以很好地解决问题了．\par
+ \BookAZG{1.4}
+ \BookAZPair{014}{p562-symmetry}{a}
+ \BookAZG{1.4}
+ \BookAASpread{.73}{\noindent
+ \BookAZBlue{\BookCirc{1}\(\BookAZvx\) 方向上，在有物理背景情况下，有向曲线在空间位置（或平面位置）上对称的点处，
+ 两段水平位移是一致的，都是 \(\BookAZvx\BookAZV i\)；\\[1mm]
+ \BookCirc{2}\(\BookAZvy\) 方向上，\(\left\{\begin{array}{l}
+ \BookAZArc{AC}\text{ 段，方向朝下 }\downarrow\text{，且位移为 }\BookAZvy(-\BookAZV j)\text{，}\\
+ \BookAZArc{CB}\text{ 段，方向朝上 }\uparrow\text{，且位移为 }\BookAZvy\cdot\BookAZV j
+ \end{array}\right.\)}\par
+ }{}
+\end{booknote}
+\BookATPace{16.95}
+\BookAZG{2.0}
+\BookAYMinor{计算}{curve-second-calculation}
+\BookAZG{2.15}
+\BookAYPart{curve-second-basic}{(1) \BookNMark{az562-orientation-tip}{基本方法——化为定积分}．}\par
+\BookAZLineNote{az562-orientation-tip}{5.65}{.42}{（仅多了一个有向性）}
+\BookAZG{1.75}
+\indent 如果平面有向曲线 \(L\) 由参数方程
+ \(\begin{cases}x=x(t),\\y=y(t)\end{cases}\)
+ \BookNMark{az562-direction}{\((t:\alpha\to\beta)\)} 给出，其中 \(t=\alpha\) 对应着起点 \(A\)，\(t=\beta\) 对应着终点 \(B\)，
+ 则可以将平面第二型曲线积分化为定积分．如\par
+\BookAPPoint{az562-direction}{10.25}{10.8}{south west}{north}{69}{不管 \(\alpha,\beta\) 的大小关系，与第一型曲线积分不同\\
+ \hspace{31mm}\(\hookrightarrow\) 要求 \(\alpha\leqslant t\leqslant\beta\)}

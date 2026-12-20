@@ -1,0 +1,71 @@
+% 原印135，物理144。例2.9承上，例2.11的解接136。
+\BookILeaf{135}\vspace*{-3.46mm}
+分子不变，将分母放缩成相同的，则
+\BookHGap{2.4}
+\BookHDisplay{\dfrac{n(n+1)}{2(n^2+n+n)}\le\dfrac1{n^2+n+1}+\dfrac2{n^2+n+2}
+ +\cdots+\dfrac n{n^2+n+n}\le\dfrac{n(n+1)}{2(n^2+n+1)}\text{，}}
+\par\vspace{3.87mm}\noindent 又
+ \BookILine{p135leadingA}{$\displaystyle\BookILim\dfrac{n(n+1)}{2(n^2+n+1)}$}$=$%
+ \BookILine{p135leadingB}{$\displaystyle\BookILim\dfrac{n(n+1)}{2(n^2+n+n)}$}$=\dfrac12$，所以根据夹逼准则，原式 $=\dfrac12$．
+\tikz[remember picture,overlay]{
+ \node[anchor=north,inner sep=.25mm](p135leadingt) at([xshift=2.9mm,yshift=-4.80mm]p135leadingA.south east){\BookIBlue{找带头大哥}};
+ \draw[hline](p135leadingA.south)--(p135leadingt.north)--(p135leadingB.south);}\par
+\end{booksolution}
+\end{bookexample}
+\BookHGap{9.8}
+\begin{bookexample}{ex-l02-010}
+求极限 $\displaystyle\BookILim\sqrt[n]{a_1^n+a_2^n+\cdots+a_m^n}$，其中 $a_i\ (i=1,2,\ldots,m)$ 都是非负数．
+\begin{booksolution}
+设 $a=\max\{a_1,a_2,\ldots,a_m\}$，则
+\BookHGap{3.15}
+\BookHDisplay{a^n\le a_1^n+a_2^n+\cdots+a_m^n\le m\cdot a^n\text{，}}
+\par\vspace{3.85mm}\noindent 即 $\displaystyle a\le\sqrt[n]{a_1^n+a_2^n+\cdots+a_m^n}\le a\cdot m^{\frac1n}$，且 $\displaystyle\BookILim m^{\frac1n}=1$．故
+\BookHGap{5.4}
+\BookHDisplay{\BookILim\sqrt[n]{a_1^n+a_2^n+\cdots+a_m^n}=\max\{a_1,a_2,\ldots,a_m\}\text{．}}
+\end{booksolution}
+\begin{booknote}[top=2.4mm,bottom=2.0mm]
+这是一个结论，应当记住．
+\par\vspace{1.95mm}\indent 如当\BookILine{p135recip}{$0<a<b$}时，$\displaystyle\BookILim(a^{-n}+b^{-n})^{\frac1n}
+ =\BookILim\sqrt[n]{\left(\dfrac1a\right)^n+\left(\dfrac1b\right)^n}=\dfrac1a$．又如当 $0\le x\le\dfrac\pi2$ 时，
+\tikz[remember picture,overlay]{
+ \node[anchor=north,inner sep=0pt](p135reciptext)at([yshift=-4.8mm]p135recip.south){\BookIBlue{$\displaystyle\dfrac1a>\dfrac1b>0$}};
+ \draw[harr](p135recip.south)--(p135reciptext.north);}\par
+\BookHGap{8.7}
+\noindent\hspace*{32mm}$\displaystyle\BookILim\sqrt[n]{\sin^n x+\cos^n x}
+ =\begin{cases}
+ \cos x,&0\le x\le\dfrac\pi4,\\[1.4mm]
+ \sin x,&\dfrac\pi4<x\le\dfrac\pi2.
+ \end{cases}$
+ \BookIMark{p135trigref}\par
+\noindent\hspace*{44mm}\BookIBlue{（定义函数的方法之一）}\par
+\BookHGap{2.85}
+\noindent\hspace*{2.6mm}\input{assets/sequences-132-141/p135-abs}
+\par\vspace{1.0mm}\indent 再如 \BookIMark{p135oneText}$\displaystyle\BookILim\sqrt[n]{\mathord{\hbox{\begingroup\setlength{\fboxsep}{.15mm}\setlength{\fboxrule}{.27pt}\fcolorbox{bookline}{booknotefill}{$\scriptstyle1$}\endgroup}}+|x|^{3n}}
+ =\begin{cases}1,&|x|\le1,\\[1.05mm]|x|^3,&|x|>1.\end{cases}$
+ \begin{tikzpicture}[remember picture,overlay]
+  \node[anchor=west,inner sep=0pt](p135trigtext)at([xshift=9.5mm]p135trigref){\BookIBlue{结合图像}};
+  \draw[harr](p135trigref)--(p135trigtext.west);
+  \node[anchor=west,inner sep=0pt]at([xshift=21.35mm,yshift=2.7mm]p135trigref){\input{assets/sequences-132-141/p135-sin-cos}};
+  \node[anchor=east,inner sep=0pt](p135onet)at([xshift=.6mm,yshift=-5.6mm]p135oneText){\BookIBlue{“1”}};
+  \draw[harr]([xshift=9.1mm,yshift=.6mm]p135oneText)to[bend left=15](p135onet.east);
+  \draw[harr]([xshift=17.4mm,yshift=8.5mm]p135oneText)to[bend right=11]++(-8.0mm,5.7mm);
+ \end{tikzpicture}\par
+\end{booknote}
+\end{bookexample}
+\BookHGap{4.2}
+\begin{bookexample}{ex-l02-011}
+设\BookILine{p135bound}{$\displaystyle0<a_n<\dfrac\pi2,\ 0<b_n<\dfrac\pi2$}，
+\BookILine{p135relation}{$\cos a_n-a_n=\cos b_n$}，且%
+\BookILine{p135definition}{$\displaystyle\BookILim b_n=0$}，求 $\displaystyle\BookILim a_n,\ \BookILim\dfrac{a_n}{b_n^2}$．
+\BookAnalysis{\BookIPartStart\BookIPart 分清约束式、关系式和定义式；\BookIPart 做一至两步的逆运算；\BookIPart 联想一些经典形式．}
+\begin{booksolution}
+由 $\cos a_n-\cos b_n=a_n>0$，知 \BookILine{p135squeezed}{$0<a_n<b_n$}，则由夹逼准则，得
+\BookHGap{1.75}
+\noindent\makebox[\linewidth][c]{$\displaystyle\BookILim a_n=0$，}%
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=south,inner sep=0pt]at([yshift=.54mm]p135bound.north){\BookIBlue{约束式}};
+ \node[anchor=south,inner sep=0pt]at([yshift=.9mm]p135relation.north){\BookIBlue{关系式}};
+ \node[anchor=south,inner sep=0pt]at([yshift=.54mm]p135definition.north){\BookIBlue{定义式}};
+ \node[anchor=west,inner sep=0pt,text width=36mm,align=left](p135trigmonotone)at([xshift=36mm,yshift=-2.80mm]p135squeezed.east){\BookIBlue{根据 $\cos x$ 的单调性．$\cos x$ 在 $\left(0,\dfrac\pi2\right)$ 内是减函数}};
+ \draw[harr](p135squeezed.north east)to[bend left=22](p135trigmonotone.west);
+\end{tikzpicture}\par

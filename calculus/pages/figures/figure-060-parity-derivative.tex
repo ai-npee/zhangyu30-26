@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=1mm,y=1mm,color=bookteal,bookline,>=Stealth,line width=.21mm,font=\fontsize{7.5bp}{9bp}\selectfont]
+ \begin{scope}[shift={(14.9,2.0)}]
+ \draw[->](-15.0,0)--(21.8,0)node[right,inner sep=.19mm]{$x$};
+ \draw[->](0,-8.4)--(0,17.8)node[left,inner sep=.18mm]{$y$};
+ \draw[domain=-1.48:1.55,samples=50]plot({6.62*\x},{4.33*\x*\x*\x});
+ \node[inner sep=0pt]at(6.6,11.25){$y=x^3$};
+ \node[below right,inner sep=.20mm]at(0,0){$O$};
+ \end{scope}
+ \begin{scope}[shift={(83.0,-5.5)}]
+ \draw[->](-20.0,0)--(20.9,0)node[right,inner sep=.19mm]{$x$};
+ \draw[->](0,-8.5)--(0,17.75)node[left,inner sep=.18mm]{$y$};
+ \draw[domain=0:1.31,samples=44]plot({4.88*\x},{6.34*\x*\x});
+ \foreach \u in {-1.30,-1.00,-.50,.50,1.00,1.30}
+  {\fill ({4.88*\u},{6.34*\u*\u})circle(.30);}
+ \node[above right,inner sep=.25mm]at(6.3,10.1){$y'=3x^2$};
+ \node[below left,inner sep=.18mm]at(0,0){$O$};
+ \end{scope}
+\end{tikzpicture}

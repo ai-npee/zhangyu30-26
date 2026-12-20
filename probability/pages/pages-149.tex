@@ -1,0 +1,76 @@
+% The continuation of the four estimators and the first part of the original blue note.
+\bookbody{9.54}{19.1}\vspace*{-6.9mm}
+\setcounter{probstep}{1}
+\par\stepcounter{probstep}\probmarklabel{p615unknown}{probstep}\probWhenLinked{p615note2}{(\arabic{probstep})}\nobreak\hspace{.26em}\bookwordmark{p615unknownVar}{$\sigma^2$未知}，$\mu$的置信水平是$1-\alpha$的置信区间为
+\probAside{\booklinkaside{p615unknownVar.south}{7.4mm}{-3.9mm}{-15}
+ {用样本方差$S^2$代替方差$\sigma^2$，$S$是可以继续抽样的数据}}
+\vspace{10.0mm}
+\probDisplay{\probBFifteenIntT\text{．}}
+\probAside{\probAt{125.6mm}{36.5mm}{记为$I_2$}
+ \probAt{131.05mm}{39.2mm}{\probBFifteenCompactBlue{$P\{\mu\in I_2\}=1-\alpha=P\{\overline X-\Delta<\mu<\overline X+\Delta\}$}}
+ \probBFifteenAr{123.0}{42.8}{130.8}{40.3}{23}{169}{.93}
+ \probBFifteenBlueLine{73.5}{48.6}{87.4}{48.6}\probBFifteenBlueLine{99.3}{48.6}{113.1}{48.6}
+ \probAt{80.1mm}{49.25mm}{$\Delta$}\probAt{105.4mm}{49.25mm}{$\Delta$}}
+\vspace{5.0mm}
+\par\stepcounter{probstep}\probmarklabel{p615withmu}{probstep}\probWhenLinked{p615note3}{(\arabic{probstep})}\nobreak\hspace{.26em} $\mu$已知，$\sigma^2$的置信水平是$1-\alpha$的置信区间为
+\vspace{9.0mm}
+\probDisplay{\probBFifteenIntS{\probBFifteenXiMu}{n}{\probBFifteenXiMu}\text{．}}
+\probAside{\probAt{121.4mm}{65.5mm}{记为$I_3$}
+ \probAt{130.5mm}{68.1mm}{\shortstack[l]{\probBFifteenCompactBlue{$P\{\sigma^2\in I_3\}=1-\alpha=P\{\Delta_1<\sigma^2<\Delta_2\}$，}\\[.95mm]此种情况一般不出现}}
+ \probBFifteenAr{119.7}{72.6}{130.2}{69.7}{21}{174}{.98}
+ \probBFifteenBlueLine{72.2}{79.6}{89.4}{79.6}\probBFifteenBlueLine{95.3}{79.6}{112.1}{79.6}
+ \probAt{79mm}{80.9mm}{$\Delta_1$}\probAt{103.4mm}{80.9mm}{$\Delta_2$}}
+\vspace{16.0mm}
+\par\stepcounter{probstep}\probmarklabel{p615withoutmu}{probstep}\probWhenLinked{p615note4}{(\arabic{probstep})}\nobreak\hspace{.26em} $\mu$未知，$\sigma^2$的置信水平是$1-\alpha$的置信区间为
+\vspace{8.6mm}
+\probDisplay{\probBFifteenIntS{(n-1)S^2}{n-1}{(n-1)S^2}\text{．}}
+\probAside{\probAt{109.4mm}{90.8mm}{$\displaystyle S^2=\frac{\probBFifteenXiBar}{n-1}$}
+ \probBFifteenAr{86.8}{110.85}{110.5}{99.7}{23}{166}{.78}
+ \probAt{119.25mm}{108.7mm}{记为$I_4$}
+ \probAt{128.25mm}{111.5mm}{$P\{\sigma^2\in I_4\}=1-\alpha$}
+ \probBFifteenAr{116.6}{115.15}{127.9}{112.4}{26}{168}{.98}
+ \probBFifteenBlueLine{73.9}{120.4}{89.5}{120.4}\probBFifteenBlueLine{96.1}{120.4}{111.8}{120.4}
+ \probAt{80.0mm}{122.7mm}{$\Delta_1$}\probAt{104.4mm}{122.7mm}{$\Delta_2$}}
+\begin{booknote}[height=92.8mm,before skip=13.75mm,after skip=0pt,top=2mm,bottom=1.5mm]
+\bookbody{9.54}{20.9}
+\probresetsteps\probstep[p615note1]\hyperref[p615known]{$\sigma^2$已知时，估$\mu$．}
+\vspace{2.7mm}
+\par 令$P\{|\overline X-EX|<\Delta\}=1-\alpha$（人为给定的），即令$\overline X$到$\mu$的距离小于某个正数的概率为$1-\alpha$．
+
+\vspace{6.15mm}
+\par\noindent 由于$\displaystyle \overline X\sim N\left(\mu,\ \frac{\sigma^2}{n}\right)$，
+ 记$\displaystyle Z=\frac{\overline X-\mu}{\dfrac{\sigma}{\sqrt n}}\sim N(0,\ 1)$．
+\vspace{3.25mm}
+\par\noindent 则$\displaystyle P\left\{\left|\frac{\overline X-\mu}{\sigma/\sqrt n}\right|<
+  \frac{\Delta}{\sigma/\sqrt n}\right\}=1-\alpha$，即$\displaystyle\frac{\Delta}{\sigma/\sqrt n}=z_{\frac\alpha2}$，
+ 解得$\displaystyle\Delta=z_{\frac\alpha2}\cdot\frac{\sigma}{\sqrt n}$．
+
+
+\vspace{25.6mm}
+\par\noindent 故称$\displaystyle\left(\overline X-z_{\frac\alpha2}\frac{\sigma}{\sqrt n},\
+ \overline X+z_{\frac\alpha2}\frac{\sigma}{\sqrt n}\right)$为置信度为$1-\alpha$的置信区间．
+\end{booknote}
+\probAside{\probAt{38.3mm}{150.15mm}{抽样数据}\probAt{57.9mm}{150.15mm}{某个正数}\probAt{50.2mm}{140.85mm}{$\mu$}
+ \probBFifteenAr{37.5}{150.2}{35.6}{145.8}{108}{-121}{.9}
+ \probBFifteenAr{52.5}{146.0}{57.9}{150.0}{-51}{143}{.94}
+ \probBFifteenAr{48.0}{145.2}{50.2}{142.1}{63}{-127}{.77}}
+\probBFifteenArt{28.7mm}{189.2mm}{\probBFifteenConfidence{0}{}{z_{\frac\alpha2}}{z}{0}{5.00mm}}
+\probAside{\probAt{128.0mm}{178.4mm}{$-\Delta<\overline X-\mu<\Delta$}
+ \probAt{121.0mm}{182.85mm}{$\Rightarrow P\{\overline X-\Delta<\mu<\overline X+\Delta\}=1-\alpha$}
+ \probAt{120.6mm}{189.3mm}{$\displaystyle\Rightarrow\mu\in\left(\overline X-z_{\frac\alpha2}\frac{\sigma}{\sqrt n},\
+ \overline X+z_{\frac\alpha2}\frac{\sigma}{\sqrt n}\right)$}
+ \probAt{143.5mm}{204.1mm}{置信区间}
+ \probAt{107.8mm}{165.85mm}{标准差}\probAt{108.45mm}{187.0mm}{样本容量}
+ \probAt{82.6mm}{186.9mm}{上$\alpha$分位数}\probAt{50.0mm}{182.8mm}{$z_{\frac\alpha2}$}
+ \probBFifteenBlueBox{43.8}{170.8}{55.5}{179.75}\probBFifteenBlueLine{49.2}{179.9}{49.2}{182.5}\probBFifteenBlueLine{50.25}{179.9}{50.25}{182.5}\probBFifteenBlueBox{103.7}{174.0}{109.1}{178.9}
+ \probBFifteenAr{22.8}{146.8}{21.1}{179.45}{-96}{90}{1.04}
+ \probBFifteenAr{53.0}{201.3}{52.0}{179.8}{37}{-38}{1.33}
+ \probBFifteenAr{112.5}{173.25}{112.1}{168.7}{90}{-91}{1}
+ \probBFifteenAr{112.9}{179.0}{114.2}{186.7}{-92}{83}{1}
+ \probBFifteenAr{104.1}{178.95}{98.1}{188.75}{-83}{18}{.94}
+ \probBFifteenAr{133.5}{200.6}{132.9}{203.35}{-96}{85}{1}
+ \probBFifteenAr{156.8}{200.0}{157.6}{203.35}{-91}{89}{1}
+ \tikz[remember picture,overlay]{\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+ \draw[annotblue,line width=.45pt](132.7,203)--(132.7,204.3)--(158.4,204.3)--(158.4,203);
+ \end{scope}}}
+% Same scholarly note, without a second tag, continues on 150.

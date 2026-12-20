@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \draw[ahbaxis](0,0)--(0,17.8)node[ahblabel,left]{\(y\)};
+ \draw[ahbaxis](-3.4,5.9)--(21.7,5.9)node[ahblabel,right]{\(x\)};
+ \draw[ahblue](10.1,10.97)ellipse(6.9 and 3.46);
+ \foreach \y in {8.5,10.75,13.0}{\draw[ahblue](-1.96,\y)--(20.7,\y);}
+ \foreach \x in {8.5,10.05,11.60,13.15}{\draw[ahblue](\x,2.8)--(\x,16.35);}
+ \path[fill=bookline!25!white,fill opacity=.85](11.62,10.78)rectangle(13.10,12.96);
+ \draw[ahblue](11.60,10.75)rectangle(13.15,13);
+ \node[ahblabel,below left]at(0,5.90){\(O\)};
+ \node[ahblabel]at(5.55,10.35){\(D\)};
+ \node[ahblabel,align=left,anchor=west]at(24.4,10.5){\(\mathrm d\sigma=\mathrm dx\mathrm dy\)\\直角坐标系下的标志};
+\end{tikzpicture}

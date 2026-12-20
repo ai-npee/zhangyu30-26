@@ -1,0 +1,45 @@
+% 原印121（物理130）。承解1.13第二法。解1.15及蓝注闭合；122新解1.16。
+\BookFPage{121}\vspace*{-1.40mm}
+\BookBodyMath{\lim_{x\to0}\BookFPowerMean^{\frac n x}
+ =\lim_{x\to0}\left(1+\dfrac{\BookFPowerSum-n}{n}\right)^{
+  \frac{n}{\BookFPowerSum-n}\cdot \frac{\BookFPowerSum-n}{x}}\text{，}}
+\par\vspace{5.35mm}\noindent 其中
+\vspace{3.35mm}
+\BookBodyMath{\lim_{x\to0}\dfrac{\BookFPowerSum-n}{x}=\ln(a_1a_2\cdots a_n)\text{，}\
+ \lim_{x\to0}\left(1+\dfrac{\BookFPowerSum-n}{n}\right)^{\frac n{\BookFPowerSum-n}}=\mathrm e\text{，}}
+\par\vspace{5.60mm}\noindent 所以，原式 $=a_1a_2\cdots a_n$．
+\end{bookpracticeanswer}
+\vspace{4.05mm}
+\begin{bookpracticeanswer}{014}
+\BookFAnswerCue{解}因为 $\displaystyle\lim_{x\to0}\BookFAbsoluteLimit{(1+|x|)^{\frac1x}}$ 存在，且
+\vspace{3.35mm}
+\BookBodyMath{\lim_{x\to0^+}\BookFAbsoluteLimit{(1+|x|)^{\frac1x}}
+ =\lim_{x\to0^+}\BookFAbsoluteLimit{(1+x)^{\frac1x}}=0+\mathrm e=\mathrm e\text{，}}
+\vspace{4.25mm}
+\BookBodyMath{\lim_{x\to0^-}\BookFAbsoluteLimit{(1+|x|)^{\frac1x}}
+ =\lim_{x\to0^-}\BookFAbsoluteLimit{(1-x)^{\frac1x}}=2a+\dfrac1{\mathrm e}\text{，}}
+\par\vspace{4.10mm}
+\BookFLeadMath{所以}{\mathrm e=2a+\dfrac1{\mathrm e}\text{，}}
+\vspace{4.90mm}
+\BookFLeadMath{解得}{a=\dfrac{\mathrm e}{2}-\dfrac1{2\mathrm e}\text{．}}
+\end{bookpracticeanswer}
+\vspace{4.45mm}
+\begin{bookpracticeanswer}{015}{\fontsize{9.37bp}{16.1bp}\selectfont
+\BookFAnswerCue{解}原极限 $=\displaystyle\lim_{x\to0}\dfrac{x-\dfrac12x^2+o(x^2)-ax-bx^2}{x^2}
+=\lim_{x\to0}\dfrac{(1-a)x-\left(\dfrac12+b\right)x^2+o(x^2)}{x^2}=2$，\mbox{从而}\par}
+\vspace{6.6mm}
+\BookBodyMath{1-a=0,\quad-\left(\dfrac12+b\right)=2\text{，}}
+\par\vspace{2.05mm}\noindent 解得 $a=1$，$b=-\dfrac52$．
+\begin{booknote}[top=2.45mm,bottom=2.60mm,before skip=2.9mm]
+本题还有一个值得借鉴的解法．
+\par\vspace{1.25mm}\indent {\fontsize{9.05bp}{20.7bp}\selectfont 根据泰勒公式容易得：$\displaystyle x-\ln(1+x)\sim\dfrac12x^2(x\to0)$（请考生记住此式），故想办法把分子凑出这种\mbox{形式．}\par}
+\vspace{4.30mm}
+\BookBodyMath{2=\lim_{x\to0}\dfrac{\ln(1+x)-(ax+bx^2)}{x^2}
+ =-\lim_{x\to0}\dfrac{x-\ln(1+x)-x+(ax+bx^2)}{x^2}}
+\vspace{1.72mm}
+\BookBodyMath{\quad=-\lim_{x\to0}\dfrac{x-\ln(1+x)}{x^2}
+ -\lim_{x\to0}\dfrac{(a-1)x}{x^2}
+ -\lim_{x\to0}\dfrac{bx^2}{x^2}=-\dfrac12-b-\lim_{x\to0}\dfrac{(a-1)x}{x^2}\text{，}}
+\par\vspace{4.35mm}\noindent 故 $a-1=0$，得 $a=1$．因而 $-\dfrac12-b=2$，得 $b=-\dfrac52$．
+\end{booknote}
+\end{bookpracticeanswer}

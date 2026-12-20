@@ -1,0 +1,12 @@
+% 原图18-21，xOz面对称的两微元，j投影方向相反。
+\begin{tikzpicture}[x=.79mm,y=.79mm]
+ \BookBADome
+ \foreach \x/\z/\s in {-4.3/4.25/-1,4.3/4.25/1}{
+  \draw[ba line,rotate around={\s*34:(\x,\z)}] (\x-.85,\z-.60)rectangle(\x+.85,\z+.60);
+  \ifnum\s=1\def\placement{west}\else\def\placement{east}\fi
+  \draw[ba axis](\x,\z)--({\x+\s*3.45},\z+6.25)node[ba lab,anchor=\placement]{\(\BookBAaS\)};
+ }
+ \draw[ba arrow](-12.0,4.75)--(-18.0,4.75)node[ba small,anchor=east]{\(\BookBAzx(-\symbfit j)\)};
+ \draw[ba arrow](11.6,4.75)--(17.7,4.75)node[ba small,anchor=west]{\(\BookBAzx\symbfit j\)};
+ \node[ba small,anchor=east]at(-11.5,-11.0){\(\BookBAzx\) 取面积大小};
+\end{tikzpicture}

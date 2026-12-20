@@ -1,0 +1,60 @@
+% 原印281：续9.1末式、例9.2、换元法的基本思想与常用①。282才排①三图。
+\BookVPage{281}{18.2}{.25}{18.4}
+\BookNMathLeft{49.2}{=\dfrac23\int\dfrac{\BookWD\!\left(\dfrac12x^{\frac32}\right)}
+ {\sqrt{1-\left(\dfrac12x^{\frac32}\right)^2}}
+ \mathrel{\BookVMathMark{w281-eq1}{=}}\dfrac23\arcsin\!\left(\dfrac12x^{\frac32}\right)+C\text{．}}
+\BookWFNote{w281-eq1}{4.0}{7.8}{south west}{north}{注2的\BookNRef{formula-l09-differential-013}{\BookCirc{13}}}
+\end{booksolution}
+\end{bookexample}
+\BookHGap{3.6}
+\begin{bookexample}{ex-l09-002}
+求不定积分 \BookHM{\BookWIn{\mathrm e^{\frac{\sin\theta}{\cos\theta+\sin\theta}}\cdot
+ \dfrac1{(\cos\theta+\sin\theta)^2}}\theta}．\enspace\BookHCyan{（真题中大题最后一步）}
+\begin{booknanalysis}
+若不是常用的凑微分公式，则可对被积函数的复杂部分 $g(x)$ 求导，若 $g'(x)=f(x)$，即 \BookHM{\BookWD[g(x)]=f(x)\,\BookWD x}，则
+ \BookHM{\BookWIn{f(x)g(x)}x=\int g(x)\,\BookWD[g(x)]}，凑微分成功．
+\end{booknanalysis}
+\begin{booksolution}
+对复杂部分求导：\par
+\BookHGap{2.35}
+\BookNMathCentre{\left(\dfrac{\sin\theta}{\cos\theta+\sin\theta}\right)'
+ =\dfrac{\cos\theta(\cos\theta+\sin\theta)-\sin\theta(-\sin\theta+\cos\theta)}{(\cos\theta+\sin\theta)^2}
+ =\dfrac1{(\cos\theta+\sin\theta)^2}\text{，}}
+\BookHGap{2.10}
+\noindent 故\par
+\BookHGap{1.75}
+\BookNMathCentre{\BookWD\!\left(\dfrac{\sin\theta}{\cos\theta+\sin\theta}\right)
+ =\dfrac1{(\cos\theta+\sin\theta)^2}\,\BookWD\theta\text{，}}
+\BookHGap{2.55}
+\BookVRow{于是}{\text{原式}=\int\BookVBoxedMath{w281-f}{\mathrm e^{\frac{\sin\theta}{\cos\theta+\sin\theta}}}\BookWD
+ \left(\BookVBoxedMath{w281-g}{\dfrac{\sin\theta}{\cos\theta+\sin\theta}}\right)
+ =\mathrm e^{\frac{\sin\theta}{\cos\theta+\sin\theta}}+C\text{．}}
+\BookWFNote{w281-f}{0}{-6.15}{north}{south}{$f[g(x)]$}
+\BookWFNote{w281-g}{0}{-6.15}{north}{south}{$g(x)$}
+\end{booksolution}
+\end{bookexample}
+\BookHGap{4.40}
+\BookQMinor{换元法}{minor-l09-substitution}{map-l09-substitution}
+\BookHGap{2.95}
+\BookIPartStart
+\BookIPart[part-l09-substitution-principle]基本思想．\par
+\BookHGap{1.80}
+\BookNMathCentre{\BookVMathMark{w281-integrand}{\BookWIn{f(x)}x}
+ \BookTransformEquals{\(x=g(u)\)}\int f[g(u)]\,\BookWD[g(u)]=\BookWIn{f[g(u)]g'(u)}u\text{．}}
+\BookHGap{3.45}
+\BookNLeft{35.4}{\BookHCyan{\BookNMark{w281-essential}{本质：} $f(x)$ 比较复杂，如“\(\sqrt{\vphantom x\smash{\hspace{4.5mm}}}\)”，
+ \BookHM{\sqrt{\mathrm e^x+1}\text{，}\sqrt{\dfrac{2x+1}{x+1}}\text{，}\dfrac1{\sqrt{\mathrm e^{2x}+1}}}．}}
+\BookNOverlay{\draw[harr]([xshift=1.3mm]w281-integrand.south west)to[out=-88,in=92](w281-essential.north);}
+\BookHGap{1.35}
+\BookVInkBlock{35.4}{引入新的自变量 $u$，将原式化简为 \BookHM{\BookWIn{h(u)}u}，可代入公式}
+\BookHGap{3.25}
+\begin{bookhcontinuednote}{note-l09-substitution-principle}
+\BookNNotePartStart
+\BookNNotePart 当被积函数不容易积分（比如含有根式或含有反三角函数）时，可以通过换元的方法从 \(\BookWD\) 后面拿出一部分放到前面来，就成为 \BookHM{\BookWIn{f[g(u)]g'(u)}u} 的形式，若 $f[g(u)]g'(u)$ 容易积分，则换元成功．\par
+\BookNNotePart $x=g(u)$ 须是单调可导函数，且不要忘记计算结束后用反函数 $u=g^{-1}(x)$ 回代．
+\end{bookhcontinuednote}
+\BookHGap{2.65}
+\BookIPart[part-l09-substitution-usual]常用换元法．\par
+\BookICircStart
+\BookICirc[sub-l09-substitution-trig]三角函数代换——当被积函数含有如下根式时，可作三角函数代换，这里 $a>0$．
+% 全部例、解和注真闭。282续上述①的三图，继而②至⑤；不能从①重新编号。

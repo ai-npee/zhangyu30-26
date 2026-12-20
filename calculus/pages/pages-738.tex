@@ -1,0 +1,50 @@
+% 原印738：基础三心、质心与力矩；图1两子图分别锚到正文；末“故总力矩为”真续739。
+\BookBRPage{738}{17.10}{-0.43}{0.720}
+\BookBGK{optional-pappus-physical}
+\BookBRMinor{centres}{“三心”的概念}{“三心”的概念}
+\BookBRGap{2.62}
+\BookBRText{首先，要知道质心、重心与形心的概念．}
+\BookBRGap{.82}
+\BookBRText{\BookBRPin{centroidmass}{质心}是指物体的质量分布中心，是物体的固有特性．}
+\BookBRGap{.80}
+\BookBRText{\BookBRPin{gravity}{重心}是指物体所受地球引力的重力分布中心，依赖于重力场，在均匀重力场下，重心与质心重合，
+ 在非均匀重力场下，重心一般不是质心．}
+\BookBRGap{.80}
+\BookBRText{\BookBRPin{centroidarea}{形心}是指几何图形的分布中心，是固有几何量．当物体密度为常数时，物体质心与其几何体形心重合．}
+\BookBRGap{.82}
+\BookBRText{故在满足均匀重力场及均质条件下，重心、质心、形心三心重合．}
+\BookBRGap{3.25}
+\BookBRMinor{centermoment}{质心计算公式与力矩计算公式}{质心计算公式与力矩计算公式}
+\BookBRGap{2.55}
+\BookBRText{\BookBGJ{optional-map-pappus-physical}{先考虑一个简单情形}．}
+\BookBRGap{1.72}
+\BookBRText{如\BookBRSubCall{001}{a}{图\,1(a)}所示，设 \(x_1\) 处质量为 \(m_1,\ x_2\) 处质量为 \(m_2\)，
+ 问 \(\bar x\) 为何值时，系统平衡？}
+\BookBRGap{1.66}
+\BookBRText{显然，由力矩相等，有 \((\bar x-x_1)m_1g=(x_2-\bar x)m_2g\)，得}
+\BookBRGap{2.82}
+\BookBRMath{\BookBRPin{centroid-formula}{\bar x=\frac{x_1m_1+x_2m_2}{m_1+m_2}}\text{．}}
+\BookBRGap{2.2}
+\BookBRText{推广至二维平面上有 \(n\) 个质点的情形，如\BookBRSubCall{001}{b}{图\,1(b)}所示，有}
+\BookBRGap{2.2}
+\BookBRMath{\bar x=\frac{\displaystyle\sum_{i=1}^{n} x_im_i}{\displaystyle\sum_{i=1}^{n}m_i}\text{，}\quad
+ \bar y=\frac{\displaystyle\sum_{i=1}^{n} y_im_i}{\displaystyle\sum_{i=1}^{n}m_i}\text{，}}
+\BookBRGap{2.8}
+\BookBRRaw{其中，\(\displaystyle M_y=\sum_{i=1}^{n}x_im_i\) \BookBRPin{moment-meaning}{刻画系统绕 \(y\) 轴旋转的趋势大小}，称为
+  \BookBRPin{moment-formula}{力矩}． \(M_x\) 同理可解释．}
+\BookBRGap{2.1}
+\BookBRPappusFig{001}{pappus-1}
+\BookBRGap{2.33}
+\BookBRText{进一步地，如\BookBRSubCall{002}{a}{图\,2(a)}所示，质量系统对任一条直线
+ \(L_0\colon ax+by+c=0\) 的力矩为}
+\BookBRGap{2.22}
+\BookBRMath{M_{L_0}=\sum_{i=1}^{n}r_im_i
+ =\sum_{i=1}^{n}\frac{\lvert ax_i+by_i+c\rvert}{\BookBRdc}m_i\text{．}}
+\BookBRGap{2.39}
+\BookBRText{当质量系统为连续可求长曲线段 \(L\colon y=f(x)\) 时，如\BookBRSubCall{002}{b}{图\,2(b)}所示，有}
+\BookBRGap{2.05}
+\BookBRMath{\Delta m_i=\rho(\xi_i)\Delta s_i,\quad
+  \Delta M_{iL_0}=r_i\rho(\xi_i)\Delta s_i\text{，}}
+\BookBRGap{2.25}
+\BookBRRaw{\BookBGK{elect-pappus-moment-lead}\BookBGJ{elect-pappus-moment-resume}{故总力矩为}}
+

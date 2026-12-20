@@ -1,0 +1,60 @@
+% 原印533：七项性质、普通对称性（真编号图在534）。
+\BookAWPage{533}{18.20}{.36}{17.9}
+\BookAWMinor{性质}{triple-properties}
+\BookAWG{2.02}
+\indent 以下总假设 \(\Omega\) 为空间有界闭区域．\par
+\BookAWG{1.70}
+\BookAWProp{volume}{求空间区域的体积}
+ \BookAWM{\BookAWTriple{1\BookAWd v}=\BookAWTriple{\BookAWd v}=V}，其中 \(V\) 为 \(\Omega\) 的体积．\par
+\BookAWG{1.55}
+\BookAWProp{bounded}{可积函数必有界}设 \(f(x,y,z)\) 在 \(\Omega\) 上可积，则其在 \(\Omega\) 上必有界．\par
+\BookAWG{1.28}
+\BookAWProp{linearity}{积分的线性性质}设 \(k_1,k_2\) 为常数，则\par
+\BookAWG{1.40}
+\BookAWD{\BookAWTriple{[k_1f(x,y,z)\pm k_2g(x,y,z)]\BookAWd v}
+ =k_1\BookAWTriple{f(x,y,z)\BookAWd v}\pm k_2\BookAWTriple{g(x,y,z)\BookAWd v}\text{．}}
+\BookAWG{1.68}
+\BookAWProp{additivity}{积分的可加性}设 \(f(x,y,z)\) 在 \(\Omega\) 上可积，且 \(\Omega_1\cup\Omega_2=\Omega,\ \Omega_1\cap\Omega_2=\varnothing\)，则\par
+\BookAWG{1.68}
+\BookAWD{\BookAWTriple{f(x,y,z)\BookAWd v}
+ =\BookAWTriple[\Omega_1]{f(x,y,z)\BookAWd v}+\BookAWTriple[\Omega_2]{f(x,y,z)\BookAWd v}\text{．}}
+\BookAWG{1.82}
+\BookAWProp{order}{积分的保号性}设 \(f(x,y,z),g(x,y,z)\) 在 \(\Omega\) 上可积，且在 \(\Omega\) 上 \(f(x,y,z)\leqslant g(x,y,z)\)，则有\par
+\BookAWG{1.64}
+\BookAWD{\BookAWTriple{f(x,y,z)\BookAWd v}\leqslant \BookAWTriple{g(x,y,z)\BookAWd v}\text{．}}
+\BookAWG{1.64}
+\noindent\hspace*{2em}特殊地，有\hfill
+ \BookAWM{\left|\BookAWTriple{f(x,y,z)\BookAWd v}\right|\leqslant}%
+ \BookAQMathMark{aw533-absolute}{\BookAWTriple{\lvert f(x,y,z)\rvert\BookAWd v}\text{．}}\hfill\mbox{}\par
+\BookAWArrow{aw533-absolute.south east}{5.45}{.85}{west}{-14}{226}{绝对值不等式}
+\BookAWG{1.90}
+\BookAWProp{estimate}{三重积分的估值定理}设 \(M,m\) 分别是 \(f(x,y,z)\) 在 \(\Omega\) 上的最大值和最小值，
+ \(V\) 为 \(\Omega\) 的体积，则有\par
+\BookAWG{1.54}
+\BookAWD{mV\leqslant\BookAWTriple{f(x,y,z)\BookAWd v}\leqslant MV\text{．}}
+\BookAWG{2.7}
+\BookAWProp{mean}{三重积分的中值定理}设 \(f(x,y,z)\) 在 \(\Omega\) 上连续，\(V\) 为 \(\Omega\) 的体积，
+ 则在 \(\Omega\) 上至少存在一点 \((\xi,\eta,\zeta)\)，使得\par
+\BookAWG{1.63}
+\BookAWD{\BookAWTriple{f(x,y,z)\BookAWd v}=f(\xi,\eta,\zeta)V\text{．}}
+\BookAWG{3.05}
+\BookAWMinor{普通对称性与轮换对称性}{triple-symmetry}
+\BookAWG{2.0}
+\indent 分析方法与\BookAWJ{minor-l14-symmetry}{二重积分}完全一样．\par
+\BookAWPartsStart
+\BookAWPart{triple-ordinary-symmetry}{\BookAQMark{aw533-ordinary}{普通对称性}．}
+\BookAWArrow{aw533-ordinary.east}{27.8}{5.5}{west}{7}{193}
+ {\BookAWBlueBox{70}{关于 \(yOz\)（前后）：\((x,y,z)\) 与 \((-x,y,z)\) 对应\\[.38mm]
+ 关于 \(xOy\)（上下）：\((x,y,z)\) 与 \((x,y,-z)\) 对应}}
+\BookAWG{2.78}
+\indent 假设 \(\Omega\) 关于 \(xOz\) 面对称（见\BookAWFig{001}），则\par
+\BookAWG{1.55}
+\BookAWD{\BookAWTriple{f(x,y,z)\BookAWd v}
+ =\begin{bookawcases}[1.05]
+ 2\BookAWTriple[\Omega_1]{f(x,y,z)\BookAWd v}\text{，}&\BookAQMathMark{aw533-even}{f(x,y,z)=f(x,-y,z)}\text{，}\\[1.10mm]
+ 0\text{，}&f(x,y,z)=-f(x,-y,z)\text{，}
+ \end{bookawcases}}
+\BookNOverlay{\node[aw btext,anchor=west]
+ at([xshift=-10.1mm,yshift=3.6mm]aw533-even.north east){\(x,z\) 不动，关于 \(y\) 为偶函数};}
+\BookAWG{1.45}
+\noindent 其中 \(\Omega_1\) 是 \(\Omega\) 在 \(xOz\) 面右边的部分．\par

@@ -1,0 +1,32 @@
+% Complete solutions 5.3–5.5. The original lower half of this leaf is blank.
+\bookbody{9.54}{24.15}
+\begin{probanswer}[$0.489$]
+不能承受试验而烧毁的元件数$X\sim B(n,\ p)$．根据\hyperref[l5laplace]{棣莫弗-拉普拉斯定理}，
+ $X$近似服从正态分布$N(np,\ npq)$，其中$n=100$，$p=0.05$，$q=0.95$．因此
+\vspace{2.55mm}
+\probDisplay{\begin{aligned}[t]
+ P\{5\leqslant X\leqslant10\}&=P\left\{\frac{5-np}{\sqrt{npq}}\leqslant\frac{X-np}{\sqrt{npq}}\leqslant
+ \frac{10-np}{\sqrt{npq}}\right\}=P\left\{0\leqslant\frac{X-5}{\sqrt{4.75}}\leqslant\frac{10-5}{\sqrt{4.75}}\right\}\\[3.4mm]
+ &=P\left\{0\leqslant\frac{X-5}{\sqrt{4.75}}\leqslant2.29\right\}\approx\Phi(2.29)-\Phi(0)=0.489\text{．}
+ \end{aligned}}
+\end{probanswer}
+\vspace{3.6mm}
+\begin{probanswer}[$\dfrac72$]
+设$X_1,\ X_2,\ \cdots,\ X_n$是各次掷出的点数，显然它们独立同分布，每次掷出点数的数学\\[2.7mm]
+期望等于$\dfrac72$．
+因此，根据\hyperref[l5khinchin]{辛钦大数定律}，$\overline X_n$依概率收敛于$\dfrac72$．
+\end{probanswer}
+\vspace{2.8mm}
+\begin{probBareAnswer}
+\bookterm{证明}\enspace 依题意$X_1,\ X_2,\ \cdots,\ X_n$独立同分布，可知$X_1^2,\ X_2^2,\ \cdots,\ X_n^2$也独立同分布且有
+\vspace{3.8mm}
+\probDisplay{E(X_i^2)=\alpha_2,\ D(X_i^2)=E(X_i^4)-[E(X_i^2)]^2=\alpha_4-\alpha_2^2\text{．}}
+\vspace{3.9mm}
+\par 由\hyperref[l5lindeberg]{列维-林德伯格定理}，
+$\displaystyle V_n=\frac{\sum_{i=1}^nX_i^2-n\alpha_2}{\sqrt{n(\alpha_4-\alpha_2^2)}}
+ =\frac{\frac1n\sum_{i=1}^nX_i^2-\alpha_2}{\sqrt{(\alpha_4-\alpha_2^2)/n}}
+ =\frac{Z_n-\alpha_2}{\sqrt{(\alpha_4-\alpha_2^2)/n}}$
+ 的极限分布是标准正态分布，所以当$n$充分大时，$V_n$近似服从标准正态分布，
+ 从而$\displaystyle Z_n=\sqrt{\frac{\alpha_4-\alpha_2^2}{n}}\cdot V_n+\alpha_2$近似服从参数为
+ $\mu=\alpha_2$，$\sigma^2=\dfrac{\alpha_4-\alpha_2^2}{n}$的正态分布．
+\end{probBareAnswer}

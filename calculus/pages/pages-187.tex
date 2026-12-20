@@ -1,0 +1,43 @@
+% 原印187：导图跨页后结束，再进入一「极值的定义」。原出版社二维码矩阵省去。
+\BookGeoPage{187}{18.85}{-.30}
+\noindent\BookCBoundedLine{\linewidth}{\input{pages/figures/figure-187-l05-map-lower}}\par
+\end{bookstructure}
+\BookJPacing{18.85}
+\vspace{6.90mm}
+\BookGeoExplain
+\vspace{6.25mm}
+\BookGeoSection{极值的定义}{l05-extremum-definition}{extremum-definition}
+\vspace{6.25mm}
+对于函数$f(x)$，若存在点\BookDBlueUnderline{k187neighbor}{$x_0$的某个邻域}，使得在该邻域内任意一点$x$，均有
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=south west,inner sep=.13mm](k187refer)at([xshift=10.2mm,yshift=3.5mm]k187neighbor.north)
+  {\BookGeoBlue{\BookJRef{note-l05-extremum-1}{见注1}}};
+ \draw[bookbluedir](k187neighbor.north)to[out=58,in=179](k187refer.west);
+\end{tikzpicture}
+\BookFDisplay{f(x)\leqslant f(x_0)\text{（或 }f(x)\geqslant f(x_0)\text{）}}
+\vspace{1.45mm}
+\noindent 成立，则称点$x_0$为$f(x)$的\textbf{极大值点}（或\textbf{极小值点}），$f(x_0)$为$f(x)$的\textbf{极大值}（或\textbf{极小值}）．\par
+\begin{booknoteowner}{note-l05-extremum-1}
+\begin{booknotetail}[top=1.9mm,bottom=3.7mm,before skip=2.55mm,after skip=0pt]
+\fontsize{9.58bp}{17.6bp}\selectfont\setlength\parindent{2em}\BookKResetNoteItems
+\noindent\begin{minipage}[c]{.78\linewidth}\setlength\parindent{2em}
+ \indent\BookJNoteIndexBadge{1}\,\BookKNoteFirst{note-l05-extremum-1-a}局部的概念．%
+ \begin{tikzpicture}[overlay,remember picture]
+  \node[anchor=west,inner sep=.1mm](k187two)at(.45,0.02){\BookGeoBlue{双侧邻域}};
+  \draw[bookbluedir](-.55,-.16)to[out=5,in=185](k187two.west);
+ \end{tikzpicture}\par
+ \BookKNoteItem{note-l05-extremum-1-b}\BookDBlueUnderline{k187two-sided}{左右邻域}均有定义（端点处不讨论极值、间断点）．\par
+ \BookKNoteItem{note-l05-extremum-1-c}常数函数处处是极值（处处是极大值、处处是极小值）．\par
+\end{minipage}\hfill
+\begin{minipage}[c]{.20\linewidth}\centering
+ \BookCBoundedLine{\linewidth}{\input{pages/figures/figure-187-ideal-extrema}}
+\end{minipage}\par
+\BookKNoteItem{note-l05-extremum-1-d}常考查“理想”的极值点，如图所示，即\BookDBlueUnderline{k187trend}{“左邻域减，右邻域增”或“左邻域增，右邻域减”}，且在$x_0$，$x_1$处可导．
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=base,inner sep=.11mm](k187trendnote)at([xshift=-12.1mm,yshift=5.9mm]k187trend.north)
+  {\BookGeoBlue{不是极值点的必要条件}};
+ \draw[bookbluedir]([xshift=-12.1mm]k187trend.north)--(k187trendnote.south);
+\end{tikzpicture}\par
+\end{booknotetail}
+\end{booknoteowner}
+

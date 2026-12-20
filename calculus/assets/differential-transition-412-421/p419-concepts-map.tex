@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \node[akmap](c)at(0,-.45){\BookAKMap{concepts}{section-l15-concepts}{微分方程的概念}};
+ \node[akmap](a)at(33.4,23.1){\BookAKMap{order}{minor-l15-order}{微分方程及其阶}};
+ \node[akmap](b)at(33.4,15.43){\BookAKMap{ordinary}{minor-l15-ordinary}{常微分方程}};
+ \node[akmap](d)at(33.4,7.54){\BookAKMap{linear}{minor-l15-linear}{线性微分方程}};
+ \node[akmap](e)at(33.4,-.45){\BookAKMap{solution}{minor-l15-solution}{微分方程的解}};
+ \node[akmap](f)at(33.4,-8.17){\BookAKMap{general}{minor-l15-general}{微分方程的通解}};
+ \node[akmap](g)at(33.4,-15.94){\BookAKMap{initial}{minor-l15-initial}{初始条件与特解}};
+ \node[akmap](h)at(74.5,3.90){\BookAKMap{concept-use}{ex-l15-001}{用概念解题}};
+ \draw[ahmapline](a.west)--(30.6,23.1)--(30.6,-15.94)--(g.west)
+  (b.west)--(30.6,15.43)(d.west)--(30.6,7.54)(e.west)--(c.east)(f.west)--(30.6,-8.17)
+  (a.east)--(71.4,23.1)--(71.4,-15.94)--(g.east)(71.4,3.90)--(h.west);
+\end{tikzpicture}

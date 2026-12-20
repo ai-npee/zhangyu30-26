@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=6.45mm,y=3.26mm,draw=annotblue,text=annotblue,>=Latex,line width=.48pt,
+ every node/.style={font=\fontsize{8.1bp}{9.05bp}\selectfont,inner sep=.31mm}]
+ \useasboundingbox(-1.50,-.96)rectangle(2.95,4.85);
+ \draw[->](-1.45,0)--(2.77,0)node[below]{$X$};
+ \draw[->](0,-.88)--(0,4.72)node[above]{$Y$};
+ \draw plot[domain=-1:2,samples=39,variable=\t]({\t},{\t*\t});
+ \draw[dashed,line width=.40pt](-1,0)--(-1,1)--(0,1) (0,4)--(2,4)--(2,0);
+ \path(0,0)node[below right]{$O$}(-1,0)node[below]{$-1$}(2,0)node[below]{$2$}
+ (0,4)node[left]{$4$}(0,1)node[left]{$1$}(2,4)node[above right]{$Y=X^2$};
+\end{tikzpicture}

@@ -1,0 +1,29 @@
+% Printed 110, physical 118. Full answers to 3.11 and 3.12, ending the lecture.
+\LinCanvasBegin{226}
+\LTLine{6.65}{8.98}{\BElevenExerciseProof{11}设有一组常数 \(k_1,k_2,k_3\)，使}
+\LTMath{78.09}{17.04}{k_1\BNAlpha1+k_2\BNAlpha2+k_3\BNAlpha3=\BNZeroVec\text{，}}
+\LTLine{0}{25.08}{两边与 \(\BNAlpha1\) 作内积，由 \((\BNAlpha1,\BNAlpha2)=0,\ (\BNAlpha1,\BNAlpha3)=0\) 得}
+\LTMath{73.46}{33.13}{k_1(\BNAlpha1,\BNAlpha1)+k_2(\BNAlpha1,\BNAlpha2)+k_3(\BNAlpha1,\BNAlpha3)=k_1(\BNAlpha1,\BNAlpha1)=0\text{，}}
+\LTLine{0}{41.26}{又因为 \(\BNAlpha1\ne\BNZeroVec,\ (\BNAlpha1,\BNAlpha1)>0\)，故 \(k_1=0\)．}
+\LTLine{6.65}{49.24}{同理可得 \(k_2=0,\ k_3=0\)，故 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性无关．}
+\LTLine{6.65}{57.47}{\BElevenExerciseA{12}{}\BElevenPartMark{a}{exr312}{1} 设从基 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 到基 \(\BNBeta1,\BNBeta2,\BNBeta3\) 的过渡矩阵是 \(\BS C\)，则}
+\LTMath{71.60}{65.23}{[\BNBeta1,\BNBeta2,\BNBeta3]=[\BNAlpha1,\BNAlpha2,\BNAlpha3]\BS C\text{，}}
+\LTLine{0}{72.06}{故}
+\LTMath{75.75}{79.88}{\BS C=[\BNAlpha1,\BNAlpha2,\BNAlpha3]^{-1}[\BNBeta1,\BNBeta2,\BNBeta3]}
+\LTMath{89.21}{93.92}{=\LinMat{1&2&1\\0&1&1\\-1&1&1}^{-1}\LinMat{0&-1&1\\1&1&2\\1&0&1}
+ =\BElevenHandC\text{．}}
+\BFRichline{6.65}{108.05}{145.35}{\BElevenPartMark{a}{exr312}{2} 设 \(\BS\gamma\) 在基 \(\BNBeta1,\BNBeta2,\BNBeta3\) 下的坐标是 \([y_1,y_2,y_3]^{\mathrm T}\)，
+ 即 \(y_1\BNBeta1+y_2\BNBeta2+y_3\BNBeta3=\BS\gamma\)，亦即}
+\LTMath{74.39}{121.30}{\BElevenSystem{-y_2+y_3=9,\\y_1+y_2+2y_3=6,\\y_1+y_3=5,}\ 
+ \text{解得 } y_1=0,\ y_2=-4,\ y_3=5\text{．}}
+\LTLine{6.65}{134.46}{设 \(\BS\gamma\) 在基 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 下的坐标是 \([x_1,x_2,x_3]^{\mathrm T}\)，按
+ \LinGo{bel-eqn-coordinates}{坐标变换公式 \(\BS x=\BS C\BS y\)}，有}
+\LTMath{71.54}{148.46}{\LinMat{x_1\\x_2\\x_3}=\BElevenHandC\LinMat{0\\-4\\5}=\LinMat{1\\2\\4}\text{，}}
+\LTLine{0}{161.69}{可见 \(\BS\gamma\) 在这两个基下的坐标分别是 \([1,2,4]^{\mathrm T}\) 和 \([0,-4,5]^{\mathrm T}\)．}
+\LTLine{6.65}{169.73}{\BElevenPartMark{a}{exr312}{3} 设 \(\BS\delta=x_1\BNAlpha1+x_2\BNAlpha2+x_3\BNAlpha3=x_1\BNBeta1+x_2\BNBeta2+x_3\BNBeta3\)，即}
+\LTMath{73.47}{177.44}{x_1(\BNAlpha1-\BNBeta1)+x_2(\BNAlpha2-\BNBeta2)+x_3(\BNAlpha3-\BNBeta3)=\BNZeroVec\text{，}}
+\LTLine{0}{184.69}{亦即}
+\LTMath{72.84}{197.36}{\BElevenSystem{x_1+3x_2=0,\\-x_1-x_3=0,\\-2x_1+x_2=0,}\ 
+ \text{解得 }x_1=x_2=x_3=0\text{．}}
+\LTLine{6.65}{209.37}{所以，仅零向量在这两个基下有相同的坐标．}
+\LinCanvasEnd

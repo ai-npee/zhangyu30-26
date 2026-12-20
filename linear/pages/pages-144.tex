@@ -1,0 +1,65 @@
+% Printed 144, physical 152. Geometric continuation and properties 3/4 with original proof and three vector sketches.
+\LinCanvasBegin{226}
+\BFNoteLimit{6.65}{4.62}{145.35}{假设 \(\lambda=3\)，即 \(\BS A\BFifteenXi=3\BFifteenXi\)，从几何上来看，就是：
+ 线性变换 \(\BS A\) 作用到平面 \(\pi\) 的向量 \(\BFifteenXi\) 上，其作用结果为将向量 \(\BFifteenXi\)}
+\BFNoteLine{0}{11.39}{变为原来的3倍．}
+\BFNoteLimit{6.65}{17.80}{145.35}{需要注意的是：线性变换 \(\BS A\) 只有作用到这样一个特定的平面 \(\pi\) 上时，
+ 才会有这样的效果，并不是作用到其他平}
+\BFNoteLine{0}{24.20}{面上时，都有这样的效果．}
+\BFNoteLimit{6.65}{30.72}{128.40}{(2) 类似地，若特征值 \(\lambda\) 对应1个线性无关的特征向量 \(\BFifteenXi\)，
+ 则由 \(\BFifteenXi\) 张成一条线，此时 \(\BS A\BFifteenXi=3\BFifteenXi\) 的几}
+\BFNoteLimit{0}{37.85}{131.80}{何意义为：线性变换 \(\BS A\) 作用到这条线上的向量上时，
+ 其作用结果为向量 \(\BFifteenXi\) 变为原来的3倍．}
+\draw[LinR3Pen,line width=.153mm](132.64,38.80)--(150.88,29.48);
+\draw[LinR3Pen,-{Stealth[length=1.77mm]},line width=.164mm](136.88,36.63)--(143.14,33.55);
+\LTPen{141.42}{36.93}{\(\BFifteenXi\)}
+\BFNoteLimit{6.65}{44.47}{145.35}{同样地，\(\BS A\) 只有作用到这样一个特定的直线上时，
+ 才会有这样的效果，并不是作用到其他直线上时，都有这}
+\BFNoteLine{0}{50.66}{样的效果．}
+\BFNoteLimit{6.65}{57.42}{145.35}{(3) 一个特征值 \(\lambda\) 只能与自己对应的特定子空间（特征向量张成的子空间）配对，
+ 也就是说 \(\lambda\) 只能作用到这个}
+\BFNoteLine{0}{63.79}{特定的子空间上，作用不到别的空间上．}
+\BFNoteLine{6.65}{70.07}{(4) 至此，就可以从几何意义的角度来理解性质
+ \LinGo{bel-eqn-b15-evec2}{\bookpoint{2}}了．}
+\BFNoteLimit{6.65}{76.80}{145.35}{设 \(\lambda_1=2,\lambda_2=3\)，若 \(\BElevenXi1,\BElevenXi2\) 线性相关，
+ 则 \(\lambda_1,\lambda_2\) 都能和 \(\BElevenXi1\) 配对了．这样，在线性变换 \(\BS A\) 的作用下，
+ \(\BElevenXi1\) 既变为原来}
+\BFNoteLine{0}{83.39}{的2倍，又变为原来的3倍，这是不可能的．}
+\BFRichline{6.65}{90.49}{145.35}{\LinAt{b15-evec-same}\bookpoint{3}若 \(\BElevenXi1,\BElevenXi2\) 是
+ \(\BS A\) 的属于同一特征值 \(\lambda\) 的特征向量，则非零向量 \(\BFifteenXPair\) 仍是
+ \(\BS A\) 的属于特征值 \(\lambda\) 的}
+\LTLine{0}{98.79}{特征向量．（常考其中一个系数（如 \(k_2\)）等于0的情形）}
+\BFRichline{6.65}{107.35}{145.35}{\LinAt{b15-evec-distinct}\bookpoint{4}若
+ \(\BElevenXi1,\BElevenXi2\) 是 \(\BS A\) 的属于不同特征值 \(\lambda_1,\lambda_2\) 的特征向量，
+ 则当 \(k_1\ne0,k_2\ne0\) 时，\(\BFifteenXPair\) 不是 \(\BS A\) 的任}
+\LTLine{0}{115.09}{何特征值的特征向量．（常考 \(k_1=k_2=1\) 的情形）}
+\LTPen{31.42}{122.75}{从几何角度去理解．\\[.75mm]
+ \(\BS A\BFifteenXi=\lambda\BFifteenXi\)，\(\lambda_1\) 对应 \(\BElevenXi1\)，\(\lambda_2\) 对应 \(\BElevenXi2\)．\\[.75mm]
+ \(\BFifteenXPair\) 既不在 \(\lambda_1\) 作用的 \(\BElevenXi1\) 上，\\[.75mm]
+ 也不在 \(\lambda_2\) 作用的 \(\BElevenXi2\) 上，所以它不是特征向量}
+\LinBlueArrow(77.75,110.08)..controls(80.58,117.36)and(73.32,122.24)..(60.64,124.49);
+\draw[LinR3Pen,-{Stealth[length=1.91mm]},line width=.17mm](80.66,127.75)--(93.88,119.78);
+\draw[LinR3Pen,-{Stealth[length=1.91mm]},line width=.17mm](82.34,132.15)--(97.27,138.24);
+\LTPen{84.29}{120.35}{\(\BElevenXi1\)}
+\LTPen{90.82}{132.10}{\(\BElevenXi2\)}
+\begin{scope}[shift={(0,-4.25)}]
+\BThirteenNoteBox{0}{146.31}{152.00}{218.75}
+\BFNoteLimit{8.57}{150.02}{140.44}{\booknoteicon\bookwordspace \BNTerm{证}\quad 反证法．假设
+ \(\BFifteenXPair\) 是 \(\BS A\) 的特征向量，则存在数 \(\lambda\)，有}
+\LTMath{73.40}{158.27}{\BS A(\BFifteenXPair)=\lambda(\BFifteenXPair)\text{，}}
+\draw[LinR3Pen,line width=.124mm](54.63,160.44)--(70.03,160.44) (77.24,160.44)--(92.12,160.44);
+\LTPen{100.22}{156.41}{\(\BElevenXi3\)}
+\LinBlueArrow(66.91,160.65)..controls(76.04,164.08)and(94.04,164.44)..(100.51,161.34);
+\LinBlueArrow(86.54,160.62)..controls(92.12,162.64)and(97.11,161.79)..(99.73,158.55);
+\BFNoteLine{2.47}{166.80}{即}
+\LTMath{73.40}{166.80}{k_1\BS A\BElevenXi1+k_2\BS A\BElevenXi2=k_1\lambda\BElevenXi1+k_2\lambda\BElevenXi2\text{，}}
+\BFNoteLine{2.47}{175.02}{也即}
+\LTMath{73.40}{175.02}{k_1\lambda_1\BElevenXi1+k_2\lambda_2\BElevenXi2=k_1\lambda\BElevenXi1+k_2\lambda\BElevenXi2\text{，}}
+\BFNoteLine{2.47}{183.52}{移项，得}
+\LTMath{73.40}{183.52}{k_1(\lambda_1-\lambda)\BElevenXi1+k_2(\lambda_2-\lambda)\BElevenXi2=\BNZeroVec\text{．}}
+\BFNoteLine{8.57}{191.33}{由于 \(\BElevenXi1,\BElevenXi2\) 线性无关，则}
+\LTMath{74.72}{202.36}{\BElevenSystem{k_1(\lambda_1-\lambda)=0,\\k_2(\lambda_2-\lambda)=0.}}
+\BFNoteLimit{8.57}{214.29}{140.44}{又 \(k_1\ne0,k_2\ne0\)，则 \(\lambda_1=\lambda_2=\lambda\)，与
+ \(\lambda_1\ne\lambda_2\) 矛盾，故 \(\BFifteenXPair\) 不是 \(\BS A\) 的任何特征值的特征向量．}
+\end{scope}
+\LinCanvasEnd

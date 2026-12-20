@@ -1,0 +1,48 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zerofoundation-p0031-p0040}[2026/12/20 Vector plates and true cross-page links, folios 31--40]
+\usetikzlibrary{arrows.meta,calc,decorations.pathreplacing}
+\newsavebox\ZeroPThirtyMeasure
+\newcommand\ZeroPThirtyFit[2]{%
+ \begingroup\sbox\ZeroPThirtyMeasure{#2}%
+ \ifdim\wd\ZeroPThirtyMeasure>#1\relax
+   \resizebox{#1}{\height}{\usebox\ZeroPThirtyMeasure}%
+ \else\usebox\ZeroPThirtyMeasure\fi\endgroup}
+\NewDocumentCommand\ZeroPThirtyR{O{0mm} m}{%
+ \par\noindent\hspace*{#1}\ZeroPThirtyFit{\dimexpr\linewidth-#1-.12mm\relax}{\ZeroMath{#2}}\par}
+\NewDocumentCommand\ZeroPThirtyL{O{38mm} m m}{%
+ \par\noindent\makebox[0pt][l]{#2}\hspace*{#1}%
+ \ZeroPThirtyFit{\dimexpr\linewidth-#1-.12mm\relax}{\ZeroMath{#3}}\par}
+\newcommand\ZeroPThirtyD[1]{%
+ \par\noindent\makebox[\linewidth][c]{\ZeroPThirtyFit{\linewidth}{\ZeroMath{#1}}}\par}
+\newcommand\ZeroPThirtyBlank{\textnormal{（}\hspace{6.8mm}\textnormal{）}}
+\newcommand\ZeroPThirtyAbs[1]{\left|#1\right|}
+\newcommand\ZeroPThirtyArt[1]{\input{art/zero#1.tex}}
+\newcommand\ZeroPThirtyCircRef[3]{%
+ \ZeroMarkOnce{zeroSol#1Circ#2}\ZeroRef{zeroEx#1Circ#2}{\ZeroCirc{#2}}#3}
+\newcommand\ZeroPThirtyCircPart[3]{%
+ \ZeroMark{zeroEx#1Circ#2}\ZeroRef{zeroSol#1Circ#2}{\ZeroCirc{#2}}#3}
+\newcommand\ZeroPThirtyClaim[2]{\ZeroRef{zeroEx#1Circ#2}{\ZeroCirc{#2}}}
+\newcounter{zeroPThirtyGraphicChoice}
+\newcommand\ZeroPThirtyTile[3]{%
+ \stepcounter{zeroPThirtyGraphicChoice}%
+ \edef\ZeroPThirtyLetter{\Alph{zeroPThirtyGraphicChoice}}%
+ \begin{minipage}[t]{#3}\centering\setlength\parskip{0pt}%
+ \ZeroMark{zeroEx#1Choice\ZeroPThirtyLetter}%
+ \ZeroRef{zeroSol#1}{\ZeroPThirtyArt{#2}}\par\vspace{1.1mm}%
+ \ZeroRef{zeroSol#1}{(\ZeroPThirtyLetter)}\par
+ \end{minipage}}
+\newcommand\ZeroPThirtyGraphicChoices[5]{%
+ \par\noindent\setcounter{zeroPThirtyGraphicChoice}{0}%
+ \makebox[\linewidth][c]{%
+ \ZeroPThirtyTile{#1}{#2}{.230\linewidth}\hspace{.009\linewidth}%
+ \ZeroPThirtyTile{#1}{#3}{.230\linewidth}\hspace{.009\linewidth}%
+ \ZeroPThirtyTile{#1}{#4}{.230\linewidth}\hspace{.009\linewidth}%
+ \ZeroPThirtyTile{#1}{#5}{.230\linewidth}}\par}
+\tikzset{zpt axis/.style={black,line width=.49pt,-{Stealth[length=1.34mm,width=.90mm]}},
+ zpt curve/.style={black,line width=.46pt,line cap=round,line join=round},
+ zpt guide/.style={black,line width=.36pt,dash pattern=on .88mm off .62mm},
+ zpt math/.style={font=\fontsize{8.25bp}{9.5bp}\selectfont,inner sep=.115mm,outer sep=.07mm}}
+\newcommand\ZeroPThirtyRightAngle[3]{%
+ \coordinate(zptrOne)at($(#1)!.88mm!(#2)$);\coordinate(zptrTwo)at($(#1)!.88mm!(#3)$);
+ \draw[zpt curve](zptrOne)--($(zptrOne)+(zptrTwo)-(#1)$)--(zptrTwo);}
+\endinput

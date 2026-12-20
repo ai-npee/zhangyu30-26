@@ -1,0 +1,56 @@
+% 原印316；例10.6续解，(3)一般轴的星公式保留原标(10-1)。
+\BookVPage{316}{21.05}{.62}{16.85}
+\BookAASpread{.34}{%
+ \BookAAIndentBlue{9}{\BookNMark{aa316-inverse-build}{\(\displaystyle
+ \begin{aligned}
+ &(1+x^2)y^2=x^2\\[-.1mm]
+ &\Rightarrow y^2+x^2y^2-x^2=0\\[-.1mm]
+ &\Rightarrow x^2(y^2-1)=-y^2\\[.75mm]
+ &\Rightarrow x=\dfrac y{\sqrt{1-y^2}}
+ \end{aligned}\)}}%
+}{\BookNMathLeft{8}{f(x)=\dfrac x{\sqrt{1+x^2}}\,(x>0)\text{．}}}
+\indent 由 \BookNMark{aa316-yformula}{\(\displaystyle y=\dfrac x{\sqrt{1+x^2}}\)}
+ 得 \BookNMark{aa316-xformula}{\(\displaystyle x=\dfrac y{\sqrt{1-y^2}}\)}
+ \((0<y<1)\)，从而 \(y=f(x),y=\dfrac12,y=\dfrac{\sqrt3}{2}\) 及 \(y\) 轴所围图形绕 \(x\) 轴旋转一周所成旋转体的体积为
+\BookNOverlay{\draw[harr](aa316-yformula.north west)--(aa316-inverse-build.south west);}
+\BookAACyanArrow{aa316-xformula}{28.6}{9.15}{west}{north}{\(x\)、\(y\) 的地位交换了，反解出 \(x=\varphi(y)\)}
+\BookHGap{3.45}
+\BookNMathCentre{V=2\pi\BookYI{\frac12}{\frac{\sqrt3}{2}}{xy}y
+ =2\pi\BookYI{\frac12}{\frac{\sqrt3}{2}}{\dfrac{y^2}{\sqrt{1-y^2}}}y}
+\BookHGap{3.05}
+\BookNMathLeft{46}{\BookAATrans{令 \(y=\sin t\)}
+ 2\pi\BookYI{\frac\pi6}{\frac\pi3}{\sin^2t}t
+ =2\pi\BookYI{\frac\pi6}{\frac\pi3}{\dfrac{1-\cos2t}{2}}t}
+\BookHGap{1.85}
+\BookNMathLeft{46}{=\dfrac{\pi^2}6\text{．}}
+\BookHGap{3.3}
+\BookMethod{学会利用反函数，将绕 \(x\) 轴旋转用 \(V_y\) 的体积公式表示出来．}
+\begin{booknote}[before skip=2.9mm,after skip=2.85mm,top=2.9mm,bottom=2.9mm]
+此题增加了2个综合性考查：
+\(\left\{\begin{array}{@{}l@{}}
+ \text{\BookCirc{1}要把 \(f(x)\) 求出来．}\\[1.25mm]
+ \text{\BookCirc{2}\(x\)、\(y\) 地位交换，先反解，再套公式计算．}
+\end{array}\right.\)
+\end{booknote}
+\end{booksolution}\end{bookexample}
+\BookHGap{4.35}
+\indent\BookAAPin{part-l10-volume-fixed-line}(3)\,平面曲线\BookNUnder{aa316-line}{绕定直线旋转}．\par
+\BookAACyanArrow{aa316-line}{15.95}{-.9}{west}{south}{套公式}
+\indent 平面曲线 \(L:y=f(x),a\leqslant x\leqslant b\)，且 \(f(x)\) 可导．\par
+\indent 定直线 \(L_0:Ax+By+C=0\)，且过 \(L_0\) 的任一条垂线与 \(L\)
+ \BookNUnder{aa316-only-one}{至多有一个交点}，如\BookAAFig{006}{6}所示，则 \(L\) 绕 \(L_0\) 旋转一周所得旋转体的体积为
+\BookNAttachedText{aa316-only-one}{aa316-many-meet}{north}{-5.3}{9.75}{south}
+ {\BookHCyan{若出现2个及以上的交点，则不适用，如}}
+\BookNOverlay{\draw[harr](aa316-only-one.north)--(aa316-many-meet.south);}
+\BookNAttachedText{aa316-many-meet}{aa316-many-diagram}{east}{-2.7}{-2.9}{west}{\scalebox{.82}{\BookAAMultiMeet}}
+\BookAAEq{formula-l10-axis-general}{\hbox{\BookStar}\,V=\BookAAVolGeneral\text{．}}{\BookNRef{note-l10-ex-007-method-2}{(10-1)}}
+\BookHGap{3.9}\BookAAGraph{006}
+\indent 特别地，若 \(A=C=0,B\ne0\)，则 \(L_0\) 为 \(y=0\)（\(x\) 轴），如\BookAAFig{007}{7}所示，\(L\) 绕 \(L_0\) 旋转一周所得旋转体的体积为
+\BookNMathCentre{V=\pi\BookVMathMark{aa316-axis-demonstration}{\BookYI ab{f^2(x)}x}\text{．}}
+\BookNAttachedText{aa316-axis-demonstration}{aa316-axis-math}{east}{14.15}{-1.45}{west}
+ {\BookAAInBlue{\begin{aligned}
+ V&=\dfrac\pi{(B^2)^{\frac32}}\BookYI ab{[Bf(x)]^2|-B|}x\\[1.1mm]
+ &=\dfrac\pi{|B|^3}\BookYI ab{B^2|B|f^2(x)}x=\pi\BookYI ab{f^2(x)}x
+ \end{aligned}}}
+\BookNOverlay{\draw[harr](aa316-axis-demonstration.east)to[out=46,in=182]
+ ([yshift=3.25mm]aa316-axis-math.west);}

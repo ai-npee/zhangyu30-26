@@ -1,0 +1,28 @@
+% 图18-20两个积分折线，端点和先后左到右、由下向上，真实子图标。
+\begin{tikzpicture}[x=1mm,y=.84mm]
+\path[use as bounding box](0,-3.75)rectangle(80.5,25.65);
+\begin{scope}[shift={(15,5.1)}]
+ \draw[az axis](-3.6,0)--(25.8,0)node[az label,below]{\(x\)};
+ \draw[az axis](0,-3.85)--(0,20.4)node[az label,right]{\(y\)};
+ \node[az label,below right]at(0,0){\(O\)};
+ \draw[az line](5.8,6.75)--(18.8,6.75)--(18.8,15.85);
+ \draw[az arrow](10.2,6.75)--(14.0,6.75);\draw[az arrow](18.8,9.6)--(18.8,12.3);
+ \fill[black](5.8,6.75)circle(.33)(18.8,6.75)circle(.33)(18.8,15.85)circle(.33);
+ \node[az label,below]at(5.8,6.75){\((x_0,y_0)\)};
+ \node[az label,below]at(18.8,6.75){\((x,y_0)\)};
+ \node[az label,above]at(18.8,15.85){\((x,y)\)};
+ \node[az label,below]at(12.8,-4.25){\BookAZSubCaption{020}{a}};
+\end{scope}
+\begin{scope}[shift={(53.5,5.1)}]
+ \draw[az axis](-3.6,0)--(25.8,0)node[az label,below]{\(x\)};
+ \draw[az axis](0,-3.85)--(0,20.4)node[az label,left]{\(y\)};
+ \node[az label,below right]at(0,0){\(O\)};
+ \draw[az line](5.8,6.75)--(5.8,15.85)--(18.8,15.85);
+ \draw[az arrow](5.8,10.2)--(5.8,12.65);\draw[az arrow](11.5,15.85)--(14.45,15.85);
+ \fill[black](5.8,6.75)circle(.33)(5.8,15.85)circle(.33)(18.8,15.85)circle(.33);
+ \node[az label,below right]at(6.25,6.75){\((x_0,y_0)\)};
+ \node[az label,above]at(5.8,15.85){\((x_0,y)\)};
+ \node[az label,above]at(18.8,15.85){\((x,y)\)};
+ \node[az label,below]at(12.8,-4.25){\BookAZSubCaption{020}{b}};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,35 @@
+\begin{tikzpicture}[x=1mm,y=.86mm,line width=.19mm,>=Stealth,font=\fontsize{7.95bp}{9.7bp}\selectfont]
+ \ifnum\BookJIntuitionVariant=1 \def\Jgraphname{无牵无挂}\fi
+ \ifnum\BookJIntuitionVariant=2 \def\Jgraphname{相依相偎}\fi
+ \ifnum\BookJIntuitionVariant=3 \def\Jgraphname{靠得更近}\fi
+ \node[above,inner sep=.25mm]at(6.0,13.5){\Jgraphname};
+ \draw[->](-3.3,0)--(15.9,0)node[right,inner sep=.21mm]{$x$};
+ \draw[->](0,-3.65)--(0,11.65)node[above left,inner sep=.20mm]{$y$};
+ \node[below left,inner sep=.17mm]at(0,0){$O$};
+ \foreach \xx/\yy/\XX/\YY in {4.20/5.85/X_1/Y_1,6.84/7.30/x/y,9.56/8.55/X_2/Y_2}{
+  \ifnum\BookJIntuitionVariant=1 \draw[dashed](\xx,0)--(\xx,\yy);\fi
+  \fill(\xx,0)circle(.40) (\xx,\yy)circle(.40);
+  \pgfmathsetmacro{\jintlabelx}{\xx+(\xx<6 ? -.50 : (\xx>8 ? .64 : 0))}
+  \node[below,inner sep=.18mm]at(\jintlabelx,0){$\XX$};
+  \node[above,inner sep=.25mm]at(\xx,\yy){$\YY$};}
+ \ifnum\BookJIntuitionVariant=1
+ \node[overlay,anchor=east,align=left,inner sep=.1mm,font=\bookkai\fontsize{7.55bp}{8.70bp}\selectfont,text=bookteal]
+ at(-2.7,5.55){（存在）\\$f(x)=y$\\$f(X)=Y$};
+ \fi
+ \ifnum\BookJIntuitionVariant=2
+ \node[overlay,anchor=east,align=center,inner sep=.1mm,font=\bookkai\fontsize{7.35bp}{8.65bp}\selectfont,text=bookteal]
+ at(-3.25,6.45){（连续）\\$\lim\limits_{X\to x}f(X)=y$};
+ \foreach \x/\l in {-9.25/Y,-5.0/y}{
+  \draw[overlay,bookbluecurve,line width=.14mm](\x,4.55)--(\x,.85) ({\x+.5},4.55)--({\x+.5},.85);
+  \node[overlay,below,text=bookteal,inner sep=.1mm]at(\x,.85){$\l$};}
+ \fi
+ \ifnum\BookJIntuitionVariant=3
+ \node[overlay,anchor=west,align=center,inner sep=.1mm,font=\bookkai\fontsize{6.85bp}{8.5bp}\selectfont,text=bookteal]
+ at(18.05,8.5){（可导）\\
+ $\displaystyle\lim_{X\to x}\dfrac{f(X)-y}{X-x}=\left\{\begin{array}{l}0,\\a\ne0\end{array}\right.$\\[.6mm]
+ $f(X)\to y$\\[.6mm]
+ $0$：$Y\!\to\! y$比$X\!\to\! x$快\\[.45mm]
+ $a\ne0$：$Y\!\to\! y$与$X\!\to\! x$一样快};
+ \fi
+\end{tikzpicture}
+

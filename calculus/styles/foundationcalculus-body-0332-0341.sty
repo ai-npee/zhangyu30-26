@@ -1,0 +1,65 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0332-0341}[2026/12/19 Editable original folios 332--341]
+\RequirePackage{foundationcalculus-body-0302-0311}
+\RequirePackage{foundationcalculus-body-0292-0301}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{decorations.pathreplacing,patterns.meta}
+\newcommand\BookACPage[3]{\BookVPage{#1}{#2}{#3}{18.2}}
+\newcommand\BookACI[4]{\BookZZInt{#1}{#2}{#3}{#4}}
+\newcommand\BookACX[3]{\BookZZIX{#1}{#2}{#3}}
+\newcommand\BookACAbs[1]{\left|#1\right|}
+\newcommand\BookACBlue[1]{\BookHCyan{#1}}
+\newcommand\BookACM[1]{\BookZZMath{#1}}
+\newcommand\BookACMark[2]{\BookNMark{#1}{\BookACM{#2}}}
+\newcommand\BookACUnderline[2]{\BookNUnder{#1}{\BookACM{#2}}}
+\newcommand\BookACBox[2]{\BookNRect{#1}{\BookACM{#2}}}
+\newcommand\BookACFolioRef[2]{\BookNRef{#1}{#2}}
+\newcommand\BookACG[1]{\BookZZRowGap{#1}}
+\newcommand\BookACD[1]{\BookZZDisplay{#1}}
+\newcommand\BookACProofMark{\BookProofBadge\hspace{.48em}}
+\newenvironment{bookACproof}{\par\indent\BookACProofMark\ignorespaces}{\par}
+\newcommand\BookACChoice[3]{\phantomsection\label{#1-choice-#2}(#2)\,#3}
+\newcommand\BookACChoiceRef[2]{\BookNRef{#1-choice-#2}{(#2)}}
+\newcommand\BookACTwoCol[5]{\par\noindent\hspace*{2em}
+ \begin{tabular}{@{}*{2}{p{.490\dimexpr\linewidth-2em\relax}@{}}}
+ \BookACChoice{#1}{A}{#2}&\BookACChoice{#1}{B}{#3}\\[1.55mm]
+ \BookACChoice{#1}{C}{#4}&\BookACChoice{#1}{D}{#5}
+ \end{tabular}\par}
+\newcommand\BookACArrow[7]{\BookNOverlay{%
+ \node[anchor=#4,inner sep=.18mm,align=left](acSide)at([xshift=#2mm,yshift=#3mm]#1){\BookACBlue{#7}};
+ \draw[harr](#1)to[out=#5,in=#6](acSide.#4);}}
+\newcommand\BookACLinkFig[3]{\BookWFigRef{#1}{#2}{#3}}
+\newcommand\BookACPlot[3]{\BookWGraph{#1}{#2}{#3}}
+\newcommand\BookACArt[1]{\input{assets/integral-apps-0332-0341/#1.tex}}
+\newcommand\BookACSectionTheory[1]{\BookNRef{property-l08-order}{#1}}
+\newcommand\BookACPracticeHead{\par\phantomsection\label{l11-practice-unit}
+ \bookmark[level=1,dest=\@currentHref]{基础习题精练}%
+ {\advance\linewidth by-.92pt\BookFExerciseBand{基础习题精练}}}
+\newcommand\BookACQuestions{\BookFPracticeHeading{l11-questions}{习题}{l11-answers}}
+\newcommand\BookACAnswers{\BookFPracticeHeading{l11-answers}{解答}{l11-questions}}
+\newenvironment{bookACquestion}[1]{%
+ \par\refstepcounter{bookpractproblem}\label{exr-l11-#1}%
+ \bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}%
+ \indent\textbf{\BookNRef{ans-l11-#1}{\thebookpractproblem}}\hspace{.89em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookACanswer}{m O{证明}}{%
+ \par\refstepcounter{bookpractanswer}\label{ans-l11-#1}%
+ \bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}%
+ \indent\textbf{\BookNRef{exr-l11-#1}{\thebookpractanswer}}\hspace{.92em}\textbf{#2}\hspace{.86em}\ignorespaces}{\par}
+\newcommand\BookACEqFolio[2]{\par\noindent
+ \makebox[0pt][l]{\hspace{\dimexpr\linewidth-3.4mm\relax}\phantomsection\label{#1}\BookACLocalEqMark}%
+ \makebox[\linewidth][c]{\BookZZWidth{\dimexpr\linewidth-8mm\relax}{\(\displaystyle#2\)}}\par}
+\newcommand\BookACExplanation{\par\phantomsection\label{explain-l12}%
+ \bookmark[level=1,dest=\@currentHref]{基础内容精讲}\ZYThirtyColumnBand{explanation}{calculusexplanation}}
+\newcommand\BookACMajor[3]{\par\refstepcounter{booksubheading}\label{#2}%
+ \bookmark[level=2,dest=\@currentHref]{#1}\indent
+ \BookNRef{map-l12-#3}{\ZYThreeNumberHeading{\arabic{booksubheading}}{#1}}\par}
+\newcommand\BookACMapNode[3]{\phantomsection\label{map-l12-#1}\BookNRef{#2}{#3}}
+\newcounter{bookacphysicalpart}[booklecture]
+\newcommand\BookACPhysics[2]{\refstepcounter{bookacphysicalpart}\label{#1}%
+ \BookNRef{map-l12-#2}{(\arabic{bookacphysicalpart})}\,}
+\tikzset{acaxis/.style={draw=black!90,line width=.21mm,-{Stealth[length=1.5mm,width=1.0mm]}},
+ acpath/.style={draw=black!86,line width=.20mm,line cap=round,line join=round},
+ acguide/.style={acpath,densely dashed,line width=.14mm},
+ aclabel/.style={text=black,font=\fontsize{8.0bp}{9.4bp}\selectfont,inner sep=.36mm},
+ acbluelabel/.style={text=bookteal,font=\fontsize{7.7bp}{9.0bp}\selectfont,inner sep=.26mm}}
+\endinput

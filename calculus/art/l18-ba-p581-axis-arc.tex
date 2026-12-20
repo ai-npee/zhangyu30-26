@@ -1,0 +1,12 @@
+% 方法一在xOy面的投影，半椭圆朝A→B，原图直角标√2。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \draw[ba arrow](-9.1,0)--(13.3,0)node[ba text,right]{\(x\)};
+ \draw[ba arrow](0,-8.2)--(0,9.1)node[ba text,right]{\(y\)};
+ \draw[ba ink](0,5.4)arc(90:-90:5.8 and 5.4);
+ \draw[ba arrow]plot[domain=4:-19,samples=12]({5.8*cos(\x)},{5.4*sin(\x)});
+ \node[ba small,anchor=south east]at(-.25,4.69){\(\sqrt2\)};
+ \node[ba small,anchor=north east]at(-.25,-4.63){\(-\sqrt2\)};
+ \node[ba small,anchor=north east]at(-.3,-.2){\(O\)};
+ \node[ba small,anchor=south west]at(.5,5.4){\(A\)};
+ \node[ba small,anchor=north west]at(.5,-5.4){\(B\)};
+\end{tikzpicture}

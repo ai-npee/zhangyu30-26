@@ -1,0 +1,72 @@
+% 原印218，拉格朗日中值定理、例6.8–6.9，例6.10题干末到次页选项。
+\BookQTop{218}{17.02}{-1.85}
+\BookQTheorem{拉格朗日中值定理}{007}\BookIMark{p218-thm}\par
+\BookQPortrait{p218-thm}{89.8}{1.28}{p218-lagrange-portrait}{}
+\BookICircStart
+\BookHGap{1.85}
+设 $f(x)$ 满足 $\begin{cases}
+ \BookQCaseCirc\text{在 }[a,b]\text{ 上连续，}\\[1.14mm]
+ \BookQCaseCirc\text{在 }(a,b)\text{ 内可导，}
+\end{cases}$则存在 $\xi\in(a,b)$，使得\par
+\BookHGap{1.35}
+\BookNMathCentre{f(b)-f(a)=\BookNUnder{p218-changerate}{$f'(\xi)$}\BookNUnder{p218-deltaab}{$(b-a)$}\text{，}}
+\BookQComment{p218-changerate}{变化率}
+\BookQComment{p218-deltaab}{定值}
+\BookNAttachedText{p218-changerate}{p218-secant}{east}{17.4}{12.7}{west}{\BookQAsset{p218-lagrange-plot}}
+\BookNOverlay{\draw[harr](p218-changerate.north east)to[out=25,in=207](p218-secant.south west);}
+\BookNAttachedText{p218-secant}{p218-zero-rate}{south}{0}{1.0}{north}{\BookHCyan{若在区间 $(a,b)$ 上处处变化}\\\BookHCyan{率为 $0$，则 $f(b)=f(a)$ 为常数}}
+\BookHGap{1.45}
+\noindent 或者写成\par
+\BookHGap{1.40}
+\BookNMathCentre{f'(\xi)=\dfrac{f(b)-f(a)}{b-a}\text{．}}
+\BookHGap{1.80}
+\begin{booknote}[top=2.19mm,bottom=2.45mm]
+见到 $f(a)-f(b)$ 或 $f$ 与 $f'$ 的关系，一般想到用拉格朗日中值定理．拉格朗日中值定理的作用是用导函数的值来控制函数值的增减．
+\end{booknote}
+\BookHGap{8.75}
+\begin{bookexample}{ex-l06-008}
+若 $f(x)$ 在 \BookNRect{p218-ab}{$(a,b)$} 内可导且 \BookNUnder{p218-bdd-prime}{$f'(x)$ 有界}，证明：\BookNUnder{p218-bdd-f}{$f(x)$ 在 $(a,b)$ 内有界}．
+\BookNAttachedText{p218-ab}{p218-constraint}{north}{0}{.50}{south}{\BookHCyan{约束式}}
+\BookNAttachedText{p218-bdd-prime}{p218-kbound}{north}{-.8}{3.75}{south}{\BookHCyan{$|f'(x)|\le k$}}
+\BookNAttachedText{p218-bdd-f}{p218-by-lagrange}{north}{-3.70}{3.8}{south}{\BookHCyan{见到 $f$ 与 $f'$，用\BookQMeanLink{007}{拉格朗日中值定理}}}
+\BookNArrow{p218-bdd-prime.north east}{p218-kbound.east}{-19}
+\BookNArrow{p218-bdd-f.north east}{p218-by-lagrange.east}{-18}
+\begin{bookiproof}
+因为 $f(x)$ 在 $(a,b)$ 内可导，所以 $f(x)$ 在 $(a,b)$ 内连续，因此对任意 $x_0\in(a,b)$，$f(x_0)$ 存在，对任意 $x\in(a,b)$，不妨设 $x<x_0$，
+对 $f(x)$ 在 \BookNUnder{p218-closed}{$[x,x_0]$ 上应用拉格朗日中值定理}，有
+\BookNArrowNote{p218-closed}{26.4}{-4.6}{west}{south east}{\BookHCyan{在 $(a,b)$ 内取闭区间 $[x,x_0]$}}
+\BookHGap{2.40}
+\BookNMathCentre{f(x)-f(x_0)=f'(\xi)(x-x_0),\;\BookNMark{p218-rel}{$\xi\in(x,x_0)$}\text{，}}
+\BookNAttachedText{p218-rel}{p218-rel-label}{east}{4.6}{-.7}{west}{\BookHCyan{关系式}}
+\BookHGap{2.91}
+\noindent 则 $|f(x)|\le|f(x_0)|+|f'(\xi)||x-x_0|$，由于 \BookNUnder{p218-translation}{$f'(x)$ 有界}，故存在 $k>0$，使得对任意 $x\in(a,b)$，有 \BookNUnder{p218-ineq}{$|f'(x)|\le k$}，则 $|f'(\xi)|\le k$，故\par
+\BookQComment{p218-translation}{学会翻译数学名词}
+\BookQComment{p218-ineq}{\BookStar 关系式}
+\BookHGap{3.58}
+\BookNMathLeft{34.3}{|f(x)|\le|f(x_0)|+k|x-x_0|\le|f(x_0)|+k(b-a)\BookTransformEquals{记}\BookNMark{p218-M}{$M$}\text{，}}
+\BookNAttachedText{p218-M}{p218-bdd-steps}{east}{9.15}{-2.6}{west}{\BookQAsset{p218-bound-marginal}}
+\BookNArrow{p218-M.north east}{p218-bdd-steps.west}{-12}
+\BookHGap{2.30}
+\noindent 即 $f(x)$ 在 $(a,b)$ 内有界．\par
+\end{bookiproof}
+\end{bookexample}
+\BookHGap{2.63}
+\begin{bookexample}{ex-l06-009}
+\BookNExampleLine{设函数 $f(x)$ 在 $[0,1]$ 上连续，在 $(0,1)$ 内可导，$f(0)=0$，\BookNUnder{p218-nonzero}{且 $f(x)$ 在 $[0,1]$ 上不恒等于零}．证}\BookHBreak 明：存在 $\xi\in(0,1)$，使得 $f(\xi)f'(\xi)>0$．
+\BookQComment{p218-nonzero}{$\exists a\in(0,1]$ 使 $f(a)\ne0$}
+\BookHGap{1.55}
+\BookAnalysis{令 $\displaystyle F(x)=\dfrac12 f^2(x)$，$\displaystyle\dfrac12 f^2\to ff'\to(f')^2+ff''$，欲证 $F'(\xi)=0$ 想到罗尔定理；欲证 $F'(\xi)>0$ 想到拉格朗日中值定理．}
+\BookHGap{1.35}
+\begin{bookiproof}
+令 $\displaystyle F(x)=\dfrac12 f^2(x)$，则 $\displaystyle F(0)=\dfrac12 f^2(0)=0$，因为 $f(x)$ 不恒为 $0$，于是必存在某点 $a\in(0,1]$，
+\BookHGap{2.68}
+\noindent 使得 $f(a)\ne0$，则 \BookNUnder{p218-posF}{$\displaystyle F(a)=\dfrac12f^2(a)>0$}，由\BookQMeanLink{007}{拉格朗日中值定理}可知，存在 $\xi\in(0,a)\subset(0,1)$，使得\par
+\BookNArrowNote{p218-posF}{18.5}{-6.48}{west}{south}{\BookHCyan{函数值不等于 $0$，平方大于 $0$}}
+\BookHGap{3.65}
+\BookNMathLeft{0}{F'(\xi)=\dfrac{F(a)-F(0)}{a-0}>0\text{，即 }f(\xi)f'(\xi)>0\text{．}}
+\end{bookiproof}
+\end{bookexample}
+\BookHGap{2.48}
+\begin{bookexample}[star]{ex-l06-010}
+设函数 $f(x)$ 满足 $f(0)=0$，且当 $x>0$ 时，$f(x)<0$，$f'(x)<0$，$f''(x)>0$，则当 $0<a<x<b$ 时，有（\BookNOpenAnswer）．\par
+% 选项在原印219先出现，绝不重印6.10题牌。

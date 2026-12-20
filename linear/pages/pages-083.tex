@@ -1,0 +1,44 @@
+% Printed 83, physical 91. Norm and normalized orthogonal vectors, small 3x3 proof.
+\LinCanvasBegin{226}
+\BFRichline{6.65}{10.79}{145.35}{设 \(\BS A=[\BS\alpha,\BS\beta]\)，若 \(\BS\alpha\perp\BS\beta\)，则
+ \(\displaystyle\BSTr{\BS A}\BS A=\LinMat{\BNNorm{\BS\alpha}^2&0\\0&\BNNorm{\BS\beta}^2}\)；
+ 又若 \(\BNNorm{\BS\alpha}=\BNNorm{\BS\beta}=1\)，则
+ \(\displaystyle\BSTr{\BS A}\BS A=\LinMat{1&0\\0&1}=\BSId\)．}
+\LTLine{6.65}{24.74}{\BNTerm{模}\quad \(\displaystyle\BNNorm{\BS\alpha}=\sqrt{\sum_{i=1}^{n}a_i^2}\)
+ 称为向量 \(\BS\alpha\) 的模（长度）．}
+\LTLine{6.65}{35.10}{当 \(\BNNorm{\BS\alpha}=1\) 时，称 \(\BS\alpha\) 为\BNTerm{单位向量}．}
+\LTLine{6.65}{42.76}{\BNTerm{标准正交向量组}\quad 若列向量组 \(\BNAlist{s}\) 满足}
+\LTMath{73.64}{53.09}{\BSTr{\BNAlpha i}\BNAlpha j=\begin{cases}0,&i\ne j,\\1,&i=j,\end{cases}}
+\LTPen{97.83}{36.19}{比如 \(\displaystyle\BNAlpha1=\LinMat{1\\0\\\vdots\\0}\)，
+ \(\displaystyle\BNAlpha2=\LinMat{0\\1\\\vdots\\0}\)，
+ \(\cdots,\ \displaystyle\BNAlpha s=\LinMat{0\\0\\\vdots\\1}\)，}
+\LTPen{97.83}{55.66}{满足 \(\displaystyle\BSTr{\BNAlpha i}\BNAlpha j=\begin{cases}0,&i\ne j,\\1,&i=j.\end{cases}\)}
+\LTLine{0}{64.08}{则称 \(\BNAlist{s}\) 为\LinUnderline{标准或单位正交向量组}，也叫\LinUnderline{规范正交基}．}
+
+\BNMinor{6.65}{70.67}{ortho-mat}{正交矩阵}
+\LTPen{32.28}{71.30}{行（列）向量长度为 \(1\) 的单位向量，且相互正交}
+\LTLine{6.65}{82.48}{设 \(\BS A\) 是 \(n\) 阶方阵，满足 \(\BSTr{\BS A}\BS A=\BSId\)，则称 \(\BS A\) 是\LinGo{bn-ch2-ortho-origin}{正交矩阵}．}
+\LTLine{6.65}{90.56}{\(\BS A\) 是正交矩阵 \(\Leftrightarrow\BSTr{\BS A}\BS A=\BSId
+ \Leftrightarrow\BSTr{\BS A}=\BSInv{\BS A}\Leftrightarrow\BS A\) 的行（列）向量组是规范正交基．}
+
+\BFNoteBG{0}{97.75}{152.01}{104.52}
+\BFNoteLine{8.25}{109.20}{\ZYThreeNoteBadge\enspace 设
+ \(\displaystyle\BS A=\LinMat{a_1&a_2&a_3\\b_1&b_2&b_3\\c_1&c_2&c_3}\)，且记}
+\LTMath{73.66}{122.33}{\BS\alpha=[a_1,a_2,a_3]^{\mathrm T}\text{，}\;\BS\beta=[b_1,b_2,b_3]^{\mathrm T}\text{，}\;
+ \BS\gamma=[c_1,c_2,c_3]^{\mathrm T}\text{，}}
+\BFNoteLine{2.13}{129.90}{则由}
+\LTMath{73.69}{142.69}{\BS A\BSTr{\BS A}=\LinMat{a_1&a_2&a_3\\b_1&b_2&b_3\\c_1&c_2&c_3}
+ \LinMat{a_1&b_1&c_1\\a_2&b_2&c_2\\a_3&b_3&c_3}=\BSId=\BEeyeIII\text{，}}
+\BFNoteLine{2.13}{154.12}{可得}
+\LTMath{74.38}{174.25}{{\setlength{\jot}{1.10pt}\BSShortSystems{%
+ &a_1^2+a_2^2+a_3^2=1\Rightarrow\BNNorm{\BS\alpha}=1\text{，}\\[-.48mm]
+ &b_1^2+b_2^2+b_3^2=1\Rightarrow\BNNorm{\BS\beta}=1\text{，}\\[-.48mm]
+ &c_1^2+c_2^2+c_3^2=1\Rightarrow\BNNorm{\BS\gamma}=1\text{，}\\[-.48mm]
+ &a_1b_1+a_2b_2+a_3b_3=0\Rightarrow(\BS\alpha,\BS\beta)=0\text{，即 }\BS\alpha\text{ 与 }\BS\beta\text{ 正交，}\\[-.48mm]
+ &a_1c_1+a_2c_2+a_3c_3=0\Rightarrow(\BS\alpha,\BS\gamma)=0\text{，即 }\BS\alpha\text{ 与 }\BS\gamma\text{ 正交，}\\[-.48mm]
+ &b_1c_1+b_2c_2+b_3c_3=0\Rightarrow(\BS\beta,\BS\gamma)=0\text{，即 }\BS\beta\text{ 与 }\BS\gamma\text{ 正交，}}}}
+\BFNoteLine{2.13}{198.09}{即 \(\BS A\) 是由两两正交的单位向量组（称为规范正交基）组成的．}
+\BFRichline{6.65}{210.17}{145.35}{正交矩阵的作用：将数据进行旋转．不妨看正交矩阵
+ \(\displaystyle\LinMat{\cos\theta&-\sin\theta\\\sin\theta&\cos\theta}\)，如果将此2阶正交矩阵作用}
+\LTLine{0}{220.25}{在向量上，则可以理解为将向量旋转 \(\theta\) 角．}
+\LinCanvasEnd

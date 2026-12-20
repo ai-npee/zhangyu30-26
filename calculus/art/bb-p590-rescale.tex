@@ -1,0 +1,25 @@
+% 图6：实线为伸缩后的结果，虚线为原函数；比例按数学定义。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-51,-22.1)rectangle(51,20);
+\begin{scope}[shift={(-37,0)}]
+ \draw[bb axis](-5.0,0)--(33,0)node[bb small,below left]{\(x\)};
+ \draw[bb axis](0,-14.0)--(0,17.7)node[bb small,left]{\(y\)};
+ \node[bb small,below left]at(0,0){\(O\)};
+ \draw[bb hidden,smooth,domain=0:360,variable=\p,samples=58]plot({\p/13.25},{12.85*sin(\p)});
+ \draw[bb curve,domain=0:360,variable=\p,samples=58]plot({\p/24.40},{12.85*sin(\p)});
+ \node[bb small,below]at(12,-13.2){\(y=f(kx)\;(k>1)\)};
+ \node[bb small,right]at(25,-7.85){\(y=f(x)\)};
+ \node[bb small,below]at(12.5,-17.75){\BookBBSubCaption{6}{a}};
+\end{scope}
+\begin{scope}[shift={(9.3,-.9)}]
+ \draw[bb axis](-5.0,0)--(33,0)node[bb small,below left]{\(x\)};
+ \draw[bb axis](0,-14.6)--(0,17.7)node[bb small,left]{\(y\)};
+ \node[bb small,below left]at(0,0){\(O\)};
+ \draw[bb hidden,smooth,domain=0:360,variable=\p,samples=57]plot({\p/13.25},{6.85*sin(\p)});
+ \draw[bb curve,domain=0:360,variable=\p,samples=58]plot({\p/13.25},{13.65*sin(\p)});
+ \node[bb small,right]at(10.7,8.83){\(y=kf(x)\;(k>1)\)};
+ \draw[black,line width=.16pt](23.75,-4.76)--(28.0,-5.75);
+ \node[bb small,right]at(28.1,-5.75){\(y=f(x)\)};
+ \node[bb small,below]at(13.4,-17.75){\BookBBSubCaption{6}{b}};
+\end{scope}
+\end{tikzpicture}

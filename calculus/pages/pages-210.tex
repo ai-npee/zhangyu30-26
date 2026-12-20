@@ -1,0 +1,32 @@
+% 原印210：解答5.7—5.9，保留下半页留白；（*）两处跳到真正那一公式。
+\BookPPage{210}{20.3}{.0}
+\begin{bookpanswer}{007}[$y=2x+1$]
+\BookFAnswerCue{解}\hspace{16.0mm}\BookPM{a=\lim_{x\to\infty}\dfrac{y}{x}
+  =\lim_{x\to\infty}\left(2-\dfrac1x\right)\mathrm e^{\frac1x}=2\text{，}}\par
+\vspace{4.0mm}
+\BookPDisplay{b=\lim_{x\to\infty}(y-ax)
+ =\lim_{x\to\infty}[2x(\mathrm e^{\frac1x}-1)-\mathrm e^{\frac1x}]
+ =\lim_{x\to\infty}\left[\dfrac{2(\mathrm e^{\frac1x}-1)}{\dfrac1x}-\mathrm e^{\frac1x}\right]=1\text{，}}
+\vspace{4.45mm}
+\noindent 所以斜渐近线方程为$y=2x+1$．
+\end{bookpanswer}
+\vspace{4.3mm}
+\begin{bookpanswer}{008}[$(-1,0)$]
+\BookFAnswerCue{解}将$y'=2x+1$，$y''=2$代入\BookJRef{l05-curvature}{曲率公式}$k=\dfrac{|y''|}{[1+(y')^2]^{\frac32}}$，得$\dfrac2{[1+(2x+1)^2]^{\frac32}}=\dfrac{\sqrt2}{2}$，整理后有$x^2+x=0$，由于$x<0$，因此得$x=-1$，又有$\left.y\right|_{x=-1}=0$，故所求点的坐标为$(-1,0)$．
+\end{bookpanswer}
+\vspace{2.80mm}
+\begin{bookpanswer}{009}
+\BookFAnswerCue{解}方程两边对$x$求导可得\par
+\vspace{2.1mm}
+\BookPStarRelation{ans-l05-009-eq}{3y^2y'-2yy'+xy'+y-x=0\text{，}}
+\vspace{1.7mm}
+\noindent 令$y'=0$，由\BookJRef{ans-l05-009-eq}{（*）}得$y=x$，将其代入原方程有\par
+\vspace{2.2mm}
+\BookPDisplay{2x^3-x^2-1=0\text{，}}
+\vspace{1.7mm}
+\noindent 从而可得唯一驻点$x=1$．\BookJRef{ans-l05-009-eq}{（*）}式两边再对$x$求导，得\par
+\vspace{2.2mm}
+\BookPDisplay{(3y^2-2y+x)y''+2(3y-1)(y')^2+2y'-1=0\text{，}}
+\vspace{1.7mm}
+\noindent 因此$\left.y''\right|_{x=1}=\dfrac12>0$，故$x=1$是$y=y(x)$的极小值点．
+\end{bookpanswer}

@@ -1,0 +1,25 @@
+% 左主定义右旁批：「知识回顾」和二重/三重积分区别。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,-3.1)rectangle(48.2,68.2);
+ \node[aw btext,anchor=north west,align=left]at(.12,68.1){知识回顾\\[.55mm]
+  二重积分：分割，近似，求和，取极限};
+ \coordinate(o)at(8.2,42.3);
+ \draw[aw ar](o)--(8.2,58.5)node[aw btext,left]{\(z\)};
+ \draw[aw ar](o)--(29.7,42.3)node[aw btext,right]{\(y\)};
+ \draw[aw ar](o)--(1.0,26.4)node[aw btext,left]{\(x\)};
+ \node[aw btext,anchor=north east]at(8.14,43.63){\(O\)};
+ \draw[aw blue](15.37,55.46)ellipse(4.64 and 2.58);
+ \draw[aw blue](10.73,55.46)to[out=78,in=180](15.47,61.45)to[out=8,in=100](20.01,55.46);
+ \draw[aw blue](15.37,36.9)ellipse(4.64 and 2.58);
+ \draw[aw blue](10.73,36.9)--(10.73,55.46) (20.01,36.9)--(20.01,55.46);
+ \draw[aw back](15.04,36.93)--(15.04,60.1) (17.81,36.0)--(17.81,59.78) (16.59,36.62)--(16.59,60.3);
+ \draw[aw blue](15.04,36.93)--(16.84,37.52)--(18.31,36.43)--(16.77,35.63)--cycle
+ (15.04,59.9)--(16.57,60.74)--(18.27,59.8)--(16.67,58.9)--cycle;
+ \draw[aw blue](18.04,36.08)--(22.72,36.08)node[aw btext,right=.39mm]{\(\BookAWd\sigma\)};
+ \node[aw btext,anchor=south west]at(.5,17.65){\(\displaystyle\lim_{\lambda\to0}\BookAWSigma{f(\xi_i,\eta_i)\Delta\sigma_i}
+   =\BookAWDouble[D]{f(x,y)\BookAWd\sigma}\)};
+ \node[aw btext,anchor=south west](double)at(.35,7.55){\(\displaystyle\BookAWDouble[D]{f(x,y)\BookAWd\sigma}\)};
+ \node[aw btext,anchor=south west](triple)at(.35,-3.0){\(\displaystyle\BookAWTriple{f(x,y,z)\BookAWd v}\)};
+ \draw[aw ar]([xshift=.80mm]double.south west)--++(5.2mm,0)node[aw btext,right=.26mm]{平面};
+ \draw[aw ar]([xshift=.80mm]triple.south west)--++(5.2mm,0)node[aw btext,right=.26mm]{空间};
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+% Source page: pages-331: successive Rolle/Lagrange intervals.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={abinklabel}]
+ \draw[abblue](0,0)--(21.3,0);
+ \foreach \x in {0,7.1,14.5,18.0,21.3}{\draw[abblue](\x,0)--(\x,1.15);}
+ \draw[abblue](0,2.28)..controls(4.25,6.0)and(10.0,6.0)..(14.5,2.28)
+   ..controls(16.65,5.75)and(19.75,5.75)..(21.3,2.28);
+ \draw[abarrow](7.1,2.7)--(7.1,.35);\draw[abarrow](18.0,2.6)--(18.0,.35);
+ \node[above]at(7.1,5.1){罗};\node[above]at(18.0,5.1){拉};
+ \node[below]at(0,0){$0$};\node[below]at(7.1,0){$\xi_1$};\node[below]at(14.3,0){$\eta$};
+ \node[below]at(18.0,0){$\xi_2$};\node[below]at(21.3,0){$\dfrac\pi2$};
+\end{tikzpicture}
+

@@ -1,0 +1,7 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.19mm,>=Stealth,font=\fontsize{7.6bp}{9bp}\selectfont]
+ \draw[->](-9.2,0)--(10.0,0)node[right]{$x$};
+ \draw[->](0,-8.5)--(0,8.5)node[right]{$y$};
+ \draw[domain=-1.56:1.56,samples=51]plot({2.3*\x},{1.43*(exp(\x)-exp(-\x))});
+ \node[below right,inner sep=.3mm]at(0,0){$O$};
+ \node[below,inner sep=.15mm]at(0,-8.75){\BookPlotPart{fig-l01-hyperbolic-sine}};
+\end{tikzpicture}

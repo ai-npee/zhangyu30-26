@@ -1,0 +1,43 @@
+% 原印55。
+\BookBodyPacing{16.7}\vspace*{.3mm}
+\begin{bookexample}{ex-l01-composition-piece}\label{ex-l01-005}
+设$g(x)=\begin{cases}2-x,&x\leqslant0,\\2+x,&x>0,\end{cases}\quad
+ f(x)=\BookBodySketchAnchor{piece-source}{\begin{cases}x^2,&x<0,\\-x-1,&x\geqslant0,\end{cases}}$
+则$g[f(x)]={}$\BookBlank．
+\par\noindent\BookBodyFloatRight{7.5mm}{\input{pages/figures/figure-055-composition.tex}}
+\BookAnalysis{数与形结合．\par {\fontsize{9.24bp}{13.1bp}\selectfont 华罗庚先生说：“数无形时少直觉，形少数时难入微，数形结合百般好”．}}
+\begin{booksolution}
+应填$\begin{cases}3+x,&x\geqslant0,\\2+x^2,&x<0.\end{cases}$
+\BookBodyDisplay{g[f(x)]=\begin{cases}
+ 2-f(x),&f(x)\leqslant0,\\2+f(x),&f(x)>0,
+\end{cases}}
+\noindent 当$f(x)\leqslant0$时，$x\geqslant0$，此时$f(x)=-x-1$；当$f(x)>0$时，$x<0$，此时$f(x)=x^2$．\par
+综上，
+\BookBodyDisplay{g[f(x)]=\begin{cases}2-(-x-1),&x\geqslant0,\\2+x^2,&x<0\end{cases}
+ =\begin{cases}3+x,&x\geqslant0,\\2+x^2,&x<0.\end{cases}}
+\end{booksolution}
+\BookMethod{画出内层函数的图形，数形结合．}
+\end{bookexample}
+\vspace{.8mm}\BookBodySubHeading{隐函数}{minimplicit}\vspace{1.55mm}
+设方程$F(x,y)=0$，若当$x$取某区间内的任一值时，总有满足该方程的\BookBoxHand[aboveleft]{唯一的}{前面讲了单值函数和多值函数的区别}值$y$存在，则称方程$F(x,y)=0$在上述区间内确定了一个隐函数$y=y(x)$．
+\makebox[28mm][c]{\input{pages/figures/figure-055-double-point.tex}}\par
+\begingroup\setlength\parindent{0pt}\bookkai\fontsize{7.95bp}{10.3bp}\selectfont\color{bookteal}
+多值函数不适用于铅直画线法．比如，上图有两个交点，则不满足铅直画线法，这个对应的就是多值函数，不能确定隐函数．能确定隐函数就不能是多值函数，这是基本概念，关于隐函数存在定理，我们后面专门讲．\par\endgroup
+如$x+y^3-1=0$就表示一个隐函数，且可显化为$y=\sqrt[3]{1-x}$；再如$\sin(xy)=\ln\dfrac{x+\mathrm e}y+1$也表示一个隐函数，但不易显化，很难写出$y=y(x)$或$x=x(y)$．\par
+一般来说，由$F(x,y)=0$所确定的隐函数求$y(x_0)$，若代入$x_0$易求出$y(x_0)$，则直接求之；若不易求出$y(x_0)$，则用
+\BookBoxHand[belowfar]{观察法}{\shortstack[l]{方程这个东西，解无定法，观察得\\之，有时“显然”，有时超越方程\\无解析解，只有数值解．}}．如：\par\vspace{5.4mm}
+\BookBodyPointReset
+\BookPlotStart{fig-l01-implicit-intersection}%
+\noindent\begin{minipage}[t]{.725\linewidth}
+\indent\BookBodyPoint 设函数$y=y(x)$由方程$\ln y-\dfrac{x}{y}+x=0$确定，当$x=2$时，$y(2)=1$．\par
+\vspace{1.4mm}
+方程$\ln y-\dfrac2y+2=0$是可观察的，用画图法，如\BookPlotRef{fig-l01-implicit-intersection}所示．\par
+\vspace{1.0mm}
+由$\ln y=\dfrac2y-2$，得$\left\{\begin{aligned}z&=\ln y,\\ z&=\frac2y-2,\end{aligned}\right.$看两条曲线交点．\par
+\vspace{1mm}这些都是考研真题里面出现过的形式．
+\end{minipage}\hfill
+\begin{minipage}[t]{.255\linewidth}\centering\vspace{1mm}
+\resizebox{\linewidth}{!}{\input{pages/figures/figure-055-implicit.tex}}\BookPlotCaption
+\end{minipage}\par
+\noindent\BookBodyFloatRight{2.30mm}{\resizebox{!}{24mm}{\input{pages/figures/figure-055-logexp.tex}}\hspace{38mm}}
+\indent\BookBodyPoint 设函数$y=y(x)$由方程$\ln y+\mathrm e^{y-1}=\dfrac x2$确定，当$x=2$时，$y(2)=1$．\par

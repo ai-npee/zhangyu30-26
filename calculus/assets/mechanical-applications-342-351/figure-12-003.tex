@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+\draw[adline](-10.65,0)--(0,-25.7)--(10.65,0) (0,0)ellipse(10.65 and 2.75);
+\draw[adaxis](0,0)--(17,0)node[adlabel,right]{$y$};
+\draw[adguide](0,0)--(0,-25.7);
+\draw[adaxis](0,-25.7)--(0,-29.2)node[adlabel,below]{$x$};
+\draw[adline](-5.2,-13.1)arc[start angle=180,end angle=360,x radius=5.2,y radius=1.45];
+\draw[adguide](-5.2,-13.1)arc[start angle=180,end angle=0,x radius=5.2,y radius=1.45] (0,-13.10)--(5.2,-13.10);
+\node[adlabel,above left]at(0,0){$O$};\node[adlabel,above]at(11.85,0){$b$};
+\node[adlabel,left]at(0,-13.14){$x$};\node[adlabel,above]at(2.35,-13.14){$r$};
+\node[adlabel,left]at(0,-25.85){$a$};
+\end{tikzpicture}

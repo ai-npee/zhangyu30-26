@@ -1,0 +1,74 @@
+% 核心计算原印 77，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{77}{17.3}{3.10}
+\gdef\CoreGapRatio{1.13}
+\begin{bookBJIntegralAnswer}{050}
+ \BookBOLead{\BookBOOrigin=-\BookBODif{\BookBOk}{\frac1x}
+  =-\frac1x\BookBOk+\BookBODif{\frac1x}{\BookBOk}
+  =-\frac1x\BookBOk-\BookBOI{\frac1x\cdot\frac{\frac1a}{\BookBOxi}}}
+ \BookBOGap{5.220}
+ \BookBORow[27.7mm]{=-\frac1x\BookBOk-\BookBOI{\frac1x\cdot\frac a{\BookBOal}}
+  =-\frac1x\BookBOk-\frac1a\BookBOI{\left(\frac1x-\frac{x}{a^2+x^2}\right)}}
+ \BookBOGap{5.220}
+ \BookBORow[27.7mm]{=-\frac1x\BookBOk-\frac1a\ln\BookBOA{x}
+  +\frac1{2a}\int\frac{\BookBOD(x^2)}{a^2+x^2}
+  =-\frac1x\BookBOk-\frac1a\ln\BookBOA{x}+\frac1{2a}\ln(a^2+x^2)+C}
+ \BookBOGap{5.220}
+ \BookBORow[27.7mm]{=-\frac1x\BookBOk+\frac1a\ln\left(\frac{\sqrt{a^2+x^2}}{\lvert x\rvert}\right)+C
+  =-\frac1x\BookBOk+\frac1a\ln\BookBOA{\frac ax\sqrt{1+\frac{x^2}{a^2}}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{7.560}
+\BookBOGroup{six}{第六组}
+\BookBOGap{5.670}
+\begin{bookBJIntegralAnswer}{001}
+ \BookBOLead{\BookBOI{\BookBOE^{ax}}=\frac1a\BookBODif{\BookBOE^{ax}}{ax}
+  =\frac1a\BookBOE^{ax}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{6.165}
+\begin{bookBJIntegralAnswer}{002}
+ \BookBOLead{\BookBOI{x\BookBOE^{ax}}=\frac1a\BookBODif{x}{\BookBOE^{ax}}
+  =\frac1a\left(x\BookBOE^{ax}-\BookBOI{\BookBOE^{ax}}\right)
+  =\frac{x\BookBOE^{ax}}a-\frac1{a^2}\BookBOE^{ax}+C
+  =\frac{(ax-1)\BookBOE^{ax}}{a^2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\begin{bookBJIntegralAnswer}{003}
+ \BookBOLead{\BookBOI{x a^x}=\frac1{\ln a}\BookBODif{x}{a^x}
+  =\frac1{\ln a}\left(xa^x-\BookBOI{a^x}\right)
+  =\frac1{\ln a}\left(xa^x-\frac{a^x}{\ln a}+C_1\right)
+  =\frac{x}{\ln a}a^x-\frac{a^x}{(\ln a)^2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.021}
+\begin{bookBJIntegralAnswer}{004}
+ \BookBOLead{\BookBOI{\frac1{1+\BookBOE^x}}
+  =\BookBOI{\frac{\BookBOE^x}{\BookBOE^x(1+\BookBOE^x)}}
+  =\BookBODif{\frac{1+\BookBOE^x-\BookBOE^x}{(1+\BookBOE^x)\BookBOE^x}}{\BookBOE^x}
+  =\BookBODif{\left(\frac1{\BookBOE^x}-\frac1{1+\BookBOE^x}\right)}{\BookBOE^x}
+  =\ln\BookBOE^x-\ln(1+\BookBOE^x)+C}
+ \BookBOGap{4.648}
+ \BookBORow[27.2mm]{=\ln\frac{\BookBOE^x}{1+\BookBOE^x}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.104}
+\begin{bookBJIntegralAnswer}{005}
+ \BookBOLead{\int\frac{\BookBOD x}{a+b\BookBOE^{px}}
+  =\int\frac{b\BookBOE^{px}\BookBOD x}{b\BookBOE^{px}(a+b\BookBOE^{px})}
+  =\frac1p\int\frac{\BookBOD(b\BookBOE^{px})}{b\BookBOE^{px}(a+b\BookBOE^{px})}
+  =\frac1{ap}\BookBODif{\left(\frac1{b\BookBOE^{px}}-\frac1{a+b\BookBOE^{px}}\right)}{b\BookBOE^{px}}}
+ \BookBOGap{4.689}
+ \BookBORow[27.6mm]{=\frac1{ap}\ln b\BookBOE^{px}-\frac1{ap}\ln(a+b\BookBOE^{px})+C_1
+  =\frac1{ap}(\ln b+\ln\BookBOE^{px})-\frac1{ap}\ln(a+b\BookBOE^{px})+C_1}
+ \BookBOGap{4.689}
+ \BookBORow[27.6mm]{=\frac xa-\frac1{ap}\ln(a+b\BookBOE^{px})+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.104}
+\begin{bookBJIntegralAnswer}{006}
+ \BookBOLead{\text{令}\,\sqrt{a+b\BookBOE^{\beta x}}=t\text{，则}\,
+  x=\frac{\ln\left(\frac{t^2-a}b\right)}{\beta}\text{，}\,
+  \int\frac{\BookBOD x}{\sqrt{a+b\BookBOE^{\beta x}}}
+  =\int\frac1t\,\BookBOD\!\left[\frac{\ln\left(\frac{t^2-a}b\right)}{\beta}\right]
+  =\frac2\beta\BookBOT{\frac1{t^2-a}}\text{．}}
+ \BookBOGap{4.274}
+ \BookBOCaseReset
+ \BookBOCase{electint-g6-case6-pos}{当\(a>0,\ b>0\)时，}
+ \BookBOGap{3.901}
+ \BookBOCenter{\BookBOCaseResult{electint-g6-case6-pos}=\frac2\beta\BookBOT{\frac1{t^2-(\sqrt a)^2}}
+  =\frac1{\beta\sqrt a}\ln\frac{\sqrt{a+b\BookBOE^{\beta x}}-\sqrt a}
+                                 {\sqrt{a+b\BookBOE^{\beta x}}+\sqrt a}+C\text{．}}

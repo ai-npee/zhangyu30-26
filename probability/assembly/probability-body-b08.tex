@@ -1,0 +1,9 @@
+% Shared audited stretchable relation. Only scanned labels printed above or below an equality use it.
+\usepackage{zy30-transform-equals}
+\newcommand{\probIndEquals}{\BookTransformEquals{独立}}
+\newcommand{\probQualifiesArrow}[1]{\overset{\text{\fontsize{7.1bp}{8bp}\selectfont#1}}{\Longleftrightarrow}}
+\newcommand{\probRhoMark}[2]{\probFigurePoint{#1}\probback{map#1}{#2}}
+\newcommand\probLeftAside[5]{\tikz[remember picture,overlay,baseline]{
+ \node[anchor=east,inner xsep=.65mm,inner ysep=0pt](probleftlabel)at([xshift=#2,yshift=#3]#1){\bookannotation{#5}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}](#1)to[bend left=#4](probleftlabel.east);}}
+\endinput

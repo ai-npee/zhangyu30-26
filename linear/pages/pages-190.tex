@@ -1,0 +1,65 @@
+% Original folio 190. Actual conditions for positive definiteness and beginning of Example 6.10.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BNineteenPosSub{6.65}{5.98}{pos-iff}{二次型正定的充要条件}
+\LTLine{6.65}{18.43}{\(n\)元二次型 \(f=\BS x^{\mathrm T}\BS A\BS x\) 正定 \(\iff\) 对任意 \(\BS x\ne\BS 0\)，有 \(\BS x^{\mathrm T}\BS A\BS x>0\)（定义）}
+\LTLine{44.27}{26.69}{\(\iff\) \(f\) 的\LinUnderline{正惯性指数 \(p=n\)}}
+\LTPen{50.84}{27.84}{意味着系数全正，即特征值全正，故 \(\lambda_i>0\)}
+\LTLine{44.27}{35.05}{\(\iff\) 存在可逆矩阵 \(\BS D\)，使 \(\LinUnderline{\(\BS A=\BS D^{\mathrm T}\BS D\)}\)}
+\LTPen{57.18}{36.75}{（理论价值大，抽象矩阵推导时用得偏多）}
+\LTLine{44.27}{41.37}{\(\iff \BS A\BEighteenCong\BS E\)}
+\LTLine{44.27}{48.86}{\(\iff\) \(\BS A\) 的\LinUnderline{特征值 \(\BNineteenTermMark{\lambda_i>0}\)}\((i=1,2,\ldots,n)\)}
+\LTLine{42.20}{56.43}{\bookstar\(\iff\) \(\BS A\) 的全部顺序主子式均大于 \(0\)．}
+\LTPen{38.88}{32.19}{用\\[-.41mm]得\\[-.41mm]较\\[-.41mm]多}
+\LTPencil{42.58,25.77}{42.58,48.18}
+\LTArrow{42.58,25.77}{44.87,25.77}
+\LTArrow{42.58,48.18}{44.87,48.18}
+\LTPen{115.82}{9.36}{\(\BS x^{\mathrm T}\BS A\BS x=\BS y^{\mathrm T}\BSixteenLambda\BS y\)}
+\LTPen{123.55}{14.59}{\(=\LinUnderline{\(a_1y_1^2+\cdots+a_ny_n^2\)}\)，}
+\LTPen{115.82}{20.16}{要保证其始终大于 \(0\)，要求\\[.37mm]
+ \(a_1,a_2,\ldots,a_n\) 全是正的即可．}
+\LTPen{115.82}{29.71}{通过伸缩变换成 \(z_1^2+\cdots+z_n^2\)（规\\[.36mm]范形，系数全为“1”），\\[.36mm]
+ 故存在可逆矩阵 \(\BS C\)，使得\\[.36mm]
+ \(\BS C^{\mathrm T}\BS A\BS C=\BS E\)，即“\(\BS A\BEighteenCong\BS E\)”，则\\[.36mm]
+ \(\hphantom{\BS C^{\mathrm T}\BS A}\BS A=(\BS C^{\mathrm T})^{-1}\BS C^{-1}\)\\[.36mm]
+ \(\hphantom{\BS C^{\mathrm T}\BS A\BS A}=(\BS C^{-1})^{\mathrm T}\BS C^{-1}\)\\[.36mm]
+ \(\hphantom{\BS C^{\mathrm T}\BS A\BS A}=\BS D^{\mathrm T}\BS D\)}
+\LinBlueArrow(124.51,18.44)..controls(108.31,18.00)and(108.85,23.34)..(114.97,30.72);
+\LinBlueArrow(107.13,31.05)..controls(131.90,42.82)and(85.48,46.04)..(76.87,46.32);
+\BThirteenNoteBox{0}{62.82}{152}{103.85}
+\BFNoteLimit{8.70}{69.27}{141.90}{\booknoteicon\bookwordspace 设 \(\BS A=(a_{ij})_{n\times n}\)，则}
+\LTMath{73.20}{84.95}{|\BS A_k|=
+ \BFourteenDet{b19-leading}{a_{11}\&a_{12}\&\cdots\&a_{1k}\\a_{21}\&a_{22}\&\cdots\&a_{2k}\\
+ \vdots\&\vdots\&\&\vdots\\ a_{k1}\&a_{k2}\&\cdots\&a_{kk}\\}{%
+  \draw[overlay,LinR3Pen,line width=.13mm]([xshift=-.48mm]b19-leading-1-1.south west)--
+   ([xshift=.55mm]b19-leading-1-1.south east)--([xshift=.55mm]b19-leading-1-1.north east);
+  \draw[overlay,LinR3Pen,line width=.13mm]([xshift=-.48mm]b19-leading-2-1.south west)--
+   ([xshift=.55mm]b19-leading-2-2.south east)--([xshift=.55mm]b19-leading-1-2.north east);
+  \draw[overlay,LinR3Pen,line width=.13mm]([xshift=-.41mm]b19-leading-4-1.south west)--
+   ([xshift=.32mm]b19-leading-4-4.south east)--([xshift=.32mm]b19-leading-1-4.north east);}}
+\LTPen{58.62}{67.49}{1阶顺序主子式}\LTPen{80.25}{69.24}{2阶顺序主子式}
+\LTPen{92.25}{83.13}{\(k\) 阶顺序主子式}
+\LinBlueArrow(71.61,72.15)--(69.21,75.22);
+\LinBlueArrow(79.87,72.08)--(77.38,75.22);
+\LinBlueArrow(91.70,84.58)--(89.13,84.58);
+\BFNoteLimit{2.31}{101.02}{147.25}{称为 \(n\) 阶矩阵 \(\BS A\) 的 \(k\) 阶顺序（或左上角）主子式．当
+ \(k\) 取 \(1,2,\ldots,n\) 时，就得到 \(\BS A\) 的 \(n\) 个顺序主子式．}
+\BNineteenPosSub{6.65}{109.29}{pos-necessary}{二次型正定的必要条件}
+\LTLine{6.65}{121.22}{\BNineteenP1 \(a_{ii}>0(i=1,2,\ldots,n)\)．}
+\LTLine{6.65}{129.64}{\BNineteenP2 \(|\BS A|>0\)．}
+\LTLine{6.65}{138.07}{\BFQuestion{b19-ex610}\BNineteenMarkName{pos-test}{判别二次型}}
+\LTMath{74.38}{146.69}{\BEighteenThree=\BNineteenPositiveForm}
+\LTLine{0}{154.28}{的正定性．}
+\LTLine{6.65}{167.25}{\BFAnswer{b19-ex610}}
+\LTMath{73.70}{167.35}{\BEighteenThree=\BEighteenXrow\BNineteenAPositive\BSeventeenXcol\text{，}}
+\LTLine{0}{180.17}{故\(\BEighteenThree\) 的对应矩阵是}
+\LTMath{74.40}{194.28}{\BS A=\BNineteenAPositive\text{．}}
+\LTLine{6.65}{206.91}{\BNineteenMethod1\quad 判别对应矩阵 \(\BS A\) 的各阶顺序主子式是否大于零．}
+\LTPen{4.90}{209.43}{（最常用）}
+\LTLine{6.65}{216.60}{由}
+\LTMath{74.62}{215.36}{2>0,\ \LinDet{2&1\\1&2}=3>0\text{，}}
+\LTPen{40.56}{209.50}{1阶顺序主子式}\LTPen{79.09}{209.68}{2阶顺序主子式}
+\LinBlueArrow(56.32,212.31)--(58.15,214.50);
+\LinBlueArrow(78.81,211.67)--(76.91,213.76);
+\end{scope}
+\LinCanvasEnd

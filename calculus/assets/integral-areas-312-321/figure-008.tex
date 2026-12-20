@@ -1,0 +1,21 @@
+% True e^x and its tangent y=e x at x=1. Different x and y axis scales match source.
+\begin{tikzpicture}[x=7.25mm,y=7.3mm,baseline=(current bounding box.center)]
+\fill[aashade] (-2.24,0)--(-2.24,{exp(-2.24)})
+ plot[variable=\g,domain=-2.24:1,samples=94](\g,{exp(\g)})--(0,0)--cycle;
+\draw[vaxis](-2.28,0)--(2.31,0) node[vlabel,below left]{$x$};
+\draw[vaxis](0,-.4)--(0,3.24)node[vlabel,left]{$y$};
+\draw[aablack]plot[variable=\g,domain=-2.25:1,samples=95](\g,{exp(\g)});
+\draw[aablack](0,0)--(1,{exp(1)})--(1,0);
+\fill[bookink!48!black](-1.00,0)--(-1.00,{exp(-1)})--(-.89,{exp(-.89)})--(-.89,0)--cycle;
+\fill[bookink!48!black]({ln(.66)},.66)--({.66/exp(1)},.66)--({.78/exp(1)},.78)--({ln(.78)},.78)--cycle;
+\node[vlabel,above]at(1,{exp(1)}){$(1,\BookYE)$};
+\node[vlabel,below left]at(0,0){$O$};\node[vlabel,below]at(1,0){$1$};
+\node[vlabel,anchor=east]at(-.72,1.11){$y=\BookYE^x$};
+\node[vlabel,anchor=west]at(.26,.36){$y=\BookYE x$};
+\node[aalabel,anchor=east]at(-.64,1.51){$x=\ln y$};
+\node[aalabel,above left]at(-.42,.69){$\BookND y$};
+\draw[aaaxis](1.09,.74)--(.41,.73);
+\node[aalabel,anchor=west]at(1.12,.73){$x=\dfrac y{\BookYE}$};
+\node[aalabel,anchor=west,align=left]at(1.22,2.19){交点\\确定且唯一};
+\draw[aablue](.98,{exp(1)+.05})--(1.85,{exp(1)+.05});
+\end{tikzpicture}

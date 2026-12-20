@@ -1,0 +1,67 @@
+% Original folio 191. Continues Example 6.10; its method 4 resumes on original 192.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\LTMath{25.64}{16.97}{|\BS A|=}
+\LTMath{39.00}{16.97}{\BFourteenDet{b19-pd1}{2\&1\&1\\1\&2\&1\\1\&1\&2\\}{}}
+\LTMath{47.83}{16.97}{=}
+\LTMath{55.80}{16.97}{\BFourteenDet{b19-pd2}{4\&1\&1\\4\&2\&1\\4\&1\&2\\}{%
+   \node[overlay,fit=(b19-pd2-1-1)(b19-pd2-3-1),rounded corners=.36mm,draw=LinR3Pen,
+    inner xsep=.29mm,inner ysep=.06mm,line width=.12mm,dash pattern=on .36mm off .29mm]{};}}
+\LTMath{64.93}{16.97}{=4}
+\LTMath{73.88}{16.97}{\LinDet{1&1&1\\1&2&1\\1&1&2}}
+\LTMath{96.98}{16.97}{=4}
+\LTMath{107.46}{16.97}{\LinDet{1&1&1\\0&1&0\\0&0&1}}
+\LTMath{121.13}{16.97}{=4>0\text{，}}
+\LTPen{4.75}{8.10}{3阶顺序主子式}
+\LinBlueArrow(21.34,12.02)--(24.44,14.93);
+\LTPen{32.29}{5.77}{1倍加至}
+\LinBlueArrow(39.25,10.40)..controls(38.18,9.20)and(35.28,9.05)..(34.54,11.20);
+\LTPen{32.97}{26.19}{1倍加至}
+\LinBlueArrow(42.00,24.54)..controls(39.24,26.36)and(36.00,26.08)..(34.37,24.21);
+\LTPen{53.22}{5.77}{提出4}
+\LinBlueArrow(53.03,9.60)..controls(61.74,6.58)and(63.86,11.27)..(66.16,15.26);
+\LTPen{81.47}{7.21}{\((-1)\)倍加至}
+\LTPen{84.45}{14.03}{\((-1)\)倍\\[.31mm]加至}
+\LinBlueArrow(80.17,12.05)..controls(83.37,13.82)and(82.81,15.74)..(80.42,16.54);
+\LinBlueArrow(80.02,12.42)..controls(96.30,10.18)and(96.91,21.47)..(80.49,23.81);
+\LTLine{0}{32.92}{故 \(\BS A\) 正定，\(f\) 是正定二次型．}
+\LTLine{6.65}{39.92}{\BNineteenMethod2\quad 判别对应矩阵 \(\BS A\) 的特征值是否全部大于零．}
+\LTLine{6.65}{56.14}{由}
+\LTMathFit{81.08}{55.58}{127.11}{|\lambda\BS E-\BS A|=
+ \BFourteenDet{b19-m191a}{\lambda-2\&-1\&-1\\-1\&\lambda-2\&-1\\-1\&-1\&\lambda-2\\}{}
+ =\BFourteenDet{b19-m191b}{\lambda-4\&-1\&-1\\\lambda-4\&\lambda-2\&-1\\\lambda-4\&-1\&\lambda-2\\}{%
+  \node[overlay,fit=(b19-m191b-1-1)(b19-m191b-3-1),draw=LinR3Pen,inner xsep=.36mm,inner ysep=.04mm,line width=.135mm]{};}
+ =(\lambda-4)\LinDet{1&-1&-1\\1&\lambda-2&-1\\1&-1&\lambda-2}}
+\LTPen{33.75}{43.94}{1倍加至}\LTPen{46.18}{43.94}{1倍加至}
+\LTPen{86.44}{43.44}{提出 \((\lambda-4)\)}
+\LinBlueArrow(57.23,48.05)..controls(53.12,46.17)and(48.46,46.43)..(44.74,49.15);
+\LinBlueArrow(67.01,47.67)..controls(50.75,39.28)and(46.30,41.39)..(43.18,49.11);
+\LinBlueArrow(75.06,48.86)..controls(88.47,44.43)and(101.90,45.50)..(108.82,54.27);
+\LTPen{142.16}{50.04}{\((-1)\)倍\\[.31mm]加至}
+\LTPen{142.16}{61.90}{\((-1)\)倍\\[.31mm]加至}
+\LinBlueArrow(139.28,49.09)..controls(141.59,51.83)and(141.53,54.08)..(139.54,55.77);
+\LinBlueArrow(139.32,48.76)..controls(153.73,45.45)and(154.96,57.57)..(139.50,61.08);
+\LTMathFit{74.69}{74.09}{91.37}{=(\lambda-4)\LinDet{1&-1&-1\\0&\lambda-1&0\\0&0&\lambda-1}
+ =(\lambda-4)(\lambda-1)^2=0\text{，}}
+\LTLine{0}{87.59}{知 \(\BS A\) 的特征值 \(\lambda_1=4,\,\lambda_2=\lambda_3=1\) 全部大于零，故 \(\BS A\) 正定，\(f\) 是正定二次型．}
+\BFRichline{6.65}{95.54}{145.35}{\BNineteenMethod3\quad 利用配方法化为标准形，判别 \(f\) 的正惯性指数 \(p\) 是否等于 \(n\)（未知量个数）．}
+\LTMath{72.01}{103.89}{f=\BNineteenPositiveForm}
+\LTMath{75.53}{115.18}{=2\left(x_1+\frac{x_2}{2}+\frac{x_3}{2}\right)^2
+ +\frac32x_2^2+\frac32x_3^2+x_2x_3}
+\LTMath{76.08}{128.04}{=2\left(x_1+\frac{x_2}{2}+\frac{x_3}{2}\right)^2
+ +\frac32\left(x_2+\frac13x_3\right)^2+\frac43x_3^2\text{，}}
+\LTLine{0}{138.32}{由二次型的标准形知，\(f\) 的正惯性指数 \(p=3=n\)，故 \(f\) 是正定二次型．}
+\BFRichline{6.65}{146.47}{145.35}{\LinAt{b19-ex610-method-four}\BNineteenMethod4\quad 用定义，验证是否对任意的
+ \(\BS x=\BSeventeenTri{x_1}{x_2}{x_3}\ne\BS 0\)，有 \(\BS x^{\mathrm T}\BS A\BS x>0\)．将二次型配成完全平方和}
+\BFRichline{0}{153.90}{152}{（注意：这里配完全平方和的做法与方法三中的配方法不同，这里没有要求将某平方项及与其有关的混}
+\LTLine{0}{160.58}{合项一次配完），即}
+\LTMath{73.77}{168.11}{\BEighteenThree=\BNineteenPositiveForm}
+\LTMath{80.46}{175.98}{=\LinUnderline{\((x_1+x_2)^2+(x_2+x_3)^2+(x_3+x_1)^2\)}\text{，}}
+\LTPen{67.03}{179.05}{注：这里不是配方法}
+\LTLine{0}{183.98}{故有 \(f\ge0\)，且}
+\LTMath{74.33}{196.22}{f=0\iff\BElevenSystem{x_1+x_2=0,\\x_2+x_3=0,\\x_3+x_1=0\text{．}}}
+\LTLine{147.60}{196.64}{\BElevenEqMark{b19-verify-positive}{read}{(*)}}
+\LTLine{6.65}{208.21}{因方程组 \BElevenRefMark{b19-verify-positive}{read}{(*)} 的系数行列式}
+\LTMath{72.58}{221.77}{\LinDet{1&1&0\\0&1&1\\1&0&1}=2\ne0\text{，}}
+\end{scope}
+\LinCanvasEnd

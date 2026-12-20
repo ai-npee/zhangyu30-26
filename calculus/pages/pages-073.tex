@@ -1,0 +1,26 @@
+% 原印73。图1-19接前页取整函数；例1.13青注跨到74，仍同一注。
+\BookBodyPacing{17.85}\vspace*{-.09mm}
+\BookCDisplay{[0.99]=0,\ [\pi]=3,\ [-1]=-1,\ [-1.99]=-2\text{．}}
+\noindent\BookCBoundedLine{\linewidth}{因此，取整函数$y=[x]$的定义域为$\mathbf R$，值域为$\mathbf Z$．它的图形如\BookCPlotMention{fig-l01-floor}所示，在$x$为整数值处图形发生跳跃．}\par
+\BookCPlot{fig-l01-floor}{\input{pages/figures/figure-073-floor.tex}}
+\vspace{2.1mm}\begin{booknote}[top=1.6mm,bottom=2.55mm,before skip=1.45mm,after skip=9.5mm]\BookBodyPartReset
+\BookStar\,\BookStar\,\BookStar\,\BookBodyPart $[x+n]=[x]+n$，其中$n$为整数．\par
+\vspace{.9mm}\BookStar\,\BookBodyPart $x-1<[x]\leqslant x$．\par
+\vspace{.9mm}\BookBodyPart $\lim\limits_{x\to0^+}[x]=0$；$\lim\limits_{x\to0^-}[x]=-1$．
+\end{booknote}
+\end{bookcleafowner}
+\begin{bookexample}{ex-l01-013}
+设$[x]$表示不超过$x$的最大整数，则$y={}$\BookCVerticalTag{$x-[x]$}{$x$的小数部分}是（\hspace{2em}）．
+\BookCChoicesTwo{无界函数}{单调函数}{偶函数}{周期函数}
+\begin{booksolution}
+应选\BookCChoiceRef{D}．\par
+由于$y(x+1)=x+1-[x+1]=x+1-([x]+1)=x-[x]=y(x)$，即$y(x)$是周期为$1$的周期函数，其图形如\BookCPlotMention{fig-l01-fractional-part}所示，故选\BookCChoiceRef{D}．
+\vspace{1.7mm}\BookCPlot{fig-l01-fractional-part}{\input{pages/figures/figure-073-fractional.tex}}
+\end{booksolution}
+\BookMethod{$x-[x]$：$x$的小数部分，是以$1$为周期的函数．}
+\BookFormula{$[x+n]=[x]+n$，$[x+1]=[x]+1$．}
+\begin{booknoteowner}{note-l01-fractional-examples}
+\begin{booknote}[top=1.55mm,bottom=3.25mm,before skip=3.9mm]\BookBodyPartReset
+\BookBodyPart $y=x-[x]=\{x\}$．
+\BookCDisplay{1.99-[1.99]=0.99\text{，}}
+\end{booknote}

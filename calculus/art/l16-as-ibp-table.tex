@@ -1,0 +1,12 @@
+% 原印497分部积分表：列线与对角符号，全部可编辑。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-.28,-11.6)rectangle(49.0,11.1);
+ \node[aq text,anchor=south west]at(.25,7.68){表格法};
+ \draw[aq blue](0,0)--(48.8,0);
+ \foreach \x in {9.6,20.8,34.7}{\draw[aq blue](\x,-10)--(\x,7.6);}
+ \foreach \x/\y/\z in {4.6/{x^2}/{\cos nx},15.4/{2x}/{\frac1n\sin nx},27.3/{2}/{-\frac1{n^2}\cos nx},41.70/{0}/{-\frac1{n^3}\sin nx}}{
+  \node[aq text]at(\x,3.45){\(\y\)};\node[aq text]at(\x,-5.10){\(\z\)};}
+ \foreach \x/\q in {9.6/{\oplus},20.8/{\ominus},34.7/{\oplus}}{
+  \draw[aq blue](\x-1.95,2.2)--(\x+1.92,-2.19);
+  \node[aq text,anchor=south west]at(\x+.16,0){\(\q\)};}
+\end{tikzpicture}

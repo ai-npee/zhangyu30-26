@@ -1,0 +1,58 @@
+% Printed 128, physical 136. Preserve the source's two distinct transpose blocks, and the genuine 4.15 page break.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.957]
+\BFRichline{6.65}{4.59}{145.35}{\BThirteenPart{a}{ex413}{2}由方程组 \BThirteenLocalRef{ex413-I}{\BThirteenI}，
+ \BThirteenLocalRef{ex413-II}{\BThirteenII} 同解，知 \BThirteenLocalRef{ex413-I}{\BThirteenI} 的解应满足
+ \BThirteenLocalRef{ex413-II}{\BThirteenII}．因 \BThirteenLocalRef{ex413-I}{\BThirteenI}，
+ \BThirteenLocalRef{ex413-II}{\BThirteenII} 前3个方程相同，故只需满足}
+\LTLine{0}{11.77}{第4个方程即可，将 \BThirteenLocalRef{ex413-I}{\BThirteenI} 的通解代入 \BThirteenLocalRef{ex413-II}{\BThirteenII} 的第4个方程，得}
+\LTMath{73.35}{19.27}{4(-3k)+a(-5k)+bk+13(0k)=0\text{，}}
+\LTLine{0}{27.11}{即 \((-12-5a+b)k=0\)，\(k\) 是任意常数．故 \(a,b\) 满足}
+\LTMath{73.35}{34.85}{b-5a=12\text{．}}
+\BFRichline{6.65}{42.64}{145.35}{当 \(b-5a=12\) 时，\BThirteenLocalRef{ex413-I}{\BThirteenI} 的解满足
+ \BThirteenLocalRef{ex413-II}{\BThirteenII}，又 \BThirteenLocalRef{ex413-II}{\BThirteenII} 的前3个方程即是
+ \BThirteenLocalRef{ex413-I}{\BThirteenI}，所以 \BThirteenLocalRef{ex413-II}{\BThirteenII} 的解也满足 \BThirteenLocalRef{ex413-I}{\BThirteenI}，}
+\LTLine{0}{49.30}{方程组 \BThirteenLocalRef{ex413-I}{\BThirteenI}，\BThirteenLocalRef{ex413-II}{\BThirteenII} 是同解方程组．}
+\LTLine{6.65}{59.67}{\BTwelveQ{14}设方程组 \(\BTwelveAx=\BS b\) 有解，证明：
+ \(\BS A^{\mathrm T}\BS x=\BNZeroVec\) 和 \(\displaystyle\LinMat{\BS A^{\mathrm T}\\\BS b^{\mathrm T}}\BS x=\BNZeroVec\) 是同解方程组．}
+\LTLine{6.65}{74.33}{\BSProofA{btwelve-ex-4-14}\BElevenEqMark{ex414-proof1}{concl}{\bookpoint{1}}显然
+ \(\displaystyle\LinMat{\BS A^{\mathrm T}\\\BS b^{\mathrm T}}\BS x=\BNZeroVec\) 的解必满足
+ \(\BS A^{\mathrm T}\BS x=\BNZeroVec\)．}
+\BFRichline{6.65}{89.07}{145.35}{\BElevenEqMark{ex414-proof2}{concl}{\bookpoint{2}}因 \(\BTwelveAx=\BS b\) 有解，故
+ \(r(\BS A)=r([\BS A,\BS b])\)，得
+ \(\displaystyle r\!\left(\LinMat{\BS A^{\mathrm T}\\\BS b^{\mathrm T}}\right)=r(\BS A^{\mathrm T})\)．故
+ \(\BS A^{\mathrm T}\BS x=\BNZeroVec\) 和 \(\displaystyle\LinMat{\BS A^{\mathrm T}\\\BS b^{\mathrm T}}\BS x=\BNZeroVec\) 的基础解系中}
+\LTLine{0}{99.67}{所含解向量个数相等．}
+\LTLine{6.65}{110.21}{由\BElevenRefMark{ex414-proof1}{concl}{\bookpoint{1}}，
+ \BElevenRefMark{ex414-proof2}{concl}{\bookpoint{2}}知，方程组 \(\BS A^{\mathrm T}\BS x=\BNZeroVec\) 和
+ \(\displaystyle\LinMat{\BS A^{\mathrm T}\\\BS b^{\mathrm T}}\BS x=\BNZeroVec\) 是同解方程组．}
+\BThirteenNoteBox{0}{120.51}{152.00}{214.43}
+\BFNoteLimit{8.11}{130.31}{141.61}{\booknoteicon\bookwordspace 由 \(r(\BS A)=r([\BS A,\BS b])\)，得
+ \(\displaystyle r(\BS A^{\mathrm T})=r\!\left(\LinMat{\BS A^{\mathrm T}\\\BS b^{\mathrm T}}\right)\)，
+ 此时 \(\BS b\) 是一个列向量，但即便是 \(r(\BS A)=r([\BS A,\BS B])\)，}
+\LTPen{74.93}{141.52}{注意：\(\displaystyle[\BS A,\BS B]^{\mathrm T}=\LinMat{\BS A^{\mathrm T}\\\BS B^{\mathrm T}}\)，
+ 而不是 \([\BS A^{\mathrm T},\BS B^{\mathrm T}]\)，易错点}
+\LinBlueArrow(60.81,150.57)..controls(66.82,148.52)and(70.63,145.14)..(74.29,144.28);
+\BFNoteLimit{2.45}{152.07}{147.00}{其中 \(\BS A_{m\times n},\BS B_{m\times s}\)，也有
+ \(\displaystyle r(\BS A^{\mathrm T})=r\!\left(\LinMat{\BS A^{\mathrm T}\\\BS B^{\mathrm T}}\right)\)．
+ 由 \(r(\BS A)=r(\BS A,\BS B)\)，知 \(\BS B\) 的每一列均可由 \(\BS A\) 的列向量线}
+\BFNoteLimit{2.45}{167.64}{147.00}{性表示，于是 \(\displaystyle\LinMat{\BS A^{\mathrm T}\\\BS B^{\mathrm T}}\)
+ 表明 \(\BS B^{\mathrm T}\) 的每一行均可由 \(\BS A^{\mathrm T}\) 的行向量线性表示，故有
+ \(\displaystyle r(\BS A^{\mathrm T})=r\!\left(\LinMat{\BS A^{\mathrm T}\\\BS B^{\mathrm T}}\right)\)，由此，}
+\BFNoteLimit{2.45}{183.14}{147.00}{\(\displaystyle r([\BS A,\BS B])=r\!\left(\LinMat{\BS A^{\mathrm T}\\\BS B^{\mathrm T}}\right)\)，
+ 但要注意，\(r([\BS A,\BS B])\) 与 \(r([\BS A^{\mathrm T},\BS B^{\mathrm T}])\) 却不一定相等．如
+ \(\displaystyle\BS A=\LinMat{1&0\\0&0}\)，\(\displaystyle\BS B=\LinMat{0&1\\0&0}\)，}
+\BFNoteLimit{2.45}{197.93}{147.00}{则 \(\displaystyle r([\BS A,\BS B])=r\!\left(\LinMat{1&0&0&1\\0&0&0&0}\right)=1\)，
+ 而 \(\displaystyle r([\BS A^{\mathrm T},\BS B^{\mathrm T}])=r\!\left(\LinMat{1&0&0&0\\0&0&1&0}\right)=2\)．究其原因，
+ \([\BS A^{\mathrm T},\BS B^{\mathrm T}]\) 并不}
+\BFNoteLine{2.45}{209.02}{是 \([\BS A,\BS B]^{\mathrm T}\)，这一点可能会迷惑考生．}
+\BFRichline{6.65}{222.50}{145.35}{\BTwelveQ{15}设 \(\BS A\) 是 \(n\) 阶实矩阵，
+ \(\BS A^{\mathrm T}\) 是 \(\BS A\) 的转置矩阵．证明：方程组
+ \BThirteenLocalEq{ex415-I}{proof}{\BThirteenI} \(\BTwelveAx=\BNZeroVec\) 和
+ \BThirteenLocalEq{ex415-II}{proof}{\BThirteenII} \(\BS A^{\mathrm T}\BTwelveAx=\BNZeroVec\)}
+\LTLine{0}{229.95}{是同解方程组．}
+\BFRichline{6.65}{235.64}{145.35}{\BSProofA{btwelve-ex-4-15}\BElevenEqMark{ex415-proof1}{concl}{\bookpoint{1}}若存在 \(\BS x\)，使
+ \(\BTwelveAx=\BNZeroVec\)，则在两端左边乘 \(\BS A^{\mathrm T}\)，得 \(\BS A^{\mathrm T}\BTwelveAx=\BNZeroVec\)，故方程组
+ \BThirteenFirstRef{ex415-I}{\BThirteenI} 的解必是方程组}
+\end{scope}
+\LinCanvasEnd

@@ -1,0 +1,14 @@
+% 原印520 切平面与真实 P0、法向量位置。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,0)rectangle(25.2,21.8);
+ \coordinate (p)at(10.69,9.65);
+ \draw[au blue](2.10,9.37)--(6.36,15.68)--(20.51,10.81)--(15.83,3.1)--cycle;
+ \draw[au blue](3.13,5.68)to[out=59,in=-120](5.60,9.58)
+  (17.34,9.25)to[out=31,in=-157](20.27,11.52)--(15.3,16.25)
+  to[out=-163,in=17](11.49,14.33);
+ \draw[au blue](3.13,5.68)--(11.65,1.51)--(13.33,5.25);
+ \draw[au dash](5.60,9.58)to[out=68,in=-147](11.49,14.33) (13.33,5.25)to[out=65,in=-149](17.34,9.25);
+ \draw[au arrow](p)--(10.69,21.2)node[au text,anchor=west]{\(\BookAUV n\)};
+ \fill[bookteal](p)circle(.55);
+ \node[au text,anchor=north west]at(10.36,9.07){\(P_0\)};
+\end{tikzpicture}

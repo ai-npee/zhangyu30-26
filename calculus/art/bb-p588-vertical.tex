@@ -1,0 +1,24 @@
+% 图2 两窗以相同抛物线的纵向平移绘出。
+\begin{tikzpicture}[x=1mm,y=.89mm]
+\path[use as bounding box](-44,-19)rectangle(43,19);
+\begin{scope}[shift={(-27,0)}]
+ \draw[bb axis](-8,0)--(24.6,0)node[bb small,below left]{\(x\)};
+ \draw[bb axis](0,-12)--(0,17.3)node[bb small,left]{\(y\)};
+ \node[bb small,below left]at(0,0){\(O\)};
+ \foreach \h in {3.7,15.8}
+  {\draw[bb curve,domain=-2.6:12.3,samples=37,variable=\p]plot({\p},{\h-.20*(\p-4.45)^2});}
+ \node[bb small,anchor=west]at(10.3,14.3){\(y=f(x)+y_0\)};
+ \node[bb small,anchor=west]at(4.35,-8.25){\(y=f(x)\)};
+ \node[bb small,below]at(8,-13.6){\BookBBSubCaption{2}{a}};
+\end{scope}
+\begin{scope}[shift={(16,-3.2)}]
+ \draw[bb axis](-8,0)--(24.6,0)node[bb small,below left]{\(x\)};
+ \draw[bb axis](0,-7.9)--(0,16.9)node[bb small,left]{\(y\)};
+ \node[bb small,above left]at(0,0){\(O\)};
+ \foreach \h in {1.5,15.1}
+  {\draw[bb curve,domain=-2.6:12.1,samples=37,variable=\p]plot({\p},{\h-.192*(\p-5.6)^2});}
+ \node[bb small,anchor=west]at(11.3,12.75){\(y=f(x)\)};
+ \node[bb small,anchor=west]at(10.1,-4.1){\(y=f(x)-y_0\)};
+ \node[bb small,below]at(8.1,-10.4){\BookBBSubCaption{2}{b}};
+\end{scope}
+\end{tikzpicture}

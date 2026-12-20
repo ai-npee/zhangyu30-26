@@ -1,0 +1,80 @@
+% Source page: pages-291.
+\BookXTop{291}{18.65}{.75}{18.10}
+\begin{booksolution}
+应填 \(\dfrac12\ln3\)．\par
+\BookHGap{2.35}
+由\BookXRef{examplefunctiona}{例1.1}知，\(f(x)=\dfrac{x}{x^2-2}\)，则\par
+\BookHGap{2.25}
+\BookXEq{\BookXDef2{2\sqrt2}{f(x)}x=\BookXDef2{2\sqrt2}{\frac{x}{x^2-2}}x
+ =\frac12\left.\ln(x^2-2)\right|_2^{2\sqrt2}=\frac12\ln3\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookHGap{3.7}
+\noindent\BookIAlignedRow[\parindent]{由\BookXRef{formula-l09-newton-leibniz}{牛顿－莱布尼茨公式}结合不定积分的计算方法，有定积分的换元积分法和分部积分法，分别如下．}\par
+\BookHGap{.35}
+\BookNLeft{7.9}{\BookXGraphicMark{x291Triple}{conversions}}
+\BookHGap{1.15}
+\BookIPartStart
+\indent\BookXParenLabel{part-l09-def-computation-substitution}\BookNMark{x291Change}{定积分的换元积分法}．\par
+\BookNOverlay{\draw[xvector]([xshift=2.05mm,yshift=.2mm]x291Change.north west)
+ --([xshift=6.5mm,yshift=-3.4mm]x291Triple.north west);}
+设 \(f(x)\) 在 \([a,b]\) 上连续，函数 \(x=\varphi(t)\) 满足
+ \BookICircStart\BookICirc[cond-l09-sub-limits]\(\varphi(\alpha)=a,\ \varphi(\beta)=b\)；
+ \BookICirc[cond-l09-sub-derivative]\(x=\varphi(t)\) 在 \([\alpha,\beta]\)（或 \([\beta,\alpha]\)）
+ 上有连续的导数，且其值域为 \(R_\varphi=[a,b]\)，则有\par
+\BookHGap{5.15}
+\BookXEq{\BookXCalcMark{x291SubRule}{\BookXDef ab{f(x)}x=\BookXDef\alpha\beta{f[\varphi(t)]\varphi'(t)}t}\text{．}}
+\BookXTip{x291SubRule}{east}{1.2}{13.45}{north west}{%
+ \shortstack[l]{常考，令 \(x=\tfrac\pi2\pm t\)，则有
+ \(\left\{\begin{aligned}
+ &\sin\left(\tfrac\pi2\pm t\right)=\cos t\text{；}\\[.35mm]
+ &\cos\left(\tfrac\pi2\pm t\right)=\mp\sin t\text{．}
+ \end{aligned}\right.\)\\[1.10mm]
+ \hspace{6mm}令 \(x=\pi\pm t\)，则有
+ \(\left\{\begin{aligned}
+ &\sin(\pi\pm t)=\mp\sin t\text{；}\\[.10mm]
+ &\cos(\pi\pm t)=-\cos t
+ \end{aligned}\right.\)}}
+\BookHGap{4.05}
+\begin{booknote}[before skip=1.75mm,after skip=2.7mm,top=2.62mm,bottom=2.75mm]
+\BookXNotePace{18.15}
+当 \(\varphi(t)\) 的值域 \(R_\varphi\) 超出 \([a,b]\)，但 \(\varphi(t)\) 满足其余条件时，
+ 只要 \(f(x)\) 在 \(R_\varphi\) 上连续，则上述结论仍成立．
+\end{booknote}
+\BookHGap{1.05}
+\indent\BookXParenLabel{part-l09-def-computation-parts}定积分的分部积分法．\par
+\BookHGap{1.45}
+\BookXEq{\BookXDef ab{u(x)v'(x)}x=\left.u(x)v(x)\right|_a^b
+    -\BookXDef ab{v(x)u'(x)}x\text{，}}
+\BookHGap{1.75}
+\noindent 这里要求 \(u'(x),v'(x)\) 在 \([a,b]\) 上连续．\par
+\BookHGap{1.40}
+\begin{bookhcontinuednote}{note-l09-def-properties}
+\BookXNotePace{17.6}
+在计算定积分时，下面这些结论是很有用的．\par
+\BookNNotePartStart
+\BookHGap{1.15}
+\indent\BookXNoteAnchor{note-l09-def-even}设 \(f(x)\) 为连续的偶函数，则\par
+\BookHGap{1.25}
+\BookXEq{\BookXCalcMark{x291Even}{\BookXDef{-a}a{f(x)}x=2\BookXDef0a{f(x)}x}\text{．}}
+\BookNOverlay{%
+ \node[anchor=west,inner sep=0pt](x291EvenPic)at([xshift=15.75mm,yshift=-.4mm]x291Even.east){\BookXGraphic{even}};
+ \draw[xvector]([xshift=-2.4mm]x291Even.east)to[out=-18,in=197](x291EvenPic.west);}
+\BookHGap{1.4}
+\indent\BookXNoteAnchor{note-l09-def-odd}设 \(f(x)\) 为连续的奇函数，则\par
+\BookHGap{1.25}
+\BookXEq{\BookXCalcMark{x291Odd}{\BookXDef{-a}a{f(x)}x=0}\text{．}}
+\BookNOverlay{%
+ \node[anchor=west,inner sep=0pt](x291OddPic)at([xshift=23.75mm,yshift=-.7mm]x291Odd.east){\BookXGraphic{odd}};
+ \draw[xvector]([xshift=-1.15mm]x291Odd.east)to[out=-21,in=192](x291OddPic.west);}
+\BookHGap{1.35}
+\indent\BookXNoteAnchor{note-l09-def-period}设 \(f(x)\) 是以 \(T\) 为周期的连续函数，则对任意的实数 \(a\)，都有\par
+\BookHGap{1.1}
+\BookXEq{\BookXCalcMark{x291Period}{\BookXDef a{a+T}{f(x)}x=\BookXDef0T{f(x)}x}\text{，}}
+\BookNOverlay{%
+ \node[anchor=north west,inner sep=0pt](x291PeriodPic)at([xshift=-17.20mm,yshift=-.55mm]x291Period.south west)
+  {\scalebox{1}[.85]{\BookXGraphic{periodic}}};
+ \draw[xvector]([xshift=-2.60mm]x291Period.south east)to[out=-90,in=93]
+  ([xshift=44.65mm,yshift=-5.70mm]x291PeriodPic.north west);}
+\BookHGap{19.20}
+

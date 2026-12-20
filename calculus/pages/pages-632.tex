@@ -1,0 +1,59 @@
+% 真续631末梯形近似法注(1)，本叶不另印注徽。
+\BookBGPage{632}{19.0}{.33}
+\BookBGPanel{18.90}
+\BookBGD{=\frac12f''(\xi)\BookBGI{a}{b}{(x-a)(x-b)}
+  =-\frac1{12}f''(\xi)(b-a)^3\text{，}}
+\BookBGG{2.90}
+\noindent 得证．\par
+\BookBGG{3.80}
+\indent\BookBGK{note-optional-mean-trapezoid-proof-2}\BookBGfit{.40}{(2) 梯形近似法的公式同样易于记忆，可以看到
+ \BookBGM{\BookBFMeanInt} 与 \BookBGM{\BookBFTrapMain} 的误差是}\par
+\BookBGG{-0.16}\noindent\BookIAlignedRow{\BookBGM{\left\lvert\BookBFTrapErr\right\rvert}．于是若 \(f(x)\) 为 \(ax+b\)，因 \(f''(x)\equiv0\)，
+ 即误差 \(\equiv0\)，则必有 \BookBGM{\BookBFMeanInt=\BookBFTrapMain}．}\par
+\BookBGG{0.41}\noindent 反之亦然．
+\end{bookhcontinuednote}
+\BookBGPace{18.6}
+\BookBGG{1.52}
+\begin{bookBFexample}{004}
+设函数 \(f(x)\) 的二阶导数连续，则任给 \(a<b\)，均有
+ \BookBGM{\frac1{b-a}\BookBFMeanInt=f\left(\frac{a+b}2\right)}
+ 是 \(f(x)\) 为直线的 \BookBGOpenMark．\par
+\BookBGG{0.82}
+\BookBGChoices{ex-optional-mean-004}{充分不必要条件}{必要不充分条件}{充要条件}{既不充分也不必要条件}
+\BookBGG{0.26}
+\BookBDSolution{mean-004}
+\begin{booksolution}
+应选 \BookBGSelected{ex-optional-mean-004}{C}．\par
+\BookBGG{0.55}
+\indent 由上述\BookBGJ{optional-mean-trapezoid}{梯形近似法}公式，显然选
+ \BookBGSelected{ex-optional-mean-004}{C}．\par
+\BookBGG{2.75}
+\begin{bookhcontinuednote}{note-opt-mean-004-alternate}
+\BookBGPanel{18.4}
+本题还可这样分析．\par
+\BookBGG{1.50}
+\indent 充分性．由于任给 \(a,\,b\)，且 \(a<b\)，取 \(a=c-t,\ b=c+t\)，\(c\) 为任意值，\(t>0\)，则有\par
+\BookBGG{1.80}
+\BookBGD{\frac1{2t}\BookBGI{c-t}{c+t}{f(x)}=f(c)\text{，}}
+\BookBGG{2.40}
+\BookBGIntro{即}{\BookBGI{c-t}{c+t}{f(x)}=2t\cdot f(c)\text{．}}
+\BookBGG{2.50}
+\BookBGIntro{\hspace{\parindent}上式两边对 \(t\) 求导，得}{f(c+t)+f(c-t)=2f(c)\text{，}}
+\BookBGG{2.00}
+\BookBGIntro{两边继续对 \(t\) 求导，得}{f'(c+t)-f'(c-t)=0\text{．}}
+\BookBGG{1.95}
+\indent 令 \(c=t>0\)，有 \(f'(2t)-f'(0)=0\)；令 \(c=-t<0\)，有 \(f'(0)-f'(-2t)=0\)．\par
+\BookBGG{1.84}
+\indent\BookBGfit{.3}{由于 \(f'(0)\) 是常数，故 \(f'(2t)=f'(-2t)=f'(0)\)，为常数，即 \(f(x)\) 为一次多项式，故 \(f(x)\) 为直线．}\par
+\BookBGG{1.99}
+\indent 必要性．设 \(f(x)=dx+e\)，\(d,\,e\) 为常数，则\par
+\BookBGG{2.00}
+\BookBGD{\frac1{b-a}\BookBGI{a}{b}{(dx+e)}
+ =\frac{d\frac{b^2-a^2}2+e(b-a)}{b-a}=\frac{d(b+a)}2+e=f\!\left(\frac{a+b}2\right)\text{，}}
+\BookBGG{2.17}
+\noindent 对任意 \(a<b\) 都成立．\par
+\BookBGG{1.40}
+\indent 此方法亦是训练基本功的好方法，只是未能识得问题的本质，略为复杂．
+\end{bookhcontinuednote}
+\end{booksolution}
+\end{bookBFexample}

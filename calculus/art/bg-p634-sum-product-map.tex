@@ -1,0 +1,30 @@
+\begin{tikzpicture}[x=1mm,y=-1mm]
+ \path[use as bounding box](0,0) rectangle(148.5,113);
+ \node[be title]at(76.5,4.65){三向解题法};
+ \draw[be longarrow](13.9,17.8)--(13.9,112.3);
+ \foreach \t/\v in {检/42.3,索/55.6,思/69.0,路/82.3}{\node[be rail text]at(9.7,\v){\t};}
+ \node[be target](summ)at(85.0,27.2)
+ {\BookBGJ{optional-sequence-sum-product}{求连和 \(\displaystyle\sum_{k=1}^n a_k\)、连积 \(\displaystyle\prod_{k=1}^n a_k\) 的极限}};
+ \draw[be arrow]([xshift=-15mm]summ.west)--([xshift=-1.4mm]summ.west);
+ \node[bg ink,anchor=south west]at([xshift=-15.0mm,yshift=1mm]summ.west){盯住目标};
+ \node[be detail](ad)at(55.7,49.8){\(\displaystyle\sum_{k=1}^n a_k\)};
+ \node[be detail](pd)at(113.7,49.8){\(\displaystyle\prod_{k=1}^n a_k\)};
+ \draw[be wire](summ.south)--(85,40.1) (55.7,40.1)--(113.7,40.1) (55.7,40.1)--(ad.north) (113.7,40.1)--(pd.north);
+ \draw[be arrow,line width=.54pt](pd.west)--node[bg ink,above]{取对数}(ad.east);
+ \node[be detail,minimum height=19.05mm](a)at(25.8,74.0)
+ {\BookGBMapLine{sequence-sum-basic}{\shortstack{基本型\\[2.6mm]（能凑成\(\displaystyle\frac in\)）}}};
+ \node[be detail,minimum height=19.05mm](b)at(66.0,74.0)
+ {\BookGBMapLine{sequence-sum-squeeze}{\shortstack{放缩型\\[2.6mm]（凑不成\(\displaystyle\frac in\)）}}};
+ \node[be detail,minimum height=19.05mm](c)at(111.5,74.0)
+ {\BookGBMapLine{sequence-sum-variable}{\shortstack{变量型\\[2.6mm]\(\displaystyle\left(\frac xn i\right)\)}}};
+ \BookBEDetailArrow{a}\BookBEDetailArrow{b}\BookBEDetailArrow{c}
+ \coordinate (br)at(55.7,59.6);
+ \draw[be wire](ad.south)--(br) (25.8,59.6)--(111.5,59.6);
+ \foreach \n in {a,b,c}{\draw[be wire](\n.north)--(\n.north|-br);}
+ \node[be panel,align=center](u)at(54.1,96.4)
+ {\BookBGK{optional-map-sum-squeeze-rule}\BookBGJ{optional-sum-squeeze-rule}{夹逼准则}};
+ \node[be panel,align=center](v)at(79.1,100.1)
+ {\BookBGK{optional-map-sum-squeeze-rescale}\BookBGJ{optional-sum-squeeze-rescale}{放缩后再凑 \(\displaystyle\frac in\)}};
+ \coordinate (brb)at(66.0,87.1);
+ \draw[be wire](b.south)--(brb) (54.1,87.1)--(79.1,87.1) (u.north)--(u.north|-brb) (v.north)--(v.north|-brb);
+\end{tikzpicture}

@@ -1,0 +1,51 @@
+% 例2第三阶导数承628；第三种情形和图3；原例3证明接630。
+\BookBFPage{629}{18.70}{.53}
+\BookBFD{g(x)=\frac12(x+1)+b(x^2-1)+\frac12(x^3-dx^2-x+d)\text{．}}
+\BookBFG{2.75}
+\indent 令 \BookBFM{F(x)=f(x)-g(x)=f(x)-\frac12(x+1)-b(x^2-1)-\frac12(x^3-dx^2-x+d)}，则\par
+\BookBFG{1.85}
+\BookBFD{\begin{gathered}
+ F(-1)=f(-1)-0=0\text{，}\\[2.1mm]
+ F(1)=f(1)-1=0\text{，}\\[2.3mm]
+ F(0)=f(0)-\frac12+b-\frac12d=0\quad
+ \left(\text{若取 }f(0)=\frac12-b+\frac12d\right)\text{．}
+ \end{gathered}}
+\BookBFG{3.0}
+\indent 根据罗尔定理，存在 \(\xi_1\in(-1,0)\)，\(\xi_2\in(0,1)\)，使得 \(F'(\xi_1)=F'(\xi_2)=0\)．
+ 又 \BookBFM{F'(0)=f'(0)-\frac12+\frac12=0}，故存在 \(\eta_1\in(\xi_1,0)\)，\(\eta_2\in(0,\xi_2)\)，
+ 使得 \(F''(\eta_1)=F''(\eta_2)=0\)，从而存在 \(\xi\in(\eta_1,\eta_2)\subset(-1,1)\)，使得
+ \(F'''(\xi)=0\)，即 \(f'''(\xi)-3=0\)，则 \(f'''(\xi)=3\)．\par
+\end{bookBFproof}
+\end{bookBFexample}
+\BookBFPace{18.70}
+\BookBFG{3.7}
+\BookBDPart{mean-newton-case-three}{(3) 第三种情形：给出两个点和一个积分值 \(\displaystyle\BookBFI{a_0}{b_0}{f(x)}=c_0\)．}
+ {(3) 第三种情形：两个点和一个积分值}
+\BookBFG{2.1}
+\indent 步骤：\par
+\BookBFG{.95}
+\BookBFDetail{mean-newton-line-3}{1}{用两点法写直线方程．}
+\BookBFG{2.75}
+\indent 设两点 \((x_1,y_1)\)，\((x_2,y_2)\)，\(x_1\ne x_2\)，则过此两点的直线方程为
+ \BookBFM{\BookBFLine1=\BookBFSecant}，即用 \(y\) 关于 \(x\) 的一次多项式近似函数 \(f(x)\)，是最粗糙的近似．\par
+\BookBFG{1.65}
+\BookAASpread{.74}{%
+ \BookBFDetail{mean-newton-quadratic-3}{2}{增加 \(x\) 的二次项．}
+ \BookBFG{2.7}
+ \BookBFIntro{\hspace{\parindent}令}{\BookBFLine2=\BookBFSecant+b(x-x_1)(x-x_2)\text{，}}
+ \BookBFG{2.75}
+ \noindent 代入 \BookBFM{\BookBFI{a_0}{b_0}{f(x)}=c_0}，求出 \(b\)，即用 \(\BookBFLine2\) 近似 \(f(x)\)，如\BookBFMeanRef{003}所示．\par
+}{\BookBFMeanFig{003}{p629-newton3}}
+\BookBFG{2.30}
+\begin{bookBFexample}{003}
+\BookBFMeanFit{设函数 \(f(x)\) 在区间 \([0,1]\) 上具有二阶连续导数，且 \(f(0)=0,\ f(1)=1\)，
+ \BookBFM{\BookBFI{0}{1}{f(x)}=\frac23}，证明：}\\
+ 存在 \(\xi\in(0,1)\)，使得 \(f''(\xi)=-2\)．\par
+\BookBFG{2.45}
+\begin{bookBFproof}{ex-optional-mean-003}
+由题意可知，\(f(0)=0,\ f(1)=1\)，\BookBFM{\BookBFI{0}{1}{f(x)}=\frac23}．
+ 由\BookBFJ{optional-mean-newton}{牛顿插值辅助法}，设 \(g(0)=0,\ g(1)=1\)，\BookBFM{\BookBFI{0}{1}{g(x)}=\frac23}，令\par
+\BookBFG{3.20}
+\BookBFD{g(x)=0+\frac{1-0}{1-0}x+bx(x-1)=x+bx^2-bx=bx^2+(1-b)x\text{，}}
+\BookBFG{2.6}
+\noindent 则\par

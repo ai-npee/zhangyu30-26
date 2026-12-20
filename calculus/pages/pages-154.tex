@@ -1,0 +1,30 @@
+% 原印154。继续例3.6的总结青注；三组微观性态图续到155，全用真子图锚。
+\BookKPage{154}{18.55}\vspace*{-.1mm}
+\begin{booknoteowner}{note-l03-abs-diff}
+\begin{booknote}[colback=booknotefill!31!white,top=2.75mm,bottom=2.25mm,before skip=.05mm,after skip=0pt]
+\fontsize{9.92bp}{20.55bp}\selectfont\BookKResetNoteItems
+\BookKNoteFirst{diff-l03-abs-note-summary}$f(x)$与$|f(x)|$连续、可导的关系总结．\par
+\BookCItemReset
+\BookCItem{设$f(x)$在$x_0$处连续，则$|f(x)|$在$x_0$处连续；反之不真．}{diff-l03-abs-continuity}
+\BookCItem{设$f(x)$在$x_0$处可导，则}{diff-l03-abs-differentiability}
+\vspace{1.5mm}
+\BookCLetterReset
+\BookCLetter{diff-l03-abs-nonzero}$f(x_0)\ne0\Rightarrow |f(x)|$在$x_0$处可导且
+$\left.[|f(x)|]'\right|_{x=x_0}=\begin{cases} f'(x_0),&f(x_0)>0,\\-f'(x_0),&f(x_0)<0.\end{cases}$\par
+\vspace{1.45mm}
+\BookCLetter{diff-l03-abs-zero}$f(x_0)=0$，且$\begin{cases}
+ f'(x_0)=0\Rightarrow |f(x)|\text{在}x_0\text{处可导且}\left.[|f(x)|]'\right|_{x=x_0}=0\text{，}\\
+ f'(x_0)\ne0\Rightarrow |f(x)|\text{在}x_0\text{处不可导．}
+ \end{cases}$\par
+\vspace{1.0mm}
+\BookKNoteItem{diff-l03-abs-note-cont-why}$f(x)$在$x_0$处连续$\BookKNoReverse{\Rightarrow}|f(x)|$在$x_0$处必连续，为什么？\par
+因为在$x_0$处，$f(x)$的微观性态图（放大足够多倍）如\BookKFigRange{fig-l03-abs-raw-points}{3-5}所示．\par
+\BookKFig{fig-l03-abs-raw-points}{\def\BookKMicroID{fig-l03-abs-raw-points}\def\BookKMicroVariant{1}\input{pages/figures/figure-k-micro-points}}
+\vspace{4.50mm}
+\noindent 而$|f(x)|$如\BookKFigRange{fig-l03-abs-transformed-points}{3-6}所示．\par
+\BookKFig{fig-l03-abs-transformed-points}{\def\BookKMicroID{fig-l03-abs-transformed-points}\def\BookKMicroVariant{2}\input{pages/figures/figure-k-micro-points}}
+\vspace{3.75mm}
+点点相依相偎的\BookKFigText{fig-l03-abs-raw-points}{3-5}\hyperlink{fig-l03-abs-raw-points-a}{(a)}～\hyperlink{fig-l03-abs-raw-points-c}{(c)}，加上绝对值后依然相依相偎成为\BookKFigText{fig-l03-abs-transformed-points}{3-6}\hyperlink{fig-l03-abs-transformed-points-a}{(a)}～\hyperlink{fig-l03-abs-transformed-points-c}{(c)}，故成立（无论是\BookKMiniSlope{1}，\BookKMiniSlope{2}还是\BookKMiniSlope{3}，只要相依相偎即可）．为什么反过来不对？很简单，你看$|f(x)|$相依相偎，连续［见\BookKPanelFirst{fig-l03-abs-discontinuous-origin}{3-7}{b}］，可$f(x)$却相距甚远，自然不连续［见\BookKFigPanelRef{fig-l03-abs-discontinuous-origin}{3-7}{a}］．\par
+\vspace{2.05mm}\BookKFig{fig-l03-abs-discontinuous-origin}{\def\BookKMicroID{fig-l03-abs-discontinuous-origin}\def\BookKMicroVariant{3}\input{pages/figures/figure-k-micro-points}}
+\end{booknote}
+

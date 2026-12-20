@@ -1,0 +1,51 @@
+% 原印274：8.3、8.4、8.5。8.4下注右下的原扫描覆盖处不猜内容。
+\BookVPage{274}{18.30}{.0}{19.0}
+\indent 若 \BookHM{\BookWInAB1{+\infty}{\dfrac1{x^{2-p-\varepsilon}}}x} 收敛，即 $2-p>1$，$p<1$，则 \BookHM{\BookWInAB1{+\infty}{\BookWFFrac p}x} 也收敛．\par
+\BookHGap{3.05}
+综上，当 $0<p<1$ 时，反常积分 \BookHM{\BookWInAB0{+\infty}{\BookWFFrac p}x} 收敛．
+\end{bookWanswer}
+\BookHGap{4.65}
+\begin{bookWanswer}{004}[$2\sqrt2-2$]
+\BookWCue{解}\BookHM{\text{原式}=\lim_{n\to\infty}\sum_{i=1}^n\dfrac1{\sqrt{n^2+ni}}
+ =\lim_{n\to\infty}\sum_{i=1}^n\dfrac1{\sqrt{1+\dfrac in}}\cdot\dfrac1n}\par
+\BookHGap{2.25}
+\BookNMathLeft{44.5}{=\BookWInAB01{\dfrac1{\sqrt{1+x}}}x
+ =\left.2\sqrt{1+x}\right|_0^1=2\sqrt2-2\text{．}}
+\BookHGap{2.35}
+\begin{bookhcontinuednote}{note-l08-practice-riemann}
+能凑成 \BookHM{\dfrac in}，则用定积分定义；凑不成的，先用放缩法，放缩后再用定积分定义．\par
+\BookHGap{1.3}
+常见的几种凑定积分定义的式子有\par
+\BookNNotePartStart
+\BookHGap{3.65}
+\BookVRow{\hspace{2em}\BookNNotePart}{\lim_{n\to\infty}
+ \left(\dfrac1{n+1}+\dfrac1{n+2}+\cdots+\dfrac1{n+n}\right)
+ =\lim_{n\to\infty}\sum_{i=1}^n\dfrac1{n+i}=\lim_{n\to\infty}\sum_{i=1}^n\dfrac1{1+\dfrac in}\cdot\dfrac1n}
+\BookHGap{2.3}
+\BookNMathLeft{77.6}{=\BookWInAB01{\dfrac1{1+x}}x=\left.\ln(1+x)\right|_0^1=\ln2\text{．}}
+\BookHGap{3.4}
+这里分母上有 $n+i$，提出 $n$ 后，会化成 \BookHM{1+\dfrac in}．\par
+\BookHGap{4.75}
+\BookVRow{\hspace{2em}\BookNNotePart}{\lim_{n\to\infty}
+ \left(\dfrac n{n^2+1^2}+\dfrac n{n^2+2^2}+\cdots+\dfrac n{n^2+n^2}\right)
+ =\lim_{n\to\infty}\sum_{i=1}^n\dfrac n{n^2+i^2}}
+\BookHGap{4.2}
+\BookNMathLeft{44.9}{=\lim_{n\to\infty}\sum_{i=1}^n\dfrac{n^2}{n^2+i^2}\cdot\dfrac1n
+ =\lim_{n\to\infty}\sum_{i=1}^n\dfrac1{1+\left(\dfrac in\right)^2}\cdot\dfrac1n}
+\BookHGap{3.0}
+\BookNMathLeft{44.9}{=\BookWInAB01{\dfrac1{1+x^2}}x
+ =\left.\arctan x\right|_0^1=\dfrac\pi4\text{．}}
+\BookHGap{3.4}
+这里分母上有 $n^2+i^2$，提出 $n^2$ 后，会化成 \BookHM{1+\left(\dfrac in\right)^2}．\par
+\BookHGap{5.0}
+\BookNNotePart 对于本题，分母上有 $n^2+ni$，提出 $n^2$ 后，会化成 \BookHM{1+\dfrac in}．
+\end{bookhcontinuednote}
+\end{bookWanswer}
+\BookHGap{3.0}
+\begin{bookWanswer}{005}[\BookHM{\dfrac2\pi}]
+\BookWCue{解}当各项分母相同且均为 $n$ 时，\par
+\BookHGap{2.65}
+\BookNMathCentre{\lim_{n\to\infty}\sum_{i=1}^n\dfrac{\sin\dfrac{i\pi}{n}}n
+ =\lim_{n\to\infty}\dfrac1n\sum_{i=1}^n\sin\dfrac in\pi
+ =\BookWInAB01{\sin\pi x}x\text{，}}
+% 答8.5尚开，275续。

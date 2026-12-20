@@ -1,0 +1,68 @@
+% 原印390：对称公式；(2)轮换、原引例1/2、三张蓝图、结尾并列归纳。
+\BookAHPage{390}{17.30}{.32}
+\BookFormula{当 \(D\) 关于 \(y=x\) 对称，\(f(x,y)=-f(y,x)\) 时，\(\displaystyle\iint\limits_Df(x,y)=0\)．}
+\BookAHG{1.60}
+\BookAHMarkPart{(2) 轮换对称性（一定是直角坐标系下）．}{part-l14-permutation-symmetry}{permutation-symmetry}
+\BookAHG{.8}
+\BookAHSide{.774}{%
+ \indent \BookAAPin{l14-permutation-prelude-1}\textbf{引例1}\par
+ \BookAHG{2.25}
+ \BookAHE{\BookAHXY{D_1:\frac{x^2}4+\frac{y^2}3\leqslant1}{(2x^2+3y^2)}
+ \hbox{\BookNMark{ah390-swapq}{\(\BookAHWhy{\(?\)}\)}}
+ \BookAHD{D_2:\frac{y^2}4+\frac{x^2}3\leqslant1}{(2y^2+3x^2)}{y\mathrm dx}\text{．}}
+ \BookAACyanArrow{ah390-swapq}{.0}{6.25}{south}{north}{将 \(x,y\) 对调后，相等吗？}
+}{\centering\BookAHArt{p390-mesh}\par}
+\BookAHG{.45}
+\par\indent\BookSolutionBadge\hspace{.37em}因为上述两个积分只是将 \(x\) 与 \(y\) 这两个字母对调了，\BookHBreak 而\BookNMark{ah390-letter}{\textbf{积分值与用什么字母表示是无关的}}，故它们是相等的．\par
+\BookAHG{1.25}
+\BookAHSide{.743}{%
+ \indent \BookAAPin{l14-permutation-prelude-2}\textbf{引例2}\par
+ \BookAHG{2.12}
+ \BookAHE{\BookAHXY{D:\frac{x^2}4+\frac{y^2}4\leqslant1}{(2x^2+3y^2)}
+ \BookAHWhy{\(?\)}
+ \BookAHD{D:\frac{x^2}4+\frac{y^2}4\leqslant1}{(2y^2+3x^2)}{y\mathrm dx}\text{．}}
+ \BookAHG{1.10}
+ \par\indent\BookSolutionBadge\hspace{.37em}理由如上，它们也是相等的．\par
+}{\centering\BookAHArt{p390-solid}\par}
+\BookAACyanArrow{ah390-letter}{70.2}{-4.8}{west}{south east}{相当于字母 \(x\) 变 \(y\)，字母 \(y\) 变 \(x\)}
+\BookAHG{1.35}
+\indent \BookNRef{l14-permutation-prelude-2}{引例2}中的区域 \(D\) 有个特点，就是当你把 \(x\) 与 \(y\) 对调后，
+ 区域 \(D\) 不变（事实上，区域 \(D\) 关于 \(y=x\) 对称）．于是抽象化写出的式子为\par
+\BookAHG{1.5}
+\BookAHE{\BookAHXY D{f(x,y)}=\BookAHD D{f(y,x)}{y\mathrm dx}\text{．}}
+\BookAHG{1.00}
+\indent 整理一下，我们可以这样来描述：\par
+\indent 在直角坐标系下，若把 \(x\) 与 \(y\) 对调后，区域 \(D\) 不变（或区域 \(D\) 关于 \(y=x\) 对称），则\par
+\BookAHG{.75}
+\BookAAEq{formula-l14-permutation}{\BookAHD D{f(x,y)}{\sigma}=
+ \BookAHD D{f(y,x)}{\hbox{\BookNMark{ah390-sigma}{\(\sigma\)}}}\text{，}}{}
+\BookAACyanArrow{ah390-sigma}{7.1}{.0}{west}{east}{\(\mathrm d\sigma=\mathrm dx\mathrm dy=\mathrm dy\mathrm dx\)}
+\BookAHG{.75}
+\noindent 这就是\textbf{轮换对称性}．\par
+\BookAHG{1.50}
+{\fontsize{9.60bp}{17.30bp}\selectfont\indent 轮换对称性的应用：
+ \(\BookAHD D{f(x,y)}{\sigma}\left(\BookAHD D{f(y,x)}{\sigma}\right)\)难计算，但 \(f(x,y)+f(y,x)\) 之和式子简单，
+ \allowbreak\mbox{如\BookNRef{note-l14-permutation-1}{注(1)}．}\par}
+\BookAHG{.75}
+\indent 例如：当 \(D=\{(x,y)\mid x^2+y^2\leqslant1,\ x>0,\ y>0\}\) 时，\par
+\BookAHSide{.756}{%
+ \BookAHL{52.7}{\BookAHD{D}{\dfrac{a\sqrt{f(x)}+b\sqrt{f(y)}}{\sqrt{f(x)}+\sqrt{f(y)}}}{\sigma}}
+ \BookAHG{1.35}
+ \BookAHL{49.2}{=\BookAHD D{\dfrac{a\sqrt{f(y)}+b\sqrt{f(x)}}{\sqrt{f(y)}+\sqrt{f(x)}}}{\sigma}}
+ \BookAHG{1.35}
+ \BookAHL{49.2}{=\dfrac12\BookAHD D{(a+b)}{\sigma}}
+ \BookAHG{1.35}
+ \BookAHL{49.2}{=\dfrac{a+b}{2}\cdot
+ \hbox{\BookNUnder{ah390-quarter}{\(\displaystyle\dfrac14\cdot\pi\cdot1^2\)}}\text{．}}
+ \BookAACyanArrow{ah390-quarter}{9.2}{.6}{west}{south east}{\(\dfrac14\)个圆的面积}
+}{\BookAHG{6.30}\centering\BookAHArt{p390-quarter}\par}
+\BookAHG{2.40}
+\noindent {\fontsize{9.55bp}{12bp}\selectfont
+ \resizebox{.532\linewidth}{!}{普通对称性\(\left\{\begin{array}{l}
+ \text{\BookCirc{1}}\,D\text{ 关于 }y=x\text{ 对称；}\\
+ \text{\BookCirc{2}}\,f(x,y)=f(y,x)\text{ 或 }f(x,y)=-f(y,x)\text{．}
+ \end{array}\right.\)}\hfill
+ \resizebox{.446\linewidth}{!}{轮换对称性\(\left\{\begin{array}{l}
+ \text{\BookCirc{1}}\,D\text{ 关于 }y=x\text{ 对称；}\\
+ \text{\BookCirc{2}利用 }f(x,y)+f(y,x)\text{ 简化计算．}
+ \end{array}\right.\)}}\par

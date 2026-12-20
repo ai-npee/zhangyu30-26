@@ -1,0 +1,52 @@
+% Original 226. Finishes homogeneous examples; begins the nonhomogeneous equivalences.
+\LinCanvasBegin{226}
+\LTLine{6.64}{10.05}{\BTwentyOneExampleQ{8}设 \(\BS A\) 为 \(n\) 阶方阵，证明：}
+\LTLine{6.64}{18.60}{\BTwentyThreePart{q}{ex8}{1}\,若 \(\BS A^{k-1}\BS\alpha\ne\BS0\)，但是
+ \(\BS A^k\BS\alpha=\BS0\)，则 \(\BS\alpha,\BS A\BS\alpha,\ldots,\BS A^{k-1}\BS\alpha\)（\(k\) 为正整数）线性无关；}
+\LTLine{6.64}{27.1}{\BTwentyThreePart{q}{ex8}{2}\,\(r(\BS A^{n+1})=r(\BS A^n)\)．}
+\LTLine{6.64}{35.3}{\BTwentyThreeExProof{8}\BTwentyThreePart{a}{ex8}{1}\,设存在一组数 \(l_0,l_1,\ldots,l_{k-1}\)，使得}
+\LTMath{77.4}{42.95}{l_0\BS\alpha+l_1\BS A\BS\alpha+\cdots+l_{k-1}\BS A^{k-1}\BS\alpha=\BS0\text{，}}
+\BFRichline{0}{51.15}{151.65}{在上式两端左边乘 \(\BS A^{k-1}\)，得
+ \(l_0\BS A^{k-1}\BS\alpha+l_1\BS A^{k}\BS\alpha+\cdots+l_{k-1}\BS A^{2(k-1)}\BS\alpha=\BS0\)．
+ 由 \(\BS A^k\BS\alpha=\BS0\)，得 \(l_0\BS A^{k-1}\BS\alpha=\BS0\)．又 \(\BS A^{k-1}\BS\alpha\ne\BS0\)，}
+\LTLine{0}{59.42}{于是 \(l_0=0\)．同理可得 \(l_1=\cdots=l_{k-1}=0\)．故
+ \(\BS\alpha,\BS A\BS\alpha,\ldots,\BS A^{k-1}\BS\alpha\) 线性无关．}
+\BFRichline{6.64}{68.01}{145.1}{\BTwentyThreePart{a}{ex8}{2}\,设 \(\BS\eta\) 为 \(\BS A^n\BS x=\BS0\) 的任一解，则
+ \(\BS A^n\BS\eta=\BS0\)，于是 \(\BS A^{n+1}\BS\eta=\BS0\)，即 \(\BS A^n\BS x=\BS0\) 的解均是
+ \(\BS A^{n+1}\BS x=\BS0\) 的解．设 \(\BS\gamma\) 为}
+\BFRichline{0}{76.34}{151.66}{\(\BS A^{n+1}\BS x=\BS0\) 的任一解，即 \(\BS A^{n+1}\BS\gamma=\BS0\)．
+ 若 \(\BS A^n\BS\gamma\ne\BS0\)，则由 \LinGo{bel-q-part-b23-ex8-1}{(1)} 知，
+ \(\BS\gamma,\BS A\BS\gamma,\ldots,\BS A^n\BS\gamma\) 线性无关．又由于 \(n+1\) 个 \(n\) 维向}
+\BFRichline{0}{84.58}{151.66}{量必线性相关，矛盾，故 \(\BS A^n\BS\gamma=\BS0\)，即 \(\BS A^{n+1}\BS x=\BS0\) 的解均是
+ \(\BS A^n\BS x=\BS0\) 的解．两方程组同解，故 \(r(\BS A^{n+1})=r(\BS A^n)\)．}
+\LTLine{6.65}{98.25}{(2) \BNTerm{非齐次线性方程组}．}
+\LTLine{6.65}{105.47}{设（I）\(\BS A_{m\times n}\BS x=\BS\beta\) 与（II）\(\BS B_{s\times n}\BS x=\BS\gamma\) 均有解，则}
+\BFRichline{6.65}{113.58}{145.10}{\BTwentyOneStar\BTwentyOneStar\BTwentyOneStar\BTwentyThreeEqClaim1（I）与（II）同解
+ \(\iff\)\BTwentyThreeEqClaim2\(\BS A_{m\times n}\BS x=\BS0\) 与 \(\BS B_{s\times n}\BS x=\BS0\) 同解且（I）与（II）有公共解}
+\LTLine{48.37}{124.92}{\(\iff\)\BTwentyThreeEqClaim3
+ \(\displaystyle\BTwentyThreeABaug=\BTwentyThreeABrank=r(\BS A)=r(\BS B)\)}
+\LTPencil{58.4,129.3}{105.7,129.3}
+\LinBlueArrow(103.0,129.33)..controls(105.02,130.39)and(108,130.65)..(110.75,129.86);
+\LTPen{111.32}{128.56}{四秩相等}
+\LTLine{48.37}{135.01}{\(\iff\)\BTwentyThreeLaterEqFour\([\BS A:\BS\beta]\) 与 \([\BS B:\BS\gamma]\) 的行向量组等价．}
+\BThirteenNoteBox{0}{140.78}{152}{223.11}
+\BFNoteLimit{8.10}{147.93}{141.40}{\BTwentyThreeProof{\BTwentyThreeEqProof1\,\(\Rightarrow\)\,\BTwentyThreeEqQuote2：
+ 当（I）与（II）同解时，设 \(\BTwentyThreeEta\) 为其任一解，即
+ \(\BS A\BTwentyThreeEta=\BS\beta,\ \BS B\BTwentyThreeEta=\BS\gamma\)．又设 \(\BS\xi\) 为}}
+\BFNoteLimit{2.15}{155.7}{147.8}{\(\BS A\BS x=\BS0\) 的任一解，即 \(\BS A\BS\xi=\BS0\)，于是
+ \(\BS A(\BTwentyThreeEta+\BS\xi)=\BS\beta\)，则 \(\BS B(\BTwentyThreeEta+\BS\xi)=\BS\gamma\)，
+ 从而 \(\BS B\BS\xi=\BS0\)，即 \(\BS\xi\) 也为 \(\BS B\BS x=\BS0\) 的解．反}
+\BFNoteLimit{2.15}{163.25}{147.8}{过来，同理可证，若 \(\BS\gamma\) 为 \(\BS B\BS x=\BS0\) 的任一解，则
+ \(\BS\gamma\) 也为 \(\BS A\BS x=\BS0\) 的解，故 \(\BS A\BS x=\BS0\) 与 \(\BS B\BS x=\BS0\) 同解．又因（I），（II）}
+\BFNoteLimit{2.15}{170.28}{147.8}{同解，知（I），（II）有公共解．\BTwentyThreeEqQuote2 成立．}
+\BFNoteLimit{8.16}{181.13}{141.52}{\BTwentyThreeEqProof2\,\(\Rightarrow\)\,\BTwentyThreeEqQuote3：
+ 因 \(\BS A\BS x=\BS0\) 与 \(\BS B\BS x=\BS0\) 同解，则有
+ \(r(\BS A)=r(\BS B)=\displaystyle\BTwentyThreeABrank\)．又
+ \(\displaystyle\BTwentyThreeSystem{\BS A_{m\times n}\BS x=\BS\beta,\\\BS B_{s\times n}\BS x=\BS\gamma}\) 有解，则 \(\displaystyle\BTwentyThreeABrank=\)}
+\BFNoteLimit{2.15}{195.22}{148.0}{\(\displaystyle\BTwentyThreeABaug\)．\BTwentyThreeEqQuote3 成立．}
+\BFNoteLimit{8.13}{207.1}{141.45}{\BTwentyThreeEqProof3\,\(\Rightarrow\)\,\BTwentyThreeEqQuote4：
+ 由于（I），（II）均有解，故 \(r([\BS A:\BS\beta])=r(\BS A),\ r([\BS B:\BS\gamma])=r(\BS B)\)，
+ 于是 \(r([\BS A:\BS\beta])=\)}
+\BFNoteLimit{2.15}{217.61}{148.0}{\(\displaystyle\BTwentyThreeABaug,\ r([\BS B:\BS\gamma])=\BTwentyThreeABaug\)．故
+ \([\BS A:\BS\beta]\) 与 \([\BS B:\BS\gamma]\) 的行向量组等价．\BTwentyThreeEqQuote4 成立．}
+\LinCanvasEnd

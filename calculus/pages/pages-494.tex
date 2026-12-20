@@ -1,0 +1,79 @@
+% 原印494：例16.37端点与(*)，同例青注的8个展开式；末“再如”接495。
+\BookASPage{494}{16.85}{.28}{17.4}
+\indent\BookAQMark{as494-end-top}{在 \(x=1\) 处}，\BookASM{\BookASS[0]{\dfrac{(-1)^n}{2n+1}x^{2n+1}}} 虽然收敛，但函数
+ \BookASM{f(x)=\arctan\dfrac{1+x}{1-x}} 无定义，所以成立范围不能扩大到 \(x=1\)．\par
+\BookASG{2.58}
+\indent 在 \(x=-1\) 处，\BookASM{\BookASS[0]{\dfrac{(-1)^n}{2n+1}x^{2n+1}}} 收敛，而 \BookASM{f(x)=\arctan\dfrac{1+x}{1-x}}
+ 在 \(x=-1\) 处右连续，于是\par
+\BookASG{2.12}
+\BookAAEq{eq-l16-arctan-endpoint}{f(-1)=\lim_{x\to-1^+}f(x)
+ =\lim_{x\to-1^+}\left[\dfrac\pi4+\BookASS[0]{\dfrac{(-1)^n}{2n+1}x^{2n+1}}\right]
+ =\dfrac\pi4+\BookASS[0]{\dfrac{(-1)^{n+1}}{2n+1}}\text{．}}
+ {\BookAQMark{as494-end-bot}{\BookASRef{note-l16-expansion-endpoint}{(*)}}}
+\BookNOverlay{%
+ \coordinate(as494-end-x)at([xshift=-7.4mm]as494-end-top.west);
+ \coordinate(as494-end-A)at(as494-end-x |- as494-end-top.north);
+ \coordinate(as494-end-B)at([yshift=-2.72mm]as494-end-x |- as494-end-bot.south);
+ \draw[aq blue]([xshift=.63mm]as494-end-A)--(as494-end-A)--(as494-end-B)--([xshift=.63mm]as494-end-B);
+ \node[aq text,anchor=east,align=center]at($(as494-end-A)!.50!(as494-end-B)+(-1.5mm,0)$){考\\试\\可\\不\\写};}
+\BookASG{1.20}
+\indent 所以有\par
+\BookASG{1.2}
+\BookASD{\arctan\dfrac{1+x}{1-x}=\dfrac\pi4+\BookASS[0]{\dfrac{(-1)^n}{2n+1}x^{2n+1}}\text{，}\ -1\leqslant x<1\text{．}}
+\end{booksolution}
+\BookASG{1.95}
+\begin{bookhcontinuednote}{note-l16-expansion-tables}
+\BookAQCyan{16.65}\BookASKey{note-l16-expansion-endpoint}(1) 展开式在收敛区间内部可以逐项求导、逐项积分．但由此得到的新的展开式在收敛区间的端点处是否成立？要检查两点：
+ \textbf{若端点处级数收敛，并且被展开的函数在该端点单侧连续}（左端点处右连续，右端点处左连续），像本例这样，则此展开式在端点处也成立．
+ 在具体做题时，\BookASRef{eq-l16-arctan-endpoint}{(*)}式可以不写．考试中常有涉及端点处展开式是否成立的问题，考生应按这个注的办法处理．\par
+\BookASG{.65}
+\indent (2) 小结．\quad\BookASB{（全背，注意每个函数的做题标志）}\par
+\BookASG{3.25}
+\BookASNoteFormula{log}{1}{\ln(1+x)=\BookASS{(-1)^{n-1}\cdot\dfrac{x^n}{n}}\text{，}\ -1<x\leqslant1\text{．}}
+\BookNOverlay{
+ \node[anchor=west,inner sep=0pt](as494-log-d)at([xshift=4.45mm,yshift=3.65mm]as494-log.north east)
+ {\BookASB{\(\displaystyle[\ln(1+x)]'=\dfrac1{1+x}=\BookASS[0]{(-1)^nx^n},\ -1<x<1\)}};
+ \draw[aq arrow]([xshift=5.6mm]as494-log.north west)to[out=8,in=183](as494-log-d.west);}
+\BookASArrow{as494-log.south}{16.0}{-2.0}{west}{-12}{175}{分母有 \(n\) 的往 \(\ln\) 去想}
+\BookASG{3.05}
+\BookASNoteFormula{half-log}{2}{\dfrac12\ln(1+x)=\BookASS{(-1)^{n-1}\cdot\dfrac{x^n}{2n}}\text{，}\ -1<x\leqslant1\text{．}}
+\BookASArrow{as494-half-log.south}{15.8}{-1.16}{west}{-13}{176}{分母有 \(2n\) 的往 \(\frac12\ln\) 去想}
+\BookASG{5.2}
+\BookASNoteFormula{atan}{3}{\arctan x=\BookASS[0]{(-1)^n\cdot\dfrac{x^{2n+1}}{2n+1}}\text{，}\ -1\leqslant x\leqslant1\text{．}}
+\BookNOverlay{
+ \node[anchor=west,inner sep=0pt](as494-atan-d)at([xshift=2.55mm,yshift=-2.13mm]as494-atan.north east)
+ {\BookASB{\(\displaystyle(\arctan x)'=\dfrac1{1+x^2}=\BookASS[0]{(-1)^nx^{2n}},\ -1<x<1\)}};
+ \draw[aq arrow]([xshift=4.35mm]as494-atan.north west)to[out=12,in=172](as494-atan-d.west);}
+\BookASArrow{as494-atan.south}{12.8}{-1.25}{west}{-7}{174}{分母是奇数，前面有 \((-1)^n\)，要往 \(\arctan x\) 去想}
+\BookASG{3.4}
+\BookASNoteFormula{exp}{4}{\mathrm e^x=\BookASS[0]{\dfrac{x^n}{n!}}\text{，}\ -\infty<x<+\infty\text{．}}
+\BookASArrow{as494-exp.south west}{38.25}{1.05}{west}{-8}{176}{分母上看到阶乘如果是 \(n!\)，想会不会是 \(\mathrm e^x\)}
+\BookASG{3.4}
+\BookASNoteFormula{cosh}{5}{\dfrac{\mathrm e^x+\mathrm e^{-x}}{2}=\BookASS[0]{\dfrac{x^{2n}}{(2n)!}}\text{，}\ -\infty<x<+\infty\text{．}}
+\BookNOverlay{%
+ \draw[aq blue]([yshift=-.75mm]as494-cosh.south west)--++(12.5mm,0);
+ \node[aq text,anchor=north west]at([xshift=-2.69mm,yshift=-1.20mm]as494-cosh.south west){悬链线，2023年真题考过};}
+\BookASG{5.35}
+\BookASNoteFormula{cos}{6}{\cos x=\BookASS[0]{(-1)^n\cdot\dfrac{x^{2n}}{(2n)!}}\text{，}\ -\infty<x<+\infty\text{．}}
+\BookNOverlay{
+ \node[anchor=west,inner sep=0pt](as494-even)at([xshift=3.25mm,yshift=2.24mm]as494-cos.north east)
+ {\BookASBlueBox{57}{如果是偶数阶乘分两种情况：\\
+ \BookCirc{1}前面无 \((-1)^n\)，考虑 \(\displaystyle\dfrac{\mathrm e^x+\mathrm e^{-x}}2\)；\\[.5mm]
+ \BookCirc{2}前面有 \((-1)^n\)，考虑 \(\cos x\)}};
+ \draw[aq arrow]([xshift=-7.9mm]as494-cosh.south)to[out=-18,in=180]([yshift=.44mm]as494-even.west);
+ \draw[aq arrow]([xshift=-1.73mm]as494-cos.south)to[out=-6,in=-150]([yshift=1.54mm]as494-even.south west);}
+\BookASG{2.85}
+\BookASNoteFormula{sinh}{7}{\dfrac{\mathrm e^x-\mathrm e^{-x}}{2}=\BookASS[0]{\dfrac{x^{2n+1}}{(2n+1)!}}\text{，}\ -\infty<x<+\infty\text{．}}
+\BookASG{2.85}
+\BookASNoteFormula{sin}{8}{\sin x=\BookASS[0]{(-1)^n\cdot\dfrac{x^{2n+1}}{(2n+1)!}}\text{，}\ -\infty<x<+\infty\text{．}}
+\BookNOverlay{
+ \node[anchor=west,inner sep=0pt](as494-oddfact)at([xshift=3.0mm,yshift=2.05mm]as494-sin.north east)
+ {\BookASBlueBox{59}{如果是奇数阶乘：\\
+ \BookCirc{1}前面没有 \((-1)^n\)，考虑 \(\displaystyle\dfrac{\mathrm e^x-\mathrm e^{-x}}2\)；\\[.5mm]
+ \BookCirc{2}前面有 \((-1)^n\)，考虑 \(\sin x\)}};
+ \draw[aq arrow]([xshift=-3.0mm]as494-sinh.south)to[out=-16,in=180](as494-oddfact.west);
+ \draw[aq arrow]([xshift=-2.8mm]as494-sin.south)to[out=-14,in=-143]([yshift=1.35mm]as494-oddfact.south west);}
+\BookASG{4.25}
+\indent 常用上述8个公式来考一些简单的数项级数的和，如
+ \BookASM{\BookASS[0]{\dfrac1{(2n)!}}=\dfrac{\mathrm e+\mathrm e^{-1}}{2}}，再如\par
+% 原印495仍同一青注和例16.37。

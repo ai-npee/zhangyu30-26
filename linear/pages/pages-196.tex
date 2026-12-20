@@ -1,0 +1,46 @@
+% Original folio 196. Continuation of 6.1 method 2; full answers 6.2 to 6.4.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\LTLine{6.65}{13.64}{故}
+\LTMathFit{73.08}{14.90}{108.5}{|\lambda\BS E-\BS A|
+ =\LinDet{\lambda&-2&2\\-2&\lambda-2&-4\\2&-4&\lambda-2}
+ =(\lambda-6)(\lambda+4)(\lambda-2)=0\text{，}}
+\BFRichline{0}{27.67}{152}{得 \(\BS A\) 的特征值为 \(\lambda_1=6,\,\lambda_2=2,\,\lambda_3=-4\)，
+ 故 \(f\) 的规范形为 \(y_1^2+y_2^2-y_3^2\)．故应选 \BTwentyOptRef{1}{2}．}
+\BFRichline{6.65}{36.79}{145.35}{\BTwentyAChoice2{4}由题设，二次型为
+ \(f(x_1,x_2)=\BS x^{\mathrm T}\BS A\BS x=x_1^2+3x_2^2+4x_1x_2=(x_1+2x_2)^2-x_2^2\)．}
+\LTLine{6.65}{44.64}{可知二次型的正惯性指数 \(p=1\)，负惯性指数 \(q=1\)．}
+\BFRichline{6.65}{55.25}{145.35}{选项 \BTwentyOptFirst{2}{1} 对应的二次型为
+ \(\displaystyle f=\BS x^{\mathrm T}\LinMat{-1&1\\1&2}\BS x=-x_1^2+2x_2^2+2x_1x_2=-(x_1-x_2)^2+3x_2^2\)；}
+\BFRichline{6.65}{68.75}{145.35}{选项 \BTwentyOptFirst{2}{2} 对应的二次型为
+ \(\displaystyle f=\BS x^{\mathrm T}\LinMat{1&2\\2&1}\BS x=x_1^2+x_2^2+4x_1x_2=(x_1+2x_2)^2-3x_2^2\)；}
+\BFRichline{6.65}{82.28}{145.35}{选项 \BTwentyOptFirst{2}{3} 对应的二次型为
+ \(\displaystyle f=\BS x^{\mathrm T}\LinMat{0&-1\\-1&1}\BS x=x_2^2-2x_1x_2=(x_2-x_1)^2-x_1^2\)；}
+\BFRichline{6.65}{95.84}{145.35}{选项 \BTwentyOptRef{2}{4} 对应的二次型为
+ \(\displaystyle f=\BS x^{\mathrm T}\LinMat{1&1\\1&2}\BS x=x_1^2+2x_2^2+2x_1x_2=(x_1+x_2)^2+x_2^2\)．}
+\BFRichline{6.65}{105.34}{145.35}{显然只有选项 \BTwentyOptRef{2}{4} 对应的二次型与题干中二次型的正、负惯性指数不同．}
+\LTLine{6.65}{111.89}{故应选 \BTwentyOptRef{2}{4}．}
+\LTLine{6.65}{118.28}{\BTwentyAChoice3{4}利用正定矩阵的必要条件及顺序主子式判别．}
+\LTLine{6.65}{125.58}{选项 \BTwentyOptFirst{3}{1} 中矩阵元素 \(a_{33}=-1<0\)，不正定．}
+\BFRichline{6.65}{136.12}{145.35}{选项 \BTwentyOptFirst{3}{2}、选项 \BTwentyOptFirst{3}{3} 中矩阵2阶顺序主子式
+ \(\displaystyle\LinDet{1&2\\2&1}=-3<0\)，不正定．}
+\LTLine{6.65}{146.59}{由排除法，应选 \BTwentyOptRef{3}{4}．}
+\LTLine{6.65}{152.59}{对选项 \BTwentyOptRef{3}{4}，各阶顺序主子式为}
+\LTMathFit{73.60}{165.76}{141.75}{\Delta_1=3>0,\ \Delta_2=6>0,\ \Delta_3=
+ \BFourteenDet{b20-q3-early}{3\&0\&1\\0\&2\&1\\1\&1\&2\\}{%
+  \BTwentyAboveColumns{b20-q3-early-1-3.north}{b20-q3-early-1-2.north}{\((-2)\)倍加至}}
+ =\BFourteenDet{b20-q3-mid}{3\&-2\&1\\0\&0\&1\\1\&-3\&2\\}{%
+  \node[overlay,fit=(b20-q3-mid-2-1)(b20-q3-mid-2-3),rounded corners=.53mm,draw=LinR3Pen,
+   inner xsep=.37mm,inner ysep=.25mm,line width=.124mm,dash pattern=on .41mm off .31mm](b20-q3-band){};
+  \BTwentyRowArrow{b20-q3-band}{5.4mm}{4.5mm}}
+ =-\LinDet{3&-2\\1&-3}=7>0\text{，}}
+\LTLine{0}{178.62}{故其是正定矩阵，应选 \BTwentyOptRef{3}{4}．}
+\BFRichline{6.65}{190.52}{145.35}{\BTwentyAValue4{2}\(f\) 对应的矩阵 \(\displaystyle\BS A=\LinMat{2&2&2\\2&4&2\\2&2&a}\)，对 \(\BS A\) 作初等行变换，}
+\LTMathFit{73.87}{209.21}{93.50}{\BS A=\LinMat{2&2&2\\2&4&2\\2&2&a}\quad\longrightarrow\quad\LinMat{2&2&2\\0&2&0\\0&0&a-2}\text{，}}
+\LTPen{42.42}{199.67}{\((-1)\)倍\\[.43mm]加至}
+\LTPen{69.53}{198.91}{\((-1)\)倍\\[.45mm]加至}
+\LinBlueArrow(53.32,203.17)..controls(50.64,204.85)and(51.09,207.86)..(53.39,208.64);
+\LinBlueArrow(68.65,203.14)..controls(71.53,206.22)and(71.48,212.72)..(68.90,214.95);
+\LTLine{0}{222.48}{于是 \(r(\BS A)=r(f)=2\iff a=2\)．}
+\end{scope}
+\LinCanvasEnd

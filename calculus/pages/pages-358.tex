@@ -1,0 +1,64 @@
+% Source page: pages-358. The second blue note continues as (3) on folio 359.
+\BookAEPage{358}{17.8}{-1.45}{18.55}
+\BookNNotePartStart
+\begin{bookhcontinuednote}{note-l13-differentials-summary}
+\BookAENoteSpace{18.5}{.72}
+\BookNNotePart 与一元函数的区别．\BookCirc{1}一元函数：可微 \(\Leftrightarrow\) 可导；
+ \BookCirc{2}二元函数：可微 \(\Rightarrow\) 偏导数存在．\par
+\BookAEGap{.95}
+\indent\BookNNotePart 总结．\BookICircStart\BookICirc[one-variable-differential]一元函数：\(y=f(x)\)．\par
+\BookAEGap{.85}
+若 \(\Delta y=f(x+\Delta x)-f(x)\)，\(y\) 可微时，\par
+\BookAEGap{1.60}
+\BookAELeft{16.50}{\Delta y=A\cdot\Delta x+o(\Delta x)\Rightarrow
+ \lim_{\Delta x\to0}\frac{\Delta y}{\Delta x}
+ =\lim_{\Delta x\to0}\frac{A\cdot\Delta x+o(\Delta x)}{\Delta x}=A\text{．}}
+\BookAEGap{1.85}
+\noindent\BookIAlignedRow[6.35mm]{反之，若 \(f(x)\) 可导，即 \(\displaystyle\lim_{\Delta x\to0}\frac{\Delta y}{\Delta x}=A
+ \Rightarrow\frac{\Delta y}{\Delta x}=A+\alpha\Rightarrow\Delta y=A\cdot\Delta x+o(\Delta x)\)，记
+ \(\mathrm dy=A\Delta x=A\,\mathrm dx\)．}\par
+\BookAEGap{.95}
+\noindent\hspace{34.8mm}\BookAEArt{tangent-pair}\par
+\BookAEGap{.80}
+\BookICirc[two-variable-differential]二元函数：\(z=f(x,y)\)．\par
+\BookAEGap{1.75}
+若 \(\Delta z=f(x+\Delta x,y+\Delta y)-f(x,y)\)，\(z\) 可微时，\BookABMark{ae358tangent}{}\par
+\BookABInset{ae358tangent}{east}{68.8}{-.9}{east}{\BookAEArt{tangent-plane}}{}
+\BookAEGap{2.15}
+\noindent \(\displaystyle\Delta z=A\cdot\Delta x+B\cdot\Delta y+o(\rho)\)，记
+ \(\displaystyle\mathrm dz=\BookAEPd zx\cdot\mathrm dx+\BookAEPd zy\cdot\mathrm dy\)．\par
+\BookAEGap{8.3}
+\end{bookhcontinuednote}
+\BookABPace{17.8}
+\BookAEGap{6.95}
+\BookAEPart{part-l13-diff-sufficient}{可微的充分条件．}
+\BookAEGap{1.35}
+若函数 \(z=\)\BookABUnder{ae358suff}{\(f'(x,y)\) 在点 \((x,y)\) 处的偏导数存在且%
+ \(\BookAEBoxMark{ae358continuous}{\text{连续}}\)}，则该函数在点 \((x,y)\) 处可微．\par
+\BookABTip{ae358suff}{north}{-3.75}{6.4}{south}{\(\left.\begin{aligned}
+ &f_x'(x,y)\text{存在}\\[-.4mm]& f_y'(x,y)\text{存在}
+ \end{aligned}\right\}\begin{matrix}\nRightarrow\\[-.75mm]\Leftarrow\end{matrix}f(x,y)\text{可微}\)}
+\BookNOverlay{%
+ \node[abinklabel,anchor=north west](ae358tests)at([xshift=7.25mm,yshift=-3.6mm]ae358suff.south east){\(\begin{aligned}
+ &\displaystyle\lim_{(\Delta x,\Delta y)\to(0,0)} f_x'(x+\Delta x,y+\Delta y)=f_x'(x,y)\\[-.3mm]
+ &\text{且 }\displaystyle\lim_{(\Delta x,\Delta y)\to(0,0)}f_y'(x+\Delta x,y+\Delta y)=f_y'(x,y)
+ \end{aligned}\)};
+ \draw[abarrow](ae358suff.south east)to[out=-75,in=170](ae358tests.west);}
+\BookAEGap{11.30}
+\BookNNotePartStart
+\begin{bookhcontinuednote}{note-l13-derivative-continuity}
+\BookAENoteSpace{19.45}{.93}
+\BookNNotePart 在区域 \(D\) 上，若 \BookABUnder{ae358df}{\(\displaystyle\mathrm d[f(x,y)]=0\) 或
+ \(\displaystyle\BookAEPd fx=\BookAEPd fy=0\)}，则 \(f(x,y)\equiv C\)（常数），\((x,y)\in D\)．\par
+\BookABArrow{ae358df}{north}{-.65}{8.15}{south}{89}{268}{\(\displaystyle\mathrm df=\BookAEPd fx\,\mathrm dx+\BookAEPd fy\,\mathrm dy=0\)}
+\BookAEGap{2.10}
+\indent\BookNNotePart 判别函数 \(z=f(x,y)\) 在点 \((x_0,y_0)\) 处的偏导数是否连续，步骤如下：\par
+\BookICircStart
+\BookAEGap{1.75}\indent\BookICirc 用定义法求 \(f_x'(x_0,y_0),f_y'(x_0,y_0)\)；\par
+\BookAEGap{1.75}\indent\BookICirc 用公式法求 \(f_x'(x,y),f_y'(x,y)\)；\par
+\BookAEGap{1.3}\indent\BookICirc 计算 \(\displaystyle\BookAELim{x_0}{y_0} f_x'(x,y),\ \BookAELim{x_0}{y_0} f_y'(x,y)\)．\par
+\BookAEGap{2.0}
+看 \(\displaystyle\BookAELim{x_0}{y_0} f_x'(x,y)=f_x'(x_0,y_0),\
+ \BookAELim{x_0}{y_0} f_y'(x,y)=f_y'(x_0,y_0)\) 是否成立．若成立，则 \(z=f(x,y)\) 在点 \((x_0,y_0)\) 处的偏导数是连续的．\par
+\BookAEGap{2.85}
+

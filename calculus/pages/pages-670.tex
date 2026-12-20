@@ -1,0 +1,47 @@
+% 原组一解42①余式、②、③；同页开启真正第二组解1–2。
+\BookBJPage{670}{17.6}{5.49}
+ \BookBJCarry[54mm]{=\frac1{\BookBJrDisc}\BookBJInt{\left(\frac1{\BookBJSqLeft}-\frac1{\BookBJSqRight}\right)}}
+ \BookBJGap{5.77}
+ \BookBJCarry[54mm]{=\frac1{\BookBJrDisc}\ln\BookBJAbs{\frac{2ax+b-\BookBJrDisc}{2ax+b+\BookBJrDisc}}+C\text{；}}
+ \BookBJGap{5.02}
+ \indent\BookBGK{case-opt-integral-g01-042-2}\BookCirc{2}若 \(\Delta<0\)，则\par
+ \BookBJGap{4.72}
+ \BookBJD{\begin{aligned}
+ \BookBJDen{ax^2+bx+c}
+ &=\BookBJDen{a\left(x+\frac b{2a}\right)^2+c-\frac{b^2}{4a}}
+ =\frac2{\BookBJrAntiDisc}\BookBJFVar{\left(\BookBJthetaR\right)}{\left(\BookBJthetaR\right)^2+1}\\[2.8mm]
+ &=\frac2{\BookBJrAntiDisc}\arctan\BookBJthetaR+C\text{；}
+ \end{aligned}}
+ \BookBJGap{5.47}
+ \indent\BookBGK{case-opt-integral-g01-042-3}\BookCirc{3}若 \(\Delta=0\)，则
+ \BookBJM{x_1=x_2=-\frac b{2a}}，\par
+ \BookBJGap{4.47}
+ \BookBJD{ax^2+bx+c=a\left(x+\frac b{2a}\right)^2\text{，}}
+ \BookBJGap{5.02}
+ \BookBJD{\BookBJDen{ax^2+bx+c}=\frac1a\BookBJDen{\left(x+\frac b{2a}\right)^2}
+ =-\frac1a\cdot\frac1{x+\frac b{2a}}+C=-\frac2{2ax+b}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{7.57}
+\BookBJAnswerGroup{two}{第二组}
+\BookBJGap{5.52}
+\begin{bookBJIntegralAnswer}{001}
+ \BookBJLead{\BookBJInt{\BookBJrootax}=\frac1a\BookBJVar{\BookBJrootax}{(ax+b)}
+ =\frac1a\cdot\frac23(ax+b)^{\frac32}+C=\frac2{3a}\sqrt{(ax+b)^3}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.32}
+\begin{bookBJIntegralAnswer}{002}
+ 令 \(\BookBJrootax=t\ (t\geqslant0)\)，则
+ \BookBJM{x=\frac{t^2-b}{a},\ \BookBJd x=\frac{2t}{a}\BookBJd t,\ x\BookBJrootax=\frac{t^2-b}{a}\cdot t}．\par
+ \BookBJGap{4.57}
+ \BookBJSet{所以}{\BookBJInt{x\BookBJrootax}=\BookBJVar{\frac{t^2-b}{a}\cdot t\cdot\frac{2t}{a}}t
+ =\frac2{a^2}\BookBJVar{(t^4-bt^2)}t}
+ \BookBJGap{4.82}
+ \BookBJCarry[55mm]{=\frac2{5a^2}\cdot t^5-\frac{2b}{3a^2}\cdot t^3+C=\frac{2t^3}{15a^2}(3t^2-5b)+C\text{．}}
+ \BookBJGap{4.97}
+ \indent 将 \(t=\BookBJrootax\) 代入上式，得\par
+ \BookBJGap{4.47}
+ \BookBJD{\begin{aligned}
+ \BookBJInt{x\BookBJrootax}&=\frac2{15a^2}[3(ax+b)-5b]\cdot\sqrt{(ax+b)^3}+C\\[2.8mm]
+ &=\frac2{15a^2}(3ax-2b)\cdot\sqrt{(ax+b)^3}+C\text{．}
+ \end{aligned}}
+\end{bookBJIntegralAnswer}

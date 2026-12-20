@@ -1,0 +1,14 @@
+% Actual tractrix: x=sech(t), y=t-tanh(t).  P=(0,t); |PQ| is identically 1.
+\begin{tikzpicture}[x=17.3mm,y=13.2mm,baseline=(current bounding box.center)]
+ \draw[am-axis](-.19,0)--(1.27,0)node[am-lab,below]{\(x\)};
+ \draw[am-axis](0,-.21)--(0,2.55)node[am-lab,above left=-.68mm]{\(y\)};
+ \draw[am-path,line width=.33mm]plot[samples=105,domain=3.23:0,variable=\t]
+ ({2/(exp(\t)+exp(-\t))},{\t-(exp(\t)-exp(-\t))/(exp(\t)+exp(-\t))});
+ \foreach \t in {2.13,1.30}{
+  \draw[am-dash](0,\t)--({2/(exp(\t)+exp(-\t))},{\t-(exp(\t)-exp(-\t))/(exp(\t)+exp(-\t))});
+  \node[am-lab,anchor=east]at(-.025,\t){\(P\)};
+  \node[am-lab,anchor=west]at({2/(exp(\t)+exp(-\t))+.028},{\t-(exp(\t)-exp(-\t))/(exp(\t)+exp(-\t))}){\(Q\)};
+ }
+ \node[am-lab,anchor=north east]at(0,0){\(O\)};
+ \node[am-lab,anchor=north]at(1,0){\(1\)};
+\end{tikzpicture}

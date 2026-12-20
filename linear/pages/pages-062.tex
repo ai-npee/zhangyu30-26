@@ -1,0 +1,46 @@
+% Printed 62, source physical 70. This is the column-transform companion of print 61.
+\LinCanvasBegin{226}
+\LTMath{73.40}{9.73}{\LinMat{\BS A\\\BSId}\BTColArrow\LinMat{\BSId\\\BSInv{\BS A}}\text{．}}
+\LTLine{6.65}{25.97}{\bookstar\,\bookstar\,\bookstar\ \BFQuestion{bf-ex-2-12}设 \(\displaystyle\BS A=\BTEleven\)，求 \(\BSInv{\BS A}\)．}
+\BFNoteLine{6.65}{39.47}{\bookanalysis\bookwordspace 利用 \(\displaystyle[\BS A:\BSId]\BSRowArrow[\BSId:\BSInv{\BS A}]\) 解题即可．}
+\LTLine{6.65}{52.41}{\BFAnswer{bf-ex-2-12}}
+\LTLine{28.35}{52.41}{\([\BS A:\BSId]=\)}
+\LTMath{86.13}{51.48}{%
+ \BTAaug{bt-a1}{0\&2\&-1\&1\&0\&0\\1\&1\&2\&0\&1\&0\\-1\&-1\&-1\&0\&0\&1\\}{
+  \BTRule{bt-a1}{1}{2}\BTRule{bt-a1}{2}{3}\BTSwapLeft{bt-a1}{1}{2}}
+ \to
+ \BTAaug{bt-a2}{1\&1\&2\&0\&1\&0\\0\&2\&-1\&1\&0\&0\\-1\&-1\&-1\&0\&0\&1\\}{
+  \BTFromRight{bt-a2}{1}{3}{1倍加至}}}
+\LTMath{72.23}{72.35}{%
+ \to\BTAaug{bt-a3}{1\&1\&2\&0\&1\&0\\0\&2\&-1\&1\&0\&0\\0\&0\&1\&0\&1\&1\\}{}
+ \to\BTAaug{bt-a4}{1\&1\&0\&0\&-1\&-2\\0\&2\&0\&1\&1\&1\\0\&0\&1\&0\&1\&1\\}{}}
+\LTPen{14.14}{67.10}{\((-2)\)倍\\加至}
+\LTPen{27.28}{69.02}{1倍\\加至}
+\LinBlueArrow(38.67,78.20)..controls(17.2,77.07)and(18.42,64.43)..(38.40,65.91);
+\LinBlueArrow(39.07,77.2)..controls(32.9,75.47)and(31.21,70.03)..(38.69,69.99);
+\LTPen{114.71}{66.7}{\(\displaystyle\times\frac12\)}
+\LinBlueArrow(107.43,72.00)..controls(110.45,71.80)and(112.98,70.43)..(114.08,69.71);
+\LTMathFit{74.43}{96.19}{118.0}{%
+ \to\BTAaug{bt-a5}{1\&1\&0\&0\&-1\&-2\\0\&1\&0\&\dfrac12\&\dfrac12\&\dfrac12\\0\&0\&1\&0\&1\&1\\}{}
+ \to\BTAaug{bt-a6}{1\&0\&0\&-\dfrac12\&-\dfrac32\&-\dfrac52\\
+ 0\&1\&0\&\dfrac12\&\dfrac12\&\dfrac12\\0\&0\&1\&0\&1\&1\\}{}\text{，}}
+\LTPen{24.55}{88.55}{\((-1)\)倍\\加至}
+\LinBlueArrow(38.51,96.90)..controls(34.04,95.26)and(33.22,89.91)..(38.38,88.76);
+\LTLine{0}{124.44}{故}
+\LTMath{73.03}{123.00}{\BTResE=\BTElevenInv\text{．}}
+\BFNoteBG{0}{136.84}{152.06}{45.55}
+\BFNoteLimit{8.25}{142.41}{141.60}{\ZYThreeNoteBadge\enspace (1) 关于用公式求数值矩阵的逆矩阵，由于求解 \(\BSAdj{\BS A}\) 要计算 \(n^2\) 个 \(n-1\) 阶行列式，同时还要计}
+\BFNoteLimit{2.13}{150.32}{147.75}{算 \(|\BS A|\)，计算量较大，一般只适用于一些特殊的或阶数较低的矩阵．但公式本身及矩阵可逆的充要条}
+\BFNoteLimit{2.13}{158.78}{147.75}{件在理论上很重要，要充分重视，且无论 \(|\BS A|\) 是否为零，\(\BS A\BSAdj{\BS A}=|\BS A|\BSId\) 总是成立的．用初等行变换求逆}
+\BFNoteLimit{2.13}{166.18}{147.75}{矩阵则是一种更方便且实用的方法，应熟练掌握．注意运算正确，每年的试卷中这类数值运算的出}
+\BFNoteLine{2.13}{172.12}{错率是很高的．}
+\BFNoteLine{8.75}{179.24}{(2) 为了保证计算正确，求出的逆矩阵应予以验证：\(\BS A\BSInv{\BS A}=\BSId\) 或 \(\BSInv{\BS A}\BS A=\BSId\)．}
+\BSMinor{6.65}{187.44}{elem-echelon}{行阶梯形矩阵与行最简阶梯形矩阵}
+\LTLine{6.65}{199.77}{(1) 具有如下特征的矩阵称为\textbf{行阶梯形矩阵}：}
+\LTLine{6.65}{205.78}{\bookpoint{1}若有零行（即元素全为零的行），则零行全都位于非零行的下方；}
+\LTLine{6.65}{211.79}{\bookpoint{2}各非零行左起第一个非零元素的列指标由上至下是严格增大的．}
+\BFRichline{6.65}{218.08}{145.31}{(2) 一个行阶梯形矩阵称为\LinUnderline{\textbf{行最简阶梯形矩阵}}，如果其非零行的第一个非零元素为1，并且这些非}
+\LTLine{0}{223.98}{零元素所在列的其他元素均为0．}
+\LTPen{71.14}{220.10}{在求线性方程组时，不必将系数矩阵化为行最简阶梯形\\矩阵，化为行阶梯形矩阵即可}
+\LinBlueArrow(60.69,218.92)..controls(59.79,222.94)and(65.12,225.36)..(70.45,223.90);
+\LinCanvasEnd

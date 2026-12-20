@@ -1,0 +1,53 @@
+% Original folio 218. The staircase finishes (6); (7) equivalence, (8) full-rank factorization.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\LTMath{79.25}{14.64}{\LinAt{b22-gauss-stair-matrix}\LinGo{b22-gauss-stair-step1}{\BS A\longrightarrow\BTwentyTwoStepShape}\text{．}}
+\LTLine{6.65}{24.15}{\bookpoint{2}若台阶数为 \(r\)，按列找出 \(r\) 个线性无关的列向量，即为极大线性无关组．}
+\LTLine{6.65}{30.89}{\BTwentyOneStar\,\LinAt{b22-gauss-case-7}(7) 用于求矩阵 \(\BS A\) 的等价标准形及分解方法．}
+\LTLine{6.65}{37.81}{设 \(\BS A_{m\times n}\) 且 \(r(\BS A)=r\)，则存在 \(\BS P_{m\times m}\) 可逆，\(\BS Q_{n\times n}\) 可逆，使得}
+\LTMath{74.18}{47.90}{\BS A=\BS P^{-1}\BTwentyTwoRankCanon\BS Q^{-1}\text{，}}
+\LTLine{0}{58.22}{称 \(\displaystyle\BTwentyTwoRankCanon\) 为 \(\BS A\) 的\BNTerm{等价标准形}．}
+\BTwentyOneInkWest{96.40}{60.40}{34.81}{\BS P\BS A\BS Q=\BTwentyTwoRankCanon}
+\LinBlueArrow(88.11,51.35)..controls(87.77,55.94)and(91.77,59.10)..(96.16,60.38);
+\BFRichline{6.65}{72.11}{145.19}{其中求 \(\BS P,\BS Q\) 的方法为：对
+ \(\displaystyle\LinMat{\BS A&\BS E_m\\\BS E_n&\BS O}\) 的前 \(m\) 行，前 \(n\) 列分别作初等行变换、初等列变换化为}
+\LTLine{0}{86.11}{\(\displaystyle\LinMat{\BS S&\BS P\\\BS Q&\BS O}\)，其中
+ \(\displaystyle \BS S=\BTwentyTwoRankCanon\)，则 \(\BS P,\BS Q\) 可逆且 \(\BS P\BS A\BS Q=\BS S\)．}
+\BTwentyOneInkWest{83.45}{78.98}{68.87}{\LinMat{\BS A&\BS E_m\\\BS E_n&\BS O}
+ =\LinMat{\BS P^{-1}\BS S\BS Q^{-1}&\BS E_m\\\BS E_n&\BS O}}
+\BTwentyOneInkWest{83.45}{89.65}{68.70}{\xrightarrow{\text{行}}\LinMat{\BS S\BS Q^{-1}&\BS P\\\BS E_n&\BS O}
+ \xrightarrow{\text{列}}\LinMat{\BS S&\BS P\\\BS Q&\BS O}}
+\BThirteenNoteBox{0}{96.83}{152}{166.11}
+\BFNoteLimit{8.68}{101.74}{139.90}{\booknoteicon\bookwordspace 初等变换可行、列混用的场合．}
+\BFNoteLimit{8.67}{107.85}{139.90}{(1) 不考虑对错，想撕卷子的时候．}
+\BFNoteLimit{8.67}{114.36}{139.90}{(2) 计算行列式．}
+\BFNoteLimit{8.67}{120.68}{139.90}{(3) 求矩阵的秩．}
+\BFNoteLimit{8.67}{127.03}{139.90}{(4) 求向量组的秩．}
+\BFNoteLimit{8.67}{133.38}{139.90}{(5) 求矩阵的等价标准形．}
+\BFNoteLimit{8.67}{139.91}{139.90}{(6) 成对初等变换（必须行、列混用）．}
+\BFNoteLimit{8.67}{147.26}{141.31}{除此之外，一般是按“列拼”，作行变换（如
+ \([\BS A:\BS E]\xrightarrow{\text{行}}[\BS E:\BS A^{-1}]\)）；按“行拼”，作列变换（如}
+\BFNoteLimit{2.40}{158.95}{146.18}{\(\displaystyle\LinMat{\BS A\\\BS E}
+ \xrightarrow{\text{列}}\LinMat{\BS E\\\BS A^{-1}}\)）．}
+\LTLine{6.65}{172.28}{\BTwentyOneStar\,\LinAt{b22-gauss-case-8}(8) 用于矩阵的满秩分解．}
+\BTwentyOnePenLimit{49.06}{171.14}{102.88}{可以把行、列较多的矩阵分解为行或列较少的矩阵}
+\BFRichline{6.65}{182.05}{145.50}{若 \(\displaystyle\BS P\BS A\BS Q=\BTwentyTwoRankCanon\)，则
+ \(\displaystyle\BS A=\BS P^{-1}\BTwentyTwoRankCanon\BS Q^{-1}\)．进一步，
+ \(\displaystyle\BS A=\BNineteenTermMark{\BS P^{-1}\LinMat{\BS E_r\\\BS O}}\,
+ \BNineteenTermMark{[\BS E_r\ \BS O]\BS Q^{-1}}\BookTransformEquals<8.6mm>{记}\BS P_1\BS Q_1\)，其中 \(\BS P_1\) 为}
+\LTLine{0}{192.42}{列满秩矩阵，\(\BS Q_1\) 为行满秩矩阵．}
+\BTwentyOneInkWest{55.43}{196.41}{41.2}{\BTwentyTwoRankCanon=\LinMat{\BS E_r\\\BS O}[\BS E_r\ \BS O]}
+\LTPen{94.61}{188.53}{\(\rotatebox{90}{\(=\)}\)\\[.24mm]\(\BS P_1\)}
+\LTPen{110.07}{188.53}{\(\rotatebox{90}{\(=\)}\)\\[.24mm]\(\BS Q_1\)}
+\LTPen{91.86}{200.36}{列满秩}
+\LTPen{107.82}{200.36}{行满秩}
+\LinBlueArrow(96.18,196.22)--(96.18,200.12);
+\LinBlueArrow(111.68,196.22)--(111.68,200.12);
+\BThirteenNoteBox{0}{204.77}{152}{231.96}
+\BFNoteLimit{8.69}{212.34}{141.62}{\booknoteicon\bookwordspace (1) 事实上，
+ \(\BS A\) 列满秩\(\iff\)存在可逆矩阵 \(\BS P\)，使得 \(\displaystyle\BS A=\BS P\LinMat{\BS E_r\\\BS O}\)；
+ \(\BS A\) 行满秩\(\iff\)存在可逆矩阵 \(\BS Q\)，}
+\BFNoteLimit{2.36}{222.60}{147.71}{使得 \(\BS A=[\BS E_r\ \BS O]\BS Q\)．}
+\BFNoteLimit{8.69}{228.65}{141.6}{(2) 还有一个满秩分解的好方法，见\LinAt{b22-full-rank-to-ex6}\LinGo{b21-ex6-q}{例6}．}
+\end{scope}
+\LinCanvasEnd

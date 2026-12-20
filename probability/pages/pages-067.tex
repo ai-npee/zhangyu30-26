@@ -1,0 +1,63 @@
+% Normalization, then definitions of the joint, marginal, and conditional densities.
+\bookbody{9.57}{23.72}
+\setcounter{probcue}{1}
+\par\probcue[l3contdensitynormalized]二元函数$f(x,\ y)$是概率密度的充要条件为
+\probDisplay{\bookwordmark{contnormpositive}{$f(x,\ y)\geqslant0$},\
+ \bookwordmark{contnormplane}{$\displaystyle\int_{-\infty}^{+\infty}\mathrm dy\int_{-\infty}^{+\infty}f(x,\ y)\,\mathrm dx=1$}\text{．}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=north,inner sep=0pt]at([yshift=-.7mm]contnormpositive.south){\bookannotation{非负}};
+ \node[anchor=north,inner sep=0pt]at([yshift=-.7mm]contnormplane.south){\bookannotation{在全平面积分结果是$1$}};}}
+\vspace{7.65mm}
+\begin{booknote}[before skip=3.7mm,after skip=4.0mm,top=2.6mm,bottom=3.72mm]
+ \bookbody{9.55}{20.4}改变$f(x,\ y)$的有限个点的值（仍取非负值），$f(x,\ y)$仍然是概率密度．
+\end{booknote}
+\setcounter{probstep}{1}\probresetcues
+\par\probstep[l3contforms]联合分布函数与概率密度、边缘概率密度、条件概率密度．
+\par\probcue[l3contjointdensity]\probback{mapl3contjointdensity}{联合分布函数与概率密度}．
+\par 设$(X,\ Y)$的分布函数为$F(x,\ y)$，概率密度为$f(x,\ y)$，则
+\par\noindent\hspace{2em}a.\enspace $F(x,\ y)$为$(x,\ y)$的二元连续函数，且
+\probDisplay{F(x,\ y)=P\{X\leqslant x,\ Y\leqslant y\}
+ =\int_{-\infty}^{y}\mathrm dv\int_{-\infty}^{x}f(u,\ v)\,\mathrm du\text{；}}
+\par\noindent\hspace{2em}b.\enspace 设$G$为平面上某个区域，则
+\probDisplay{P\{(X,\ Y)\in\bookwordmark{denseglabel}{$G$}\}
+ =\bookwordmark{densegint}{$\displaystyle\iint_G f(x,\ y)\,\mathrm dx\mathrm dy$}\text{；}}
+\probAside{\booklinkaside{denseglabel.north}{2.75mm}{4.80mm}{19}{在某个区域上取值}
+ \tikz[remember picture,overlay]{\node[anchor=west,inner sep=0pt]at([xshift=2mm,yshift=-.40mm]densegint.south east){\bookannotation{体积对应概率}};}}
+\par\noindent\hspace{2em}c.\enspace 若$f(x,\ y)$在点$(x,\ y)$处连续，则
+ \bookwordanchor{doubledensediff}{$\displaystyle\frac{\partial^2 F(x,\ y)}{\partial x\partial y}$}$=f(x,\ y)$；
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=north west,inner sep=0pt,align=left](denseonce)at([xshift=-53.8mm,yshift=-4.6mm]doubledensediff.south west)
+ {\bookannotation{\shortstack[l]{以一维为例，$F'(x)=f(x)$，$F(x)$不一定处处可导，但一定连续。在不可导的地方给$f(x)$赋值即可。一般赋值为$0$，\\二维同理}}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](doubledensediff.south east)to[out=-20,in=120]([xshift=21mm]denseonce.north);}}
+\vspace{8.60mm}
+\par\noindent\hspace{2em}d.\enspace 若$F(x,\ y)$连续且可导，则$(X,\ Y)$是连续型随机变量，且
+ $\displaystyle\frac{\partial^2 F(x,\ y)}{\partial x\partial y}$是它的概率密度．
+\vspace{3.5mm}
+\par\probcue[l3contmarginal]\probback{mapl3contmarginal}{\bookwordanchor{margdenshead}{边缘概率密度}}．
+\probAside{\booklinkaside{margdenshead.north}{12.8mm}{4.5mm}{22}{\hyperref[l3mass-table]{离散的是画表格找边缘}}}
+\par 设$(X,\ Y)\sim f(x,\ y)$，则$X$的边缘分布函数为
+\vspace{2mm}
+\probDisplay{\hspace{-10mm}F_X(x)=F(x,\ +\infty)
+ =\int_{-\infty}^x\left[\bookwordmark{denseginn}{$\displaystyle\int_{-\infty}^{+\infty}f(u,\ v)\,\mathrm dv$}\right]\mathrm du,}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=south,inner sep=0pt,align=center]at([yshift=1.35mm]denseginn.north){\bookannotation{\shortstack{$g(u)$\\[-.65mm]$\Vert$}}};
+ \node[anchor=west,inner sep=0pt]at([xshift=9.23mm,yshift=.3mm]denseginn.east)
+ {\bookannotation{$\displaystyle\longrightarrow=\int_{-\infty}^{x}g(u)\,\mathrm du$}};}}
+\par\noindent 所以$X$是\bookwordmark{densecontinuous}{连续}型随机变量，其概率密度为
+\probAside{\booklinkaside{densecontinuous.south west}{1.5mm}{-5.05mm}{-18}{连续即离散得足够靠近，故两者性质应类似}}
+\vspace{2.2mm}
+\probDisplay{f_X(x)=\bookwordmark{margfxint}{$\displaystyle\int_{-\infty}^{+\infty}f(x,\ y)\,\mathrm dy$},}
+\par\noindent 称$f_X(x)$为$(X,\ Y)$关于$X$的\bookterm{边缘概率密度}．
+\par 同理，$Y$也是连续型随机变量，其概率密度为
+ \bookwordanchor{margfyint}{$\displaystyle f_Y(y)=\int_{-\infty}^{+\infty}f(x,\ y)\,\mathrm dx$}．
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](immargx)at([xshift=-1.3mm,yshift=4.5mm]margfxint.north west){\bookannotation{$x$不动，累加$y$}};
+ \node[anchor=north,inner sep=0pt]at([yshift=-.8mm]margfxint.south){\bookannotation{曲面的面积}};
+ \node[anchor=west,inner sep=0pt](whomnointegr)at([xshift=13.0mm,yshift=-5.65mm]margfxint.east){\bookannotation{求谁不积谁}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](margfxint.north west)to[out=91,in=193](immargx.west);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](margfxint.east)to[out=-9,in=136](whomnointegr.west);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](margfyint.north east)to[out=73,in=-99](whomnointegr.south west);}}
+\vspace{1.95mm}
+\par\probcue[l3contconditional]\probback{mapl3contconditional}{条件概率密度}．
+\par 设$(X,\ Y)\sim f(x,\ y)$，边缘概率密度$f_X(x)>0$，则称
+% Printed 68 supplies the conditional-density quotient.

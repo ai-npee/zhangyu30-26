@@ -1,0 +1,54 @@
+% 原印246上方右侧为原扫白色遮盖区，不中途揭盖或补写；周围原文不缺。
+% 注1跨245–246；注2另起并继续247。原印两条洛必达长双线。
+\BookVPage{246}{16.35}{.0}{16.92}
+\BookVNoteSpace{17.26}{.95}
+\indent\BookNNotePart 函数 $f(x)$ 存在与 $f'(x)$ 存在的区别．\par
+\BookICircStart\BookQLetters
+\BookICirc[note-l08-existence-comparison-1]\BookQLetter $f(x)$ 在 $x=x_0$ 处的极限存在不能得出 $f(x)$ 在 $x=x_0$ 处连续．\par
+如 \BookHM{\lim_{x\to x_0}f(x)=a}，但 $f(x_0)$ 有可能等于 $a$，也\BookNMark{v246-hole}{有可能不等于 $a$}．\par
+\BookHGap{2.3}
+\BookNLeft{52.4}{\BookNMark{v246-holeplot}{\BookVAsset{HoleCurve}}}
+\BookNOverlay{\draw[harr](v246-hole.south)--([xshift=-3mm]v246-holeplot.north);}
+\BookQLetter \BookNUnder{v246-diff}{$f(x)$ 可导}，且 \BookHM{\lim_{x\to x_0}f'(x)=a}，则 $f'(x)$ 在 $x_0$ 处连续．\par
+\BookNNoteText{v246-diff}{0}{-2.1}{north}{\BookHCyan{$f'(x)$ 存在}}
+\BookHGap{2.95}
+\BookVRow{\hspace{2em}\BookINoteCue{证}}{f'(x_0)=\lim_{x\to x_0}\dfrac{f(x)-f(x_0)}{x-x_0}
+ \BookTransformEquals[洛必达法则]{\(\dfrac00\)}
+ \lim_{x\to x_0}f'(x)=a\text{．}}
+\BookHGap{2.70}
+\BookQLetters
+\BookICirc[note-l08-existence-comparison-2]\BookQLetter $f(x)$ 存在不能得出 $f(x)$ 有介值性．\par
+\BookNRef{thm-l06-002}{\textbf{介值定理}}：函数 $f(x)$ 在 $[a,b]$ 上连续，且 $f(a)=A$，$f(b)=B$，则当 \BookNMark{v246-ivp}{$A<u<B$} 时，存在 $\xi\in(a,b)$，使 $f(\xi)=u$．\par
+\BookVGraphPlaced{v246-ivp}{Intermediate}{west}{-14.45}{-20.25}
+\BookNOverlay{\draw[harr]([xshift=1.7mm]v246-ivp.south)to[bend left=10]([xshift=-1.4mm]Intermediate.north);}
+\BookQLetter[note-l08-existence-comparison-darboux] $f'(x)$ 存在，可得 $f'(x)$ 有介值性．\par
+\begin{minipage}[t]{.585\linewidth}
+ \setlength\parindent{2em}\setlength\parskip{1.18mm}
+ \indent\textbf{达布定理}：$f(x)$ 在 $[a,b]$ 上可导，$f'_+(a)\ne f'_-(b)$，则\par
+ \noindent 对任意介于 $f'_+(a)$ 与 $f'_-(b)$ 之间的 $u$，存在 $\xi\in(a,b)$，使得\par
+\end{minipage}
+\BookNMathLeft{63.3}{f'(\xi)=u\text{，}}
+\BookHGap{.65}
+\BookINoteCue{证}令 $F(x)=f(x)-ux$，则 $F'(x)=f'(x)-u$．\par
+不妨设 $f'_+(a)<u<f'_-(b)$，则 $f'_+(a)-u<0$，$f'_-(b)-u>0$，即 $F'_+(a)<0$，$F'_-(b)>0$．\par
+由\BookNRef{ex-l06-003}{例6.3}，可知存在 $\xi\in(a,b)$，使 $F'(\xi)=0$，即 $f'(\xi)=u$．\par
+\noindent\hbox to\linewidth{\hspace*{2em}\BookICirc[note-l08-existence-comparison-3]由\BookNRef{note-l08-existence-comparison-darboux}{\BookCirc{2}b.} 可得
+\BookNMark{v246-cases}{\scalebox{.91}{\BookHM{\begin{cases}
+ f'(x)\text{存在}\ne0\text{，则 }f'(x)\text{必保号（恒正或恒负）．}\\[1.40mm]
+ \text{在 }[a,b]\text{上 }f'(x)\text{存在，则 }f'(x)\text{无第一类间断点．}
+ \end{cases}}}}\hfil
+\BookNMark{v246-reductio}{\BookHCyan{\fontsize{7.15bp}{8.9bp}\selectfont\shortstack[l]{反证：假设存在 $f'(a)<0$，$f'(b)>0$，\\则存在 $\xi\in(a,b)$，$f'(\xi)=0$，矛盾．}}}\hspace*{.28mm}}\par
+\BookNOverlay{\draw[harr]([xshift=.15mm,yshift=-2.2mm]v246-cases.north east)to[out=12,in=164]([yshift=-1.3mm]v246-reductio.north west);}
+\end{bookqnumberednote}
+\BookHGap{3.25}
+\BookNNotePartStart
+\begin{bookqnumberednote}{note-l08-primitive-2}
+\BookVNoteSpace{16.92}{.97}
+\BookINoteCue{证}设 $F(x)$ 为 $f(x)$ 在 $I$ 内的一个原函数，则 $F(x)$ 在 $I$ 内可导，且 $F'(x)=f(x)$，并设 $x=x_0\in I$ 为 $F'(x)$ 的间断点，我们讨论如下三种情况：\par
+\BookNNotePart $x=x_0$ 为\BookNMark{v246-removable}{可去间断点}，即 \BookHM{\lim_{x\to x_0}F'(x)} 存在且为 $A$，但 $A\ne F'(x_0)$，而\par
+\BookVGraphPlaced{v246-removable}{Removable}{east}{78.8}{1.6}
+\BookNOverlay{\draw[harr](v246-removable.north)to[bend left=8](Removable.west);}
+\BookHGap{.85}
+\BookNMathCentre{F'(x_0)=\lim_{x\to x_0}\dfrac{F(x)-F(x_0)}{x-x_0}
+ \BookTransformEquals{洛必达法则}\lim_{x\to x_0}F'(x)=A\text{，矛盾；}}
+% 注2续247，同框语义。

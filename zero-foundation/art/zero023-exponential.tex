@@ -1,0 +1,20 @@
+\begin{tikzpicture}[zeroCplot,x=7.92mm,y=9.2mm]
+  \begin{scope}
+    \ZeroCAxes{-2.48}{2.66}{-.19}{2.96}
+    \node[below left=-.63mm] at (0,0) {$O$};
+    \node[left=.15mm] at (0,1) {$1$};
+    \draw[zeroCcurve,domain=-2.43:1.26,samples=75,smooth] plot(\x,{exp(.75*\x)});
+    \draw[zeroCcurve,domain=-1.26:2.45,samples=75,smooth] plot(\x,{exp(-.75*\x)});
+    \node[align=center,above left=-.45mm] at (-1.17,2.45) {$y=a^x$\\[-.4mm]$(0<a<1)$};
+    \node[align=center,above right=-.47mm] at (1.20,2.54) {$y=a^x$\\[-.4mm]$(a>1)$};
+    \node at (0,-.46) {\ZeroCSubCaption{002}{a}};
+  \end{scope}
+  \begin{scope}[xshift=43.30mm]
+    \ZeroCAxes{-2.01}{1.68}{-.16}{3.01}
+    \node[below left=-.65mm] at (0,0) {$O$};
+    \node[left=.10mm] at (0,1) {$1$};
+    \draw[zeroCcurve,domain=-1.96:1.02,samples=75,smooth] plot(\x,{exp(\x)});
+    \node[right=.45mm] at (1.02,2.71) {$y=\mathrm e^x$};
+    \node at (0,-.46) {\ZeroCSubCaption{002}{b}};
+  \end{scope}
+\end{tikzpicture}

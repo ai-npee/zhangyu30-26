@@ -1,0 +1,12 @@
+% 真半圆L_AB及回补线C_BA，方向与正文相合。
+\begin{tikzpicture}[x=1mm,y=1mm,remember picture]
+ \path[use as bounding box](-1.5,-4.49)rectangle(30.4,17.2);
+ \draw[az ink](27.7,0)arc[start angle=0,end angle=180,radius=13.6mm];
+ \draw[az ink](.5,0)--(27.7,0);
+ \draw[at arrow](16.4,13.42)to[out=170,in=2](11.8,13.4);
+ \draw[at arrow](14.1,0)--(18.5,0);
+ \node[at text,below]at(27.7,0){\(A\)};
+ \node[at text,below]at(.5,0){\(B\)};
+ \node[at text,above]at(15.7,13.7){\(L_{AB}\)};
+ \node[at text,below]at(15.7,0){\(C_{BA}\)};
+\end{tikzpicture}

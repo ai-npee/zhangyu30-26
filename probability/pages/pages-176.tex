@@ -1,0 +1,70 @@
+% Actual Example 8 answer and first leaf of its ordinary-density solution.
+\bookbody{9.49}{16.1}\vspace*{-1.2mm}
+\begin{booksolution}
+\probBNineTextLink{electex8-a}{electex8-q}{应填\(\dfrac{\sqrt2}2\)}．
+\vspace{2.3mm}
+\par 由题设知，\(EX=0,\ DX=1\)．\quad\probBSevBlue{条件数字特征}
+\vspace{.45mm}
+\probEqPrefix{\hspace{6mm}又}{E(Y\mid X=x)=x,\ D(Y\mid X=x)=1,}
+\vspace{1.35mm}
+\par\noindent 故
+\vspace{.25mm}
+\probDisplay{\mbox{\probBSevTxt{bsevex8adam}{$EY=E[E(Y\mid X)]$}}=EX=0,}
+\vspace{.9mm}
+\probDisplay{\mbox{\probBSevTxt{bsevex8eve}{$DY=E[D(Y\mid X)]+D[E(Y\mid X)]$}}=1+DX=2,}
+\vspace{1.35mm}
+\probDisplay{E(XY)=\mbox{\probBSevTxt{bsevex8adamE}{$E[E(X\cdot Y\mid X)]$}}
+ =\mbox{\probBSevTxt{bsevex8six}{$E[X\cdot E(Y\mid X)]$}}=E(X^2)=DX+(EX)^2=1,}
+\vspace{.12mm}
+\par\noindent 因此
+\vspace{.20mm}
+\probDisplay{\rho_{XY}=\frac{1-0\times 0}{\sqrt1\times\sqrt2}=\frac{\sqrt2}{2}.}
+\end{booksolution}
+\probAside{\booklinkaside{bsevex8adam.north east}{5mm}{2.2mm}{29}{\hyperref[elective-adam]{亚当公式}}%
+ \booklinkaside{bsevex8eve.north east}{8mm}{1.75mm}{22}{\hyperref[elective-eve]{夏娃公式}}%
+ \booklinkaside{bsevex8adamE.south west}{-7mm}{-3.8mm}{38}{\hyperref[elective-adam]{亚当公式}}%
+ \booklinkaside{bsevex8six.south}{-8.7mm}{-3.7mm}{37}{性质\hyperref[elect-cond-six]{\bookcircled{6}}}%
+ \probAt{111mm}{79.5mm}{\(\displaystyle \rho_{XY}=\frac{E(XY)-EX\cdot EY}{\sqrt{DX}\sqrt{DY}}\)}}
+\vspace{.9mm}
+\probBSevRow{\hspace{10mm}\probBSevBlue{比一般方法计算量小，这类题区分度很高，大家一定掌握好条件数字特征}}
+\begin{booknote}[height=149.7mm,before skip=1.6mm,after skip=0mm,top=2.0mm,bottom=1.2mm]
+\bookbody{9.46}{17.15}
+此题一般解法如下：
+\vspace{.55mm}
+\probBSevRow{由题设有\(EX=0,\ DX=1\)，且\((X,Y)\)的概率密度为}
+\vspace{2.6mm}
+\probDisplay{f(x,y)=f_X(x)f_{Y\mid X}(y\mid x)=\frac1{2\pi}\mathrm e^{-\frac{x^2}2}\cdot
+ \mathrm e^{-\frac{(y-x)^2}2},}
+\vspace{4.15mm}
+\par\noindent 从而
+\vspace{2.2mm}
+\probDisplay{\begin{aligned}
+ EY&=\frac1{2\pi}\int_{-\infty}^{+\infty}\int_{-\infty}^{+\infty}
+     y\mathrm e^{-\frac{x^2}2}\cdot\mathrm e^{-\frac{(y-x)^2}2}\,\mathrm dx\mathrm dy\\[1.95mm]
+ &=\frac1{\sqrt{2\pi}}\int_{-\infty}^{+\infty}\mathrm e^{-\frac{x^2}2}\mathrm dx
+   \int_{-\infty}^{+\infty} y\cdot\frac1{\sqrt{2\pi}}
+    \mathrm e^{-\frac{(y-x)^2}2}\,\mathrm dy\\[1.95mm]
+ &=\frac1{\sqrt{2\pi}}\int_{-\infty}^{+\infty}x\mathrm e^{-\frac{x^2}2}\,\mathrm dx=0,
+\end{aligned}}
+\vspace{3.35mm}
+\probDisplay{\begin{aligned}
+ E(Y^2)&=\frac1{2\pi}\int_{-\infty}^{+\infty}\int_{-\infty}^{+\infty}
+     y^2\mathrm e^{-\frac{x^2}2}\cdot\mathrm e^{-\frac{(y-x)^2}2}\,\mathrm dx\mathrm dy\\[1.7mm]
+ &=\frac1{\sqrt{2\pi}}\int_{-\infty}^{+\infty}\mathrm e^{-\frac{x^2}2}\mathrm dx
+   \int_{-\infty}^{+\infty} y^2\cdot\frac1{\sqrt{2\pi}}
+    \mathrm e^{-\frac{(y-x)^2}2}\,\mathrm dy\\[1.7mm]
+ &=\int_{-\infty}^{+\infty}(x^2+1)\cdot\frac1{\sqrt{2\pi}}\,\mathrm e^{-\frac{x^2}2}\,\mathrm dx\\[1.4mm]
+ &=2,
+\end{aligned}}
+\vspace{1.85mm}
+\probDisplay{DY=E(Y^2)-(EY)^2=2,}
+\vspace{3.1mm}
+\probDisplay{\begin{aligned}
+ E(XY)&=\frac1{2\pi}\int_{-\infty}^{+\infty}\int_{-\infty}^{+\infty}
+    xy\mathrm e^{-\frac{x^2}2}\cdot\mathrm e^{-\frac{(y-x)^2}2}\,\mathrm dx\mathrm dy\\[1.65mm]
+ &=\frac1{\sqrt{2\pi}}\int_{-\infty}^{+\infty}x\mathrm e^{-\frac{x^2}2}\mathrm dx
+   \ \int_{-\infty}^{+\infty}y\cdot\frac1{\sqrt{2\pi}}\mathrm e^{-\frac{(y-x)^2}2}\,\mathrm dy\\[1.65mm]
+ &=\int_{-\infty}^{+\infty}x^2\cdot\frac1{\sqrt{2\pi}}\mathrm e^{-\frac{x^2}2}\,\mathrm dx\\[.95mm]
+ &=1,
+\end{aligned}}
+\end{booknote}

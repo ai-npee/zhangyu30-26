@@ -1,0 +1,56 @@
+% Original printed 228; the inequalities in blue show an explanatory Lagrange step.
+\BookRTop{228}{21.05}{.6}
+\BookQMinor{用常数变量化证明不等式}{minor-l06-inequality-constant}{map-l06-ineq-constants}
+\vspace{.9mm}
+如果欲证的不等式中都是\BookRUnder{r228Constant}{常数}，则可以将其中一个或者几个常数变量化，再利用上面所述的导数工具去证明．%
+\BookRLabelAt{r228Constant.south west}{.1}{-1.55}{north west}{常数不可直接求导}\par
+\vspace{.8mm}
+\BookQMinor{用中值定理证明不等式}{minor-l06-inequality-mean}{map-l06-ineq-mean}
+\vspace{.6mm}
+主要用\BookRLagrange 或者\BookRTaylor．\par
+\begin{bookexample}{ex-l06-021}
+设 \(0<a<b\)，证明不等式
+\vspace{2.05mm}
+\BookRMath{\BookRMark{r228Left}{$\displaystyle\frac{2a}{a^2+b^2}$}
+ <\BookRMark{r228Centre}{$\displaystyle\frac{\ln b-\ln a}{b-a}$}<\frac1{\sqrt{ab}}\text{．}%
+ \BookRCallout{r228Left.south west}{-9.3}{4.8}{east}{east}{166}{315}{\(a^2+b^2\geqslant 2ab\)}%
+ \BookRCallout{r228Centre.north}{25.2}{12.85}{west}{west}{40}{185}{%
+ \begin{tabular}{@{}l@{}}利用中值定理：\(\dfrac{\ln b-\ln a}{b-a}=\dfrac1\xi\)，其中\\[1.4mm]
+ \(0<a<\xi<b\)，即 \(0<\dfrac1b<\dfrac1\xi<\dfrac1a\)\end{tabular}}}
+\vspace{1.4mm}
+\begin{bookiproof}
+先证右边的不等式．\par
+设
+\vspace{1.2mm}
+\BookRMath{\BookRMark{r228Aux}{$\varphi(x)$}=\ln x-\ln a-\frac{x-a}{\sqrt{ax}}\,(x>a>0),%
+ \BookRCallout{r228Aux.west}{-10.4}{-.05}{east}{east}{179}{0}{构造辅助函数}}
+\vspace{1.2mm}
+\noindent 因为
+\vspace{.8mm}
+\BookRMath{\varphi'(x)=\frac1x-\frac1{\sqrt a}\left(\frac1{2\sqrt x}+\frac{a}{2x\sqrt x}\right)
+  =\frac{2\sqrt{ax}-x-a}{2x\sqrt{ax}}=-\frac{(\sqrt x-\sqrt a)^2}{2x\sqrt{ax}}<0,}
+\vspace{1.1mm}
+\noindent 故当 \(x>a\) 时，\(\varphi(x)\) 单调减少，又 \(\varphi(a)=0\)，所以当 \(x>a\) 时，\(\varphi(x)<\varphi(a)=0\)，即
+\vspace{.85mm}
+\BookRMath{\ln x-\ln a<\frac{x-a}{\sqrt{ax}},}
+\vspace{1.15mm}
+\noindent 特别地，当 \BookRUnder{r228Subst}{\(x=b>a\)} 时，便有%
+\BookRLabelAt{r228Subst.south}{0}{-1.6}{north}{常数变量化}\par
+\vspace{.45mm}
+\BookRMath{\ln b-\ln a<\frac{b-a}{\sqrt{ab}},}
+\vspace{1.25mm}
+\BookRPrompt{即}{\frac{\ln b-\ln a}{b-a}<\frac1{\sqrt{ab}}\text{．}}
+\vspace{1.25mm}
+再证左边的不等式．\par
+\BookRPrompt{\hspace{2em}设}{f(x)=\ln x\,(x>a>0),}
+\noindent 由\BookRLagrange 知，至少存在一点 \(\xi\in(a,b)\)，使
+\vspace{.55mm}
+\BookRMath{\frac{\ln b-\ln a}{b-a}=(\ln x)'\big|_{x=\xi}=\frac1\xi\text{．}}
+\vspace{1.65mm}
+由于 \(0<a<\xi<b\)，且 \(a^2+b^2>2ab\)，所以 \(\dfrac1\xi>\dfrac1b>\dfrac{2a}{a^2+b^2}\)，从而有
+\vspace{.85mm}
+\BookRMath{\frac{\ln b-\ln a}{b-a}=\frac1\xi>\frac{2a}{a^2+b^2}\text{．}}
+\vspace{1.15mm}
+综上，不等式 \(\dfrac{2a}{a^2+b^2}<\dfrac{\ln b-\ln a}{b-a}<\dfrac1{\sqrt{ab}}\) 成立．\par
+\end{bookiproof}
+\end{bookexample}

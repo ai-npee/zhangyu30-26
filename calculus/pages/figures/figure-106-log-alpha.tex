@@ -1,0 +1,14 @@
+\noindent\hspace{31.0mm}\begin{tikzpicture}[x=1mm,y=1mm,remember picture,
+ font=\bookkai\fontsize{7.55bp}{9.4bp}\selectfont,color=bookteal,>=Stealth,line width=.18mm]
+ \node[anchor=west,inner sep=.10mm](n)at(0,0){只要是$x$的正次方即可，$\alpha>0$};
+ \node[anchor=west,inner sep=.10mm](m)at(0,-4.9){$\displaystyle\lim_{x\to0^+}x^{\BookBlueBox{$\alpha$}}\ln x=0$};
+ \node[anchor=west,inner sep=.12mm](k)at(11.3,-9.3){趋于无穷大速度太慢了};
+ \node[anchor=west,inner sep=.12mm](e)at(0,-13.8){如$x$的开一亿方根，$x^\alpha\to0$的速度很慢了，都能抵消掉$\ln x\to\infty$的速度};
+ \node[anchor=west,inner sep=.12mm]at(0,-19.20)
+ {一般形式：$\displaystyle\lim_{x\to0^+}x^\alpha\ln^\beta x=0(\beta,\alpha>0)$，如$\displaystyle\lim_{x\to0^+}\sqrt x\ln^2x=0$};
+ \draw[->]([xshift=6.8mm]m.north west)to[out=30,in=231]([xshift=15mm]n.south west);
+ \draw[->]([xshift=9.7mm]m.south west)to[out=-58,in=175](k.west);
+ \draw[->]([xshift=6.1mm]m.south west)to[out=-111,in=79]([xshift=1.2mm]e.north west);
+ \draw[overlay,bookbluedir]([xshift=.35mm]ff106powalpha.south) to[out=-122,in=36]([xshift=15mm]n.north west);
+\end{tikzpicture}
+

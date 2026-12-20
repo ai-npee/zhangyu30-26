@@ -1,0 +1,77 @@
+% 第3讲正文。原印的角落推广二维码不排入正文，旁边的蓝批保留。
+\bookbody{9.56}{21.35}
+\vspace*{7.2mm}
+\ZYThirtyColumnBand{explanation}{probability}
+\vspace{4.25mm}
+\probsection{l3joint}{mapl3joint}{\bookwordanchor{nvectorchapter}{$n$维随机变量及其分布函数}}
+\pdfbookmark[1]{n维随机变量及其分布函数}{prob-l3-joint}
+\probAside{\booklinkaside{nvectorchapter.north}{35.25mm}{-3.35mm}{-14}
+ {\shortstack[l]{在一维中$X=X(w)$，$w\in\Omega$，将事件映射\\到实数轴上使其成为一个数。数是有概率出\\现的，随机而定的，称之为随机变量}}}
+\vspace{8.4mm}
+\bookconcept{l3definition}{$n$维随机变量的概念}
+\par 如果$X_1,\ X_2,\ \cdots,\ X_n$是定义在同一个样本空间$\Omega$上的$n$个随机变量，则称
+ \bookwordmark{vectorordered}{$(X_1,\ X_2,\ \cdots,\ X_n)$}为\probboxed{nvecmarker}{n\text{维}}\linebreak[4]
+ \probboxed{nvrandomword}{\text{\bookterm{随机变量}}}或\bookwordmark{nvecname}{\bookterm{$n$维随机向量}}，
+ $X_i(i=1,\ 2,\ \cdots,\ n)$称为第$i$个分量．
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=east,inner sep=0pt](nvecquantity)at([xshift=-2.9mm,yshift=6.8mm]nvecmarker.north west)
+  {\bookannotation{要指出维数}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.91mm]}](nvecmarker.north)to[out=95,in=3](nvecquantity.east);
+ \node[anchor=east,inner sep=0pt](randusage)at([xshift=2.4mm,yshift=6.7mm]nvrandomword.north west)
+  {\bookannotation{习惯称}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.91mm]}](nvrandomword.north)to[out=99,in=18](randusage.east);
+ \node[anchor=west,inner sep=0pt](nvecarrnote)at([xshift=-1.35mm,yshift=-3.95mm]vectorordered.south west)
+  {\bookannotation{将这些指标写成数组}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.91mm]}](vectorordered.south west)to[out=198,in=150](nvecarrnote.west);
+ \node[anchor=east,inner sep=0pt](nvecordernote)at([xshift=1.8mm,yshift=-6.4mm]nvecname.south west)
+  {\bookannotation{$n$个有序数组}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.91mm]}](nvecname.south west)to[out=-79,in=18](nvecordernote.east);
+ \node[anchor=west,inner sep=0pt](nvecprobnote)at([xshift=1.7mm,yshift=-6.4mm]nvecname.south)
+  {\bookannotation{$X_1,X_2,\cdots,X_n$的取值都是有概率的}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.91mm]}](nvecname.south)to[out=-80,in=119](nvecprobnote.west);}}
+\vspace{6.2mm}
+\par\bookwordmark{pairnvecdesc}{当$n=2$时，称$(X,\ Y)$为\bookterm{二维随机变量}或\bookterm{二维随机向量}}．
+\probAside{\booklinkaside{pairnvecdesc.south east}{4.3mm}{-.45mm}{-11}
+ {\shortstack[l]{主要考$n=2$，但$n=3,n=4$也需要准备，学\\习时，主要是二维和$n$维}}}
+\begin{booknote}[before skip=5.2mm,after skip=7.15mm,top=2.65mm,bottom=1.45mm]
+ \bookbody{9.52}{20.60}在实际问题中，所研究问题的数量指标往往不止一个．比如根据一个人体检的结果来反映他的健康程度．年龄越大，体检的项目就越多，\bookwordmark{nobsindices}{这些数量指标}显然可以构成一个多维向量．
+\end{booknote}
+\probAside{\booklinkaside{nobsindices.south}{-5.4mm}{-8.4mm}{-17}{比如身高、体重、血压等}}
+\vspace{1.85mm}
+\bookconcept{l3jointcdf}{$n$维随机变量的分布函数的概念和性质}
+\probresetsteps
+\par\probstep[l3cdfdefinition]\probback{mapl3cdfdefinition}{概念}．
+\par 对任意的$n$个实数$x_1,\ x_2,\ \cdots,\ x_n$，称$n$元函数
+\probDisplay{F(x_1,\ x_2,\ \cdots,\ x_n)=P\{X_1\leqslant x_1,\ X_2\leqslant x_2,\ \cdots,\ \bookwordanchor{jointlastineq}{$X_n\leqslant x_n$}\}}
+\probAside{\booklinkaside{jointlastineq.north}{-9.45mm}{5.30mm}{16}{即$P(A_1A_2\cdots A_n)$：$A_1,A_2,\cdots,A_n$同时发生的概率}}
+\par\noindent 为$n$维随机变量$(X_1,\ X_2,\ \cdots,\ X_n)$的\bookterm{分布函数}或随机变量$X_1,\ X_2,\ \cdots,\ X_n$的%
+ \probboxed{multiplejointword}{\text{\bookterm{联合}}}\bookterm{分布函数}．
+\probAside{\booklinkaside{multiplejointword.north}{5.6mm}{3.9mm}{17}{多个随机变量}}
+\par 当$n=2$时，对任意的实数$x,\ y$，称二元函数
+\probDisplay{F(x,\ y)=P\{\bookwordanchor{pairjoinineq}{$X\leqslant x,\ Y\leqslant y$}\}}
+\probAside{\booklinkaside{pairjoinineq.north}{-7.45mm}{6.55mm}{16}
+ {$F(x,\ y)$是事件$A=\{X\leqslant x\}$与$B=\{Y\leqslant y\}$同时发生的概率}}
+\par\noindent 为二维随机变量$(X,\ Y)$的\bookterm{分布函数}或随机变量$X$和$Y$的\bookterm{联合分布函数}，记为$(X,\ Y)\sim F(x,\ y)$．
+\vspace{2.65mm}
+\par\probstep[l3cdfproperties]\probback{mapl3cdfproperties}{\bookwordanchor{jointpropword}{性质}}．
+\probAside{\booklinkaside{jointpropword.north}{-11.9mm}{5.2mm}{-14}{4个性质，尤其\probcircleref{l3cdfnonnegative}最重要}}
+\probresetcues
+\par\probcue[l3cdfmonotone]\bookterm{单调性}\quad
+ \bookwordanchor{jointtwoargs}{$F(x,\ y)$}是$x,\ y$的\bookwordanchor{jointmonotoneprop}{单调不减函数}：
+\probAside{\booklinkaside{jointtwoargs.north}{3.8mm}{4.0mm}{20}{有两个自变量}
+ \tikz[remember picture,overlay]{
+  \node[anchor=west,inner sep=0pt](jointmonoonenote)at([xshift=9.5mm,yshift=4.45mm]jointmonotoneprop.north east)
+   {\bookannotation{\shortstack[l]{类似“偏”导数，固定一个字\\母，看另一个字母的变化}}};
+  \node[anchor=west,inner sep=0pt](jointmonotwonote)at([xshift=2.2mm,yshift=5.9mm]jointmonoonenote.east)
+   {\bookannotation{\shortstack[l]{二元函数研究\\单调性的方法}}};
+  \draw[annotblue,line width=.43pt,-{Straight Barb[length=.91mm]}](jointmonotoneprop.north east)to[out=83,in=184](jointmonoonenote.west);
+  \draw[annotblue,line width=.42pt,-{Straight Barb[length=.91mm]}](jointmonoonenote.north east)to[out=70,in=175](jointmonotwonote.west);
+  \draw[annotblue,line width=.31pt]([xshift=-16mm,yshift=-.1mm]jointmonoonenote.north east)--++(16mm,0);
+  \draw[annotblue,line width=.31pt](jointmonoonenote.south west)--([xshift=-8.5mm]jointmonoonenote.south east);}}
+\vspace{3.65mm}
+\par 对任意固定的\bookwordanchor{fixjointordinate}{$y$}，当$x_1<x_2$时，$F(x_1,\ y)\leqslant F(x_2,\ y)$；%
+ \enspace\bookannotation{$\longrightarrow$关于$x$单调不减}
+\probAside{\booklinkaside{fixjointordinate.north}{5.15mm}{4.8mm}{24}{如固定$y=y_0$，一刀切进去，研究关于$x$的变化率}}
+\par 对任意固定的$x$，当$y_1<y_2$时，$F(x,\ y_1)\leqslant F(x,\ y_2)$．%
+ \enspace\bookannotation{$\longrightarrow$关于$y$单调不减}
+% 印63接联合分布函数的②右连续性。

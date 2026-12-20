@@ -1,0 +1,69 @@
+% 原印571：开五第二型曲面积分，通量、概念、性质1；页尾没有开放体裁。
+\BookAZPage{571}{16.95}{.39}
+\BookAYMajor{第二型曲面积分}{surface-second}
+\BookAZLineNote{ay-major-surface-second}{5.75}{.15}{思考：第二型曲面积分和谁一脉相承呢？答：与\BookAZJ{section-l18-curve-second-plane}{第二型曲线积分}一脉相承．}
+\BookAZG{5.65}
+\BookAYMinor{向量场的通量}{surface-second-flux}\label{part-l18-surface-second-flux}
+\BookAZLineNote{ax-minor-surface-second-flux}{5.25}{.22}{（第二型曲面积分的背景）}
+\BookAZG{2.6}
+\indent 简单回顾一下\BookAZJ{section-l17-field}{向量场}的概念．如果 \(\Omega\) 上的每一点 \(M(x,y,z)\) 都对应着一个向量
+ \(\BookAZV F\)，则在 \(\Omega\) 上就确定了一个向量函数
+ \(\BookAZV F(x,y,z)=P(x,y,z)\BookAZV i+Q(x,y,z)\BookAZV j+R(x,y,z)\BookAZV k\)，它表示一个\textbf{向量场}．\par
+\BookAZG{2.35}
+\BookAASpread{.555}{%
+ \indent 在一个向量场（比如电场、磁场或者某种不可压缩流体的\BookNUnder{az571-velocity}{速度场}）中，
+ \(\Sigma\) 为该场中的某一有向分片光滑曲面，并指定了曲面的外侧，则向量函数 \(\BookAZV F(x,y,z)\)
+ 通过曲面 \(\Sigma\) 的\textbf{通量}（比如电场中的电通量，磁场中的磁通量，或者某流体的流量）为\par
+}{%
+ \BookNCentre{\BookAZK{diagram-l18-surface-second-flux}\BookAZJ{part-l18-surface-second-flux}{\BookAZArt{p571-flux}}}}
+\BookNOverlay{\draw[at arrow,rounded corners=4mm]([yshift=-.90mm]az571-velocity.south east)-|(az571-flux-edge.west);}
+\BookAZG{1.45}
+\BookAZK{formula-l18-surface-second-normal-flux}
+\BookAZD{\BookAZu\Sigma{\BookAZV F\cdot\BookAZvS}
+ =\BookAZu\Sigma{\BookAZV F\cdot\BookAZV n^\circ\BookAZdS}\text{，}}
+\BookAZG{1.35}
+\noindent 其中 \(\BookAZV n^\circ=(\cos\alpha,\cos\beta,\cos\gamma)\) 是有向曲面 \(\Sigma\) 在指定侧的单位法向量，
+ 且由 \(\BookAZvS=(\BookAZvy\BookAZvz,\BookAZvz\BookAZvx,\BookAZvx\BookAZvy)\)，得\par
+\BookAZG{1.4}
+\BookAZK{formula-l18-surface-second-flux}
+\BookAZD{\BookAZu\Sigma{\BookAZV F\cdot\BookAZvS}
+ =\BookNUnder{az571-total}{\(\displaystyle\BookAZu\Sigma{P(x,y,z)\BookAZvy\BookAZvz+Q(x,y,z)\BookAZvz\BookAZvx+R(x,y,z)\BookAZvx\BookAZvy}\)}\text{．}}
+\BookNOverlay{\node[at text,anchor=north east]at([yshift=-1.35mm]az571-total.south east){总流量};}
+\BookAZG{2.4}
+\BookNCentre{\BookAZBlue{\(\begin{aligned}
+ &\BookAZu\Sigma{\BookAZV F\cdot\BookNUnder{az571-vsurface}{\(\BookAZvS\)}}\quad\text{面微分向量}\\[.5mm]
+ &\BookAZs L{\BookNMark{az571-force}{\(\BookAZV F\)}\cdot\BookNMark{az571-vcurve}{\(\BookAZvds\)}}\text{；总功}
+ \end{aligned}\)}}\par
+\BookNOverlay{\draw[at blue]([xshift=-2mm]az571-total.south)to[out=-90,in=89]([xshift=-5.45mm]az571-vsurface.north);
+ \node[at text,anchor=north east](az571-force-tip)at([xshift=-2.1mm,yshift=-3.25mm]az571-force.south){力场};
+ \node[at text,anchor=north](az571-vcurve-tip)at([yshift=-3.15mm]az571-vcurve.south){弧微分向量};
+ \draw[at arrow](az571-force.south)to[out=-101,in=73](az571-force-tip.north east);
+ \draw[at arrow](az571-vcurve.south)--(az571-vcurve-tip.north);}
+\BookAZG{5.3}
+\indent 于是就引出了第二型曲面积分的概念．\par
+\BookAZG{1.8}
+\BookAYMinor{概念}{surface-second-concept}\label{minor-l18-surface-second-concepts}
+\BookAZG{2.4}
+\indent\BookAZK{def-l18-surface-second}第二型曲面积分的被积函数
+ \(\BookAZV F(x,y,z)=P(x,y,z)\BookAZV i+Q(x,y,z)\BookAZV j+R(x,y,z)\BookAZV k\)
+ 定义在光滑的空间有向曲面 \(\Sigma\) 上，其物理背景是向量函数 \(\BookAZV F(x,y,z)\) 通过曲面 \(\Sigma\) 的通量：\par
+\BookAZG{1.55}
+\BookAZK{formula-l18-surface-second}
+\BookAZD{\BookAZu\Sigma{P(x,y,z)\BookAZvy\BookAZvz+Q(x,y,z)\BookAZvz\BookAZvx+R(x,y,z)\BookAZvx\BookAZvy}\text{．}}
+\BookAZG{1.25}
+\indent 由此可以看出，第二型曲面积分是一个\textbf{向量函数通过某有向曲面的通量}（无几何量可言）．
+ 要加强和前面所学积分的横向对比，理解它们的区别和联系，不要用错或者用混了．\par
+\BookAZG{2.1}
+\BookAYMinor{性质}{surface-second-properties}
+\BookAZLineNote{ax-minor-surface-second-properties}{5.15}{.14}{与第二型曲线积分是一样的}
+\BookAZG{2.05}
+\indent 以下总假设 \(\Sigma\) 是有向分片光滑曲面．\par
+\BookAZG{1.7}
+\BookAYResetProps
+\BookAYProp{surface-second-linear}{积分的线性性质}
+ 设 \(k_1,k_2\) 为常数，则
+ {\fontsize{9.12bp}{16.95bp}\selectfont\(\BookNUnder{az571-linear}{\(\displaystyle
+ \BookAZu\Sigma{(k_1\BookAZV F_1\pm k_2\BookAZV F_2)\cdot\BookAZvS}
+ =k_1\BookAZu\Sigma{\BookAZV F_1\cdot\BookAZvS}\pm k_2\BookAZu\Sigma{\BookAZV F_2\cdot\BookAZvS}\)}\)}．\par
+\BookNOverlay{\node[at text,anchor=south]at([yshift=2.1mm]az571-linear.north)
+ {线性性质，这个本身是点积性质里的，当然成立了．};}

@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1mm,y=-1mm,line cap=round,line width=.45pt,annotblue]
+ \draw(0,4.6)--(27.5,4.6);
+ \foreach \xa/\xb/\lab in {0/6.5/T_1,6.5/13.7/T_2,13.7/20.1/{\cdots},20.1/27.5/T_n}{
+  \draw[rounded corners=1.1mm](\xa,4.5)--(\xa,1.9)--(\xb,1.9)--(\xb,4.5);
+  \node[inner sep=0pt,anchor=south]at({(\xa+\xb)/2},1.25){\bookannotation{\(\lab\)}};}
+ \node[anchor=north,inner sep=.1mm]at(0,5.0){\bookannotation{\(0\)}};
+ \node[anchor=north,inner sep=.1mm]at(27.5,5.0){\bookannotation{\(T\)}};
+ \node[anchor=west,inner sep=0pt,align=left]at(30,3.6){\bookannotation{冲击\(n\)次坏}};
+\end{tikzpicture}

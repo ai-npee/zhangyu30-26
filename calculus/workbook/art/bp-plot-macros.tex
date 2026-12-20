@@ -1,0 +1,100 @@
+% Editable deterministic curves. Each named variant is used by the real
+% map, the data rows and (where present) the numbered worked examples.
+\makeatletter
+\newcommand\BookBPShape[3]{\begin{tikzpicture}[
+ x=#2mm,y=#2mm,baseline=(current bounding box.center),font=\fontsize{#3bp}{#3bp}\selectfont,
+ every node/.style={inner sep=.3mm,outer sep=0pt}]
+ \csname BookBP@plot@#1\endcsname
+\end{tikzpicture}}
+\newcommand\BookBP@literalaxis[4]{%
+ \draw[bp axis](#1,0)--(#2,0)node[below right=.16mm and -.16mm]{$x$};
+ \draw[bp axis](0,#3)--(0,#4)node[above right=-.75mm and -.13mm]{$y$};}
+\newcommand\BookBP@heart[4]{%
+ \draw[bp curve]plot[samples=167,smooth,variable=\u,domain=0:360]({(1#1)*cos(\u)},{(1#1)*sin(\u)});
+ \draw[bp axis](0,0)--(#2,0)node[below right=.15mm and -.17mm]{$x$};
+ \node[overlay,anchor=#3]at(#4){$O$};}
+\@namedef{BookBP@plot@heart-left}{\BookBP@heart{-cos(\u)}{.74}{east}{-.070,0}}
+\@namedef{BookBP@plot@heart-right}{\BookBP@heart{+cos(\u)}{2.43}{east}{-.25,0}}
+\@namedef{BookBP@plot@heart-down}{\BookBP@heart{-sin(\u)}{1.72}{south}{0,.23}}
+\@namedef{BookBP@plot@heart-up}{\BookBP@heart{+sin(\u)}{1.72}{north}{0,-.23}}
+\newcommand\BookBP@lem[1]{%
+ \foreach \k in {0,180}{%
+ \draw[bp curve]plot[domain=-45:45,samples=93,smooth,variable=\u]
+  ({sqrt(max(0,cos(2*\u)))*cos(\u+\k+#1)},
+   {sqrt(max(0,cos(2*\u)))*sin(\u+\k+#1)});}}
+\@namedef{BookBP@plot@lem-h}{%
+ \draw[black!85,line width=.39pt,dashed](-1.05,0)--(0,0);
+ \draw[black!85,line width=.39pt,dashed](0,-.55)--(0,.52);
+ \BookBP@lem{0}
+ \draw[bp axis](0,0)--(1.37,0)node[below right=.15mm and -.17mm]{$x$};
+ \node[overlay]at(-.17,-.45){$O$};
+ \node[above right=.05mm and -.13mm]at(.96,0){$(a,0)$};}
+\@namedef{BookBP@plot@lem-d}{%
+ \draw[black!85,line width=.39pt,dashed](-.9,-.9)--(.92,.92);
+ \BookBP@lem{45}
+ \draw[bp axis](0,0)--(1.03,0)node[below right=.15mm and -.17mm]{$x$};
+ \node[overlay,anchor=north west,xshift=.13mm,yshift=-.55mm]at(0,0){$O$};
+ \node[above right=.04mm and .07mm]at(.71,.70){$\left(a,\frac\pi4\right)$};}
+\@namedef{BookBP@plot@spiral-a}{%
+ \draw[bp curve]plot[domain=0:413,smooth,samples=161,variable=\u]
+  ({\u/365*cos(\u)},{\u/365*sin(\u)});
+ \draw[bp axis](0,0)--(1.39,0)node[below right=.15mm and -.17mm]{$x$};
+ \node[below left=0mm and -.10mm]at(0,0){$O$};}
+\@namedef{BookBP@plot@spiral-e}{%
+ \draw[bp curve]plot[domain=-685:50,smooth,samples=189,variable=\u]
+  ({exp((\u-18)/530*2.302585)*cos(\u)},{exp((\u-18)/530*2.302585)*sin(\u)});
+ \BookBP@literalaxis{-.93}{1.32}{-.88}{1.07}
+ \node[overlay]at(.27,-.235){$O$};}
+\@namedef{BookBP@plot@spiral-h}{%
+ \draw[line width=.43pt](-.5,1.01)--(2.10,1.01);
+ \draw[bp curve]plot[domain=28:708,smooth,samples=191,variable=\u]
+  ({58/\u*cos(\u)},{58/\u*sin(\u)});
+ \draw[bp axis](.91,.906)--(.61,.865);
+ \draw[bp axis](-.73,0)--(2.13,0)node[below right=.15mm and -.17mm]{$x$};
+ \draw[line width=.43pt](0,-.60)--(0,1.01);
+ \node[overlay]at(.40,.32){$O$};}
+\newcommand\BookBP@rose[3]{%
+ \draw[bp curve] plot[domain=0:#3,smooth,samples=225,variable=\u]
+  ({#1(#2*\u)*cos(\u)},{#1(#2*\u)*sin(\u)});
+ \BookBP@literalaxis{-1.19}{1.18}{-1.20}{1.18}}
+\@namedef{BookBP@plot@rose-s-three}{%
+ \BookBP@rose{sin}{3}{180}
+ \draw[line width=.39pt](-.57,.99)--(.57,-.99) (.57,.99)--(-.57,-.99);
+ \node[anchor=south east]at(-.56,.88){$\tfrac{2\pi}3$};
+ \node[anchor=south west]at(.53,.86){$\tfrac\pi3$};
+ \node[anchor=north east]at(-.53,-.81){$\tfrac{4\pi}3$};
+ \node[anchor=north west]at(.53,-.81){$\tfrac{5\pi}3$};
+ \node[overlay]at(-.20,-.135){$O$};}
+\@namedef{BookBP@plot@rose-c-three}{\BookBP@rose{cos}{3}{180}%
+ \node[overlay]at(.16,-.275){$O$};}
+\@namedef{BookBP@plot@rose-s-two}{\BookBP@rose{sin}{2}{360}%
+ \node[overlay]at(.155,-.20){$O$};}
+\@namedef{BookBP@plot@rose-c-two}{\BookBP@rose{cos}{2}{360}%
+ \node[overlay,scale=.86]at(.44,-.14){$O$};}
+\@namedef{BookBP@plot@cycloid}{%
+ \draw[bp axis](-.20,0)--(3.68,0)node[overlay,anchor=north east,xshift=.60mm,yshift=-.25mm]{$x$};
+ \draw[bp axis](0,-.22)--(0,1.26)node[above right=-.64mm and -.12mm]{$y$};
+ \draw[bp curve]plot[domain=-55:419,samples=163,smooth,variable=\u]
+  ({(\u*pi/180-sin(\u))/2},{(1-cos(\u))/2});
+ \draw[dashed,line width=.42pt](1.570796,0)--(1.570796,1);
+ \node[above=.12mm]at(1.570796,1){$(\pi a,2a)$};
+ \node[overlay,anchor=north east,xshift=-.12mm,yshift=-.18mm]at(0,0){$O$};}
+\@namedef{BookBP@plot@astroid}{%
+ \draw[bp curve]plot[domain=0:360,samples=145,smooth,variable=\u]
+  ({cos(\u)^3},{sin(\u)^3});
+ \BookBP@literalaxis{-1.21}{1.30}{-1.18}{1.30}
+ \node[below right=.0mm and .12mm]at(0,0){$O$};
+ \node[overlay,above right=.36mm and .10mm]at(1,0){$a$};}
+\@namedef{BookBP@plot@folium}{%
+ \BookBP@literalaxis{-1.27}{1.35}{-1.27}{1.22}
+ \draw[dashed,line width=.42pt](-1.26,.61)--(.61,-1.26);
+ \draw[bp curve]plot[domain=0:1,smooth,samples=128,variable=\u]
+  ({1.95*\u*(1-\u)^2/(\u^3+(1-\u)^3)},{1.95*\u^2*(1-\u)/(\u^3+(1-\u)^3)});
+ \draw[bp curve]plot[domain=-.60:0,smooth,samples=62,variable=\u]
+  ({1.95*\u/(1+(\u)^3)},{1.95*(\u)^2/(1+(\u)^3)});
+ \draw[bp curve]plot[domain=-.60:0,smooth,samples=62,variable=\u]
+  ({1.95*(\u)^2/(1+(\u)^3)},{1.95*\u/(1+(\u)^3)});
+ \node[overlay,anchor=south]at(-.56,.20){$a$};
+ \node[overlay,anchor=west]at(.19,-.70){$a$};
+ \node[overlay]at(-.22,-.19){$O$};}
+\makeatother

@@ -1,0 +1,61 @@
+% Source page: pages-352; start from real example 13.2.
+\BookAEPage{352}{16.65}{.28}{17.8}
+\begin{bookexample}{ex-l13-002}
+设\par
+\BookAEGap{1.6}
+\BookAEEq{f(x,y)=\begin{cases}
+ \dfrac{\sqrt[3]{1-(x^2+y^2)}-1}{\mathrm e^{x^2+y^2}-1},&x^2+y^2\ne0\text{，}\\[.95mm]
+ a,&x^2+y^2=0
+ \end{cases}}
+\BookAEGap{1.00}
+\noindent 为连续函数，则 \(a=\BookABBlank\)．\par
+\begin{booksolution}
+应填 \(-\dfrac13\)．\par
+\BookAEGap{1.55}
+二元初等函数在定义区域上是连续的．\par
+\BookAEGap{1.65}
+\BookAEEq{\BookAELim00\frac{\sqrt[3]{1-(x^2+y^2)}-1}{\mathrm e^{x^2+y^2}-1}
+ \BookABMathMark{ae352equiv}{=}\BookAELim00\frac{\frac13[-(x^2+y^2)]}{x^2+y^2}=-\frac13\text{．}}
+\BookABArrow{ae352equiv}{south east}{15.6}{-12.3}{west}{-85}{184}{利用等价无穷小 \((x\to0)\)
+ \(\displaystyle\begin{cases}\mathrm e^x-1\sim x\text{，}\\(1+x)^a-1\sim ax\end{cases}\)}
+\BookAEGap{6.25}
+故 \(a=-\dfrac13\)．\BookABInk{类比：\(\displaystyle\lim_{u\to0}\frac{\sqrt[3]{1-u}-1}{\mathrm e^u-1}=-\frac13\)}\par
+\end{booksolution}
+\end{bookexample}
+\BookABPace{16.65}
+\BookAEGap{3.85}
+\BookAEConcept{偏导数}{partial-derivatives}
+\BookIPartStart
+\BookAEGap{1.75}
+\BookAEPart{part-l13-partial-definition}{定义．}
+\BookAEGap{4.0}
+设函数 \(z=f(x,y)\) 在点 \((x_0,y_0)\) 的某邻域内有定义，如果极限\par
+\BookAEGap{2.9}
+\BookAELeft{47.85}{\BookABMathMark{ae352xysetup}{\lim_{\Delta x\to0}\frac{f(x_0+\Delta x,y_0)-f(x_0,y_0)}{\Delta x}}}
+\BookABInset{ae352xysetup}{east}{63.0}{15.65}{east}{\BookAEArt{direction}}{}
+\BookABTip{ae352xysetup}{north east}{-6.3}{25.2}{west}{\(\left\{\begin{array}{@{}l@{}}\text{一元导数}\to\text{变化率，}\\
+ \underbrace{\text{方向导数}}_{\text{数学一}}\to\text{某方向上的变化率}\end{array}\right.\)}
+\BookAEGap{1.70}
+\noindent 存在，则称此极限为函数 \(z=f(x,y)\) 在点 \((x_0,y_0)\) 处对 \(x\) 的\textbf{偏导数}
+ ［见\BookAAPin{call-l13-004}\BookAESubCall{004}{4}{a}］，记作\par
+\BookAEGap{2.0}
+\BookAELeft{44.95}{\BookABMathMark{ae352dx}{\BookAEPdAt zx{\BookAEPoint}}\text{，}\,
+ \BookAEPdAt fx{\BookAEPoint}\text{，}\,
+ \left.z_x'\right|_{\BookAEPoint}\ \text{或}\ \BookABMathMark{ae352fx}{f_x'(x_0,y_0)}\text{，}}
+\BookABArrow{ae352dx}{south west}{-19.8}{.0}{east}{174}{5}{\(\begin{aligned}
+ &\text{微分：}\mathrm d\text{；}\\[-.2mm]&\text{偏微分：}\partial
+ \end{aligned}\)}
+\BookABArrow{ae352fx}{east}{7.4}{-.25}{west}{0}{180}{或 \(\displaystyle\frac{\partial[f(x_0,y_0)]}{\partial x}\)}
+\BookNOverlay{\draw[abblue]([xshift=3.5mm]ae352fx-abtip.south west)--(ae352fx-abtip.south east);
+ \node[abinklabel,anchor=north](ae352after)at([xshift=2.5mm,yshift=-4.8mm]ae352fx-abtip.south){先对 \(x\) 求偏导，再将 \((x_0,y_0)\) 代入};
+ \draw[abarrow](ae352fx-abtip.south)--(ae352after.north);}
+\BookAEGap{6.6}
+\BookABPrompt{即}{f_x'(x_0,y_0)=\lim_{\Delta x\to0}\frac{f(x_0+\Delta x,y_0)-f(x_0,y_0)}{\Delta x}\text{．}}
+\BookAEGap{1.8}
+类似地，函数 \(z=f(x,y)\) 在点 \((x_0,y_0)\) 处对 \(y\) 的\textbf{偏导数}
+ ［见\BookAESubCall{004}{4}{b}］定义为\par
+\BookAEGap{1.30}
+\BookAEEq{f_y'(x_0,y_0)=\lim_{\Delta y\to0}\frac{f(x_0,y_0+\Delta y)-f(x_0,y_0)}{\Delta y}\text{．}}
+\BookAEGap{3.05}
+\BookAEGraph{004}{partial-panels}
+

@@ -1,0 +1,51 @@
+\bookbody{9.44}{20.1}
+\probDisplay{P(AB)=P(A)P(B\mid A)=\frac14\times\frac13=\frac1{12},\quad
+ P(B)=\frac{P(AB)}{P(A\mid B)}=\frac{1/12}{1/2}=\frac16,}
+\vspace{2.0mm}\noindent 所以\hfill $\displaystyle P(A\cup B)=P(A)+P(B)-P(AB)=\frac14+\frac16-\frac1{12}=\frac13$．\hfill\mbox{}
+\end{booksolution}
+\end{bookexample}
+\vspace{3.9mm}
+\begin{bookexample}\probnewex{letters}
+某人给四位亲友各写一封信，然后随机地装入$4$个写好地址的信封中，且每个信封装一封信．问：
+\begin{bookparts}
+ \item\label{lettersallright} $4$封信都装对了的概率；
+ \item\label{lettersallwrong} $4$封信都装错了的概率．
+\end{bookparts}
+\vspace{2.35mm}\begin{booksolution}设事件$A_i(i=1,\ 2,\ 3,\ 4)$为“第$i$封信装对了”，\bookwordmark{letterjoint}{事件$A$为“$4$封信都装对了”}，事件$B$为“$4$封信都装错了”．于是
+\probAside{\probAt{111.90mm}{51.2mm}{\input{pages/figures/p020-letter-aside}}\probArrow{letterjoint.north}{111.0mm}{63.1mm}{81}{200}}
+\probresetsteps
+\vspace{4.6mm}\par\probstep\hfill $\displaystyle P(A)=P(A_1A_2A_3A_4)=P(A_1)P(A_2\mid A_1)P(A_3\mid A_1A_2)P(A_4\mid A_1A_2A_3)$\hfill\mbox{}
+\probDisplay{\bookwordanchor{letteruniform}{$\displaystyle=\frac14\times\frac13\times\frac12\times\frac11=\frac1{24}\text{．}$}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=east,inner sep=0pt](letterclassic)at([xshift=-5.2mm,yshift=-.40mm]letteruniform.west){\bookannotation{古典概型}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}]([xshift=.6mm]letterclassic.east)
+ to[out=16,in=156]([xshift=3.8mm,yshift=.72mm]letteruniform.north west);}}
+\par\probstep\hfill $P(B)=P(\overline A_1\overline A_2\overline A_3\overline A_4)$\hfill\mbox{}
+\vspace{2.55mm}
+\probDisplay{=1-P(\probboxed{inverseletter}{\overline{\overline A_1\overline A_2\overline A_3\overline A_4}})=
+ 1-P(\probboxed{unionletter}{A_1\cup A_2\cup A_3\cup A_4})}
+\probAside{\booklinkaside{unionletter.north east}{-23.6mm}{4.3mm}{19}{\hyperref[demorgan]{德·摩根公式 }$\overline{A\cap B}=\overline A\cup\overline B$}
+ \probnoteoutline{inverseletter.north east}{unionletter.north}}
+\probDisplay{=1-\{P(A_1)+P(A_2)+P(A_3)+P(A_4)-}
+\begin{bookblueaside}
+\par\noindent\hspace*{.44\linewidth}
+ \bookwordanchor{letterinclusion}{$\displaystyle =1-\left[\sum_{i=1}^4 P(A_i)-\sum_{i\ne j}P(A_iA_j)
+  +\sum_{i\ne j\ne k}P(A_iA_jA_k)-P(A_1A_2A_3A_4)\right]$}
+\end{bookblueaside}
+\probAside{\tikz[remember picture,overlay]{\draw[annotblue,line width=.45pt,-{Straight Barb[length=.95mm]}](unionletter.south east)
+ to[out=-86,in=-77](letterinclusion.north);}}
+\vspace{3.5mm}\probDisplay{[P(A_1A_2)+P(A_1A_3)+P(A_1A_4)+P(A_2A_3)+P(A_2A_4)+P(A_3A_4)]+}
+\probDisplay{[P(A_1A_2A_3)+P(A_1A_2A_4)+P(A_1A_3A_4)+P(A_2A_3A_4)]-P(A_1A_2A_3A_4)\},}
+\vspace{3.75mm}\par\noindent 其中$P(A_i)=\dfrac14,\ P(A_iA_j)=\dfrac14\times\dfrac13=\dfrac1{12},\ P(A_iA_jA_k)=\dfrac14\times\dfrac13\times\dfrac12=\dfrac1{24}(1\leqslant i,\ j,\ k\leqslant4,\ i\ne j\ne k)$，于是
+\probDisplay{P(B)=1-4\times\frac14+6\times\frac1{12}-4\times\frac1{24}+\frac1{24}=\frac38\text{．}}
+\end{booksolution}
+\begin{booknote}[before skip=7.05mm,after skip=3.05mm,top=2.4mm,bottom=2.4mm]
+本题装信过程可看作无放回抽取信件，依次装入信封．在计算第\probciteref{lettersallwrong}问时，直接计算较为困难，这种情况下，采用逆向思维方法求解问题更加简捷．
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}\probnewex{uniformxy}
+从$1,\ 2,\ 3,\ 4$中任取一个数，记为$X$，再从$1,\ \cdots,\ X$中任取一个数，记为$Y$，则$P\{Y=2\}=$\probblank．
+\begin{booksolution}应填$\dfrac{13}{48}$．
+\probDisplay{P\{X=i\}=\frac14,\quad i=1,\ 2,\ 3,\ 4,}
+\probDisplay{P\{Y=2\mid X=1\}=0,\quad
+ P\{Y=2\mid X=2\}=\frac12,\quad P\{Y=2\mid X=3\}=\frac13,\quad P\{Y=2\mid X=4\}=\frac14,}

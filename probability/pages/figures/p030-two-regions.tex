@@ -1,0 +1,33 @@
+% Centered Fig. 1-5, with distinct fill regions, editable vector boundaries and links.
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.49pt,inner sep=0pt,
+ every node/.style={font=\fontsize{9.35bp}{10.2bp}\selectfont}]
+ \useasboundingbox(0,-6.9)rectangle(70.9,20.4);
+ \foreach \pos/\type in{0/0,39.1/1}{
+  \begin{scope}[shift={(\pos,0)}]
+   \draw (0,0)rectangle(32,19.7);
+   \ifnum\type=0
+    \begin{scope}
+      \clip(9.4,9.9)ellipse(6.68 and 4.86);
+      \path[fill=black!31,even odd rule](0,0)rectangle(32,19.7)(16.0,13.1)ellipse(5.35 and 4.52);
+      \clip(16.0,13.1)ellipse(5.35 and 4.52);
+      \fill[black!31](17.25,7.45)ellipse(6.66 and 4.91);
+    \end{scope}
+   \else
+    \begin{scope}
+     \clip(9.4,9.9)ellipse(6.68 and 4.86);
+     \path[fill=black!31,even odd rule](0,0)rectangle(32,19.7)(16.0,13.1)ellipse(5.35 and 4.52);
+    \end{scope}
+    \fill[black!31](17.25,7.45)ellipse(6.66 and 4.91);
+   \fi
+   \draw(9.4,9.9)ellipse(6.68 and 4.86)
+     (16.0,13.1)ellipse(5.35 and 4.52) (17.25,7.45)ellipse(6.66 and 4.91);
+   \path(8.1,10.1)node{$A$}(16.6,14.3)node{$B$}(17.15,5.18)node{$C$}(27.65,17.22)node{$\Omega$};
+   \ifnum\type=0
+    \node[anchor=north]at(16,-1.14){\phantomsection\label{setfiga}\hyperref[setformleft]{$A-(B-C)$}};
+    \node[anchor=north]at(16,-4.7){\hyperref[setformleft]{(a)}};
+   \else
+    \node[anchor=north]at(16,-1.14){\phantomsection\label{setfigb}\hyperref[setformright]{$(A-B)\cup C$}};
+    \node[anchor=north]at(16,-4.7){\hyperref[setformright]{(b)}};
+   \fi
+  \end{scope}}
+\end{tikzpicture}

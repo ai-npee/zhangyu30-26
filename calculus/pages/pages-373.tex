@@ -1,0 +1,58 @@
+% Source page: pages-373. Close theorem elaboration, open example 13.21 and method 2.
+\BookAGPage{373}{18.6}{-1.6}{17.15}
+若光滑闭曲线 \(\Gamma_1,\Gamma_2\) 不相交，点 \(P_1,P_2\) 分别是它们之间的最远（近）点，则直线
+ \(P_1P_2\) 是 \(\Gamma_1,\Gamma_2\) 的公垂线，即 \BookABUnder{ag373perp}{\(P_1P_2\) 同时垂直于 \(\Gamma_1,\Gamma_2\) 在这两个点处的切线}．\par
+\BookNOverlay{%
+ \node[inner sep=0pt,anchor=north east](ag373perp-art)at([xshift=-17.45mm,yshift=-31.1mm]current page.north east){\BookAGArt{perpendicular-pair}};
+ \draw[abarrow](ag373perp.south east)to[out=-4,in=169](ag373perp-art.west);}
+\BookAGG{1.62}
+\begin{bookexample}{ex-l13-021}
+求曲线 \(x^2+4y^2=4\) 上到直线 \(2x+3y-6=0\) 的距离最近的点．\par
+\BookAGAbsolute{170.25}{41.5}{north east}{ellipse-line}
+\begin{booksolution}
+\BookNFitAfterBadge{24.55mm}{\BookABMark{ag373first}{\BookAGMethod{021-1}{一}}设 \(P(x,y)\) 为曲线 \(x^2+4y^2=4\) 上任意一点，则点 \(P\) 到直线 \(2x+3y-6=0\)}\par
+\noindent 的距离\par
+\BookABArrow{ag373first}{south}{5.9}{-4.0}{west}{-43}{173}{数学一要掌握}
+\BookAGG{1.67}
+\BookAGM{d=\BookABMathMark{ag373distance}{\frac{|2x+3y-6|}{\sqrt{13}}}\text{．}}
+\BookABArrow{ag373distance}{north east}{17.9}{-3.6}{west}{15}{176}{\(\begin{aligned}
+ &\text{点 }(x_0,y_0)\text{ 到直线 }Ax+By+C=0\text{ 的距}\\[-.3mm]
+ &\text{离公式： }d=\frac{|Ax_0+By_0+C|}{\sqrt{A^2+B^2}}
+ \end{aligned}\)}
+\BookAGG{2.47}
+因为求函数 \(d\) 的最小值点即求 \(d^2\) 的最小值点，所以问题可抽象为如下数学模型：\par
+\BookAGG{1.47}
+求目标函数 \(d^2=\dfrac1{13}(2x+3y-6)^2\) 在约束条件 \(x^2+4y^2=4\) 下的最小值．\par
+\BookAGG{2.67}
+作\BookABRef{minor-l13-constrained}{拉格朗日函数} \(F(x,y,\lambda)=\dfrac1{13}(2x+3y-6)^2+\lambda(x^2+4y^2-4)\)，令\par
+\BookAGG{2.02}
+\BookAGM{\begin{cases}
+ \BookABMathMark{ag373F1}{F_x'=\dfrac4{13}(2x+3y-6)+2\lambda x=0}\text{，}\\[.95mm]
+ \BookABMathMark{ag373F2}{F_y'=\dfrac6{13}(2x+3y-6)+8\lambda y=0}\text{，}\\[.90mm]
+ \BookABMathMark{ag373F3}{F_\lambda'=x^2+4y^2-4=0}\text{．}
+ \end{cases}}
+\BookAGEqCircle{ag373F1}{eq-l13-021-1}{1}
+\BookAGEqCircle{ag373F2}{eq-l13-021-2}{2}
+\BookAGEqCircle{ag373F3}{eq-l13-021-3}{3}
+\BookAGG{3.07}
+若 \(\lambda=0\)，则上述方程组转化为 \(\begin{cases}2x+3y-6=0\text{，}\\[-.40mm]x^2+4y^2-4=0\text{，}\end{cases}\)
+ 即求曲线与直线的交点．事实上，二者并不相交，此时方程组无解．\par
+\BookAGG{1.77}
+若 \(\lambda\ne0\)，由\BookAGCircleRef{eq-l13-021-1}{1}、\BookAGCircleRef{eq-l13-021-2}{2}式得
+ \(\dfrac{\dfrac4{13}}{\dfrac6{13}}=\dfrac{-2x}{-8y},\ x=\dfrac83y\)，代入\BookAGCircleRef{eq-l13-021-3}{3}式，
+ 解得 \(x_1=\dfrac85,\ y_1=\dfrac35;\ x_2=-\dfrac85,\ y_2=-\dfrac35\)，且\par
+\BookAGG{2.22}
+\BookAGM{\left.d\right|_{(x_1,y_1)}=\frac1{\sqrt{13}},\ \left.d\right|_{(x_2,y_2)}=\frac{11}{\sqrt{13}}\text{．}}
+\BookAGG{2.27}
+根据问题的实际意义可知，最近距离一定存在，因此 \(\left(\dfrac85,\dfrac35\right)\) 即为所求点．\par
+\BookAGG{4.07}
+\indent\BookABMark{ag373second}{\BookAGMethod{021-2}{二}}设 \(P(x,y)\) 为所求点，因曲线 \(x^2+4y^2=4\) 可写成参数方程
+ \(\begin{cases}x=x\text{，}\\[-.35mm] y^2=1-\dfrac14x^2\text{，}\end{cases}\)
+ 故其在点 \(P(x,y)\) 处的\BookABUnder{ag373tan}{切向向量}可表示为
+ \(\symbfit{\tau}=\left(1,-\dfrac{x}{4y}\right)\)．\par
+\BookABArrow{ag373second}{north}{5.0}{4.5}{south west}{48}{180}{可以学完\BookABRef{calculus-lecture-17}{第17讲}再看此方法}
+\BookABArrow{ag373tan}{south}{6.4}{-4.85}{north west}{-60}{177}{\(\begin{aligned}
+ &\text{或令 }F_1(x,y)=x^2+4y^2-4\text{，}\\[-.2mm]
+ &\text{则 }\frac{\mathrm dy}{\mathrm dx}=-\frac{F'_{1x}}{F'_{1y}}=-\frac{x}{4y}
+ \end{aligned}\)}
+

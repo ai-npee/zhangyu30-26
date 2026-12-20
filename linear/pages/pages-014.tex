@@ -1,0 +1,37 @@
+% Source: printed 14 = PDF 22. Geometry of property 2; property 3.
+\LinCanvasBegin{226}
+\LTText{0}{5.1}{151.8}{\hspace{6.65mm}\LTDemoPlain\bookwordspace 若三个向量线性无关，则一定能拼出有体积的平行六面体，如
+ \LTPanelRef{lin-area-zero}{a}所示．若有一个向量为零，如\LTPanelRef{lin-area-zero}{b}所示，则只能拼出平行四边形，是平面，无体积．}
+\LTVolumeAndZero{46.9}{41.9}
+\LTCapPanel{76.3}{52.7}{lin-area-zero}{a}
+\LTLine{6.65}{59.5}{\LTProp{lin-det-prop-3}{若行列式中某行（列）元素有公因子\(k(k\ne0)\)，则\(k\)可提到行列式外面，即}}
+\LTMathFit{71.0}{77.9}{111}{%
+ \LinDet{a_{11}&a_{12}&\cdots&a_{1n}\\\vdots&\vdots&&\vdots\\
+ ka_{i1}&ka_{i2}&\cdots&ka_{in}\\\vdots&\vdots&&\vdots\\a_{n1}&a_{n2}&\cdots&a_{nn}}
+ =k\LinDet{a_{11}&a_{12}&\cdots&a_{1n}\\\vdots&\vdots&&\vdots\\
+ a_{i1}&a_{i2}&\cdots&a_{in}\\\vdots&\vdots&&\vdots\\a_{n1}&a_{n2}&\cdots&a_{nn}}\text{．}}
+\LTPen{109.8}{73.7}{\(\LinDet{*\\ka_{ij}\\{*}}=k|\LinV A|\)}
+\LinBlueArrow(105.7,75.3)to[bend left=15](109.1,73.5);
+\LinBlueArrow(94.4,94.3)--(56.2,94.3);
+\LTPen{32.9}{96.6}{逆用，若用\(k\)乘行列式\(|\LinV A|\)，则\(k\)只能乘到其中某一行（列）上}
+\LTNote{0}{103.0}{151.95}{9.6}{}{1.7}{上述等式从右到左的运算称为\textbf{“倍乘”性质}．}
+\LTLine{6.65}{125.25}{\LTDemoPlain\bookwordspace
+ \(\LTDetGrid{lrs}{5.6}{1\&2\\\dfrac13\&\dfrac53\\}{\LTFrame{lrs-2-1}{lrs-2-2}}
+ =\dfrac13\LTDetGrid{lrt}{4.6}{1\&2\\1\&5\\}{\LTFrame{lrt-2-1}{lrt-2-2}}\)．
+ 逆用：\(3\LTDetGrid{lru}{5.6}{1\&2\\\dfrac13\&\dfrac53\\}{\LTFrame{lru-2-1}{lru-2-2}}
+ =\LTDetGrid{lrv}{4.6}{1\&2\\1\&5\\}{\LTFrame{lrv-2-1}{lrv-2-2}}\)．}
+\LTPen{31.5}{131.5}{提出公因子\(\dfrac13\)}
+\LTPen{70.4}{133.6}{将3乘到第2行}
+\LinBlueArrow(23.1,129.8)to[bend right=22](32.2,129.9);
+\LinBlueArrow(61.1,130.5)to[bend right=20](69.7,135.1);
+\LTText{0}{140.3}{151.8}{\hspace{6.65mm}从几何（面积）的角度来理解：将第2行乘以3是将平行四边形的一条边变成3倍，则其面积（即行列式）会相应变成原来的3倍．如\LTPanelRef{lin-area-scale}{a}，\LTPanelRef{lin-area-scale}{b}所示．逆用此性质时要注意：只能将\(k\)乘到其中某一行（列）上，而不能乘到每一行（列）上．如该示例中，若将3也乘到第1行上，则平行四边形的两条边都变成原来的3倍，面积（即行列式）就会变成原来的\(3^2\)倍了，如\LTPanelRef{lin-area-scale}{c}所示．}
+\LTScalePanel{13.70}{210.3}{1}{1}{a}
+\LTScalePanel{37.35}{210.3}{3}{1}{b}
+\LTScalePanel{94.8}{210.3}{3}{3}{c}
+\LTPen{53.9}{207.5}{第2行乘3，则面积扩大3倍}
+\LinBlueArrow(66.9,204.1)to[bend left=16](70.5,207.0);
+\LTPen{77.7}{167.3}{第1，2行都乘3，面积扩大\(3^2\)倍}
+\LinBlueArrow(123.8,174.2)to[bend left=9](120.1,170.35);
+\LTCapPanel{76.0}{221.82}{lin-area-scale}{a}
+\LinCanvasEnd
+

@@ -1,0 +1,36 @@
+% Print 96: each matrix uses a native matrix, and each colored step is a real path.
+\newcommand\BTenStepTwo[1]{\draw[LinR3Pen,line width=.150mm,overlay]
+ ($(#1-1-1.south west)!.46!(#1-2-1.north west)$)--
+ ($(#1-1-1.south east)!.46!(#1-2-1.north east)$)--
+ ($(#1-2-1.south east)!.50!(#1-3-1.north east)$)--
+ ($(#1-2-3.south east)!.50!(#1-3-3.north east)$);}
+\newcommand\BTenStepThree[1]{\draw[LinR3Pen,line width=.150mm,overlay]
+ ($(#1-1-1.south west)!.46!(#1-2-1.north west)$)--
+ ($(#1-1-1.south east)!.46!(#1-2-1.north east)$)--
+ ($(#1-2-1.south east)!.50!(#1-3-1.north east)$)--
+ ($(#1-2-3.south east)!.50!(#1-3-3.north east)$)--
+ ($(#1-3-3.south east)!.50!(#1-4-3.north east)$)--
+ ($(#1-3-4.south east)!.50!(#1-4-4.north east)$);}
+\newcommand\BTenColOval[2]{%
+ \draw[LinR3Pen,line width=.153mm,overlay]
+  ($(#1-1-#2.center)!.5!(#1-4-#2.center)$) ellipse[x radius=1.29mm,y radius=9.18mm];
+ \node[overlay,anchor=north,inner sep=0pt,text=LinR3Pen,font=\booknotefont]%
+  at([yshift=-1.05mm]#1-4-#2.south){\(\BNBeta{#2}\)};}
+\newcommand\BTenPartUp[3]{%
+ \node[overlay,anchor=north,inner sep=0pt,text=LinR3Pen,font=\booknotefont]%
+  at([yshift=-.70mm]#1-4-#2.south){#3};}
+\newcommand\BTenRRow[2]{\draw[LinR3Pen,line width=.141mm,overlay](#1-#2-1.south west)--(#1-#2-5.south east);}
+
+% The arrow is attached to the row, outside the enclosing math delimiter.
+\newcommand\BTenElimSide[4]{%
+ \path[overlay] ([xshift=2.03mm]#1.east |- #1-#2-6.center) coordinate (#1-row-#2)
+               ([xshift=2.03mm]#1.east |- #1-#3-6.center) coordinate (#1-row-#3);
+ \draw[LinR3Pen,line width=.145mm,overlay,-{Stealth[length=1.20mm,width=.95mm]}]
+   (#1-row-#2) .. controls ([xshift=#4mm,yshift=.45mm]#1-row-#2)
+                    and ([xshift=#4mm,yshift=-.50mm]#1-row-#3) .. (#1-row-#3);}
+\newcommand\BTenSwapHint[1]{%
+ \path[overlay] ([yshift=-5.65mm]$(#1-3-2.base)!.5!(#1-3-3.base)$) coordinate (#1-swap-base);
+ \foreach\c in{2,3}{%
+  \draw[LinR3Pen,line width=.145mm,overlay,-{Stealth[length=1.20mm,width=.95mm]}]
+   (#1-swap-base)--([yshift=-1.05mm]#1-3-\c.base);}}
+

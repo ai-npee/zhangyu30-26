@@ -1,0 +1,47 @@
+% Core printed folio 20: source boundaries visually read in this edition.
+\CorePage{20}{17.4}{4.05}
+\gdef\CoreGapRatio{1.32}
+\BookBHSetFormulaStep{12.25mm}
+\BookBHFormula{018}{\BookBJInt{\sin(\ln x)}=\frac x2[\sin(\ln x)-\cos(\ln x)]+C\text{．}}
+\BookBHFormula{019}{\BookBJInt{\cos(\ln x)}=\frac x2[\cos(\ln x)+\sin(\ln x)]+C\text{．}}
+\BookBHFormula{020}{\BookBJInt{x^p\cos(b\ln x)}=\frac{x^{p+1}}{(p+1)^2+b^2}[(p+1)\cos(b\ln x)+b\sin(b\ln x)]+C\text{．}}
+\BookBHFormula{021}{\BookBJInt{x^p\sin(b\ln x)}=\frac{x^{p+1}}{(p+1)^2+b^2}[(p+1)\sin(b\ln x)-b\cos(b\ln x)]+C\text{．}}
+\BookBHG{9.5}
+\BookBJSolveTitle
+\BookBHG{8.0}
+\BookBJAnswerGroup{one}{第一组}
+\BookBHG{3.1}
+\begin{bookBJIntegralAnswer}{001}
+ \BookBJLead{\BookBJDen{ax+b}=\frac1a\BookBJFVar{(ax+b)}{ax+b}=\frac1a\ln\BookBJAbs{ax+b}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{1.9}
+\begin{bookBJIntegralAnswer}{002}
+ \BookBJLead{\BookBJInt{(ax+b)^\mu}=\frac1a\BookBJVar{(ax+b)^\mu}{(ax+b)}
+ =\frac1{a(\mu+1)}(ax+b)^{\mu+1}+C,\quad\mu\ne-1\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{1.9}
+\begin{bookBJIntegralAnswer}{003}
+ \BookBJLead{\BookBJInt{\frac{x}{ax+b}}=\frac1a\BookBJInt{\frac{ax+b-b}{ax+b}}
+ =\frac1a\BookBJInt{\left(1-\frac b{ax+b}\right)}=\frac1a\BookBJInt{}-\frac ba\BookBJDen{ax+b}}
+ \BookBJGap{3.04}
+ \BookBJCarry[35mm]{=\frac xa-\frac ba\cdot\frac1a\BookBJFVar{(ax+b)}{ax+b}}
+ \BookBJGap{3.04}
+ \BookBJCarry[35mm]{=\frac xa-\frac b{a^2}\ln\BookBJAbs{ax+b}+C}
+ \BookBJGap{3.04}
+ \BookBJCarry[35mm]{=\frac1{a^2}\bigl(ax-b\ln\BookBJAbs{ax+b}\bigr)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{1.9}
+\begin{bookBJIntegralAnswer}{004}
+ \BookBJLead{\BookBJDen{x(ax+b)}=\frac1b\BookBJInt{\left(\frac1x-\frac{a}{ax+b}\right)}
+ =\frac1b\bigl(\ln\BookBJAbs{x}-\ln\BookBJAbs{ax+b}\bigr)+C
+ =\frac1b\ln\BookBJAbs{\frac{x}{ax+b}}+C=-\frac1b\ln\BookBJAbs{\frac{ax+b}{x}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{1.9}
+\begin{bookBJIntegralAnswer}{005}
+ \BookBJLead{\BookBJInt{\frac{x}{(ax+b)^2}}=\frac1a\BookBJInt{\frac{ax+b-b}{(ax+b)^2}}
+ =\frac1a\BookBJInt{\left[\frac1{ax+b}-\frac b{(ax+b)^2}\right]}}
+ \BookBJGap{4.10}
+ \BookBJCarry[35.8mm]{=\frac1a\cdot\frac1a\BookBJVar{\left[\frac1{ax+b}-\frac b{(ax+b)^2}\right]}{(ax+b)}
+ =\frac1{a^2}\left(\ln\BookBJAbs{ax+b}+\frac b{ax+b}\right)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{1.9}

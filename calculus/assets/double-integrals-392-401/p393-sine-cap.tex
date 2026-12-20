@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=1mm]
+ \fill[aililac](10.30,8.3)--(21.2,8.3)--(21.2,0)--
+  plot[smooth,domain=180:90,samples=34]({\x*21.2/180},{8.3*sin(\x)})--cycle;
+ \draw[aiaxis](-5.4,0)--(31.9,0)node[aiink,anchor=north]{$x$};
+ \draw[aiaxis](0,-4.4)--(0,20.0)node[aiink,anchor=east]{$y$};
+ \node[aiink,anchor=north east]at(-.2,-.04){$O$};
+ \draw[aipath]plot[smooth,domain=90:180,samples=40]({\x*21.2/180},{8.3*sin(\x)});
+ \draw[aidotted]plot[smooth,domain=0:90,samples=30]({\x*21.2/180},{8.3*sin(\x)});
+ \draw[aidotted](0,8.3)--(10.6,8.3)--(10.6,0);
+ \draw[aipath](10.6,8.3)--(21.2,8.3)--(21.2,0);
+ \draw[aiaxis](-4.1,5.5)--(31.2,5.5);
+ \node[aiink,anchor=east]at(-.3,8.3){$1$};
+ \node[aiink,anchor=north]at(10.6,0){$\frac{\pi}{2}$};
+ \node[aiink,anchor=north]at(21.1,0){$\pi$};
+ \draw[aipath](19.5,5.9)--(17.3,11.4)node[aiink,anchor=south]{$D$};
+\end{tikzpicture}

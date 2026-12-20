@@ -1,0 +1,32 @@
+\newcommand\BookMostDiagram{\tikz[baseline=(most.base),x=1mm,y=1mm]{
+\node[inner sep=.13mm,outer sep=0pt,draw=bookline] (most){至多};
+% Both the mark and its graph live in the same restored note coordinate system.
+% The exterior artwork is not part of the text box's height, width or clipping bounds.
+\begin{scope}[overlay]\coordinate (branch) at ($(most.south)+(50.75mm,-17.45mm)$);
+\begin{scope}[shift={(branch)},font=\fontsize{7.3bp}{8bp}\selectfont,text=bookteal,color=bookline]
+\draw[-{Stealth[length=1.4mm]}](-7.0,0)--(16.4,0)node[below,inner sep=.24mm]{$x$};
+\draw[-{Stealth[length=1.4mm]}](0,-7.8)--(0,11.8)node[left,inner sep=.3mm]{$y$};
+\draw (-8.1,-8.1)--(0,0);\draw(2.63,9.9)..controls(3.88,4.78)and(6.80,2.18)..(12.30,2.0);
+\filldraw[fill=white,line width=.37mm](0,0)circle(.79mm);\node[below right,inner sep=.42mm]at(0,0){$O$};
+\node[anchor=north west,text width=20.5mm,align=left,inner sep=.25mm]at(1.85,-2.40){\BookSmallHand{图示函数图像与铅直线$x=0$没有交点}};
+\end{scope}
+\draw[bookline,-{Stealth[length=1.3mm]},line width=.205mm](most.south)to[bend right=7]($(branch)+(-3.65,10.4)$);
+\end{scope}}}
+% 原印50。例题和解保持打开，由下一张印页以同一语义流继续。
+\fontsize{10.05bp}{20.3bp}\selectfont\vspace*{4.2mm}\ZYThirtyColumnBand{explanation}{calculusexplanation}
+\vspace{10.8mm}\BookMainHeading{函数的概念与特性}{sectionconcept}
+\vspace{9.8mm}\BookMinorHeading{函数}{minfunction}
+\vspace{2.4mm}\par\indent 设 $x$ 与 $y$ 是两个变量，$D$ 是一个给定的数集，若对于\tikz[baseline=(every.base),remember picture]{\node[inner sep=.1mm,outer sep=0pt,draw=bookline] (every){每一个};}$x\in D$，按照一定的法则 $f$，有\tikz[baseline=(one.base),remember picture]{\node[inner sep=.1mm,outer sep=0pt,draw=bookline] (one){一个};}确定的 $y$ 值与之对应，则称 $y$ 为 $x$ 的\textbf{函数}，记作 $y=f(x)$，称 $x$ 为\textbf{自变量}，$y$ 为\textbf{因变量}，称数集 $D$ 为此函数的\textbf{定义域}，定义域一般由实际背景中变量的具体意义或者函数对应法则的要求确定，称 $\{f(x)\mid x\in D\}$ 为\textbf{值域}．
+\begin{tikzpicture}[remember picture,overlay]\draw[bookline,-{Stealth[length=1.3mm]},line width=.19mm] (every.north)to[bend left=10]node[midway,above,inner sep=.32mm]{\BookSmallHand{单值函数}}(one.north);\end{tikzpicture}
+\vspace{2.25mm}\begin{booknote}[top=2.1mm,bottom=2.45mm]
+单值函数与多值函数．
+\par 事实上，上述定义的函数是\textbf{单值函数}，若给一个 $x_1$，对应一个 $y_1$；给另外一个 $x_2$，对应另外一个 $y_2$，这叫一对一［见图\ref{figfunctions}(a)］．若给定 $x_1$，$x_2$（$x_1\ne x_2$），它们对应同一个 $y$，则称多对一［见图\ref{figfunctions}(b)］，所以函数可以一对一，也可以多对一，这叫单值函数．
+\par 但是，若一个 $x$ 对应一个 $y_1$，又对应另一个 $y_2$，也就是一对多，这叫多值函数［见图\ref{figfunctions}(c)］，它不在上述定义中．
+\vspace{2.8mm}\input{pages/figures/function-correspondence}
+\BookFigOwner{figfunctions}{}
+\par 我们的研究对象主要是单值函数．
+\par \BookStar 数与形：如何判断一个函数是单值还是多值呢？数与形是辩证统一的关系，用铅直画线法——作铅直线，若任一条铅直线与 $f(x)$ \BookMostDiagram{}有一个交点，则 $f(x)$ 为单值函数．
+\end{booknote}
+\noindent\hbox{}\vspace{.65mm}\par
+\begin{bookexample}{examplefunctiona}\unskip\hspace{.7mm}{\fontsize{9.8bp}{20.3bp}\selectfont\medmuskip=2mu\thickmuskip=3mu\thinmuskip=2mu 设 $f\!\left(x+\dfrac1x\right)=\dfrac{x+x^3}{1+x^4}$，则当 $x\ge 2$ 时，$f(x)={}$\BookBlank[10.2mm]．}
+\begin{booksolution}应填 $\dfrac{x}{x^2-2}$．

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,line width=.22mm,color=bookteal,baseline=(current bounding box.north),remember picture]
+ \coordinate(piece-tip)at(-9.4,1.4);
+ \draw[->](-9.3,0)--(13.0,0)node[right,inner sep=.2mm]{$x$};
+ \draw[->](0,-12.4)--(0,12.2)node[right,inner sep=.2mm]{$y$};
+ \draw[domain=-6.0:0,samples=33]plot(\x,{.28*\x*\x});
+ \draw(0,-2.57)--(9.0,-7.52);
+ \fill[white,draw=bookteal](0,0)circle(.55);
+ \fill(0,-2.57)circle(.58);
+ \node[left,inner sep=.8mm]at(0,-2.8){$-1$};\node[above right,inner sep=.28mm]at(0,0){$O$};
+ \node[above,inner sep=.2mm]at(-6.5,9.3){$y=x^2$};\node[right,inner sep=.35mm]at(9,-7.52){$y=-x-1$};
+ \draw[overlay,->,bookline,line width=.17mm]([xshift=-29mm,yshift=21.4mm]piece-tip)to[out=-9,in=91](piece-tip);
+\end{tikzpicture}

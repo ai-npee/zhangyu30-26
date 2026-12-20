@@ -1,0 +1,36 @@
+% Printed 170, physical 178. Complete 5.8, then 5.9--5.11. The sole labelled long equal is 记 in 5.9.
+\LinCanvasBegin{226}
+\LTMath{75.57}{10.17}{=r\left(\BSixteenDiagThree{0}{-2}{1}\right)
+ +r\left(\BSixteenDiagThree{2}{0}{3}\right)}
+\LTMath{59.24}{23.44}{=2+2=4\text{．}}
+\BFRichline{6.65}{30.24}{145.35}{\BSeventeenA{9}\BSeventeenAnswerRole 由题设知，\(\BS A^{-1}\BS\alpha=\lambda\BS\alpha\)，
+ \(\lambda\) 是 \(\BS A^{-1}\) 的对应于 \(\BS\alpha\) 的特征值，两端左边乘 \(\BS A\)，得
+ \(\BS\alpha=\lambda\BS A\BS\alpha\)．}
+\LTLine{6.65}{40.23}{因 \(\BS\alpha\ne\BNZeroVec\)，故 \(\lambda\ne0\)，
+ \(\displaystyle\BS A\BS\alpha=\frac1\lambda\BS\alpha\BookTransformEquals<6.40mm>{记}\mu\BS\alpha\)，即}
+\LTMath{73.84}{55.42}{\LinMat{2&1&1\\1&2&1\\1&1&2}\LinMat{1\\k\\1}
+ =\mu\LinMat{1\\k\\1}\text{．}}
+\LTLine{6.65}{74.40}{由对应分量相等，得}
+\LTMath{73.88}{74.72}{\BElevenSystem{3+k=\mu,\\2+2k=k\mu,\\3+k=\mu,}}
+\LTLine{0}{87.32}{得 \(2+2k=k(3+k)\)，即 \(k^2+k-2=0\)，故 \(k=1\) 或 \(k=-2\)．}
+\BFRichline{6.65}{97.90}{145.35}{当 \(k=1\) 时，\(\displaystyle\BS\alpha=\BSeventeenTri111,\ \mu=4,\ \lambda=\frac1\mu=\frac14\)；
+ 当 \(k=-2\) 时，\(\displaystyle\BS\alpha=\BSeventeenTri{1}{-2}{1},\ \mu=1,\ \lambda=\frac1\mu=1\)．}
+\BThirteenNoteBox{0}{106.64}{152.00}{115.92}
+\BFNoteLimit{8.54}{112.32}{140.88}{\booknoteicon\bookwordspace
+ 已知 \(\BS A^{-1}\) 的特征向量，因 \(\BS A,\BS A^{-1}\) 有相同的特征向量，故不必求出 \(\BS A^{-1}\)．}
+\BFRichline{6.65}{122.98}{145.35}{\BSeventeenA{10}\BSeventeenAnswerRole 由题知 \(\BFifteenAdj A\BFifteenXi=\lambda_0\BFifteenXi\)，
+ 在等式两端左边乘 \(\BS A\)，\(\BS A\BFifteenAdj A\BFifteenXi=\lambda_0\BS A\BFifteenXi
+ =|\BS A|\BFifteenXi=-\BFifteenXi\)，即}
+\LTMath{74.54}{137.03}{\lambda_0\BSeventeenTestA\LinMat{-1\\-1\\1}=\LinMat{1\\1\\-1}\text{，}}
+\LTMath{74.50}{155.68}{\BElevenSystem{\lambda_0(-a+1+c)=1,\\\lambda_0(-5-b+3)=1,\\\lambda_0(-1+c-a)=-1,}}
+\BFRichline{0}{174.03}{151.99}{得 \(\lambda_0=1,a=c,b=-3\)，又
+ \(\displaystyle|\BS A|=\LinDet{a&-1&a\\5&-3&3\\1-a&0&-a}=a-3=-1\)，得 \(a=c=2\)．}
+\BFRichline{6.65}{193.01}{145.35}{\BSeventeenA{11}\BSeventeenAnswerRole \BElevenPartMark{a}{b17-q11}{1}由题可知，
+ \(\displaystyle\BS A\BSeventeenXcol=\LinMat{1&1&1\\2&-1&1\\0&1&-1}\BSeventeenXcol\)，故
+ \(\displaystyle\BS A=\LinMat{1&1&1\\2&-1&1\\0&1&-1}\)．}
+\BFRichline{6.65}{206.62}{145.35}{\BElevenPartMark{a}{b17-q11}{2}由
+ \(|\lambda\BFourteenEW-\BS A|=(\lambda+2)(\lambda-2)(\lambda+1)=0\)，得 \(\BS A\) 的特征值为
+ \(\lambda_1=2,\lambda_2=-1,\lambda_3=-2\)．}
+\LTLine{6.65}{214.87}{由 \((2\BFourteenEW-\BS A)\BS x=\BNZeroVec\) 得 \(\lambda_1=2\) 对应的特征向量
+ \(\BSixteenAlpha1=\BSeventeenTri431\)；}
+\LinCanvasEnd

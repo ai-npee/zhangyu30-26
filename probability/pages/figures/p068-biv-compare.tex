@@ -1,0 +1,34 @@
+% Editable comparison table. Formula variables and limits follow the printed table.
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.53pt,line cap=round,
+ every node/.style={inner sep=.19mm,outer sep=0pt,font=\bookremark\fontsize{8.45bp}{10.25bp}\selectfont}]
+ \useasboundingbox(0,0)rectangle(144.0,74.5);
+ \node[inner sep=0pt]at(0,74.50){\probFigurePoint{l3comparison-table}};
+ \draw(0,74.3)--(144,74.3) (0,68.5)--(144,68.5) (0,60.3)--(144,60.3)
+  (0,48.9)--(144,48.9) (0,24.55)--(144,24.55) (0,.15)--(144,.15)
+  (37.05,74.3)--(37.05,.15) (74.62,74.3)--(74.62,.15);
+ \node at(55.84,71.4){\hyperref[l3discrete]{二维离散型随机变量}};
+ \node at(109.2,71.4){\hyperref[l3continuous]{二维连续型随机变量}};
+ \node at(18.50,64.5){概率分布／概率密度};
+ \node at(55.84,64.5){$(X,\ Y)\sim p_{ij}$};\node at(109.2,64.5){$(X,\ Y)\sim f(x,\ y)$};
+ \node at(18.5,54.45){联合分布$F(x,\ y)$};
+ \node at(55.84,54.45){$\displaystyle\sum_{x_i\leqslant x}\sum_{y_j\leqslant y}p_{ij}$};
+ \node at(109.2,54.45){$\displaystyle\int_{-\infty}^{y}\mathrm dv\int_{-\infty}^{x}f(u,\ v)\,\mathrm du$};
+ \node at(18.50,36.44){边缘分布$F_X(x),\ F_Y(y)$};
+ \node at(55.84,36.44){$\displaystyle\left\{\begin{aligned}
+    X&\sim p_{i\cdot}=\sum_{j=1}^{\infty}p_{ij},\\[2.0mm]
+    Y&\sim p_{\cdot j}=\sum_{i=1}^{\infty}p_{ij}
+    \end{aligned}\right.$};
+ \node at(109.2,36.44){$\displaystyle\left\{\begin{aligned}
+    X&\sim F_X(x)=\int_{-\infty}^x f_X(u)\,\mathrm du=\int_{-\infty}^x\int_{-\infty}^{+\infty} f(u,\ v)\,\mathrm dv\,\mathrm du,\\[2.0mm]
+    Y&\sim F_Y(y)=\int_{-\infty}^y f_Y(v)\,\mathrm dv=\int_{-\infty}^y\int_{-\infty}^{+\infty} f(u,\ v)\,\mathrm du\,\mathrm dv
+    \end{aligned}\right.$};
+ \node[align=center]at(18.5,12.55){条件分布\\[2mm]$F_{Y|X}(y|x),\ F_{X|Y}(x|y)$};
+ \node at(55.84,12.55){$\displaystyle\left\{\begin{aligned}
+    P\{Y=y_j\mid X=x_i\}&=\frac{p_{ij}}{p_{i\cdot}},\\[2.0mm]
+    P\{X=x_i\mid Y=y_j\}&=\frac{p_{ij}}{p_{\cdot j}}
+    \end{aligned}\right.$};
+ \node at(109.2,12.55){$\displaystyle\left\{\begin{aligned}
+    F_{Y|X}(y|x)&=\int_{-\infty}^y\frac{f(u,\ v)}{f_X(u)}\,\mathrm dv,\\[2.0mm]
+    F_{X|Y}(x|y)&=\int_{-\infty}^x\frac{f(u,\ v)}{f_Y(v)}\,\mathrm du
+    \end{aligned}\right.$};
+\end{tikzpicture}

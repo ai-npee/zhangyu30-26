@@ -1,0 +1,47 @@
+% 原印 62。第1讲—二—基本初等函数；上承常数函数，下接同一例题解。
+\vspace*{.65mm}
+\par\indent 如求 $\ln x-\dfrac{x}{\mathrm e}+a=0$ 实根的个数其实就是求直线 $y=a$ 与曲线 $y=\dfrac{x}{\mathrm e}-\ln x$ 交点的个数．
+\par\indent 在数学一和数学三学习的概率论中：$Y=g(X)$，$Y=y$，$g(X)\leq y$ 即 $Y=g(X)$ 在 $Y=y$ 直线下方 $X$ 的取值范围．
+\BookElementaryItem{幂函数．}
+\par\indent $y=x^\mu$（$\mu$ 是实数）．
+\vspace{1.35mm}
+\begin{booknote}[top=2.45mm,bottom=1.9mm]
+\BookBodyNoteFirst $y=x^\mu$ 的定义域和值域取决于 $\mu$ 的值．当 $x>0$ 时，$y=x^\mu$ 都有定义．
+\BookBodyNotePoint 常用的幂函数（见\BookBodyFigRef{fig-l01-power}{}）．
+\BookBodyMath{y=x,\ y=x^2,\ y=\sqrt{x},\ y=x^3,\ y=\sqrt[3]{x},\ y=\dfrac1x\text{．}}
+\begin{bookbodyfigure}{fig-l01-power}
+\input{pages/figures/figure-pages-062-001}
+\end{bookbodyfigure}
+\vspace{2.2mm}
+\BookBodyNotePoint 当 $x>0$ 时，由 $y=x$ 与 $y=\sqrt{x}$，$y=\sqrt[3]{x}$，$y=\ln x$ 具有相同的单调性且与 $y=\dfrac1x$ 具有相反的单调性，故
+\vspace{2.2mm}
+\BookBodyNoteCircleStart
+\BookBodyNoteCircle 见到 $\sqrt{u}$，$\sqrt[3]{u}$ 时，可用 $u$ 来研究最值；
+\vspace{1.55mm}
+\BookBodyNoteCircle[star]
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+ \node[font=\bookkai\fontsize{7.1bp}{8bp}\selectfont,text=bookteal,align=center,inner sep=0] at(-11.6,-4.15){考\\得\\最\\多};
+ \draw[draw=bookteal,line width=.17mm](-8.55,1.8)--(-9.23,1.8)--(-9.23,-9.1)--(-8.55,-9.1);
+\end{tikzpicture}%
+见到 $|u|$ 时，由 $|u|=\sqrt{u^2}$，可用 $u^2$ 来研究最值；%
+\tikz[baseline=(px.base),x=1mm,y=1mm]{\node[anchor=base west,inner sep=0](px)at(0,0){$\sqrt{u^2}$ 与 $u^2$ 具有相同的最值点．};%
+ \begin{scope}[overlay]\draw[bookbluecurve]([yshift=-.35mm]px.south west)--([yshift=-.35mm]px.south east);
+ \draw[bookbluedir]([xshift=3.5mm]px.north west)to[bend left=25] node[right,bookbluegraph]{\( |u|\)}([xshift=8.5mm,yshift=3.2mm]px.north west);\end{scope}}
+\vspace{1.55mm}
+\BookBodyNoteCircle[star] 见到 $u_1u_2u_3$ 时，可用 \tikz[baseline=(lg.base)]{\node[inner sep=0](lg){$\ln(u_1u_2u_3)=\ln u_1+\ln u_2+\ln u_3$};\draw[overlay,bookbluecurve]([yshift=-.3mm]lg.south west)--([yshift=-.3mm]lg.south east);} 来研究最值；
+\vspace{1.4mm}
+\par\noindent\hspace{41.4mm}\BookBodyBlueInline{如：$\ln(x^{\frac13}y^{\frac12}z^{\frac15})=\dfrac13\ln x+\dfrac12\ln y+\dfrac15\ln z$}
+\vspace{1.75mm}
+\BookBodyNoteCircle
+\tikz[remember picture,overlay,x=1mm,y=1mm]{
+ \draw[bookbluedir](-1.9,2.5)to[bend left=28]node[right,bookbluegraph]{\BookSmallHand{考得频率不高}}(.26,6.6);}%
+见到 $\dfrac1u$ 时，可用 $u$ 来研究最值（结论相反，即 $\dfrac1u$ 与 $u$ 的最大值点、最小值点相反）．
+\vspace{1.55mm}
+\par\indent 利用以上\BookBodyNoteCircSpan{1}{4}，可使得计算简单方便．以上 $4$ 点是我们在研究最值问题时的一个非常有用的技巧——简洁美．
+\end{booknote}
+\begin{bookexample}{ex-l01-logmaximum}
+设 $0<x<\dfrac12$，求 $y(x)=x^6(1-x)^2(1-2x)^4$ 的最大值点．
+\BookAnalysis{多项相乘（除）乘方（开方）的式子 $\Rightarrow$ 取对数 $\Rightarrow$ 计算 $\Rightarrow$ 线性运算．实现“简洁化”！}
+\begin{booksolution}
+取对数，得
+\BookBodyMath{\ln y(x)=6\ln x+2\ln(1-x)+4\ln(1-2x)\text{．}}

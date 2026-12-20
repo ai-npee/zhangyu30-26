@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+\draw[vaxis](-3.7,0)--(29.5,0)node[vlabel,right]{$x$};
+\draw[vaxis](0,-2.7)--(0,20.2)node[vlabel,left]{$y$};
+\draw[aablack](6.1,8.6)--(19.8,16.2)node[vlabel,right]{$L_0$};
+\draw[aablack](10.3,10.8)--(12.9,6.6).. controls(15.05,9.55)and(17.65,5.55)..(20.55,9.88)
+ node[vlabel,right]{$L$}--(17.68,14.97);
+\draw[vguide](12.9,6.6)--(12.9,0) (20.55,9.88)--(20.55,0);
+\draw[vaxis](9.05,7.05)arc[start angle=240,end angle=69,x radius=2.05,y radius=2.70];
+\node[vlabel,below left] at(0,0){$O$};\node[vlabel,below]at(12.9,0){$a$};
+\node[vlabel,below]at(20.55,0){$b$};
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=3.4mm,y=3.4mm,baseline=(current bounding box.center)]
+\draw[adaxis](-5.15,0)--(5.37,0)node[adlabel,right]{$x$};
+\draw[adaxis](0,-5.14)--(0,1.74)node[adlabel,left]{$y$};
+\draw[adline](-4,0)arc[start angle=180,end angle=360,radius=4];
+\fill[adfill](-3.52,-1.89)--(3.52,-1.89)--(3.41,-2.07)--(-3.41,-2.07)--cycle;
+\draw[adline,line width=.14mm](-3.52,-1.89)--(3.52,-1.89) (3.41,-2.07)--(-3.41,-2.07);
+\node[adlabel,below left]at(0,0){$O$};\node[adlabel,below]at(-4,0){$-4$};
+\node[adlabel,below]at(4,0){$4$};\node[adlabel,below right]at(0,-4){$-4$};
+\node[adlabel,above right]at(0,-1.89){$y+\BookND y$};\node[adlabel,below right]at(0,-2.07){$y$};
+\end{tikzpicture}

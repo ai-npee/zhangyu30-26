@@ -1,0 +1,38 @@
+
+% Vector grammar of the two probability overview leaves, without page or link counters from the host.
+\newcounter{ZYFROvSection}
+\newcommand\ZYFROvBodyFace{\normalfont\songti\fontsize{10.25bp}{16bp}\selectfont}
+\newcommand\ZYFROvAsideFace{\normalfont\ZYFRHand\bfseries\linespread{1}\color{ZYFROvInk}\fontsize{8.32bp}{10.10bp}\selectfont}
+\tikzset{ZYFROvBody/.style={anchor=base west,font=\ZYFROvBodyFace,inner sep=0pt,outer sep=0pt},
+ ZYFROvMark/.style={draw=ZYFROvLine,line width=.46bp,line join=round,line cap=round},
+ ZYFROvArrow/.style={ZYFROvMark,-{Straight Barb[length=1.22mm,width=1.85mm]}},
+ ZYFROvAside/.style={anchor=north west,inner sep=0pt,outer sep=0pt}}
+\newcommand\ZYFROvAt[4]{\node[ZYFROvBody] (#3) at (#1,#2) {#4};}
+\newcommand\ZYFROvAsideAt[5]{%
+ \node[ZYFROvAside] (#3) at (#1,#2) {\vbox{\hsize=#4mm\relax
+  \ZYFROvAsideFace\parindent=0pt\rightskip=0pt plus 2em\noindent#5\par}};}
+\newcommand\ZYFROvSectionAt[4]{%
+ \stepcounter{ZYFROvSection}%
+ \begin{scope}[shift={(#1,#2)}]
+ \draw[ZYFROvLine,line width=.56bp,fill=ZYFROvBadgePaper,rounded corners=.52mm]
+    (4.48,.26) rectangle (#3,6.02);
+ \path[fill=ZYFROvBadgeBlue,rounded corners=.25mm]
+    (0,0)--(5.94,0)--(5.94,6.98)--(2.97,6.37)--(0,6.98)--cycle;
+ \node[text=white,inner sep=0pt,font=\normalfont\songti\bfseries\fontsize{10.8bp}{11bp}\selectfont]
+    at (2.98,3.06) {\chinese{ZYFROvSection}};
+ \node[anchor=west,text=ZYFROvBadgeTitle,inner sep=0pt,
+      font=\normalfont\ZYFRHeavyTitle\bfseries\fontsize{11.3bp}{12bp}\selectfont]
+    at (7.36,3.25) {#4};
+ \end{scope}}
+\newcommand\ZYFROvCircle[1]{\ding{\number\numexpr171+#1\relax}\kern.13em}
+\newcommand\ZYFROvSubitem[1]{\normalfont(#1)\kern.20em}
+\newcommand\ZYFROvLecture[1]{第\kern.14em#1\kern.14em讲}
+\newcommand\ZYFROvSectionLecture[2]{\ZYFRLink{l#1}{\ZYFROvLecture{#1}\quad #2}}
+\newcommand\ZYFROvStarAt[2]{%
+ \path[fill=ZYFROvBadgeBlue] (#1,#2) ++(90:1.16mm)
+  \foreach \angle/\r in {126/.49,162/1.16,198/.49,234/1.16,270/.49,306/1.16,342/.49,18/1.16,54/.49}
+   {-- ([shift={(#1,#2)}]\angle:\r mm)} -- cycle;}
+% Printed left bracket serving the adjacent note; its open branch follows the source.
+\newcommand\ZYFROvAsideBracket[4]{%
+ \draw[ZYFROvMark,rounded corners=.25mm] (#1,#2)--++(-.62,0)--++(0,#4)--++(.62,0);
+ \draw[ZYFROvMark] ({#1-.66},#3)--++(-.53,0);}

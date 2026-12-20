@@ -1,0 +1,47 @@
+% 原印29 = PDF物理37。例1.8注承印28；随后为例1.9。
+\LinCanvasBegin{226}
+\LTNote{0}{3.7}{151.95}{19.0}{}{2.3}{函数可以用含有变量的行列式表示，因此，对这类行列式当然也可以求极限、导数、积分等，
+ 如\hyperref[lin-b3-ex-18]{本题}\(\bigl[f(x+1)-f(x)\bigr]'=(6x^2)'=12x\)，
+ \(\displaystyle\int[f(x+1)-f(x)]\,\mathrm dx=2x^3+C\)．}
+\LTLine{6.65}{29.5}{\LTEx{lin-b3-ex-19}设关于\(\lambda\)的方程}
+\LTMath{74.2}{43.8}{\LinDet{\lambda-1&-2&3\\1&\lambda-4&3\\-1&a&\lambda-5}=0}
+\LTPencil{56.8,51.65}{83.5,51.65}
+\LinBlueArrow(77.5,51.65)to[bend right=24](94.9,51.3);
+\LTPen{95.6}{40.1}{此行列式是关于\(\lambda\)的多项式，并且根\\据行列式的定义，行列式是来自不同\\行不同列元素之积再求和，故也能观\\察出此行列式为\(\lambda\)的三次多项式，并\\且\(\lambda^3\)的系数是1}
+\LTLine{0}{57.4}{有二重根，求参数\(a\)的值．}
+\LTLine{6.65}{64.35}{\bookanalysis\bookwordspace{\bookrolefont (1) 涉及后面矩阵关于特征值、特征向量的问题．}}
+\LTLine{6.65}{70.55}{{\booknotefont\bookstar\bookstar\bookstar}\ {\bookrolefont (2) 特征值、特征向量的出现才会真正展现线性代数的用途．}}
+\LTLine{6.65}{76.1}{{\bookrolefont (3)3阶无规律的行列式需要自己找相同的或相反的元素，优先处理变成0．}}
+\LUSolution{87.55}{}
+\LTMath{74.1}{88.7}{\LinDet{\lambda-1&-2&3\\1&\lambda-4&3\\-1&a&\lambda-5}=
+ \LinDet{\lambda-2&2-\lambda&0\\1&\lambda-4&3\\-1&a&\lambda-5}}
+\LTPen{32.25}{81.55}{\((-1)\)倍\\加至}
+\LinBlueArrow(44.25,88.05)to[bend left=31](44.6,83.9);
+\LTPen{6.25}{99.05}{\(a_{13}\)和\(a_{23}\)位置的元素相同，可将\\第2行\((-1)\)倍加至第1行}
+\LinBlueArrow(38.1,89.7)to[out=154,in=-83](28.55,97.55);
+\LTPen{77.4}{97.0}{1倍加至}
+\LinBlueArrow(78.6,95.4)to[bend right=19](88.6,95.25);
+\LTMath{87.3}{116.2}{=
+ \LTDetGrid{repeated}{4.70}{\lambda-2\&0\&0\\1\&\lambda-3\&3\\-1\&a-1\&\lambda-5\\}{
+   \LUSolidBox{repeated-1-1}{repeated-1-3}}}
+\LTPen{92.7}{101.75}{按此行展开}
+\LinBlueArrow(88.1,109.4)to[bend left=13](92.1,103.35);
+\LTPen{117.9}{109.5}{第1行中出现了两个\\“0”，所以按此行展开}
+\LinBlueArrow(98.8,109.1)to[bend left=22](117.4,109.5);
+\LTMath{94.05}{128.6}{=(\lambda-2)[(\lambda-3)(\lambda-5)-3(a-1)]}
+\LTPencil{83.9,130.7}{115.7,130.7}
+\LinBlueArrow(109.65,130.65)to[bend right=25](127.2,130.0);
+\LTPen{128.0}{126.95}{二次多项式易处理}
+\LTMath{94.15}{136.3}{=(\lambda-2)(\lambda^2-8\lambda+18-3a)=0\text{．}}
+\LTLine{6.65}{144.0}{\bookpoint{1}若\(\lambda=2\)是二重根，则}
+\LTMath{73.0}{152.1}{\left.(\lambda^2-8\lambda+18-3a)\right|_{\lambda=2}
+ =4-16+18-3a=0\text{，}}
+\LTLine{0}{160.15}{得\(a=2\)，经验证\(\lambda=2\)是二重根．}
+\LTLine{6.65}{168.25}{\bookfittedline{145.1mm}{\bookpoint{2}若\(\lambda=2\)不是二重根，则
+ \(\lambda^2-8\lambda+18-3a=0\)有两个相等的根，故\(\Delta=(-8)^2-4(18-3a)=0\)，得\(a=\dfrac23\)．}}
+\LTPen{101.75}{174.0}{\(\Delta=b^2-4ac\)}
+\LinBlueArrow(103.9,170.13)to[bend right=22](101.4,175.25);
+\LTLine{0}{177.8}{此时，\(\lambda=4\)是二重根．}
+\LTLine{6.65}{187.3}{综上所述，\(a=2\)或\(a=\dfrac23\)．}
+\LinCanvasEnd
+

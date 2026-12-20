@@ -1,0 +1,54 @@
+% Printed 86, physical 94. Theorem 1 proof ends; Theorem 2 proof begins.
+\LinCanvasBegin{226}
+\BFNoteBG{0}{4.05}{152.03}{55.04}
+\LTMath{73.59}{12.62}{\BNAlpha1=-\frac{k_2}{k_1}\BNAlpha2-\frac{k_3}{k_1}\BNAlpha3-\cdots-\frac{k_n}{k_1}\BNAlpha n\text{．}}
+\BFNoteLine{8.75}{22.90}{再证充分性．不妨设 \(\BNAlpha1\) 可用 \(\BNAlpha2,\BNAlpha3,\cdots,\BNAlpha n\) 线性表示，即}
+\LTMath{73.59}{30.90}{\BNAlpha1=l_2\BNAlpha2+l_3\BNAlpha3+\cdots+l_n\BNAlpha n\text{，}}
+\BFNoteLine{2.13}{38.02}{于是有}
+\LTMath{73.59}{45.09}{1\BNAlpha1-l_2\BNAlpha2-l_3\BNAlpha3-\cdots-l_n\BNAlpha n=\BNZeroVec\text{，}}
+\BFNoteLine{2.13}{53.43}{显然 \(1,-l_2,-l_3,\cdots,-l_n\) 不全为零，故向量组 \(\BNAlist n\) 线性相关．}
+
+\BFRichline{6.65}{66.93}{145.35}{其逆否命题：向量组 \(\BNAlist n(n\ge2)\) 线性无关的充要条件是
+ \(\BNAlist n\) 中任一向量都不能}
+\LTLine{0}{75.23}{由其余的 \(n-1\) 个向量线性表示．}
+\LTArrow{47.74,74.63}{54.38,74.63}
+\LTPen{55.53}{72.70}{\(\BNAlist n\) 刚好张成了某一个空间的子空间}
+
+\BFRichline{6.65}{91.42}{145.35}{设 \(\displaystyle\BNAlpha1=\LinMat{a_1\\a_2\\\vdots\\a_n}\)
+ 是 \(n\) 维空间中的一个向量，若有 \(\displaystyle\BNAlpha1=\LinMat{a_1\\a_2\\\vdots\\a_n}\) 张成一个空间，则这个空间为 \(n\) 维空间里的1}
+\LTLine{0}{106.55}{维子空间．}
+\BFRichline{6.65}{121.69}{145.35}{若有 \(\displaystyle\BNAlpha1=\BNGenericcol{a}{1}\)，
+ \(\displaystyle\BNAlpha2=\BNGenericcol{a}{2}\)，\(\cdots\)，
+ \(\displaystyle\BNAlpha m=\BNGenericcol{a}{m}\)\((n\ge m)\) 张成一个空间，则这个空间为 \(n\) 维空间中的}
+\LTLine{0}{136.87}{\(m\) 维子空间．}
+
+\BFRichline{6.65}{144.21}{145.35}{\BNThm{2}若向量组 \(\BNAlist n\) 线性无关，而
+ \LinUnderline{\(\BS\beta\)}，\(\BNAlist n\) \LinUnderline{线性相关}，则 \(\BS\beta\) 可由 \(\BNAlist n\)}
+\LTLine{0}{151.01}{线性表示，且表示法唯一．}
+\LTPen{0.05}{156.96}{把 \(\BS\beta\) 添进来后这组向量线性相关，则 \(\BS\beta\) 可由向量组\\[.55mm]
+ 中其他向量线性表示，即 \(\BS\beta=\BNCombo{k}{n}\)．\\[.55mm]
+ 其中 \(k_1,k_2,\cdots,k_n\) 为 \(\BS\beta\) 在由 \(\BNAlist n\) 张成的空\\[.55mm]
+ 间中的坐标．}
+\LinBlueArrow(76.59,145.38)..controls(75.70,150.87)and(66.62,154.54)..(59.48,155.22);
+\LTArrow{107.14,145.62}{107.14,149.31}
+\LTPen{78.52}{149.69}{至少有一个向量可由向量组中其他向量线性表示}
+\begin{scope}[shift={(88.70,170.85)}]
+ \LTArrow{0,0}{9.76,0}
+ \LTArrow{0,0}{0,-8.76}
+ \LTArrow{0,0}{13.52,-14.05}
+ \LTPen{-10.58}{-8.98}{如\((0,1)\)}
+ \LTPen{7.46}{1.25}{\((1,0)\)}
+ \LTPen{14.05}{-16.70}{\((2,3)\)}
+\end{scope}
+\LTPen{112.19}{154.89}{\(\displaystyle\LinMat{1\\0},\LinMat{0\\1}\) 是线性无关的，但\\[1.0mm]
+ \(\displaystyle\LinMat{2\\3}=2\LinMat{1\\0}+3\LinMat{0\\1}\)}
+\BFNoteBG{0}{176.12}{152.04}{50.25}
+\BFNoteLimit{8.25}{183.36}{141.33}{\ZYThreeNoteBadge\enspace\BNProofLabel 因为 \(\BS\beta,\BNAlist n\) 线性相关，
+ 所以存在不全为零的数 \(k,k_1,k_2,\cdots,k_n\)，使得}
+\LTMath{73.59}{190.28}{k\BS\beta+\BNCombo{k}{n}=\BNZeroVec\text{，}}
+\BFNoteLimit{2.13}{198.47}{147.52}{其中 \(k\ne0\)（如果 \(k=0\)，则由 \(\BNAlist n\) 线性无关，得
+ \(k_1,k_2,\cdots,k_n\) 必须全为零，这与}
+\BFNoteLine{2.13}{206.13}{\(k,k_1,k_2,\cdots,k_n\) 不全为零矛盾），于是 \(\BS\beta\) 可由 \(\BNAlist n\) 线性表示为}
+\LTMath{73.72}{215.00}{\BS\beta=-\frac{k_1}{k}\BNAlpha1-\frac{k_2}{k}\BNAlpha2-\cdots-\frac{k_n}{k}\BNAlpha n\text{．}}
+\BFNoteLine{8.75}{224.54}{再证表示法唯一．设有两种不同的表示法，}
+\LinCanvasEnd

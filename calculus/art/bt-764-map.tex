@@ -1,0 +1,56 @@
+\begin{tikzpicture}[x=1mm,y=-1mm]
+ \path[use as bounding box](0,0)rectangle(150,166.4);
+ \BookBTSearchArrow{165.0}{69.0}
+ \node[bt route title](btr8)at(87.2,10.2){\BookBTRouteBody{08}{8.}{见到 \(f(a_n,S_n)\)}};
+ \draw[bt junction](btr8.south)--(87.2,20.2)
+ (36.8,25.4)--(36.8,20.2)--(137.2,20.2)--(137.2,25.4)
+ (71.9,20.2)--(71.9,25.4) (103.6,20.2)--(103.6,25.4);
+ \node[bt chart words,text width=42mm,font=\fontsize{9.7bp}{15.6bp}\selectfont]
+  at(35.7,27.0){\BookBFMaxWidth{41.7mm}{引入“\(a_n=S_n-S_{n-1}(n>1)\)”}\\[.55mm]
+  （定义），\(f(a_n,S_n)\to g(S_{n-1},S_n)\)};
+ \node[bt chart words,text width=27.4mm,font=\fontsize{9.7bp}{15.6bp}\selectfont]
+  at(71.3,27.0){有 \(S_n\)，考虑写 \(\displaystyle\sum_{k=1}^n a_k\)，相互抵消，化简};
+ \node[bt chart words,text width=29.2mm,font=\fontsize{9.7bp}{15.8bp}\selectfont]
+  at(104.3,27.0){\BookBFMaxWidth{29.1mm}{\(\displaystyle\sum_{n=1}^{\infty}a_n\) 收敛是 \(S_n\) 有界}\\[.55mm]
+  的充分非必要条件\\[.85mm]
+  （反例：\(\displaystyle\sum_{n=1}^{\infty}(-1)^n\)）};
+ \node[bt chart words,text width=28mm,font=\fontsize{9.7bp}{15.8bp}\selectfont]
+  at(136.5,27.0){\(\displaystyle\sum_{n=1}^\infty a_n\) 收敛是 \(S_n\) 有界且 \(\displaystyle\lim_{n\to\infty}a_n=0\) 的充分非必要条件};
+ \node[bt route title](btr9)at(87.6,56.0){\BookBTRouteBody{09}{9.}{见到 \(f(n)\)，含 \((-1)^{n-1}\)}};
+ \draw[bt junction](btr9.south)--(87.6,65.3)
+ (29.1,70.3)--(29.1,65.3)--(146.0,65.3)--(146.0,70.3)
+ (70.0,65.3)--(70.0,70.3) (114.7,65.3)--(114.7,70.3);
+ \node[bt chart words,text width=33.6mm,font=\fontsize{9.5bp}{15.8bp}\selectfont]
+  at(29.3,71.6){见到 \(f(n)\)（含 \((-1)^{n-1}\)），且 \(f\)（或可化）为基本展开型函数，作泰勒展开，分项讨论敛散性};
+ \node[bt chart words,text width=40.3mm,font=\fontsize{9.5bp}{15.8bp}\selectfont]
+  at(69.6,71.6){见到 \(\displaystyle\sum\frac{f(n)\pm g(n)}{h(n)}\)，考虑拆项为
+  \(\displaystyle\sum\frac{f(n)}{h(n)}\pm\sum\frac{g(n)}{h(n)}\)，瓦解敌人，各个击破};
+ \node[bt chart words,text width=39.5mm,font=\fontsize{9.5bp}{15.8bp}\selectfont]
+  at(114.8,71.6){见到 \(\displaystyle\sum\frac{h(n)}{f(n)\cdot g(n)}\)，考虑拆项为
+  \(\displaystyle\sum f_1(n)\pm\sum f_2(n)\)，瓦解敌人，各个击破};
+ \node[bt chart words,text width=11.0mm,align=center]at(145.3,71.6){绝对值\\[.85mm]判别法};
+ \node[bt route title](btr10)at(81.5,104.0){\BookBTRouteBody{10}{10.}{见到 \(f(n^p,\ln^q n)\)}};
+ \draw[bt junction](btr10.south)--(81.5,113.5)
+  (44.1,118.45)--(44.1,113.5)--(119.3,113.5)--(119.3,118.45);
+ \node[bt chart words,anchor=north west,font=\fontsize{9.73bp}{14.2bp}\selectfont]
+  at(16.9,119.4){\(\displaystyle
+   \sum_{n=2}^\infty\frac1{n^p\ln^q n}
+    \begin{cases}
+       \text{收敛，}p>1,\ q\text{ 任意，}\\
+       \text{发散，}p<1,\ q\text{ 任意，}\\
+       \text{收敛，}p=1,\ q>1,\\
+       \text{发散，}p=1,\ q\le1
+    \end{cases}\)};
+ \node[bt chart words,anchor=north west,font=\fontsize{9.73bp}{14.2bp}\selectfont]
+  at(85.0,119.4){\(\displaystyle
+   \sum_{n=2}^\infty\frac{(-1)^n}{n^p\ln^q n}
+    \begin{cases}
+       \text{绝对收敛，}p>1,\ q\text{ 任意}\\
+       \text{绝对收敛，}p=1,\ q>1\\
+       \text{条件收敛，}p=1,\ q\le1\\
+       \text{条件收敛，}0<p<1,\ q\text{ 任意}\\
+       \text{条件收敛，}p=0,\ q>0\\
+       \text{发散，}\qquad p=0,\ q\le0\\
+       \text{发散，}\qquad p<0,\ q\text{ 任意}
+    \end{cases}\)};
+\end{tikzpicture}

@@ -1,0 +1,68 @@
+% 原第18讲知识结构次叶。同一支连续竖线；实节点和后续真键分离。
+\begin{tikzpicture}[x=1mm,y=-.935mm,at map/.append style={font=\bookhei\fontsize{9.55bp}{12.05bp}\selectfont,inner ysep=.58mm}]
+\path[use as bounding box](0,0)rectangle(146,231);
+\foreach \id/\k/\w/\y in {r1/curve-first/第一型曲线积分/29,
+ r2/surface-first/第一型曲面积分/99,r3/curve-second-plane/{\BookStar 平面第二型曲线积分}/137,
+ r4/surface-second/{\BookStar\BookStar\BookStar 第二型曲面积分}/193,
+ r5/curve-second-space/{\BookStar 空间第二型曲线积分的计算}/223}{
+ \node[at map,anchor=west](\id)at(7.4,\y){\BookAVMap{\k}{section}{\w}};
+}
+\draw[at trunk](r1.west)--(4.2,29)--(4.2,223)--(r5.west);
+\coordinate (av-main-spine)at(4.2,0);\foreach \id in {r2,r3,r4}{\draw[at trunk](\id.west-|av-main-spine)--(\id.west);}
+\foreach \id/\k/\w/\x/\y in {
+  c1/curve-first-concepts/{概念、性质与对称性}/42/12,calc1/curve-first-calculation/计算/42/50,
+  app1/curve-first-application/应用/42/68,
+  cp1/curve-first-concept/概念/84/4,pp1/curve-first-properties/性质/84/12,
+  sy1/curve-first-symmetry/对称性/84/20,
+  c2/surface-first-concepts/{概念、性质与对称性}/42/83,calc2/surface-first-calculation/计算/42/105,
+  app2/surface-first-application/应用/42/114,
+  cp2/surface-first-concept/概念/84/75,pp2/surface-first-properties/性质/84/83,
+  sy2/surface-first-symmetry/对称性/84/91,
+  c3/curve-second-concepts/概念与性质/54/125,calc3/curve-second-calculation/计算/54/152,
+  cp3/curve-second-concept/概念/82/125,pp3/curve-second-properties/性质/82/134,
+  c4/surface-second-concepts/概念与性质/54/180,calc4/surface-second-calculation/计算/54/206,
+  cp4/surface-second-concept/概念/82/180,pp4/surface-second-properties/性质/82/189}
+ {\node[at map,anchor=west](\id)at(\x,\y){\BookAVMap{\k}{minor}{\w}};}
+\foreach \id/\k/\w/\x/\y in {
+ sy1a/curve-first-ordinary-symmetry/普通对称性/104/16,
+ sy1b/curve-first-cyclic-symmetry/轮换对称性/104/24,
+ plan/curve-first-plane/平面情形/59/41,
+ space/curve-first-space/空间情形/59/59,
+ expl/curve-first-explicit/显式/84/33,
+ par/curve-first-parametric/参数式/84/41,
+ polar/curve-first-polar/极坐标形式/84/49,
+ spar/curve-first-space-parametric/参数式/84/59,
+ sy2a/surface-first-ordinary-symmetry/普通对称性/104/88,
+ sy2b/surface-first-cyclic-symmetry/轮换对称性/104/97,
+ force/curve-second-variable-force/变力沿曲线做功/82/116,
+ basic3/curve-second-basic/{基本方法——化为定积分}/73/143,
+ green/greens-formula/格林公式/73/152,
+ path/curve-second-path-independent/平面曲线积分与路径无关/73/161,
+ flux/surface-second-flux/向量场的通量/82/172,
+ basic4/surface-second-basic/{基本方法——化为二重积分}/71/197,
+ proj/surface-second-projection/转化投影法/71/206,
+ gauss/gauss-formula/高斯公式/71/215}
+ {\node[at map,anchor=west](\id)at(\x,\y){\BookAVMap{\k}{part}{\w}};}
+\BookAVTrunk{r1}{39}{c1}{app1}{c1,calc1,app1}
+\BookAVTrunk{c1}{81}{cp1}{sy1}{cp1,pp1,sy1}
+\BookAVTrunk{sy1}{101}{sy1a}{sy1b}{sy1a,sy1b}
+\BookAVTrunk{calc1}{55.5}{plan}{space}{plan,space}
+\BookAVTrunk{plan}{81}{expl}{polar}{expl,par,polar}
+\draw[at trunk](space.east)--(spar.west);
+\BookAVTrunk{r2}{39}{c2}{app2}{c2,calc2,app2}
+\BookAVTrunk{c2}{81}{cp2}{sy2}{cp2,pp2,sy2}
+\BookAVTrunk{sy2}{101}{sy2a}{sy2b}{sy2a,sy2b}
+\BookAVTrunk{r3}{51}{c3}{calc3}{c3,calc3}
+\BookAVTrunk{c3}{79}{force}{pp3}{force,cp3,pp3}
+\BookAVTrunk{calc3}{70}{basic3}{path}{basic3,green,path}
+\BookAVTrunk{r4}{51}{c4}{calc4}{c4,calc4}
+\BookAVTrunk{c4}{79}{flux}{pp4}{flux,cp4,pp4}
+\BookAVTrunk{calc4}{68.5}{basic4}{gauss}{basic4,proj,gauss}
+\node[at text,anchor=north]at([yshift=-1.52mm]r1.south){化为定积分};
+\node[at text,anchor=north]at([yshift=-1.25mm]r2.south){化为二重积分};
+\node[at text,anchor=north]at([yshift=-1.40mm]r3.south){格林七天七夜闯关修炼};
+\node[at text,anchor=north]at([yshift=-1.5mm]r4.south){高斯公式};
+\node[at text,anchor=north]at([yshift=-1.45mm]r5.south){斯托克斯公式};
+\node[at text,anchor=west]at(107,107){1，2，3积分具有几何意义};
+\node[at text,anchor=west]at(105,188){4，5，6积分具有物理（实际）意义};
+\end{tikzpicture}

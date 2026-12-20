@@ -1,0 +1,59 @@
+% Printed 151, physical 159. Block proof, authentic decision method, and Example 5.6. p152 is a true new note.
+\LinCanvasBegin{226}
+\LTLine{6.65}{7.92}{(5) 若 \(\BS A\sim\BS C,\BS B\sim\BS D\)，则
+ \(\displaystyle\BFifteenBlock{\BS A}{\BS B}\sim\BFifteenBlock{\BS C}{\BS D}\)．}
+\BThirteenNoteBox{0}{17.27}{152.00}{49.98}
+\BFNoteLimit{8.52}{22.07}{141.00}{\booknoteicon\bookwordspace \BNTerm{证}\quad
+ 若 \(\BS A\sim\BS C\)，则存在可逆矩阵 \(\BS P_1\)，使得
+ \(\BS P_1^{-1}\BS A\BS P_1=\BS C\)；若 \(\BS B\sim\BS D\)，则存在可逆矩阵 \(\BS P_2\)，使}
+\BFNoteLine{2.44}{30.77}{得 \(\BS P_2^{-1}\BS B\BS P_2=\BS D\)．}
+\BFNoteLimit{8.52}{42.50}{141.00}{故
+ \(\displaystyle\BFifteenBlock{\BS P_1^{-1}}{\BS P_2^{-1}}\BFifteenBlock{\BS A}{\BS B}
+ \BFifteenBlock{\BS P_1}{\BS P_2}=\BFifteenBlock{\BS C}{\BS D}\)，则
+ \(\displaystyle\BFifteenBlock{\BS A}{\BS B}\sim\BFifteenBlock{\BS C}{\BS D}\)．}
+\BFifteenMinor{6.65}{55.76}{sim-criteria}{两个矩阵是否相似的判别与证明}
+\LTLine{6.65}{67.55}{(1) \LinGo{b14-sec-sim-definition}{定义法}．若存在可逆矩阵 \(\BS P\)，使得
+ \(\BFifteenSim\)，则 \(\BS A\sim\BS B\)．}
+\LTLine{6.65}{75.34}{(2) \LinGo{b15-sim-transitive}{传递性}．若 \(\BS A\sim\BS\Lambda,\BS\Lambda\sim\BS B\)，
+ 则 \(\BS A\sim\BS B\)．\textcolor{LinR3Pen}{\booknotefont（重点）}}
+\BFRichline{6.65}{83.70}{145.35}{(3) \LinGo{b14-sec-sim-properties}{性质}．若 \(\BS A\sim\BS B\)，则
+ \(r(\BS A)=r(\BS B),|\BS A|=|\BS B|,\BFifteenTrace A=\BFifteenTrace B,\lambda_A=\lambda_B,
+ \ r(\BFourteenChar)=r(\lambda\BFourteenEW-\BS B)\)，\(\BS A\) 与}
+\LTLine{0}{91.53}{\(\BS B\) 的各阶主子式之和分别相等．}
+\LTPen{51.70}{93.28}{满足性质不一定相似，但不满足性质一定不相似}
+\LinBlueArrow(65.20,85.50)..controls(70.30,87.29)and(71.76,89.34)..(69.52,92.39);
+\BThirteenNoteBox{0}{98.80}{152.00}{107.08}
+\BFNoteLimit{8.50}{102.89}{140.85}{\booknoteicon\bookwordspace 可在 \(\BS A\sim\BS B\) 的条件下，
+ \BFifteenActualMapBody{sim-parameter}{用性质反求参数}，但如前所述，所有的性质都只是 \(\BS A\sim\BS B\) 的必要条件．}
+\LTLine{6.65}{119.85}{\BFQuestion{b15-ex56}设 \(\displaystyle\BS W=\LinMat{1&1&1\\2&2&2\\3&3&3}\)，
+ 则与 \(\BS W\) 相似的矩阵是 \(\BEOptBlank\)．}
+\LTPen{60.25}{110.07}{\(\BFifteenTrace W=6\)}
+\LinBlueArrow(54.42,115.27)..controls(55.62,112.24)and(57.39,111.46)..(59.60,111.78);
+\LTLine{6.65}{139.59}{(A) \(\displaystyle\BS A=\LinMat{1&0&1\\0&2&0\\0&0&0}\)}
+\LTLine{43.22}{139.59}{(B) \(\displaystyle\BS B=\LinMat{1&0&0\\0&0&2\\0&3&0}\)}
+\LTLine{79.49}{139.59}{(C) \(\displaystyle\BS C=\LinMat{1&1&1\\2&2&2\\-3&-3&-3}\)}
+\LTLine{115.62}{139.59}{(D) \(\displaystyle\BS D=\LinMat{1&2&1\\2&4&2\\1&2&1}\)}
+\LTPen{8.27}{126.91}{\(\BFifteenTrace A=3\)}
+\LTPen{65.98}{126.65}{\(\BFifteenTrace B=1\)}
+\LTPen{106.05}{126.55}{\(\BFifteenTrace C=0\)}
+\LinBlueArrow(17.02,135.63)..controls(14.15,134.18)and(13.95,131.93)..(14.19,130.23);
+\LinBlueArrow(70.07,133.40)..controls(72.62,132.96)and(73.81,131.86)..(74.12,130.20);
+\LinBlueArrow(112.19,133.52)..controls(115.09,133.12)and(116.01,131.70)..(116.17,130.23);
+\BFNoteLimit{6.65}{152.71}{145.35}{\bookanalysis\bookwordspace 判断两个矩阵是否相似：
+ \bookpoint{1}用相似的性质进行排除；\bookpoint{2}用相似传递性验证两个矩阵是否相似．}
+\LTLine{6.65}{160.03}{\BFAnswer{b15-ex56}应选 (D)．}
+\LTPen{36.27}{161.54}{因为 \(\BS W\) 的秩为1，所以它有两个0特征值，另一个是 \(\BFifteenTrace W\)．}
+\LinBlueArrow(12.31,166.90)..controls(18.03,163.41)and(26.22,162.22)..(35.58,163.30);
+\BFRichline{6.65}{168.92}{145.35}{\(r(\BS W)=1\ne r(\BS A)=2\)，\(\BS W\) 与 \(\BS A\) 不相似，排除 (A)；
+ \(|\BS W|=0\ne|\BS B|=-6\)，\(\BS W\) 与 \(\BS B\) 不相似，排除 (B)；\(\BFifteenTrace W=\)}
+\LTLine{0}{177.33}{\(6\ne\BFifteenTrace C=0\)，\(\BS W\) 与 \(\BS C\) 不相似，排除 (C)．由排除法知，应选 (D)．}
+\BFRichline{6.65}{185.38}{145.35}{对于 (D)，\(r(\BS W)=r(\BS D)=1\)，\(\lambda=0\) 均为二重特征值，
+ \(r(0\BFourteenEW-\BS W)=r(0\BFourteenEW-\BS D)=1\)，即它们均有2个线}
+\BFRichline{0}{196.13}{120.39}{性无关的特征向量，又 \(\displaystyle\lambda_3=\sum_{i=1}^3 w_{ii}=\sum_{i=1}^3 d_{ii}=6\)，故
+ \(\BS W\sim\BS D\)，即}
+\LTPen{115.43}{194.65}{重特征值0的重数等于对应\\[.49mm]
+ 线性无关特征向量个数时，\\[.49mm]矩阵一定可以相似对角化}
+\LinBlueArrow(135.30,188.09)..controls(138.14,189.59)and(139.69,191.25)..(137.89,193.48);
+\LTMath{73.52}{212.46}{\LinMat{1&1&1\\2&2&2\\3&3&3}\sim\LinMat{1&2&1\\2&4&2\\1&2&1}\text{，}}
+\LTLine{0}{225.07}{应选 (D)．}
+\LinCanvasEnd

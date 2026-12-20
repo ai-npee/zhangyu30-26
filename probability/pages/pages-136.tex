@@ -1,0 +1,78 @@
+% Source Figures 6-4/5, F-distribution properties, then the first four exact normal-population results.
+\bookbody{9.54}{20.85}
+\par\noindent\hspace{17.4mm}%
+ \begin{minipage}[t]{30.8mm}\centering
+  \probFisherDiagram{0}\par\vspace{.2mm}\probfigurelabel{f6-4}{f6-4-text}
+ \end{minipage}\hspace{16.75mm}%
+ \begin{minipage}[t]{30.3mm}\centering
+  \probFisherDiagram{1}\par\vspace{.2mm}\probfigurelabel{f6-5}{f6-5-text}
+ \end{minipage}\par
+\probAside{\probAt{105.15mm}{25.95mm}{需要查$3$个数：$\alpha,n_1,n_2$}
+ \probAt{112.7mm}{33.2mm}{\shortstack[l]{证明：设$F\sim F(n_2,\ n_1)$，则\\[.92mm]
+ $P\{F>F_\alpha(n_2,\ n_1)\}=\alpha$，\\[.9mm]
+ $P\{F\leqslant F_\alpha(n_2,\ n_1)\}=1-\alpha$，\\[1.05mm]
+ $\displaystyle P\left\{\frac1F\geqslant\frac1{F_\alpha(n_2,\ n_1)}\right\}=1-\alpha$，\\[1.35mm]
+ 因为$\displaystyle\frac1F\sim F(n_1,\ n_2)$，结合上$\alpha$分位数\\[1.05mm]
+ 的定义，可知$\displaystyle\frac1{F_\alpha(n_2,\ n_1)}=F_{1-\alpha}(n_1,\ n_2)$}}
+ \tikz[remember picture,overlay]{
+  \draw[probsixarrow]([xshift=99.7mm,yshift=-37.3mm]current page.north west)
+  to[out=68,in=199]([xshift=104.4mm,yshift=-26.8mm]current page.north west);}}
+\vspace{1.3mm}
+\par\probcue[p6fproperties]性质．
+\par a. 若$F\sim F(n_1,\ n_2)$，则$\displaystyle\frac1F\sim\bookwordanchor{p6finverse}{$F(n_2,\ n_1)$}$．
+\probAside{\booklinkaside{p6finverse.north east}{2.05mm}{6.8mm}{19}{$\displaystyle\frac1F=\frac{Y/n_2}{X/n_1}\sim F(n_2,\ n_1)$}}
+\vspace{1.15mm}
+\par b. $F_{1-\alpha}(n_1,\ n_2)=\bookwordanchor{p6freverse}{$\displaystyle\frac1{F_\alpha(n_2,\ n_1)}$}$，常用来求$F$分布表中未列出的上$\alpha$分位数．
+\probAside{\tikz[remember picture,overlay]{
+ \draw[probsixarrow](p6freverse.north east)to[out=12,in=188]
+  ([xshift=111.7mm,yshift=-65.35mm]current page.north west);}
+ \booklinkaside{p6freverse.south east}{4.8mm}{-4.2mm}{-14}
+  {$F_{1-\alpha}(n_1,\ n_2)\cdot F_\alpha(n_2,\ n_1)=1$，取$\alpha=0.5,\ n_1=n_2=n$，则$F_{0.5}(n,\ n)=1$}
+ \probAt{78.75mm}{91.2mm}{自由度位置调换了}}
+\vspace{1.6mm}
+\par c. 若$t\sim t(n)$，则$t^2\sim F(1,\ n)$．
+\probAside{\probAt{33.95mm}{96.55mm}{$\displaystyle t=\frac{X}{\sqrt{Y/n}},\ t^2=\frac{X^2}{Y/n}\sim F(1,\ n)$}
+ \probAt{63.15mm}{94.4mm}{$\sim\chi^2(1)$}
+ \tikz[remember picture,overlay]{
+  \draw[probsixarrow]([xshift=59.55mm,yshift=-100.8mm]current page.north west)
+   to[out=52,in=187]([xshift=63.15mm,yshift=-96.1mm]current page.north west);}}
+\vspace{11.95mm}
+\bookconcept{l6normalresults}{正态总体条件下的常用结论（将$4$个结论当成$4$个例题）}
+\par 设$X_1,\ X_2,\ \cdots,\ X_n$是来自正态总体$N(\mu,\ \sigma^2)$的一个样本，
+$\overline X,\ S^2$分别是样本均值和样本方差，则
+\probresetcues
+\par\probcue[p6normalone]$\displaystyle\overline X\sim N\left(\mu,\ \frac{\sigma^2}{n}\right)$，即
+ \bookwordanchor{p6normalfirst}{$\displaystyle\frac{\overline X-\mu}{\frac{\sigma}{\sqrt n}}$}
+ $\displaystyle=\frac{\sqrt n(\overline X-\mu)}{\sigma}\sim N(0,\ 1)$；
+\probAside{\probShapeMark{p6normalfirst}
+ \booklinkaside{p6normalfirst.south}{16.1mm}{-7.65mm}{-17}
+ {在正态总体下，$\displaystyle\frac{\overline X-X\text{的期望}}{X\text{的标准差}/\sqrt n}\sim N(0,\ 1)$}}
+\vspace{18.2mm}
+\par\probcue[p6normaltwo]$\displaystyle\frac1{\sigma^2}\sum_{i=1}^n(X_i-\bookwordanchor{p6objectmean}{$\mu$})^2\sim\chi^2(n)$；
+\probAside{\probShapeMark{p6objectmean}\probAt{25.75mm}{160.45mm}{客观，$\displaystyle\mu=EX=\int_{-\infty}^{+\infty}xf(x)\,\mathrm dx$．}
+ \tikz[remember picture,overlay]{\draw[probsixarrow](p6objectmean.south)to[out=-68,in=180]
+ ([xshift=41.0mm,yshift=-162.25mm]current page.north west);}
+ \probAt{70.3mm}{158.1mm}{$\displaystyle\begin{aligned}[t]
+ &X\sim N(\mu,\ \sigma^2),\\[.95mm]
+ &\frac{X_i-\mu}{\sigma}\sim N(0,\ 1),\\[.95mm]
+ &\left(\frac{X_i-\mu}{\sigma}\right)^2\sim\chi^2(1),\\[.95mm]
+ &\sum_{i=1}^n\left(\frac{X_i-\mu}{\sigma}\right)^2
+ =\frac1{\sigma^2}\sum_{i=1}^n(X_i-\mu)^2\sim\chi^2(n)
+ \end{aligned}$}}
+\vspace{35.85mm}
+\par\probcue[p6normalthree]$\displaystyle\frac{(n-1)S^2}{\sigma^2}=
+ \sum_{i=1}^n\left(\frac{X_i-\overline X}{\sigma}\right)^2\sim\chi^2(n-1)$
+ （$\mu$未知时，在\probcircleref{p6normaltwo}中用$\overline X$替代$\mu$）；
+\probAside{\probAt{39.55mm}{206.25mm}{$\displaystyle
+ S^2=\frac1{n-1}\sum_{i=1}^n(X_i-\overline X)^2\Rightarrow
+ \frac{(n-1)S^2}{\sigma^2}=\sum_{i=1}^n\frac{(X_i-\overline X)^2}{\sigma^2}
+ =\sum_{i=1}^n\left(\frac{X_i-\overline X}{\sigma}\right)^2$}
+ \probAt{124.0mm}{205.0mm}{数据}
+ \tikz[remember picture,overlay]{\draw[probsixarrow]([xshift=118.0mm,yshift=-213.85mm]current page.north west)
+  to[out=56,in=180]([xshift=123.2mm,yshift=-206.6mm]current page.north west);}}
+\vspace{16.0mm}
+\par\probcue[p6normalfour]\bookwordmark{p6normalindep}{$\overline X$与$S^2$相互独立}，
+ $\displaystyle\frac{\sqrt n(\overline X-\mu)}S\sim t(n-1)$
+ （$\sigma$未知时，在\probcircleref{p6normalone}中用$S$替代$\sigma$）．进一步有
+\probAside{\booklinkaside{p6normalindep.south}{-9.6mm}{-13.5mm}{-19}{\probheadstars{1}正态总体下才有此结论}}
+% The F(1,n-1) consequence is truly printed at the top of 137.

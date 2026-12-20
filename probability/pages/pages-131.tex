@@ -1,0 +1,27 @@
+% Continuation of the original Lecture 6 map, then the first section up to the joint law.
+\bookbody{9.54}{21.9}
+\noindent\input{pages/figures/knowledge-map-l06-b}\par
+\vspace*{95.6mm}
+\probsection{l6population}{mapl6population}{总体与样本}
+\pdfbookmark[1]{总体与样本}{prob-l6-population}
+\vspace{7.85mm}
+\setcounter{bookconcept}{0}
+\bookconcept{l6populationconcept}{总体}
+\par 研究对象的全体称为总体，组成总体的每一个元素称为个体．在对总体进行统计研究时，
+我们所关心的是表征总体状况的某个（或某几个）数量指标$X$（可以是向量）和该指标在总体中的分布情况．
+我们把总体与随机变量$X$等同起来，说“总体$X$”，所谓\bookwordmark{l6popdist}{总体的分布就是随机变量$X$的分布}．
+\probAside{\booklinkaside{l6popdist.south east}{1.3mm}{-9.8mm}{-11}
+ {\shortstack[l]{大样本下，其他分布收敛\\于正态分布，所以常考的\\是正态分布}}}
+\vspace{5.45mm}
+\bookconcept{l6sample}{样本}
+\par $n$个相互独立且与总体$X$具有相同概率分布的随机变量$X_1,\ X_2,\ \cdots,\ X_n$所组成的整体
+ $(X_1,\ X_2,\ \cdots,\ X_n)$称为来自总体$X$、容量为$n$的一个\bookwordmark{l6samplesimple}{\bookterm{简单随机样本，简称样本}}．
+一次抽样结果的$n$个具体数值$(x_1,\ x_2,\ \cdots,\ x_n)$称为样本$X_1,\ X_2,\ \cdots,\ X_n$的一个\bookterm{观测值（或样本值）}．
+\probAside{\booklinkaside{l6samplesimple.south east}{5.0mm}{-8.4mm}{-13}
+ {\shortstack[l]{简单随机样本都是独立同分\\布的，数学写法$X_i\probSixIID F(x)$}}}
+\vspace{.75mm}
+\bookconcept{l6samplelaw}{样本的分布（iid）}
+\par 对于容量为$n$的样本$X_1,\ X_2,\ \cdots,\ X_n$，有如下定理：
+\par 假设总体$X$的分布函数为$F(x)$（概率密度为$f(x)$，或概率分布为$p_i=P\{X=x_i\}$），
+则$(X_1,\ X_2,\ \cdots,\ X_n)$的分布函数为
+% The definition's first joint CDF formula is on printed 132.

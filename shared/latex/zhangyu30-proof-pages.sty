@@ -1,0 +1,22 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zhangyu30-proof-pages}[2026-12-18 Source-grounded front and rear proof]
+\RequirePackage{iftex}
+\RequireXeTeX
+\IfFontExistsTF{SimHei}
+ {\newCJKfontfamily\ZYProofHei{SimHei}}
+ {\newCJKfontfamily\ZYProofHei{FandolHei-Regular.otf}}
+\definecolor{ZYProofInk}{HTML}{1D1D22}
+\definecolor{ZYProofRule}{HTML}{303238}
+\definecolor{ZYProofWhiteInk}{HTML}{C1CCD6}
+\definecolor{ZYProofWhiteStrong}{HTML}{E9ECEC}
+\newcommand\ZYLeafAt[4]{%
+  \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=ZYProofInk,
+    font={\FrontLabelFont\fontsize{#3bp}{#3bp}\selectfont}] at (#1,#2){#4};}
+\newcommand\ZYLeafAtRight[4]{%
+  \node[anchor=base east,inner sep=0pt,outer sep=0pt,text=ZYProofInk,
+    font={\FrontLabelFont\fontsize{#3bp}{#3bp}\selectfont}] at (#1,#2){#4};}
+\input{deck/data-\ZhangyuVolume.tex}
+\input{deck/copyright.tex}
+\input{deck/back-cover.tex}
+\input{deck/calculus-leaves.tex}
+\endinput

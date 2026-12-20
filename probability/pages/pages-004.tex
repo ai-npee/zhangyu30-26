@@ -1,0 +1,38 @@
+% Source: pages-004. The dice block is an unnumbered demonstration.
+\bookbody{9.56}{18.72}
+\bookconcept{concepttwo}{随机事件}
+在一次试验中可能出现，也可能不出现的结果称为\bookterm{随机事件}，简称\bookterm{事件}，并用大写字母$A$，$B$，$C$等表示．将每次试验中一定发生的事件称为\bookterm{必然事件}，记为\bookwordmark{omegaword}{$\Omega$}．每次试验中一定不发生的事件称为\bookterm{不可能事件}，记为\bookwordmark{emptyword}{$\varnothing$}．\bookvisualaside{\booklinkaside{omegaword.south}{2.7mm}{-4.5mm}{18}{集合中的全集符号}\booklinkaside{emptyword.south}{2.65mm}{-4.4mm}{20}{集合中空集的符号}}
+\begin{booknote}[before skip=8.25mm,after skip=4.85mm,bottom=3.10mm]
+随机事件在一次试验中是否发生虽然不能事先确定，但是\bookwordmark{repeats}{在大量重复试验}的情况下，它的发生呈现出一定的规律性，这门课程正是要研究这种规律性，考生应在学习这门课程后，对此有较为深刻的认识．%
+\bookvisualaside{\booklinkaside{repeats.north east}{2.45mm}{7.7mm}{28}{\shortstack[l]{大样本情况下\\寻找客观规律}}}%
+\end{booknote}
+\bookbody{9.73}{18.72}\bookconcept{conceptthree}{样本空间}
+随机试验的每一个可能结果称为\bookwordmark{pointword}{\bookterm{样本点}}，记为$\omega$．样本点的全体组成的集合称为\bookterm{样本空间}（或\bookterm{基本事件空间}），记为$\Omega$，即$\Omega=\{\omega\}$．由一个样本点构成的事件称为\bookterm{基本事件}．随机事件$A$总是由若干个基本事件组成，即$A$是$\Omega$的子集．\bookvisualaside{\booklinkaside{pointword.north}{3.0mm}{5.9mm}{25}{不可再分}}
+\begin{bookillustration}掷骰子，共六个面，即可能会出现$1$点到$6$点，记$\omega_i=\{\text{掷出点数}\,i\}$，则
+\begin{bookparts}[topsep=1.80mm,itemsep=.38mm]
+\item 每个$\omega_i$都是不可再分的样本，每一个$\omega_i$都叫基本事件．
+\item 这些基本事件组成的集合叫作样本空间，即
+\[\Omega=\{\omega_1,\ \omega_2,\ \cdots,\ \omega_6\}.\]
+\item 随机事件$A$为“掷出偶数点”，显然
+\[A=\{\omega_2,\ \omega_4,\ \omega_6\}\]
+\end{bookparts}
+\noindent 是$\Omega$的子集．
+\end{bookillustration}
+\vspace{2.6mm}
+\bookconcept{conceptfour}{事件的关系与运算}
+\begin{bookparts}
+\item 关系．
+\end{bookparts}
+\bookbody{9.44}{18.72}
+\par \phantomsection\label{inclusion}\probback{mapinclude}{包含}：如果事件$A$发生必导致事件$B$发生，则称事件$B$\bookterm{包含}事件$A$（或$A$被$B$包含），记为\bookwordanchor{incword}{$A\subset B$}．\bookvisualaside{\input{pages/figures/set-inclusion}}
+\par \phantomsection\label{equality}\bookwordanchor{eqword}{\probback{mapequal}{相等}}：如果$A\subset B$且$B\subset A$，则称事件$A$与$B$\bookterm{相等}，记为$A=B$．$A$与$B$相等，事实上也就是说，$A$与$B$由一些完全相同的试验结果构成，它不过是同一事件表面上看起来不同的两个说法而已．
+\par \phantomsection\label{intersection}\probback{mapintersect}{积（交）}：称“事件$A$与$B$\bookwordmark{sameword}{同时}发生”的事件为事件$A$与$B$的\bookterm{积事件}（或\bookterm{交事件}），记为$A\cap B$或$AB$．\bookvisualaside{\booklinkaside{sameword.north}{4.8mm}{2.85mm}{24}{且}}
+\begin{bookblueaside}
+\bookwordanchor{drawdice}{如}，掷骰子，共六个面，$A=\{\text{掷出的点数是偶数}\}$，\\
+$B=\{\text{掷出的点数不是}\,1,\ 3,\ 5\}$，\\
+$C=\{\text{掷出的点数是}\,2\text{的倍数}\}$，则$A=B=C$%
+\tikz[remember picture,overlay]{\draw[annotblue,-{Straight Barb[length=1mm]},line width=.46pt]([xshift=-.6mm]eqword.west)to[out=218,in=120]([xshift=-.9mm,yshift=-.48mm]drawdice.west);}
+\end{bookblueaside}
+\begin{booknote}[before skip=3.85mm,top=2.65mm,bottom=5.20mm]
+\bookbody{9.67}{22.85}称“有限个（或可列个）事件$A_1,\ A_2,\ \cdots,\ A_n(\cdots)$同时发生”的事件为事件$A_1,\ A_2,\ \cdots,\ A_n(\cdots)$的积事件（或交事件），记为$\displaystyle\bigcap_{i=1}^n A_i$（或$\displaystyle\bigcap_{i=1}^{\infty} A_i$）．
+\end{booknote}

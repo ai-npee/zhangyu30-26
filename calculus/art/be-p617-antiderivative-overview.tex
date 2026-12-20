@@ -1,0 +1,22 @@
+% 原印617真三向导图：唯有相同真实标题落点时链接。
+\begin{tikzpicture}[x=1mm,y=-1mm]
+ \path[use as bounding box](0,0)rectangle(149.0,95.0);
+ \node[be title,font=\bookhei\addCJKfontfeatures{FakeBold=1.55}\fontsize{17.8bp}{22bp}\selectfont] at(75.25,3.6){三向解题法};
+ \BookBESearchRail{9.76}{14.5}{91.2}
+ \node[be target](target)at(79.7,23.3){\BookBEMapEntry{antiderivative}{寻找原函数}};
+ \draw[be arrow]([xshift=-21.8mm]target.west)--([xshift=-1.8mm]target.west);
+ \node[be ink,anchor=south west]at([xshift=-21.0mm,yshift=1.14mm]target.west){盯住目标};
+ \node[be heading](goal)at(79.7,42.8){找到“是谁”求导，得到欲证结论，也\\
+ 即\([F(x)]'=0\)，从而使用罗尔定理};
+ \draw[be wire](target.south)--(goal.north);
+ \node[be heading,minimum width=26.9mm](one)at(28.38,67.4){\BookBEMapEntry{antiderivative-product-first}
+    {\shortstack{1.一阶乘积求\\导公式的逆用}}};
+ \node[be heading](three)at(80.8,65.0){\BookBEMapEntry{antiderivative-quotient}{3.一阶商求导公式的逆用}};
+ \node[be heading,minimum width=26.9mm](five)at(133.2,67.4){\BookBEMapEntry{antiderivative-tricks}
+    {\shortstack{5.小伎俩们\\（障眼法）}}};
+ \node[be heading](two)at(49.1,86.7){\BookBEMapEntry{antiderivative-product-second}{2.二阶乘积求导公式的逆用}};
+ \node[be heading](four)at(110.2,86.7){\BookBEMapEntry{antiderivative-generation}{4.祖孙三代传承法}};
+ \coordinate(be617-trunk)at(79.7,56.2);
+ \draw[be wire](goal.south)--(79.7,56.2) (28.38,56.2)--(133.2,56.2);
+ \foreach \n in {one,three,five,two,four}{\draw[be wire](\n.north)--(\n.north|-be617-trunk);}
+\end{tikzpicture}

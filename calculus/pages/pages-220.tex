@@ -1,0 +1,74 @@
+% 原印220。现有实际扫描的右部纯白矩形是外置遮挡；仅转写无遮挡的七条式和原注，不推断其下内容。
+\BookQTop{220}{17.15}{-3.08}
+\BookQTheorem{泰勒公式}{009}\BookHCyan{微分中值定理}\par
+\BookQPartStart
+\BookHGap{1.75}
+\indent\BookQPart \BookNMark{p220-lagrange-note}{带拉格朗日余项的 $n$ 阶泰勒公式}．\par
+\BookNAttachedText{p220-lagrange-note}{p220-L-use}{east}{14.5}{1.85}{west}{\BookHCyan{此公式适用于区间 $[a,b]$，常在证明题中使用，如证不等}\\
+ \BookHCyan{式、\BookQMapReturn{eq-root}{中值等式}等}}
+\BookNArrow{p220-lagrange-note.east}{p220-L-use.west}{-19}
+\BookHGap{1.95}
+设 $f(x)$ \BookQWavy{p220-n1}{在点 $x_0$ 的某个邻域内 $n+1$ 阶导数存在}，则对该邻域内的任意点 $x$，有
+\BookNAttachedText{p220-n1}{p220-interval}{south west}{-8.3}{-6.1}{east}{\BookHCyan{区间上}}
+\BookNArrow{p220-n1.south west}{p220-interval.east}{-20}
+\BookNAttachedText{p220-n1}{p220-raise-degree}{south}{1.4}{-.70}{north}{\BookHCyan{升阶}}
+\BookHGap{2.35}
+\BookNMathCentre{f(x)=f(x_0)+f'(x_0)(x-x_0)+\cdots+\dfrac1{n!}f^{(n)}(x_0)(x-x_0)^n+
+ \BookNRect{p220-error-L}{$\displaystyle\dfrac{f^{(n+1)}(\xi)}{(n+1)!}(x-x_0)^{n+1}$}\text{，}}
+\BookNAttachedText{p220-error-L}{p220-error-label}{north east}{6.5}{-1.05}{west}{\BookHCyan{误差}}
+\BookNArrow{p220-error-L.north east}{p220-error-label.west}{-4}
+\BookHGap{2.28}
+\noindent 其中 $\xi$ 介于 $x$，$x_0$ 之间．\par
+\BookHGap{1.66}
+\indent\BookQPart \BookNMark{p220-peano-note}{带佩亚诺余项的 $n$ 阶泰勒公式}．\par
+\BookNAttachedText{p220-peano-note}{p220-P-use}{east}{7.15}{7.6}{west}{%
+ \BookHCyan{此公式仅适用于点 $x=x_0$ 及其邻域，常用于研究点 $x=x_0$ 处的某些}\\
+ \BookHCyan{结论，如求极限、判定无穷小的阶数、判定极值等}}
+\BookNArrow{p220-peano-note.north east}{p220-P-use.west}{-17}
+\BookHGap{1.46}
+设 $f(x)$ \BookQWavy{p220-n}{在点 $x_0$ 处 $n$ 阶可导}，则存在 $x_0$ 的一个邻域，对于该邻域内的任意点 $x$，有
+\BookNAttachedText{p220-n}{p220-local}{south west}{-8.6}{-6.1}{east}{\BookHCyan{局部上}}
+\BookNArrow{p220-n.south west}{p220-local.east}{-22}
+\BookHGap{1.65}
+\BookNMathCentre{f(x)=f(x_0)+f'(x_0)(x-x_0)+\cdots+
+ \BookNUnder{p220-P-term}{$\displaystyle\dfrac1{n!} f^{(n)}(x_0)(x-x_0)^n$}
+ +o\bigl((x-x_0)^n\bigr)\text{．}}
+\BookQComment{p220-P-term}{思想：用多项式来近似表示 $f(x)$}
+\BookNAttachedText{p220-P-term}{p220-general}{north east}{-8.40}{2.25}{west}{\BookHCyan{通项}}
+\BookNArrow{p220-P-term.north}{p220-general.west}{-21}
+\BookHGap{2.96}
+\BookQResetNotes
+\begin{bookqnumberednote}{note-l06-maclaurin-name}
+当 $x_0=0$ 时的泰勒公式称为\textbf{麦克劳林公式}．
+\BookHGap{3.15}
+\BookNLeft{5.1}{\BookHM{f(x)=f(0)+f'(0)x+\dfrac{f''(0)}{2!}x^2+\cdots+\dfrac{f^{(n)}(0)}{n!}x^n+
+ \BookNRect{p220-mac-L}{$\displaystyle\dfrac{f^{(n+1)}(\xi)}{(n+1)!}x^{n+1}$}}\text{，其中 $\xi$ 介于 $0$ 和 $x$ 之间．}}
+\BookNAttachedText{p220-mac-L}{p220-mac-L-name}{north}{7.4}{.85}{south}{\BookHCyan{拉格朗日余项}}
+\BookHGap{4.00}
+\BookNMathLeft{5.1}{f(x)=f(0)+f'(0)x+\dfrac{f''(0)}{2!}x^2+\cdots+\dfrac{f^{(n)}(0)}{n!}x^n+
+ \BookNRect{p220-mac-P}{$o(x^n)$}\text{．}}
+\BookNAttachedText{p220-mac-P}{p220-mac-P-name}{east}{1.05}{1.1}{west}{\BookHCyan{佩亚诺余项}}
+\BookHGap{1.6}
+\end{bookqnumberednote}
+\BookHGap{2.25}
+\begin{bookqnumberednote}{note-l06-maclaurin-examples}
+几个重要函数的麦克劳林展开式．
+\BookQPartStart
+\BookHGap{3.2}
+\BookNLeft{5.1}{\BookIPart[mac-l06-exp]\BookHM{\BookNE^x=1+x+\dfrac1{2!}x^2+\cdots+\dfrac1{n!}x^n+o(x^n)\text{．}}}
+\BookHGap{4.41}
+\BookNLeft{5.1}{\BookIPart[mac-l06-sin]\BookHM{\sin x=x-\dfrac{x^3}{3!}+\cdots+(-1)^n\dfrac{x^{2n+1}}{(2n+1)!}+o(x^{2n+1})\text{．}}}
+\BookHGap{4.41}
+\BookNLeft{5.1}{\BookIPart[mac-l06-cos]\BookHM{\cos x=1-\dfrac{x^2}{2!}+\dfrac{x^4}{4!}-\cdots+(-1)^n\dfrac{x^{2n}}{(2n)!}+o(x^{2n})\text{．}}}
+\BookHGap{4.41}
+\BookNLeft{5.1}{\BookIPart[mac-l06-geom-minus]\BookHM{\dfrac1{1-x}=1+x+x^2+\cdots+x^n+o(x^n)\text{．}}}
+\BookHGap{4.41}
+\BookNLeft{5.1}{\BookIPart[mac-l06-geom-plus]\BookHM{\dfrac1{1+x}=1-x+x^2-\cdots+(-1)^nx^n+o(x^n)\text{．}}}
+\BookHGap{4.41}
+\BookNLeft{5.1}{\BookIPart[mac-l06-log]\BookHM{\ln(1+x)=x-\dfrac{x^2}2+\dfrac{x^3}3-\cdots+(-1)^{n-1}\dfrac{x^n}n+o(x^n)\text{．}}}
+\BookHGap{4.41}
+\BookNLeft{5.1}{\BookNUnder{p220-macfirstthree}{\BookIPart[mac-l06-binomial]\BookHM{(1+x)^\alpha=1+\alpha x+\dfrac{\alpha(\alpha-1)}{2!}x^2}}%
+ \BookHM{+\cdots+\dfrac{\alpha(\alpha-1)\cdots(\alpha-n+1)}{n!}x^n+o(x^n)\text{．}}\quad\BookHCyan{\BookNRef{mac-l06-geom-plus}{(5)}的推广}}
+\BookQComment{p220-macfirstthree}{记住前三项即可}
+\BookHGap{2.70}
+\end{bookqnumberednote}

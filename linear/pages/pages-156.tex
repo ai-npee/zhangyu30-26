@@ -1,0 +1,47 @@
+% Printed 156, physical 164. Examples 5.11 and 5.12, original proof-answer split, real test/solution parts.
+\LinCanvasBegin{226}
+\BFRichline{6.65}{6.39}{145.35}{\BFQuestion{b16-ex511}设 \(\BS A\) 为3阶矩阵，
+ \(\BSixteenAlpha1,\BSixteenAlpha2\) 为 \(\BS A\) 的属于特征值1的线性无关的特征向量，\(\BSixteenAlpha3\) 为 \(\BS A\) 的属}
+\BFRichline{0}{20.54}{151.99}{于特征值 \(-1\) 的特征向量，则满足
+ \(\displaystyle\BS P^{-1}\BS A\BS P=\LinMat{1&0&0\\0&-1&0\\0&0&1}\) 的可逆矩阵 \(\BS P\) 可为 \(\BEOptBlank\)．}
+\LTLine{6.65}{34.07}{(A) \([\BSixteenAlpha1+\BSixteenAlpha3,\BSixteenAlpha2,-\BSixteenAlpha3]\)}
+\LTLine{79.22}{34.07}{(B) \([\BSixteenAlpha1+\BSixteenAlpha2,\BSixteenAlpha2,-\BSixteenAlpha3]\)}
+\LTLine{6.65}{42.16}{(C) \([\BSixteenAlpha1+\BSixteenAlpha3,-\BSixteenAlpha3,\BSixteenAlpha2]\)}
+\LTLine{79.22}{42.16}{(D) \([\BSixteenAlpha1+\BSixteenAlpha2,-\BSixteenAlpha3,\BSixteenAlpha2]\)}
+\LTLine{6.65}{50.15}{\BFAnswer{b16-ex511}应选 (D)．}
+\BFRichline{6.65}{58.45}{145.35}{因为 \(\BSixteenAlpha1,\BSixteenAlpha3\) 是属于矩阵 \(\BS A\) 的不同特征值的特征向量，
+ 故 \(\BSixteenAlpha1+\BSixteenAlpha3\) 不是 \(\BS A\) 的特征向量，所以可排除选项}
+\LTLine{0}{65.96}{(A)、(C)．}
+\BFRichline{6.65}{73.01}{145.35}{若取 \(\BS P=[\BSixteenAlpha1+\BSixteenAlpha2,\BSixteenAlpha2,-\BSixteenAlpha3]\)，则由
+ \(\BSixteenAlpha1+\BSixteenAlpha2,\BSixteenAlpha2,-\BSixteenAlpha3\) 分别是 \(\BS A\) 的对应于特征值 \(1,1,-1\) 的特征向量，}
+\LTLine{0}{86.36}{故 \(\displaystyle\BS P^{-1}\BS A\BS P=\LinMat{1&0&0\\0&1&0\\0&0&-1}\)，排除 (B)；}
+\BFRichline{6.65}{100.24}{145.35}{若取 \(\BS P=[\BSixteenAlpha1+\BSixteenAlpha2,-\BSixteenAlpha3,\BSixteenAlpha2]\)，则由
+ \(\BSixteenAlpha1+\BSixteenAlpha2,-\BSixteenAlpha3,\BSixteenAlpha2\) 分别是 \(\BS A\) 的对应于特征值 \(1,-1,1\) 的特征向量，}
+\LTLine{0}{112.75}{故 \(\displaystyle\BS P^{-1}\BS A\BS P=\LinMat{1&0&0\\0&-1&0\\0&0&1}\)．故选 (D)．}
+\BFRichline{6.65}{126.03}{145.35}{\BFQuestion{b16-ex512}设 \(\BS A\) 为2阶矩阵且
+ \(\BS A^2-\BS A=2\BFourteenEW\)，\(\BS P=[\BS\alpha,\BS A\BS\alpha]\)，其中 \(\BS\alpha\)
+ 是非零向量且不是 \(\BS A\) 的特征向量．}
+\BSixteenWave{101.95,127.49}{151.60,127.49}
+\LTPen{106.14}{129.36}{\(\BS A\BS\alpha\ne k\BS\alpha,\ \forall k\in\BElevenReal,\ \BS\alpha\ne\BNZeroVec\)}
+\LTLine{6.65}{135.44}{\BElevenPartMark{q}{b16-ex512}{1}证明 \(|\BS P|\ne0\)；}
+\LTLine{6.65}{143.38}{\BElevenPartMark{q}{b16-ex512}{2}求 \(\BS P^{-1}\BS A\BS P\)，并判断 \(\BS A\) 是否相似于对角矩阵．}
+\BFRichline{6.65}{151.36}{145.35}{\LinAt{b16-ex512-a}\BElevenPartMark{a}{b16-ex512}{1}\hspace{.67mm}
+ \LinGo{b16-ex512-q}{\LVProofBadge}\hspace{1.55mm}%
+ 若 \(|\BS P|=0\)，即 \(\BS P\) 为不可逆矩阵，则 \(\BS\alpha,\BS A\BS\alpha\) 线性相关，
+ 因为 \(\BS\alpha\ne\BNZeroVec\)，所以存在数 \(\lambda_0\)，使得}
+\BFRichline{0}{160.14}{151.99}{\(\BS A\BS\alpha=\lambda_0\BS\alpha\)．这与 \(\BS\alpha\) 不是 \(\BS A\)
+ 的特征向量矛盾，所以 \(\BS P\) 为可逆矩阵，即 \(|\BS P|\ne0\)．}
+\BFRichline{6.65}{168.69}{145.35}{\BElevenPartMark{a}{b16-ex512}{2}\hspace{.67mm}
+ \LinGo{b16-ex512-q}{\booksolution}\hspace{1.35mm}因为 \(\BS A^2-\BS A-2\BFourteenEW=\BSZero\)，
+ 即 \(\BS A^2\BS\alpha-\BS A\BS\alpha-2\BS\alpha=\BNZeroVec\)，
+ \(\BS A^2\BS\alpha=2\BS\alpha+\BS A\BS\alpha\)，所以}
+\LTMathFit{74.9}{179.85}{114.6}{\BS A\BS P=[\BS A\BS\alpha,\BS A^2\BS\alpha]
+ =[\BS A\BS\alpha,2\BS\alpha+\BS A\BS\alpha]
+ =[\BS\alpha,\BS A\BS\alpha]\LinMat{0&2\\1&1}=\BS P\LinMat{0&2\\1&1}\text{，}}
+\LTLine{0}{192.93}{故}
+\LTMath{72.98}{193.12}{\BS P^{-1}\BS A\BS P=\LinMat{0&2\\1&1}\text{，}}
+\BFRichline{0}{206.32}{151.99}{可知 \(\BS A\) 相似于 \(\displaystyle\LinMat{0&2\\1&1}\)，
+ 故 \(\displaystyle|\lambda\BFourteenEW-\BS A|=\LinDet{\lambda&-2\\-1&\lambda-1}
+ =(\lambda-2)(\lambda+1)\)，得 \(\BS A\) 的特征值为 \(2,-1\)，所以 \(\BS A\) 相似于对}
+\LTLine{0}{220.58}{角矩阵 \(\displaystyle\LinMat{2&0\\0&-1}\)．}
+\LinCanvasEnd

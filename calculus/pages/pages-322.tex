@@ -1,0 +1,57 @@
+% Source page: pages-322.
+\BookABPage{322}{18.80}{.4}{17.95}
+\begin{booksolution}
+应填 \(\dfrac\pi6(5\sqrt5-1)\)．\par
+\BookABGap{1.45}
+曲线 \(y=\sqrt{x-1}(1\leqslant x\leqslant2)\) 绕 \(x\) 轴旋转一周所得到的旋转体的表面积为\par
+\BookABGap{2.20}
+\BookABEq{S=\BookABIX12{2\pi y\sqrt{1+(y')^2}}=\pi\BookABIX12{\sqrt{4x-3}}
+ =\hbox{\BookABUnder{ab322value}{\(\displaystyle\frac\pi6(5\sqrt5-1)\)}}\text{．}}
+\BookABArrow{ab322value}{south}{-9.5}{-4.4}{north east}{269}{78}{算出来多少就是多少，不用担心结果古怪．}
+\end{booksolution}
+\end{bookexample}
+\BookABPace{18.8}
+\BookABGap{9.3}
+\begin{bookexample}{ex-l10-013}
+\BookNExampleLine{已知星形线的方程为 {\renewcommand\arraystretch{.84}\(\begin{cases}x=2\cos^3t\text{，}\\[-.4mm]y=2\sin^3t\text{，}\end{cases}\)}
+ 则它绕 \(x\) 轴旋转一周而成的旋转体的表面积为}\par
+\noindent\BookABBlank ．\par
+\BookAnalysis{利用对称性算出 \(y\) 轴右侧的表面积，再乘以 \(2\) 即可．}
+套公式：\(S=\BookABI\alpha\beta{2\pi|y(t)|\sqrt{(x_t')^2+(y_t')^2}}t\)，再做计算．\BookABMark{ab322star}{}\par
+\BookABInset{ab322star}{east}{64.3}{1.8}{east}{\BookABArt{astroid-surface}}{}
+\begin{booksolution}
+应填 \(\dfrac{48}5\pi\)．\par
+旋转体的表面积为\par
+\BookABGap{1.8}
+\BookABLeftEq{46.45}{S=2\BookABI0{\frac\pi2}{2\pi y\BookABMathMark{ab322rad}{\sqrt{(x_t')^2+(y_t')^2}}}t}
+\BookABArrow{ab322rad}{south east}{7.6}{-2.5}{north west}{-22}{166}{%
+ \(\begin{aligned}
+ &=\sqrt{[6\cos^2 t(-\sin t)]^2+(6\sin^2t\cos t)^2}\\[.7mm]
+ &=\sqrt{36\sin^2t\cos^2t(\cos^2t+\sin^2t)}\\[.4mm]
+ &=6\sin t\cos t
+ \end{aligned}\)}
+\BookABGap{2.25}
+\BookABLeftEq{49.75}{=4\pi\BookABI0{\frac\pi2}{2\sin^3t\cdot6\sin t\cos t}t}
+\BookABGap{2.35}
+\BookABLeftEq{49.75}{=48\pi\int_0^{\frac\pi2}\sin^4t\BookABD(\sin t)}
+\BookABGap{2.30}
+\BookABLeftEq{49.75}{=48\pi\cdot\BookABVal{\frac{\sin^5t}5}0{\frac\pi2}
+ =\frac{48}5\pi\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookABGap{8.45}
+\BookAAMinor{平行截面面积为已知的立体体积}{minor-l10-parallel-sections}{parallel-sections}．%
+ \BookABInk{（考研未考过）}\par
+\noindent\BookIAlignedRow[\parindent]{如\BookABFig{011}{11}所示，在区间 \([a,b]\) 上，垂直于 \(x\) 轴的平面截立体 \(\Omega\) 所得到的截面面积为 \(x\) 的
+ \BookABUnder{ab322Ax}{连续函数 \(A(x)\)}，}\linebreak
+ 取体积微元：\(\BookABD V=A(x)\BookABD x\)，则 \(\Omega\) 的体积为\par
+\BookABTip{ab322Ax}{north east}{-17.4}{1.95}{south east}{考研历史上尚未出现过，考题不太好出}
+\BookABGap{1.8}
+\BookABEq{V=\BookABIX ab{A(x)}\text{．}}
+\BookABGap{.85}
+\BookABFigure{011}{sections}
+\BookABGap{.9}
+旋转体体积是其特例．\par
+\begin{bookexample}{ex-l10-014}
+\BookNFitAfterBadge{23.8mm}{曲线 \(y=\sqrt{x}\) 与 \(y=x\) 所围平面有界区域绕直线 \(y=x\) 旋转一周所得旋转体的体积}\par
+

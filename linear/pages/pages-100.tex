@@ -1,0 +1,59 @@
+% Printed 100, physical 108. Finishes 3.10, proves 3.11, opens the comparison section.
+\LinCanvasBegin{226}
+\LTLine{0}{8.75}{然 \(w\le q\)，故有}
+\LTMath{73.89}{16.12}{r([\BS A,\BS B])=p+w\le p+q=r(\BS A)+r(\BS B)\text{，}}
+\LTLine{0}{23.50}{故 \(r(\BS A+\BS B)\le r([\BS A,\BS B])\le r(\BS A)+r(\BS B)\)．}
+
+\LTLine{6.65}{31.79}{\BTenQ{11}设 \(\BS A\) 是 \(n(n\ge2)\) 阶方阵，\(\BSAdj{\BS A}\) 是 \(\BS A\) 的伴随矩阵．证明：}
+\LTMath{73.56}{45.52}{r(\BSAdj{\BS A})=\begin{cases}
+ n,&r(\BS A)=n,\\1,&r(\BS A)=n-1,\\0,&r(\BS A)<n-1.\end{cases}}
+\BFNoteLine{6.65}{59.39}{\bookanalysis\bookwordspace 运用 \(\BS A\BSAdj{\BS A}=|\BS A|\BSId\) 证明．}
+\BFRichline{6.65}{67.30}{145.35}{\BTenProof{11}当 \(r(\BS A)=n\) 时，\(\BS A\) 可逆，\(|\BS A|\ne0\)，
+ 由 \(\BS A\BSAdj{\BS A}=|\BS A|\BSId\) 知，\(\BS A\) 和 \(\BSAdj{\BS A}\) 均是可逆矩阵，故 \(r(\BSAdj{\BS A})=n\)．}
+\LTLine{0}{76.31}{（或两边取行列式，得
+ \(\left|\BS A\BSAdj{\BS A}\right|=|\BS A|\left|\BSAdj{\BS A}\right|
+ =\left||\BS A|\BSId\right|=|\BS A|^n\)，\(\left|\BSAdj{\BS A}\right|=|\BS A|^{n-1}\ne0,\ r(\BSAdj{\BS A})=n\)．）}
+\BFRichline{6.65}{85.36}{145.35}{当 \(r(\BS A)=n-1\) 时，由矩阵的秩的定义知，\(|\BS A|\) 中存在
+ \LinUnderline{\(n-1\) 阶子式不等于零}，而 \(\BSAdj{\BS A}\) 由 \(|\BS A|\) 的元素 \(a_{ij}\)}
+\LTPen{110.32}{79.31}{\(A_{ij}\ne0\)}
+\LinBlueArrow(101.27,83.34)..controls(102.62,81.63)and(106.44,80.40)..(109.72,81.23);
+\BFRichline{0}{94.12}{152.00}{的代数余子式 \(A_{ij}\) 组成，故 \(r(\BSAdj{\BS A})\ge1\)．又 \(r(\BS A)=n-1,\ |\BS A|=0\)，
+ \LinUnderline{\(\BS A\BSAdj{\BS A}=|\BS A|\BSId=\BSZero\)，得 \(r(\BS A)+r(\BSAdj{\BS A})\le n\)}，而}
+\BFRichline{0}{102.42}{152.00}{\(r(\BS A)=n-1\)，故 \(r(\BSAdj{\BS A})\le1\)（或 \(\BSAdj{\BS A}\) 的每一列均是
+ \(\BS A\BS x=\BNZeroVec\) 的解向量，因 \(r(\BS A)=n-1\)，故 \(r(\BSAdj{\BS A})\le1\)），所以}
+\LTLine{0}{110.53}{\(r(\BSAdj{\BS A})=1\)．}
+\LTPen{18.58}{108.35}{若 \(\BS A\BS B=\BSZero\)，则 \(\BS B\) 的列向量 \(\BNBeta i\) 是 \(\BS A\BS x=\BNZeroVec\) 的解向量，
+ 则由 \(n-r(\BS A)=s\) 可知全部线性无关解向量的\\[.67mm]
+ 个数为 \(s\)，其中 \(s\) 也代表解向量张成的解空间的维数．由 \(r(\BS B)\le s=n-r(\BS A)\)，则 \(r(\BS A)+r(\BS B)\le n\)}
+\LinBlueArrow(144.62,96.04)..controls(148.97,100.11)and(147.07,106.68)..(140.75,107.31);
+\BFRichline{6.65}{124.78}{145.35}{当 \(r(\BS A)<n-1\) 时，由 \(\BS A\) 的秩的定义知，\(|\BS A|\) 的代数余子式全部为零，
+ 即 \(\BSAdj{\BS A}\) 的全部元素为零，\(\BSAdj{\BS A}=\BSZero\)，}
+\LTLine{0}{133.39}{故 \(r(\BSAdj{\BS A})=0\)．}
+
+\BFNoteBG{0}{140.40}{152.03}{32.67}
+\BFNoteLimit{8.25}{147.31}{141.50}{\ZYThreeNoteBadge\enspace (1) 上述过程是可逆的，即
+ \(r(\BS A)=n\Leftrightarrow r(\BSAdj{\BS A})=n,\ r(\BS A)=n-1\Leftrightarrow r(\BSAdj{\BS A})=1,\ r(\BS A)<n-1\Leftrightarrow\)}
+\BFNoteLine{2.13}{154.94}{\(r(\BSAdj{\BS A})=0\)．考研也考过这些．}
+\BFNoteLimit{8.25}{162.91}{141.4}{(2) 由本题可知，\(\BSAdj{\BS A}\) 的秩只有三种情况：\(n,1,0\)．对 \(\BSAdj{\BS A}\) 的行（列）向量组而言，只有三种情况：}
+\BFNoteLine{8.25}{169.71}{\(n\) 行（列）线性无关；\(n\) 行（列）两两成比例；行（列）向量全部是零向量．}
+\LTSection{0}{184.01}{bten-compare}{等价矩阵和等价向量组}
+\LTOriginalQRMark{134.00}{179.00}
+\LTPen{23.37}{179.64}{记住结论}
+\LinBlueArrow(19.98,184.39)..controls(19.57,182.60)and(20.77,181.57)..(22.76,181.26);
+\LTPen{84.14}{184.12}{秩相同的同型矩阵，它们一定\\[.51mm]可以相互转化}
+\BFRichline{6.65}{201.49}{145.35}{(1) 向量组等价和矩阵等价是\LinUnderline{两个不同的概念}．
+ 矩阵等价要同型，当然行数、列数都要相等；向量}
+\LTLine{0}{207.84}{组等价要同维，但向量个数可以不等．}
+\BTDashed{(97.03,199.96)ellipse(3.33mm and 3.10mm)}
+\BTDashed{(17.75,206.75)ellipse(3.31mm and 3.10mm)}
+\LinBlueArrow(97.58,196.75)..controls(93.52,195.95)and(93.64,192.31)..(96.23,190.88);
+\LTLine{6.65}{214.79}{(2) \(\BS A,\BS B\) 同型时，\(\BS A\cong\BS B
+ \Leftrightarrow\BSDashBox{r(\BS A)=r(\BS B)}\Leftrightarrow\BS P\BS A\BS Q=\BS B\)
+ （\(\BS P,\BS Q\) 是可逆矩阵）．}
+\LTPen{82.49}{205.91}{判别法}
+\LTPen{109.36}{204.62}{\(\BS B\) 是由 \(\BS A\) 经过若干次初等行变\\[.51mm]
+ 换、初等列变换得到的}
+\LinBlueArrow(53.12,211.45)..controls(58.91,208.59)and(70.32,207.99)..(81.92,208.18);
+\LinBlueArrow(77.13,212.72)..controls(90.76,209.48)and(99.00,208.59)..(108.49,207.94);
+\LTLine{6.65}{222.61}{(3) \(\BNAlpha i,\BNBeta j(i=1,2,\cdots,s;\ j=1,2,\cdots,t)\) 同维，则}
+\LinCanvasEnd

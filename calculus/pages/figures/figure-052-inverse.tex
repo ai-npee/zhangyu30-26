@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=1mm,y=.87mm,line width=.19mm,>=Stealth,font=\fontsize{7.7bp}{9bp}\selectfont]
+ \draw[->](-8.6,0)--(12.9,0)node[right]{$x$}; \draw[->](0,-8.2)--(0,10.6)node[right]{$y$};
+ \draw[domain=-8.3:-.58,samples=44]plot(\x,{4.15/\x});
+ \draw(0,0)--(9.2,9.2); \fill(0,0)circle(.24);
+ \node[below right,inner sep=.25mm]at(0,0){$O$};
+\end{tikzpicture}

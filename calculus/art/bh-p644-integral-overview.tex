@@ -1,0 +1,27 @@
+% 一元积分公式大观，七个真列，偶数列下放；只画一遍横主干。
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\path[use as bounding box](0,0)rectangle(147.5,107.0);
+\node[be target,minimum width=43.5mm,minimum height=9mm,font=\bookhei\fontsize{15.7bp}{18.9bp}\selectfont](root)at(76.7,5.8)
+  {\BookBGJ{optional-integral-drill}{一元积分公式大观}};
+\foreach \id/\slug/\num/\x in {one/one/一/18.6,three/three/三/55.8,five/five/五/93.0,seven/seven/七/130.2}{
+ \node[bh head](head-\id)at(\x,25.8){\BookBHMapGroup{\slug}{第\num 组}};}
+\foreach \id/\slug/\num/\x in {two/two/二/37.2,four/four/四/74.4,six/six/六/111.6}{
+ \node[bh head](head-\id)at(\x,69.35){\BookBHMapGroup{\slug}{第\num 组}};}
+\node[bh group](desc-one)at(18.6,42.1){\BookBHMapDetail{one}{\shortstack{含有 \(x\) 的多项式的\\积分（不带根号）}}};
+\node[bh group](desc-three)at(55.8,42.1){\BookBHMapDetail{three}{\shortstack{含有三角函数的有理\\式的积分（不带根号）}}};
+\node[bh group](desc-five)at(93.0,42.1){\BookBHMapDetail{five}{\shortstack{含有反三角函数\\的积分（\(a>0\)）}}};
+\node[bh group](desc-seven)at(130.2,42.1){\BookBHMapDetail{seven}{\shortstack{含有对数函数\\的积分}}};
+\node[bh group](desc-two)at(37.2,85.7){\BookBHMapDetail{two}{\shortstack{含有 \(x\) 的多项式的\\积分（带根号）}}};
+\node[bh group](desc-four)at(74.4,85.7){\BookBHMapDetail{four}{\shortstack{含有三角函数的无理\\式的积分（带根号）}}};
+\node[bh group](desc-six)at(111.6,85.7){\BookBHMapDetail{six}{\shortstack{含有指数函数的\\积分}}};
+\node[bh pages](page-one)at(18.6,58.6){1--42 见 P\BookBHMapFolio{g01-001}{645}--\BookBHMapFolio{g01-042}{647}};
+\node[bh pages](page-three)at(55.8,58.6){1--116 见 P\BookBHMapFolio{g03-001}{650}--\BookBHMapFolio{g03-116}{658}};
+\node[bh pages](page-five)at(93.0,58.6){1--50 见 P\BookBHMapFolio{g05-001}{658}--\BookBHMapFolio{g05-050}{661}};
+\node[bh pages](page-seven)at(130.2,58.6){1--21 见 P\BookBHMapFolio{g07-001}{662}--\BookBHMapFolio{g07-021}{663}};
+\node[bh pages](page-two)at(37.2,102.3){1--46 见 P\BookBHMapFolio{g02-001}{647}--\BookBHMapFolio{g02-046}{650}};
+\node[bh pages](page-four)at(74.4,102.3){1--4 见 P\BookBHMapFolio{g04-001}{658}};
+\node[bh pages](page-six)at(111.6,102.3){1--9 见 P\BookBHMapFolio{g06-001}{661}--\BookBHMapFolio{g06-009}{662}};
+\draw[be wire](root.south)--(76.7,16.8) (18.6,16.8)--(130.2,16.8);
+\foreach \id/\x in {one/18.6,two/37.2,three/55.8,four/74.4,five/93.0,six/111.6,seven/130.2}{
+ \draw[be wire](\x,16.8)--(head-\id.north) (head-\id.south)--(desc-\id.north) (desc-\id.south)--(page-\id.north);}
+\end{tikzpicture}

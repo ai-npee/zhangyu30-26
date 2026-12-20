@@ -1,0 +1,18 @@
+% Original pages-284: two rows of the worked tabular method.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={font=\booknotefang\fontsize{9.65bp}{11.3bp}\selectfont,inner sep=.16mm}]
+ \path[use as bounding box](0,0)rectangle(142.3,19.55);
+ \draw[line width=.22mm](0,0)--(142.3,0)(0,11.86)--(142.3,11.86)(0,19.50)--(142.3,19.50);
+ \foreach \x in {28.46,56.92,85.38,113.84}{\draw[line width=.16mm](\x,0)--(\x,19.50);}
+ \node[xsketch,anchor=west]at(1.0,16.94){$u$}; \node[xsketch,anchor=west]at(1.0,8.05){$v^{(4)}$};
+ \node at(14.23,15.95){$x^3+2x+6$};\node at(14.23,5.75){$\mathrm e^{2x}$};
+ \node at(42.69,15.95){$3x^2+2$};\node at(42.69,5.75){$\dfrac12\mathrm e^{2x}$};
+ \node at(71.15,15.95){$6x$};\node at(71.15,5.75){$\dfrac14\mathrm e^{2x}$};
+ \node at(99.61,15.95){$6$};\node at(99.61,5.75){$\dfrac18\mathrm e^{2x}$};
+ \node at(128.07,15.95){$0$};\node at(128.07,5.75){$\dfrac1{16}\mathrm e^{2x}$};
+ \foreach \x/\sgn in {28.46/+,56.92/-,85.38/+,113.84/-}{
+   \draw[xblue,line width=.145mm](\x-6.6,15.0)--(\x+9.3,5.55);
+   \node[anchor=west,xsketch]at(\x+2.67,10.90){$\sgn$};}
+ \draw[xblue,line width=.145mm](128.07,14.4)--(128.07,8.25);
+ \node[anchor=west,xsketch]at(128.70,10.90){$+$};
+\end{tikzpicture}
+

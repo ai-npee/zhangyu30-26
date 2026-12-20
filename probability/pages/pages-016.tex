@@ -1,0 +1,47 @@
+\bookbody{9.56}{20.30}
+\begin{booknote}[before skip=0pt,after skip=4.4mm,top=2.8mm,bottom=3.65mm]
+\bookbody{9.62}{21.65}\probresetsteps
+\probstep 设$A_1,\ A_2,\ A_3$为任意三个事件，则有
+\probDisplay{P(A_1\cup A_2\cup A_3)=P(A_1)+P(A_2)+P(A_3)-P(A_1A_2)-P(A_1A_3)-P(A_2A_3)+P(A_1A_2A_3)\text{．}}
+\par\probstep 若$A_1,\ A_2,\ \cdots,\ A_n$是\bookwordmark{mutuallyexclusive}{两两互不相容}的事件，则有
+\probAside{\booklinkaside{mutuallyexclusive.south east}{27.5mm}{-1.5mm}{-23}{两两互斥}}
+\probDisplay{P(A_1\cup A_2\cup\cdots\cup A_n)=P(A_1)+P(A_2)+\cdots+P(A_n)\text{．}}
+\end{booknote}
+\setcounter{probstep}{2}
+\par\probstep[psublaw]\probback{mappsub}{减法公式}：$P(A-B)=P(A)-P(AB)=P(A\overline B)$．
+\vspace{1.4mm}
+\par\probheadstars{3}\probstep[pcondlaw]\probback{mappcond}{条件概率公式}：设$A,\ B$为任意两个事件，若\bookwordmark{condpositive}{$P(A)>0$}，我们称在已知事件$A$发生的条件下，事件$B$发生的概率为\bookterm{条件概率}，记为$P(B\mid A)$，且
+\probAside{\booklinkaside{condpositive.north}{9.2mm}{5.9mm}{21}{\shortstack[l]{排除掉$P(A)=0$，是因为它往\\往出现在分母位置}}}
+\vspace{1.3mm}
+\probDisplay{P(B\mid A)=\frac{P(AB)}{P(A)}\text{．}}
+\begin{booknote}[before skip=4.2mm,after skip=3.8mm,top=2.9mm,bottom=3.55mm]
+\bookbody{9.57}{20.0}
+\probresetsteps\probresetcues
+\probstep 条件概率$P(\cdot\mid A)$是概率，概率的一切性质和结论对条件概率都适用．
+\par 例如，
+\probDisplay{P(\overline B\mid A)=1-P(B\mid A),}
+\probDisplay{P[(B-C)\mid A]=P(B\mid A)-P(BC\mid A),}
+\par\noindent 等等．
+\par\probstep 条件概率就是在一定的附加条件之下所计算的概率．当说到“条件概率”时，总是指另外附加了条件，其形式可归结为“已知某事件发生了”．\bookannotation{（或当$\cdots\cdots$时）}
+\par 区分：\probcue 有一个单位长度的质杆，任意切两刀，截成三段．
+\par\probcue 一个长度为$1$的质杆，先切一刀，把它分成两段之后，再对剩下的任意一段切一刀．
+\par 以上两种说法不一致．
+\end{booknote}
+\setcounter{probstep}{4}
+\par\probstep[pmullaw]\probback{mappmul}{乘法公式}：如果$P(A)>0$，则$P(AB)=P(A)P(B\mid A)$．
+\par 一般地，对于$n>2$，如果$P(A_1A_2\cdots A_{n-1})>0$，则
+\probDisplay{\bookwordanchor{multformula}{$\displaystyle P(A_1A_2\cdots A_n)=P(A_1)P(A_2\mid A_1)P(A_3\mid A_1A_2)\cdots P(A_n\mid A_1A_2\cdots A_{n-1})\text{．}$}}
+\begin{bookblueaside}
+\par\noindent\hspace*{.46\linewidth}\bookwordanchor{muleg}{如：$P(A_1A_2)>0$，则$P(A_1A_2A_3)=P(A_1)P(A_2\mid A_1)P(A_3\mid A_1A_2)$．}
+\end{bookblueaside}
+\probAside{\probnoteoutline{multformula.east}{muleg.north east}}
+\begin{bookblueaside}
+\par\noindent \hyperref[villagestory]{全集分解思想示例：一个\\村子和三个小偷的故事．\bookwordanchor{totalstoryedge}{}}
+\end{bookblueaside}
+\par\probheadstars{3}\probstep[pfulllaw]\probback{mappfull}{\bookwordanchor{totalcaption}{全概率公式}}：如果$\displaystyle\bigcup_{i=1}^{n}A_i=\Omega,\ A_iA_j=\varnothing(i\ne j;\ i,\ j=1,\ 2,\ \cdots,\ n),\ P(A_i)>0$，则对任一事件$B$，有
+\probDisplay{\bookwordanchor{totaldec}{$\displaystyle B=\bigcup_{i=1}^n A_iB$},\quad P(B)=\sum_{i=1}^n P(A_i)P(B\mid A_i)\text{．}}
+\probAside{\tikz[remember picture,overlay]{%
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.95mm]}]
+ (totalcaption.north)to[out=85,in=-56]([xshift=-5.50mm,yshift=-1.15mm]totalstoryedge.base);
+ \node[anchor=east,inner sep=0pt](totalinf)at([xshift=-7.7mm,yshift=-2.0mm]totaldec.south west){\bookannotation{存在$n=\infty$的情形}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.95mm]}](totaldec.north)to[out=152,in=68](totalinf.north);}}

@@ -1,0 +1,52 @@
+% This is the end of the same definition note; equation numbering is continued.
+\bookbody{9.55}{22.0}
+\probnumdisplay{indepthird}{P(A_2A_3)=P(A_2)P(A_3),}
+\probnumdisplay{indepfourth}{P(A_1A_2A_3)=P(A_1)P(A_2)P(A_3),}
+\par\noindent 则称事件$A_1,\ A_2,\ A_3$\bookterm{相互独立}．当去掉上述\probciteref{indepfourth}式后，称只满足\probciteref{indepfirst}，\probciteref{indepsecond}，\probciteref{indepthird}式的事件$A_1,\ A_2,\ A_3$\bookwordanchor{pairindependent}{\bookterm{两两独立}}．见例 \ref{faircoin}．
+\probAside{\tikz[remember picture,overlay]{
+ \draw[annotblue,line width=.48pt,-{Implies[length=1.4mm]}]([xshift=1.6mm,yshift=3.5mm]pairindependent.north east)
+ --([xshift=.3mm,yshift=.72mm]pairindependent.north east);}}
+\end{booknote}
+\bookbody{9.57}{21.8}
+\vspace{1.6mm}\bookconcept{conceptdecision}{独立性的判定}
+\probresetcues
+\par\probcue[decompstar]$A$与$B$相互独立$\probStarDecision A$与$\overline B$相互独立$\Leftrightarrow$\bookwordanchor{independentBarb}{$\overline A$}与$B$相互独立$\Leftrightarrow\overline A$与$\overline B$相互独立．
+\probAside{\probAt{98mm}{57.5mm}{$A,\ B,\ C$相互独立，\\$\overline A,\ \overline B,\ \overline C$也相互独立}\probArrow{independentBarb.north}{96mm}{61.8mm}{84}{163}\probAt{145mm}{70.6mm}{夫唱妇随}}
+\begin{booknote}[before skip=4.8mm,after skip=4.6mm,top=2.8mm,bottom=3.3mm]
+\bookbody{9.54}{22.7}\probresetsteps
+\probstep[decompstarproof] 仅证\hyperref[decompstar]{(*)}，由$A,\ B$独立，有$P(AB)=P(A)P(B)$，于是
+\probDisplay{\begin{aligned} P(A\overline B)&=P(A)-P(AB)=P(A)-P(A)P(B)\\
+ &=P(A)[1-P(B)]=P(A)P(\overline B),\end{aligned}}
+\vspace{1.0mm}\par\noindent 故$A,\ \overline B$独立，其余证明同理．
+\par\probstep 将相互独立的事件组中的任意几个事件换成各自的对立事件，所得的新事件组仍相互独立．
+\end{booknote}
+\par\probcue 对独立事件组不含相同事件作运算，得到的新事件组仍独立，如$A,\ B,\ C,\ D$相互独立，则$AB$与$CD$相互独立，$A$与$BC-D$相互独立．
+\begin{booknote}[before skip=4.4mm,after skip=4.2mm,top=2.1mm,bottom=2.2mm]
+直接使用，无须证明．
+\end{booknote}
+\par\probcue 若$P(A)=0$或$P(A)=1$，则$A$与任意事件$B$相互\bookwordanchor{independall}{独立}．
+\probAside{\booklinkaside{independall.east}{9.9mm}{.1mm}{-16}{不可能事件或必然事件和任意事件独立}}
+\begin{booknote}[before skip=5.45mm,after skip=4.95mm,top=2.45mm,bottom=3.1mm]
+\bookbody{9.58}{21.1}
+\bookterm{证}\enspace 若$P(A)=0$，由$P(AB)\leqslant P(A)\leqslant P(A+B)$，有$0\leqslant P(AB)\leqslant P(A)=0$，则$P(AB)=0$，于是$P(A)P(B)=P(AB)$；
+\par 若$P(A)=1$，则$P(\overline A)=1-P(A)=0$，又由$P(B\overline A)\leqslant P(\overline A)\leqslant P(\overline A+B)$，有$0\leqslant P(B\overline A)\leqslant P(\overline A)=0$，知$P(B\overline A)=0$，又$P(B\overline A)=P(B)-P(AB)$，故$P(B)=P(AB)$，即$P(A)P(B)=P(AB)$．
+\end{booknote}
+\vspace{1.3mm}\bookconcept{conceptbernoulli}{\bookwordanchor{bernoullititle}{独立试验序列概型与$n$重伯努利概型}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=south west,inner sep=0pt] at([xshift=10.1mm,yshift=-.8mm]bernoullititle.north east)
+ {\bookannotation{记为$\;\longrightarrow\mathrm{Ber}-E_n\longleftarrow$ 数字}};}}
+\vspace{-2.0mm}\bookbody{9.57}{18.9}
+\par 在同样条件下独立重复地进行一系列完全相同的试验，即每次试验的可能结果及其发生的概率都不变，每次试验是相互独立的，称这种重复试验序列的概率模型为\bookterm{独立试验序列概型}．如果每次试验只有两个结果$A$与$\overline A$，且在每次试验中$A$发生的概率都相等（即$P(A)=p$），将这种试验独立重复$n$次，则称这种试验的概率模型为\bookwordmark{bernoulliword}{\bookterm{$n$重伯努利概型}}．
+\probAside{\tikz[remember picture,overlay]{
+ \coordinate (pbrleftx) at ([xshift=20.4mm]current page.north west);
+ \coordinate (pbrlefty) at ([yshift=-4.5mm]bernoulliword.south);
+ \node[anchor=north west,align=left,inner sep=0pt](basketbin)at(pbrleftx|-pbrlefty)
+  {\bookannotation{投篮，投$n$次，投中$k$次，}\\\bookannotation{$P\{X=k\}=\probC n k p^k(1-p)^{n-k},\quad k=0,\ 1,\ \cdots,\ n$}};
+ \node[anchor=north west,align=left,inner sep=0pt](bdetail)at([xshift=25mm,yshift=-.4mm]bernoulliword.east)
+  {\begin{minipage}{63mm}\probresetcues\bookbody{8.1}{10.2}\bookbrush\color{annotblue}\raggedright
+  \noindent\probcue 每次试验只有$A$与$\overline A$两个结果；\par
+  \noindent\probcue 每次试验$A$发生的概率$p=P(A)$不变；\par
+  \noindent\probcue 试验独立重复进行$n$次．\par
+  \end{minipage}};
+ \draw[annotblue,line width=.45pt,-{Straight Barb[length=.95mm]}](bernoulliword.south)to[out=-161,in=3]([xshift=32mm]basketbin.north west);
+ \draw[annotblue,line width=.45pt,-{Straight Barb[length=.95mm]}](bernoulliword.north east)to[out=-2,in=163]([yshift=.6mm]bdetail.north west);}}

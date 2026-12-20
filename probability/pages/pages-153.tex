@@ -1,0 +1,58 @@
+% The authentic remaining five rejection regions and their own five vector number lines.
+\bookbody{9.54}{18.25}\vspace*{-4.7mm}
+\setcounter{probstep}{1}
+\par\probstep[p615rejtunknown] \bookwordmark{p615unknownTest}{$\sigma^2$未知}，$\mu$未知．
+ $H_0:\ \mu=\mu_0$，$H_1:\ \mu\ne\mu_0$，\probWhenLinked{p615rejtunknown-dia}{则拒绝域为}
+\probAside{\probAt{29.05mm}{31.3mm}{$\displaystyle\Delta=t_{\frac\alpha2}(n-1)\frac S{\sqrt n}$}
+ \probAt{28.05mm}{38.2mm}{\shortstack[l]{\probheadstars{3}不同情况\\下，仅换$\Delta$就行}}}
+\vspace{4.9mm}
+\probDisplay{\probBFifteenRejectBoth{\probBFifteenHalfStudent}\text{．}}
+\vspace{6.0mm}
+\probwide{\probBFifteenDiaLink{p615rejtunknown}{\probBFifteenRejectDiagram{0}{\mu_0-\probBFifteenHalfStudent}{\mu_0+\probBFifteenHalfStudent}}}
+\vspace{6.0mm}
+\par\probstep[p615rejrightknown] $\sigma^2$已知，$\mu$未知．$H_0:\ \mu\leqslant\mu_0$，$H_1:\ \mu>\mu_0$，\probWhenLinked{p615rejrightknown-dia}{则拒绝域为}
+ $\displaystyle\probBFifteenRejectRight{\frac{\sigma}{\sqrt n}z_\alpha}$．
+\vspace{2.2mm}
+\probwide{\raisebox{1.55mm}{（或写$\mu=\mu_0$）}\hspace{9.3mm}%
+ \probBFifteenDiaLink{p615rejrightknown}{\probBFifteenRejectDiagram{1}{}{\mu_0+\frac{\sigma}{\sqrt n}z_\alpha}}}
+\vspace{3.1mm}
+\par\probstep[p615rejleftknown] $\sigma^2$已知，$\mu$未知．$H_0:\ \mu\geqslant\mu_0$，$H_1:\ \mu<\mu_0$，\probWhenLinked{p615rejleftknown-dia}{则拒绝域为}
+ $\displaystyle\probBFifteenRejectLeft{\frac{\sigma}{\sqrt n}z_\alpha}$．
+\vspace{2.2mm}
+\probwide{\raisebox{1.55mm}{（或写$\mu=\mu_0$）}\hspace{9.0mm}%
+ \probBFifteenDiaLink{p615rejleftknown}{\probBFifteenRejectDiagram{2}{\mu_0-\frac{\sigma}{\sqrt n}z_\alpha}{}}}
+\vspace{3.1mm}
+\par\probstep[p615rejrightunknown] $\sigma^2$未知，$\mu$未知．$H_0:\ \mu\leqslant\mu_0$，$H_1:\ \mu>\mu_0$，\probWhenLinked{p615rejrightunknown-dia}{则拒绝域为}
+ $\displaystyle\probBFifteenRejectRight{\frac S{\sqrt n}t_\alpha(n-1)}$．
+\vspace{2.2mm}
+\probwide{\raisebox{1.55mm}{（或写$\mu=\mu_0$）}\hspace{9.3mm}%
+ \probBFifteenDiaLink{p615rejrightunknown}{\probBFifteenRejectDiagram{1}{}{\mu_0+\frac S{\sqrt n}t_\alpha(n-1)}}}
+\vspace{3.1mm}
+\par\probstep[p615rejleftunknown] $\sigma^2$未知，$\mu$未知．$H_0:\ \mu\geqslant\mu_0$，$H_1:\ \mu<\mu_0$，\probWhenLinked{p615rejleftunknown-dia}{则拒绝域为}
+ $\displaystyle\probBFifteenRejectLeft{\frac S{\sqrt n}t_\alpha(n-1)}$．
+\vspace{2.2mm}
+\probwide{\raisebox{1.55mm}{（或写$\mu=\mu_0$）}\hspace{9.0mm}%
+ \probBFifteenDiaLink{p615rejleftunknown}{\probBFifteenRejectDiagram{2}{\mu_0-\frac S{\sqrt n}t_\alpha(n-1)}{}}}
+\begin{booknote}[height=9.5mm,before skip=5.85mm,after skip=3.2mm,top=1.25mm,bottom=1.0mm]
+\bookbody{9.54}{17.45}
+拒绝域的“形式”与备择假设$H_1$的“形式”一致，便于记忆．
+\end{booknote}
+\bookbody{9.54}{22.3}
+\begin{bookexample}\probnewex{prob6-component-length}
+已知某机器生产的零件长度$X$（单位：cm）服从正态分布$N(\mu,\ \sigma^2)$，其中$\mu$、$\sigma^2$均未知，
+现从中随机抽取一个容量为$16$的样本，测得样本均值$\overline x=10$，样本方差$s^2=0.16$．（$t_{0.025}(15)=2.132$）
+\probresetsteps
+\par\probPairedStep{p615interval-q}{p615interval-a}求总体均值$\mu$置信水平为$0.95$的置信区间；
+\par\probPairedStep{p615test-q}{p615test-a}在显著性水平为$0.05$下检验假设$H_0:\ \mu=9.7$，$H_1:\ \mu\ne9.7$．
+\probresetsteps
+\begin{booksolution}\probPairedStep{p615interval-a}{p615interval-q}在总体方差未知条件下，总体均值$\mu$的置信水平为$1-\alpha$的置信区间为
+\vspace{1.15mm}
+\probDisplay{\probBFifteenIntT\text{．}}
+\probAside{\probAt{117.2mm}{213.5mm}{$t_{0.025}(15)=2.132$}
+ \probBFifteenAr{106.95}{211.05}{116.1}{215.0}{-27}{171}{.90}}
+\vspace{1.0mm}
+\par\noindent 由样本均值$\overline x=10$，样本方差$s^2=0.16=0.4^2$，求得置信区间为
+\vspace{1.65mm}
+\probDisplay{\left(10-\frac{2.132\times0.4}4,\ 10+\frac{2.132\times0.4}4\right)=(9.786\,8,\ 10.213\,2)\text{．}}
+\vspace{2.15mm}
+\par\probPairedStep{p615test-a}{p615test-q}在方差$\sigma^2$未知的条件下对总体均值进行检验．拒绝域为

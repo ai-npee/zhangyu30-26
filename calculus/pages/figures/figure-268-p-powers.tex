@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=12.85mm,y=12.12mm]
+ \begin{scope}
+ \clip(-.78,-.45)rectangle(3.73,2.56);
+ \path[fill=bookteal!37!booknotefill] (.22,0)--(.22,2.56)--(.587,2.56)
+  --plot[domain=.587:3.55,samples=90,variable=\r]({\r},{pow(\r,-1.76)})--(3.55,0)--cycle;
+ \foreach \pow/\startp/\endp in {.51/.195/3.57,1/.391/3.60,1.76/.587/3.54}{
+ \draw[rvc,domain=\startp:\endp,samples=112,variable=\r,smooth] plot({\r},{pow(\r,-\pow)});}
+ \draw[rvg](0,1)--(1,1)--(1,0);
+ \end{scope}
+ \draw[rva](-.64,0)--(3.67,0)node[rvtext,below right]{$x$};
+ \draw[rva](0,-.38)--(0,2.32)node[rvtext,left]{$y$};
+ \node[rvtext,below left]at(0,0){$O$};
+ \node[rvtext,below]at(1,0){$1$};\node[rvtext,left]at(0,1){$1$};
+ \node[rvtext,below]at(3.14,0){$+\infty$};
+ \node[rvtext,above]at(2.68,.62){$\dfrac1{x^p}\ (p<1)$};
+ \node[rvtext,right]at(3.52,.54){$\dfrac1x$};
+ \node[rvtext,right]at(3.45,.12){$\dfrac1{x^p}\ (p>1)$};
+\end{tikzpicture}

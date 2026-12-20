@@ -1,0 +1,47 @@
+% 第二讲解答：承印54的2.5，不重印题号或解标。
+\bookbody{9.59}{27.15}
+\noindent 率点的概率即为对应点的跃度，即$X=-1,\ 2,\ 3$，分布列为
+\probDisplay{X\sim\begin{pmatrix}-1&2&3\\0.4&0.4&0.2\end{pmatrix},}
+\probDisplay{P\{X\leqslant3.2\}=F(3.2)=1\text{．}}
+\par 方程$x^2+Xx+1=0$有实根，即$X^2-4\geqslant0$，从而有
+\probDisplay{P\{X^2-4\geqslant0\}=P\{X\leqslant-2\}+P\{X\geqslant2\}
+ =F(-2)+1-F(2-0)=1-0.4=0.6\text{．}}
+\end{probanswer}
+\bookbody{9.59}{27.15}
+\vspace{1.1mm}
+\begin{probanswer}[$\dfrac12$；$\dfrac1\pi$；$\displaystyle\begin{probcompactcases}
+ \dfrac1{\pi\sqrt{a^2-x^2}},&-a<x<a,\\0,&\text{其他；}\end{probcompactcases}\ \dfrac13$]
+根据连续型随机变量分布函数的连续性，有
+\probDisplay{F(-a)=F(-a-0),\quad F(a)=F(a-0),}
+\probEqPrefix{即有}{\left\{\begin{aligned}
+ A+B\cdot\left(-\frac\pi2\right)&=0,\\[1mm]
+ A+B\cdot\frac\pi2&=1,
+ \end{aligned}\right.}
+\par\noindent 解得$A=\dfrac12$，$B=\dfrac1\pi$．
+\par 于是
+\vspace{2.0mm}
+\probDisplay{f(x)=\begin{probcompactcases}F'(x),&-a<x<a,\\0,&\text{其他}\end{probcompactcases}
+ =\begin{probcompactcases}\dfrac1{\pi\sqrt{a^2-x^2}},&-a<x<a,\\0,&\text{其他}.\end{probcompactcases}}
+\probDisplay{P\left\{-\frac a2<X<\frac a2\right\}
+ =\int_{-\frac a2}^{\frac a2}f(x)\,\mathrm dx
+ =\int_{-\frac a2}^{\frac a2}\frac1{\pi\sqrt{a^2-x^2}}\,\mathrm dx=\frac13,}
+\vspace{2.1mm}
+\probEqPrefix{或}{P\left\{-\frac a2<X<\frac a2\right\}
+ =F\left(\frac a2-0\right)-F\left(-\frac a2\right)
+ =\frac1\pi\left[\arcsin\frac12-\arcsin\left(-\frac12\right)\right]=\frac13\text{．}}
+\end{probanswer}
+\vspace{2.55mm}
+\begin{probanswer}[$100$；$\dfrac13$；$\dfrac1{10}$；$0$；$\displaystyle\begin{probcompactcases}
+ 0,&x<100,\\1-\dfrac{100}x,&x\geqslant100\end{probcompactcases}$]
+根据连续型随机变量概率密度的性质，有
+\probDisplay{\int_{-\infty}^{+\infty}f(x)\,\mathrm dx=\int_{100}^{+\infty}\frac A{x^2}\,\mathrm dx
+ =-\left.\frac A x\right|_{100}^{+\infty}=\frac A{100}=1,\quad A=100,}
+\par\noindent 于是
+\vspace{1mm}
+\probDisplay{P\{100<X\leqslant150\}=\int_{100}^{150}\frac{100}{x^2}\,\mathrm dx
+ =-\left.\frac{100}x\right|_{100}^{150}=\frac13,}
+\probDisplay{P\{X\geqslant1000\}=\int_{1000}^{+\infty}\frac{100}{x^2}\,\mathrm dx
+ =-\left.\frac{100}x\right|_{1000}^{+\infty}=\frac1{10},}
+\vspace{1.70mm}
+\probDisplay{P\{X=1000\}=0,}
+% 2.7 分布函数仍在同一解，接印56。

@@ -1,0 +1,76 @@
+% Source page: pages-372. The fourth Lagrange step belongs to the list on 371.
+\BookAGPage{372}{17.5}{-2.55}{16.6}
+\indent\BookAFStep{4}根据实际问题，必存在最值，所得即为所求．\par
+\BookAGG{3.03}
+\begin{bookhcontinuednote}{note-l13-lagrange-substitution}
+\BookAGN{17.2}{.72}
+\BookNFitAfterBadge{8.35mm}{若从约束条件 \(\begin{cases}\varphi(x,y,z)=0\text{，}\\[-.45mm]\psi(x,y,z)=0\end{cases}\) 中易解出 \(z=z(x,y)\)，
+ 则将其代入 \(f(x,y,z)\)，得}\par
+\noindent \(f[x,y,z(x,y)]\)，即转化为无条件最值问题．\par
+\end{bookhcontinuednote}
+\BookABPace{17.5}
+\BookAGG{4.18}
+\begin{bookexample}{ex-l13-020}
+\BookNExampleLine{\BookABMark{ag372mix}{设} \(a,b\) 满足 \(\displaystyle\int_a^b|x|\,\mathrm dx=\dfrac12(a\leqslant0,b\geqslant0)\)，
+ 求曲线 \(y=x^2+ax\) 与直线 \(y=bx\) 所围区域面}\linebreak
+ 积的最大值和最小值．\par
+\BookABArrow{ag372mix}{south west}{9.9}{-4.90}{west}{-18}{175}{综合题}
+\begin{booksolution}
+\(\displaystyle\BookABIX ab{|x|}=\BookABIX a0{(-x)}+\BookABIX0b{x}
+ =\dfrac12(a^2+b^2)=\dfrac12\)，故\par
+\BookAGAbsolute{167.4}{70.8}{north east}{absolute-area}
+\BookAGG{1.73}
+\BookAGM{a^2+b^2=1(a\leqslant0,b\geqslant0)\text{，}}
+\BookAGG{1.83}
+\noindent 曲线 \(y=x^2+ax\) 与直线 \(y=bx\) 的交点的横坐标分别为\par
+\BookAGG{1.73}
+\BookAGM{x_1=0,\ x_2=b-a\text{，}}
+\BookAGG{1.98}
+\noindent 于是面积\par
+\BookAGG{1.78}
+\BookAGLeft{44.9}{S=\BookABIX0{b-a}{[bx-\BookABMathMark{ag372concave}{(x^2+ax)}]}
+ =\BookABMathMark{ag372objective}{\frac16(b-a)^3}\text{．}}
+\BookABInset{ag372concave}{north east}{27.8}{.8}{west}{\BookAGArt{concave-segment}}
+ {\draw[abarrow](ag372concave.north)to[out=20,in=165]([yshift=3.2mm]ag372concave-art.west);}
+\BookABTip{ag372objective}{west}{-53.25}{-1.5}{east}{\(\begin{aligned}
+ &\text{将目标函数转化为}\\[-.4mm] & (b-a)\text{的最值}
+ \end{aligned}\)}
+\BookAGG{2.43}
+注意到 \BookABUnder{ag372cube}{\(\dfrac16(b-a)^3\)} 的最值点与\BookABUnder{ag372linear}{\((b-a)\)} 的最值点是一样的，
+ 故转化成求 \(S^*=b-a\) 在条件 \(a^2+b^2=1(a\leqslant0,b\geqslant0)\) 下的最值点，
+ 利用\BookABRef{minor-l13-constrained}{拉格朗日乘数法}，令 \(F(a,b,\lambda)=b-a+\lambda(a^2+b^2-1)\)，由\par
+\BookNOverlay{\draw[abarrow](ag372cube.north)to[out=19,in=148](ag372linear.north);}
+\BookAGG{1.78}
+\BookAGM{F_a'=-1+2\lambda a=0,\ F_b'=1+2\lambda b=0,\ F_\lambda'=a^2+b^2-1=0\text{，}}
+\BookAGG{2.48}
+\BookAGFit{0}{解得驻点 \(\displaystyle(a,b)=\left(-\frac{\sqrt2}2,\frac{\sqrt2}2\right)\)，此时
+ \(S=\dfrac{\sqrt2}3\)．又当 \(a=0,b=1\) 时，\(S=\dfrac16\)；当 \(a=-1,b=0\) 时，\(S=\dfrac16\)．}
+\BookAGG{2.23}
+\noindent 比较以上函数值，知所求区域面积的最大值是 \(\dfrac{\sqrt2}3\)，最小值是 \(\dfrac16\)．\par
+\end{booksolution}
+\BookAGG{8.38}
+\begin{bookhcontinuednote}{note-l13-020-endpoints}
+\BookAGN{17.3}{.70}
+\BookNFitAfterBadge{45mm}{本题的约束条件 \(a^2+b^2=1(a\leqslant0,b\geqslant0)\) 不是封闭的整个圆，而只}\BookABMark{ag372quarter}{}\par
+\noindent 是第二象限的部分，是不封闭曲线，对不封闭曲线在用拉格朗日乘数法时\par
+\noindent 要注意比较端点处的函数值．\par
+\BookNOverlay{\node[inner sep=0pt,anchor=east]at([xshift=-23.5mm,yshift=-5.9mm]current page.east|-ag372quarter.center)
+ {\scalebox{.82}{\BookAGArt{quarter-circle}}};}
+\end{bookhcontinuednote}
+\end{bookexample}
+\BookABPace{17.5}
+\BookAGG{3.43}
+\BookAGStage{最远（近）点的垂线原理}{closest-farthest}
+\BookABArrow{ag-title-closest-farthest}{north east}{6.90}{3.2}{west}{30}{175}{考纲没有}
+\BookABArrow{ag-title-closest-farthest}{east}{15.4}{3.2}{north west}{0}{174}{\(\begin{aligned}
+ &\text{此原理可直接使用．}\\[-.4mm]
+ &\text{用好此原理，可在多元最值问题上节约大量时间，提高效率}
+ \end{aligned}\)}
+\BookAGG{2.98}
+如果 \(\Gamma\) 是光滑闭曲线，点 \(Q\) 是 \(\Gamma\) 外的一个点，点 \(P_1,P_2\) 分别是 \(\Gamma\) 上与点 \(Q\) 的最远点、最近点，
+ 则直线 \(P_1Q,P_2Q\) 分别在点 \(P_1\) 处、\(P_2\) 处与 \(\Gamma\) 垂直，
+ 即 \BookABUnder{ag372perp}{\(P_1Q,P_2Q\) 分别与点 \(P_1,P_2\) 的切线垂直}．\par
+\BookNOverlay{%
+ \node[inner sep=0pt,anchor=east](ag372perp-art)at([xshift=-17.8mm,yshift=-6.3mm]current page.east|-ag372perp.south){\BookAGArt{perpendicular-point}};
+ \draw[abarrow]($(ag372perp.south west)!.49!(ag372perp.south east)$)to[out=-12,in=166]([xshift=-.65mm,yshift=-.25mm]ag372perp-art.west);}
+

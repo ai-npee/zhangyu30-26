@@ -1,0 +1,54 @@
+% 原印745同一注继续，第一页已印注牌；此处闭同一个框，再开选学②。
+\BookBSPage{746}{16.65}{0}
+\BookBSnfont{16.4}
+\BookBSg{3.35}
+\BookBSD{\BookBSI0{2\pi}{f(x)R(\sin x,\cos x)}x
+ =\BookBSI0\pi{f(x)R(\sin x,\cos x)}x+
+  \BookBSI\pi{2\pi}{f(x)R(\sin x,\cos x)}x\text{．}}
+\BookBSg{4.15}
+\BookBSR[6.7mm]{\text{如证明}\ \BookBSI0{2\pi}{\frac{\sin x}{x}}x>0\text{．}}
+\BookBSg{3.75}
+\BookBST[6.7mm]{\BookCirc4 在证明定积分等式的两边寻找“相等关系”．}
+\BookBSg{4.22}
+\BookBSR[6.7mm]{\text{如证}\ \BookBSI0x{\BookBSe^{xt-t^2}}t
+ =\BookBSe^{\frac{x^2}4}\BookBSI0x{\BookBSe^{-\frac{t^2}4}}t
+ \text{，即证}\ \BookBSI0x{\BookBSe^{xt-t^2}}t
+ =\BookBSI0x{\BookBSe^{\frac{x^2-t^2}4}}t
+ =\BookBSI0x{\BookBSe^{\frac{x^2-u^2}4}}u\text{．}}
+\BookBSg{5.71}
+\BookBSR[6.7mm]{\text{令}\ xt-t^2=\frac{x^2-u^2}{4}
+ \text{，则}\ t=\frac{x+u}{2}\ \text{或}\ t=\frac{x-u}{2}\text{．}}
+\BookBSg{4}
+\BookBSLeft[37.8mm]{故}{\BookBSI0x{\BookBSe^{xt-t^2}}t
+ \BookBSeq{\(t=\frac{x+u}{2}\)}\int_{-x}^x\BookBSe^{\frac{x^2-u^2}4}\,\mathrm d\!\left(\frac u2\right)
+ =\BookBSe^{\frac{x^2}4}\BookBSI0x{\BookBSe^{-\frac{u^2}4}}u\text{．}}
+\BookBSg{5.71}
+\BookBSR[6.7mm]{\text{令}\ t=\frac{x-u}{2}\ \text{亦可．}}
+\BookBSg{4.5}
+\BookBSR[6.7mm]{\text{注意：此换元一个显然的目的是可对}\ x\ \text{求导，即}\ 
+ f(x)=\BookBSI0x{\BookBSe^{xt-t^2}}t\text{，则}}
+\BookBSg{5.42}
+\BookBSD{f'(x)=\BookBSe^{\frac{x^2}4}\cdot\frac x2\BookBSI0x{\BookBSe^{-\frac{t^2}4}}t
+ +\BookBSe^{\frac{x^2}4}\cdot\BookBSe^{-\frac{x^2}4}
+ =\BookBSe^{\frac{x^2}4}\cdot\frac x2\BookBSI0x{\BookBSe^{-\frac{t^2}4}}t+1\text{．}}
+\BookBSg{5.71}
+\BookBSLeft[43.1mm]{但亦可有}{\BookBSI0x{\BookBSe^{xt-t^2}}t
+ =\BookBSI0x{\BookBSe^{-(t-\frac x2)^2+(\frac x2)^2}}t}
+\BookBSg{6.90}
+\BookBSR[56.55mm]{=\BookBSe^{\frac{x^2}4}\BookBSI0x{\BookBSe^{-(t-\frac x2)^2}}t
+ \BookBSeq{\(t-\frac x2=u\)}\BookBSe^{\frac{x^2}4}\BookBSI{-\frac x2}{\frac x2}{\BookBSe^{-u^2}}u}
+\BookBSg{5.71}
+\BookBSR[56.55mm]{=2\BookBSe^{\frac{x^2}4}\BookBSI0{\frac x2}{\BookBSe^{-u^2}}u
+ \BookBSeq{\(u=\frac v2\)}\BookBSe^{\frac{x^2}4}\BookBSI0x{\BookBSe^{-\frac{v^2}4}}v\text{．}}
+\BookBSg{6.6}
+\BookBST[6.7mm]{\BookCirc5 平移换元．}
+\BookBSintro{平移换元是针对数学命题中经常将关于\(x=0\)等标准对称的问题平移，使问题复杂化（事实上，并非命题故意为难，而是要求考生掌握对称标准化的方法）．}
+\BookBSg{4.90}
+\end{bookhcontinuednote}
+\BookBSPace{17.5}
+\BookBSg{2.2}
+\BookBSSubsection{intcomp-by-parts}{再谈定积分的分部积分法}{再谈定积分的分部积分法}
+\BookBSg{5.8}
+\BookBSD{\BookBSI ab{u(x)v'(x)}x=u(x)v(x)\big|_a^b-\BookBSI ab{v(x)u'(x)}x\text{，}}
+\BookBSg{6.6}
+\BookBST{这里要求\(u'(x),v'(x)\)在\([a,b]\)上连续．}

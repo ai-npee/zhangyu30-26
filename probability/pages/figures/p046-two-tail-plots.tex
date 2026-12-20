@@ -1,0 +1,29 @@
+% Fig. 2-9 (a) one upper tail; (b) the same normal model with a symmetric interval.
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.51pt,>=Latex,
+ every node/.style={font=\fontsize{8.0bp}{9.05bp}\selectfont,inner sep=.30mm}]
+ \useasboundingbox(0,-9.45)rectangle(67.2,15.5);
+ \foreach \pos/\typ in {0/0,38.0/1}{
+  \begin{scope}[shift={(\pos,0)}]
+   \path[fill=black!30](19.33,0)--plot[domain=19.33:28.0,samples=21,variable=\s]
+    ({\s},{9.4*exp(-.5*((\s-12.55)/4.65)^2)})--(28,0)--cycle;
+   \ifnum\typ=1
+   \path[fill=black!30](0.35,0)--plot[domain=.35:5.77,samples=21,variable=\s]({\s},{9.4*exp(-.5*((\s-12.55)/4.65)^2)})--(5.77,0)--cycle;
+   \fi
+   \draw[->](0,0)--(28.95,0)node[below]{$x$};
+   \draw[->](12.55,-3.15)--(12.55,14.25)node[left]{$y$};
+   \draw plot[domain=.35:28,samples=40,variable=\s] ({\s},{9.4*exp(-.5*((\s-12.55)/4.65)^2)});
+   \node at(10.7,-2.25){$O$};
+   \draw(19.33,0)--(19.33,3.25);
+   \ifnum\typ=0
+    \node at(9.23,3.5){$1-\alpha$};\node at(20.45,1.43){$\alpha$};
+    \node[anchor=north]at(19.33,-.14){$u_\alpha$};
+    \node[anchor=north]at(12.55,-5.65){\phantomsection\label{tailfiga}\hyperref[tailprosea]{(a)}};
+   \else
+    \node at(13.7,4.0){$\alpha$};\draw(5.77,0)--(5.77,3.25);
+    \node at(4.0,6.22){$\frac{1-\alpha}2$};\node at(23.4,6.22){$\frac{1-\alpha}2$};
+    \draw[line width=.36pt](3.9,4.45)--(4.1,2.0) (22.9,4.35)--(22.1,1.85);
+    \node[anchor=north]at(19.33,-.05){$u_{\frac{1-\alpha}2}$};
+    \node[anchor=north]at(12.55,-5.65){\phantomsection\label{tailfigb}\hyperref[tailproseb]{(b)}};
+   \fi
+  \end{scope}}
+\end{tikzpicture}

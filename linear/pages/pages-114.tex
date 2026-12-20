@@ -1,0 +1,67 @@
+% Printed p114, physical p122. The second condition, properties, basis, and the first step.
+\LinCanvasBegin{226}
+\BFRichline{6.65}{8.08}{145.35}{\BTwelveStarSeq{5}\bookpoint{2}当 \(r(\BS A)=r<n\)（\(\BNAlist n\) 线性相关）时，
+ 方程组 \BTwelveRef{hom}{many}{（I）}\LinUnderline{有非零解（无穷多解）}，且}
+\LTLine{0}{15.93}{有 \(n-r\) 个线性无关解．}
+\LTPen{34.88}{13.81}{主要考查有非零解的情形}
+\BFRichline{6.65}{23.13}{145.35}{理解：当 \(r(\BS A)<n\) 时，列向量组 \(\BNAlist n\) 是线性相关的，
+ \(\BNAlist n\) 在线性表示为零向量时，}
+\BFRichline{0}{31.19}{151.99}{\(x_1,x_2,\cdots,x_n\) 可以不全为零，即 \(\BTwelveAx=\BNZeroVec\) 存在非零解，而非零解一定有无穷多个，
+ 因为真实约束小于未}
+\LTLine{0}{39.20}{知数的个数，所以有 \(n-r(\BS A)\) 个自由变量取值是不受限制的．}
+\LTPen{19.48}{47.85}{自由变量的个数 \(s=n-r(\BS A)\)}
+\LTPen{51.71}{42.57}{未知量的个数（也称自由度）}
+\LTPen{62.99}{47.85}{真实约束的个数}
+\LTPen{91.21}{47.85}{一个真实约束限制一个变量}
+\LTPen{18.86}{53.74}{（（仅数学一）也称解空间的维数）}
+\LTPen{25.22}{62.77}{基础解系所含向量的个数}
+\LinBlueArrow(46.15,47.75)..controls(46.31,45.47)and(47.56,44.87)..(50.53,44.47);
+\LTArrow{55.96,49.31}{62.60,49.31}
+\LTArrow{83.47,49.31}{89.94,49.31}
+\draw[LinR3Pen,line width=.145mm,{Stealth[length=1.19mm,open]}-{Stealth[length=1.19mm,open]}](42.10,58.12)--(42.10,62.01);
+\BTwelveMinor{6.65}{68.10}{h-properties}{解的性质}
+\BFRichline{6.65}{79.30}{145.35}{\bookpoint{1}若 \(\BS A\BElevenXi1=\BNZeroVec,\ \BS A\BElevenXi2=\BNZeroVec\)，
+ 则 \BTwelveInkBox{\(\BS A(k_1\BElevenXi1+k_2\BElevenXi2)=\BNZeroVec\)}，其中 \(k_1,k_2\) 是任意常数．}
+\LTPen{13.30}{84.56}{理解：齐次线性方程组的解向量线性组合后形成的新向量仍是该方程组的解}
+\LTLine{6.65}{91.31}{\bookpoint{2}类消去律：若 \(\BS A_{m\times n},\ r(\BS A)=n,\ \BS A\BS B=\BS A\BS C\)，则 \(\BS B=\BS C\)．}
+\BFNoteBG{0}{97.16}{152.0}{15.52}
+\BFNoteLimit{8.65}{100.89}{141.28}{\ZYThreeNoteBadge\enspace \BNTerm{证}\quad 因 \(r(\BS A)=n\)，\(\BS A\) 列满秩，于是 \(n-r(\BS A)=0\)，
+ \(\BTwelveAx=\BNZeroVec\) 只有零解，故由 \(\BS A\BS B=\BS A\BS C\)，有 \(\BS A(\BS B-\BS C)=\BTwelveMatrixZeroDigit\)，}
+\BFNoteLine{2.26}{108.36}{于是 \(\BS B=\BS C\)．形式上好像在等号两边消去 \(\BS A\)，故称类消去律．}
+\BTwelveMinor{6.65}{119.08}{h-basis}{基础解系和解的结构}
+\LTLine{6.65}{131.26}{(1) 基础解系：设 \(\BTwelveBasis\) 满足}
+\LTPen{74.48}{122.44}{\(r(\BS A)<n\)}
+\LinBlueArrow(51.42,128.68)..controls(59.21,126.02)and(68.50,123.77)..(73.86,124.52);
+\LTMathFit{67.71}{145.32}{122.0}{\BElevenSystem{
+ \text{\bookpoint{1}是方程组 }\BTwelveAx=\BNZeroVec\text{ 的解；}\\
+ \text{\bookpoint{2}线性无关；}\\
+ \text{\bookpoint{3}方程组 }\BTwelveAx=\BNZeroVec\text{ 的任一解均可由 }\BTwelveBasis\text{ 线性表示，}}}
+\LTPen{6.83}{144.46}{充要条件}
+\LTPen{67.00}{136.55}{系数矩阵的秩（真实约束的个数）\(<\)未知数的个\\[.52mm]
+ 数时，出现了自由变量，即有无穷多解，这无穷\\[.52mm]多解无法一一列举，只有通过基础解系来表示．}
+\LTPen{112.11}{154.33}{转化成求基础解系的问题}
+\LTArrow{109.55,148.31}{111.68,153.86}
+\LTLine{0}{160.03}{则称 \LinUnderline{\(\BTwelveBasis\)} 为 \(\BTwelveAx=\BNZeroVec\) 的基础解系．}
+\LTPen{4.63}{168.74}{个数为 \(s=n-r(\BS A)\)}
+\draw[LinR3Pen,line width=.145mm,{Stealth[length=1.22mm,open]}-{Stealth[length=1.22mm,open]}](17.55,164.08)--(17.55,168.04);
+\LTPen{108.78}{159.27}{（仅数学一）表示“解空间”，\\[.54mm]
+ \(\BTwelveAx=\BNZeroVec\) 的所有解的集合构成\\[.54mm]一个“解空间”．}
+\BTDashed{(107.73,158.39)rectangle(148.64,171.24)}
+\BFRichline{6.65}{174.54}{145.35}{(2) 通解：设 \(\BTwelveBasis\) 是 \(\BTwelveAx=\BNZeroVec\) 的基础解系，
+ 则 \LinUnderline{\(\BTwelveAllSol\)} 是方程组 \(\BTwelveAx=\BNZeroVec\) 的通}
+\LTLine{0}{182.14}{解，其中 \(\BTwelveConst\) 是任意常数．}
+\LinBlueArrow(94.33,172.30)..controls(97.66,167.85)and(103.58,166.16)..(107.31,164.97);
+\LTPen{25.99}{189.18}{（仅数学一）\(\BTwelveBasis\) 为解空间的基，解空间内的任意一个向量都可以通过基来线性表示，\\[.69mm]
+ 所以可用基础解系来表示方程组 \(\BTwelveAx=\BNZeroVec\) 的所有解向量，即}
+\LTPen{71.30}{199.17}{\(\displaystyle\BS x=\BTwelveAllSol\)}
+\LinBlueArrow(149.01,168.92)..controls(157.28,175.92)and(157.92,181.34)..(145.90,189.82);
+\BTwelveMinor{6.65}{206.69}{h-steps}{求解方法与步骤}
+\LTPen{50.90}{207.25}{必须是行变换，因为行变换不改变各向量间的系数，属于同解变换}
+\LinBlueArrow(45.44,214.91)..controls(43.87,210.12)and(47.91,209.06)..(50.15,209.39);
+\BFRichline{6.65}{218.70}{145.35}{\bookpoint{1}\LinUnderline{将系数矩阵 \(\BS A\) 作\BTwelveInkBox{初等行变换}化成行阶梯形矩阵 \(\BS B\)}
+ （或行最简阶梯形矩阵 \(\BS B\)），（初等行变换将方}
+\BFRichline{0}{225.84}{151.99}{程组化为同解方程组，故 \(\BTwelveAx=\BNZeroVec\) 和 \(\BTwelveBx=\BNZeroVec\) 同解，只需解 \(\BTwelveBx=\BNZeroVec\) 即可．）
+ \BTwelveInkOval{阶梯数为 \(r\)}，并记 \(r(\BS A)=r\)，}
+\LTPen{50.17}{231.64}{阶梯数为真实约束个数，即为行向量组的秩}
+\LinBlueArrow(115.02,227.64)..controls(114.75,232.00)and(112.37,233.33)..(107.65,232.88);
+\LinCanvasEnd

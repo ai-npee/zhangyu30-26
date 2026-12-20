@@ -1,0 +1,42 @@
+\bookbody{9.65}{21.5}
+\noindent\bookwordmark{densityfinite}{证非负的条件下，改变$f(x)$有限个点的值，$f(x)$仍然是概率密度}）．
+\probAside{\booklinkaside{densityfinite.south west}{9.5mm}{-3.3mm}{-10}{一个点的值改变，不会改变面积}}
+\vspace{5.7mm}
+\par 设$X$为连续型随机变量，$X\sim f(x)$，则对任意实数$c$，有\bookwordanchor{continuouspoint}{$P\{X=c\}=0$}；对实数轴上任一集合$B$，有
+\probAside{\booklinkaside{continuouspoint.north east}{7mm}{4.2mm}{19}{一点概率}}
+\vspace{1.6mm}\probDisplay{\bookwordanchor{continuousset}{$P\{X\in B\}$}=\int_B f(x)\,\mathrm dx,}
+\vspace{2.3mm}\par\noindent 特别地，
+\probDisplay{\bookwordanchor{continuousinterval}{\phantomsection\label{l2densityapplication}$\displaystyle\hyperref[mapl2densityapplication]{P\{a<X<b\}}$}
+ =P\{a\leqslant X<b\}=P\{a<X\leqslant b\}=P\{a\leqslant X\leqslant b\}
+ =\int_a^b f(x)\,\mathrm dx=F(b)-F(a)\text{．}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=east,inner sep=0pt](conrangeword)at([xshift=-9.8mm,yshift=4.75mm]continuousset.north west){\bookannotation{区间概率}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}](continuousset.north west)to[out=167,in=-18](conrangeword.east);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}](continuousinterval.north west)to[out=58,in=-132](conrangeword.south west);}}
+\begin{booknote}[before skip=9.65mm,after skip=5.55mm,top=2.4mm,bottom=3.05mm]
+\bookbody{9.59}{21.35}\probresetsteps
+\probstep “概率密度”这个名词的由来可解释如下：取定一个点$x$，则按分布函数的定义，事件$\{x<X\leqslant x+h\}(h>0,\text{为常数})$的概率应为$F(x+h)-F(x)$．所以，比值$[F(x+h)-F(x)]/h$可以解释为在点$x$附近长为$h$的区间$(x,x+h]$内，单位长所占的概率．令$h\to0$，则这个比值的极限，即$F'(x)=f(x)$，也就是在点$x$处（无穷小区间内）单位长的概率．或者说，它反映了概率在点$x$处的“密集程度”．设想一条极细的无穷长的金属杆，总质量为$1$，概率密度相当于杆上各点的质量密度．
+\par\probstep $\displaystyle P\{a<X<b\}=\int_a^b f(x)\,\mathrm dx$意味着$X$落入某一区间的概率等于该区间上概率密度曲线之下的曲边梯形的面积．应用概率的这种几何意义，常常有助于问题的分析与求解．
+\par\probstep 设$X\sim f(x)$，则$X$的分布函数$F(x)$是$x$的连续函数，在$f(x)$的连续点$x_0$处有$F'(x_0)=f(x_0)$．如果$F(x)$是连续函数，除有限个点外，$F'(x)$存在且连续，则$X$为连续型随机变量，且$f(x)=F'(x)$（在$F'(x)$不存在的地方可以令$f(x)=0$或取其他值）．
+\end{booknote}
+\begin{bookexample}\probnewex{cdfproduct}
+设$F_1(x),\ F_2(x)$是随机变量的分布函数，$f_1(x),\ f_2(x)$是相应的概率密度，则\probblankchoice．
+\bookchoices{$F_1(x)+F_2(x)$是分布函数}{$F_1(x)\cdot F_2(x)$是分布函数}
+ {$f_1(x)+f_2(x)$是概率密度}{$f_1(x)\cdot f_2(x)$是概率密度}
+\begin{bookanalysis}
+\begin{minipage}[c]{.83\linewidth}\centering
+$\displaystyle F(x)\text{是分布函数}\Leftrightarrow
+ \left\{\begin{array}{l}
+ \probcircleref{cdfmonotone} F(x)\text{ 单调不减，}\\[1.5mm]
+ \probcircleref{cdfcontinuous} F(x_0+0)=F(x_0),\\[1.2mm]
+ \probcircleref{cdfendlimits}
+  \left\{\begin{array}{l}F(+\infty)=1,\\ F(-\infty)=0.\end{array}\right.
+ \end{array}\right.$\par\vspace{3.2mm}
+$\displaystyle f(x)\text{是概率密度}\Leftrightarrow
+ \left\{\begin{array}{l}
+ \bookcircled{1} f(x)\geqslant0,\\[1.1mm]
+ \bookcircled{2} \displaystyle\int_{-\infty}^{+\infty}f(x)\,\mathrm dx=1.
+ \end{array}\right.$
+\end{minipage}
+\end{bookanalysis}
+% Example 2.2 remains open; printed 38 owns the solution.

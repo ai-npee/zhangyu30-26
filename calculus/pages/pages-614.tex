@@ -1,0 +1,56 @@
+\BookBEPage{614}{19.05}{.39}
+\begin{bookBDexample}{010}
+设 \(x_{n+1}=\sqrt{x_n(2-x_n)}\ \BookBExr\)，\(0<x_1<2\)，
+ 证明数列 \(\{x_n\}\) 的极限存在，并求此极限．\par
+\BookBEG{2.39}
+\BookBDSolution{010}
+\begin{booksolution}
+因为 \(0<x_1<2\)，所以 \(x_1,\,2-x_1\) 均为正数，从而\par
+\BookBEG{2.82}
+\BookBED{0<x_2=\sqrt{x_1(2-x_1)}\leqslant \frac{x_1+2-x_1}{2}=1\text{．}}
+\BookBEG{3.65}
+\indent 设 \(0<x_k\leqslant1(k>1)\)，则
+ \BookBEM{0<x_{k+1}=\sqrt{x_k(2-x_k)}\leqslant\frac12(x_k+2-x_k)=1}，
+ 由数学归纳法知，对任意正整数 \(n>1\)，都有 \(0<x_n\leqslant1\)，即数列 \(\{x_n\}\) 有界．\par
+\BookBEG{2.92}
+\indent 再证明数列 \(\{x_n\}\) 单调：当 \(n>1\) 时，\par
+\BookBEG{2.57}
+\BookBED{\frac{x_{n+1}}{x_n}=\sqrt{\frac2{x_n}-1}\geqslant1\text{，}}
+\BookBEG{2.72}
+\noindent 即 \(x_{n+1}\geqslant x_n(n>1)\)，所以数列 \(\{x_n\}(n>1)\) 单调增加．\par
+\BookBEG{2.73}
+\indent 根据单调有界数列必有极限的准则知 \BookBEM{\BookBEL{x_n}} 存在，设其为 \(a\)，则\par
+\BookBEG{2.62}
+\BookBED{a=\BookBEL{x_n}=\BookBEL{\sqrt{x_{n-1}(2-x_{n-1})}}=\sqrt{a(2-a)}\text{，}}
+\BookBEG{2.57}
+\noindent 解得 \(a=1\) 或 \(a=0\)（舍去）．故 \BookBEM{\BookBEL{x_n}=1}．
+\end{booksolution}
+\end{bookBDexample}
+\BookBEslow{18.83}
+\BookBEG{7.07}
+\BookBDPart{sequence-hints}{{\mdseries\BookCirc{4}}根据题设提示（往往是第(1)问），判有界或单调．}{根据题设提示判有界或单调}
+\BookBEG{2.59}
+\begin{bookBDexample}{011}
+\BookBEQuestion{ex-optional-011}{1}证明对任意正整数 \(n\)，都有
+ \BookBEM{\frac1{n+1}<\ln\left(1+\frac1n\right)<\frac1n} 成立；\par
+\BookBEG{2.77}
+\indent\BookBEQuestion{ex-optional-011}{2}设 \(a_n=1+\frac12+\cdots+\frac1n-\ln n\ \BookBExr\)，
+ 证明数列 \(\{a_n\}\) 收敛．\par
+\BookBEG{2.71}
+\begin{bookBEAnswer}*{ex-optional-011}{1}{proof}[right]
+令 \(f(x)=\ln x\ (x>0)\)．对任意正整数 \(n\)，根据拉格朗日中值定理，得\par
+\BookBEG{2.57}
+\BookBED{\ln\left(1+\frac1n\right)=\ln(1+n)-\ln n=\frac1\xi\text{，}}
+\BookBEG{2.85}
+\noindent 其中 \(n<\xi<n+1\)，所以 \BookBEM{\frac1{n+1}<\ln\left(1+\frac1n\right)<\frac1n}．\par
+\BookBEG{2.82}
+\indent \BookBEAnswerPart{ex-optional-011}{2} 由\BookBESeeAnswer{ex-optional-011}{1}知，当 \(n\geqslant1\) 时，有\par
+\BookBEG{2.62}
+\BookBED{a_{n+1}-a_n=\frac1{n+1}-\ln\left(1+\frac1n\right)<0\text{，}}
+\BookBEG{2.81}
+\BookBED{\begin{aligned}
+ a_n&=1+\frac12+\cdots+\frac1n-\ln n>\ln(1+1)+\ln\left(1+\frac12\right)
+   +\cdots+\ln\left(1+\frac1n\right)-\ln n\\[.58mm]
+ &=\ln(1+n)-\ln n>0\text{，}
+ \end{aligned}}
+% 原615续此同一证明，勿重出证牌。

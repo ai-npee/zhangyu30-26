@@ -1,0 +1,54 @@
+% Source: printed 18 = PDF 26. Minor definition continues, then cofactor and expansions.
+\LinCanvasBegin{226}
+\LTMathFit{75.7}{24.8}{144}{M_{ij}=
+ \LTDetGrid{delr}{4.63}{
+  a_{11}\&\cdots\&a_{1,j-1}\&\color{LinR3Pen}a_{1,j}\&a_{1,j+1}\&\cdots\&a_{1n}\\
+  \vdots\&\&\vdots\&\color{LinR3Pen}\vdots\&\vdots\&\&\vdots\\
+  a_{i-1,1}\&\cdots\&a_{i-1,j-1}\&\color{LinR3Pen}a_{i-1,j}\&a_{i-1,j+1}\&\cdots\&a_{i-1,n}\\
+  \color{LinR3Pen}a_{i,1}\&\color{LinR3Pen}\cdots\&\color{LinR3Pen}a_{i,j-1}\&\color{LinR3Pen}a_{ij}\&
+  \color{LinR3Pen}a_{i,j+1}\&\color{LinR3Pen}\cdots\&\color{LinR3Pen}a_{i,n}\\
+  a_{i+1,1}\&\cdots\&a_{i+1,j-1}\&\color{LinR3Pen}a_{i+1,j}\&a_{i+1,j+1}\&\cdots\&a_{i+1,n}\\
+  \vdots\&\&\vdots\&\color{LinR3Pen}\vdots\&\vdots\&\&\vdots\\
+  a_{n1}\&\cdots\&a_{n,j-1}\&\color{LinR3Pen}a_{n,j}\&a_{n,j+1}\&\cdots\&a_{nn}\\
+ }{\draw[LinR3Pen,line width=.16mm](delr-4-1.west)--(delr-4-7.east);
+     \draw[LinR3Pen,line width=.16mm](delr-1-4.north)--(delr-7-4.south);}
+ {}_{(n-1)\times(n-1)}\text{．}}
+\LTLine{6.65}{55.5}{\LTDemoPlain\bookwordspace\(\LinDet{1&2&1\\2&5&7\\-6&4&9}\)，\(a_{23}\)的余子式
+ \(M_{23}=\LinDet{1&2\\-6&4}\)．}
+\LTPen{64.2}{60.9}{\(=\)\(\LTDetGrid{cofrow}{4.05}{1\&2\&1\\2\&5\&7\\-6\&4\&9\\}{
+   \draw[LinR3Pen,line width=.145mm] (cofrow-2-1.west)--(cofrow-2-3.east)
+   (cofrow-1-3.north)--(cofrow-3-3.south);
+   \draw[LinR3Pen,dashed,line width=.145mm](cofrow-2-3)circle(1.33mm);}\)}
+\LTSubTitle{6.65}{66.2}{lin-b2-cofactor}{代数余子式}
+\LTLine{6.65}{79.8}{余子式\(M_{ij}\)乘\((-1)^{i+j}\)后称为\(a_{ij}\)的代数余子式，记作\(A_{ij}\)，即}
+\LTMath{76.0}{87.6}{A_{ij}=(-1)^{i+j}M_{ij}\text{，}}
+\LTPen{94.7}{85.0}{两边同乘\((-1)^{i+j}\)\\\((-1)^{i+j}A_{ij}=(-1)^{2(i+j)}M_{ij}=M_{ij}\)}
+\LinBlueArrow(85.45,86.1)to[bend left=13](94.2,87.2);
+\LTLine{0}{96.4}{显然也有\(M_{ij}=(-1)^{i+j}A_{ij}\)．}
+\LTLine{6.65}{110.4}{\LTDemoPlain\bookwordspace\(\LinDet{1&2&1\\2&5&7\\-6&4&9}\)，\(a_{23}\)的代数余子式
+ \(A_{23}=(-1)^{2+3}M_{23}=-M_{23}\)．}
+\LTSubTitle{6.65}{121.7}{lin-b2-expand-rowcol}{行列式按某一行（列）展开的展开公式}
+\LTPen{83.8}{115.0}{目的：降阶，即\(n\)阶降成\(n\)个\(n-1\)阶；\\
+ \bookstar\,展开原则：某一行（列）为0的元素越多越好}
+\LinBlueArrow(74.7,121.45)to[bend left=17](83.1,118.1);
+\LTLine{6.65}{133.3}{行列式等于行列式的某行（列）元素分别乘其相应的代数余子式后再求和，即}
+\LTMathFit{76.2}{146.0}{148}{|\LinV A|=
+ \begin{cases}
+ a_{i1}A_{i1}+a_{i2}A_{i2}+\cdots+a_{in}A_{in}
+    =\displaystyle\sum_{j=1}^{n}a_{ij}A_{ij}\ (i=1,2,\cdots,n),\\[.9mm]
+ a_{1j}A_{1j}+a_{2j}A_{2j}+\cdots+a_{nj}A_{nj}
+    =\displaystyle\sum_{i=1}^{n}a_{ij}A_{ij}\ (j=1,2,\cdots,n).
+ \end{cases}}
+\LTLine{6.65}{163.5}{\LTDemoPlain\bookwordspace
+ \(\lvert\LinV A\rvert_{3\times3}\BookTransformEquals<19.6mm>{按第1行展开}a_{11}A_{11}+a_{12}A_{12}+a_{13}A_{13}\)，}
+\LTLine{20.3}{171.2}{1个3阶\(\BookTransformEquals<21.7mm>{代价：个数增多}\)3个2阶．}
+\LTLine{20.3}{179.0}{\(\lvert\LinV A\rvert_{4\times4}\BookTransformEquals<19.6mm>{按第2行展开}
+ a_{21}A_{21}+a_{22}A_{22}+a_{23}A_{23}+a_{24}A_{24}\)，}
+\LTLine{20.3}{186.4}{1个4阶\(\BookTransformEquals<21.7mm>{代价：个数增多}\)4个3阶．}
+\LTPen{87.2}{171.5}{减少代价的办法：找0元素最多的行进行展开}
+\LinBlueArrow(78.4,176.9)to[bend left=15](86.6,172.8);
+\LTNote{0}{192.0}{151.95}{26.55}{}{2.15}{行列式的某行（列）元素分别乘另一行（列）元素的代数余子式后再求和，结果为零．即\par
+ \noindent\makebox[\linewidth][c]{\(\displaystyle a_{i1}A_{k1}+a_{i2}A_{k2}+\cdots+a_{in}A_{kn}=0,\ \ i\ne k\text{；}\)}\par
+ \noindent\makebox[\linewidth][c]{\(\displaystyle a_{1j}A_{1k}+a_{2j}A_{2k}+\cdots+a_{nj}A_{nk}=0,\ \ j\ne k\text{．}\)}\par}
+\LinCanvasEnd
+

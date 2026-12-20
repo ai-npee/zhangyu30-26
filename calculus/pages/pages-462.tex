@@ -1,0 +1,52 @@
+% 461 同一真实例16.10的证(2)；后起(4)与例16.11。
+\BookAPPage{462}{18.4}{3.2}
+\indent \BookAAPin{ex-l16-010-proof-part-2}\BookAPJ{ex-l16-010-part-2}{(2)} 由\BookAPJ{ex-l02-011}{例2.11}可知
+\(\displaystyle\BookAPLim\frac{\frac{a_n}{b_n}}{b_n}=\frac12\)，又级数
+\(\BookAPM{\BookAPS{b_n}}\) 收敛，所以级数 \(\BookAPM{\BookAPS{\frac{a_n}{b_n}}}\) 收敛．\par
+\end{bookACproof}
+\end{bookexample}
+\BookAPPace{18.4}
+\BookAPGap{8.1}
+\BookAPCase{4}{ratio}{比值判别法（也叫达朗贝尔判别法）．}
+\BookAPPortrait{ap-ch16-ratio}{130.0}{4.2}{dalembert}
+\BookAPGap{3.15}
+\indent 给出一正项级数 \(\BookAPM{\BookAPS{u_n}}\)，如果
+\(\displaystyle\BookAPLim\frac{u_{n+1}}{u_n}=\rho\)，那么\par
+\BookAPGap{4.4}
+\indent\BookAAPin{part-l16-ratio-convergent}\BookCirc{1}若 \(\rho<1\)，则 \(\BookAPM{\BookAPS{u_n}}\) 收敛；\par
+\BookAPGap{4.0}
+\indent\BookAAPin{part-l16-ratio-divergent}\BookCirc{2}若 \(\rho>1\)，则 \(\BookAPM{\BookAPS{u_n}}\) 发散．\par
+\begin{booknote}[before skip=5.1mm,after skip=7.0mm,top=2.6mm,bottom=3.1mm]
+\BookAAPin{note-l16-ratio-fail}\BookVNoteSpace{20.0}{0.63}
+(1) 需要指出，若 \(\rho=1\)，无法用此法判定 \(\BookAPM{\BookAPS{u_n}}\) 的敛散性．比如对于
+\(\BookAPM{\BookAPS{\frac1n}},u_n=\dfrac1n\)，则\par
+\BookAPGap{1.3}
+\noindent\(\displaystyle
+ \BookAPLim\frac{u_{n+1}}{u_n}=\BookAPLim\frac{\frac1{n+1}}{\frac1n}
+ =\BookAPLim\frac{n}{n+1}=1\)；对于 \(\BookAPM{\BookAPS{\frac1{n^2}}},u_n=\dfrac1{n^2}\)，则
+\(\displaystyle\BookAPLim\frac{u_{n+1}}{u_n}
+ =\BookAPLim\frac{\frac1{(n+1)^2}}{\frac1{n^2}}
+ =\BookAPLim\left(\frac{n}{n+1}\right)^2=1\)．你看，前者发散，后者收敛，但都有 \(\rho=1\)．\par
+\BookAPGap{1.5}
+\indent \BookAAPin{note-l16-ratio-fail-002}(2) 由\BookAPJ{note-l16-ratio-fail}{(1)}，若 \(\rho\) 不存在或 \(\rho=1\)，无法用比值判别法．但若
+\(\displaystyle\frac{u_{n+1}}{u_n}<\frac{\rho+1}2=k\leqslant1\)，存在 \(N>0\)，当 \(n>N\) 时，
+\(\displaystyle u_{n+1}<\frac{\rho+1}2u_n=ku_n<k^2u_{n-1}<\cdots<k^{n-N}u_{N+1}=k^nA\)，
+由于 \(\displaystyle\BookAPS[N]{k^{n-N}u_{N+1}}\) 收敛，则 \(\BookAPM{\BookAPS{u_n}}\) 收敛．若
+\(\dfrac{u_{n+1}}{u_n}\geqslant1(n>N>0)\)，则
+\BookNMark{ap462-limit}{\(\displaystyle\BookAPLim u_n\)} 不等于0，不必取极限，就可推知 \(\BookAPM{\BookAPS{u_n}}\) 发散．\par
+\BookAPPoint{ap462-limit}{-9}{-9.8}{north west}{north}{111}
+{\(u_{n+1}\geqslant u_n\)，即 \(\{u_n\}\) 为单调不减的正项数列，故 \(\BookAPLim u_n\ne0\)．}
+\end{booknote}
+\begin{bookexample}{ex-l16-011}
+设 \(a>0\)，则下列对级数 \(\displaystyle\BookAPS{\frac{a^n n!}{n^n}}\) 的敛散性说法正确的是（\BookNOpenAnswer）．
+\par\smallskip
+\noindent\hspace*{2em}\begin{minipage}[t]{.59\linewidth}
+\BookIChoiceStart{ex-l16-011}
+\BookAPMarkChoices
+\end{minipage}\hfill
+\begin{minipage}[t]{.34\linewidth}\BookAPBlue{题目改进方法：\\
+ \BookCirc{1}当 \(0<a\leqslant\BookYE\) 时，原级数收敛；当 \(a>\BookYE\) 时，原级数发散．\\
+ \BookCirc{2}当 \(0<a<\BookYE\) 时，原级数收敛；当 \(a\geqslant\BookYE\) 时，原级数发散．\\
+ 若设计成以上两个选项，则在计算过程中，就不得不验证 \(a=\BookYE\) 时，级数的敛散性．\par}\end{minipage}\par
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l16-011}{A}．\par

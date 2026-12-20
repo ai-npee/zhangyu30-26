@@ -1,0 +1,60 @@
+% 图18-14：有向曲线同反向微分与标量的普通对称比较；下方两组方向分解。
+\begin{tikzpicture}[x=1mm,y=.94mm,remember picture]
+\path[use as bounding box](0,-.5)rectangle(146,52.2);
+\begin{scope}[shift={(54.4,32.4)}]
+ \draw[az axis](-14,0)--(16,0)node[az label,above]{\(x\)};
+ \draw[az axis](0,-3.9)--(0,19.4)node[az label,right]{\(y\)};
+ \node[az label,below left]at(0,0){\(O\)};
+ \draw[az line,domain=-11.6:11.6,samples=41,variable=\p]plot(\p,{2.7+.079*\p*\p});
+ \draw[az arrow](-8.9,8.9576)--(-6.4,5.94);
+ \draw[az arrow](6.4,5.94)--(8.9,8.9576);
+ \draw[az arrow](-6.4,5.94)--(-6.4,2.20);
+ \node[az label,left]at(-6.4,3.2){\(\BookAZV F\)};
+ \node[az label,above]at(-11.8,14.5){\(A\)};
+ \node[az label,above]at(11.8,14.5){\(B\)};
+ \node[az label,left]at(-12.3,12.2){\(L\)};
+ \node[az label,below left]at(-8.66,8.35){\((-x,y)\)};
+ \node[az label,below right]at(8.6,8.0){\((x,y)\)};
+ \node[az label,above left]at(-7.7,9){\(\BookAZvds\)};
+ \node[az label,above right]at(8.5,9){\(\BookAZvds\)};
+ \node[az label,below right]at(0,2.7){\(C\)};
+ \node[az label,anchor=north]at(0,-5.3){\BookAZSubCaption{014}{a}};
+ \draw[at arrow](-11.7,4.1)to[out=-128,in=100](-15.35,-11.45);
+ \draw[at arrow](14.2,4.2)to[out=-52,in=75](18.0,-11.45);
+ \begin{scope}[shift={(-13.1,-15.25)}]
+  \draw[at arrow](0,0)--(7.7,0)node[at text,above]{\(\BookAZvx\)};
+  \draw[at arrow](0,0)--(0,-6.6)node[at text,left]{\(\BookAZvy\)};
+  \draw[at arrow](0,0)--(6.65,-6.15)node[at text,right]{\(\BookAZvds\)};
+  \node[at text]at(2.35,-9.25){\((-x)^2y(-\BookAZvy)\)};
+  \draw[at arrow](-4.8,-3.65)--(-13.4,-3.65);
+  \node[at text,anchor=east,align=left]at(-16.6,-5.0)
+  {\(\BookAZV F\cdot\BookAZvy(-\BookAZV j)\)\\
+    \(=(-x)^2y\BookAZV j\cdot\BookAZvy(-\BookAZV j)\)\\
+    \(=x^2y\BookAZvy\cdot(-1)\)};
+ \end{scope}
+ \begin{scope}[shift={(10.0,-20.3)}]
+  \draw[at arrow](0,0)--(8.2,0)node[at text,right]{\(\BookAZvx\)};
+  \draw[at arrow](0,0)--(0,7.45)node[at text,left]{\(\BookAZvy\)};
+  \draw[at arrow](0,0)--(7.35,6.85)node[at text,right]{\(\BookAZvds\)};
+  \node[at text]at(4.75,-3.25){\(x^2y\BookAZvy\)};
+  \draw[at arrow](13.75,0)--(18.0,0);
+  \node[at text,anchor=west]at(20,-5.2){\(\BookAZV F\BookAZvy\BookAZV j\)\\
+   \(=x^2y\BookAZV j\cdot\BookAZvy\BookAZV j\)\\\(=x^2y\BookAZvy\cdot1\)};
+ \end{scope}
+ \node[at text]at(1.5,-29.0){第二型曲线积分};
+ \draw[at arrow](-13.5,-27.2)--(-13.5,-34.1) (17.5,-27.2)--(17.5,-34.1);
+\end{scope}
+\begin{scope}[shift={(113.0,32.4)}]
+ \draw[az axis](-14,0)--(16,0)node[az label,above]{\(x\)};
+ \draw[az axis](0,-3.9)--(0,19.4)node[az label,left]{\(y\)};
+ \node[az label,below left]at(0,0){\(O\)};
+ \draw[az line,domain=-11.3:11.3,samples=42,variable=\p]plot(\p,{4.25+.078*\p*\p});
+ \draw[az line](-6,7.06)--(-9.2,4.35) (6,7.06)--(9.2,4.35) (9.9,12.45)--(7.3,15.9);
+ \node[az label,below left]at(-6.25,6.9){\((-x,y)\)};
+ \node[az label,below right]at(6.5,6.9){\((x,y)\)};
+ \node[az label,anchor=west]at(6.2,18.5){\(L_1\)：右半部分};
+ \node[az label,left]at(-11.25,12.6){\(L\)};
+ \node[az label,anchor=north]at(0,-5.3){\BookAZSubCaption{014}{b}};
+ \node[at text,align=left]at(2.75,-20.2){第一型曲线积分\\可讨论对称性};
+\end{scope}
+\end{tikzpicture}

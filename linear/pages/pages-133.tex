@@ -1,0 +1,52 @@
+% Printed 133, physical 141. Complete answer 4.6, then 4.7/4.8 and the start of 4.9.
+\LinCanvasBegin{226}
+\LTLine{0}{4.27}{其中 \(k_1,k_2\) 为任意常数．}
+\BFRichline{6.65}{13.24}{145.35}{\BFourteenExA{7}\(\BThirteenRn{2,-6,8}\)\quad \BThirteenAnswerRole
+ 将 \(\BThirteenEta=\BThirteenRn{2,a,b}\) 代入 \(x_1+2x_2+x_3=-2\)，得 \(2+2a+b=-2\)．}
+\BFRichline{6.65}{22.88}{145.35}{又 \(\BThirteenEta=\BThirteenRn{2,a,b}\) 也是 \(\BTwelveAx=\BNZeroVec\) 的解，
+ 于是 \(\BThirteenEta=\BThirteenRn{2,a,b}\) 能由 \(\BElevenXi1,\BElevenXi2\) 表示，于是
+ \(\BElevenXi1,\BElevenXi2,\BThirteenEta\) 线性相关，}
+\BFRichline{0}{36.89}{152.00}{进而
+ \(\displaystyle|\BElevenXi1,\BElevenXi2,\BThirteenEta|=\LinDet{1&2&2\\3&-1&a\\-2&3&b}=0\)．
+ 于是 \(a+b-2=0\)，解得 \(a=-6,b=8\)，从而 \(\BThirteenEta=\BThirteenRn{2,-6,8}\)．}
+\LTLine{6.65}{49.46}{\BFourteenExA{8}\BThirteenAnswerRole 对增广矩阵作初等行变换化成阶梯形矩阵．}
+\LTMath{37.70}{65.45}{[\BS A:\BS b]=}
+\LTMath{59.23}{65.45}{\BFourteenAugFourFive{b14-g}{1\&5\&-1\&-1\&-1\\1\&-2\&1\&3\&3\\
+ 3\&8\&-1\&1\&1\\1\&-9\&3\&7\&7\\}{\BElevenRowArrow{b14-g}{east}{1}{2}{1.83}}}
+\LinBlueArrow(42.01,56.41)..controls(32.30,54.50)and(21.11,53.92)..(21.56,61.08)
+ ..controls(21.11,70.61)and(29.75,72.28)..(41.85,73.06);
+\LinBlueArrow(41.91,57.14)..controls(32.50,57.31)and(28.93,61.29)..(29.82,65.27)
+ ..controls(30.93,68.06)and(35.04,68.98)..(41.81,69.03);
+\LTPen{10.04}{57.28}{\((-1)\)倍\\[-.27mm]加至}
+\LTPen{21.41}{57.57}{\((-3)\)倍\\[-.27mm]加至}
+\LTPen{76.15}{55.39}{\((-1)\)倍\\[-.27mm]加至}
+\LTMath{86.89}{65.57}{\to}
+\LTMath{104.72}{65.45}{\BFourteenAugFourFive{b14-h}{1\&5\&-1\&-1\&-1\\0\&-7\&2\&4\&4\\
+ 0\&-7\&2\&4\&4\\0\&-14\&4\&8\&8\\}{%
+ \BElevenRowArrow{b14-h}{east}{2}{3}{1.81}\BElevenRowArrow{b14-h}{east}{2}{4}{5.65}}}
+\LTPen{124.54}{64.56}{\((-1)\)倍\\[-.27mm]加至}
+\LTPen{136.03}{62.29}{\((-2)\)倍\\[-.27mm]加至}
+\LTMath{41.40}{89.42}{\to}
+\LTMath{59.30}{89.27}{\BFourteenAugFourFive{b14-i}{1\&5\&-1\&-1\&-1\\0\&-7\&2\&4\&4\\
+ 0\&0\&0\&0\&0\\0\&0\&0\&0\&0\\}{}\text{．}}
+\LTLine{6.65}{105.50}{取自由未知量 \(x_3=k_1,x_4=k_2\)，代入得}
+\LTMath{73.82}{116.02}{x_2=-\frac17(4-2k_1-4k_2)=-\frac47+\frac27k_1+\frac47k_2\text{，}}
+\LTMath{73.82}{128.51}{x_1=-1+k_1+k_2-5\left(-\frac47+\frac27k_1+\frac47k_2\right)
+ =\frac{13}{7}-\frac37k_1-\frac{13}{7}k_2\text{，}}
+\LTLine{0}{138.58}{得通解为}
+\LTMath{74.08}{158.63}{\LinMat{x_1\\x_2\\x_3\\x_4}=
+ \LinMat{\dfrac{13}{7}-\dfrac37k_1-\dfrac{13}{7}k_2\\-\dfrac47+\dfrac27k_1+\dfrac47k_2\\k_1\\k_2}
+ =\LinMat{\dfrac{13}{7}\\-\dfrac47\\0\\0}
+ +k_1\LinMat{-\dfrac37\\\dfrac27\\1\\0}
+ +k_2\LinMat{-\dfrac{13}{7}\\\dfrac47\\0\\1}\text{，}}
+\BFRichline{0}{181.27}{152.00}{其中 \(k_1,k_2\) 是任意常数，
+ \(\displaystyle\left[-\frac37,\frac27,1,0\right]^{\mathrm T}\)，
+ \(\displaystyle\left[-\frac{13}{7},\frac47,0,1\right]^{\mathrm T}\) 为对应的齐次线性方程组的基础解系．}
+\LTLine{6.65}{192.52}{\BFourteenExA{9}\LinAt{b14-ans49-part1}(1) \BThirteenAnswerRole
+ 首先，对增广矩阵 \([\BS A:\BElevenXi1]\) 作初等行变换：}
+\LTMath{78.37}{206.36}{[\BS A:\BElevenXi1]=
+ \BThirteenAugThree{b14-j}{1\&-1\&-1\&-1\\-1\&1\&1\&1\\0\&-4\&-2\&-2\\}{}
+ \to\BThirteenAugThree{b14-k}{1\&-1\&-1\&-1\\0\&2\&1\&1\\0\&0\&0\&0\\}{}\text{，}}
+\LTLine{0}{222.50}{故得其基础解系为 \(\BThirteenRn{1,-1,2}\)，一个特解为
+ \(\displaystyle\BFourteenXiTwo\)，从而}
+\LinCanvasEnd

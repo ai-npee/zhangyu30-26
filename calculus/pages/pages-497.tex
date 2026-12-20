@@ -1,0 +1,67 @@
+% 原印497：周期偶延拓结式、例16.38/39。例16.39的解在498续。三幅蓝矢量。
+\BookASPage{497}{17.38}{.35}{18.0}
+\indent\BookASCircle{part-l16-half-range-cosine-formula}{2}余弦级数展开．\par
+\BookASG{1.75}
+\BookASD{f(x)\sim\dfrac{a_0}{2}+\BookASS{a_n\cos\dfrac{n\pi}{l}x}\text{，}\ x\in[0,l]\text{，}}
+\BookASG{1.58}
+\BookASD{a_n=\dfrac2l\BookASIntegral 0l{f(x)\cos\dfrac{n\pi}{l}x}\ (n=0,1,2,\cdots)\text{．}}
+\BookASG{2.05}
+\begin{bookexample}{ex-l16-038}
+\BookNFitAfterBadge{22.4mm}{设 \BookASM{f(x)=\begin{cases}
+ x,&0\leqslant x\leqslant\dfrac12,\\[.44mm]
+ 2-2x,&\dfrac12<x\leqslant1,
+ \end{cases}}\ 
+ \BookASM{S(x)=\dfrac{a_0}{2}+\BookASS{a_n\cos n\pi x},\ -\infty<x<+\infty}，其中}\par
+\BookASG{1.65}
+\BookASD{a_n=2\BookASIntegral 01{f(x)\cos n\pi x}\ (n=0,1,2,\cdots)\text{，}}
+\BookASG{1.25}
+\noindent 则 \BookASM{S\left(-\dfrac52\right)=}\BookBlank．\par
+\BookASG{1.55}
+\BookAnalysis{\(S(x)\) 为余弦级数，为偶函数的展开式，题干给了定义在区间 \([0,1]\) 上的函数，需进行\BookASRef{part-l16-half-range-even}{偶延拓}，
+ 再进行周期延拓．}
+\BookASG{1.55}
+\begin{booksolution}
+应填 \BookASM{\dfrac34}．\par
+\BookASG{2.60}
+\BookAQInlinePanel{106.2}{\indent 由余弦级数 \(S(x)\) 为函数 \(f(x)\) 作\BookASRef{fig-l16-ex38-even}{周期偶延拓}的傅里叶级数，知
+ \(S(x)\) 以2为周期且为偶函数，故\par}
+\BookAQFixed{as497-ex38-fig}{121.5}{106.5}{\BookASKey{fig-l16-ex38-even}\BookASRef{ex-l16-038}{\BookASArt{ex38-even}}}
+\BookASG{2.00}
+\noindent\makebox[\linewidth][c]{\BookASM{S\left(-\dfrac52\right)=}%
+ \BookAQMathMark{as497-per2}{S\left(-2-\dfrac12\right)}\BookASM{{}={}}%
+ \BookAQMathMark{as497-sminus}{S\left(-\dfrac12\right)}\BookASM{{}={}}%
+ \BookAQMathMark{as497-splus}{S\left(\dfrac12\right)}\BookASM{\text{．}}}\par
+\BookNOverlay{%
+ \draw[aq arrow]([yshift=-.28mm]as497-per2.south)to[out=-17,in=-156]
+ node[aq text,below=.40mm,pos=.50]{周期为2}([yshift=-.25mm]as497-sminus.south);
+ \draw[aq arrow]([yshift=-.28mm]as497-sminus.south)to[out=-17,in=-156]
+ node[aq text,below=.40mm,pos=.50]{偶函数}([yshift=-.25mm]as497-splus.south);}
+\BookASG{3.8}
+\indent 又 \BookASM{x=\dfrac12} 为 \(f(x)\) 的第一类间断点，故由\BookASRef{minor-l16-fourier-dirichlet}{狄利克雷收敛定理}，得\par
+\BookASG{1.25}
+\noindent\makebox[\linewidth][c]{\BookASM{S\left(-\dfrac52\right)=S\left(\dfrac12\right)=}%
+ \BookAQMathMark{as497-mean}{\dfrac{f\left(\dfrac12-0\right)+f\left(\dfrac12+0\right)}2}%
+ \BookASM{{}=\dfrac{\dfrac12+\left(2-2\times\dfrac12\right)}2=\dfrac34\text{．}}}\par
+\BookASArrow{as497-mean.north west}{-7.95}{1.2}{east}{164}{0}{\BookASRef{minor-l16-fourier-dirichlet}{狄利克雷收敛定理}}
+\end{booksolution}
+\end{bookexample}
+\BookASG{3.60}
+\begin{bookexample}{ex-l16-039}
+将函数 \(f(x)=1-x^2(0\leqslant x\leqslant\pi)\) 展开成余弦级数，并求级数
+ \BookASM{\BookASS{\dfrac{(-1)^{n+1}}{n^2}}}．\par
+\BookASG{1.68}
+\begin{booksolution}
+因为是余弦级数，将 \(f(x)\) \BookASRef{fig-l16-ex39-even}{延拓成} \([-\pi,\pi]\) 上的偶函数，则 \(b_n=0,\ n=1,2,\cdots\)，\par
+\BookAQFixed{as497-ex39-fig}{139.3}{187.5}{\BookASKey{fig-l16-ex39-even}\BookASRef{ex-l16-039}{\BookASArt{ex39-even}}}
+\BookASG{1.15}
+\BookASD{a_0=\dfrac2\pi\BookASIntegral0\pi{(1-x^2)}=2\left(1-\dfrac{\pi^2}{3}\right)\text{，}}
+\BookASG{3.3}
+\noindent\hspace*{50.6mm}\BookASM{a_n=\dfrac2\pi\BookASIntegral0\pi{f(x)\cos nx}
+ =\dfrac2\pi\left(\int_0^\pi\cos nx\,\mathrm dx-\int_0^\pi x^2\cos nx\,\mathrm dx\right)}\par
+\BookASG{1.35}
+\noindent\hfill\BookAQMathMark{as497-ibp}{{}=\dfrac2\pi\left(0-\int_0^\pi x^2\cos nx\,\mathrm dx\right)}%
+ \BookASM{{}=-\dfrac2\pi\left(\left.\dfrac{x^2\sin nx}{n}\right|_0^\pi
+ -\int_0^\pi\dfrac{2x\sin nx}{n}\,\mathrm dx\right)}\hspace*{7.4mm}\par
+\BookAQFixed{as497-table}{21.6}{218.2}{\BookASArt{ibp-table}}
+\BookNOverlay{\draw[aq arrow]([xshift=30.3mm,yshift=-.24mm]as497-ibp.south west)to[out=-139,in=5]([xshift=.84mm,yshift=2.6mm]as497-table.south east);}
+% 原印498继续同一系数式和例16.39；此处不关例/解。

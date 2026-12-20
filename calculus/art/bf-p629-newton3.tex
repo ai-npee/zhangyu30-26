@@ -1,0 +1,14 @@
+% 图3：上下限 a0,b0，虚线投影和积分区间内两条相交曲线。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-3.5,-4.0)rectangle(32.2,22.6);
+\draw[bf axes](-3.3,0)--(31.15,0)node[bf axistext,below]{\(x\)};
+\draw[bf axes](0,-2.30)--(0,22.25)node[bf axistext,left]{\(y\)};
+\node[bf axistext,below left]at(0,0){\(O\)};
+\draw[bb hidden](3.4,0)--(3.4,13.1)(26.7,0)--(26.7,17.25);
+\draw[bf solid,smooth,domain=3.4:26.7,samples=69,variable=\p]plot({\p},{9.0+.0074*(\p-7)^2+.071*\p});
+\draw[bf solid,smooth,domain=3.4:26.7,samples=69,variable=\p]
+ plot({\p},{9.0+.0074*(\p-7)^2+.071*\p+.044*(\p-8)*(\p-22)});
+\fill(8,9.5754)circle(.48)(22,12.227)circle(.48);
+\node[bf axistext,below]at(3.4,0){\(a_0\)};
+\node[bf axistext,below]at(26.7,0){\(b_0\)};
+\end{tikzpicture}

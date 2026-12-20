@@ -1,0 +1,57 @@
+% 核心计算原印 34，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{34}{17.3}{3.10}
+\gdef\CoreGapRatio{1.1}
+ \BookBJCenter{\text{原式}=\frac23\BookBJVar{\frac1{\sqrt{a^3-u^2}}}u\text{，}}
+ \BookBJGap{3.930}
+ \noindent 令 \BookBJM{u=a^{\frac32}\sin z\left(-\frac{\pi}{2}<z<\frac{\pi}{2}\right)}，则 \BookBJM{\BookBJd u=a^{\frac32}\cos z\,\BookBJd z}．\par
+\BookBJGap{4.2}
+ \BookBJCenter{\begin{aligned}
+ \text{原式}&=\frac23\BookBJVar{\frac1{a^{\frac32}\cos z}a^{\frac23}\cos z}z
+ =\frac23\BookBJVar{1}z=\frac23z+C\\[3.8pt]
+ &=\frac23\arcsin\frac{u}{a^{\frac32}}+C
+ =\frac23\arcsin\frac{t^3}{a^{\frac32}}+C
+ =\frac23\arcsin\left(\frac xa\right)^{\frac32}+C\text{．}
+ \end{aligned}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.203}
+\begin{bookBJIntegralAnswer}{029}
+ \BookBJLead{\BookBJInt{\sqrt{\frac{a+bx}{a-bx}}}
+ =\BookBJInt{\sqrt{\frac{(a+bx)^2}{(a-bx)(a+bx)}}}
+ =\BookBJInt{\sqrt{\frac{(a+bx)^2}{a^2-b^2x^2}}}\text{．}}
+ \BookBJGap{4.190}
+ \indent 令 \BookBJM{x=\frac ab\sin t\left(-\frac{\pi}{2}<t<\frac{\pi}{2}\right)}，\BookBJM{\BookBJd x=\frac ab\cos t\,\BookBJd t}，
+ \BookBJM{t=\arcsin\frac{bx}{a}}，\BookBJM{\cos t=\frac{\sqrt{a^2-b^2x^2}}{a}}，则\par
+ \BookBJGap{4.176}
+ \BookBJCenter{\begin{aligned}
+ \BookBJInt{\sqrt{\frac{(a+bx)^2}{a^2-b^2x^2}}}
+ &=\BookBJVar{\sqrt{\frac{\left(a+b\cdot{\dfrac ab}\sin t\right)^2}{a^2(1-\sin^2t)}}\cdot\frac ab\cos t}t
+ =\BookBJVar{\sqrt{\frac{a^2(1+\sin t)^2}{a^2\cos^2t}}\cdot\frac ab\cos t}t\\[3.7pt]
+ &=\frac ab\BookBJVar{(1+\sin t)}t=\frac ab(t-\cos t)+C\text{．}
+ \end{aligned}}
+ \BookBJGap{3.998}
+ \indent 将 \(t\) 反代回去，得\par
+ \BookBJGap{3.423}
+ \BookBJCenter{\begin{aligned}
+ \text{原式}&=\frac ab\left(\arcsin\frac{bx}a-\frac{\sqrt{a^2-b^2x^2}}a\right)+C\\[3.0pt]
+ &=-\frac1b\sqrt{(a+bx)(a-bx)}+\frac ab\arcsin\frac{bx}a+C\text{．}
+ \end{aligned}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.272}
+\begin{bookBJIntegralAnswer}{030}
+ \BookBJLead{\BookBJInt{\sqrt{\frac{a-bx}{a+bx}}}
+ =\BookBJInt{\sqrt{\frac{(a-bx)^2}{(a+bx)(a-bx)}}}
+ =\BookBJInt{\sqrt{\frac{(a-bx)^2}{a^2-b^2x^2}}}\text{．}}
+ \BookBJGap{4.245}
+ \indent 令 \BookBJM{x=\frac ab\sin t\left(-\frac{\pi}{2}<t<\frac{\pi}{2}\right)}，\BookBJM{\BookBJd x=\frac ab\cos t\,\BookBJd t}，
+ \BookBJM{t=\arcsin\frac{bx}{a}}，\BookBJM{\cos t=\frac{\sqrt{a^2-b^2x^2}}{a}}，则\par
+ \BookBJGap{4.382}
+ \BookBJCarry[7.15mm]{\BookBJInt{\sqrt{\frac{(a-bx)^2}{a^2-b^2x^2}}}
+ =\BookBJVar{\sqrt{\frac{\left(a-b\cdot{\dfrac ab}\sin t\right)^2}{a^2(1-\sin^2t)}}\cdot\frac ab\cos t}t
+ =\BookBJVar{\sqrt{\frac{a^2(1-\sin t)^2}{a^2\cos^2t}}\cdot\frac ab\cos t}t
+ =\frac ab\BookBJVar{(1-\sin t)}t}
+ \BookBJGap{3.492}
+ \BookBJCarry[25.1mm]{=\frac ab(t+\cos t)+C
+ =\frac ab\left(\arcsin\frac{bx}a+\frac{\sqrt{a^2-b^2x^2}}a\right)+C}
+ \BookBJGap{2.602}
+ \BookBJCarry[25.1mm]{=\frac1b\sqrt{(a+bx)(a-bx)}+\frac ab\arcsin\frac{bx}a+C\text{．}}
+\end{bookBJIntegralAnswer}

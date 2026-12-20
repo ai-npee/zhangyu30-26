@@ -1,0 +1,46 @@
+% Original 230. Generalized Rayleigh quotient and optional Example 13.
+\LinCanvasBegin{226}
+\BThirteenNoteBox{0}{5.8}{152}{52.26}
+\BFNoteLimit{8.12}{13.76}{141.5}{\booknoteicon\bookwordspace 由 \LinAt{b23-qf-inequality-quote}\BTwentyThreeEigQuote，
+ \(\displaystyle \lambda_1\le\frac{\BTwentyThreeQF}{\BTwentyThreeSquares}\le\lambda_n\)，若进一步，令
+ \(\BS A^{\mathrm T}=\BS A,\BS B\) 正定，故存在可逆矩阵 \(\BS C\)，使
+ \(\BS B=\BS C^{\mathrm T}\BS C\)．当 \(\BS x\ne\BS0\) 时，}
+\LTPencil{66.86,15.12}{77.06,15.12}
+\LTPen{65.38}{16.1}{对称矩阵}
+\BFNoteLimit{2.13}{26.31}{148.0}{\(\displaystyle
+ \frac{\BTwentyThreeQF}{\BS x^{\mathrm T}\BS B\BS x}=
+ \frac{\BTwentyThreeQF}{(\BS C\BS x)^{\mathrm T}\BS C\BS x}
+ \BookTransformEquals<9.4mm>{\(\BS y=\BS C\BS x\)}
+ \frac{\BS y^{\mathrm T}(\BS C^{-1})^{\mathrm T}\BS A\BS C^{-1}\BS y}{\BS y^{\mathrm T}\BS y}\)，
+ 再令 \(\BS D=(\BS C^{-1})^{\mathrm T}\BS A\BS C^{-1}\)，于是 \(\BS D=\BS D^{\mathrm T}\)．由 \BTwentyThreeEigQuote 可知
+ \(\displaystyle\mu_1\le \frac{\BS y^{\mathrm T}\BS D\BS y}{\BS y^{\mathrm T}\BS y}\le\mu_n\)，}
+\BFNoteLimit{2.13}{39.15}{148.0}{其中 \(\mu_1\le\mu_2\le\cdots\le\mu_n\) 为 \(\BS D\) 的特征值．
+ 因对称矩阵 \(\BS A\) 与正定矩阵 \(\BS B\) 均易获得，故
+ \(\displaystyle\frac{\BTwentyThreeQF}{\BS x^{\mathrm T}\BS B\BS x}\) 比
+ \(\displaystyle\frac{\BTwentyThreeQF}{\BTwentyThreeSquares}\) 应用更}
+\BFNoteLimit{2.13}{49.85}{148.0}{广泛．}
+\LTPencil{119.64,43.55}{128.67,43.55}
+\LTPen{114.75}{45.45}{（一般化形式）}
+\LTLine{6.65}{59.75}{\BTwentyOneExampleQ{13}已知二次型 \(f(x_1,x_2,x_3)=3x_1^2+4x_2^2+3x_3^2+2x_1x_3\)．}
+\LTLine{6.65}{67.72}{\BTwentyThreePart{q}{ex13}{1}\,求正交变换 \(\BS x=\BS Q\BS y\) 将 \(f(x_1,x_2,x_3)\) 化为标准形；}
+\LTLine{6.65}{77.44}{\BTwentyThreePart{q}{ex13}{2}\,证明：\(\displaystyle\BTwentyThreeOptMin=2\)．}
+\BFRichline{6.65}{92.88}{145.1}{\BTwentyThreePart{a}{ex13}{1}\,\BTwentyOneExampleA{13}二次型
+ \(f(x_1,x_2,x_3)=3x_1^2+4x_2^2+3x_3^2+2x_1x_3\) 对应的矩阵为
+ \(\displaystyle\BS A=\LinMat{3&0&1\\0&4&0\\1&0&3}\)．}
+\LTLine{6.65}{104.24}{由于 \(|\lambda\BS E-\BS A|=(\lambda-2)(\lambda-4)^2\)，因此
+ \(\BS A\) 的特征值为 \(\lambda_1=2,\ \lambda_2=\lambda_3=4\)．}
+\BFRichline{6.65}{121.61}{145.17}{当 \(\lambda_1=2\) 时，解方程组
+ \((2\BS E-\BS A)\BS x=\BS0\)，得 \(\BS A\) 的特征向量
+ \(\displaystyle\BTwentyThreeXi1=\LinMat{-1\\0\\1}\)，单位化得
+ \(\displaystyle\BS\eta_1=\LinMat{-\dfrac{1}{\sqrt2}\\0\\\dfrac{1}{\sqrt2}}\)；}
+\BFRichline{6.65}{145.02}{145.13}{当 \(\lambda_2=\lambda_3=4\) 时，解方程组
+ \((4\BS E-\BS A)\BS x=\BS0\)，得 \(\BS A\) 的两个正交特征向量
+ \(\displaystyle\BTwentyThreeXi2=\LinMat{0\\1\\0}\)，\(\displaystyle\BTwentyThreeXi3=\LinMat{1\\0\\1}\)，单位化得}
+\LTLine{0}{168.33}{\(\displaystyle\BS\eta_2=\BTwentyThreeXi2,\ \BS\eta_3=\LinMat{\dfrac{1}{\sqrt2}\\0\\\dfrac{1}{\sqrt2}}\)．}
+\BFRichline{6.65}{195.72}{145.17}{令 \(\displaystyle\BS Q=[\BS\eta_1,\BS\eta_2,\BS\eta_3]=\BTwentyThreeQThirteen\)，则
+ \(\BS Q\) 为正交矩阵，且 \(\displaystyle\BS Q^{\mathrm T}\BS A\BS Q=\LinMat{2&0&0\\0&4&0\\0&0&4}\)，
+ 因此在正交变}
+\LTLine{0}{213.48}{换 \(\BS x=\BS Q\BS y\) 下，二次型 \(f(x_1,x_2,x_3)\) 化为标准形 \(2y_1^2+4y_2^2+4y_3^2\)．}
+\LTLine{6.64}{222.56}{\BTwentyThreePart{a}{ex13}{2}\,\LVProofBadge\bookwordspace 由 \LinGo{bel-a-part-b23-ex13-1}{(1)} 知，
+ 在正交变换 \BTwentyThreeResultTo{ex13}{\(\BS x=\BS Q\BS y\)}{ 下，}}
+\LinCanvasEnd

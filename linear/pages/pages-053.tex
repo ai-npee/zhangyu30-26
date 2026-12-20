@@ -1,0 +1,30 @@
+% Printed 53, source physical 61. Proof of 2.2 continues, followed by the complete Example 2.3.
+\LinCanvasBegin{226}
+\LTMathFit{73.16}{14.60}{145.6}{\BS A^2=\BS A\BS A=\BSAii\BSAii=
+ \LinMat{4&0&0&0\\0&4&0&0\\0&0&4&0\\0&0&0&4}=4\BSId\text{，}}
+\LTLine{0}{31.06}{故有 \(\BS A^9=(\BS A^2)^4\BS A=4^4\BS A=256\BS A\)．}
+\LTLine{6.65}{44.57}{\BFQuestion{bf-ex-2-3}已知 \(\displaystyle\BS A=\BSJ\)，求 \(\BS A^n\)．}
+\BFNoteLimit{6.65}{62.77}{145.3}{\bookanalysis\bookwordspace 通过计算 \(\BS A^2\) 或 \(\BS A^3\) 发现没有规律，但我们发现
+ \(\displaystyle \BSJ\) 可以拆成 \(\displaystyle\BSEthree+\BSN\)，对这两个}
+\BFNoteLine{0}{73.25}{简单的矩阵，再利用二项式展开式求 \(\BS A^n\)．}
+\LTLine{6.65}{85.76}{\BFAnswer{bf-ex-2-3}}
+\LTMath{73.40}{85.41}{\BS A=\BSJ=\BSEthree+\BSN=\BSId+\BS B\text{，}}
+\LTPen{111.12}{82.53}{\(\BS A^n=(\BS B+\BS C)^n,\ \)当 \(\BS C=k\BSId\) 时，\\
+ \(\BS B\BS C=\BS C\BS B\)，是可交换的}
+\LinBlueArrow(114.22,97.16)..controls(116.97,96.04)and(117.64,93.71)..(118.40,91.33);
+\LTLine{0}{101.02}{则}
+\LTMathFit{73.28}{100.28}{140}{\BS A^n=(\BSId+\BS B)^n=\BSId^n+n\BSId^{n-1}\BS B
+  +\frac{n(n-1)}{2!}\BSId^{n-2}\BS B^2+
+    \frac{n(n-1)(n-2)}{3!}\BSId^{n-3}\BS B^3+\cdots+\BS B^n\text{，}}
+\LTLine{0}{110.83}{因 \(\BSId\) 和任何矩阵可交换，故展式和初等代数中的展式一样．又因为}
+\LTMath{74.71}{123.39}{\BS B=\BSN\text{，}\BS B^2=\BSN\BSN=\BSNii\text{，}}
+\LTMath{74.12}{142.23}{\BS B^3=\BS B^2\BS B=\BSNii\BSN=\BSNiii\text{，}}
+\LTLine{0}{155.61}{故 \(\BS B^k=\BSZero,\ k\ge3\)，所以}
+\LTLine{34.3}{165.31}{\(\displaystyle\BS A^n=\BSId+n\BS B+\frac{n(n-1)}2\BS B^2\)}
+\LTMathFit{83.7}{180.59}{126}{=\BSEthree+\LinMat{0&n&0\\0&0&n\\0&0&0}+
+ {\renewcommand{\arraystretch}{1.37}\LinMat{0&0&\dfrac{n(n-1)}2\\0&0&0\\0&0&0}}=
+ {\renewcommand{\arraystretch}{1.37}\LinMat{1&n&\dfrac{n(n-1)}2\\0&1&n\\0&0&1}}\text{．}}
+\BFNoteBG{0}{195.46}{152.14}{17.38}
+\BFNoteLimit{8.25}{201.59}{142.48}{\ZYThreeNoteBadge\enspace 因单位矩阵和任何同阶方阵可交换，故本题将 \(\BS A\) 分解成 \(\BS A=\BSId+\BS B\)，再利用主对角线元素为}
+\BFNoteLine{2.25}{208.79}{零的上三角矩阵 \(\BS B\)，有 \(\BS B^n=\BSZero(n\ge3)\) 的特性，来求解 \(\BS A^n\) 是非常方便的．}
+\LinCanvasEnd

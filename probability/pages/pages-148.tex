@@ -1,0 +1,55 @@
+% Example 6.12 conclusion and actual opening of confidence intervals. Omit only the QR advert.
+\bookbody{9.54}{19.15}\vspace*{-3.5mm}
+\probDisplay{\begin{aligned}[t]\probBFifteenYVarB\\[3.5mm]\probBFifteenYVarC\end{aligned}}
+\vspace{3.3mm}
+\par\noindent 于是由\hyperref[l4cheb]{切比雪夫不等式}，对任意实数$\varepsilon>0$，有
+\vspace{3.6mm}
+\probDisplay{\probBFifteenYCheb}
+\probAside{\probAt{125.35mm}{67.5mm}{$n\to\infty$时，趋向于$0$}
+ \probBFifteenAr{122.8}{70.15}{110.0}{66.4}{183}{30}{.82}}
+\vspace{3.55mm}
+\par\noindent 两边取极限，由$\displaystyle \lim_{n\to\infty}1\geqslant
+\lim_{n\to\infty}\left[1-\frac23\cdot\frac{(2n+1)\sigma^2}{n(n+1)\varepsilon^2}\right]=1$，有
+\vspace{2.8mm}
+\probDisplay{\lim_{n\to\infty}P\{|Y-\mu|<\varepsilon\}=1,}
+\vspace{1.9mm}
+\par\noindent 所以$Y$依概率收敛到$\mu$．
+\end{bookexample}
+\vspace{8.95mm}
+\probBFifteenChapter[3]{l6interval}{参数的区间估计（仅数学一）}
+\probAside{\probAt{47mm}{117.15mm}{区别于点估计，}\probAt{86.4mm}{117.15mm}{，使参数$\theta$落在区间里面，故比点估计更加科学}
+ \probBFifteenAr{40.0}{109.05}{46.2}{119.75}{-46}{144}{.94}}
+\probBFifteenArt{68.35mm}{112.05mm}{\probBFifteenThetaLine}
+\vspace{8.35mm}
+\bookconcept{l6intervalconcept}{概念}
+\vspace{2.0mm}
+\par 设$\theta$是总体$X$的分布函数的一个未知参数，对于给定$\alpha(0<\alpha<1)$，如果由样本
+ \bookwordmark{p615sam}{$X_1,\ X_2,\ \cdots,\ X_n$}确定
+ 的\bookwordmark{p615two}{两个统计量}$\widehat\theta_1=\widehat\theta_1(X_1,\ X_2,\ \cdots,\ X_n)$，
+ $\widehat\theta_2=\widehat\theta_2(X_1,\ X_2,\ \cdots,\ X_n)$，使
+\vspace{2.55mm}
+\probDisplay{\bookwordmark{p615confdef}{$\displaystyle
+ P\{\widehat\theta_1(X_1,\ X_2,\ \cdots,\ X_n)<\theta<\widehat\theta_2(X_1,\ X_2,\ \cdots,\ X_n)\}=1-\alpha$},}
+\probAside{\booklinkaside{p615confdef.south}{5.5mm}{-6.25mm}{-19}
+ {即$\theta$落在区间$(\widehat\theta_1,\ \widehat\theta_2)$上的可能性为$1-\alpha$}}
+\vspace{7.65mm}
+\par\noindent 则称随机区间$(\widehat\theta_1,\ \widehat\theta_2)$是$\theta$的\bookwordmark{p615cl}{置信度}为$1-\alpha$的\bookterm{置信区间}，
+ $\widehat\theta_1$和$\widehat\theta_2$分别称为$\theta$的置信度为$1-\alpha$的双侧置信区间的\bookterm{置信下限}和\bookterm{置信上限}，
+ $1-\alpha$称为\bookterm{置信度}或\bookterm{置信水平}，$\alpha$称为显著性水平．如果
+ $\displaystyle P\{\theta<\widehat\theta_1\}=P\{\theta>\widehat\theta_2\}=\frac\alpha2$，则称这种置信区间为等尾置信区间．
+\probBFifteenArt{132.0mm}{185.8mm}{\probBFifteenConfidence{0}{}{\theta_{\frac\alpha2}}{\theta}{2}{5.35mm}}
+\vspace{25.75mm}
+\bookconcept{l6intervalnormal}{单个正态总体均值和方差的置信区间}
+\probAside{\probAt{101.6mm}{211.0mm}{考前记一记，喝前摇一摇，即可}\probBFifteenAr{86.5}{209.6}{101}{212.9}{28}{157}{1}}
+\vspace{1.15mm}
+\par 设$X\sim N(\mu,\ \sigma^2)$，从总体$X$中抽取样本$X_1,\ X_2,\ \cdots,\ X_n$，样本均值为$\overline X$，样本方差为$S^2$．
+\probresetsteps
+\par\stepcounter{probstep}\probmarklabel{p615known}{probstep}\probWhenLinked{p615note1}{(\arabic{probstep})}\nobreak\hspace{.26em} \bookwordmark{p615knownVar}{$\sigma^2$已知}，$\mu$的\bookwordmark{p615level}{置信水平}是$1-\alpha$的置信区间为
+\probAside{\booklinkaside{p615level.south}{4.45mm}{-3.7mm}{-26}{也称置信度}}
+\vspace{1.25mm}
+\probDisplay{\probBFifteenIntN\text{．}}
+\probAside{\probAt{111.4mm}{239.15mm}{记为$I_1$}
+ \probAt{122.2mm}{241.7mm}{\probBFifteenCompactBlue{$P\{\mu\in I_1\}=1-\alpha=P\{\overline X-\Delta<\mu<\overline X+\Delta\}$}}
+ \probBFifteenAr{110.5}{243.7}{122.1}{242.5}{19}{169}{.9}
+ \probBFifteenBlueLine{80.2}{242.35}{88.8}{242.35}\probBFifteenBlueLine{100.8}{242.35}{109.3}{242.35}
+ \probAt{83.6mm}{242.8mm}{$\Delta$}\probAt{104.4mm}{242.8mm}{$\Delta$}}

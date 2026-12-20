@@ -1,0 +1,87 @@
+% 原印301：真起例9.27的解，同页真例9.28及 Γ 函数、费曼的全部蓝注。
+\BookVPage{301}{17.55}{.0}{17.65}
+\begin{booksolution}
+\BookNFromBadge{\BookSolutionBadge}{.38em}{1mm}{\BookHM{
+ \begin{aligned}[t]
+ \text{原式}&=\int_3^{+\infty}\dfrac{\BookWD x}{(x-1)^4\sqrt{(x-1)^2-1}}
+ \BookTransformEquals{\(x-1=\sec\theta\)}
+ \BookYI{\frac\pi3}{\frac\pi2}{\dfrac{\sec\theta\tan\theta}{\sec^4\theta\tan\theta}}\theta\\[2.15mm]
+ &=\BookYI{\frac\pi3}{\frac\pi2}{(1-\sin^2\theta)\cos\theta}\theta
+ =\dfrac23-\dfrac{3\sqrt3}8\text{．}
+ \end{aligned}}}
+\end{booksolution}
+\end{bookexample}
+\BookHGap{1.75}
+\begin{bookhcontinuednote}{note-l09-improper-conversion}
+在收敛的条件下，通过换元可能实现\BookNMark{y301-improper}{反常积分}与\BookNMark{y301-proper}{定积分}的相互转化．%
+\BookNOverlay{\draw[harr](y301-improper.north east)to[bend left=21](y301-proper.north east);
+ \draw[harr](y301-proper.south east)to[bend left=21](y301-improper.south east);}
+\end{bookhcontinuednote}
+\BookHGap{2.10}
+\begin{bookYstarred}{ex-l09-028}{3}
+计算 \BookHM{I_n=\BookYI0{+\infty}{x^n\BookYE^{-x}}x}\;（$n$ 为非负整数）．
+\begin{booknanalysis}
+分部积分法可能会建立递推式 $I_n=f(I_{n-1})$．
+\end{booknanalysis}
+\begin{booksolution}
+由分部积分法，得\par
+\BookHGap{1.25}
+\BookNMathCentre{I_n=-\int_0^{+\infty}x^n\,\BookWD(\BookYE^{-x})
+ =\BookYAt{(-x^n\BookYE^{-x})}0{+\infty}+n\BookYI0{+\infty}{x^{n-1}\BookYE^{-x}}x
+ =nI_{n-1}\text{，}n=1,2,\cdots\text{，}}
+\BookHGap{1.45}
+\noindent 其中 \BookHM{\lim_{x\to+\infty}x^n\BookYE^{-x}=0}．又因为\par
+\BookHGap{1.60}
+\BookNMathCentre{I_0=\BookYI0{+\infty}{\BookYE^{-x}}x=-\BookYAt{\BookYE^{-x}}0{+\infty}=1\text{，}}
+\BookHGap{1.75}
+\noindent 所以\par
+\BookHGap{1.25}
+\BookYPin{eq-l09-factorial-result}
+\BookNMathCentre{I_n=nI_{n-1}=n(n-1)I_{n-2}=\cdots=\BookVMathMark{y301-I}{n(n-1)\cdots1\cdot I_0}=n!\text{．}}
+\BookNAttachedText{y301-I}{y301-rec-result}{north east}{7.10}{4.15}{west}{%
+ \BookHCyan{比如 \BookHM{\BookYI0{+\infty}{x^3\BookYE^{-x}}x=I_3=3!=6}}}
+\BookNOverlay{\draw[harr](y301-I.north)to[bend left=11](y301-rec-result.west);}
+\end{booksolution}
+\BookHGap{1.85}
+\BookNNotePartStart
+\begin{bookhcontinuednote}{note-l09-gamma}
+\BookYCompactNote{17.55}{.45}
+计算积分时，若能用上“$\Gamma$ 函数”的知识，会既快速又准确．\par
+\BookVTightLine{\BookYPart{note-l09-gamma-definition}定义：
+ \BookHM{\Gamma(\alpha)=\BookYI0{+\infty}{x^{\alpha-1}\BookYE^{-x}}x
+ \BookTransformEquals{\(x=t^2\)}
+ 2\BookYI0{+\infty}{t^{2\alpha-1}\BookYE^{-t^2}}t\ (x,t>0)\text{．}}}
+\BookHGap{1.50}
+\BookVTightLine{\BookYPart{note-l09-gamma-recurrence}递推式：\quad
+ \BookHM{\Gamma(\alpha+1)=\BookYI0{+\infty}{x^\alpha\BookYE^{-x}}x
+ =-\int_0^{+\infty} x^\alpha\,\BookWD(\BookYE^{-x})=-\BookYAt{x^\alpha\BookYE^{-x}}0{+\infty}
+   +\BookYI0{+\infty}{\BookYE^{-x}\alpha x^{\alpha-1}}x=\alpha\Gamma(\alpha)\text{，}}}
+\BookHGap{1.65}
+\BookVZeroLine{其中 \BookNMark{y301-g-one}{$\Gamma(1)=1$}，\BookNMark{y301-g-half}{\BookHM{\Gamma\!\left(\dfrac12\right)=\sqrt\pi}}，故
+ \BookNMark{y301-g-factor}{$\Gamma(n+1)=n!$}，$\Gamma(2)=1$，
+ \BookHM{\Gamma\!\left(\dfrac52\right)=\dfrac32\cdot\dfrac12\cdot\Gamma\!\left(\dfrac12\right)=\dfrac34\sqrt\pi}．}
+\end{bookhcontinuednote}
+\BookHGap{1.40}
+\BookNLeft{.5}{\BookNMark{y301-area1}{\BookHCyan{\BookHM{\Gamma(1)=\BookYI0{+\infty}{\BookYE^{-x}}x=1}}}
+ \hspace{21.7mm}\BookNMark{y301-area2}{\BookHCyan{\BookHM{\Gamma\!\left(\dfrac12\right)=2\BookYI0{+\infty}{\BookYE^{-t^2}}t=\sqrt\pi}}}}
+\BookNOverlay{\draw[harr](y301-g-one.south)to[bend right=15](y301-area1.north);
+ \draw[harr](y301-g-half.south)to[bend right=24](y301-area2.west);}
+\BookHGap{.50}
+\BookNLeft{.55}{\BookYAst{p301-gamma-plots}}
+\BookHGap{.85}
+{\BookHCyan{\fontsize{7.46bp}{12.25bp}\selectfont
+ \BookVZeroLine{诺贝尔物理学奖得主费曼喜欢\BookNRect{y301-feynman-method}{“在积分号下求导”}这种被数学家认为不严谨甚至“荒唐”的方法．如已知
+ \BookHM{\BookYI0{+\infty}{\BookYE^{-x}}x=1}，\BookNMark{y301-extend}{简单推广为}}
+ \BookHGap{.50}
+ \BookVZeroLine{\BookHM{\BookYI0{+\infty}{\BookYE^{-ax}}x=\dfrac1a}，$a>0$．一个有意思的现象是：视 $a$ 为变量，等式两边对 $a$ 求导，注意左边是在积分号下对 $a$ 求导．有
+ \BookHM{\BookYI0{+\infty}{(\BookYE^{-ax})'_a}x=\left(\dfrac1a\right)'_{\!a}}．}
+ \BookHGap{.54}
+ \BookVZeroLine{即 \BookHM{-\BookYI0{+\infty}{x\cdot\BookYE^{-ax}}x=-\dfrac1{a^2}}．重复上述工作，直到
+ \BookHM{(-1)^n\BookYI0{+\infty}{x^n\BookYE^{-ax}}x=(-1)^n\dfrac{n!}{a^{n+1}}}．再令 $a=1$，得
+ \BookHM{\BookYI0{+\infty}{x^n\BookYE^{-x}}x=n!}．费曼对自己的这个“戏}
+ \BookVZeroLine{法”非常得意．他说：“无论用什么方法，即使是戏法，只有答案对了，才是唯一重要的．”}
+ }}
+\BookWFNote{y301-feynman-method}{16.75}{5.40}{south west}{north east}{考研中不做研究}
+\BookNOverlay{\draw[harr](y301-g-factor.south)to[out=-12,in=95]([xshift=-7.1mm,yshift=2.8mm]y301-extend.north west);}
+\end{bookYstarred}
+% 302重新起例9.29和自己的Γ青注；此页所有环境已闭。

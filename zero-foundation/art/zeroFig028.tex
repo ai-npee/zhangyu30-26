@@ -1,0 +1,13 @@
+% Six lines in each positive/negative Cartesian family; axes are neither omitted nor doubled.
+\begin{tikzpicture}[zero tail diagram,x=6.25mm,y=4.92mm]
+ \draw[zero tail axis](-4.24,0)--(4.64,0)node[below left=.07mm and -.11mm]{$x$};
+ \draw[zero tail axis](0,-3.92)--(0,4.65)node[below right=-.34mm and -.05mm]{$y$};
+ \foreach \i in {-3,-2,-1,1,2,3}{
+  \draw[zero tail curve](\i,-3.64)--(\i,3.60);
+  \draw[zero tail curve](-3.52,\i)--(3.63,\i);
+  \pgfmathsetmacro{\zerotailgridx}{\i<0 ? 1.23*\i+.46 : \i}
+  \node[below=.30mm,font=\fontsize{7.35bp}{8.5bp}\selectfont]at(\zerotailgridx,-3.85){$\mathord{x}\mathord{=}\ifnum\i<0\relax\mathord{-}\number\numexpr-\i\relax\else\number\i\relax\fi$};
+  \node[right=.18mm]at(3.63,\i){$y=\i$};
+ }
+ \node[below left=.21mm and .16mm]at(0,0){$O$};
+\end{tikzpicture}

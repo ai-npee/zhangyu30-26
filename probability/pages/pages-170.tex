@@ -1,0 +1,69 @@
+% Finish E(1) transform; the normal-density theorem's original two-page note begins.
+\bookbody{9.51}{17.85}\vspace*{1.40mm}
+\noindent 即\(P\{X>M\}>0\)）．令\(\displaystyle y=g(x)=\ln\frac1{1-F_X(x)}\)，\(x\in\symbf R\)，则\(g(x)\)单调不减、右连续，
+ \(g(-\infty)=0,\ g(+\infty)=+\infty\)，
+\vspace{2.0mm}
+\par\noindent 故当\(Y=g(X)\)时，
+\probDisplay{Y\sim E(1).}
+\begin{booknote}[height=28.7mm,before skip=1.5mm,after skip=3.75mm,top=1.95mm,bottom=1.4mm]
+\bookbody{9.40}{15.35}
+\probBNineTextLink{elect-exp-proof}{elective-transform-exponential}{\bookterm{证}}\enspace
+ \(\displaystyle F_Y(y)=P\{Y\le y\}=P\{g(X)\le y\}=
+  P\left\{\ln\frac1{1-F_X(X)}\le\ln\mathrm e^y\right\}
+  =P\left\{\frac1{1-F_X(X)}\le\mathrm e^y\right\}\)
+\vspace{1.2mm}
+\probBSevRow{\hspace{28.2mm}\(=P\{F_X(X)\le1-\mathrm e^{-y}\}\)，}
+\vspace{.45mm}
+\par\noindent 又由于\(F_X(X)\sim U(0,1)\)，故\(\displaystyle F_Y(y)=\begin{cases}1-\mathrm e^{-y},&y>0,\\0,&y\le0,\end{cases}\) 即\(Y\sim E(1)\)．
+\end{booknote}
+\vspace{.9mm}
+\par 同\hyperref[elective-transform-uniform]{2}所述，当建立了关系\(\displaystyle y_i=\ln\frac1{1-F_X(x_i)}\)后，
+ 可将随机值\(x_i\)转化为\(E(1)\)下的随机值\(y_i\)，而指数分布
+\par\noindent 的无记忆性在可靠性分析、金融保险等研究中，对历史数据进行处理更方便．
+\vspace{9.30mm}
+\probBSixteenElectiveSection{elective-bivariate-normal}{再谈二维正态分布}
+\vspace{11.25mm}
+\par 如果\((X,Y)\)的概率密度为
+\vspace{.85mm}
+\probBSevTaggedDisplay{f(x,y)=\frac1{2\pi\sigma_1\sigma_2\sqrt{1-\rho^2}}\exp\!\left\{
+ -\frac1{2(1-\rho^2)}\left[
+ \left(\frac{x-\mu_1}{\sigma_1}\right)^2-
+ 2\rho\left(\frac{x-\mu_1}{\sigma_1}\right)\left(\frac{y-\mu_2}{\sigma_2}\right)
+ +\left(\frac{y-\mu_2}{\sigma_2}\right)^2\right]\right\},}{\probBNineTextLink{elect-biv-star}{elect-biv-note-1}{\((*)\)}}
+\vspace{.95mm}
+\par\noindent 其中 \(\mu_1\in\symbf R,\ \mu_2\in\symbf R,\ \sigma_1>0,\ \sigma_2>0,\ -1<\rho<1\)，
+ 则称\((X,Y)\)服从参数为\(\mu_1,\ \mu_2,\ \sigma_1^2,\ \sigma_2^2,\ \rho\)的
+ \bookterm{二维正态分布}，记为\probBSevTxt{bsevnormalpar}{\((X,Y)\sim N(\mu_1,\mu_2;\sigma_1^2,\sigma_2^2;\rho)\)}．
+\probAside{\probBSevWave{bsevnormalpar}%
+ \probAt{79.5mm}{150.15mm}{注意参数位置顺序。}\probBSevIto{73.8}{150.3}{79.5}{151.5}{-12}}
+\begin{booknote}[height=79.4mm,before skip=2.25mm,after skip=0mm,top=2.0mm,bottom=1.5mm]
+\bookbody{9.44}{16.5}
+(1) 对\probBNineTextLink{elect-biv-note-1}{elect-biv-star}{\((*)\)}式的分析．若写成矩阵形式，则
+\vspace{2.7mm}
+\probBSevRow{\(\displaystyle f(x,y)=
+ \frac{\mathrm e^{-\frac12(\symbf x-\symbf\mu)^{\mathsf T}\symbf\Sigma^{-1}(\symbf x-\symbf\mu)}}
+ {2\pi\,|\symbf\Sigma|^{\frac12}}\)，
+ 其中\(\symbf x=\begin{bmatrix}x\\y\end{bmatrix}\)，二元中心点为
+ \(\symbf\mu=\begin{bmatrix}\mu_1\\\mu_2\end{bmatrix}\)，
+ \(\symbf\Sigma=\mbox{\probBSevTxt{bsevnmat}{$\begin{bmatrix}\sigma_1^2&\rho\sigma_1\sigma_2\\\rho\sigma_1\sigma_2&\sigma_2^2\end{bmatrix}$}}\)．}
+\vspace{1.1mm}
+\probBSevRow{\(|\symbf\Sigma|=(\sigma_1\sigma_2)^2-\rho^2(\sigma_1\sigma_2)^2
+ =(1-\rho^2)\sigma_1^2\sigma_2^2\)．}
+\probBSevRow{当\(|\rho|<1\)时，
+ \(\displaystyle \symbf\Sigma^{-1}=\frac1{|\symbf\Sigma|}\symbf\Sigma^{*}
+ =\frac1{(\sigma_1\sigma_2)^2(1-\rho^2)}\!\begin{bmatrix}
+ \sigma_2^2&-\rho\sigma_1\sigma_2\\-\rho\sigma_1\sigma_2&\sigma_1^2
+ \end{bmatrix}\)}
+\vspace{.45mm}
+\probBSevRow{\hspace{29.0mm}\(\displaystyle
+ =\frac1{1-\rho^2}\begin{bmatrix}
+ \dfrac1{\sigma_1^2}&-\dfrac{\rho}{\sigma_1\sigma_2}\\[1mm]
+ -\dfrac{\rho}{\sigma_1\sigma_2}&\dfrac1{\sigma_2^2}
+ \end{bmatrix}\)，}
+\end{booknote}
+\probAside{\probBSevAbsWave{124}{151.5}{173.3}%
+ \probAt{126mm}{175.8mm}{\(\displaystyle
+   =\begin{bmatrix}\sigma_1^2&\operatorname{Cov}(X,Y)\\
+                    \operatorname{Cov}(X,Y)&\sigma_2^2\end{bmatrix}\)}%
+ \probBSevIto{129}{173.4}{126.4}{177.45}{145}}
+\probBFifteenArt{122.6mm}{189.55mm}{\input{pages/figures/b17-p170-circle.tex}}

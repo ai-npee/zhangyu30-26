@@ -1,0 +1,70 @@
+% 原印362：例13.9跨页解；例13.10全；例13.11题干，解真接原363。
+\BookAFPage{362}{18.20}{.15}
+\BookAFD{\begin{aligned}
+ \BookAFP{^2z}{x\partial y}
+ &=\dfrac{\partial\left(\BookAFP z x\right)}{\partial y}\\[2.23mm]
+ &=\dfrac{\partial(f'_1\cdot\mathrm e^x\sin y)}{\partial y}
+  +\dfrac{\partial(f'_2\cdot2x)}{\partial y}\\[2.23mm]
+ &=\BookAFP{f'_1}{y}\cdot\mathrm e^x\sin y+f'_1\cdot\mathrm e^x\cos y
+  +2x\cdot\BookAFP{f'_2}{y}\\[2.05mm]
+ &=(f''_{11}\cdot\mathrm e^x\cdot\cos y+f''_{12}\cdot2y)\mathrm e^x\sin y
+   +f'_1\mathrm e^x\cdot\cos y+2x(f''_{21}\cdot\mathrm e^x\cos y+f''_{22}\cdot2y)\\[1.42mm]
+ &=\mathrm e^{2x}\sin y\cos y f''_{11}
+  +2\mathrm e^x(y\sin y+x\cos y)f''_{12}+4xyf''_{22}+\mathrm e^x\cos y f'_1\text{．}
+ \end{aligned}}
+\BookAFG{2.65}
+\indent 于是\BookAFM{\BookAFV{\BookAFP{^2z}{x\partial y}}{(0,0)}=f'_1(0,0)=1}．
+\end{booksolution}
+\end{bookexample}
+\BookAFG{4.35}
+\begin{bookexample}{ex-l13-010}
+设函数\BookAFUM{af362-notadd}{f(x,\mathrm e^x)=x+\mathrm e^x}，且
+ \BookAFM{\BookAFV{f'_x(x,y)}{y=\mathrm e^x}=1+2\mathrm e^x}，则
+ \BookAFM{\BookAFV{f'_y(x,y)}{y=\mathrm e^x}=\BookZZBlank}．\par
+\BookAFArrow{af362-notadd.north}{7.3}{5.0}{west}{58}{177}{不能推出$f(x,y)=x+y$}
+\BookAFG{3.4}
+\BookAnalysis{\BookAFM{\BookAFR{[f(\BookAFBox{af362-arg1}{x},\BookAFBox{af362-arg2}{\mathrm e^x})]}x
+ =f'_1(\BookAFBox{af362-arg3}{x},\mathrm e^x)\cdot1
+ +f'_2(x,\BookAFBox{af362-arg4}{\mathrm e^x})\cdot\mathrm e^x}．\hspace{1.25mm}%
+ \raisebox{-4.3mm}{\BookAFArt{p362-f-top}}}
+\BookNOverlay{%
+ \node[afblabel,anchor=south]at([yshift=.48mm]af362-arg1.north){1};
+ \node[afblabel,anchor=south]at([yshift=.48mm]af362-arg2.north){2};}
+\BookAFG{2.0}
+\BookZZFit{$f'_1$只表示对第1个位置求导，与第1个位置是什么无关．如%
+ \raisebox{-3.4mm}{\BookAFArt{p362-f-middle}}，$f'_1$表示的是$f$对$u=x^2$求导．}
+\BookAFG{2.1}
+\indent\BookNUnder{af362-notation}{有时用$f'_x$表示$f'_1$，$f'_y$表示$f'_2$．}\par
+\BookAFArrow{af362-notation.east}{6.3}{.1}{west}{1}{179}{但是更多的是用$f'_1$，$f'_2$这种记号}
+\BookAFG{1.75}
+\begin{booksolution}
+应填$-1$．\par
+\BookAFG{2.40}
+\BookAFD{\BookAFR{[f(x,\mathrm e^x)]}x=\BookAFV{f'_x(x,y)}{y=\mathrm e^x}
+ +\BookAFV{f'_y(x,y)}{y=\mathrm e^x}\cdot\mathrm e^x\text{，}}
+\BookAFG{2.55}
+\BookAFLead{即}{1+\mathrm e^x=1+2\mathrm e^x+\BookAFV{f'_y(x,y)}{y=\mathrm e^x}\cdot\mathrm e^x\text{，}}
+\BookAFG{2.30}
+\BookAFLead{故}{\BookAFV{f'_y(x,y)}{y=\mathrm e^x}=-1\text{．}}
+\BookAFG{2.2}
+\begin{booknote}[top=2.4mm,bottom=2.35mm,before skip=0pt,after skip=0pt]
+\phantomsection\label{note-l13-position-notation}事实上，$f'_y(x,\mdlgwhtsquare)$是$f(x,\mdlgwhtsquare)$对第二个位置求导，故有\par
+\BookAFG{3.05}
+\BookAFD{\BookAFV{f'_y(x,y)}{y=\mathrm e^x}=f'_y(x,\mathrm e^x)\text{，}}
+\BookAFG{2.45}
+\BookAFLead{同理}{\BookAFV{f'_x(x,y)}{y=\mathrm e^x}=f'_x(x,\mathrm e^x)\text{．}}
+\end{booknote}
+\end{booksolution}
+\end{bookexample}
+\BookAFG{3.85}
+\begin{bookexample}{ex-l13-011}
+{\fontsize{9.04bp}{17.65bp}\selectfont
+设对任意的$x$，$y$有\BookAFM{\left(\BookAFP f x\right)^2+\left(\BookAFP f y\right)^2=4}，
+用变量代换$x=uv$，\BookAFInkMark{af362-uv-text}{\BookAFM{y=\dfrac{u^2-v^2}{2}}将函数$f(x,y)$}\par}
+\BookAFG{3.1}
+\noindent\begin{minipage}[t]{.745\linewidth}\vspace{0pt}%
+\BookZZFit[0pt]{变换成函数$g(u,v)$，且满足关系式\BookAFM{a\left(\BookAFP g u\right)^2-b\left(\BookAFP g v\right)^2
+ =u^2+v^2}，求$a$，$b$．}\end{minipage}\hfill
+\begin{minipage}[t]{.247\linewidth}\vspace{0pt}%
+\makebox[\linewidth][r]{\BookAFInkMark{af362-uv-diagram}{\BookAFArt{p362-f-bottom}}}\end{minipage}\par
+\BookNOverlay{\draw[harr](af362-uv-text.south east)to[out=-52,in=108](af362-uv-diagram.north east);}

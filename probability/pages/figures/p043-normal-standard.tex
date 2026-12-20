@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.53pt,>=Latex,every node/.style={font=\fontsize{8.55bp}{9.3bp}\selectfont,inner sep=.44mm}]
+ \useasboundingbox(0,-6.7)rectangle(61.1,29.3);
+ \draw[->](0,0)--(60.7,0)node[below]{$x$};
+ \draw[->](27.9,-3.6)--(27.9,25.1)node[above]{$\varphi(x)$};
+ \draw plot[domain=1.2:55.1,samples=56,variable=\s]({\s},{19.15*exp(-.5*((\s-27.9)/10.9)^2)});
+ \draw[dashed,line width=.42pt](17.0,0)--(17.0,11.616) (38.8,0)--(38.8,11.616);
+ \path(17.0,0)node[below]{$-1$}(38.8,0)node[below]{$1$}(27.9,-3.85)node[below]{$O$};
+ \node at(35.8,20.01){$\displaystyle\frac1{\sqrt{2\pi}}$};
+\end{tikzpicture}

@@ -1,0 +1,46 @@
+% Original folio 193. Example 6.11 conclusion, then actual Example 6.12.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BFRichline{6.65}{8.55}{145.35}{\textcolor{LinR3Pen}{\bookpoint1}当 \(a+1\ne0\) 时，\(\BEighteenThree=0\iff x_1=x_2=x_3=0\)，
+ 故当 \(a\ne-1\) 时，\(\BEighteenThree\) 正定．}
+\BNineteenBlueMatrix{43.80}{20.30}{49.73}{\bigl(f>0\iff\BSeventeenXcol\ne\BS 0\bigr)}
+\node[anchor=west,font=\booknotefont,text=LinR3Pen,inner sep=0pt]at(3.78,35.18){%
+ \bookpoint2当 \(a=-1\) 时，存在 \(\displaystyle\BSeventeenXcol\ne\BS 0\)，使得 \(f\) 等于0（与 \(f\) 正定的定义相悖）};
+\BThirteenNoteBox{0}{43.71}{152}{86.55}
+\BFNoteLimit{8.70}{49.48}{141.36}{\booknoteicon\bookwordspace 对于
+ \(\BEighteenThree=(a_1x_1+a_2x_2+a_3x_3)^2+(b_1x_1+b_2x_2+b_3x_3)^2+
+ (c_1x_1+c_2x_2+c_3x_3)^2\) 的情形，可总}
+\BFNoteLine{2.35}{56.92}{结如下做题方法：}
+\BFNoteLimit{8.70}{69.95}{141.37}{令 \(f=0\)，即
+ \(\displaystyle\BElevenSystem{a_1x_1+a_2x_2+a_3x_3=0,\\b_1x_1+b_2x_2+b_3x_3=0,\\c_1x_1+c_2x_2+c_3x_3=0,}\)
+ 计算 \(\displaystyle|\BS A|=\LinDet{a_1&a_2&a_3\\b_1&b_2&b_3\\c_1&c_2&c_3}\)，
+ 若 \(|\BS A|\ne0\)，则 \(f\) 正定；若 \(|\BS A|=0\)，则 \(f\)}
+\BFNoteLine{2.35}{83.28}{不正定．}
+\BFRichline{6.65}{93.50}{145.35}{\BFQuestion{b20-ex612}设实二次型 \(\BEighteenF=\BS x^{\mathrm T}\BS A\BS x\)，
+ 其中 \(\BS A=(a_{ij})_{n\times n}\) 是实对称矩阵，则 \(\BEighteenF\)}
+\LTLine{0}{101.20}{为正定二次型的充要条件是 \BEOptBlank．}
+\LTLine{6.65}{108.42}{\BTwentyOpt{e}{1} \(\BS A^*\) 是正定矩阵}
+\LTLine{79.13}{108.42}{\BTwentyOpt{e}{2} \(\BS A^{-1}\) 是正定矩阵}
+\LTLine{6.65}{116.47}{\BTwentyOpt{e}{3} \(\BEighteenF\) 的负惯性指数为零}
+\LTLine{79.13}{116.47}{\BTwentyOpt{e}{4} 存在 \(n\) 阶实矩阵 \(\BS C\)，使得 \(\BS A=\BS C^{\mathrm T}\BS C\)}
+\LTPen{105.33}{97.10}{证明二次型正定充要条件的步骤：\\[.42mm]
+ \bookpoint1先说明 \(\BS A=\BS A^{\mathrm T}\)；\bookpoint2再用充要条件}
+\LinBlueArrow(93.91,94.79)..controls(95.49,98.75)and(98.64,99.79)..(104.96,100.18);
+\LTPen{34.96}{122.74}{（第1步先判断对称矩阵，一个矩阵是正定矩阵的前提是它为对称矩阵）}
+\LTLine{6.65}{131.91}{\bookanalysis\hspace{1.35mm}对于 \BTwentyOptFirst{e}{1}：\bookpoint1
+ \((\BS A^*)^{\mathrm T}=(|\BS A|\BS A^{-1})^{\mathrm T}=|\BS A|(\BS A^{\mathrm T})^{-1}=|\BS A|\BS A^{-1}=\BS A^*\)；}
+\LTLine{34.51}{142.56}{\bookpoint2\(\BS A\) 正定 \(\Rightarrow \lambda>0\Rightarrow\dfrac{|\BS A|}{\lambda}>0\Rightarrow\BS A^*\) 正定．}
+\LTPen{34.51}{148.59}{（第2步用前面说的五种方法判断）}
+\LTLine{6.65}{155.09}{\BFAnswer{b20-ex612}应选 \BTwentyOptFirst{e}{2}．}
+\BFRichline{6.65}{163.54}{145.35}{因 \(\BS A\) 正定，且 \(\BS A\) 为实对称矩阵，有 \(\BS A^{\mathrm T}=\BS A\)，且 \(\BS A\) 的特征值 \(\lambda>0\)．
+ 两边求逆，得 \((\BS A^{\mathrm T})^{-1}=\BS A^{-1}=\)}
+\LTLine{0}{173.65}{\((\BS A^{-1})^{\mathrm T}\)，所以 \(\BS A^{-1}\) 是实对称矩阵，且其特征值 \(\dfrac{1}{\lambda}>0\)，故 \(\BS A^{-1}\) 是正定矩阵．}
+\BFRichline{6.65}{185.31}{145.35}{反之，因 \(\BS A^{-1}\) 正定，故 \((\BS A^{-1})^{\mathrm T}=\BS A^{-1}\)，且 \(\BS A^{-1}\) 的特征值 \(\dfrac{1}{\lambda}>0\)．
+ 两边求逆，得 \(\BS A^{\mathrm T}=\BS A\)，所以 \(\BS A\) 为实对}
+\LTLine{0}{194.65}{称矩阵，且 \(\BS A\) 的特征值 \(\lambda>0\)，故 \(\BS A\) 是正定矩阵．}
+\LTLine{6.65}{201.73}{综上，\(\BS A\) 正定 \(\iff\BS A^{-1}\) 正定，应选 \BTwentyOptRef{e}{2}．}
+\LTLine{6.65}{209.04}{选项 \BTwentyOptRef{e}{1}，\(\BS A^*\) 正定是 \(\BS A\) 正定的必要条件，但不充分，如}
+\LTMathFit{74.14}{222.03}{132}{\BS A=\BTwentyFilled{-1}{-1}{-1}=-\BS E,\ \
+ \BS A^*=|\BS A|\BS A^{-1}=-1(-\BS E)^{-1}=\BS E^{-1}=\BS E\text{，}}
+\end{scope}
+\LinCanvasEnd

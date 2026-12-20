@@ -1,0 +1,25 @@
+% Original folio 201. Continue 6.11 and start only the actually printed 6.12 text.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\LTMath{73.82}{14.95}{\LinMat{-1&0&0\\0&-2&-2\\0&-2&-2}\BSeventeenXcol=\BTwentyZeroVec\text{，}}
+\LTLine{0}{32.84}{解得对应的特征向量 \(\displaystyle\LinV{\xi}_1=\LinMat{0\\1\\-1}\)；}
+\LTLine{6.65}{45.95}{当 \(\lambda_2=2\) 时，由 \((2\BS E-\BS A)\BS x=\BS 0\)，即}
+\LTMath{73.82}{59.95}{\LinMat{0&0&0\\0&-1&-2\\0&-2&-1}\BSeventeenXcol=\BTwentyZeroVec\text{，}}
+\LTLine{0}{78.35}{解得对应的特征向量 \(\displaystyle\LinV{\xi}_2=\LinMat{1\\0\\0}\)；}
+\LTLine{6.65}{91.77}{当 \(\lambda_3=5\) 时，由 \((5\BS E-\BS A)\BS x=\BS 0\)，即}
+\LTMath{73.82}{106.67}{\LinMat{3&0&0\\0&2&-2\\0&-2&2}\BSeventeenXcol=\BTwentyZeroVec\text{，}}
+\LTLine{0}{124.98}{解得对应的特征向量 \(\displaystyle\LinV{\xi}_3=\LinMat{0\\1\\1}\)．}
+\LTLine{6.65}{138.20}{将 \(\LinV{\xi}_1,\LinV{\xi}_2,\LinV{\xi}_3\) 单位化，得}
+\LTMathFit{73.82}{158.11}{133}{\LinV p_1=\frac{\LinV{\xi}_1}{\left\Vert\LinV{\xi}_1\right\Vert}
+ =\LinMat{0\\[1.40mm]\dfrac1{\sqrt2}\\[1.40mm]-\dfrac1{\sqrt2}}\text{，}\ \
+ \LinV p_2=\LinV{\xi}_2=\LinMat{1\\0\\0}\text{，}\ \
+ \LinV p_3=\frac{\LinV{\xi}_3}{\left\Vert\LinV{\xi}_3\right\Vert}
+ =\LinMat{0\\[1.40mm]\dfrac1{\sqrt2}\\[1.40mm]\dfrac1{\sqrt2}}\text{，}}
+\LTLine{0}{171.97}{故所用的正交变换矩阵为}
+\LTMath{73.80}{191.16}{\BS P=[\LinV p_1,\LinV p_2,\LinV p_3]=
+ \LinMat{0&1&0\\[1.40mm]\dfrac1{\sqrt2}&0&\dfrac1{\sqrt2}\\[1.40mm]-\dfrac1{\sqrt2}&0&\dfrac1{\sqrt2}}\text{．}}
+\BFRichline{6.65}{207.18}{145.35}{\BTwentyA{12}\BTwentyPartA{12}{1}\BNTerm{解}\quad
+ 因为二次型 \(\BS x^{\mathrm T}\BS A\BS x\) 在正交变换 \(\BS x=\BS Q\BS y\) 下的标准形为 \(y_1^2+y_2^2\)，所以其系数 \(1,1,0\) 就}
+\LTLine{0}{214.59}{是矩阵 \(\BS A\) 的特征值，即}
+\end{scope}
+\LinCanvasEnd

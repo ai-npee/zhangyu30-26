@@ -1,0 +1,53 @@
+% Original 227. Close 226's cyclic proof; Examples 9 and 10.
+\LinCanvasBegin{226}
+\BThirteenNoteBox{0}{6.4}{152}{43.2}
+\BFNoteLimit{8.15}{10.8}{141.55}{\BTwentyThreeEqProof4\,\(\Rightarrow\)\,\BTwentyThreeEqQuote1：由 \BTwentyThreeEqQuote4，存在矩阵
+ \(\BS P\)，使得 \(\BS P[\BS A,\BS\beta]=[\BS B,\BS\gamma]\)，即 \(\BS P\BS A=\BS B,\ \BS P\BS\beta=\BS\gamma\)；存在矩阵 \(\BS Q\)，使得}
+\BFNoteLimit{2.13}{18.1}{147.72}{\(\BS Q[\BS B,\BS\gamma]=[\BS A,\BS\beta]\)，即
+ \(\BS Q\BS B=\BS A,\ \BS Q\BS\gamma=\BS\beta\)．}
+\BFNoteLimit{8.12}{26.0}{141.23}{现设 \(\BTwentyThreeEta\) 为（I）的任一解，即
+ \(\BS A\BTwentyThreeEta=\BS\beta\)，则
+ \(\BS B\BTwentyThreeEta=\BS P\BS A\BTwentyThreeEta=\BS P\BS\beta=\BS\gamma\)，即 \(\BTwentyThreeEta\) 也为（II）的任一解．}
+\BFNoteLimit{8.12}{33.42}{141.23}{反过来，亦可证明（II）的任一解亦是（I）的任一解．\BTwentyThreeEqQuote1 成立．}
+\BFNoteLimit{8.12}{40.05}{141.23}{证明对 \BTwentyThreeEqQuote1～\BTwentyThreeEqQuote4 循环封闭，故
+ \BTwentyThreeEqQuote1～\BTwentyThreeEqQuote4 为等价命题．}
+\BFRichline{6.68}{50.6}{144.92}{\BTwentyOneExampleQ{9}设 \(\BS A\) 为 \(m\times n\) 矩阵，证明：
+ 非齐次线性方程组 \(\BS A\BS x=\BS\beta\) 有解的充分必要条件是对齐次线性}
+\LTLine{0}{59.19}{方程组 \(\BS A^{\mathrm T}\BS y=\BS0\) 的任何解向量 \(\BS\alpha\)，均有
+ \(\BS\alpha^{\mathrm T}\BS\beta=0\)．}
+\BFRichline{6.67}{67.31}{144.95}{\BTwentyThreeExProof{9}必要性．把 \(\BS A\) 按列分块为
+ \(\BS A=[\BTwentyThreeAlpha1,\BTwentyThreeAlpha2,\ldots,\BTwentyThreeAlpha n]\)，其中
+ \(\BTwentyThreeAlpha j\,(j=1,2,\ldots,n)\) 都是 \(m\) 维列向量．因为}
+\LTLine{0}{76.21}{方程组 \(\BS A\BS x=\BS\beta\) 有解，所以存在向量 \([k_1,k_2,\ldots,k_n]^{\mathrm T}\)，使得}
+\LTMath{78.35}{84.45}{\BS\beta=k_1\BTwentyThreeAlpha1+k_2\BTwentyThreeAlpha2+\cdots+k_n\BTwentyThreeAlpha n\text{．}}
+\BFRichline{6.67}{100.82}{144.95}{又因 \(\displaystyle\BS A^{\mathrm T}=
+ [\BTwentyThreeAlpha1,\BTwentyThreeAlpha2,\ldots,\BTwentyThreeAlpha n]^{\mathrm T}
+ =\LinMat{\BTwentyThreeAlpha1^{\mathrm T}\\\BTwentyThreeAlpha2^{\mathrm T}\\\vdots\\\BTwentyThreeAlpha n^{\mathrm T}}\)，
+ 故满足方程组 \(\BS A^{\mathrm T}\BS y=\BS0\) 的任何解向量 \(\BS\alpha\)，均有
+ \(\BTwentyThreeAlpha j^{\mathrm T}\BS\alpha=0\,(j=1,2,\ldots,n)\)．}
+\LTLine{6.66}{116.12}{因此，}
+\LTMath{78.6}{123.0}{\BS\alpha^{\mathrm T}\BS\beta=\BS\beta^{\mathrm T}\BS\alpha
+ =k_1\BTwentyThreeAlpha1^{\mathrm T}\BS\alpha+k_2\BTwentyThreeAlpha2^{\mathrm T}\BS\alpha+\cdots+
+ k_n\BTwentyThreeAlpha n^{\mathrm T}\BS\alpha=0\text{．}}
+\BFRichline{6.67}{132.4}{144.95}{充分性．由于满足方程组 \(\BS A^{\mathrm T}\BS y=\BS0\) 的任何解向量 \(\BS\alpha\)，均有
+ \(\BS\alpha^{\mathrm T}\BS\beta=\BS\beta^{\mathrm T}\BS\alpha=0\)，所以 \(\BS\alpha\) 满足方程组}
+\LTMath{72.9}{142.25}{\BTwentyThreeSystem{\BS A^{\mathrm T}\BS y=\BS0,\\\BS\beta^{\mathrm T}\BS y=0,}\
+ \text{即}\,\BTwentyThreePair{\BS A^{\mathrm T}}{\BS\beta^{\mathrm T}}\BS y=\BS0\text{．}}
+\LTLine{148.3}{142.9}{\BTwentyThreeStarTag{b23-227-star}{b23-227-star-ref}}
+\BFRichline{6.67}{153.95}{144.95}{令 \(r(\BS A)=r\)，则 \(r(\BS A^{\mathrm T})=r\)，从而方程组
+ \(\BS A^{\mathrm T}\BS y=\BS0\) 的基础解系含 \(m-r\) 个线性无关的解向量．因为满足方程}
+\BFRichline{0}{162.04}{151.45}{组 \(\BS A^{\mathrm T}\BS y=\BS0\) 的任何解向量 \(\BS\alpha\) 都满足方程组
+ \LinAt{b23-227-star-ref}\LinGo{b23-227-star}{(*)}，以及满足方程组 \LinGo{b23-227-star}{(*)} 的任何解向量
+ \(\BS\alpha\) 必满足方程组 \(\BS A^{\mathrm T}\BS y=\BS0\)，}
+\BFRichline{0}{170.13}{151.41}{所以方程组 \LinGo{b23-227-star}{(*)} 与方程组 \(\BS A^{\mathrm T}\BS y=\BS0\) 同解，
+ 故方程组 \LinGo{b23-227-star}{(*)} 的基础解系中解向量个数为 \(m-r\)．于是}
+\LTMath{78.25}{182.4}{r([\BS A:\BS\beta])=\BTwentyThreeRankCol{\BS A^{\mathrm T}}{\BS\beta^{\mathrm T}}=m-(m-r)=r\text{．}}
+\LTLine{6.66}{193.77}{因而 \(r(\BS A)=r([\BS A:\BS\beta])=r\)，故非齐次线性方程组 \(\BS A\BS x=\BS\beta\) 有解．}
+\BFRichline{6.66}{205.36}{145.06}{\BTwentyOneExampleQ{10}设 \(\BS A\) 是 \(m\times n\) 矩阵，\(\BS b\) 是 \(m\) 维列向量，则
+ \(\BS A\BS x=\BS b\) 有解是方程组 \(\displaystyle\BTwentyThreeBTB\BS x=\BTwentyThreePair01\) 无解的（\hspace{7mm}）．}
+\LTLine{6.66}{214.77}{(A) 充分非必要条件}
+\LTLine{73.15}{214.77}{(B) 必要非充分条件}
+\LTLine{6.66}{220.92}{(C) 既非充分也非必要条件}
+\LTLine{73.15}{220.92}{(D) 充要条件}
+\LTLine{6.66}{228.2}{\BTwentyOneExampleA{10}应选\BTwentyThreeResultTo{ex10}{(D)}{．}}
+\LinCanvasEnd

@@ -1,0 +1,39 @@
+% 原印51：承接原印50的例与解。末行按印51原样留“比”，不把印52拼进来。
+\BookProofPacing
+\par\vspace*{1.25mm}\noindent\hspace*{2em}\resizebox{.849\linewidth}{!}{$\displaystyle
+f\!\left(x+\frac1x\right)=\frac{x+x^3}{1+x^4}
+=\frac{(x+x^3)/x^2}{(1+x^4)/x^2}
+=\frac{x+\dfrac1x}{x^2+\dfrac1{x^2}}
+=\frac{x+\dfrac1x}{\left(x+\dfrac1x\right)^2-2}$，于是当 $x\ge2$ 时，$f(x)=\dfrac{x}{x^2-2}$．}\par
+\end{booksolution}
+\BookProofPacing
+\vspace{.77mm}\BookMethod{将“$x+\dfrac1x$”视为整体，找出对应法则．}
+\vspace{1.15mm}\BookFormula{$x^2+\dfrac1{x^2}=\left(x+\dfrac1x\right)^2-2$．}
+\vspace{.94mm}\begin{booknote}[top=2.55mm,bottom=2.38mm]
+以后会经常用到，给出复合函数，把它写回原来的函数，这样的考法也较常见．
+\end{booknote}
+\end{bookexample}
+\BookProofPacing
+\vspace{1.05mm}\begin{bookexample}[star]{examplefunctionb}
+{\fontsize{9.60bp}{18.65bp}\selectfont\xeCJKsetup{CJKecglue={\hskip0pt plus.02em}}%
+设函数$f(x)$的定义域为$(0,+\infty)$，且满足$2f(x)+x^2\BookMarkedRef{$\displaystyle f\!\left(\dfrac1x\right)$}{eqoriginal}=\dfrac{x^2+2x}{\sqrt{1+x^2}}$，则$f(x)={}$}\par\nobreak\noindent\BookBlank．
+\vspace{.45mm}\BookAnalysis{将 $x$ 写成 $\dfrac1x$，找到方程组\BookEqRef{eqoriginal}，\BookEqRef{eqsubstituted}，联立，消去 $f\!\left(\dfrac1x\right)$ 即可．}
+\begin{booksolution}
+应填 $\dfrac{x}{\sqrt{1+x^2}}$．
+\vspace{1.40mm}\BookEq{eqoriginal}{2f(x)+x^2 f\!\left(\dfrac1x\right)=\dfrac{x^2+2x}{\sqrt{1+x^2}}\text{，}}
+\vspace{2.65mm}\par\indent 将\BookEqRef{eqoriginal}中 $x$ 写成 $\dfrac1x$，则
+\vspace{1.90mm}\BookEq{eqsubstituted}{2\BookBlueBox{$\displaystyle f\!\left(\dfrac1x\right)$}+\dfrac1{x^2}f(x)=\dfrac{1+2x}{x\sqrt{1+x^2}}\text{．}}
+\vspace{2.55mm}\par\indent 由\BookEqRef{eqoriginal}\({}\times2-{}\)\BookEqRef{eqsubstituted}\({}\times x^2\)，得 $3f(x)=\dfrac{3x}{\sqrt{1+x^2}}$，则 $f(x)=\dfrac{x}{\sqrt{1+x^2}}$．
+\end{booksolution}
+\vspace{.55mm}\BookMethod{用所给关系式，造出方程组，解出所需的量．}
+\vspace{.56mm}\BookFormula{对应法则与所用的自变量无关，如 $f(x)=x^2$，则 $f\!\left(\dfrac1x\right)=\left(\dfrac1x\right)^2$．}
+\vspace{2.05mm}\begin{booknote}[top=2.45mm,bottom=2.45mm]\fontsize{9.65bp}{19.4bp}\selectfont
+\setcounter{enumi}{0}\stepcounter{enumi}(\arabic{enumi}) 学习《考研数学基础30讲》，要关注“前世今生”，目前是要打基础．
+\par\vspace{1.85mm}\stepcounter{enumi}(\arabic{enumi}) 若给 $f(x)+xf(-x)=x$，应学会写 $f(-x)-xf(x)=-x$，消去 $f(-x)$，得 $f(x)=\dfrac{x+x^2}{1+x^2}$\mbox{．\BookSmallHand{自练}}
+\end{booknote}
+\end{bookexample}
+\vspace{3.12mm}\par\indent 考生既要掌握单值函数，同时也要会根据给出的复合函数表达式，求出相应的对应法则．
+\vspace{6.70mm}\begin{booknoteowner}{note-l01-difficulty}\begin{booknote}[top=2.55mm,bottom=2.12mm]\fontsize{9.61bp}{19.7bp}\selectfont
+本书所讲的知识是全面的，对题目的把握是准确的．从范围上、广度上讲是涵盖整个考研大纲的；从深度上讲，掌握我说的题目的难度就够了，达到这个难度，考研数学就能解决了．比
+% 此注续于原印52首句；见 pages/fragments/pages-052-first-note.tex。全书合并时保持本环境打开。
+\end{booknote}

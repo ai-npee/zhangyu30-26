@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,line width=.22mm,font=\fontsize{8.55bp}{9.5bp}\selectfont]
+ \draw(-8.2,0)--(12.2,0);
+ \foreach \Y in {1.35,-5.2}{
+  \draw(-6.55,\Y)rectangle(-2.4,{\Y+4.1});
+  \draw(2.6,\Y)rectangle(11.6,{\Y+4.1});
+  \node[inner sep=.12mm]at(.1,{\Y+2}){$+n$};}
+ \node[anchor=west,inner sep=.25mm](f)at(17.9,0){\BookSmallHand{找“带头大哥”}};
+ \draw[bookbluedir](11.6,3.4)to[bend left=13](f.west);
+ \draw[bookbluedir](11.6,-3.15)to[bend right=13](f.west);
+\end{tikzpicture}
+

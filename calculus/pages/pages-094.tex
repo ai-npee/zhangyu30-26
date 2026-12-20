@@ -1,0 +1,47 @@
+% 原印94。接例1.21的分析、解。页脚导流QR依要求移除。
+\BookDPageAnchor{094}%
+\vspace*{-5.0mm}
+\BookAnalysis{先利用\BookBodyExampleRef{lim-l01-ex-quotient-rules}的结果求出 $a$ 的值，再用等价无穷小的代换求 $b$ 的值．}
+\begin{booksolution}
+应选(A).
+\par\vspace{2.90mm}\indent {\fontsize{9.86bp}{16.9bp}\selectfont $\displaystyle\lim_{x\to0}\dfrac{\sin x}{\mathrm e^x-a}(\cos x-b)=5\ne0$，由\BookBodyExampleRef{lim-l01-ex-quotient-rules}的\hyperref[lim-l01-ex-quotient-rule-two]{(2)}知，$\displaystyle\lim_{x\to0}(\mathrm e^x-a)=0$，故 $a=1$，此时原极限变为\par}
+\vspace{3.95mm}\noindent $\displaystyle\lim_{x\to0}\dfrac{\sin x}{\mathrm e^x-1}(\cos x-b)=\lim_{x\to0}(\cos x-b)=1-b$，故 $b=-4$．
+\end{booksolution}
+\BookMethod{若 $\displaystyle\lim_{x\to0}\dfrac{f(x)}{g(x)}=A\ne0$，且 $\displaystyle\lim_{x\to0}f(x)=0$，则 $\displaystyle\lim_{x\to0}g(x)=0$．}
+\BookFormula{当 $x\to0$ 时，$\mathrm e^x-1\sim x\sim\sin x$．}
+\end{bookexample}
+\BookBodyExampleRef{lim-l01-ex-quotient-rules}的两个结论，是用四则运算规则证明的，所以可以把刚才的解题方法归结为极限的四则运算规则：加减乘除的极限只要存在，就等于极限的加减乘除．考生们在刚开始复习要记住它，不要认为它简单就轻视，前面用超实数分析了“不存在 $+$ 不存在”为什么可能存在，这部分内容不是那么容易理解的，不是听一遍就能完全搞懂，需要不断地、反复地思考和实践．
+\par
+后面我们会遇到复杂的极限情况，那么怎么处理这些复杂情况呢？需要请两个了不起的数学人物“登场”，他们是洛必达和伯努利．
+\BookDMethodItem{lim-l01-lhopital}{洛必达法则．}
+\BookDLawStart\BookDCircleStart
+\noindent\begin{minipage}[t]{125mm}
+ \vspace{0pt}\setlength{\parindent}{2em}
+ \BookDLaw{lim-l01-lhopital-zero}设\BookDCircle 当 $x\to a$（或 $x\to\infty$）时，函数 $f(x)$ 及 $F(x)$ 都趋于零；\BookDMark{d94zeroat}
+ \par\indent\BookDCircle $f'(x)$ 及 $F'(x)$ 在点 $a$ 的某去心邻域内（或当 $|x|>X$，此时 $X$ 为充分大的正数）存在，且 $F'(x)\ne0$；
+ \par\indent\BookDCircle $\displaystyle\lim_{x\to a}\dfrac{f'(x)}{F'(x)}$（或 $\displaystyle\lim_{x\to\infty}\dfrac{f'(x)}{F'(x)}$）存在或为无穷大，则
+\end{minipage}\hfill
+\begin{minipage}[t]{23mm}\vspace{-7.2mm}\centering
+ \input{assets/limits-92-101/p094-lhopital}%
+ \par{\bookhei\fontsize{9.2bp}{12.8bp}\selectfont 洛必达\par（1661—1704）\par}
+\end{minipage}\par
+\vspace{1.1mm}
+\BookBodyMath{\lim_{x\to a}\dfrac{f(x)}{F(x)}=\lim_{x\to a}\dfrac{f'(x)}{F'(x)}
+ \text{（或 }\lim_{x\to\infty}\dfrac{f(x)}{F(x)}=\lim_{x\to\infty}\dfrac{f'(x)}{F'(x)}\text{）．}}
+\vspace{1.4mm}
+\BookDCircleStart\BookDLaw{lim-l01-lhopital-infinity}设\BookDCircle 当 $x\to a$（或 $x\to\infty$）时，函数 $f(x)$ 及 $F(x)$ 都趋于无穷大；
+\par\indent\BookDCircle $f'(x)$ 及 $F'(x)$ 在点 $a$ 的某去心邻域内（或当 $|x|>X$，此时 $X$ 为充分大的正数）存在，且 $F'(x)\ne0$；
+\par\indent\BookDCircle $\displaystyle\lim_{x\to a}\dfrac{f'(x)}{F'(x)}$（或 $\displaystyle\lim_{x\to\infty}\dfrac{f'(x)}{F'(x)}$）存在或为无穷大，则
+\vspace{1.3mm}
+\BookBodyMath{\lim_{x\to a}\dfrac{f(x)}{F(x)}=\lim_{x\to a}\dfrac{f'(x)}{F'(x)}
+ \text{（或 }\lim_{x\to\infty}\dfrac{f(x)}{F(x)}=\lim_{x\to\infty}\dfrac{f'(x)}{F'(x)}\text{）．}}
+\vspace{1.6mm}
+\noindent\hspace*{2em}\begin{minipage}[t]{68mm}\vspace{0pt}
+ \BookSmallHand{\BookDBlueUnderline{d94cauchy}{这两个是用柯西中值定理证明的．}\par 后面讲了柯西中值定理，再回头证明这个洛必达法则}
+\end{minipage}\hspace{1mm}%
+\begin{minipage}[t]{60mm}\vspace{0pt}
+ \BookDMark{d94arrowcauchy}\BookSmallHand{$\dfrac{f(b)-f(a)}{g(b)-g(a)}=\dfrac{f'(\xi)}{g'(\xi)}$，$\xi\in(a,b)$．
+ \par $\left\{\begin{array}{@{}l@{}}x=f(b),\\[.3mm]y=g(b).\end{array}\right.$
+ \par 柯西中值定理是方程的拉格朗日中值定理}
+\end{minipage}\par\BookDArrow{d94cauchy.south east}{d94arrowcauchy}{-3}
+\tikz[remember picture,overlay]{\node[anchor=west,inner sep=.1mm] at([xshift=1mm]d94zeroat){\BookSmallHand{“$\dfrac00$”}};}

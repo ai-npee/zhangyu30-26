@@ -1,0 +1,44 @@
+% 例18.17的蓝色“不可代入”提示、人物动作、顺时针圆周，均向量轮廓。
+\begin{tikzpicture}[x=1mm,y=.90mm,remember picture]
+ \path[use as bounding box](0,-2)rectangle(68,31);
+ \node[at text,anchor=north west,align=left](az565-warning-text)at(.35,31.15)
+ {此处不能代入 \(x^2+y^2=1\)，你代入了吗？如果代\\入了，立即推，复习到两点！};
+ \begin{scope}[shift={(18.5,9.45)},scale=.73]
+  \path[draw=black,fill=black!82](-7.8,-6.5)..controls(-7.7,-2.1)and(-5.5,1.1)..(-2,2.8)
+   --(2,2.8)..controls(5.6,1.5)and(7.9,-2.2)..(8.3,-6.5)--cycle;
+  \fill[black!18](-.55,3.0)--(2.35,.45)--(-.48,-3.85)--(-2.33,.15)--cycle;
+  \path[draw=black,fill=black!13](-5.1,4.6)..controls(-6.2,7.4)and(-5.1,14.0)..(0,14.15)
+   ..controls(5.5,14.1)and(6.30,7.7)..(5.0,3.0)..controls(4.0,.5)and(1.35,-.05)..(0,-.05)
+   ..controls(-3.9,0)and(-4.38,2.5)..(-5.1,4.6);
+  \path[fill=black](-5.30,7.7)..controls(-6,10.0)and(-5.98,15.7)..(-.2,16.05)
+   ..controls(4.0,16.85)and(7.2,14.02)..(5.2,8.1)--(4.3,12.4)
+   ..controls(1.5,12.0)and(-1.82,13.5)..(-4,11.4)--cycle;
+  \draw[az line](-3.7,8.0)--(-1.3,6.5) (3.7,8.0)--(1.3,6.5);
+  \draw[az line](-3.55,5.6)--(-1.22,5.45) (1.15,5.45)--(3.55,5.6);
+  \draw[az line](-.8,4.6)--(0,3.95)--(.88,4.55);
+  \fill[black](0,2.25)ellipse(1.5 and 1.62);
+  \foreach \s in {-1,1}{
+    \begin{scope}[xscale=\s]
+      \path[draw=black,fill=black!20](-7.75,-4.8)..controls(-10,-4.8)and(-13.55,-1.45)..(-13.4,2.3)
+       --(-12.9,6.2)..controls(-12.45,7.45)and(-12.0,6.3)..(-12,5.1)
+       --(-11.9,7.15)..controls(-11.55,8.7)and(-10.9,8.0)..(-10.96,6.9)
+       --(-10.9,8.25)..controls(-10.5,9.25)and(-10.0,8.88)..(-9.98,7.86)
+       --(-9.9,7.8)..controls(-9.5,8.8)and(-8.9,8.53)..(-8.8,7.60)
+       --(-8.6,2.45)..controls(-7.55,3.6)and(-7.1,3.25)..(-7.0,1.68)
+       --(-7.7,.3)--cycle;
+      \draw[az line](-11.85,5.0)--(-11.85,2.15) (-10.85,6.5)--(-10.85,2.7)
+       (-9.89,7.25)--(-9.89,2.6);
+    \end{scope}}
+  \node[az label,align=center]at(-10.65,12.35){立\\即\\推};
+  \node[az label,align=center,font=\bookhei\fontsize{6.5bp}{6.7bp}\selectfont]at(10.0,12.8){复\\习\\到\\两\\点};
+ \end{scope}
+ \begin{scope}[shift={(53,11.8)}]
+  \draw[at arrow](-13.2,0)--(13.3,0)node[at text,right]{\(x\)};
+  \draw[at arrow](0,-10.75)--(0,13.9)node[at text,right]{\(y\)};
+  \draw[az ink](0,0)circle(6.75);
+  \draw[at arrow](-6.45,1.5)to[out=55,in=-121](-4.7,4.9);
+  \draw[at arrow](4.35,5.16)to[out=-44,in=137](5.5,4.1);
+  \node[at text,below left]at(0,0){\(O\)};
+  \node[at text]at(.3,-12.95){顺时针做功，添负号即可};
+ \end{scope}
+\end{tikzpicture}

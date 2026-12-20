@@ -1,0 +1,50 @@
+% 原印79。下方青注在80无重标续写。
+\BookBodyPacing{18.55}\vspace*{.15mm}
+\noindent\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{又如，计算$\lim\limits_{x\to\infty}
+ \dfrac{\left(1+\dfrac1x\right)^{x^2}}{\mathrm e^x}$，若写
+$\lim\limits_{x\to\infty}\dfrac{\left(1+\dfrac1x\right)^{x^2}}{\mathrm e^x}
+=\lim\limits_{x\to\infty}\dfrac{\left[\left(1+\dfrac1x\right)^x\right]^x}{\mathrm e^x}
+=\lim\limits_{x\to\infty}\dfrac{\mathrm e^x}{\mathrm e^x}=1$，显然也是错误的．}\par
+\vspace{9.2mm}
+因为，$\lim\limits_{x\to\infty}\dfrac{\left(1+\dfrac1x\right)^{x^2}}{\mathrm e^x}$的第一步，要作
+$\dfrac{\left(1+\dfrac1x\right)^{x^2}}{\mathrm e^x}$的实数运算，即
+\BookCDisplay{\dfrac{(1+\frac1x)^{x^2}}{\mathrm e^x}
+ =\dfrac{\mathrm e^{x^2\ln(1+\frac1x)}}{\mathrm e^x}
+ =\mathrm e^{x^2\ln(1+\frac1x)-x}\text{．}}
+\vspace{6.1mm}
+第二步，再作$\lim\limits_{x\to\infty}\mathrm e^{x^2\ln(1+\frac1x)-x}$的趋核运算．\par
+\vspace{5.2mm}
+上述错误是将$\dfrac{\left[\left(1+\dfrac1x\right)^x\right]^x}{\mathrm e^x}$中的
+$\left(1+\dfrac1x\right)^x$换成了$\mathrm e$，而在实数运算中，$\left(1+\dfrac1x\right)^x\ne\mathrm e$．\par
+\vspace{8.3mm}
+\begin{booknoteowner}{note-l01-equivalent-substitution}
+\begin{booknote}[top=1.8mm,bottom=2.05mm,before skip=1.4mm]\fontsize{9.7bp}{22.45bp}\selectfont\setlength\parskip{1.6mm}
+有考生会问，等价无穷小替换的方法是否违背上述规则呢？举例来说，
+\BookCDisplay{\lim_{x\to0}\dfrac{\BookCOutline{1-\cos x}{replace-left}}{x^2}
+ \BookTransformEquals[替换]{等价无穷小}
+ \lim_{x\to0}\dfrac{\BookCOutline{\frac12x^2}{replace-right}}{x^2}=\frac12\text{，}}
+\BookCArcJoin[.56]{replace-left}{replace-right}
+\vspace{6.4mm}
+\noindent 这里是不是在实数运算中将$1-\cos x$写成了$\dfrac12x^2$？是否犯了错误？\par
+\vspace{6.55mm}
+请注意，如果认为$\lim\limits_{x\to0}\dfrac{\BookCOutline{1-\cos x}{replace-claim}}{x^2}
+ =\lim\limits_{x\to0}\dfrac{\BookCOutline{\frac12x^2}{replace-claim-new}}{x^2}$是在实数运算中进行的，显然是错误的．
+\BookCArcJoin{replace-claim}{replace-claim-new}\par
+\vspace{6.15mm}
+这与$\lim\limits_{x\to0}(x-\BookCOutline{\sin x}{wrong-sine})
+ =\lim\limits_{x\to0}(x-\BookCOutline{x}{wrong-linear})$，
+$\lim\limits_{x\to\infty}\dfrac{\left[\BookCOutline{\displaystyle\bigl(1+\frac1x\bigr)^x}{wrong-power}\right]^x}{\mathrm e^x}
+ =\lim\limits_{x\to\infty}\dfrac{\BookCOutline{\mathrm e}{wrong-e}^{x}}{\mathrm e^x}$
+的错误是一样的．\BookCArcJoin{wrong-sine}{wrong-linear}\BookCArcJoin{wrong-power}{wrong-e}\par
+\vspace{6.8mm}
+事实上，$\lim\limits_{x\to0}\dfrac{1-\cos x}{x^2}$是这样算的：\par
+实数运算，
+\BookCDisplay{\frac{1-\cos x}{x^2}=\frac A{x^2}\frac{1-\cos x}{A}
+ =\frac{\frac12x^2}{x^2}\frac{1-\cos x}{\frac12x^2}
+ \text{（}=\frac12\cdot\frac{1-\cos x}{\frac12x^2}\text{，进一步是可以这样写的）}\text{．}}
+\vspace{4.65mm}
+趋核运算，
+\BookCDisplay{\lim_{x\to0}\frac{1-\cos x}{x^2}=
+ \lim_{x\to0}\frac{\frac12x^2}{x^2}\cdot
+ \lim_{x\to0}\frac{1-\cos x}{\frac12x^2}\text{，}}
+\end{booknote}

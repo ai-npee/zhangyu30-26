@@ -1,0 +1,31 @@
+\begin{tikzpicture}[x=22.43mm,y=22.43mm,baseline=0mm]
+ \def\Cx{.306}
+ \pgfmathsetmacro{\Cy}{cos(deg(\Cx))}
+ \pgfmathsetmacro{\Cz}{cos(deg(\Cy))}
+ \pgfmathsetmacro{\Cw}{cos(deg(\Cz))}
+ \draw[iaxes](-.58,0)--(1.96,0)node[itxt,below]{$x$};
+ \draw[iaxes](0,-.23)--(0,1.55)node[itxt,left]{$y$};
+ \draw[icurve](0,0)--(1.35,1.35)node[itxt,above right]{$y=x$};
+ \draw[icurve,domain=0:1.571,samples=93]plot(\x,{cos(deg(\x))});
+ \node[itxt,right]at(1.22,.44){$y=\cos x$};
+ \node[itxt,below left]at(0,0){$O$};
+ \draw[idash](0,\Cy)--(\Cx,\Cy) (0,\Cz)--(\Cy,\Cz) (0,\Cw)--(\Cz,\Cw)
+ (\Cx,0)--(\Cx,\Cx) (\Cy,0)--(\Cy,\Cz) (\Cz,0)--(\Cz,\Cz) (\Cw,0)--(\Cw,\Cw);
+ \draw[idir](\Cx,\Cx)--(\Cx,\Cy);
+ \draw[idir](\Cx,\Cy)--(\Cy,\Cy);
+ \draw[idir](\Cy,\Cy)--(\Cy,\Cz);
+ \draw[idir](\Cy,\Cz)--(\Cz,\Cz);
+ \draw[idir](\Cz,\Cz)--(\Cz,\Cw);
+ \draw[idir](\Cz,\Cw)--(\Cw,\Cw);
+ \draw[idir](\Cw,\Cw)--(\Cw,{cos(deg(\Cw))});
+ \node[itxt,left]at(0,\Cy){$x_2=f(x_1)$};
+ \node[itxt,left]at(0,\Cw){$x_4=f(x_3)$};
+ \node[itxt,left]at(0,\Cz){$x_3=f(x_2)$};
+ \node[itxt,below]at(\Cx,0){$x_1$};
+ \node[itxt,below,xshift=-.86mm]at(\Cz,0){$x_3$};
+ \node[itxt,below,xshift=-.22mm]at(\Cw,0){$x_4$};
+ \node[itxt,below,xshift=1.02mm]at(\Cy,0){$x_2$};
+ \draw[idir](\Cx,-.12)to[bend right=46](\Cy,-.13);
+ \draw[idir](\Cy,-.12)to[bend left=47](\Cz,-.125);
+ \draw[idir](\Cz,-.11)to[bend right=42](\Cw,-.11);
+\end{tikzpicture}

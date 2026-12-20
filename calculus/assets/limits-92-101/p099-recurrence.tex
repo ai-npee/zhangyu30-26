@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(d99such.base)]
+ \node[anchor=base west,inner sep=0pt] (d99such)at(0,0){如：};
+ \node[anchor=west,inner sep=0pt] (d99cas)at(50.9,0){$\left\{
+ \begin{array}{@{}l@{}}x_n\cos x_{n+1}=\sin x_n\text{，}\\[4.0mm]
+ \cos a_n-a_n=\cos b_n\text{．}\end{array}\right.$};
+ \node[anchor=west,inner sep=0pt] (d99first) at(85.7,7.6){\BookSmallHand{$\displaystyle
+ \cos x_{n+1}=\dfrac{\sin x_n-\sin0}{x_n-0}=\cos\xi\Rightarrow0<\xi<x_n$}};
+ \draw[bookbluedir]([yshift=3.0mm,xshift=-1.4mm]d99cas.east)to[bend left=13](d99first.west);
+ \draw[bookbluecurve](127.3,9.2)rectangle(129.12,5.68);
+ \draw[bookbluedir](128.1,9.2)to[bend left=9](132.3,12.1);
+ \node[anchor=west,inner sep=0pt]at(132.3,12.1){\BookSmallHand{$x_{n+1}$}};
+ \node[anchor=west,inner sep=0pt] (d99second)at(85.7,-4.5){\BookSmallHand{$\displaystyle
+ \cos a_n-\cos b_n=a_n>0,0<a_n,b_n<\dfrac\pi2$，则 $0<a_n<b_n$}};
+ \draw[bookbluedir]([yshift=-6.2mm,xshift=-3.0mm]d99cas.east)to[bend right=17](d99second.west);
+ \draw[bookbluedir](133.8,-6.5)--(133.8,-8.8);
+ \draw[bookbluedir](138.7,-6.5)--(138.7,-10.1);
+ \draw[bookbluedir](143.4,-6.5)--(143.4,-8.8);
+ \node[anchor=north,inner sep=.11mm] at(133.8,-9.0){\BookSmallHand{$0$}};
+ \node[anchor=north,inner sep=.11mm] at(143.4,-9.0){\BookSmallHand{$0$}};
+ \node[anchor=north,inner sep=.11mm] at(139.2,-11.6){\BookSmallHand{逼近到0}};
+\end{tikzpicture}

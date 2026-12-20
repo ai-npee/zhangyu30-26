@@ -1,0 +1,57 @@
+% 例2闭第一页正文两组；真（二）和类别①；例6只提出题，766续解。
+\BookBTRPage{765}{17.40}{.55}
+\begin{bookBTseries}{002}
+ 判别级数 \BookBTMath{\BookBTSeries{n=2}{\left(2-\frac2n\right)^n\ln\left(\frac1{2^n}+1\right)}} 的敛散性．\par
+ \BookBJGap{5.32}
+ \begin{bookBTsolution}{002}
+ 由于 \BookBTMath{\BookBTL\left(2-\frac2n\right)^n\ln\left(\frac1{2^n}+1\right)
+ =\BookBTL\left(2-\frac2n\right)^n\cdot\frac1{2^n}
+ =\BookBTL\left(1-\frac1n\right)^n=\BookBTE^{-1}\ne0}，\par
+ \BookBJGap{5.17}
+ \BookBTNo{故级数 \BookBTMath{\BookBTSeries{n=2}{\left(2-\frac2n\right)^n\ln\left(\frac1{2^n}+1\right)}} 发散．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBJGap{6.67}
+\BookBTStage{study}{研究 \(u_n\)}{研究级数通项}
+\BookBJGap{5.57}
+\BookBTKind{01}{\(f(n)\)}{f(n)}
+\BookBJGap{4.32}
+\BookBTSub{01}{1}{恒等变形与不等放缩}
+\BookBJGap{4.87}
+\BookBTInd{\BookBGK{bt-series-body-01-1-a}\BookCirc{1}\textbf{见到“\(a^n-b^n\)”或“\(a^n-1^n\)”，考虑提出 \(a^n\)，使其成为
+ \BookBTMath{a^n\left[1-\left(\frac ba\right)^n\right]} 或 \BookBTMath{a^n\left[1-\left(\frac1a\right)^n\right]}．}}
+\BookBJGap{5.32}
+\begin{bookBTseries}{003}
+ 判别级数 \BookBTMath{\BookBTSeries{n=1}{\frac{3^n}{\BookBTE^n-1}}} 的敛散性．\par
+ \BookBJGap{5.12}
+ \begin{bookBTsolution}{003}
+ 由于 \BookBTMath{\frac{3^n}{\BookBTE^n-1}=
+  \frac{3^n}{\BookBTE^n\left[1-\left(\frac1\BookBTE\right)^n\right]}\sim\left(\frac3\BookBTE\right)^n}\ (\(n\to\infty\))，故级数 \BookBTMath{\BookBTSeries{n=1}{\frac{3^n}{\BookBTE^n-1}}} 发散．\par
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBJGap{6.77}
+\BookBTInd{\BookBGK{bt-series-body-01-1-b}\BookCirc{2}\textbf{见到“\(\ln\)”，考虑}
+ a. \BookBTMath{\ln b-\ln a=\ln\frac ba,\quad \ln b+\ln a=\ln ba,\quad \ln b^a=a\ln b}；
+ b. \(\ln n<n,\ \ln(1+n)<n\)．}
+\BookBJGap{5.57}
+\begin{bookBTseries}{004}
+ 判别级数 \BookBTMath{\BookBTSeries{n=2}{\frac1{\ln\sqrt n}}} 的敛散性．\par
+ \BookBJGap{3.97}
+ \begin{bookBTsolution}{004}
+ 由于 \BookBTMath{\frac1{\ln\sqrt n}=\frac1{\frac12\ln n}=\frac2{\ln n}>\frac2n}，
+ 故级数 \BookBTMath{\BookBTSeries{n=2}{\frac1{\ln\sqrt n}}} 发散．\par
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBJGap{5.17}
+\begin{bookBTseries}{005}
+ 判别级数 \BookBTMath{\BookBTSeries{n=1}{\frac1{\ln(\BookBTE^n+n)}}} 的敛散性．\par
+ \BookBJGap{4.32}
+ \begin{bookBTsolution}{005}
+ 由于 \BookBTMath{\frac1{\ln(\BookBTE^n+n)}=
+  \frac1{\ln\left[\BookBTE^n\left(1+\frac n{\BookBTE^n}\right)\right]}\sim\frac1{\ln\BookBTE^n}=\frac1n}\ (\(n\to\infty\))，
+ 故级数 \BookBTMath{\BookBTSeries{n=1}{\frac1{\ln(\BookBTE^n+n)}}} 发散．\par
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBJGap{5.32}
+\begin{bookBTseries}{006}
+ 判别级数 \BookBTMath{\BookBTSeries{n=2}{\frac1{\ln(n!)}}} 的敛散性．\par

@@ -1,0 +1,44 @@
+% Printed 168, physical 176. 5.14 continued, 5.15 question, true Chapter 5 answer tile and answers 5.1--5.5 (first part).
+\LinCanvasBegin{226}
+\LTLine{0}{5.37}{特征值 \(\lambda_1=\lambda_2=1\) 的特征向量，求矩阵 \(\BS A\)．}
+\LTLine{6.65}{21.55}{\BSeventeenQ{15}设
+ \(\displaystyle\BS A=\LinMat{1&-2&0&0\\-1&0&0&0\\0&0&2&1\\0&0&0&2}\)，求 \(\BS A^n(n\ge2)\)．}
+\LVPracticeTile{75.95}{45.08}{\texorpdfstring{\LinGoInk{booklabelblue}{b17-question-tile}{解\,答}}{解答}}{b17-answer-tile}
+\BFRichline{6.65}{56.30}{145.35}{\BSeventeenAChoice{1}{(B)}\(\displaystyle\frac13\BS A^2\)
+ 有一个特征值为 \(\displaystyle\frac43\)（因为 \(\displaystyle\frac13\lambda^2=\frac43\)），则
+ \(\displaystyle\left(\frac13\BS A^2\right)^{-1}\) 有一个特征值为 \(\displaystyle\frac34\)．}
+\BFRichline{6.65}{67.06}{145.35}{\BSeventeenAChoice{2}{(B)}因为 \(\BS\alpha\) 是 \(\BS A\) 的属于特征值 \(\lambda\) 的特征向量，
+ 故 \(\BS A\BS\alpha=\lambda\BS\alpha\)，矩阵 \((\BS P^{-1}\BS A\BS P)^{\mathrm T}\) 属于特征值 \(\lambda\)}
+\BFRichline{0}{74.92}{151.99}{的特征向量 \(\BS\beta\) 必须满足
+ \((\BS P^{-1}\BS A\BS P)^{\mathrm T}\BS\beta=\lambda\BS\beta\)．}
+\BFRichline{6.65}{82.94}{145.35}{将 (A)、(B)、(C)、(D) 中的四个向量分别代入 \((\BS P^{-1}\BS A\BS P)^{\mathrm T}\BS\beta\)，
+ 只有 \(\BS\beta=\BS P^{\mathrm T}\BS\alpha\) 满足上式，即}
+\LTMathFit{73.27}{90.81}{135.22}{(\BS P^{-1}\BS A\BS P)^{\mathrm T}(\BS P^{\mathrm T}\BS\alpha)
+ =\BS P^{\mathrm T}\BS A^{\mathrm T}(\BS P^{-1})^{\mathrm T}\BS P^{\mathrm T}\BS\alpha
+ =\BS P^{\mathrm T}\BS A^{\mathrm T}(\BS P^{\mathrm T})^{-1}\BS P^{\mathrm T}\BS\alpha
+ =\BS P^{\mathrm T}\BS A\BS\alpha=\lambda(\BS P^{\mathrm T}\BS\alpha)\text{．}}
+\LTLine{6.65}{98.41}{故选 (B)．}
+\BFRichline{6.65}{105.31}{145.35}{\BSeventeenAChoice{3}{(B)}\(\BS A\) 和 \(\BS B\) 都是上三角矩阵，
+ 特征值是对角线上的元素，都是 \(1,2,2\)．判断它们是否}
+\LTLine{0}{112.03}{与 \(\BS C\) 相似，只看其是否可相似对角化即可．}
+\BFRichline{6.65}{119.33}{145.35}{对二重特征值2，\(n-r(2\BFourteenEW-\BS A)=3-1=2\)（等于重数），
+ 于是 \(\BS A\) 可相似对角化，\(\BS A\) 相似于 \(\BS C\)．}
+\BFRichline{6.65}{126.88}{145.35}{对二重特征值2，\(n-r(2\BFourteenEW-\BS B)=3-2=1\)（小于重数），
+ 于是 \(\BS B\) 不可相似对角化，\(\BS B\) 不相似于 \(\BS C\)．}
+\LTLine{6.65}{133.92}{故选 (B)．}
+\LTLine{6.65}{140.76}{\BSeventeenAChoice{4}{(B)}因}
+\LTMathFit{74.18}{153.79}{137.73}{\BS B\BS A=\LinMat{2a_{11}&-a_{12}&3a_{13}\\2a_{21}&-a_{22}&3a_{23}\\2a_{31}&-a_{32}&3a_{33}}
+ =\LinMat{a_{11}&a_{12}&a_{13}\\a_{21}&a_{22}&a_{23}\\a_{31}&a_{32}&a_{33}}\BSixteenDiagThree{2}{-1}{3}
+ =\BS A\BSixteenDiagThree{2}{-1}{3}\text{，}}
+\BFRichline{0}{173.19}{151.99}{又 \(\BS A\) 可逆，故 \(\displaystyle\BS B=\BS A\BSixteenDiagThree{2}{-1}{3}\BS A^{-1}
+ =(\BS A^{-1})^{-1}\BSixteenDiagThree{2}{-1}{3}\BS A^{-1}\)，故
+ \(\displaystyle\BS B\sim\BSixteenDiagThree{2}{-1}{3}\)．}
+\BFRichline{6.65}{186.79}{145.35}{\BSeventeenAChoice{5}{42}由题知，\(-3\BFourteenEW+\BS A\) 不可逆，故
+ \(|3\BFourteenEW-\BS A|=0\)，则 \(\BS A\) 有特征值 \(\lambda_1=3\)；}
+\LTLine{6.65}{195.16}{\(|2\BFourteenEW+\BS A|=0\)，则 \(\BS A\) 有特征值 \(\lambda_2=-2\)；}
+\LTLine{6.65}{203.64}{\((\BFourteenEW-\BS A)\BS x=\BNZeroVec\) 有非零解，故
+ \(|\BFourteenEW-\BS A|=0\)，则 \(\BS A\) 有特征值 \(\lambda_3=1\)．}
+\BFRichline{6.65}{214.61}{145.35}{综上，3阶矩阵 \(\BS A\) 有特征值 \(\lambda_1=3,\lambda_2=-2,\lambda_3=1\)，
+ 得 \(\displaystyle|\BS A|=\prod_{i=1}^{3}\lambda_i=-6\)．则 \(\BFifteenAdj A\) 的特征值为}
+\LTMath{73.66}{227.09}{\mu_1=\frac{-6}{3}=-2,\quad\mu_2=\frac{-6}{-2}=3,\quad\mu_3=-6\text{．}}
+\LinCanvasEnd

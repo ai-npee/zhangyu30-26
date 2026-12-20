@@ -1,0 +1,38 @@
+\bookbody{9.58}{20.4}
+\begin{bookexample}\probnewex{densityfixed}
+已知$X$的分布函数为$F(x)$，概率密度为$f(x)$．当$x\leqslant0$时，$f(x)$连续，且$f(x)=F(x)$，若$F(0)=1$，则$f(x)=$\probblank．
+\begin{booksolution}应填$\begin{probcompactcases}\mathrm e^x,&x\leqslant0,\\0,&x>0.\end{probcompactcases}$
+\par 由于$F(x)$是单调不减的函数，且$F(0)=1$，故对任意的$x>0$，均有$F(x)=1$．又当$x\leqslant0$时，$f(x)$连续，故$f(x)=F'(x)$．已知$f(x)=F(x)$，由微分方程$F'(x)=F(x)$及$F(0)=1$，解得$F(x)=\mathrm e^x(x\leqslant0)$，从而得
+\probDisplay{F(x)=\begin{probcompactcases}\mathrm e^x,&x<0,\\1,&x\geqslant0,\end{probcompactcases}}
+\probDisplay{f(x)=\begin{probcompactcases}\mathrm e^x,&x\leqslant0,\\0,&x>0.\end{probcompactcases}}
+\probBlueArt{122.5mm}{67.9mm}{pages/figures/p039-cdf-vs-density}
+\end{booksolution}
+\begin{booknote}[before skip=7.9mm,after skip=3.8mm,top=2.65mm,bottom=2.5mm]
+\bookbody{9.55}{21.7}
+当分布函数是不连续的分段函数时，为保证其右连续性，自变量$x$的分段小区间除第一个区间之外，其余都应是左闭右开的，\probboxed{rightbracketnote}{\text{即等号跟着大于号}}．\enspace\bookannotation{连续情况下等号跟谁都可以}
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}\probnewex{densityfrompiece}
+已知随机变量$X$的概率密度为
+\probDisplay{f(x)=\begin{probcompactcases}2\left(1-\dfrac1{x^2}\right),&\bookwordanchor{densityvalid}{$1\leqslant x\leqslant2$},\\[1mm]0,&\text{其他}.\end{probcompactcases}}
+\probAside{\booklinkaside{densityvalid.north}{4.5mm}{7.1mm}{25}{正概率密度区间}}
+\par 求$X$的分布函数$F(x)$．
+\vspace{1.75mm}\begin{booksolution}当$x<1$时，
+\vspace{.75mm}\probDisplay{F(x)=\int_{-\infty}^{x}f(t)\,\mathrm dt=\int_{-\infty}^{x}0\,\mathrm dt=0\text{；}}
+\vspace{.85mm}\par 当$1\leqslant x<2$时，
+\vspace{2.95mm}\probDisplay{\begin{aligned}F(x)&=\int_{-\infty}^x f(t)\,\mathrm dt
+ =\int_1^x2\left(1-\frac1{t^2}\right)\mathrm dt
+ =\left.2\left(t+\frac1t\right)\right|_1^x\\[2.65mm]
+ &=2\left(x+\frac1x\right)-4=2\left(x+\frac1x-2\right)\text{；}
+\end{aligned}}
+\vspace{2.2mm}\par 当$x\geqslant2$时，
+\vspace{2.35mm}\probDisplay{F(x)=\int_{-\infty}^x f(t)\,\mathrm dt=\int_1^2 2\left(1-\frac1{t^2}\right)\mathrm dt
+ =\left.2\left(t+\frac1t\right)\right|_1^2=2\times\frac12=1\text{．}}
+\vspace{1.65mm}\par 故
+\probDisplay{F(x)=\begin{probcompactcases}
+ 0,&x<1,\\[.45mm]2\left(x+\dfrac1x-2\right),&1\leqslant x<2,\\[.8mm]
+ \probboxed{densityfinalone}{1},&x\geqslant2.
+\end{probcompactcases}}
+\probAside{\booklinkaside{densityfinalone.south}{5.6mm}{-4.10mm}{-18}{归一性}}
+\end{booksolution}
+\end{bookexample}

@@ -1,0 +1,74 @@
+% 原印219接例6.10四选项和解；定理8及例6.11。
+\BookQTop{219}{17.28}{-4.10}
+\BookNFour{ex-l06-010}{$xf(x)>af(a)$}{$bf(b)>xf(x)$}{$xf(a)>af(x)$}{$xf(b)>bf(x)$}
+\BookHGap{1.32}
+\begin{booksolution}
+应选 \BookQChoiceReturn{ex-l06-010}{D}．
+\BookHGap{2.4}
+令 $g(x)=xf(x)$，$x>0$，则 $g'(x)=f(x)+xf'(x)<0$，$g(x)$ 单调减少，故当 $0<a<x<b$ 时，
+$g(b)<g(x)<g(a)$，即 $bf(b)<xf(x)<af(a)$，选项 \BookQChoiceReturn{ex-l06-010}{A}，\BookQChoiceReturn{ex-l06-010}{B} 错误．
+\BookHGap{3.25}
+再令 $\displaystyle h(x)=\dfrac{f(x)}x$，$x>0$，则
+\BookHGap{2.90}
+\BookNMathLeft{40.25}{h'(x)=\dfrac{\BookNMark{p219-neg1}{$xf'(x)$}-\BookNMark{p219-neg2}{$f(x)$}}{x^2}}
+\BookNAttachedText{p219-neg1}{p219-neg-one}{north}{0}{1.2}{south}{\BookHCyan{负}}
+\BookNAttachedText{p219-neg2}{p219-neg-two}{north}{0}{1.2}{south}{\BookHCyan{负}}
+\BookNAttachedText{p219-neg2}{p219-lagrange-cue}{east}{4.65}{-1.4}{west}{%
+ \BookHCyan{判断不出 $f$、$xf'$ 的关系．}\\\BookHCyan{想到\BookQMeanLink{007}{拉格朗日中值定理}}}
+\BookHGap{4.15}
+\BookNMathLeft{46.10}{=\dfrac{xf'(x)-[f(x)-f(0)]}{x^2}=\dfrac{xf'(x)-\BookNMark{p219-subst}{$f'(\xi)\cdot x$}}{x^2}}
+\BookNOverlay{\draw[harr]([yshift=-2.5mm]p219-lagrange-cue.south west)to[out=13,in=144](p219-subst.north);}
+\BookHGap{3.55}
+\BookNMathLeft{46.10}{=\dfrac{\BookNMark{p219-positive}{$f'(x)-f'(\xi)$}}x\text{，}}
+\BookNAttachedText{p219-positive}{p219-positive-Cue}{east}{.50}{.0}{west}{\BookHCyan{$>0$}}
+\BookHGap{2.98}
+\noindent 其中 $0<\xi<x$．由 $f''(x)>0$，知 $f'(x)$ 单调增加，$f'(x)>f'(\xi)$，则 $h'(x)>0$，$h(x)$ 单调增加，故当
+$0<a<x<b$ 时，$h(a)<h(x)<h(b)$，即 $\displaystyle\dfrac{f(a)}a<\dfrac{f(x)}x<\dfrac{f(b)}b$，也即 $af(x)>xf(a)$，$xf(b)>bf(x)$，选项 \BookQChoiceReturn{ex-l06-010}{C} 错误，选 \BookQChoiceReturn{ex-l06-010}{D}．\par
+\end{booksolution}
+\end{bookexample}
+\BookHGap{2.11}
+\BookQTheorem{柯西中值定理}{008}\BookNMark{p219-cauchy-cue}{\BookHCyan{用参数方程来表达}}\par
+\BookQPortrait{p219-cauchy-cue}{100.55}{8.2}{p219-cauchy-portrait}{}
+\BookNAttachedText{p219-cauchy-cue}{p219-cauchy-story}{west}{61.9}{8.7}{north west}{%
+ \BookHCyan{法国科学院院长拉格朗}\\
+ \BookHCyan{日（欧拉的学生）的学}\\
+ \BookHCyan{生，微积分收官人之一．}\\
+ \BookHCyan{数学故事：拉格朗日让}\\
+ \BookHCyan{其父亲答应柯西15岁前}\\
+ \BookHCyan{不学数学，15岁后拉格}\\
+ \BookHCyan{朗日亲自来教}}
+\BookICircStart
+\BookHGap{2.41}
+设 \BookNMark{p219-two-functions}{$f(x)$，$g(x)$} 满足 $\begin{cases}
+\BookQCaseCirc\text{在 }[a,b]\text{ 上连续，}\\[1.02mm]
+\BookQCaseCirc\text{在 }(a,b)\text{ 内可导，}\\[1.02mm]
+\BookQCaseCirc g'(x)\ne0,
+\end{cases}$则存在 $\xi\in(a,b)$，使得\par
+\BookNAttachedText{p219-two-functions}{p219-abstract}{west}{-7.1}{-12.05}{west}{\BookHCyan{\BookStar 往往考查一个具体函数，}\\\BookHCyan{一个抽象函数}}
+\BookNArrow{p219-two-functions.south}{p219-abstract.north}{-12}
+\BookHGap{3.15}
+\BookNMathCentre{\dfrac{f(b)-f(a)}{g(b)-g(a)}=\dfrac{f'(\BookNRect{p219-inxi}{$\xi$})}{g'(\BookNRect{p219-botxi}{$\xi$})}\text{．}}
+\BookNAttachedText{p219-inxi}{p219-same}{east}{2.85}{.5}{west}{\BookHCyan{同一个 $\xi$}}
+\BookNArrow{p219-inxi.north}{p219-same.north west}{-22}
+\BookNArrow{p219-botxi.east}{p219-same.south west}{-24}
+\BookNAttachedText{p219-botxi}{p219-param-eq}{east}{6.5}{-1.0}{west}{\BookHCyan{“参数方程 $\begin{cases}x=g(t),\\[.17mm]y=f(t)\end{cases}$ 求导而来”}}
+\BookNArrow{p219-botxi.east}{p219-param-eq.west}{-3}
+\BookHGap{3.42}
+\begin{bookexample}{ex-l06-011}
+设 $f(x)$ 在 $[a,b]$ 上连续，在 $(a,b)$ 内可导，$0<a<b$，证明：至少存在一点 $\xi\in(a,b)$，
+使得 $f(b)-f(a)=\xi\BookNRect{p219-logratio}{$\displaystyle\ln\dfrac ba$}f'(\xi)$．
+\BookNAttachedText{p219-logratio}{p219-logdiff}{south east}{.35}{.90}{north west}{\BookHCyan{$=\ln b-\ln a$}}
+\BookHGap{1.8}
+\begin{bookiproof}
+因为 $f(x)$ 与 $g(x)=\ln x$ 在 $[a,b]$ 上连续，在 $(a,b)$ 内可导，且
+\BookNUnder{p219-choseng}{$\displaystyle g'(x)=\dfrac1x\ne0$}$(0<a<x<b)$，
+即 $f(x)$ 与 $g(x)=\ln x$ 在 $[a,b]$ 上满足\BookQMeanLink{008}{柯西中值定理}的条件，则至少存在一点 $\xi\in(a,b)$，使得
+\BookNAttachedText{p219-choseng}{p219-positiveg}{north}{3.0}{1.45}{south}{\BookHCyan{$>0$}}
+\BookHGap{3.45}
+\BookNMathCentre{\dfrac{f(b)-f(a)}{\ln b-\ln a}=\dfrac{f'(\xi)}{\frac1\xi}\text{，}}
+\BookHGap{3.70}
+\noindent 即\par
+\BookHGap{3.01}
+\BookNMathCentre{f(b)-f(a)=\xi\ln\dfrac ba f'(\xi)\text{．}}
+\end{bookiproof}
+\end{bookexample}

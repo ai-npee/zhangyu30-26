@@ -1,0 +1,22 @@
+\begin{tikzpicture}[x=4.8mm,y=4.7mm,baseline=0mm,color=bookteal]
+ \ifcase\BookICompareCase\or
+ \draw[iaxes](-1.64,0)--(3.36,0)node[itxt,right]{$x$};
+ \draw[iaxes](0,-1.68)--(0,2.27)node[itxt,left]{$y$};
+ \draw[icurve](-1.45,-1.45)--(2.40,2.40)node[itxt,right]{$y=x$};
+ \draw[icurve,domain=0:.985,samples=57]plot(\x,{rad(asin(\x))});
+ \draw[icurve,domain=0:2.72,samples=64]plot(\x,{rad(atan(\x))});
+ \node[itxt,above]at(.58,2.50){$y=\arcsin x$};
+ \node[itxt,right]at(2.76,1.20){$y=\arctan x$};
+ \or
+ \draw[iaxes](-1.44,0)--(2.33,0)node[itxt,right]{$x$};
+ \draw[iaxes](0,-1.54)--(0,2.20)node[itxt,left]{$y$};
+ \draw[icurve](-1.46,-.46)--(1.65,2.65)node[itxt,right]{$y=x+1$};
+ \draw[icurve,domain=-1.40:1.025,samples=68]plot(\x,{exp(\x)})node[itxt,above right]{$y=\mathrm e^x$};
+ \or
+ \draw[iaxes](-2.1,0)--(4.88,0)node[itxt,right]{$x$};
+ \draw[iaxes](0,-2.78)--(0,2.55)node[itxt,left]{$y$};
+ \draw[icurve](-1.33,-2.33)--(2.77,1.77)node[itxt,above]{$y=x-1$};
+ \draw[icurve,domain=.102:3.74,samples=70]plot(\x,{ln(\x)})node[itxt,right]{$y=\ln x$};
+ \fi
+ \node[itxt,below right]at(0,0){$O$};
+\end{tikzpicture}

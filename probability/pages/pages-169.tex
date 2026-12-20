@@ -1,0 +1,47 @@
+% Finish only Example 6(2), then the actual third section of the elective part.
+\bookbody{9.52}{17.9}\vspace*{-1.75mm}
+\probEqPrefix{\hspace{6mm}\probBNineTextLink{electex6-a2}{electex6-q2}{(2)}}{\begin{aligned}[t]
+ h(c)&=E[(T_c-\theta)^2]=E(T_c^2)-2\theta ET_c+\theta^2\\[2.65mm]
+ &=c^2E[X_{(n)}^2]-2\theta ET_c+\theta^2\\[2.65mm]
+ &=c^2\cdot\frac n{n+2}\theta^2-2\theta\cdot\frac{cn}{n+1}\theta+\theta^2\\[2.65mm]
+ &=\theta^2\left(\frac n{n+2}c^2-\frac{2n}{n+1}c+1\right),
+ \end{aligned}}
+\vspace{.9mm}
+\probEqPrefix{则}{h'(c)=\theta^2\left(\frac{2cn}{n+2}-\frac{2n}{n+1}\right),}
+\vspace{1.95mm}
+\par\noindent 令\(h'(c)=0\)，解得\(\displaystyle c=\frac{n+2}{n+1}\)，此时\(h(c)\)最小．
+\vspace{10.5mm}
+\probBSixteenElectiveSection{elective-transformations}{几种重要的随机变量变换}
+\setcounter{bookconcept}{0}
+\vspace{8.65mm}
+\probBSevConcept{elective-truncation}{随机变量的截尾}
+\probBFifteenArt{122mm}{100mm}{\input{pages/figures/b17-p169-cutoff.tex}}
+\vspace{2.10mm}
+\probBSevRow{(1) 限尾．}
+\probBSevRow{\probBSevTxt{bsevcutreason}{因仪器精度、试验时间（包括主观耐心度）、成本控制等原因}，
+ \probBSevTxt{bsevcutbound}{在\(P\{X>M\}>0\)，任意的\(M>0\)时}，}
+\par\noindent 称\probBSevTxt{bsevcutunbound}{\(X\)上方无界}，可令\(Y=\displaystyle\begin{cases}
+ X,&X\le m,\\m,&X>m.\end{cases}\)例如\(Y=\min\{X,2\}\)．
+\probAside{\probBSevWave{bsevcutreason}\probBSevWave{bsevcutbound}\probBSevWave{bsevcutunbound}%
+ \probAt{21.5mm}{124mm}{\bookcircled{1}}%
+ \booklinkaside{bsevcutbound.north west}{8.2mm}{22.2mm}{28}{}
+ \probAt{116mm}{122.1mm}{\bookcircled{2}}}
+\probBSevRow{(2) 切尾．}
+\par 为保证事件发展的稳定性，如外汇交易市场的稳定性，要制定规则，如\(X\le m\)，则允许交易；当
+ \(X>m\)时，可能引起市场大的波动，则停止交易．故可令\(Y=\displaystyle\begin{cases}X,&X\le m,\\0,&X>m.\end{cases}\)
+\vspace{.45mm}
+\probBSevConcept{elective-transform-uniform}{变换于\texorpdfstring{\(U(0,1)\)}{U(0,1)}}
+\vspace{.8mm}
+\par 任一连续型随机变量\(X\)的分布函数为\(F_X(x)\)，\(Y=F_X(X)\sim U(0,1)\)．
+\vspace{1.4mm}
+\par 如\(\displaystyle X\sim F_X(x)=\begin{cases}1-\mathrm e^{-\lambda x},&x>0,\\0,&x\le0,\end{cases}\)
+ 则\(\displaystyle Y=F_X(X)=\begin{cases}1-\mathrm e^{-\lambda X},&X>0,\\0,&X\le0\end{cases}\sim U(0,1)\)．
+\vspace{.9mm}
+\par 事实上，由此可解得当\(X>0\)时，\(\displaystyle X=\frac1\lambda\ln\frac1{1-Y}\)．由均匀分布\(U(0,1)\)的随机值\(y_i\)即可通过函数关系
+ \par\noindent 得到\(\displaystyle x_i=\frac1\lambda\ln\frac1{1-y_i}\)，此为指数分布\(E(\lambda)\)的随机值．
+\vspace{1.05mm}
+\par 从而，基于均匀分布随机值产生的便捷性，可获得众多复杂分布的随机数，为数值模拟提供了法宝．
+\vspace{1.8mm}
+\probBSevConcept[elect-exp-proof]{elective-transform-exponential}{变换于\texorpdfstring{\(E(1)\)}{E(1)}}
+\vspace{1.0mm}
+{\bookbody{8.81}{17.9}\par\noindent\hspace{3.1mm}设\(X\sim F_X(x)\)，对任意的\(x\in(-\infty,+\infty)\)，\(F_X(x)\)连续且小于\(1\)（\(F_X(x)<1\)意味着\(X\)上方无界，对任意的\(M>0\)，\par}

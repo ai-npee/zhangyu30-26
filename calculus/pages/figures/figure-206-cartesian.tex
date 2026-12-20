@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=6.6mm,y=7.00mm,line cap=round,font=\fontsize{9.7bp}{10.7bp}\selectfont]
+ \draw[-{Stealth[length=1.43mm]},line width=.20mm](-.67,0)--(3.69,0)node[below left,inner sep=.32mm]{$\theta$};
+ \draw[-{Stealth[length=1.43mm]},line width=.20mm](0,-.44)--(0,1.63)node[left,inner sep=.20mm]{$r$};
+ \node[below left,inner sep=.40mm]at(0,0){$O$};
+ \draw[line width=.21mm,domain=0:3.1415926536,samples=99,smooth,variable=\r] plot ({\r},{pow(sin(deg(\r)),2)});
+\end{tikzpicture}

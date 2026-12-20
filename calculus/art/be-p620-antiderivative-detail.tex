@@ -1,0 +1,57 @@
+% 原印620：余下两项细节与贯通检索线；不插入新案例或假链接。
+\begin{tikzpicture}[x=1mm,y=-1mm]
+ \path[use as bounding box](0,0)rectangle(149.2,164.20);
+ \BookBESearchRail{4.07}{-.75}{162.8}
+ \node[be detail](id)at(77.4,4.70)
+ {\BookBEK{optional-detail-antiderivative-identities}\BookBEJ{optional-map-antiderivative-identities}{5.4恒等变形}};
+ \BookBEDetailArrow{id}
+ \node[be panel,align=center](move)at(49.7,21.72){移项（最常见）};
+ \node[be panel,align=center](divide)at(105.5,21.72){作乘除运算};
+ \coordinate (tr)at(77.4,13.95);
+ \draw[be wire](id.south)--(tr) (49.7,13.95)--(105.5,13.95)
+  (move.north)--(move.north|-tr) (divide.north)--(divide.north|-tr)
+  (move.south)--++(0,3.35) (divide.south)--++(0,3.35);
+ \node[anchor=north west,inner sep=0pt,font=\fontsize{10.6bp}{15.0bp}\selectfont,align=left]at(27.4,31.65)
+ {\begin{minipage}{50mm}\setlength\parindent{0pt}
+ 欲证 \(\displaystyle[f'(x)-x]'\Big|_{x=\xi}=0\)，即\par\vspace{1.75mm}
+ \(\displaystyle\quad f''(\xi)-1=0\Rightarrow f''(\xi)=1\)．\par\vspace{2.5mm}
+ 欲证 \(\displaystyle[f(x)\cdot x^{-2}]'\Big|_{x=\xi}=0\)，即\par\vspace{1.45mm}
+ \(\displaystyle\quad [f'(\xi)\cdot\xi-2f(\xi)]\xi^{-3}=0\)\par\vspace{.88mm}
+ \(\displaystyle\quad\Rightarrow f'(\xi)\cdot\xi=2f(\xi)\)．\par\vspace{1.1mm}
+ 方法是反移项，使等式右端为0即可
+ \end{minipage}};
+ \node[anchor=north west,inner sep=0pt,font=\fontsize{10.45bp}{15.0bp}\selectfont,align=left]at(82.4,31.65)
+ {\begin{minipage}{47.3mm}\setlength\parindent{0pt}
+ 欲证\par\vspace{1.7mm}
+ \(\displaystyle[f'(x)g(x)-f(x)g'(x)]\Big|_{x=\xi}=0\)，\par\vspace{1.9mm}
+ 即 \(f'(\xi)g(\xi)-f(\xi)g'(\xi)=0\Rightarrow\)\par\vspace{1.2mm}
+ \(\displaystyle\frac{f'(\xi)}{g'(\xi)}=\frac{f(\xi)}{g(\xi)}\)．\par\vspace{1.15mm}
+ 方法是作乘除逆运算，使式子回归到\((\mathord{\text{\bookcircfamily □}})'=0\)
+ \end{minipage}};
+ \node[be detail](ints)at(75.82,90.0)
+ {\BookBEK{optional-detail-antiderivative-integrals}\BookBEJ{optional-map-antiderivative-integrals}
+ {\shortstack{5.5题设或结论中出现\\[1.55mm]\(\displaystyle
+   \int_a^b f(x)\,\mathrm dx=c,\int_a^\xi f(x)\,\mathrm dx,\int_\xi^b f(x)\,\mathrm dx\)}}};
+ \BookBEDetailArrow{ints}
+ \node[be panel,anchor=north](u1)at(22.0,109.8)
+ {\begin{minipage}{26.4mm}\raggedright 最简单且实用的是直接令被积函数为辅助函数\end{minipage}};
+ \node[be panel,anchor=north](u2)at(38.1,131.0)
+ {\begin{minipage}{45.5mm}\raggedright 通过寻找原函数或解一阶\\齐次线性微分方程，写出\\
+ \BookIAlignedRow{\(F(x)=C\)，令辅助函数为\(F(x)\)}\end{minipage}};
+ \node[be panel,anchor=north](u3)at(65.6,109.8)
+ {令\(\displaystyle F(x)=\int_a^x f(t)\,\mathrm dt\)或\(\displaystyle\int_x^b f(t)\,\mathrm dt\)};
+ \node[be panel,anchor=north](u4)at(92.3,131.0)
+ {\begin{minipage}{43.5mm}\centering 用推广的积分中值定理\par\vspace{1.02mm}
+ \BookIAlignedRow{\(\displaystyle\int_a^b f(x)\,\mathrm dx=f(\xi)(b-a),\xi\in(a,b)\)}
+ \end{minipage}};
+ \node[be panel,anchor=north,align=center](u5)at(114.75,109.8)
+ {\shortstack{用分部积分法\\[1.2mm]\(\displaystyle
+ \int_a^b u\,\mathrm dv=uv\Big|_a^b-\int_a^b v\,\mathrm du\)}};
+ \node[be panel,anchor=north](u6)at(135.4,131.0)
+ {\begin{minipage}{25.5mm}\raggedright\BookIAlignedRow{将\(f(x)\)泰勒展开，}\\再作积分\end{minipage}};
+ \coordinate (rail)at(75.82,105.12);
+ \draw[be wire](ints.south)--(rail) (22,105.12)--(135.4,105.12);
+ \foreach \n in {u1,u2,u3,u4,u5,u6}{\draw[be wire](\n.north)--(\n.north|-rail);}
+ \node[anchor=west,inner sep=0pt,font=\booknotefang\fontsize{10.55bp}{12.5bp}\selectfont]
+ at(6.9,157.0){【注】若以上三向解题法仍不能解决问题，拒绝作答，立即把卷子给它撕了．};
+\end{tikzpicture}

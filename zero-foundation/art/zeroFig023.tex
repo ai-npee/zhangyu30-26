@@ -1,0 +1,18 @@
+% True parabola y=5x^2-4x-1, with translation to O'(2/5,-9/5).
+\begin{tikzpicture}[zero tail diagram,x=15.6mm,y=15.15mm]
+ \draw[zero tail axis](-.62,0)--(1.74,0)node[below left=.20mm and -.17mm]{$x$};
+ \draw[zero tail axis](0,-2.08)--(0,.58)node[below right=-.38mm and -.10mm]{$y$};
+ \draw[zero tail dash,->](.40,-2.01)--(.40,.62)node[below right=-.36mm and -.14mm]{$Y$};
+ \draw[zero tail dash,->](-.37,-1.8)--(1.65,-1.8)node[below left=.15mm and -.10mm]{$X$};
+ \draw[zero tail curve]plot[domain=-.271:1.079,variable=\s,samples=83,smooth]({\s},{5*\s*\s-4*\s-1});
+ \foreach \a/\b in {-.2/0,1/0,.4/-1.8}{
+  \fill(\a,\b) circle[radius=1.02pt];}
+ \draw[zero tail curve](0,-2)--(.047,-2);
+ \node[below left=.26mm and .22mm] at(-.2,0){$\tfrac{-1}{5}$};
+ \node[below right=.21mm and -.03mm] at(1,0){$1$};
+ \node[below right=.17mm and .14mm] at(0,0){$O$};
+ \node[left=.14mm] at(0,-1){$-1$};
+ \node[left=.34mm] at(0,-2){$-2$};
+ \node[above right=.22mm and -.02mm] at(.84,-1.16){$y=5x^2-4x-1$};
+ \node[below right=.27mm and -.05mm] at(.4,-1.8){$O'\bigl(\tfrac25,-\tfrac95\bigr)$};
+\end{tikzpicture}

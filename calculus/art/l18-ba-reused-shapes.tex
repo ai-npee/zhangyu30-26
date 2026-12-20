@@ -1,0 +1,32 @@
+% Analytic basis for the common flux ball / hemispherical wireframe.
+% x points down-left, y to the right, z vertically upward as in the author diagrams.
+\newcommand\BookBAFlowBall[1]{%
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \coordinate (ball)at(0,0);
+ \def\bar{11.75}
+ \draw[ba ink](ball)circle(\bar);
+ \draw[ba ink](0,\bar)arc(90:270:4.53 and \bar);
+ \draw[ba dash](0,\bar)arc(90:-90:4.53 and \bar);
+ \foreach \i in {-1,0,1}{
+  \draw[ba arrow]({-21.1+.37*\i},{-2.85+3.14*\i})--({-8.25+.48*\i},{-1.55+3.18*\i});
+  \draw[ba arrow]({7.05+1.23*\i},{2.70+3.02*\i})--({19.5+.5*\i},{4.06+3.20*\i});
+ }
+ \ifnum#1=0
+  \node[ba text,anchor=east]at(-22,-1.2){流入的，记为负};
+  \node[ba text,align=left,anchor=west]at(21.2,6.15)
+   {流出的，记为正．\\如：流出去 \(5\,\mathrm m^3\) 水，则记“\(+5\)”};
+ \else
+  \fill[bookteal](0,0)circle(.33);
+  \node[ba text,align=left,anchor=west]at(21.3,1.75){\(\displaystyle\Phi=\oiint\limits_\Sigma>0\)\\[.6mm]“源”不断发射物质出来};
+ \fi
+\end{tikzpicture}}
+\newcommand\BookBADome{%
+ \coordinate(o)at(0,0);
+ \draw[ba axis] (0,7.0)--(0,17.70) node[ba lab,right]{\(z\)};
+ \draw[ba axis](-12.1,0)--(16.7,0)node[ba lab,below]{\(y\)};
+ \draw[ba axis](0,0)--(-10.15,-14.48)node[ba lab,right]{\(x\)};
+ \draw[ba line](-8.8,0) arc(180:360:8.8 and 4.15);
+ \draw[ba line](-8.8,0) arc(180:0:8.8 and 9.25);
+ \draw[ba hidden](-8.8,0)arc(180:0:8.8 and 4.15);
+ \draw[ba hidden](0,7.9)--(0,0)--(4.74,10.7);
+ \node[ba lab,anchor=north west]at(.36,.35){\(O\)};}

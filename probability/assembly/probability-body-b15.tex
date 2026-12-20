@@ -1,0 +1,173 @@
+% Genuine alternate exam scope, reusable algebra, and section links for lecture six.
+\newcommand\probBFifteenVariant[3]{\probBNineTextLink{#1}{#2}{（仅数学#3）}}
+\newcommand\probBFifteenAnswer[2]{\par\indent\probBNineTextLink{#1}{#2}{\booksolutionbadge}\enspace\ignorespaces}
+\newcommand\probBFifteenChapter[3][0]{\refstepcounter{booksection}\par\noindent
+ \ifnum#1>0\relax\hspace{-2.4mm}\probheadstars{#1}\fi
+ \ZYThreeMainHeading{\chinese{booksection}}{\probRhoMark{#2}{#3}}\par
+ \pdfbookmark[1]{#3}{prob-#2}\setcounter{bookconcept}{0}}
+\newcommand\probBFifteenDiffFirst{\begin{aligned}[t]
+ ED&=k\sum_{i=1}^{n-1}E[(X_{i+1}-X_i)^2]
+ =k\sum_{i=1}^{n-1}E(X_{i+1}^2+X_i^2-2X_iX_{i+1})\\[3.0mm]
+ &=k\sum_{i=1}^{n-1}[2E(X_i^2)-2EX_iEX_{i+1}]
+ =k\sum_{i=1}^{n-1}(2\sigma^2+2\mu^2-2\mu^2)\\[2.8mm]
+ &=2k(n-1)\sigma^2=\sigma^2,
+ \end{aligned}}
+\newcommand\probBFifteenEOne{E\widehat\mu_1=\frac15EX_1+\frac3{10}EX_2+\frac12EX_3
+ =\left(\frac15+\frac3{10}+\frac12\right)\mu=\mu,}
+\newcommand\probBFifteenETwo{E\widehat\mu_2=\left(\frac13+\frac14+\frac5{12}\right)\mu=\mu,}
+\newcommand\probBFifteenEThree{E\widehat\mu_3=\left(\frac13+\frac16+\frac12\right)\mu=\mu,}
+\newcommand\probBFifteenDOne{D\widehat\mu_1=\frac1{25}DX_1+\frac9{100}DX_2+\frac14DX_3=\frac{19}{50}\sigma^2,}
+\newcommand\probBFifteenDTwo{D\widehat\mu_2=\left(\frac19+\frac1{16}+\frac{25}{144}\right)\sigma^2=\frac{25}{72}\sigma^2,}
+\newcommand\probBFifteenDThree[1]{D\widehat\mu_3=\left(\frac19+\frac1{36}+\frac14\right)\sigma^2=\frac7{18}\sigma^2#1}
+\newcommand\probBFifteenYMeanA{EY&=\frac2{n(n+1)}\sum_{i=1}^nE(iX_i)=\frac2{n(n+1)}\sum_{i=1}^n iEX_i}
+\newcommand\probBFifteenYMeanB{&=\frac2{n(n+1)}(\mu+2\mu+\cdots+n\mu)}
+\newcommand\probBFifteenYVarA{DY&=\left[\frac2{n(n+1)}\right]^2\sum_{i=1}^n i^2DX_i
+ =\frac{4\sigma^2}{n^2(n+1)^2}(1^2+2^2+\cdots+n^2)}
+\newcommand\probBFifteenYVarB{&=\frac{4\sigma^2}{n^2(n+1)^2}\cdot\frac16\,n(n+1)(2n+1)}
+\newcommand\probBFifteenYVarC{&=\frac23\cdot\frac{2n+1}{n(n+1)}\sigma^2,}
+\newcommand\probBFifteenYCheb{1\geqslant P\{|Y-\mu|<\varepsilon\}\geqslant1-\frac{DY}{\varepsilon^2}
+ =1-\frac23\cdot\frac{(2n+1)\sigma^2}{n(n+1)\varepsilon^2},}
+% Probability illustrations are editable density and number-line sketches, never scan crops.
+\newcommand\probBFifteenArt[3]{\probAside{\tikz[remember picture,overlay]{%
+ \node[anchor=north west,inner sep=0pt]at([xshift=#1,yshift=-#2]current page.north west){#3};}}}
+\newcommand\probBFifteenAr[7]{\tikz[remember picture,overlay]{\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+ \draw[probsixarrow](#1,#2)to[out=#5,in=#6,looseness=#7](#3,#4);
+ \end{scope}}}
+\newcommand\probBFifteenBlueLine[4]{\tikz[remember picture,overlay]{\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+ \draw[annotblue,line width=.46pt](#1,#2)--(#3,#4);\end{scope}}}
+\newcommand\probBFifteenBlueBox[4]{\tikz[remember picture,overlay]{\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+ \draw[annotblue,dashed,rounded corners=.55mm,line width=.40pt](#1,#2)rectangle(#3,#4);\end{scope}}}
+\newcommand\probBFifteenCompactBlue[1]{{\bookbrush\fontsize{7.25bp}{9.1bp}\selectfont #1}}
+\newcommand\probBFifteenHalfNormal{\frac{\sigma}{\sqrt n}z_{\frac\alpha2}}
+\newcommand\probBFifteenHalfStudent{\frac{S}{\sqrt n}t_{\frac\alpha2}(n-1)}
+\newcommand\probBFifteenIntN{\left(\overline X-\probBFifteenHalfNormal,\ \overline X+\probBFifteenHalfNormal\right)}
+\newcommand\probBFifteenIntT{\left(\overline X-\probBFifteenHalfStudent,\ \overline X+\probBFifteenHalfStudent\right)}
+\newcommand\probBFifteenIntS[3]{\left(\frac{#1}{\chi^2_{\frac\alpha2}(#2)},\
+ \frac{#3}{\chi^2_{1-\frac\alpha2}(#2)}\right)}
+\newcommand\probBFifteenXiMu{\sum_{i=1}^n(X_i-\mu)^2}
+\newcommand\probBFifteenXiBar{\sum_{i=1}^n(X_i-\overline X)^2}
+\newcommand\probBFifteenConfidence[6]{%
+ \begin{tikzpicture}[x=#6,y=#6,yscale=1.27,line cap=round,line join=round,color=annotblue,
+ every node/.style={inner sep=.10mm,font=\fontsize{7.3bp}{8.35bp}\selectfont},
+ declare function={bern(\xx)=exp(-.79*\xx*\xx); stud(\xx)=(1+.42*\xx*\xx)^(-2.4);
+  chiSix(\xx)=1.23*\xx*\xx*exp(-.87*\xx);}]
+ \ifcase#1\relax
+   \def\Curve##1{bern(##1)}\def\Low{-2.43}\def\Hi{2.43}\def\Lcut{-1.27}\def\Rcut{1.27}\def\Ac{0}\def\Peak{.99}
+ \or
+   \def\Curve##1{stud(##1)}\def\Low{-2.43}\def\Hi{2.43}\def\Lcut{-1.26}\def\Rcut{1.26}\def\Ac{0}\def\Peak{.99}
+ \or
+   \def\Curve##1{chiSix(##1)}\def\Low{0}\def\Hi{5.32}\def\Lcut{.97}\def\Rcut{4.25}\def\Ac{0}\def\Peak{.69}
+ \fi
+ \useasboundingbox (\Low-.39,-.82) rectangle (\Hi+.50,1.43);
+ \fill[annotblue!22,draw=none](\Low,0)--plot[domain=\Low:\Lcut,samples=33,smooth]({\x},{\Curve{\x}})--(\Lcut,0)--cycle;
+ \fill[annotblue!37,draw=none](\Lcut,0)--plot[domain=\Lcut:\Rcut,samples=48,smooth]({\x},{\Curve{\x}})--(\Rcut,0)--cycle;
+ \fill[annotblue!22,draw=none](\Rcut,0)--plot[domain=\Rcut:\Hi,samples=33,smooth]({\x},{\Curve{\x}})--(\Hi,0)--cycle;
+ \draw[line width=.63pt]plot[domain=\Low:\Hi,samples=92,smooth]({\x},{\Curve{\x}});
+ \draw[line width=.49pt](\Lcut,0)--(\Lcut,{\Curve{\Lcut}})(\Rcut,0)--(\Rcut,{\Curve{\Rcut}});
+ \draw[-{Straight Barb[length=1.10mm]},line width=.48pt](\Low-.30,0)--(\Hi+.45,0);
+ \draw[-{Straight Barb[length=1.06mm]},line width=.46pt](\Ac,0)--(\Ac,1.28);
+ \if\relax\detokenize{#2}\relax\else
+  \node[anchor=north]at(\Lcut,-.28){$#2$};\draw[-{Straight Barb[length=.68mm]},line width=.44pt](\Lcut,-.26)--(\Lcut,-.04);\fi
+ \if\relax\detokenize{#3}\relax\else
+  \ifnum#5=2\relax
+   \node[anchor=north]at(\Rcut,-.53){$#3$};
+   \draw[line width=.44pt](\Rcut,0)--(\Rcut,-.47);
+  \else\node[anchor=north]at(\Rcut,-.28){$#3$};
+   \draw[-{Straight Barb[length=.68mm]},line width=.44pt](\Rcut,-.26)--(\Rcut,-.04);
+  \fi\fi
+ \if\relax\detokenize{#4}\relax\else
+  \node[anchor=west]at(\Hi+.26,-.25){$#4$};\fi
+ \ifnum#5=1\relax
+  \node at(.86,1.10){$0.975$};\node at(2.13,.43){$0.025$};
+  \draw[line width=.43pt](.60,.93)--(.32,.77);
+ \else
+  \ifnum#5=2\relax
+   \node at({.50*(\Low+\Lcut)},.52){$\frac\alpha2$};
+   \node at({.53*(\Rcut+\Hi)},.52){$\frac\alpha2$};
+   \draw[line width=.42pt](2.08,.32)--(1.88,{\Curve{1.88}});
+  \else
+   \node at({.50*(\Low+\Lcut)},.40){$\frac\alpha2$};
+   \node at({.52*(\Rcut+\Hi)},.42){$\frac\alpha2$};
+  \fi
+  \ifnum#1=2\relax
+   \node at(3.43,.92){$1-\alpha$};\draw[line width=.43pt](3.16,.80)--(2.87,.63);
+  \else
+   \node at(.94,1.06){$1-\alpha$};\draw[line width=.43pt](.68,.92)--(.41,.77);
+  \fi
+ \fi
+ \end{tikzpicture}}
+\newcommand\probBFifteenThetaLine{%
+ \begin{tikzpicture}[x=1mm,y=1mm,color=annotblue,line width=.45pt,
+ every node/.style={inner sep=.05mm,font=\fontsize{7.40bp}{8.35bp}\selectfont}]
+ \useasboundingbox(0,-1.1)rectangle(19.1,7.0);
+ \draw[-{Straight Barb[length=.98mm]}](0,0)--(18,0);
+ \draw[line width=.81pt](5.3,0)--(12.4,0);
+ \node at(2,5.1){$\widehat\theta_1$};\node at(14.8,5.1){$\widehat\theta_2$};
+ \node at(19.2,-.30){$\theta$};
+ \draw[-{Straight Barb[length=.73mm]}](3.2,3.9)to[out=-7,in=119](5.45,.45);
+ \draw[-{Straight Barb[length=.73mm]}](14.5,3.9)to[out=190,in=59](12.3,.45);
+ \end{tikzpicture}}
+\newcommand\probBFifteenMeanLine[1]{%
+ \begin{tikzpicture}[x=1mm,y=1mm,line width=.36pt,
+ every node/.style={inner sep=.12mm,font=\fontsize{7.35bp}{8.4bp}\selectfont}]
+ \useasboundingbox(-2,-4.3)rectangle(24.5,6.1);
+ \draw(0,1)--(0,0)--(22,0)--(22,1);
+ \node[anchor=north]at(0,-.55){$\overline X-\Delta$};
+ \node[anchor=north]at(22,-.55){$\overline X+\Delta$};
+ \node at(8.5,4.75){$\mu$};
+ \draw[-{Straight Barb[length=.75mm]}](10,4.2)to[out=-17,in=103](11.7,.65);
+ \ifnum#1=1\relax\node[anchor=north]at(11,-4.76){$\bigl(5-0.196,\ 5+0.196\bigr)$};\fi
+ \end{tikzpicture}}
+% Authentic rejection line variants: both ends, upper end, and lower end.
+\newcommand\probBFifteenRejectBoth[1]{\left(-\infty,\ \mu_0-#1\right]\cup\left[\mu_0+#1,\ +\infty\right)}
+\newcommand\probBFifteenRejectRight[1]{\left[\mu_0+#1,\ +\infty\right)}
+\newcommand\probBFifteenRejectLeft[1]{\left(-\infty,\ \mu_0-#1\right]}
+\newcommand\probBFifteenRejectDiagram[3]{%
+ \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=.37pt,
+ every node/.style={inner sep=.02mm,font=\fontsize{6.9bp}{8.5bp}\selectfont}]
+ \ifcase#1\relax
+  \useasboundingbox(-3,-6.2)rectangle(65,1.9);
+  \draw(0,0)--(62,0) (31,0)--(31,1.02);
+  \draw[line width=.68pt](0,0)--(13.2,0) (46.53,0)--(62,0);
+  \draw(0,.95)to[out=225,in=134](0,-.95) (62,.95)to[out=-45,in=45](62,-.95)
+   (12.63,.95)--(13.3,.95)--(13.3,-.95)--(12.63,-.95)
+   (47.21,.95)--(46.53,.95)--(46.53,-.95)--(47.21,-.95);
+  \node[anchor=north]at(0,-1.05){$-\infty$};
+  \node[anchor=north]at(13.3,-1.05){$#2$};
+  \node[anchor=north]at(31,-1.05){$\mu_0$};
+  \node[anchor=north]at(46.53,-1.05){$#3$};
+  \node[anchor=north]at(62,-1.05){$+\infty$};
+ \or
+  \useasboundingbox(-1,-6.05)rectangle(36.5,1.9);
+  \draw(0,0)--(33,0) (8,0)--(8,1.01);\draw[line width=.66pt](20,0)--(33,0);
+  \draw(20.65,.86)--(20,.86)--(20,-.91)--(20.65,-.91)
+   (33,.91)to[out=-43,in=44](33,-.91);
+  \node[anchor=north]at(8,-1.05){$\mu_0$};
+  \node[anchor=north]at(20,-1.9){$#3$};
+  \node[anchor=north]at(33,-1.05){$+\infty$};
+ \or
+  \useasboundingbox(-3.5,-6.05)rectangle(34,1.9);
+  \draw(0,0)--(33,0) (25.2,0)--(25.2,1.1);\draw[line width=.66pt](0,0)--(14.2,0);
+  \draw(0,.91)to[out=224,in=137](0,-.91)
+   (13.58,.86)--(14.2,.86)--(14.2,-.91)--(13.58,-.91);
+  \node[anchor=north]at(0,-1.05){$-\infty$};
+  \node[anchor=north]at(14.2,-1.82){$#2$};
+  \node[anchor=north]at(25.2,-1.05){$\mu_0$};
+ \fi
+ \end{tikzpicture}}
+\newcommand\probBFifteenRejectAqua{%
+ \begin{tikzpicture}[x=1mm,y=1mm,color=annotblue,line width=.46pt,
+ every node/.style={inner sep=.06mm,font=\fontsize{7.40bp}{8.9bp}\selectfont}]
+ \useasboundingbox(-1,-3)rectangle(45,7.5);
+ \draw(0,0)--(45,0)(9,0)--(9,1.2)(22.5,0)--(22.5,1.2)(34.3,0)--(34.3,1.2);
+ \draw[line width=.61pt](0,0)--(9,0)(34.3,0)--(45,0);
+ \draw[-{Straight Barb[length=.92mm]}](3,3)to[out=17,in=141](40,1.2);
+ \draw[-{Straight Barb[length=.90mm]}](9,.8)to[out=109,in=-18](2.5,2.35);
+ \draw (34.3,.8)to[out=64,in=178](43,2.9);
+ \node[anchor=west]at(-1,4.04){$\overline X$};
+ \node[anchor=north]at(0,-.65){$-\infty$};\node[anchor=north]at(9,-.65){$\mu_0-\Delta$};
+ \node[anchor=north]at(22.5,-.65){$\mu_0$};\node[anchor=north]at(34.3,-.65){$\mu_0+\Delta$};
+ \node[anchor=north]at(44.2,-.65){$+\infty$};
+ \end{tikzpicture}}
+\newcommand\probBFifteenDiaLink[2]{\probFigurePoint{#1-dia}\probWhenLinked{#1}{#2}}
+\endinput

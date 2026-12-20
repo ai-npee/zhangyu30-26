@@ -1,0 +1,54 @@
+% Original printed 127. Same definition note across the p126 boundary, then Example 2.2.
+\BookHNotePart{3}常用的语言：\BookCirc{1}\BookHM{\BookHLN x_n=a\Leftrightarrow}任意\BookHM{\varepsilon>0}，
+存在\BookHM{N\in\mathbf{N}_{+}}，当\BookHM{n>N}时，恒有\BookHM{\BookIMark{p127dist}|x_n-a|\BookIMark{p127rel}<\varepsilon}，且当\BookHM{a=0}时，称\BookHM{x_n}为\BookHM{n\to\infty}时的无穷小量．%
+\BookHBlueBlock{\vphantom{\BookHM{x_n}与\BookHM a的距离任意小}%
+\tikz[remember picture,overlay]{
+ \node[hlabel,anchor=east,inner sep=0pt](p127DistText)at([xshift=4.0mm,yshift=-9.30mm]p127dist){\BookHM{x_n}与\BookHM a的距离任意小};
+ \node[hlabel,anchor=west,inner sep=0pt](p127RelText)at([xshift=-.4mm,yshift=-9.30mm]p127rel){不等关系};
+ \draw[harr]([xshift=3.70mm,yshift=-1.10mm]p127dist)to[out=-121,in=15]([xshift=-3.65mm,yshift=.66mm]p127DistText.north east);
+ \draw[harr]([xshift=1.74mm,yshift=-.88mm]p127rel)--([xshift=-.98mm,yshift=.60mm]p127RelText.north);
+ }}
+a.\ 与函数极限的定义作对比．
+
+\BookHM{\lim_{x\to+\infty}f(x)=a\Leftrightarrow}任意\BookHM{\varepsilon>0}，存在\BookHM{X>0}，当\BookHM{x>X}时，恒有\BookHM{|f(x)-a|<\varepsilon}．
+
+b.\ 定义中的\BookHM{n>N}，\BookHM N未必只能取整数，因为\BookHM{n>10\,000}和\BookHM{n>10\,000.1}表达的意思是一样的．
+\BookHNoteItem{2}\BookHM{\BookHLN x_n=\infty\Leftrightarrow}任意\BookHM{x>0}，存在\BookHM{N\in\mathbf{N}_{+}}，当\BookHM{n>N}时，恒有\BookHM{|x_n|>x}．此时称\BookHM{x_n}为\BookHM{n\to\infty}时的无穷大量．
+\BookHNotePart{4}数列收敛与其子列收敛的关系．
+\BookHTheorem{}{seq-l02-theorem-1}{}若数列\BookHM{\{a_n\}}收敛，则其任何子列\BookHM{\{a_{n_k}\}}也收敛，且\BookHM{\lim_{k\to\infty}a_{n_k}=\BookHLN a_n}．\par
+\BookHGap{1.05}
+\noindent\hspace{6.2mm}\begin{minipage}[t]{.49\linewidth}\vspace{0pt}
+ \BookHCyan{推论：\BookHM{\BookHLN a_n=a\Leftrightarrow\lim_{k\to\infty}a_{2k}=a}，
+ 且\BookHM{\lim_{k\to\infty}a_{2k-1}=a}．
+ \par\centering\BookHM{A\Rightarrow B\cap C}，则\BookHM{\overline B\cup\overline C\Rightarrow\overline A}\BookIMark{p127inferleft}}
+\end{minipage}\hfill
+\begin{minipage}[t]{.38\linewidth}\vspace{0pt}
+ \BookHCyan{\BookHM{\lim_{k\to+\infty}a_{3k}=\lim_{k\to+\infty}a_{3k+1}=a}，
+ 推不出\BookHM{\BookHLN a_n=a}．\par
+ 因为\BookHM{a_{3k+2}}缺失．\BookIMark{p127inferright}}
+\end{minipage}%
+\tikz[remember picture,overlay]{
+ \draw[harr]([xshift=9.35mm,yshift=-2.80mm]p127inferleft)to[out=111,in=5]([xshift=3.16mm,yshift=.65mm]p127inferleft);
+ \draw[harr]([xshift=1.75mm,yshift=-2.85mm]p127inferright)to[out=96,in=-36]([xshift=.85mm,yshift=.30mm]p127inferright);}\par
+\BookHGap{1.10}
+此定理为我们提供了一个判断数列发散的方法：对于一个数列\BookHM{\{a_n\}}，如果能找到一个发散的子列，则原数列一定发散；如果能找到至少两个收敛的子列\BookHM{\{a_{n_k}\}}和\BookHM{\{a_{n_l}\}}，但它们收敛到不同极限，则原数列也一定发散．
+
+如\BookHM{\{n^{(-1)^n}\}}，详见\BookHRef{ex-l02-003}{例\,2.3}．
+
+\BookHGap{1.70}再例如，对于数列\BookHM{\{(-1)^n\}:-1,1,-1,1,\cdots,(-1)^n,\cdots}，我们找到其收敛的子列
+\BookHDisplay{\{(-1)^{2k}\}:1,1,\cdots,1,\cdots;\quad\{(-1)^{2k-1}\}:-1,-1,\cdots,-1,\cdots,}
+\noindent 它们的极限分别为\BookHM1和\BookHM{-1}，所以原数列发散．
+\end{bookhcontinuednote}
+
+\BookHPace{19.55}
+\begin{bookexample}{ex-l02-002}
+证明：若\BookHM{\BookHLN a_n=A}，则\BookHM{\BookHLN|a_n|=|A|}．
+\BookAnalysis{证明\BookHM{\BookHLN|a_n|=|A|}，关键是要找到\BookHM{\bigl||a_n|-|A|\bigr|}与\BookHM{|a_n-A|}的关系，这时就要联想到三角不等式．}
+\begin{bookbodyproof}
+因为\BookHM{\BookHLN a_n=A}，所以对任意正数\BookHM\varepsilon，存在正整数\BookHM N，当\BookHM{n>N}时，有
+\BookHDisplay{|a_n-A|<\varepsilon.}
+又由不等式\BookHM{\bigl||a|-|b|\bigr|\le|a-b|}，有
+\BookHDisplay{\bigl||a_n|-|A|\bigr|\le|a_n-A|<\varepsilon.}
+故\BookHM{\BookHLN|a_n|=|A|}．
+\end{bookbodyproof}
+% The true additional Note of this example begins on p128.

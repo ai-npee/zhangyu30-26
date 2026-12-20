@@ -1,0 +1,14 @@
+% 图4：真实线段端点 (a,f(a)),(b,f(b))；原曲线及其真实弦，不用扫描背景。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-2.8,-3.5)rectangle(38.8,27.1);
+\draw[bf axes](-2.8,0)--(35.2,0)node[bf axistext,below left]{\(x\)};
+\draw[bf axes](0,-3.0)--(0,21.25)node[bf axistext,left]{\(y\)};
+\node[bf axistext,below left]at(0,0){\(O\)};
+\draw[bf solid,domain=4.0:28.5,samples=39,variable=\p]plot({\p},{6.4+.423*\p});
+\draw[bf solid,smooth,domain=6.4:27.4,samples=59,variable=\p]
+ plot({\p},{6.4+.423*\p+.082*(\p-8)*(\p-26)});
+\node[bf axistext,below right]at(1.85,6.45){\((a,f(a))\)};
+\node[bf axistext,below right]at(26,17.4){\((b,f(b))\)};
+\node[bf axistext,above right]at(28.5,17.65){\(y_2\)};
+\node[bf axistext,above]at(25.2,22.4){\(y_1=f(x)\)};
+\end{tikzpicture}

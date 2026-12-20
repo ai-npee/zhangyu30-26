@@ -1,0 +1,78 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBfive}[2026/12/19 Linear algebra original folios 42--51]
+\RequirePackage{foundationlinearBfour}
+\newcommand\BFMap[2]{\LinAt{bf-map-#1}\LinGo{bf-sec-#1}{#2}}
+\newcommand\BFBack[2]{\LinAt{bf-sec-#1}\LinGo{bf-map-#1}{#2}}
+\newcommand\BFMain[4]{%
+ \node[anchor=north west,inner sep=0pt]at(#1,#2){\LinMain[bf-map-#3]{bf-sec-#3}{#4}};}
+\newcommand\BFMinor[4]{%
+ \node[anchor=north west,inner sep=0pt]at(#1,#2){%
+ \refstepcounter{booksubsection}\LinAt{bf-sec-#3}%
+ \ZYThreeNumberHeading{\arabic{booksubsection}}{\LinGoInk{white}{bf-map-#3}{#4}}%
+ \bookmark[level=2,dest=\@currentHref]{\arabic{booksubsection} #4}};}
+\newcommand\BFOp[3]{%
+ \BFOpNoBook{#1}{#2}{#3}\bookmark[level=3,dest=bf-sec-#2]{(#1) #3}}
+\newcommand\BFOpNoBook[3]{\BFBack{#2}{(#1)\enspace#3}}
+\newcommand\BFFigRef[1]{\LinAt{back-#1}\hyperref[#1]{图~\ref*{#1}}}
+\newcommand\BFQuestion[1]{%
+ \refstepcounter{bookexample}\label{#1}\LinAt{#1-q}%
+ \bookmark[level=2,dest=\@currentHref]{例 \arabic{booklecture}.\arabic{bookexample}}%
+ \LinGo{#1-a}{\ZYThreeExampleBadge{\arabic{booklecture}.\arabic{bookexample}}}%
+ \hspace{1.70mm}}
+\newcommand\BFAnswer[1]{\LinAt{#1-a}\LinGo{#1-q}{\booksolution}\hspace{1.35mm}}
+\newcommand\BFv[1]{\LinV{#1}}
+\newcommand\BFdim[1]{\text{\small $#1$}}
+\newcommand\BFrow[1]{\left[\,#1\,\right]}
+\newcommand\BFNoteBG[4]{%
+ \path[draw=bookoutline,fill=LTNoteBG,rounded corners=1.85mm,line width=.185mm](#1,#2)rectangle(#1+#3,#2+#4);}
+\newcommand\BFNoteLine[3]{\LTLine{#1}{#2}{{\bookrolefont\fontsize{9.55bp}{14.2bp}\selectfont #3}}}
+\newcommand\BFRichline[4]{\LTLine{#1}{#2}{\bookfittedline{#3mm}{#4}}}
+\newcommand\BFPenLine[3]{\LTLine{#1}{#2}{{\booknotefont\color{LinR3Pen}#3}}}
+\newcommand\BFGridRuling[1]{%
+ \draw[LinR3Pen,dash pattern=on .38mm off .31mm,line width=.14mm]
+ ($(#1-1-1.east)!.5!(#1-1-2.west)+(0,2.0mm)$)--
+ ($(#1-2-1.east)!.5!(#1-2-2.west)+(0,-2.0mm)$);
+ \draw[LinR3Pen,dash pattern=on .38mm off .31mm,line width=.14mm]
+ ($(#1-1-1.south west)!.5!(#1-2-1.north west)$)--
+ ($(#1-1-2.south east)!.5!(#1-2-2.north east)$);}
+\definecolor{BFMontePaper}{HTML}{C7C5CE}
+\newcommand\BFNoteLimit[4]{\BFRichline{#1}{#2}{#3}{{\bookrolefont\fontsize{9.55bp}{14.2bp}\selectfont #4}}}
+\newcommand\BFPointSmall[1]{\raisebox{-.10bp}{{\bookpointface\fontsize{8.35bp}{8.35bp}\selectfont\char\numexpr"245F+#1\relax}}}
+\newcommand\BFTightMat[4]{%
+ \left[\vcenter{\hbox{%
+ \begin{tikzpicture}[inner sep=0pt,outer sep=0pt,ampersand replacement=\&]
+ \matrix[matrix of math nodes,nodes={anchor=center,inner xsep=.50mm,inner ysep=.38mm,minimum height=#2mm},
+   row sep=.10mm,column sep=.44mm](#1){#3}; #4
+ \end{tikzpicture}}}\right]}
+\newcommand\BFAboveBrace[2]{%
+ \mathord{\tikz[baseline=(t.base),x=1mm,y=1mm,line cap=round,line join=round]{%
+  \node[anchor=base west,inner sep=0pt,outer sep=0pt](t){\(\displaystyle #1\)};
+  \coordinate(m)at(t.north);
+  \draw[line width=.15mm]([yshift=.29mm]t.north west)
+   .. controls([xshift=.20mm,yshift=.93mm]t.north west) and([xshift=.61mm,yshift=.93mm]t.north west)..
+   ([xshift=.99mm,yshift=.93mm]t.north west)--([xshift=-.90mm,yshift=.93mm]m)
+   ..controls([xshift=-.37mm,yshift=.93mm]m)and([xshift=-.19mm,yshift=1.42mm]m)..
+   ([yshift=1.49mm]m)
+   ..controls([xshift=.19mm,yshift=1.42mm]m)and([xshift=.37mm,yshift=.93mm]m)..
+   ([xshift=.90mm,yshift=.93mm]m)--([xshift=-.99mm,yshift=.93mm]t.north east)
+   ..controls([xshift=-.61mm,yshift=.93mm]t.north east)and([xshift=-.20mm,yshift=.93mm]t.north east)..
+   ([yshift=.29mm]t.north east);
+  \node[anchor=south,inner sep=0pt,font=\fontsize{6.1bp}{6.8bp}\selectfont]at([yshift=1.71mm]m){#2};}}}
+\newcommand\BFEllipse[1]{%
+ \mathord{\tikz[baseline=(t.base)]{\node[anchor=base west,inner sep=0pt,outer sep=0pt](t){\(#1\)};
+  \node[ellipse,dash pattern=on .50mm off .34mm,draw=LinR3Pen,line width=.135mm,
+   fit={(t)},inner xsep=-.09mm,inner ysep=.06mm,overlay]{};}}}
+\newcommand\BFRollHere{%
+ \begin{scope}[shift={(49.95,0)}]
+ \fill[bookcloud,rounded corners=.56mm](1.25,20.15) rectangle (30.98,33.49);
+ \fill[white,rounded corners=.65mm](4.92,21.60) rectangle (29.44,32.02);
+ \fill[booklabelblue,rounded corners=.47mm](1.22,17.6) rectangle (4.01,36.3);
+ \fill[bookblue!62!booklabelblue,rounded corners=.75mm](.03,19.01) rectangle (5.25,34.99);
+ \fill[booklabelblue,rounded corners=.16mm](30.78,19.7) rectangle (31.48,34.12);
+ \node[font=\CJKfamily{linearchapter}\fontsize{18.05bp}{18bp}\selectfont,text=booktitleblue]
+    at(17.37,26.97){第\hspace{.055em}\textit{\arabic{booklecture}}\hspace{.055em}讲};
+ \node[anchor=west,inner sep=0pt,font=\CJKfamily{linearchapter}\fontsize{17bp}{19.4bp}\selectfont,text=booktitleblue]
+    at(34.85,27.41){\ZYBOneReturn{toc}{矩\hspace{.64em}阵}};
+ \end{scope}}
+\input{assets/b5-figures.tex}
+\endinput

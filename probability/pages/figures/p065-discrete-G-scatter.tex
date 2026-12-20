@@ -1,0 +1,21 @@
+% Original dashed region G contains two of the blue support points.
+\begin{tikzpicture}[x=1mm,y=1mm,draw=annotblue,text=annotblue,>=Latex,line width=.49pt,
+ font=\bookbrush\fontsize{8.2bp}{9.6bp}\selectfont]
+ \useasboundingbox(0,-.5)rectangle(69.1,28.9);
+ \begin{scope}[shift={(6.5,10.3)}]
+  \fill[pressblue!28!wash](-4.05,-6.30)rectangle(10.9,10.8);
+  \draw[->](-.07,0)--(18.3,0)node[right]{$x$};\draw[->](0,-.3)--(0,16.3)node[left]{$y$};
+  \draw(-4.1,10.8)--(10.9,10.8)--(10.9,-6.5);
+  \draw[dashed,rounded corners=.4mm](-3,-2.54)rectangle(7.8,7.65);
+  \fill[annotblue](-1.7,5.7)circle[radius=.5mm](1.15,-5.25)circle[radius=.5mm]
+   (6.4,-1.60)circle[radius=.5mm](10.9,10.80)circle[radius=.5mm];
+  \node[below left,inner sep=.10mm]at(0,0){$O$};
+  \node[inner sep=.10mm]at(3.0,2.5){$G$};
+  \node[right,inner sep=.3mm](pointGcoord)at(11.4,11.3){$(x,\ y)$};
+  \node[right,align=left,inner sep=.12mm](Gregionnote)at(25.55,10.15){左下方所有区域\\所围出概率};
+  \draw[->](pointGcoord.east)--(Gregionnote.west);
+  \node[right,inner sep=.1mm](Gtwop)at(19.15,16.65){此时即$G$中两个点对应概率相加};
+  \draw[->](4.2,7.65)to[out=65,in=193](Gtwop.west);
+  \draw[->](1.15,-5.25)to[out=-80,in=163](3.75,-9.3)node[right]{表概率};
+ \end{scope}
+\end{tikzpicture}

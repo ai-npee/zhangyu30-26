@@ -1,0 +1,46 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zero-folio-one-ten}[2026/12/20 Editable first-ten composition aids]
+\newcommand\ZeroRoman[1]{(\romannumeral#1\relax)}
+\newCJKfontfamily\ZeroMapDisplayFont[FakeBold=1.33]{SimHei}
+\newsavebox{\ZeroLocalFitBox}
+\newcommand\ZeroLocalFit[2]{\sbox{\ZeroLocalFitBox}{#2}%
+ \ifdim\wd\ZeroLocalFitBox>#1\relax\resizebox{#1}{!}{\usebox{\ZeroLocalFitBox}}\else\usebox{\ZeroLocalFitBox}\fi}
+\newif\ifZeroCompactCoefficients
+\newcommand\ZeroPolyTable[2]{\begingroup
+ \ifZeroCompactCoefficients\setbox\strutbox=\hbox{\vrule height8.9pt depth3.6pt width0pt}\fi
+ \renewcommand\arraystretch{1.19}\setlength\arraycolsep{2.0mm}%
+ \begin{array}{@{}r*{#1}{r}@{}}#2\end{array}\endgroup}
+\newcommand\ZeroPolyStage[2]{\begin{tikzpicture}[x=7.75mm,y=1mm,baseline=(below.base)]
+ \path[use as bounding box](-1.5,-8.4)rectangle(7,5.6);
+ \foreach \v[count=\i from 0]in{2,-3,0,2,-1}{\node[inner sep=.26mm](p\i)at(\i,4.05){\(\v\)};}
+ \foreach \v[count=\i from 0]in{-5,-4,3}{\node[inner sep=.20mm](q\i)at(\i,-.45){\(\v\)};}
+ \draw[line width=.28pt](-1.25,-3.04)--(6.35,-3.04);
+ \node[inner sep=0pt]at(-1.02,-.70){\(\times)\)};
+ \draw[line width=.28pt](q#1)circle[radius=1.78mm];
+ \foreach \i in{0,1,2,3,4}{\draw[line width=.28pt,-{Stealth[length=1.35mm,width=.87mm]}]
+ ([yshift=1.38mm]q#1.center)--(p\i.south);}
+ \foreach \v[count=\i from 0]in{#2}{\node[inner sep=0pt]at(\i+#1,-5.90){\(\v\)};}
+ \node[inner sep=0pt](below)at(0,-7.4){};
+ \end{tikzpicture}}
+\newcommand\ZeroPolyWideTable{\begingroup\setbox\strutbox=\hbox{\vrule height8.5pt depth3.8pt width0pt}\renewcommand\arraystretch{1.17}
+ \begin{array}{@{}r c@{}}
+ &2x^3-3x^2+x\\
+ \times)&y^2-y+2\\\hline
+ &2x^3y^2-3x^2y^2+xy^2\\
+ &-2x^3y+3x^2y-xy\\
+ +)&4x^3-6x^2+2x\\\hline
+ &2x^3y^2+\left(-3x^2y^2-2x^3y\right)
+ +\left(xy^2+3x^2y+4x^3\right)+\left(-xy-6x^2\right)+2x
+ \end{array}\endgroup}
+\newcommand\ZeroPracticeBadge{\tikz[baseline=(l.base),x=1mm,y=1mm]{
+ \fill[bookblue,rounded corners=.65mm](0,-1.2)rectangle(12.4,3.22);
+ \fill[white,rounded corners=.35mm](6.10,-.78)rectangle(12.02,2.78);
+ \node[inner sep=0pt,anchor=base,text=white,font=\bookhei\fontsize{7.45bp}{8.2bp}\selectfont](l)at(3.02,0){一题};
+ \node[inner sep=0pt,anchor=base,text=bookblue,font=\bookhei\fontsize{7.45bp}{8.2bp}\selectfont]at(9.04,0){一练};}}
+\newenvironment{zeropractice}{\par\indent\ZeroPracticeBadge\hspace{.45em}\ignorespaces}{\par}
+\newsavebox{\ZeroPracticeCalculation}
+\newcommand\ZeroPracticeAnalysis[2]{\par\ZeroMark{zeroPracticeMulS#1}%
+ \sbox{\ZeroPracticeCalculation}{\ZeroMath{#2}}%
+ \noindent\makebox[0pt][l]{\hspace{2em}\raisebox{\dimexpr\ht\ZeroPracticeCalculation-7.2pt\relax}[0pt][0pt]{\ZeroRef{zeroPracticeMulQ#1}{\BookRoleBadge{1}{分析}}}}%
+ \makebox[\linewidth][c]{\usebox{\ZeroPracticeCalculation}}\par}
+\endinput

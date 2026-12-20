@@ -1,0 +1,61 @@
+% 核心计算原印 29，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{29}{17.3}{3.10}
+\begin{bookBJIntegralAnswer}{008}
+ 当 \(x>a\) 时，令 \BookBJM{x=a\sec t\left(0<t<\frac{\pi}2\right)}，
+ \BookBJM{\BookBJd x=a\sec t\tan t\,\BookBJd t}，\par
+ \BookBJGap{3.95}
+ \BookBJCenter{\text{原式}=\BookBJVar{\frac{a\sec t\cdot\tan t}{a\sec t\cdot a\tan t}}t
+ =\frac1a\BookBJVar{1}t=\frac ta+C=\frac1a\arccos\frac ax+C\text{．}}
+ \BookBJGap{3.38}
+ \noindent 同理可得，当 \(x<-a\) 时，\par
+ \BookBJGap{2.77}
+ \BookBJCenter{\text{原式}=\frac1a\arccos\left(-\frac ax\right)+C\text{．}}
+ \BookBJGap{3.41}
+ \indent 综上，原式\BookBJM{=\frac1a\arccos\frac a{\lvert x\rvert}+C}．\par
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.03}
+\begin{bookBJIntegralAnswer}{009}
+ 令 \BookBJM{x=a\sec t\left(0<t<\frac{\pi}2\right)}，
+ \BookBJM{\BookBJd x=a\sec t\tan t\,\BookBJd t}，\par
+ \BookBJGap{4.70}
+ \BookBJCenter{\text{原式}=\BookBJVar{\frac{a\sec t\tan t}{a^2\sec^2 t\cdot a\tan t}}t
+ =\frac1{a^2}\BookBJVar{\cos t}t=\frac1{a^2}\sin t+C
+ =\frac{\BookBJrootm}{a^2x}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.19}
+\begin{bookBJIntegralAnswer}{010}
+ \BookBJLead{\BookBJInt{x\BookBJrootm}=\frac12\BookBJVar{(x^2-a^2)^{\frac12}}{(x^2-a^2)}
+ =\frac13\sqrt{(x^2-a^2)^3}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.090}
+\begin{bookBJIntegralAnswer}{011}
+ 当 \(x>a\) 时，令 \BookBJM{x=a\sec t\ \left(0<t<\frac{\pi}{2}\right)}，则
+ \BookBJM{\frac{\BookBJrootm}{x}=\frac{a\tan t}{a\sec t}}，\BookBJM{\BookBJd x=a\sec t\tan t\,\BookBJd t}，\par
+ \BookBJGap{3.470}
+ \BookBJCenter{\begin{aligned}
+ \BookBJInt{\frac{\BookBJrootm}{x}}
+ &=\BookBJVar{\frac{a\tan t}{a\sec t}a\sec t\tan t}t
+ =\BookBJVar{a\tan^2t}t=a\BookBJVar{\frac{\sin^2t}{\cos^2t}}t
+ =a\BookBJVar{\frac{1-\cos^2t}{\cos^2t}}t\\[3.5pt]
+ &=a\BookBJVar{\frac{1}{\cos^2t}}t-a\BookBJVar{}t
+ =a\tan t-at+C=\BookBJrootm-a\arccos\frac ax+C\text{，}
+ \end{aligned}}
+ \BookBJGap{4.338}
+ \noindent 同理可得当 \(x<-a\) 时，\par
+ \BookBJGap{1.921}
+ \BookBJCenter{\BookBJInt{\frac{\BookBJrootm}{x}}=\BookBJrootm-a\arccos\frac{a}{-x}+C\text{．}}
+ \BookBJGap{1.658}
+ \BookBJSet{综上，}{\BookBJInt{\frac{\BookBJrootm}{x}}=\BookBJrootm-a\arccos\frac{a}{\lvert x\rvert}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.236}
+\begin{bookBJIntegralAnswer}{012}
+ \BookBJLead{\BookBJInt{\frac{\BookBJrootm}{x^2}}
+ =-\BookBJVar{\BookBJrootm}{\left(\frac1x\right)}=-\frac{\BookBJrootm}{x}+\BookBJVar{\frac1x}{(\BookBJrootm)}}
+ \BookBJGap{3.842}
+ \BookBJCarry[39mm]{=-\frac{\BookBJrootm}{x}+\BookBJInt{\frac1x\frac12\cdot 2x(x^2-a^2)^{-\frac12}}
+ =-\frac{\BookBJrootm}{x}+\BookBHInt{\frac{1}{\BookBJrootm}}\text{，}}
+ \BookBJGap{3.532}
+ \BookBJSet{又}{\BookBHInt{\frac{1}{\BookBJrootm}}=\ln\BookBJAbs{x+\BookBJrootm}+C\text{，}}
+ \BookBJGap{2.680}
+ \noindent 所以原式\BookBJM{=-\frac{\BookBJrootm}{x}+\ln\BookBJAbs{x+\BookBJrootm}+C}．\par
+\end{bookBJIntegralAnswer}

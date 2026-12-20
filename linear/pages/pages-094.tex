@@ -1,0 +1,49 @@
+% Printed 94, physical 102. Ends Example 3.5, completes 3.6, starts the third major section.
+\LinCanvasBegin{226}
+\LTMath{72.41}{15.91}{|\BNAlist n|=\LinDet{1&1&\cdots&1\\a_1&a_2&\cdots&a_n\\
+ \vdots&\vdots&&\vdots\\a_1^{n-1}&a_2^{n-1}&\cdots&a_n^{n-1}}}
+\LTMath{79.11}{32.42}{=\prod_{1\le j<i\le n}(a_i-a_j)\ne0}
+\BFRichline{0}{42.19}{152.02}{知，方程组 \(\BNCombo{x}{n}=\BNZeroVec\) 有唯一零解，故向量组 \(\BNAlist n\) 线性无关．}
+\LTPen{99.02}{31.97}{\(\BNAlist n\) 可张成 \(n\) 维空间．}
+\LinBlueArrow(105.17,40.49)..controls(107.21,38.26)and(109.45,36.63)..(112.61,36.39);
+\BFRichline{6.65}{50.51}{145.35}{若 \(s<n\)，则由 \(\BNAlist n\) 线性无关（整体）知，\(\BNAlist s(s<n)\) 线性无关（部分）．}
+\BFRichline{6.65}{58.48}{145.35}{综上，当 \(s>n\) 时，\(\BNAlist s\) 线性相关；当 \(s\le n\) 时，\(\BNAlist s\) 线性无关．}
+
+\BFRichline{6.65}{66.65}{145.35}{\BTenQ{6}设 \(\BS A\) 是 \(n\) 阶矩阵，若存在正整数 \(k\)，使线性方程组
+ \(\BS A^k\BS x=\BNZeroVec\) 有解向量 \(\BS\alpha\)，且 \(\BS A^{k-1}\BS\alpha\ne\BNZeroVec\)，}
+\LTLine{0}{74.85}{证明：向量组 \(\BS\alpha,\BS A\BS\alpha,\cdots,\BS A^{k-1}\BS\alpha\) 线性无关．}
+\LTPen{62.52}{72.89}{（学习线性无关如何证明）}
+\LTLine{6.65}{83.11}{\BTenProof{6}设有一组常数 \(\lambda_1,\lambda_2,\cdots,\lambda_k\)，使得}
+\LTMath{73.45}{91.46}{\lambda_1\BS\alpha+\lambda_2\BS A\BS\alpha+\cdots+\lambda_k\BS A^{k-1}\BS\alpha=\BNZeroVec\text{，}}
+\LTLine{147.00}{91.54}{\BTenCirc{1}{premult}}
+\LTLine{0}{99.94}{在式 \BTenCircRef{1}{premult} 的两端左边乘 \(\BS A^{k-1}\)，得}
+\LTMath{73.57}{107.42}{\lambda_1\BS A^{k-1}\BS\alpha+\lambda_2\BS A^k\BS\alpha+\cdots+\lambda_k\BS A^{2k-2}\BS\alpha=\BNZeroVec\text{．}}
+\BFRichline{6.65}{115.75}{145.35}{由题设条件 \(\BS A^k\BS\alpha=\BNZeroVec\)，知
+ \(\BS A^{k+1}\BS\alpha=\BS A^{k+2}\BS\alpha=\cdots=\BS A^{2k-2}\BS\alpha=\BNZeroVec\)，
+ 从而得 \(\lambda_1\BS A^{k-1}\BS\alpha=\BNZeroVec\)．}
+\LTLine{6.65}{124.30}{由于 \(\BS A^{k-1}\BS\alpha\ne\BNZeroVec\)，故 \(\lambda_1=0\)，代入式 \BTenCircRef{1}{next} 得}
+\LTMath{73.60}{132.11}{\lambda_2\BS A\BS\alpha+\lambda_3\BS A^2\BS\alpha+\cdots+\lambda_k\BS A^{k-1}\BS\alpha=\BNZeroVec\text{．}}
+\LTLine{147.00}{132.22}{\BTenCirc{2}{conclude}}
+\BFRichline{6.65}{140.28}{145.35}{在式 \BTenCircRef{2}{conclude} 的两端左边乘 \(\BS A^{k-2}\)，同上可证 \(\lambda_2=0\)．
+ 同理可证 \(\lambda_3=\lambda_4=\cdots=\lambda_k=0\)，从而得证 \(\BS\alpha,\BS A\BS\alpha,\BS A^2\BS\alpha,\cdots,\)}
+\LTLine{0}{148.50}{\(\BS A^{k-1}\BS\alpha\) 线性无关．}
+
+\BTenMain{0}{159.40}{independent-rank}{极大线性无关组、等价向量组、向量组的秩}
+\LTOriginalQRMark{134.41}{152.85}
+\BTenMinor{6.65}{176.57}{independent-set}{极大线性无关组}
+\LTLine{6.65}{188.91}{\BTenBack{independent-definition}{在向量组 \(\BNAlist s\) 中，若存在部分组
+ \(\BTenIndex1,\BTenIndex2,\cdots,\BTenIndex r\) 满足：}}
+\LTLine{6.65}{197.02}{\bookpoint{1}\(\BTenIndex1,\BTenIndex2,\cdots,\BTenIndex r\) 线性无关；}
+\LTLine{6.65}{205.25}{\bookpoint{2}向量组中任一向量 \(\BNAlpha i(i=1,2,\cdots,s)\) 均可由
+ \(\BTenIndex1,\BTenIndex2,\cdots,\BTenIndex r\) 线性表示．}
+\LTLine{6.65}{213.53}{则称向量组 \(\BTenIndex1,\BTenIndex2,\cdots,\BTenIndex r\) 是原向量组的极大线性无关组．}
+\LTPen{114.90}{195.45}{一组向量中，找出 “躺平”\\[.43mm]
+ 的向量，剩下的就是我们这\\[.43mm]
+ 里的极大线性无关组．在这\\[.43mm]
+ 其中向量的 “身份” 可能发\\[.43mm]
+ 生转变，即极大线性无关组\\[.43mm]
+ 不唯一．}
+\LinBlueArrow(91.50,214.56)..controls(102.94,216.75)and(109.43,214.15)..(114.00,209.81);
+\BFRichline{6.65}{220.77}{145.35}{向量组的极大线性无关组一般不唯一，只由一个零向量组成的向量组不存在极大线性无关组，一}
+\LTLine{0}{227.08}{个线性无关向量组的极大线性无关组就是该向量组本身．}
+\LinCanvasEnd

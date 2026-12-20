@@ -1,0 +1,66 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0752-0761}[2026/12/20 Optional printed folios 752--761]
+\RequirePackage{foundationcalculus-body-0742-0751}
+\RequirePackage{zy30-transform-equals}
+\newcommand\BookBTPage[3]{\BookBSPage{#1}{#2}{#3}}
+\newcommand\BookBTPace[1]{\BookBSPace{#1}}
+\newcommand\BookBTGap[1]{\BookBSg{#1}}
+\newcommand\BookBTd{\mathrm d}
+\newcommand\BookBTM[1]{\BookBSM{#1}}
+\newcommand\BookBTI[4]{\BookBSI{#1}{#2}{#3}{#4}}
+\newcommand\BookBTD[1]{\BookBSD{#1}}
+\NewDocumentCommand\BookBTR{O{26mm} m}{\BookBSR[#1]{#2}}
+\newcommand\BookBTMapLink[3]{\BookBGK{#1}\BookBGJ{#2}{#3}}
+\newcounter{bookbthomexample}[bookbdoptmajor]
+\makeatletter
+\providecommand\theHbookbthomexample{}
+\renewcommand\theHbookbthomexample{\arabic{bookbdoptmajor}.\arabic{bookbthomexample}}
+\newcommand\BookBTIntMinor{%
+ \par\refstepcounter{bookbdoptminor}%
+ \label{optional-intcomp-riemann}\label{optional-integral-comprehensive-riemann}%
+ \bookmark[level=2,dest=\@currentHref]{黎曼思想及其应用}%
+ \indent\ZYThreeNumberHeading{\BookBGJ{bs-map-riemann}{\arabic{bookbdoptminor}}}%
+ {\BookBGJ{optional-map-integral-comprehensive-riemann}{黎曼思想及其应用}}\par}
+\newcommand\BookBTHomPart[3]{%
+ \BookBGK{optional-homogeneous-#1}\bookmark[level=2,dest=\@currentHref]{#3}%
+ \BookBGJ{optional-map-homogeneous-#1}{#2}}
+\NewDocumentEnvironment{bookBTHomExample}{m}{%
+ \par\refstepcounter{bookbthomexample}\label{ex-optional-homogeneous-#1}%
+ \bookmark[level=3,dest=\@currentHref]{例 \arabic{bookbthomexample}}%
+ \indent\BookBGJ{sol-ex-optional-homogeneous-#1}{\BookExampleBadge{\arabic{bookbthomexample}}}%
+ \nobreak\hspace{.45em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookBTHomSolution}{m O{solution}}{%
+ \par\indent\BookBGK{sol-ex-optional-homogeneous-#1}%
+ \BookBGJ{ex-optional-homogeneous-#1}{\ifstrequal{#2}{proof}{\BookProofBadge}{\BookSolutionBadge}}%
+ \nobreak\hspace{.55em}\ignorespaces}{\par}
+\makeatother
+\newcommand\BookBTStar[1]{\par\noindent
+ \makebox[0pt][l]{\makebox[\linewidth][r]{\BookBTMapLink{bt-eq-euler-star}{bt-call-euler-star}{(*)}}}%
+ \makebox[\linewidth][c]{\(\displaystyle#1\)}\par}
+\newcommand\BookBTStarRef{\BookBTMapLink{bt-call-euler-star}{bt-eq-euler-star}{(*)}}
+\newcommand\BookBTBlueLine[1]{\BookBST[6.55mm]{\color{bookline}\bookkai\fontsize{8.01bp}{11.1bp}\selectfont#1}}
+\NewDocumentCommand\BookBTStoryRow{O{0pt} m}{\BookBST[#1]{\BookBFMaxWidth{\dimexpr\linewidth-#1-.08mm\relax}{#2}}}
+\newcommand\BookBTBlueFont{\color{bookline}\bookkai\fontsize{8.05bp}{10.2bp}\selectfont}
+\newcommand\BookBTBoxVal[2]{\mathord{\mbox{\tikz[baseline=(btt.base)]{
+ \node[draw=bookline,line width=.45pt,inner xsep=.63mm,inner ysep=.28mm,outer sep=0pt](btt){\(\displaystyle#1\)};
+ \node[overlay,text=bookline,anchor=north,inner sep=0pt,font=\fontsize{8.35bp}{9.5bp}\selectfont]
+ at([yshift=-.48mm]btt.south){\(\displaystyle#2\)};
+}}}}
+\newcommand\BookBTAnalyticText[1]{\BookNMark{bt-759-story-base}{\makebox[0pt]{\strut}}#1}
+\newcommand\BookBTAnalyticArrow{\BookNOverlay{%
+ \coordinate (bt-759-blue-o) at ([xshift=27.2mm,yshift=-.17mm]bt-759-story-base.south east);
+ \coordinate (bt-759-blue-mid) at ([xshift=43.75mm,yshift=-4.75mm]bt-759-story-base.south east);
+ \node[bs ink,anchor=west] (bt-759-artnote) at([xshift=55.2mm,yshift=-9.78mm]bt-759-story-base.south east)
+  {这本书中没有一张图，全是分析};
+ \draw[bs blue arrow](bt-759-blue-o)
+  .. controls +(5.93mm,0mm) and +(-2.35mm,2.89mm) .. (bt-759-blue-mid)
+  .. controls +(1.22mm,-3.37mm) and +(-4.2mm,0mm) .. (bt-759-artnote.west);
+}}
+\newcommand\BookBTLocus[1]{\BookNMark{bt-757-stem}{\BookBTMapLink{bt-757-limit}{bt-757-split}{\(\displaystyle#1\)}}}
+\newcommand\BookBTSplitArrow{\BookNOverlay{%
+  \draw[draw=bookline,line width=.43pt]([yshift=-.9mm]bt-757-stem.south west)
+    --([yshift=-.9mm]bt-757-stem.south east);
+  \coordinate (bt-757-arrow-start) at ($(bt-757-stem.south west)!.47!(bt-757-stem.south east)+(0,-1.3mm)$);
+  \draw[bs blue arrow](bt-757-arrow-start)to[out=-92,in=165]([xshift=-.8mm,yshift=-.95mm]bt-757-attempt.west);
+}}
+\endinput

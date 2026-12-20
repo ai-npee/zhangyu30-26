@@ -1,0 +1,67 @@
+% Original folio 219. Closes scenario (9), begins optional V about the product AB=C.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\LTLine{6.65}{10.82}{\LinAt{b22-gauss-case-9}(9) 用于求基和维数，这与 \LinAt{b22-gauss-case-6-ref}\LinGo{b22-gauss-case-6}{(6)} 概念不同，但方法一致．}
+\BTwentyTwoMain{0}{23.12}{multiplication}{五}{关于 \texorpdfstring{\(\BS A\BS B=\BS C\)}{AB=C} 的综合结论}
+\BFRichline{6.65}{38.97}{145.15}{设矩阵 \(\BS A_{m\times n},\ \BS B_{n\times s}\)，若 \(\BS A\BS B=\BS C\)，则 \(\BS C\) 是 \(m\times s\) 矩阵．将
+ \LinUnderline{\(\BS B,\BS C\) 按行分块}，有}
+\LTMathFit{77.31}{55.28}{115.80}{\LinMat{a_{11}&a_{12}&\cdots&a_{1n}\\a_{21}&a_{22}&\cdots&a_{2n}\\
+ \vdots&\vdots&&\vdots\\a_{m1}&a_{m2}&\cdots&a_{mn}}
+ \LinMat{\BTwentyTwoBeta_1\\\BTwentyTwoBeta_2\\\vdots\\\BTwentyTwoBeta_n}=
+ \LinMat{\BS\gamma_1\\\BS\gamma_2\\\vdots\\\BS\gamma_m}\text{，}}
+\BTwentyOneInkWest{105.23}{48.34}{46.23}{\LinMat{a&b\\c&d}\LinMat{\BTwentyTwoBeta_1\\\BTwentyTwoBeta_2}
+ =\LinMat{\BS\gamma_1\\\BS\gamma_2}\implies
+ \BElevenSystem{\BS\gamma_1=a\BTwentyTwoBeta_1+b\BTwentyTwoBeta_2,\\
+ \BS\gamma_2=c\BTwentyTwoBeta_1+d\BTwentyTwoBeta_2}}
+\LinBlueArrow(100.32,42.39)..controls(100.57,45.51)and(102.52,47.64)..(104.83,48.76);
+\BFRichline{0}{71.72}{152}{则 \(\BS\gamma_i=a_{i1}\BTwentyTwoBeta_1+a_{i2}\BTwentyTwoBeta_2+\cdots+a_{in}\BTwentyTwoBeta_n(i=1,2,\ldots,m)\)，
+ 故 \(\BS C\) 的行向量是 \(\BS B\) 的行向量组的线性组合．}
+\LTLine{6.65}{79.45}{类似地，\LinUnderline{若 \(\BS A,\BS C\) 按列分块}，则有}
+\BTwentyOneInkWest{6.65}{89.43}{39.07}{[\BTwentyTwoAlpha_1,\BTwentyTwoAlpha_2]\LinMat{a&b\\c&d}=[\LinV{\xi}_1,\LinV{\xi}_2]}
+\BTwentyOneInkWest{6.65}{100.29}{39.01}{\implies\BElevenSystem{\LinV{\xi}_1=a\BTwentyTwoAlpha_1+c\BTwentyTwoAlpha_2,\\
+ \LinV{\xi}_2=b\BTwentyTwoAlpha_1+d\BTwentyTwoAlpha_2}}
+\LinBlueArrow(43.94,82.21)..controls(43.47,84.97)and(41.97,87.10)..(39.65,88.81);
+\LTMathFit{78.24}{95.44}{109.75}{[\BTwentyTwoAlpha_1,\BTwentyTwoAlpha_2,\ldots,\BTwentyTwoAlpha_n]
+ \LinMat{b_{11}&b_{12}&\cdots&b_{1s}\\b_{21}&b_{22}&\cdots&b_{2s}\\
+ \vdots&\vdots&&\vdots\\b_{n1}&b_{n2}&\cdots&b_{ns}}
+ =[\LinV{\xi}_1,\LinV{\xi}_2,\ldots,\LinV{\xi}_s]\text{，}}
+\BFRichline{0}{111.48}{152}{则 \(\LinV{\xi}_i=b_{1i}\BTwentyTwoAlpha_1+b_{2i}\BTwentyTwoAlpha_2+
+ \cdots+b_{ni}\BTwentyTwoAlpha_n(i=1,2,\ldots,s)\)，故 \(\BS C\) 的列向量是 \(\BS A\) 的列向量组的线性组合．}
+\LTLine{6.65}{119.14}{于是，将 \(\BS A\BS B\) 看作整体，令 \(\BS A\BS B=\BS C\)．}
+\LTLine{6.65}{126.06}{\LinAt{b22-ab-column}\bookpoint{1}\(\BS C\) 的列向量可由 \(\BS A\) 的列向量组表示．}
+\LTPen{6.01}{132.19}{\(\BS A\BS B\)}
+\LinBlueArrow(13.05,127.80)..controls(13.49,129.65)and(13.19,131.33)..(12.26,132.19);
+\LTPen{6.04}{136.26}{推广：（狗猫）的列向量可由狗的列向量表示\(\implies\)横拼左同多化零．}
+\LTMathFit{72.33}{141.69}{130.43}{[\BS A\BS B\quad\BS A]\to[\BS O\quad\BS A],\
+ [\BS A\quad\BS A\BS B]\to[\BS A\quad\BS O]\text{，}}
+\LTMathFit{73.71}{149.81}{139.26}{[
+ \LinUnderline{\(\BS A\BS B^{\mathrm T}\BS A\)}\quad\LinUnderline{\(\BS A\BS B^{\mathrm T}\)}]
+ \to[\LinUnderline{\(\BS O\)}\quad\LinUnderline{\(\BS A\BS B^{\mathrm T}\)}],\
+ [\BS A\BS B^{\mathrm T}\quad\BS A\BS B^{\mathrm T}\BS B]\to[\BS A\BS B^{\mathrm T}\quad\BS O]\text{．}}
+\LTPen{31.94}{157.73}{狗}
+\LTPen{37.93}{157.73}{猫}
+\LTPen{44.39}{157.73}{狗}
+\LTPen{57.20}{157.73}{\(\BS O\)}
+\LTPen{65.00}{157.73}{狗}
+\foreach \i in {33.12,39.02,45.48,58.25,66.20}{\LinBlueArrow(\i,157.33)--(\i,152.95);}
+\LTLine{6.65}{164.27}{\LinAt{b22-ab-row}\bookpoint{2}\(\BS C\) 的行向量可由 \(\BS B\) 的行向量组表示．}
+\LTPen{6.01}{170.13}{\(\BS A\BS B\)}
+\LinBlueArrow(13.12,166.05)..controls(13.58,168.17)and(13.22,170.00)..(12.42,170.44);
+\LTPen{6.00}{174.38}{推广：（狗猫）的行向量可由猫的行向量表示\(\implies\)竖拼右同多化零．}
+\LTMath{78.31}{189.30}{\LinMat{\BS B\BS A\\\LinUnderline{\(\BS B^{\mathrm T}\)}\LinUnderline{\(\BS B\BS A\)}}
+ \to\LinMat{\BS B\BS A\\\BS O}\text{，}}
+\LTPen{69.69}{179.73}{猫}
+\LTPen{84.68}{179.73}{猫}
+\LinBlueArrow(71.03,182.60)--(71.03,185.74);
+\LinBlueArrow(85.99,182.60)--(85.99,185.74);
+\LTPen{67.33}{201.10}{狗}
+\LTPen{71.33}{201.10}{猫}
+\LinBlueArrow(68.63,200.85)--(68.63,196.22);
+\LinBlueArrow(72.65,200.85)--(72.65,196.22);
+\LTMath{78.05}{209.86}{\LinMat{\BS A\BS B\BS C\\\BS B\BS C}\to\LinMat{\BS O\\\BS B\BS C}\text{，}}
+\LTMath{79.18}{224.61}{\LinMat{\BS A^{\mathrm T}\BS A\\\BS B^{\mathrm T}\BS A}
+ \to\LinMat{\BS A\\\BS B^{\mathrm T}\BS A}\to\LinMat{\BS A\\\BS O}\text{．}}
+\LTPen{96.18}{215.00}{\(\BS A^{\mathrm T}\BS A\) 的行向量组与 \(\BS A\) 的行向量组等价}
+\LinBlueArrow(73.38,222.83)..controls(71.53,218.37)and(82.96,217.54)..(95.70,216.56);
+\end{scope}
+\LinCanvasEnd

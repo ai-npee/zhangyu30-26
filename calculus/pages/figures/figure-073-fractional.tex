@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=5.55mm,y=6.80mm,line width=.19mm,>=Stealth,font=\fontsize{8.05bp}{9bp}\selectfont]
+ \draw[->](-3.08,0)--(4.24,0)node[below,inner sep=.28mm]{$x$};
+ \draw[->](0,-.76)--(0,2.28)node[left,inner sep=.2mm]{$y$};
+ \draw[dashed](1,0)--(1,1);
+ \foreach \j in {-2,-1,0,1,2}{
+  \draw(\j,0)--({\j+1},1);
+  \fill(\j,0)circle[radius=.48mm];\filldraw[draw=black,fill=white]({\j+1},1)circle[radius=.48mm];
+ }
+ \foreach \j in {-2,-1,1,2,3}{\node[below,inner sep=.33mm]at(\j,0){$\j$};}
+ \node[below right,inner sep=.18mm]at(0,0){$O$};
+\end{tikzpicture}

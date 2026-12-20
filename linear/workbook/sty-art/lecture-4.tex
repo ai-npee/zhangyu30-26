@@ -1,0 +1,12 @@
+% Original title scroll and lettering only; excludes portrait, map and annotations.
+\begin{scope}[shift={(44.08,0)}]
+ \fill[bookcloud,rounded corners=.56mm](1.25,17.95) rectangle (31.84,31.32);
+ \fill[white,rounded corners=.65mm](4.92,19.35) rectangle (29.96,29.84);
+ \fill[booklabelblue,rounded corners=.47mm](1.22,15.27) rectangle (4.01,33.91);
+ \fill[bookblue!62!booklabelblue,rounded corners=.75mm](.03,16.72) rectangle (5.25,32.51);
+ \fill[booklabelblue,rounded corners=.16mm](31.30,17.26) rectangle (32.00,31.71);
+ \node[font=\CJKfamily{linearchapter}\fontsize{18.05bp}{18bp}\selectfont,text=booktitleblue]
+    at(17.37,24.70){\ZYBOneReturn{toc}{第\hspace{.055em}\textit{\arabic{booklecture}}\hspace{.055em}讲}};
+ \node[anchor=west,inner sep=0pt,font=\CJKfamily{linearchapter}\fontsize{17bp}{19.4bp}\selectfont,text=booktitleblue]
+    at(35.54,24.54){\ZYBOneReturn{toc}{线\,性\,方\,程\,组}};
+\end{scope}

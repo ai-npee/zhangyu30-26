@@ -1,0 +1,51 @@
+% 原注2续页(1)余、(2)(3)(4)。无重印注牌，仍属同一个注框。
+\BookAPPage{468}{17.7}{0}
+\BookVNoteSpace{18.25}{.48}
+\BookAPGap{4.5}
+\indent 特别地，若\BookHUnderline{\BookNMark{ap468-alt}{交错级数}}
+ \(\BookAPM{\BookAPS{(-1)^{n-1}u_n}(u_n>0)}\) 条件收敛，则 \(\BookAPM{\BookAPS{u_{2n-1}}}\)（全体正项构成的级数）和
+ \(\BookAPM{\BookAPS{(-u_{2n})}}\)（全体负项构成的级数）都发散，此时自然也有 \(\BookAPM{\BookAPS{u_{2n}}}\) 发散．\par
+\BookAPPoint{ap468-alt}{-6}{6.05}{south west}{north}{44}{特殊的任意项级数}
+\BookAPGap{1.5}
+\BookAPNotePart{note-l16-combinations}{002}{若 \(\BookAPM{\BookAPS{u_n}},\BookAPM{\BookAPS{v_n}}\) 均绝对收敛，则
+ \(\BookAPM{\BookAPS{(u_n\pm v_n)}}\) 绝对收敛．}
+\BookAPGap{1.15}
+\indent\BookAPProofWord 因为 \(\BookAPM{\BookAPS{u_n}},\BookAPM{\BookAPS{v_n}}\) 均绝对收敛，且
+ \(0\leqslant\lvert u_n\pm v_n\rvert\leqslant\lvert u_n\rvert+\lvert v_n\rvert\)，所以
+ \BookHUnderline{\BookNMark{ap468-combabs}{\(\BookAPM{\BookAPS{(u_n\pm v_n)}}\) 绝对收敛}}．\par
+\BookAPPoint{ap468-combabs}{-40}{9.2}{south west}{north}{50}{绝对收敛级数加加减减还是绝对收敛}
+\BookAPGap{1.15}
+\BookAPNotePart{note-l16-combinations}{003}{若 \(\BookAPM{\BookAPS{u_n}}\) 绝对收敛，\(\BookAPM{\BookAPS{v_n}}\) 条件收敛，
+ 则 \(\BookAPM{\BookAPS{(u_n\pm v_n)}}\) 条件收敛．}
+\BookAPGap{1.3}
+\indent\BookAPProofWord 假设 \(\BookAPM{\BookAPS{(u_n\pm v_n)}}\) 绝对收敛，而 \(\BookAPM{\BookAPS{u_n}}\) 绝对收敛，那么
+ \BookHUnderline{\BookNMark{ap468-contrad}{\(\BookAPM{\BookAPS{v_n}}\) 必绝对收敛}}，这与 \(\BookAPM{\BookAPS{v_n}}\) 条件收敛矛盾，
+ 所以 \BookHUnderline{\BookNMark{ap468-cond}{\(\BookAPM{\BookAPS{(u_n\pm v_n)}}\) 条件收敛}}．\par
+\BookAPPoint{ap468-contrad}{4}{9.3}{south west}{north}{43}{反证法＋“\BookAPNoteRef{note-l16-combinations}{002}{(2)}”的结论}
+\BookAPPoint{ap468-cond}{13}{3.1}{west}{east}{63}{两个收敛级数的加加减减肯定是收敛的，所以只需要否定绝对收敛就可以了}
+\BookAPGap{1.1}
+\BookAPNotePart{note-l16-combinations}{004}{若 \(\BookAPM{\BookAPS{u_n}},\BookAPM{\BookAPS{v_n}}\) 均条件收敛，
+ 则 \(\BookAPM{\BookAPS{(u_n\pm v_n)}}\) 收敛（可能绝对收敛，也可能条件收敛）．}
+\BookAPGap{1.15}
+\noindent\begin{minipage}[t]{.31\linewidth}\BookAPBlue{极端例子比如取 \(v_n=-u_n\)，\\
+ \(\BookAPM{\BookAPS{(u_n+v_n)}=\BookAPS{(u_n-u_n)}=0}\)}\end{minipage}\hfill
+\begin{minipage}[t]{.32\linewidth}\BookAPBlue{取 \(v_n=u_n\)，\\
+ \(\BookAPM{\BookAPS{(u_n+v_n)}=\BookAPS{(u_n+u_n)}=2\BookAPS{u_n}}\)}\end{minipage}\hfill
+\begin{minipage}[t]{.32\linewidth}\BookAPBlue{例子可以不看。\\[-.1mm]
+ \(\begin{cases}n=2k+1 \Rightarrow \left|\frac1{n^2}-(-1)^n\frac1n\right|=\frac1n+\frac1{n^2},\\
+ n=2k \Rightarrow \left|\frac1{n^2}-(-1)^n\frac1n\right|=\frac1n-\frac1{n^2},\end{cases}\) 故\\
+ \(\BookAPM{\BookAPS{\left|\frac1{n^2}-(-1)^n\frac1n\right|}
+  =\BookAPS{\left[\frac1n+(-1)^{n+1}\frac1{n^2}\right]}}\)\\
+ \(\BookAPM{=\BookAPS{\frac1n}+\BookAPS{(-1)^{n+1}\frac1{n^2}}}\)\\
+ （发散＋收敛＝发散）}\end{minipage}\par
+\indent \BookHUnderline{\BookNMark{ap468-proof}{\textbf{证}}}\quad 因为 \(\BookAPM{\BookAPS{u_n}},\BookAPM{\BookAPS{v_n}}\) 均条件收敛，所以
+ \(\BookAPM{\BookAPS{(u_n\pm v_n)}}\) 必收敛．\par
+\BookAPPoint{ap468-proof}{6.3}{-8.6}{north west}{south}{50}{记住\BookAPNoteRef{note-l16-combinations}{004}{(4)}的结论，证明可以不看}
+\BookAPGap{4.4}
+\indent \(\BookAPM{\BookAPS{(u_n\pm v_n)}}\) 可能绝对收敛，如
+ \(\BookAPM{\BookAPS{u_n}=\BookAPS{(-1)^n\frac1n},\ \BookAPS{v_n}=\BookAPS{\left[\frac1{n^2}-(-1)^n\frac1n\right]}}\)
+ 均是条件收敛，而 \(\BookAPM{\BookAPS{(u_n+v_n)}=\BookAPS{\frac1{n^2}}}\) 绝对收敛；\par
+\BookAPGap{2.05}
+\indent \(\BookAPM{\BookAPS{(u_n\pm v_n)}}\) 也可能条件收敛，如
+ \(\BookAPM{\BookAPS{u_n}=\BookAPS{(-1)^n\frac1n},\ \BookAPS{v_n}=\BookAPS{(-1)^n\frac1{\sqrt n}}}\)
+ 均是条件收敛，而 \(\BookAPM{\BookAPS{(u_n+v_n)}=\BookAPS{(-1)^n\left(\frac1n+\frac1{\sqrt n}\right)}}\) 条件收敛．\par

@@ -1,0 +1,51 @@
+% 原印753：例11及升阶注；例12题和证明真续754，勿重印。
+\BookBTPage{753}{18.45}{1.03}
+\begin{bookBSExample}{011}
+设\(f(x)=\BookBTM{\BookBTI0x{\BookBSe^{-t^2+2t}}t}\)，求\(\BookBTM{\BookBTI01{(x-1)^2f(x)}x}\)．
+\par
+\BookBTGap{3.22}
+\begin{bookBSSolution}{011}
+由题设知，\(f(0)=0\)，\(f'(x)=\BookBSe^{-x^2+2x}\)，则
+\BookBTGap{4.05}
+\BookBTD{\BookBTI01{(x-1)^2f(x)}x
+ =\frac13(x-1)^3 f(x)\Big|_0^1-\frac13\BookBTI01{(x-1)^3 f'(x)}x}
+\BookBTGap{5.13}
+\BookBTR[49mm]{=-\frac13\BookBTI01{(x-1)^3\BookBSe^{-x^2+2x}}x
+ =-\frac16\int_0^1(x-1)^2\BookBSe^{-(x-1)^2+1}\BookBTd[(x-1)^2]}
+\BookBTGap{4.75}
+\BookBTR[49mm]{\BookBSeq{令\(t=(x-1)^2\)}
+ -\frac{\BookBSe}{6}\BookBTI10{t\BookBSe^{-t}}t=\frac16(\BookBSe-2).}
+\end{bookBSSolution}
+\BookBTGap{5.72}
+\begin{booknote}[height=19.8mm,before skip=.75mm,after skip=0pt,top=2.24mm,bottom=1.9mm]
+\BookBSnfont{23.8}\BookBFMaxWidth{\dimexpr\linewidth-\parindent-7.35mm\relax}{知道了\(f'(x)\)的表达式，便想到用分部积分法，使得
+ \(\BookBTM{\BookBTI01{(x-1)^2f(x)}x}\)中的\(f(x)\)作为\(u\)（求导）}\par\noindent 的身份，出现\(f'(x)\)，这叫“升阶”．
+\end{booknote}
+\end{bookBSExample}
+\BookBTGap{4.91}
+\begin{bookBSExample}{012}
+设函数\(f(x)\)在区间\([0,1]\)上具有连续导数，且\(\BookBTM{\BookBTI01{x^2f'(x)}x}=1\)．证明：
+\BookBTGap{4.03}
+\BookBSintro{\BookBSSubQ{012} 存在\(\xi\in[0,1]\)，使得\(f'(\xi)=3\)；}
+\BookBTGap{3.96}
+\BookBSintro{\BookBSSubQ{012} 若 \(f(1)=\BookBTM{\BookBTI01{f(x)}x}=0\)，则存在\(\eta\in[0,1]\)，使得\(f'(\eta)=-\dfrac67\)．}
+\BookBTGap{4.05}
+\begin{bookBSSolution}{012}[proof]
+\BookBSSubA{012} 因为\(f'(x)\)在\([0,1]\)上连续，所以\(f'(x)\)在\([0,1]\)上存在最大值\(M\)与最小值\(m\)，即\par\noindent
+ \(m\le f'(x)\le M,\ x\in[0,1]\)．于是，有
+\BookBTGap{4.25}
+\BookBTD{\frac m3=m\BookBTI01{x^2}x\le\BookBTI01{x^2f'(x)}x\le M\BookBTI01{x^2}x=\frac M3\text{．}}
+\BookBTGap{3.26}
+\BookBSintro{又\(\BookBTM{\BookBTI01{x^2f'(x)}x}=1\)，得\(m\le3\le M\)．对\(f'(x)\)利用介值定理，知存在\(\xi\in[0,1]\)，使得\(f'(\xi)=3\)．}
+\BookBTGap{3.62}
+\BookBSintro{\BookBSSubA{012} 利用分部积分法，得}
+\BookBTGap{2.94}
+\BookBTD{1=\BookBTI01{x^2f'(x)}x=x^2f(x)\Big|_0^1-\BookBTI01{2xf(x)}x\text{，}}
+\BookBTGap{4.0}
+\BookBST{所以\(\BookBTM{\BookBTI01{xf(x)}x}=-\dfrac12\)．再次利用分部积分法，得}
+\BookBTGap{3.78}
+\BookBTD{\BookBTI01{xf(x)}x=x(x-3)f(x)\Big|_0^1-\BookBTI01{(x-3)[f(x)+xf'(x)]}x}
+\BookBTGap{3.63}
+\BookBTR[55.0mm]{=-\BookBTI01{(x-3)f(x)}x+\BookBTI01{x(3-x)f'(x)}x\text{，}}
+\BookBTGap{4.73}
+\BookBSLeft[46.55mm]{故}{\BookBTI01{x(3-x)f'(x)}x=2\BookBTI01{xf(x)}x=-1\text{．}}

@@ -1,0 +1,17 @@
+% r2 host bridge. Deliberately *not* the r1 note wrapper: the source note owns
+% optional geometry, flowing Fangsong text, local overlays and genuine links.
+\input{\ZhangyuStyleRoot/adapters/30-visual-common.tex}
+\renewcommand\bookprintchrome{%
+  \ifnum\value{page}=1
+    \ZYThirtyRenderPageChrome{1}{\arabic{booklecture}}{\booklecturetitle}{\thepage}%
+    \ZYLectureHeading{\arabic{booklecture}}{\booklecturetitle}%
+  \else
+    \ZYThirtyRenderPageChrome{0}{\arabic{booklecture}}{\booklecturetitle}{\thepage}%
+  \fi}
+\renewcommand\bookexamplebadge{\ZYExampleBadge{\arabic{booklecture}.\arabic{bookexample}}}
+\renewcommand\bookanalysisbadge{\ZYRoleBadge{analysis}}
+\renewcommand\booksolutionbadge{\ZYRoleBadge{solution}}
+\renewcommand\booknotebadge{\ZYRoleBadge{note}}
+\renewenvironment{bookdemonstration}{\refstepcounter{bookdemo}\par\smallskip\indent\ZYDemoBadge{\arabic{bookdemo}}\enspace\ignorespaces}{\par}
+\renewenvironment{bookillustration}{\par\smallskip\indent\ZYDemoBadge{}\enspace\ignorespaces}{\par}
+\endinput

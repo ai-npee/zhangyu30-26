@@ -1,0 +1,68 @@
+% Printed 44, physical 52. The scan first displays (x_1,y_2), then (x_2,y_2).
+\LinCanvasBegin{226}
+\LTMath{42.65}{28.05}{{\vphantom{\LinMat{1&0\\0&1\\2&5\\4&7}}%
+ \LTMatGrid{bf-basis-mat}{4.20}{1\&0\\0\&1\\2\&5\\4\&7\\}{
+ \node[draw=LinR3Pen,inner xsep=.12mm,inner ysep=.15mm,line width=.155mm,fit={(bf-basis-mat-1-1)(bf-basis-mat-1-2)}](bb-one){};
+ \node[draw=LinR3Pen,inner xsep=.12mm,inner ysep=.15mm,line width=.155mm,fit={(bf-basis-mat-2-1)(bf-basis-mat-2-2)}](bb-two){};
+ \node[anchor=south,inner sep=0pt]at([yshift=.45mm]bf-basis-mat-1-1.north){\(a\)};
+ \node[anchor=south,inner sep=0pt]at([yshift=.45mm]bf-basis-mat-1-2.north){\(b\)};
+ }}_{4\times2}}
+\LTPen{52.7}{17.1}{\(\BFv i\)}
+\LTPen{52.7}{25.25}{\(\BFv j\)}
+\draw[LinR3Pen,line width=.15mm](47.85,19.55)..controls(49.3,18.5)and(50.7,18.2)..(52.24,18.53);
+\draw[LinR3Pen,line width=.15mm](47.85,26.06)--(52.30,26.06);
+\LTLine{55.7}{26.4}{向量转化到平面坐标}
+\draw[-{Stealth[length=1.33mm]},line width=.17mm](55.8,27.82)--(88.41,27.82);
+\begin{scope}[shift={(94.77,36.15)}]
+ \draw[-{Stealth[length=1.37mm]},line width=.176mm](-3.45,0)--(19.2,0);
+ \draw[-{Stealth[length=1.37mm]},line width=.176mm](0,3.07)--(0,-30.55);
+ \draw[-{Stealth[length=1.28mm]},line width=.222mm](0,0)--(7.75,-19.45);
+ \draw[-{Stealth[length=1.28mm]},line width=.222mm](0,0)--(15.60,-27.2);
+ \LTLine{1.80}{-22.20}{\(P_1(2,5)\)}\LTLine{16.95}{-25.52}{\(P_2(4,7)\)}
+ \LTLine{-3.00}{3.13}{\(O\)}\LTLine{19.95}{.75}{\(x\)}\LTLine{-3.82}{-27.8}{\(y\)}
+ \draw[line width=.14mm](3.9,-.49)--(3.9,.49) (-.45,-3.89)--(.47,-3.89);
+ \LTLine{-2.31}{-3.02}{\(1\)}\LTLine{-5.43}{-3.02}{\(\BFv j\)}
+ \LTLine{3.35}{3.10}{\(1\)}\LTLine{3.37}{6.27}{\(\BFv i\)}
+\end{scope}
+\LTCap{104.35}{47.90}{bf-fig-basis}
+\LTLine{6.65}{55.55}{此时\(\overrightarrow{OP_1}=2\BFv i+5\BFv j=[2,5],\quad
+ \overrightarrow{OP_2}=4\BFv i+7\BFv j=[4,7]\)．}
+\BFNoteLimit{6.65}{63.10}{144.6}{\LTRoleName{总结}\enspace\bookpoint{1}只要平面上的两个向量是\LinUnderline{正交垂直}的，就可以作为2维平面上的一个基来表达平面上的所有向量．}
+\LTPen{29.75}{70.56}{后续学习中，会发现不需要正交垂直，只需要两个向量线性无关（不\\平行），就可以作为2维平面的一个基．垂直只是一种特殊的情况}
+\LinBlueArrow(62.2,65.1)..controls(65.0,65.7)and(67.4,68.3)..(65.27,70.5);
+\BFRichline{6.65}{80.2}{144.7}{\bookpoint{2}任何一个矩阵，一定可以通过代数的方法找到它的基，即可以找到一个矩阵中的一种信息（一组向量），}
+\LTLine{0}{85.96}{这些向量（作为基）能张成一个空间，剩下的矩阵中的信息，都可以由这个基（向量）表示出来．}
+\BFMinor{6.65}{88.53}{relation}{矩阵信息表达中的关系}
+\LTLine{6.65}{99.75}{从实际问题来讲，一个矩阵具有奇奇怪怪的形状，不一定是方形，比如矩阵 \(\BFv A\) 与转置 \(\BFv A^{\mathrm T}\)．}
+\draw[LinR3Pen,line width=.25mm](39.20,107.0)rectangle(43.1,145.35);
+\draw[LinR3Pen,line width=.25mm](49.90,113.75)rectangle(87.50,117.65);
+\LTPen{40.25}{102.75}{\(\BFv A\)}
+\LTPen{65.20}{109.30}{\(\BFv A^{\mathrm T}\)}
+\LTPen{44.25}{143.25}{\(1\,000\times 2\)}
+\LTPen{89.15}{114.1}{\(2\times1\,000\)}
+\LTLine{6.65}{150.67}{\LTDemoPlain\hspace{1.75mm}现在取矩阵中的数据，如何求\BFFigRef{bf-fig-area}曲边梯形的面积？}
+\LTPen{42.05}{154.10}{在高等数学中，直接积分即可，但牛顿－\\莱布尼茨公式往往只有理论上的意义}
+\LTPen{64.54}{163.0}{曲边梯形的面积}
+\LinBlueArrow(60.25,167.56)..controls(60.75,165.94)and(61.95,165.18)..(63.70,164.82);
+\LTLine{6.65}{172.05}{利用高等数学的方法我们直接用 \(\int_0^1 f(x)\mathrm dx=F(1)-F(0)\)，但实}
+\LTLine{0}{180.18}{际中并不是所有的函数都能找到原函数．}
+\LTPen{38.80}{182.10}{高等数学中还留有余地，能找到原函数}
+\LinBlueArrow(34.10,181.22)..controls(34.58,182.75)and(35.45,183.75)..(38.08,184.18);
+\begin{scope}[shift={(102.75,184.40)}]
+ \draw[-{Stealth[length=1.35mm]},line width=.175mm](-3.46,0)--(46.45,0);
+ \draw[-{Stealth[length=1.35mm]},line width=.175mm](0,4.03)--(0,-35.2);
+ \draw[line width=.219mm] plot[smooth,tension=.81] coordinates {
+  (0,-9.35)(4.2,-10.13)(8.45,-13.95)(12.87,-19.69)(16.92,-25.44)(21.08,-29.67)
+  (25.30,-28.53)(29.53,-24.38)(33.9,-21.16)(38.35,-20.20)};
+ \foreach \x/\y in {4.2/-10.13,8.45/-13.95,12.87/-19.69,16.92/-25.44,21.08/-29.67,25.30/-28.53,29.53/-24.38,33.9/-21.16,38.35/-20.20}
+   {\draw[line width=.145mm](\x,0)--(\x,\y);}
+ \LTLine{-.89}{-35.9}{\(y\)}\LTLine{-3.30}{-31.10}{\(1\)}
+ \LTLine{18.11}{-31.74}{\(f(x)\)}\LTLine{-3.67}{3.79}{\(O\)}
+ \LTLine{37.94}{3.65}{\(1\)}\LTLine{46.9}{.65}{\(x\)}
+\end{scope}
+\LTCap{125.95}{193.40}{bf-fig-area}
+\LTLine{6.65}{198.2}{\bookpoint{1}写出一个 \(1\,000\times 2\) 的矩阵，将 \(x\in(0,1),\,y\in(0,1)\) 的坐标放入矩阵，可得}
+\draw[line width=.215mm](60.46,203.3)rectangle(71.05,232.19);
+\LTLine{61.24}{206.9}{\((x_1,y_2)\)}\LTLine{61.24}{212.90}{\((x_2,y_2)\)}
+\LTMath{65.42}{223.0}{\vdots}\LTLine{71.45}{231.45}{\(1\,000\times2\)}
+\LinCanvasEnd

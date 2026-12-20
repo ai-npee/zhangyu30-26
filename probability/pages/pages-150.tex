@@ -1,0 +1,66 @@
+% Second leaf of the same confidence-interval note: no repeated 注 badge.
+\bookbody{9.54}{19.0}
+\vspace*{-3.05mm}
+\begin{probnotepanel}[height=196.4mm,before skip=0pt,after skip=3.6mm,
+ left=2.13mm,right=2.13mm,top=2.3mm,bottom=1.95mm]{}
+\bookbody{9.54}{19.45}
+\setcounter{probstep}{1}
+\par\probstep[p615note2]\hyperref[p615unknown]{$\sigma^2$未知时，估$\mu$．}
+\vspace{1.45mm}
+\par\raggedright 令$\displaystyle P\left\{\left|\frac{\overline X-\mu}{S/\sqrt n}\right|<
+ \frac{\Delta}{S/\sqrt n}\right\}=1-\alpha$，则$\displaystyle P\left\{|T|<\frac{\Delta}{S/\sqrt n}\right\}=1-\alpha$，
+ 即$\displaystyle\frac{\Delta}{S/\sqrt n}=t_{\frac\alpha2}(n-1)$，解得$\Delta=$
+\vspace{8.5mm}
+\par\noindent$\displaystyle t_{\frac\alpha2}(n-1)\frac S{\sqrt n}$．
+
+
+\vspace{3.65mm}
+\par\probstep[p615note3]\hyperref[p615withmu]{$\mu$已知时，估$\sigma^2$．}
+\vspace{2.35mm}
+\par 若$P\{\Delta_1<\sigma^2<\Delta_2\}=1-\alpha$，则
+\vspace{5.0mm}
+\probDisplay{P\left\{\frac1{\Delta_2}<\frac1{\sigma^2}<\frac1{\Delta_1}\right\}=1-\alpha}
+\vspace{7.1mm}
+\probDisplay{\hspace{6mm}=P\left\{\frac{\probBFifteenXiMu}{\Delta_2}<
+ \frac{\probBFifteenXiMu}{\sigma^2}<\frac{\probBFifteenXiMu}{\Delta_1}\right\},}
+
+\vspace{17.8mm}
+\par\noindent 故$\displaystyle \Delta_1=\frac{\probBFifteenXiMu}{\chi^2_{\frac\alpha2}(n)},\
+ \Delta_2=\frac{\probBFifteenXiMu}{\chi^2_{1-\frac\alpha2}(n)}$．
+
+\vspace{10.3mm}
+\par\probstep[p615note4]\hyperref[p615withoutmu]{$\mu$未知时，估$\sigma^2$．}
+\vspace{2.55mm}
+\par 若$P\{\Delta_1<\sigma^2<\Delta_2\}=1-\alpha$，则
+\vspace{4.7mm}
+\probDisplay{P\left\{\frac1{\Delta_2}<\frac1{\sigma^2}<\frac1{\Delta_1}\right\}=1-\alpha}
+\vspace{1.9mm}
+\probDisplay{\hspace{6mm}=P\left\{\frac{\probBFifteenXiBar}{\Delta_2}<
+ \frac{\probBFifteenXiBar}{\sigma^2}<\frac{\probBFifteenXiBar}{\Delta_1}\right\},}
+
+\vspace{18.15mm}
+\par\noindent 故$\displaystyle \Delta_1=\frac{\probBFifteenXiBar}{\chi^2_{\frac\alpha2}(n-1)},\
+ \Delta_2=\frac{\probBFifteenXiBar}{\chi^2_{1-\frac\alpha2}(n-1)}$．
+
+\end{probnotepanel}
+\probAside{\probAt{38.0mm}{49.2mm}{$T\sim t(n-1)$}\probBFifteenAr{35.4}{39.9}{45.25}{49.65}{-78}{108}{1}}
+\probBFifteenArt{123.55mm}{49.8mm}{\probBFifteenConfidence{1}{}{t_{\frac\alpha2}(n-1)}{}{0}{5.24mm}}
+\probAside{\probAt{71.0mm}{109.6mm}{$\chi^2_{1-\frac\alpha2}(n)$}
+ \probAt{98.2mm}{107.8mm}{$\displaystyle\frac{\probBFifteenXiMu}{\sigma^2}\sim\chi^2(n)$}
+ \probAt{135.4mm}{109.6mm}{$\chi^2_{\frac\alpha2}(n)$}
+ \probBFifteenAr{81.0}{103.4}{78.1}{109.5}{-105}{66}{1}
+ \probBFifteenAr{101.0}{103.4}{98.5}{109.0}{-113}{75}{1}
+ \probBFifteenAr{125.3}{103.3}{131.5}{109.65}{-51}{120}{.93}}
+\probBFifteenArt{126.2mm}{119.9mm}{\probBFifteenConfidence{2}{\chi^2_{1-\frac\alpha2}(n)}{\chi^2_{\frac\alpha2}(n)}{}{0}{5.60mm}}
+\probAside{\probAt{73.0mm}{186.9mm}{$\chi^2_{1-\frac\alpha2}(n-1)$}
+ \probAt{103.7mm}{187.1mm}{服从$\chi^2(n-1)$}
+ \probAt{130.5mm}{186.9mm}{$\chi^2_{\frac\alpha2}(n-1)$}
+ \probBFifteenAr{83.4}{181.8}{80.1}{188.7}{-114}{66}{1}
+ \probBFifteenAr{102.8}{181.9}{102.5}{188.3}{-124}{81}{1}
+ \probBFifteenAr{121.6}{182.1}{126.95}{188.55}{-59}{120}{.98}}
+\probBFifteenArt{128.8mm}{195.6mm}{\probBFifteenConfidence{2}{\chi^2_{1-\frac\alpha2}(n-1)}{\chi^2_{\frac\alpha2}(n-1)}{}{0}{5.60mm}}
+\bookbody{9.54}{17.9}
+\begin{bookexample}\probnewex{prob6-interval-width}
+设总体$X\sim N(\mu,\ \sigma^2)$（$\sigma^2$已知），则在给定样本容量$n$及置信度$1-\alpha$的情况下，未知参数$\mu$的置信区间长度随着样本均值$\overline X$的增加而
+\probBNineTextLink{p613-q}{p613-a}{\probblankchoice}．
+\bookchoices[mode=four]{增加}{减少}{不变}{不能确定增或减}

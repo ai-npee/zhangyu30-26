@@ -1,0 +1,61 @@
+% Printed 99, physical 107. Example 3.9 proof, Example 3.10 analysis and first proof segment.
+\LinCanvasBegin{226}
+\BFRichline{6.65}{16.44}{145.35}{\BTenProof{9}不妨设 \(\BS A_{m\times n},\BS B_{n\times s}\)．将 \(\BS B,\BS A\BS B\)
+ 按行分块为 \(\displaystyle\BS B=\LinMat{\BNBeta1\\\BNBeta2\\\vdots\\\BNBeta n}\)，\(\displaystyle\BS A\BS B=\BS C=\BTenABCcol{\gamma}\)，于是}
+\LTMathFit{73.78}{40.37}{145.35}{\BS A\BS B=
+ \LinMat{a_{11}&a_{12}&\cdots&a_{1n}\\a_{21}&a_{22}&\cdots&a_{2n}\\\vdots&\vdots&&\vdots\\a_{m1}&a_{m2}&\cdots&a_{mn}}
+ \LinMat{\BNBeta1\\\BNBeta2\\\vdots\\\BNBeta n}
+ =\LinMat{a_{11}\BNBeta1+a_{12}\BNBeta2+\cdots+a_{1n}\BNBeta n\\
+ a_{21}\BNBeta1+a_{22}\BNBeta2+\cdots+a_{2n}\BNBeta n\\\vdots\\
+ a_{m1}\BNBeta1+a_{m2}\BNBeta2+\cdots+a_{mn}\BNBeta n}
+ =\BTenABCcol{\gamma}\text{，}}
+\LTLine{0}{56.30}{所以 \(\BS A\BS B\) 的行向量 \(\BS\gamma_i(i=1,2,\cdots,m)\) 均可由 \(\BS B\) 的行向量线性表示，故}
+\LTMath{73.77}{64.49}{r(\BS A\BS B)\le r(\BS B)\text{．}}
+\LTLine{6.65}{72.00}{\LinUnderline{同理可证 \(r(\BS A\BS B)\le r(\BS A)\)}，故有
+ \(r(\BS A\BS B)\le\min\{r(\BS A),r(\BS B)\}\)．}
+\LTPen{90.52}{64.17}{为方便证明，有 \((\BS A\BS B)^{\mathrm T}=\BSTr{\BS B}\BSTr{\BS A}\)，由原证明过程，\\[.56mm]
+ 有 \(r(\BSTr{\BS B}\BSTr{\BS A})\le r(\BSTr{\BS A})\)，则 \(r(\BS A\BS B)\le r(\BS A)\)}
+\LinBlueArrow(29.50,73.77)..controls(54.03,82.36)and(79.76,80.15)..(95.06,76.19);
+
+\BFRichline{6.65}{85.90}{145.35}{\BTenQ{10}设 \(\BS A,\BS B\) 均是 \(m\times s\) 矩阵，证明：
+ \(r(\BS A+\BS B)\le r([\BS A,\BS B])\le r(\BS A)+r(\BS B)\)．}
+\LTPen{128.02}{84.31}{（不考证明，直接用）}
+\BFRichline{6.65}{93.58}{145.35}{\bookanalysis\bookwordspace{\bookrolefont 证明秩的不等式，一般用向量组作为载体．
+ 为方便理解，假设 \(\BS A,\BS B\) 为2个列向量组成的矩阵．}}
+\BFNoteLimit{6.65}{101.11}{145.35}{\bookpoint{1}令
+ \(\BS A+\BS B=[\BNAlpha1,\BNAlpha2]+[\BNBeta1,\BNBeta2]=[\BNAlpha1+\BNBeta1,\BNAlpha2+\BNBeta2]\)，
+ \([\BS A,\BS B]=[\BNAlpha1,\BNAlpha2,\BNBeta1,\BNBeta2]\)，且}
+\LTMath{73.74}{116.74}{[\BNAlpha1+\BNBeta1,\BNAlpha2+\BNBeta2]=[\BNAlpha1,\BNAlpha2,\BNBeta1,\BNBeta2]
+ \LTMatGrid{bt10-coo}{4.54}{1\&0\\0\&1\\1\&0\\0\&1\\}{%
+  \foreach\c in{1,2}{\node[draw=LinR3Pen,overlay,dash pattern=on .41mm off .43mm,rounded corners=.46mm,
+   line width=.149mm,fit={(bt10-coo-1-\c) (bt10-coo-4-\c)},inner xsep=-.28mm,inner ysep=-.31mm]{};}} \text{，}}
+\LTPen{91.03}{127.23}{坐标}
+\LinBlueArrow(91.65,125.91)..controls(91.81,126.85)and(92.43,127.07)..(92.82,127.12);
+\LinBlueArrow(95.77,125.92)..controls(95.63,126.80)and(94.70,127.02)..(94.35,127.10);
+\BFNoteLine{0}{130.10}{则}
+\LTMath{73.73}{135.85}{r(\BS A+\BS B)\le r([\BS A,\BS B])\text{．}}
+\LTPen{115.60}{115.06}{如 \(\displaystyle\BNAlpha2=\LinMat{1\\0\\2\\-1}\)，\(\displaystyle\BNBeta1=\LinMat{2\\0\\4\\-2}\)}
+\LTPen{112.95}{136.17}{\(r(\BNAlpha1,\BNAlpha2,\BNBeta1,\BNBeta2)=r(\BNAlpha1,\BNAlpha2)+2\)}
+\BFNoteLimit{6.65}{143.08}{145.35}{\bookpoint{2}秩的不等式的背景：本质上是空间维数的不等，因为空间中的向量间存在互相线性表示的关系．}
+\BFNoteLimit{6.65}{149.53}{145.35}{若 \(r(\BNAlpha1,\BNAlpha2,\BNBeta1,\BNBeta2)=r(\BNAlpha1,\BNAlpha2)+r(\BNBeta1,\BNBeta2)\)，
+ 说明在 \(\BNAlpha1,\BNAlpha2\) 的基础上添加 \(\BNBeta1,\BNBeta2\) 两个向量，\LinUnderline{整体的秩就在原来}}
+\BFNoteLimit{0}{156.91}{151.87}{\LinUnderline{的基础上增加2}，说明 \(\BNBeta1,\BNBeta2\) 独立于 \(\BNAlpha1,\BNAlpha2\) 而存在．
+ 但更多的情况是添进来的 \LinUnderline{\(\BNBeta1,\BNBeta2\) 与 \(\BNAlpha1,\BNAlpha2\) 线性相关}，即}
+\BFNoteLine{0}{164.22}{\(r(\BNAlpha1,\BNAlpha2,\BNBeta1,\BNBeta2)<r(\BNAlpha1,\BNAlpha2)+r(\BNBeta1,\BNBeta2)
+ \Rightarrow r([\BS A,\BS B])\le r(\BS A)+r(\BS B)\)．}
+\LTPencil{151.52,151.26}{152.42,151.26}
+\LinBlueArrow(152.42,151.26)..controls(156.40,148.63)and(154.82,142.31)..(152.92,139.42);
+\LinBlueArrow(146.99,159.05)..controls(157.7,159.64)and(161.22,156.0)..(160.64,146.7)
+ ..controls(160.65,136.9)and(155.77,127.9)..(150.44,122.98);
+
+\LTLine{6.65}{172.32}{\BTenProof{10}设 \(r(\BS A)=p,\ r(\BS B)=q\)，将 \(\BS A,\BS B\) 按列分块为}
+\LTMath{73.52}{180.78}{\BS A=[\BNAlist s]\text{，}\BS B=[\BNBlist s]\text{，}}
+\LTLine{0}{188.43}{于是}
+\LTMath{73.55}{188.43}{[\BS A,\BS B]=[\BNAlist s,\BNBlist s]\text{，}}
+\LTMath{73.55}{196.45}{\BS A+\BS B=[\BNAlpha1+\BNBeta1,\BNAlpha2+\BNBeta2,\cdots,\BNAlpha s+\BNBeta s]\text{．}}
+\BFRichline{6.65}{204.36}{145.35}{因 \(\BNAlpha i+\BNBeta i(i=1,2,\cdots,s)\) 均可由向量组 \(\BNAlist s,\BNBlist s\) 线性表示，故}
+\LTMath{73.55}{212.59}{r(\BS A+\BS B)\le r([\BS A,\BS B])\text{．}}
+\BFRichline{6.65}{220.24}{145.35}{不妨设 \(\BS A,\BS B\) 的列向量组的极大线性无关组分别为 \(\BNAlist p\) 和 \(\BNBlist q\)，将 \(\BS A\) 的极大线}
+\BFRichline{0}{227.84}{151.99}{性无关组 \(\BNAlist p\) 扩充成 \([\BS A,\BS B]\) 的极大线性无关组，
+ 不妨设为 \(\BNAlist p,\BNBlist w\)，显}
+\LinCanvasEnd

@@ -1,0 +1,44 @@
+% 原印350；②极限、原青注三项与图13-3，末例13.1分析跨351。
+\BookVPage{350}{18.65}{.65}{14.65}
+\BookADConcept{极限}{minor-l13-limit}{limit}
+\BookAAWrap{设函数 \(f(x,y)\) 在区域 \(D\) 上有定义，\(P_0(x_0,y_0)\in D\) 或为区域 \(D\) 边界上的一点．
+ 如果对于任意给定的}
+\BookVZeroLine{\(\varepsilon>0\)，总存在 \(\delta>0\)，当点 \(P(x,y)\in D\)，且满足
+ \(0<|PP_0|=\sqrt{(x-x_0)^2+(y-y_0)^2}<\delta\) 时，恒有}
+\BookNMathCentre{|f(x,y)-A|<\varepsilon,}
+\noindent 则称常数 \(A\) 为 \((x,y)\to(x_0,y_0)\) 时 \(f(x,y)\) 的极限，记作
+\BookAAEq{formula-l13-double-limit}{\lim_{(x,y)\to(x_0,y_0)}f(x,y)=A\ \text{或}\
+ \BookVBoxedMath{ad350-double-lim}{\BookADXY{x_0}{y_0}\hbox{\BookNUnder{ad350-fxy}{\(f(x,y)\)}}=A},}{}
+\BookAACyanArrow{ad350-double-lim}{15.2}{6.2}{west}{north east}{二重极限}
+\BookVRow{也常记作}{\lim_{P\to P_0}f(P)=A\text{．}}
+\begin{booknote}[before skip=2.65mm,after skip=2.1mm,top=2.4mm,bottom=3.2mm]
+\BookAAPin{note-l13-limit-paths}(1)\,一元极限中 \(x\to x_0\) 有且仅有两种方式（\(x\to x_0^-\) 和 \(x\to x_0^+\)），二重极限中
+ \((x,y)\to(x_0,y_0)\) 一般有无穷多种方式，如\BookADFig{13}{003}所示．
+\BookADGraph{13}{003}
+\BookHGap{1.25}
+\indent\BookAAPin{part-l13-limit-nonexistence}\BookStar\BookNMark{ad350-deny}{(2)}\,
+ 若有两条不同路径使极限 \(\displaystyle\lim_{(x,y)\to(x_0,y_0)}f(x,y)\) 的值不相等或某一路径使极限
+ \(\displaystyle\lim_{(x,y)\to(x_0,y_0)}f(x,y)\) 的值不存在，则说明
+ \(\displaystyle\lim_{(x,y)\to(x_0,y_0)}f(x,y)\) 不存在．（根据极限若存在，则必具有唯一性这一准则去判断．）\par
+\BookAACyanArrow{ad350-deny}{10.2}{6.5}{west}{north}{否定存在}
+\BookHGap{2.1}
+\indent\BookAAPin{part-l13-limit-rules}\BookStar\BookNMark{ad350-affirm}{(3)}\,
+ 除洛必达法则和单调有界准则外，可照搬一元函数求极限的方法来求二重极限，二重极限保持了一元极限的各种性质，如唯一性、局部有界性、局部保号性、运算规则及脱帽法：
+\BookAACyanArrow{ad350-affirm}{10.2}{6.35}{west}{north}{肯定存在}
+\par\noindent \BookNUnder{ad350-strip}{\(\displaystyle
+ \lim_{(x,y)\to(x_0,y_0)}f(x,y)=A\Leftrightarrow f(x,y)=A+\alpha\)}，
+ 其中当 \((x,y)\to(x_0,y_0)\) 时，\(\alpha\) 是无穷小量．\par
+\BookHGap{2.32}
+\BookAAIndentBlue{12.1}{\BookNMark{ad350-strip-note}{一元脱帽法：}
+ \(\displaystyle\lim_{x\to x_0}f(x)=A\Leftrightarrow f(x)=A+\alpha,\ \lim_{x\to x_0}\alpha=0\)；}
+\BookAAIndentBlue{12.1}{等价替换法：\(\BookYE^{x^2+y^2}-1\sim x^2+y^2,\ (x,y)\to(0,0)\)}
+\BookNOverlay{\draw[harr](ad350-strip.south west)to[out=-60,in=190](ad350-strip-note.west);}
+\end{booknote}
+\begin{bookexample}{ex-l13-001}
+设 \(\displaystyle I_1=\BookADXY00\dfrac{|xy|}{\sqrt{x^2+y^2}},\
+ I_2=\BookADXY00\dfrac{x|y|}{x^2+y^2}\)，则（\hspace{8.6mm}）．
+\BookIChoiceStart{ex-l13-001}
+\BookHChoiceGrid{\(I_1\) 存在，\(I_2\) 不存在}{\(I_1\) 存在，\(I_2\) 存在}
+ {\(I_1\) 不存在，\(I_2\) 存在}{\(I_1\) 不存在，\(I_2\) 不存在}
+\begin{booknanalysis}
+\(I_1\)：分子次数为2，分母次数为1．

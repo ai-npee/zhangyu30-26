@@ -1,0 +1,54 @@
+% The continuing blue frame retains its semantic owner (Example 3.4), no extra printed Note mark.
+\bookbody{9.56}{20.85}
+\begin{probnotepanel}[before skip=0pt,after skip=6.3mm,top=5.1mm,bottom=5.5mm]{}
+ \probbracerow{边缘概率密度}{f_X(x)&=\int_{-\infty}^{+\infty}f(x,\ y)\,\mathrm dy,\\[1.9mm]
+ f_Y(y)&=\int_{-\infty}^{+\infty}f(x,\ y)\,\mathrm dx.}
+ \vspace{2.2mm}
+ \probbracerow{条件概率密度}{f_{X|Y}(x|y)&=\frac{f(x,\ y)}{f_Y(y)},\\[2.15mm]
+ f_{Y|X}(y|x)&=\frac{f(x,\ y)}{f_X(x)}.}
+\end{probnotepanel}
+\end{bookexample}
+\vspace{2.35mm}
+\probsection{l3indep}{mapl3indep}{随机变量的相互独立性}
+\pdfbookmark[1]{随机变量的相互独立性}{prob-l3-independence}
+\probAside{\probAt{62.35mm}{76.75mm}{一个事件的发生，不会促进，也不会抑止另一个事件的发生}
+ \tikz[remember picture,overlay]{
+  \draw[annotblue,line width=.45pt,-{Straight Barb[length=.9mm]}]([xshift=58.62mm,yshift=-81.6mm]current page.north west)
+   to[out=73,in=170]([xshift=61.3mm,yshift=-77.7mm]current page.north west);}}
+% Original QR area beside the heading is only promotional.
+\setcounter{bookconcept}{0}
+\vspace{8.3mm}
+\bookconcept{l3idef}{概念}\probresetsteps
+\par\probstep[l3ideftwo]设二维随机变量$(X,\ Y)$的分布函数为$F(x,\ y)$，边缘分布函数分别为$F_X(x),\ F_Y(y)$，如果对任意的实数$x,\ y$，都有
+\probDisplay{\probboxed{jointindproduct}{F(x,\ y)=F_X(x)\cdot F_Y(y)}\text{（即事件$\{X\leqslant x\}$与$\{Y\leqslant y\}$相互独立），}}
+\par\noindent 则称\probboxed{twoindepwords}{\text{\bookterm{$X$与$Y$相互独立}}}，否则称$X$与$Y$不相互独立．
+\probAside{\booklinkaside{jointindproduct.north}{6.25mm}{5.55mm}{22}{联合分布函数$=$两边缘分布函数乘积}
+ \tikz[remember picture,overlay]{
+  \node[anchor=east,inner sep=0pt]at([xshift=-6.5mm,yshift=-1.0mm]jointindproduct.west){\bookannotation{充要条件}};
+  \draw[annotblue,line width=.44pt,<->]([xshift=-.35mm,yshift=-.20mm]jointindproduct.south west)--
+   ([xshift=.15mm,yshift=.40mm]twoindepwords.north east);}}
+\par\probstep[l3idefn]如果$n$维随机变量$(X_1,\ X_2,\ \cdots,\ X_n)$的分布函数等于边缘分布函数的乘积，即
+\probDisplay{\bookwordanchor{indepprodn}{$F(x_1,\ x_2,\ \cdots,\ x_n)=F_1(x_1)\cdot F_2(x_2)\cdots F_n(x_n)$},}
+\par\noindent 其中$F_i(x_i)(i=1,\ 2,\ \cdots,\ n)$为$X_i$的边缘分布函数，$x_i$为任意实数，则称$X_1,\ X_2,\ \cdots,\ X_n$\bookterm{相互独立}．
+\probwide{\input{pages/figures/p074-three-indep-comment}}
+\probAside{\tikz[remember picture,overlay]{
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}](indepprodn.west)--
+ ([xshift=15.8mm]current page.north west|-indepprodn.west) |-
+ ([xshift=21.2mm,yshift=-163.3mm]current page.north west);}}
+\vspace{.85mm}
+\par\probstep[l3idefgroups]如果对任意实数$x_i(i=1,\ 2,\ \cdots,\ n)$与$y_j(j=1,\ 2,\ \cdots,\ m)$，有
+\probDisplay{\begin{aligned}
+ &\bookwordanchor{indepgroupevent}{$P\{X_1\leqslant x_1,\ X_2\leqslant x_2,\ \cdots,\ X_n\leqslant x_n,\ Y_1\leqslant y_1,\ Y_2\leqslant y_2,\ \cdots,\ Y_m\leqslant y_m\}$}\\
+ &=P\{X_1\leqslant x_1,\ X_2\leqslant x_2,\ \cdots,\ X_n\leqslant x_n\}\cdot
+ P\{Y_1\leqslant y_1,\ Y_2\leqslant y_2,\ \cdots,\ Y_m\leqslant y_m\},
+ \end{aligned}}
+\probAside{\booklinkaside{indepgroupevent.east}{-12.4mm}{5.8mm}{-40}{分别满足了两个事件的积再取交}
+ \tikz[remember picture,overlay]{
+ \node[anchor=east,inner sep=.18mm](indepgroupproductink)at([xshift=1.70mm,yshift=-3.30mm]indepgroupevent.south west)
+  {\bookannotation{乘积的概率$=$概率的乘积}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}]
+  ([xshift=5.8mm,yshift=-.55mm]indepgroupevent.south west)--++(0,-2.15mm)|-([xshift=.70mm]indepgroupproductink.east);}}
+\par\noindent 即联合分布函数等于各自的分布函数相乘：
+\probDisplay{F(x_1,\ x_2,\ \cdots,\ x_n,\ y_1,\ y_2,\ \cdots,\ y_m)
+ =F_1(x_1,\ x_2,\ \cdots,\ x_n)\cdot F_2(y_1,\ y_2,\ \cdots,\ y_m),}
+% The finding "则两个多维随机变量……相互独立" belongs to printed 75.

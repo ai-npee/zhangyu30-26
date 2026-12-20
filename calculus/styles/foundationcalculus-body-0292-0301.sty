@@ -1,0 +1,43 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0292-0301}[2026/12/19 Editable original folios 292--301]
+\RequirePackage{foundationcalculus-body-0272-0281}
+\makeatletter
+\newcommand\BookYClaimNote{\begingroup\def\@currenvir{bookhcontinuednote}%
+ \BookHNoteOpentrue\BookNNotePartStart\setcounter{booknnotepart}{3}%
+ \begin{BookHNotePanel}\BookHInsideNote\ignorespaces}
+\newcommand\BookYPart[1]{\phantomsection\label{#1}\BookNNotePart}
+\newcommand\BookYProofItem[1]{\phantomsection\label{#1}\BookIPart}
+\newcommand\BookYPin[1]{\phantomsection\label{#1}}
+\makeatother
+\newcommand\BookYI[4]{\BookWInAB{#1}{#2}{#3}{#4}}
+\newcommand\BookYE{\mathrm e}
+\newcommand\BookYArcsine[1]{\arcsin\sqrt{1-#1^2}}
+\newcommand\BookYAt[3]{\left.#1\right|_{#2}^{#3}}
+\newcommand\BookYEmpty{\text{（\hspace{8mm}）}}
+\newcommand\BookYStarSet[1]{\ifcase#1\or\BookStar\or\BookStar\BookStar\or\BookStar\BookStar\BookStar\fi}
+\makeatletter
+\newcommand\BookYMarkHeading[4]{\par\refstepcounter{booksubheading}\label{#2}%
+ \bookmark[level=1,dest=\@currentHref]{#1}%
+ \noindent\begin{tikzpicture}[remember picture,baseline=(#4.base)]
+ \node[anchor=base west,fill=bookfaint,draw=bookline,rounded corners=.55mm,text=bookteal,
+   font=\bookhei\fontsize{11.6bp}{13bp}\selectfont,inner ysep=.68mm,inner xsep=1.20mm](#4)
+   at(5.25mm,0){\BookNRef{#3}{#1}};
+ \node[anchor=east,fill=bookblue,text=white,inner xsep=.75mm,inner ysep=.6mm,minimum width=5.8mm,
+   font=\bookkai\fontsize{12.1bp}{14bp}\selectfont](#4-tab)at([xshift=.1mm]#4.west){\chinese{booksubheading}};
+ \fill[bookblue](#4-tab.south west)--++(0,-.70mm)--(#4-tab.south)
+ --([yshift=-.70mm]#4-tab.south east)--(#4-tab.south east)--cycle;
+ \end{tikzpicture}\par}
+\makeatother
+\newcommand\BookYExRef[2]{\BookNRef{ex-l09-#1}{例9.#2}}
+\newcommand\BookYAst[1]{\input{assets/definite-integral-292-301/#1.tex}}
+\newcommand\BookYCirc[2]{\phantomsection\label{#1}\BookCirc{#2}}
+\newcommand\BookYArrowCirc[4]{\BookNAttachedText{#1}{#1-blue}{south}{#2}{#3}{north}{\BookHCyan{#4}}%
+ \BookNOverlay{\draw[harr](#1.south)--(#1-blue.north);}}
+\newenvironment{bookYproof}{\par\smallskip\indent\BookProofBadge\nobreak\hspace{.38em}\ignorespaces}{\par}
+\makeatletter
+\newenvironment{bookYstarred}[2]{\par\refstepcounter{bookexample}\label{#1}%
+ \bookmark[level=2,dest=\@currentHref]{例\thebookexample}\indent\BookYStarSet{#2}\BookExampleBadge{\thebookexample}\nobreak\hspace{.5em}\ignorespaces}{\par}
+\makeatother
+\newcommand\BookYTwoChoices[3]{\par\noindent\hspace*{2em}\makebox[.476\linewidth][l]{#1#2}#3\par}
+\newcommand\BookYCompactNote[2]{\BookVNoteSpace{#1}{#2}}
+\endinput

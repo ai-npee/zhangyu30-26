@@ -1,0 +1,62 @@
+% Example 3.10 finishes both parts and their note; Example 3.11 begins.
+\bookbody{9.54}{21.55}
+\probDisplay{\hspace{-25mm}\begin{aligned}[t]
+ &=\bookwordanchor{mixfirstsplit}{$P\{X_3=0\}P\{X_1\leqslant x,\ X_3X_1+(1-X_3)X_2\leqslant y\mid X_3=0\}+$}\\[-.22mm]
+ &\phantom{{}=}{}\bookwordanchor{mixsecondsplit}{$P\{X_3=1\}P\{X_1\leqslant x,\ X_3X_1+(1-X_3)X_2\leqslant y\mid X_3=1\}$}\\[1.65mm]
+ &=\frac12\bookwordanchor{mixedcondone}{$P\{X_1\leqslant x,\ X_2\leqslant y\mid X_3=0\}$}
+  +\frac12\bookwordanchor{mixedcondtwo}{$P\{X_1\leqslant x,\ X_1\leqslant y\mid X_3=1\}$}\\[2.40mm]
+ &=\frac12\bookwordanchor{mixedfreeone}{$P\{X_1\leqslant x,\ X_2\leqslant y\}$}
+  +\frac12\bookwordmark{mixedfreetwo}{$P\{X_1\leqslant x,\ X_1\leqslant y\}$}\\[2.40mm]
+ &=\frac12\bookwordanchor{mixedfreeprod}{$P\{X_1\leqslant x,\ X_2\leqslant y\}$}
+  +\frac12\bookwordanchor{mixedminsingle}{$P\{X_1\leqslant\min\{x,y\}\}$}\\[2.40mm]
+ &=\frac12\bookwordanchor{mixedfreeconclusion}{$\Phi(x)\Phi(y)$}+\frac12\Phi(\min\{x,y\})\text{．}
+ \end{aligned}}
+\probAside{\tikz[remember picture,overlay]{
+ \coordinate(mixproofbrtop)at([xshift=2.8mm]mixfirstsplit.north east);
+ \coordinate(mixproofbrbot)at(mixproofbrtop|-mixsecondsplit.south);
+ \draw[annotblue,line width=.43pt](mixproofbrtop)--++(1.0mm,0)--([xshift=1.0mm]mixproofbrbot)--(mixproofbrbot);
+ \node[anchor=west,inner sep=.2mm]at([xshift=2.5mm]$(mixproofbrtop)!.5!(mixproofbrbot)$){\bookannotation{\hyperref[pfulllaw]{全集分解}}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](mixedcondone.south west)
+ to[out=-47,in=74](mixedfreeone.north);
+ \node[anchor=west,inner sep=.3mm]at([xshift=3.45mm]$(mixedcondone.south west)!.51!(mixedfreeone.north)$){\bookannotation{独立性}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](mixedcondtwo.south west)
+ to[out=-47,in=76](mixedfreetwo.north);
+ \node[anchor=west,inner sep=.3mm]at([xshift=2.35mm]$(mixedcondtwo.south west)!.51!(mixedfreetwo.north)$){\bookannotation{独立性}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](mixedfreetwo.south)--(mixedminsingle.north)
+ node[midway,right,inner sep=.32mm]{\bookannotation{取交集}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](mixedfreeprod.south west)
+ to[out=-62,in=75](mixedfreeconclusion.north);
+ \node[anchor=west,inner sep=.3mm]at([xshift=3.4mm]$(mixedfreeprod.south west)!.59!(mixedfreeconclusion.north)$){\bookannotation{独立}};}}
+\vspace{1.35mm}
+\setcounter{probstep}{1}
+\par\noindent\hspace*{2em}\probPairedStep{mixednorm-a}{mixednorm-q}\probProofRibbon\enspace 由\hyperref[mixedjoint-a]{(1)}知，$Y$的分布函数为
+\vspace{.7mm}
+\probDisplay{\begin{aligned}
+ F_Y(y)&=\bookwordmark{mixedproflim}{$\displaystyle\lim_{x\to+\infty}$}F(x,y)\\[2.15mm]
+ &=\lim_{x\to+\infty}\left[\frac12\Phi(x)\Phi(y)+\frac12\Phi(\min\{x,y\})\right]\\[2.15mm]
+ &=\frac12\Phi(y)+\frac12\Phi(y)=\Phi(y),
+ \end{aligned}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=.2mm](findmixedmargin)at([xshift=21.15mm,yshift=-.7mm]mixedproflim.east){\bookannotation{找边缘，取极限}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](findmixedmargin.west)
+ to[out=-165,in=-12]([yshift=-.55mm]mixedproflim.south east);}}
+\vspace{1.00mm}
+\par\noindent 所以$Y$服从标准正态分布．
+\begin{booknote}[before skip=3.3mm,after skip=4.7mm,top=2.85mm,bottom=3.12mm]
+ \bookbody{9.54}{20.45}本题较简单，考研题不会考这么单一，但核心都是全集分解思想，热点题型．
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}\probnewex{orderstatthreeeleven}
+设随机变量$X,\ Y$相互独立，且都在区间$[a,\ b]$上服从均匀分布，求$Z=\max\{X,\ Y\}$的概率密度．
+\begin{booksolution}\bookterm{方法一}\enspace 由题设，有\bookbody{9.54}{19.5}
+\vspace{2.45mm}
+\probDisplay{f(x)=\begin{probcompactcases}\dfrac1{b-a},&a\leqslant x\leqslant b,\\0,&\text{其他},\end{probcompactcases}}
+\vspace{2.3mm}
+\probEqPrefix{则}{F(x)=\begin{probcompactcases}0,&x<a,\\\dfrac{x-a}{b-a},&a\leqslant x<b,\\1,&x\geqslant b,\end{probcompactcases}}
+\vspace{2.45mm}
+\probEqPrefix{故}{f_Z(z)=\bookwordanchor{exampleordernew}{$f_{\max}(z)$}=2F(z)f(z)=\begin{probcompactcases}
+ \dfrac{2(z-a)}{(b-a)^2},&a\leqslant z\leqslant b,\\0,&\text{其他},\end{probcompactcases}}
+\probAside{\booklinkaside{exampleordernew.south}{53.0mm}{-9.4mm}{-18}{很重要，会写公式，把握解题方法}}
+\vspace{3.15mm}
+\par\bookterm{方法二}\enspace 由题意可知$X,\ Y$相互独立，且
+% Printed 88 continues with the two separate marginal density formulas.

@@ -1,0 +1,66 @@
+% 例2跨叶题式及证，例3，下一青注开到625的「故」。
+\BookBFPage{624}{19.1}{.68}
+\BookBFD{\BookBFRatio\text{．}}
+\BookBFG{2.7}
+\begin{bookBFproof}{ex-optional-anti-002}
+\BookBFM{\BookBFRatio\Leftrightarrow[g(b)-g(\xi)]f'(\xi)-[f(\xi)-f(a)]g'(\xi)=0}．\par
+\BookBFG{2.25}
+\indent\BookBFMaxWidth{\dimexpr\linewidth-\parindent-.5mm\relax}{令 \(F(x)=[f(x)-f(a)][g(b)-g(x)]\)，则 \(F(x)\) 在 \([a,b]\) 上连续，在 \((a,b)\) 内可导，且 \(F(a)=F(b)=0\)，}\par
+\noindent 所以存在 \(\xi\in(a,b)\)，使得 \(F'(\xi)=0\)，即 \([g(b)-g(\xi)]f'(\xi)-[f(\xi)-f(a)]g'(\xi)=0\)．\par
+\BookBFG{2.2}
+\BookBFIntro{\hspace{\parindent}故}{\BookBFRatio\text{．}}
+\end{bookBFproof}
+\end{bookBEanti}
+\BookBFPace{19.1}
+\BookBFG{6.2}
+\BookBFAntiPart{antiderivative-integrals}{5}{题设或结论中出现\(\displaystyle\BookBFI{a}{b}{f(x)}=c\)，
+ \(\displaystyle\BookBFI{a}{\xi}{f(x)}\)，\(\displaystyle\BookBFI{\xi}{b}{f(x)}\)．}
+\BookBFG{2.65}
+\BookBFDetail{antiderivative-integrals-1}{1}{最简单且实用的是直接令被积函数为辅助函数．}
+\BookBFG{2.75}
+\begin{bookBEanti}{003}
+设 \(f(x)\) 在 \([0,1]\) 上连续，在 \((0,1)\) 内可导，且满足
+ \BookBFM{f(1)=k\BookBFI{0}{\frac1k}{x\BookBFE^{1-x}f(x)}\ (k>1)}，证明至少存在一点 \(\xi\in(0,1)\)，使得 \(f'(\xi)=(1-\xi^{-1})f(\xi)\)．\par
+\BookBFG{2.20}
+\begin{bookBFproof}{ex-optional-anti-003}
+由 \BookBFM{f(1)=k\BookBFI{0}{\frac1k}{x\BookBFE^{1-x}f(x)}} 及积分中值定理，知至少存在一点
+ \(\displaystyle\xi_1\in\left[0,\frac1k\right]\subset[0,1)\)，使得\par
+\BookBFG{2.15}
+\BookBFD{f(1)=k\BookBFI{0}{\frac1k}{x\BookBFE^{1-x}f(x)}=\xi_1\BookBFE^{1-\xi_1}f(\xi_1)\text{．}}
+\BookBFG{2.1}
+\indent 在 \([\xi_1,1]\) 上，令 \(F(x)=x\BookBFE^{1-x}f(x)\)．由题易得 \(F(x)\) 在 \([\xi_1,1]\) 上连续，在 \((\xi_1,1)\) 内可导，且\par
+\BookBFG{2.1}
+\BookBFD{F(\xi_1)=f(1)=F(1)\text{，}}
+\BookBFG{2.05}
+\noindent 由罗尔定理知，至少存在一点 \(\xi\in(\xi_1,1)\subset(0,1)\)，使得
+ \(F'(\xi)=\BookBFE^{1-\xi}[f(\xi)-\xi f(\xi)+\xi f'(\xi)]=0\)，即\par
+\BookBFG{1.90}
+\BookBFD{f'(\xi)=(1-\xi^{-1})f(\xi)\text{．}}
+\end{bookBFproof}
+\end{bookBEanti}
+\BookBFG{6.0}
+\BookBFDetail{antiderivative-integrals-2}{2}{通过寻找原函数或解一阶齐次线性微分方程，写出 \(F(x)=C\)，令辅助函数为 \(F(x)\)．}
+\BookBFG{2.2}
+\BookBFMathPreface{如}{f'(x)=\left(1-\frac1x\right)f(x)\Rightarrow f'(x)+\left(\frac1x-1\right)f(x)=0
+ \Rightarrow f(x)=C\BookBFE^{\int(1-1/x)\,\BookBFd x}=C\cdot\BookBFE^{x-\ln x}=C\cdot\BookBFE^x\cdot\frac1x\text{，}}
+\BookBFG{2.4}
+\noindent 也即 \(f(x)\cdot\BookBFE^{-x}\cdot x=C\)，令 \(F(x)=x\BookBFE^{-x}f(x)\)．\par
+\BookBFG{2.20}
+\begin{bookhcontinuednote}{note-optional-anti-reverse-product}
+ \BookBFPanel{18.8}
+ 请考生再思考一下 \((uv)'=u'v+uv'\) 的逆用法：\par
+ \BookBFG{7.0}
+ \BookBFD{\BookNMark{bf624-v}{\(1\)}\cdot\BookNMark{bf624-up}{\(f'(x)\)}+
+ \BookNMark{bf624-vp}{\(\displaystyle\left(\frac1x-1\right)\)}
+ \mkern9mu\BookNMark{bf624-u}{\(f(x)\)}=0
+ \Rightarrow v=\BookBFE^{\int(\frac1x-1)\,\BookBFd x},\quad
+ v'=\BookBFE^{\int(\frac1x-1)\,\BookBFd x}\cdot\left(\frac1x-1\right)\text{，}}
+ \BookNOverlay{
+ \foreach \k/\dx/\dy/\text in {v/-10.5/1.05/{\(v?\)},up/5.1/5.85/{\(u'\)},vp/7.4/6.4/{\(v'?\)},u/9.0/3.7/{\(u\)}}{
+  \ifdefstring{\k}{vp}{%
+    \node[draw=bookline,rounded corners=.7mm,inner xsep=.30mm,inner ysep=.40mm,fit=(bf624-\k)]{};%
+  }{\node[draw=bookline,ellipse,inner xsep=.22mm,inner ysep=.38mm,fit=(bf624-\k)]{};}
+  \node[at text](bf624-annotation-\k)at([xshift=\dx mm,yshift=\dy mm]bf624-\k.north){\text};
+  \ifdefstring{\k}{v}{\draw[at arrow](bf624-v.north)to[out=154,in=16](bf624-annotation-v.east);}
+ {\draw[at arrow](bf624-\k.north)to[out=98,in=192](bf624-annotation-\k.west);}}}
+ \BookBFG{1.5}

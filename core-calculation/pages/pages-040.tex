@@ -1,0 +1,50 @@
+% 核心计算原印 40，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{40}{17.3}{3.10}
+\begin{bookBJIntegralAnswer}{004}
+ \BookBJLead{\BookBJInt{\cot^2 ax}=\frac1a\BookBJVar{(\csc^2 ax-1)}{(ax)}=-\frac1a\cot ax-x+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.31}
+\begin{bookBJIntegralAnswer}{005}
+ \BookBJLead{\BookBJInt{\cot^3 ax}=\frac1a\BookBJVar{\cot^3 ax}{(ax)}=\frac1a\BookBJVar{\cot ax(\csc^2 ax-1)}{(ax)}}
+ \BookBJGap{4.71}
+ \BookBJCarry[34mm]{=\frac1a\BookBJVar{\cot ax\csc^2 ax}{(ax)}-\frac1a\BookBJVar{\cot ax}{(ax)}
+  =-\frac1{2a}\cot^2 ax-\frac1a\ln\BookBJAbs{\sin ax}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.31}
+\begin{bookBJIntegralAnswer}{006}
+ \BookBJLead{\BookBJDen{\sin^3 ax}=\frac1a\BookBJVar{\frac1{\sin^3 ax}}{(ax)}
+ =-\frac1a\BookBJVar{\frac1{\sin ax}\cdot\left(-\frac1{\sin^2 ax}\right)}{(ax)}}
+ \BookBJGap{4.71}
+ \BookBJCarry[31mm]{=-\frac1a\BookBJVar{\frac1{\sin ax}}{(\cot ax)}=-\frac1a\cdot\frac{\cot ax}{\sin ax}
+ -\frac1a\BookBJVar{\cot ax\cdot\csc ax\cdot\cot ax}{(ax)}}
+ \BookBJGap{4.71}
+ \BookBJCarry[31mm]{=-\frac1a\cdot\frac{\cot ax}{\sin ax}-\frac1a\BookBJVar{(\csc^2 ax-1)\csc ax}{(ax)}}
+\BookBJCarry[34mm]{=-\frac1a\cdot\frac{\cot ax}{\sin ax}
+ -\frac1a\BookBJVar{\csc^3 ax}{(ax)}+\frac1a\BookBJVar{\csc ax}{(ax)}\text{，}}
+\BookBJGap{4.75}
+\noindent 即 \BookBJM{\BookBJDen{\sin^3 ax}=-\frac1a\cot ax\csc ax-\BookBJDen{\sin^3 ax}+\frac1a\BookBJVar{\csc ax}{(ax)}}，故\par
+\BookBJGap{4.60}
+\BookBJCarry[39mm]{\BookBJDen{\sin^3 ax}=-\frac1{2a}\cot ax\csc ax+\frac1{2a}\ln\BookBJAbs{\csc ax-\cot ax}+C}
+\BookBJGap{4.65}
+\BookBJCarry[51mm]{=-\frac{\cos ax}{2a\sin^2 ax}+\frac1{2a}\ln\BookBJAbs{\frac{1-\cos ax}{\sin ax}}+C}
+\BookBJGap{4.65}
+\BookBJCarry[51mm]{=-\frac{\cos ax}{2a\sin^2 ax}+\frac1{2a}\ln\BookBJAbs{\tan\frac{ax}{2}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.65}
+\begin{bookBJIntegralAnswer}{007}
+ \BookBJLead{\BookBJDen{\cos^3 ax}=\frac1a\BookBJVar{\frac1{\cos^3 ax}}{(ax)}
+ =\frac1a\BookBJVar{\frac1{\cos ax}\cdot\frac1{\cos^2 ax}}{(ax)}}
+ \BookBJGap{4.65}
+ \BookBJCarry[35mm]{=\frac1a\BookBJVar{\frac1{\cos ax}}{(\tan ax)}=\frac1a\cdot\frac{\tan ax}{\cos ax}
+ -\frac1a\BookBJVar{\tan ax\sec ax\tan ax}{(ax)}}
+ \BookBJGap{4.65}
+ \BookBJCarry[35mm]{=\frac1a\cdot\frac{\tan ax}{\cos ax}-\frac1a\BookBJVar{(\sec^2 ax-1)\sec ax}{(ax)}}
+ \BookBJGap{4.65}
+ \BookBJCarry[35mm]{=\frac1a\cdot\frac{\tan ax}{\cos ax}-\frac1a\BookBJVar{\sec^3 ax}{(ax)}
+ +\frac1a\BookBJVar{\sec ax}{(ax)}}
+ \BookBJGap{4.65}
+ \BookBJCarry[35mm]{=\frac1a\cdot\frac{\tan ax}{\cos ax}-\BookBJInt{\frac1{\cos^3 ax}}
+ +\frac1a\ln\BookBJAbs{\sec ax+\tan ax}\text{，}}
+ \BookBJGap{4.65}
+ \BookBJSet{故}{\BookBJDen{\cos^3 ax}=\frac1{2a}\cdot\frac{\tan ax}{\cos ax}
+ +\frac1{2a}\ln\BookBJAbs{\sec ax+\tan ax}+C}

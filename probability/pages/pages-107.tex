@@ -1,0 +1,47 @@
+% Example 4.6 and the authentic opening of the two-dimensional numerical characteristics section.
+\bookbody{9.54}{22.15}
+\begin{bookexample}\probnewex{var4cdfexpr}
+设随机变量$X$的概率密度为$f(x)=\begin{probcompactcases}\dfrac x2,&0<x<2,\\0,&\text{其他},\end{probcompactcases}$
+ $F(x)$为$X$的分布函数，$EX$为$X$的数学期望，则$P\{F(X)>EX-1\}=$\probblank．
+\vspace{2.25mm}
+\begin{booksolution}应填$\dfrac23$．
+\vspace{3.25mm}
+\par\bookterm{方法一}\enspace 令$Y=F(X)$，因为$F(x)$严格单调增加，所以
+ \bookwordanchor{varcdfuniform}{$Y\sim U(0,\ 1)$}，又$\displaystyle EX=\int_{-\infty}^{+\infty}xf(x)\,\mathrm dx
+ =\int_0^2\frac{x^2}{2}\,\mathrm dx=\frac43$，则
+\probAside{\booklinkaside{varcdfuniform.south}{19.5mm}{-7.0mm}{-13}{由\hyperref[cdf-uniform-limit]{例2.15}可得}}
+\vspace{2.25mm}
+\probDisplay{P\{F(X)>EX-1\}=P\left\{Y>\frac13\right\}=\frac23\text{．}}
+\par\bookterm{方法二}\enspace 由题意知，
+\vspace{2.1mm}
+\probDisplay{EX=\int_{-\infty}^{+\infty}xf(x)\,\mathrm dx=\int_0^2\frac{x^2}{2}\,\mathrm dx=\frac43\text{．}}
+\vspace{2.75mm}
+\par 由$F(x)=\displaystyle\int_{-\infty}^{x}f(t)\,\mathrm dt$，得
+\vspace{2.8mm}
+\probDisplay{F(x)=\begin{probcompactcases}0,&x<0,\\[.7mm]\dfrac{x^2}4,&0\leqslant x<2,\\[.7mm]1,&x\geqslant2.\end{probcompactcases}}
+\vspace{1.85mm}
+\par 从而，
+\vspace{1.4mm}
+\probDisplay{\begin{aligned}[t]
+ P\{F(X)>EX-1\}&=P\{F(X)>EX-1,\ X<0\}+P\{F(X)>EX-1,\ 0\leqslant X<2\}+{}\\[2.9mm]
+ &\phantom{{}=}P\{F(X)>EX-1,\ X\geqslant2\}
+   =P\left\{\frac{X^2}4>\frac13,\ 0\leqslant X<2\right\}\\[3.0mm]
+ &=P\left\{\frac2{\sqrt3}<X<2\right\}=\int_{\frac2{\sqrt3}}^2\frac x2\,\mathrm dx=\frac23\text{．}
+ \end{aligned}}
+\end{booksolution}
+\begin{booknote}[before skip=7.55mm,after skip=4.8mm,top=2.6mm,bottom=2.75mm]
+ \bookbody{9.54}{20.55}显然方法二解法比较复杂．
+\end{booknote}
+\end{bookexample}
+\vspace{4.25mm}
+\probsection{l4two}{mapl4two}{二维随机变量的数字特征}
+\pdfbookmark[1]{二维随机变量的数字特征}{prob-l4-two}
+\vspace{5.0mm}
+\setcounter{bookconcept}{0}
+\bookconcept{l4jmean}{二维随机变量函数的数学期望}
+\par 设$X,\ Y$为随机变量，\bookwordanchor{twomeanfunctionphrase}{$g(X,\ Y)$为$X,\ Y$的函数}（$g$是连续函数）．
+\probAside{\booklinkaside{twomeanfunctionphrase.north}{13.15mm}{7.1mm}{19}
+ {\shortstack[l]{$Z=g(X,\ Y)$仍然是一维，期望、方差都是\\对一维变量进行研究}}}
+\probresetsteps
+\par\probstep[l4jointdiscretemean]如果$(X,\ Y)$为离散型随机变量，其联合分布律为
+% The displayed law starts printed 108.

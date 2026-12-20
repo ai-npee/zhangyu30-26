@@ -1,0 +1,65 @@
+% Printed 91, physical 99. 3.1 retained across page; 3.2 (2) continues on print 92.
+\LinCanvasBegin{226}
+\BFRichline{6.65}{7.69}{145.35}{\BNApart{31}{1} 当 \(b\ne2\) 时，线性方程组 \([\BNAlpha1,\BNAlpha2,\BNAlpha3]\BS x=\BS\beta\) 无解，
+ 此时 \(\BS\beta\) 不能由 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性表示．}
+\LTPen{1.95}{13.08}{若 \(b\ne2\)，有 \(r([\BNAlpha1,\BNAlpha2,\BNAlpha3])+1=r([\BNAlpha1,\BNAlpha2,\BNAlpha3,\BS\beta])\)．\\[.56mm]
+ 即 \(\BS\beta\) 放入 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 中不是多余的\\[.56mm]
+ \(\Rightarrow[\BNAlpha1,\BNAlpha2,\BNAlpha3]\BS x=\BS\beta\) 无解\\[.56mm]
+ \(\Rightarrow\BS\beta\) 不能由 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性表示．}
+\LinBlueArrow(70.92,9.58)..controls(73.98,13.57)and(73.03,18.84)..(66.95,20.98);
+
+\LTLine{6.65}{40.45}{\BNApart{31}{2} 当 \(b=2,\ a\ne1\) 时，线性方程组 \([\BNAlpha1,\BNAlpha2,\BNAlpha3]\BS x=\BS\beta\) 有唯一解：}
+\LTPen{105.30}{31.27}{\(\displaystyle\Rightarrow
+ \BNCoeff[LinR3Pen]{bn-uniq}{1\&2\&0\&3\\0\&-1\&1\&-2\\0\&0\&a-1\&0\\0\&0\&0\&0\\}{%
+  \draw[LinR3Pen,line width=.159mm,overlay]
+  ($(bn-uniq-1-1.south west)!.55!(bn-uniq-2-1.north west)$)--
+  ($(bn-uniq-1-1.south east)!.55!(bn-uniq-2-1.north east)$)--
+  ($(bn-uniq-2-1.south east)!.53!(bn-uniq-3-1.north east)$)--
+  ($(bn-uniq-2-2.south east)!.53!(bn-uniq-3-2.north east)$)--
+  ($(bn-uniq-3-2.south east)!.53!(bn-uniq-4-2.north east)$)--
+  ($(bn-uniq-3-3.south east)!.53!(bn-uniq-4-3.north east)$);}\)}
+\LTPen{106.88}{51.46}{\(r([\BNAlpha1,\BNAlpha2,\BNAlpha3])=r([\BNAlpha1,\BNAlpha2,\BNAlpha3,\BS\beta])=3\)}
+\LTMath{70.85}{49.17}{\BS x=[x_1,x_2,x_3]^{\mathrm T}=[-1,2,0]^{\mathrm T}\text{，}}
+\LTPen{50.18}{51.76}{可化为 \(\displaystyle\BSShortSystems{&x_1+2x_2=3\text{，}\\&-x_2+x_3=-2\text{，}\\&x_3=0}
+ \Rightarrow \LinMat{x_1\\x_2\\x_3}=\LinMat{-1\\2\\0}\)}
+\LinBlueArrow(54.87,43.25)..controls(48.41,44.17)and(44.22,50.66)..(49.40,57.13);
+\LTLine{0}{70.41}{于是 \(\BS\beta\) 可唯一表示为 \(\BS\beta=-\BNAlpha1+2\BNAlpha2\)；}
+
+\LTLine{6.65}{78.45}{当 \(b=2,\ a=1\) 时，线性方程组 \([\BNAlpha1,\BNAlpha2,\BNAlpha3]\BS x=\BS\beta\) 有无穷多解：}
+\LTMath{70.84}{87.20}{\BS x=[x_1,x_2,x_3]^{\mathrm T}=k[-2,1,1]^{\mathrm T}+[-1,2,0]^{\mathrm T}\text{，}}
+\LTPen{103.93}{69.82}{\(\displaystyle\Rightarrow
+ \BNCoeff[LinR3Pen]{bn-infty}{1\&2\&0\&3\\0\&-1\&1\&-2\\0\&0\&0\&0\\0\&0\&0\&0\\}{%
+ \draw[LinR3Pen,line width=.159mm,overlay]
+ ($(bn-infty-1-1.south west)!.54!(bn-infty-2-1.north west)$)--
+ ($(bn-infty-1-1.south east)!.54!(bn-infty-2-1.north east)$)--
+ ($(bn-infty-2-1.south east)!.54!(bn-infty-3-1.north east)$)--
+ ($(bn-infty-2-3.south east)!.54!(bn-infty-3-3.north east)$);}\)}
+\LTPen{103.91}{90.82}{\(r([\BNAlpha1,\BNAlpha2,\BNAlpha3])=r([\BNAlpha1,\BNAlpha2,\BNAlpha3,\BS\beta])=2\)}
+\LTPen{.03}{85.50}{第4讲会详细介绍}
+\LinBlueArrow(14.98,88.40)..controls(21.56,92.25)and(33.69,93.83)..(41.53,91.33);
+\LTLine{0}{95.53}{其中 \(k\) 为任意常数，这时 \(\BS\beta\) 可由 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性表示为}
+\LTMath{73.82}{104.15}{\BS\beta=-(2k+1)\BNAlpha1+(k+2)\BNAlpha2+k\BNAlpha3\text{．}}
+\LTPen{32.69}{109.78}{即 \(\BS\beta\) 放入 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 中是多余的
+ \(\Rightarrow\BS\beta\) 可由 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性表示．}
+\LinBlueArrow(96.04,104.22)..controls(100.69,104.13)and(102.49,105.67)..(104.13,108.74);
+
+\BFRichline{6.65}{118.88}{145.35}{\BFQuestion{bn-ex-3-2}设向量组 \(\BNAlist s\) 线性相关，
+ \(\BNAlpha2,\BNAlpha3,\cdots,\BNAlpha s,\BNAlpha{s+1}\) 线性无关，问：}
+\LTLine{6.65}{127.51}{\BNQpart{32}{1} \(\BNAlpha1\) 能否由 \(\BNAlpha2,\BNAlpha3,\cdots,\BNAlpha s\) 线性表示？证明你的结论；}
+\LTLine{6.65}{135.29}{\BNQpart{32}{2} \(\BNAlpha{s+1}\) 能否由 \(\BNAlist s\) 线性表示？证明你的结论．}
+\LTLine{6.65}{143.24}{\BFAnswer{bn-ex-3-2}\BNApart{32}{1} \(\BNAlpha1\) 能由 \(\BNAlpha2,\BNAlpha3,\cdots,\BNAlpha s\) 线性表示．}
+\BFRichline{6.65}{150.81}{145.35}{\BNTerm{方法一}\quad 由已知 \(\BNAlpha2,\BNAlpha3,\cdots,\BNAlpha s,\BNAlpha{s+1}\) 线性无关，得
+ \(\BNAlpha2,\BNAlpha3,\cdots,\BNAlpha s\) 线性无关，而 \(\BNAlist s\) 线性相}
+\LTLine{0}{158.63}{关，故 \(\BNAlpha1\) 可由 \(\BNAlpha2,\BNAlpha3,\cdots,\BNAlpha s\) 线性表示（且表示法唯一）．}
+\BFRichline{6.65}{166.87}{145.35}{\BNTerm{方法二}\quad 因 \(\BNAlist s\) 线性相关，故存在不全为零的数 \(k_1,k_2,\cdots,k_s\)，使得}
+\LTMath{73.58}{174.65}{\BNCombo{k}{s}=\BNZeroVec\text{，}}
+\BFRichline{0}{182.72}{152.01}{其中 \(k_1\ne0\)，因为若 \(k_1=0\)，则 \(k_2,k_3,\cdots,k_s\) 不全为零，可得
+ \(\BNAlpha2,\BNAlpha3,\cdots,\BNAlpha s\) 线性相关，从而 \(\BNAlpha2,\BNAlpha3,\cdots,\)}
+\LTLine{0}{190.21}{\(\BNAlpha s,\BNAlpha{s+1}\) 线性相关，这和已知矛盾，故 \(k_1\ne0\)，则有}
+\LTMathFit{73.55}{200.10}{138.0}{\BNAlpha1=-\frac1{k_1}(k_2\BNAlpha2+k_3\BNAlpha3+\cdots+k_s\BNAlpha s)
+ \BookTransformEquals<6.35mm>{记}l_2\BNAlpha2+l_3\BNAlpha3+\cdots+l_s\BNAlpha s\text{，}}
+\LTLine{148.10}{200.75}{\BNStarFuture}
+\LTLine{0}{210.22}{即 \(\BNAlpha1\) 可由 \(\BNAlpha2,\BNAlpha3,\cdots,\BNAlpha s\) 线性表示（且表示法唯一）．}
+\LTLine{6.65}{218.09}{\BNApart{32}{2} \(\BNAlpha{s+1}\) 不能由 \(\BNAlist s\) 线性表示．}
+\LTLine{6.65}{225.58}{用反证法．设 \(\BNAlpha{s+1}\) 可由 \(\BNAlist s\) 线性表示，且}
+\LinCanvasEnd

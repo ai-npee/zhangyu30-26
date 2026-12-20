@@ -1,0 +1,46 @@
+% 原印 64。承「指数函数」蓝注的第4项。
+\BookBodyNotePoint 极限：$\displaystyle\lim_{x\to-\infty}\mathrm e^x=0$，$\displaystyle\lim_{x\to+\infty}\mathrm e^x=+\infty$．
+\par\indent\BookBodyBlueInline{“$\infty$”符号是华里士给出的（华里士是牛顿的老师）．}
+\par\noindent\hspace{1.8em}\BookBodyBlueInline{“$\infty$”不是常数，把它归到哪里呢？“$\infty$”实际上是一个
+\tikz[baseline=(s.base)]{\node[draw=bookline,inner sep=.2mm,line width=.13mm](s){广义的数};}，是一个特殊的存在，在很多定理中，“$\infty$”的作用}
+\par\noindent\hspace{1.8em}\BookBodyBlueInline{与任意常数的作用是一样的，比如后面我们会学“夹逼准则”．如}
+\par\noindent\hspace{66mm}
+\begin{tikzpicture}[x=1mm,y=1mm,bookbluegraph]
+ \node[anchor=west] at(8.55,10.4){$y_n\leq x_n\leq z_n$};
+ \node[anchor=west]at(8.6,6.4){$\downarrow\quad\Downarrow\quad\downarrow$};
+ \node[anchor=west]at(0,2.3){$n\to\infty,\,a\Rightarrow a\Leftarrow a$};
+ \node[anchor=west]at(5.5,-.8){$+\infty\Rightarrow+\infty\Leftarrow+\infty$};
+ \node[anchor=west]at(5.5,-4.0){$-\infty\Rightarrow-\infty\Leftarrow-\infty$};
+ \begin{scope}[overlay]
+  \draw[bookbluedir](23.2,-.5)..controls(25.5,4.0)and(23.0,16.4)..(19.6,16.5);
+  \draw[bookbluedir](25.0,-3.8)..controls(27.7,1.0)and(25.0,16.0)..(19.6,16.5);
+ \end{scope}
+\end{tikzpicture}\par
+\vspace{-6.8mm}\BookBodyNotePoint 特殊函数值：$a^0=1$，$\mathrm e^0=1$．
+\BookBodyBlueBlock{\strut 考，$\mathrm e^x-1=\mathrm e^x-\mathrm e^0$．神秘的数字“$1$”和“$0$”，这个是解题时常见的包装．}
+\par\noindent\hspace{18mm}\BookBodyBlueInline{统一美 \quad$\longrightarrow$\quad 后面就可以用“拉格朗日中值定理”的学习捅破这层“窗户纸”．}
+\BookBodyNotePoint 指数运算法则．\hspace{14mm}\BookBodyBlueInline{如：$|x|^{3n}=(|x|^3)^n=(|x^3|)^n$}
+\BookBodyMath{a^\alpha\cdot a^\beta=a^{\alpha+\beta},\quad
+ \dfrac{a^\alpha}{a^\beta}=a^{\alpha-\beta},\quad
+ (a^\alpha)^\beta=a^{\alpha\beta},\quad
+ (ab)^\alpha=a^\alpha b^\alpha,\quad
+ \left(\dfrac ab\right)^\alpha=\dfrac{a^\alpha}{b^\alpha}\text{，}}
+\par\noindent\hspace{53mm}\BookBodyBlueInline{如 $\mathrm e^{\tan x}-\mathrm e^{\sin x}=\mathrm e^{\sin x}(\mathrm e^{\tan x-\sin x}-1)$}
+\par\noindent 其中 $a,b$ 是正实数，$\alpha,\beta$ 是任意实数．
+\end{bookbodycontinuednote}
+\BookElementaryItem{对数函数．}
+\par\indent $y=\log_a x(a>0,a\ne1)$［见\BookBodyFigRef{fig-l01-log}{a}］是 $y=a^x$ 的反函数．
+\begin{bookbodyfigure}{fig-l01-log}
+\input{pages/figures/figure-pages-064-001}
+\end{bookbodyfigure}
+\vspace{1.05mm}
+\begin{bookbodycontinuednote}
+\BookBodyNoteFirst 定义域：$(0,+\infty)$，值域：$(-\infty,+\infty)$．
+\BookBodyNotePoint 单调性：当 $a>1$ 时，$y=\log_a x$ 单调增加；当 $0<a<1$ 时，$y=\log_a x$ 单调减少．
+\BookBodyNotePoint 常用的对数函数：$y=\ln x$（自然对数：$\ln x=\log_{\mathrm e}x$，%
+\tikz[baseline=(p.base)]{\node[draw=bookline,inner sep=.15mm](p){$\mathrm e=2.7$};\node[overlay,anchor=north west,bookbluegraph]at(p.south){\BookBodyBlueInline{如：$\mathrm e-2>0$}};}%
+$18\,28\cdots$）［见\BookBodyFigRef{fig-l01-log}{b}］．
+\vspace{1.55mm}
+\BookBodyNotePoint 特殊函数值：$\log_a 1=0$，$\log_a a=1$，$\ln1=0$，$\ln\mathrm e=1$．
+\par\indent 神秘的数字“$0$”和“$1$”，实现“统一美”“简洁美”．
+\par\indent 如 $\mathrm e^{x_n}-1=\mathrm e^{x_n}-\mathrm e^0$，$\ln x_n=\ln x_n-\ln1$．

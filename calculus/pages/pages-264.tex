@@ -1,0 +1,65 @@
+% 原印264：例8.11尾注，例8.12两解，例8.13解首至结论（尾注在265）。
+\BookRVPage{264}{16.9}{.1}\setlength\parskip{.27mm}
+\begin{booknote}[before skip=0pt,after skip=3.8mm,top=2.0mm,bottom=2.0mm]
+本题是考研真题，如果考生能够熟练掌握一元函数积分学的有关概念和性质，便可轻松解决这个问题，而无须进行烦琐的计算，从这个角度说，本题是概念题．
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}{ex-l08-012}
+设函数$f(x)=\begin{cases}
+ \cos x,\quad 0\le x<\pi,\\ 1,\quad\pi\le x\le2\pi,
+ \end{cases}\quad F(x)=\BookRVdt0x{f(t)}$，则$\BookJHalfOpen$．
+\vspace{-5.1mm}\BookRVTwoCol[-.35]{ex-l08-012}{$x=\pi$是函数$F(x)$的跳跃间断点}{$x=\pi$是函数$F(x)$的可去间断点}
+ {$F(x)$在$x=\pi$处连续但不可导}{$F(x)$在$x=\pi$处可导}\vspace{-2.3mm}
+\begin{booksolution}
+应选\BookRVChoiceGo{ex-l08-012}{C}．\par
+\vspace{1.45mm}
+\noindent\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{\textbf{方法一}\quad 由于$x=\pi$为$f(x)$的\BookSMark{jump264}{跳跃间断点}，因此$F(x)=\BookRVdt0x{f(t)}$在$x=\pi$处连续但不可导，故选\BookRVChoiceGo{ex-l08-012}{C}．}%
+ \BookRVBlueNoteOn{jump264.north west}{4.0}{4.8}{87}{$\lim\limits_{x\to\pi^-}\cos x=-1$；$\lim\limits_{x\to\pi^+}1=1$}\par
+\vspace{1.90mm}
+\BookPLeadDisplay{\hspace{2em}\textbf{方法二}}{F(x)=\BookRVdt0x{f(t)}=
+ \begin{cases}
+ \BookRVdt0x{\cos t},&0\le x<\pi,\\
+ \BookRVdt0\pi{\cos t}+\BookRVdt\pi x{1},&\pi\le x\le2\pi
+ \end{cases}
+ =\begin{cases}\sin x,&0\le x<\pi,\\x-\pi,&\pi\le x\le2\pi.\end{cases}}
+\vspace{1.35mm}
+\indent 因为$\lim\limits_{x\to\pi^+}F(x)=\lim\limits_{x\to\pi^-}F(x)=F(\pi)=0$，所以$F(x)$在$x=\pi$处连续．而\par
+\vspace{2.0mm}
+\BookPDisplay{F'_-(\pi)=\lim_{x\to\pi^-}\dfrac{F(x)-F(\pi)}{x-\pi}
+ =\lim_{x\to\pi^-}\dfrac{\sin x-0}{x-\pi}=\lim_{x\to\pi^-}\dfrac{\cos x}{1}=-1\text{，}}
+\vspace{1.05mm}
+\BookPDisplay{F'_+(\pi)=\lim_{x\to\pi^+}\dfrac{F(x)-F(\pi)}{x-\pi}
+ =\lim_{x\to\pi^+}\dfrac{x-\pi-0}{x-\pi}=1\text{，}}
+\vspace{1.40mm}
+\noindent 因此$F'_-(\pi)\ne F'_+(\pi)$，即$F(x)$在$x=\pi$处不可导．
+\end{booksolution}
+\end{bookexample}
+\vspace{1.55mm}
+\begin{bookexample}{ex-l08-013}
+设$f(x)=\begin{cases}
+ \mathrm e^{x^2}+x^2,\quad x\ne0,\\
+ a,\hphantom{{}+x^2}\hspace{.8em}x=0,
+ \end{cases}$其中$a$为常数，令$F(x)=\BookRVdt{-1}x{f(t)}$，则以下命题：\par
+\indent \BookRVAnchor{ex-l08-013-circ1}\BookCirc{1}当$a=1$时，$F(x)$在$x=0$处可导；\par
+\indent \BookRVAnchor{ex-l08-013-circ2}\BookCirc{2}当$a\ne1$时，$F(x)$在$x=0$处可导；\par
+\indent \BookRVAnchor{ex-l08-013-circ3}\BookCirc{3}当$a=1$时，$F(x)$在$x=0$处不可导；\par
+\indent \BookRVAnchor{ex-l08-013-circ4}\BookCirc{4}当$a\ne1$时，$F(x)$在$x=0$处不可导．\par
+\indent 所有真命题的序号为$\BookJHalfOpen$．\par
+\vspace{-1.0mm}\BookRVFourCol{ex-l08-013}{\BookJRef{ex-l08-013-circ1}{\BookCirc{1}}\BookJRef{ex-l08-013-circ4}{\BookCirc{4}}}
+ {\BookJRef{ex-l08-013-circ1}{\BookCirc{1}}\BookJRef{ex-l08-013-circ2}{\BookCirc{2}}}
+ {\BookJRef{ex-l08-013-circ3}{\BookCirc{3}}\BookJRef{ex-l08-013-circ4}{\BookCirc{4}}}
+ {\BookJRef{ex-l08-013-circ2}{\BookCirc{2}}\BookJRef{ex-l08-013-circ3}{\BookCirc{3}}}
+\begin{booksolution}
+应选\BookRVChoiceGo{ex-l08-013}{B}．\par
+\indent 若$a=1$，则$f(x)$在$x=0$处连续，此时$F(x)$在$x=0$处可导，且$F'(0)=f(0)=1$．\par
+\indent 若$a\ne1$，则$x=0$是$f(x)$的可去间断点，此时\par
+\vspace{1.15mm}
+\BookPDisplay{F'(0)=\lim_{x\to0}\dfrac{\BookRVdt{-1}x{(\mathrm e^{t^2}+t^2)}-\BookRVdt{-1}0{(\mathrm e^{t^2}+t^2)}}{x-0}
+ \BookTransformEquals{\BookJRef{lim-l01-lhopital}{洛必达法则}}\lim_{x\to0}(\mathrm e^{x^2}+x^2)=1\text{，}}
+\vspace{1.45mm}
+\noindent 于是$F'(0)$存在，即\BookSMark{last264}{$F(x)$在$x=0$处仍可导}，故选\BookRVChoiceGo{ex-l08-013}{B}．%
+ \BookSNotes{\node[anchor=west,inner sep=0pt,align=left](n)at([xshift=19.85mm,yshift=-1.38mm]last264.north east){\BookRVBlue{\shortstack[l]{或用“\BookJRef{part-l08-variable-discontinuous}{三、2.(3)}”的结论，直接有\\$F(x)$在$x=0$处可导．}}};
+ \draw[bookbluedir]([yshift=.8mm]last264.north east)
+ .. controls ([xshift=5.5mm,yshift=2.65mm]last264.north east) and ([xshift=-6.2mm,yshift=4.5mm]n.west)
+ .. (n.west);}\par
+\end{booksolution}

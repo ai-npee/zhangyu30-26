@@ -1,0 +1,35 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zy30-integral-glyph}[2026/12/20 Opt-in Zhang Yu 30 single-integral glyph]
+% Load after the book class and the final \setmathfont. Only U+222B changes.
+% Plain mode keeps unicode-math's atoms and delimiter rules; the optional
+% matching 36 subscript style is tested separately, never loaded implicitly.
+\RequirePackage{iftex}
+\RequireXeTeX
+\RequirePackage{unicode-math}
+\RequirePackage{graphicx}
+\makeatletter
+\newif\ifzy@intscripts
+\newif\ifzy@intfit
+\DeclareOption{36-scripts}{\zy@intscriptstrue}
+\DeclareOption{gridfit}{\zy@intfittrue}
+\ProcessOptions\relax
+\ifzy@intfit
+\providecommand{\ZYThirtyIntegralFitPath}{fonts/}
+\IfFileExists{\ZYThirtyIntegralFitPath ZYIntegralFit-Regular.otf}{\setmathfont[Path=\ZYThirtyIntegralFitPath,range={"222B}]{ZYIntegralFit-Regular.otf}}{\PackageError{zy30-integral-glyph}{Missing grid-fit integral font}{Use the paired fonts directory or set \string\ZYThirtyIntegralFitPath.}}
+\else
+\IfFontExistsTF{LibertinusMath-Regular.otf}{%
+ \setmathfont[range={"222B}]{LibertinusMath-Regular.otf}%
+}{\PackageError{zy30-integral-glyph}{LibertinusMath-Regular.otf not found}%
+ {Install the TeX Live libertinus-fonts package or remove this optional override.}}
+\fi
+\ifzy@intscripts
+ \newcommand\zy@intscriptscale[1]{%
+  \vcenter{\hbox{\scalebox{#1}{$\m@th\displaystyle\zy@origint$}}}}
+ \AddToHook{begindocument/end}[zy30-integral-glyph]{%
+  \let\zy@origint\int
+  \RenewDocumentCommand{\int}{}{%
+   \mathop{\mathchoice{\zy@origint}{\zy@origint}%
+    {\zy@intscriptscale{.7}}{\zy@intscriptscale{.5}}}\nolimits}}
+\fi
+\makeatother
+\endinput

@@ -1,0 +1,54 @@
+\BookBEPage{616}{19.40}{.37}
+\noindent 故 \(f_1(x)\) 是 \([0,+\infty)\) 上连续的严格单调增加函数．
+\end{bookBEAnswer}
+\BookBEG{4.16}
+\begin{bookBEAnswer}{ex-optional-012}{3}{proof}
+当 \(x>0\) 时，对于 \BookBEM{f_2(x)=\frac{\BookBEI{f_1(t)}}x}，
+ 仿\BookBESeeAnswer{ex-optional-012}{2}的处理方法，由推广的积分中值定理，有\par
+\BookBEG{4.42}
+\BookBED{f_2(x)=\frac{\BookBEI{f_1(t)}}x=\frac{f_1(\eta)\cdot x}x=f_1(\eta),\quad0<\eta<x\text{．}}
+\BookBEG{4.72}
+\indent 由 \(f_1(x)\) 严格单调增加，知 \(f_1(\eta)<f_1(x)\)，故 \(f_2(x)<f_1(x)\)，且\par
+\BookBEG{4.45}
+\BookBED{f_2'(x)=\frac{xf_1(x)-\BookBEI{f_1(t)}}{x^2}
+ =\frac{f_1(x)-f_1(\eta)}x>0\text{，}}
+\BookBEG{4.42}
+\noindent 故 \(f_2(x)\) 严格单调增加．\par
+\BookBEG{4.04}
+\indent 仿\BookBESeeAnswer{ex-optional-012}{1}的处理方法，当 \(x>0\) 时，有\par
+\BookBEG{4.43}
+\BookBED{f_2(x)>\lim_{x\to0^+} f_2(x)=\lim_{x\to0^+}\frac{\BookBEI{f_1(t)}}x
+ \BookTransformEquals{洛必达法则}\lim_{x\to0^+} f_1(x)
+ =\lim_{x\to0^+}\frac{\BookBEI{f_0(t)}}x}
+\BookBEG{4.30}
+\BookBED{\BookTransformEquals{洛必达法则}\lim_{x\to0^+} f_0(x)=f_0(0)\text{．}}
+\BookBEG{4.54}
+\indent 按上述方法类推，于是有 \(f_n(x)<f_{n-1}(x)<\cdots<f_0(x)\)，即 \(f_n(x)\) 随 \(n\)
+ 增大而减小，且 \(f_n(x)\) 是严格单调增加函数，则\par
+\BookBEG{4.02}
+\BookBED{f_n(x)>\lim_{x\to0^+} f_n(x)=\lim_{x\to0^+}\frac{\BookBEI{f_{n-1}(t)}}x
+ =\lim_{x\to0^+} f_{n-1}(x)=\cdots=\lim_{x\to0^+} f_1(x)=\lim_{x\to0^+} f_0(x)=f_0(0)\text{，}}
+\BookBEG{4.07}
+\noindent 即数列 \(\{f_n(x)\}\) 单调减少且有下界，故对任意的 \(x>0\)，\BookBEM{\BookBEL{f_n(x)}} 极限存在．
+\end{bookBEAnswer}
+\end{bookBDexample}
+\BookBEG{4.67}
+\BookBDMinor{seq-inequality}{见到\(f(x_n,x_{n+1})\)，且其是含\(x_n,x_{n+1}\)的不等式关系}
+ {见到 f(xn, xn+1)，且其是含 xn, xn+1 的不等式关系}
+\BookBEG{4.62}
+\indent\BookBEK{optional-sequence-inequality-bounds}\BookBEJ{optional-map-sequence-inequality-bounds}{比较 \(x_n,\,x_{n+1}\) 的大小，定 \(x_n\) 的上、下界．}\par
+\BookBEG{3.74}
+\begin{bookBDexample}{013}
+若 \BookBEM{x_{n+1}+\frac4{x_n}<4}，\(x_n>0\ \BookBExr\)，
+ 证明数列 \(\{x_n\}\) 收敛，并求 \BookBEM{\BookBEL{x_n}}．\par
+\BookBEG{3.34}
+\BookBDSolution{013}
+\begin{booksolution}
+由 \BookBEM{x_{n+1}+\frac4{x_n}<4}，\(x_n>0\)，得 \(0<x_n<4\)，
+ 于是 \BookBEM{x_{n+1}-x_n<4-\left(\frac4{x_n}+x_n\right)\leqslant4-4=0}，
+ 因此由单调有界准则知，数列 \(\{x_n\}\) 收敛．\par
+\BookBEG{3.33}
+\indent 设 \BookBEM{\BookBEL{x_n}=a}，则有 \BookBEM{a+\frac4a\leqslant4}，
+ 即 \((a-2)^2\leqslant0\)，于是 \(a=2\)，即 \BookBEM{\BookBEL{x_n}=2}．
+\end{booksolution}
+\end{bookBDexample}

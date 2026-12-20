@@ -1,0 +1,9 @@
+
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-7.0,-9.3)rectangle(25.7,9.1);
+ \draw[bookDaxis](-6.2,0)--(24.6,0)node[bookDlabel,below]{$x$};
+ \draw[bookDaxis](0,-8.7)--(0,8.8)node[bookDlabel,above left]{$y$};
+ \draw[bookDline]plot[domain=0:14.35,samples=63]({1.32*\x},{2.45*sin(\x*57.29578)});
+ \node[bookDlabel,below left]at(0,0){$O$};
+ \node[bookDlabel,anchor=west]at(1.2,-7.8){$\sin\infty$};
+\end{tikzpicture}

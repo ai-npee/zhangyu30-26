@@ -1,0 +1,142 @@
+
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0082-0091}[2026/12/19 Source-native continuation of the first calculus lecture]
+\RequirePackage{foundationcalculus-body-0052-0061}
+\makeatletter
+% Standalone counter fallback; when the preceding C batch is loaded, its roles win.
+
+\@ifundefined{c@bookcitemserial}{%
+ \newcounter{bookcitemserial}\newcounter{bookcitem}\newcounter{bookcletter}\newcounter{bookcroman}
+ \renewcommand\theHbookcitem{\arabic{bookcitemserial}}
+ \renewcommand\theHbookcletter{\arabic{bookcitemserial}}
+ \renewcommand\theHbookcroman{\arabic{bookcitemserial}}
+ \renewcommand\thebookcletter{\alph{bookcletter}}
+ \renewcommand\thebookcroman{\roman{bookcroman}}
+}{}
+\providecommand\BookCItem[2]{\par\stepcounter{bookcitemserial}\refstepcounter{bookcitem}\label{#2}\indent\BookCirc{\value{bookcitem}}#1\par}
+\providecommand\BookCLetterReset{\setcounter{bookcletter}{0}}
+\providecommand\BookCLetter[1]{\par\stepcounter{bookcitemserial}\refstepcounter{bookcletter}\label{#1}\indent\alph{bookcletter}.\,}
+\providecommand\BookCRomanReset{\setcounter{bookcroman}{0}}
+\providecommand\BookCRoman[1]{\par\stepcounter{bookcitemserial}\refstepcounter{bookcroman}\label{#1}\indent(\roman{bookcroman})\,}
+\makeatother
+\newcommand\BookDTableRuleStart{%
+ \ifcsname arrayrulecolor\endcsname\expandafter\let\expandafter\BookDOldRule\csname CT@arc@\endcsname\arrayrulecolor{black}\fi}
+\newcommand\BookDTableRuleEnd{%
+ \ifcsname BookDOldRule\endcsname\global\expandafter\let\csname CT@arc@\endcsname\BookDOldRule\fi}
+\newcommand\BookDHighFrameCallout[2]{\tikz[baseline=(tag.base),x=1mm,y=1mm]{
+ \node[inner sep=.35mm,outer sep=0pt,draw=bookline,line width=.16mm](tag){#1};
+ \begin{scope}[overlay]
+ \draw[bookline,line width=.16mm,-{Stealth[length=1.1mm]}](tag.north)to[out=82,in=-160]++(6,5.55)
+ node[right,inner sep=.22mm]{\BookSmallHand{#2}};
+ \end{scope}}}
+\newcommand\BookDLowSideCallout[2]{\mathord{\tikz[baseline=(tag.base), x=1mm,y=1mm]{
+ \node[inner sep=.35mm,outer sep=0pt,draw=bookline,line width=.16mm](tag){$\displaystyle #1$};
+ \begin{scope}[overlay]
+ \draw[bookline,line width=.16mm,-{Stealth[length=1.1mm]}](tag.south)to[out=-74,in=156]++(8,-5.0)
+ node[right,inner sep=.22mm]{\BookSmallHand{#2}};
+ \end{scope}}}}
+\newcommand\BookDPace[1]{\BookBodyPacing{#1}\setlength\parskip{.48mm}%
+ 
+ \thinmuskip=2.07mu\medmuskip=2.25mu plus .4mu\thickmuskip=2.85mu plus .65mu
+ \xeCJKsetup{CJKecglue=\hskip .075em plus .025em minus .02em}
+ \setlength\parindent{2em}\setlength\abovedisplayskip{4.2pt}\setlength\belowdisplayskip{4.2pt}}
+\newcommand\BookDHardLine{\hfil\break}
+\newcommand\BookDCompactMath[1]{{\fontsize{9.35bp}{12bp}\selectfont\ensuremath{\displaystyle #1}}}
+\newcommand\BookDGap[1]{\par\vspace{#1mm}}
+\newcommand\BookDM[1]{\ensuremath{\displaystyle #1}}
+\newcommand\BookDStd{\operatorname{std}}
+\newcommand\BookDText[1]{\text{\normalfont #1}}
+\newcommand\BookDInk[1]{{\color{bookteal}\bookkai\fontsize{7.7bp}{9.7bp}\selectfont #1}}
+\newcommand\BookDInLine[1]{\par\noindent\hspace*{2em}\BookDInk{#1}\par}
+\newcommand\BookDPrintRef[2]{\ifcsname r@#1\endcsname\hyperref[#1]{#2}\else #2\fi}
+\newcommand\BookDAtRight[3]{%
+ \makebox[0pt][l]{\makebox[#1mm][r]{\raisebox{#2mm}[0pt][0pt]{#3}}}}
+\newcommand\BookDBlueArrow[1]{%
+ \tikz[x=1mm,y=1mm,baseline=-.55mm]\draw[bookteal,-{Stealth[length=1.1mm]},line width=.16mm](0,0)--(4.45,0);%
+ \BookDInk{#1}}
+\newcommand\BookDUnder[2]{%
+ \mathord{\tikz[baseline=(d.base),x=1mm,y=1mm]{%
+  \node[inner sep=0pt,outer sep=0pt](d){$\displaystyle #1$};%
+  \begin{scope}[overlay]\draw[bookline,line width=.16mm]
+    ([yshift=-.45mm]d.south west)--([yshift=-.45mm]d.south east);%
+   \node[anchor=north,inner sep=0pt]at([yshift=-.9mm]d.south){\BookDInk{#2}};\end{scope}}}}
+\newcommand\BookDMarked[4]{\mathord{\tikz[baseline=(d.base),x=1mm,y=1mm]{%
+ \node[inner sep=.22mm,outer sep=0pt,draw=bookline,line width=.16mm](d){$\displaystyle #1$};
+ \begin{scope}[overlay]
+ \coordinate(dtarget)at([xshift=#2mm,yshift=#3mm]d.center);
+ \draw[bookDarrow] (d) -- (dtarget);
+ \node[anchor=west,inner sep=.18mm]at(dtarget){\BookDInk{#4}};
+ \end{scope}}}}
+\newcommand\BookDDownLabel[2]{%
+ \mathord{\tikz[baseline=(d.base),x=1mm,y=1mm]{%
+ \node[inner sep=0pt,outer sep=0pt](d){$\displaystyle #1$};%
+ \begin{scope}[overlay]\draw[bookDarrow](d.south)--++(0,-3.6)%
+  node[anchor=north,inner sep=.28mm]{\BookDInk{#2}};\end{scope}}}}
+\newcommand\BookDAlphaTag[1]{%
+ \mathord{\tikz[baseline=(d.base),x=1mm,y=1mm]{%
+ \node[inner sep=.18mm,outer sep=0pt,draw=bookline,line width=.16mm](d){$\displaystyle #1$};%
+ \begin{scope}[overlay]\draw[bookDarrow](d.south)--++(0,-6.10);\end{scope}}}}
+\newcommand\BookDMathBox[3][above]{%
+ \mathord{\BookBoxHand[#1]{$\displaystyle #2$}{#3}}}
+\newcommand\BookDOvalFormula[2]{\mathord{\tikz[baseline=(d.base),x=1mm,y=1mm]{%
+ \node[inner xsep=.55mm,inner ysep=.46mm,outer sep=0pt,draw=bookline,rounded corners=3.65mm,line width=.16mm](d){$\displaystyle #1$};
+ \begin{scope}[overlay]\node[anchor=south,inner sep=.22mm]at([xshift=1.8mm,yshift=.6mm]d.north){\BookDInk{$#2$}};\end{scope}}}}
+\newcommand\BookDPlainUnderline[1]{%
+ \tikz[baseline=(d.base),x=1mm,y=1mm]{\node[inner sep=0pt,outer sep=0pt](d){#1};
+ \begin{scope}[overlay]\draw[bookline,line width=.16mm]([yshift=-.45mm]d.south west)--([yshift=-.45mm]d.south east);\end{scope}}}
+\newcommand\BookDDiagram[1]{\par\noindent\makebox[\linewidth][c]{#1}\par}
+\newcommand\BookDStarProperty[3]{%
+ \par\refstepcounter{bookproperty}\label{#3}\indent\BookStar\,\BookStar\,\BookStar\,%
+ (\arabic{bookproperty})\,#2．\nobreak\hspace{.55mm}\BookDInk{#1}\par
+ \bookmark[level=3,dest=\csname @currentHref\endcsname]{#2}}
+\newcounter{bookdlist}
+\newcounter{bookdlistserial}
+\renewcommand\theHbookdlist{\arabic{bookdlistserial}}
+\newcommand\BookDListReset{\setcounter{bookdlist}{0}}
+\newcommand\BookDStep[1][]{\stepcounter{bookdlistserial}\refstepcounter{bookdlist}%
+ \if\relax\detokenize{#1}\relax\else\BookStar\,\fi\BookCirc{\value{bookdlist}}}
+\newcounter{bookdnotepart}
+\newcommand\BookDNotePartsReset{\setcounter{bookdnotepart}{0}}
+\newcommand\BookDNotePart{\stepcounter{bookdnotepart}(\arabic{bookdnotepart})\,}
+% Exactly one semantic note owner stays open across both original leaves.
+% Only the projected, approved blue frame restarts at the source pagination edge.
+\newif\ifBookDNoteOpen
+\newtcolorbox{BookDNotePanel}{enhanced,breakable,colback=booknotefill,colframe=bookline,
+ boxrule=.28mm,arc=1.68mm,left=1.65mm,right=1.65mm,top=2.25mm,bottom=2.3mm,
+ boxsep=0pt,before skip=2.3mm,after skip=2.15mm}
+\newcommand\BookDNotePace{\BookNoteFont\fontsize{9.65bp}{18.7bp}\selectfont
+ \thinmuskip=2.05mu\medmuskip=2.3mu\thickmuskip=3.1mu
+ \xeCJKsetup{CJKecglue=\hskip .065em plus .024em minus .018em}
+ \setlength\parindent{2em}\setlength\parskip{.65mm}}
+\newenvironment{bookdcontinuednote}[1]{%
+ \BookDNoteOpentrue\phantomsection\label{#1}%
+ \begin{BookDNotePanel}\BookDNotePace\indent\BookNoteBadge\,\ignorespaces
+}{\end{BookDNotePanel}\par}
+\newcommand\BookDNoteTopGlue{3.10mm}
+\newcommand\BookDNoteTurn{\par\end{BookDNotePanel}\BookProofTurn\vspace*{\BookDNoteTopGlue}
+ \begin{BookDNotePanel}\BookDNotePace\ignorespaces}
+\newcommand\BookDTurn{\ifBookDNoteOpen\expandafter\BookDNoteTurn\else\expandafter\BookProofTurn\fi}
+% Plain option text links back from answers; it is not linked to imaginary graph options.
+\newcommand\BookDChoiceRow[1]{%
+ \refstepcounter{bookbodychoice}\label{\BookBodyChoiceLabel\Alph{bookbodychoice}}%
+ (\Alph{bookbodychoice})\,#1}
+\newcommand\BookDHorizChoices[4]{\par\noindent\hspace*{2em}%
+ \hbox to \dimexpr\linewidth-2em\relax{\BookDChoiceRow{#1}\hfil\BookDChoiceRow{#2}\hfil
+ \BookDChoiceRow{#3}\hfil\BookDChoiceRow{#4}\hfil}\par}
+\newcommand\BookDVertChoices[4]{\par\indent\BookDChoiceRow{#1}\par\indent\BookDChoiceRow{#2}%
+ \par\indent\BookDChoiceRow{#3}\par\indent\BookDChoiceRow{#4}\par}
+\NewCommandCopy\BookDPreviousChoices\bookchoices
+\RenewDocumentCommand\bookchoices{O{}mmmm}{%
+ \ifstrequal{#1}{mode=vertical}{\BookDVertChoices{#2}{#3}{#4}{#5}}%
+ {\ifstrequal{#1}{mode=four,content=text}{\BookDHorizChoices{#2}{#3}{#4}{#5}}%
+ {\BookDPreviousChoices[#1]{#2}{#3}{#4}{#5}}}}
+\newcommand\BookDChoiceRef[1]{\BookDPrintRef{\BookBodyChoiceLabel#1}{(#1)}}
+\newcommand\BookDSourceBlank{\textup{（}\hspace{2.42em}\textup{）}}
+\tikzset{bookDaxis/.style={draw=bookteal,line width=.17mm,-{Stealth[length=1.45mm,width=1.10mm]}},
+ bookDline/.style={draw=bookteal,line width=.18mm,line cap=round},
+ bookDarrow/.style={bookDline,-{Stealth[length=1.29mm,width=1.12mm]}},
+ bookDbubble/.style={bookDline,rounded corners=.38mm},
+ bookDlabel/.style={text=bookteal,font=\bookkai\fontsize{8.05bp}{9.6bp}\selectfont,inner sep=.27mm},
+ bookDblackarrow/.style={black,line width=.17mm,-{Stealth[length=1.45mm,width=1.13mm]}},
+ bookDblacklabel/.style={font=\fontsize{9.20bp}{10.4bp}\selectfont,inner sep=.28mm}}
+\endinput

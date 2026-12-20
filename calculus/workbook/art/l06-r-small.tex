@@ -1,0 +1,42 @@
+% The four hand-borne plots present in the original ink, all as editable vectors.
+\tikzset{rs-axis/.style={draw=bookteal,line width=.195mm,-{Stealth[length=1.33mm,width=.96mm]}},
+ rs-curve/.style={draw=bookteal,line width=.207mm,line cap=round,line join=round},
+ rs-guide/.style={draw=bookteal,line width=.15mm,densely dashed},
+ rs-math/.style={text=bookteal,font=\fontsize{7.65bp}{8.95bp}\selectfont,inner sep=.13mm}}
+\newcommand\BookRZeroSketch{\tikz[x=1mm,y=1mm]{
+ \draw[rs-axis](-3.35,0)--(14.20,0)node[rs-math,below right,xshift=-.45mm]{$x$};
+ \draw[rs-axis](0,-4.25)--(0,5.95)node[rs-math,left]{$y$};
+ \node[rs-math,below left]at(0,0){$O$};
+ \draw[rs-guide](1.75,0)--(1.75,-4.1)(11.50,0)--(11.50,4.4);
+ \node[rs-math,above]at(1.75,0){$a$};\node[rs-math,below]at(11.5,0){$b$};
+ \draw[rs-curve,domain=1.65:11.65,samples=81]plot(\x,{.050*(\x-2.85)*(\x-6.10)*(\x-9.55)});
+}}
+\newcommand\BookRMonoSketch{\tikz[x=1mm,y=1mm]{
+ \draw[rs-axis](-2.62,0)--(14.6,0)node[rs-math,below right,xshift=-.45mm]{$x$};
+ \draw[rs-axis](0,-4.15)--(0,6.05)node[rs-math,left]{$y$};
+ \node[rs-math,below left]at(0,0){$O$};
+ \draw[rs-guide](2.6,-3.65)--(2.6,3.55)(10.75,-5.25)--(10.75,5.85);
+ \node[rs-math,above left,inner sep=.10mm]at(2.66,0){$a$};
+ \node[rs-math,below left]at(10.75,0){$b$};
+ \draw[rs-curve,domain=2.6:10.75,samples=62]plot(\x,{3.55+.080*(\x-2.6)+.044*(\x-2.6)^2});
+ \draw[rs-curve,domain=2.6:10.75,samples=72]plot(\x,{-2.55+.13*(\x-2.6)+3.85/(1+exp(-.84*(\x-6.73)))});
+ \draw[rs-curve,domain=2.6:10.75,samples=64]plot(\x,{-3.58-.029*(\x-2.6)^2});
+ \node[rs-math,right]at(10.82,6.04){$f_1(x)$};
+ \node[rs-math,right]at(10.82,2.38){$f_2(x)$};
+ \node[rs-math,right]at(10.82,-5.38){$f_3(x)$};
+}}
+\newcommand\BookRBelowSketch{\tikz[x=1mm,y=1mm]{
+ \draw[rs-axis](-6.7,0)--(19.05,0)node[rs-math,below right,xshift=-.45mm]{$x$};
+ \draw[rs-axis](0,-8.9)--(0,9.9)node[rs-math,left]{$f(x)$};
+ \node[rs-math,below left]at(0,0){$O$};
+ \draw[rs-curve,domain=5.3:14.45,samples=73]plot(\x,{.210*(\x-5.3)*(\x-14.45)});
+ \node[rs-math,below left]at(5.3,0){$a$};
+ \node[rs-math,below right]at(14.45,0){$b$};
+}}
+\newcommand\BookRSineCap{\tikz[x=1mm,y=1mm]{
+ \draw[rs-axis](-4.3,0)--(21.6,0)node[rs-math,below right,xshift=-.45mm]{$x$};
+ \draw[rs-axis](0,-5.0)--(0,15.35)node[rs-math,left]{$f(x)$};
+ \node[rs-math,below left]at(0,0){$O$};
+ \draw[rs-curve,domain=0:1.570796,samples=100]plot({12.25*\x},{12.5*(sin(deg(\x))-2*\x/pi)});
+}}
+\endinput

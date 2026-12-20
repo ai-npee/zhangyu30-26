@@ -1,0 +1,70 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0092-0101}[2026/12/19 Printed calculus leaves 92--101]
+% Additive module. Do not replace the approved point badges or pagestyle.
+\newcommand\BookDBodyTypography{%
+  \BookBodyTypography
+  \fontsize{10.08bp}{16.85bp}\selectfont
+  \setlength{\parskip}{.72mm}%
+  \setlength{\abovedisplayskip}{4.8pt}\setlength{\belowdisplayskip}{4.8pt}%
+  \setlength{\abovedisplayshortskip}{4.4pt}\setlength{\belowdisplayshortskip}{4.4pt}%
+}
+\newcounter{booklimitmethod}
+\newcounter{booklimitcaseowner}
+\newcounter{booklimitcircleowner}
+\newcounter{booklimitcase}[booklimitcaseowner]
+\newcounter{booklimitcircle}[booklimitcircleowner]
+\renewcommand\theHbooklimitcase{\arabic{booklimitcaseowner}.\arabic{booklimitcase}}
+\renewcommand\theHbooklimitcircle{\arabic{booklimitcircleowner}.\arabic{booklimitcircle}}
+\newcounter{booklimitalpha}
+\newcounter{booklimitlaw}
+\newcommand\BookDMethodStart{\setcounter{booklimitmethod}{0}}
+\NewDocumentCommand\BookDMethodItem{m m}{\par\refstepcounter{booklimitmethod}\label{#1}%
+  \indent(\arabic{booklimitmethod})\hspace{.25em}#2\par}
+\newcommand\BookDCaseStart{\stepcounter{booklimitcaseowner}}
+\NewDocumentCommand\BookDCase{o}{\refstepcounter{booklimitcase}%
+  \IfValueT{#1}{\label{#1}}(\arabic{booklimitcase})\hspace{.22em}\ignorespaces}
+\newcommand\BookDCircleStart{\stepcounter{booklimitcircleowner}}
+\NewDocumentCommand\BookDCircle{o}{\refstepcounter{booklimitcircle}\IfValueT{#1}{\label{#1}}%
+  \BookCirc{\value{booklimitcircle}}\ignorespaces}
+\newcommand\BookDAlphaStart{\setcounter{booklimitalpha}{0}}
+\newcommand\BookDAlpha{\stepcounter{booklimitalpha}\alph{booklimitalpha}.\hspace{.19em}\ignorespaces}
+\newcommand\BookDLawStart{\setcounter{booklimitlaw}{0}}
+\NewDocumentCommand\BookDLaw{m}{\par\refstepcounter{booklimitlaw}\label{#1}%
+  \indent\textbf{法则\chinese{booklimitlaw}}\quad\ignorespaces}
+\newcommand\BookDProofBadge{\tikz[x=1mm,y=1mm,baseline=2.25mm]{%
+  \fill[ZYThirtyBadgeInk] (.02,.25)--(.02,5.05)
+  ..controls(.02,5.49)and(.36,5.79)..(.81,5.79)--(4.42,5.79)
+  ..controls(4.86,5.79)and(5.20,5.49)..(5.20,5.05)--(5.20,.25)
+  ..controls(5.20,.06)and(5.03,.02)..(4.89,.10)--(2.60,1.18)--(.31,.10)
+  ..controls(.17,.02)and(.02,.06)..(.02,.25)--cycle;
+  \node[anchor=base,inner sep=0pt,outer sep=0pt,text=white,
+   font=\normalfont\ZYThirtyKaiti\fontsize{10.55bp}{11bp}\selectfont] at(2.61,2.25){证};}}
+\newenvironment{booklimitproof}{\par\smallskip\indent\BookDProofBadge\nobreak\hspace{.38em}\ignorespaces}{\par}
+% The two ruled strokes, with the genuine text, match the printed reason marker.
+\newcommand\BookDEqual[1]{\mathrel{\tikz[baseline=-.62ex]{%
+ \node[anchor=south,inner xsep=.9mm,inner ysep=.2mm,align=center,
+ font=\fontsize{8.45bp}{9.2bp}\selectfont](s){#1};
+ \draw[line width=.35pt] (s.south west)--(s.south east);
+ \draw[line width=.35pt] ([yshift=-.60mm]s.south west)--([yshift=-.60mm]s.south east);}}}
+\newcommand\BookDDog{\text{\bookkai 狗}}
+\newcommand\BookDHandText[1]{{\color{bookteal}\bookkai\fontsize{7.2bp}{9.4bp}\selectfont\setlength\parskip{0pt}\raggedright#1\par}}
+\newcommand\BookDMark[1]{\tikz[remember picture,overlay,baseline=0pt]{\coordinate (#1) at (0,0);}}
+\newcommand\BookDBlueBox[2]{\tikz[remember picture,baseline=(#1.base)]{
+ \node[draw=bookline,line width=.19mm,inner sep=.35mm,outer sep=0pt,anchor=base] (#1) {#2};}}
+\newcommand\BookDBlueUnderline[2]{\tikz[remember picture,baseline=(#1.base)]{
+ \node[inner sep=0pt,outer sep=0pt,anchor=base] (#1) {#2};
+ \draw[bookbluecurve] ([yshift=-.45mm]#1.south west)--([yshift=-.45mm]#1.south east);}}
+\newcommand\BookDArrow[3]{\tikz[remember picture,overlay]{\draw[bookbluedir] (#1) to[bend right=#3] (#2);}}
+\newcommand\BookDGrid[4]{%
+ \par\smallskip\noindent\setcounter{bookrthreechoice}{0}%
+ \hspace*{2em}\begin{tabular*}{\dimexpr\linewidth-2em\relax}{@{}l@{\extracolsep{\fill}}p{.49\dimexpr\linewidth-2em\relax}@{}}
+    \BookBodyChoice{#1}&\BookBodyChoice{#2}\\[.7mm]
+    \BookBodyChoice{#3}&\BookBodyChoice{#4}
+ \end{tabular*}\par\smallskip}
+\NewCommandCopy\BookEPreviousChoices\bookchoices
+\RenewDocumentCommand\bookchoices{O{}mmmm}{%
+ \def\BookDAsked{#1}\def\BookDTwo{mode=two,content=math}%
+ \ifx\BookDAsked\BookDTwo\BookDGrid{#2}{#3}{#4}{#5}%
+ \else\BookEPreviousChoices[#1]{#2}{#3}{#4}{#5}\fi}
+\newcommand\BookDPageAnchor[1]{\hypertarget{calculus-print-#1}{}}
+\endinput

@@ -1,0 +1,79 @@
+% Pure renderers: no second shipout hook or changes to paper, styling outside the role, or link targets.
+\newcommand\ZYThirtyBlendRight[4]{% total width, cap radius, inner colour, outer colour
+ \pgfmathsetmacro\zytr{#2}\pgfmathsetmacro\zytx{#1-#2}
+ \begin{scope}
+ \clip(0,-\zytr)--(\zytx,-\zytr)arc[start angle=-90,end angle=90,radius=\zytr mm]--(0,\zytr)--cycle;
+ \shade[left color=#3,right color=#4](0,-\zytr)rectangle(#1,\zytr);
+ \end{scope}}
+\newcommand\ZYThirtyBlendLeft[4]{%
+ \pgfmathsetmacro\zytr{#2}
+ \begin{scope}
+ \clip(#1,-\zytr)--(\zytr,-\zytr)arc[start angle=-90,end angle=-270,radius=\zytr mm]--(#1,\zytr)--cycle;
+ \shade[left color=#4,right color=#3](0,-\zytr)rectangle(#1,\zytr);
+ \end{scope}}
+\newcommand\ZYThirtyHeadFace{\normalfont\ZYThirtyTrimCJK\ZYThirtySlantedDigits\ZYThirtyKaiti\bfseries
+  \fontsize{\ZYThirtyHeadSize bp}{12bp}\selectfont}
+\newcommand\ZYThirtyLectureNumber[1]{第{\ZYThirtySlantedDigits\mdseries #1}讲}
+\newsavebox\ZYThirtyHeadText
+\newsavebox\ZYThirtyHeadNumber
+\newcommand\ZYThirtyEvenHeadNode[1]{%
+ \sbox\ZYThirtyHeadText{\pgfinterruptpicture\ZYThirtyHeadFace\color{ZYThirtyHeaderInk} #1\endpgfinterruptpicture}%
+ \begin{scope}[x=1mm,y=1mm,shift={([xshift=\ZYThirtyEvenHeadX mm,yshift=-\ZYThirtyEvenHeadY mm]current page.north west)}]
+ \pgfmathsetmacro\zywid{\the\wd\ZYThirtyHeadText/1mm+5.5}
+ \ZYThirtyBlendLeft{\zywid}{2.63}{white}{ZYThirtyHeadWash}
+ \node[anchor=west,inner sep=0pt,outer sep=0pt,text=ZYThirtyHeaderInk]at(4.95,.05){\usebox\ZYThirtyHeadText};
+ \end{scope}}
+\newcommand\ZYThirtyOddHeadNode[2]{%
+ \sbox\ZYThirtyHeadText{\pgfinterruptpicture\ZYThirtyHeadFace\color{ZYThirtyHeaderInk} #2\endpgfinterruptpicture}%
+ \sbox\ZYThirtyHeadNumber{\pgfinterruptpicture\ZYThirtyHeadFace\color{ZYThirtyHeaderInk}\if\relax\detokenize{#1}\relax\else\ZYThirtyLectureNumber{#1}\fi\endpgfinterruptpicture}%
+ \begin{scope}[x=1mm,y=1mm,shift={([xshift=-\ZYThirtyOddHeadX mm,yshift=-\ZYThirtyOddHeadY mm]current page.north east)}]
+ \pgfmathsetmacro\zywid{\the\wd\ZYThirtyHeadText/1mm+4.8}
+ \begin{scope}[shift={(-\zywid,0)}]\ZYThirtyBlendRight{\zywid}{2.63}{white}{ZYThirtyHeadWash}\end{scope}
+ \node[anchor=east,inner sep=0pt,outer sep=0pt,text=ZYThirtyHeaderInk]at(-4.48,.05){\usebox\ZYThirtyHeadText};
+ \ifdim\wd\ZYThirtyHeadNumber>0pt
+  \pgfmathsetmacro\zynr{-\zywid-2.85}
+  \fill[ZYThirtyHeadWash!53!white] ({\zynr-1.25},-1.15)ellipse[x radius=1.33mm,y radius=1.40mm]
+   ({\zynr-4.06},-1.03)ellipse[x radius=1.06mm,y radius=1.39mm] ({\zynr-6.90},-1.06)ellipse[x radius=1.43mm,y radius=1.39mm];
+  \node[anchor=east,inner sep=0pt,outer sep=0pt,text=ZYThirtyHeaderInk]at(\zynr,.14){\usebox\ZYThirtyHeadNumber};
+ \fi\end{scope}}
+\newcommand\ZYThirtyFolioFace{\normalfont\ZYThirtyFolioDigits\bfseries\fontsize{9.7bp}{10.5bp}\selectfont}
+\newcommand\ZYThirtyEvenFolioNode[1]{%
+ \begin{scope}[x=1mm,y=1mm,shift={([xshift=\ZYThirtyEvenFolioX mm,yshift=\ZYThirtyFolioY mm]current page.south west)}]
+ \ZYThirtyBlendLeft{7.65}{2.63}{white}{ZYThirtyHeadWash}
+ \node[anchor=center,inner sep=0pt,outer sep=0pt,text=ZYThirtyHeaderInk,font=\ZYThirtyFolioFace]at(4.72,.025){#1};
+ \end{scope}}
+\newcommand\ZYThirtyOddFolioNode[1]{%
+ \begin{scope}[x=1mm,y=1mm,shift={([xshift=-\ZYThirtyOddFolioX mm,yshift=\ZYThirtyFolioY mm]current page.south east)}]
+ \begin{scope}[shift={(-7.65,0)}]\ZYThirtyBlendRight{7.65}{2.63}{white}{ZYThirtyHeadWash}\end{scope}
+ \node[anchor=center,inner sep=0pt,outer sep=0pt,text=ZYThirtyHeaderInk,font=\ZYThirtyFolioFace]at(-4.70,.025){#1};
+ \end{scope}}
+\newcommand\ZYThirtyOverlay[1]{\begin{tikzpicture}[remember picture,overlay]#1\end{tikzpicture}}
+\newcommand\ZYThirtyRunningOdd[2]{\ZYThirtyOverlay{\ZYThirtyOddHeadNode{#1}{#2}}}
+\newcommand\ZYThirtyOddCombined[1]{\ZYThirtyRunningOdd{}{#1}}
+\newcommand\ZYThirtyRunningEven[1]{\ZYThirtyOverlay{\ZYThirtyEvenHeadNode{#1}}}
+\newcommand\ZYThirtyPrintedOdd[1]{\ZYThirtyOverlay{\ZYThirtyOddFolioNode{#1}}}
+\newcommand\ZYThirtyPrintedEven[1]{\ZYThirtyOverlay{\ZYThirtyEvenFolioNode{#1}}}
+\newcommand\ZYThirtyScrollDrawing{%
+ \path[fill=ZYThirtyRollPaper,rounded corners=.52mm](3.47,2.66)rectangle(31.03,16.22);
+ \path[fill=white,rounded corners=1.05mm](4.03,4.02)rectangle(29.67,14.89);
+ \path[fill=ZYThirtyRollDark,rounded corners=.42mm](30.44,2.07)rectangle(31.26,16.95);
+ \path[fill=ZYThirtyRollDark,rounded corners=.56mm](1.06,.04)rectangle(4.00,18.73);
+ \path[fill=ZYThirtyRollDark,rounded corners=.95mm](0,1.19)rectangle(5.14,17.61);
+ \begin{scope}\clip[rounded corners=.94mm](0,1.19)rectangle(5.14,17.61);
+ \shade[left color=ZYThirtyRollMain,right color=ZYThirtyRollMain!87!ZYThirtyRollDark]
+ (0,2.42)rectangle(5.14,16.47);\end{scope}}
+\newcommand\ZYThirtyLectureArtwork[2]{%
+ \ZYThirtyOverlay{%
+ \begin{scope}[x=1mm,y=-1mm,shift={([xshift=\ZYThirtyLectureX mm,yshift=-\ZYThirtyLectureY mm]current page.north west)}]
+ \ZYThirtyScrollDrawing
+ \node[anchor=center,inner sep=0pt,outer sep=0pt,text=ZYThirtyTitleInk,
+   font=\normalfont\ZYThirtyTrimCJK\ZYThirtyKaiti\bfseries\fontsize{19.7bp}{21bp}\selectfont]at(17.16,9.43){\ZYThirtyLectureNumber{#1}};
+ \node[anchor=west,align=left,inner sep=0pt,outer sep=0pt,text=ZYThirtyTitleInk,
+   font=\normalfont\ZYThirtyTrimCJK\ZYThirtyKaiti\bfseries\fontsize{\ZYThirtyTitleSize bp}{\ZYThirtyTitleLeading bp}\selectfont]
+   at(35.28,9.43){#2};
+ \end{scope}}}
+\ZYRegisterPageElement{head-recto}{\ZYThirtyOddCombined}
+\ZYRegisterPageElement{head-verso}{\ZYThirtyRunningEven}
+\ZYRegisterPageElement{folio-recto}{\ZYThirtyPrintedOdd}
+\ZYRegisterPageElement{folio-verso}{\ZYThirtyPrintedEven}
+\ZYRegisterPageElement{lecture-heading}{\ZYThirtyLectureArtwork}

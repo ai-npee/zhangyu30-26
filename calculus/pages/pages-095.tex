@@ -1,0 +1,38 @@
+% 原印95。两块原生蓝注分开；历史故事照原文。分析文字不得改正或改述。
+\BookDPageAnchor{095}%
+\vspace*{-5.4mm}
+\begin{booknote}[top=1.65mm,bottom=1.45mm]
+法则二不是洛必达的，也不是伯努利的，实际上是柯西给的，但是为了称呼的统一性，都归到洛必达法则了．
+\end{booknote}
+\vspace{.9mm}
+历史故事：洛必达(1661—1704)法国人，洛必达法则不是洛必达的，而是他老师约翰·伯努利(1667—1748)的．
+\par
+1694年，约翰·伯努利要结婚，洛必达送给他一个大礼包，他说“你结婚去吧，给你一笔钱，不用还，给我一篇论文就可以了”，然后伯努利欣然接受，主动拿着论文找到洛必达，一手交钱，一手交论文，这篇文章就被无情的卖掉了，是什么文章呢？就是大家看到的“\hyperref[lim-l01-lhopital]{洛必达法则}”．这个法则实际上是伯努利在1694年卖给了洛必达，这是历史上的真事．有个人还在里面瞎掺和，那个人叫莱布尼茨（1646—1716），莱布尼茨是伯努利的老师，伯努利真正的学生是欧拉，这里面混进了洛必达．莱布尼茨听伯努利说“洛必达很有钱”，就主动找到洛必达，“孩子，我还有论文呢，你要不要？”而洛必达来者不拒，“来来来，买”．所以几乎在同一时间，洛必达还在世界上发表了一篇论文，叫“行列式的概念”．行列式的概念是谁给的呢？“莱布尼茨”；谁发表的呢？“洛必达”；世界上第一本微积分教材谁出的呢？“洛必达”．洛必达可以称之为“伟大的”数学知识的传播者，他把数学大家的创作汇总起来出成书了．
+\begin{booknote}[top=2.15mm,bottom=1.72mm]
+\BookBodyNoteFirst 一般来说，洛必达法则是用来计算“$\dfrac00$”型或者“$\dfrac{\infty}{\infty}$”型未定式的，不是“$\dfrac00$”型和“$\dfrac{\infty}{\infty}$”型，就不能用洛必达法则．
+\par\vspace{4.1mm}\indent （$\dfrac?{\infty}$亦可直接用洛必达法则．但是这个不在考研范围内．）
+\vspace{6.18mm}
+\BookBodyNotePoint 如果极限 $\displaystyle\lim_{x\to a}\dfrac{f'(x)}{F'(x)}$ 仍属于“$\dfrac00$”型或者“$\dfrac\infty\infty$”型，且 $f'(x)$，$F'(x)$ 继续满足洛必达法则的条件，则可以继续使用洛必达法则，即
+\BookDBlueUnderline{d95repeat}{$\displaystyle\lim_{x\to a}\dfrac{f(x)}{F(x)}
+=\lim_{x\to a}\dfrac{f'(x)}{F'(x)}=\lim_{x\to a}\dfrac{f''(x)}{F''(x)}$}．\enspace\BookSmallHand{可多次使用}
+\vspace{6.15mm}
+\BookBodyNotePoint 如果 $\displaystyle\lim_{x\to a}\dfrac{f'(x)}{F'(x)}$ 不存在也不为 $\infty$，不能推出 $\displaystyle\lim_{x\to a}\dfrac{f(x)}{F(x)}$ 不存在也不为 $\infty$，简单一点说就是：
+\par\vspace{5.65mm}\indent 对于 $\displaystyle\lim_{x\to a}\dfrac{f(x)}{F(x)}=\lim_{x\to a}\dfrac{f'(x)}{F'(x)}$，
+\textbf{“右存在，则左存在；但左存在，并不意味着右一定存在”}．比如说，\mbox{极限}
+\vspace{4.95mm}
+\BookBodyMath{\lim_{x\to0}\dfrac{x^2\cdot\sin\dfrac1x}{x}
+ =\lim_{x\to0}\mathord{\hbox{\BookDBlueBox{d95tiny}{$x$}}}\cdot\mathord{\hbox{\BookDBlueBox{d95bounded}{$\displaystyle\sin\dfrac1x$}}}=0}
+\par\vspace{5.00mm}\noindent 存在，而如果使用洛必达法则，会有
+\vspace{4.4mm}
+\BookBodyMath{\lim_{x\to0}\dfrac{x^2\cdot\sin\dfrac1x}{x}
+ =\lim_{x\to0}\left(2x\cdot\sin\dfrac1x-\mathord{\hbox{\BookDBlueBox{d95missing}{$\displaystyle\cos\dfrac1x$}}}\right)\text{，}}
+\par\vspace{1.35mm}\noindent 这个极限显然不存在．这是一个很细致、很隐蔽的问题，稍不注意就可能出错．
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=south west,inner sep=.15mm] (d95tinyt) at([xshift=5mm,yshift=4mm]d95tiny.north west){\BookSmallHand{无穷小}};
+ \node[anchor=north west,inner sep=.15mm] (d95boundt) at([xshift=5.6mm,yshift=-.6mm]d95bounded.south west){\BookSmallHand{有界函数}};
+ \node[anchor=south west,inner sep=.15mm] (d95misst) at([xshift=9mm,yshift=1.05mm]d95missing.north west){\BookSmallHand{不存在}};
+ \draw[bookbluedir](d95tiny.north)to[bend left=16](d95tinyt.west);
+ \draw[bookbluedir](d95bounded.south)to[bend right=24](d95boundt.west);
+ \draw[bookbluedir](d95missing.north)to[bend left=17](d95misst.west);
+\end{tikzpicture}%
+\end{booknote}

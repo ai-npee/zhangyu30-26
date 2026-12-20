@@ -1,0 +1,34 @@
+% 原印540：图18-3→18-5、定限截面法。例18.1题和分析，真解在541初开。
+\BookAWPage{540}{16.15}{.36}{17.4}
+\BookAWDrawFig{003}{fig-003}
+\BookAWG{1.25}
+\indent\BookAQMark{aw540-order}{后积先定限}，限内画条线，先交写下限（下曲面），后交写上限．\par
+\BookAWArrow{aw540-order.north}{5.4}{3.46}{west}{65}{189}{定限原则}
+\BookAWG{1.10}
+\BookAWCirc{triple-two-then-one}{先二后一法（先 \(xy\) 后 \(z\) 法，也叫\BookNRect{aw540-cut}{\textbf{定限截面法}}）．}
+\BookAWG{.96}
+\BookAWLetter{triple-two-then-one-conditions}{适用场合．}
+\BookAWG{1.05}
+\indent \(\Omega\) 是旋转体，其旋转曲面方程为 \(\Sigma:z=z(x,y)\)，如\BookAWFig{004}所示．\par
+\BookAWG{1.40}
+\BookAWDrawFig{004}{fig-004}
+\BookAWG{1.60}
+\BookAWLetter{triple-two-then-one-method}{计算方法．}
+\BookAWG{2.00}
+\indent 如\BookAWFig{005}所示，有 \BookAWM{\BookAWTriple{f(x,y,z)\BookAWd v}=}%
+ \BookAQBox{aw540-z-range}{\int_a^b\BookAWd z}\BookAWM{\BookAWDouble[D_z]{f(x,y,z)\BookAWd\sigma}}．\par
+\BookAWArrow{aw540-z-range.north east}{9.9}{4.5}{west}{30}{202}
+ {\BookAWBlueBox{19}{后积先定限\\限内截个面}}
+\BookAWG{1.12}
+\BookAWDrawFig{005}{fig-005}
+\BookAWG{2.25}
+\BookAWLinkedExampleBadge{ex-l18-001}
+\begin{bookexample}{ex-l18-001}
+{\setlength{\linewidth}{84.32mm}\BookIAlignedRow{设 \(\Omega\) 是由平面 \(x+y+z=1\) 与三个坐标平面所围成的空间区域，则}}\hspace{.23em}%
+\BookAQMathMark{aw540-ex-integral}{\BookAWTriple{(x+2y+3z)\BookAWd x\BookAWd y\BookAWd z}=}\par
+\noindent\BookBlank．\par
+\BookAWG{1.83}
+\BookAnalysis{用\BookAWJ{part-l18-triple-cyclic-symmetry}{轮换对称性}．}
+\BookAWArrow{aw540-ex-integral.south west}{-8.3}{-7.34}{north east}{-123}{56}
+ {\BookAWJ{part-l18-triple-one-then-two}{此题投影穿线法更简单}}
+% 例题继续，541才初开 booksolution。源542仍属同例方法二。

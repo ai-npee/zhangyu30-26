@@ -1,0 +1,43 @@
+% 原印104首注仍例1.25；例1.26在本页闭合；例1.27方法一、二在105。
+\BookFPacing{16.65}\BookDPageAnchor{104}\vspace*{-.05mm}
+\begin{booknote}[top=1.85mm,bottom=1.75mm,before skip=0mm,after skip=3.6mm]
+本题的结果要记住，以后直接使用，这就是通常说的“抓大头”，即当$x\to\infty$时，分别抓分子、分母中关于$x$的最高次项，忽略其他项，如
+$\lim\limits_{x\to-\infty}
+\dfrac{\BookDBlueBox{ff104radn}{$\sqrt{4x^2+x-1}$}+\BookDBlueBox{ff104plus}{$x+1$}}
+{\BookDBlueBox{ff104radd}{$\sqrt{x^2+\sin x}$}}=1$．另外\textbf{特别注意}，若$x\to0$，则应该分别抓分子、分母中关于$x$的最低次项．\par
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=north west,inner sep=.15mm](fn)at([xshift=1.8mm,yshift=-8.45mm]ff104radn.south west){\BookSmallHand{$|2x|=-2x$}};
+ \node[anchor=north west,inner sep=.15mm](fd)at([xshift=5mm,yshift=-2mm]ff104radd.south){\BookSmallHand{$|x|=-x$}};
+ \node[anchor=north west,inner sep=.15mm](fp)at([xshift=3mm,yshift=-6.4mm]ff104plus.south){\BookSmallHand{$x$}};
+ \draw[bookbluedir](ff104radn.south west)to[out=-105,in=100](fn.north west);
+ \draw[bookbluedir](ff104radd.south)to[out=-58,in=146](fd.west);
+ \draw[bookbluedir](ff104plus.south)to[out=-78,in=153](fp.west);
+\end{tikzpicture}
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}{ex-l01-026}
+设函数$f(x)=\lim\limits_{n\to\infty}\dfrac{x^2+nx(1-x)\sin^2\pi x}{1+n\sin^2\pi x}$，则$f(x)=$\BookFOpenChoice{ans-l01-026}．\par
+\BookAnalysis{这道题是近几年常考的用极限来定义对应法则的题．在本讲开头，我讲过一些求对应法则的内容，可以由关系式或复合函数的表达式求对应法则．在这里再加一条，由极限求对应法则．用什么样的题目来创造这些对应法则，这需要通过做题逐渐地积累起来．}
+找特点：抓带头大哥，$n$在变，$x$在求极限过程中视为常数．\par
+\vspace{2.3mm}\BookBodyDiagram{\input{pages/figures/figure-104-leading-coefficients.tex}}\vspace{2.05mm}
+\begin{booksolution}
+应填\BookFCase{\begin{cases}x^2,&x=0,\pm1,\pm2,\cdots,\\x(1-x),&\text{其他．}\end{cases}}\par
+当$\sin\pi x=0$，即$x=k$（整数）时，$f(x)=\lim\limits_{n\to\infty}\dfrac{x^2+nx(1-x)\cdot0}{1+n\cdot0}=x^2$；\par
+\vspace{4.35mm}
+\noindent\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{当$\sin\pi x\ne0$，即$x\ne k$（整数）时，$\displaystyle f(x)=\lim_{n\to\infty}\dfrac{\frac{x^2}n+x(1-x)\sin^2\pi x}{\frac1n+\sin^2\pi x}=\dfrac{x(1-x)\sin^2\pi x}{\sin^2\pi x}=x(1-x)$．}\par
+\vspace{3.75mm}
+综上，\BookFCase{f(x)=\begin{cases}x^2,&x=0,\pm1,\pm2,\cdots,\\x(1-x),&\text{其他．}\end{cases}}\par
+\end{booksolution}
+\vspace{1.9mm}\BookMethod{主要关注$n$前面的系数．}
+\BookFormula{$\lim\limits_{n\to\infty}n\cdot\BookBoxHand[above]{$0$}{真的$0$}=0$．}
+\begin{booknote}[top=1.5mm,bottom=1.45mm,before skip=3.65mm,after skip=3.8mm]
+这个题目精彩的地方在于，若$n$的系数为零，即$\sin^2\pi x=0$．此时，含$n$的项消失了，结果就是$x^2$．\par
+\indent 这个题目有“前世今生”，后面我们仍会用到它．这个例子记住了，后面再遇到类似由这种用极限定义函数的问题不在话下，这是构造函数的最高难度了，不会再超过这个难度．
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}{ex-l01-027}
+已知极限$\lim\limits_{x\to0}\dfrac{\tan 2x+xf(x)}{\sin x^3}=0$，则$\lim\limits_{x\to0}\dfrac{2+f(x)}{x^2}=$（\hspace{2em}）．
+\BookCChoicesFour{$\dfrac{13}9$}{$4$}{$\dfrac{10}3$}{$-\dfrac83$}
+\BookAnalysis{建立已知和未知的联系．一是脱帽法，二是泰勒展开．}
+\begin{booksolution}应选\BookCChoiceRef{D}．\par
+

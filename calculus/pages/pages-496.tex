@@ -1,0 +1,58 @@
+% 原印496：狄利克雷总括；正弦/余弦两种半区间延拓与两幅蓝矢量。
+\BookASPage{496}{17.7}{.45}{18.1}
+\indent 总结：\(S(x)\) 收敛于点的 \BookASM{\dfrac{\text{左极限}+\text{右极限}}{2}}．\par
+\BookASG{2.4}
+\BookARMinor{正弦级数和余弦级数}{fourier-sin-cos}
+\BookASG{1.60}
+\indent\BookASCircle{part-l16-fourier-sine}{1}当 \(f(x)\) 为奇函数时，其展开式是正弦级数\par
+\BookASG{1.9}
+\BookASD{f(x)\sim\BookASS{b_n\sin\dfrac{n\pi x}{l}}\text{，}\
+ b_n=\dfrac2l\BookASIntegral 0l{f(x)\sin\dfrac{n\pi x}{l}}\text{，}\ n=1,2,\cdots\text{．}}
+\BookASG{1.30}
+\indent\BookASCircle{part-l16-fourier-cosine}{2}当 \(f(x)\) 为偶函数时，其展开式是余弦级数\par
+\BookASG{1.6}
+\BookASD{f(x)\sim\dfrac{a_0}{2}+\BookASS{a_n\cos\dfrac{n\pi x}{l}}\text{，}}
+\BookASG{1.58}
+\BookASD{a_0=\dfrac2l\BookASIntegral 0l{f(x)}\text{，}\
+ a_n=\dfrac2l\BookASIntegral 0l{f(x)\cos\dfrac{n\pi x}{l}}\text{，}\ n=1,2,\cdots\text{．}}
+\BookASG{2.2}
+\BookARMinor{只在\texorpdfstring{\([0,l]\)}{[0,l]}上有定义的函数的正弦级数和余弦级数展开}{fourier-half-range}
+\BookASG{1.48}
+\indent 若 \(f(x)\) 是定义在 \([0,l]\) 上的函数，首先用周期延拓，使其扩展为定义在 \((-\infty,+\infty)\) 上的周期函数 \(F(x)\)．
+ 在得到 \(F(x)\) 的傅里叶展开式后，再将其自变量限制在 \([0,l]\) 上，就得到 \(f(x)\) 在 \([0,l]\) 上的傅里叶级数展开式．
+ 《全国硕士研究生招生考试数学考试大纲》中只要求周期奇延拓和周期偶延拓．\par
+\BookASG{.90}
+\indent\BookASKey{part-l16-half-range-sine}(1) 周期奇延拓与正弦级数展开．\par
+\BookASG{.48}
+\indent\BookASCircle{part-l16-half-range-odd}{1}\BookASRef{fig-l16-odd-extension}{周期奇延拓}．\par
+\BookASG{.50}
+\indent 设 \(f(x)\) 定义在 \([0,l]\) 上，令\par
+\BookASG{1.35}
+\noindent\hspace*{28mm}\BookASM{F(x)=\begin{cases}
+ f(x),&0<x\leqslant l,\\[.25mm]
+ -f(-x),&-l\leqslant x<0,\\[.25mm]
+ 0,&x=0,
+ \end{cases}}\par
+\BookAQFixed{as496-odd}{123.0}{148.1}{\BookASKey{fig-l16-odd-extension}\BookASRef{part-l16-half-range-odd}{\BookASArt{odd-extension}}}
+\BookASG{.75}
+\noindent 再令 \(F(x)\) 为以 \(2l\) 为周期的周期函数．\par
+\BookASG{.58}
+\indent\BookASCircle{part-l16-half-range-sine-formula}{2}正弦级数展开．\par
+\BookASG{1.45}
+\BookASD{f(x)\sim\BookASS{b_n\sin\dfrac{n\pi}{l}x}\text{，}\ x\in[0,l]\text{，}}
+\BookASG{1.45}
+\BookASD{b_n=\dfrac2l\BookASIntegral 0l{f(x)\sin\dfrac{n\pi}{l}x}\ (n=1,2,3,\cdots)\text{．}}
+\BookASG{1.07}
+\indent\BookASKey{part-l16-half-range-cosine}(2) 周期偶延拓与余弦级数展开．\par
+\BookASG{.55}
+\indent\BookASCircle{part-l16-half-range-even}{1}\BookASRef{fig-l16-even-extension}{周期偶延拓}．\par
+\BookASG{.60}
+\indent 设 \(f(x)\) 定义在 \([0,l]\) 上，令\par
+\BookAQFixed{as496-even}{101.4}{202.0}{\BookASKey{fig-l16-even-extension}\BookASRef{part-l16-half-range-even}{\BookASArt{even-extension}}}
+\BookASG{1.20}
+\noindent\hspace*{52mm}\BookASM{F(x)=\begin{cases}
+ f(x),&0\leqslant x\leqslant l,\\[.25mm]
+ f(-x),&-l\leqslant x<0,
+ \end{cases}}\par
+\BookASG{.65}
+\noindent 再令 \(F(x)\) 为以 \(2l\) 为周期的周期函数．\par

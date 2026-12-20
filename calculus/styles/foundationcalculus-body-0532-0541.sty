@@ -1,0 +1,97 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0532-0541}[2026/12/20 Editable folios 532--541]
+\RequirePackage{foundationcalculus-body-0522-0531}
+\RequirePackage{foundationcalculus-body-0472-0481}
+\RequirePackage{zy30-transform-equals}
+\makeatletter
+\newcommand\BookAWMain[2]{\BookMainHeading{\BookAVJ{map-l18-#2}{#1}}{section-l18-#2}%
+ \bookmark[level=2,dest=\@currentHref]{#1}}
+\newcommand\BookAWMinor[2]{\par\refstepcounter{bookminor}\label{minor-l18-#2}%
+ \bookmark[level=3,dest=\@currentHref]{#1}%
+ \indent\BookAVJ{map-l18-#2}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}\par}
+\newcommand\BookAWStructure{\par\BookAAPin{explain-l18}\bookmark[level=1,dest=\@currentHref]{基础内容精讲}\ZYThirtyColumnBand{explanation}{calculusexplanation}}
+\makeatother
+\newcommand\BookAWPage[4]{\BookAQPage{#1}{#2}{#3}{#4}\setlength\parskip{.22mm}}
+\newcommand\BookAWReturnPace[1]{\BookATPace{#1}\setlength\parskip{.22mm}}
+\newcommand\BookAWGalleryPage[1]{\BookLPage{#1}\BookHInsideNote\setlength\parskip{0pt}}
+\newcommand\BookAWG[1]{\BookAPGap{#1}}
+\newcommand\BookAWM[1]{\BookAQM{#1}}
+\newcommand\BookAWD[1]{\BookAQD{#1}}
+\newcommand\BookAWJ[2]{\BookNRef{#1}{#2}}
+\newcommand\BookAWKey[1]{\BookAAPin{#1}}
+% Scope badge hyperlinks to the next semantic owner; downstream examples keep their class style.
+\newcommand\BookAWLinkedExampleBadge[1]{%
+ \AddToHookNext{env/bookexample/begin}{%
+  \let\BookAWBareExampleBadge\BookExampleBadge
+  \renewcommand\BookExampleBadge[1]{\BookAWJ{solution-#1}{\BookAWBareExampleBadge{##1}}}}}
+\newcommand\BookAWLinkedSolutionBadge[1]{%
+ \AddToHookNext{env/booksolution/begin}{%
+  \let\BookAWBareSolutionBadge\BookSolutionBadge
+  \renewcommand\BookSolutionBadge{\BookAWKey{solution-#1}\BookAWJ{#1}{\BookAWBareSolutionBadge}}}}
+\newcommand\BookAWBlue[1]{\BookAPBlue{#1}}
+\newcommand\BookAWBlueBox[2]{\BookAQBlueBlock{#1}{#2}}
+\newcommand\BookAWFixed[4]{\BookAQFixed{#1}{#2}{#3}{#4}}
+\newcommand\BookAWArrow[7]{\BookAQArrow{#1}{#2}{#3}{#4}{#5}{#6}{#7}}
+\newcommand\BookAWArt[1]{\input{art/l18-aw-#1.tex}}
+\newcommand\BookAWnabla{\Omega}
+\newcommand\BookAWTriple[2][\Omega]{\iiint\limits_{#1}#2}
+\newcommand\BookAWDouble[2][D_{xy}]{\iint\limits_{#1}#2}
+\newcommand\BookAWd[1]{\mathrm d#1}
+\newcommand\BookAWTerms{\xi_i,\eta_i,\zeta_i}
+\newcommand\BookAWSigma[1]{\sum_{i=1}^n#1}
+\newcommand\BookAWSmallInt[3]{\int_{#1}^{#2}#3}
+\newcounter{bookawproperty}
+\newcounter{bookawpart}
+\newcounter{bookawmethod}
+\newcounter{bookawitem}
+\newcounter{bookawletter}
+\newcommand\BookAWProp[2]{\par\indent\refstepcounter{bookawproperty}\label{prop-l18-#1}%
+ \textbf{性质~\arabic{bookawproperty}（#2）}\enspace\ignorespaces}
+\newcommand\BookAWPartsStart{\setcounter{bookawpart}{0}}
+\newcommand\BookAWPart[2]{\par\indent\stepcounter{bookawpart}\BookAWKey{part-l18-#1}%
+ \BookAWJ{map-l18-#1}{(\arabic{bookawpart})\ #2}\par}
+\newcommand\BookAWCircStart{\setcounter{bookawitem}{0}}
+\newcommand\BookAWCirc[2]{\par\indent\stepcounter{bookawitem}\setcounter{bookawletter}{0}\BookAWKey{part-l18-#1}%
+ \BookAWJ{map-l18-#1}{\BookCirc{\arabic{bookawitem}}#2}\par}
+\newcommand\BookAWLetter[2]{\par\indent\stepcounter{bookawletter}\BookAWKey{part-l18-#1}%
+ \alph{bookawletter}.\ #2\par}
+\newcommand\BookAWMethod[2]{\par\indent\stepcounter{bookawmethod}\BookAWKey{method-l18-ex1-#1}%
+ \textbf{方法\chinese{bookawmethod}}\qquad #2\par}
+\newcommand\BookAWFig[1]{\BookAWKey{fig-l18-#1-callout}\BookAWJ{fig-l18-#1}{图\,\arabic{booklecture}-\number\numexpr#1\relax}}
+\newcommand\BookAWFigSub[2]{\BookAWKey{fig-l18-#1-#2-callout}%
+ \BookAWJ{fig-l18-#1}{图\,\arabic{booklecture}-\number\numexpr#1\relax}%
+ \BookAWJ{fig-l18-#1-#2}{(#2)}}
+\newcommand\BookAWDrawFig[2]{\par\noindent\begingroup\centering\refstepcounter{bookfigure}\label{fig-l18-#1}%
+ \relax\BookAWArt{#2}\par\nointerlineskip\vskip1.15mm
+ \hbox to \linewidth{\hfil\bookhei\fontsize{9bp}{10.2bp}\selectfont
+ \BookAWJ{fig-l18-#1-callout}{图\,\thebookfigure}\hfil}\par\endgroup}
+\newcommand\BookAWFigArt[2]{\BookAWJ{fig-l18-#1-callout}{\BookAWArt{#2}}}
+\newcommand\BookAWSub[3]{\BookAWKey{fig-l18-#1-#2}\BookAWJ{fig-l18-#1-#2-callout}{#3}}
+\NewDocumentEnvironment{bookawcases}{O{.96}}{\left\{\renewcommand\arraystretch{#1}\begin{array}{@{}l@{\quad}l@{}}}{\end{array}\right.}
+\newcommand\BookAWGallery[1]{\par\noindent\makebox[\linewidth][c]{\BookAWArt{gallery-#1}}\par}
+\newcommand\BookAWGalleryStart[1]{%
+ \begin{tikzpicture}[x=1mm,y=-1mm,inner sep=0pt]
+ \path[use as bounding box](0,0)rectangle(144.5,#1);
+}
+\newcommand\BookAWGalleryCell[5]{%
+ \node[anchor=center]at(#1,#2){\BookAWKey{region-l18-cell-#3}\BookAWShape{#3}};
+ \node[anchor=center,font=\fontsize{9.63bp}{12.25bp}\selectfont]at(#1,#4){\(\displaystyle#5\)};
+}
+\newcommand\BookAWGalleryEnd{\end{tikzpicture}}
+\tikzset{
+ aw blue/.style={draw=bookteal,line width=.61pt,line cap=round,line join=round},
+ aw ar/.style={aw blue,-{Stealth[length=1.52mm,width=1.08mm]}},
+ aw back/.style={aw blue,densely dashed,line width=.49pt},
+ aw btext/.style={text=bookteal,inner sep=.13mm,font=\bookkai\fontsize{7.50bp}{9.90bp}\selectfont},
+ aw black/.style={draw=black!96,line width=.61pt,line cap=round,line join=round},
+ aw kar/.style={aw black,-{Stealth[length=1.54mm,width=1.12mm]}},
+ aw kback/.style={aw black,densely dashed,line width=.49pt},
+ aw ktext/.style={text=black,inner sep=.11mm,font=\fontsize{8.65bp}{10.55bp}\selectfont},
+ aw xyz/.style={x={(-6.55mm,-4.65mm)},y={(9.5mm,0mm)},z={(0mm,8.15mm)}},
+ aw yxz/.style={x={(9.5mm,0mm)},y={(7.7mm,6.1mm)},z={(0mm,8.15mm)}},
+ aw entry/.style={font=\fontsize{9.2bp}{10.35bp}\selectfont,inner sep=0pt}
+}
+\input{art/l18-aw-geom-core.tex}
+\input{art/l18-aw-geom-derived.tex}
+\input{art/l18-aw-section-models.tex}
+\endinput

@@ -1,0 +1,36 @@
+% Source page: pages-001
+\bookdrop{6.92mm}
+\booklecturehead{\hspace{2.0em}零基础课\\[-.63mm]——线性代数入门}
+\bookdrop{7.92mm}
+本书是按照《全国硕士研究生招生考试数学考试大纲》编写的线性代数教材，是基础阶段用书．但事实上，学完本书，考生即学完了所谓“基础”和“强化”的内容，可以开始研究解题了．本书共分为6讲，可以按以下三大版块进行学习：
+\par
+\vspace{.8mm}
+\noindent\hspace*{.425\linewidth}%
+\begin{tabular}{@{}r@{\hspace{.75mm}}c@{\hspace{.43mm}}l@{}}
+\begin{tabular}{@{}r@{}}行列式\\矩阵\end{tabular}&\bookgroupbrace&基础版块\\[-.28mm]
+\begin{tabular}{@{}r@{}}向量组\\方程组\end{tabular}&\bookgroupbrace&主题版块\\[-.28mm]
+\begin{tabular}{@{}r@{}}\bookstar 特征值\\\bookstar 二次型\end{tabular}&\bookgroupbrace&应用版块
+\end{tabular}\par
+\vspace{1.55mm}
+那么，究竟什么是线性代数呢？\par
+线性代数是一种代数结构．通俗来讲，向量空间是这个结构的基石，我们要在向量空间中研究向量与向量的关系．\par
+\bookdrop{9.35mm}
+\booksectiontag{对象（元素）：向量}\par
+\bookdrop{7.0mm}
+\bookclause{定义：拼在一起的有序数组，如\([-1,1]\)．}
+\bookclause{维数：向量中数的个数，如\([-1,1]\)是2维向量．}
+\bookclause{意义：数据可以表达信息．如下例：}
+假设一个人对于运动和音乐的兴趣程度均分为不喜欢、无所谓和喜欢三种，其中不喜欢用\(-1\)表示，无所谓用0表示，喜欢用1表示，则可用以下向量来表示某人对于运动和音乐的兴趣程度：
+\par\noindent\hspace*{.356\linewidth}\([\,\text{运动兴趣程度，音乐兴趣程度}\,]\)．\par
+\vspace{2.40mm}
+那么，向量\([\,\bookmarkterm{destfirst}{\(-1\)},\bookmarkterm{destlast}{\(1\)}]\)代表\bookmarkterm{destdislike}{不喜欢}运动，\bookmarkterm{destlike}{喜欢}音乐，即
+\(\left[\begin{array}{@{}l@{\hspace{.29em}}ccc@{}}\text{运动：}&\bookmarkedcell{fromsport}{-1}&0&1\\\text{音乐：}&-1&0&\bookmarkedcell{frommusic}{1}\end{array}\right]\)；\par
+\begin{tikzpicture}[remember picture,overlay,draw=bookink,line width=.53pt,-{Stealth[length=1.38mm,width=1.03mm]}]
+ \draw ([xshift=-.1mm]fromsport.north) to[out=177,in=13,looseness=.78] ([xshift=-.28mm,yshift=.18mm]destfirst.north);
+ \draw ([xshift=.5mm]fromsport.north) to[out=174,in=14,looseness=.56] ([xshift=.2mm,yshift=.2mm]destdislike.north);
+ \draw (frommusic.south) to[out=191,in=-15,looseness=.74] ([yshift=-.2mm]destlast.south);
+ \draw ([xshift=.25mm]frommusic.south) to[out=195,in=-20,looseness=.64] ([xshift=.23mm,yshift=-.15mm]destlike.south);
+\end{tikzpicture}\par
+\vspace{1.3mm}
+向量\([0,1]\)代表对运动无所谓，喜欢音乐，即
+\(\left[\begin{array}{@{}l@{\hspace{.29em}}ccc@{}}\text{运动：}&-1&\bookmarkedcell{neutsport}{0}&1\\\text{音乐：}&-1&0&\bookmarkedcell{likemusic}{1}\end{array}\right]\)．\par

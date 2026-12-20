@@ -1,0 +1,43 @@
+% 原印52，页首接51青注最后的「比」，本页没有第二个注签。
+\BookBodyPacing{18.55}
+\vspace*{-.65mm}\begin{booknotetail}[top=2.9mm,bottom=3.53mm]
+这个题目的难度低，不行；超过这个题目的难度，不需要！
+\end{booknotetail}
+\end{booknoteowner}
+\BookBodyPacing{17.15}\fontsize{9.82bp}{17.15bp}\selectfont\xeCJKsetup{CJKecglue={\hskip0pt plus .02em}}
+\vspace{1.3mm}\BookBodySubHeading[\BookBodyArrow{前提：符合铅直画线法．}]{反函数}{mininverse}
+\vspace{2.7mm}
+设函数$y=f(x)$的定义域为$D$，值域为$R$．如果对于每一个$y\in R$，必存在唯一的$x\in D$，使得$y=f(x)$成立，则由此定义了一个新的函数$x=\varphi(y)$，这个函数称为函数$y=f(x)$的\textbf{反函数}，一般记作$x=f^{-1}(y)$，它的定义域为$R$，值域为$D$．相对于反函数来说，原来的函数也称为\textbf{直接函数}．以下两点需要说明．\par
+第一，\BookBoxHand[below]{严格单调函数}{充分条件}必有反函数，比如函数$y=x^2(x\in[0,+\infty))$是严格单调函数，故它有反函数$x=\sqrt y$．\par
+第二，若把$x=f^{-1}(y)$与$y=f(x)$的图形画在同一坐标系中，则它们\BookBoxHand[aboveleft]{完全重合}{反函数：强调对应法则．}．只有把$y=f(x)$的反函数$x=f^{-1}(y)$写成$y=f^{-1}(x)$后，它们的图形才关于$y=x$对称．事实上，这也是字母\BookBlueBox{$x$与$y$互换的结果}．\par
+\noindent\hfill\BookSmallHand{如$y=x^2\,(x\geqslant0)$与$y=\sqrt{x}$关于$y=x$对称}\par
+\begin{booknote}[top=.80mm,bottom=.70mm,before skip=3.7mm]\fontsize{9.92bp}{17.8bp}\selectfont\BookBodyPartReset
+\BookBodyPart 单值函数（符合铅直画线法）才谈反函数．\par
+\BookBodyPart 有反函数的函数不一定是单调函数．比如\par
+\BookPlotStart{fig-l01-inverse-discrete}%
+\noindent\makebox[\linewidth][c]{%
+ \hspace{31mm}\makebox[64mm][c]{$\displaystyle f(x)=
+ \begin{cases}x,&x\geqslant 0,\\[1mm]\dfrac1x,&x<0,\end{cases}$}%
+ \makebox[43mm][r]{\begin{minipage}[c]{28mm}\centering
+ \input{pages/figures/figure-052-inverse.tex}\BookPlotCaption
+ \end{minipage}}}\par
+\noindent 其图像如\BookPlotRef{fig-l01-inverse-discrete}所示，其反函数即为$f(x)$本身，但$f(x)$不是单调函数．
+\end{booknote}
+判断一个函数是否具有反函数：用水平画线法．\par
+水平画线法——在符合铅直画线法的条件下，作水平直线，若任一条水平直线与$f(x)$至多有一个交点，则$f(x)$有反函数．\par
+\noindent\hspace{2em}口诀：$\left\{\begin{aligned}
+&\text{铅直直线定单、多（单值函数、多值函数），}\\
+&\text{水平直线定反、直（反函数、直接函数）．}
+\end{aligned}\right.$\par
+\noindent\hspace{2em}重要关系：$\left\{\begin{aligned}
+&f[f^{-1}(x)]=x,\\
+&f^{-1}[f(x)]=x.
+\end{aligned}\right.$如：$\mathrm e^{\ln 2^x}={}$\BookBoxHand{$2^x$}{$=\mathrm e^{x\ln2}$}．\par
+\begin{bookexample}{ex-l01-inverse-log}\label{ex-l01-003}
+求函数$y=f(x)=\ln\!\left(x+\sqrt{x^2+1}\right)$的反函数$f^{-1}(x)$的表达式及其定义域．
+\BookAnalysis{对数函数是一个极为重要的研究对象，三个基本公式要掌握$(a,b>0)$．}
+\BookBodyDisplay{\begin{cases}
+\ln ab=\ln a+\ln b\text{（积变和），}\\
+\displaystyle\ln\frac ab=\ln a-\ln b\text{（商变差），}\\
+\ln a^b=b\ln a\text{（幂次变倍数）．}
+\end{cases}}

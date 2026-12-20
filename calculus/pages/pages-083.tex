@@ -1,0 +1,64 @@
+
+% Source: pages-083. Carries the letter list from pages-082; opens one continued note.
+\BookDPace{18.5}\vspace*{1.3mm}
+\BookCLetter{lim-l01-combination-d-div}\BookDM{\lim_{x\to x_0}\frac{f(x)}{g(x)}
+ =\lim_{x\to x_0}f(x)\cdot\frac1{g(x)}}．\par
+\BookDGap{2.25}
+讨论与\BookDPrintRef{lim-l01-combination-d-mult}{b.}类似．
+\BookDGap{1.25}
+
+\phantomsection\label{lim-l01-combination-d-table}
+综上所述，可列表如下：
+\par\noindent%
+\begingroup
+ \setlength{\tabcolsep}{1.12mm}\renewcommand{\arraystretch}{1.16}\fontsize{9.84bp}{17.2bp}\selectfont
+ \renewcommand{\tabularxcolumn}[1]{m{#1}}
+ \BookDTableRuleStart\begin{tabularx}{\dimexpr\linewidth-2.2pt\relax}{>{\raggedright\arraybackslash}m{53.65mm}|>{\raggedright\arraybackslash}X}
+ \hline
+ \multicolumn{1}{c|}{条件}&\multicolumn{1}{c}{结论}\\ \hline
+ \rule[-3.35mm]{0pt}{10.4mm}\BookDM{f(x)}，\BookDM{g(x)}均存在核值&
+ \BookDM{f(x)\pm g(x)}，\BookDM{f(x)\cdot g(x)}，\BookDM{\frac{f(x)}{g(x)}}（\BookDM{g(x)}核值不为\BookDM{0}）均存在核值\\ \hline
+ \BookDM{f(x)}，\BookDM{g(x)}中恰有一个不存在核值&
+ \parbox[c][25.1mm][s]{\hsize}{\raggedright\noindent
+  \BookDM{f(x)\pm g(x)}不存在核值；\par\vfil
+  \noindent\BookDM{f(x)\cdot g(x)}可能存在核值，也可能不存在核值；\par\vfil
+  \noindent\BookDM{\frac{f(x)}{g(x)}}可能存在核值，也可能不存在核值}\\ \hline
+ \rule[-5.55mm]{0pt}{15.3mm}\BookDM{f(x)}，\BookDM{g(x)}均不存在核值&
+ \BookDM{f(x)\pm g(x)}，\BookDM{f(x)\cdot g(x)}，\BookDM{\frac{f(x)}{g(x)}}均可能存在核值，也可能不存在核值\\ \hline
+ \end{tabularx}\BookDTableRuleEnd
+\endgroup\par
+\BookDGap{2.8}
+\BookBodySubHeading{函数极限的性质}{lim-l01-properties}
+\setcounter{bookproperty}{0}
+\BookPropertyHeading{唯一性}{lim-l01-unique}
+如果极限\BookDM{\lim_{x\to x_0}f(x)}存在，那么
+\BookBoxHand{极限唯一}{极限是谁呢？是标准实数部分，是唯一的．}．
+\BookDInk{任何一个实数，周围有无数个光环．}
+\BookDDiagram{\input{figures/fig-p083-halos.tex}}\BookDGap{2.35}
+
+\begin{bookdcontinuednote}{lim-l01-note-uniqueness}
+\BookDNotePartsReset
+\BookDNotePart\BookDHighFrameCallout{函数极限}{前面表中的24种情况}存在的充要条件．
+\BookDAtRight{83}{-23.0}{\input{figures/fig-p083-open-point.tex}}
+\BookDGap{2.35}
+\noindent\hspace*{9mm}\BookDInk{表示左右趋近都是\BookDM A}\hspace{1.5mm}%
+\BookDM{\BookDMathBox{\lim_{x\to x_0}f(x)}{与\BookDM{f(x_0)}天生没关系}
+ = A\Longleftrightarrow\lim_{x\to x_0^-}f(x)=A\BookDText{且}
+ \lim_{x\to x_0^+}f(x)=A}，\par
+\BookDGap{2.25}
+\noindent\hspace*{38mm}
+\BookDM{\lim_{x\to x_0}\BookDMathBox{f(x)}{超实数}
+ =A\Longleftrightarrow f(x)=\BookDMarked{A}{-10.9}{5.05}{\BookDM{\BookDStd[f(x)]}}+
+ \BookDMarked{\alpha(x)}{3.8}{5.05}{\BookDM{f(x)-\BookDStd[f(x)]}},\quad
+ \lim_{x\to x_0}\alpha(x)=0}．\par
+\BookDGap{2.25}
+\noindent\hspace{62mm}\BookDInk{一个超实数=\kern.12em 实数+\kern.12em 超实数}
+\par\indent\BookDNotePart 关于唯一性的说明．\par
+\BookDListReset
+\indent\BookDStep 对于\BookDM{x\to\infty}，意味着
+\BookDM{\BookDUnder{x\to+\infty}{}\BookDText{且}\BookDUnder{x\to-\infty}{}}；
+\BookDInk{两个方向}\par
+\indent\BookDStep 对于\BookDM{x\to x_0}，意味着
+\BookDM{x\to x_0^+\BookDText{且}x\to x_0^-}．\par
+我们称这个细节的问题为自变量取值的“双向性（有正有负）”，基于此，我们看几个重要的函数极限问题．
+% bookdcontinuednote remains open into pages-084.

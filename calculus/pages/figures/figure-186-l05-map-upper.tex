@@ -1,0 +1,27 @@
+\begin{tikzpicture}[x=1mm,y=-1mm,
+ block/.style={fill=bookmapwash,draw=bookline,densely dotted,line width=.205mm,inner sep=.85mm,
+ minimum height=6.35mm,font=\fontsize{10.1bp}{12bp}\selectfont,anchor=west},
+ branch/.style={bookline,line width=.235mm}]
+ \path[use as bounding box](0,-3.85)rectangle(148,65.0); \coordinate (spx) at(25.2,0);
+ \coordinate (spy) at(67.45,0);
+
+ \node[block](exdef)at(28.45,0){\BookGeoMapNode{extremum-definition}{l05-extremum-definition}{极值的定义}};
+ \node[block](exrule)at(28.45,26.0){\BookGeoMapNode{extremum-tests}{l05-extremum-tests}{单调性与极值的判别}};
+ \node[block](condef)at(28.45,54.0){\BookGeoMapNode{concavity}{l05-concavity}{凹凸性与拐点的概念}};
+ \draw[branch](25.2,0)--(25.2,54.0);
+ \foreach \name in {exdef,exrule,condef}{\draw[branch](spx |- \name.west)--(\name.west);}
+ \node[block](mtest)at(70.7,8.0){\BookGeoMapNode{monotonicity}{minor-l05-monotonicity}{单调性的判别}};
+ \node[block](nreq)at(70.7,16.15){\BookGeoMapNode{necessary-extremum}{minor-l05-necessary-extremum}{一阶可导点是极值点的必要条件}};
+ \node[block](sone)at(70.7,25.0){\BookGeoMapNode{first-extremum}{minor-l05-first-extremum}{判别极值的第一充分条件}};
+ \node[block](stwo)at(70.7,33.35){\BookGeoMapNode{second-extremum}{minor-l05-second-extremum}{判别极值的第二充分条件}};
+ \node[block](sthree)at(70.7,41.85){\BookGeoMapNode{third-extremum}{minor-l05-third-extremum}{判别极值的第三充分条件}};
+ \draw[branch](67.45,8.0)--(67.45,41.85) (exrule.east)--(67.45,26.0);
+ \foreach \name in {mtest,nreq,sone,stwo,sthree}{\draw[branch](spy |- \name.west)--(\name.west);}
+ \node[block](cdef)at(70.7,50.15){\BookGeoMapNode{concavity-definition}{minor-l05-concavity-definition}{凹凸性的定义}};
+ \node[block](idef)at(70.7,58.50){\BookGeoMapNode{inflection-definition}{minor-l05-inflection-definition}{拐点的定义}};
+ \draw[branch](67.45,50.15)--(67.45,58.50) (condef.east)--(67.45,54.0)
+   (67.45,50.15)--(cdef.west) (67.45,58.50)--(idef.west);
+ \node[anchor=west,inner sep=.1mm](proda)at([xshift=8.8mm]mtest.east){\BookGeoBlue{产生极值点}};
+ \draw[bookbluedir](mtest.east)--(proda.west);
+\end{tikzpicture}
+

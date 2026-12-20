@@ -1,0 +1,57 @@
+% 例16.15仅延续例，不重开题或分析；后起例16.16，任意项级数。
+\BookAPPage{466}{18.2}{.43}
+\begin{booksolution}
+令 \(f(x)=\dfrac1{\sqrt x-\ln x}\)，由于
+\(\displaystyle\lim_{x\to+\infty}f(x)=\lim_{x\to+\infty}\frac1{\sqrt x-\ln x}=0\)，且\par
+\BookAPGap{1.8}
+\BookAPD{f'(x)=\frac{-\left(\dfrac1{2\sqrt x}-\dfrac1x\right)}{(\sqrt x-\ln x)^2}
+=\frac{-(\sqrt x-2)}{2x(\sqrt x-\ln x)^2}<0(x>4)\text{，}}
+\BookAPGap{1.8}
+\noindent 故由\BookAPJ{thm-l16-leibniz}{莱布尼茨判别法}知，原级数收敛．
+\end{booksolution}
+\end{bookexample}
+\BookAPPace{18.2}
+\BookAPGap{2.1}
+\begin{bookexample}{ex-l16-016}
+判别级数 \(\BookAPM{\BookAPS[2]{\frac{(-1)^n}{\sqrt n+(-1)^n}}}\) 的敛散性．
+\begin{booknanalysis}
+令 \(u_n=\dfrac1{\sqrt n+(-1)^n}\)，\(u_{2k}=\dfrac1{\sqrt{2k}+1}\)，
+ \(u_{2k+1}=\dfrac1{\sqrt{2k+1}-1}\)，分别单调递减，但
+ \(\sqrt{2k+1}-1-\sqrt{2k}-1=\dfrac1{\sqrt{2k+1}+\sqrt{2k}}-2<0\)，故
+ \(\sqrt{2k+1}-1<\sqrt{2k}+1\)，可得 \(u_{2k}<u_{2k+1}\)．故 \(\{u_n\}\) 不单调，莱布尼茨判别法失效，故拆项处理．
+\end{booknanalysis}
+\begin{booksolution}
+一般项
+\(\displaystyle\frac{(-1)^n}{\sqrt n+(-1)^n}
+=\frac{(-1)^n[\sqrt n-(-1)^n]}{n-1}=(-1)^n\frac{\sqrt n}{n-1}-\frac1{n-1}\)，其中
+ \(\BookAPM{\BookAPS[2]{(-1)^n\frac{\sqrt n}{n-1}}}\) 是交错级数，显然\par
+\BookAPGap{1.5}
+\noindent \(u_n=\dfrac{\sqrt n}{n-1}\to0(n\to\infty)\)．令 \(f(x)=\dfrac{\sqrt x}{x-1}\)，则
+ \(\displaystyle f'(x)=\frac{\frac1{2\sqrt x}(x-1)-\sqrt x}{(x-1)^2}
+=\frac{-1-x}{2\sqrt x(x-1)^2}<0(x\geqslant2)\)，于是 \(\BookAPM{\BookAPS[2]{(-1)^n\frac{\sqrt n}{n-1}}}\)
+收敛，但 \(\BookAPM{\BookAPS[2]{\frac1{n-1}}}\) 发散，故原级数发散．
+\end{booksolution}
+\begin{booknote}[before skip=3.85mm,after skip=4.25mm,top=2.7mm,bottom=3.3mm]
+\BookVNoteSpace{19.2}{.65}
+此题 \(\left\{u_n=\dfrac1{\sqrt n+(-1)^n}\right\}\) 亦是不单调的，将原级数“拆”开，瓦解敌人，各个击破，不失为好的办法．
+\end{booknote}
+\end{bookexample}
+\BookAPPace{18.2}
+\BookAPGap{1.5}
+\BookAPMinor{任意项级数及其敛散性判别（绝对值判别法）}{minor-l16-arbitrary}{arbitrary}
+\BookAPGap{1.7}
+\indent 若级数各项可正、可负、亦可为零，则称这样的级数为\textbf{任意项级数}，写为 \(\BookAPM{\BookAPS{u_n}}\)．
+ 任意项级数是按下述方式研究敛散性的．\par
+\BookAPGap{2.6}
+\indent 给任意项级数的每一项加上绝对值，写成 \(\BookAPM{\BookAPS{\lvert u_n\rvert}}\)，
+ \BookHUnderline{\BookNMark{ap466-positive}{这样就使得 \(\lvert u_n\rvert\geqslant0\) 成了正项级数}}，它叫作原级数
+ \(\BookAPM{\BookAPS{u_n}}\) 的\textbf{绝对值级数}．\par
+\BookNOverlay{%
+ \node[anchor=north west,inner sep=0pt] (ap466-positive-clean)
+  at([xshift=-24mm,yshift=-3.20mm]ap466-positive.south west)
+  {\parbox{71mm}{\BookAPBlue{这样的转化是很有意义的，因为正项级数我们研究得很透彻，不会出现正负相间的情况}}};
+ \draw[harr] ([xshift=2mm,yshift=-.68mm]ap466-positive.south west)
+  to[out=-118,in=55] ([xshift=2mm]ap466-positive-clean.north west); }
+\BookAPGap{3.6}
+\indent 绝对值级数就自然站到了正项级数的队伍中，前面讲过的六种正项级数的敛散性判别法均可派上用场了．绝对值级数
+ \(\BookAPM{\BookAPS{\lvert u_n\rvert}}\) 与原级数 \(\BookAPM{\BookAPS{u_n}}\) 的敛散性有何关系呢？看下面的定义．\par

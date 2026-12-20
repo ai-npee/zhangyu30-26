@@ -1,0 +1,41 @@
+% 原印206：承例5.14两幅图，参数情形，节九与例5.15题/分析/解首。
+\BookPPage{206}{18.15}{-1.7}
+\BookPGraph{fig-l05-010}{fig-l05-010-callout}{\input{pages/figures/figure-206-cartesian}}
+\vspace{-.8mm}
+\indent 用\BookPUnderArrow{描点法}{看变化趋势}，可画出其在极坐标下的图像，如\BookPGraphRef{fig-l05-011}{5-11}所示．\par
+\vspace{.7mm}
+\BookPGraph{fig-l05-011}{fig-l05-011-callout}{\input{pages/figures/figure-206-polar}}
+\end{booksolution}
+\end{bookexample}
+\vspace{4.5mm}
+\indent (2) 给出参数方程．\par
+\indent a. 描点法．\BookPSideInk{速度慢一些}\par
+\indent b. 化为$\left\{\begin{array}{@{}l@{}}
+ \text{直角坐标方程，}\ \text{\BookPSideInk{借助函数性态画图像}}\\[1.35mm]
+ \text{极坐标方程．}\hspace{1.2em}\text{\BookPSideInk{借助直角坐标系的思想画极坐标图像}}
+ \end{array}\right.$\par
+\vspace{1.35mm}
+\indent 如$\begin{cases}
+ x=\sin t,\\ y=\cos^3 t
+ \end{cases}(0\leqslant t\leqslant2\pi)$化为直角坐标方程为$y^2=(1-x^2)^3$．\par
+\vspace{2.7mm}
+\BookGeoSection{曲率及曲率半径（仅数学一、数学二）}{l05-curvature}{curvature}
+\vspace{3.6mm}
+\indent 设$y(x)$二阶可导，则曲线$y=y(x)$在点$(x,y(x))$处的\BookPUnderArrow{曲率}{表示曲线弯曲程度}公式为\par
+\vspace{2.75mm}
+\BookPDisplay{k=\dfrac{|y''|}{[1+(y')^2]^{\frac32}}\text{．}\text{\BookPSideInk{背公式即可}}}
+\vspace{1.8mm}
+\indent \BookPUnderArrow{曲率半径的计算公式}{必考}\par
+\vspace{2.55mm}
+\BookPDisplay{R=\dfrac1k=\dfrac{[1+(y')^2]^{\frac32}}{|y''|}(y''\ne0)\text{．}}
+\vspace{2.0mm}
+\begin{booknote}[before skip=4.0mm,after skip=8.65mm,top=2.16mm,bottom=2.16mm]
+弯曲程度越大，曲率越大，曲率圆的半径越小．
+\end{booknote}
+\begin{bookexample}{ex-l05-015}
+曲线\BookPArcInk{$\begin{cases}x=\cos^3t,\\y=\sin^3 t\end{cases}$}{星形线方程}在$t=\dfrac\pi4$对应点处的曲率为\BookPArcInk{\BookJQuestionBlank}{基本都是考填空}．
+\BookAnalysis{主要考查参数方程求导．}
+\begin{booksolution}
+应填$\dfrac23$．\par
+\vspace{1.3mm}
+\noindent 用参数求导法，有\par

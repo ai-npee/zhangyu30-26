@@ -1,0 +1,76 @@
+% 原印557：投影不得重合大青注、例18.12和图18-12，末常考青注含圈①并续558。
+\BookAYPage{557}{14.25}{.29}
+\begin{booknote}[before skip=0pt,after skip=2.8mm,top=2.3mm,bottom=2.25mm]
+ \BookAYK{note-l18-surface-first-projection}\BookAYPanelSpace{15.0}{.30}{2}
+ \BookNNotePartStart\BookNNotePart 这里有一点需要特别强调，将 \(\Sigma\) 投影到哪个平面上由你自己决定，
+ 但是\textbf{ \(\Sigma\) 上的任何两点的投影点不能重合}，换言之，假如要将 \(\Sigma\) 投向 \(xOy\) 面，则
+ \(z=z(x,y)\) 必须是单值函数．忘记了这一点，就可能算错结果．\par
+ \indent 如果将 \(\Sigma\) 投向某一平面，但是曲面投影后有重合点，且对称性不能使用时，则\par
+ \BookAYResetItems
+ \indent\BookAYCircStep{rule-l18-surface-alternate-projection}{part-l18-surface-first-project}要么将 \(\Sigma\) 转投向另一个平面，使得曲面投影后无重合点；\par
+ \indent\BookAYCircStep{rule-l18-surface-split-projection}{note-l18-surface-first-splitting}要么将 \(\Sigma\) 分成若干曲面 \(\Sigma_1,\Sigma_2,\dots\)，使得这些曲面各自投影后无重合点．\par
+ \BookAYG{1.0}
+ \BookAASpread{.70}{%
+ \indent\BookAYK{note-l18-surface-first-splitting}\BookNNotePart
+ 曲面拆分方法（即求拆分曲线的方法）：若将 \(\Sigma\) 投向 \(xOy\) 面时有重合点，
+ 取曲面拆分曲线上一点 \(P(x,y,z)\)，记该点的切平面的法向量为 \(\BookAYVec n\)，
+ 则法向量 \(\BookAYVec n\) 与 \(z\) 轴垂直，即法向量 \(\BookAYVec n\) 与 \((0,0,1)\) 垂直，即可得到拆分曲线的轨迹方程．\par
+ }{\BookNCentre{\BookAYArt{p557-splitting}}}
+\end{booknote}
+\BookATPace{14.25}
+\BookAYG{1.45}
+\begin{bookexample}{ex-l18-012}
+求 \(\displaystyle\BookAYSurf\Sigma{z\BookAYdS}\)，其中 \(\Sigma\) 为柱面
+ \(x^2+y^2=R^2(R>0)\) 被 \(x=0,y=0,z=0\) 及 \(z=1\) 所截得的第一卦限部分，如\BookAYFign{012}{12} 所示．
+\begin{booknanalysis}
+\BookAYJ{note-l18-surface-first-projection}{投影点不可重合}，故可向 \(xOz\) 面投（向左投）．
+\end{booknanalysis}
+\begin{booksolution}
+选择向 \(xOz\) 面投影，由曲面方程得\par
+\BookAYG{1.55}
+\BookAASpread{.735}{%
+ \BookAYD{\BookNMark{ay557-y}{\(y=\sqrt{R^2-x^2}\)}\text{，}}
+ \BookAPPoint{ay557-y}{6.0}{-4.0}{north west}{south east}{47}{写成 \(y=y(x,z)\) 的形式}
+ \BookAYG{3.45}
+ \BookAYD{\begin{aligned}
+ \BookAYdS
+ &=\sqrt{1+(y'_x)^2+(y'_z)^2}\BookAYd x\BookAYd z\\[1.0mm]
+ &=\BookNMark{ay557-sqrt}{\(\displaystyle\sqrt{1+\left(\frac{-2x}{2\sqrt{R^2-x^2}}\right)^2+0^2}\)}\BookAYd x\BookAYd z\\[1.1mm]
+ &=\frac{R}{\sqrt{R^2-x^2}}\BookAYd x\BookAYd z\text{，}
+ \end{aligned}}
+ \BookNOverlay{\node[at text,anchor=east](ay557-sqrt-blue)at([xshift=-6.8mm,yshift=1.95mm]ay557-sqrt.west)
+  {\(\sqrt{1+\frac{x^2}{R^2-x^2}}=\sqrt{\frac{R^2}{R^2-x^2}}\)};
+  \draw[at arrow,rounded corners=2.1mm](ay557-sqrt.south)
+  --([xshift=-2mm,yshift=-2.0mm]ay557-sqrt.south)
+  --([xshift=.35mm,yshift=-5.65mm]ay557-sqrt-blue.south east)
+  --(ay557-sqrt-blue.south east);}
+}{\BookAYFigure{012}{p557-cylinder}}
+\BookAYG{1.2}
+\noindent 故 \(\displaystyle\BookAYSurf\Sigma{z\BookAYdS}=\BookAYSurf{D_{xz}}{\frac{Rz}{\sqrt{R^2-x^2}}\BookAYd x\BookAYd z}\)，
+ 其中 \(D_{xz}=\{(x,z)\mid0\leqslant x\leqslant R,\ 0\leqslant z\leqslant1\}\)，即\par
+\BookAYG{1.15}
+\BookAASpread{.55}{%
+ \BookAYD{\BookAYSurf\Sigma{z\BookAYdS}=R
+ \BookNUnder{ay557-compute}{\(\displaystyle\int_0^R\BookAYd x\int_0^1 \frac{z}{\sqrt{R^2-x^2}}\BookAYd z\)}
+ =\frac\pi4 R\text{．}}
+}{%
+ \noindent\BookNMark{ay557-computed}{\BookAYBlue{\(\displaystyle
+ \int_0^R\frac{1}{\sqrt{R^2-x^2}}\BookAYd x\int_0^1 z\BookAYd z
+ =\left.\arcsin\frac{x}{R}\right|_0^R\cdot\left.\frac12z^2\right|_0^1
+ =\frac{\pi}{2}\cdot\frac12=\frac\pi4\)}}\par}
+\BookNOverlay{\draw[at arrow](ay557-compute.south)to[out=-11,in=-150,looseness=.7](ay557-computed.south west);}
+\end{booksolution}
+\end{bookexample}
+\BookATPace{14.25}
+\BookAYG{.95}
+\begin{bookhcontinuednote}{note-l18-012-common-surfaces}
+ \BookAYPanelSpace{15.05}{.36}{2}
+ \BookNNotePartStart\BookNNotePart 由于 \(\Sigma\) 在 \(xOy\) 面上的投影仅为一条曲线，若选择向 \(xOy\) 面投影，
+ 则投影区域的面积为 \(0\)，于是 \(\displaystyle\BookAYSurf\Sigma{z\BookAYdS}=0\)．这是错误的，因为
+ \BookNRect{ay557-nonoverlap}{\BookAYJ{note-l18-surface-first-projection}{投影点不能重合}}．\par
+ \indent\BookAYK{note-l18-012-common-measures}\BookNNotePart\BookNMark{ay557-frequent}{以下常考：}\par
+ \BookAPPoint{ay557-frequent}{19.0}{2.7}{south west}{north east}{26}{可以背一下！}
+ \BookAYResetItems
+ \indent\BookAYCircStep{note-l18-012-cylinder}{ex-l18-012}柱面 \(x^2+y^2=a^2\) 的
+ \(\displaystyle\BookAYdS=\frac{a}{\sqrt{a^2-x^2}}\BookAYd x\BookAYd z\)．比如 \(x^2+y^2=2\)，
+ 则 \(\displaystyle\BookAYdS=\frac{\sqrt2}{\sqrt{2-x^2}}\BookAYd x\BookAYd z\)．\par

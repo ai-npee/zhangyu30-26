@@ -1,0 +1,54 @@
+% Original 439: solve example 15.19, real Euler subsection, then example 15.20 remains open.
+\BookAMPage{439}{17.8}{-4.68}{16.5}
+\begin{booksolution}
+应填 \(y^{(4)}-2y^{(3)}+5y''=0\)．\par
+\BookAMG{2.04}
+该方程有解 \(y_1(x)=\BookAME^x\cos2x\)，必有另一解 \(y_3(x)=\BookAME^x\sin2x\)，可知对应的特征根为 \(1\pm2\mathrm i\)；该方程有解 \(y_2(x)=x\)，必有另一解 \(y_4(x)=C\)（\(C\) 为常数），可知 \(r=0\) 为二重根．由以上分析可知，原微分方程的特征方程有 \(4\) 个特征根：\(1\pm2\mathrm i,\ 0\)（二重），故特征方程为\par
+\BookAMG{2.00}
+\BookAMM{[r-(1+2\mathrm i)][r-(1-2\mathrm i)]r^2=0\text{，}}
+\BookAMG{2.16}
+\BookAMLead{即}{r^4-2r^3+5r^2=0\text{，}}
+\BookAMG{2.12}
+\noindent 所以满足条件的微分方程为\par
+\BookAMG{2.03}
+\BookAMM{y^{(4)}-2y^{(3)}+5y''=0\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookAMG{2.86}
+\BookAMSub{能写成 \texorpdfstring{\(x^2y''+pxy'+qy=f(x)\)}{x²y''+pxy'+qy=f(x)} 形式的微分方程（欧拉方程）（仅数学一）}{euler}
+\BookAMG{3.01}
+形如 \(x^2\BookAMDD yx+px\BookAMD yx+qy=f(x)\) 的方程称为\textbf{欧拉方程}，其中 \(p\) 与 \(q\) 为常数，\(f(x)\) 为已知的连续函数．欧拉方程有固定的解法．\par
+\BookAMG{1.93}
+\indent\BookCirc{1}当 \(x>0\) 时，令 \(x=\BookAME^t\)，则 \(t=\ln x,\ \BookAMD tx=\dfrac1x\)，于是\par
+\BookAMG{3.23}
+\BookAMM{\BookAMD yx=\BookAMD yt\cdot\BookAMD tx=\dfrac1x\BookAMD yt,\ \
+ \BookAMDD yx=\BookAMD{}{x}\left(\dfrac1x\BookAMD yt\right)
+ =-\dfrac1{x^2}\BookAMD yt+\dfrac1x\BookAMBox{am439-chain}{\BookAMD{}{x}\left(\BookAMD yt\right)}
+ =-\dfrac1{x^2}\BookAMD yt+\dfrac1{x^2}\BookAMDD yt\text{，}}
+\BookAMA{am439-chain.north west}{12.12}{5.4}{south west}{69}{188}{\shortstack[l]{注意到 \(\dfrac{\mathrm dy}{\mathrm dt}\) 是关于 \(t\) 的函数，但我们需\\要对 \(x\) 求导，即 \(\left(\dfrac{\mathrm dy}{\mathrm dt}\right)'_x=\dfrac{\mathrm d^2y}{\mathrm dt^2}\cdot\dfrac{\mathrm dt}{\mathrm dx}\)}}
+\BookAMG{3.96}
+\BookAMLead{方程化为}{\BookAMDD yt+(p-1)\BookAMD yt+qy=f(\BookAME^t)\text{，}}
+\BookAMG{1.91}
+\noindent 即可求解（最后结果别忘了用 \(t=\ln x\) 回代成 \(x\) 的函数）．\par
+\BookAMG{1.91}
+\indent\BookCirc{2}当 \(x<0\) 时，令 \(x=-\BookAME^t\)，同理可得．\par
+\BookAMG{1.81}
+\begin{bookhcontinuednote}{note-l15-euler-curriculum}
+\BookAMN{15.8}
+(1) 建议考生自己写一遍以上推导过程．\par
+(2) 数学二、数学三的考纲中不要求掌握欧拉方程，但以上推导仍应掌握．\par
+\end{bookhcontinuednote}
+\BookNPace{17.8}
+\BookAMG{2.41}
+\begin{bookexample}{ex-l15-020}
+欧拉方程 \(x^2\BookAMDD yx+4x\BookAMD yx+2y=0(x>0)\) 的通解为\BookLBlank．\par
+\BookAMG{.9}
+\begin{booksolution}
+应填 \(y=\dfrac{C_1}{x}+\dfrac{C_2}{x^2},\ C_1,C_2\) 为任意常数．\par
+\BookAMG{2.08}
+由题设，\(x>0\)，令 \(x=\BookAME^t\)，则\par
+\BookAMG{2.14}
+\BookAMM{\BookAMD yx=\BookAMD yt\cdot\BookAMD tx=\dfrac1x\BookAMD yt\text{，}}
+\BookAMG{2.54}
+\BookAMM{\BookAMDD yx=-\dfrac1{x^2}\BookAMD yt+\dfrac1x\BookAMDD yt\cdot\BookAMD tx
+ =\dfrac1{x^2}\left(\BookAMDD yt-\BookAMD yt\right)\text{，}}

@@ -1,0 +1,27 @@
+% Rotational vessel, cut plane and muted shade are analytically aligned.
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+\draw[adaxis](-13,0)--(14.9,0)node[adlabel,right]{$y$};
+\draw[adaxis](-11.45,0)--(-11.45,-33.4)node[adlabel,below]{$x$};
+\draw[adline](-5.15,0)..controls(-.95,-6.95)and(-7.92,-9.65)..(-8.15,-18.1)
+ ..controls(-8.45,-22.28)and(-6.10,-26.95)..(-5.15,-27.10)
+ (5.15,0)..controls(.95,-6.95)and(7.92,-9.65)..(8.15,-18.1)
+ ..controls(8.45,-22.28)and(6.10,-26.95)..(5.15,-27.10)
+ (0,0)ellipse(5.15 and 1.32);
+\fill[adfill](0,-6.15)ellipse(4.28 and 1.24) (0,-27.1)ellipse(5.15 and 1.20);
+\fill[adfill](-7.65,-13.57)arc[start angle=180,end angle=0,x radius=7.65,y radius=1.02]--(7.96,-15.46)
+ arc[start angle=0,end angle=-180,x radius=7.96,y radius=1.04]--cycle;
+\draw[adline](-4.28,-6.15)arc[start angle=180,end angle=360,x radius=4.28,y radius=1.24]
+ (-5.15,-27.1)arc[start angle=180,end angle=360,x radius=5.15,y radius=1.20]
+ (-7.65,-13.57)arc[start angle=180,end angle=360,x radius=7.65,y radius=1.02]
+ (-7.96,-15.46)arc[start angle=180,end angle=360,x radius=7.96,y radius=1.04];
+\draw[adguide](-4.28,-6.15)arc[start angle=180,end angle=0,x radius=4.28,y radius=1.24]
+ (-5.15,-27.1)arc[start angle=180,end angle=0,x radius=5.15,y radius=1.20]
+ (-7.65,-13.57)arc[start angle=180,end angle=0,x radius=7.65,y radius=1.02]
+ (-7.96,-15.46)arc[start angle=180,end angle=0,x radius=7.96,y radius=1.04];
+\draw[adline,line width=.15mm](-11.45,-6.15)--(-4.28,-6.15) (-11.45,-13.57)--(-7.65,-13.57)
+ (-11.45,-15.46)--(-7.96,-15.46) (-11.45,-27.1)--(-5.15,-27.1)
+ (4.24,-5.85)--(6.95,-5.85) (7.45,-13.57)--(9.5,-13.57);
+\node[adlabel,above left]at(-11.45,0){$O$};
+\foreach\y/\t in {-6.15/a,-13.57/x,-15.46/{x+\BookND x},-27.1/b}{\node[adlabel,left]at(-11.45,\y){$\t$};}
+\node[adlabel,right]at(6.93,-5.85){水面};\node[adlabel,right]at(9.66,-13.5){$A(x)$};
+\end{tikzpicture}

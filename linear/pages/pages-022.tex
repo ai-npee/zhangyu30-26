@@ -1,0 +1,26 @@
+% 原印22 = PDF物理30。接原印21，六、具体型行列式；不是插入旧版样张。
+\LinCanvasBegin{226}
+% LR22QR：位于本节右侧、无图说，不解码，待确认；默认不显示。
+\LTOriginalQRMark{134.4}{3.35}
+\LTSection{0}{3.7}{lin-b3-concrete}{具体型行列式的计算}
+\LTSubTitle{6.65}{20.9}{lin-b3-normal}{化为基本形}
+\LTArrow{34.85,23.9}{39.2,23.9}
+\LTPen{40.0}{22.1}{“\(12+1\)” 型}
+\LTLine{6.65}{42.55}{\LTEx{lin-b3-ex-12}计算行列式\(\booknumericdet{1&1&1&1\\1&2&0&0\\1&0&3&0\\1&0&0&4}\)．}
+\LUAnalysis{55.6}{此为爪形行列式，与三角行列式相似，属于必会题目．}
+\node[anchor=north west,inner sep=0pt,outer sep=0pt]at(0,60.6){\LUOrigSrc{b3-claw-reduce}};
+\LTLine{6.65}{114.0}{\bookmethod\bookwordspace
+ {\bookrolefont\bookfittedline{132mm}{本题的行列式是“爪形行列式”（除了第1列、第1行及主对角线元素，其余元素均为零的行列式），}}}
+\LTLine{0}{120.6}{{\bookrolefont 这种行列式都可以利用行列式的性质化为“基本形”行列式．}}
+\LTArrow{88.05,120.15}{92.3,120.15}
+\LTPen{93.0}{118.45}{利用斜爪消竖爪或平爪，即用\(a_{ii}\)消\(a_{i1}\)或\(a_{1i}\)为0．}
+\LUMemory{127.1}{四种爪形行列式．\ {\booknotefont\(\longrightarrow\)\,\LUOrigSrc{b3-claw-signs}}}
+\LTLine{6.65}{141.4}{\LTEx{lin-b3-ex-13}行列式\(\bookpolynomialdet{1&-1&1&x-1\\1&-1&x+1&-1\\1&x-1&1&-1\\x+1&-1&1&-1}=\underline{\hspace{10mm}}\)．}
+\LUAnalysis{153.2}{此行列式中虽包含未知数\(x\)，但仍可将其看作常数，计算此4阶具体型行列式．不难发现，此行列式非爪形行列式，且每行元素差别不大，可考虑用行列式“倍加”性质解题，属于必会题目．}
+\LUSolution{170.3}{应填\(x^4\)．}
+\node[anchor=north west,inner sep=0pt,outer sep=0pt]at(0,171.0){\LUOrigSrc{b3-claw-polynomial}};
+\LTLine{6.65}{206.3}{\bookmethod\bookwordspace{\bookrolefont 当行列式的行元素差别不大，且第1列元素大部分相同时，则：}}
+\LTLine{6.65}{211.4}{\bookpoint{1}将第1行的\((-1)\)倍加至其余行，化简行列式；}
+\LTLine{6.65}{217.2}{\bookpoint{2}对化简整理后的行列式利用行列式的性质，将其化为“\(12+1\)”型行列式．}
+\LinCanvasEnd
+

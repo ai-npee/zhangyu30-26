@@ -1,0 +1,47 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBsix}[2026/12/19 Linear algebra original folios 52--61]
+\RequirePackage{foundationlinearBfive}
+% Enabled only with the actual opposite targets in the isolated assembly.
+\newif\ifLinBsixJoined
+\newcommand\BSMap[2]{\ifLinBsixJoined\BFMap{#1}{#2}\else#2\fi}
+\newcommand\BSMain[4]{%
+ \ifLinBsixJoined\BFMain{#1}{#2}{#3}{#4}\else\LTSection{#1}{#2}{bf-sec-#3}{#4}\fi}
+\newcommand\BSMinor[4]{%
+ \ifLinBsixJoined\BFMinor{#1}{#2}{#3}{#4}\else\LTSubTitle{#1}{#2}{bf-sec-#3}{#4}\fi}
+\newcommand\BS[1]{\BFv{#1}}
+\newcommand\BSInv[1]{#1^{-1}}
+\newcommand\BSTr[1]{#1^{\mathrm T}}
+\newcommand\BSAdj[1]{#1^{*}}
+\newcommand\BSId{\BS E}
+\newcommand\BSZero{\BS O}
+\newcommand\BSM[1]{\LinMat{#1}}
+\newcommand\BSAii{\LinMat{1&-1&-1&-1\\-1&1&-1&-1\\-1&-1&1&-1\\-1&-1&-1&1}}
+\newcommand\BSJ{\LinMat{1&1&0\\0&1&1\\0&0&1}}
+\newcommand\BSN{\LinMat{0&1&0\\0&0&1\\0&0&0}}
+\newcommand\BSEthree{\LinMat{1&0&0\\0&1&0\\0&0&1}}
+\newcommand\BSNii{\LinMat{0&0&1\\0&0&0\\0&0&0}}
+\newcommand\BSNiii{\LinMat{0&0&0\\0&0&0\\0&0&0}}
+\newcommand\BSRotate{\LinMat{0&-1\\1&0}}
+\newcommand\BSFlat[1]{\left[\,#1\,\right]}
+\newcommand\BSABthree{\LinMat{1&0&1\\2&1&0\\-3&2&-5}}
+\newcommand\BSACthree{\LinMat{1&2&0\\2&2&0\\3&4&5}}
+\newcommand\BSCross{\LinMat{\BSZero&\BS A\\\BS B&\BSZero}}
+\newcommand\BSF[1]{\frac{1}{#1}}
+\newcommand\BSAstarMat{\LinMat{A_{11}&A_{21}&\cdots&A_{n1}\\ A_{12}&A_{22}&\cdots&A_{n2}\\
+ \vdots&\vdots&&\vdots\\A_{1n}&A_{2n}&\cdots&A_{nn}}}
+\newcommand\BSCofRows{\LinMat{a_1b_1&a_1b_2&a_1b_3\\a_2b_1&a_2b_2&a_2b_3\\a_3b_1&a_3b_2&a_3b_3}}
+\newcommand\BSNoteA[1]{\LinAt{bf-ex-2-1-note}\ifLinBsixJoined\LinGo{bf-ex-2-1-formula}{#1}\else#1\fi}
+\newcommand\BSProofA[1]{\LinAt{#1-a}\LinGo{#1-q}{\LVProofBadge}\hspace{1.30mm}}
+\newcommand\BSDefStar{\LinAt{bf-e24-star}\LinGo{bf-e24-star-r1}{(*)}}
+\newcommand\BSRefStar{\LinGo{bf-e24-star}{(*)}}
+\newcommand\BSShortSystems[1]{\left\{\!\begin{aligned}#1\end{aligned}\right.}
+\newcommand\BSBlueUnder[1]{\mathord{\LinUnderline{\(#1\)}}}
+\newcommand\BSDashBox[1]{%
+ \mathord{\tikz[baseline=(t.base)]{\node[inner sep=0pt,outer sep=0pt](t){\(\displaystyle #1\)};
+  \node[draw=LinR3Pen,dash pattern=on .49mm off .33mm,rounded corners=.8mm,line width=.14mm,
+        fit={(t)},inner xsep=.64mm,inner ysep=.51mm,overlay]{};}}}
+\newcommand\BSLeftBraces[2][.93]{{\renewcommand{\arraystretch}{#1}\left\{\begin{array}{@{}l@{}}#2\end{array}\right.}}
+\newcommand\BSSquare{\mathord{\tikz[baseline=-.45mm,x=1mm,y=1mm]{\draw[LinR3Pen,line width=.14mm](0,0)rectangle(2.84,2.84);}}}
+\newcommand\BSInlineMap[2]{\ifLinBsixJoined\BFBack{#1}{#2}\else \LinAt{bf-sec-#1}#2\fi}
+\newcommand\BSRowArrow{\xrightarrow{\text{初等行变换}}}
+\endinput

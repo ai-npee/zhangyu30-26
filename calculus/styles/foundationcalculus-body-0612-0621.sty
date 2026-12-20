@@ -1,0 +1,97 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0612-0621}[2026/12/20 Optional materials printed folios 612--621]
+\RequirePackage{foundationcalculus-body-0602-0611}
+\newcommand\BookBEPage[3]{\BookBDOptionalPage{#1}{#2}{#3}}
+\newcommand\BookBEG[1]{\BookBDG{#1}}
+\newcommand\BookBED[1]{\BookBDD{#1}}
+\newcommand\BookBEM[1]{\BookBDM{#1}}
+\newcommand\BookBEK[1]{\BookBDK{#1}}
+\newcommand\BookBEJ[2]{\BookBDJ{#1}{#2}}
+\newcommand\BookBEL[1]{\BookBDAim{#1}}
+\newcommand\BookBExr{\BookBDRepeat}
+\newcommand\BookBEI[1]{\int_0^x #1\,\mathrm dt}
+\newcommand\BookBEd{\mathrm d}
+\newcommand\BookBEslow[1]{\BookBAPace{#1}}
+\newcommand\BookBEArt[1]{\input{art/be-#1.tex}}
+\newcommand\BookBEQuestion[2]{\BookBEK{q-#1-#2}\BookBEJ{sol-#1-#2}{(#2)}}
+\newcommand\BookBEAnswerPart[2]{\BookBEK{sol-#1-#2}\BookBEJ{q-#1-#2}{(#2)}}
+\newcommand\BookBESeeAnswer[2]{\BookBEJ{sol-#1-#2}{(#2)}}
+\newcommand\BookBESeeQuestion[2]{\BookBEJ{q-#1-#2}{(#2)}}
+\newcommand\BookBEOwnBadge[3]{%
+ \ifstrequal{#2}{proof}{%
+  \IfBooleanT{#1}{\BookBEK{sol-#3}}\BookBEJ{#3}{\BookProofBadge}}{%
+  \IfBooleanT{#1}{\BookBEK{sol-#3}}\BookBEJ{#3}{\BookSolutionBadge}}}
+% A star marks the unique answer destination; numbered subparts always have their own true targets.
+\NewDocumentEnvironment{bookBEAnswer}{s m m m O{left}}{%
+ \par\indent
+ \ifstrequal{#5}{right}{\BookBEOwnBadge{#1}{#4}{#2}\enspace\BookBEAnswerPart{#2}{#3}}%
+ {\BookBEAnswerPart{#2}{#3}\,\BookBEOwnBadge{#1}{#4}{#2}}%
+ \enspace\ignorespaces}{\par}
+\newcounter{bookbeantiexample}[bookbdoptmajor]
+\providecommand\theHbookbeantiexample{}
+\renewcommand\theHbookbeantiexample{\arabic{bookbdoptmajor}.\arabic{bookbeantiexample}}
+\makeatletter
+\NewDocumentEnvironment{bookBEanti}{m}{%
+ \par\refstepcounter{bookbeantiexample}\label{ex-optional-anti-#1}%
+ \bookmark[level=4,dest=\@currentHref]{例 \arabic{bookbeantiexample}}%
+ \indent\BookBEJ{sol-ex-optional-anti-#1}{\BookExampleBadge{\arabic{bookbeantiexample}}}%
+ \nobreak\hspace{.54em}\ignorespaces}{\par}
+\makeatother
+\newcommand\BookBEProductLine[1]{%
+ \ifcase#1\relax\or
+ [f(x)\cdot x^n]'=x^{n-1}[xf'(x)+nf(x)]\or
+ [f(x)\cdot\mathrm e^{nx}]'=\mathrm e^{nx}[f'(x)+nf(x)]\or
+ [f(x)\cdot\mathrm e^{x^n}]'=\mathrm e^{x^n}[f'(x)+nx^{n-1}f(x)]\or
+ [f(x)\cdot\mathrm e^{\varphi(x)}]'=\mathrm e^{\varphi(x)}[f'(x)+f(x)\varphi'(x)]\or
+ \left\{f(x)\cdot\mathrm e^{\int_0^x[f(t)]^{n-1}\,\mathrm dt}\right\}'
+  =\mathrm e^{\int_0^x[f(t)]^{n-1}\,\mathrm dt}\left\{f'(x)+[f(x)]^n\right\}\or
+ [f(x)\cdot f'(x)]'=[f'(x)]^2+f(x)\cdot f''(x)\or
+ [f(x)\cdot g(x)]'=f'(x)g(x)+f(x)g'(x)\or
+ [f(x)\cdot\arctan x]'=f'(x)\arctan x+\frac{f(x)}{1+x^2}\or
+ [f(x)\cdot\sin x]'=f'(x)\sin x+f(x)\cos x\fi}
+\newcommand\BookBEProductFinal{[f'(x)\tan x+f(x)]\cos x}
+\newcommand\BookBEProductMarker[1]{\BookBEK{optional-antiderivative-prod-#1}%
+ \BookBEJ{optional-map-antiderivative-prod-#1}{\BookCirc{#1}}}
+\newcommand\BookBEProductRow[1]{%
+ \par\indent\BookBEProductMarker{#1}\BookBEM{\BookBEProductLine{#1}%
+ \ifnum#1=9 =\BookBEProductFinal\fi\text{．}}\par}
+\newcommand\BookBEMapProductMarker[1]{\BookBEK{optional-map-antiderivative-prod-#1}%
+ \BookBEJ{optional-antiderivative-prod-#1}{\BookCirc{#1}}}
+\newcommand\BookBEMapEntry[2]{\BookBEK{optional-map-#1-overview}\BookBEJ{optional-#1}{#2}}
+\newcommand\BookBEMapDetail[2]{\BookBEK{optional-map-#1-map}\BookBEJ{optional-#1}{#2}}
+\newcommand\BookBEMapBranch[3]{\draw[be wire](#1.south)--++(0,#3)|-(#2.north);}
+\newcommand\BookBESearchRail[3]{%
+ \draw[be longarrow](#1,#2)--(#1,#3);
+ \foreach \s/\v in {检/.30,索/.47,思/.64,路/.81}{%
+  \node[be rail text] at({#1-4.90},{#2+\v*(#3-#2)}){\s};}}
+\newcommand\BookBEDetailArrow[1]{%
+ \draw[be arrow]([xshift=14.6mm]#1.east)--([xshift=.75mm]#1.east);
+ \node[be ink,anchor=south west]at([xshift=1.6mm,yshift=.30mm]#1.east){细节处理};}
+\tikzset{
+ be wire/.style={draw=bookline,line width=.59pt,line cap=round,line join=round},
+ be arrow/.style={draw=bookblue!91!cyan,line width=.64pt,-{Stealth[length=1.7mm,width=1.17mm]}},
+ be longarrow/.style={draw=bookblue!91!cyan,line width=1.1pt,line cap=round,-{Stealth[length=2.55mm,width=1.9mm]}},
+ be title/.style={font=\bookhei\fontsize{17.8bp}{22bp}\selectfont,text=bookblue,inner sep=0pt},
+ be target/.style={draw=bookblue,line width=.80pt,fill=bookmapwash,rounded corners=2mm,
+    font=\bookhei\fontsize{14.6bp}{17.1bp}\selectfont,text=bookblue,align=center,inner xsep=2mm,inner ysep=1.7mm},
+ be heading/.style={draw=bookline,line width=.56pt,fill=bookmapwash,rounded corners=2.07mm,
+    font=\bookhei\fontsize{12.0bp}{15.2bp}\selectfont,text=bookblue,align=center,inner xsep=2.04mm,inner ysep=1.42mm},
+ be detail/.style={draw=bookline,line width=.53pt,fill=bookmapwash,rounded corners=1.86mm,
+    font=\fontsize{10.3bp}{13.6bp}\selectfont,align=center,inner xsep=1.55mm,inner ysep=1.55mm},
+ be panel/.style={draw=bookline,line width=.48pt,rounded corners=2.28mm,fill=white,
+    font=\fontsize{10.05bp}{13.6bp}\selectfont,align=left,inner xsep=1.7mm,inner ysep=1.6mm},
+ be ink/.style={text=bookteal,font=\bookkai\fontsize{8.35bp}{10.3bp}\selectfont,inner sep=.05mm},
+ be rail text/.style={text=bookblue,font=\bookkai\fontsize{13.05bp}{15.7bp}\selectfont,inner sep=.10mm},
+ be boxed/.style={draw=bookline,line width=.53pt,inner xsep=1mm,inner ysep=.45mm}
+}
+\newcommand\BookBENoteBound{%
+ \tikz[baseline=(body.base)]{
+  \node[be boxed,inner xsep=.55mm,inner ysep=.35mm](body)
+   {$\displaystyle\sum_{k=1}^{n-1}\int_k^{k+1} f(x)\,\mathrm dx$};
+  \begin{scope}[overlay]
+  \node[be ink,anchor=south west](txt)at([xshift=3.6mm,yshift=2.15mm]body.north east)
+  {$\displaystyle\sum_{k=1}^{n-1}f(k+1)\leqslant
+  \sum_{k=1}^{n-1}\int_k^{k+1} f(x)\,\mathrm dx\leqslant\sum_{k=1}^{n-1}f(k)$};
+  \draw[be arrow](body.north east)to[out=84,in=188](txt.west);
+  \end{scope}}}
+\endinput

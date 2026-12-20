@@ -1,0 +1,59 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0392-0401}[2026/12/19 Editable original folios 392--401]
+\RequirePackage{foundationcalculus-body-0362-0371}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{arrows.meta,calc,decorations.pathreplacing}
+\newcommand\BookAIPage[3]{\BookVPage{#1}{#2}{#3}{16.5}}
+\newcommand\BookAIG[1]{\BookACG{#1}}
+\newcommand\BookAIM[1]{\BookACM{#1}}
+\newcommand\BookAID[1]{\BookACD{#1}}
+\newcommand\BookAILead[2]{\BookZZMathLead{#1}{#2}}
+\newcommand\BookAIInt[4]{\int_{#1}^{#2}\!#3\,\mathrm d#4}
+\newcommand\BookAIDouble[3]{\iint\limits_{#1}\!#2\,#3}
+\newcommand\BookAIXY[2]{\BookAIDouble{#1}{#2}{\mathrm dx\mathrm dy}}
+\newcommand\BookAIDS[2]{\BookAIDouble{#1}{#2}{\mathrm d\sigma}}
+\newcommand\BookAIIter[7]{\int_{#1}^{#2}\!\mathrm d#5\int_{#3}^{#4}\!#6\,\mathrm d#7}
+\newcommand\BookAIPolar[5]{\BookAIIter{#1}{#2}{#3}{#4}{\theta}{#5}{r}}
+\newcommand\BookAIRad[1]{\sqrt{\dfrac{#1}{1-\cos\theta\sin\theta}}}
+\newcommand\BookAIArt[1]{\input{assets/double-integrals-392-401/#1.tex}}
+\newcommand\BookAIBlue[1]{\BookACBlue{#1}}
+\newcommand\BookAIMark[2]{\BookACMark{#1}{#2}}
+\newcommand\BookAIUnder[2]{\BookACUnderline{#1}{#2}}
+\newcommand\BookAIBox[2]{\BookACBox{#1}{#2}}
+\newcommand\BookAIArrow[7]{\BookACArrow{#1}{#2}{#3}{#4}{#5}{#6}{#7}}
+\newcommand\BookAIInkRow[2]{\BookZZInkRow{#1}{#2}}
+\makeatletter
+\newcommand\BookAIPolarSub[2]{%
+ \ifdefined\BookAHSub
+  \BookAHSub{#1}{minor-l14-#2}{#2}%
+ \else
+  \par\refstepcounter{bookminor}\label{minor-l14-#2}\bookmark[level=3,dest=\@currentHref]{#1}%
+  \indent\BookNRef{map-l14-#2}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}\par
+ \fi}
+\makeatother
+\newcommand\BookAITaggedSub[3]{\BookAIPolarSub{\texorpdfstring{\BookNMark{#3}{#1}}{#1}}{#2}}
+\newcommand\BookAIFigLabel[1]{\number\numexpr#1\relax}
+\newcommand\BookAIFig[1]{\BookWFigRef{fig-l14-#1}{fig-l14-#1-callout}{14-\BookAIFigLabel{#1}}}
+\newcommand\BookAIPlot[2]{\BookWGraph{fig-l14-#1}{fig-l14-#1-callout}{\BookAIArt{#2}}}
+\newcommand\BookAIBeginGroup[1]{\par\refstepcounter{bookfigure}\label{fig-l14-#1}}
+\newcommand\BookAIGroupCaption[1]{\par\noindent\makebox[\linewidth][c]{%
+ {\bookhei\fontsize{9.0bp}{10.0bp}\selectfont\BookNRef{fig-l14-#1-callout}{图\,\thebookfigure}}}\par}
+\newcommand\BookAISubGraph[3]{%
+ \phantomsection\label{fig-l14-#1-#2}\BookNMark{ai-fig-#1-#2}{\BookNRef{fig-l14-#1-#2-callout}{\BookAIArt{#3}}}\par
+ \BookAIG{.8}\noindent\BookNRef{fig-l14-#1-#2-callout}{(#2)}}
+\newcommand\BookAISubFigRef[2]{\phantomsection\label{fig-l14-#1-#2-callout}%
+ \BookNRef{fig-l14-#1-#2}{图\,14-\BookAIFigLabel{#1}(#2)}}
+\newcommand\BookAIPolarCase[3]{\indent\phantomsection\label{fig-l14-008-#1-callout}
+ \BookNRef{fig-l14-008-#1}{(#2)}\ \BookAIM{#3}\par}
+\newcommand\BookAIWhy[1]{\BookTransformEquals{#1}}
+\newcommand\BookAIChoices[5]{{\setlength\parskip{0pt}\fontsize{10.05bp}{14bp}\selectfont
+ \renewcommand\arraystretch{.92}\BookACTwoCol{#1}{#2}{#3}{#4}{#5}}}
+\tikzset{aiaxis/.style={draw=black!91,line width=.19mm,-{Stealth[length=1.35mm,width=.93mm]}},
+ aiblueaxis/.style={aiaxis,draw=bookteal}, aipath/.style={draw=black!88,line width=.18mm,line cap=round,line join=round},
+ aiblue/.style={aipath,draw=bookteal}, aidotted/.style={aipath,dashed,line width=.14mm},
+ aibluedotted/.style={aidotted,draw=bookteal}, aiink/.style={inner sep=.17mm,
+ font=\fontsize{8.0bp}{9.5bp}\selectfont,text=black!92},
+ aibluelabel/.style={aiink,text=bookteal,font=\bookkai\fontsize{7.8bp}{9.35bp}\selectfont},
+ ainotefill/.style={fill=bookteal!32!booknotefill,draw=none},
+ aililac/.style={fill={rgb,255:red,201;green,198;blue,206},draw=none}}
+\endinput

@@ -1,0 +1,13 @@
+% y = 1/x + ln(1+e^x) and its three actual asymptotes, vector.
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,line width=.20mm,
+ every node/.style={font=\fontsize{8.85bp}{10bp}\selectfont,inner sep=.12mm}]
+ \draw[->](-17.8,0)--(20.5,0)node[below right,xshift=-.47mm,yshift=-.20mm]{$x$};
+ \draw[->](0,-16.2)--(0,20.55)node[left]{$y$};
+ \node[below right] at(.55,-.35){$O$};
+ \draw(-13.5,-15.8)--(15.25,17.85);
+ \begin{scope}
+ \clip(-17.0,-16.1)rectangle(16.1,18.45);
+ \draw[domain=-3.12:-.045,samples=155]plot({5.32*\x},{6.22*(1/(\x)+ln(1+exp(\x)))});
+ \draw[domain=.052:3.08,samples=165]plot({5.32*\x},{6.22*(1/(\x)+ln(1+exp(\x)))});
+ \end{scope}
+\end{tikzpicture}

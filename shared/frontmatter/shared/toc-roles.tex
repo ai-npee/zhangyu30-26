@@ -1,0 +1,86 @@
+
+% Catalog entries are source-edition metadata. Rendering and links are centralized here.
+% Output navigation uses live labels; printed folios are source values, never PDF page indices.
+\newcounter{ZYFRTocElective}
+\newfontfamily\ZYFRTocSansDigits{Arial}
+\newcommand\ZYFRTocLecturePrefix[1]{第\kern.13em#1\kern.13em讲\hspace{1.02em}}
+\newcommand\ZYFRTocAppendixPrefix[1]{附录\kern.16em#1\hspace{.96em}}
+\newcommand\ZYFRTocDot{\hbox to 1.10mm{\hss\raise.42ex\hbox{\normalfont\rmfamily.}\hss}}
+\newcommand\ZYFRTocEvenHeadAt[2]{\ZYFRVersoHead{#1}{#2}}
+\providecommand\ZYFRTocFolio[2]{#2}
+\ExplSyntaxOn
+\seq_new:N \l__zyfr_toc_rows_seq
+\int_new:N \l__zyfr_toc_option_int
+\int_new:N \l__zyfr_toc_seen_int
+\fp_new:N \l__zyfr_toc_baseline_fp
+\dim_new:N \l__zyfr_toc_line_width_dim
+\NewDocumentCommand\ZYFRTocLecture{m m m}{
+ \seq_put_right:Nn \l__zyfr_toc_rows_seq
+  {\__zyfr_toc_line:nnnn{0}{l#1}{\ZYFRTocLecturePrefix{#1}#2}{#3}}
+}
+\NewDocumentCommand\ZYFRTocAppendix{m m m}{
+ \seq_put_right:Nn \l__zyfr_toc_rows_seq
+  {\__zyfr_toc_line:nnnn{0}{a#1}{\ZYFRTocAppendixPrefix{#1}#2}{#3}}
+}
+\NewDocumentCommand\ZYFRTocTopic{m m m}{
+ \seq_put_right:Nn \l__zyfr_toc_rows_seq
+  {\__zyfr_toc_line:nnnn{0}{#1}{#2}{#3}}
+}
+\NewDocumentCommand\ZYFRTocElectiveStart{m}{
+ \int_zero:N \l__zyfr_toc_option_int
+ \ZYFRTocTopic{elective}{选学内容}{#1}
+}
+\NewDocumentCommand\ZYFRTocElective{m m}{
+ \int_incr:N \l__zyfr_toc_option_int
+ \exp_args:NNx \seq_put_right:Nn \l__zyfr_toc_rows_seq
+  {\exp_not:N \__zyfr_toc_line:nnnn{1}{e\int_use:N \l__zyfr_toc_option_int}
+   {\exp_not:N\ZYFRTocElectiveLabel{\int_use:N \l__zyfr_toc_option_int}\exp_not:n{#1}}{#2}}
+}
+\cs_new_protected:Npn \__zyfr_toc_line:nnnn #1#2#3#4 {
+ \fp_set:Nn \l_tmpa_fp { \ZYFRTocInset+#1*\ZYFRTocSubIndent }
+ \dim_set:Nn \l__zyfr_toc_line_width_dim {
+  \fp_to_dim:n {(\ZYFRTocRight-\l_tmpa_fp)*\dim_to_fp:n{1mm}} }
+ \node[anchor=base~west,inner~sep=0pt,outer~sep=0pt,
+  font=\normalfont\ZYFRTocBodyFace\fontsize{10.25bp}{13bp}\selectfont]
+  at (\fp_use:N\l_tmpa_fp,\fp_use:N\l__zyfr_toc_baseline_fp)
+  {\hbox_to_wd:nn{\l__zyfr_toc_line_width_dim}{
+    \ZYFRLink{#2}{#3}\kern.70mm\relax
+    \leaders\ZYFRTocDot\hfill\kern.68mm\relax
+    \ZYFRLink{#2}{\ZYFRTocPageFace \ZYFRTocFolio{#2}{#4}}
+  }};
+ \fp_add:Nn \l__zyfr_toc_baseline_fp {\ZYFRTocPitch}
+}
+\cs_new_protected:Npn \__zyfr_toc_rows:nn #1#2 {
+ \fp_set:Nn \l__zyfr_toc_baseline_fp {\ZYFRTocFirstBaseline}
+ \int_zero:N \l__zyfr_toc_seen_int
+ \seq_map_inline:Nn \l__zyfr_toc_rows_seq {
+  \int_incr:N \l__zyfr_toc_seen_int
+  \int_compare:nNnT \l__zyfr_toc_seen_int > {#1} {
+   \int_compare:nNnF \l__zyfr_toc_seen_int > {#2} {##1} } }
+}
+% Scroll title and row geometry are shared; each native source profile declares actual differences.
+\newcommand\ZYFRTableOfContents{
+ \begingroup
+ \cs_set:Npn \ZYFRTocElectiveLabel ##1{\zhnumber{##1}、}
+ \cs_set_eq:NN \ZYFRTocBodyFace \heiti
+ \cs_set_eq:NN \ZYFRTocPageFace \rmfamily
+ \cs_set:Npn \ZYFRTocSubIndent {8.1}
+ \cs_set:Npn \ZYFRTocPitch {6.52}
+ \seq_clear:N \l__zyfr_toc_rows_seq
+ \input{\ZYFRRoot/\ZYFRVolume/toc-profile.tex}
+ \input{\ZYFRRoot/\ZYFRVolume/toc-catalog.tex}
+ \ZYFRStart{toc}{目录}\ZYFRTocSetTitleInk
+ \ZYFRCanvas{\ZYFRScrollAt{\ZYFRTocTitleX}{\ZYFRTocTitleY}{36.8}{\ZYFRTocTitle}
+  \__zyfr_toc_rows:nn{0}{\ZYFRTocFirstLimit}}
+ \ZYFRTocFirstChrome
+ \ZYFREnd
+ \int_compare:nNnT {\seq_count:N \l__zyfr_toc_rows_seq} > {\ZYFRTocFirstLimit} {
+  \input{\ZYFRRoot/\ZYFRVolume/toc-continuation.tex}
+  \ZYFRStart{}{}
+  \ZYFRTocSecondChrome
+  \ZYFRCanvas{\__zyfr_toc_rows:nn{\ZYFRTocFirstLimit}{\seq_count:N \l__zyfr_toc_rows_seq}}
+  \ZYFREnd
+ }
+ \endgroup
+}
+\ExplSyntaxOff

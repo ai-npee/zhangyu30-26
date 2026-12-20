@@ -1,0 +1,56 @@
+% 原印100。从99最后各式的同一公式组接，不重启圈号。
+\BookDPageAnchor{100}%
+\vspace*{.25mm}
+\BookBodyMath{x-\arctan x\sim\dfrac{x^3}3(x\to0)\text{，}}
+\vspace{2.25mm}
+\noindent 均可由“\hyperref[lim-l01-taylor-order-common]{上下同阶}”原则得到．
+\par\indent\BookDCircle[lim-l01-taylor-order-lowest] $A-B$型，适用“幂次最低”原则．\quad\BookSmallHand{$A+B=A-(-B)$}
+\par
+具体来说，即将 $A$，$B$ 分别展开到它们的系数不相等的 $x$ 的最低次幂为止．
+\par\vspace{1.3mm}
+例如，已知当 $x\to0$ 时，$\cos x-\mathrm e^{-\frac{x^2}{2}}$ 与 $ax^b$ 为等价无穷小，求 $a$，$b$．
+\par\vspace{3.25mm}
+用泰勒公式，$\displaystyle\cos x=1-\dfrac{x^2}{2!}+\dfrac{x^4}{4!}+o(x^4)$，
+$\displaystyle\mathrm e^{-\frac{x^2}{2}}=1-\dfrac{x^2}2+\dfrac1{2!}\dfrac{x^4}4+o(x^4)$．
+\par\vspace{3.0mm}
+显然，将 $\cos x$，$\mathrm e^{-\frac{x^2}{2}}$ 展开到 $x^4$ 时，其系数就不一样了，使用“幂次最低”原则，展开到此项后，进行运算，得\BookDMark{d100tsentence}
+\vspace{3.0mm}
+\BookBodyMath{\cos x-\mathrm e^{-\frac{x^2}{2}}
+ =\left[1-\dfrac{x^2}{2!}+\dfrac{x^4}{4!}+o(x^4)\right]
+ -\left[1-\dfrac{x^2}2+\dfrac1{2!}\dfrac{x^4}4+o(x^4)\right]
+ =-\dfrac1{12}x^4+o(x^4)\text{，}}%
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=west,inner sep=0pt](d100memor) at([xshift=80mm,yshift=-3mm]d100tsentence){\BookSmallHand{每天起床头件事，先背一遍“展开式”．}};
+ \draw[bookbluedir]([xshift=-21mm,yshift=-.55mm]d100memor.west)to[bend left=10](d100memor.west);
+\end{tikzpicture}\par
+\vspace{1.75mm}\noindent 于是可知 $\displaystyle\cos x-\mathrm e^{-\frac{x^2}{2}}\sim-\dfrac1{12}x^4(x\to0)$，故 $\displaystyle a=-\dfrac1{12}$，$b=4$．
+\par\vspace{2.0mm}
+到此为止，整个泰勒公式就学习完了，在一般计算中，四则运算法则，洛必达法则，泰勒公式就够了，除此之外常用的，还有两个重要极限．
+\vspace{1.75mm}
+\BookDMethodItem{lim-l01-two-important-limits}{两个重要极限．}
+\par\vspace{5.2mm}
+\noindent\hspace*{48mm}\BookDBlueUnderline{d100twolims}{$\displaystyle
+ \lim_{x\to0}\dfrac{\sin x}x=1\text{，}\lim_{x\to\infty}\left(1+\dfrac1x\right)^x=\mathrm e$}．
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=south west,inner sep=0pt] (d100twoalt) at([xshift=13mm,yshift=12.7mm]d100twolims.east)
+  {\BookSmallHand{第二重要极限两种写法}};
+ \node[anchor=north west,inner sep=.2mm] at(d100twoalt.south west)
+  {\BookSmallHand{$\left\{\begin{array}{@{}l@{}}
+      \displaystyle\lim_{x\to0}(1+x)^{\frac1x}=\mathrm e,\\[1.3mm]
+      \displaystyle\lim_{x\to\infty}\left(1+\dfrac1x\right)^x=\mathrm e
+    \end{array}\right.$}};
+ \draw[bookbluedir] (d100twolims.north east)to[bend left=9](d100twoalt.west);
+\end{tikzpicture}\par
+\vspace{11.65mm}
+\begin{booknote}[top=2mm,bottom=5.65mm]
+常考变量广义化
+\par\vspace{3.2mm}
+\BookBodyMath{\lim_{\BookDDog\to0}\dfrac{\sin\BookDDog}{\BookDDog}=1\text{，}\
+ \lim_{\BookDDog\to\infty}\left(1+\dfrac1{\BookDDog}\right)^{\BookDDog}=\mathrm e\text{．}}
+\par\vspace{5.5mm}\indent 如 $\BookDDog=\dfrac1x$，则上述式子为
+\par\vspace{4.4mm}
+\BookBodyMath{\lim_{\frac1x\to0}\dfrac{\sin\dfrac1x}{\dfrac1x}=1\text{，即}\;\lim_{x\to\infty}x\sin\dfrac1x=1\text{，}}
+\vspace{4.25mm}
+\BookBodyMath{\lim_{\frac1x\to\infty}\left(1+\dfrac1{\dfrac1x}\right)^{\frac1x}
+ =\mathrm e\text{，即}\;\lim_{x\to0}(1+x)^{\frac1x}=\mathrm e\text{．}}
+\end{booknote}

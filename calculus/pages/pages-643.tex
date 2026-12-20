@@ -1,0 +1,44 @@
+% 原例1余解及例2；所印 A/B 与限制忠实保留。
+\BookBHPage{643}{22.25}{.66}
+\BookBHD{\BookBHI{\frac12}1{\frac{\ln x}{(1-x)^q}}\BookBHEq{\(1-x=t\)}
+ \BookBHT0{\frac12}{\frac{\ln(1-t)}{t^q}}\text{，}}
+\BookBHG{2.5}
+\noindent 当 \(t\to0^+\) 时，\(\ln(1-t)\sim-t\)，抹去无关因式，
+ \BookBHM{\BookBHT0{\frac12}{\frac{\ln(1-t)}{t^q}}} 与 \BookBHM{-\int_0^{\frac12}\frac{\BookBHd t}{t^{q-1}}} 的敛散性相同，由基本结论
+ “\BookBGJ{optional-improper-basic-1-a}{1.\BookCirc{1}a.}”知，当 \(0<q-1<1\)，即 \(1<q<2\) 时，反常积分
+ \BookBHM{\BookBHI{\frac12}{1}{\frac{\ln x}{(1-x)^q}}} 收敛．\par
+\BookBHG{2.20}
+\indent 综上，\(0<p<1,\ 1<q<2\)．选\BookBGSelected{ex-optional-improper-001}{A}．\par
+\end{bookBHImproperSolution}
+\end{bookBHImproper}
+\BookBGPace{22.25}
+\BookBHG{3.3}
+\begin{bookBHImproper}{002}
+设 \(p\) 为常数，若 \BookBHM{\BookBHI0{1}{x^p(1-x)^{p-1}\ln x}} 收敛，则\BookBGOpenMark．\par
+\BookBHG{2.3}
+\BookBGChoices{ex-optional-improper-002}{\(p<-1\)}{\(-1<p\leqslant0\)}
+ {\(0\leqslant p<1\)}{\(p>1\)}
+\BookBHG{2.0}
+\begin{bookBHImproperSolution}{002}
+应选\BookBGSelected{ex-optional-improper-002}{B}．\par
+\BookBHG{2.55}
+\BookBHD{\BookBHI0{1}{x^p(1-x)^{p-1}\ln x}
+ =\BookBHI0{\frac12}{x^p(1-x)^{p-1}\ln x}+\BookBHI{\frac12}1{x^p(1-x)^{p-1}\ln x}\text{．}}
+\BookBHG{3.50}
+\indent 对于 \BookBHM{\BookBHI0{\frac12}{x^p(1-x)^{p-1}\ln x}}，盯着 \(x\to0^+\) 看，则
+ \BookBHM{\BookBHI0{\frac12}{x^p(1-x)^{p-1}\ln x}} 与
+ \BookBHM{\BookBHI0{\frac12}{x^p\ln x}} 的敛散性相同，若
+ \BookBHM{\BookBHI0{\frac12}{x^p\ln x}} 收敛，则 \(0\leqslant-p<1\)．\par
+\BookBHG{3.1}
+\indent 对于 \BookBHM{\BookBHI{\frac12}1{x^p(1-x)^{p-1}\ln x}}，盯着 \(x\to1^-\) 看，则
+ \BookBHM{\BookBHI{\frac12}1{x^p(1-x)^{p-1}\ln x}} 与
+ \BookBHM{\BookBHI{\frac12}1{(1-x)^{p-1}\ln x}} 的敛散性相同，\par
+\BookBHG{2.75}
+\noindent 由 \BookBHM{\BookBHI{\frac12}1{(1-x)^{p-1}\ln x}\BookBHEq{\(1-x=t\)}
+ \BookBHT0{\frac12}{\frac{\ln(1-t)}{t^{1-p}}}}，又因为
+ \BookBHM{\lim_{t\to0^+}\frac{\dfrac{\ln(1-t)}{t^{1-p}}}{t^{-p}}=-1}，所以当 \(0<-p<1\) 时，反常积分收敛．当
+ \(p=0\) 时，该积分为定积分．\par
+\BookBHG{2.75}
+\indent 综上，\(-1<p\leqslant0\)．选\BookBGSelected{ex-optional-improper-002}{B}．\par
+\end{bookBHImproperSolution}
+\end{bookBHImproper}

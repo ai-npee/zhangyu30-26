@@ -1,0 +1,53 @@
+% 物理804，原印795，是源PDF最后一张。例7尾与原青注，例8真终；本卷正文所有环境闭。
+\BookBWPage{795}{18.75}{.05}
+\BookBVC{\BookBVS{n=1}{\frac{(-1)^{n-1}x^{2n+1}}{n(2n-1)}}
+ =2x^2\BookBVS{n=1}{\frac{(-1)^{n-1}x^{2n-1}}{2n-1}}
+ +x\BookBVS{n=1}{\frac{(-x^2)^n}{n}}\text{，}}
+\BookBWGap{4.15}
+\BookBVN{由公式\BookBVEqRef{6}{bw795-7}得，
+ \(\BookBVmath{\BookBVS{n=1}{\dfrac{(-1)^{n-1}x^{2n-1}}{2n-1}}}=\arctan x\)，又
+ \(\BookBVmath{\BookBVS{n=1}{\dfrac{(-x^2)^n}{n}}}=-\ln(1+x^2)\)，从而}
+\BookBWGap{4.30}
+\BookBVC{S(x)=2x^2\arctan x-x\ln(1+x^2)\text{，}\quad x\in[-1,1]\text{．}}
+\end{bookBVsumSolution}
+\BookBVPace{18.75}
+\BookBWGap{4.53}
+\begin{booknote}[height=17.05mm,before skip=.7mm,after skip=0pt,top=3.0mm,bottom=2.3mm]
+\BookBVnfont{20.45}\(\BookBVmath{\BookBVS{n=1}{(-1)^{n-1}\dfrac{x^{2n-1}}{2n-1}}}=\arctan x\)，
+ \(-1\le x\le1\)，应当作为基本公式熟记．
+\end{booknote}
+\end{bookBVsumExample}
+\BookBWGap{5.50}
+\begin{bookBVsumExample}{008}
+求幂级数\(\BookBVmath{\BookBVS{n=0}{\dfrac{4n^2+4n+3}{2n+1}x^{2n}}}\)的收敛域及和函数．
+\BookBWGap{4.38}
+\begin{bookBVsumSolution}{008}
+记 \(u_n(x)=\dfrac{4n^2+4n+3}{2n+1}x^{2n}\)，则
+\BookBWGap{3.45}
+\BookBVC{\BookBVL\left|\frac{u_{n+1}(x)}{u_n(x)}\right|=x^2\text{，}}
+\BookBWGap{3.80}
+\BookBVN{当\(x^2<1\)，即\(\lvert x\rvert<1\)时，原级数收敛；当\(x^2>1\)，即\(\lvert x\rvert>1\)时，原级数发散．}
+\BookBWGap{3.55}
+\BookBVT{所以幂级数\(\BookBVmath{\BookBVS{n=0}{\dfrac{4n^2+4n+3}{2n+1}x^{2n}}}\)的收敛半径\(R=1\)（注意该幂级数是缺项幂级数）．}
+\BookBWGap{4.28}
+\BookBVT{\BookBFMaxWidth{\dimexpr\linewidth-\parindent-.27mm\relax}{又因为当\(x=\pm1\)时，级数\(\BookBVmath{\BookBVS{n=0}{\dfrac{4n^2+4n+3}{2n+1}}}\)发散，
+ 所以幂级数\(\BookBVmath{\BookBVS{n=0}{\dfrac{4n^2+4n+3}{2n+1}x^{2n}}}\)的收敛域为\((-1,1)\)．}}
+\BookBWGap{4.20}
+\BookBVT{记 \(S(x)=\BookBVmath{\BookBVS{n=0}{\dfrac{4n^2+4n+3}{2n+1}x^{2n}}}(-1<x<1)\)，则}
+\BookBWGap{4.05}
+\BookBVC{S(x)=\BookBVS{n=0}{(2n+1)x^{2n}}+2\BookBVS{n=0}{\frac1{2n+1}x^{2n}}\text{．}}
+\BookBWGap{4.08}
+\BookBVT{由公式\BookBVEqRef{1}{bw795-8}和\BookBVEqRef{5}{bw795-8}，得}
+\BookBWGap{4.10}
+\BookBVC{\BookBVS{n=0}{(2n+1)x^{2n}}=\frac{1+x^2}{(1-x^2)^2}\,(-1<x<1)\text{，}}
+\BookBWGap{4.15}
+\BookBVC{\BookBVS{n=0}{\frac{x^{2n}}{2n+1}}=\frac1{2x}\ln\frac{1+x}{1-x}\,(0<\lvert x\rvert<1)\text{，}}
+\BookBWGap{3.27}
+\BookBVN{且 \(S(0)=3\)，所以}
+\BookBWGap{3.39}
+\BookBVC{S(x)=\begin{cases}
+ \dfrac{1+x^2}{(1-x^2)^2}+\dfrac1x\ln\dfrac{1+x}{1-x},&0<\lvert x\rvert<1,\\[2.2mm]
+ 3,&x=0.
+ \end{cases}}
+\end{bookBVsumSolution}
+\end{bookBVsumExample}

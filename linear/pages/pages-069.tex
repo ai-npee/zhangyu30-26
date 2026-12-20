@@ -1,0 +1,41 @@
+% Printed 69, physical 77. 2.18(2) and the all-P extension, which continues on print 70.
+\LinCanvasBegin{226}
+\LTLine{6.65}{8.63}{因此，当 \(a=-4\) 时，有 \(r(\BS A)=r(\BS B)=2\)，矩阵 \(\BS A\) 和 \(\BS B\) 等价．}
+\LTLine{6.65}{15.86}{\BTSubA{2} 当 \(a=-4\) 时，}
+\LTMath{73.76}{28.02}{\BS A=\BTVarMatrix{-4}\text{．}}
+\LTLine{6.65}{41.42}{对 \(\BS A\) 作初等行变换，消 \(a_{21},a_{32}\) 为零．因}
+\LTMath{74.26}{54.98}{\BS E_{21}(1)\BS A=\LinMat{1&0&0\\1&1&0\\0&0&1}\BS A
+ =\LinMat{1&0&0\\1&1&0\\0&0&1}\BTVarMatrix{-4}}
+\LTLine{49.35}{73.82}{\(\displaystyle=\LinMat{1&0&1\\0&-1&2\\0&2&-4}=\BS C\)，}
+\LTMath{74.26}{91.00}{\BS E_{32}(2)\BS C=\LinMat{1&0&0\\0&1&0\\0&2&1}\LinMat{1&0&1\\0&-1&2\\0&2&-4}=\BTRankB=\BS B\text{，}}
+\LTLine{0}{103.33}{故有}
+\LTMath{74.16}{109.42}{\BS B=\BS E_{32}(2)\BS C=\BS E_{32}(2)\BS E_{21}(1)\BS A\text{．}}
+\LTLine{6.65}{117.81}{取}
+\LTMath{74.15}{130.04}{\BS P=\BS E_{32}(2)\BS E_{21}(1)=\LinMat{1&0&0\\0&1&0\\0&2&1}
+ \LinMat{1&0&0\\1&1&0\\0&0&1}=\LinMat{1&0&0\\1&1&0\\2&2&1}\text{，}}
+\LTLine{0}{143.49}{使得 \(\BS P\BS A=\BS B\)．}
+
+\BFNoteBG{0}{148.61}{152.04}{78.85}
+\LTPen{62.56}{143.84}{以后方程组再讲}
+\LinBlueArrow(84.79,145.42)..controls(90.29,145.22)and(97.20,147.09)..(98.32,150.94);
+\BFNoteLine{8.25}{154.85}{\ZYThreeNoteBadge\enspace 本题 \LinGo{bt-a218-2}{(2)}
+ 若改为求满足条件的全部可逆矩阵 \(\BS P\)，可用下述方法．}
+\BFNoteLine{8.75}{161.84}{\textbf{解}\quad 考虑 \(\BSTr{\BS A}\BSTr{\BS P}=\BSTr{\BS B}\)，将 \(\BSTr{\BS P}\) 按列分块为
+ \([\BS\xi_1,\BS\xi_2,\BS\xi_3]\)．}
+\LTMathFit{75.40}{174.77}{136.0}{[\BSTr{\BS A}:\BSTr{\BS B}]=
+ \BTAaug{bt-b1}{1\&-1\&0\&1\&0\&0\\0\&-1\&2\&0\&-1\&0\\1\&1\&-4\&1\&2\&0\\}{} \to
+ \BTAaug{bt-b2}{1\&-1\&0\&1\&0\&0\\0\&-1\&2\&0\&-1\&0\\0\&2\&-4\&0\&2\&0\\}{}}
+\LTPen{75.42}{165.02}{\((-1)\)倍加至}
+\LinBlueArrow(79.62,169.46)--(81.28,169.46)--(81.28,180.34)--(79.63,180.34);
+\LTPen{122.6}{175.82}{2倍加至}
+\LinBlueArrow(120.31,174.75)--(121.77,174.75)--(121.77,180.31)--(120.29,180.31);
+\LTMathFit{86.01}{193.38}{122.0}{\to
+ \BTAaug{bt-b3}{1\&-1\&0\&1\&0\&0\\0\&-1\&2\&0\&-1\&0\\0\&0\&0\&0\&0\&0\\}{}
+ \mkern2mu{\color{LinR3Pen}\scriptstyle\leftarrow\mathord{\times}(-1)}\mkern2mu\to
+ \BTAaug{bt-b4}{1\&-1\&0\&1\&0\&0\\0\&1\&-2\&0\&1\&0\\0\&0\&0\&0\&0\&0\\}{}\text{，}}
+\BFNoteLine{2.13}{206.39}{解得}
+\LTMath{74.26}{217.99}{\BS\xi_1=k_1\LinMat{2\\2\\1}+\LinMat{1\\0\\0}\text{，}\
+ \BS\xi_2=k_2\LinMat{2\\2\\1}+\LinMat{1\\1\\0}\text{，}\
+ \BS\xi_3=k_3\LinMat{2\\2\\1}\text{，}}
+\LinCanvasEnd
+

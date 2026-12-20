@@ -1,0 +1,62 @@
+% 原印295：9.17证毕，9.18与青注，9.19的解停在“可见，”，下一页继续。
+\BookVPage{295}{19.0}{.4}{19.3}
+\BookNMathLeft{55.4}{=\BookYI a b{f(a+b-t)}t=\BookYI a b{f(a+b-x)}x\text{，}}
+\BookHGap{2.00}
+\noindent 证毕．
+\end{bookYproof}
+\BookHGap{3.10}
+\BookNNotePartStart
+\begin{bookhcontinuednote}{note-l09-interval-recurrence-example}
+\BookNNotePart 此结论的证明过程比较简单，但其用处很大．\par
+\BookHGap{1.2}
+\BookNNotePart 若 $f(x)$ 复杂，$f(x)+f(a+b-x)$ 简单，则考虑
+ \BookHM{\BookYI a b{f(x)}x=\BookYI a b{\dfrac{f(x)+f(a+b-x)}2}x}．\par
+\BookHGap{1.05}
+比如\par
+\BookHGap{1.05}
+\BookNMathLeft{30.25}{\begin{aligned}
+ \BookYI0{\frac\pi4}{\ln(1+\tan x)}x
+ &=\BookYI0{\frac\pi4}{\ln\left[1+\tan\left(\dfrac\pi4-x\right)\right]}x
+ =\BookYI0{\frac\pi4}{\ln\dfrac2{1+\tan x}}x\\[2.75mm]
+ &=\BookYI0{\frac\pi4}{\dfrac{\ln(1+\tan x)+\ln\dfrac2{1+\tan x}}2}x=\dfrac\pi8\ln2\text{．}
+ \end{aligned}}
+\end{bookhcontinuednote}
+\end{bookexample}
+\BookHGap{3.65}
+\begin{bookexample}{ex-l09-018}
+\BookNExampleLine{设 $f(x)$ 在 $[0,1]$ 上连续，证明 \BookHM{\BookYI0\pi{xf(\sin x)}x=\dfrac\pi2\BookYI0\pi{f(\sin x)}x}，并计算 \BookHM{\BookYI0\pi{x\sin^9x}x}．}
+\begin{booknanalysis}
+\BookHM{\BookYI0\pi{xf(\sin x)}x\xrightarrow{\text{难算}}}\BookNRef{note-l09-def-interval-recurrence}{区间再现}．
+\end{booknanalysis}
+\begin{booksolution}
+令 $x=\pi-t$，作区间再现换元，有\par
+\BookHGap{1.2}
+\BookNMathLeft{32.5}{\begin{aligned}
+ \BookYI0\pi{xf(\sin x)}x&=\int_\pi^0(\pi-t)f[\sin(\pi-t)](-\BookWD t)\\[3.65mm]
+ &=\BookYI0\pi{(\pi-t)f(\sin t)}t=\BookYI0\pi{(\pi-x)f(\sin x)}x\\[3.45mm]
+ &=\pi\BookYI0\pi{f(\sin x)}x-\BookYI0\pi{xf(\sin x)}x\text{，}
+ \end{aligned}}
+\BookHGap{1.45}
+\BookVRow{故}{\BookYI0\pi{xf(\sin x)}x=\dfrac\pi2\BookYI0\pi{f(\sin x)}x\text{．}}
+\BookHGap{1.35}
+\BookNMathCentre{\BookYI0\pi{x\sin^9x}x=\dfrac\pi2\BookYI0\pi{\sin^9x}x
+ =\pi\times\dfrac89\times\dfrac67\times\dfrac45\times\dfrac23
+ =\dfrac{128\pi}{315}\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookHGap{3.85}
+\begin{bookYstarred}{ex-l09-019}{1}
+设 \BookHM{f(x)=\BookYI1{x^2}{\BookYE^{-t^2}}t}，则 \BookHM{\BookYI01{xf(x)}x=\BookYEmpty}．
+\BookHGap{1.75}
+\BookNFour{ex-l09-019}{\BookHM{\dfrac14(\BookYE^{-1}+1)}}{\BookHM{\dfrac14(\BookYE^{-1}-1)}}%
+ {\BookHM{\dfrac14(\BookYE+1)}}{\BookHM{\dfrac14(\BookYE-1)}}
+\begin{booknanalysis}
+\BookCirc{1}可积不可求积函数见\BookNRef{note-l14-ex006}{例14.6的注}；\par
+\BookCirc{2}变限积分求导公式见“\BookNRef{section-l09-variable}{四、变限积分的计算}”；\par
+\BookCirc{3}\BookHM{\int u\,\BookWD v=uv-\int v\,\BookWD u}（不可求积先求导）．
+\end{booknanalysis}
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l09-019}{B}．\par
+\BookVTightLine{由于 \BookHM{f(x)=\BookYI1{x^2}{\BookYE^{-t^2}}t} 不能积出来，故由分部积分公式有
+ \BookHM{\BookYI01{xf(x)}x=\BookYAt{\dfrac{x^2}2f(x)}01-\BookYI01{\dfrac{x^2}2\cdot f'(x)}x}，可见，}
+% 296续同解；此例用带星环境 bookYstarred。

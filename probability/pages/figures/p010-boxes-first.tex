@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1mm,y=1mm,
+ every node/.style={font=\bookbrush\fontsize{8.05bp}{9.9bp}\selectfont,inner sep=0pt}, >={Straight Barb[length=.95mm]}]
+\useasboundingbox (0,-.6)rectangle(150,20.5);
+\node[anchor=west,font=\fontsize{9.55bp}{10.6bp}\selectfont]at(19.7,12.5)
+ {$\displaystyle n_A=n!,\quad P(A)=\frac{1\cdot n!}{N^n}$．};
+\draw[annotblue,line width=.46pt,dashed,rounded corners=.55mm](46.75,12.95)rectangle(49.30,17);
+\draw[annotblue,line width=.47pt,->](49.15,17)to[out=13,in=152](61.2,15.8)
+ node[anchor=west,xshift=.7mm,text=annotblue]{“某指定$n$个”，只有此一种情况};
+\draw[annotblue,line width=.51pt](112.0,18.1)--(112.0,16.4)--(148,16.4)--(148,18.1);
+\foreach \x in {115.6,119.2,122.8,126.4,130.0}{\draw[annotblue,line width=.48pt](\x,16.45)--(\x,18.05);}
+\draw[annotblue,line width=.47pt,decorate,decoration={brace,mirror,amplitude=.55mm}]
+ (112.15,15.37)--(130,15.37) node[below=.69mm,midway,text=annotblue]{$n$};
+\node[anchor=north east,align=left,text=annotblue]at(148.6,8.45)
+ {（$n$个盒子的位置是唯一确定\\的，现假定就是前$n$个位置）};
+\end{tikzpicture}

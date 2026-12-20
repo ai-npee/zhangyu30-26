@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=1mm,y=-1mm,inner sep=0pt,outer sep=0pt]
+\path[use as bounding box](0,0)rectangle(69,43.2);
+\tikzset{w/.style={anchor=base west,inner sep=0pt},b/.style={draw=black,line width=.32pt,line join=round}}
+\node[w] at (0,26.5){运算};
+\draw[b] (8.85,6.1)--(8.0,6.1)--(8.0,25.2)--(7.3,25.6)--(8.0,26.0)--(8.0,42.6)--(8.85,42.6);
+\node[w] (lin) at (9.2,8.35){\LinAt{map-linops-linear}\LinGo{linops-linear}{线性运算}，如\(2\times3+5\)};
+\node[w] at (9.2,26.5){\LinAt{map-linops-dot}\LinGo{linops-dot}{点积运算}};
+\node[w] at (9.2,43.9){\LinAt{map-linops-transform}\LinGo{linops-transform}{线性变换}};
+\draw[b] (24.3,15.8)--(23.4,15.8)--(23.4,24.6)--(22.9,25.0)--(23.4,25.4)--(23.4,34.9)--(24.3,34.9);
+\node[w]at(25.1,17.6){\LinAt{map-linops-r1c1}\LinGo{linops-r1c1}{一行乘一列}};
+\node[w]at(25.1,24.2){\LinAt{map-linops-r1cn}\LinGo{linops-r1cn}{一行乘多列}};
+\node[w]at(25.1,30.8){\LinAt{map-linops-rnc1}\LinGo{linops-rnc1}{多行乘一列}};
+\node[w]at(25.1,37.4){\LinAt{map-linops-rncn}\LinGo{linops-rncn}{多行乘多列}};
+\node[inner sep=0pt,anchor=south](lz-addtag)at(37.0,3.50){\LinBlueText{加法}};
+\node[inner sep=0pt,anchor=north](lz-multag)at(31.1,12.1){\LinBlueText{数乘}};
+\draw[LinR3Pen,{Stealth[length=1.02mm]}-{Stealth[length=1.02mm]},line width=.14mm] (33.4,5.1) to[bend left=18] (40.05,5.1);
+\draw[LinR3Pen,{Stealth[length=1.02mm]}-{Stealth[length=1.02mm]},line width=.14mm] (31.3,9.5) to[bend right=22] (35.25,9.5);
+\end{tikzpicture}
+

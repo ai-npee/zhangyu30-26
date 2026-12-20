@@ -1,0 +1,40 @@
+% 第一组解39–42；解42仅写到情形①的第一个分式，真跨670。
+\BookBJPage{669}{18.0}{1.28}
+\begin{bookBJIntegralAnswer}{039}
+ \BookBJLead{\BookBJInt{\frac{a+x}{a^3-x^3}}=\BookBJInt{\frac{a+x}{(a-x)(\BookBJrPlus)}}
+ =-\BookBJInt{\left[\frac2{3a}\cdot\frac1{x-a}-\frac{2x+a}{3a(\BookBJrPlus)}\right]}}
+ \BookBJGap{5.29}
+ \BookBJCarry[37.9mm]{=-\frac2{3a}\ln\BookBJAbs{x-a}+\frac1{3a}\BookBJFVar{(\BookBJrPlus)}{\BookBJrPlus}}
+ \BookBJGap{5.29}
+ \BookBJCarry[37.9mm]{=-\frac1{3a}\ln\frac{(a-x)^2}{\BookBJrPlus}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{7.54}
+\begin{bookBJIntegralAnswer}{040}
+ \BookBJLead{\BookBJInt{\frac{a-x}{a^3+x^3}}=\BookBJInt{\frac{a-x}{(a+x)(\BookBJrMinus)}}
+ =\BookBJInt{\left[\frac2{3a}\cdot\frac1{x+a}-\frac{2x-a}{3a(\BookBJrMinus)}\right]}}
+ \BookBJGap{5.29}
+ \BookBJCarry[39mm]{=\frac2{3a}\ln\BookBJAbs{x+a}-\frac1{3a}\BookBJFVar{(\BookBJrMinus)}{\BookBJrMinus}}
+ \BookBJGap{5.29}
+ \BookBJCarry[39mm]{=\frac1{3a}\ln\frac{(a+x)^2}{\BookBJrMinus}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{7.54}
+\begin{bookBJIntegralAnswer}{041}
+ \BookBJLead{\BookBJInt{\frac{a-x}{a^3-x^3}}=\BookBJInt{\frac{a-x}{(a-x)(\BookBJrPlus)}}
+ =\BookBJDen{\BookBJrPlus}=\BookBJDen{\left(x+\frac a2\right)^2+\frac{3a^2}{4}}}
+ \BookBJGap{5.84}
+ \BookBJCarry[39mm]{=\frac2{\sqrt3a}\BookBJFVar{\left(\BookBJshiftp\right)}{\left(\BookBJshiftp\right)^2+1}
+ =\frac2{\sqrt3a}\arctan\frac{2x+a}{\sqrt3a}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{6.99}
+\begin{bookBJIntegralAnswer}{042}
+ 令被积函数分母 \(ax^2+bx+c=0\)，则 \(\Delta=b^2-4ac\)．\par
+ \BookBJGap{5.34}
+ \indent\BookBGK{case-opt-integral-g01-042-1}\BookCirc{1}若 \(\Delta>0\)，则
+ \BookBJM{x_1=\frac{-b+\BookBJrDisc}{2a},\ x_2=\frac{-b-\BookBJrDisc}{2a}}，\par
+ \BookBJGap{4.69}
+ \BookBJD{\begin{aligned}
+ ax^2+bx+c&=a\left(x-\frac{-b+\BookBJrDisc}{2a}\right)\left(x-\frac{-b-\BookBJrDisc}{2a}\right)\\[3.4mm]
+ &=a\left(\BookBJSqLeft\right)\left(\BookBJSqRight\right)\text{，}
+ \end{aligned}}
+ \BookBJGap{6.19}
+ \BookBJD{\BookBJDen{ax^2+bx+c}=\frac1a\BookBJDen{\left(\BookBJSqLeft\right)\left(\BookBJSqRight\right)}}

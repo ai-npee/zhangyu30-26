@@ -1,0 +1,62 @@
+% 原印397：续例14.10（带注长等号「令」）；例14.11，高斯积分示意、青注，方法与公式接398。
+\BookAIPage{397}{17.85}{.13}
+\BookAnalysis{积分区域图关于$y=x$对称，同时观察被积函数的特点，所以考虑轮换对称性．
+又因为积分区域是\BookAIM{\dfrac14}个圆环，且被积函数含有平方和，所以考虑极坐标计算．\par
+ \indent 因为本题最终求的是$y(x)$的二阶导数，即$f(x)$的一阶导数，所以不必要真正计算出二重积分，
+ 只转化为变限积分即可．}
+\begin{booksolution}
+由轮换对称性，根据\BookNRef{ex-l14-004}{例14.4}知，有\par
+\BookAIG{2.5}
+\noindent\begin{minipage}[c]{.751\linewidth}
+ \BookAID{\begin{aligned}
+ f(x)&=\dfrac14\BookAIDouble{D(x)}{\ln(u^2+v^2)}{\mathrm du\mathrm dv}\\[2.2mm]
+ &=\dfrac14\BookAIPolar0{\frac\pi2}{\frac12}x{\ln r^2\cdot r}\\[1.85mm]
+ &=\dfrac\pi4\BookAIInt{\frac12}x{r\ln r}r\text{，}
+ \end{aligned}}
+\end{minipage}\hfill
+\begin{minipage}[c]{.237\linewidth}\raggedleft \BookAIArt{p397-quarter-annulus}\end{minipage}\par
+\BookAIG{2.55}
+\BookZZFit[0pt]{故\BookAIM{y'(x)=f(x)}，\BookAIM{y''(x)=f'(x)=\dfrac\pi4 x\ln x\BookTransformEquals<9.70mm>{令}0}，得$x=1$．
+ 当\BookAIM{\dfrac12<x<1}时，$y''(x)<0$，当$x>1$时，$y''(x)>0$，}
+\noindent 于是$(1,0)$为$y(x)$的拐点．\par
+\end{booksolution}
+\BookAIG{1.9}
+\BookNMethodLine{积分区域$D$关于$y=x$对称，考虑轮换对称性，即利用
+ \BookAIM{\BookAIDS D{f(x,y)}=\dfrac12\BookAIDS D{[f(x,y)+f(y,x)]}}．}
+\end{bookexample}
+\BookAIG{2.0}
+\begin{bookexample}{ex-l14-011}
+计算\BookAIM{\BookAIInt0{+\infty}{\mathrm e^{-x^2}}x}．\par
+\BookAIG{1.65}
+\BookAnalysis{因为\BookAIM{\int\mathrm e^{ax^2+bx+c}\mathrm dx}$(a\ne0)$没有初等函数形式下的原函数，积分与字母无关，所以
+ \BookAIM{I=\BookAIInt0{+\infty}{\mathrm e^{-x^2}}x=\BookAIInt0{+\infty}{\mathrm e^{-y^2}}y}．\par
+ \indent 又因为\BookAIM{\BookAIDS D{\mathrm e^{-(x^2+y^2)}}}易计算，所以计算$I^2$．根据被积函数为$x^2+y^2$的表达式，
+ 选择极坐标计算，将第一象限看成广义的\BookAIM{\dfrac14}个圆，其半径$r\to+\infty$．}
+\begin{booksolution}
+设\BookAIM{I=\BookAIInt0{+\infty}{\mathrm e^{-x^2}}x}，则\hspace{1.15mm}\BookAIBlue{简化版解法}\par
+\BookAIG{2.05}
+\noindent\begin{minipage}[c]{.714\linewidth}
+ \BookAID{\begin{aligned}
+ I^2&=\BookAIInt0{+\infty}{\mathrm e^{-x^2}}x\cdot\BookAIInt0{+\infty}{\mathrm e^{-x^2}}x
+     =\BookAIInt0{+\infty}{\mathrm e^{-x^2}}x\cdot\BookAIInt0{+\infty}{\mathrm e^{-y^2}}y\\[2.4mm]
+ &=\BookAIIter0{+\infty}0{+\infty}x{\mathrm e^{-(x^2+y^2)}}y
+ =\BookAIXY{\substack{0\leqslant x<+\infty\\0\leqslant y<+\infty}}{\mathrm e^{-(x^2+y^2)}}\\[2.4mm]
+ &=\int_0^{\frac\pi2}\mathrm d\theta\cdot\BookAIInt0{+\infty}{\mathrm e^{-r^2}\cdot r}r
+ =\dfrac\pi2\cdot\left(-\dfrac12\right)\int_0^{+\infty}\!\mathrm e^{-r^2}\,\mathrm d(-r^2)\\[2.4mm]
+ &=-\dfrac\pi4\left.\mathrm e^{-r^2}\right|_0^{+\infty}=\dfrac\pi4\text{，}
+ \end{aligned}}
+\end{minipage}\hfill%
+\begin{minipage}[c]{.277\linewidth}\raggedright
+ \noindent\makebox[\linewidth][c]{\BookAIArt{p397-gaussian}}\par
+ \BookAIG{.85}
+ \BookAIBlue{\(\displaystyle\BookAIInt{-\infty}{+\infty}{\mathrm e^{-x^2}}x=\sqrt\pi\)，这叫高斯积分．
+ 如同欧拉公式$\mathrm e^{\pi \mathrm i}+1=0$一样美妙，它们都同时包含$\mathrm e$、$\pi$．}
+\end{minipage}\par
+\BookAIG{2.35}
+\noindent 由\BookNRef{property-l08-order}{积分的保号性}知$I>0$，故
+ \BookAIM{I=\BookAIInt0{+\infty}{\mathrm e^{-x^2}}x=\dfrac{\sqrt\pi}{2}}．\par
+\BookAIG{1.6}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.2mm,bottom=2.1mm]
+\phantomsection\label{note-l14-gaussian-value}应记住这一结果，它经常被用到，如\BookNRef{ex-l14-012}{例14.12}．
+\end{booknote}
+\end{booksolution}

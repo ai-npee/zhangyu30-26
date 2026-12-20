@@ -1,0 +1,7 @@
+\begin{tikzpicture}[x=5.9mm,y=3.5mm,line width=.20mm,>=Stealth,font=\fontsize{7.7bp}{9bp}\selectfont]
+ \draw[->](-2.46,0)--(3.02,0)node[right,inner sep=.11mm]{$x$};\draw[->](0,-2.55)--(0,2.62)node[above left,inner sep=.12mm]{$y$};
+ \path[pattern=north east lines,pattern color=black!70] (0,0)--plot[domain=0:1,samples=44](\x,{.78*sin(180*\x)})--cycle;
+ \foreach \j in {-2,-1,0,1}{\draw[domain=0:1,samples=38]plot({\j+\x},{.78*sin(180*\x)});}
+ \draw(.58,.46)--(.58,1.51)--(.87,1.51)node[right,inner sep=.30mm]{$2$};
+ \node[below left,inner sep=.12mm]at(0,0){$O$};
+\end{tikzpicture}

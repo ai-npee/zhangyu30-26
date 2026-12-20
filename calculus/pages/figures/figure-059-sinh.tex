@@ -1,0 +1,9 @@
+\begin{tikzpicture}[baseline=.5mm,x=1mm,y=1mm,>=Stealth,line width=.18mm,bookline,color=bookteal,font=\fontsize{7.4bp}{8bp}\selectfont]
+ \draw[->](-12,5.1)..controls(-9.3,3.85)and(-4.2,3.55)..(-2.8,4.7);
+ \begin{scope}[shift={(3.5,0)}]
+ \draw[->](-5.8,0)--(6.7,0)node[right,inner sep=.2mm]{$x$};
+ \draw[->](0,-5.1)--(0,6.0)node[left,inner sep=.17mm]{$y$};
+ \node[below right,inner sep=.15mm]at(0,0){$O$};
+ \draw[domain=-1.38:1.38,samples=35]plot({2.82*\x},{1.18*(exp(\x)-exp(-\x))});
+ \end{scope}
+\end{tikzpicture}

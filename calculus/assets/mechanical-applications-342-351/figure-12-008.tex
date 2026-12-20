@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+\draw[adaxis](0,7.35)--(0,-32.2)node[adlabel,below left]{$x$};
+\draw[adaxis](-13.4,0)--(19.92,0)node[adlabel,right]{$y$};
+\draw[adline](-9.9,-8.1)--(9.17,-8.1)
+ ..controls(8.12,-14.04)and(9.39,-14.60)..(11.05,-16.6)
+ ..controls(13.27,-18.50)and(11.24,-22.49)..(10.86,-24.2)--(-8.44,-24.2)
+ ..controls(-6.68,-20.11)and(-6.69,-16.99)..(-9.40,-15.49)
+ ..controls(-10.89,-13.59)and(-10.72,-10.8)..(-9.9,-8.1);
+\fill[adfill](-10.05,-13.71)--(9.2,-13.71)--(10.41,-15.77)--(-8.99,-15.77)--cycle;
+\draw[adline,line width=.15mm](-10.05,-13.71)--(9.2,-13.71) (10.41,-15.77)--(-8.99,-15.77);
+\node[adlabel,above left]at(0,0){$O$};\node[adlabel,above left]at(0,-8.1){$a$};\node[adlabel,below left]at(0,-24.2){$b$};
+\node[adlabel,above left]at(0,-13.71){$x$};\node[adlabel,below left]at(0,-16.13){$x+\BookND x$};
+\node[adlabel,left]at(-10.03,-14.89){$y=f_1(x)$};\node[adlabel,right]at(12.5,-14.96){$y=f_2(x)$};
+\end{tikzpicture}

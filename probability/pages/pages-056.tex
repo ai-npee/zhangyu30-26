@@ -1,0 +1,51 @@
+% 2.7 同一解的最后一行。
+\bookbody{9.58}{28.10}
+\probDisplay{F(x)=\int_{-\infty}^{x}f(t)\,\mathrm dt
+ =\begin{probcompactcases}0,&x<100,\\ \displaystyle\int_{100}^{x}\frac{100}{t^2}\,\mathrm dt,&x\geqslant100\end{probcompactcases}
+ =\begin{probcompactcases}0,&x<100,\\1-\dfrac{100}{x},&x\geqslant100.\end{probcompactcases}}
+\end{probanswer}
+\bookbody{9.58}{28.10}
+\vspace{3.9mm}
+\begin{probanswer}[$4$]
+二次方程$y^2+4y+X=0$无实根的充要条件是$4-X<0$．故由条件知
+\probDisplay{P\{X>4\}=\frac12,}
+\vspace{2.0mm}
+\begingroup\bookbody{8.82}{28.10}
+\probEqPrefix{{\bookbody{9.58}{28.10}于是有}}{\frac12=P\{X>4\}=1-P\{X\leqslant4\}
+ =1-P\left\{\frac{X-\mu}{\sigma}\leqslant\frac{4-\mu}{\sigma}\right\}
+ =1-P\left\{Y\leqslant\frac{4-\mu}{\sigma}\right\}
+ =1-\Phi\left(\frac{4-\mu}{\sigma}\right),}
+\endgroup
+\vspace{2.0mm}
+\probDisplay{\Phi\left(\frac{4-\mu}{\sigma}\right)=\frac12,}
+\vspace{2.55mm}
+\par\noindent 其中$Y=\dfrac{X-\mu}{\sigma}\sim N(0,\ 1)$，$\displaystyle\Phi(x)=\frac1{\sqrt{2\pi}}
+ \int_{-\infty}^x\mathrm e^{-\frac{t^2}2}\,\mathrm dt$．又$\Phi(0)=\dfrac12$，所以
+ $\dfrac{4-\mu}{\sigma}=0$，$\mu=4$．
+\begin{booknote}[before skip=5.15mm,after skip=5mm,top=2.3mm,bottom=2.3mm]
+ \bookbody{9.57}{20.4}事实上，根据正态分布的对称性，可直接得$\mu=4$．
+\end{booknote}
+\end{probanswer}
+\begin{probanswer}[$\dfrac{20}{27}$]
+在一次观测中，观测值大于$3$的概率为
+\probDisplay{p=P\{X>3\}=\int_3^5\frac13\,\mathrm dx=\frac23\text{．}}
+\par 记$Y=\{3$次独立观测中$X$的观测值大于$3$的次数$\}$，由$Y\sim B\left(3,\ \dfrac23\right)$得
+\probDisplay{P\{Y\geqslant2\}=1-P\{Y=0\}-P\{Y=1\}
+ =1-\left(\frac13\right)^3-3\times\frac23\times\left(\frac13\right)^2=\frac{20}{27}\text{．}}
+\end{probanswer}
+\vspace{1.55mm}
+\begin{probanswer}[$\dfrac9{64}$]
+依题意得$Y\sim B(3,\ p)$，其中$\displaystyle p=P\left\{X\leqslant\frac12\right\}
+ =\int_0^{\frac12}2x\,\mathrm dx=\frac14$，故
+\probDisplay{P\{Y=2\}=\probC32p^2(1-p)=\frac9{64}\text{．}}
+\end{probanswer}
+\vspace{1.65mm}
+\begin{probanswer}[$\sqrt[3]{4}$]
+由$X$和$Y$同分布可得$P(A)=P(B)$，从而
+\probDisplay{\frac34=P(A\cup B)=P(A)+P(B)-P(AB)=2P(A)-[P(A)]^2,}
+\vspace{1.25mm}
+\par\noindent 由此解得$P(A)=\dfrac12$，则$0<a<2$．又
+\probDisplay{\frac12=P(A)=P\{X>a\}=\int_a^2\frac38 x^2\,\mathrm dx
+ =\left.\frac18x^3\right|_a^2=1-\frac18a^3,}
+\par\noindent 解得$a=\sqrt[3]4$．
+% 印57首句蓝框仍是2.11的注。

@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=7.45mm,y=26.2mm,baseline=0mm]
+ \draw[iaxes](-.73,0)--(4.62,0)node[itxt,below]{$x$};
+ \draw[iaxes](0,-.43)--(0,1.04)node[itxt,left,xshift=.8mm,yshift=.7mm]{$F(x)$};
+ \draw[icurve,domain=0:4.13,samples=77]plot(\x,{\x-2*ln(1+\x)});
+ \draw (1,0)--(1,.058);
+ \node[itxt,below]at(1,0){$1$};
+ \node[itxt,below]at(2.51286,0){$\xi$};
+ \node[itxt,below left]at(0,0){$O$};
+ \node[itxt,rotate=62,anchor=south,font=\fontsize{7.65bp}{8.2bp}\selectfont]at(3.54,.49){$F(x)=x-2\ln(1+x)$};
+\end{tikzpicture}

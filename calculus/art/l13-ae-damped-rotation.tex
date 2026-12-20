@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=.93mm,y=1.10mm,every node/.style={abinklabel}]
+ \path[use as bounding box](0,-5.2)rectangle(23.2,6.35);
+ \draw[abarrow](-2.5,0)--(21.4,0)node[right]{\(x\)};
+ \draw[abarrow](0,-5.0)--(0,5.78)node[above left]{\(y\)};
+ \node[below left]at(0,0){\(O\)};
+ \foreach \sign in {1,-1}{\draw[abblue]plot[domain=0:19.75,samples=132]
+    (\x,{\sign*4.70*exp(-.086*\x)*sin(29*\x)});}
+ \foreach \X/\W/\H in {3.1/.79/3.32,9.1/.64/1.80,15.22/.42/1.05}{
+  \draw[abblue](\X,0)ellipse[x radius={\W mm},y radius={\H mm}];
+  \draw[abblueguide](\X,\H)--(\X,-\H);
+ }
+\end{tikzpicture}
+

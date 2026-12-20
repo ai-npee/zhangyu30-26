@@ -1,0 +1,19 @@
+% 原图18-25，抛物面顶圆投影，投影微元dy dz符号相反。
+\begin{tikzpicture}[x=.91mm,y=.91mm]
+ \coordinate(o)at(0,0);
+ \draw[ba axis](o)--(0,24.5)node[ba lab,right]{\(z\)};
+ \draw[ba axis](o)--(-14,-10.0)node[ba lab,below right]{\(x\)};
+ \draw[ba axis](o)--(18.5,0)node[ba lab,below]{\(y\)};
+ \draw[ba line]plot[domain=-1:1,samples=45]({10.85*\x},{11.85*\x*\x});
+ \draw[ba line](0,11.85)ellipse(10.85 and 4.42);
+ \draw[ba line](0,0)to[out=148,in=272](-5.95,8.28);
+ \draw[ba hidden](-10.85,11.85)--(-10.85,0)
+  (10.85,11.85)--(10.85,0) (-5.95,8.28)--(-5.95,-3.79);
+ \draw[ba hidden](o)--(0,11.85) (0,11.85)--(10.85,11.85)
+  (-5.95,8.28)--(0,11.85);
+ \draw[ba line,fill=black!24](-5.95,-3.79)to[out=-28,in=-132](10.85,0)--(o)--cycle;
+ \node[ba lab,anchor=south west]at(.18,11.85){\(1\)};
+ \node[ba lab,anchor=north west]at(.19,-.20){\(O\)};
+ \draw[ba arrow](-7.5,5.1)--(-13.5,1.45)node[ba small,anchor=east]{\(\BookBAyz\)};
+ \draw[ba arrow](2.5,13.8)--(8.2,17.95)node[ba small,anchor=west]{\(-\BookBAyz\)};
+\end{tikzpicture}

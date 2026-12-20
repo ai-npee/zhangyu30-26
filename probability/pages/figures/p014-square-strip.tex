@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=15.2mm,y=15.2mm,>={Latex[length=1.6mm,width=1.15mm]},
+ every node/.style={font=\fontsize{9.05bp}{10bp}\selectfont,inner sep=.20mm}]
+ \path[preaction={fill=black!22},pattern={Dots[distance=.43mm,radius=.076mm]},pattern color=black!65,line width=.63pt]
+  (0,0)--(.5,0)--(1,.5)--(1,1)--(.5,1)--(0,.5)--cycle;
+ \draw[line width=.60pt](0,0)rectangle(1,1);
+ \draw[line width=.56pt](0,.5)--(.5,1) (.5,0)--(1,.5);
+ \draw[line width=.57pt,->](-.21,0)--(1.45,0)node[below left]{$x$};
+ \draw[line width=.57pt,->](0,-.28)--(0,1.41)node[below left]{$y$};
+ \node[below left]at(0,0){$O$};\node[below]at(.5,0){$0.5$};\node[below]at(1,0){$1$};
+ \node[left]at(0,.5){$0.5$};\node[left]at(0,1){$1$};
+\end{tikzpicture}

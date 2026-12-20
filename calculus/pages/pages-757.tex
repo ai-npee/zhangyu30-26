@@ -1,0 +1,58 @@
+% 原印757：例16真解及直接计算青注，例17原件的蓝字/箭头/区间图。
+\BookBTPage{757}{18.65}{1.35}
+\begin{bookBSSolution}{016}
+\hspace{29mm}\(\BookBTM{\BookBTI01{x^2\sin^2n\pi x}x\BookBSeq{将\([0,1]\)\(n\)等分}
+ \sum_{k=1}^n\BookBTI{\frac{k-1}n}{\frac kn}{x^2\sin^2n\pi x}x}\)
+\BookBTGap{5.22}
+\BookBTR[68mm]{\BookBSeq{第一积分中值定理}
+ \sum_{k=1}^n\xi_k^2\BookBTI{\frac{k-1}n}{\frac kn}{\sin^2n\pi x}x
+ =\frac1{2n}\sum_{k=1}^n\xi_k^2\text{，}}
+\BookBTGap{5.32}
+\BookBST{所以\(\BookBTM{\lim_{n\to\infty}\BookBTI01{x^2\sin^2n\pi x}x
+ =\lim_{n\to\infty}\left(\dfrac1{2n}\sum_{k=1}^n\xi_k^2\right)
+ =\dfrac12\BookBTI01{x^2}x=\dfrac16}\)．}
+\end{bookBSSolution}
+\BookBTGap{3.8}
+\begin{booknote}[before skip=1.35mm,after skip=0pt,top=2.8mm,bottom=3.6mm]
+\BookBSnfont{17.8}直接计算也可以：
+\BookBTGap{4.45}
+\BookBTD{\BookBTI01{x^2\sin^2 n\pi x}x
+ =\frac12\BookBTI01{x^2(1-\cos2n\pi x)}x
+ =\frac16-\frac12\BookBTI01{x^2\cos2n\pi x}x}
+\BookBTGap{3.92}
+\BookBTR[50mm]{=\frac16-\frac12\left(\frac1{2n\pi}x^2\sin2n\pi x\Big|_0^1
+ -\frac1{2n\pi}\BookBTI01{2x\sin2n\pi x}x\right)}
+\BookBTGap{4.9}
+\BookBTR[50mm]{=\frac16-\frac1{4n^2\pi^2}\text{，}}
+\BookBTGap{4.91}
+\BookBST{所以\(\BookBTM{\lim_{n\to\infty}\BookBTI01{x^2\sin^2n\pi x}x
+ =\lim_{n\to\infty}\left(\dfrac16-\dfrac1{4n^2\pi^2}\right)=\dfrac16}\)．}
+\end{booknote}
+\end{bookBSExample}
+\BookBTGap{4.75}
+\begin{bookBSExample}{017}
+求极限\BookBTLocus{\lim_{h\to0^+}\BookBTI{-1}1{\frac{h}{h^2+x^2}f(x)}x}，
+ 其中函数\(f(x)\)在\([-1,1]\)上连续．
+\BookBTGap{0.2}
+\BookNCentre{\input{art/bt-p757-cut-points.tex}}\BookBTSplitArrow
+\BookBTGap{4.15}
+\begin{bookBSSolution}{017}
+\BookBFMaxWidth{\dimexpr\linewidth-\parindent-7.60mm\relax}{\(\BookBTM{
+ \lim_{h\to0^+}\BookBTI{-1}1{\frac h{h^2+x^2}f(x)}x
+ =\lim_{h\to0^+}\BookBTI{-1}{-\sqrt h}{\frac h{h^2+x^2}f(x)}x
+ +\lim_{h\to0^+}\BookBTI{-\sqrt h}{\sqrt h}{\frac h{h^2+x^2}f(x)}x
+ +\lim_{h\to0^+}\BookBTI{\sqrt h}1{\frac h{h^2+x^2}f(x)}x}\)}
+\BookBTGap{3.63}
+\BookBTR[45mm]{=\lim_{h\to0^+}f(\xi_1)\BookBTI{-1}{-\sqrt h}{\frac h{h^2+x^2}}x
+ +\lim_{h\to0^+}f(\xi_2)\BookBTI{-\sqrt h}{\sqrt h}{\frac h{h^2+x^2}}x+}
+\BookBTGap{3.56}
+\BookBTR[48mm]{\lim_{h\to0^+}f(\xi_3)\BookBTI{\sqrt h}1{\frac h{h^2+x^2}}x
+ \bigl(-1<\xi_1<-\sqrt h<\xi_2<\sqrt h<\xi_3<1\bigr)}
+\BookBTGap{4.23}
+\BookBTR[45mm]{=\lim_{h\to0^+}f(\xi_1)\arctan\frac xh\Big|_{-1}^{-\sqrt h}
+ +\lim_{h\to0^+}f(\xi_2)\arctan\frac xh\Big|_{-\sqrt h}^{\sqrt h}
+ +\lim_{h\to0^+}f(\xi_3)\arctan\frac xh\Big|_{\sqrt h}^1}
+\BookBTGap{5.11}
+\BookBTR[45mm]{=0+\pi f(0)+0=\pi f(0).}
+\end{bookBSSolution}
+\end{bookBSExample}

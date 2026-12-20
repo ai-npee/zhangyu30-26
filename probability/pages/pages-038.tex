@@ -1,0 +1,33 @@
+\bookbody{9.58}{21.65}
+\begin{booksolution}应选(B)．
+\par 根据连续型随机变量分布函数和概率密度的性质，有
+\probDisplay{F_1(+\infty)+F_2(+\infty)=2,\quad
+ \int_{-\infty}^{+\infty}[f_1(x)+f_2(x)]\,\mathrm dx=2,}
+\probDisplay{\int_{-\infty}^{+\infty} f_1(x)f_2(x)\,\mathrm dx\ne
+ \int_{-\infty}^{+\infty} f_1(x)\,\mathrm dx\int_{-\infty}^{+\infty} f_2(x)\,\mathrm dx=1,}
+\par\noindent 应排除选项(A)，(C)，(D)，故选择(B)．事实上，由于$F_1(x)\cdot F_2(x)$是单调不减的右连续函数，且
+\vspace{1.3mm}\probDisplay{F_1(-\infty)\cdot F_2(-\infty)=0,\quad F_1(+\infty)\cdot F_2(+\infty)=1,}
+\par\noindent 可直接判断选项(B)正确．
+\end{booksolution}
+\begin{booknote}[before skip=6.05mm,after skip=3.35mm,top=2.95mm,bottom=4.95mm]
+\bookbody{9.56}{21.5}
+判断$\sqrt{f_1(x)f_2(x)}$是不是概率密度．易知$\dfrac{f_1(x)+f_2(x)}2\geqslant\sqrt{f_1(x)f_2(x)},\ f_1(x)\ne f_2(x)$，故
+\vspace{2.9mm}\probDisplay{1>\int_{-\infty}^{+\infty}\sqrt{f_1(x)f_2(x)}\,\mathrm dx,}
+\vspace{3.1mm}\par\noindent 不满足归一性，所以$\sqrt{f_1(x)f_2(x)}$不是概率密度．
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}\probnewex{theta-mass}
+已知随机变量$X$的概率分布为
+\probMassTable{$X$&$1$&$2$&$3$}{$P\{X=k\}$&$\theta^2$&$2\theta(1-\theta)$&$(1-\theta)^2$}
+\par\noindent 且$P\{X\geqslant2\}=\dfrac34$，求未知参数$\theta$及$X$的分布函数$F(x)$．
+\begin{bookanalysis}此题若利用归一性，$\theta^2+2\theta(1-\theta)+(1-\theta)^2=1$，发现解不出$\theta$．\end{bookanalysis}
+\begin{booksolution}由$P\{X\geqslant2\}=P\{X=2\}+P\{X=3\}=2\theta(1-\theta)+(1-\theta)^2=1-\theta^2=\dfrac34$，解得$\theta=\pm\dfrac12$．
+\par 又\bookwordanchor{nonnegtheta}{$P\{X=2\}=2\theta(1-\theta)\geqslant0$}，故取$\theta=\dfrac12$，从而得$X$的概率分布为
+\probAside{\booklinkaside{nonnegtheta.north east}{56.5mm}{1.35mm}{6}{利用概率不能为负值}}
+\probMassTable{$X$&$1$&$2$&$3$}{$P\{X=k\}$&$\dfrac14$&$\dfrac12$&$\dfrac14$}
+\par $X$的分布函数
+\probDisplay{\hspace{-10mm}F(x)=P\{X\leqslant x\}=\sum_{i\leqslant x}P\{X=i\}
+ =\begin{cases}0,&x<1,\\[.55mm]\frac14,&1\leqslant x<2,\\[.55mm]\frac34,&2\leqslant x<3,\\[.55mm]1,&x\geqslant3.\end{cases}}
+\probBlueArt{122.8mm}{210.1mm}{pages/figures/p038-step-distribution}
+\end{booksolution}
+\end{bookexample}

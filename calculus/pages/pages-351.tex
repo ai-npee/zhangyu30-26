@@ -1,0 +1,27 @@
+% 原印351；续例13.1，③连续；本页末全部环境闭合，下页新例13.2。
+\BookVPage{351}{20.05}{.64}{16.55}
+\bookkai
+\indent 可用均值不等式 \(|xy|\leqslant\dfrac{x^2+y^2}2\) 及夹逼准则．\par
+\BookHGap{1.55}
+\indent \(I_2\)：分子、分母次数均为2．可举反例 \BookNMark{ad351-path}{\(L_1:y=x\)}．\par
+\BookNAttachedText{ad351-path}{ad351-path-graph}{east}{42.0}{2.9}{west}{\BookADArt{continuity-path}}
+\end{booknanalysis}
+\begin{booksolution}
+应选 \BookNRef{ex-l13-001-ch-A}{(A)}．\par
+\BookNMathCentre{0\leqslant I_1=\BookADXY00\dfrac{|xy|}{\sqrt{x^2+y^2}}
+ \leqslant\BookADXY00\dfrac{\tfrac12(x^2+y^2)}{\sqrt{x^2+y^2}}=0,}
+\noindent 由 \BookNRef{lim-l01-squeeze}{夹逼准则}，得 \(I_1=0\)，故 \(I_1\) 存在．\par
+\indent 取路径 \(y=x\)，则 \(I_2=\displaystyle\lim_{\substack{x\to0\\y=x}}\dfrac{x|y|}{x^2+y^2}
+ =\lim_{x\to0}\dfrac{x|x|}{2x^2}\)，又
+ \(\displaystyle\lim_{x\to0^+}\dfrac{x|x|}{2x^2}=\dfrac12,\
+ \lim_{x\to0^-}\dfrac{x|x|}{2x^2}=-\dfrac12\)，极限不存在．故 \(I_2\) 不存在．
+\end{booksolution}\end{bookexample}
+\BookADConcept{连续}{minor-l13-continuity}{continuity}
+\BookHGap{2.75}
+\indent 如果 \(\displaystyle\BookADXY{x_0}{y_0}f(x,y)=f(x_0,y_0)\)，则称函数 \(f(x,y)\) 在点 \((x_0,y_0)\) 处连续，
+ 如果 \(f(x,y)\) 在区域 \(D\) 上每一点处都连续，则称 \(f(x,y)\) 在区域 \(D\) 上连续．
+\begin{booknote}[before skip=2.15mm,after skip=2.0mm,top=2.05mm,bottom=2.05mm]
+\BookNNoteLine{如果多元函数不连续，《全国硕士研究生招生考试数学考试大纲》未要求讨论间断点类型．}
+\end{booknote}
+\BookHGap{1.45}
+\BookNCentre{\BookADArt{continuity-illustrations}}

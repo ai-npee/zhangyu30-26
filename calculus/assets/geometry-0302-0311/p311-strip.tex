@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=-2.65mm]
+ \path[use as bounding box](-2,-5.75)rectangle(68,24.1);
+ \node[zzlabel,anchor=west]at(-.42,22.4){用大的面积减去小的面积，即
+       $S=\int_a^b y_1\mathrm dx-\int_a^b y_2\mathrm dx$};
+ \draw[zzaxis](1.4,0)--(32.0,0)node[zzlabel,right]{$x$};
+ \draw[zzaxis](8.85,-5.48)--(8.85,15.7)node[zzlabel,above left]{$y$};
+ \draw[zzguide](13.15,0)--(13.15,6.34)(27.61,0)--(27.61,5.50);
+ \path[zzshaded](18.61,13.68)..controls(19.18,13.61)and(19.6,13.49)..(20.06,13.35)
+ --(20.06,6.55)..controls(19.56,6.67)and(19.11,6.82)..(18.61,6.94)--cycle;
+ \draw[zzdraw](13.15,6.34)--(13.15,10.97)..controls(16.62,17.44)and(22.15,8.4)..(27.61,11.2)
+ --(27.61,5.5)..controls(22.54,2.62)and(17.4,9.95)..(13.15,6.34);
+ \node[zzlabel,below left]at(8.85,0){$O$};\node[zzlabel,below]at(13.15,0){$a$};\node[zzlabel,below]at(27.61,0){$b$};
+ \node[zzlabel,above]at(25.35,11.55){$y_1(x)$};\node[zzlabel,below]at(25.13,5.1){$y_2(x)$};
+ \draw[zzaxis,overlay](18.55,11.32)..controls(7.5,12.66)and(-6.9,12.8)..(-12.85,9.0);
+\end{tikzpicture}

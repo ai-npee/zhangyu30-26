@@ -1,0 +1,15 @@
+% 原印512：空间点与平面，法向箭头、射影、角和垂距。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,0)rectangle(25.0,20.7);
+ \draw[au blue](.2,1.2)--(17.3,1.2)--(23.0,10.3)--(6.05,10.3)--cycle;
+ \coordinate (a) at(11.22,18.5);\coordinate (p) at(6.70,5.85);\coordinate (h) at(11.22,5.85);
+ \draw[au arrow](a)--(p);
+ \draw[au blue](a)--(h)--(p);
+ \draw[au blue](10.08,5.85)--(10.08,7.05)--(11.22,7.05);
+ \draw[au arrow](17.9,8.95)--(17.9,15.1)node[au text,right=.40mm]{\(\BookAUV n\)};
+ \draw[au blue] (10.2,15.0) to[out=-30,in=180](11.22,14.8);
+ \node[au text,anchor=south]at(11.2,18.7){\(P_0\)};
+ \node[au text,anchor=east]at(6.67,5.15){\(P\)};
+ \node[au text,left=.4mm]at(11.1,13.2){\(\theta\)};
+ \node[au text,right=.9mm]at(11.1,12.45){\(d\)};
+\end{tikzpicture}

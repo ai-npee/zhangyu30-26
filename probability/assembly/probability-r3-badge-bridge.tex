@@ -1,0 +1,23 @@
+% These are the six accepted r3 renderers, not new numbering or synthetic headings.
+\usepackage{zy30-badges-number-example,zhangyu30-r3-note-heading,zhangyu30-r3-method-formula}
+\renewcommand\bookexamplebadge{\ZYThreeExampleBadge{\arabic{booklecture}.\arabic{bookexample}}}
+\renewcommand\booknotebadge{\ZYThreeNoteBadge}
+\renewcommand\booksection[1]{\refstepcounter{booksection}\par\noindent
+  \ZYThreeMainHeading{\chinese{booksection}}{#1}\par}
+\providecommand\theHbookconcept{}
+\renewcommand\theHbookconcept{\arabic{booklecture}.\arabic{booksection}.\arabic{bookconcept}}
+\renewcommand\thebookexample{\arabic{booklecture}.\arabic{bookexample}}
+\renewcommand\bookconcept[3][]{%
+  \refstepcounter{bookconcept}\phantomsection\label{#2}\par\indent
+  \tikz[baseline=(concept.base)]{%
+   \node[anchor=base west,inner sep=0,outer sep=0](concept){%
+    \ZYThreeNumberHeading{\arabic{bookconcept}}{\hyperref[map#2]{#3}}};%
+   \if\relax\detokenize{#1}\relax\else
+    \begin{scope}[overlay]
+    \draw[annotblue,-{Straight Barb[length=1.05mm]},line width=.48pt]
+      ([xshift=-7.2mm]concept.north east)to[bend left=36]++(5.9mm,3.8mm)
+      node[right,inner xsep=.5mm,inner ysep=0,font=\fontsize{8.6bp}{9bp}\selectfont,text=annotblue]{#1};
+    \end{scope}
+   \fi}%
+  \par\nobreak\vspace{2.05mm}}
+\endinput

@@ -1,0 +1,55 @@
+% 原印777：例33解承前页部分和，34完整，35只印题(1)。
+\BookBUPage{777}{17.55}{-2.10}{1.550}
+ \BookBUat{41.0}{\BookBUEnter{33-sum}{=\frac1a}(a_1-a_2+a_2-a_3+\cdots+a_n-a_{n+1})
+  =\frac1a(a_1-a_{n+1})\text{．}}
+ \BookBUG{3.55}
+ \BookBUt{因为 \(\{a_n\}\) 单调递减且有下界，故 \BookBUm{\BookBUL S_n} 存在，
+ 所以 \BookBUm{\BookBUone{\BookBUP{\BookBURatioThirtyThree n}}} 收敛．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBTRPace{17.55}
+\BookBUG{3.68}
+\begin{bookBTseries}{034}
+ 已知正项数列 \(\{a_n\}\) 满足 \BookBUm{\BookBUL\frac{\ln(1+\BookBUe^n)}{a_n}=1}．\par
+ \BookBUG{3.47}
+ \BookBUt{\BookBTQPart{034}{1} 计算 \BookBUm{\BookBUL\frac{\BookBUThirtyFour n}{\frac1n}}；}
+ \BookBUG{3.06}
+ \BookBUt{\BookBTQPart{034}{2} 判别级数 \BookBUm{\BookBUone{(-1)^{n-1}\BookBUP{\BookBUThirtyFour n}}} 的敛散性．}
+ \BookBUG{2.77}
+ \begin{bookBTsolution}{034}
+ \BookBTAPart{034}{1} 由于 \BookBUm{\BookBUL\frac{\ln(1+\BookBUe^n)}n
+ =\BookBUL\frac{\ln(1+\BookBUe^n)}{\ln\BookBUe^n}=1}，
+ 故 \BookBUm{\BookBUL\frac n{a_n}=1}，因此\par
+ \BookBUG{3.1}
+ \BookBUd{\BookBUL\frac{\BookBUThirtyFour n}{\frac1n}
+  =\BookBUL\BookBUP{\frac n{a_n}+\frac n{a_{n+1}}}=2\text{．}}
+ \BookBUG{3.0}
+ \BookBUt{\BookBTAPart{034}{2} 设 \BookBUm{\BookBUone{(-1)^{n-1}\BookBUP{\BookBUThirtyFour n}}}
+ 的前 \(n\) 项和为 \(S_n\)，则}
+ \BookBUG{3.23}
+ \BookBUat{32.0}{S_n=\sum_{k=1}^n(-1)^{k-1}\BookBUP{\BookBUThirtyFour k}}
+ \BookBUG{3.08}
+ \BookBUat{35.9}{=\frac1{a_1}+\frac1{a_2}-\frac1{a_2}-\frac1{a_3}
+ +\frac1{a_3}+\frac1{a_4}+\cdots+(-1)^{n-1}\frac1{a_n}
+ +(-1)^{n-1}\frac1{a_{n+1}}}
+ \BookBUG{3.17}
+ \BookBUat{35.9}{=\frac1{a_1}+(-1)^{n-1}\cdot\frac1{a_{n+1}}\text{．}}
+ \BookBUG{3.28}
+ \BookBUt{由\BookBUPartRef{034}{1}{(1)}可知，\BookBUm{\BookBUL a_n=+\infty}，
+ 故 \BookBUm{\BookBUL S_n=\frac1{a_1}} 存在，所以级数
+ \BookBUm{\BookBUone{(-1)^{n-1}\BookBUP{\BookBUThirtyFour n}}} 收敛．}
+ \BookBUG{2.95}
+ \BookBUt{又由\BookBUPartRef{034}{1}{(1)}可知，当 \(n\to\infty\) 时，\BookBUm{\BookBUThirtyFour n}
+ 与 \BookBUm{\frac2n} 等价，故 \BookBUm{\BookBUone{\BookBUP{\BookBUThirtyFour n}}} 发散．}
+ \BookBUG{2.75}
+ \BookBUt{综上可知，级数 \BookBUm{\BookBUone{(-1)^{n-1}\BookBUP{\BookBUThirtyFour n}}} 条件收敛．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBUG{3.14}
+\begin{bookBTseries}{035}
+ 设数列 \(\{x_n\}\) 满足 \BookBUm{\sin^2x_n\sin x_{n+1}+2\sin x_{n+1}=1,\ x_0=\frac\pi6}，
+ 证明：\par
+ \BookBUG{2.99}
+ \BookBUt{\BookBTQPart{035}{1} 级数 \BookBUm{\BookBUzero{(\sin x_{n+1}-\sin x_n)}} 收敛；}
+% 原印778才续题(2)、真证。
+

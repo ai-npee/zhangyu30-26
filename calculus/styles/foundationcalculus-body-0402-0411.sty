@@ -1,0 +1,71 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0402-0411}[2026/12/20 Editable printed folios 402--411]
+\RequirePackage{foundationcalculus-body-0392-0401}
+\usetikzlibrary{arrows.meta}
+\definecolor{ajink}{HTML}{176BB8}
+\definecolor{ajwater}{HTML}{BCE6ED}
+\definecolor{ajdense}{HTML}{87C6DD}
+\tikzset{ajedge/.style={draw=ajink,line width=.244mm,line cap=round,line join=round},
+ ajaxis/.style={ajedge,-{Latex[length=1.9mm,width=1.11mm]}},
+ ajguide/.style={ajedge,line width=.16mm,dash pattern=on .72mm off .56mm},
+ ajarea/.style={ajedge,fill=ajwater},
+ ajlabel/.style={inner sep=.24mm,text=ajink,font=\fontsize{8.75bp}{9.15bp}\selectfont}}
+\newcounter{bookajregion}[bookminor]
+\renewcommand\theHbookajregion{\arabic{booklecture}.\arabic{booksubheading}.\arabic{bookminor}.\arabic{bookajregion}}
+\newcommand\BookAJAt[4]{\BookNOverlay{%
+ \node[inner sep=0pt,outer sep=0pt,anchor=#3]at([xshift=#1mm,yshift=-#2mm]current page.north west){#4};}}
+\newcommand\BookAJPage[1]{\BookVPage{#1}{17.5}{.20}{16.6}}
+\newcommand\BookAJMain[1]{\BookAJAt{15}{#1}{north west}{\begin{minipage}[t]{144mm}%
+ \vspace{0pt}\BookQMajor{平面区域 \texorpdfstring{\(D\)}{D} 大观}{section-l14-overview}{map-l14-overview}\par\end{minipage}}}
+\newcommand\BookAJMinor[3]{\BookAJAt{15}{#1}{north west}{\begin{minipage}[t]{141mm}%
+ \vspace{0pt}\setlength\parindent{6.25mm}\BookQMinor{#2}{minor-l14-region-#3}{map-l14-overview}\end{minipage}}}
+\newcommand\BookAJBody[3]{\BookAJAt{#1}{#2}{north west}{\begin{minipage}[t]{152.5mm}%
+ \vspace{0pt}\BookNPace{17.7}\setlength\parindent{6.0mm}\indent #3\par\end{minipage}}}
+\newcommand\BookAJAdvice[1]{\BookAJBody{15.0}{#1}{考生应能熟练画出平面区域 \(D\)．}}
+\newcommand\BookAJTuple[2]{D=\left\{(#1)\,\middle|\,#2\right\}}
+\newcommand\BookAJFirst[2]{D=\left\{(#1)\,\middle|\,#2\right.}
+\newcommand\BookAJLast[1]{\left.#1\right\}}
+\newsavebox\BookAJMathBox
+\newcommand\BookAJMath[1]{%
+ \begingroup\medmuskip=2mu\thickmuskip=2.25mu\thinmuskip=2mu%
+ \sbox{\BookAJMathBox}{\(\displaystyle#1\)}%
+ \ifdim\wd\BookAJMathBox>\dimexpr\linewidth-9.5mm\relax
+  \resizebox{\dimexpr\linewidth-9.5mm\relax}{\ht\BookAJMathBox}{\usebox{\BookAJMathBox}}%
+ \else\usebox{\BookAJMathBox}\fi
+ \endgroup}
+\makeatletter
+\newcommand\BookAJGraph[3]{\@namedef{BookAJGraph@#1@#2}{#3}}
+\newcommand\BookAJReadGraph[2]{\@nameuse{BookAJGraph@#1@#2}}
+\newsavebox\BookAJChartBox
+\newcommand\BookAJChart[2]{%
+ \sbox{\BookAJChartBox}{\BookAJReadGraph{#1}{#2}}%
+ \raisebox{\dimexpr\ht\BookAJChartBox+1.1mm\relax}[0pt][0pt]{%
+  \phantomsection\label{diagram-l14-region-#1-#2}}%
+ \BookNRef{region-l14-#1-#2}{\usebox{\BookAJChartBox}}}
+\newcommand\BookAJItem[4]{\refstepcounter{bookajregion}%
+ \ifnum\value{bookajregion}=#2\relax\else
+ \PackageError{foundationcalculus-body-0402-0411}{Region #1 #2 follows a wrong sequence}{Set the counter only in a standalone wrapper or start a genuine subsection.}\fi
+ \label{region-l14-#1-#2}%
+ \bookmark[level=3,dest=\@currentHref]{区域（#2）}%
+ \begin{minipage}[t]{#3mm}\vspace{0pt}\noindent
+   \fontsize{10.4bp}{15.2bp}\selectfont
+   \BookNRef{diagram-l14-region-#1-#2}{（\arabic{bookajregion}）}\,#4
+ \end{minipage}}
+\makeatother
+\newcommand\BookAJCellAt[8]{%
+ \BookAJAt{#3}{#4}{north west}{\BookAJItem{#1}{#2}{#5}{#8}}%
+ \BookAJAt{#6}{#7}{north}{\BookAJChart{#1}{#2}}}
+% Col positions based on the printed two-column atlas. Long sets can be
+% explicitly split at their real print break with \BookAJFirst/\BookAJLast.
+\newcommand\BookAJL[5]{\BookAJCellAt{#1}{#2}{15.6}{#3}{75.0}{57.0}{#4}{#5}}
+\newcommand\BookAJR[5]{\BookAJCellAt{#1}{#2}{92.6}{#3}{76.5}{133.0}{#4}{#5}}
+\newcommand\BookAJAsset[1]{\input{assets/plane-regions-402-411/pages-#1.tex}}
+\newcommand\BookAJLabel[3]{\node[ajlabel,anchor=#1] at #2 {\(#3\)};}
+\newcommand\BookAJP[7]{\BookAJPlot{#1}{#2}{#3}{#4}{#5}{#6}{x}{y}{#7}}
+\newcommand\BookAJPlot[9]{\begin{tikzpicture}[x=#1mm,y=#2mm]%
+ #9
+ \draw[ajaxis](#3,0)--(#4,0) node[ajlabel,anchor=north,xshift=-1.0mm,yshift=-.26mm] {\(#7\)};
+ \draw[ajaxis](0,#5)--(0,#6) node[ajlabel,anchor=east,xshift=-.55mm,yshift=-.47mm] {\(#8\)};
+ \end{tikzpicture}}
+\newcommand\BookAJEnd{\par\noindent\mbox{}\par}
+\endinput

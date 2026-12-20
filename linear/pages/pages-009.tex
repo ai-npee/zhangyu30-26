@@ -1,0 +1,34 @@
+% Original folio 9, PDF page 17. QR advert excluded; body and pen marks are editable.
+\LinGap{2.25mm}
+\ZYThirtyColumnBand{explanation}{linear}
+\LinGap{7.5mm}
+\LinMain[map-linear-det1]{lin-det1}{行列式的本质定义（第一种定义）}
+\LinGap{5.9mm}
+大多数教材都是从“纯粹”的代数学角度来定义行列式的，较为抽象，难于理解和接受．我们先详细通俗地给出行列式的本质定义，并且告诉考生，我们将要开始的线性代数这门课程到底要学什么．\par
+\LinGap{2.1mm}
+\noindent\hspace*{\parindent}\bookfittedline{\dimexpr\linewidth-\parindent\relax}{先看一个式子：\(D_2=\LinDet{a_{11}&a_{12}\\a_{21}&a_{22}}\)．我们称其为2阶行列式，其中 \LinUnderline{\(a_{ij}\)的第一个下标\(i\)表示此元素所在}}\par
+\noindent\bookfittedline{\linewidth}{\LinUnderline{的行数，第二个下标\(j\)表示此元素所在的列数，\(i=1,2,\ j=1,2\)}，于是此行列式中有四个元素，并且}\par
+\noindent\begin{minipage}[c]{\dimexpr\linewidth-33mm\relax}
+ \bookbodyfont\bookfittedline{\linewidth}{\( \LinDet{a_{11}&a_{12}\\a_{21}&a_{22}}=a_{11}a_{22}-a_{12}a_{21}\)．这是一个什么样的计算规则？它背后有什么样的意义？}
+\end{minipage}\hfill\begin{minipage}[c]{32mm}
+ {\raggedright\booknotefont\color{LinR3Pen}\(a_{ij}\) 表示位于第 \(i\) 行、第 \(j\)\\列的元素，如 \(a_{23}\) 位于第\\2行、第3列\par}
+\end{minipage}\par
+\begin{tikzpicture}[overlay,remember picture,shift={(current page.north west)},x=1mm,y=-1mm]
+ \LinBlueArrow (160,79.1) to[bend left=21](163.5,88.1);
+\end{tikzpicture}\par
+\LinGap{1.9mm}
+将此行列式的第1行的两个元素\(a_{11},a_{12}\)看成一个2维向量\([a_{11},a_{12}]\BookTransformEquals<9.2mm>{记}\LinV\alpha_1\)（线性代数中，向量不需要在字母上加箭头写成\(\vec{\LinV\alpha}_1\)，只要写\(\LinV\alpha_1\)即可，此后类同，不再重复）．将此行列式的第2行的两个元素\(a_{21},a_{22}\)看成另一个2维向量\([a_{21},a_{22}]\BookTransformEquals<9.2mm>{记}\LinV\alpha_2\)．不失一般性，将这两个向量标在直角坐标系中，且以这两个向量为邻边作出一个\(\LinParaSub\)，则\(S_{\LinParaSub}=?\)\par
+不妨设\(\LinV\alpha_1\)的长度（模）为\(l\)，\(\LinV\alpha_2\)的长度（模）为\(m\)，\(\LinV\alpha_1\)与\(x\)轴正向的夹角为\(\alpha\)，\(\LinV\alpha_2\)与\(x\)轴正向的夹角为\(\beta\)，如\LinFigRef{lin-fig-area}所示．\par
+\noindent\makebox[\linewidth][c]{\LinVAreaFigure}\par
+\noindent\makebox[\linewidth][c]{\LinFigCap{lin-fig-area}}\par
+\LinGap{1.0mm}
+\noindent\makebox[0pt][l]{\hspace{\parindent}则}%
+\makebox[\linewidth][c]{$\displaystyle
+ \begin{aligned}[t]
+ S_{\LinParaSub}&=l\mathbin{\cdot}m\mathbin{\cdot}\sin(\beta-\alpha)\\[2.8mm]
+ &=l\mathbin{\cdot}m(\sin\beta\cos\alpha-\cos\beta\sin\alpha)\\[2.8mm]
+ &=l\cos\alpha\mathbin{\cdot}m\sin\beta-l\sin\alpha\mathbin{\cdot}m\cos\beta\\[2.8mm]
+ &=a_{11}a_{22}-a_{12}a_{21}\text{，}
+ \end{aligned}$}\par
+% This statement explicitly continues with “于是” on original folio 10.
+

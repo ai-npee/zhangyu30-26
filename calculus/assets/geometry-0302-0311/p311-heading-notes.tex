@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=-3mm]
+ \path[use as bounding box](0,-4.8)rectangle(126.4,1);
+ \node[zzlabel,anchor=west](app)at(0,-3.65){推广：可应用到在收敛情况下的反常积分};
+ \node[zzlabel,anchor=west](rev)at(50.7,-3.65){及时回看，补上，以免遗忘};
+ \node[zzlabel,anchor=west](again)at(76.3,-.42){可以推广为用收敛的反常积分进行表示};
+ \draw[zzaxis](9.8,2.70)..controls(8.75,.82)and(8.7,-.6)..([xshift=6mm]app.north west);
+ \draw[zzaxis](50.42,2.38)..controls(49.8,.66)and(50.1,-.52)..(rev.north west);
+ \draw[zzaxis](62.6,2.88)..controls(66.05,1.64)and(70.64,.15)..(again.west);
+\end{tikzpicture}

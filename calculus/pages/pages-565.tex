@@ -1,0 +1,72 @@
+% 原印565：真同一正向青注接图18-16，格林法①演示例18.17，后②加线减线。
+\BookAZPage{565}{15.10}{.32}
+\BookAYPanelSpace{15.9}{.45}{2}
+\BookAZFigd{016}{p565-positive}
+\end{bookhcontinuednote}
+\BookATPace{15.10}
+\BookAZG{1.4}
+\BookAZConditionStart
+\indent\BookAZCondition{case-l18-green-simple}\textbf{曲线封闭且\BookNRect{az565-nonsingular}{无奇点在其内部}，直接用格林公式．}\par
+\BookAPPoint{az565-nonsingular}{17.9}{-5.1}{north west}{south}{66}{没有破坏一阶偏导连续这一条件的点}
+\BookAZG{5.05}
+\indent 若给的是\BookNRect{az565-closed}{封闭曲线}的曲线积分 \(\displaystyle\BookAZo L{\BookAZPQ}\)，
+ 可以验算 \(P\) 和 \(Q\) 是否满足“在该封闭曲线所包围的区域 \(D\) 内，
+ \BookNRect{az565-regular}{\(P\) 和 \(Q\) 具有一阶连续偏导数}”，若满足，则可用\BookAZJ{formula-l18-greens}{格林公式}\par
+\BookNOverlay{
+ \node[at text,anchor=south west]at([yshift=.8mm]az565-closed.north west){\BookCirc{1}};
+ \node[at text,anchor=east]at([xshift=-1.1mm,yshift=2.1mm]az565-regular.west){\BookCirc{2}};}
+\BookAZG{1.1}
+\BookAZD{\BookAZo L{\BookAZPQ}=\BookAZu D{\left(\BookAZq-\BookAZp\right)\BookAYsig}}
+\BookAZG{1.2}
+\noindent 计算．这里要求\BookNRect{az565-direction}{\(L\) 为 \(D\) 的边界，且正向}．\par
+\BookNOverlay{\node[at text,anchor=south]at([yshift=1.05mm]az565-direction.north)
+ {\BookAZJ{note-l18-green-positive}{\BookCirc{3}正方向}};}
+\BookAZG{1.45}
+\begin{bookexample}{ex-l18-017}
+设质点在力 \(\BookAZV F=\BookNRect{az565-force-p}{\(-x^2y\)}\BookAZV i+\BookNRect{az565-force-q}{\(xy^2\)}\BookAZV j\)
+ 作用下沿圆周 \BookNRect{az565-circle}{\(x^2+y^2=1\)} 的\BookNRect{az565-clockwise}{顺时针方向}运动一周，
+ 则 \(F\) 所做的功 \(W=\)\BookWBlank．
+\BookNOverlay{\node[at text,anchor=north]at([yshift=-.7mm]az565-force-p.south){\(P\)};
+ \node[at text,anchor=north]at([yshift=-.7mm]az565-force-q.south){\(Q\)};
+ \node[at text,anchor=south]at([yshift=.72mm]az565-circle.north){边界};
+ \node[at text,anchor=south]at([yshift=.72mm]az565-clockwise.north){反方向};}
+\begin{booknanalysis}
+求做功即计算第二型曲线积分，恰好此题也满足\BookAZJ{case-l18-green-simple}{格林公式的三个条件}，故直接利用格林公式解题即可．
+\end{booknanalysis}
+\BookAZG{.65}
+\begin{booksolution}
+应填 \(-\dfrac12\pi\)．\par
+\BookAZG{1.2}
+\BookAASpread{.52}{%
+ \indent 设曲线 \(C:x^2+y^2=1\) 围成的区域为 \(D\)，则\par
+}{\BookNCentre{\BookAZArt{p565-green-warning}}}
+\BookAZG{1.25}
+\BookAZD{W=\BookAZo C{(-x^2y)\BookAZvx+xy^2\BookAZvy}
+ =-\BookAZu D{\BookNUnder{az565-solid-d}{\((y^2+x^2)\)}\BookAZvx\BookAZvy}
+ =-\int_0^{2\pi}\BookAZd\theta\int_0^1r^3\BookAZd r=-\frac{\pi}{2}\text{．}}
+\BookAPPoint{az565-solid-d}{10.6}{-4.4}{north west}{south}{55}{实心区域 \(D\)，\(x^2+y^2\ne1\)}
+\BookNOverlay{\draw[at arrow](az565-solid-d.north)to[out=89,in=-112](az565-warning-text.south west);}
+\end{booksolution}
+\end{bookexample}
+\BookATPace{15.10}
+\BookAZG{2.2}
+\indent\BookAZCondition{case-l18-green-closing}
+ \BookNMark{az565-case-two}{\textbf{非封闭曲线且 \(\displaystyle\BookAZq\ne\BookAZp\)，可补线使其封闭（加线减线）．}}\par
+\begingroup\sbox{\BookATArtBoxTmp}{\BookAZArt{p565-closing}}
+ \BookNOverlay{\node[anchor=south west,inner sep=0pt](az565-closing-placed)at([xshift=32.45mm,yshift=-3.2mm]az565-case-two.east)
+ {\usebox{\BookATArtBoxTmp}};}\endgroup
+\BookAZG{1.4}
+\indent 如果不是封闭曲线的曲线积分，可以考虑补一条线 \(C_{BA}\)，使
+ \BookNUnder{az565-closing}{\(L_{AB}+C_{BA}\) 构成一封闭曲线}，并且使其包围的区域为一单连通区域 \(D\)，
+ 在 \(D\) 上 \(P(x,y)\) 和 \(Q(x,y)\) 具有一阶连续偏导数，则有\par
+\BookNOverlay{\draw[at arrow]([xshift=-10.5mm,yshift=-1.8mm]az565-closing-placed.south west)to[out=52,in=-151]([xshift=.4mm,yshift=6.2mm]az565-closing-placed.south west);}
+\BookAZG{1.1}
+\BookAZD{\begin{aligned}
+ \BookAZs{L_{AB}}{\BookAZPQ}
+ &=\BookAZs{L_{AB}}{\BookAZPQ}+\BookAZs{C_{BA}}{\BookAZPQ}-\BookAZs{C_{BA}}{\BookAZPQ}\\[1.1mm]
+ &=\BookNRect{az565-closed-cue}{\(\displaystyle\BookAZo L{\BookAZPQ}\)}-\BookAZs{C_{BA}}{\BookAZPQ}\\[1.1mm]
+ &=\pm\BookAZu D{\left(\BookAZq-\BookAZp\right)\BookAYsig}+\BookAZs{C_{AB}}{\BookAZPQ}\text{，}
+\end{aligned}}
+\BookNOverlay{\node[at text,anchor=east](az565-closed-cue-note)at([xshift=-6.45mm,yshift=-2.25mm]az565-closed-cue.south west)
+ {\BookAZJ{formula-l18-greens}{格林公式}};
+ \draw[at arrow](az565-closed-cue.south west)to[out=-166,in=-7](az565-closed-cue-note.south east);}

@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[ahbaxis](0,-1.8)--(0,15.5)node[ahblabel,right]{\(y\)};
+ \draw[ahbaxis](-2,4.2)--(15.65,4.2)node[ahblabel,right]{\(x\)};
+ \draw[ahblue](6.8,8.84)ellipse(3.23 and 2.36);
+ \foreach \y in {7.5,8.72,9.94}{\draw[ahblue](.1,\y)--(14,\y);}
+ \foreach \x in {4.7,6.20,7.70,9.2}{\draw[ahblue](\x,1.65)--(\x,14.1);}
+ \node[ahblabel,below left]at(0,4.2){\(O\)};
+ \node[ahblabel,anchor=south west]at(8.3,10.7){\(D\)};
+ \draw[ahbaxis](1.35,1.32)to[out=76,in=-125](5.36,8.2);
+ \node[ahblabel,anchor=north west]at(0,.16){\(\mathrm d\sigma=\mathrm dx\mathrm dy\)};
+\end{tikzpicture}

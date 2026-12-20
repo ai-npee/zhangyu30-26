@@ -1,0 +1,51 @@
+% 原印516：二次曲面表开页，保留 5 个子类的真图、方程及注。
+\begin{tikzpicture}[x=1mm,y=1mm,inner sep=0pt]
+ \path[use as bounding box](0,-201.5)rectangle(148.65,0);
+ \foreach \h in {0,6.30,34.92,75.45,114.96,158.64,201.5}
+  \draw[au black](0,-\h)--(148.65,-\h);
+ \draw[au black](29.72,0)--(29.72,-201.5) (79.20,0)--(79.20,-201.5);
+ \node[anchor=center] at(14.65,-3.20){曲面名称};\node[anchor=center] at(54.2,-3.20){方程};\node[anchor=center] at(113.8,-3.20){图形};
+ \node[anchor=center] at(14.65,-20.5){\BookAUKey{quadric-l17-ellipsoid}椭球面};
+ \node[anchor=center](ell-eq) at(54.1,-17.9){\(\displaystyle\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}+\dfrac{z^2}{c^2}=1\)};
+ \node[au text,anchor=center](sphere) at(54.1,-27.2){当 \(a=b=c\) 时为球面};
+ \draw[au arrow](ell-eq.south)--(sphere.north);
+ \node[anchor=center](ell) at(101.1,-20.7){\BookAUEllipsoid};
+ \node[au text,anchor=west](ell-blue) at(121.1,-20.9){\BookAUBLBox{24.8}{用平行于坐标平面的平面去切，\\得出椭圆或圆}};
+ \draw[au arrow](116.7,-20.4)--(120.15,-20.4);
+ \node[anchor=center] at(14.65,-55.20){\BookAUKey{quadric-l17-hyperboloid-one}单叶双曲面};
+ \node[anchor=center](one-eq) at(54.1,-55.20){\(\displaystyle\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}-\dfrac{z^2}{c^2}=1\)};
+ \node[au text,anchor=center](one-sign) at(57.3,-44.30){两正一负};
+ \draw[au arrow]([xshift=-2.25mm]one-eq.north)to[out=103,in=212](one-sign.west);
+ \node[anchor=center](one) at(94.2,-55.7){\BookAUHyperOne};
+ \node[au text,anchor=west]at(112.6,-54.03){\BookAUBLBox{34.93}{用 \(x=k_1\)（\(k_1\) 不等于 \(a\)）或 \(y=k_2\)（\(k_2\) 不等于 \(b\)）切得双曲线．用 \(z=k_3\)（任意常数）切得椭圆或圆}};
+ \draw[au arrow](108.1,-55.04)--(111.6,-55.04);
+ \node[anchor=center] at(14.65,-95.03){\BookAUKey{quadric-l17-hyperboloid-two}双叶双曲面};
+ \node[anchor=center](two-eq) at(54.1,-91.94){\(\displaystyle\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}-\dfrac{z^2}{c^2}=1\)};
+ \node[au text,anchor=center](two-sign) at(57.8,-81.10){一正两负};
+ \draw[au arrow]([xshift=-2.2mm]two-eq.north)to[out=103,in=207](two-sign.west);
+ \node[au text,anchor=center](two-axis) at(55,-101.6){正号对应中心轴};
+ \draw[au arrow]([xshift=1.2mm]two-eq.south west)to[out=-99,in=155](two-axis.west);
+ \node[anchor=center](two) at(111.8,-91.10){\BookAUHyperTwo};
+ \node[au text,anchor=north west](two-cut) at(96.12,-104.95){\BookAUBLBox{49.6}{用 \(y=k\) 或 \(z=k\) 切得双曲线．\\
+ 用 \(x=k\ (|k|>|a|)\) 切得椭圆或圆}};
+ \draw[au arrow](108.9,-100.26)--(108.9,-104.40);
+ \node[anchor=center] at(14.65,-136.90){\BookAUKey{quadric-l17-paraboloid-elliptic}椭圆抛物面};
+ \node[anchor=center](para-eq) at(54.5,-121.88){\(\displaystyle\dfrac{x^2}{2p}+\dfrac{y^2}{2q}=z(p,q>0)\)};
+ \node[au text,anchor=west](para-rot) at(48.6,-130.70){\BookAUBLBox{25.6}{旋转抛物面\\\(x^2+y^2=z\)}};
+ \node[au text,anchor=west](para-same) at(33.42,-143.9){一般考 \(p=q\)};
+ \draw[au arrow]([xshift=1.4mm]para-eq.south west)to[out=-47,in=157](para-rot.west);
+ \draw[au arrow](para-eq.south west)to[out=-107,in=85]([xshift=.9mm]para-same.north west);
+ \node[anchor=center] at(56.45,-147.8){\BookAUUpSurface{au blue}{au arrow}{.51}{au text}{2}};
+ \node[anchor=center] at(95.17,-136.48){\BookAUUpSurface{au black}{au axis}{.96}{au blacktext}{2}};
+ \node[au text,anchor=west]at(110.2,-136.5){\BookAUBLBox{37.3}{用 \(x=k\) 或 \(y=k\) 切得抛物线．\\
+ 用 \(z=k(k>0)\) 切得椭圆或圆}};
+ \draw[au arrow](105.6,-136.21)--(109.26,-136.21);
+ \node[anchor=center] at(14.65,-180.3){\BookAUKey{quadric-l17-cone-elliptic}椭圆锥面};
+ \node[anchor=center](cone-eq) at(54.4,-164.8){\(\displaystyle\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=\dfrac{z^2}{c^2}\)};
+ \node[au text,anchor=west](cone-up) at(44.1,-174.38){\(z=\sqrt{x^2+y^2}\)，只有上半部分};
+ \node[au text,anchor=center](cone-same) at(39.81,-185.48){一般考 \(a=b\)};
+ \draw[au arrow]([xshift=-.9mm]cone-eq.south west)to[out=-120,in=148](cone-up.west);
+ \draw[au arrow]([xshift=-2.0mm]cone-eq.west)to[out=-126,in=87]([xshift=-3.3mm]cone-same.north);
+ \node[anchor=center] at(56.3,-188.70){\BookAUUpSurface{au blue}{au arrow}{.52}{au text}{1}};
+ \node[anchor=center] at(114.05,-181.2){\BookAUDoubleCone};
+\end{tikzpicture}

@@ -1,0 +1,44 @@
+% 原印698：收85；86的四种情形按原次序，最后一情形续699。
+\BookBJPage{698}{17.32}{.56}
+ \BookBJCarry[34.2mm]{=\frac1{\sqrt{b^2-a^2}}
+ \ln\BookBJAbs{\frac{a\tan\dfrac{x}{2}+b-\sqrt{b^2-a^2}}{a\tan\dfrac{x}{2}+b+\sqrt{b^2-a^2}}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBMPace{17.32}
+\BookBJGap{5.089}
+\begin{bookBJIntegralAnswer}{086}
+ 令 \BookBJM{t=\tan\dfrac{x}{2}}，则 \BookBJM{\cos x=\frac{1-t^2}{1+t^2}}，
+ \BookBJM{\BookBJd x=\frac{2\BookBJd t}{1+t^2}}，故\par
+ \BookBJGap{4.141}
+ \BookBJCenter{\BookBJDen{a+b\cos x}
+ =\int\frac{\dfrac{2\BookBJd t}{1+t^2}}{a+b\dfrac{1-t^2}{1+t^2}}
+ =2\BookBJFVar{t}{a(1+t^2)+b(1-t^2)}
+ =2\BookBJFVar{t}{a+b+at^2-bt^2}\text{．}}
+ \BookBJGap{4.036}
+ \indent 当 \(a^2<b^2\) 时，\par
+ \BookBJGap{4.095}
+ \BookBJCarry[29.0mm]{\text{原式}=\frac{2}{a-b}\BookBJFVar{t}{\dfrac{a+b}{a-b}+t^2}
+ =\frac{2}{a-b}\BookBJFVar{t}{(t-\BookBMABMin)(t+\BookBMABMin)}}
+ \BookBJGap{3.685}
+ \BookBJCarry[34.1mm]{=\frac{2}{2(a-b)\BookBMABMin}
+ \left[\BookBJFVar{\left(t-\BookBMABMin\right)}{t-\BookBMABMin}
+ -\BookBJFVar{\left(t+\BookBMABMin\right)}{t+\BookBMABMin}\right]}
+ \BookBJGap{3.943}
+ \BookBJCarry[34.1mm]{=-\frac1{\sqrt{b^2-a^2}}\ln\BookBJAbs{\frac{t-\BookBMABMin}{t+\BookBMABMin}}+C
+ =-\frac1{\sqrt{b^2-a^2}}\ln\BookBJAbs{\frac{\tan\dfrac{x}{2}-\BookBMABMin}{\tan\dfrac{x}{2}+\BookBMABMin}}+C}
+ \BookBJGap{3.650}
+ \BookBJCarry[32.8mm]{=\frac1{\sqrt{b^2-a^2}}\ln\BookBJAbs{\frac{\tan\dfrac{x}{2}+\BookBMABMin}{\tan\dfrac{x}{2}-\BookBMABMin}}+C
+ =\frac1{\sqrt{b^2-a^2}}\ln\BookBJAbs{\frac{\sqrt{b^2-a^2}\tan\dfrac{x}{2}+\lvert a+b\rvert}{\sqrt{b^2-a^2}\tan\dfrac{x}{2}-\lvert a+b\rvert}}+C\text{；}}
+ \BookBJGap{4.387}
+ \indent 当 \(a=b\) 时，\par
+ \BookBJGap{3.896}
+ \BookBJCenter{\text{原式}=2\BookBJFVar{t}{a+a}=\frac1a\tan\dfrac{x}{2}+C\text{；}}
+ \BookBJGap{4.153}
+ \indent 当 \(a=-b\) 时，\par
+ \BookBJGap{3.872}
+ \BookBJCenter{\text{原式}=\frac1a\BookBJFVar{t}{t^2}=-\frac1a\frac1t+C=-\frac1a\cot\dfrac{x}{2}+C\text{；}}
+ \BookBJGap{4.153}
+ \indent 当 \(a^2>b^2\) 时，\par
+ \BookBJGap{3.919}
+ \BookBJCenter{\text{原式}=2\BookBJFVar{t}{a+b+(a-b)t^2}
+ =\frac2{a+b}\BookBJFVar{t}{1+\dfrac{a-b}{a+b}t^2}
+ =\frac2{a+b}\BookBMABPos\BookBJFVar{\left(\BookBMABNeg t\right)}{1+\left(\BookBMABNeg t\right)^2}}

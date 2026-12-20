@@ -1,0 +1,56 @@
+% Same ex-l05-006 solution: use the actual earlier example label when assembled.
+\BookOStart{197}{19.20}{.7}
+由\BookJRef{ex-l04-006}{例4.6}知 \(y''=\left\{\begin{array}{@{}l@{\quad}l@{}}\mathrm e^{-x}(2-x),&x<0,\\ \mathrm e^{-x}(x-2),&x>0,\end{array}\right.\)
+令 \(y''=0\)，得 \(x=2\)．\par
+\vspace{.6mm}
+当 \(x<0\) 时，\(y''=\mathrm e^{-x}(2-x)>0\)；当 \(0<x<2\) 时，\(y''=\mathrm e^{-x}(x-2)<0\)，可知 \(y''\) 在 \(x=0\) 的左、右邻域内符号不同．因此点 \((0,0)\) 为曲线 \(y\) 的拐点．\par
+故选\BookCChoiceRef{D}．\par
+\end{booksolution}
+\BookOPace{19.55}
+\BookMethod{绝对值函数属于分段函数，故应写成分段函数的形式再分析．}
+\begin{booknote}[before skip=2.55mm,top=2.8mm,bottom=2.8mm,after skip=3.5mm]
+实际上，\((2,y(2))\) 也是拐点，只是选项没有涉及而已．
+\end{booknote}
+\end{bookexample}
+\BookOPace{19.25}
+\begin{bookexample}{ex-l05-007}
+曲线 \(y=(x-1)(x-2)^2(x-3)^3(x-4)^4\) 的一个拐点是 \(\BookJHalfOpen\) ．
+\BookCChoicesFour{\((1,0)\)}{\((2,0)\)}{\((3,0)\)}{\((4,0)\)}
+\begin{booksolution}
+应选\BookCChoiceRef{C}．\par
+\BookFWithLabel{\hspace{2em}令}{y=(x-3)^3(x-1)(x-2)^2(x-4)^4=(x-3)^3g(x),}
+\noindent 显然 \(g(3)\ne0\)，且 \(n=3\) 是奇数．由\BookOImportantRef{2}可知，点 \((3,0)\) 是 \(y\) 的一个拐点，故选\BookCChoiceRef{C}．\par
+\end{booksolution}
+\begin{bookjindexednote}[before skip=2.3mm,after skip=3.1mm,top=2.6mm,bottom=2.67mm]{1}
+由于\BookOImportantRef{2}中的 \(n>1\)，因此只分析 \((3,0)\) 而不分析 \((1,0)\)．
+\end{bookjindexednote}
+
+\begin{bookjindexednote}[before skip=2.45mm,after skip=3.5mm,top=2.6mm,bottom=2.75mm]{2}
+\BookONotePace{20.95}
+(1)\ 由\BookOImportantRef{3}可知，\(k_1=1,k_2=2,k_3=1\)，故 \(y\) 的拐点个数为 \(1+2\times2+3\times1-2=6\)．\par
+\vspace{11.0mm}
+\indent(2)\ 本题的常规解法：因为 \(x=3\) 是方程 \((x-1)(x-2)^2(x-3)^3(x-4)^4=0\) 的\BookOMeasure{o197Triple}{三重根}，所以它是方程 \(y''=0\) 的单根，从而函数 \(y=(x-1)(x-2)^2(x-3)^3(x-4)^4\) 的二阶导数在点 \(x=3\) 的两侧附近改变正负号，故点 \((3,0)\) 是曲线 \(y=(x-1)(x-2)^2(x-3)^3(x-4)^4\) 的一个拐点．%
+\tikz[remember picture,overlay]{%
+ \node[anchor=south east,inner sep=0pt](oRepLeft)at([xshift=-22mm,yshift=5.9mm]o197Triple.north){%
+ \BookGeoBlue{\begin{tabular}{@{}l@{}}若 \(\alpha\) 是 \(f(x)=0\) 的 \(m(\ge1)\) 重根，\\则 \(\alpha\) 是 \(f'(x)=0\) 的 \(m-1\) 重根．\end{tabular}}};
+ \node[anchor=south west,inner sep=0pt](oRepRight)at([xshift=-19mm,yshift=5.9mm]o197Triple.north){%
+ \BookGeoBlue{\begin{tabular}{@{}l@{}}若 \(x-\alpha\) 是 \(f(x)\) 的 \(k\) 重因式，\\则 \(\alpha\) 称为 \(f(x)=0\) 的 \(k\) 重根．\end{tabular}}};
+ \draw[bookbluedir](oRepLeft.south east)to[out=-40,in=166]([xshift=-2.9mm]o197Triple.north);
+ \draw[bookbluedir]([xshift=10.6mm]oRepRight.south west)to[out=-87,in=44]([xshift=.7mm]o197Triple.north);
+}\par
+\end{bookjindexednote}
+\end{bookexample}
+
+\begin{bookexample}{ex-l05-008}
+曲线 \(f(x)=(x-1)^2(x-3)^3\) 的拐点个数为 \(\BookJHalfOpen\) ．
+\BookCChoicesTwo{0}{1}{2}{3}
+\BookAnalysis{借助重要结论\BookOImportantRef{3} 即可．}
+\begin{booksolution}
+应选\BookCChoiceRef{D}．\par
+由\BookOImportantRef{3}可知，\(k_1=0,k_2=1,k_3=1\)，则拐点个数为 \(k_1+2k_2+3k_3-2=2\times1+3\times1-2=3\)．\par
+\end{booksolution}
+\begin{bookOcontinuednote}{note-l05-example-008}
+\begin{booknote}[before skip=2.7mm,after skip=0pt,top=2.54mm,bottom=2.63mm]
+(1)\ 也可借助常规方法进行分析，但计算量更大．本题的常规解法：由
+\end{booknote}
+% Original 198 continues this very note, under the still-open example.

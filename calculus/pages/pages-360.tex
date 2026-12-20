@@ -1,0 +1,54 @@
+% Source page: pages-360. Continue options C/D and complete example 13.8.
+\BookAEPage{360}{18.05}{.45}{17.6}
+\indent\BookAEChoice{008}{C}{\(z_1\) 在点 \((0,0)\) 处可微，\(z_2\) 在点 \((0,0)\) 处不可微}\par
+\BookAEGap{1.6}
+\indent\BookAEChoice{008}{D}{\(z_1\) 在点 \((0,0)\) 处可微，\(z_2\) 在点 \((0,0)\) 处可微}\par
+\BookAEGap{1.1}
+\noindent\hspace*{\parindent}\rlap{\BookRoleBadge{1}{分析}}\BookIAlignedRow[38.9mm]{\(\displaystyle
+ \Delta z_1=z_1(0+\Delta x,0+\Delta y)-z_1(0,0)=|\Delta x\Delta y|\)．}\par
+\BookAEGap{1.15}
+\BookAEEq{\mathrm dz_1=z_{1x}'(0,0)\cdot\Delta x+z_{1y}'(0,0)\cdot\Delta y=0\text{，}}
+\BookAEGap{2.65}
+\BookABPrompt{其中}{z_{1x}'(0,0)=\lim_{\Delta x\to0}\frac{z_1(0+\Delta x,0)-z_1(0,0)}{\Delta x}=0\text{，}}
+\BookAEGap{2.85}
+\BookABPrompt{同理}{z_{1y}'(0,0)=0\text{．}}
+\BookAEGap{1.48}
+\BookAEEq{\Delta z_2=\frac{\Delta x\cdot|\Delta y|}{\sqrt{(\Delta x)^2+(\Delta y)^2}}\text{，}}
+\BookAEGap{2.75}
+\BookAEEq{\mathrm dz_2=z_{2x}'(0,0)\Delta x+z_{2y}'(0,0)\cdot\Delta y\text{，}}
+\BookAEGap{1.45}
+\BookABPrompt{其中}{z_{2x}'(0,0)=\lim_{\Delta x\to0}\frac{z_2(0+\Delta x,0)-z_2(0,0)}{\Delta x}=0\text{，}}
+\BookAEGap{2.75}
+\BookABPrompt{同理}{z_{2y}'(0,0)=0\text{．}}
+\BookAEGap{.65}
+\begin{booksolution}
+\BookAEChosen{008}{C}\par
+\BookAEGap{.85}
+\BookAEEq{\BookAEPdAt{z_1}x{(0,0)}
+ =\lim_{x\to0}\frac{z_1(x,0)-z_1(0,0)}{x-0}=0\text{，}}
+\BookAEGap{3.0}
+\BookAEEq{\BookAEPdAt{z_1}y{(0,0)}
+ =\lim_{y\to0}\frac{z_1(0,y)-z_1(0,0)}{y-0}=0\text{，}}
+\BookAEGap{1.38}
+\BookAEEq{\frac{z_1(x,y)-z_1(0,0)-\left.\dfrac{\partial z_1}{\partial x}\right|_{(0,0)}\cdot x
+ -\left.\dfrac{\partial z_1}{\partial y}\right|_{(0,0)}\cdot y}{\sqrt{x^2+y^2}}
+ =\frac{|xy|}{\sqrt{x^2+y^2}}\text{，}}
+\BookAEGap{2.75}
+\noindent 由\BookABRef{ex-l13-001}{例13.1}结合\BookABRef{part-l13-diff-procedure}{可微的判别步骤}可知，
+ \(z_1\) 在点 \((0,0)\) 处可微．\par
+\BookAEGap{1.35}
+\BookAEEq{\BookAEPdAt{z_2}x{(0,0)}
+ =\lim_{x\to0}\frac{z_2(x,0)-z_2(0,0)}{x-0}=0\text{，}}
+\BookAEGap{3.45}
+\BookAEEq{\BookAEPdAt{z_2}y{(0,0)}
+ =\lim_{y\to0}\frac{z_2(0,y)-z_2(0,0)}{y-0}=0\text{，}}
+\BookAEGap{1.50}
+\BookAEEq{\frac{z_2(x,y)-z_2(0,0)-\left.\dfrac{\partial z_2}{\partial x}\right|_{(0,0)}\cdot x
+ -\left.\dfrac{\partial z_2}{\partial y}\right|_{(0,0)}\cdot y}{\sqrt{x^2+y^2}}
+ =\frac{x|y|}{x^2+y^2}\text{，}}
+\BookAEGap{3.0}
+\noindent 由\BookABRef{ex-l13-001}{例13.1}结合\BookABRef{part-l13-diff-procedure}{可微的判别步骤}可知，
+ \(z_2\) 在点 \((0,0)\) 处不可微．\par
+\end{booksolution}
+\end{bookexample}
+

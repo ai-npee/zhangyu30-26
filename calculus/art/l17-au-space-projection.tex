@@ -1,0 +1,21 @@
+% 原印515：斜截线在 xOy 面的投影。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,0)rectangle(51.0,25.20);
+ \coordinate(o)at(11.8,12.5);
+ \draw[au arrow](o)--++(-8.3,-10.6)node[au text,below right=-.1mm]{\(x\)};
+ \draw[au arrow](o)--++(26.2,0)node[au text,right=.3mm]{\(y\)};
+ \draw[au arrow](o)--++(0,12.3)node[au text,left=.45mm]{\(z\)};
+ \node[au text,anchor=south east]at(o){\(O\)};
+ \node[au text,anchor=west]at(.05,13.1){如};
+ \draw[au blue](17.2,8.85)--(17.2,15.7)
+  to[out=-70,in=193](23.4,15.72)
+  to[out=24,in=253](28.82,22.4)
+  to[out=64,in=7](23.4,23.85)to[out=189,in=96](17.2,15.7);
+ \draw[au blue](28.82,22.35)--(28.82,8.85);
+ \draw[au blue](17.2,8.85)arc(180:360:5.81 and 1.95);
+ \draw[au dash](17.2,8.85)arc(180:0:5.81 and 1.95);
+ \draw[white,line width=.78pt](17.4,12.5)--(28.6,12.5);
+ \draw[au dash](17.35,12.5)--(28.68,12.5);
+ \draw[au arrow](28.25,6.78)--(37.53,4.15)
+ node[au text,anchor=west]{\(\begin{cases}\varphi(x,y)=0,\\z=0\end{cases}\)};
+\end{tikzpicture}

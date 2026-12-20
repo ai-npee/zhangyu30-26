@@ -1,0 +1,88 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0572-0581}[2026/12/20 Editable printed folios 572--581]
+\RequirePackage{foundationcalculus-body-0552-0561}
+\RequirePackage{zy30-transform-equals}
+\newcommand\BookBAPage[3]{\BookAYPage{#1}{#2}{#3}\setlength\parskip{.26mm}}
+\newcommand\BookBAPace[1]{\BookATPace{#1}\setlength\parskip{.26mm}}
+\newcommand\BookBAG[1]{\BookAYG{#1}}
+\newcommand\BookBAD[1]{\BookAYD{#1}}
+\newcommand\BookBAM[1]{\ensuremath{\displaystyle#1}}
+\newcommand\BookBAJ[2]{\BookAYJ{#1}{#2}}
+\newcommand\BookBAK[1]{\BookAYK{#1}}
+\newcommand\BookBAP[2]{\BookAVDiff{#1}{#2}}
+\newcommand\BookBAd{\mathrm d}
+\newcommand\BookBAdv{\BookBAd v}
+\newcommand\BookBads{\BookBAd S}
+\newcommand\BookBAx{\BookBAd x}
+\newcommand\BookBAy{\BookBAd y}
+\newcommand\BookBAz{\BookBAd z}
+\newcommand\BookBAxy{\BookBAx\BookBAy}
+\newcommand\BookBAyz{\BookBAy\BookBAz}
+\newcommand\BookBAzx{\BookBAz\BookBAx}
+\newcommand\BookBAxyz{\BookBAxy\BookBAz}
+\newcommand\BookBAI[2]{\int\limits_{#1}#2}
+\newcommand\BookBAII[2]{\iint\limits_{#1}#2}
+\newcommand\BookBAIII[2]{\iiint\limits_{#1}#2}
+\newcommand\BookBAC[2]{\oiint\limits_{#1}#2}
+\newcommand\BookBAO[2]{\oint\limits_{#1}#2}
+\newcommand\BookBAN{\symbfit n}
+\newcommand\BookBAF{\symbfit F}
+\newcommand\BookBAaS{\BookBAd\symbfit S}
+\newcommand\BookBAPM{\text{“}\pm\text{”}}
+\newcommand\BookBAMajor[2]{\BookAYMajor{#1}{#2}}
+\newcommand\BookBAMinor[2]{\BookAYMinor{#1}{#2}}
+\newcommand\BookBAPart[2]{\BookAYPart{#1}{#2}\par}
+\newcommand\BookBACirc[2]{\par\indent\BookBAK{#1}\BookCirc{#2}\ignorespaces}
+\newcommand\BookBAOrdinal[2]{\BookBAJ{#1}{\BookCirc{#2}}}
+\newcommand\BookBANoteStyle[1]{\BookVNoteSpace{#1}{.30}}
+\newcommand\BookBABlue[1]{\BookAYBlue{#1}}
+\newcommand\BookBABlock[2]{\parbox[t]{#1mm}{\raggedright\BookBABlue{#2}\par}}
+\newcommand\BookBACompact[2]{\parbox[t]{#1mm}{\raggedright
+ \setlength{\parskip}{0pt}\color{bookteal}\bookkai\fontsize{7.18bp}{9.15bp}\selectfont #2\par}}
+\newcommand\BookBAMark[2]{\BookNMark{#1}{#2}}
+\newcommand\BookBAUnder[2]{\BookNUnder{#1}{#2}}
+\newcommand\BookBARect[2]{\BookNRect{#1}{#2}}
+\newcommand\BookBAFixed[3]{\BookNOverlay{\node[anchor=north west,inner sep=0pt]
+ at([xshift=#1mm,yshift=-#2mm]current page.north west){#3};}}
+\newcommand\BookBAArrow[7]{\BookNOverlay{
+ \node[ba text,anchor=#4] (ba-annotation) at([xshift=#2mm,yshift=#3mm]#1){#7};
+ \draw[ba arrow](#1)to[out=#5,in=#6](ba-annotation.#4);}}
+\newcommand\BookBAMathMark[2]{\BookNMark{#1}{\BookBAM{#2}}}
+\newcommand\BookBAIn[2]{\par\noindent\begin{minipage}[t]{#1mm}\setlength\parindent{2em}#2\end{minipage}\par}
+\newcommand\BookBAPass[3]{\BookAASpread{#1}{#2}{#3}}
+\newcommand\BookBAArt[1]{\input{art/l18-ba-#1.tex}}
+\newcommand\BookBAFigRef[1]{\BookBAK{fig-l18-#1-callout}\BookBAFigMention{#1}}
+\newcommand\BookBAFigMention[1]{\BookBAJ{fig-l18-#1}{图\,18-\number\numexpr#1\relax}}
+\newcommand\BookBAFig[2]{%
+ \refstepcounter{bookfigure}\label{fig-l18-#1}%
+ \BookNCentre{\BookBAJ{fig-l18-#1-callout}{\BookBAArt{#2}}}\par
+ \vspace{.85mm}\centerline{\bookhei\fontsize{9.15bp}{11.6bp}\selectfont\BookBAJ{fig-l18-#1-callout}{图\,\thebookfigure}}\par}
+% Only those individual printed example and solution chips use this hook on their next true owner.
+\newcommand\BookBAExample[1]{%
+ \AddToHookNext{env/bookexample/begin}{%
+  \let\BookBABareExample\BookExampleBadge
+  \renewcommand\BookExampleBadge[1]{\BookBAJ{sol-ex-l18-#1}{\BookBABareExample{##1}}}}}
+\newcommand\BookBASolution[1]{%
+ \AddToHookNext{env/booksolution/begin}{%
+  \let\BookBABareSolution\BookSolutionBadge
+  \renewcommand\BookSolutionBadge{\BookBAK{sol-ex-l18-#1}\BookBAJ{ex-l18-#1}{\BookBABareSolution}}}}
+\newcommand\BookBAShortStem[2]{%
+ {\setlength{\linewidth}{#1mm}\BookIAlignedRow{#2}}}
+\newcommand\BookBAHalf[1]{\tfrac12#1}
+\newcommand\BookBAProj[1]{\frac{1}{\sqrt{1+#1}}}
+\newcommand\BookBADiv[3]{\BookBAP{#1}{x}+\BookBAP{#2}{y}+\BookBAP{#3}{z}}
+\tikzset{
+ ba ink/.style={draw=bookteal,line width=.60pt,line cap=round,line join=round},
+ ba dash/.style={ba ink,densely dashed,line width=.46pt},
+ ba arrow/.style={ba ink,-{Stealth[length=1.62mm,width=1.14mm]}},
+ ba text/.style={text=bookteal,inner sep=.15mm,font=\bookkai\fontsize{7.55bp}{9.50bp}\selectfont},
+ ba small/.style={ba text,font=\bookkai\fontsize{7.0bp}{9.2bp}\selectfont},
+ ba line/.style={draw=black!95,line width=.66pt,line cap=round,line join=round},
+ ba hidden/.style={ba line,densely dashed,line width=.53pt},
+ ba axis/.style={ba line,-{Stealth[length=1.65mm,width=1.18mm]}},
+ ba lab/.style={text=black,inner sep=.12mm,font=\fontsize{8.6bp}{10.7bp}\selectfont},
+ ba fill/.style={fill=black!21,draw=none},
+ ba cyan/.style={fill=bookteal!56,draw=none}
+}
+\input{art/l18-ba-reused-shapes.tex}
+\endinput

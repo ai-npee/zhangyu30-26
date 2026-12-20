@@ -1,0 +1,37 @@
+\newcommand\LTNumberedNoteBadge[1]{%
+  \begingroup
+  \begin{tikzpicture}[x=1mm,y=-1mm,baseline=(zythreebaseline)]
+  \coordinate (zythreebaseline) at (0,3.26);
+  \path[use as bounding box] (0,0) rectangle (6.30,4.54);
+  % Rear board: the square outer rim begins below both shoulders. The
+  % two bottom edges tip into a little spine; never a floating U bracket.
+  \path[fill=ZYThreeNoteCover]
+    (.31,.58)..controls(.11,.59)and(.055,.69)..(.055,.86)
+    --(.055,4.07)..controls(.055,4.26)and(.15,4.34)..(.33,4.34)
+    --(2.30,4.34)..controls(2.72,4.34)and(2.92,4.37)..(3.08,4.51)
+    ..controls(3.11,4.54)and(3.19,4.54)..(3.22,4.51)
+    ..controls(3.38,4.37)and(3.58,4.34)..(4.00,4.34)
+    --(5.97,4.34)..controls(6.15,4.34)and(6.245,4.26)..(6.245,4.07)
+    --(6.245,.86)..controls(6.245,.69)and(6.19,.59)..(5.99,.58)
+    --cycle;
+  % The open top pages have a shallow gutter notch. The bright inner
+  % rule lies IN the board, and the lower central gutter remains visible.
+  \path[fill=ZYThreeNoteCore]
+    (.46,.22)..controls(.46,.08)and(.54,.03)..(.66,.03)
+    --(2.34,.03)..controls(2.72,.03)and(2.97,.11)..(3.15,.32)
+    ..controls(3.33,.11)and(3.58,.03)..(3.96,.03)
+    --(5.64,.03)..controls(5.76,.03)and(5.84,.08)..(5.84,.22)
+    --(5.84,3.82)--(4.02,3.82)
+    ..controls(3.65,3.82)and(3.38,3.87)..(3.15,4.04)
+    ..controls(2.92,3.87)and(2.65,3.82)..(2.28,3.82)
+    --(.46,3.82)--cycle;
+  \draw[draw=ZYThreeNoteHair,line width=.165mm,line cap=round,line join=round]
+    (.39,.57)--(.39,3.84)..controls(.39,3.92)and(.45,3.98)..(.54,3.98)
+    --(2.30,3.98)..controls(2.70,3.98)and(2.97,4.05)..(3.15,4.23)
+    ..controls(3.33,4.05)and(3.60,3.98)..(4.00,3.98)
+    --(5.76,3.98)..controls(5.85,3.98)and(5.91,3.92)..(5.91,3.84)--(5.91,.57);
+  \node[anchor=base,inner sep=0pt,outer sep=0pt,text=ZYThreeNoteWhite,
+    font=\normalfont\ZYThreeNoteFace\mdseries\fontsize{8.1bp}{9.2bp}\selectfont]
+    (body) at (3.12,3.04){\fontsize{7.20bp}{8.15bp}\selectfont 注#1};
+  \end{tikzpicture}%
+  \endgroup}

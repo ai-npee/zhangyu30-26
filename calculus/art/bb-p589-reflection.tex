@@ -1,0 +1,29 @@
+% 图3 关于x轴与关于y轴的对称，虚对映线只穿对应点之间。
+\begin{tikzpicture}[x=1mm,y=.81mm]
+\path[use as bounding box](-53,-20.4)rectangle(53,21.3);
+\begin{scope}[shift={(-29,0)}]
+ \draw[bb axis](-13.2,0)--(24.3,0)node[bb small,below left]{\(x\)};
+ \draw[bb axis](0,-15.4)--(0,21.5)node[bb small,left]{\(y\)};
+ \node[bb small,below left]at(0,0){\(O\)};
+ \draw[bb curve,domain=-3:16.5,samples=39,variable=\p]plot({\p},{7.25+.114*(\p-6.05)^2});
+ \draw[bb curve,domain=-3:16.5,samples=39,variable=\p]plot({\p},{-5.85-.118*(\p-6.05)^2});
+ \draw[bb hidden](6.05,7.25)--(6.05,-5.85);
+ \node[bb small,above]at(6.4,7.45){\((x,y)\)};
+ \node[bb small,above right]at(7.15,-6.25){\((x,-y)\)};
+ \node[bb small,right]at(15.1,13.1){\(y=f(x)\)};
+ \node[bb small,below]at(9.65,-12.75){\(y=-f(x)\)};
+ \node[bb small,below]at(8.5,-16.6){\BookBBSubCaption{3}{a}};
+\end{scope}
+\begin{scope}[shift={(24,-4.15)}]
+ \draw[bb axis](-18.1,0)--(21.2,0)node[bb small,below left]{\(x\)};
+ \draw[bb axis](0,-12.1)--(0,21.8)node[bb small,left]{\(y\)};
+ \node[bb small,below left]at(0,0){\(O\)};
+ \foreach \sgn in {-1,1}{\draw[bb curve,domain=4.4:19.3,samples=33,variable=\p]plot({\sgn*\p},{-8.5+.347*(\p-12.0)^2});}
+ \draw[bb hidden](-4.8,9.49)--(4.8,9.49);
+ \node[bb small,left]at(-5.3,9.5){\((-x,y)\)};
+ \node[bb small,right]at(5.3,9.5){\((x,y)\)};
+ \node[bb small,above]at(-18.5,12.85){\(y=f(-x)\)};
+ \node[bb small,above]at(18.8,12.85){\(y=f(x)\)};
+ \node[bb small,below]at(0,-12.9){\BookBBSubCaption{3}{b}};
+\end{scope}
+\end{tikzpicture}

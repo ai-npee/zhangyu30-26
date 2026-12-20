@@ -1,0 +1,87 @@
+\begin{tikzpicture}[x=1mm,y=-.985mm,font=\fontsize{9.8bp}{12.6bp}\selectfont,
+  map route/.style={draw=bookline!71,line width=.43pt,line join=round},
+  map blue/.style={draw=bookline,line width=.64pt,rounded corners=1.55mm,
+     fill=bookmapwash,text=bookblue,inner xsep=1.50mm,inner ysep=1.04mm,align=center},
+  map plain/.style={draw=bookline!55,line width=.42pt,rounded corners=1.53mm,
+     fill=white,inner xsep=1.42mm,inner ysep=1.17mm,align=center},
+  map proof/.style={draw=bookline!53,line width=.38pt,rounded corners=1.55mm,
+     fill=bookmapwash,inner xsep=1.50mm,inner ysep=1.06mm,align=left,font=\fontsize{9.45bp}{19.8bp}\selectfont},
+  map arrow/.style={draw=bookline,line width=.51pt,-{Stealth[length=2.25mm,width=1.42mm]}},
+  map ink/.style={bs ink,font=\bookkai\fontsize{7.90bp}{9.6bp}\selectfont,align=center}]
+ \path[use as bounding box](0,-2)rectangle(151,174.3);
+ \node[text=bookblue,font=\bookhei\fontsize{15.8bp}{16.4bp}\selectfont]at(75.9,1.35){三向解题法};
+ \node[map blue,font=\bookhei\fontsize{13.4bp}{15bp}\selectfont,minimum height=9.2mm](goal)at(87.55,19.0)
+  {\BookBGK{optional-map-intcomp-main}\BookBSMapNode{main}{optional-intcomp-main}{一元函数积分学的综合题}};
+ \node[map ink,anchor=east](focus)at(42.5,18.95){盯住目标};
+ \draw[map arrow](focus.east)--(goal.west);
+ \node[map blue,font=\bookhei\fontsize{10.9bp}{13.3bp}\selectfont,minimum height=8.1mm](subs)at(34.85,47.1)
+  {\BookBGK{optional-map-intcomp-substitution-map}\BookBScall{optional-map-intcomp-substitution}{optional-intcomp-substitution}{再谈定积分的换元积分法}};
+ \node[map blue,font=\bookhei\fontsize{10.9bp}{13.3bp}\selectfont,minimum height=8.1mm](parts)at(102.4,47.1)
+  {\BookBGK{optional-map-intcomp-by-parts-map}\BookBScall{optional-map-intcomp-by-parts}{optional-intcomp-by-parts}{再谈定积分的分部积分法}};
+ \node[map proof,text width=54.7mm,minimum height=41.75mm,anchor=north west](subsbody)at(8.55,56.1){%
+  \raggedright
+  \BookBFMaxWidth{54.7mm}{设 \(f(x)\) 在 \([a,b]\) 上连续，函数 \(x=\varphi(t)\)}\par
+  \BookBFMaxWidth{54.7mm}{满足\BookCirc1\(\varphi(\alpha)=a,\varphi(\beta)=b\)；\BookCirc2\(x=\varphi(t)\)}\par
+  \BookBFMaxWidth{54.7mm}{在\([\alpha,\beta]\)（或\([\beta,\alpha]\)）上有连续的导}\par
+  \BookBFMaxWidth{54.7mm}{数，且其值域为\(R_\varphi=[a,b]\)，则有}\par
+  \(\displaystyle\BookBSI ab{f(x)}x=\BookBSI\alpha\beta{f[\varphi(t)]\varphi'(t)}t\)};
+ \node[map proof,text width=64.3mm,minimum height=20.1mm,anchor=north west](partsbody)at(69.55,56.1){%
+  \raggedright
+  \BookBFMaxWidth{64.3mm}{\(\displaystyle\BookBSI ab{u(x)v'(x)}x
+      =u(x)v(x)\big|_a^b-\BookBSI ab{v(x)u'(x)}x\)，}\par
+  这里要求\(u'(x),v'(x)\)在\([a,b]\)上连续};
+ \node[map ink,anchor=south](detail1)at(67.75,46.5){细节\\处理};
+ \node[map ink,anchor=south](detail2)at(134.3,46.5){细节\\处理};
+ \draw[map arrow](73.15,47.35)--(subs.east);
+ \draw[map arrow](140.0,47.35)--(parts.east);
+ \draw[map route](goal.south)--(87.55,33.0)-|(subs.north);
+ \draw[map route](34.85,33)--(150.4,33);
+ \draw[map route](102.4,33)--(parts.north);
+ \draw[map route](subs.south)--(34.85,56.1) (parts.south)--(102.4,56.1);
+ \node[map plain,anchor=north,minimum height=7.75mm](sym)at(39.5,114.75)
+   {\BookBSMapNode{symmetry}{optional-intcomp-symmetry}{还原对称性}};
+ \node[map plain,anchor=north,minimum height=11.5mm](sign)at(69.1,114.75)
+   {\BookBSMapNode{sign}{optional-intcomp-sign}{\shortstack[l]{用于判别定\\积分的正负}}};
+ \node[map plain,anchor=north,minimum height=13.3mm](raise)at(100.9,114.75)
+   {\BookBSMapNode{raise}{optional-intcomp-raise}{\shortstack[l]{实现等式两边\\\(f(x)\)的阶数升降}}};
+ 
+ \draw[map route](subsbody.south -| subs.center)--(34.85,106.25)--(102.4,106.25)--(partsbody.south -| parts.center);
+ \draw[map route](69.1,106.25)--(69.1,111.2)--(39.5,111.2)--(sym.north);
+ \draw[map route](69.1,111.2)--(sign.north) (69.1,111.2)--(100.9,111.2)--(raise.north);
+ \node[map blue,font=\bookhei\fontsize{11.2bp}{13.1bp}\selectfont,minimum height=8.04mm](riem) at(81.1,138.75)
+   {\BookBSMapNode{riemann}{optional-intcomp-riemann}{黎曼思想及其应用}};
+ \draw[map route](150.4,33)--(150.4,138.75)--(riem.east);
+ \node[map blue,minimum height=7.6mm,text=black](partition)at(40.9,155.3)
+   {\BookBSMapNode{partition}{optional-intcomp-partition}{分割}};
+ \node[map blue,minimum height=7.6mm,text=black](approx)at(72.45,160.2)
+   {\BookBSMapNode{approx}{optional-intcomp-approximation}{近似}};
+ \node[map blue,minimum height=7.6mm,text=black](sum)at(98.3,155.3)
+   {\BookBSMapNode{sum}{optional-intcomp-summation}{求和}};
+ \node[map blue,minimum height=7.6mm,text=black](limit)at(120.2,162.7)
+   {\BookBSMapNode{limit}{optional-intcomp-limit}{取极限}};
+ \draw[map route](riem.south)--(81.1,147.5)
+   (partition.north)--(40.9,147.5)--(120.2,147.5)--(limit.north)
+   (72.45,147.5)--(approx.north) (98.3,147.5)--(sum.north);
+ \foreach \b/\dy/\tx in {partition/155.3/54.0,approx/160.2/85.1,sum/155.3/111.4,limit/162.7/137.7}{
+    \node[map ink,anchor=south]at(\tx,\dy-.18){细节\\处理};
+    \draw[map arrow](\tx+7.4,\dy+.12)--(\b.east);
+ }
+ \node[map plain,minimum height=7.35mm](fit)at(44.9,176.75)
+   {\BookBSMapNode{fitting}{optional-intcomp-fitting}{用拟合法}};
+ \node[map plain,minimum height=7.35mm](mean)at(72.5,176.75)
+   {\BookBSMapNode{mean}{optional-intcomp-mean-value}{用中值定理法}};
+ \node[map plain,minimum height=7.35mm](taylor)at(102.6,176.75)
+   {\BookBSMapNode{taylor}{optional-intcomp-taylor}{用泰勒展开式法}};
+ \draw[map route](approx.south)--(72.45,168.8)--(72.45,173.1)
+  (fit.north)--(44.9,168.8)--(102.6,168.8)--(taylor.north);
+ \path[fill=bookblue] (5.15,10.85)..controls(4.8,28)and(5.0,46)..(4.80,69)
+  ..controls(4.78,89)and(4.96,123)..(4.87,165.6)
+  ..controls(4.88,171.9)and(5.06,175.7)..(5.18,177.0)
+  ..controls(5.23,173.5)and(5.15,169.6)..(5.48,165.2)
+  ..controls(5.85,139)and(5.60,97)..(5.64,67)
+  ..controls(5.60,43)and(5.58,22)..(5.15,10.85);
+ \draw[bookblue,line cap=round,line width=.67mm](4.12,178.38)--(5.14,180.27)--(6.12,178.53)
+   (5.14,180.24)--(5.16,181.21);
+ \node[map ink,anchor=east,text=bookblue,font=\bookkai\fontsize{10.65bp}{15.8bp}\selectfont]at(3.5,98.4)
+   {检\\[3.7mm]索\\[3.7mm]思\\[3.7mm]路};
+\end{tikzpicture}

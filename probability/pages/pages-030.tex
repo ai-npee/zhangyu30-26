@@ -1,0 +1,36 @@
+% The answer to exercise 1.14 retains the same owner as printed 29.
+\bookbody{9.70}{22.5}
+\par\probPairedCue{a114c}{q114c}$\{A,\ B,\ C\text{ 不多于一个发生}\}=\{A,\ B,\ C\text{ 至多有一个发生}\}$
+\probDisplay{=\{A,\ B,\ C\text{ 至少有两个不发生}\}}
+\probDisplay{=\overline A\overline B\cup\overline A\overline C\cup\overline B\overline C
+ =A\overline B\overline C\cup\overline A B\overline C\cup \overline A\overline B C\cup\overline A\overline B\overline C\text{．}}
+\end{probanswer}
+\begin{probanswer}
+$D=A\cup B$（即$X,\ Y$中至少有一个$\geqslant c$）．
+\par $E=A\cap B$（即$X,\ Y$都要$\geqslant c$）．
+\par $F=\overline D=\overline A\cap\overline B$（即$X,\ Y$都要$<c$）．
+\par $G=\overline E=\overline A\cup\overline B$（即$X,\ Y$中至少有一个$<c$）．
+\end{probanswer}
+\begin{probanswer}
+\probresetsteps\probPairedStep{a116a}{q116a}不成立．\phantomsection\label{setformleft}\hyperref[setfiga]{$A-(B-C)$}$=A-B\overline C=A\overline{B\overline C}=A(\overline B\cup C)=A\overline B\cup AC=(A-B)\cup AC\ne{}$\phantomsection\label{setformright}\hyperref[setfigb]{$(A-B)\cup C$}；
+也可由\phantomsection\label{setfigtext}\hyperref[setfigboth]{图 \ref*{setfigboth}}快速判断．
+\probwide{\input{pages/figures/p030-two-regions}}
+\par\noindent\makebox[\linewidth][c]{\probfigurelabel{setfigboth}{setfigtext}}\par
+\vspace{1.1mm}
+\par\probPairedStep{a116b}{q116b}成立．因$C\subset A$，有$BC\subset AB=\varnothing$，故$BC=\varnothing$．
+\par\probPairedStep{a116c}{q116c}不成立．因$(A\cup B)-B=(A\cup B)\overline B=A\overline B\cup B\overline B=A\overline B=A-B\ne A$．
+\par\probPairedStep{a116d}{q116d}不成立．因$(A-B)\cup B=A\overline B\cup B=(A\cup B)(\overline B\cup B)=A\cup B\ne A$．
+\begin{booknote}[before skip=3.8mm,after skip=3.1mm,top=2.65mm,bottom=3.55mm]
+\bookbody{9.62}{23.4}
+考生可再做练习，证明下列事件的运算公式：\probresetsteps
+\par\probPairedStep{note116formone}{note116prfone}$A=AB\cup A\overline B$；
+\par\probPairedStep{note116formtwo}{note116prftwo}$A\cup B=A\cup\overline A B$．
+\probresetsteps\par\bookterm{证}\enspace\probPairedStep{note116prfone}{note116formone}\enspace$AB\cup A\overline B=A(B\cup\overline B)=A\Omega=A$．
+\par\probPairedStep{note116prftwo}{note116formtwo}\enspace$A\cup\overline A B=(A\cup\overline A)(A\cup B)=\Omega(A\cup B)=A\cup B$．
+\end{booknote}
+\end{probanswer}
+\begin{probanswer}
+记事件$A$为“取出的是白球”，事件$B$为“原来那个球是白球”．容易看出
+\probDisplay{P(A\mid B)=1,\ P(A\mid\overline B)=\frac12\text{．}}
+\vspace{1.55mm}
+\par 另外，由于不知道袋中原来那个球的颜色，故$P(B)=P(\overline B)=\dfrac12$，由\hyperref[bayeslaw]{贝叶斯公式}得

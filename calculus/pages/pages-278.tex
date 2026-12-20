@@ -1,0 +1,63 @@
+% 原印278：基本积分公式①–⑥。根号定义域与一处原书蓝星均保留。
+\BookVPage{278}{18.35}{-.20}{18.4}
+\BookWExplain
+\BookHGap{13.0}
+\BookQMajor{基本积分公式}{section-l09-formulas}{map-l09-formulas}
+\BookHGap{8.00}
+以下 10 组公式，要牢记．\par
+\BookICircStart
+\BookHGap{3.45}
+\BookVTightLine{\BookWFormulaMark{001}\BookHM{\BookWIn{x^k}x=\dfrac1{k+1}x^{k+1}+C\text{，}k\ne-1\text{；}\quad
+ \begin{cases}
+ \BookWIn{\dfrac1{x^2}}x=-\dfrac1x+C\text{，}\\[1mm]
+ \BookWIn{\dfrac1{\sqrt{x}}}x=2\sqrt{x}+C\text{．}
+ \end{cases}}}
+\BookHGap{3.10}
+\BookVTightLine{\BookWFormulaMark{002}\BookNMark{w278-log}{\BookHM{\BookWIn{\dfrac1x}x=\ln|x|+C\text{．}}}}
+\BookNAttachedText{w278-log}{w278-log-text}{east}{7.20}{.1}{west}{\BookHCyan{\BookHM{(\ln x)'=\dfrac1x}}}
+\BookNOverlay{\draw[harr](w278-log.east)--(w278-log-text.west);}
+\BookHGap{3.35}
+\BookVTightLine{\BookWFormulaMark{003}\BookNMark{w278-exp}{\BookHM{\BookWIn{\mathrm e^x}x=\mathrm e^x+C\text{；}\quad
+ \BookWIn{a^x}x=\dfrac{a^x}{\ln a}+C\text{，}a>0\text{且 }a\ne1\text{．}}}}
+\BookNAttachedText{w278-exp}{w278-exp-text}{east}{6.1}{.10}{west}{\BookHCyan{$(a^x)'=a^x\ln a$}}
+\BookNOverlay{\draw[harr](w278-exp.east)--(w278-exp-text.west);}
+\BookHGap{3.15}
+\BookVTightLine{\BookWFormulaMark{004}\BookHM{\BookWIn{\sin x}x=-\cos x+C\text{；}\quad \BookWIn{\cos x}x=\sin x+C\text{；}}}
+\BookHGap{1.55}
+\BookNLeft{10.7}{\BookNMark{w278-tan}{\BookHM{\BookWIn{\tan x}x=-\ln|\cos x|+C\text{；}}}\quad
+ \BookHM{\BookWIn{\cot x}x=\ln|\sin x|+C\text{；}}}
+\BookHGap{.60}
+\BookNLeft{9.7}{\BookNMark{w278-memot}{\BookHCyan{角度一：$(-\ln|\cos x|)'=\tan x\Rightarrow\BookWIn{\tan x}x=-\ln|\cos x|+C$．}}}
+\BookNOverlay{\draw[harr]([xshift=3.8mm]w278-tan.south west)--([xshift=6.0mm]w278-memot.north west);}
+\BookHGap{1.75}
+\BookVInkBlock{9.7}{角度二： \BookHM{\BookWIn{\tan x}x=\BookWIn{\dfrac{\sin x}{\cos x}}x
+ =-\BookWIn{\dfrac1{\cos x}(\cos x)'}x}\quad（凑微分）}
+\BookHGap{.90}
+\BookVInkBlock{28.4}{\BookHM{\BookTransformEquals{\(u=\cos x\)}-\BookWIn{\dfrac1u}u
+ =-\ln|u|+C=-\ln|\cos x|+C\text{．}}}
+\BookHGap{3.80}
+\BookNLeft{10.7}{\BookHM{\BookWIn{\dfrac1{\cos x}}x=\BookWIn{\sec x}x=\ln|\sec x+\tan x|+C\text{；}}\enspace\BookStar}
+\BookHGap{2.60}
+\BookNMathLeft{10.7}{\BookWIn{\dfrac1{\sin x}}x=\BookWIn{\csc x}x=\ln|\csc x-\cot x|+C\text{；}}
+\BookHGap{2.30}
+\BookNMathLeft{10.7}{\BookWIn{\sec^2x}x=\tan x+C\text{；}\quad\BookWIn{\csc^2x}x=-\cot x+C\text{；}}
+\BookHGap{2.0}
+\BookNMathLeft{10.7}{\BookWIn{\sec x\tan x}x=\sec x+C\text{；}\quad\BookWIn{\csc x\cot x}x=-\csc x+C\text{．}}
+\BookHGap{3.1}
+\BookVTightLine{\BookWFormulaMark{005}\BookNMark{w278-arctan}{\BookHM{\begin{cases}
+ \BookWIn{\dfrac1{1+x^2}}x=\arctan x+C\text{，}\\[1.15mm]
+ \BookWIn{\dfrac1{a^2+x^2}}x=\dfrac1a\arctan\dfrac xa+C\ (a>0)\text{．}
+ \end{cases}}}}
+\BookNAttachedText{w278-arctan}{w278-arctan-text}{east}{22.0}{-5.40}{north west}{%
+ \BookHCyan{\BookHM{\begin{aligned}
+ \BookWIn{\dfrac1{x^2+a^2}}x&=\dfrac1a\BookWIn{\dfrac1{1+\left(\dfrac xa\right)^2}\left(\dfrac xa\right)'}x\\[-.40mm]
+ &\BookTransformEquals{\(\frac xa=u\)}\dfrac1a\BookWIn{\dfrac1{1+u^2}}u=\dfrac1a\arctan u+C\\[-.40mm]
+ &=\dfrac1a\arctan\dfrac xa+C
+ \end{aligned}}}}
+\BookNOverlay{\draw[harr]([xshift=-3.3mm,yshift=2.1mm]w278-arctan.south east)to[out=-6,in=188]([yshift=-5mm]w278-arctan-text.north west);}
+\BookHGap{3.50}
+\BookVTightLine{\BookWFormulaMark{006}\BookHM{\begin{cases}
+ \BookWIn{\dfrac1{\sqrt{1-x^2}}}x=\arcsin x+C\text{，}\\[1.15mm]
+ \BookWIn{\dfrac1{\sqrt{a^2-x^2}}}x=\arcsin\dfrac xa+C\ (a>0)\text{．}
+ \end{cases}}}
+% 279续⑦到⑩，不能在换页重置编号。

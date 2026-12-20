@@ -1,0 +1,58 @@
+% Printed 131, physical 139. Finish question 4.10, then start answer 4.3's matrix across 131/132.
+\LinCanvasBegin{226}
+\LTLine{6.65}{4.37}{(1) 求解方程组 \BThirteenFirstRef{ex-q410-I}{\BThirteenI}；}
+\LTLine{6.65}{11.40}{(2) 求 \(m,n,t\) 为何值时，方程组 \BThirteenLocalRef{ex-q410-I}{\BThirteenI} 与
+ \BThirteenFirstRef{ex-q410-II}{\BThirteenII} 同解．}
+\LVPracticeTile{75.95}{25.53}{\texorpdfstring{解\,答}{解答}}{btt-ch4-answers}
+\BFRichline{6.65}{40.61}{145.35}{\BThirteenExA{1}(A)\quad \textbf{分析}\quad
+ 对方程组的增广矩阵施以初等行变换，在此基础上依据 \(r([\BS A,\BS b])\ne r(\BS A)\) 确定 \(\lambda,\mu\)}
+\LTLine{0}{47.63}{应满足的条件．}
+\LTLine{6.65}{54.46}{\BThirteenAnswerRole 对方程组的增广矩阵施以初等行变换，有}
+\LTMath{23.60}{70.27}{[\BS A:\BS b]=}
+\LTMath{42.03}{70.22}{\BThirteenAugThree{btt-eA}{1\&2\&\lambda\&\mu+1\\1\&0\&-4\&\mu-1\\1\&2\&-2\&0\\}{}}
+\LinBlueArrow(29.52,63.95)..controls(19.52,62.99)and(15.51,63.44)..(13.49,65.40)
+ ..controls(10.59,72.94)and(19.55,76.25)..(29.56,76.30);
+\LinBlueArrow(29.77,64.52)..controls(27.61,65.93)and(27.31,68.04)..(29.83,69.91);
+\LTPen{12.93}{65.18}{\((-1)\)倍加至}
+\LTPen{12.25}{76.20}{\((-1)\)倍加至}
+\LTMath{57.19}{70.25}{\to}
+\LTMath{76.95}{70.25}{\BThirteenAugThree{btt-eB}{1\&2\&\lambda\&\mu+1\\0\&-2\&-4-\lambda\&-2\\
+ 0\&0\&-2-\lambda\&-\mu-1\\}{\BElevenSideCalc{btt-eB}{2}{5.41}{\times\left(-\dfrac12\right)}
+ \BElevenSideCalc{btt-eB}{3}{5.41}{\times(-1)}}}
+\LTMath{112.10}{70.25}{\to}
+\LTMath{131.50}{70.25}{\BThirteenAugThree{btt-eC}{1\&2\&\lambda\&\mu+1\\
+ 0\&1\&\dfrac{\lambda}{2}+2\&1\\0\&0\&2+\lambda\&\mu+1\\}{}\text{．}}
+\BFRichline{6.65}{85.22}{145.35}{若方程组无解，则 \(r([\BS A,\BS b])\ne r(\BS A)\)，故有
+ \(\lambda=-2\)，且 \(\mu\ne-1\)，故本题应选 (A)．}
+\BFRichline{6.65}{93.49}{145.35}{\BThirteenExA{2}(D)\quad \BThirteenAnswerRole 若 \(\BTwelveAx=\BNZeroVec\) 仅有零解，则
+ \(r(\BS A)=n\)，此时 \(r([\BS A,\BS b])\) 可能是 \(n\)，也可能是 \(n+1\)，故 (A) 不成立；}
+\BFRichline{6.65}{101.21}{145.35}{若 \(\BTwelveAx=\BNZeroVec\) 有非零解，则 \(r(\BS A)<n\)，此时
+ \(r([\BS A,\BS b])\) 可能等于 \(r(\BS A)\)，也可能不等于 \(r(\BS A)\)，故 (B) 不成立；}
+\BFRichline{6.65}{108.75}{145.35}{若 \(\BTwelveAx=\BS b\) 有无穷多解，则 \(r(\BS A)=r([\BS A,\BS b])<n\)，
+ 故此时 \(\BTwelveAx=\BNZeroVec\) 有无穷多解，即有非零解，故 (C) 不}
+\LTLine{0}{116.14}{成立．应选 (D)．}
+\BThirteenNoteBox{0}{122.75}{152.00}{182.30}
+\BFNoteLimit{8.17}{128.28}{141.04}{\booknoteicon\bookwordspace (1) 若 \(\BTwelveAx=\BNZeroVec\) 只有零解，则
+ \(r(\BS A)=n\)（列满秩）不能推出 \(r([\BS A,\BS b])=n\)，故 \(\BTwelveAx=\BS b\) 可能有解，}
+\BFNoteLine{2.51}{135.57}{可能无解．}
+\BFNoteLimit{8.17}{142.51}{141.04}{(2) 若 \(\BTwelveAx=\BNZeroVec\) 有无穷多解（有非零解），则
+ \(r(\BS A)<n\)（列不满秩）不能推出 \(r(\BS A)=r([\BS A,\BS b])\)，故}
+\BFNoteLine{2.51}{150.06}{\(\BTwelveAx=\BS b\) 可能有解，可能无解．}
+\BFNoteLine{8.17}{157.43}{(3) 若 \(\BS A\) 行满秩，则 \(r(\BS A)=r([\BS A,\BS b])\)，故 \(\BTwelveAx=\BS b\) 必有解．}
+\BFNoteLimit{8.17}{164.83}{141.04}{(4) 若 \(\BTwelveAx=\BS b\) 有唯一解，则
+ \(r(\BS A)=r([\BS A,\BS b])=\BS A\) 的列数，故 \(\BTwelveAx=\BNZeroVec\) 只有零解．}
+\BFNoteLimit{8.17}{172.22}{141.04}{(5) 若 \(\BTwelveAx=\BS b\) 有无穷多解，则
+ \(r(\BS A)=r([\BS A,\BS b])<\BS A\) 的列数，故 \(\BTwelveAx=\BNZeroVec\) 有非零解．}
+\BFNoteLine{8.17}{177.83}{由 (1)，(2) 可知，(4)，(5) 不能倒推．}
+\BFRichline{6.65}{188.91}{145.35}{\BThirteenExA{3}(B)\quad \BThirteenAnswerRole
+ \(\BTwelveAx=\BNZeroVec\) 的解向量可由基础解系线性表示，选项中的向量分别记为 \(\BNBeta1,\BNBeta2,\BNBeta3,\BNBeta4\)．对}
+\LTLine{0}{196.47}{于 \(\BNBeta i(i=1,2,3,4)\)，若存在 \(x_1,x_2,x_3\)，使得}
+\LTMath{73.61}{203.91}{x_1\BElevenXi1+x_2\BElevenXi2+x_3\BElevenXi3=\BNBeta i\text{，}}
+\LTLine{0}{211.20}{则 \(\BNBeta i\) 可由 \(\BElevenXi1,\BElevenXi2,\BElevenXi3\) 线性表示，即是解向量．因}
+\LTMath{47.61}{224.35}{[\BElevenXi1,\BElevenXi2,\BElevenXi3:\BNBeta1,\BNBeta2,\BNBeta3,\BNBeta4]=}
+\LTMath{91.30}{224.35}{\BElevenAug{btt-fA}{4}{3}{4}{1\&2\&1\&-1\&0\&1\&2\\
+ 2\&-1\&0\&5\&4\&2\&-1\\-3\&0\&-2\&3\&-9\&-3\&-2\\0\&1\&1\&7\&1\&1\&0\\}{%
+ \BElevenRowArrow{btt-fA}{east}{1}{2}{2.57}\BElevenRowArrow{btt-fA}{east}{1}{3}{18.37}}}
+\LTPen{114.60}{219.86}{\((-2)\)倍\\[-.33mm]加至}
+\LTPen{119.14}{227.71}{3倍加至}
+\LinCanvasEnd

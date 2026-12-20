@@ -1,0 +1,54 @@
+% 原印 66。例1.11 后随公式、注；下半正弦/余弦注跨页。
+\vspace*{-1.6mm}
+\BookFormula{$\mathrm e^x=\displaystyle\sum_{n=0}^{\infty}\dfrac{x^n}{n!}$，$x\in\mathbf R$．}
+\begin{booknote}[top=2.45mm,bottom=4.25mm]
+理工类以及自然科学中，当然会用到 $\mathrm e^x=1+x+\dfrac{x^2}{2!}+\dfrac{x^3}{3!}+\cdots$；在社会科学中，也经常会看到这个式子，因为多项式是最简单的．
+\end{booknote}
+\end{bookexample}
+\vspace{1.1mm}
+\BookBodyBlueBlock{三角函数与反三角函数这里公式多、杂，是区分度比较高的部分}
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+ \draw[bookbluedir](18,0)--(18,3.45);
+ \draw[bookbluedir](37,-6.1)..controls(55,1.6)and(74,4.1)..(79.7,-2.85);
+ \node[anchor=west,bookbluegraph]at(79.7,-2.9){\BookSmallHand{一拱的面积为$2$．}};
+ \begin{scope}[shift={(105.6,-5.8)},x=7.6mm,y=7.1mm]
+  \draw[bookbluecurve](0,0)--(3.145,0);
+  \draw[bookbluecurve,domain=0:pi,samples=53]plot(\x,{sin(deg(\x))});
+  \foreach \xx/\tt in {0/{0},.7854/{\frac{\pi}{4}},1.5708/{\frac{\pi}{2}},2.3562/{\frac34\pi},3.1416/{\pi}}{
+    \draw[bookbluecurve](\xx,0)--(\xx,{sin(deg(\xx))});
+    \node[bookbluegraph,below]at(\xx,0){$\tt$};}
+  \node[bookbluegraph]at(1.18,.41){$\frac{\sqrt2}{2}$};\node[bookbluegraph]at(1.95,.41){$\frac{\sqrt2}{2}$};
+  \draw[bookbluecurve](.42,.32)--(-.05,1.10)node[above,bookbluegraph]{$1-\frac{\sqrt2}{2}$};
+  \draw[bookbluecurve](2.67,.28)--(3.20,.99)node[right,bookbluegraph]{$1-\frac{\sqrt2}{2}$};
+ \end{scope}
+\end{tikzpicture}
+\BookElementaryItem{三角函数．}
+\BookTrigStart
+\BookTrigItem{正弦函数与余弦函数．}
+\par\indent 正弦函数 $y=\sin x$［见\BookBodyFigRef{fig-l01-sincos}{a}］，余弦函数 $y=\cos x$［见\BookBodyFigRef{fig-l01-sincos}{b}］．
+\begin{bookbodyfigure}{fig-l01-sincos}
+\input{pages/figures/figure-pages-066-001}
+\end{bookbodyfigure}
+\input{pages/figures/figure-pages-066-002}
+\begin{bookbodycontinuednote}
+\BookBodyNoteFirst 定义域：$(-\infty,+\infty)$，值域：$[-1,1]$．
+\par\noindent\hspace{5.9mm}\BookBodyBlueInline{当 $x\to0^+$ 时，$\sin x\leq1$，$\sin x<x$．}\hspace{5mm}
+\begin{tikzpicture}[x=5.4mm,y=5.2mm,baseline=-.7mm]
+ \draw[bookbluedir](-1.1,0)--(2.22,0)node[bookbluegraph,right]{$x$};\draw[bookbluedir](0,-.54)--(0,1.83)node[bookbluegraph,right]{$y$};
+ \node[bookbluegraph,below left]at(0,0){$O$};\node[bookbluegraph,left]at(0,1){$1$};
+ \node[bookbluegraph,below]at(1.57,0){$\frac{\pi}{2}$};
+ \draw[bookbluecurve](0,0)--(1.25,1.25)node[bookbluegraph,above]{$y=x$};
+ \draw[bookbluecurve,domain=0:1.58,samples=35]plot(\x,{sin(deg(\x))})node[bookbluegraph,below right]{$y=\sin x$};
+\end{tikzpicture}\par
+\vspace{1.95mm}
+\BookBodyNotePoint 奇偶性：$y=\sin x$ 是奇函数，$y=\cos x$ 是偶函数，$x\in(-\infty,+\infty)$．
+\vspace{1.4mm}
+\BookBodyNotePoint 周期性：$y=\sin x$ 和 $y=\cos x$ 均以 $2\pi$ 为最小正周期，$x\in(-\infty,+\infty)$．
+\vspace{2.8mm}
+\BookBodyNotePoint 有界性：$|\sin x|\leq1$，$|\cos x|\leq1$．
+\vspace{3.65mm}
+\BookBodyNotePoint 特殊函数值：\quad $\displaystyle \sin0=0,\ \sin\dfrac{\pi}{6}=\dfrac12,\ \sin\dfrac{\pi}{4}=\dfrac{\sqrt2}{2},\ \sin\dfrac{\pi}{3}=\dfrac{\sqrt3}{2}$，
+\vspace{3.85mm}
+\BookBodyMath{\sin\dfrac{\pi}{2}=1,\ \sin\pi=0,\ \sin\dfrac{3\pi}{2}=-1,\ \sin2\pi=0\text{，}}
+\vspace{3.85mm}
+\BookBodyMath{\cos0=1,\ \cos\dfrac{\pi}{6}=\dfrac{\sqrt3}{2},\ \cos\dfrac{\pi}{4}=\dfrac{\sqrt2}{2},\ \cos\dfrac{\pi}{3}=\dfrac12\text{，}}

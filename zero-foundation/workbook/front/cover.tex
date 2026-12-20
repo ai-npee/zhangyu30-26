@@ -1,0 +1,16 @@
+% Zero foundation uses the same vector cover and title slot as Foundation 30 calculus.
+\begingroup
+\hypersetup{pageanchor=false}
+\let\ZeroCoverBaseForeground\ZYUJFrontForeground
+\renewcommand\ZYUJFrontForeground{%
+ \ZeroCoverBaseForeground
+ % Preserve the existing ordinary book's link on the new location of the title.
+ % The workbook does not contain the overview and intentionally has no link here.
+ \ifcsname r@zeroMapOverview\endcsname
+  \begin{scope}[x=1mm,y=-1mm]
+   \node[anchor=center,inner sep=0pt,outer sep=0pt]at(106.08,146.35)
+    {\ZeroRef{zeroMapOverview}{\setlength{\XeTeXLinkMargin}{0pt}\XeTeXLinkBox{\phantom{\rule{7.4mm}{36.5mm}}}}};
+  \end{scope}
+ \fi}
+\ZYUJFrontCover{30-zero-foundation}[{\thispdfpagelabel{封面}\pdfbookmark[0]{封面}{zeroFrontCover}}]
+\endgroup

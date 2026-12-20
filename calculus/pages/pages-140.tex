@@ -1,0 +1,38 @@
+% 原印140，物理149。首接例2.14青注图2-4，后例2.15的证延141。
+\BookILeaf{140}
+\BookHGap{1.8}
+\BookIFig{seq-l02-fig-log-up}{p139-logup-ref}{\def\BookILogCobVariant{2}\input{assets/sequences-132-141/p139-140-log-iteration}}
+\par\vspace{3.1mm}
+\end{bookhcontinuednote}
+\end{bookexample}
+\BookHGap{1.6}
+\begin{bookexample}{ex-l02-015}
+\BookIPartStart\BookIPart[seq-l02-cos-root]证明方程 $x=\cos x$ 在 $\left(0,\dfrac\pi3\right)$ 内有唯一实根 $a$；
+\par\vspace{1.45mm}\indent\BookIPart 设 $-1\le x_1\le1$，定义 $x_{n+1}=\cos x_n$，$n=1,2,\ldots$，证明 $\displaystyle\BookILim x_n$ 存在，且极限值就是\BookHRef{seq-l02-cos-root}{(1)}中的 $a$．
+\begin{bookiproof}
+\BookIPartStart\BookIPart 令 $F(x)=\cos x-x$，$x\in\left(0,\dfrac\pi3\right)$，则
+\BookHGap{5.8}
+\BookHDisplay{F(0)=1>0,\quad F\left(\dfrac\pi3\right)=\dfrac12-\dfrac\pi3<0\text{，}}
+\par\vspace{6.4mm}\indent 且 $F'(x)=-\sin x-1<0$，故 $F(x)$ 单调递减，于是存在唯一的 $a\in\left(0,\dfrac\pi3\right)$，使得 $F(a)=0$，即 $a=\cos a$，方程在 $\left(0,\dfrac\pi3\right)$ 内有唯一实根 $a$．
+\par\vspace{7.85mm}\indent\BookIPart 由题知，$x_{n+1}=\cos x_n$，由于 $-1\le x_1\le1$，则 $x_{n+1}=\cos x_n\le1$，且 $x_{n+1}=\cos x_n>0$，故 $0<x_n\le1<\dfrac\pi3$，$n>1$．
+\par\vspace{6.75mm}\indent 令 $f(x)=\cos x$，显然 $f(x)$ 在 $\left(0,\dfrac\pi3\right)$ 内单调减少，于是 $\{x_n\}$ 不单调，下面直接考虑 $|x_{n+1}-a|$．
+\BookHGap{4.65}
+\BookIFormulaAt{46.65mm}{|x_{n+1}-a|=|\cos x_n-\cos a|}
+\BookHGap{3.8}
+\BookIFormulaAt{57.9mm}{\mathord{\hbox{\BookILine{p140mvt}{$=|-\sin\xi|\cdot|x_n-a|$}}}}
+\BookHGap{3.8}
+\BookIFormulaAt{57.9mm}{\mathord{\hbox{\BookILine{p140sqrt}{$\displaystyle\le\dfrac{\sqrt3}2$}}}\cdot|x_n-a|}
+\BookHGap{3.8}
+\BookIFormulaAt{57.9mm}{\le\left(\dfrac{\sqrt3}2\right)^2|x_{n-1}-a|}
+\BookHGap{3.8}
+\BookIFormulaAt{67.0mm}{\vdots\mathord{\hbox{\BookIMark{p140contract}}}}
+\BookHGap{3.75}
+\noindent\makebox[\linewidth][l]{\hspace*{57.9mm}$\displaystyle\le\left(\dfrac{\sqrt3}2\right)^n|x_1-a|\text{，}$}%
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=west,inner sep=0pt](p140mvtt)at([xshift=6.35mm,yshift=.9mm]p140mvt.north east){\BookIBlue{拉格朗日中值定理}};
+ \draw[harr]([xshift=-6.3mm]p140mvt.north east)to[bend left=18](p140mvtt.west);
+ \node[anchor=west,inner sep=0pt](p140sqrtt)at([xshift=14.2mm,yshift=.45mm]p140sqrt.north east){\BookIBlue{$\displaystyle\sin\dfrac\pi3$}};
+ \draw[harr](p140sqrt.north east)to[bend left=8](p140sqrtt.west);
+ \node[anchor=west,inner sep=0pt](p140contractt)at([xshift=7.1mm,yshift=.59mm]p140contract){\BookIBlue{\BookHRef{seq-l02-note-squeeze-method}{压缩映射}}};
+ \draw[harr](p140contract)--(p140contractt.west);
+\end{tikzpicture}\par

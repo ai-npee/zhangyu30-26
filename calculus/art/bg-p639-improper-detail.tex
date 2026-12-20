@@ -1,0 +1,79 @@
+% 原印639整体检索图；六法、基本型及含参十结论均置于真实数学分栏。
+\begin{tikzpicture}[x=1mm,y=-1mm]
+ \path[use as bounding box](0,0)rectangle(150.0,218.0);
+ \draw[be longarrow](6.14,1.0)--(6.14,217.1);
+ \foreach \t/\v in {检/87.0,索/100,思/113,路/126}{\node[be rail text]at(1.66,\v){\t};}
+ \node[be target,font=\bookhei\fontsize{13.0bp}{16.6bp}\selectfont](root)at(83.1,5.8)
+ {\BookBGJ{optional-improper-basic}{向 \(\displaystyle\int\frac1{x^p}\,\mathrm dx,\int\frac{\ln x}{x^p}\,\mathrm dx\)靠近}};
+ \node[be detail,anchor=north](a)at(24.45,19.3)
+ {\shortstack{\BookBGToolMap{1}{积分可拆性．}\\[1.75mm]\(\displaystyle\int_a^b f(x)\,\mathrm dx\)\\[2.00mm]
+  \(\displaystyle=\int_a^c f(x)\,\mathrm dx+\)\\[1.20mm]\(\displaystyle\int_c^b f(x)\,\mathrm dx\)}};
+ \node[be detail,anchor=north](b)at(53.75,19.3)
+ {\shortstack{\BookBGToolMap{2}{分母设置法．}\\[1.7mm]\(\displaystyle\text{如 }x^p=\frac1{x^{-p}}\text{，}\)\\[3.15mm]
+  \(\displaystyle\ln^q x=\frac1{\ln^{-q}x}\)}};
+ \node[be detail,anchor=north](c)at(81.1,19.3)
+ {\shortstack{\BookBGToolMap{3}{换元法．}\\[1.14mm]如 \(1-x=t\)，\\[1.0mm]\(\ln x=t\)}};
+ \node[be detail,anchor=north](e)at(110.1,19.3)
+ {\shortstack{\BookBGToolMap{5}{等价代换．}\\[1.10mm]如当 \(x\to0\) 时，\\[.85mm]
+  \(\ln(1+x)\sim x\)，\\[.95mm]\(\arctan x\sim x\)}};
+ \node[be detail,anchor=north](f)at(136.8,19.3)
+ {\shortstack{\BookBGToolMap{6}{加绝}\\对值，用\\绝对值\\判敛法}};
+ \coordinate (r1)at(83.1,14.0);
+ \draw[be wire](root.south)--(r1) (24.45,14.0)--(136.8,14.0);
+ \foreach \n in {a,b,c,e,f}{\draw[be wire](\n.north)--(\n.north|-r1);}
+ \node[be detail,anchor=north,align=left](d)at(96.1,52.68)
+ {\begin{minipage}{72.2mm}\setlength\parindent{0pt}\raggedright
+  \centerline{\BookBGToolMap{4}{分部积分法．}}\par\vspace{1.16mm}
+  \BookIAlignedRow{如 \(\displaystyle\BookBGI{1}{+\infty}{\frac{\sin x}x}
+    =-\left.\frac{\cos x}x\right|_1^{+\infty}-\BookBGI{1}{+\infty}{\frac{\cos x}{x^2}}=\cos1-\)}\par\vspace{1.3mm}
+  \BookIAlignedRow{\(\displaystyle\BookBGI{1}{+\infty}{\frac{\cos x}{x^2}}\text{，}\ 
+    \BookBGI{1}{+\infty}{\left\lvert\frac{\cos x}{x^2}\right\rvert}\leqslant
+    \BookBGI{1}{+\infty}{\frac1{x^2}}=1\text{，}\)故}\par\vspace{1.38mm}
+  \(\displaystyle\BookBGI{1}{+\infty}{\frac{\cos x}{x^2}}\)绝对收敛，从而
+  \(\displaystyle\BookBGI{1}{+\infty}{\frac{\sin x}x}\)收敛
+ \end{minipage}};
+ \draw[be wire](96.10,14.0)--(d.north);
+ \coordinate (bottom)at(83.10,97.95);
+ \draw[be wire](24.45,97.95)--(140.1,97.95);
+ \foreach \n in {a,b,d,f}{\draw[be wire](\n.south)--(\n.south|-bottom);}
+ \draw[be wire](c.south)--(81.1,49.8)--(55.4,49.8)--(55.4,97.95);
+ \draw[be wire](e.south)--(110.1,49.8)--(140.1,49.8)--(140.1,97.95);
+ \node[be panel,align=center](drop)at(83.1,105.38){\BookBGJ{optional-improper-tooling}{抹去无关因式}};
+ \draw[be wire](bottom)--(drop.north);
+ \node[bg dashed,anchor=north](basic)at(77.4,113.5)
+ {\begin{minipage}{133.4mm}\small\raggedright
+ \BookIAlignedRow{用 \(\displaystyle\int\frac1{x^p}\,\mathrm dx,\int\frac{\ln x}{x^p}\,\mathrm dx\) 的基本结论：
+  \BookBGBasicMap{1}{a}{\BookBGI{0}{1}{\frac1{x^p}}}{\BookBGCaseLess p}；
+  \BookBGBasicMap{1}{b}{\BookBGI{0}{1}{\frac{\ln x}{x^p}}}{\BookBGCaseLess p}；}
+ \par\vspace{2.15mm}
+ \BookIAlignedRow{\BookBGBasicMap{2}{a}{\BookBGI{1}{+\infty}{\frac1{x^p}}}{\BookBGCaseGreater p}；
+  \BookBGBasicMap{2}{b}{\BookBGI{1}{+\infty}{\frac{\ln x}{x^p}}}{\BookBGCaseGreater p}\quad 作判定}
+ \end{minipage}};
+ \draw[be wire](drop.south)--(drop.south|-basic.north);
+ \node[anchor=north,bg eq](param)at(77.4,147.0)
+  {\BookGBMapLine{improper-parametric}{含参反常积分敛散性结论大观}};
+ \draw[be wire](basic.south)--(basic.south|-param.north);
+ \coordinate (rows)at(77.4,155.71);
+ \draw[be wire](param.south)--(rows) (25.5,155.7)--(130.3,155.7)
+  (25.5,155.7)--(25.5,158.3) (130.3,155.7)--(130.3,158.3)
+  (77.4,155.7)--(77.4,158.65) (51.8,155.7)--(51.8,195.9) (108.30,155.7)--(108.30,195.9);
+ \node[anchor=north west,bg eq](ca)at(8.7,160.3){\begin{minipage}{42.5mm}\raggedright
+  \BookIAlignedRow{\BookBGParamMap{001}{1}\(\displaystyle\BookBGImproper{1}\)}\par\vspace{2.2mm}
+  \BookIAlignedRow{\BookBGParamMap{002}{2}\(\displaystyle\BookBGImproper{2}\)}\par\vspace{1.85mm}
+  \BookIAlignedRow{\BookBGParamMap{003}{3}\(\displaystyle\BookBGImproper{3}\)}
+ \end{minipage}};
+ \node[anchor=north west,bg eq](cb)at(52.73,160.3){\begin{minipage}{54.7mm}\raggedright
+  \BookIAlignedRow{\BookBGParamMap{005}{5}\(\displaystyle\BookBGImproper{5}\)}\par\vspace{2.7mm}
+  \BookIAlignedRow{\BookBGParamMap{006}{6}\(\displaystyle\BookBGImproper{6}\)}
+ \end{minipage}};
+ \node[anchor=north west,bg eq](cc)at(109.5,160.3){\begin{minipage}{39.7mm}\raggedright
+  \BookIAlignedRow{\BookBGParamMap{009}{9}\(\displaystyle\BookBGImproper{9}\)}\par\vspace{2.7mm}
+  \BookIAlignedRow{\BookBGParamMap{010}{10}\(\displaystyle\BookBGImproper{10}\)}
+ \end{minipage}};
+ \node[anchor=north west,bg eq](cx)at(30.10,200.0)
+ {\BookBGParamMap{004}{4}\(\displaystyle\BookBGImproper{4}\)};
+ \node[anchor=north west,bg eq](cy)at(86.8,199.5){\begin{minipage}{58.9mm}\raggedright
+  \BookIAlignedRow{\BookBGParamMap{007}{7}\(\displaystyle\BookBGImproper{7}\)}\par\vspace{2.1mm}
+  \BookIAlignedRow{\BookBGParamMap{008}{8}\(\displaystyle\BookBGImproper{8}\)}
+ \end{minipage}};
+\end{tikzpicture}

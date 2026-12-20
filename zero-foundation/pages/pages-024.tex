@@ -1,0 +1,33 @@
+% Original printed folio 24.
+\ZeroPage{24}{18.3}{0.03}
+\ZeroMinor{Symmetry}{对称问题}
+\ZeroGap{0.65}
+\ZeroInd{点、函数图像和方程曲线在几种常见的中心对称、轴对称变换下的情况．}
+\ZeroGap{1.55}
+\ZeroCSymmetryTable
+
+\begin{zeroexample}{030}
+若对任意 $x\in\mathbb{R}$，不等式 $\lvert x\rvert\geqslant ax$ 恒成立，则实数 $a$ 的取值范围是 \ZeroCBlankChoice．\par
+\ZeroCWideAhead{0.23}{%
+  \ZeroChoices[twoby]{$a<-1$}{$\lvert a\rvert\leqslant1$}{$\lvert a\rvert<1$}{$a\geqslant1$}
+  \begin{zerosolution}{030}
+  应选 \ZeroAnswerChoice{B}．\par
+  \ZeroInd{如\ZeroFigRef{004}所示，当 $\lvert a\rvert\leqslant1$ 时，$y=ax$ 不超过 $y=\lvert x\rvert$．}
+  \end{zerosolution}
+}{\ZeroFigure{004}{\input{art/zero024-absolute.tex}}}
+\end{zeroexample}
+
+\begin{zeroexample}{031}
+已知函数 $y=\dfrac{\lvert x^2-1\rvert}{x-1}$ 的图像与函数 $y=kx$ 的图像恰有两个不同交点，则实数 $k$ 的取值范围是\ZeroCBlank．\par
+\ZeroCSided{0.741}{0.251}{%
+  \begin{zerosolution}{031}
+  应填 $0<k<1$ 或 $1<k<2$．\par
+  \ZeroInd{$\displaystyle y=\frac{\lvert x^2-1\rvert}{x-1}=\frac{\lvert(x-1)(x+1)\rvert}{x-1}=
+  \begin{cases}x+1,&x>1,\\
+  -(x+1),&-1\leqslant x<1,\\
+  x+1,&x<-1,
+  \end{cases}$ 如\ZeroFigRef{005}所示．}
+  \ZeroNo{欲使函数 $y=\dfrac{\lvert x^2-1\rvert}{x-1}$ 与 $y=kx$ 恰有两个不同交点，则当 $0<k<1$ 或 $1<k<2$ 时成立．}
+  \end{zerosolution}
+}{\ZeroFigure{005}{\input{art/zero024-rational.tex}}}
+\end{zeroexample}

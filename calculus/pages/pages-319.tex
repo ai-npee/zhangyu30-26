@@ -1,0 +1,80 @@
+% 原印319；例10.8余分析，另起「其他几何应用」、形心和例10.9题。
+\BookVPage{319}{18.10}{.63}{15.10}
+\bookkai
+\indent\BookCirc{2}a.\,\(f(x+2)-f(x)\Rightarrow\)联想周期性（本题中的 \(f(x)\) 未必具有周期性）．\par
+\BookHGap{1.9}
+\indent 若 \(f(x)\) 是周期为 \(T\) 的周期函数，则
+ \(\displaystyle\int_{\hbox{\BookNRect{aa319-a}{\(a\)}}}^{a+T} f(x)\,\BookND x
+ =\BookYI0T{f(x)}x\,(f(x+T)=f(x))\)．\par
+\BookNAttachedText{aa319-a}{aa319-x}{south}{-33.3}{-2.5}{east}{\BookHCyan{\(x\)}}
+\BookNOverlay{\draw[harr](aa319-a.south)--(aa319-x.east);}
+\BookHGap{2.6}
+\indent 设 \(\displaystyle F(x)=\BookYI x{x+2}{f(t)}t\)，则
+ \(\displaystyle\bar f=\dfrac{F(1)}2\)．\par
+\BookHGap{2.5}
+\indent b.\,反写一至两步，联想经典形式
+ \(\displaystyle\left[\BookYI{\varphi_1(x)}{\varphi_2(x)}{f(t)}t\right]'\)，则
+\BookHGap{2.15}
+\BookNMathCentre{\BookVMathMark{aa319-ft}{\left[\BookYI x{x+2}{f(t)}t\right]'}
+ =\BookVMathMark{aa319-ff}{f(x+2)-f(x)}\text{．}}
+\BookNOverlay{\draw[harr]([yshift=-1.6mm]aa319-ff.south)--
+ ([yshift=-1.6mm]aa319-ft.south east);}
+\BookHGap{2.35}
+\indent 由 a.\,或者 b.\,都可以想到，令
+ \(\displaystyle F(x)=\BookYI x{x+2}{f(t)}t\)．
+\end{booknanalysis}
+\begin{booksolution}
+应填 \(\dfrac14\)．\par
+\indent 记 \(F(x)=\)\BookNUnder{aa319-fvar}{\(\displaystyle\BookYI x{x+2}{f(t)}t\)}，则
+\BookNAttachedText{aa319-fvar}{aa319-fvar-text}{south}{-6.1}{-2.25}{north}{\BookHCyan{\BookNRef{minor-l08-variable-definition}{变限积分函数}}}
+\BookHGap{2.3}
+\BookNMathCentre{F'(x)=f(x+2)-f(x)=x,}
+\BookHGap{1.5}
+\BookVRow{故}{F(x)=\BookWIn{x}{x}=\dfrac12x^2+C\text{．}}
+\BookHGap{2.9}
+\indent 由 \(\displaystyle F(0)=\BookYI02{f(x)}x=0=C\)，得 \(F(x)=\dfrac12x^2\)，
+ 则 \(\displaystyle\BookYI13{f(x)}x=F(1)=\dfrac12\)，故
+\BookHGap{2.25}
+\BookNMathCentre{\bar f=\dfrac1{3-1}\BookYI13{f(x)}x=\dfrac12F(1)=\dfrac14\text{．}}
+\BookMethod{学会观察条件，得到有效信息，产生联想，进而快速解题．}
+\end{booksolution}\end{bookexample}
+\BookHGap{3.55}
+\BookAAMajor{其他几何应用（仅数学一、数学二）}{section-l10-other-geometry}{other-geometry}
+\setcounter{bookminor}{0}
+\BookAAMinor{“平面上的曲边梯形”的\texorpdfstring{\BookNMark{aa319-center}{形心坐标}}{形心坐标}公式}
+ {minor-l10-centroid}{centroid}．\par
+\BookAACyanArrow{aa319-center}{32.3}{3.35}{west}{north}{是几何量，还有质心、重心}
+\BookAAWrap{设平面区域 \(D=\{(x,y)|0\leqslant y\leqslant f(x),a\leqslant x\leqslant b\}\)，
+ \(y=f(x)\) 在 \([a,b]\) 上连续，如\BookAAFig{009}{9}所示．现推导}
+\BookHGap{1.55}
+\BookAASpread{.643}{%
+ \noindent \(D\) 的形心坐标 \(\bar x,\bar y\) 的计算公式．
+ \BookAAEq{formula-l10-centroid-x}{\bar x=
+  \dfrac{\iint_D x\,\BookND\sigma}{\iint_D\BookND\sigma}
+  =\BookVBoxedMath{aa319-repeatx}{
+   \dfrac{\int_a^b\BookND x\BookYI0{f(x)}x{y}}
+    {\int_a^b\BookND x\BookYI0{f(x)}{}{y}}}
+  =\BookVBoxedMath{aa319-applyx}{\dfrac{\BookYI ab{xf(x)}x}{\BookYI ab{f(x)}x}}
+ \text{；}}{}
+ \BookHGap{6.1}
+ \BookAAEq{formula-l10-centroid-y}{\bar y=
+  \dfrac{\iint_D y\,\BookND\sigma}{\iint_D\BookND\sigma}
+  =\BookVBoxedMath{aa319-repeaty}{
+   \dfrac{\int_a^b\BookND x\BookYI0{f(x)}y{y}}
+    {\int_a^b\BookND x\BookYI0{f(x)}{}{y}}}
+  =\BookVBoxedMath{aa319-applyy}{\dfrac{\frac12\BookYI ab{f^2(x)}x}{\BookYI ab{f(x)}x}}
+ \text{．}}{}
+}{\BookAAGraph{009}}
+\BookNAttachedText{aa319-repeatx}{aa319-iterated}{south west}{-22.0}{-4.2}{east}{\BookHCyan{累次积分}}
+\BookNOverlay{%
+ \draw[harr]([yshift=-.52mm]aa319-repeatx.south west)
+    to[out=-158,in=9]([xshift=.52mm]aa319-iterated.north east);
+ \draw[harr]([yshift=.55mm]aa319-repeaty.north west)
+    to[out=162,in=-8]([xshift=.52mm]aa319-iterated.south east);}
+\BookNAttachedText{aa319-applyy}{aa319-centroid-text}{east}{6.9}{-2.0}{west}{\BookHCyan{套公式，记住结论即可}}
+\BookNOverlay{%
+ \draw[harr](aa319-applyx.north east)to[bend left=5](aa319-centroid-text.north west);
+ \draw[harr](aa319-applyy.east)--(aa319-centroid-text.west);}
+\BookHGap{3.35}
+\begin{bookexample}{ex-l10-009}
+设曲线 \(L\) 的方程为 \(y=\dfrac14x^2-\dfrac12\ln x,\ 1\leqslant x\leqslant\BookYE\)，\(D\) 是由曲线 \(L\) 和直线 \(x=1,x=\BookYE\) 及 \(x\) 轴围成的平面图形，则 \(D\) 的形心的横坐标为\BookWBlank．

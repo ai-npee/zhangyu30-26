@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1mm,y=-1mm,annotblue,line width=.43pt,>=Straight Barb]
+ \node[anchor=west,inner sep=0pt] at(0,6.08){\bookannotation{助记：\(EX=E[E(X\mid Y)]\)}};
+ \node[anchor=west,inner sep=0pt] at(8.65,12.3){\bookannotation{\(DX=E[D(X\mid Y)]+D[E(X\mid Y)]\)}};
+ \draw(26.1,6.00)ellipse[x radius=5.07mm,y radius=1.8mm];
+ \draw(28.1,12.40)ellipse[x radius=4.9mm,y radius=1.8mm];
+ \draw(44.85,12.40)ellipse[x radius=4.9mm,y radius=1.8mm];
+ \draw[->](26.15,4.2)to[out=-100,in=180](33.0,.81);
+ \node[anchor=west,inner sep=0pt]at(33.5,.55){\bookannotation{肋骨\(X\mid Y\)条件}};
+ \foreach \x/\c in {20.2/e,25.0/v,36.4/v,41.3/e}{
+  \node[anchor=north,inner sep=0pt]at(\x,15.05){\bookannotation{\(\mathrm{\c}\)}};
+  \draw[line width=.36pt](\x-1,14.28)--(\x+1,14.28);}
+\end{tikzpicture}

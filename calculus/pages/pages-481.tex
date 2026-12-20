@@ -1,0 +1,78 @@
+% 原印481：续例16.24、排例16.25与青注、例16.26解起。终句实跨482。
+\BookAQPage{481}{17.55}{.62}{17.80}
+\BookAQD{\BookAQL\left|\dfrac{b_{n+1}}{b_n}\right|=\BookAQL\dfrac{n+1}{n+2}=1\text{，}}
+\BookAQG{2.25}
+\noindent 所以收敛半径 \(\widetilde R=1\)．当 \(x=1\) 时，级数
+ \BookAQM{\BookAQS[0]{\dfrac1{n+1}}} 发散；当 \(x=-1\) 时，级数
+ \BookAQM{\BookAQS[0]{\dfrac1{n+1}(-1)^{n+1}}} 收敛，故收敛域为 \([-1,1)\)．\par
+\BookAQG{1.80}
+\indent 综上，选\BookAQRef{ex-l16-024-choice-B}{(B)}．
+\end{booksolution}
+\end{bookexample}
+\BookAPPace{17.55}
+\BookAQG{2.55}
+\begin{bookexample}{ex-l16-025}
+已知 \BookAQM{\BookAQS{\dfrac{n!}{n^n}\mathrm e^{-nx}}} 的收敛域为 \((a,+\infty)\)，则 \(a=\)\BookBlank．\par
+\BookAQG{2.7}
+\begin{booksolution}
+应填 \(-1\)．\par
+\indent 因为\par
+\BookAQG{1.85}
+\BookAQD{\BookAQL\left|\dfrac{(n+1)!}{(n+1)^{n+1}}\mathrm e^{-(n+1)x}
+ \cdot\dfrac{n^n}{n!}\mathrm e^{nx}\right|
+ =\BookAQL\left|\left(\dfrac n{n+1}\right)^n\mathrm e^{-x}\right|
+ =\mathrm e^{-x-1}\text{，}}
+\BookAQG{2.35}
+\noindent 所以当 \(\mathrm e^{-x-1}<1\)，即 \(x>-1\) 时，级数收敛，当
+ \(\mathrm e^{-x-1}>1\)，即 \(x<-1\) 时级数发散，所以 \(a=-1\)．
+\end{booksolution}
+\BookAQG{2.55}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=3.35mm,bottom=3.6mm]
+\BookAQCyan{19.2}\BookAQKey{note-l16-general-domain}\BookNFitAfterBadge{8.65mm}{(1) 当 \(x=-1\) 时，
+ \BookAQM{\dfrac{u_{n+1}}{u_n}=\dfrac{\mathrm e}{\left(1+\dfrac1n\right)^n}}，分母单调增加，且
+ \BookAQM{\left(1+\dfrac1n\right)^n\to\mathrm e(n\to\infty)}，故
+ \BookAQM{\left(1+\dfrac1n\right)^n<\mathrm e}，}\par
+ \BookAQG{2.75}
+ \noindent 故\BookAQUnder{aq481-monotone}{\BookAQM{\dfrac{u_{n+1}}{u_n}>1}，且 \(u_n>0\)}，故
+ \BookAQM{\BookAQL u_n\ne0}，即当 \(x=-1\) 时级数发散．\par
+\BookAQArrow{aq481-monotone.south}{2.3}{-4.55}{west}{-95}{179}{\(u_n\) 单调增加，且是正项级数，所以一定发散}
+\BookAQG{13.15}
+\indent\BookAQKey{note-l16-general-domain-002}(2) 对于\BookAQUnder{aq481-general}{一般函数项级数}的收敛域，
+ 可以不是对称区间，也没有“\BookAQUnder{aq481-symmetric}{收敛半径}”这一概念．\par
+\BookAQArrow{aq481-general.north}{5.4}{4.1}{west}{50}{175}{包含非幂级数，如指数级数、对数级数}
+\BookNOverlay{%
+ \node[anchor=west,inner sep=0pt](aq481-sym-note)
+ at([xshift=5.2mm,yshift=13.6mm]aq481-symmetric.north west)
+ {\parbox[t]{36.2mm}{\BookAQBlue{收敛半径只针对幂级数}\\[.50mm]
+  \begingroup\def\BookAQShiftMode{0}\BookAQArt{shift}\endgroup}};
+ \draw[aq arrow](aq481-symmetric.north west)to[out=88,in=180]
+ ([yshift=-1.0mm,xshift=-.35mm]aq481-sym-note.north west);}
+\end{booknote}
+\end{bookexample}
+\BookAQG{3.0}
+\begin{bookexample}{ex-l16-026}
+\begingroup\fontsize{9.15bp}{17.55bp}\selectfont\medmuskip=1.45mu\thickmuskip=1.9mu
+设 \BookAQM{\BookAQS{a_n(x+1)^n}} 在点 \(x=1\) 处条件收敛，则幂级数
+ \BookAQM{\BookAQS{na_n(x-1)^n}} 在点 \(x=2\) 处\BookALChoiceBlank．\par\endgroup
+\BookAQG{2.30}
+\BookAQFourChoice{ex-l16-026}{绝对收敛}{条件收敛}{发散}{敛散性不确定}
+\BookAQG{1.35}
+\BookAnalysis{思路：
+ \BookAQM{a_n(x+1)^n\xrightarrow{\text{平移}}a_n(x-1)^n
+  \xrightarrow{\text{求导}}na_n(x-1)^{n-1}\xrightarrow{\text{乘}(x-1)}na_n(x-1)^n}．}
+\BookAQG{.9}
+\begin{booksolution}
+应选\BookNChoiceRef{ex-l16-026}{A}．\par
+\BookAQG{1.65}
+\indent 根据“\BookAQRef{note-l16-power-radius-003}{三、3.注(3)}”，由
+ \BookAQM{\BookAQS{a_n(x+1)^n}} 在点 \(x=1\) 处条件收敛，知\par
+\BookAQG{1.8}
+\BookAQD{R=\lvert x_1-x_0\rvert=\lvert 1-(-1)\rvert=2\text{，}}
+\BookAQG{1.85}
+\noindent 且收敛区间为 \((-3,1)\)；\par
+\BookAQG{1.45}
+\BookAQInlinePanel{74.1}{\fontsize{8.96bp}{16.85bp}\selectfont\medmuskip=1.5mu\thickmuskip=2.0mu\indent 根据“\BookAQRef{note-l16-power-domain-shift-001}{三、4.(2)注3(1)}
+ 和\BookAQRef{note-l16-power-domain-shift-003}{(3)}”，将 \((x+1)^n\) 转化为 \((x-1)^n\)，
+ 也就是把级数的中心点由 \(-1\) 转\par}
+\BookAQFixed{aq481-shift-diagram}{92.0}{222.55}{\begingroup\def\BookAQShiftMode{1}\BookAQArt{shift}\endgroup}
+% 真482续「移到1」，该页主例16.26和解均未关。

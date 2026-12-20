@@ -1,0 +1,61 @@
+% Printed p112, physical p120. The coefficient/augmented matrices follow p111's original system.
+\LinCanvasBegin{226}
+\LTLine{0}{7.94}{该方程组的\LinUnderline{系数矩阵}}
+\LTPen{3.68}{13.53}{由未知数 \(x_i\) 前的系数 \(a_{ij}\) 组成的矩阵}
+\LTMath{73.43}{23.39}{\BS A=\BTwelveAc}
+\LTLine{0}{38.94}{就是若干个列向量拼成的，且其增广矩阵}
+\LTMath{72.80}{54.21}{\BElevenAug{bt12-gen112}{4}{4}{5}{a_{11}\&a_{12}\&\cdots\&a_{1n}\&b_1\\
+ a_{21}\&a_{22}\&\cdots\&a_{2n}\&b_2\\\vdots\&\vdots\&\phantom{\cdots}\&\vdots\&\vdots\\
+ a_{m1}\&a_{m2}\&\cdots\&a_{mn}\&b_m\\}{%
+ \BTwelveColumnsBox{bt12-gen112}{1}{4}{4}\BTwelveColumnsBox{bt12-gen112}{5}{5}{4}}}
+\LTPen{65.55}{35.34}{系数矩阵}
+\LTPen{82.79}{36.19}{自由项：由方程组等号右边的 \(b_i\) 组成的列向量}
+\LTArrow{71.38,44.28}{71.38,39.31}
+\LTArrow{85.05,44.27}{85.05,40.02}
+\LTLine{0}{69.32}{就是\LinUnderline{系数矩阵再添加一个列向量拼成的}．}
+\LTPen{41.40}{72.82}{增广矩阵 \(=[\BS A:\BS b]=\)［系数矩阵：自由项］}
+\LinBlueArrow(29.02,70.97)..controls(30.26,73.82)and(35.72,75.05)..(40.88,74.58);
+\BFRichline{6.65}{81.91}{145.35}{仔细观察，把上述方程组写成向量的形式便不难看出，
+ \BNTerm{该方程组的未知数就是向量组中各成员的}}
+\LTLine{0}{88.57}{\BNTerm{系数：}}
+\LTMath{73.56}{95.98}{\BTwelveLinear=\BS\beta\text{，}}
+\LTPen{100.70}{94.34}{向量的线性组合}
+\LTArrow{91.82,96.07}{100.06,96.07}
+\LTPen{18.26}{101.46}{理解：\((x_1,x_2,\cdots,x_n)^{\mathrm T}\) 为非齐次方程组的解向量，\\[.83mm]
+ 则解向量的各分量 \(x_1,x_2,\cdots,x_n\) 为向量组 \(\BNAlist n\) 表示向量 \(\BS\beta\) 的组合系数}
+\LinBlueArrow(53.34,96.35)..controls(49.41,95.77)and(46.04,97.00)..(44.38,99.20);
+\LTLine{0}{115.55}{其中}
+\LTMath{73.68}{131.08}{\BNAlpha j=\BTwelveAj\text{，}j=1,2,\cdots,n\text{，}\BS\beta=\BTwelveBj\text{．}}
+\LTPen{125.40}{122.04}{上一讲向量组已经解\\[.54mm]决了形式上的问题，\\[.54mm]
+ 这一讲主要落实到求\\[.54mm]解具体数字．}
+\BFRichline{6.65}{146.03}{145.35}{所以从本质上说，\BNTerm{方程组问题就是向量组问题，}
+ \BTwelveInkOval{\BNTerm{方程组}}\BNTerm{和}\BTwelveInkOval{\BNTerm{向量组}}\BNTerm{是同一个问题的}\BTwelveInkBox{\BNTerm{两种表现形式}}\BNTerm{，}}
+\LTLine{0}{152.62}{\BTwelveInkBox{\BNTerm{其本质一样}}\BNTerm{，所以}\LinUnderline{\BNTerm{解决方法也一样}}\BNTerm{．}}
+\LTPen{108.71}{137.07}{理论问题}
+\LTPen{91.49}{152.37}{实际问题}
+\LinBlueArrow(100.39,142.93)..controls(101.36,139.79)and(105.58,138.42)..(107.85,138.70);
+\LinBlueArrow(83.31,149.25)..controls(83.90,152.33)and(86.56,154.52)..(90.86,153.74);
+\LTArrow{139.01,142.92}{139.01,136.26}
+\BFRichline{6.65}{159.54}{145.35}{\BTwelveInkBox{求解}线性方程组，就是对增广矩阵作\BTwelveInkBox{初等行变换}，
+ 化成\BTwelveInkBox{行阶梯形矩阵}，然后求解．这个基本方法贯}
+\LTLine{0}{166.20}{穿这门课程始终．}
+\LTPen{-2.35}{156.02}{考查}
+\LinBlueArrow(-.70,159.44)..controls(-.34,161.24)and(3.74,161.55)..(6.34,160.02);
+\LTPen{67.08}{163.01}{方法}
+\LTPen{97.10}{163.03}{目的}
+\LTPen{0}{171.30}{初等行变换，不改变未知数的值，属于同解变换}
+\LTPen{101.15}{171.50}{方便得出真实约束的个数并求未知数}
+\LTArrow{68.96,167.01}{64.86,171.01}
+\LTArrow{99.85,166.25}{104.60,170.36}
+\LTPen{34.45}{181.83}{（仅数学一）用解空间表示}
+\LTPen{13.20}{189.24}{用线性无关的向量（在方程组中，称为“基础解系”）表示}
+\LTPen{32.43}{196.66}{（仅数学一）即向量空间中的基}
+\LTPen{32.46}{203.89}{也为解向量的极大线性无关组}
+\LTArrow{51.20,188.73}{51.20,185.38}
+\LTArrow{51.20,192.95}{51.20,196.22}
+\LTArrow{51.20,200.31}{51.20,203.48}
+\LinBlueArrow(84.05,208.95)..controls(85.88,201.20)and(78.67,197.76)..(72.75,198.28);
+\BFRichline{6.65}{211.63}{145.35}{接下来，该方程组\LinUnderline{有无穷多解时，如何表示出所有的解}？这又是某个（无穷）向量组用什么 “代表”}
+\BFRichline{0}{218.50}{151.99}{来表示的问题，\BNTerm{这个“代表”就是基础解系}．于是，解线性方程组便成了这一部分的关键．希望考生能发}
+\BFRichline{0}{225.44}{151.99}{现：解方程组所得到的解 \(x_1,x_2,\cdots,x_n\) 就是描述向量与向量之间关系的\BTwelveInkBox{表示系数}．}
+\LinCanvasEnd

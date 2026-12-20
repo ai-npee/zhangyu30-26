@@ -1,0 +1,55 @@
+% 例45解只续末句；例48题、解先在本页开，784才续排除法。
+\BookBVPage{783}{17.1}{1.45}
+\BookBVN{\BookBVmath{\BookBVS{n=1}{(-1)^n\tan\frac\pi{3n}}} 条件收敛．}
+\end{bookBTsolution}
+\end{bookBTseries}
+\BookBVPace{17.1}
+\BookBVg{4.63}
+\begin{bookBTseries}{046}
+判别级数 \BookBVmath{\BookBVS{n=1}{\frac{(-1)^{n-1}}{\sqrt n}\ln\frac{n+1}{n}}} 的敛散性．
+\end{bookBTseries}
+\BookBVg{2.3}
+\begin{bookBTsolution}{046}
+当\(n\to\infty\)时，\par
+\BookBVg{2.55}
+\BookBVR[48.0mm]{\frac{(-1)^{n-1}}{\sqrt n}\ln\frac{n+1}{n}
+ =\frac{(-1)^{n-1}}{\sqrt n}\left[\frac1n-\frac1{2n^2}+o\left(\frac1{n^2}\right)\right]}
+\BookBVg{3.95}
+\BookBVR[68.0mm]{=(-1)^{n-1}\frac1{n^{3/2}}
+ -(-1)^{n-1}\frac1{2n^{5/2}}+o\left(\frac1{n^{5/2}}\right)\text{，}}
+\BookBVg{3.8}
+\BookBVN{\BookBVfit{\linewidth}{对于 \BookBVmath{\BookBVS{n=1}{(-1)^{n-1}\frac1{n^{3/2}}}}，显然绝对收敛；
+ 对于 \BookBVmath{\BookBVS{n=1}{\left[-(-1)^{n-1}\frac1{2n^{5/2}}+o\left(\frac1{n^{5/2}}\right)\right]}}，显然绝对收敛，所以}}
+\BookBVg{3.95}
+\BookBVN{\BookBVmath{\BookBVS{n=1}{\frac{(-1)^{n-1}}{\sqrt n}\ln\frac{n+1}{n}}} 绝对收敛．}
+\end{bookBTsolution}
+\BookBVg{4.05}
+\begin{bookBTseries}{047}
+设常数\(p>0\)，判别级数
+ \BookBVmath{\BookBVS{n=2}{\frac{(-1)^n}{[\sqrt n+(-1)^n]^p}}} 的敛散性．
+\end{bookBTseries}
+\BookBVg{2.83}
+\begin{bookBTsolution}{047}
+当\(n\to\infty\)时，\par
+\BookBVg{9.25}
+\BookBVR[24.05mm]{\frac{(-1)^n}{[\sqrt n+(-1)^n]^p}
+ =\frac{(-1)^n}{n^{p/2}}\cdot\frac1{\left[1+\frac{(-1)^n}{\sqrt n}\right]^p}
+ =\frac{(-1)^n}{n^{p/2}}\left[1-p\frac{(-1)^n}{\sqrt n}+\frac{p(p+1)}{2n}+o\left(\frac1n\right)\right]}
+\BookBVg{3.35}
+\BookBVR[47.65mm]{=(-1)^n\frac1{n^{p/2}}-\frac p{n^{(p+1)/2}}
+ +(-1)^n\frac{p(p+1)}{2n^{1+p/2}}+o\left(\frac1{n^{1+p/2}}\right)\text{．}}
+\BookBVg{3.7}
+\BookBVT{对于 \BookBVmath{\BookBVS{n=2}{(-1)^n\frac1{n^{p/2}}}}，当\(p>2\)时，绝对收敛；当\(0<p\leq2\)时，条件收敛．}
+\BookBVg{3.53}
+\BookBVT{对于 \BookBVmath{\BookBVS{n=2}{\left(-\frac p{n^{(p+1)/2}}\right)}}，当\(p>1\)时，收敛；当\(0<p\leq1\)时，发散．}
+\BookBVg{3.57}
+\BookBVT{对于 \BookBVmath{\BookBVS{n=2}{\left[(-1)^n\frac{p(p+1)}{2n^{1+p/2}}+o\left(\frac1{n^{1+p/2}}\right)\right]}}，当\(p>0\)时，绝对收敛．}
+\BookBVg{6.28}
+\BookBVT{\BookBVfit{\dimexpr\linewidth-\parindent\relax}{综上，当\(0<p\leq1\)时，原级数发散；当\(1<p\leq2\)时，原级数条件收敛；当\(p>2\)时，原级数绝对收敛．}}
+\end{bookBTsolution}
+\BookBVg{3.22}
+\begin{bookBTseries}{048}
+若 \BookBVmath{\BookBVS{n=1}{a_n}} 条件收敛，且 \BookBVmath{\BookBVL\frac{a_{n+1}}{a_n}=a}，则\(a=\BookBVBlank\)．\par
+\BookBVg{2.95}
+\begin{bookBTsolution}{048}
+应填\(-1\)．\par

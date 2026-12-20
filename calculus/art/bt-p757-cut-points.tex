@@ -1,0 +1,14 @@
+% 原印757例17：原蓝批「行不通」及五刻线，不把它写入黑字解。
+\begin{tikzpicture}[x=1mm,y=1mm,baseline,remember picture]
+ \path[use as bounding box](0,0)rectangle(63,15.4);
+ \begin{scope}[overlay,xshift=9.20mm]
+ \node[anchor=base west,inner sep=0pt,font=\BookBTBlueFont] (bt-757-attempt) at(4.5,11.4)
+  {\BookBTMapLink{bt-757-split}{bt-757-limit}
+   {\(\displaystyle=\lim_{h\to0^+}f(\xi)\BookBTI{-1}1{\frac h{h^2+x^2}}x=\cdots\)\,行不通\((-1<\xi<1)\)．}};
+ \draw[bookline,line width=.50pt,line cap=round](24.40,5.24)--(60.95,5.24);
+ \foreach \xx/\f in {24.40/{-1},31.70/{-\sqrt h},42.70/{0},53.55/{\sqrt h},60.95/{1}}{
+  \draw[bookline,line width=.44pt](\xx,5.24)--++(0,1.33);
+  \node[font=\BookBTBlueFont,inner sep=0pt,anchor=north,outer sep=0pt]at(\xx,4.91){\(\f\)};
+ }
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,11 @@
+\BookBodyDiagram{%
+\begin{tikzpicture}[bookgraphtext,x=5.23mm,y=6.2mm]
+ \draw[bookax](-.63,0)--(8.51,0)node[below]{$x$};
+ \draw[bookax](0,-1.32)--(0,2.16)node[right]{$y$};
+ \draw[bookguide](pi/2,0)--(pi/2,1) (3*pi/2,0)--(3*pi/2,-1);
+ \draw[bookcurve,domain=0:2*pi,samples=75]plot(\x,{sin(deg(\x))});
+ \node[below left]at(0,0){$O$};
+ \node[below]at(pi/2,0){$\frac{\pi}{2}$};\node[below left]at(pi,0){$\pi$};
+ \node[above]at(3*pi/2,0){$\frac{3\pi}{2}$};\node[below right]at(2*pi,0){$2\pi$};
+ \node[above]at(3.11,.97){$y=\sin x$};
+\end{tikzpicture}}

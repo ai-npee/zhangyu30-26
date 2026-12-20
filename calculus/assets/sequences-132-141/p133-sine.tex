@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=2.15mm,y=2.30mm,baseline=0mm,color=bookteal]
+ \draw[iaxes](-2.2,0)--(6.85,0)node[itxt,right]{$x$};
+ \draw[iaxes](0,-2.2)--(0,3.85)node[itxt,left]{$y$};
+ \draw[icurve](-1.63,-1.63)--(3.68,3.68)node[itxt,right]{$y=x$};
+ \draw[icurve,domain=0:6.3,samples=70]plot(\x,{sin(deg(\x))});
+ \node[itxt,above]at(5.7,1.15){$y=\sin x$};
+ \node[itxt,below right]at(0,0){$O$};
+\end{tikzpicture}

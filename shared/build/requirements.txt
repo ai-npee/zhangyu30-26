@@ -1,0 +1,3 @@
+# Versions used for the Windows acceptance build.
+PyMuPDF==1.27.2.3
+pikepdf==9.11.0

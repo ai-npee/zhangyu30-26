@@ -1,0 +1,28 @@
+% 三个手注小图：|sin x|、|ln x|、ln|x|的真函数，区别原虚线、方向及断点。
+\begin{tikzpicture}[x=1mm,y=.84mm]
+\path[use as bounding box](0,-7)rectangle(96,13.50);
+\node[bb note,anchor=west]at(0,.16){常见：};
+\begin{scope}[shift={(14.55,0)}]
+ \draw[bb arrow](-6.2,0)--(22.6,0)node[bb note,right]{\(x\)};
+ \draw[bb arrow](0,-6.0)--(0,10.9)node[bb note,left]{\(y\)};
+ \draw[bb bx,domain=0:360,variable=\p,samples=51]plot({\p/26.0},{3.2*abs(sin(\p))});
+ \draw[bb bd,domain=180:360,variable=\p,samples=27]plot({\p/26.0},{3.2*sin(\p)});
+ \node[bb note,above]at(9.5,4.35){\(y=|\sin x|\)};
+ \node[bb note,below left]at(0,0){\(O\)};
+\end{scope}
+\begin{scope}[shift={(47,-2.5)}]
+ \draw[bb arrow](-7.1,0)--(20.6,0)node[bb note,right]{\(x\)};
+ \draw[bb arrow](0,-5.0)--(0,9.45)node[bb note,left]{\(y\)};
+ \draw[bb bx,domain=.21:3.4,variable=\p,samples=59]plot({4.6*\p},{3.9*abs(ln(\p))});
+ \draw[bb bd,domain=.41:1,variable=\p,samples=26]plot({4.6*\p},{3.9*ln(\p)});
+ \node[bb note,above]at(9.3,5.15){\(y=|\ln x|\)};
+ \node[bb note,below left]at(0,0){\(O\)};
+\end{scope}
+\begin{scope}[shift={(78.9,-3.25)}]
+ \draw[bb arrow](-10.8,0)--(14.8,0)node[bb note,right]{\(x\)};
+ \draw[bb arrow](0,-4.1)--(0,9.18)node[bb note,left]{\(y\)};
+ \foreach \q in {-1,1}{\draw[bb bx,domain=.38:3.3,variable=\p,samples=37]plot({\q*3.15*\p},{4.75*ln(\p)});}
+ \node[bb note,above]at(8.0,6.8){\(y=\ln|x|\)};
+ \node[bb note,below left]at(0,0){\(O\)};
+\end{scope}
+\end{tikzpicture}

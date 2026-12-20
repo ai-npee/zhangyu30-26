@@ -1,0 +1,49 @@
+% Original printed 128. Note of 2.2, complete Example 2.3, beginning of Example 2.4.
+\vspace*{-1.05mm}{\def\BookHNoteLead{21.05}\begin{bookhcontinuednote}{seq-l02-note-example-2}
+(1)\,此命题反过来不对，如取\BookHM{a_n=(-1)^n}，则
+\BookHM{\BookHLN|(-1)^n|=1}．但\BookHM{\BookHLN(-1)^n}不存在．
+\BookHNotePart{2}在本题中若\BookHM{A=0}，则
+\BookHM{\bigl||a_n|-|A|\bigr|=\bigl||a_n|-0\bigr|=|a_n-0|}，
+即有\BookHM{\BookHLN a_n=0\Leftrightarrow\BookHLN|a_n|=0}，这个结论常用．\BookHGap{1.55}
+\BookHBlueBlock{\hfill\begin{minipage}{.48\linewidth}\BookHCyan{\(\nearrow\)\ 例，
+\BookHM{\BookHLN\frac{\sin n}{n^2}}．\par
+由\BookHM{0\le\left|\frac{\sin n}{n^2}\right|\le\frac1{n^2}}，
+得\BookHM{\BookHLN\left|\frac{\sin n}{n^2}\right|=0}，
+故\BookHM{\BookHLN\frac{\sin n}{n^2}=0}．}\end{minipage}\hspace{1.2mm}}
+一般地，若要证\BookHM{\BookHLN a_n=0}，可转化为证\BookHM{\BookHLN|a_n|=0}，
+由于\BookHM{|a_n|\ge0}，若使用夹逼准则，便省了一半的力气，只需找到一个数列\BookHM{\{b_n\}}满足\BookHM{|a_n|\le b_n}，且\BookHM{\BookHLN b_n=0}即可．
+\BookHNotePart{3}此结论对函数亦成立，即若\BookHM{\lim_{x\to x_0}f(x)=A}，
+则\BookHM{\lim_{x\to x_0}|f(x)|=|A|}，而反之不成立．但
+\BookHM{\lim_{x\to x_0}f(x)=0\Leftrightarrow\lim_{x\to x_0}|f(x)|=0}．
+\end{bookhcontinuednote}}
+\end{bookexample}
+
+\BookHPace{21.1}
+\begin{bookexample}{ex-l02-003}
+证明数列\BookHM{\{n^{(-1)^n}\}}极限不存在．
+\begin{bookbodyproof}
+从数列
+\BookHDisplay{\{n^{(-1)^n}\}:\frac11,2,\frac13,4,\frac15,6,\cdots,\frac1{2n-1},2n,\cdots}
+\noindent 中选取一个子列\BookHM{\{2n\}:2,4,\cdots,2n,\cdots}，该数列不是有界数列，由下文收敛数列的性质\BookHRef{seq-l02-theorem-3}{定理\,3}的逆否命题知该子列发散，因此，由“收敛数列的任何子列也收敛”的逆否命题知，原数列极限不存在．
+\end{bookbodyproof}\BookHGap{3.9}
+\begin{bookhcontinuednote}{seq-l02-note-example-3}
+该数列存在收敛的子列
+\BookHM{\left\{\frac1{2n-1}\right\}:1,\frac13,\frac15,\cdots,\frac1{2n-1},\cdots}，但原数列发散．这说明一个数列的某个子列收敛并不能保证原数列收敛．
+\end{bookhcontinuednote}
+\end{bookexample}
+
+\begin{bookexample}{ex-l02-004}
+设\BookHM{x_n=\begin{cases}
+ \dfrac{n^2+\sqrt n}{n},&n\text{ 为正奇数，}\\[1mm]
+ \dfrac1n,&n\text{ 为正偶数，}
+\end{cases}}
+则当\BookHM{n\to\infty}时，变量\BookHM{x_n}为\BookHBlank．
+\BookHGap{2.50}
+\BookHBlueBlock{\hspace{15mm}\(\nearrow\)\ 对于某个\BookHM{M>0}，存在\BookHM{N>0}，当\BookHM{2n>N}时，无论\BookHM{2n}取何值，都有\BookHM{x_{2n}\to0<M}，所以\BookHM{\{x_n\}}不是无穷大量}
+\BookHChoiceGrid{\BookHUnderline{无穷大量}}{无穷小量}{有界变量但不是无穷小量}{无界变量但不是无穷大量}
+\begin{booksolution}
+应选\BookHChoiceRef{D}．
+\BookHDisplay{\BookHLN x_{2n}=\BookHLN\frac1{2n}=0,}
+\BookHGap{1.75}
+\BookHDisplay{\BookHLN x_{2n-1}=\BookHLN\frac{(2n-1)^2+\sqrt{2n-1}}{2n-1}=+\infty,}
+% Example 2.4 and its solution are both carried to p129.

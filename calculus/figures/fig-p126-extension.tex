@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \draw[harr](-4.1,0)--(24.4,0)node[hlabel,below left]{$x$};
+ \draw[harr](0,-3.5)--(0,15.2)node[hlabel,right]{$y$};
+ \node[hlabel,below left]at(0,0){$O$};
+ \draw[hguide](-3.4,12.5)--(23.15,12.5);
+ \draw[hline,domain=.10:6.26,samples=47,variable=\z]
+  plot({3.65*\z},{7.12*(pow(1+1/\z,\z)-1)});
+ \foreach \i in{1.45,2.76,4.17,5.7}{
+  \fill[bookteal](3.65*\i,{7.12*(pow(1+1/\i,\i)-1)})circle(.57mm);}
+ \node[hlabel]at(6.05,-5.81){$x$};\node[hlabel]at(19.35,-5.81){$n$};
+ \draw[harr](7.53,-5.76)--(17.8,-5.76);
+ \draw[harr](17.76,-7.0)--(7.55,-7.0);
+ \node[hlabel,above]at(13.1,-5.62){离散化};
+ \node[hlabel,below]at(12.55,-7.10){连续化};
+ \draw[harr](7.86,-19.27)to[out=106,in=-81](4.96,-10.35);
+\end{tikzpicture}

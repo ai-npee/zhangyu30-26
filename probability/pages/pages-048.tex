@@ -1,0 +1,43 @@
+\bookbody{9.57}{22.55}
+\setcounter{probstep}{1}
+\par\probstep[l2funccontinuous]\probback{mapl2funccontinuous}{连续型$\to$连续型（或混合型）}．
+\par 设$X$为连续型随机变量，其分布函数、概率密度分别为\bookwordmark{transsubscript}{$F_X(x)$与$f_X(x)$}，随机变量$Y=g(X)$是$X$的函数，则$Y$的分布函数或概率密度可用下面两种方法求得．
+\probAside{\booklinkaside{transsubscript.north}{-14.7mm}{7.9mm}{-23}{注意下标的书写，说明是谁的分布函数}}
+\probresetcues
+\par\probcue[transcdfmethod]\bookwordanchor{transmethodgeneric}{分布函数法（定义法）}．
+\probAside{\booklinkaside{transmethodgeneric.north east}{3.85mm}{.8mm}{-16}{最可靠}}
+\par 直接由定义求$Y$的分布函数
+\probDisplay{\displaystyle F_Y(y)=P\{Y\leqslant y\}=\bookwordmark{transposeineq}{$P\{g(X)\leqslant y\}$}
+ =\int_{g(x)\leqslant y}f_X(x)\,\mathrm dx,}
+\probAside{\booklinkaside{transposeineq.north}{-5.9mm}{13.8mm}{15}
+ {\shortstack[l]{此不等式的几何意义：曲线$Y=g(X)$在直线$Y=y$\\下方．由此可通过作图得出$X$的取值范围．在\\$Y=g(X)$是简单函数时，一般比解析法方便}}
+ \booklinkaside{transposeineq.south}{-10.5mm}{-5.35mm}{-19}{反解出$X$即可}}
+\vspace{3.05mm}
+\par\noindent 如果$F_Y(y)$连续，且除有限个点外，$F_Y'(y)$存在且连续，则$Y$的概率密度$f_Y(y)=F_Y'(y)$．
+\par\probcue[transformformula]公式法．
+\par 根据上面的分布函数法，若$y=g(x)$在$(a,\ b)$上是关于$x$的严格单调可导函数，则存在$x=h(y)$是$y=g(x)$在$(a,\ b)$上的可导反函数．
+\par 若$y=g(x)$严格单调增加，则$x=h(y)$也严格单调增加，即$h'(y)>0$，且
+\probDisplay{F_Y(y)=P\{Y\leqslant y\}=P\{g(X)\leqslant y\}=P\{X\leqslant h(y)\}=\int_{-\infty}^{h(y)} f_X(x)\,\mathrm dx,}
+\par\noindent 故$f_Y(y)=F_Y'(y)=f_X[h(y)]\cdot h'(y)$．
+\par 若$y=g(x)$严格单调减少，则$x=h(y)$也严格单调减少，即$h'(y)<0$，且
+\probDisplay{F_Y(y)=P\{Y\leqslant y\}=P\{g(X)\leqslant y\}=P\{X\geqslant h(y)\}=\int_{h(y)}^{+\infty} f_X(x)\,\mathrm dx,}
+\par\noindent 故$f_Y(y)=F_Y'(y)=-f_X[h(y)]\cdot h'(y)=f_X[h(y)]\cdot[-h'(y)]$．
+\probEqPrefix{\hspace{2em}综上，}{f_Y(y)=\begin{probcompactcases}
+ f_X[h(y)]\cdot|h'(y)|,&\probboxed{transbounds}{\alpha<y<\beta},\\
+ 0,&\text{其他},
+ \end{probcompactcases}}
+\probBlueArt{128.8mm}{149.6mm}{pages/figures/p048-monotonic-model}
+\probAside{\probArrow{transbounds.north east}{129.48mm}{153.8mm}{25}{164}}
+\par\noindent 其中$\alpha=\min\{\displaystyle\lim_{x\to a^+}g(x),\ \lim_{x\to b^-}g(x)\},\ \beta=\max\{\displaystyle\lim_{x\to a^+}g(x),\ \lim_{x\to b^-}g(x)\}$．
+\vspace{2.45mm}
+\begin{bookexample}\probnewex{discrete-square}
+设随机变量$X$的分布律为
+\probDisplay{P\{X=-1\}=\frac14,\quad P\{X=0\}=\frac12,\quad P\{X=1\}=\frac14,}
+\vspace{1.5mm}
+\par\noindent 求$Y=X^2$的分布．
+\begin{bookanalysis}离散型随机变量的函数仍属于离散型随机变量范畴，求解其分布问题仍然按照计算离散型随机变量分布的三个步骤进行．\end{bookanalysis}
+\begin{booksolution}注意到$Y$的可能取值为$0,\ 1$，于是有
+\probDisplay{P\{Y=0\}=P\{X^2=0\}=P\{X=0\}=\frac12,}
+\vspace{1.65mm}
+\probDisplay{P\{Y=1\}=P\{X^2=1\}=P\{X=\pm1\}}
+% The equality and solution continue on printed 49.

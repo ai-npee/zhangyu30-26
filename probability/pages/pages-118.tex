@@ -1,0 +1,41 @@
+% Complete answer 4.9; 4.12 starts here with its first authentic displayed answer table.
+\bookbody{9.54}{21.0}
+\probDisplay{\hspace{1.0mm}\begin{aligned}[t]
+ &=2\left[\int_0^1xf(x)\,\mathrm dx+\int_1^{+\infty}f(x)\,\mathrm dx\right]\\[4.3mm]
+ &=\frac2\pi\left(\int_0^1\frac{x}{1+x^2}\,\mathrm dx+\int_1^{+\infty}\frac1{1+x^2}\,\mathrm dx\right)\\[4.3mm]
+ &=\frac1\pi\left.\ln(1+x^2)\right|_0^1+\frac2\pi\left.\arctan x\right|_1^{+\infty}\\[4.3mm]
+ &=\frac1\pi\ln2+\frac12\text{．}
+ \end{aligned}}
+\end{probanswer}
+\vspace{3.2mm}
+\begin{probanswer}[$0$；$0.5$]
+由于
+\vspace{2.1mm}
+\probDisplay{U=\max\{X,\ Y\}=\frac12[(X+Y)+|X-Y|],}
+\vspace{4.75mm}
+\probDisplay{V=\min\{X,\ Y\}=\frac12[(X+Y)-|X-Y|],}
+\vspace{1.85mm}
+\probEqPrefix{则}{U+V=X+Y,\ UV=XY\text{．}}
+\probEqPrefix{\hspace{2em}所以}{E(U+V)=EX+EY=0,}
+\probDisplay{\begin{aligned}[t]
+ E(UV)&=E(XY)=\operatorname{Cov}(X,\ Y)+EXEY\\[1.2mm]
+ &=0.5+0=0.5\text{．}
+ \end{aligned}}
+\end{probanswer}
+\vspace{2.9mm}
+\begin{probanswer}[$\varepsilon\geqslant0.3$]
+应用\hyperref[l4cheb]{切比雪夫不等式}$\displaystyle P\{|X-EX|<\varepsilon\}\geqslant1-\frac{DX}{\varepsilon^2}$求解．由题设得
+\vspace{2.65mm}
+\probDisplay{P\{|X-EX|<\varepsilon\}\geqslant1-\frac{0.009}{\varepsilon^2}\geqslant0.9,}
+\vspace{1.7mm}
+\probDisplay{\varepsilon^2\geqslant0.09,}
+\vspace{1.65mm}
+\probDisplay{\varepsilon\geqslant0.3\text{．}}
+\end{probanswer}
+\vspace{1.7mm}
+\begin{probBareAnswer}
+\par\vspace{1.6mm}
+\probwide{\input{pages/figures/p118-ex412-result}}
+\vspace{2.0mm}
+\par\bookterm{解}\enspace 依题设，$EX=\dfrac34$，$EY=\dfrac12$，于是
+% The proof of this authentic joint table continues at printed 119.

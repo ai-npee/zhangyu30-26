@@ -1,0 +1,63 @@
+% Original folio 215. Shapes (8)--(10), actual optional Example 5 and start of its two-part note.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BFRichline{6.65}{14.51}{145.47}{\BTwentyTwoSentence{8}{%
+ \(\BTwentyTwoShape{diag}\,\BTwentyTwoShape{square}\,\BTwentyTwoShape{diag}=\BTwentyTwoShape{square}\)．（行、列放缩，如
+ \(\displaystyle\LinMat{\lambda_1&\\&\lambda_2}\LinMat{a_{11}&a_{12}\\a_{21}&a_{22}}\LinMat{\lambda_1&\\&\lambda_2}
+ =\LinMat{\lambda_1^2a_{11}&\lambda_1\lambda_2a_{12}\\
+ \lambda_1\lambda_2a_{21}&\lambda_2^2a_{22}}\)．）}}
+\BFRichline{6.65}{31.19}{145.44}{\BTwentyTwoSentence{9}{%
+ \(\BTwentyTwoShape{square}\,\BTwentyTwoShape{anti}=\BTwentyTwoShape{square}\)．（副1矩阵：
+ \LinUnderline{换列矩阵}，如 \(\displaystyle[\BS a_1,\BS a_2,\BS a_3]\LinMat{&&1\\&1&\\1&&}
+ =[\BS a_3,\BS a_2,\BS a_1]\)．）}}
+\LTPen{62.44}{39.06}{方法不具唯一性}
+\LinBlueArrow(74.63,33.26)--(74.63,38.54);
+\BThirteenNoteBox{0}{46.60}{152}{72.27}
+\BFNoteLimit{8.68}{59.65}{142.31}{\booknoteicon\bookwordspace \(\displaystyle
+ [\BS a_1,\BS a_2,\BS a_3,\BS a_4]\LinMat{0&0&0&1\\0&1&0&0\\0&0&1&0\\1&0&0&0}
+ =[\BS a_4,\BS a_2,\BS a_3,\BS a_1]\)．}
+\LTPen{12.41}{77.30}{\(\BS P^{-1}\BS A\BS P=\BS\Lambda\implies\BS A^n=\BS P\BS\Lambda^n\BS P^{-1}\)}
+\LinBlueArrow(9.76,85.09)..controls(9.90,81.99)and(10.39,80.33)..(12.00,79.36);
+\BFRichline{6.65}{88.07}{145.55}{\BTwentyTwoSentence{10}{%
+ \(\BTwentyTwoShape{square}\,\BTwentyTwoShape{diag}\,\BTwentyTwoShape{square}=\BTwentyTwoShape{square}\)．（相似变换，如
+ \(\displaystyle\LinMat{1&1&1\\0&1&1\\0&0&1}\BTwentyGhostDiag{1}{2}{3}
+ \LinMat{1&-1&0\\0&1&-1\\0&0&1}=\LinMat{1&1&1\\0&2&1\\0&0&3}\)．）}}
+\LTPen{14.31}{96.24}{旋转}
+\LTPen{25.17}{96.24}{放缩}
+\LTPen{36.04}{96.24}{旋转}
+\LTPen{16.25}{102.58}{\(\BS P\)}
+\LTPen{27.05}{102.58}{\(\BS\Lambda^n\)}
+\LTPen{38.28}{102.58}{\(\BS P^{-1}\)}
+\LTPen{52.24}{102.58}{\(\BS A^n\)}
+\foreach \i in {17.26,28.06,38.96}{
+ \LinBlueArrow(\i,93.36)--(\i,96.00);
+ \LinBlueArrow(\i,99.44)--(\i,102.18);}
+\LinBlueArrow(53.43,93.39)--(53.43,102.18);
+\LTLine{6.65}{116.31}{\BTwentyOneExampleQ{5}设 \(\BS A=\)}
+\BTwentyOneMathWest{34.48}{116.29}{75.0}{\LinMat{0&1&\cdots&1\\1&0&\cdots&1\\
+ \vdots&\vdots&&\vdots\\1&1&\cdots&0}_{n\times n}\text{，求}\BS A^{-1}\text{．}}
+\LTLine{6.65}{138.68}{\BTwentyOneExampleA{5}}
+\LTMath{74.76}{138.59}{\BS A=\LinMat{1\\\vdots\\1}[1,\ldots,1]-\BS E
+ =\BTwentyTwoAlpha\BTwentyTwoAlpha^{\mathrm T}-\BS E\text{，}}
+\BTwentyOneMathWest{54.70}{154.01}{95.0}{\LinUnderline{\(\displaystyle
+ (\BTwentyTwoAlpha\BTwentyTwoAlpha^{\mathrm T}-\BS E)
+ (k\BTwentyTwoAlpha\BTwentyTwoAlpha^{\mathrm T}-\BS E)\)}}
+\LTPen{33.82}{153.32}{待定参数法}
+\LinBlueArrow(57.66,157.02)..controls(53.95,158.42)and(48.28,159.01)..(45.93,156.18);
+\BTwentyOneMathWest{52.51}{164.27}{97.11}{=k\BTwentyTwoAlpha\BTwentyTwoAlpha^{\mathrm T}
+ \BTwentyTwoAlpha\BTwentyTwoAlpha^{\mathrm T}-(1+k)\BTwentyTwoAlpha\BTwentyTwoAlpha^{\mathrm T}+\BS E}
+\BTwentyOneMathWest{52.51}{173.96}{97.11}{=[k(n-1)-1]\BTwentyTwoAlpha\BTwentyTwoAlpha^{\mathrm T}+\BS E\text{．}}
+\LTLine{6.65}{184.56}{当 \(\displaystyle k=\frac1{n-1}\) 时，
+ \(\displaystyle\BS A\left(\frac{\BTwentyTwoAlpha\BTwentyTwoAlpha^{\mathrm T}}{n-1}-\BS E\right)=\BS E\)，
+ 故 \(\displaystyle\BS A^{-1}=\frac{\BTwentyTwoAlpha\BTwentyTwoAlpha^{\mathrm T}}{n-1}-\BS E\)．}
+\BThirteenNoteBox{0}{194.33}{152}{229.84}
+\BFNoteLimit{8.66}{212.23}{20.19}{\booknoteicon\bookwordspace
+ \LinAt{b22-ex5-note1}\LinGo{b22-ex5-note2}{(1)}}
+\BTwentyOneMathWest{21.45}{212.19}{127.97}{\BS A^{-1}=\BTwentyTwoTightMatrix{1&-1&0&\cdots&0&0\\
+ 0&1&-1&\cdots&0&0\\0&0&1&\cdots&0&0\\\vdots&\vdots&\vdots&&\vdots&\vdots\\
+ 0&0&0&\cdots&1&-1\\0&0&0&\cdots&0&1}_{n\times n}
+ \text{与}\ \BS A=\BTwentyTwoTightMatrix{1&1&1&\cdots&1&1\\0&1&1&\cdots&1&1\\
+ 0&0&1&\cdots&1&1\\\vdots&\vdots&\vdots&&\vdots&\vdots\\
+ 0&0&0&\cdots&1&1\\0&0&0&\cdots&0&1}_{n\times n}\text{ 互为逆矩阵．}}
+\end{scope}
+\LinCanvasEnd

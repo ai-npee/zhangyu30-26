@@ -1,0 +1,44 @@
+% Continuation of the counting note: no additional note badge here.
+\bookbody{9.56}{21.3}
+\par 加法原理与乘法原理有一个重要的区分，即在完成这件事情的时候，是否需要分步骤进行．如果需要分步骤进行，即用乘法原理解决．如果不是按照步骤，而是按照完成一件事情有几类方法，把这些方法加起来即可．
+\par\probcue \bookwordmark{arrangementword}{排列}——从$n$个不同的元素中取出$m(m\leqslant n)$个元素，并按照一定顺序排成一列，叫作排列．所有排列的个数叫作排列数，记作
+\begin{bookblueaside}
+有$n$个不同的元素，按顺序取$m$个．取第$1$个时，有$n$种取法；取第$2$个时，剩余$n-1$个元素则有$n-1$种可能性，\par\noindent 故再乘上$n-1$．这是第二步，依次类推到取第$m$个元素时，还剩$n-m+1$种取法，所以按乘法原理\par\noindent 把它们乘起来即可得到排列数
+\end{bookblueaside}
+\probAside{\probArrow{arrangementword.south east}{39mm}{58.3mm}{-75}{130}}
+\probDisplay{\probP{n}{m}=n(n-1)(n-2)\cdots(n-m+1)=\frac{n!}{(n-m)!}\text{．}}
+\vspace{2.1mm}
+\par 当$m=n$时，$\displaystyle\probP{n}{n}=\frac{n!}{0!}=n!$，叫作全排列．
+\par\probcue 组合——从$n$个不同的元素中取出$m(m\leqslant n)$个元素，并成一组，叫作组合．所有组合的个数叫作组合数，记作
+\probDisplay{\probC{n}{m}=\frac{\probP{n}{m}}{m!}\text{．}}
+\probAside{\probAt{132mm}{101.8mm}{$\probC{n}{m}=\dfrac{n!}{m!(n-m)!}$，\\[1.2mm]$\probC{n}{m}=\probC{n}{n-m}$，\\$0!=1$，\\$\probC{n}{0}=1$}}
+\vspace{7.55mm}
+\par\probstep 逆数法：先求$\overline A$中的基本事件数$n_{\overline A}$，用基本事件总数$n$减去$n_{\overline A}$便得$A$中的基本事件数，这种方法常用于计算含有“至少”字样的事件的\bookwordanchor{reverseprob}{概率}．
+\probAside{\booklinkaside{reverseprob.north east}{7.0mm}{.15mm}{-28}{用对立事件解题，$P(A)=1-P(\overline A)$}}
+\vspace{4.95mm}
+\endgroup
+\end{booknote}
+\bookbody{9.46}{18.5}
+\setcounter{probstep}{1}\setcounter{probcue}{0}
+\par\probstep 计算方法．
+\par\probcue[allocation]\probback{mapallocation}{随机分配问题}．
+\par 随机分配也叫\bookterm{随机占位}，突出一个“放”字，即将$n$个可辨质点随机地分配到$N$个盒子中，区分\linebreak[4]\bookwordmark{multipleperbox}{每盒可以容纳任意多个质点}和\bookwordmark{singleperbox}{最多可以容纳一个质点}，不同分法的总数如表所示．
+\probAside{
+ \tikz[remember picture,overlay]{
+  \node[anchor=north west,inner sep=0pt] (manybirth) at([yshift=-5.1mm]multipleperbox.south west)
+   {\bookannotation{比如在$1$月$1$日出生的人，有很多}};
+  \draw[annotblue,line width=.45pt,-{Straight Barb[length=1mm]}](multipleperbox.south)to[out=-108,in=127]([xshift=-1.2mm]manybirth.north);
+  \node[anchor=north west,inner sep=0pt] (onebox) at([xshift=4.7mm,yshift=-4.2mm]singleperbox.south)
+   {\bookannotation{一个萝卜一个坑}};
+  \draw[annotblue,line width=.45pt,-{Straight Barb[length=1mm]}](singleperbox.south)to[out=-59,in=161]([xshift=-.6mm]onebox.west);}
+}
+\vspace{13.25mm}
+\probtable{
+分配方式 & 不同分法的总数\\\hline
+每盒容纳任意多个质点 & $N^n$（见注\probcircleref{allocateany}）\\\hline
+每盒容纳至多一个质点 & $\probP{N}{n}=N(N-1)\cdots(N-n+1)$（见注\probcircleref{allocateone}）\\\hline}
+\begin{booknote}[before skip=5.5mm,top=2.55mm,bottom=3.75mm]
+\bookbody{9.50}{20.25}\probresetcues
+\probcue[allocateany] 每个质点均可放到$N$个盒子中的任何一个，即有$N$种放法，于是$n$个可辨质点放到$N$个盒子中共有$N^n$种不同放法．
+\par\probcue[allocateone] 质点可辨，且一个盒子至多容纳一个质点，故$n$个质点放到$N(N\geqslant n)$个盒子中的所有不同放法即为从$N$个元素中选取$n$个元素的排列数$\probP{N}{n}$．
+\end{booknote}

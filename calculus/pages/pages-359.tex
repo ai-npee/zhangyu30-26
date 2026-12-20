@@ -1,0 +1,64 @@
+% Source page: pages-359. The opening note is the same owner as at the foot of 358.
+\BookAEPage{359}{17.5}{-.20}{17.45}
+\BookAENoteSpace{17.70}{.83}
+\BookNNotePart 一元函数和多元函数在极限存在、连续、可导、可微的相互关系上，有相同之处，更有相异之处，
+ 如\BookADFig{13}{006}所示（记号“\(\longrightarrow\)”表示可推出，“\(\nrightarrow\)”表示不一定推出）：\par
+\BookAEGap{.5}
+\BookAEGraph{006}{implications}
+\end{bookhcontinuednote}
+\BookABPace{17.6}
+\BookAEGap{3.2}
+\BookAEPart{part-l13-diff-procedure}{可微的判别步骤．}
+\BookAEGap{1.15}
+判别函数 \(z=f(x,y)\) 在点 \((x_0,y_0)\) 处是否可微，步骤如下：\par
+\BookICircStart
+\BookAEGap{1.35}
+\indent\BookICirc[step-l13-increment]写出全增量 \(\Delta z=f(x_0+\Delta x,y_0+\Delta y)-f(x_0,y_0)\)；\par
+\BookAEGap{1.35}
+\indent\BookICirc[step-l13-linear-part]写出线性增量 \(A\Delta x+B\Delta y\)，其中 \(A=f_x'(x_0,y_0),\ B=f_y'(x_0,y_0)\)；\par
+\BookAEGap{1.75}
+\noindent\BookIAlignedRow[\parindent]{\BookICirc[step-l13-remainder-limit]作极限
+ \(\displaystyle\BookAEDLim\frac{\Delta z-(A\Delta x+B\Delta y)}{\sqrt{(\Delta x)^2+(\Delta y)^2}}\)，
+ 若该极限等于 \(0\)，则 \(z=f(x,y)\) 在点 \((x_0,y_0)\) 处可微，否则，就不可微．}\par
+\BookAEGap{1.35}
+\begin{bookexample}{ex-l13-007}
+\BookNExampleLine{已知 \(\BookABMathMark{ae359givenx}{(axy^3-y^2\cos x)}\,\mathrm dx+
+ \BookABMathMark{ae359giveny}{(1+by\sin x+3x^2y^2)}\,\mathrm dy\) 为某一函数 \(u(x,y)\) 的全微分，则}\par
+\noindent \((a,b)=\BookAEAsk\)．\par
+\BookAEGap{.85}
+\BookAEFourChoices{\BookAEChoice{007}{A}{\((2,2)\)}}{\BookAEChoice{007}{B}{\((2,-2)\)}}
+ {\BookAEChoice{007}{C}{\((-2,2)\)}}{\BookAEChoice{007}{D}{\((-2,-2)\)}}
+\BookAEGap{2.55}
+\BookAnalysis{\(\displaystyle\mathrm du=\BookABMathMark{ae359dux}{\BookAEPd ux}\,\mathrm dx
+ +\BookABMathMark{ae359duy}{\BookAEPd uy}\,\mathrm dy\)．}
+\BookNOverlay{%
+ \draw[abblue](ae359givenx.south west)--(ae359givenx.south east)(ae359giveny.south west)--(ae359giveny.south east)
+ (ae359dux.south west)--(ae359dux.south east)(ae359duy.south west)--(ae359duy.south east);
+ \draw[abarrow](ae359givenx.south)to[out=-125,in=80](ae359dux.north);
+ \draw[abarrow](ae359giveny.south)to[out=-91,in=9](ae359duy.north east);}
+\BookAEGap{.7}
+由初等函数在定义域上一定连续，知偏导数连续 \(\Rightarrow u_{xy}''=u_{yx}''\)．\par
+\begin{booksolution}
+\BookAEChosen{007}{B}\par
+依题意，有\par
+\BookAEGap{1.65}
+\BookAEEq{\BookAEPd ux=axy^3-y^2\cos x,\ \BookAEPd uy=1+by\sin x+3x^2y^2\text{，}}
+\BookAEGap{1.75}
+\BookABPrompt{则}{\BookAESecond u{\partial x\partial y}=3axy^2-2y\cos x,\
+ \BookAESecond u{\partial y\partial x}=by\cos x+6xy^2\text{．}}
+\BookAEGap{2.20}
+显然 \(\displaystyle\BookAESecond u{\partial x\partial y}\) 和 \(\displaystyle\BookAESecond u{\partial y\partial x}\) 连续，
+ 于是 \(\displaystyle\BookAESecond u{\partial x\partial y}=\BookAESecond u{\partial y\partial x}\)，从而 \(a=2,\ b=-2\)．\par
+\end{booksolution}
+\end{bookexample}
+\BookAEGap{1.15}
+\begin{bookexample}{ex-l13-008}
+设 \(z_1=|xy|,\ z_2=\displaystyle\begin{cases}
+ \dfrac{x|y|}{\sqrt{x^2+y^2}},&(x,y)\ne(0,0)\text{，}\\[.35mm]
+ 0,&(x,y)=(0,0)\text{，}
+ \end{cases}\) 则\BookAEAsk ．\par
+\BookAEGap{.75}
+\indent\BookAEChoice{008}{A}{\(z_1\) 在点 \((0,0)\) 处不可微，\(z_2\) 在点 \((0,0)\) 处不可微}\par
+\BookAEGap{.52}
+\indent\BookAEChoice{008}{B}{\(z_1\) 在点 \((0,0)\) 处不可微，\(z_2\) 在点 \((0,0)\) 处可微}\par
+

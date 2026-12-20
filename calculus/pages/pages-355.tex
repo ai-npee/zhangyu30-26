@@ -1,0 +1,68 @@
+% Source page: pages-355; complete ongoing solution of 13.4 and all of 13.5.
+\BookAEPage{355}{17.95}{.55}{17.65}
+\BookAEGap{1.85}
+\BookAELeft{28.25}{\BookABMathMark{ae355pdX}{\BookAEPd Fx}
+ =\BookABI0{x-y}{f(t)}t+xf(x-y)-yf(x-y)-(x-y)f(x-y)=\BookABI0{x-y}{f(t)}t\text{，}}
+\BookABArrow{ae355pdX}{north}{4.9}{2.6}{west}{49}{180}{视 \(y\) 为常数}
+\BookAEGap{2.65}
+\BookAELeft{28.25}{\BookAESecond F{\partial x^2}=f(x-y)\text{，}}
+\BookAEGap{4.45}
+\BookAELeft{28.25}{\BookABMathMark{ae355pdY}{\BookAEPd Fy}
+ =-xf(x-y)-\BookABI0{x-y}{f(t)}t+yf(x-y)+(x-y)f(x-y)=-\BookABI0{x-y}{f(t)}t\text{，}}
+\BookABArrow{ae355pdY}{north}{4.9}{2.65}{west}{49}{180}{视 \(x\) 为常数}
+\BookAEGap{4.75}
+\BookAELeft{28.25}{\BookAESecond F{\partial y^2}=f(x-y)\text{，}}
+\BookAEGap{4.95}
+\noindent 所以 \(\displaystyle\BookAEPd Fx=-\BookAEPd Fy,\ \BookAESecond F{\partial x^2}=\BookAESecond F{\partial y^2}\)．\par
+\end{booksolution}
+\end{bookexample}
+\BookABPace{17.95}
+\BookAEGap{9.05}
+\begin{bookexample}{ex-l13-005}
+\BookABMark{ae355swap}{设}函数 \(f(x,y)=\BookABI0{xy}{\mathrm e^{-xt^2}}t\)，则 \(f_x'(1,+\infty)=\BookABBlank\)．\par
+\BookABArrow{ae355swap}{north west}{-10.4}{5.95}{south}{98}{267}{不可拆分，换元求导型}
+\BookAEGap{1.85}
+\begin{booksolution}
+应填 \(-\dfrac{\sqrt\pi}4\)．\par
+\BookAEGap{3.25}
+当 \(x>0\) 时，\BookABMark{ae355graphs}{}\par
+\BookABInset{ae355graphs}{east}{126.1}{3.65}{east}{\BookAEArt{improper-integrals}}{}
+\BookAEGap{4.65}
+\BookAELeft{39.85}{f(x,y)=\BookABI0{xy}{\mathrm e^{-xt^2}}t
+ \BookAELabelMath{\(u=\sqrt{x}t\)}{14.65mm}{令 \(\dfrac u{\sqrt x}=t\)}
+ \frac1{\sqrt x}\BookABI0{x^{3/2}y}{\mathrm e^{-u^2}}u\text{，}}
+\BookAEGap{5.75}
+\noindent 于是 \(\displaystyle f(x,+\infty)=\lim_{y\to+\infty}f(x,y)
+ =\frac1{\sqrt x}\BookABI0{+\infty}{\mathrm e^{-u^2}}u
+ =\frac{\sqrt\pi}2\cdot\frac1{\sqrt x}\)，故\par
+\BookAEGap{5.2}
+\BookAEEq{f_x'(1,+\infty)=\frac{\sqrt\pi}2\left.\left(\frac1{\sqrt x}\right)'\right|_{x=1}
+ =\frac{\sqrt\pi}2\left(-\frac12\right)\left.\frac1{x^{3/2}}\right|_{x=1}
+ =-\frac{\sqrt\pi}4\text{．}}
+\end{booksolution}
+\BookAEGap{4.75}
+\begin{bookhcontinuednote}{note-l13-005-two-orders}
+\BookAENoteSpace{17.9}{1.05}
+此题先计算 \(f(x,+\infty)\)，再计算 \(f_x'(1,+\infty)\) 是简便的．\par
+\BookAEGap{1.30}
+若先计算\BookABUnder{ae355always}{\(f_x'(x,y)\)}，再代入 \((1,+\infty)\)，过程如下：\par
+\BookABArrow{ae355always}{south}{-8.5}{-5.0}{north}{270}{92}{将 \(y\) 当作常数}
+\BookAEGap{2.75}
+\BookAELeft{32.1}{f_x'(x,y)=-\frac12x^{-\frac32}\cdot \BookABI0{x^{3/2}y}{\mathrm e^{-u^2}}u
+ +\frac1{\sqrt x}\mathrm e^{-x^3y^2}\cdot\BookABMathMark{ae355prod}{\frac32\sqrt x\,y}\text{，}}
+\BookABArrow{ae355prod}{east}{12.25}{.52}{west}{0}{182}{\(\begin{aligned}
+ &\text{前面求导，后面不动}{}+\\[-.4mm]
+ &\text{前面不动，后面求导}
+ \end{aligned}\)}
+\BookAEGap{3.05}
+\noindent 于是 \(\displaystyle f_x'(1,+\infty)=-\frac12\BookABI0{+\infty}{\mathrm e^{-u^2}}u
+ =-\frac{\sqrt\pi}4\)．略复杂．\par
+\BookAEGap{3.50}
+\noindent\hspace*{5.1mm}两种方式计算 \(f_x'(x_0,y_0)\)，得
+ \(\displaystyle f_x'(x_0,y_0)=
+ \begin{cases}\left.f_x'(x,y_0)\right|_{x=x_0}\text{，}&\text{\BookABInk{先代值再求导}}\\[.15mm]
+ \left.f_x'(x,y)\right|_{\BookAEPoint}\text{，}&\text{\BookABInk{先求导再代值}}\end{cases}\)\par
+\BookAEGap{1.05}
+\end{bookhcontinuednote}
+\end{bookexample}
+

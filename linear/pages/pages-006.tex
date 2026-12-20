@@ -1,0 +1,17 @@
+% Original folio 6, PDF page 14. Continue stretching; shear b owns the next folio's diagram.
+\LinGap{4.0mm}
+\LinCanvasBegin{217}
+\node[anchor=west]at(6.65,7.6){\LinAlpha{lin-compress-x}{\LinMat{\dfrac12&0\\0&1}}};
+\LinTransformArt{6.8}{\dfrac12&0\\0&1}{0&\dfrac12&\dfrac12&0\\1&1&0&0}{.5/0/0/1}{paired}{cx}
+\LinTransformBrace{139}{17.5}{63.2}{压缩变换\\（横向）}
+\node[anchor=west]at(6.65,74.7){\LinAlpha{lin-compress-y}{\LinMat{1&0\\0&\dfrac12}}};
+\LinTransformArt{73.5}{1&0\\0&\dfrac12}{0&1&1&0\\\dfrac12&\dfrac12&0&0}{1/0/0/.5}{paired}{cy}
+\LinTransformBrace{139}{84.2}{129}{压缩变换\\（纵向）}
+\node[anchor=base west]at(6.65,137.0){\LinScenario{lin-shear}{剪切变换．}};
+\node[anchor=west]at(6.65,146.6){\LinAlpha{lin-shear-h}{\LinMat{1&-1\\0&1}}};
+\LinTransformArt{144.8}{1&-1\\0&1}{-1&0&1&0\\1&1&0&0}{1/-1/0/1}{paired}{sh}
+\LinTransformBrace{139}{155.1}{195.0}{剪切变换}
+\node[anchor=west]at(6.65,205.25){\LinAlpha{lin-shear-v}{\LinMat{1&0\\-1&1}}};
+\LinCanvasEnd
+% The b label and its matrix are on this folio; its algebra and drawing are on 7.
+

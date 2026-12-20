@@ -1,0 +1,37 @@
+% True continuation of the product formula and the ratio formula, preserving three labeled equalities.
+\bookbody{9.54}{20.85}
+\probDisplay{\probIndEquals\int_{-\infty}^{+\infty}\frac1{|x|}f_X(x)f_Y\left(\frac zx\right)\,\mathrm dx
+ =\int_{-\infty}^{+\infty}\frac1{|y|}f_X\left(\frac zy\right)f_Y(y)\,\mathrm dy\text{．}}
+\begin{booknote}[before skip=7.55mm,after skip=5.1mm,top=5.0mm,bottom=4.55mm]
+ \bookbody{9.54}{23.7}令$\begin{probcompactcases}u=xy,&\\v=y,&\end{probcompactcases}$
+ 则有$\begin{probcompactcases}x=\dfrac uv,&\\y=v,&\end{probcompactcases}$
+ $\displaystyle J=\begin{vmatrix}\dfrac{\partial x}{\partial u}&\dfrac{\partial x}{\partial v}\\[.9mm]
+ \dfrac{\partial y}{\partial u}&\dfrac{\partial y}{\partial v}\end{vmatrix}
+ =\begin{vmatrix}\dfrac1v&-\dfrac u{v^2}\\[.9mm]0&1\end{vmatrix}
+ =\frac1v\ne0$．
+ \vspace{4.70mm}\par 故$\displaystyle f_{U,V}(u,v)=f\left(\frac uv,v\right)\cdot\frac1{|v|}
+ \probIndEquals f_X\left(\frac uv\right)\cdot f_Y(v)\cdot\frac1{|v|}$，于是
+ \vspace{4.25mm}\probDisplay{f_U(u)=\int_{-\infty}^{+\infty}f_{U,V}(u,v)\,\mathrm dv
+ =\int_{-\infty}^{+\infty}f_X\left(\frac uv\right)f_Y(v)\cdot\frac1{|v|}\,\mathrm dv,}
+ \vspace{3.5mm}\probDisplay{f_Z(z)=\int_{-\infty}^{+\infty}f_X\left(\frac zv\right)f_Y(v)\cdot\frac1{|v|}\,\mathrm dv\text{．}}
+\end{booknote}
+\setcounter{probstep}{3}
+\par\probstep[l3convquot]商的分布．
+\vspace{2.85mm}\par 设$(X,\ Y)\sim f(x,\ y)$，则$Z=\dfrac XY$的概率密度为
+\vspace{2.7mm}\probDisplay{f_Z(z)=\int_{-\infty}^{+\infty}|y|f(yz,\ y)\,\mathrm dy
+ \probIndEquals\int_{-\infty}^{+\infty}|y|f_X(yz)f_Y(y)\,\mathrm dy\text{．}}
+\begin{probnotepanel}[before skip=5.25mm,after skip=6.4mm,top=4.6mm,bottom=3.85mm]{1}
+ 令$\begin{probcompactcases}u=\dfrac xy,&\\v=y,&\end{probcompactcases}$
+ 则$\begin{probcompactcases}x=uv,&\\y=v,&\end{probcompactcases}$
+ 雅可比行列式为$\displaystyle J=\begin{vmatrix}v&u\\0&1\end{vmatrix}=v$，由
+ \vspace{2.6mm}\probDisplay{f_{U,V}(u,\ v)=f(uv,v)\cdot|v|,}
+ \vspace{2.45mm}\probEqPrefix{得}{f_U(u)=\int_{-\infty}^{+\infty}f_X(uv)\cdot f_Y(v)|v|\,\mathrm dv\text{．}}
+\end{probnotepanel}
+\begin{probnotepanel}[before skip=0pt,after skip=0pt,top=7.2mm,bottom=5.05mm]{2}
+ \bookbody{9.54}{25.5}以上四组公式，可用“口诀”来记忆：“积谁不换谁，\bookwordanchor{changegradprompt}{换完求偏导}．”
+ \probAside{\booklinkaside{changegradprompt.north}{6.15mm}{4.6mm}{20}{\shortstack[l]{会了二重积分换元，\\将不再需要}}}
+ \par 如$Z=X-Y$的$\displaystyle f_Z(z)=\int_{-\infty}^{+\infty}f(x,\ x-z)\,\mathrm dx$中．
+ \par 先用第一句“积谁不换谁”．对$x$积分，则不换$x$，写成$f(x,\ \boxed{\phantom{x}})$，换$y=x-z$，为$f(x,\ x-z)$．
+ \par 再用第二句“换完求偏导”．$\displaystyle\frac{\partial(x-z)}{\partial z}=-1$，
+ 因概率密度非负，要加绝对值，即为$|-1|=1$．这样便记住了公式．
+\end{probnotepanel}

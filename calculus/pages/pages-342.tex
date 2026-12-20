@@ -1,0 +1,47 @@
+% 原印342；真新例12.1。(2)抽水和图12-2首次出现。
+\BookVPage{342}{19.35}{.65}{15.7}
+\begin{bookexample}{ex-l12-001}
+用铁锤将一铁钉击入木板，设木板对铁钉的阻力与铁钉击入木板的深度成正比，在击第一次时，将铁钉击入木板 \(1\,\mathrm{cm}\)．如果铁锤每次击打做功相等，则第二锤可将铁钉又击入\BookBlank[9.25mm]．
+\begin{booknanalysis}
+\BookCirc{1}翻译成数学语言\hspace{8.1mm}\(+\)\hspace{8.1mm}引入记号\par
+\BookAASpread{.795}{\noindent\hspace{15.4mm}
+ \begin{tabular}{@{}l@{\hspace{6.7mm}}l@{\hspace{5.2mm}}l@{}}
+ \(\downarrow\) & \(\downarrow\) &\\[.8mm]
+ 成正比：\(f=kx\)&阻力：\(f\)&深度：\(x\)\\[.8mm]
+ 功相等：\(W_1=W_2\)&第一次做的功：\(W_1\)&第二次做的功：\(W_2\)
+ \end{tabular}\par
+ \indent\BookCirc{2}取微元：\(\BookND W_1=kx\,\BookND x,\ \BookND W_2=kx\,\BookND x\)．\par
+ \indent\BookCirc{3}积分 \(\displaystyle W_1=\BookYI0{x_1}{kx}x,\ W_2=\BookYI{x_1}{x_2}{kx}x\)．
+}{\BookNCentre{\BookADArt{nail}}}
+\end{booknanalysis}
+\begin{booksolution}
+应填 \((\sqrt2-1)\,\mathrm{cm}\)．\par
+\indent 设第 \(n\) 次击打后，铁钉击入木板的深度为 \(x_n\,\mathrm{cm}\)，第 \(n\) 次击打时，铁锤所做的功为 \(W_n(n=1,2)\)，由题设，当铁钉击入木板的深度为 \(x\,\mathrm{cm}\) 时，木板对铁钉的阻力的大小为 \(kx\)（\(k\) 为常数），所以
+\BookHGap{1.4}
+\BookNMathCentre{W_1=\BookYI0{x_1}{kx}x=\dfrac k2x_1^2,\quad x_1=1\text{；}}
+\BookHGap{1.9}
+\BookNMathCentre{W_2=\BookYI{x_1}{x_2}{kx}x=\dfrac k2x_2^2-\dfrac k2x_1^2,}
+\BookHGap{1.5}
+\noindent 又 \(W_2=W_1\)，从而
+\BookNMathCentre{\dfrac k2x_2^2=2W_1=k,}
+\BookHGap{0.9}
+\BookVRow{于是}{x_2=\sqrt2,}
+\noindent 所以第二锤可将铁钉又击入 \((\sqrt2-1)\,\mathrm{cm}\)．\par
+\end{booksolution}
+\end{bookexample}
+\BookHGap{4.9}
+\BookAASpread{.736}{%
+ \BookADPart{part-l12-pumping-work}{pumping}抽水做功．\par
+ \indent 如\BookADFig{12}{002}所示，将容器中的水全部抽出所做的功为
+ \BookAAEq{formula-l12-pump}{W=\rho g\BookYI ab{xA(x)}x,}{}
+ \noindent 其中 \(\rho\) 为水的密度，\(g\) 为重力加速度．\par
+ \indent 功的微元 \(\BookND W=\rho gxA(x)\BookND x\) 为位于 \(x\) 处厚度为 \(\BookND x\)，水平截面面积为 \(A(x)\) 的一层水被抽出（路程为 \(x\)）所做的功．
+}{\BookADGraph{12}{002}}
+\indent 求解这类问题的关键是确定 \(x\) 处的水平截面面积 \(A(x)\)，其余的量都是固定的．\par
+\begin{booknote}[before skip=4.15mm,after skip=0pt,top=2.5mm,bottom=7.15mm]
+\BookAAPin{note-l12-pump-force}\(\displaystyle
+ \BookND W=\BookVBoxedMath{ad342-force}{\rho gA(x)\BookND x}\cdot
+ \BookVBoxedMath{ad342-distance}{x}=\rho gA(x)\cdot x\BookND x\)．\par
+\BookAACyanArrow{ad342-force}{0}{-6.2}{north}{south}{力}
+\BookAACyanArrow{ad342-distance}{0}{-6.2}{north}{south}{位移}
+\end{booknote}

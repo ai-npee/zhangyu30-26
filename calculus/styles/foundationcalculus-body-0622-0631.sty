@@ -1,0 +1,105 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0622-0631}[2026/12/20 Optional printed folios 622--631]
+\RequirePackage{foundationcalculus-body-0612-0621}
+\usetikzlibrary{fit}
+\newcommand\BookBFPage[3]{\BookBEPage{#1}{#2}{#3}}
+\newcommand\BookBFG[1]{\BookBEG{#1}}
+\newcommand\BookBFD[1]{\BookBED{#1}}
+\newcommand\BookBFM[1]{\BookBEM{#1}}
+\newcommand\BookBFK[1]{\BookBEK{#1}}
+\newcommand\BookBFJ[2]{\BookBEJ{#1}{#2}}
+\newcommand\BookBFPace[1]{\BookBEslow{#1}}
+\newcommand\BookBFArt[1]{\input{art/bf-#1.tex}}
+\newcommand\BookBFE{\mathrm e}
+\newcommand\BookBFd{\mathrm d}
+\newcommand\BookBFU[1]{\BookBEI{#1}}
+\newcommand\BookBFI[3]{\int_{#1}^{#2}#3\,\mathrm dx}
+\newcommand\BookBFt[3]{\int_{#1}^{#2}#3\,\mathrm dt}
+\newcommand\BookBFIntro[2]{\par\noindent
+ \makebox[0pt][l]{#1}\makebox[\linewidth][c]{\(\displaystyle#2\)}\par}
+\newcommand\BookBFLine[1]{y_{(#1)}}
+\newcommand\BookBFSecant{y_1+\frac{y_2-y_1}{x_2-x_1}(x-x_1)}
+\newcommand\BookBFSegment{\frac{f(b)-f(a)}{b-a}(x-a)+f(a)}
+\newcommand\BookBFMeanErr{\frac{f''(\xi)}2(x-a)(x-b)}
+\newcommand\BookBFTrapMain{\frac{f(a)+f(b)}2(b-a)}
+\newcommand\BookBFTrapErr{\frac{f''(\xi)}{12}(b-a)^3}
+\newcommand\BookBFMeanInt{\BookBFI{a}{b}{f(x)}}
+\newcommand\BookBFMidMain{f\left(\frac{a+b}2\right)(b-a)}
+\newcommand\BookBFMidErr{\frac{f''(\xi)}{24}(b-a)^3}
+\newcommand\BookBFRatio{\frac{f(\xi)-f(a)}{g(b)-g(\xi)}=\frac{f'(\xi)}{g'(\xi)}}
+\newcommand\BookBFEnvelope[3]{\BookNRect{#1-a}{\(\displaystyle#2\)}+
+ \BookNRect{#1-b}{\(\displaystyle#3\)}=0\text{．}}
+\newcommand\BookBFGenerationArcs[1]{\BookNOverlay{%
+ \foreach \a in {a,b}{%
+  \draw[at arrow,-](#1-\a.south west)to[bend right=27](#1-\a.south east);
+  \node[at text,anchor=north]at([yshift=-3.8mm]#1-\a.south){不差辈};}}}
+\newcommand\BookBFMinor[3]{\BookBDMinor{#1}{#2}{#3}}
+\newcommand\BookBFDetail[3]{%
+ \par\BookBFK{optional-#1}\indent\BookBFJ{optional-map-#1}{\BookCirc{#2}}\textbf{#3}\par}
+\newcommand\BookBFAntiPart[3]{%
+ \par\BookBFK{optional-#1}\indent\BookBFJ{optional-detail-#1}{\textbf{(#2)}}\hspace{.22em}\textbf{#3}\par}
+\newcounter{bookbfmeanexample}[bookbdoptmajor]
+\newcounter{bookbfmeanfigure}[bookbdoptmajor]
+\providecommand\theHbookbfmeanexample{}
+\renewcommand\theHbookbfmeanexample{\arabic{bookbdoptmajor}.\arabic{bookbfmeanexample}}
+\providecommand\theHbookbfmeanfigure{}
+\renewcommand\theHbookbfmeanfigure{\arabic{bookbdoptmajor}.\arabic{bookbfmeanfigure}}
+\makeatletter
+\NewDocumentEnvironment{bookBFexample}{m}{%
+ \par\refstepcounter{bookbfmeanexample}\label{ex-optional-mean-#1}%
+ \bookmark[level=4,dest=\@currentHref]{例 \arabic{bookbfmeanexample}}%
+ \indent\BookBFJ{sol-ex-optional-mean-#1}{\BookExampleBadge{\arabic{bookbfmeanexample}}}%
+ \nobreak\hspace{.50em}\ignorespaces}{\par}
+\makeatother
+\NewDocumentEnvironment{bookBFproof}{m}{%
+ \par\smallskip\indent\BookBFK{sol-#1}\BookBFJ{#1}{\BookProofBadge}%
+ \nobreak\hspace{.45em}\ignorespaces}{\par}
+\newcommand\BookBFPanel[1]{\BookBBPanel{#1}}
+\newcommand\BookBFMeanRef[1]{\BookBFK{fig-opt-mean-#1-callout}\BookBFMeanMention{#1}}
+\newcommand\BookBFMeanMention[1]{\BookBFJ{fig-opt-mean-#1}{图\,\number\numexpr#1\relax}}
+\newcommand\BookBFMeanFig[2]{%
+ \par\refstepcounter{bookbfmeanfigure}\label{fig-opt-mean-#1}%
+ \BookNCentre{\BookBFJ{fig-opt-mean-#1-callout}{\BookBFArt{#2}}}\par
+ \centerline{\bookhei\fontsize{9.35bp}{11.6bp}\selectfont
+  \BookBFJ{fig-opt-mean-#1-callout}{图\,\arabic{bookbfmeanfigure}}}\par}
+\newcommand\BookBFTagMath[3]{%
+ \underset{\text{\BookBFK{eq-optional-#1-#2}\BookBFJ{meaning-optional-#1-#2}{\BookCirc{#2}}}}{%
+ \underline{\displaystyle #3}}}
+\newcommand\BookBFTagText[2]{\BookBFK{meaning-optional-#1-#2}\BookBFTagJump{#1}{#2}}
+\newcommand\BookBFTagJump[2]{\BookBFJ{eq-optional-#1-#2}{\BookCirc{#2}}}
+\newcommand\BookBFMeanMap[2]{\BookBFK{optional-map-#1-map}\BookBFJ{optional-#1}{#2}}
+\newcommand\BookBFMeanMapDetail[2]{\BookBFK{optional-map-#1-detail}\BookBFJ{optional-#1}{#2}}
+\tikzset{
+ bf axes/.style={black,line width=.58pt,-{Stealth[length=1.70mm,width=1.14mm]}},
+ bf solid/.style={draw=black,line width=.63pt,line cap=round,line join=round},
+ bf axistext/.style={text=black,font=\fontsize{8.65bp}{9.85bp}\selectfont,inner sep=.1mm}
+}
+% The two nearly full-length source stems in folio 625 share a measured body box.
+% Preserve the XeLaTeX font sizes/vertical metrics and the native preceding badge.
+\newsavebox\BookBFStemBox
+\newsavebox\BookBFBadgeBox
+\newcommand\BookBFAntiFit[1]{\BookBFFitStem{bookbeantiexample}{.54em}{#1}}
+\newcommand\BookBFMeanFit[1]{\BookBFFitStem{bookbfmeanexample}{.50em}{#1}}
+\newcommand\BookBFFitStem[3]{%
+  \begingroup
+  \sbox\BookBFBadgeBox{\BookExampleBadge{\arabic{#1}}}%
+  \sbox\BookBFStemBox{#3}%
+  \dimen0=\dimexpr\linewidth-\parindent-\wd\BookBFBadgeBox-#2-2.6pt\relax
+  \edef\BookBFStemWidth{\the\dimen0}%
+  \ifdim\wd\BookBFStemBox>\dimen0
+    \resizebox{\BookBFStemWidth}{\height}{\usebox\BookBFStemBox}%
+  \else\usebox\BookBFStemBox\fi
+  \endgroup}
+
+\newsavebox\BookBFMeasureContent
+% Max-width horizontal fit without shrinking the native line-height.
+\newcommand\BookBFMaxWidth[2]{%
+  \begingroup\sbox\BookBFMeasureContent{#2}%
+  \ifdim\wd\BookBFMeasureContent>#1\relax
+    \resizebox{#1}{\height}{\usebox\BookBFMeasureContent}%
+  \else\usebox\BookBFMeasureContent\fi
+  \endgroup}
+\newcommand\BookBFMathPreface[2]{%
+  \par\noindent\hspace{\parindent}\makebox[1em][l]{#1}\hspace{5mm}%
+  \BookBFMaxWidth{\dimexpr\linewidth-\parindent-1em-5.5mm\relax}{\(\displaystyle#2\)}\par}
+\endinput

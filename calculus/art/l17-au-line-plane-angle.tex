@@ -1,0 +1,18 @@
+% 原印513线面角向量图，蓝色射线无位图。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,0)rectangle(38.0,20.3);
+ \draw[au blue](0.35,4.95)--(31.5,4.95)--(37.8,16.8)--(7.00,16.8)--cycle;
+ \node[au text]at(34.9,15.5){\(\pi\)};
+ \coordinate (o) at(12.55,8.70);
+ \draw[au arrow](o)--++(0,11.3)node[au text,left=.15mm]{\(\BookAUV n\)};
+ \draw[au arrow](o)--++(8.15,0);
+ \draw[au arrow](o)--++(7.05,10.7)node[au text,above left=-.05mm]{\(\BookAUV\tau\)};
+ \draw[au blue]($(o)+(2.62,0)$)arc(0:49:2.65);
+ \draw[au blue]($(o)+(2.02,3.55)$)arc(61:90:4.01);
+ \node[au text] at(17.8,10.0){\(\theta\)};
+ \node[au text] at(15.33,14.42){\(\dfrac\pi2-\theta\)};
+ \draw[au blue](o)--++(11.2,12.1)node[au text,right=.18mm]{\(L\)};
+ \node[au text,anchor=south west]at(1.95,.10)
+ {\(\BookAUV\tau\cdot\BookAUV n=\lvert\BookAUV\tau\rvert\cdot\lvert\BookAUV n\rvert\cdot
+ \cos\widehat{(\BookAUV\tau,\BookAUV n)}\)};
+\end{tikzpicture}

@@ -1,0 +1,36 @@
+\bookbody{9.67}{19.6}
+\probsection{models}{mapmodels}{古典概型和几何概型}
+\setcounter{bookconcept}{0}
+\vspace{5.6mm}\bookconcept{conceptclassical}{古典概型}
+\probresetsteps
+\par\probstep 概念．
+\par 如果随机试验的样本空间满足：
+\begin{bookpoints}
+\item \bookwordmark{finiteevents}{只有有限个样本点（基本事件）}；
+\probAside{\probAt{80.0mm}{59.8mm}{如掷骰子，$\Omega=\{\omega_1,\ \omega_2,\ \cdots,\ \omega_6\}$，一旦出现无穷个，就不是古典概型}\probArrow{finiteevents.east}{79.0mm}{61.5mm}{0}{180}}
+\item \bookwordanchor{eachtrial}{每个样本点（基本事件）发生的可能性都一样}，
+\probAside{\probAt{98.4mm}{71.1mm}{具有等可能性}\probArrow{eachtrial.south east}{97.4mm}{73.0mm}{-34}{180}}
+\end{bookpoints}
+\noindent 则称随机试验的概率模型为\bookterm{古典概型}．
+\par 如果古典概型的基本事件总数为$n$，事件$A$包含$k$个基本事件，也叫作有利于$A$的基本事件有$k$个，则$A$的概率为
+\probDisplay{P(A)=\frac{k}{n}=\bookwordanchor{classicalratio}{$\displaystyle\frac{\text{事件 }A\text{ 所含基本事件的个数}}{\text{基本事件总数}}$}\text{．}}
+\probAside{\probAt{123.6mm}{90.5mm}{如，掷骰子，事件$A=\{\text{掷出偶数点}\}$，\\则$P(A)=\dfrac36=\dfrac12$}\probArrow{classicalratio.north east}{122.7mm}{92.6mm}{61}{169}}
+\par 由上式计算得出的概率称为$A$的\bookterm{古典概率}．
+% This is one source note. It opens here and closes at the foot of printed page 9.
+\begin{booknote}[breakable,lines before break=2, pad at break*=1.5mm,skin first=enhanced,skin last=enhanced,before skip=8.45mm, after skip=3.5mm, top=2.4mm,bottom=2.7mm]
+\bookbody{9.56}{20.15}\begingroup
+计算的关键是基本事件、样本空间的选定以及基本事件数的计算．
+\par 计数方法常用的有三种．
+\probresetsteps\probresetcues
+\par\probstep 列举法（直接数数法）：基本事件数不多时常用这种方法．
+\par\probstep 集合对应法：\probcue 加法原理——完成一件事有$n$类办法，第一类办法中有$m_1$种方法，第二类办法中有$m_2$种方法，$\cdots\cdots$，第$n$类办法中有$m_n$种方法，则完成此事共有$\displaystyle\sum_{i=1}^n m_i$种方法．
+\par\probcue 乘法原理——完成一件事有$n$个步骤，第一步有$m_1$种方法，第二步有$m_2$种方法，$\cdots\cdots$，第$n$步有$m_n$种方法，则完成此事共有$\displaystyle\prod_{i=1}^n m_i$种方法．
+\par 例如，从$A$地到$B$地的方法．
+\probwide{\input{pages/figures/p008-travel-add}}
+\par 看路线，从加法原理的角度，可以有$m_1+m_2=3+2=5$（种）交通方式．
+\probDisplay{A\text{地}\to\text{飞机}
+ \left\{\begin{array}{l}\mathrm{C919}\\\mathrm{C929}\\\mathrm{A330}\end{array}\right.
+ \to\text{火车}\left\{\begin{array}{l}\text{复兴号}\\\text{和谐号}\end{array}\right.
+ \to B\text{地．}}
+\par 看路线，从乘法原理的角度，需要$2$个步骤．第$1$步：坐飞机有$3$种选择；第$2$步：坐火车有$2$种选择．故可以有$m_1\cdot m_2=3\times2=6$（种）交通方式．
+\probsplit

@@ -1,0 +1,56 @@
+% 原印416：解答14.2–14.4，圆域/半圆转换与真图14-12。
+\BookAKPage{416}{17.85}{.47}
+\begin{bookAKanswer}{002}[\BookAKAnsChoice{002}{D}]
+所给问题为直角坐标系下的二重积分，积分区域 \(D=\{(x,y)\mid x^2+y^2\leqslant2y\}\)
+ 在直角坐标系下可以表示为 \(x^2+(y-1)^2\leqslant1\)，即圆心在 \((0,1)\)，半径为1的圆域．因此区域 \(D\) 可表示为\par
+\BookAKG{1.95}
+\BookAKE{-1\leqslant x\leqslant1,\ 1-\sqrt{1-x^2}\leqslant y\leqslant1+\sqrt{1-x^2},}
+\BookAKG{1.2}
+\noindent 也可以表示为\par
+\BookAKG{2.25}
+\BookAKE{0\leqslant y\leqslant2,\ -\sqrt{2y-y^2}\leqslant x\leqslant\sqrt{2y-y^2}\text{．}}
+\BookAKG{1.4}
+\indent 因此\par
+\BookAKG{1.40}
+\BookAKE{\BookAKXY D{f(xy)}=\BookAKTwoInt{-1}1x{1-\sqrt{1-x^2}}{1+\sqrt{1-x^2}}{f(xy)}y,}
+\BookAKG{1.60}
+\noindent 可知 \BookAKAnsChoice{002}{A} 不正确．又\par
+\BookAKG{1.45}
+\BookAKE{\BookAKXY D{f(xy)}=\BookAKTwoInt02y{-\sqrt{2y-y^2}}{\sqrt{2y-y^2}}{f(xy)}x,}
+\BookAKG{1.4}
+\noindent 且题设中没有给出 \(f\) 为偶函数的条件，可知 \BookAKAnsChoice{002}{B} 也不正确．\par
+\BookAKG{.85}
+\indent 在极坐标系下，\(x^2+y^2=2y\) 转化为 \(r=2\sin\theta\)．因此 \(D\) 可以表示为\par
+\BookAKG{1.6}
+\BookAKE{0\leqslant\theta\leqslant\pi,\quad 0\leqslant r\leqslant2\sin\theta,}
+\BookAKG{1.2}
+\noindent 因此\par
+\BookAKG{1.5}
+\BookAKE{\BookAKXY D{f(xy)}=\BookAKTwoInt0\pi\theta0{2\sin\theta}{f(r^2\cos\theta\sin\theta)r}r,}
+\BookAKG{1.45}
+\noindent 可知 \BookAKAnsChoice{002}{C} 不正确，\BookAKAnsChoice{002}{D} 正确．故选 \BookAKAnsChoice{002}{D}．
+\end{bookAKanswer}
+\BookAKG{1.75}
+\begin{bookAKanswer}{003}[\BookAKAnsChoice{003}{D}]
+积分区域 \(\BookAJTuple{r,\theta}{0\leqslant\theta\leqslant\dfrac\pi2,0\leqslant r\leqslant\cos\theta}\)，化为直角坐标，可表示为\par
+\BookAKG{1.8}
+\BookAKE{\BookAJTuple{x,y}{0\leqslant x\leqslant1,0\leqslant y\leqslant\sqrt{x-x^2}}}
+\BookAKG{1.7}
+\BookAKEL{40.8}{=\left\{(x,y)\,\middle|\,0\leqslant y\leqslant\dfrac12,\
+ \dfrac12-\sqrt{\dfrac14-y^2}\leqslant x\leqslant\dfrac12+\sqrt{\dfrac14-y^2}\right\}\text{．}}
+\end{bookAKanswer}
+\BookAKG{1.85}
+\begin{bookAKanswer}{004}[\BookAKAnsChoice{004}{B}]
+先画出积分区域 \(D\)，如\BookAKFigRef{012}{12}所示，因积分区域 \(D\) 的边界曲线为 \(y=|x|\) 与\par
+\BookAHSide{.699}{%
+ \noindent \(y=\sqrt{2-x^2}\)，其交点为 \((1,1)\) 与 \((-1,1)\)，故 \(D\) 可用极坐标表示为\par
+ \BookAKG{1.3}
+ \BookAKE{\BookAJTuple{r,\theta}{0\leqslant r\leqslant\sqrt2,\ \dfrac\pi4\leqslant\theta\leqslant\dfrac{3\pi}4},}
+ \BookAKG{1.25}
+ \BookVRow{则}{\BookAKTwoInt{-1}1x{|x|}{\sqrt{2-x^2}}{\sin(x^2+y^2)}y
+ =\BookAKTwoInt{\frac\pi4}{\frac{3\pi}4}\theta0{\sqrt2}{r\sin r^2}r}
+}{\BookAKFigure{012}}
+\BookAKG{1.35}
+\BookAKEL{37.0}{=\dfrac\pi2\times\dfrac12\left.(-\cos r^2)\right|_0^{\sqrt2}
+ =\dfrac\pi4(-\cos2+1)\text{．}}
+\end{bookAKanswer}

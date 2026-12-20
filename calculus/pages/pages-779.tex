@@ -1,0 +1,61 @@
+% 原印779：36解(2)真续，类目6和完整37；38先印题(1)，780才接(2)。
+\BookBUPage{779}{16.78}{0.70}{0.965}
+ \BookBUt{\BookBTAPart{036}{2} 设级数 \BookBUm{\BookBUone{(a_n-a_{n+1})}} 的部分和为 \(S_n\)，则}
+ \BookBUG{2.53}
+ \BookBUd{\BookBUL S_n=\BookBUL(a_1-a_2+a_2-a_3+\cdots+a_n-a_{n+1})
+ =\BookBUL(a_1-a_{n+1})=a_1=1\text{，}}
+ \BookBUG{2.60}
+ \BookBUr{故级数 \BookBUm{\BookBUone{(a_n-a_{n+1})}} 收敛．由数列 \(\{a_n\}\) 单调减少知，
+ \BookBUm{\BookBUone{\BookBUTheta}} 与 \BookBUm{\BookBUone{(a_n-a_{n+1})}} 均为正项级数．}
+ \BookBUG{2.59}
+ \BookBUr{由于 \BookBUm{\BookBUL\frac{\BookBUTheta}{a_n-a_{n+1}}=1}，
+ 故由正项级数比较判别法的极限形式知，级数 \BookBUm{\BookBUone{\BookBUTheta}} 收敛．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBTRPace{16.78}
+\BookBUG{3.59}
+\BookBTKind{06}{\(f(a_n,b_n)\)}{f(aₙ,bₙ)}
+\BookBUG{2.4}
+\BookBUt{\BookBFMaxWidth{\dimexpr\linewidth-\parindent-.50mm\relax}{\BookCirc{1}将题设通项与欲判通项结合起来找关系：
+ \BookBUm{\begin{cases}
+ a_nb_n=na_n\cdot\dfrac{b_n}n,\\[.75mm]
+ a_n=a_n-b_n+b_n,\\[.6mm]
+ \text{若 }0<a_n<\dfrac12,\ \text{则 }a_nb_n<\dfrac12b_n,\\[.65mm]
+ \text{若 }0<a_n<\dfrac12,\ 0<b_n<1,\ \text{则 }a_n^2b_n^2<\dfrac14b_n^2<\dfrac14b_n,
+ \end{cases}} 等等；}}
+\BookBUG{8.63}
+\BookBUt{\BookCirc{2}令 \BookBUm{\frac{b_n}{a_n}=c_n}，转化成 \(f(c_n)\) 处理．}
+\BookBUG{5.50}
+\begin{bookBTseries}{037}
+ \BookBTProblemLine{若 \(a_n<b_n\)，且 \BookBUm{\BookBUone{a_n},\ \BookBUone{b_n}} 均收敛，
+ 则 \BookBUm{\BookBUone{a_n}} 绝对收敛是 \BookBUm{\BookBUone{b_n}} 绝对收敛的 \BookBUChoiceBlank．}
+ \BookBUG{5.11}
+ \BookBUChoicesTwo{037}{充分必要条件}{充分非必要条件}{必要非充分条件}{既不充分也不必要条件}
+ \BookBUG{1.70}
+ \begin{bookBTsolution}{037}
+ 应选 \BookBTChosen{037}{A}．\par
+ \BookBUG{1.75}
+ \BookBUt{必要性： \(a_n=a_n-b_n+b_n\)，从而有}
+ \BookBUG{1.68}
+ \BookBUd{\BookBUA{a_n}\leqslant\BookBUA{a_n-b_n}+\BookBUA{b_n}
+  =(b_n-a_n)+\BookBUA{b_n}\text{，}}
+ \BookBUG{2.26}
+ \BookBUr{又 \(a_n<b_n\)，\BookBUm{\BookBUone{b_n}} 绝对收敛，
+ \BookBUm{\BookBUone{(b_n-a_n)}} 收敛，所以 \BookBUm{\BookBUone{a_n}} 绝对收敛．}
+ \BookBUG{1.85}
+ \BookBUt{充分性： \(b_n=b_n-a_n+a_n\)，从而有}
+ \BookBUG{1.61}
+ \BookBUd{\BookBUA{b_n}\leqslant\BookBUA{b_n-a_n}+\BookBUA{a_n}
+ = (b_n-a_n)+\BookBUA{a_n}\text{，}}
+ \BookBUG{2.20}
+ \BookBUr{又 \(a_n<b_n\)，\BookBUm{\BookBUone{a_n}} 绝对收敛，
+ \BookBUm{\BookBUone{(b_n-a_n)}} 收敛，所以 \BookBUm{\BookBUone{b_n}} 绝对收敛．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBUG{4.347}
+\begin{bookBTseries}{038}
+ 设数列 \(\{a_n\},\ \{b_n\}\) 满足 \(\BookBUe^{b_n}=\BookBUe^{a_n}-a_n(n=1,2,3,\ldots)\)，证明：\par
+ \BookBUG{2.0}
+ \BookBUt{\BookBTQPart{038}{1} 若 \(a_n>0\)，则 \(b_n>0\)；}
+% 例38真题(2)和证在780。
+

@@ -1,0 +1,57 @@
+% 原印772／物理781。例23与证明已于771开；此页真续不等式链，不重列题或证。
+\BookBUPage{772}{17.10}{3.05}{1.085}
+\BookBUdW{.754}{\BookBUEnter{proof23}{\BookBUA{a_n-a_{n-1}}}=
+ \frac{\BookBUA{f'(\xi)}}{f(\xi)}\BookBUA{a_{n-1}-a_{n-2}}
+ <k\BookBUA{a_{n-1}-a_{n-2}}
+ <k^2\BookBUA{a_{n-2}-a_{n-3}}<\cdots<k^{n-1}\BookBUA{a_1-a_0}\text{．}}
+\BookBUG{3.65}
+\BookBUt{当 \(0<k<1\) 时，\BookBUm{\BookBUone{k^{n-1}\BookBUA{a_1-a_0}}} 收敛，
+ 由正项级数的比较判别法，知 \BookBUm{\BookBUone{\BookBUA{a_n-a_{n-1}}}} 收敛，
+ 即 \BookBUm{\BookBUone{(a_n-a_{n-1})}} 绝对收敛．}
+\end{bookACproof}
+\end{bookBTseries}
+\BookBTRPace{17.10}
+\BookBUG{4.35}
+\BookBTKind{04}{\(f(a_n)\)}{f(aₙ)}
+\BookBUG{3.30}
+\BookBUt{若知 \(\{a_n\}\) 收敛，可考虑用有界性或保号性放缩．}
+\BookBUG{2.95}
+\BookBUItem{04}{1}{\textbf{若 \(\{a_n\}\) 收敛于 \(a(a>0)\)，则当 \(n\to\infty\) 时，}
+ \BookBUm{\begin{cases}|a_n|\leqslant M,\\a_n>\dfrac a2>0.\end{cases}}}
+\BookBUG{3.16}
+\begin{bookBTseries}{024}
+ 设数列 \(\{a_n\}\) 收敛，且 \BookBUm{\BookBUL a_n=a(a>0)}，判断级数
+ \BookBUm{\BookBUone{\BookBUfracAS}} 的敛散性．\par
+ \BookBUG{2.87}
+ \begin{bookBTsolution}{024}
+ 由题设可知，存在 \(M>0\)，当 \(n\to\infty\) 时，有 \(|a_n|\leqslant M,\ a_n>\dfrac a2>0\)，
+ 故当 \(n\to\infty\) 时，\par
+ \BookBUG{4.85}
+ % 原刊左边确印 0=，正文按原书；正确关系 0<... 见独立勘误。
+ \BookBUd{0=\BookBUfracAS<\frac{1}{\BookBUP{1+\frac a2}^{n}}
+   =\BookBUP{\frac1{1+\frac a2}}^{n}\text{，}}
+ \BookBUG{5.65}
+ \BookBUr{由于级数 \BookBUm{\BookBUone{\BookBUP{\frac1{1+\frac a2}}^{n}}} 收敛，
+  因此级数 \BookBUm{\BookBUone{\BookBUfracAS}} 收敛．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBUG{10.0}
+\BookBUItem{04}{2}{\textbf{若 \(\{a_n\}\) 单调递减，\BookBUm{\BookBUone{a_n}} 收敛，则
+ \BookBUm{\BookBUL na_n=0}．}}
+\BookBUG{3.95}
+\BookBUNote[21.30]{monotone-na}{
+ \textbf{证}\quad 由题设，\BookBUm{\BookBUL a_n=0}，又 \(\{a_n\}\) 单调减少，得 \(a_n\geqslant0\)．\par
+ \BookBUG{1.35}
+ \BookBUt{记 \(S_n=a_1+a_2+\cdots+a_n\)，则 \BookBUm{\BookBUL S_n=\BookBUL S_{2n}=A,\
+ \BookBUL(S_{2n}-S_n)=0}．又 \(S_{2n}-S_n=a_{n+1}+a_{n+2}+\cdots+a_{2n}\geqslant n\cdot a_{2n}\geqslant0\)，
+ 由夹逼准则，\BookBUm{\BookBUL n a_{2n}=0}，且
+ \(0\leqslant(2n+1)a_{2n+1}=2n a_{2n+1}+a_{2n+1}\leqslant2n a_{2n}+a_{2n+1}\)，
+ 再由夹逼准则，\BookBUm{\BookBUL(2n+1)a_{2n+1}=0}，证毕．}
+ \BookBUG{2.56}
+ \BookBUt{注意：\BookCirc{1}\(\{a_n\}\) 单调递减，
+ \BookBUm{\BookBUL n a_n=0\nRightarrow\sum a_n \text{收敛}}．
+ （反例：\BookBUm{\BookBUtwo{\frac1{n\ln n}}}）}
+ \BookBUG{1.38}
+ \BookBUt{\BookCirc{2}\(a_n>0\)，\BookBUm{\sum a_n\text{收敛}\nRightarrow\BookBUL n a_n=0}．}
+}
+

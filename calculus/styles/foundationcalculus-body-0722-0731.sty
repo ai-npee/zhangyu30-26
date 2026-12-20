@@ -1,0 +1,98 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0722-0731}[2026/12/20 Original folios 722--731, integral answers and geometry metric survey]
+\RequirePackage{foundationcalculus-body-0712-0721}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{arrows.meta,calc,positioning}
+\newcommand\BookBPPage[3]{\BookBJPage{#1}{#2}{#3}}
+\newcommand\BookBPPace[1]{\BookBAPace{#1}}
+\newcommand\BookBPText[1]{\par\indent#1\par}
+\newcommand\BookBPDef[4]{\int_{#1}^{#2} #3\,\mathrm d#4}
+\newcommand\BookBPE{\mathrm e}
+\newcommand\BookBPDet[2]{\begin{vmatrix}(#1)'&(#2)'\\#1&#2\end{vmatrix}}
+\newcommand\BookBPGSevenRef[2]{\BookBGJ{integral-opt-solve-g07-#1}{#2}}
+% Optical arrows and route lines belong to the actual target term, not a hard-coded baseline.
+\newcommand\BookBPInto[3]{\BookNOverlay{%
+ \node[book bl note,anchor=west](#1-note)at([xshift=7.5mm,yshift=3.1mm]#1.north east)
+    {\BookBPGSevenRef{#2}{由#3式}};%
+ \draw[book bl arc]([xshift=-1.2mm]#1-note.west)to[out=168,in=66]([yshift=.38mm]#1.north east);}}
+\newcounter{bookbpgeometryexample}[bookbdoptmajor]
+\newcounter{bookbpgeometryfigure}[bookbdoptmajor]
+\providecommand\theHbookbpgeometryexample{}
+\renewcommand\theHbookbpgeometryexample{\arabic{bookbdoptmajor}.\arabic{bookbpgeometryexample}}
+\providecommand\theHbookbpgeometryfigure{}
+\renewcommand\theHbookbpgeometryfigure{\arabic{bookbdoptmajor}.\arabic{bookbpgeometryfigure}}
+\makeatletter
+\NewDocumentEnvironment{bookBPexample}{m}{%
+ \par\refstepcounter{bookbpgeometryexample}%
+ \ifnum\value{bookbpgeometryexample}=\numexpr#1\relax\else
+  \PackageError{foundationcalculus-body-0722-0731}{Wrong optional geometry example #1}{Do not reset the figure or example on a new leaf.}%
+ \fi
+ \label{ex-optional-geometry-#1}%
+ \bookmark[level=2,dest=\@currentHref]{例 \arabic{bookbpgeometryexample}}%
+ \indent\BookBGJ{sol-ex-optional-geometry-#1}{\BookExampleBadge{\arabic{bookbpgeometryexample}}}\nobreak\hspace{.55em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookBPsolution}{m}{%
+ \par\indent\BookBGK{sol-ex-optional-geometry-#1}%
+ \BookBGJ{ex-optional-geometry-#1}{\BookSolutionBadge}\nobreak\hspace{.36em}\ignorespaces}{\par}
+\newcommand\BookBPStep[2]{%
+ \BookBGK{part-sol-ex-optional-geometry-#1-#2}\BookCirc{#2}}
+\newcommand\BookBPFigCall[2]{\BookBGK{fig-optional-geometry-#1-callout}\BookBGJ{fig-optional-geometry-#1}{#2}}
+\newcommand\BookBPFigLabel[1]{%
+ \refstepcounter{bookbpgeometryfigure}%
+ \ifnum\value{bookbpgeometryfigure}=\numexpr#1\relax\else
+  \PackageError{foundationcalculus-body-0722-0731}{Wrong optional geometry figure #1}{Use the real next number.}%
+ \fi
+ \label{fig-optional-geometry-#1}}
+\newcommand\BookBPFigCaption[1]{{\bookhei\fontsize{9.4bp}{11bp}\selectfont
+ \BookBGJ{fig-optional-geometry-#1-callout}{图\,\arabic{bookbpgeometryfigure}}}}
+\makeatother
+\newcommand\BookBPDrawing[4]{%
+ \par\noindent\makebox[\linewidth][c]{\BookBPFigLabel{#1}\BookBPShape{#2}{#3}{#4}}\par
+ \noindent\makebox[\linewidth][c]{\BookBPFigCaption{#1}}\par}
+\newcommand\BookBPNoteFigure[5]{\BookBPFigLabel{#1}%
+ \begin{tabular}{@{}c@{}}\raisebox{0pt}[12mm][12mm]{\BookBPShape{#2}{#3}{#4}}\\[2.6mm]
+ \(\displaystyle#5\)\\[2.4mm]\BookBPFigCaption{#1}\end{tabular}}
+\newcommand\BookBPContinuation{\par\noindent\makebox[\linewidth][r]{续表\hspace{1.6mm}}\par}
+\tikzset{bp grid/.style={draw=black!85,line width=.46pt},
+ bp title row/.style={font=\bookhei\fontsize{9.3bp}{12bp}\selectfont,align=center,inner sep=0pt},
+ bp cell/.style={font=\fontsize{9.35bp}{13.1bp}\selectfont,align=center,inner sep=0pt},
+ bp curve/.style={line join=round,line cap=round,line width=.57pt},
+ bp axis/.style={line width=.43pt,-{Stealth[length=1.55mm,width=1.05mm]}}}
+\newcommand\BookBPTable[2]{\par\noindent\makebox[\linewidth][c]{\BookBPTablePicture{#1}{#2}}\par}
+% This full-leaf table is last on its printed folio. Reserve no further
+% baseline but keep the ordinary unoverlaid TikZ box: nested plots and cells
+% then preserve their real height and center inside each ruled row.
+\newcommand\BookBPFullTable[2]{\par\nointerlineskip
+ \vbox to 0pt{\hbox to \linewidth{\hss\BookBPTablePicture{#1}{#2}\hss}\vss}}
+\newcommand\BookBPTablePicture[2]{%
+ \begin{tikzpicture}[x=1mm,y=-1mm]
+ \path[use as bounding box](0,0)rectangle(150,#1);
+ \draw[bp grid,line width=.60pt](0,0)rectangle(150,#1);
+ \foreach \u in {49,74,91,125}{\draw[bp grid](\u,0)--(\u,#1);}
+ \draw[bp grid](0,10.3)--(150,10.3);
+ \node[bp title row]at(24.5,5.15){图形};
+ \node[bp title row]at(61.5,5.15){表达式};
+ \node[bp title row]at(82.5,5.15){所围面积};
+ \node[bp title row]at(108,5.15){绕轴体积};
+ \node[bp title row,font=\bookhei\fontsize{8.8bp}{12.0bp}\selectfont]
+  at(137.5,5.15){\BookBFMaxWidth{24.6mm}{\shortstack[c]{弧长（仅数学一、数\\[.55mm]学二）}}};
+ \def\BookBPY{10.3}#2
+ \end{tikzpicture}}
+% One true row per figure: family, variant, vertical height, editable shape,
+% then the four independently editable columns.
+\newcommand\BookBPRow[8]{%
+ \pgfmathsetmacro{\BookBPMid}{\BookBPY+#3/2}%
+ \pgfmathsetmacro{\BookBPBottom}{\BookBPY+#3}%
+ \node[bp cell]at(24.5,\BookBPMid){%
+   \BookBGK{optional-geometry-table-#1-#2}%
+   \BookBGJ{optional-geometry-map-#1}{#4}};%
+ \node[bp cell]at(61.5,\BookBPMid){\BookBFMaxWidth{24.2mm}{#5}};
+ \node[bp cell]at(82.5,\BookBPMid){\BookBFMaxWidth{16.8mm}{#6}};
+ \node[bp cell]at(108,\BookBPMid){\BookBFMaxWidth{33.5mm}{#7}};
+ \node[bp cell]at(137.5,\BookBPMid){\BookBFMaxWidth{24.7mm}{#8}};
+ \draw[bp grid](0,\BookBPBottom)--(150,\BookBPBottom);
+ \let\BookBPY\BookBPBottom}
+\newcommand\BookBPCell[1]{\shortstack[c]{#1}}
+\newcommand\BookBPFormula[1]{\(\displaystyle#1\)}
+\newcommand\BookBPArt[1]{\input{art/bp-#1.tex}}
+\input{art/bp-plot-macros.tex}
+\endinput

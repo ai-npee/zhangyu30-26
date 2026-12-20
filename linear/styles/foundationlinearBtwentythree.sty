@@ -1,0 +1,81 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBtwentythree}[2026/12/19 Original folios 222--231]
+\RequirePackage{foundationlinearBtwentytwo}
+\newif\ifBTwentyThreePriorFigure
+\newif\ifBTwentyThreeLaterFourteen
+% CJK glue after the linked numeral is normally suppressed by hyperlink color grouping.
+% Restore the established .25-em gap before 所, outside the actual 图1 hot area.
+\newcommand\BTwentyThreeLoadPriorFigure{\BTwentyThreePriorFiguretrue\BTwentyTwoLoadLaterFigureOne
+ \renewcommand\BTwentyTwoFigureOneRef{\LinAt{b22-fig-one-reading}\LinGo{b23-optional-fig1}{图1}\kern .25em\relax}}
+\newcommand\BTwentyThreeLoadLaterFourteen{\BTwentyThreeLaterFourteentrue}
+\newcommand\BTwentyThreeFigOne{\LinAt{b23-optional-fig1}%
+ \bookmark[level=2,dest=b23-optional-fig1]{图1　线性映射}%
+ {\CJKfamily{linearhei}\ifBTwentyThreePriorFigure\LinGo{b22-fig-one-reading}{图1}\else 图1\fi}}
+\newcommand\BTwentyThreeFigTwo{\LinAt{b23-optional-fig2}%
+ \bookmark[level=2,dest=b23-optional-fig2]{图2　四个子空间}%
+ {\CJKfamily{linearhei}\LinGo{b23-optional-fig2-reference}{图2}}}
+\newcommand\BTwentyThreeFigTwoRef{\LinAt{b23-optional-fig2-reference}\LinGo{b23-optional-fig2}{图2}}
+\newcommand\BTwentyThreeDot[1]{\bookpoint{#1}}
+\newcommand\BTwentyThreeProof[1]{\booknoteicon\bookwordspace\textbf{证}\quad#1}
+\newcommand\BTwentyThreeSummary{\BTwelveRoleSummary\hspace{1.4mm}}
+\newcommand\BTwentyThreeClearStar{\BTwentyOneStar\,}
+\newcommand\BTwentyThreeVec[1]{\BS #1}
+\newcommand\BTwentyThreeEta{\BS\eta^{*}}
+\newcommand\BTwentyThreeXi[1]{\BS\xi_{#1}}
+\newcommand\BTwentyThreeAlpha[1]{\BS\alpha_{#1}}
+\newcommand\BTwentyThreeBeta[1]{\BS\beta_{#1}}
+\newcommand\BTwentyThreeMarked[1]{\mathord{\tikz[baseline=(b23v.base)]{%
+ \node[draw=LinR3Pen,rounded corners=.68mm,inner xsep=.29mm,inner ysep=.19mm,outer sep=0pt,line width=.132mm](b23v){\(#1\)};}}}
+\newcommand\BTwentyThreeRef[2]{\LinGo{#1}{#2}}
+\newcommand\BTwentyThreeStarTag[2]{\LinAt{#1}\LinGo{#2}{\textbf{(*)}}}
+\newcommand\BTwentyThreeFutureMark{\LinAt{b23-ex14-star}{%
+ \ifBTwentyThreeLaterFourteen\LinGo{b24-ex14-note-star}{(*)}\else(*)\fi}}
+\newcommand\BTwentyThreeRoman[1]{\ifcase#1\orⅠ\orⅡ\orⅢ\fi}
+\newcommand\BTwentyThreeRow[1]{\left[#1\right]}
+\newcommand\BTwentyThreePair[2]{\LinMat{#1\\#2}}
+\newcommand\BTwentyThreeAugPair[4]{\left[\begin{array}{c@{\;}c}#1&\vline\ #2\\#3&\vline\ #4\end{array}\right]}
+\newcommand\BTwentyThreeAxis{\draw[-{Stealth[length=1.5mm]},line width=.155mm]}
+\newcommand\BTwentyThreeSmallEq[4]{\BTwentyOneInkWest{#1}{#2}{#3}{#4}}
+
+
+\renewcommand\BTwentyThreeAugPair[4]{\BTwentyOneM{b23aug}{#1\&#2\\#3\&#4\\}{%
+ \draw[line width=.13mm,dash pattern=on .55mm off .38mm]($(b23aug-1-1.east)!.5!(b23aug-1-2.west)+(0,1.56mm)$)
+ --($(b23aug-2-1.east)!.5!(b23aug-2-2.west)-(0,1.56mm)$);}}
+\newcommand\BTwentyThreeABrank{r\left(\BTwentyThreePair{\BS A}{\BS B}\right)}
+\newcommand\BTwentyThreeABaug{r\left(\BTwentyThreeAugPair{\BS A}{\BS\beta}{\BS B}{\BS\gamma}\right)}
+\newcommand\BTwentyThreeSystem[1]{\begin{cases}#1\end{cases}}
+\newcommand\BTwentyThreeCompactSystem[1]{\left\{\begingroup\renewcommand\arraystretch{.84}%
+ \begin{array}{@{}l@{}}#1\end{array}\endgroup\right.}
+\newcommand\BTwentyThreeExProof[1]{\LinAt{b21-ex#1-a}\LinGo{b21-ex#1-q}{\LVProofBadge}\hspace{1.35mm}}
+\newcommand\BTwentyThreePart[3]{\BElevenPartMark{#1}{b23-#2}{#3}}
+\newcommand\BTwentyThreeEqClaim[1]{\LinAt{b23-eqcl-#1}\LinGo{b23-eqpf-#1}{\bookpoint{#1}}}
+\newcommand\BTwentyThreeEqProof[1]{\LinAt{b23-eqpf-#1}\LinGo{b23-eqcl-#1}{\bookpoint{#1}}}
+\newcommand\BTwentyThreeEqQuote[1]{\LinGo{b23-eqcl-#1}{\bookpoint{#1}}}
+\newcommand\BTwentyThreeLaterEqFour{\LinAt{b23-eqcl-4}\LinGo{b23-eqpf-4}{\bookpoint4}}
+
+
+\newcommand\BTwentyThreeResultTo[3]{\LinAt{b23-#1-result}\LinGo{b23-#1-cont}{#2}#3}
+\newcommand\BTwentyThreeResultFrom[2]{\LinAt{b23-#1-cont}\LinGo{b23-#1-result}{#2}}
+\newcommand\BTwentyThreeRankCol[2]{r\left(\BTwentyThreePair{#1}{#2}\right)}
+\newcommand\BTwentyThreeBTB{\BTwentyThreePair{\BS A^{\mathrm T}}{\BS b^{\mathrm T}}}
+\newcommand\BTwentyThreeBlockB{\LinMat{\BS A&\BS\beta\\\BS\alpha^{\mathrm T}&k}}
+\newcommand\BTwentyThreeSysB{\BTwentyThreeSystem{\BS A\BS x=\BS\beta,\\\BS\alpha^{\mathrm T}\BS x=k}}
+\newcommand\BTwentyThreeQF{\BS x^{\mathrm T}\BS A\BS x}
+\newcommand\BTwentyThreeSquares{\BS x^{\mathrm T}\BS x}
+\newcommand\BTwentyThreeEigClaim{\LinAt{b23-qf-inequality}\LinGo{b23-qf-inequality-quote}{\bookpoint1}}
+\newcommand\BTwentyThreeEigQuote{\LinGo{b23-qf-inequality}{\bookpoint1}}
+\newcommand\BTwentyThreeOptMin{\min_{\BS x\ne\BS0}\frac{f(\BS x)}{\BTwentyThreeSquares}}
+\newcommand\BTwentyThreeSecMath[6]{%
+ \node[anchor=north west,inner sep=0pt,outer sep=0pt]at(#1,#2){\LinAt{b23-sec-#3}%
+ \bookmark[level=1,dest=b23-sec-#3]{#4、#6}\ifstrequal{#3}{eight}{\ZYFRTargetLabel{e8}\ZYThreeMainHeading{#4}{\ZYBOneReturn{toc}{#5}}}{\ZYThreeMainHeading{#4}{#5}}};}
+\newcommand\BTwentyThreeMethod[1]{{\CJKfamily{linearhei}\fontsize{10.1bp}{12bp}\selectfont 方法#1}}
+
+
+\newcommand\BTwentyThreeQThirteen{\LinMat{-\dfrac{1}{\sqrt2}&0&\dfrac{1}{\sqrt2}\\0&1&0\\
+ \dfrac{1}{\sqrt2}&0&\dfrac{1}{\sqrt2}}}
+\newcommand\BTwentyThreeFourteenA{\LinMat{3&2&1\\2&2&1\\1&1&1}}
+\newcommand\BTwentyThreeFourteenD{\LinMat{2&0&0\\0&3&0\\0&0&1}}
+\newcommand\BTwentyThreeFourteenC{\LinMat{\sqrt2&0&0\\-\sqrt2&\sqrt3&0\\0&-\sqrt3&1}}
+\newcommand\BTwentyThreeLaterSummary[1]{\LinAt{b23-ex14-summary-tail}{%
+ \ifBTwentyThreeLaterFourteen\LinGo{b24-ex14-summary-cont}{#1}\else#1\fi}}
+\endinput

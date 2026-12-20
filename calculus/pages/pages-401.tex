@@ -1,0 +1,59 @@
+% 原印401：例14.15及图14-10、14-11，常规法青注、总结和公式完结；402新开第三大节。
+\BookAIPage{401}{16.72}{-.40}
+\begin{bookexample}{ex-l14-015}
+设平面区域$D=\{(x,y)\mid0\leqslant x\leqslant1-y,\ 0\leqslant y\leqslant1\}$，计算二重积分
+ \BookAIM{\BookAIDS D{\mathrm e^{\frac{y}{x+y}}}}．\par
+\BookAIG{1.8}
+\BookAnalysis{\BookNFitAfterBadge{17.5mm}{虽然积分区域简单，但是无论是先积$x$，还是先积$y$，都比较困难．若考虑极坐标系，由于积分区域是}%
+ \par\BookZZFit[0pt]{三角形，计算量也很大，主要是$\mathrm e$的指数为\BookAIM{\dfrac{y}{x+y}}，造成“头重脚轻”．可以考虑换元，
+ 令\BookAIM{\begin{cases}x+y=u\text{，}\\y=v\text{，}\end{cases}}则\BookAIM{\dfrac{y}{x+y}}就变为\BookAIM{\dfrac vu}，}%
+ \noindent 此时积分区域变为另一个三角形区域，被积函数也变得简单．}
+\BookAIG{1.0}
+\begin{booksolution}
+令\BookAIM{\begin{cases}x+y=u\text{，}\\y=v\text{，}\end{cases}}则
+ \BookAIM{\begin{cases}x=u-v\text{，}\\y=v\text{，}\end{cases}}\par
+\BookAIG{1.25}
+\noindent\begin{minipage}[c]{.765\linewidth}\setlength\parindent{2em}
+ \BookAID{J=\begin{vmatrix}\BookAFP x u & \BookAFP x v\\[1.0mm]\BookAFP y u & \BookAFP y v\end{vmatrix}
+ =\begin{vmatrix}1&-1\\0&1\end{vmatrix}=1\text{，}}
+ \BookAIG{1.65}
+ \noindent 且由\BookAIM{\begin{cases}0\leqslant x\leqslant1-y\text{，}\\0\leqslant y\leqslant1\text{，}\end{cases}}知
+ \BookAIM{\begin{cases}v\leqslant u\leqslant1\text{，}\\0\leqslant v\leqslant1\text{，}\end{cases}}
+ 如\BookAIFig{010}所示．故
+\end{minipage}\hfill
+\begin{minipage}[c]{.231\linewidth}\BookAIPlot{010}{p401-uv-triangle}\end{minipage}\par
+\BookAIG{2.0}
+\BookAID{\begin{aligned}
+ I&=\BookAIDS D{\mathrm e^{\frac{y}{x+y}}}=\BookAIDouble{D_{uv}}{\mathrm e^{\frac vu}|J|}{\mathrm du\mathrm dv}
+ =\BookAIIter01 0u u{\mathrm e^{\frac vu}}v\\[2.60mm]
+ &=\int_0^1u\left.\mathrm e^{\frac vu}\right|_{v=0}^{v=u}\mathrm du
+ =\BookAIInt01{u(\mathrm e-1)}u=\dfrac12(\mathrm e-1)\text{．}
+ \end{aligned}}
+\BookAIG{1.55}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.50mm,bottom=2.65mm]
+\phantomsection\label{note-l14-015-polar-method}此题亦可用常规方法（极坐标系，见\BookAIFig{011}）求解：\par
+\BookAIG{1.90}
+\noindent\begin{minipage}[t]{.722\linewidth}\vspace{0pt}
+ \BookAID{\begin{aligned}
+ I&=\BookAIPolar0{\frac\pi2}0{\frac1{\cos\theta+\sin\theta}}{\mathrm e^{\frac{\sin\theta}{\cos\theta+\sin\theta}}r}\\[1.95mm]
+ &=\int_0^{\frac\pi2}\!\mathrm e^{\frac{\sin\theta}{\cos\theta+\sin\theta}}\cdot
+  \left.\dfrac{r^2}{2}\right|_0^{\frac1{\cos\theta+\sin\theta}}\mathrm d\theta\\[1.95mm]
+ &=\dfrac12\BookAIInt0{\frac\pi2}{\mathrm e^{\frac{\sin\theta}{\cos\theta+\sin\theta}}
+       \dfrac1{(\cos\theta+\sin\theta)^2}}\theta\\[1.95mm]
+ &=\dfrac12\int_0^{\frac\pi2}\!\mathrm e^{\frac{\sin\theta}{\cos\theta+\sin\theta}}\,
+   \mathrm d\!\left(\dfrac{\sin\theta}{\cos\theta+\sin\theta}\right)\\[1.95mm]
+ &=\dfrac12\left.\mathrm e^{\frac{\sin\theta}{\cos\theta+\sin\theta}}\right|_0^{\frac\pi2}
+   =\dfrac12(\mathrm e-1)\text{．}
+ \end{aligned}}
+\end{minipage}\hfill%
+\begin{minipage}[t]{.270\linewidth}\vspace{-5.85mm}\BookAIPlot{011}{p401-xy-triangle}\end{minipage}\par
+\end{booknote}
+\end{booksolution}
+\BookAIG{2.45}
+\BookMethod{\BookNFitAfterBadge{20.5mm}{二重积分的换元：注意“\BookNRef{formula-l14-substitution-2d}{三换}”，换积分区域，换被积函数，换积分变量．
+ 极坐标换元\BookAIM{\begin{cases}x=r\cos\theta\text{，}\\y=r\sin\theta\end{cases}}}\par
+ \noindent 仅是一种换元法．}
+\BookAIG{1.15}
+\BookFormula{\phantomsection\label{formula-l14-polar-quotient}\BookAIM{
+ \left(\dfrac{\sin\theta}{\cos\theta+\sin\theta}\right)'=\dfrac1{(\cos\theta+\sin\theta)^2}}．}
+\end{bookexample}

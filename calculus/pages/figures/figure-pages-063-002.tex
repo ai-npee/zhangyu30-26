@@ -1,0 +1,20 @@
+% 印刷小蓝图：命题课上的两个表情符号与单向/双向极限提示。
+\par\noindent\hspace{65mm}%
+\begin{tikzpicture}[x=1mm,y=1mm,bookbluegraph,yshift=0mm]
+ \draw[bookbluedir](1,8)to[bend left=10](26,14.8);
+ \draw[bookbluecurve](30.2,14.8)circle(3.45);
+ \draw[bookbluecurve](28.4,16.1)to[bend left=28](29.9,16.1) (30.64,16.1)to[bend left=27](32.2,16.1)
+   (29.2,14.3)..controls(29.8,12.6)and(30.48,12.63)..(31.34,14.36);
+ \draw[bookbluedir](33.8,14.8)--(37.6,14.8);
+ \draw[bookbluecurve](41.35,14.8)circle(3.45);
+ \draw[bookbluecurve](39.51,16.1)to[bend left=27](41.02,16.1)
+    (41.70,16.1)to[bend left=27](43.16,16.1)
+    (40.29,14.19)to[bend right=25](42.32,14.19)
+    (41.50,18.25)--(44.36,20.1) (43.00,17.74)--(45.65,19.6) (44.43,17.23)--(47.34,19.23);
+ \node[anchor=west]at(50.4,14.8){\BookSmallHand{考：唯一性}};
+ \node[anchor=north west,align=left]at(0,6.7){\BookSmallHand{$\displaystyle\lim_{x\to\infty}\mathrm e^x=\BookBlank[8.4mm]$．}\\
+ \BookSmallHand{$x\to+\infty$，$\mathrm e^x\to+\infty$}\\
+ \BookSmallHand{$x\to-\infty$，$\mathrm e^x\to0$}};
+ \node[anchor=north west,align=left]at(23.6,7.25){\BookSmallHand{答案：$+\infty$ 或 $0$，($\times$)立即拒绝．}\\
+  \BookSmallHand{违背了函数极限的唯一性（不存在）}};
+\end{tikzpicture}\par

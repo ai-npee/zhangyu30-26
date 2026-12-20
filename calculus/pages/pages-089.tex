@@ -1,0 +1,47 @@
+
+% Source: pages-089. Infinitesimal properties; the numbered list resumes as item 3 on p90.
+\BookDPace{18.95}\setlength\parskip{.88mm}
+超实数：
+\BookDListReset
+\indent\BookDStep\BookDM{f(x)=\BookDMathBox{\BookDStd[f(x)]}{实数部分（最终归属）}}．
+
+当\BookDM{x\to0}时，
+\BookDM{\sin x=\BookDUnder{\BookDStd(\sin x)}{0}
+ +\BookDUnder{\sin x-\BookDStd(\sin x)}{无穷小量}}．
+\BookDGap{2.1}
+\indent\BookDStep\BookDM{\lim f(x)=0}．
+\BookDGap{2.0}
+\noindent\makebox[0pt][l]{\hspace{2em}如：}\hfill
+\input{figures/fig-p089-zero-list.tex}\hfill\null\par
+
+它们是无限趋于零的，但是又描述不出它到零的距离到底是多少．所以在超实数系中，就增加了所谓的无穷小量．
+
+问题：无穷小如何描述它的超实数部分与实数部分呢？
+
+\BookDM{\lim_{x\to\bullet}f(x)=A\Longleftrightarrow f(x)=A+\alpha}
+（\BookDM A是超实数的实数部分）．
+
+无穷小的实数部分是零，无穷小是超实数．
+\BookBodySubHeading{无穷小的性质}{lim-l01-infinitesimal-properties}
+\BookDListReset
+\indent\BookDStep \textbf{有限个}无穷小的和是无穷小．
+
+简单组常用
+\BookDDiagram{\input{figures/fig-p089-squeeze.tex}}
+无穷个的无穷小的和可能不再是无穷小了，如
+\BookDPrintRef{lim-l08-exercise-084}{第\,8\,讲习题\,8.4\,的注}，
+\BookBodyDisplay{\lim_{x\to\infty}\left(
+ \BookDUnder{\frac1{n+1}}{$\downarrow\,0$}+
+ \BookDUnder{\frac1{n+2}}{$\downarrow\,0$}+
+ \cdots+
+ \BookDUnder{\frac1{n+n}}{$\downarrow\,0$}\right)=\ln2
+ \BookDText{．}\quad\text{\BookDInk{（专门学）}}}
+\BookDGap{4.4}
+通俗理解：人多力量大．
+
+\indent\BookDStep[star] 有界函数与无穷小的乘积是无穷小．
+
+若\BookDM{|\alpha_1|\le m}，\BookDM{\alpha_2\to0}，则
+\BookDDiagram{\input{figures/fig-p089-product-squeeze.tex}}
+考研数学对分析问题的能力有一定的要求，如果想把数学学好，在《考研数学基础\,30\,讲》中，
+凡是给予证明的，它往往是今后解决问题要用到的解题方法或过程，不会很难但都比较经典，要认真学一学．

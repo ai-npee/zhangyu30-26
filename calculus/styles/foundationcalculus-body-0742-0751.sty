@@ -1,0 +1,102 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0742-0751}[2026/12/20 Optional Pappus and integral applications 742--751]
+\RequirePackage{foundationcalculus-body-0712-0721}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{decorations.pathmorphing,arrows.meta,fit,patterns.meta}
+\newcommand\BookBSPage[3]{\BookBJPage{#1}{#2}{#3}}
+\newcommand\BookBSPace[1]{\BookBAPace{#1}}
+\newcommand\BookBSg[1]{\BookBJGap{#1}}
+\newcommand\BookBSd{\mathrm d}
+\newcommand\BookBSe{\mathrm e}
+\newcommand\BookBSA[1]{\left\lvert#1\right\rvert}
+\newcommand\BookBSM[1]{\ensuremath{\displaystyle#1}}
+\newcommand\BookBSD[1]{\BookBJCenter{#1}}
+\NewDocumentCommand\BookBSR{O{26mm} m}{\BookBJCarry[#1]{#2}}
+\NewDocumentCommand\BookBST{O{0pt} m}{\par\noindent\hspace*{#1}#2\par}
+\NewDocumentCommand\BookBSLeft{O{25mm} m m}{\BookBOLeft[#1]{#2}{#3}}
+\newcommand\BookBSI[4]{\int_{#1}^{#2}#3\,\mathrm d#4}
+\NewDocumentCommand\BookBSeq{D<>{0pt} m}{\BookTransformEquals<#1>{#2}}
+\newcommand\BookBSart[1]{\input{art/bs-#1.tex}}
+\newcommand\BookBSnfont[1]{\BookNoteFont\fontsize{9.58bp}{#1bp}\selectfont%
+ \setlength\parindent{2em}\setlength\parskip{.53mm}}
+\newcommand\BookBSintro[1]{\par\indent #1\par}
+\newcommand\BookBSChoices[5]{\BookBGChoices{ex-optional-integral-combined-#1}{#2}{#3}{#4}{#5}}
+\newcommand\BookBSSelected[2]{\BookBGSelected{ex-optional-integral-combined-#1}{#2}}
+\newcommand\BookBSblank{\BookBlank[12mm]}
+\newcommand\BookBSopenblank{\textup{（}\hspace{5.9mm}\textup{）}}
+\newcommand\BookBSfigureAt[3]{\BookBAFixed{#1}{#2}{\BookBSart{#3}}}
+\newcommand\BookBSmark[2]{\mathord{\mbox{\BookNMark{bs-#1}{\(\displaystyle#2\)}}}}
+\newcommand\BookBSinlineMark[2]{\BookNMark{bs-#1}{#2}}
+\newcommand\BookBScall[3]{\BookBGK{#1}\BookBGJ{#2}{#3}}
+\newcommand\BookBSsnote[1]{\BookHCyan{#1}}
+\newcommand\BookBSFigureRef[3]{\BookBGK{#1-call#2}\BookBGJ{#1#2}{#3}}
+\newcommand\BookBSFigureTag[3]{\BookBGK{#1#2}\BookBGJ{#1-call#2}{#3}}
+\newcommand\BookBSEndNoteTitle[1]{\par\indent\textbf{#1}}
+\newcounter{bookbsintegralexample}[bookbdoptmajor]
+\newcounter{bookbsquestionpart}
+\newcounter{bookbsanswerpart}
+\makeatletter
+\@ifundefined{c@bookbrpappusexample}{\newcounter{bookbrpappusexample}[bookbdoptmajor]}{}
+\providecommand\theHbookbsintegralexample{}
+\renewcommand\theHbookbsintegralexample{\arabic{bookbdoptmajor}.\arabic{bookbsintegralexample}}
+\newcommand\BookBSSection[2]{%
+ \BookBGK{bs-map-return}\BookBDMajor{#1}{#2}\setcounter{bookbsintegralexample}{0}}
+\newcommand\BookBSSubsection[3]{%
+ \BookBDMinor{#1}{#2}{#3}}
+\NewDocumentEnvironment{bookBSExample}{m}{%
+ \par\refstepcounter{bookbsintegralexample}%
+ \label{ex-optional-integral-combined-#1}\bookmark[level=3,dest=\@currentHref]{例 \arabic{bookbsintegralexample}}%
+ \setcounter{bookbsquestionpart}{0}\setcounter{bookbsanswerpart}{0}%
+ \indent\BookBGJ{sol-ex-optional-integral-combined-#1}{\BookExampleBadge{\arabic{bookbsintegralexample}}}%
+ \nobreak\hspace{.45em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookBSSolution}{m O{solution}}{%
+ \par\indent\BookBGK{sol-ex-optional-integral-combined-#1}%
+ \BookBGJ{ex-optional-integral-combined-#1}{\ifstrequal{#2}{proof}{\BookProofBadge}{\BookSolutionBadge}}%
+ \nobreak\hspace{.55em}\ignorespaces}{\par}
+% Example 4 of the preceding optional major retains its own Pappus numbering.
+\NewDocumentEnvironment{bookBSPappusExample}{m}{%
+ \par\refstepcounter{bookbrpappusexample}\label{ex-optional-pappus-#1}%
+ \bookmark[level=3,dest=\@currentHref]{例 \arabic{bookbrpappusexample}}%
+ \indent\BookStar\hspace{.45mm}\BookStar\hspace{.45mm}\BookStar\hspace{1mm}%
+ \BookBGJ{sol-ex-optional-pappus-#1}{\BookExampleBadge{\arabic{bookbrpappusexample}}}\nobreak\hspace{.45em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookBSPappusSolution}{m}{%
+ \par\indent\BookBGK{sol-ex-optional-pappus-#1}%
+ \BookBGJ{ex-optional-pappus-#1}{\BookSolutionBadge}\nobreak\hspace{.55em}\ignorespaces}{\par}
+% Merge adapters only close a real neighbouring semantic owner when present.
+\newcommand\BookBSCloseIncomingSolution{\ifdefstring{\@currenvir}{bookBRPappusSolution}{\end{bookBRPappusSolution}}{}}
+
+\makeatother
+\newcommand\BookBSSubQ[1]{%
+  \stepcounter{bookbsquestionpart}%
+  \edef\BookBSsid{#1-\arabic{bookbsquestionpart}}%
+  \BookBScall{bs-choice-q-\BookBSsid}{bs-choice-a-\BookBSsid}{(\arabic{bookbsquestionpart})}}
+\newcommand\BookBSSubA[1]{%
+  \stepcounter{bookbsanswerpart}%
+  \edef\BookBSsid{#1-\arabic{bookbsanswerpart}}%
+  \BookBScall{bs-choice-a-\BookBSsid}{bs-choice-q-\BookBSsid}{(\arabic{bookbsanswerpart})}}
+\newcommand\BookBSPracticeBadge{%
+ \tikz[baseline=(pr.base),x=1mm,y=1mm,line join=round]{%
+  \path[rounded corners=.85mm,fill=bookblue] (0,.1)rectangle(14.8,4.25);
+  \path[rounded corners=.42mm,fill=white] (7.4,.58)rectangle(14.28,3.77);
+  \node[white,inner sep=0pt,font=\bookhei\fontsize{7.8bp}{8.7bp}\selectfont,anchor=base]
+   (pr)at(3.72,1.26){一题};
+  \node[text=bookblue,inner sep=0pt,font=\bookhei\fontsize{7.8bp}{8.7bp}\selectfont,anchor=base]at(10.91,1.26){一练};}}
+\newenvironment{bookBSPractice}[1]{\par\indent
+ \BookBScall{bs-practice-#1}{bs-practice-analysis-#1}{\BookBSPracticeBadge}\enspace\ignorespaces}{\par}
+\newenvironment{bookBSPracticeAnalysis}[1]{\par\indent
+ \BookBScall{bs-practice-analysis-#1}{bs-practice-#1}{\BookRoleBadge{1}{分析}}\enspace\ignorespaces}{\par}
+\newcommand\BookBSMapNode[3]{\BookBScall{bs-map-#1}{#2}{#3}}
+\newcommand\BookBSSemiInterval{\left[0,\frac\pi2\right]}
+\tikzset{bs blue arrow/.style={draw=bookline,line width=.44pt,-{Stealth[length=1.3mm,width=.94mm]}},
+ bs ink/.style={text=bookline,font=\bookkai\fontsize{7.82bp}{9.8bp}\selectfont,align=left,inner sep=.10mm},
+ bs wave/.style={draw=bookline,line width=.37pt,decorate,decoration={snake,amplitude=.21mm,segment length=1.85mm}},
+ bs axis/.style={line width=.57pt,-{Stealth[length=1.35mm,width=1.02mm]}},
+ bs region/.style={fill=bookteal!54!black,fill opacity=.72},
+ bs label/.style={font=\fontsize{8.35bp}{9.7bp}\selectfont,inner sep=.12mm}}
+\newcommand\BookBSArrow[7]{\BookNOverlay{%
+ \node[bs ink,anchor=#4](bs-#1anno)at([xshift=#2mm,yshift=#3mm]bs-#1.east){#7};%
+ \draw[bs blue arrow](bs-#1.east)to[out=#5,in=#6](bs-#1anno.#4);}}
+\newcommand\BookBSWave[2]{\BookNOverlay{%
+ \draw[bs wave]([yshift=-.75mm]bs-#1.south west)--([yshift=-.75mm]bs-#1.south east);
+ \node[bs ink,anchor=north]at([yshift=-1.31mm]bs-#1.south){#2};}}
+\endinput

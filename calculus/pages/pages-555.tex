@@ -1,0 +1,52 @@
+% 原印555：与554同一概念青注，图18-11和(3)，随后七条性质全。
+\BookAYPage{555}{17.0}{.42}
+\BookAYPanelSpace{17.0}{.48}{2}
+\BookAYFigure{011}{p555-surface-comparison}
+\BookAYG{1.8}
+\indent\BookAYK{note-l18-surface-first-conversion}\BookNNotePart 第一型曲面积分是由二重积分变换来的．\par
+\end{bookhcontinuednote}
+\BookATPace{17.0}
+\BookAYG{1.7}
+\BookAYMinor{性质}{surface-first-properties}
+\BookAYG{1.85}
+\indent 以下均假设 \(\Sigma\) 为空间有限分片光滑曲面．\par
+\BookAYG{2.3}
+\BookAYResetProps
+\BookAYProp{surface-first-area}{求空间曲面的面积}
+ \(\displaystyle\BookAYSurf\Sigma{1\BookAYdS}=S\)，其中 \(S\) 为 \(\Sigma\) 的面积．\par
+\BookAYG{2.3}
+\BookAYProp{surface-first-bounded}{可积函数必有界}
+ 设 \(f(x,y,z)\) 在 \(\Sigma\) 上可积，则其在 \(\Sigma\) 上必有界．\par
+\BookAYG{2.3}
+\BookAYProp{surface-first-linear}{积分的线性性质}
+ 设 \(k_1,k_2\) 为常数，则\par
+\BookAYG{1.6}
+\BookAYD{\BookAYSurf\Sigma{[k_1f(x,y,z)\pm k_2g(x,y,z)]\BookAYdS}
+ =k_1\BookAYSurf\Sigma{f(x,y,z)\BookAYdS}\pm k_2\BookAYSurf\Sigma{g(x,y,z)\BookAYdS}\text{．}}
+\BookAYG{2.0}
+\BookAYProp{surface-first-add}{积分的可加性}
+ 设 \(f(x,y,z)\) 在 \(\Sigma\) 上可积，且 \(\Sigma_1\cup\Sigma_2=\Sigma,\ \Sigma_1\cap\Sigma_2=\varnothing\)，则\par
+\BookAYG{1.6}
+\BookAYD{\BookAYSurf\Sigma{f(x,y,z)\BookAYdS}
+ =\BookAYSurf{\Sigma_1}{f(x,y,z)\BookAYdS}+\BookAYSurf{\Sigma_2}{f(x,y,z)\BookAYdS}\text{．}}
+\BookAYG{2.0}
+\BookAYProp{surface-first-positive}{积分的保号性}
+ 设 \(f(x,y,z),g(x,y,z)\) 在 \(\Sigma\) 上可积，且在 \(\Sigma\) 上 \(f(x,y,z)\leqslant g(x,y,z)\)，则有\par
+\BookAYG{2.85}
+\BookAYD{\BookAYSurf\Sigma{f(x,y,z)\BookNMark{ay555-positive}{\(\BookAYdS\)}}\leqslant
+ \BookAYSurf\Sigma{g(x,y,z)\BookAYdS}\text{．}}
+\BookAPPoint{ay555-positive}{6.15}{5.15}{south west}{north}{28}{\(\BookAYdS>0\)}
+\BookAYG{1.65}
+\noindent\makebox[21mm][r]{特殊地，有}\hfill
+ \(\displaystyle\left|\BookAYSurf\Sigma{f(x,y,z)\BookAYdS}\right|\leqslant
+ \BookAYSurf\Sigma{|f(x,y,z)|\BookAYdS}\text{．}\)\hfill\mbox{}\par
+\BookAYG{2.1}
+\BookAYProp{surface-first-estimate}{第一型曲面积分的估值定理}
+ 设 \(M,m\) 分别是 \(f(x,y,z)\) 在 \(\Sigma\) 上的最大值和最小值，\(S\) 为 \(\Sigma\) 的面积，则有\par
+\BookAYG{1.25}
+\BookAYD{mS\leqslant\BookAYSurf\Sigma{f(x,y,z)\BookAYdS}\leqslant MS\text{．}}
+\BookAYG{1.75}
+\BookAYProp{surface-first-mean}{第一型曲面积分的中值定理}
+ 设 \(f(x,y,z)\) 在 \(\Sigma\) 上连续，\(S\) 为 \(\Sigma\) 的面积，则在 \(\Sigma\) 上至少存在一点 \((\xi,\eta,\zeta)\)，使得\par
+\BookAYG{1.45}
+\BookAYD{\BookAYSurf\Sigma{f(x,y,z)\BookAYdS}=f(\xi,\eta,\zeta)S\text{．}}

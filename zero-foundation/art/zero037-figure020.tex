@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=2.55mm,y=2.72mm,zpt math]
+ \path[use as bounding box](-5.55,-2.85)rectangle(7.25,2.90);
+ \draw[zpt axis](-5.57,0)--(6.53,0)node[below]{\(x\)};
+ \draw[zpt axis](0,-2.71)--(0,2.84)node[left]{\(y\)};
+ \foreach \k in {-1,0,1}{
+   \pgfmathsetmacro{\lowedge}{(\k-.5)*pi}
+   \pgfmathsetmacro{\highedge}{(\k+.5)*pi}
+   \draw[zpt curve](\lowedge,-1.570796)--(\highedge,1.570796);
+   \draw[zpt guide](\lowedge,-1.570796)--(\lowedge,0) (\highedge,1.570796)--(\highedge,0);
+   \draw[zpt curve,fill=white](\lowedge,-1.570796)circle[radius=.41mm]
+     (\highedge,1.570796)circle[radius=.41mm];
+ }
+ \node[anchor=north east]at(-1.61,.03){\(\displaystyle-\frac\pi2\)};
+ \node[anchor=north east,inner sep=0pt,scale=.89]at(1.41,-.38){\(\displaystyle\frac\pi2\)};
+ \node[anchor=south east,inner sep=0pt]at(-.10,.15){\(O\)};
+ \node[anchor=west]at(2.72,-1.03){\(y=f[g(x)]\)};
+\end{tikzpicture}

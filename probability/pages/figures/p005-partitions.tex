@@ -1,0 +1,26 @@
+% First and second partitions, explanatory Venn diagram, and printed arrows.
+\begin{tikzpicture}[x=1mm,y=1mm,draw=pressblue, text=annotblue,
+ every node/.style={font=\bookbrush\fontsize{8.0bp}{9.7bp}\selectfont,inner sep=.25mm},
+ >={Straight Barb[length=1.05mm]}]
+\useasboundingbox (0,0)rectangle(148,40);
+\node[anchor=east]at(27,30){如：};
+\draw[line width=.60pt](29,13)rectangle(63,29) (34.5,29)--(43.8,13) (57.2,29)--(48.6,13);
+\node at(34.4,20.4){$A$};\node at(46,20.4){$B$};\node at(58.7,20.4){$C$};\node at(61.3,30.5){$\Omega$};
+\node[anchor=north west,align=left]at(26.3,11.0){$A$与$B$，$B$与$C$，$A$与$C$均\\为互斥事件，但$B\cup C$才为$A$\\的对立事件};
+\node[anchor=north west,align=left]at(67.5,33){对立事件一定是互不相容事\\件，但互不相容事件不一定是\\对立事件};
+\draw[->,line width=.43pt](74,22) to[out=-90,in=0](64.3,14);
+\draw[->,line width=.43pt](96.2,39)to[out=-113,in=61](91.9,34.4);
+\draw[line width=.60pt](113,18.4)rectangle(147.6,34.0) (125,34)--(135,18.4);
+\node at(121.1,25.7){$A$};\node at(139.5,25.7){$\overline A$};\node at(146.4,35.9){$\Omega$};
+\begin{scope}[overlay,shift={(106,-4.15)}]
+ \begin{scope}
+ \clip (0,0)ellipse[x radius=8.6mm,y radius=6.3mm];
+ \fill[wash](11.6,0)ellipse[x radius=8.6mm,y radius=6.3mm];
+ \end{scope}
+ \draw[line width=.59pt](0,0)ellipse[x radius=8.6mm,y radius=6.3mm] (11.6,0)ellipse[x radius=8.6mm,y radius=6.3mm];
+ \node at(-2.9,0){$A$};\node at(13.9,0){$B$};
+ \node at(6,7.55){$AB$};\draw[line width=.46pt](6,6.4)--(6,5.1);
+ \draw[->,line width=.43pt](-4.6,-3.4)to[out=-87,in=23](-2.4,-7.5)node[below]{$A\overline B$};
+ \draw[->,line width=.43pt](-24,-4.5)to[out=47,in=156](-9.0,.4);
+\end{scope}
+\end{tikzpicture}

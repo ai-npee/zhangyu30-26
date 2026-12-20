@@ -1,0 +1,118 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0052-0061}[2026/12/19 Native folio continuation and drawing roles]
+\RequirePackage{etoolbox}
+% Do not override approved r3 styles. Page boundaries and counters belong to the caller.
+\newenvironment{booknoteowner}[1]{\phantomsection\label{#1}\ignorespaces}{\ignorespacesafterend}
+\newenvironment{booknotetail}[1][]{%
+  \begin{tcolorbox}[enhanced,breakable,colback=booknotefill,colframe=bookline,boxrule=.28mm,arc=1.68mm,
+  left=1.65mm,right=1.65mm,top=2.25mm,bottom=2.30mm,boxsep=0pt,before skip=0pt,after skip=3mm,#1]
+  \BookNoteFont\noindent\ignorespaces}{\end{tcolorbox}}
+\newcounter{bookbodypart}\newcounter{bookbodypoint}\newcounter{bookplotpart}[bookfigure]
+\providecommand\BookBodyPacing[1]{\fontsize{10.08bp}{#1bp}\selectfont\setlength\parskip{.7mm}\setlength\smallskipamount{4pt}}
+\providecommand\BookBodyDisplay[1]{\par\noindent\makebox[\linewidth][c]{$\displaystyle#1$}\par}
+\providecommand\BookBodyLabel[1]{\phantomsection\label{#1}}
+\providecommand\BookBodyPartReset{\setcounter{bookbodypart}{0}}
+\providecommand\BookBodyPart{\refstepcounter{bookbodypart}\textup{(\arabic{bookbodypart})}\,}
+\providecommand\BookBodyPointReset{\setcounter{bookbodypoint}{0}}
+\providecommand\BookBodyPoint{\refstepcounter{bookbodypoint}\BookCirc{\value{bookbodypoint}}}
+\providecommand\BookBodySubHeading[3][]{%
+  \if\relax\detokenize{#1}\relax\BookMinorHeading{#2}{#3}\else
+    \par\refstepcounter{bookminor}\label{#3}\indent
+    \ZYThreeNumberHeading{\arabic{bookminor}}{#2}\nobreak\hspace{.5mm}#1\par
+  \fi
+  \bookmark[level=2,dest=\@currentHref]{#2}}
+\providecommand\BookBodyMainHeading[2]{\BookMainHeading{#1}{#2}\bookmark[level=1,dest=\@currentHref]{#1}}
+\providecommand\BookPlotStart[1]{\refstepcounter{bookfigure}\label{#1}}
+\providecommand\BookPlotPart[1]{\refstepcounter{bookplotpart}\label{#1}\textup{(\alph{bookplotpart})}}
+\providecommand\BookPlotCaption{\par\centering{\bookhei\fontsize{9.0bp}{10.0bp}\selectfont 图\,\thebookfigure}\par}
+\providecommand\BookPlotRef[1]{\hyperref[#1]{图\,\getrefnumber{#1}}}
+\providecommand\BookPlotPartRef[2]{\hyperref[#2]{图\,\getrefnumber{#1}(\getrefnumber{#2})}}
+\renewcommand\thebookplotpart{\alph{bookplotpart}}
+\providecommand\BookBodyTick[2]{\tikz[x=1mm,y=1mm,baseline=-.42mm]{%
+  \node[inner sep=0pt]at(0,0) {\BookSmallHand{#2}};}}
+\providecommand\BookBodyArrow[1]{%
+ \tikz[baseline=-.43mm,x=1mm,y=1mm]{\draw[bookline,line width=.16mm,-{Stealth[length=1.15mm]}](0,0)--(6.4,0);}
+ \BookSmallHand{#1}}
+\providecommand\BookBoxHand[3][above]{%
+  \tikz[baseline=(b.base),x=1mm,y=1mm]{%
+  \node[inner sep=.35mm,outer sep=0pt,draw=bookline,line width=.16mm](b){#2};
+  \begin{scope}[overlay]
+  \ifstrequal{#1}{belowfar}{\draw[bookline,line width=.16mm,-{Stealth[length=1.2mm]}](b.south)to[out=-46,in=159]++(15,-4.25)node[right,inner sep=.25mm]{\BookSmallHand{#3}};}{\ifstrequal{#1}{below}
+  {\draw[bookline,line width=.16mm,-{Stealth[length=1.2mm]}](b.south)to[out=-46,in=159]++(9,-2.3)node[right,inner sep=.25mm]{\BookSmallHand{#3}};}
+  {\ifstrequal{#1}{aboveleft}{\draw[bookline,line width=.16mm,-{Stealth[length=1.2mm]}](b.north)to[out=125,in=-26]++(-4.2,3.15)node[left,inner sep=.25mm]{\BookSmallHand{#3}};}{\draw[bookline,line width=.16mm,-{Stealth[length=1.2mm]}](b.north)to[out=71,in=-140]++(7,2.9)node[right,inner sep=.2mm]{\BookSmallHand{#3}};}}}
+  \end{scope}}}
+% Optional labelled proofs use the same approved pennant as 解, with the authentic label value.
+\providecommand\BookProofBadge{\tikz[x=1mm,y=1mm,baseline=2.25mm]{%
+  \fill[ZYThirtyBadgeInk] (.02,.25)--(.02,5.05)
+  ..controls(.02,5.50)and(.36,5.79)..(.81,5.79)--(4.42,5.79)
+  ..controls(4.86,5.79)and(5.2,5.50)..(5.2,5.05)--(5.2,.25)
+  ..controls(5.2,.06)and(5.03,.02)..(4.89,.10)--(2.60,1.18)--(.31,.10)
+  ..controls(.17,.02)and(.02,.06)..(.02,.25)--cycle;
+  \node[anchor=base,inner sep=0pt,font=\normalfont\ZYThirtyKaiti\fontsize{10.55bp}{11bp}\selectfont,text=white]at(2.61,2.25){证};}}
+\newenvironment{bookbodyproof}{\par\smallskip\indent\BookProofBadge\nobreak\hspace{.38em}\ignorespaces}{\par}
+
+\providecommand\BookBodyHandMark[3][above]{%
+ \tikz[baseline=(b.base),x=1mm,y=1mm]{%
+ \node[inner sep=0pt,outer sep=0pt](b){#2};
+ \begin{scope}[overlay]
+ \ifstrequal{#1}{below}
+ {\draw[bookline,line width=.16mm,-{Stealth[length=1.2mm]}] (b.south) to[out=-58,in=163]++(8,-3)node[right,inner sep=.2mm]{\BookSmallHand{#3}};}
+ {\draw[bookline,line width=.16mm,-{Stealth[length=1.2mm]}] (b.north) to[out=51,in=195]++(8,2.1)node[right,inner sep=.2mm]{\BookSmallHand{#3}};}
+ \end{scope}}}
+\providecommand\BookBodySketchAnchor[2]{%
+ \tikz[remember picture,baseline=(n.base)]{\node[inner sep=0pt,outer sep=0pt](n){$\displaystyle#2$};\coordinate(#1)at(n.south east);}}
+\providecommand\BookBodyFloatRight[2]{%
+ \par\noindent\makebox[0pt][l]{\makebox[\linewidth][r]{\raisebox{-#1}[0pt][0pt]{#2}}}\par\nointerlineskip}
+
+
+\newcounter{bookproperty}
+\providecommand\BookPropertyHeading[3][]{%
+ \par\refstepcounter{bookproperty}\label{#3}\indent(\arabic{bookproperty})\,#2．%
+ \nobreak\hspace{.5mm}#1\par\bookmark[level=3,dest=\@currentHref]{#2}}
+\providecommand\BookBodyStarSubHeading[3]{%
+ \par\refstepcounter{bookminor}\label{#2}\indent
+ \BookStar\,\BookStar\,\BookStar\,
+ \ZYThreeNumberHeading{\arabic{bookminor}}{#1}\nobreak
+ \raisebox{.75mm}[0pt][0pt]{\BookBodyArrow{#3}}%
+ \par\bookmark[level=2,dest=\@currentHref]{#1}}
+\providecommand\BookBodyMethodTitle{\refstepcounter{bookmethod}{\bfseries 方法\chinese{bookmethod}}\quad}
+\providecommand\BookFutureExampleRef[2]{\ifcsname r@#1\endcsname\hyperref[#1]{例\,\getrefnumber{#1}}\else 例\,#2\fi}
+\providecommand\BookChoiceFormat[1]{\stepcounter{enumi}(\Alph{enumi})\,#1}
+\NewDocumentCommand\bookchoices{O{}mmmm}{%
+ \par\noindent\hspace*{2em}\begingroup\setcounter{enumi}{0}%
+ \makebox[\dimexpr\linewidth-2em\relax][s]{%
+  \BookChoiceFormat{#2}\hfil\BookChoiceFormat{#3}\hfil\BookChoiceFormat{#4}\hfil\BookChoiceFormat{#5}\hspace{1.5em}}%
+ \endgroup\par}
+
+
+\newcounter{bookbodychoice}[bookexample]\newcounter{bookbodychoiceplot}[bookexample]
+\providecommand\BookBodyChoiceLabel{choice-l\arabic{booklecture}-\arabic{bookexample}-}
+\providecommand\BookBodyPlotLabel{plot-l\arabic{booklecture}-\arabic{bookexample}-}
+\renewcommand\BookChoiceFormat[1]{%
+ \refstepcounter{bookbodychoice}\label{\BookBodyChoiceLabel\Alph{bookbodychoice}}%
+ \hyperref[\BookBodyPlotLabel\Alph{bookbodychoice}]{(\Alph{bookbodychoice})\,#1}}
+\providecommand\BookChoicePlot{%
+ \refstepcounter{bookbodychoiceplot}\label{\BookBodyPlotLabel\Alph{bookbodychoiceplot}}%
+ \hyperref[\BookBodyChoiceLabel\Alph{bookbodychoiceplot}]{(\Alph{bookbodychoiceplot})}}
+\providecommand\BookBodyChoiceRef[1]{\hyperref[\BookBodyChoiceLabel#1]{(#1)}}
+\providecommand\BookBodyMonotoneNoteRef{\hyperref[note-l01-monotone-def]{(2)}}
+\providecommand\BookBodyAppendix[1]{\ifcsname r@app-l01-transform\endcsname\hyperref[app-l01-transform]{#1}\else #1\fi}
+
+
+\newcounter{bodypartserial}\newcounter{bodypointserial}
+\renewcommand\theHbookbodypart{\arabic{bodypartserial}}
+\renewcommand\theHbookbodypoint{\arabic{bodypointserial}}
+\renewcommand\BookBodyPart{\stepcounter{bodypartserial}\refstepcounter{bookbodypart}\textup{(\arabic{bookbodypart})}\,}
+\renewcommand\BookBodyPoint{\stepcounter{bodypointserial}\refstepcounter{bookbodypoint}\BookCirc{\value{bookbodypoint}}}
+\renewcommand\BookBodyMonotoneNoteRef{\hyperref[note-l01-monotone-def]{(\getrefnumber{note-l01-monotone-def})}}
+\renewcommand\BookEqRef[1]{\ifcsname r@#1\endcsname\hyperref[#1]{\BookCirc{\getrefnumber{#1}}}\else\textup{?}\fi}
+\providecommand\BookBodyBlockBox{\tikz[baseline=-.10mm,x=1mm,y=1mm]{\draw[line width=.14mm](0,0)rectangle(1.08,1.08);}}
+
+\providecommand\BookBodyRightHand[2]{%
+ \tikz[baseline=(b.base),x=1mm,y=1mm]{%
+  \node[inner sep=0pt,outer sep=0pt](b){#1};
+  \begin{scope}[overlay]
+    \draw[bookline,line width=.16mm,-{Stealth[length=1.2mm]}] (b.east) -- ++(5mm,.6mm)
+      node[right,inner sep=.25mm]{\BookSmallHand{#2}};
+  \end{scope}}}
+\endinput

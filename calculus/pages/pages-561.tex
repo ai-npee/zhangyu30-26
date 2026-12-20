@@ -1,0 +1,66 @@
+% 原印561：四平面第二型曲线积分；变力做功、概念及性质1/2。未留开放环境。
+\BookAYPage{561}{17.05}{.36}
+\BookAYMajor{平面第二型曲线积分}{curve-second-plane}
+\BookAYRightNote{ay-major-curve-second-plane}{8.1}{.15}{进入向量型被积函数的积分}
+\BookAYG{4.65}
+\BookAYMinor{变力沿曲线做功}{curve-second-variable-force}\label{part-l18-curve-second-variable-force}
+\BookAYG{2.7}
+\indent 在一个向量场——变力场中，设某质点在变力
+ \(\BookAYVec F(x,y)=P(x,y)\BookAYVec i+Q(x,y)\BookAYVec j\) 作用下，沿着有向曲线 \(L\) 从起点 \(A\) 移动到终点 \(B\)，总共做了多少功？（这个物理背景请大家熟记，考研中出过基于这种背景的考题．）\par
+\BookAYG{2.1}
+\BookAASpread{.663}{%
+ \indent 设沿着有向曲线 \(L\) 在 \(M(x,y)\) 点移动了一个微位移
+ \(\BookAYvds=\BookAYd x\BookAYVec i+\BookAYd y\BookAYVec j\)，将变力 \(\BookAYVec F(x,y)\) 近似看作常力，
+ 则力在此微位移上的微功 \(\BookAYd W=\BookAYVec F(x,y)\cdot\BookAYvds\)，
+ 于是变力 \(\BookAYVec F(x,y)\) 沿着有向曲线 \(L\) 从起点 \(A\) 移动到终点 \(B\) 所做的总功为\par
+}{\BookNCentre{\BookAYK{diagram-l18-curve-second-work}\BookAYJ{part-l18-curve-second-variable-force}{\BookAYArt{p561-work}}}}
+\BookAYG{2.2}
+\BookAYK{formula-l18-curve-second-work}
+\BookAYD{W=\BookAYS L{\BookAYd W}=\BookAYS L{\BookAYVec F(x,y)\cdot\BookAYvds}
+ =\BookAYS L{(P(x,y),Q(x,y))\cdot(\BookAYd x,\BookAYd y)}}
+\BookAYG{2.9}
+\BookAYD{=\int_L\BookNRect{ay561-work}{\(\BookNMark{ay561-dx}{\(P(x,y)\BookAYd x\)}
+   +\BookNMark{ay561-dy}{\(Q(x,y)\BookAYd y\)}\)}
+ =\BookAYS L{P\BookAYd x}+\BookAYS L{Q\BookAYd y}\text{，}}
+\BookNOverlay{\node[at text,anchor=south](ay561-work-note)at([yshift=2.6mm]ay561-work.north)
+ {\(\BookAYVec F\) 在 \(\BookAYvds\) 上的做功微元};
+ \draw[at arrow](ay561-work.north)--(ay561-work-note.south);
+ \node[at text,anchor=north,align=center](ay561-x-note)at([yshift=-3.7mm]ay561-dx.south){水平方向\\做功微元};
+ \node[at text,anchor=north,align=center](ay561-y-note)at([yshift=-3.7mm]ay561-dy.south){铅直方向\\做功微元};
+ \draw[at arrow](ay561-dx.south)--(ay561-x-note.north);
+ \draw[at arrow](ay561-dy.south)--(ay561-y-note.north);}
+\BookAYG{9.55}
+\noindent 于是我们就引出了第二型曲线积分的概念．\par
+\BookAYG{2.25}
+\BookAYMinor{概念}{curve-second-concept}\label{minor-l18-curve-second-concepts}
+\BookAYG{2.55}
+\indent\BookAYK{def-l18-curve-second-plane}第二型曲线积分的被积函数
+ \(\BookAYVec F(x,y)=P(x,y)\BookAYVec i+Q(x,y)\BookAYVec j\) 定义在平面有向曲线 \(L\) 上，
+ 其物理背景是变力 \(\BookAYVec F(x,y)\) 在平面曲线 \(L\) 上从起点移动到终点所做的总功：\par
+\BookAYG{2.0}
+\BookAYK{formula-l18-curve-second-plane}
+\BookAYD{\BookAYS L{P(x,y)\BookAYd x+Q(x,y)\BookAYd y}\text{．}}
+\BookAYG{1.15}
+\indent 由此可以看出，前面所学的定积分、二重积分、三重积分、第一型曲线积分和第一型曲面积分有着完全一致的背景，
+ 都是一个\textbf{数量函数在定义区域上}计算几何量（面积、体积等），但是第二型曲线积分与之不同，它是一个%
+ \BookNUnder{ay561-vector}{\textbf{向量函数沿有向曲线}的积分}（无几何量可言）．于是，有些性质和计算方法都不一样了，\BookHBreak
+ 一定要加以对比、理解它们的区别和联系，不要用错或者用混了．\par
+\BookNOverlay{\node[at text,anchor=west](ay561-vector-symbol)at([xshift=8.2mm,yshift=-9.8mm]ay561-vector.east)
+ {\(\displaystyle\BookAYS L{\BookAYVec F\BookAYds}\)};
+ \draw[at arrow]([yshift=-.45mm]ay561-vector.south east)to[out=-24,in=151](ay561-vector-symbol.west);}
+\BookAYG{6.45}
+\BookAYMinor{性质}{curve-second-properties}
+\BookAYG{2.35}
+\indent 以下总假设 \(\Gamma\) 为空间有限长分段光滑曲线．\par
+\BookAYG{2.4}
+\BookAYResetProps
+\BookAYProp{curve-second-linear}{积分的线性性质}
+ 设 \(k_1,k_2\) 为常数，则
+ {\fontsize{9.12bp}{17.05bp}\selectfont\(\displaystyle\int_\Gamma\BookNUnder{ay561-linear}{\((k_1\BookAYVec F_1\pm k_2\BookAYVec F_2)\)}\cdot\BookAYvds
+ =k_1\BookAYS\Gamma{\BookAYVec F_1\cdot\BookAYvds}\pm k_2\BookAYS\Gamma{\BookAYVec F_2\cdot\BookAYvds}\)}．\par
+\BookNOverlay{\node[at text,anchor=north](ay561-linear-note)at([yshift=-3.7mm]ay561-linear.south){两个力的线性组合};
+ \draw[at arrow](ay561-linear.south)--(ay561-linear-note.north);}
+\BookAYG{2.85}
+\BookAYProp{curve-second-orientation}{积分的有向性}
+ \(\displaystyle\BookAYS{\BookAYArc{AB}}{\BookAYVec F\cdot\BookAYvds}
+ =-\BookAYS{\BookAYArc{BA}}{\BookAYVec F\cdot\BookAYvds}\)．\par

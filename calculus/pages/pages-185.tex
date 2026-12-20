@@ -1,0 +1,13 @@
+% 原印185：4.8余解，保留与原印相同的大幅空白；之后为新讲。
+\BookGeoPage{185}{20.6}{-.42}
+\BookFDisplay{f^{(n)}(0)=(-1)^{n-3}n(n-1)(n-3)!=\dfrac{(-1)^{n-1}n!}{n-2}(n\geqslant3)\text{．}}
+\vspace{1.25mm}
+\indent\BookFPracticeMethod{利用\BookJRef{l04-higher-taylor}{泰勒展开}，}\par
+\vspace{.45mm}
+\BookFDisplay{f(x)=x^2\ln(1+x)=x^2\sum_{n=1}^{\infty}\dfrac{(-1)^{n-1}}n x^n
+ =\sum_{n=1}^{\infty}\dfrac{(-1)^{n-1}}n x^{n+2}
+ =\sum_{n=3}^{\infty}\dfrac{(-1)^{n-3}}{n-2} x^n\text{，}}
+\vspace{1.9mm}
+\BookGeoFixedLine{2em}{由泰勒展开系数的唯一性，得$\dfrac{(-1)^{n-3}}{n-2}=\dfrac{f^{(n)}(0)}{n!}$，故$f^{(n)}(0)=\dfrac{(-1)^{n-3}}{n-2}n!=\dfrac{(-1)^{n-1}}{n-2}n!(n\geqslant3)$．}
+\end{bookgeoanswer}
+

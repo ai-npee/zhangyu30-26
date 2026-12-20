@@ -1,0 +1,50 @@
+% Native Zhang Yu series primitives: no global book layout, fonts, counters or marks.
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{zhangyu}[2026/12/18 v0.1 Zhang Yu shared artwork and semantic roles]
+\RequirePackage{iftex}
+\RequireXeTeX
+\RequirePackage{xcolor,graphicx,tikz,accsupp}
+\usetikzlibrary{calc,backgrounds}
+\providecommand\ZhangyuStyleRoot{.}
+% Fail loudly if an edition-specific project tries to load the other edition.
+\newcommand\ZYRegisterEdition[1]{%
+  \ifdefined\ZYEdition
+    \PackageError{zhangyu}{Edition \ZYEdition\space already loaded; cannot also load #1}{Load just one Zhang Yu edition per document.}%
+  \else\def\ZYEdition{#1}\fi}
+\newcommand\ZYRequireEdition{%
+  \ifdefined\ZYEdition\else\PackageError{zhangyu}{No edition selected}{Load zhangyu30.sty or zhangyu36.sty.}\fi}
+% TOP LEFT ORIGIN; drawing coordinates are percent of this edition's stock,
+% except for foregrounds which explicitly enter their measured mm coordinate space.
+% A non-printing destination or accessible title may be supplied as the third layer;
+% it does not force hyperref, a bookmark level, a page number or a chapter heading.
+\newcommand\ZYCoverCanvas[3]{%
+  \clearpage\thispagestyle{empty}#1\null
+  \begin{tikzpicture}[remember picture,overlay,x=.01\paperwidth,y=-.01\paperheight]
+    \begin{scope}[shift={(current page.north west)}]
+      #2#3%
+    \end{scope}
+  \end{tikzpicture}\par\clearpage}
+\newcommand\ZYCoverPlate[5]{%
+  \node[anchor=north west,inner sep=0pt,outer sep=0pt] at (#1,#2)
+    {\includegraphics[width=#3,height=#4]{#5}};}
+\input{\ZhangyuStyleRoot/art/series-cover-landscape.tex}
+\NewDocumentCommand\ZYMakeCover{O{}}{\ZYRequireEdition\begingroup\ZYEditionCover{#1}\endgroup}
+% The host book alone owns all counters, starred status, destinations and labels.
+% A supplied printed number may contain nondecimal text or a hyperlink.
+\newcommand\ZYRegisterBadge[2]{\expandafter\def\csname ZY@badge@#1\endcsname{#2}}
+\newcommand\ZYRoleBadge[1]{\@ifundefined{ZY@badge@#1}{\PackageError{zhangyu}{Unregistered role #1 for this edition/volume}{Use a verified printed role.}}{\csname ZY@badge@#1\endcsname}}
+\newcommand\ZYExampleBadge[1]{\ZYRoleBadge{example}{#1}}
+\newcommand\ZYDemoBadge[1]{\ZYRoleBadge{demo}{#1}}
+% Only the marker and the immediate space are nonbreaking, not the paragraph.
+\newcommand\ZYRoleLead[2]{\ZYRoleBadge{#1}\nobreak\hspace{#2}\ignorespaces}
+\newcommand\ZYExampleLead[2]{\ZYExampleBadge{#1}\nobreak\hspace{#2}\ignorespaces}
+% A "solution" beside an example and the plain cue in chapter answers are different roles.
+% This helper never manufactures a destination if the host supplies no target.
+\newcommand\ZYLinkTo[2]{\if\relax\detokenize{#1}\relax #2\else
+ \ifdefined\hyperlink\hyperlink{#1}{#2}\else #2\fi\fi}
+\newcommand\ZYRegisterPageElement[2]{\expandafter\def\csname ZY@page@#1\endcsname{#2}}
+\newcommand\ZYPageElement[1]{\@ifundefined{ZY@page@#1}{\PackageError{zhangyu}{Page element '#1' not configured for this volume}{Keep the volume's native page style until its measured element is registered.}}{\csname ZY@page@#1\endcsname}}
+\newcommand\ZYRunningHead[2]{\ZYPageElement{head-#1}{#2}}
+\newcommand\ZYPrintedFolio[2]{\ZYPageElement{folio-#1}{#2}}
+\newcommand\ZYLectureHeading[2]{\ZYPageElement{lecture-heading}{#1}{#2}}
+\endinput

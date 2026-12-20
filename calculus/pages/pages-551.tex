@@ -1,0 +1,76 @@
+% 550轮换对称同节续，④计算：平面显式/参数/极坐标及空间参数，所有环境完结。
+\BookAXPage{551}{16.0}{.35}
+\begingroup\renewcommand{\arraystretch}{.88}
+\input{art/l18-ax-p551-blue-flow.tex}
+\indent 若把 \(x\) 与 \(y\) 对调后，\(\Gamma\) 不变，则
+ \(\BookNMark{ax551-interchange}{\(\displaystyle\BookAXS\Gamma{f(x,y,z)\BookAXds}\)}
+ =\BookAXS\Gamma{f(y,x,z)\BookAXds}\)，这就是\textbf{轮换对称性}．\par
+\BookAPPoint{ax551-interchange}{1.4}{-9.55}{north west}{south}{97}{
+ 因为 \(\BookAXds=\sqrt{(\BookAXd x)^2+(\BookAXd y)^2+(\BookAXd z)^2}\) 在加法上有交换律，
+ 交换 \(x\) 与 \(y\) 后，\(\BookAXds\) 不变}
+\BookAXG{1.3}
+\indent 关于其他情况与此类似．\par
+\BookAXG{.9}
+\indent 具体应用见后面的例子．\par
+\BookAXG{1.9}
+\BookAXMinor{计算}{curve-first-calculation}
+\BookAXG{1.78}
+\indent 由于第一型曲线积分就是由定积分推广而来的，因此计算\BookNMark{ax551-type}{第一型曲线积分}的基本方法就是将其化为定积分．
+ \BookNRect{ax551-mnemonic}{口诀为“一投二代三计算”}．\par
+\BookNOverlay{\node[at text,anchor=north]at([xshift=1.05mm,yshift=-1.55mm]ax551-type.south){从定积分来，回到定积分去};}
+\BookAXG{1.85}
+\BookAASpread{.61}{%
+ \BookAXPart{curve-first-plane}{(1) 平面情形．}\par
+ \BookAXG{.8}
+ \BookAXPart{curve-first-explicit}{\BookCirc{1}若平面曲线 \(L\) 由 \(y=y(x)(a\leqslant x\leqslant b)\) 给出，
+ 则 \(\BookAXds=\sqrt{1+[y'(x)]^2}\BookAXd x\)，且}\par
+ \BookAXG{1.4}
+ \BookAAPin{formula-l18-curve-first-explicit}
+ \BookAXFlow{ax551-f1}{L}{f(x,y)}{\int_a^b}{f[x,y(x)]}{\sqrt{1+[y'(x)]^2}\BookAXd x}
+ \BookAXG{1.25}
+ \BookAXPart{curve-first-parametric}{\BookCirc{2}若平面曲线 \(L\) 由参数式
+ \(\begin{cases}x=x(t),\\y=y(t)\end{cases}\)
+ \((\alpha\leqslant t\leqslant\beta)\) 给出，则}\par
+ \BookAXG{.7}
+ \noindent \(\BookAXds=\sqrt{[x'(t)]^2+[y'(t)]^2}\BookAXd t\)，且\par
+ \BookAXG{1.25}
+ \BookAAPin{formula-l18-curve-first-parametric}
+ \BookAXFlow{ax551-f2}{L}{f(x,y)}{\int_\alpha^\beta}{f[x(t),y(t)]}{\sqrt{[x'(t)]^2+[y'(t)]^2}\BookAXd t}
+}{%
+ \BookATPace{11.15}\setlength{\parskip}{.12mm}
+\noindent\BookAAPin{note-l18-curve-three-step}\BookAXBlue{掌握三种体系下曲线积分的计算：\\[.3mm]
+ \BookAXJ{part-l18-curve-first-explicit}{\BookCirc{1}直角坐标系下}；\\[-.1mm]
+ \BookAXJ{part-l18-curve-first-parametric}{\BookCirc{2}参数式下}；\\[-.1mm]
+ \BookAXJ{part-l18-curve-first-polar}{\BookCirc{3}极坐标系下}}\par
+ \BookAXG{1.35}
+ \noindent\BookAXBlue{一投二代三计算，这是基本方法的口诀。}\par
+ \BookNCentre{\BookAXArt{p551-projection}}\par
+ \BookAXG{.6}
+ \noindent\BookAXBlue{一投：把 \(L\) 投到 \(x\) 轴上去，写成 \(\int_a^b\)；\\
+ 二代：注意这里的 \(x,y\) 不是独立的，它是受约束于方程 \(y=y(x)\) 的，一定要把 \(y=y(x)\) 代入 \(f(x,y)\)（这是曲线（曲面）积分的特点，因为这里的变量是定义在线上（面上）的，不具有独立性，所以这里必须代入）；\\
+ 三计算：之前讲过弧微分计算公式\\[.65mm]
+ \(\displaystyle\BookAXds=\sqrt{(\BookAXd x)^2+(\BookAXd y)^2}=\sqrt{1+[y'(x)]^2}\BookAXd x\)．\\
+ 经过一投二代三计算，就化成了定积分。}\par
+}
+\BookAXG{1.45}
+\BookAXPart{curve-first-polar}{\BookCirc{3}若平面曲线 \(L\) 由极坐标形式 \(r=r(\theta)(\alpha\leqslant\theta\leqslant\beta)\) 给出，
+ 则 \(\BookAXds=\sqrt{[r(\theta)]^2+[r'(\theta)]^2}\BookAXd\theta\)，且}\par
+\BookAXG{1.50}
+\BookAAPin{formula-l18-curve-first-polar}
+\BookAXFlow{ax551-f3}{L}{f(x,y)}{\int_\alpha^\beta}{f[r(\theta)\cos\theta,r(\theta)\sin\theta]}%
+ {\sqrt{[r(\theta)]^2+[r'(\theta)]^2}\BookAXd\theta}
+\BookAXG{1.80}
+\BookAXPart{curve-first-space}{(2) 空间情形．}\par
+\BookAXG{.85}
+\BookAXPart{curve-first-space-parametric}{若空间曲线 \(\Gamma\) 由参数式
+ \(\begin{cases}x=x(t),\\y=y(t),\\z=z(t)\end{cases}\)
+ \((\alpha\leqslant t\leqslant\beta)\) 给出，则}\par
+\BookAXG{.60}
+\BookAXD{\BookAXds=\sqrt{[x'(t)]^2+[y'(t)]^2+[z'(t)]^2}\BookAXd t\text{，}}
+\noindent 且\par
+\BookAXG{.95}
+\BookAAPin{formula-l18-curve-first-space-computation}
+\BookAXFlow{ax551-f4}{\Gamma}{f(x,y,z)}{\int_\alpha^\beta}{f[x(t),y(t),z(t)]}%
+ {\sqrt{[x'(t)]^2+[y'(t)]^2+[z'(t)]^2}\BookAXd t}
+\BookNOverlay{\node[at text,anchor=west](ax551-final)at([xshift=9.8mm,yshift=-1.25mm]ax551-f4-new-ds.east){最终为\(t\)的一元函数};
+ \draw[at arrow]([yshift=-.35mm]ax551-f4-new-f.south west)to[out=-9,in=197](ax551-final.west);}\endgroup

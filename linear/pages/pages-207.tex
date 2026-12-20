@@ -1,0 +1,60 @@
+% Original folio 207. Optional Example 3, then genuine subheading 3 and block determinant formula.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\LTLine{6.65}{23.43}{\BTwentyOneExampleQ{3}若 \(\BS A=\)}
+\BTwentyOneMathWest{33.32}{23.52}{42.70}{\LinMat{a+3&2&2&\cdots&2&2\\
+ 2&a&1&\cdots&1&1\\2&1&a&\cdots&1&1\\
+ \vdots&\vdots&\vdots&&\vdots&\vdots\\2&1&1&\cdots&a&1\\2&1&1&\cdots&1&a}_{n\times n}}
+\LTLine{72.66}{23.46}{\LinUnderline{正定}，则 \(a\) 的取值范围为 \rule[-.57ex]{13.65mm}{.46pt}．}
+\LTPen{81.11}{29.02}{正定：\bookpoint{1}对称矩阵，顺序主子式全大于0；\\[.24mm]
+ \hspace{8.0mm}\bookpoint{2}特征值大于0；\\[.24mm]\hspace{8.0mm}\bookpoint{3}行列式大于0}
+\LinBlueArrow(75.81,25.95)..controls(76.59,28.89)and(78.11,30.49)..(80.62,31.28);
+\LTLine{6.65}{44.46}{\BTwentyOneExampleA{3}应填 \(a>1\)．}
+\BTwentyOneMathWest{6.65}{60.56}{77.2}{\BS A=(a-1)\BS E+\LinMat{2\\1\\\vdots\\1}[2,1,\ldots,1]\text{，则}}
+\LinBlueArrow(35.55,62.57)..controls(37.17,69.46)and(35.72,74.91)..(29.81,77.77);
+\LTPen{2.46}{77.59}{往 \(\BS A+\BTwentyOneAlpha\BTwentyOneBeta^{\mathrm T}\) 这个方向转化：}
+\BTwentyOneInkWest{2.30}{91.55}{53.25}{\LinMat{a-1&&&\\&a-1&&\\&&\ddots&\\&&&a-1}
+ +\LinMat{4&2&\cdots&2\\2&1&\cdots&1\\\vdots&\vdots&&\vdots\\2&1&\cdots&1}}
+\BTwentyOneInkWest{2.40}{111.52}{47.1}{=(a-1)\BS E+\LinMat{2\\1\\\vdots\\1}[2,1,\ldots,1]}
+\BTwentyOneMathWest{50.26}{77.29}{96.6}{|\BS A_k|=|(a-1)\BS E_k+\BTwentyOneAlpha_k\BTwentyOneAlpha_k^{\mathrm T}|}
+\BTwentyOneMathWest{55.63}{88.57}{96.1}{=(a-1)^k\left\lvert\BS E_k+\frac1{a-1}\BTwentyOneAlpha_k\BTwentyOneAlpha_k^{\mathrm T}\right\rvert}
+\BTwentyOneMathWest{55.63}{101.53}{96.0}{=(a-1)^k|\BS E_k|\left(1+\frac1{a-1}\BTwentyOneAlpha_k^{\mathrm T}\BS E_k^{-1}\BTwentyOneAlpha_k\right)}
+\BTwentyOneMathWest{55.63}{114.67}{96.0}{=(a-1)^k\left(|\BS E_k|+\frac1{a-1}\BTwentyOneAlpha_k^{\mathrm T}\BTwentyOneAlpha_k\right)}
+\BTwentyOneMathWest{55.63}{127.51}{96.0}{=(a-1)^k\left(1+\frac{4+k-1}{a-1}\right)}
+\BTwentyOneMathWest{55.63}{138.26}{96.0}{=(a-1)^{k-1}(a+k+2)\text{，}}
+\LTLine{0}{146.95}{故 \(a>1\) 且 \(a>-k-2,\ k=1,2,\ldots,n\)．综上，\(a>1\)．}
+\BTwentyOneMinor{6.64}{153.96}{3}{}{\LinGoInk{white}{b21-rankone-to-border}{类加边行列式}}{类加边行列式}
+\BTwentyOneInkWest{0}{166.18}{48.6}{\BTwentyOneTwin=\BTwentyOneTermRankOne
+ =\LinDet{\BS A&\BTwentyOneAlpha\\-\BTwentyOneBeta^{\mathrm T}&1}}
+\BTwentyOneInkWest{54.48}{161.79}{14.84}{\BTwentyOneNodeMatrix{.}{b21-207-small}{\BS A\&\BTwentyOneAlpha\\
+ \BTwentyOneBeta^{\mathrm T}\&b\\}{%
+ \BTwentyOneFitBox{b21-207-small-1-1}{b21-207-small-1-1}
+ \BTwentyOneFitBox{b21-207-small-1-2}{b21-207-small-1-2}
+ \BTwentyOneFitBox{b21-207-small-2-1}{b21-207-small-2-1}
+ \BTwentyOneFitBox{b21-207-small-2-2}{b21-207-small-2-2}}}
+\LTPen{71.86}{165.21}{类加边}
+\LinBlueArrow(63.93,166.10)..controls(66.41,165.83)and(69.76,165.75)..(71.69,166.95);
+\BTwentyOneInkWest{56.21}{173.88}{41.9}{\LinDet{\BS A&\BTwentyOneAlpha\\\BTwentyOneBeta^{\mathrm T}&b}
+ =|\BS A|(b-\BTwentyOneBeta^{\mathrm T}\BS A^{-1}\BTwentyOneAlpha)}
+\BTwentyOneInkWest{56.20}{183.67}{39.9}{\LinDet{\BS A&\BTwentyOneAlpha\\-\BTwentyOneBeta^{\mathrm T}&1}
+ =\BTwentyOneTermRankOne}
+\LTPen{97.90}{154.83}{以 \(n=2\) 为例}
+\BTwentyOneInkWest{97.72}{163.87}{51.25}{\BTwentyOneBeta^{\mathrm T}\BS A^*\BTwentyOneAlpha=[y_1,y_2]
+ \LinMat{A_{11}&A_{21}\\A_{12}&A_{22}}\LinMat{x_1\\x_2}}
+\BTwentyOneInkWest{105.81}{173.25}{44.20}{=[y_1A_{11}+y_2A_{12},y_1A_{21}+y_2A_{22}]\LinMat{x_1\\x_2}}
+\BTwentyOneInkWest{105.79}{181.27}{46.0}{=x_1y_1A_{11}+x_1y_2A_{12}+x_2y_1A_{21}+x_2y_2A_{22}}
+\BTwentyOneInkWest{105.79}{188.56}{29.8}{=\sum_{i=1}^{2}\sum_{j=1}^{2}A_{ij}x_iy_j}
+\BFRichline{6.60}{196.97}{145.70}{设 \(\BS A\) 可逆，\(\BTwentyOneAlpha,\BTwentyOneBeta\) 是 \(n\) 维列向量，
+ \(\displaystyle\BTwentyOneAlpha=\BTwentyOneAlphaColumn,\;\BTwentyOneBeta=\BTwentyOneBetaColumn\)，则
+ \(\displaystyle\LinDet{\BS A&\BTwentyOneAlpha\\\BTwentyOneBeta^{\mathrm T}&\BNineteenTermMark{b}}
+ =|\BS A|(b-\BTwentyOneBeta^{\mathrm T}\BS A^{-1}\BTwentyOneAlpha)
+ =b|\BS A|-\BTwentyOneBeta^{\mathrm T}\BS A^*\BTwentyOneAlpha\)．}
+\LTPen{97.06}{202.38}{数}
+\LinBlueArrow(95.27,200.97)..controls(95.66,202.57)and(96.25,203.49)..(96.87,203.54);
+\LTLine{6.65}{213.27}{特别地，}
+\BTwentyOneMathWest{47.33}{213.27}{103.17}{\LinDet{\BS A&\BTwentyOneAlpha\\\BTwentyOneBeta^{\mathrm T}&0}
+ =|\BS A|(-\BTwentyOneBeta^{\mathrm T}\BS A^{-1}\BTwentyOneAlpha)
+ =-\BTwentyOneBeta^{\mathrm T}\BS A^*\BTwentyOneAlpha
+ =-\sum_{i=1}^n\sum_{j=1}^n A_{ij}x_iy_j\text{．}}
+\end{scope}
+\LinCanvasEnd

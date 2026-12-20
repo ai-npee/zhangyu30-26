@@ -1,0 +1,29 @@
+% 原印1即范围总图，不是外部目录/前言。只有真实目标存在时才激活往返。
+\ZeroPage{1}{16.20}{16.75}
+\ZeroMark{zeroMapOverview}
+\pdfbookmark[0]{基础知识结构}{zeroMapFirstPage}
+\noindent\makebox[\linewidth][c]{\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,-.5)rectangle(66,18.1);
+ \shade[bottom color=bookpaper,top color=bookline!60!white] (3,1.35)rectangle(63,16.25);
+ \fill[white](3,2.75)rectangle(63,14.75);
+ \foreach \x in {0,62}{%
+  \shade[left color=bookblue!55!bookteal,right color=bookline!71!bookblue,rounded corners=.5mm]
+    (\x,-.25)rectangle(\x+4.55,17.5);
+  \fill[bookblue!80!bookteal,rounded corners=.42mm](\x+.65,-1.22)rectangle(\x+3.85,-.25);
+  \fill[bookblue!80!bookteal,rounded corners=.42mm](\x+.65,17.5)rectangle(\x+3.85,18.76);}
+ \node[font=\ZeroMapDisplayFont\fontsize{21.6bp}{22bp}\selectfont,text=bookblue,inner sep=0pt]at(33.2,8.85){零基础通关讲义};
+ \end{tikzpicture}}\par
+\ZeroGap{5.6}
+\noindent\makebox[\linewidth][r]{{\color{bookblue}\raisebox{.28em}{\rule{8.5mm}{.25mm}}%
+ \bookkai\fontsize{13.1bp}{15.2bp}\selectfont 考研数学基础知识}}\par
+\ZeroGap{3.0}
+\noindent\begin{tikzpicture}[x=1mm,y=1mm,baseline=(t.base)]
+ \path[use as bounding box](0,-1.95)rectangle(\linewidth,8.2);
+ \draw[bookline,line width=.22mm](-1.0,.75)--(-1.0,-.16)--(\dimexpr\linewidth+1mm\relax,-.16)
+   --(\dimexpr\linewidth+1mm\relax,.79)--++(1.2mm,0)--++(0,-.6);
+ \draw[bookline,line width=.13mm](77.5,-1.05)--(\dimexpr\linewidth-2mm\relax,-1.05);
+ \BookStructureIcon
+ \node[anchor=west,inner sep=0pt,text=bookblue,font=\bookkai\fontsize{13.2bp}{15bp}\selectfont](t)at(16.0,3.33){基础知识结构};
+\end{tikzpicture}\par
+\ZeroGap{2.25}
+\noindent\input{art/zero001-map.tex}\par

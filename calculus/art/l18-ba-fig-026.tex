@@ -1,0 +1,14 @@
+% 原图18-26，同边界Γ可绷取不同的Σ1/Σ2，保留法向。
+\begin{tikzpicture}[x=.83mm,y=.83mm]
+ \coordinate(l)at(0,0);\coordinate(r)at(19.1,0);
+ \draw[ba line](l)to[out=-42,in=219](r);
+ \draw[ba hidden](l)to[out=23,in=153](r);
+ \draw[ba line](l)to[out=96,in=169](5.1,15.4)to[out=-3,in=112](r);
+ \draw[ba line](l)to[out=35,in=200](17.0,14.7)to[out=5,in=80](r);
+ \draw[ba axis](5.0,12.3)--(5.77,19.3)node[ba lab,right]{\(\BookBAN_1\)};
+ \draw[ba axis](17.9,12.1)--(21.2,18.4);
+ \node[ba lab,anchor=south east]at(20.7,16.1){\(\BookBAN_2\)};
+ \node[ba lab,anchor=east]at(-.58,4.75){\(\Sigma_1\)};
+ \node[ba lab,anchor=west]at(21.3,4.75){\(\Sigma_2\)};
+ \node[ba lab]at(10.1,-2.5){\(\Gamma\)};
+\end{tikzpicture}

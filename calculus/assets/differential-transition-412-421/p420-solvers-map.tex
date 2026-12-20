@@ -1,0 +1,31 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \node[akmap](f)at(11.65,94.2){\BookAKMap{first-order}{section-l15-first-order}{一阶微分方程的求解}};
+ \node[akmap](f1)at(54.1,109.7){\BookAKMap{separable}{minor-l15-separable}{可分离变量型微分方程}};
+ \node[akmap](f1a)at(100.4,114.6){\BookAKMap{separable-direct}{part-l15-separable-direct}{直接可分离}};
+ \node[akmap](f1b)at(100.4,106.5){\BookAKMap{separable-substitution}{part-l15-separable-substitution}{换元后可分离}};
+ \node[akmap](f2)at(54.1,101.5){\BookAKMap{homogeneous}{minor-l15-homogeneous}{齐次型微分方程}};
+ \node[akmap](f3)at(54.1,94.2){\BookAKMap{first-linear}{minor-l15-first-linear}{一阶线性微分方程}};
+ \node[akmap](f4)at(54.1,86.3){\BookAKMap{bernoulli}{minor-l15-bernoulli}{伯努利方程（仅数学一）}};
+ \node[akmap,align=left](f5)at(54.1,75.15){\BookAKMap{reducible}{minor-l15-reducible}{\shortstack[l]{二阶可降阶微分方程（用换元法化为一阶方程）\\（仅数学一、数学二）}}};
+ \node[akmap](f6)at(54.1,64.0){\BookAKMap{exact}{minor-l15-exact}{全微分方程（仅数学一）}};
+ \node[akmap](h)at(11.65,43.3){\BookAKMap{higher-order}{section-l15-higher-order}{高阶线性微分方程的求解}};
+ \node[akmap](h1)at(61.1,55.4){\BookAKMap{second-constant-homogeneous}{minor-l15-second-constant-homogeneous}{二阶常系数齐次线性微分方程}};
+ \node[akmap](h2)at(61.1,47.3){\BookAKMap{second-constant-nonhomogeneous}{minor-l15-second-constant-nonhomogeneous}{二阶常系数非齐次线性微分方程}};
+ \node[akmap](h3)at(61.1,39.1){\BookAKMap{nth-constant}{minor-l15-nth-constant}{\(n\)（\(n>2\)）阶常系数齐次线性微分方程}};
+ \node[akmap,align=left](h4)at(61.1,28.75){\BookAKMap{euler}{minor-l15-euler}{\shortstack[l]{能写成 \(x^2y''+pxy'+qy=f(x)\) 形式的微分方程\\（欧拉方程）（仅数学一）}}};
+ \node[akmap](g)at(11.65,24.6){\BookAKMap{geometric}{section-l15-geometric}{微分方程的几何应用}};
+ \node[akmap](p)at(11.65,16.2){\BookAKMap{physical}{section-l15-physical}{微分方程的物理应用（仅数学一、数学二）}};
+ \node[ahblabel,anchor=west](economy)at(81.9,16.2){\BookAKMap{economics}{section-l15-economic}{经济应用（数学三）}};
+ \node[akmap](d)at(11.65,3.65){\BookAKMap{difference}{section-l15-difference}{一阶常系数线性差分方程（仅数学三）}};
+ \node[akmap](d1)at(82.40,7.60){\BookAKMap{difference-definition}{minor-l15-difference-definition}{函数差分的定义}};
+ \node[akmap](d2)at(82.40,-.38){\BookAKMap{difference-equation}{minor-l15-difference-equation}{一阶常系数线性差分方程及其求解}};
+ \draw[ahmapline](f.west)--(8.8,94.2)--(8.8,3.65)--(d.west) (h.west)--(8.8,43.3)(g.west)--(8.8,24.6)(p.west)--(8.8,16.2);
+ \draw[ahmapline](f1.west)--(51.4,109.7)--(51.4,64.0)--(f6.west)
+ (f.east)--(f3.west)(f2.west)--(51.4,101.5)(f4.west)--(51.4,86.3)(f5.west)--(51.4,75.15);
+ \draw[ahmapline](f1.east)--(97.2,109.7)(f1a.west)--(97.2,114.6)--(97.2,106.5)--(f1b.west);
+ \draw[ahmapline](h.east)--(58.1,43.3)
+ (h1.west)--(58.1,55.4)--(58.1,28.75)--(h4.west)(h2.west)--(58.1,47.3)(h3.west)--(58.1,39.1);
+ \draw[ahmapline](d.east)--(79.25,3.65)(d1.west)--(79.25,7.6)--(79.25,-.38)--(d2.west);
+ \draw[ahblue](8.0,94.58)--(7.25,94.58)--(7.25,43.55)--(8.0,43.55);
+ \node[ahblabel,align=left,anchor=east]at(6.55,68.9){按表\\求解，\\对号\\入座};
+\end{tikzpicture}

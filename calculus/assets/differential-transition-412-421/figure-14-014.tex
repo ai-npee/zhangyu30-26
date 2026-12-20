@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=14.1mm,y=10.75mm]
+ \path[ahgrey](-1,1)--(1,1)--plot[domain=1:-1,samples=81](\x,{sin(90*\x)})--cycle;
+ \draw[akline](-1,-1)--(-1,1)--(1,1) (1,0)--(1,1);
+ \draw[akline]plot[domain=-1:1,samples=81](\x,{sin(90*\x)});
+ \draw[akline]plot[domain=-1:0,samples=41](\x,{-sin(90*\x)});
+ \draw[akaxis](-1.21,0)--(1.41,0)node[aklabel,below]{\(x\)};
+ \draw[akaxis](0,-1.36)--(0,1.65)node[aklabel,right]{\(y\)};
+ \node[aklabel,below right]at(0,0){\(O\)};
+ \node[aklabel,below]at(-1.05,0){\(-\frac\pi2\)};
+ \node[aklabel,below]at(1.03,0){\(\frac\pi2\)};
+ \node[aklabel,above right]at(0,1){\(1\)};
+ \node[aklabel,anchor=east]at(-1,-1){\(A\)};
+ \node[aklabel,anchor=east]at(-1,1){\(B\)};
+ \node[aklabel,anchor=west]at(1,1){\(C\)};
+ \node[aklabel,rotate=30]at(.69,.61){\(y=\sin x\)};
+\end{tikzpicture}

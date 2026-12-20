@@ -1,0 +1,86 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0512-0521}[2026/12/20 Editable folios 512--521]
+\RequirePackage{foundationcalculus-body-0502-0511}
+\RequirePackage{foundationcalculus-body-0472-0481}
+\RequirePackage{foundationcalculus-body-0332-0341}
+\RequirePackage{zy30-transform-equals}
+\newlength\BookAUGapUnit
+\newcommand\BookAUPolicy[1]{%
+ \setlength\BookAUGapUnit{1mm}\renewcommand{\arraystretch}{.91}%
+ \ifcase\numexpr#1-512\relax
+    \setlength\BookAUGapUnit{1mm}\renewcommand{\arraystretch}{.96}%
+ \or\setlength\BookAUGapUnit{.63mm}\renewcommand{\arraystretch}{.84}%
+ \or\setlength\BookAUGapUnit{.79mm}\renewcommand{\arraystretch}{.85}%
+ \or\setlength\BookAUGapUnit{.90mm}\renewcommand{\arraystretch}{.83}%
+ \or
+ \or
+ \or\setlength\BookAUGapUnit{.62mm}\renewcommand{\arraystretch}{.79}%
+ \or\setlength\BookAUGapUnit{.74mm}\renewcommand{\arraystretch}{.83}%
+ \or\setlength\BookAUGapUnit{.69mm}\renewcommand{\arraystretch}{.83}%
+ \or\setlength\BookAUGapUnit{.78mm}\renewcommand{\arraystretch}{.91}%
+ \fi
+ \setlength\parskip{.30mm}}
+\newcommand\BookAUPage[4]{\BookAQPage{#1}{#2}{#3}{#4}\BookAUPolicy{#1}}
+\newcommand\BookAUFlow[2]{\BookATPace{#2}\BookAUPolicy{#1}}
+\newcommand\BookAUNPace[1]{\BookAQCyan{#1}\setlength\parskip{.30mm}}
+\newcommand\BookAUG[1]{\par\vspace{#1\BookAUGapUnit}}
+\newcommand\BookAUM[1]{\BookAQM{#1}}
+\newcommand\BookAUD[1]{\BookAQD{#1}}
+\newcommand\BookAUV[1]{\BookATV{#1}}
+\newcommand\BookAURef[2]{\BookNRef{#1}{#2}}
+\newcommand\BookAUKey[1]{\BookAAPin{#1}}
+\newcommand\BookAUBL[1]{\BookAPBlue{#1}}
+\newcommand\BookAUBLBox[2]{\BookAQBlueBlock{#1}{#2}}
+\newcommand\BookAUArt[1]{\input{art/l17-au-#1.tex}}
+\newcommand\BookAUFixed[4]{\BookAQFixed{#1}{#2}{#3}{#4}}
+\newcommand\BookAUArrow[7]{\BookAQArrow{#1}{#2}{#3}{#4}{#5}{#6}{#7}}
+\newcounter{bookauposition}
+% 511 already printed (1) in this real sublist with AT's local role.
+\setcounter{bookauposition}{1}
+\newcounter{bookaucriterion}
+\newcounter{bookaupart}
+\newcounter{bookauinner}
+\newcounter{bookaustep}
+\newcommand\BookAUPosition[2]{\setcounter{bookaucriterion}{0}%
+ \par\stepcounter{bookauposition}\BookATPart{#1}{(\arabic{bookauposition})\,#2}\par}
+\newcommand\BookAUCriterion[1]{\noindent\hspace*{2em}\stepcounter{bookaucriterion}%
+ \BookAUKey{formula-l17-#1}\BookCirc{\arabic{bookaucriterion}}\ignorespaces}
+\newcommand\BookAUStartParts{\setcounter{bookaupart}{0}}
+\newcommand\BookAUPartLabel[1]{\stepcounter{bookaupart}\setcounter{bookauinner}{0}%
+ \BookAUKey{part-l17-#1}\BookAURef{map-l17-#1}{(\arabic{bookaupart})}\enspace\ignorespaces}
+\newcommand\BookAUPart[2]{\par\indent\BookAUPartLabel{#1}#2\par}
+\newcommand\BookAUInner[2]{\par\indent\stepcounter{bookauinner}%
+ \BookAUKey{part-l17-#1}\BookAURef{map-l17-#1}{\BookCirc{\arabic{bookauinner}}}#2\par}
+\newcommand\BookAUStep[2]{\par\indent\stepcounter{bookaustep}\BookAUKey{step-l17-#1}%
+ \BookCirc{\arabic{bookaustep}}#2\par}
+\newcommand\BookAUGraph[2]{\BookWGraph{fig-l17-#1}{call-l17-#1}{\BookAUArt{#2}}}
+\newcommand\BookAUFig[1]{\BookAUKey{call-l17-#1}\BookAURef{fig-l17-#1}{%
+ 图\,\arabic{booklecture}-\number\numexpr#1\relax}}
+\newcommand\BookAUSplitOptions[5]{\par\noindent\hspace*{2em}%
+ \makebox[.478\dimexpr\linewidth-2em\relax][l]{\BookACChoice{#1}{#2}{\BookAURef{sol-#1}{\BookAUM{#3}}}}%
+ \makebox[.478\dimexpr\linewidth-2em\relax][l]{\BookACChoice{#1}{#4}{\BookAURef{sol-#1}{\BookAUM{#5}}}}\par}
+\newcommand\BookAUSplitAB{\BookAUSplitOptions{ex-l17-004}{A}{\dfrac\pi6}{B}{\dfrac\pi4}}
+\newcommand\BookAUSplitCD{\BookAUSplitOptions{ex-l17-004}{C}{\dfrac\pi3}{D}{\dfrac\pi2}}
+\NewDocumentEnvironment{bookaucases}{O{.95}}{\left\{\renewcommand\arraystretch{#1}\begin{array}{@{}l@{}}}{\end{array}\right.}
+\newenvironment{bookauquadriccatalog}{\par\BookAUKey{table-l17-quadrics}}{\par}
+\newenvironment{bookaucylindercatalog}{\par\BookAUKey{table-l17-cylinders}}{\par}
+\newcommand\BookAUFigureAt[5]{%
+ \BookAUFixed{#2}{#3}{#4}{\begin{minipage}{#5mm}
+  \centering\refstepcounter{bookfigure}\label{fig-l17-#1}%
+  \noindent\makebox[\linewidth][c]{\BookAURef{call-l17-#1}{\BookAUArt{fig-#1}}}\par
+  \nointerlineskip\vskip1.3mm
+  \hbox to \linewidth{\hfil\bookhei\fontsize{9bp}{10.2bp}\selectfont\BookAURef{call-l17-#1}{图\,\thebookfigure}\hfil}
+ \end{minipage}}}
+
+\newcommand\BookAUAngle[2]{\widehat{(#1,#2)}}
+\newcommand\BookAUSquare{\mathord{\tikz[x=1mm,y=1mm,baseline=-.18mm]\draw[line width=.29pt](0,0)rectangle(1.0,.88);}}
+\newcommand\BookAUNorm[1]{\lvert#1\rvert}
+\newcommand\BookAUN[2]{\left\lvert#1\right\rvert\left\lvert#2\right\rvert}
+\tikzset{au blue/.style={at blue,line width=.54pt},au arrow/.style={au blue,-{Stealth[length=1.48mm,width=.96mm]}},
+ au dash/.style={au blue,densely dashed},au text/.style={at text,font=\bookkai\fontsize{7.35bp}{9.8bp}\selectfont},
+ au black/.style={draw=black,line width=.52pt,line cap=round,line join=round},
+ au axis/.style={au black,-{Stealth[length=1.66mm,width=1.0mm]}},
+ au faint/.style={au black,densely dashed,line width=.41pt},
+ au blacktext/.style={inner sep=.18mm,text=black,font=\fontsize{8.8bp}{10.6bp}\selectfont}}
+\input{art/l17-au-surface-models.tex}
+\endinput

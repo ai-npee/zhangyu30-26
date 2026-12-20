@@ -1,0 +1,62 @@
+% Original printed 209. Continues the same cyan note, then genuine claw determinant.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BThirteenNoteBox{0}{6.10}{152}{186.81}
+\BFNoteLimit{2.43}{13.80}{146.30}{且 \(\displaystyle\LinDet{\BS 0&\BS E_n\\1&\BS 0}=(-1)^n,\
+ \LinDet{\BS 0&1\\\BS E_n&\BS 0}=(-1)^n\)，故对\BTwentyOneEqRef{rotate}{1}{1}，\BTwentyOneEqRef{rotate}{2}{2}均取行列式，有}
+\BTwentyOneMathWest{14.92}{28.48}{134.42}{f(x)=\LinDet{a_0&\BTwentyOneBeta^{\mathrm T}\\\BTwentyOneAlpha&\BS A}
+ =\LinDet{\BS A&\BTwentyOneAlpha\\\BTwentyOneBeta^{\mathrm T}&a_0}
+ =x^n(a_0+a_1x^{-1}+a_2x^{-2}+\cdots+a_nx^{-n})
+ =a_0x^n+a_1x^{n-1}+\cdots+a_{n-1}x+a_n\text{．}}
+\BFNoteLimit{8.70}{51.00}{16.48}{(4) 设 \(\BS A=\)}
+\BTwentyOneMathWest{22.78}{51.06}{51.1}{\LinMat{0&1&&&\\&0&1&&\\&&\ddots&\ddots&\\&&&0&1\\
+ -a_0&-a_1&\cdots&-a_{n-2}&-a_{n-1}}\text{，}}
+\BFNoteLimit{67.35}{51.01}{80.24}{若其特征值为 \(\lambda\)，求对应的特征向量 \(\LinV{\xi}\)．}
+\BFNoteLimit{8.70}{80.32}{24.70}{\BNTerm{解}\quad 由 \(|\BS A-\lambda\BS E|=\)}
+\BTwentyOneMathWest{33.74}{80.39}{108.67}{%
+ \BTwentyOneNodeMatrix{|}{b21-209-comp}{-\lambda\&1\&\&\&\\\&-\lambda\&1\&\&\\
+ \&\&\ddots\&\ddots\&\\\&\&\&-\lambda\&1\\
+ -a_0\&-a_1\&\cdots\&-a_{n-2}\&-\lambda-a_{n-1}\\}{%
+  \BTwentyOneFitBox{b21-209-comp-1-1}{b21-209-comp-4-4}
+  %
+  \draw[bto frame]([xshift=-.32mm,yshift=.29mm]b21-209-comp-5-5.west|-b21-209-comp-1-5.north)
+    rectangle([xshift=.35mm,yshift=-.28mm]b21-209-comp-5-5.east|-b21-209-comp-4-5.south);
+  \BTwentyOneFitBox{b21-209-comp-5-1}{b21-209-comp-5-4}
+  \BTwentyOneFitBox{b21-209-comp-5-5}{b21-209-comp-5-5}}
+ =(-1)^n(\lambda^n+a_{n-1}\lambda^{n-1}+\cdots+a_1\lambda+a_0)=0\text{，}}
+\LTPen{83.59}{62.41}{\LinGoInk{LinR3Pen}{b21-optional-rule3}{类加边}}
+\LinBlueArrow(73.26,68.00)..controls(76.58,66.10)and(80.38,64.81)..(82.97,63.90);
+\BFNoteLimit{2.47}{99.43}{106.08}{故 \(\lambda^n=-(a_{n-1}\lambda^{n-1}+\cdots+a_1\lambda+a_0)\)，于是}
+\BTwentyOneMathWest{42.18}{118.68}{77.18}{\BS A\LinMat{1\\\lambda\\\lambda^2\\\vdots\\\lambda^{n-1}}
+ =\LinMat{\lambda\\\lambda^2\\\vdots\\[.35mm]-\displaystyle\sum_{k=0}^{n-1}a_k\lambda^k}
+ =\LinMat{\lambda\\\lambda^2\\\vdots\\\lambda^n}
+ =\lambda\LinMat{1\\\lambda\\\lambda^2\\\vdots\\\lambda^{n-1}}
+ =\lambda\LinV{\xi}\text{，}}
+\BTwentyOneInkWest{118.60}{97.83}{31.1}{\BS A=\LinMat{0&1&0\\0&0&1\\-a_0&-a_1&-a_2}}
+\BTwentyOneInkWest{118.60}{112.25}{31.28}{\BS A\LinMat{1\\a\\a^2}=\LinMat{a\\a^2\\a^3}=a\LinMat{1\\a\\a^2}}
+\BTwentyOneInkWest{118.60}{126.09}{31.15}{a^3=-a_0-a_1a^1-a_2a^2}
+\LinBlueArrow(129.01,124.06)..controls(129.59,122.72)and(131.21,120.90)..(132.28,119.52);
+\BFNoteLimit{2.43}{147.98}{93.80}{故特征向量为 \(\displaystyle\LinMat{1\\\lambda\\\lambda^2\\\vdots\\\lambda^{n-1}}\)．}
+\BFNoteLimit{8.73}{174.31}{140.08}{进一步地，若 \(\lambda_i\) 两两不同，令 \(\BS P=[\LinV{\xi}_1,\ldots,\LinV{\xi}_n]\)，范德蒙德行列式
+ \(|\BS P|\ne0\)，有 \(\displaystyle\BS P^{-1}\BS A\BS P=\LinMat{\lambda_1&&&\\&\lambda_2&&\\&&\ddots&\\&&&\lambda_n}\)．}
+\LTLine{6.65}{192.98}{另外，再介绍一些常见的特殊行列式，如：}
+\LTLine{6.65}{199.53}{\BNTerm{\LinAt{b21-claw}\LinGo{b21-claw-ref}{\bookpoint{1}}爪形行列式．}}
+\BTwentyOneMathWest{34.69}{214.83}{115.75}{%
+ \BTwentyOneNodeMatrix{|}{b21-209-claw}{a_{11}\&a_{12}\&\cdots\&a_{1n}\\a_{21}\&a_{22}\&\&\\
+ \vdots\&\&\ddots\&\\a_{n1}\&\&\&a_{nn}\\}{%
+ \BTwentyOneFitBox{b21-209-claw-1-1}{b21-209-claw-1-1}
+ \BTwentyOneFitBox{b21-209-claw-1-2}{b21-209-claw-1-4}
+ \BTwentyOneFitBox{b21-209-claw-2-1}{b21-209-claw-4-1}
+ \BTwentyOneFitBox{b21-209-claw-2-2}{b21-209-claw-4-4}}
+ =\left(a_{11}-\sum_{i=2}^{n}\frac{a_{i1}a_{1i}}{a_{ii}}\right)
+ \prod_{i=2}^{n}a_{ii},\ a_{ii}\ne0(i=2,\ldots,n)\text{．}}
+\LTPen{63.53}{196.71}{变换成\LinGoInk{LinR3Pen}{b21-optional-rule3}{类加边行列式}\\[.32mm]
+ \(\displaystyle|\BS A|(b-\BTwentyOneBeta^{\mathrm T}\BS A^{-1}\BTwentyOneAlpha)\)}
+\LinBlueArrow(50.73,204.33)..controls(54.66,201.57)and(59.01,199.15)..(62.91,197.98);
+\LTPen{54.65}{225.82}{\(\BS A\)}
+\LinBlueArrow(47.53,224.19)..controls(48.22,225.97)and(51.17,227.50)..(54.19,227.49);
+\BTwentyOneInkWest{99.24}{197.74}{42.8}{[a_{12},a_{13}]\LinMat{a_{22}^{-1}&\\&a_{33}^{-1}}
+ \LinMat{a_{21}\\a_{31}}}
+\BTwentyOneInkWest{97.48}{205.18}{46.0}{=a_{12}a_{21}a_{22}^{-1}+a_{13}a_{31}a_{33}^{-1}}
+\end{scope}
+\LinCanvasEnd

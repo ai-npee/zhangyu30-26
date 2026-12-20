@@ -1,0 +1,63 @@
+% 接例16.12解；积分判别法；交错级数及其敛散性判别。
+\BookAPPage{464}{15.15}{.43}
+\indent 对级数 \(I_2=\BookAPM{\BookAPS{\left(\cos\frac1{\sqrt n}\right)^{n^2}}}\)，其亦为正项级数，用
+\BookAPJ{part-l16-root}{根值判别法}
+\(\displaystyle\BookAPLim\sqrt[n]{\left(\cos\frac1{\sqrt n}\right)^{n^2}}
+=\BookNMark{ap464-exp}{\(\BookYE^{-\frac12}\)}<1\)，知 \(I_2\) 收敛．\par
+\BookAPPoint{ap464-exp}{5}{-5.5}{north west}{south}{19}{\BookAPJ{ex-l02-008}{例2.8}}
+\BookAPGap{2.0}
+\indent 综上，\(I_1+I_2\) 收敛，选 \BookNChoiceRef{ex-l16-012}{A}．\par
+\end{booksolution}
+\end{bookexample}
+\BookAPPace{15.15}
+\BookAPGap{3.85}
+\BookAPCase{6}{integral}{积分判别法．}
+\BookAPGap{2.1}
+\indent 设 \(\BookAPM{\BookAPS{u_n}}\) 为正项级数，若存在 \([1,+\infty)\) 上单调减少的非负连续函数 \(f(x)\)，使得 \(u_n=f(n)\)，则级数
+\(\BookAPM{\BookAPS{u_n}}\) 与反常积分 \(\displaystyle\int_1^{+\infty} f(x)\,\mathrm dx\) 的敛散性相同．\par
+\BookAPGap{1.25}
+\begingroup\fontsize{9.65bp}{15.0bp}\selectfont
+\indent 常见：\(\displaystyle\int_1^{+\infty}\frac1{x^p}\,\mathrm dx\) 与 \(\BookAPM{\BookAPS{\frac1{n^p}}}\) 敛散性相同；
+\(\displaystyle\int_1^{+\infty}\frac{\ln x}{x^p}\,\mathrm dx\) 与 \(\BookAPM{\BookAPS{\frac{\ln n}{n^p}}}\) 敛散性相同；\par
+\noindent\hbox to\linewidth{\hspace*{1.05em}%
+\scalebox{.80}{\(\displaystyle\int_2^{+\infty}\frac1{x\ln^q x}\,\mathrm dx\ \text{与}\ 
+ \BookAPS[2]{\frac1{n\ln^q n}}\,\text{敛散性相同}\ 
+ \begin{cases}\text{收敛，}&q>1,\\\text{发散，}&q\leqslant1;\end{cases}\)}\hfil
+\scalebox{.80}{\(\displaystyle\int_2^{+\infty}\frac1{x^p\ln^q x}\,\mathrm dx\ \text{与}\ 
+ \BookAPS[2]{\frac1{n^p\ln^q n}}\,\text{敛散性相同}\ 
+ \begin{cases}\text{收敛，}&p>1,\\\text{收敛，}&p=1,q>1,\\\text{发散，}&\text{其他．}\end{cases}\)}}\par
+\endgroup
+
+
+\BookAPGap{1.2}
+\begin{bookexample}{ex-l16-013}
+判别级数 \(\BookAPM{\BookAPS[2]{\frac1{n\ln n}}}\) 的敛散性．
+\begin{booksolution}
+令 \(f(x)=\dfrac1{x\ln x}\)，由于 \(f(x)=\dfrac1{x\ln x}\) 在 \([2,+\infty)\) 上非负连续且单调减少，故级数
+\(\BookAPM{\BookAPS[2]{\frac1{n\ln n}}}\) 与反常积分 \(\displaystyle\int_2^{+\infty}\frac1{x\ln x}\,\mathrm dx\) 敛散性相同．
+因为 \(\displaystyle\int_2^{+\infty}\frac1{x\ln x}\,\mathrm dx=\left.\ln(\ln x)\right|_2^{+\infty}\) 发散，故原级数
+\(\BookAPM{\BookAPS[2]{\frac1{n\ln n}}}\) 发散．
+\end{booksolution}
+\end{bookexample}
+\BookAPPace{15.15}
+\BookAPGap{1.4}
+\BookAPMinor{交错级数及其敛散性判别}{minor-l16-alternating}{alternating}
+\BookAPGap{1.0}
+\indent 若级数各项正负相间出现，则称这样的级数为\textbf{交错级数}，一般写为\par
+\BookAPGap{.7}
+\BookAPD{\BookAPS{(-1)^{n-1}u_n}=u_1-u_2+u_3-u_4+\cdots+(-1)^{n-1}u_n+\cdots\text{，}}
+\BookAPGap{1.15}
+\noindent 其中 \(u_n>0(n=1,2,\ldots)\)，以使各项的正负号明显地呈现出来，从而表达出各项依次正负相间的独特规律．\par
+\BookAPGap{.8}
+\indent 显然，交错级数在形式上比正项级数复杂，那么它的敛散性判别是否也同样复杂呢？\par
+\BookAPGap{.65}
+\BookAPBluePar{正当人们一筹莫展时，莱布尼茨出现了，说：“我有办法解决这个问题！”于是人们派我找到莱布尼茨，说：“能不能告诉我们怎样
+ 判别交错级数的敛散性？”莱布尼茨说：“我可以告诉你们这些俗人，但是得给我钱．”我说：“好，我代表大家来的，我们一起出
+ 钱，你要多少？”“10块．”莱布尼茨回答道，“先给我5块钱．”我付完钱后，他答道：“你听好啊，只要确定级数是严格的正负交错，
+ 那么第一个要求，是看数列 \(\{u_n\}\) 是不是单调不增的，就是数列往后只能越变越小，最多保持不变，明白了吧？想接着听的话就再
+ 给5块．”我又掏出5块，他继续说：“第二个要求就是 \(\BookAPLim u_n=0\)，即通项趋于零．”他话音刚落，我伸手就去抢这5块钱，可惜莱布尼
+ 茨眼疾手快，拎着10块钱跑掉了．\par
+ 为什么我要代表大家把第二个5块钱抢回来呢？因为这是一句废话，我们之前讲过，任何级数收敛都需要通项趋于零．所以，从历
+ 史上来讲，莱布尼茨判别法只说了一件事：交错级数去掉正负号后的数列 \(\{u_n\}\) 只要单调不增且趋于零，就能立刻推出级数收敛．}
+\BookAPGap{1.4}
+\indent 1714年，在写给约翰·伯努利的信件中，莱布尼茨回答了这个问题，给出了下面这个定理，后被称为\BookAPJ{part-l16-leibniz}{\textbf{莱布尼茨判别法}}．\par

@@ -1,0 +1,10 @@
+% Actual Fig. 4-1: the diagonal separates D_1 = {y>x} and D_2 = {x>y}.
+\begin{tikzpicture}[x=1mm,y=1mm,>=Latex,line width=.47pt,
+ every node/.style={inner sep=.14mm,font=\normalfont\fontsize{8.97bp}{10.25bp}\selectfont}]
+ \useasboundingbox(-4.3,-4.3)rectangle(22.8,25.1);
+ \draw (0,0)--(15.05,15.05)--(0,15.05) (15.05,15.05)--(15.05,0);
+ \draw[->](-4.0,0)--(20.75,0)node[below right]{$x$};
+ \draw[->](0,-2.9)--(0,20.95)node[above left]{$y$};
+ \node[below left]at(0,0){$O$};\node[below]at(15.05,0){$1$};\node[left]at(0,15.05){$1$};
+ \node at(5.2,10.85){$D_1$};\node at(10.65,3.6){$D_2$};
+\end{tikzpicture}

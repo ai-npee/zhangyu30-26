@@ -1,0 +1,59 @@
+% Original 438. Complete example 15.18; continue example 15.19 on the next print.
+\BookAMPage{438}{17.9}{-4.15}{16.75}
+\BookNAnalysisStart
+\(y^*=\BookAME^{2x}+\BookAME^x+x\BookAME^x\)，其中 \(\BookAME^{2x}\) 不可能为非齐次方程的解，故而只能是齐次解，若 \(x\BookAME^x\) 为齐次解，则至少对应二重根．\par
+\BookNPace{17.9}
+\BookAMG{.8}
+\begin{booksolution}
+由 \(f(x)=\gamma\BookAME^x\) 可知 \(\BookAME^{ax}(a\ne1)\) 不可能是非齐次方程的特解，故 \(\BookAME^{2x}\) 不可能是非齐次方程的特解，
+又因为 \(y=\BookAME^{2x}+\BookAME^x+x\BookAME^x\) 是非齐次方程的解，所以 \(\BookAME^{2x}\) 必是对应齐次方程的解，故微分方程有一个特征根 \(r_1=2\)．\par
+\BookAMG{2.24}
+若 \(\BookAME^x\) 是非齐次方程的解，则 \(x\BookAME^x\) 就是齐次方程的解，此时 \(r_1=r_2=1\)，与上述 \(r_1=2\) 矛盾，于是 \(\BookAME^x\) 也必是齐次方程的解，此时 \(r_2=1\)．所以特征方程为 \((r-1)(r-2)=0\)，即\par
+\BookAMG{2.09}
+\BookAMM{r^2-3r+2=0\text{，}}
+\BookAMG{1.95}
+\noindent 于是 \(\alpha=-3,\ \beta=2\)．\par
+\BookAMG{2.00}
+为确定 \(\gamma\)，只需将特解 \(y^*=x\BookAME^x\) 代入方程，得\par
+\BookAMG{1.94}
+\BookAMM{(x+2)\BookAME^x-3(x+1)\BookAME^x+2x\BookAME^x=\gamma\BookAME^x\text{，}}
+\BookAMG{1.81}
+\noindent 解得 \(\gamma=-1\)．\par
+\BookAMG{1.84}
+原方程的通解为 \(y=C_1\BookAME^x+C_2\BookAME^{2x}+x\BookAME^x\)，其中 \(C_1,C_2\) 为任意常数．\par
+\end{booksolution}
+\end{bookexample}
+\BookAMG{2.04}
+\BookAMSub{\texorpdfstring{\(n(n>2)\)}{n(n>2)} 阶常系数齐次线性微分方程}{nth-constant}
+\BookAMG{2.08}
+\indent\BookCirc{1}若 \(r\) 为单实根，写 \(C\BookAME^{rx}\)；\par
+\BookAMG{1.89}
+\indent\BookCirc{2}若 \(r\) 为 \BookAMMark{am438-order}{\(k\) 重实根}，写\par
+\BookAMA{am438-order.south west}{-1.87}{-4.70}{north}{269}{93}{一般不超过三重}
+\BookAMG{1.84}
+\BookAMM{(C_1+C_2x+C_3x^2+\cdots+C_kx^{k-1})\BookAME^{rx}\text{；}}
+\BookAMG{1.89}
+\indent\BookCirc{3}若 \(r\) 为单复根 \(\alpha\pm\beta\mathrm i\)，写\par
+\BookAMG{1.84}
+\BookAMM{\BookAME^{\alpha x}(C_1\cos\beta x+C_2\sin\beta x)\text{；}}
+\BookAMG{1.89}
+\indent\BookCirc{4}若 \(r\) 为二重复根 \(\alpha\pm\beta\mathrm i\)，写\par
+\BookAMG{1.84}
+\BookAMM{\BookAME^{\alpha x}(C_1\cos\beta x+C_2\sin\beta x+C_3x\cos\beta x+C_4x\sin\beta x)\text{．}}
+\BookAMG{2.09}
+\begin{bookhcontinuednote}{note-l15-roots-inverse}
+\BookAMN{15.9}
+\BookAMMark{am438-inverse}{(1)} 如果解中含特解 \(\BookAME^{rx}\)，则 \(r\) 至少为单实根，如：二重根 \((C_1+C_2x)\BookAME^{rx}\)，令 \(C_1=1,\ C_2=0\)；\par
+\BookAMA{am438-inverse.north west}{-1.0}{7.9}{south}{97}{260}{这是反求方程的理论基础}
+(2) 如果解中含特解 \(x^{k-1}\BookAME^{rx}\)，则 \(r\) 至少为 \(k\) 重实根；\par
+(3) 如果解中含特解 \(\BookAME^{\alpha x}\cos\beta x\) 或 \(\BookAME^{\alpha x}\sin\beta x\)，则 \(\alpha\pm\beta\mathrm i\) 至少为单复根；\par
+(4) 如果解中含特解 \(\BookAME^{\alpha x}x\cos\beta x\) 或 \(\BookAME^{\alpha x}x\sin\beta x\)，则 \(\alpha\pm\beta\mathrm i\) 至少为二重复根．\par
+\end{bookhcontinuednote}
+\BookNPace{17.9}
+\BookAMG{1.76}
+\begin{bookexample}{ex-l15-019}
+\BookNExampleLine{已知某四阶常系数齐次线性微分方程有特解
+ \BookAMUnder{am438-one}{\(y_1(x)=\BookAME^x\cos2x\)}，\BookAMUnder{am438-zero}{\(y_2(x)=x\)}，且方程中}\par
+\noindent \(y^{(4)}\) 前的系数为 \(1\)，该方程为\BookLBlank．\par
+\BookAMA{am438-one.south}{-.40}{-6.85}{north}{269}{91}{至少为单复根}
+\BookAMA{am438-zero.south}{-.10}{-7.0}{north}{269}{93}{\((0+1\cdot x)\BookAME^{0x}\)，\(0\)至少为2重根}

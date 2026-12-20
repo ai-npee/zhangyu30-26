@@ -1,0 +1,80 @@
+% 原印563：参数与显式定积分续，方向青注，例18.15及图18-15，同一解续564。
+\BookAZPage{563}{14.55}{.29}
+\BookAZK{formula-l18-curve-second-parametric}
+\BookAZFlow{az563-parameter}{L}{P(x,y)}{\BookAZvx}{\int_{\alpha}^{\beta}}{P[x(t),y(t)]}{x'(t)\BookAZd t}{\text{，}}
+\BookNOverlay{\node[at text,anchor=east](az563-start)at([xshift=-11.85mm,yshift=1.45mm]az563-parameter-new-int.south west){起点};
+ \draw[at arrow](az563-parameter-new-int.south)to[out=-170,in=-31](az563-start.south east);}
+\BookAZG{1.6}
+\noindent 这里的 \(\alpha,\beta\) 谁大谁小无关紧要，关键是分别与起点和终点对应．\par
+\BookAZG{2.0}
+\indent 如果 \(L\) 由方程 \(y=y(x)(x:a\to b)\) 给出，可以看作参数方程
+ \(\begin{cases}x=x,\\y=y(x),\end{cases}\) 于是有\par
+\BookAZG{1.35}
+\BookAZK{formula-l18-curve-second-explicit}
+\BookAZD{\begin{aligned}
+ &\BookAZs L{P(x,y)\BookAZvx+Q(x,y)\BookAZvy}\\[1.25mm]
+ ={}&\BookNMark{az563-endpoints}{\(\displaystyle\int_a^b\)}
+ \{P[x,y(x)]+Q[x,y(x)]y'(x)\}\BookAZvx\text{．}
+\end{aligned}}
+\BookAPPoint{az563-endpoints}{4.25}{-5.58}{north west}{south}{59}{不管大小，只管对应}
+\BookAZG{3.85}
+\begin{booknote}[before skip=1.35mm,after skip=2.3mm,top=2.1mm,bottom=2.0mm]
+ \BookAZK{note-l18-curve-second-point-order}\BookAYPanelSpace{15.1}{.35}{2}
+ 如果你理解了上面的注释，则也可这样处理：\par
+ \BookAZG{1.3}
+ \noindent\begin{minipage}[c]{.37\linewidth}\BookNCentre{\BookAZArt{p563-signs}}\end{minipage}%
+ \begin{minipage}[c]{.61\linewidth}
+ \BookAZFlow{az563-explicit}{L}{P(x,y)}{\BookAZvx}
+ {\int_{\min\{a,b\}}^{\max\{a,b\}}}{P[x,y(x)]}{\BookNRect{az563-explicit-sign}{\((\pm\BookAZvx)\)}}{\text{，}}
+ \BookNOverlay{\node[at text,anchor=north]at([yshift=-1mm]az563-explicit-sign.south){\(\BookAZvx>0\)};}
+ \end{minipage}\par
+ \BookAZG{1.65}
+ \noindent 其中，\BookNUnder{az563-asc}{当 \(a<b\) 时，取 \(+\BookAZvx\)}；
+ \BookNUnder{az563-desc}{当 \(a>b\) 时，取 \(-\BookAZvx\)}．\par
+ \BookNOverlay{\draw[at arrow](az563-asc.north)to[out=75,in=-28](az563-forward.south east);
+  \draw[at arrow](az563-desc.north)to[out=74,in=-32](az563-backward.south east);}
+\end{booknote}
+\BookATPace{14.55}
+\BookAZG{1.4}
+\begin{bookexample}[star]{ex-l18-015}
+设 \(D\) 是由曲线 \(L:\begin{cases}x=\cos^3 t,\\y=\sin^3 t\end{cases}(0\leqslant t\leqslant2\pi)\)
+ 与 \(x\) 轴所围平面有界闭区域在第一、二象限的部分，\(\partial D\) 为其边界，取逆时针方向，计算
+ \(\displaystyle\BookAZo{\partial D}{|x|\BookAZvy+\BookNUnder{az563-hor}{\(|y|\BookAZvx\)}}\)．
+\BookAPPoint{az563-hor}{10.2}{-2.75}{west}{south east}{27}{水平力}
+\begin{booknanalysis}
+从物理背景出发，在边界线上做功，分为 \(3\) 段进行处理，其中力
+ \(\BookAZV F=\BookNUnder{az563-weak}{\(|y|\)}\BookAZV i+\BookNUnder{az563-willing}{\(|x|\)}\BookAZV j\)．
+\end{booknanalysis}
+\BookAPPoint{az563-weak}{-6.4}{-6.3}{north}{south}{32}{有心无力}
+\BookAPPoint{az563-willing}{12.2}{-6.3}{north}{south}{32}{有力无心}
+\BookAZG{.8}
+\begin{booksolution}
+如\BookAZFign{015}{15} 所示，对于曲线 \(L_1,L_2\)，在水平方向上，\par
+\BookAZG{.85}
+\BookAASpread{.67}{%
+ \noindent 由于点 \((x,y)\) 和点 \((-x,y)\) 处的功的微元均为 \(|y|(-\BookAZvx)\)，则
+ \(y(-\BookAZvx)+y(-\BookAZvx)=-2y\BookAZvx\)，在铅直方向上，功的微元分别为
+ \(|x|\BookAZvy\) 与 \(|x|(-\BookAZvy)\)，则
+ \(|x|\BookAZvy+|x|(-\BookAZvy)=0\)．对于曲线 \(L_3:y=0,x\) 从 \(-1\to1\)，于是
+ \(\displaystyle\BookAZs{L_3}{|x|\BookAZvy+|y|\BookAZvx}=0\)．故\par
+}{\BookAZFigd{015}{p563-astroid}}
+\BookAZG{1.25}
+\BookAZD{\BookAZo{\partial D}{|x|\BookAZvy+|y|\BookAZvx}
+ =\BookAZo{L_1+L_2+L_3}{|x|\BookAZvy+|y|\BookAZvx}
+ =\BookAZs{L_1+L_2}{\BookNUnder{az563-dy-sum}{\(|x|\BookAZvy\)}+|y|\BookAZvx}}
+\BookAZG{1.65}
+\BookAASpread{.27}{\noindent\BookNMark{az563-dx-detail}{\BookAZBlue{\(\begin{aligned}
+ &\int_{L_1+L_2}y\BookAZV i\cdot\BookAZvx(-\BookAZV i)\\[.65mm]
+ &=-\int_{L_1+L_2}y\BookAZvx\\[.65mm]
+ &=-2\int_0^1 y\BookAZvx
+ \end{aligned}\)}}\par}{%
+ \BookAASpread{.66}{\BookAZD{\begin{aligned}
+ &=\BookNMark{az563-dx-sum}{\(\displaystyle\int_{L_1+L_2}|y|\BookAZvx\)}
+ =-\int_0^1 2y\BookAZvx=-\int_{\frac\pi2}^0 2\sin^3t\BookAZd(\cos^3t)\\[1.5mm]
+ &=2\int_0^{\frac\pi2}\sin^3 t\cdot3\cos^2t(-\sin t)\BookAZd t
+ \end{aligned}}}{%
+ \noindent\BookNMark{az563-dy-detail}{\parbox[t]{.985\linewidth}{\BookAZBlue{在 \(L_1\) 上：\(|x|\BookAZV j\cdot\BookAZvy\BookAZV j=|x|\BookAZvy\cdot1\)．\\
+ 在 \(L_2\) 上：\(|x|\BookAZV j\cdot\BookAZvy(-\BookAZV j)=|x|\cdot\BookAZvy\cdot(-1)\)．\\
+ 故 \(\displaystyle\int_{L_1+L_2}|x|\BookAZvy=0\)}}}\par}}
+\BookNOverlay{\draw[at arrow](az563-dx-sum.north)to[out=151,in=-20](az563-dx-detail.north east);
+ \draw[at arrow](az563-dy-sum.south)to[out=-92,in=79](az563-dy-detail.north);}

@@ -1,0 +1,64 @@
+% 原印695：收76，77–80；79两个真实原公式批注，80真跨页。
+\BookBJPage{695}{17.27}{.58}
+ \BookBJCarry[43.8mm]{=\frac1{a\sqrt{1+b}}\arctan\frac{\tan t}{\sqrt{1+b}}+C
+ =\frac1{a\sqrt{1+b}}\arctan\frac{\tan ax}{\sqrt{1+b}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBMPace{17.27}
+\BookBJGap{3.862}
+\begin{bookBJIntegralAnswer}{077}
+ \BookBJLead{\BookBJDen{1-\cos^2 ax}\BookBMLong{ax=t}\frac1a\BookBJFVar{t}{1-\cos^2t}
+ =\frac1a\BookBJVar{\csc^2t}t=-\frac1a\cot t+C=-\frac1a\cot ax+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{3.740}
+\begin{bookBJIntegralAnswer}{078}
+ 当 \(0<b<1\) 时，\par
+ \BookBJGap{3.873}
+ \BookBJCarry[1.0mm]{\text{原式}\BookBMLong{t=ax}\frac1a\BookBJFVar{t}{1-b\cos^2t}
+ =\frac1a\BookBJFVar{t}{\sin^2t+(1-b)\cos^2t}=\frac1a\BookBJFVar{(\tan t)}{\tan^2t+(1-b)}
+ =\frac1{a\sqrt{1-b}}\arctan\frac{\tan ax}{\sqrt{1-b}}+C\text{；}}
+ \BookBJGap{3.584}
+ \indent 当 \(b>1\) 时，\par
+ \BookBJGap{3.473}
+ \BookBJCenter{\text{原式}\BookBMLong{t=ax}\frac1a\BookBJFVar{(\tan t)}{\tan^2t-(b-1)}
+ =\frac1{2a\sqrt{b-1}}\ln\BookBJAbs{\frac{\tan ax-\sqrt{b-1}}{\tan ax+\sqrt{b-1}}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.018}
+\begin{bookBJIntegralAnswer}{079}
+ \BookBJLead{\BookBJDen{(1-b\cos^2 ax)^2}\BookBMLong{t=ax}\frac1a\BookBJFVar{t}{(1-b\cos^2t)^2}
+ =\frac1a\BookBJFVar{t}{[\sin^2t+(1-b)\cos^2t]^2}
+ =\frac1a\int\frac{\sec^2t\,\BookBJd(\tan t)}{[\tan^2t+(1-b)]^2}}
+ \BookBJGap{3.473}
+ \BookBJCarry[43.5mm]{\BookBMLong{u=\tan t}\frac1a\BookBJVar{\frac{u^2+1}{[u^2+(1-b)]^2}}u\text{．}}
+ \BookBJGap{3.951}
+ \indent 当 \(0<b<1\) 时，\par
+ \BookBJGap{3.473}
+ \BookBJCarry[40.4mm]{\text{原式}
+ =\frac1a\BookBJVar{\frac{u^2}{[u^2+(1-b)]^2}}u+\frac1a\BookBJVar{\frac1{[u^2+(1-b)]^2}}u}
+ \BookBJGap{4.229}
+ \BookBJCarry[48.8mm]{\BookBMDescendLocal{由第一组\BookBMFirstRef{019}{19}、\BookBMFirstRef{024}{24}式}=
+ \frac{b\tan ax}{2a(1-b)(1-b+\tan^2 ax)}+\frac{2-b}{2a(1-b)^{\frac32}}\arctan\frac{\tan ax}{\sqrt{1-b}}+C}
+ \BookBJGap{3.784}
+ \BookBJCarry[48.8mm]{=
+ \frac{b\sin2ax}{4a(1-b)(1-b\cos^2 ax)}+\frac{2-b}{2a(1-b)}\cdot\frac1{\sqrt{1-b}}\arctan\frac{\tan ax}{\sqrt{1-b}}+C\text{；}}
+ \BookBJGap{3.639}
+ \indent 当 \(b>1\) 时，\par
+ \BookBJGap{3.517}
+ \BookBJCarry[40.4mm]{\text{原式}
+ =\frac1a\BookBJVar{\frac{u^2}{[u^2-(b-1)]^2}}u+\frac1a\BookBJVar{\frac1{[u^2-(b-1)]^2}}u}
+ \BookBJGap{4.229}
+ \BookBJCarry[48.8mm]{\BookBMDescendLocal{由第一组\BookBMFirstRef{032}{32}、\BookBMFirstRef{034}{34}式}=
+ \frac{b\tan ax}{2a(b-1)(b-1-\tan^2 ax)}+\frac{2-b}{4a(b-1)^{\frac32}}
+ \ln\BookBJAbs{\frac{\tan ax+\sqrt{b-1}}{\tan ax-\sqrt{b-1}}}+C}
+ \BookBJGap{3.673}
+ \BookBJCarry[48.8mm]{=
+ \frac{b\sin2ax}{4a(1-b)(1-b\cos^2 ax)}+\frac{2-b}{2a(1-b)}\cdot\frac1{2\sqrt{b-1}}
+ \ln\BookBJAbs{\frac{\tan ax-\sqrt{b-1}}{\tan ax+\sqrt{b-1}}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.118}
+\begin{bookBJIntegralAnswer}{080}
+ \BookBJLead{\BookBHInt{\frac{\sin^2 ax}{1+b\cos^2 ax}}\BookBMLong{t=ax}
+ \frac1a\BookBJVar{\frac{\sin^2t}{1+b\cos^2t}}t
+ =\frac1a\BookBJVar{\frac{\sin^2t}{\sin^2t+(1+b)\cos^2t}}t}
+ \BookBJGap{3.395}
+ \BookBJCarry[42.3mm]{=\frac1a\BookBJVar{\frac{\tan^2t}{\tan^2t+(1+b)}}t
+ =\frac1a\BookBJVar{\frac{\sec^2t-1}{\tan^2t+(1+b)}}t\text{，}}

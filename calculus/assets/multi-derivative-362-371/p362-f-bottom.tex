@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=-.2mm]
+ \node[afblabel,anchor=east]at(-1.25,0){复合结构图};
+ \node[afblabel](f)at(0,0){$f$};
+ \node[afblabel](x)at(6.2,3.65){$x$};\node[afblabel](y)at(6.2,-3.65){$y$};
+ \node[afblabel](u)at(16.9,3.65){$u$};\node[afblabel](v)at(16.9,-3.65){$v$};
+ \draw[afpathblue](f.east)--(x.west)(f.east)--(y.west)(x.east)--(u.west)(x.east)--(v.west)
+  (y.east)--(u.west)(y.east)--(v.west);
+\end{tikzpicture}

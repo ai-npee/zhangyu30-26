@@ -1,0 +1,60 @@
+% 原印794。例5同解续收；例6真闭，例7在「因」后跨到末页。
+\BookBWPage{794}{18.55}{.08}
+\BookBVT{记 \(S(x)=\BookBVmath{\BookBVS{n=0}{\dfrac{x^{2n+2}}{(n+1)(2n+1)}}}\)，\(x\in[-1,1]\)，对\(S(x)\)求导并由公式\BookBVEqRef{5}{bw794-5}，得}
+\BookBWGap{3.61}
+\BookBVC{S'(x)=2\BookBVS{n=0}{\frac{x^{2n+1}}{2n+1}}=\ln\frac{1+x}{1-x}\text{，}\quad x\in(-1,1)\text{，}}
+\BookBWGap{2.47}
+\BookBVN{因为\(S'(0)=0\)，\(S(0)=0\)，所以当\(x\in(-1,1)\)时，有}
+\BookBWGap{2.82}
+\BookBVC{S(x)=\BookBVI0x{S'(t)}t+S(0)=(1+x)\ln(1+x)+(1-x)\ln(1-x)\text{．}}
+\BookBWGap{2.37}
+\BookBVT{又}
+\BookBWGap{2.70}
+\BookBVC{S(1)=\lim_{x\to1^-}S(x)=2\ln2\text{，}\quad
+ S(-1)=\lim_{x\to(-1)^+}S(x)=2\ln2\text{，}}
+\BookBWGap{2.14}
+\BookBVN{所以}
+\BookBWGap{1.97}
+\BookBVC{S(x)=\begin{cases}
+ (1+x)\ln(1+x)+(1-x)\ln(1-x),&x\in(-1,1),\\[1.7mm]
+ 2\ln2,&x=\pm1.
+ \end{cases}}
+\end{bookBVsumSolution}
+\end{bookBVsumExample}
+\BookBVPace{18.55}
+\BookBWGap{4.12}
+\begin{bookBVsumExample}{006}
+求幂级数 \(\BookBVmath{\BookBVS{n=0}{(n+1)(n+3)x^n}}\)的收敛域及和函数．
+\BookBWGap{2.27}
+\begin{bookBVsumSolution}{006}
+记幂级数的系数\(a_n=(n+1)(n+3)\)．
+\BookBWGap{3.57}
+\BookBVT{因为\(\BookBVmath{\BookBVL\left|\dfrac{a_{n+1}}{a_n}\right|
+ =\BookBVL\dfrac{(n+2)(n+4)}{(n+1)(n+3)}}=1\)，所以收敛半径\(R=1\)．}
+\BookBWGap{3.87}
+\BookBVT{当 \(x=\pm1\) 时，级数\(\BookBVmath{\BookBVS{n=0}{(n+1)(n+3)}}\)和
+ \(\BookBVmath{\BookBVS{n=0}{(n+1)(n+3)(-1)^n}}\)都发散，故收敛域为\((-1,1)\)．}
+\BookBWGap{3.73}
+\BookBVT{设 \(S(x)=\BookBVmath{\BookBVS{n=0}{(n+1)(n+3)x^n}}\)，\(x\in(-1,1)\)，由公式\BookBVEqRef{1}{bw794-6}，
+ 得 \(a=0,\ b=1,\ c=4,\ d=3\)．所以}
+\BookBWGap{3.09}
+\BookBVC{S(x)=\frac{2x^2}{(1-x)^3}+\frac{5x}{(1-x)^2}+\frac3{1-x}
+ =\frac{3-x}{(1-x)^3}\text{，}\quad x\in(-1,1)\text{．}}
+\end{bookBVsumSolution}
+\end{bookBVsumExample}
+\BookBWGap{4.52}
+\begin{bookBVsumExample}{007}
+求幂级数 \(\BookBVmath{\BookBVS{n=1}{\dfrac{(-1)^{n-1}x^{2n+1}}{n(2n-1)}}}\)的收敛域及和函数\(S(x)\)．
+\BookBWGap{3.07}
+\begin{bookBVsumSolution}{007}
+记\(u_n(x)=\dfrac{(-1)^{n-1}x^{2n+1}}{n(2n-1)}\)，因为
+\BookBWGap{3.52}
+\BookBVC{\BookBVL\left|\frac{u_{n+1}(x)}{u_n(x)}\right|
+ =\BookBVL\left|\frac{x^{2n+3}\cdot n(2n-1)}{(n+1)(2n+1)x^{2n+1}}\right|=x^2\text{，}}
+\BookBWGap{3.00}
+\BookBVN{所以当\(x^2<1\)，即\(-1<x<1\)时，原幂级数绝对收敛．}
+\BookBWGap{2.67}
+\BookBVT{当\(x=\pm1\)时，幂级数为\(\BookBVmath{\pm\BookBVS{n=1}{\dfrac{(-1)^{n-1}}{n(2n-1)}}}\)，
+ 显然收敛，故原幂级数的收敛域为\([-1,1]\)．}
+\BookBWGap{1.77}
+\BookBVT{因}

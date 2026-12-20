@@ -1,0 +1,48 @@
+% 原印105，先续例1.27的解；例1.28分析跨106，不重打分析签。
+\BookFPacing{17.4}\BookDPageAnchor{105}\vspace*{-.22mm}
+\BookFMethod[lim-l01-027-unhat]脱帽法．
+\BookFDisplay{\lim_{x\to0}\dfrac{\tan\,2x+xf(x)}{\BookBoxHand[below]{$\sin x^3$}{$\sim x^3$}}=0\text{，}}
+\vspace{4.65mm}
+\noindent 则$\dfrac{\tan\,2x+xf(x)}{x^3}=\alpha(x)$，其中$\alpha(x)$为$x\to0$时的无穷小．因此
+\vspace{2.25mm}\BookFDisplay{f(x)=\dfrac{x^3\cdot\alpha(x)-\tan\,2x}{x}\text{，}}
+\vspace{2.25mm}\BookFWithLabel{故}{\lim_{x\to0}\dfrac{2+f(x)}{x^2}
+=\lim_{x\to0}\dfrac{2+\frac{x^3\cdot\alpha(x)-\tan\,2x}{x}}{x^2}}
+\vspace{4.0mm}
+\BookFDisplay{\BookDEqual{通分}\lim_{x\to0}\dfrac{2x-\tan\,2x+x^3\alpha(x)}{x^3}}
+\vspace{2.6mm}\BookFDisplay{=\lim_{x\to0}\dfrac{2x-\left[2x+\frac13(2x)^3+o(x^3)\right]+\BookDMark{ff105alpha}x^3\alpha(x)}
+ {\BookDMark{ff105cubed}x^3}=-\dfrac83\text{．}}
+\begin{tikzpicture}[overlay,remember picture,x=1mm,y=1mm]
+ \draw[bookbluecurve]([xshift=-.7mm,yshift=2.9mm]ff105alpha)rectangle([xshift=11.5mm,yshift=-1.0mm]ff105alpha);
+ \draw[bookbluecurve]([xshift=11.5mm,yshift=-1mm]ff105alpha)
+ --([xshift=11.5mm,yshift=-2.3mm]ff105alpha|-ff105cubed)
+ --([xshift=-4.7mm,yshift=-2.3mm]ff105cubed)
+ --([xshift=-4.7mm,yshift=2.4mm]ff105cubed)
+ --([xshift=-.7mm,yshift=2.4mm]ff105alpha|-ff105cubed)
+ --([xshift=-.7mm,yshift=-1.0mm]ff105alpha);
+ \draw[bookbluedir]([xshift=11.6mm,yshift=1.8mm]ff105alpha)--++(4.0,0)
+ node[right,inner sep=.1mm]{\BookSmallHand{$0$}};
+\end{tikzpicture}\par\vspace{5.6mm}
+\BookFMethod[lim-l01-027-taylor]泰勒展开．\par\vspace{3.2mm}
+由$\lim\limits_{x\to0}\dfrac{\tan\,2x+xf(x)}{\sin x^3}=0$，得
+\vspace{3.35mm}\BookFDisplay{\lim_{x\to0}\dfrac{2x+\frac13(2x)^3+o(x^3)+xf(x)}{x^3}=0\text{，}}
+\vspace{3.4mm}\BookFWithLabel{故}{\lim_{x\to0}\dfrac{2+f(x)}{x^2}=-\dfrac83\text{．}}
+\end{booksolution}
+\vspace{2.1mm}\BookMethod{\BookCirc{1}用好泰勒公式．}
+\noindent\hspace{2em}\BookCirc{2}已知极限，用脱帽法（在一元函数中用得多些）可解出$f(x)$．\par
+\vspace{2mm}\BookFormula{当狗$\to0$时，狗$-\tan\BookDDog\sim-\dfrac13\BookDDog^3$．}
+\vspace{1.35mm}
+\noindent\hspace{2em}脱帽法：若$\lim\limits_{x\to0}f(x)=A$，则
+$\BookBoxHand[below]{$f(x)$}{超实数}=\BookBoxHand[belowfar]{$A$}{超实数的标准实数部分}+\alpha(x)\left(\lim\limits_{x\to0}\alpha(x)=0\right)$．\par
+\end{bookexample}
+\vspace{6.5mm}
+\begin{bookexample}{ex-l01-028}
+求极限$\lim\limits_{x\to1^-}\ln x\ln(1-x)$．\BookSmallHand{$0\cdot\infty$型}\par
+\BookFInsetRight{-7.7mm}{\input{pages/figures/figure-105-log-side.tex}\hspace{.10mm}}
+\noindent\begin{minipage}[t]{.731\linewidth}\setlength\parindent{2em}%
+\BookFPacing{15.85}\fontsize{9.62bp}{15.85bp}\selectfont
+\BookAnalysis{\BookCBoundedLine{\dimexpr\linewidth-2em-15mm\relax}{这是$0\cdot\infty$型未定式，主要思路：\input{pages/figures/figure-105-type-tree.tex}\ 设置分母出来，}}
+\noindent 把谁放在分母，是有讲究的．设置分母有原则，简单因式才下放．\par
+简单因式有$x^\alpha$，$\mathrm e^{\beta x}$，$\sin rx$等．\par
+复杂因式有$\arctan x$，$\arcsin x$，$\ln x$等．\par
+\end{minipage}\par
+

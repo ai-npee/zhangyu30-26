@@ -1,0 +1,9 @@
+% The two-row example mass function, no invented grid beyond the source four horizontal/vertical rules.
+\begin{tikzpicture}[x=1mm,y=-1mm,line cap=round,line width=.50pt,
+ every node/.style={inner sep=.09mm,font=\fontsize{9.55bp}{10.9bp}\selectfont}]
+ \useasboundingbox(0,-.25)rectangle(152.0,15.15);
+ \draw(0,0)--(152,0) (0,7.4)--(152,7.4) (0,15.03)--(152,15.03) (30.4,0)--(30.4,15.03);
+ \node at(15.2,3.7){\ProbWBMark{p67table}\ProbWBLink{p67table-text}{$X$}};\node at(15.2,11.3){$P$};
+ \foreach \x/\a/\b in {45.6/0/{\theta^2},76/1/{2\theta(1-\theta)},106.4/2/{\theta^2},136.8/3/{1-2\theta}}{
+   \node at(\x,3.7){$\a$};\node at(\x,11.3){$\b$};}
+\end{tikzpicture}

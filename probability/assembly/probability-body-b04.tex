@@ -1,0 +1,18 @@
+% Additional native volume roles: probability tables and the source's handwritten function diagrams.
+\newcommand\probBlueArt[3]{\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=north west,inner sep=0pt]at([xshift=#1,yshift=-#2]current page.north west){\input{#3}};}}}
+\newdimen\probMassWidth
+\newcommand{\probMassTable}[3][\linewidth]{%
+ \par\noindent\makebox[\linewidth][c]{\begingroup\probMassWidth=#1\relax\setlength\tabcolsep{0pt}\setlength\arrayrulewidth{.52pt}%
+ \begin{tabular}{@{}>{\centering\arraybackslash}p{\dimexpr.30\probMassWidth-\arrayrulewidth\relax}|
+ >{\centering\arraybackslash}p{.19\probMassWidth}>{\centering\arraybackslash}p{.255\probMassWidth}>{\centering\arraybackslash}p{.255\probMassWidth}@{}}
+ \hline\rule[-2.65mm]{0pt}{7.05mm}#2\\\hline
+ \rule[-3.0mm]{0pt}{7.55mm}#3\\\hline
+ \end{tabular}\endgroup}\par}
+\newcommand{\probFormulaLine}[1]{\par\indent$\displaystyle #1$\par}
+\newcommand{\probTaggedDist}[3]{\par\indent\probstep[#1]\hyperref[map#1]{#2}#3\par}
+\newcommand\probFigurePoint[1]{\phantomsection\label{#1}}
+\newcommand\probFigureText[1]{\mbox{\hyperref[#1]{图 \ref*{#1}}}}
+\newenvironment{probcompactcases}{\left\{\renewcommand\arraystretch{1.0}\begin{array}{@{}l@{\quad}l@{}}}{\end{array}\right.}
+\newcommand\probBBlue[1]{{\bookbrush\color{annotblue}\fontsize{8.15bp}{11.2bp}\selectfont #1}}
+\endinput

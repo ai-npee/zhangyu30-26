@@ -1,0 +1,106 @@
+% Reconstructed from the visual evidence of Foundation 30, Calculus, printed p.50.
+% This package only draws two marks. The calling book class owns the counter and links.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zhangyu30-r3-note-heading}[2026/12/19 Foundation 30 measured note and section mark]
+\RequirePackage{fontspec}
+\RequirePackage{xeCJK}
+\RequirePackage{tikz}
+\definecolor{ZYThreeNoteCore}{HTML}{026AF7}
+\definecolor{ZYThreeNoteCover}{HTML}{096ACD}
+\definecolor{ZYThreeNoteHair}{HTML}{4BADEB}
+\definecolor{ZYThreeNoteWhite}{HTML}{EDF9FF}
+\definecolor{ZYThreeHeadingFlag}{HTML}{0165F8}
+\definecolor{ZYThreeHeadingPaper}{HTML}{DBEFF2}
+\definecolor{ZYThreeHeadingRim}{HTML}{82AABD}
+\definecolor{ZYThreeHeadingFoot}{HTML}{1269C2}
+\definecolor{ZYThreeHeadingInk}{HTML}{0868C0}
+% Independent faces: small reversed note resembles regular Hei/YaHei;
+% the title is thicker Hei. Do not impose either face on the prose around it.
+\IfFontExistsTF{Microsoft YaHei}
+  {\newCJKfontfamily\ZYThreeNoteFace{Microsoft YaHei}}
+  {\IfFontExistsTF{SimHei}{\newCJKfontfamily\ZYThreeNoteFace{SimHei}}%
+   {\newCJKfontfamily\ZYThreeNoteFace{FandolHei-Regular.otf}}}
+\IfFontExistsTF{SimHei}
+  {\newCJKfontfamily\ZYThreeHeadingFace[FakeBold=1.50]{SimHei}}
+  {\newCJKfontfamily\ZYThreeHeadingFace{FandolHei-Bold.otf}}
+\IfFontExistsTF{SimHei}
+  {\newCJKfontfamily\ZYThreeFlagFace[FakeBold=0.75]{SimHei}}
+  {\newCJKfontfamily\ZYThreeFlagFace{FandolHei-Regular.otf}}
+\newcommand\ZYThreeNoteBadge{%
+  \begingroup
+  \begin{tikzpicture}[x=1mm,y=-1mm,baseline=(zythreebaseline)]
+  \coordinate (zythreebaseline) at (0,3.26);
+  \path[use as bounding box] (0,0) rectangle (6.30,4.54);
+  % Rear board: the square outer rim begins below both shoulders. The
+  % two bottom edges tip into a little spine; never a floating U bracket.
+  \path[fill=ZYThreeNoteCover]
+    (.31,.58)..controls(.11,.59)and(.055,.69)..(.055,.86)
+    --(.055,4.07)..controls(.055,4.26)and(.15,4.34)..(.33,4.34)
+    --(2.30,4.34)..controls(2.72,4.34)and(2.92,4.37)..(3.08,4.51)
+    ..controls(3.11,4.54)and(3.19,4.54)..(3.22,4.51)
+    ..controls(3.38,4.37)and(3.58,4.34)..(4.00,4.34)
+    --(5.97,4.34)..controls(6.15,4.34)and(6.245,4.26)..(6.245,4.07)
+    --(6.245,.86)..controls(6.245,.69)and(6.19,.59)..(5.99,.58)
+    --cycle;
+  % The open top pages have a shallow gutter notch. The bright inner
+  % rule lies IN the board, and the lower central gutter remains visible.
+  \path[fill=ZYThreeNoteCore]
+    (.46,.22)..controls(.46,.08)and(.54,.03)..(.66,.03)
+    --(2.34,.03)..controls(2.72,.03)and(2.97,.11)..(3.15,.32)
+    ..controls(3.33,.11)and(3.58,.03)..(3.96,.03)
+    --(5.64,.03)..controls(5.76,.03)and(5.84,.08)..(5.84,.22)
+    --(5.84,3.82)--(4.02,3.82)
+    ..controls(3.65,3.82)and(3.38,3.87)..(3.15,4.04)
+    ..controls(2.92,3.87)and(2.65,3.82)..(2.28,3.82)
+    --(.46,3.82)--cycle;
+  \draw[draw=ZYThreeNoteHair,line width=.165mm,line cap=round,line join=round]
+    (.39,.57)--(.39,3.84)..controls(.39,3.92)and(.45,3.98)..(.54,3.98)
+    --(2.30,3.98)..controls(2.70,3.98)and(2.97,4.05)..(3.15,4.23)
+    ..controls(3.33,4.05)and(3.60,3.98)..(4.00,3.98)
+    --(5.76,3.98)..controls(5.85,3.98)and(5.91,3.92)..(5.91,3.84)--(5.91,.57);
+  \node[anchor=base,inner sep=0pt,outer sep=0pt,text=ZYThreeNoteWhite,
+    font=\normalfont\ZYThreeNoteFace\mdseries\fontsize{8.1bp}{9.2bp}\selectfont]
+    (body) at (3.12,3.04){注};
+  \end{tikzpicture}%
+  \endgroup}
+\newsavebox\ZYThreeHeadingTitleBox
+\newsavebox\ZYThreeHeadingFlagBox
+\newcommand\ZYThreeMainHeading[2]{%
+  \begingroup
+  \sbox{\ZYThreeHeadingTitleBox}{\normalfont\mdseries\ZYThreeHeadingFace
+    \xeCJKsetup{CJKecglue={}}\fontsize{11.65bp}{13bp}\selectfont\color{ZYThreeHeadingInk}#2}%
+  \sbox{\ZYThreeHeadingFlagBox}{\normalfont\mdseries\ZYThreeFlagFace
+    \xeCJKsetup{CJKecglue={}}\fontsize{11.25bp}{12bp}\selectfont\color{white}#1}%
+  \begin{tikzpicture}[x=1mm,y=-1mm,baseline=(zythreebaseline)]
+  \coordinate (zythreebaseline) at (0,5.09);
+  \pgfmathsetmacro\ZYThreeHeadRight{\the\wd\ZYThreeHeadingTitleBox/1mm+10.49}
+  \pgfmathsetmacro\ZYThreeHeadRound{\ZYThreeHeadRight-.64}
+  \path[use as bounding box] (0,0) rectangle (\ZYThreeHeadRight,6.81);
+  % Segmented surround: hairline top and pale fill; solid deep lower edge.
+  % The flag lies over the left edge and is not interrupted by the frame.
+  \path[fill=ZYThreeHeadingFoot]
+    (5.79,4.99)--(\ZYThreeHeadRight,4.99)--(\ZYThreeHeadRight,5.76)
+    ..controls(\ZYThreeHeadRight,6.08)and({\ZYThreeHeadRight-.24},6.32)..(\ZYThreeHeadRound,6.32)
+    --(5.79,6.32)--cycle;
+  \path[fill=ZYThreeHeadingPaper]
+    (5.79,.52)--(\ZYThreeHeadRound,.52)
+    ..controls({\ZYThreeHeadRight-.25},.52)and({\ZYThreeHeadRight-.08},.73)..({\ZYThreeHeadRight-.08},1.11)
+    --({\ZYThreeHeadRight-.08},5.76)
+    ..controls({\ZYThreeHeadRight-.08},5.99)and({\ZYThreeHeadRight-.31},6.03)..(\ZYThreeHeadRound,6.03)
+    --(5.79,6.03)--cycle;
+  \draw[draw=ZYThreeHeadingRim,line cap=round,line width=.155mm]
+    (5.84,.52)--(\ZYThreeHeadRound,.52)
+    ..controls({\ZYThreeHeadRight-.25},.52)and({\ZYThreeHeadRight-.08},.73)..({\ZYThreeHeadRight-.08},1.11)
+    --({\ZYThreeHeadRight-.08},5.76);
+  \path[fill=ZYThreeHeadingFlag]
+    (.35,.01)--(5.76,.01)
+    ..controls(5.97,.01)and(6.10,.14)..(6.10,.38)
+    --(6.10,6.80)--(3.05,6.16)--(0,6.80)--(0,.38)
+    ..controls(0,.14)and(.14,.01)..(.35,.01)--cycle;
+  \node[anchor=base,inner sep=0pt,outer sep=0pt,text=white]
+    at (3.05,4.69){\usebox{\ZYThreeHeadingFlagBox}};
+  \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=ZYThreeHeadingInk]
+    (body) at (7.58,4.75){\usebox{\ZYThreeHeadingTitleBox}};
+  \end{tikzpicture}%
+  \endgroup}
+\endinput

@@ -1,0 +1,62 @@
+% 核心计算原印 49，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{49}{17.3}{3.10}
+\gdef\CoreGapRatio{1.1}
+\begin{bookBJIntegralAnswer}{055}
+ 借助万能公式，令 \BookBJM{t=\tan\frac{ax}2}，则 \BookBJM{x=\frac2a\arctan t,\ \sin ax=\frac{2t}{1+t^2}}，故\par
+ \BookBJGap{6.84}
+ \BookBJCarry[29mm]{\text{原式}=\BookBJVar{\frac{\frac{2t}{1+t^2}}{\left(1-\frac{2t}{1+t^2}\right)^2}
+    \cdot\frac2a\cdot\frac1{1+t^2}}t
+ =\frac4a\BookBJVar{\frac{t}{(1+t^2-2t)^2}}t=\frac4a\BookBJVar{\frac{t-1+1}{(t-1)^4}}t}
+ \BookBJGap{5.24}
+ \BookBJCarry[35mm]{=\frac4a\BookBJVar{\frac1{(t-1)^3}}t+\frac4a\BookBJVar{\frac1{(t-1)^4}}t
+  =-\frac2a\cdot\frac1{(t-1)^2}-\frac4{3a}\frac1{(t-1)^3}+C}
+ \BookBJGap{6.14}
+ \BookBJCarry[35mm]{=-\frac2a\frac1{\left(\tan\frac{ax}2-1\right)^2}
+ -\frac4{3a}\frac1{\left(\tan\frac{ax}2-1\right)^3}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{7.64}
+\begin{bookBJIntegralAnswer}{056}
+ \BookBJLead{\text{原式}=\BookBJInt{\frac1{2\cos^2\frac{ax}2}}
+ =\frac12\cdot\frac2a\BookBJVar{\sec^2\frac{ax}2}{\left(\frac{ax}2\right)}
+ =\frac1a\tan\frac{ax}2+C\text{．}}
+\end{bookBJIntegralAnswer}
+\begin{bookBJIntegralAnswer}{057}
+ \BookBJLead{\text{原式}=\BookBHInt{\frac1{2\sin^2\BookBMHalf}}
+ =\frac12\cdot\frac2a\BookBJVar{\csc^2\BookBMHalf}{\left(\BookBMHalf\right)}
+ =-\frac1a\cot\BookBMHalf+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.329}
+\begin{bookBJIntegralAnswer}{058}
+ \BookBJLead{\text{原式}=\frac12\BookBHInt{\frac{x}{\cos^2\BookBMHalf}}
+ =\frac1a\BookBJVar{x\sec^2\BookBMHalf}{\left(\BookBMHalf\right)}
+ =\frac1a\BookBJVar{x}{\left(\tan\BookBMHalf\right)}}
+ \BookBJGap{4.648}
+ \BookBJCarry[30.6mm]{=\frac xa\tan\BookBMHalf-\frac1a\BookBHInt{\tan\BookBMHalf}
+ =\frac xa\tan\BookBMHalf-\frac2{a^2}\BookBJVar{\tan\BookBMHalf}{\left(\BookBMHalf\right)}}
+ \BookBJGap{4.025}
+ \BookBJCarry[30.6mm]{=\frac xa\tan\BookBMHalf+\frac{2}{a^2}\ln\BookBJAbs{\cos\BookBMHalf}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.952}
+\begin{bookBJIntegralAnswer}{059}
+ \BookBJLead{\text{原式}=\frac12\BookBHInt{\frac{x}{\sin^2\BookBMHalf}}
+ =\frac1a\BookBJVar{x\csc^2\BookBMHalf}{\left(\BookBMHalf\right)}
+ =-\frac1a\BookBJVar{x}{\left(\cot\BookBMHalf\right)}}
+ \BookBJGap{4.648}
+ \BookBJCarry[30.8mm]{=-\frac xa\cot\BookBMHalf+\frac1a\BookBHInt{\cot\BookBMHalf}
+ =-\frac xa\cot\BookBMHalf+\frac2{a^2}\BookBJVar{\cot\BookBMHalf}{\left(\BookBMHalf\right)}}
+ \BookBJGap{4.025}
+ \BookBJCarry[30.8mm]{=-\frac xa\cot\BookBMHalf+\frac{2}{a^2}\ln\BookBJAbs{\sin\BookBMHalf}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.408}
+\begin{bookBJIntegralAnswer}{060}
+ \BookBJLead{\text{原式}=-\frac1a\BookBJFVar{(\cos ax)}{1\pm\cos ax}
+ =\mp\frac1a\BookBJFVar{(1\pm\cos ax)}{1\pm\cos ax}
+ =\mp\frac1a\ln(1\pm\cos ax)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.351}
+\begin{bookBJIntegralAnswer}{061}
+ \BookBJLead{\text{原式}=\BookBHInt{\frac{2\cos^2\BookBMHalf-1}{2\cos^2\BookBMHalf}}
+ =x-\frac12\BookBHInt{\sec^2\BookBMHalf}
+ =x-\frac1a\BookBJVar{\sec^2\BookBMHalf}{\left(\BookBMHalf\right)}
+ =x-\frac1a\tan\BookBMHalf+C\text{．}}
+\end{bookBJIntegralAnswer}

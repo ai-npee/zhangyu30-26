@@ -1,0 +1,96 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0112-0121}[2026/12/19 Printed calculus leaves 112--121, exercises and answers]
+\newcommand\BookFBodyTypography{\BookBodyTypography
+  \fontsize{10.08bp}{16.85bp}\selectfont\setlength\parskip{.77mm}%
+  \setlength\abovedisplayskip{5pt}\setlength\belowdisplayskip{5pt}%
+  \setlength\abovedisplayshortskip{4.5pt}\setlength\belowdisplayshortskip{4.5pt}}
+\newcounter{bookdiscont}
+\newcounter{bookpractmethods}
+\newcounter{bookpractchoiceset}
+\newcounter{bookpractchoice}[bookpractchoiceset]
+\newcounter{bookpractproblem}[booklecture]
+\newcounter{bookpractanswer}[booklecture]
+\renewcommand\thebookpractproblem{\arabic{booklecture}.\arabic{bookpractproblem}}
+\renewcommand\thebookpractanswer{\arabic{booklecture}.\arabic{bookpractanswer}}
+\newcommand\BookFPage[1]{\hypertarget{calculus-print-#1}{}}
+\newcommand\BookFLink[2]{\ifcsname r@#1\endcsname\hyperref[#1]{#2}\else#2\fi}
+\newcommand\BookFDiscont[2]{\par\refstepcounter{bookdiscont}\label{#1}%
+ \indent(\arabic{bookdiscont})\hspace{.25em}#2\par}
+\newcommand\BookFMark[1]{\tikz[overlay,remember picture,baseline=0pt]{\coordinate (#1) at(0,0);}}
+\newcommand\BookFLine[2]{\tikz[remember picture,baseline=(#1.base)]{%
+ \node[anchor=base,inner sep=0pt,outer sep=0pt](#1){#2};%
+ \draw[bookbluecurve]([yshift=-.55mm]#1.south west)--([yshift=-.55mm]#1.south east);}}
+\newcommand\BookFBox[2]{\tikz[remember picture,baseline=(#1.base)]{%
+ \node[anchor=base,draw=bookline,line width=.18mm,inner sep=.29mm,outer sep=0pt](#1){#2};}}
+\newcommand\BookFArrow[3]{\tikz[overlay,remember picture]{\draw[bookbluedir](#1)to[bend right=#3](#2);}}
+\newcommand\BookFReason[1]{\mathrel{\tikz[baseline=-.62ex]{%
+ \node[anchor=south,inner xsep=.94mm,inner ysep=.20mm,align=center,font=\fontsize{8.45bp}{9.2bp}\selectfont](eq){#1};
+ \draw[line width=.35pt](eq.south west)--(eq.south east);
+ \draw[line width=.35pt]([yshift=-.60mm]eq.south west)--([yshift=-.60mm]eq.south east);}}}
+\newcommand\BookFBodyDisplay[1]{\par\noindent\makebox[\linewidth][c]{$\displaystyle #1$}\par}
+\newcommand\BookFLeadMath[2]{\par\noindent\makebox[0pt][l]{#1}%
+ \hbox to\linewidth{\hfil$\displaystyle #2$\hfil}\par}
+\newcommand\BookFExerciseBand[1]{%
+ \par\noindent\begin{tikzpicture}[x=1mm,y=1mm,baseline=(caption.base)]
+  \pgfmathsetmacro{\FW}{\linewidth/1mm}
+  \draw[draw=bookline,line width=.20mm](.13,1.04)--(.13,2.1)--(1.35,2.1)--(1.35,.38)--(4.2,.38)
+     (12.6,.38)--(\FW-1.35,.38)--(\FW-1.35,2.1)--(\FW-.13,2.1)--(\FW-.13,1.04)
+     (\FW*.52,-.89)--(\FW-4.9,-.89);
+  \fill[bookpaper!28!white] (3.05,4.89)..controls(6.01,4.39)and(8.76,4.49)..(11.3,6.05)
+     --(12.1,.35)..controls(9.35,-.98)and(6.64,-.91)..(4.77,-.65)--cycle;
+  \draw[bookline,line width=.43mm,line join=round] (3.05,4.89)..controls(6.01,4.39)and(8.76,4.49)..(11.3,6.05)
+    --(12.1,.35)..controls(9.35,-.98)and(6.64,-.91)..(4.77,-.65)--cycle;
+  \draw[bookblue!85!bookteal,line width=.56mm,line cap=round] (7.65,1.55)to[out=48,in=-124](12.97,7.66);
+  \draw[bookteal,line width=.26mm,line cap=round](7.57,1.51)--(7.28,.85);
+  \node[anchor=base west,inner sep=0pt,text=bookteal,font=\bookkai\bfseries\fontsize{14.9bp}{16bp}\selectfont](caption) at(14.2,2.61){#1};
+ \end{tikzpicture}\par}
+\newcommand\BookFPracticeBadge[1]{\tikz[x=1mm,y=1mm,baseline=(t.base)]{%
+ \fill[booknotefill](0,0)rectangle(25.4,6.5);
+ \draw[bookline,line width=.21mm](.57,.48)rectangle(24.85,6.00);
+ \draw[bookteal,line width=.22mm]
+ (1.9,1.0)--(23.47,1.0)to[out=90,in=180](24.35,1.93)--(24.35,4.55)
+ to[out=180,in=-90](23.47,5.47)--(1.9,5.47)to[out=-90,in=0](1.08,4.55)--(1.08,1.93)
+ to[out=0,in=90](1.9,1.0)--cycle;
+ \foreach \x/\y in {1.07/1.07,24.34/1.07,1.07/5.38,24.34/5.38}{\fill[bookteal](\x,\y)circle(.115);}
+ \node[anchor=base,text=bookteal,inner sep=0pt,font=\bookkai\bfseries\fontsize{12.25bp}{14bp}\selectfont](t)at(12.7,1.90){\xeCJKsetup{CJKglue={\hskip.30em}}#1};}}
+\newcommand\BookFPracticeUnit{\par\hypertarget{l01-practice-unit}{}%
+ \bookmark[level=1,dest=l01-practice-unit]{基础习题精练}\BookFExerciseBand{基础习题精练}}
+\newcommand\BookFPracticeHeading[3]{\par\hypertarget{#1}{}\bookmark[level=2,dest=#1]{#2}%
+ \noindent\makebox[\linewidth][c]{\hyperlink{#3}{\BookFPracticeBadge{#2}}}\par}
+\NewDocumentEnvironment{bookpractice}{m}{%
+ \par\refstepcounter{bookpractproblem}\label{exr-l01-#1}%
+ \bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}\indent%
+ \textbf{\BookFLink{ans-l01-#1}{\thebookpractproblem}}\hspace{.86em}\ignorespaces
+}{\par}
+\NewDocumentEnvironment{bookpracticeanswer}{m o}{%
+ \par\refstepcounter{bookpractanswer}\label{ans-l01-#1}%
+ \bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}\indent%
+ \textbf{\BookFLink{exr-l01-#1}{\thebookpractanswer}}\hspace{.92em}%
+ \IfValueT{#2}{#2\hspace{.9em}}\ignorespaces
+}{\par}
+\newcommand\BookFAnswerCue[1]{\textbf{#1}\hspace{.80em}\ignorespaces}
+\newcommand\BookFMethodReset{\setcounter{bookpractmethods}{0}}
+\newcommand\BookFPracticeMethod[1]{\stepcounter{bookpractmethods}\textbf{方法\chinese{bookpractmethods}}\hspace{.85em}#1}
+\newcommand\BookFChoicesBegin{\stepcounter{bookpractchoiceset}}
+\newcommand\BookFOption[1]{\stepcounter{bookpractchoice}(\Alph{bookpractchoice})\,#1}
+\newcommand\BookFOptionLine[1]{\par\indent\BookFOption{#1}\par}
+\newcommand\BookFOptionsGrid[4]{\par\smallskip\noindent\BookFChoicesBegin
+ \hspace*{2em}\begin{tabular*}{\dimexpr\linewidth-2em\relax}{@{}p{.505\dimexpr\linewidth-2em\relax}@{\extracolsep{\fill}}p{.49\dimexpr\linewidth-2em\relax}@{}}
+ \BookFOption{#1}&\BookFOption{#2}\\[1.5mm]
+ \BookFOption{#3}&\BookFOption{#4}
+ \end{tabular*}\par}
+\newdimen\BookFChoiceWidth
+\newcommand\BookFOptionsLine[4]{\par\smallskip\noindent\BookFChoicesBegin%
+ \BookFChoiceWidth=\dimexpr(\linewidth-2em)/4\relax
+ \hbox to\linewidth{\hspace*{2em}%
+  \hbox to\BookFChoiceWidth{\BookFOption{#1}\hfil}%
+  \hbox to\BookFChoiceWidth{\BookFOption{#2}\hfil}%
+  \hbox to\BookFChoiceWidth{\BookFOption{#3}\hfil}%
+  \hbox to\BookFChoiceWidth{\BookFOption{#4}\hfil}}\par}
+\newcommand\BookFSolFigures[2]{\begin{bookbodyfigure}{#1}\BookBodyDiagram{#2}\end{bookbodyfigure}}
+\newcommand\BookFDiscontRatio{\dfrac{\mathrm e^{\frac{1}{x-1}}\ln|1+x|}{(\mathrm e^x-1)(x-2)}}
+\newcommand\BookFRecipExp{\dfrac{1}{\mathrm e^{\frac{x}{x-1}}-1}}
+\newcommand\BookFPowerSum{a_1^x+a_2^x+\cdots+a_n^x}
+\newcommand\BookFPowerMean{\left(\dfrac{\BookFPowerSum}{n}\right)}
+\newcommand\BookFAbsoluteLimit[1]{\left[a\dfrac{2+\mathrm e^{\frac1x}}{1+\mathrm e^{\frac4x}}+#1\right]}
+\endinput

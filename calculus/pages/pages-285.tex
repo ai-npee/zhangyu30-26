@@ -1,0 +1,75 @@
+% Source page: pages-285.
+\BookXTop{285}{17.95}{.4}{16.65}
+\begin{bookexample}{ex-l09-004}
+求不定积分 \(\displaystyle\BookXI{\frac{x\mathrm e^x}{\sqrt{\mathrm e^x-1}}}x\)．
+\BookHGap{2.2}
+\BookICircStart
+\BookAnalysis{\BookICirc[ex-l09-004-analysis-transfer]\(\BookXI{\BookXCalcMark{x285stable}{\triangle}}x\to
+ \BookXI{\BookXCalcMark{x285easy}{\mathord{\rotatebox[origin=c]{180}{$\triangle$}}}}x\)．
+ \BookICirc[ex-l09-004-analysis-radical]带 \(\sqrt{\vphantom{x}\smash{\hspace{4.35mm}}}\) 且无平方项，整体代换令为 \(u\)．%
+ \BookXPointer{x285stable}{south}{0}{-3.65}{north}{270}{90}{稳定不好求}%
+ \BookXPointer{x285easy}{south}{0}{-3.65}{north}{270}{90}{易求}}
+\BookHGap{5.85}
+\begin{booksolution}
+本题主要考查\BookXRef{minor-l09-substitution}{换元法}、\BookXRef{minor-l09-parts}{分部积分法}．\par
+\BookHGap{.95}
+令 \(u=\sqrt{\mathrm e^x-1}\)，则 \(x=\ln(1+u^2)\)，\(\BookXD x=\dfrac{2u}{1+u^2}\BookXD u\)，从而\par
+\BookHGap{2.4}
+\BookXLeftEq{20.8}{\BookXI{\frac{x\mathrm e^x}{\sqrt{\mathrm e^x-1}}}x
+ =\int\frac{(1+u^2)\ln(1+u^2)}u\cdot\frac{2u}{1+u^2}\BookXD u
+ =2\BookXI{\ln(1+u^2)}u}
+\BookHGap{3.70}
+\BookXLeftEq{35.7}{=2u\ln(1+u^2)-\BookXI{\frac{4u^2}{1+u^2}}u
+ =2u\ln(1+u^2)-4u+4\arctan u+C}
+\BookHGap{3.65}
+\BookXLeftEq{35.7}{=2x\sqrt{\mathrm e^x-1}-4\sqrt{\mathrm e^x-1}
+    +4\arctan\sqrt{\mathrm e^x-1}+C\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookHGap{3.15}
+\begin{bookexample}{ex-l09-005}
+求不定积分 \(\displaystyle\BookXI{\frac{x\mathrm e^{\arctan x}}{(1+x^2)^{\frac32}}}x\)．
+\BookHGap{1.7}
+\BookAnalysis{带 \(\sqrt{\vphantom{x}\smash{\hspace{4.35mm}}}\) 且有平方项\(\to\)三角代换 \(x=\tan t\)\(\to\)消 \(\sqrt{\vphantom{x}\smash{\hspace{4.35mm}}}\)．}
+\begin{booksolution}
+本题涉及\BookXRef{minor-l09-substitution}{换元法}、\BookXRef{minor-l09-differential}{凑微分法}和\BookXRef{minor-l09-parts}{分部积分法}．\par
+设 \(x=\tan t\)，则\par
+\BookHGap{2.55}
+\BookXEq{\BookXI{\frac{x\mathrm e^{\arctan x}}{(1+x^2)^{\frac32}}}x
+ =\int\frac{\mathrm e^t\tan t}{(1+\tan^2t)^{\frac32}}\sec^2t\BookXD t
+ =\BookXI{\mathrm e^t\sin t}t\text{，}}
+\BookHGap{1.3}
+\BookXPrompt{又}{\BookXI{\mathrm e^t\sin t}t
+ \mathord{\phantomsection\label{eq-l09-005-star}}\BookTransformEquals{\BookXRef{note-l09-formula-sincos}{(*)}}
+ -\int\mathrm e^t\BookXD(\cos t)=-\left(\mathrm e^t\cos t-\BookXI{\mathrm e^t\cos t}t\right)
+ \BookXCalcMark{x285repeat1}{\vphantom{\int\cos t}}}
+\BookHGap{2.85}
+\BookXLeftEq{49.1}{=-\mathrm e^t\cos t+\mathrm e^t\sin t-\BookXI{\mathrm e^t\sin t}t\text{，}
+ \BookXCalcMark{x285repeat2}{\vphantom{\int\sin t}}}
+\BookNOverlay{%
+ \draw[xblue]([xshift=1.75mm,yshift=.15mm]x285repeat1.north east)--++(.78mm,0)--++(0,-15.6mm)--++(-.78mm,0);
+ \node[xsketch,anchor=west,align=left]at([xshift=3.80mm,yshift=-5.1mm]x285repeat1.east)
+ {分部积分可能会建立求积分\\的过程};}
+\BookHGap{4.25}
+\BookXLeftEq{0}{\text{故原式}=\BookXI{\mathrm e^t\sin t}t
+  =\frac12\mathrm e^t(\sin t-\cos t)+C
+  =\frac{(x-1)\mathrm e^{\arctan x}}{2\sqrt{1+x^2}}+C\text{．}}
+\end{booksolution}
+\begin{booknote}[before skip=4.08mm,after skip=0pt,top=2.6mm,bottom=3.45mm]
+\BookXNotePace{16.25}
+\phantomsection\label{note-l09-formula-sincos}\BookXRef{eq-l09-005-star}{(*)}处亦可直接套用如下公式：\par
+\BookICircStart
+\BookHGap{.85}
+\BookXLeftEq{6.4}{\text{\BookICirc[formula-l09-exp-sine]}\BookXI{\mathrm e^{ax}\sin bx}x
+ =\frac{\begin{vmatrix}(\mathrm e^{ax})'&(\sin bx)'\\\mathrm e^{ax}&\sin bx\end{vmatrix}}{a^2+b^2}+C
+ =\frac{a\mathrm e^{ax}\sin bx-b\mathrm e^{ax}\cos bx}{a^2+b^2}+C\text{；}}
+\BookHGap{2.65}
+\BookXLeftEq{6.4}{\text{\BookICirc[formula-l09-exp-cosine]}\BookXI{\mathrm e^{ax}\cos bx}x
+ =\frac{\begin{vmatrix}(\mathrm e^{ax})'&(\cos bx)'\\\mathrm e^{ax}&\cos bx\end{vmatrix}}{a^2+b^2}+C
+ =\frac{a\mathrm e^{ax}\cos bx+b\mathrm e^{ax}\sin bx}{a^2+b^2}+C\text{．}}
+\BookHGap{3.15}
+\BookXLeftEq{6.4}{\text{再如，}\BookXI{\mathrm e^{-x}\sin nx}x
+ =\frac{-\mathrm e^{-x}\sin nx-n\mathrm e^{-x}\cos nx}{(-1)^2+n^2}+C\text{．}}
+\end{booknote}
+\end{bookexample}
+

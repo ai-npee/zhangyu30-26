@@ -1,0 +1,9 @@
+% Original blue inequality notes next to the displayed definition of M.
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \node[n-blue-note,anchor=west]at(0,0){\BookHCyan{$|f(x)|=|f(x_0)+f'(\xi)(x-x_0)|$}};
+ \node[n-blue-note,anchor=west]at(5.65,-3.35){\BookHCyan{$\le |f(x_0)|+|f'(\xi)||x-x_0|$}};
+ \node[n-blue-note,anchor=west]at(5.65,-7.19){\BookHCyan{$\le \text{数}+ k\cdot (b-a)$}};
+ \node[n-blue-note,anchor=west]at(0,-10.6){\BookHCyan{\BookStar $|A|-|B|\le |A+B|\le |A|+|B|$}};
+ \draw[hline,line width=.130mm](8.13,-4.06)--(8.13,-6.44) (8.58,-4.06)--(8.58,-6.44);
+ \draw[harr](21.46,-4.25)to[out=-137,in=24](14.61,-6.25);
+\end{tikzpicture}

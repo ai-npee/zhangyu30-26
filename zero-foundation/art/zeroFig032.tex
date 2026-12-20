@@ -1,0 +1,13 @@
+% Cartesian and polar coordinates of the same point M in quadrant II.
+\begin{tikzpicture}[zero tail diagram]
+ \coordinate(o)at(0,0);
+ \coordinate(m)at(-9.28,7.55);
+ \draw[zero tail axis](-10.26,0)--(10.1,0)node[above left=.05mm and -.18mm]{$x$};
+ \draw[zero tail axis](0,-4.15)--(0,14.9)node[below right=-.35mm and -.13mm]{$y$};
+ \draw[zero tail curve](o)--(m);
+ \draw[zero tail axis,line width=.43pt](2.37,0)arc[start angle=0,end angle=140.87,radius=2.37mm];
+ \fill(m)circle[radius=.79pt];
+ \node[below left=.12mm and .16mm]at(o){$O$};
+ \node[above right=.78mm and .38mm]at(1.22,1.54){$\theta$};
+ \node[above=.67mm,align=center]at($(m)+(.65,0)$){$M(x,y)$\\$(r,\theta)$};
+\end{tikzpicture}

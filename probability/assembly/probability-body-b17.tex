@@ -1,0 +1,49 @@
+% Elective sections: per-leaf source layouts and only demonstrable destinations.
+\newcommand\probBSevAnchor[1]{\phantomsection\label{#1}}
+\newcommand\probBSevBlue[1]{{\let\sfdefault\rmdefault\rmfamily\bookannotation{#1}}}
+\newcommand\probBSevLinkedBlue[2]{\hyperref[#1]{\bookannotation{#2}}}
+\newcommand\probBSevRow[1]{\par\noindent\hspace*{6.1mm}#1\par}
+\newcommand\probBSevShort[1]{\par\noindent\hspace*{10.0mm}#1\par}
+\newcommand\probBSevM[1]{\ensuremath{\displaystyle #1}}
+\newcommand\probBSevB[2]{\mathrm B(#1,#2)}
+\newcommand\probBSevFin[1]{\mathrm F_{#1}}
+\newcommand\probBSevSmallMath[1]{\ensuremath{\scriptstyle #1}}
+\newcommand\probBSevDensity[2]{f_{#1}\mkern-1mu(#2)}
+\newcommand\probBSevPanel[3]{%
+ \begin{probnotepanel}[height=#1,top=#2,bottom=1.6mm,before skip=0pt,after skip=0pt]{}%
+ \bookbody{9.46}{#3}}
+\newcommand\probBSevEndPanel{\end{probnotepanel}}
+\newcommand\probBSevTxt[2]{\bookwordanchor{#1}{#2}}
+\newcommand\probBSevWave[1]{\probBSixteenWave{#1}}
+\newcommand\probBSevJointBrace[1]{%
+ \tikz[remember picture,overlay]{\draw[annotblue,line width=.49pt,rounded corners=1.1mm]
+  ([xshift=-1.75mm,yshift=.62mm]#1.north west)-|++(-3.06mm,-25.3mm)--++(2.5mm,0mm);%
+  \node[font=\bookbrush\fontsize{8.05bp}{9.28bp}\selectfont,text=annotblue,anchor=east,align=left,
+        inner sep=.2mm]at([xshift=-4mm,yshift=-11.4mm]#1.north west){4个\\数字\\特征};}}
+\newcommand\probBSevUnderBlue[2]{%
+ \begin{array}[t]{@{}c@{}}\displaystyle #1\\[-1.03mm]\mbox{\bookannotation{#2}}\end{array}}
+\newcommand\probBSevIid{\overset{\mathrm{iid}}{\sim}}
+\newcommand\probBSevStu{\probBSixteenHollowStar}
+\newcommand\probBSevStopBox[1]{%
+ \begingroup\setlength{\fboxsep}{.85mm}\setlength{\fboxrule}{.6pt}%
+ \fcolorbox{annotblue!68}{white}{\(\displaystyle #1\)}\endgroup}
+\newcommand\probBSevIto[5]{\probBFifteenAr{#1}{#2}{#3}{#4}{#5}{178}{.92}}
+\newcommand\probBSevSpecialLabel[3]{\hyperref[#1]{\bookcircled{#2}}\label{#3}}
+\newcommand\probblankwide[1]{\leavevmode\hbox to #1{\leaders\hrule height .34pt\hfill}}
+\newcommand\probBSevConcept[3][]{%
+ \stepcounter{bookconcept}%
+ \par\indent\phantomsection\label{#2}\pdfbookmark[2]{#3}{b17-#2}%
+ \ZYThreeNumberHeading{\arabic{bookconcept}}{\if\relax\detokenize{#1}\relax#3\else\hyperref[#1]{#3}\fi}%
+ \par\nobreak\vspace{2.05mm}}
+\newcommand\probBSevNarrowDisplay[1]{%
+ \begingroup\fontsize{9.09bp}{16.4bp}\selectfont
+ \probDisplay{#1}\endgroup}
+\newcommand\probBSevSlot{%
+ \mathord{\vcenter{\hbox{\setlength{\fboxsep}{0pt}\setlength{\fboxrule}{.35pt}%
+ \fbox{\rule{.75ex}{0pt}\rule{0pt}{.75ex}}}}}}
+\newcommand\probBSevAbsWave[3]{\tikz[remember picture,overlay]{%
+ \begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+ \draw[annotblue,decorate,decoration={snake,amplitude=.25mm,segment length=1.55mm},line width=.4pt]
+   (#1,#3)--(#2,#3);\end{scope}}}
+\newcommand\probBSevTaggedDisplay[2]{\par\noindent\makebox[\linewidth][c]{$\displaystyle#1$}\llap{#2}\par}
+\endinput

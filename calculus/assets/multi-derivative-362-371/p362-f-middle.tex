@@ -1,0 +1,5 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0mm]
+ \node[aflabel](lf)at(0,0){$f$};\node[aflabel](sq)at(8.5,3.45){$x^2$};
+ \node[aflabel](co)at(8.5,-3.40){$\cos x$};\node[aflabel](ix)at(18.1,0){$x$};
+ \draw[afpath](lf.east)--(sq.west)(lf.east)--(co.west)(sq.east)--(ix.west)(co.east)--(ix.west);
+\end{tikzpicture}

@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=10.6mm,y=5.3mm,line width=.20mm,>=Stealth,font=\fontsize{7.7bp}{9bp}\selectfont]
+ \draw[->](-2.46,0)--(2.39,0)node[right,inner sep=.16mm]{$x$};\draw[->](0,-1.46)--(0,2.45)node[above right,inner sep=.12mm]{$y$};
+ \path[pattern=north east lines,pattern color=black!70](0,0)--(.5,1.05)--(1,0)--cycle;
+ \foreach \j in {-2,-1,0,1}{\draw(\j,0)--({\j+.5},1.05)--({\j+1},0);}
+ \draw[dashed](.54,0)--(.54,1.41);
+ \draw(.54,1.12)--(.54,1.47)--(.72,1.47)node[above right,inner sep=.13mm]{$\dfrac{\pi^2}4$};
+ \node[below left,inner sep=.12mm]at(0,0){$O$};
+\end{tikzpicture}

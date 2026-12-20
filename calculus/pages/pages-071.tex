@@ -1,0 +1,58 @@
+% 原印 71。反正切 / 反余切图及七条注释；所有环境在本页闭合。
+\vspace*{-1.35mm}
+\begin{bookbodyfigure}{fig-l01-atancot}
+\input{pages/figures/figure-pages-071-001}
+\end{bookbodyfigure}
+\vspace{1.0mm}
+{\fontsize{9.7bp}{18.65bp}\selectfont\xeCJKsetup{CJKecglue={\hskip0pt plus .02em}}%
+\par\indent $y=\arctan x$ 是 $y=\tan x\left(-\dfrac{\pi}{2}<x<\dfrac{\pi}{2}\right)$ 的反函数，
+$y=\BookBodyArcCot x$ 是 $y=\cot x(0<x<\pi)$ 的反函数．\par}
+\vspace{3.6mm}
+
+\begin{booknote}[top=2.6mm,bottom=2.1mm]
+\BookBodyNoteFirst 定义域：$(-\infty,+\infty)$．
+\vspace{1.65mm}
+\par\indent 值域：$y=\arctan x$ 的值域为 $\left(-\dfrac\pi2,\dfrac\pi2\right)$，$y=\BookBodyArcCot x$ 的值域为 $(0,\pi)$．
+\vspace{1.35mm}
+\BookBodyNotePoint 单调性：%
+\tikz[baseline=(m.base)]{\node[draw=bookline,inner sep=.19mm,line width=.145mm](m){$y=\arctan x$ 单调增加};%
+ \node[overlay,anchor=south,bookbluegraph]at(m.north){\BookSmallHand{隐藏条件}};}，
+ $y=\BookBodyArcCot x$ 单调减少．
+\par\indent 若 $a_n>0$，$\arctan a_n+a_n=\arctan$%
+\tikz[baseline=(m.base),x=1mm,y=1mm]{\node[draw=bookline,inner sep=.18mm,line width=.145mm](m){$b_n$};%
+ \draw[overlay,bookbluedir](m.east)--++(2.5,0)node[right,bookbluegraph]{$a_{n-1}$};}%
+\hspace{9mm}，则 $\arctan$%
+\tikz[baseline=(m.base),x=1mm,y=1mm]{\node[draw=bookline,inner sep=.18mm,line width=.145mm](m){$b_n$};%
+ \draw[overlay,bookbluedir](m.north)to[bend left=15]node[right,bookbluegraph]{$a_{n-1}$}++(13.2,2.95);}%
+$-\arctan a_n=a_n>0$（因 $y=\arctan x$ 是单调增加函数），因此 $b_n=a_{n-1}>a_n>0$，则 $\{a_n\}$ 有下界且单调减少，从而 $\{a_n\}$ 极限存在．
+\vspace{2.1mm}
+\par\indent 若再加条件，$\displaystyle\lim_{n\to\infty}b_n=0$，则 $b_n>a_n>0$．
+\par\noindent\hspace{48mm}%
+\begin{tikzpicture}[x=1mm,y=1mm,bookbluegraph]
+ \draw[bookbluedir](.8,0)--(.8,-2.18)node[below]{$0$};
+ \draw[bookbluedir](13.1,0)--(13.1,-2.18)node[below]{$0$};
+ \draw[bookbluedir,double,double distance=.29mm](6.9,-.18)--(6.9,-6.65);
+ \node[anchor=north west,inner sep=0]at(.1,-6.98){\BookSmallHand{由夹逼准则，$\displaystyle\lim_{n\to\infty}a_n=0$}};
+\end{tikzpicture}\par
+\vspace{1.65mm}
+\par\indent 命题老师给的关系式一般都需要做逆运算：
+\par\indent 该加的，他减；该减的，他加；该乘的，他除；该除的，他乘，等等．这些都是需要作恒等变形的．
+\par\indent 命题老师通过做逆运算来迷惑你，要跟他唱反调，这是非常重要的解题经验．
+\BookBodyNotePoint 奇偶性：$y=\arctan x$ 为奇函数（在其定义域内）．
+\vspace{1.25mm}
+\BookBodyNotePoint 有界性：两个函数在其定义域内有界，$-\dfrac{\pi}{2}<\arctan x<\dfrac{\pi}{2}$，$0<\BookBodyArcCot x<\pi$．
+\vspace{1.65mm}
+\BookBodyNotePoint 性质：$\arctan x+\BookBodyArcCot x=\dfrac\pi2(-\infty<x<+\infty)$．\enspace\BookBodyBlueInline{这个也是以后会讲到}
+\vspace{1.85mm}
+\BookBodyNotePoint 特殊函数值：\quad $\displaystyle\arctan0=0,\ \arctan\dfrac{\sqrt3}{3}=\dfrac\pi6,\ \arctan1=\dfrac\pi4,\ \arctan\sqrt3=\dfrac\pi3$，
+\vspace{1.65mm}
+\par\noindent\hspace{37mm}%
+\begin{tikzpicture}[overlay,x=1mm,y=1mm]
+ \draw[bookbluecurve](93.65,10.2)--(94.34,10.2)--(94.34,-14.2)--(93.65,-14.2);
+ \node[anchor=west,bookbluegraph]at(94.82,-2){\BookSmallHand{记住}};
+\end{tikzpicture}%
+$\displaystyle\BookBodyArcCot0=\dfrac\pi2,\ \BookBodyArcCot\sqrt3=\dfrac\pi6,\ \BookBodyArcCot1=\dfrac\pi4,\ \BookBodyArcCot\dfrac{\sqrt3}{3}=\dfrac\pi3$．
+\vspace{3.95mm}
+\BookBodyNotePoint 极限：$\displaystyle\lim_{x\to-\infty}\arctan x=-\dfrac\pi2,\ \lim_{x\to+\infty}\arctan x=\dfrac\pi2,\
+ \lim_{x\to-\infty}\BookBodyArcCot x=\pi,\ \lim_{x\to+\infty}\BookBodyArcCot x=0$．
+\end{booknote}

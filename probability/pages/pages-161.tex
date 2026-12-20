@@ -1,0 +1,53 @@
+% The elective part is independent, not a seventh numbered lecture.
+\bookbody{9.54}{19.95}
+\vspace*{-2.8mm}
+\probBSixteenElectiveOpen
+\vspace{1.10mm}
+\par 为目标分数较高、学有余力或对概率论与数理统计有浓厚兴趣的考生设立此选学内容．考生可在前面内容学习过程中或全部学完后研读选学内容，
+以期达到更为全面深刻的理解和较强的解题能力．
+\vspace{6.5mm}
+\probBSixteenElectiveSection{elective-independence}{再谈事件的独立性}
+\vspace{6.1mm}
+\probresetsteps\probresetcues
+\par\probstep 重要结论．
+\par\probcue[electindprod]若$A_1,\ A_2,\ \cdots,\ A_n$相互独立，则
+\vspace{.35mm}
+\probDisplay{P(\bookwordanchor{eindproduct}{$A_1A_2\cdots A_n$})=P(A_1)P(A_2)\cdots P(A_n)\text{．}}
+\probAside{\probBSixteenWave{eindproduct}\booklinkaside{eindproduct.north}{6.7mm}{6.4mm}{25}{$\displaystyle\bigcap_{i=1}^n A_i$}}
+\vspace{.35mm}
+\par\probcue[electindunion]若$A_1,\ A_2,\ \cdots,\ A_n(n>3)$相互独立，则
+\vspace{.25mm}
+\probDisplay{\begin{aligned}[t]
+ P\left(\bigcup_{i=1}^nA_i\right)&=1-P\left(\overline{\bigcup_{i=1}^nA_i}\right)\\[.63mm]
+ &=1-P\left(\bigcap_{i=1}^n\overline A_i\right)\\[.63mm]
+ &=1-\prod_{i=1}^nP(\overline A_i)\\[.63mm]
+ &=1-\prod_{i=1}^n[1-P(A_i)]\text{．}
+ \end{aligned}}
+\vspace{.25mm}
+\par\leavevmode\llap{\probBSixteenHollowStar\kern.16em}\probPairedCue{electind3-q}{electind3-a}
+$A$与$B$相互有利$\Leftrightarrow A$与$\overline B$相互抑止$\Leftrightarrow\overline A$与$B$相互抑止$\Leftrightarrow\overline A$与$\overline B$相互有利．
+\begin{booknote}[height=52.6mm,before skip=2.95mm,after skip=2.7mm,top=2.0mm,bottom=1.8mm]
+\bookbody{9.54}{18.10}
+\probBSixteenBlueProof{electind3-a}{electind3-q}
+$A$与$B$相互有利，则$P(AB)>P(A)P(B)$，于是$P(A)-P(AB)<P(A)-P(A)P(B)$，
+即$P(A\overline B)<P(A)P(\overline B)$，故$A$与$\overline B$相互抑止．
+\par 以上过程可逆．
+\par 同理，可证$\overline A$与$B$相互抑止．
+\par 又由$A$与$B$相互有利，且$P(A)=1-P(\overline A)$，$P(B)=1-P(\overline B)$，
+\par\noindent $P(AB)=1-P(\overline{AB})=1-P(\overline A\cup\overline B)=1-P(\overline A)-P(\overline B)+P(\overline A\mkern1.5mu\overline B)$，
+故$1-P(\overline A)-P(\overline B)+P(\overline A\mkern1.5mu\overline B)>[1-P(\overline A)][1-P(\overline B)]$，
+于是$P(\overline A\mkern1.5mu\overline B)>P(\overline A)P(\overline B)$，故$\overline A$与$\overline B$相互有利．
+\par 以上过程可逆．
+\end{booknote}
+\bookbody{9.54}{19.95}
+\par\probPairedCue{electind4-q}{electind4-a}若$P(A)>0$，则$A$与$B$相互独立$\Leftrightarrow P(B\mid A)=P(B)$．
+\begin{booknote}[height=15.6mm,before skip=2.4mm,after skip=3.15mm,top=1.35mm,bottom=1.28mm]
+\bookbody{9.54}{18.85}
+\probBSixteenBlueProof{electind4-a}{electind4-q}
+($\Rightarrow$)由$A$与$B$相互独立，有$P(AB)=P(A)P(B)$，于是
+$\displaystyle P(B\mid A)=\frac{P(AB)}{P(A)}=P(B)$．
+\par ($\Leftarrow$)由$P(B\mid A)=P(B)$，知$P(AB)=P(B\mid A)P(A)=P(A)P(B)$，
+则$A$与$B$相互独立．
+\end{booknote}
+\bookbody{9.54}{19.9}
+\par\probPairedCue{electind5-q}{electind5-a}a. 若$P(A)>0$，则$A$与$B$相互有利$\Leftrightarrow P(B\mid A)>P(B)$．

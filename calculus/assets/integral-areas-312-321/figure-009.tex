@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+\draw[vaxis](-3.45,0)--(45.5,0)node[vlabel,right]{$x$};
+\draw[vaxis](0,-3.55)--(0,20.3)node[vlabel,left]{$y$};
+\draw[aablack](10.35,0)--(10.35,11.35).. controls(16.15,20.23)and(22.6,6.9)..(34.25,14.15)--(34.25,0);
+\draw[vguide](0,7.0)--(20.34,7.0)--(20.34,0);
+\fill[black!90](20.34,7.0)circle(.48mm);
+\node[vlabel,right]at(20.34,7.0){$D$}; \node[vlabel,above]at(23.45,12.64){$y=f(x)$};
+\node[vlabel,below]at(10.35,0){$a$};\node[vlabel,below]at(34.25,0){$b$};
+\node[vlabel,below]at(20.34,0){$\bar x$};\node[vlabel,left]at(0,7){$\bar y$};
+\node[vlabel,below left]at(0,0){$O$};
+\end{tikzpicture}

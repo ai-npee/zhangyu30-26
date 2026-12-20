@@ -1,0 +1,58 @@
+% Source page: pages-327.
+\BookABPage{327}{18.2}{2.0}{18.40}
+又 \(S''(1)>0\)，故当 \(t=1\) 时，\(S\) 取最小值，此时 \(l\) 的方程为 \(y=\dfrac x2+\dfrac12\)．
+\end{bookABanswer}
+\BookABGap{3.6}
+\BookIPartStart
+\begin{bookABanswer}{007}
+\BookABAPart{007-p1}由题意得\par
+\BookABGap{2.55}
+\BookABEq{V_1=\pi\BookABIX a2{(2x^2)^2}=\frac45\pi(32-a^5)\text{，}}
+\BookABGap{3.7}
+\BookABEq{V_2=\pi a^2\cdot2a^2-\pi\BookABI0{2a^2}{\frac y2}y=\pi a^4\text{．}}
+\BookABGap{2.8}
+\indent\BookABAPart{007-p2}由\BookABRef{ans-l10-007-p1}{(1)}得\par
+\BookABGap{2.35}
+\BookABEq{V=V_1+V_2=\frac45\pi(32-a^5)+\pi a^4\text{．}}
+\BookABGap{2.1}
+令\par
+\BookABGap{2.6}
+\BookABEq{V'=4\pi a^3(1-a)=0\text{，}}
+\BookABGap{2.1}
+\noindent\BookIAlignedRow{得区间 \((0,2)\) 内唯一的驻点 \(a=1\)，且 \(V''(1)=-4\pi<0\)，因此 \(a=1\) 是极大值点，即最大值点，此时}\par
+\BookABGap{2.25}
+\BookABEq{V_{\max}=\frac{129}5\pi\text{．}}
+\end{bookABanswer}
+\BookABGap{2.25}
+\begin{bookABanswer}{008}
+作平面图形，如\BookABFig{017}{17}所示．\par
+\noindent\BookABMark{ab327cycles}{\hspace*{2em}\textbf{方法一}\quad 平面图形绕 \(y\) 轴旋转一周所得旋转体体积为}\par
+\BookABInset{ab327cycles}{east}{63.5}{6.3}{east}{\BookABSideFig{017}{cycloid}{44.3}}{}
+\BookABGap{1.8}
+\BookABLeftEq{44.85}{V_y=\pi\left[\BookABI0{2a}{x_2^2(y)}y-\BookABI0{2a}{x_1^2(y)}y\right]}
+\BookABGap{2.35}
+\BookABLeftEq{47.85}{=\pi\left[\BookABI{2\pi}\pi{a^2(t-\sin t)^2a\sin t}t
+ -\BookABI0\pi{a^2(t-\sin t)^2a\sin t}t\right]}
+\BookABGap{2.35}
+\BookABLeftEq{47.85}{=\pi a^3\left[-\BookABI\pi{2\pi}{(t-\sin t)^2\sin t}t
+ -\BookABI0\pi{(t-\sin t)^2\sin t}t\right]}
+\BookABGap{2.25}
+\BookABLeftEq{47.85}{=-\pi a^3\BookABI0{2\pi}{(t-\sin t)^2\sin t}t\text{，}}
+\BookABGap{1.95}
+\BookABPrompt{其中}{\BookABI0{2\pi}{(t-\sin t)^2\sin t}t
+ =\BookABI0{2\pi}{(t^2\sin t+\sin^3t-2t\sin^2t)}t
+ =\BookABI0{2\pi}{t^2\sin t}t-\BookABI0{2\pi}{2t\sin^2t}t\text{．}}
+\BookABGap{2.05}
+\BookABPrompt{\hspace{2em}因为}{\BookABI0{2\pi}{t^2\sin t}t
+ =-\BookABVal{t^2\cos t}0{2\pi}+\BookABI0{2\pi}{2t\cos t}t}
+\BookABGap{2.40}
+\BookABLeftEq{63.25}{=-4\pi^2+\BookABVal{2t\sin t}0{2\pi}-\BookABI0{2\pi}{2\sin t}t=-4\pi^2\text{，}}
+\BookABGap{2.40}
+\BookABEq{\BookABI0{2\pi}{2t\sin^2t}t
+ =\BookABI0{2\pi}{2t\frac{1-\cos2t}2}t=\BookABI0{2\pi}{(t-t\cos2t)}t}
+\BookABGap{2.20}
+\BookABLeftEq{62.95}{=\BookABVal{\left(\frac12t^2-\frac{t\sin2t}2\right)}0{2\pi}
+  +\BookABI0{2\pi}{\frac{\sin2t}2}t}
+\BookABGap{2.20}
+\BookABLeftEq{62.95}{=2\pi^2-\BookABVal{\frac{\cos2t}4}0{2\pi}=2\pi^2\text{，}}
+

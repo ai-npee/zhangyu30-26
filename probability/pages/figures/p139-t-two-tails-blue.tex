@@ -1,0 +1,21 @@
+% Author's small blue symmetric-density sketch with both actual tails.
+\begin{tikzpicture}[x=6.1mm,y=11.75mm,annotblue,line cap=round,line join=round,line width=.42pt,
+ every node/.style={inner sep=.11mm,font=\bookbrush\fontsize{8.15bp}{9.6bp}\selectfont}]
+ \useasboundingbox(-2.8,-.54)rectangle(3.05,1.43);
+ \fill[annotblue!31](-2.75,0)--plot[domain=-2.75:-1.10,samples=43,smooth,variable=\z]
+  ({\z},{(1+\z*\z/5)^(-3)})--(-1.10,0)--cycle;
+ \fill[annotblue!31](1.10,0)--plot[domain=1.10:2.75,samples=43,smooth,variable=\z]
+  ({\z},{(1+\z*\z/5)^(-3)})--(2.75,0)--cycle;
+ \draw[line width=.58pt]plot[domain=-2.75:2.75,samples=86,smooth,variable=\z]({\z},{(1+\z*\z/5)^(-3)});
+ \draw[probsixarrow](-2.78,0)--(3.05,0);
+ \draw[probsixarrow](0,-.45)--(0,1.41);
+ \node[anchor=west]at(.13,1.32){$f(x)$};
+ \node[anchor=north east]at(.04,-.01){$O$};
+ \node[anchor=north]at(-1.10,-.015){$-c$};
+ \node[anchor=north]at(1.10,-.015){$c$};
+ \node[anchor=west]at(2.93,-.23){$x$};
+ \node[anchor=south]at(-1.77,.35){$\alpha$};
+ \node[anchor=south]at(1.80,.29){$\alpha$};
+ \draw[probsixarrow](-1.72,.37)--(-1.37,.115);
+ \draw[probsixarrow](1.72,.33)--(1.42,.113);
+\end{tikzpicture}

@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0mm]
+ \draw[aiaxis](-6.9,0)--(31.0,0)node[aiink,anchor=north]{$x$};
+ \draw[aiaxis](0,-6.1)--(0,18.8)node[aiink,anchor=east]{$y$};
+ \node[aiink,anchor=north east]at(-.35,-.15){$O$};
+ \draw[aipath](8.4,7.0)..controls(12,7.05)and(14.3,5.5)..(17,5.65)
+  ..controls(19.3,5.72)and(21.68,6.25)..(23.15,7.04)--(23.15,14.62)
+  ..controls(20.31,13.78)and(18.0,14.02)..(16.1,14.50)
+  ..controls(13.40,15.18)and(10.68,14.99)..(8.4,13.74)--cycle;
+ \draw[aidotted](8.4,0)--(8.4,7.0)(23.15,0)--(23.15,7.04);
+ \draw[aiaxis](16.9,-8.4)--(16.9,19.3);
+ \node[aiink,anchor=east]at(15.9,18.1){$\varphi_2(x)$};
+ \node[aiink,anchor=east]at(16.35,3.23){$\varphi_1(x)$};
+ \node[aiink,anchor=north]at(8.4,-.10){$a$};
+ \node[aiink,anchor=north]at(23.15,-.10){$b$};
+\end{tikzpicture}

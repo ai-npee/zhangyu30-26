@@ -1,0 +1,49 @@
+% Printed 81, physical 89. Wrap-up of narrative and beginning of Chapter 3 section two.
+\LinCanvasBegin{226}
+\BFRichline{6.65}{6.23}{145.35}{因此，首要任务是在一个矩阵或一个向量组中，找到这个向量组里所有能够表达其他向量的向量，}
+\LTLine{0}{12.84}{然后剔除掉那些多余的向量．}
+\LTPen{71.71}{10.06}{在示例中，可以剔除掉 \(\BS\alpha_3\)，只留下 \(\BS\alpha_1,\BS\alpha_2\)，即可构成一个平\\[.53mm]
+ 面（3维空间中的某一个平面），故 \(\BS\alpha_3\) 属于这个平面．}
+\BFRichline{6.65}{26.94}{145.35}{进一步地，我们可以通过仔细排查，找到在一个向量组中，能够代表该向量组里所有成员的一组}
+\BFRichline{0}{33.78}{152.0}{向量，比如示例的向量组的 \LinUnderline{\([1,\,2,\,3]^{\mathrm T}\) 和 \([6,\,7,\,9]^{\mathrm T}\)}，把它们组成的向量组叫作原向量组的
+ \LinUnderline{\textbf{极大线性无关}}}
+\BFRichline{0}{40.75}{152.0}{\LinUnderline{\textbf{组}}，\textbf{这个向量组就是原向量组的 “代表”}．往后会发现，这个 “代表” 中的向量的个数对于同一个向量}
+\BFRichline{0}{47.32}{152.0}{组来说，是唯一的．事实上，\textbf{“代表” 中向量的个数就是独立信息的个数，这个个数叫作\LinUnderline{向量组的秩}}．秩}
+\LTLine{0}{53.86}{就是独立信息的个数，就是 “代表” 中这几个独立信息就足够表示所有的信息了．}
+\LinBlueArrow(58.94,29.99)..controls(59.75,23.12)and(63.91,18.03)..(70.68,16.58);
+\LTPen{6.66}{55.85}{因此，这个空间的维数，也就是剩下向量的个数，即这个空间是几维的，这个维数就是秩．}
+\LinBlueArrow(133.30,48.65)..controls(135.21,53.65)and(131.16,56.15)..(125.69,57.53);
+\LTPen{24.40}{61.95}{\(\BS\alpha_1,\BS\alpha_2\) 张成的空间就是我们讲的 \(n\) 维空间的一个子空间，或者是2维空间本身．那么这样\\[.61mm]
+ 一个空间表达的就是我们的最简向量组，称其为极大线性无关组．}
+\LinBlueArrow(151.00,34.71)..controls(157.81,47.96)and(157.71,58.06)..(142.96,63.93);
+\BFRichline{6.65}{72.44}{145.35}{极大线性无关组是向量组的 “代表”，而矩阵是由向量组拼成的，所以\textbf{矩阵的秩、向量组的秩都}}
+\LTLine{0}{79.19}{\textbf{反映了 “代表” 中向量的个数，本质完全相同．}}
+\BFNoteLimit{6.65}{86.58}{145.35}{\BESummary\bookwordspace 从空间的角度：一组向量中能够张成空间的那几个向量，叫作向量组的极大线性无关组，同样，这}
+\BFNoteLine{0}{92.89}{几个向量的个数叫作向量组的秩．这些向量的信息代表了向量组的信息．}
+\BFNoteLimit{6.65}{98.76}{145.35}{考生研读完这一部分就会得出下面这个{\CJKfamily{linearhei}重要结论}：我们致力于搞清楚的就是{\CJKfamily{linearhei}向量与向量之间的关系——这种}}
+\BFNoteLimit{0}{104.78}{152.0}{{\CJKfamily{linearhei}关系 “非黑即白”——要么线性无关（“独立”），要么线性相关（“多余”）}．在充斥着诸多抽象理论和方法的向量}
+\BFNoteLine{0}{110.52}{组问题上，只有把握住上述重要结论，才不会迷失方向．}
+\LTPen{16.52}{113.65}{实际上，代数学研究的主要是两个问题：}
+\LTPen{16.52}{116.87}{\BFPointSmall{1}要把握代数表达式与几何之间的关系．}
+\LTPen{16.52}{120.20}{理解清楚每个代数式及其背后的几何问题，}
+\LTPen{16.52}{123.45}{用几何这一条线贯穿整个代数学学习过程．}
+\LTPen{16.52}{126.76}{\BFPointSmall{2}一定要有一个向量空间的思考方式．}
+\node[anchor=north west,inner sep=0pt]at(0,132.72){\LinMain[be-map-lin-depend]{be-sec-lin-depend}{向量与向量组的线性相关性}};
+\LTOriginalQRMark{134.49}{128.28}
+\LTSubTitle{6.65}{149.61}{be-vector-operations}{向量的概念和运算}
+\BFRichline{6.65}{161.80}{145.35}{\BEBack{vector-def}{\textbf{\(n\)维向量}}\quad
+ \(n\) 个数构成的一个有序数组 \(\BEListAlpha\) 称为一个 \(n\) 维向量，记成 \(\BS\alpha=\BEListAlpha\)，}
+\BFRichline{0}{169.90}{152.02}{并称 \(\BS\alpha\) 为 \LinUnderline{\(n\) 维行向量}，
+ \(\BSTr{\BS\alpha}=\BEListAlpha^{\mathrm T}\) 称为 \LinUnderline{\(n\) 维列向量}，其中 \(a_i\) 称为向量 \(\BS\alpha\)（或 \(\BSTr{\BS\alpha}\)）的第 \(i\) 个分量．}
+\LTPen{1.12}{181.85}{\(n\)维行向量 \(\BEListAlpha_{1\times n}\) 可看成1行 \(n\) 列矩阵}
+\LTArrow{23.40,171.51}{23.40,180.99}
+\LTPen{77.80}{175.42}{\(n\)维列向量 \(\displaystyle\LinMat{a_1\\a_2\\\vdots\\a_n}_{n\times1}\) 可看成 \(n\) 行1列矩阵}
+\LinBlueArrow(80.67,171.82)..controls(79.92,176.18)and(80.91,178.36)..(85.46,180.41);
+\BFRichline{6.65}{202.01}{145.35}{我们在研究2维、3维向量时，用空间的思想很好理解，而扩大到 \(n\) 维时我们很难去理解，但有这}
+\LTLine{0}{208.48}{样的一个式子：}
+\LTMath{80.04}{218.47}{\cos\theta=\frac{(\BS\alpha,\BS\beta)}{\lVert\BS\alpha\rVert\cdot\lVert\BS\beta\rVert}\text{，}}
+\LTArrow{90.64,215.67}{97.30,215.67}
+\LTArrow{90.64,221.13}{97.30,221.13}
+\LTPen{99.23}{213.79}{点积}
+\LTPen{99.23}{219.52}{向量的模}
+\LinCanvasEnd

@@ -1,0 +1,70 @@
+% 原印399：续例14.13真长等，③坐标互化、例14.14与图14-9。
+\BookAIPage{399}{17.50}{.14}
+\indent 则\par
+\BookAIG{1.40}
+\BookAID{\begin{aligned}
+ \text{原式}
+ &= \lim_{x\to+\infty}\dfrac{\BookAIInt0x{t^2\mathrm e^{-t^2}}t-\dfrac{\sqrt\pi}{4}}{x^b\mathrm e^{-x^2}}
+ \BookAIWhy{洛必达法则}
+ \lim_{x\to+\infty}\dfrac{x^2\mathrm e^{-x^2}}{bx^{b-1}\mathrm e^{-x^2}+x^b\mathrm e^{-x^2}(-2x)}\\[2.7mm]
+ &=\lim_{x\to+\infty}\dfrac{x^2}{bx^{b-1}-2x^{b+1}}=-\dfrac12\text{，}
+ \end{aligned}}
+\BookAIG{1.7}
+\noindent 故$b=1$．\par
+\end{booksolution}
+\BookAIG{1.55}
+\BookMethod{当分母$\to0$时，若分式的极限不为0，则可知分子$\to0$．}
+\BookAIG{1.40}
+\indent\BookAIM{\lim_{x\to+\infty}\BookAIUnder{ai399-unbounded}{\mathrm e^{x^2}}
+ \left(\BookAIBox{ai399-fixed-int}{\BookAIInt0x{t^2\mathrm e^{-t^2}}t}+\BookAIUnder{ai399-fixed-a}{a}\right)=\infty}．\par
+\BookAIArrow{ai399-unbounded.south}{-.10}{-4.20}{north}{-90}{90}{无穷大}
+\BookAIArrow{ai399-fixed-int.south}{.3}{-4.05}{north}{-91}{90}{常数}
+\BookAIArrow{ai399-fixed-a.south}{0}{-4.15}{north}{-90}{90}{常数}
+\BookAIG{4.4}
+\BookFormula{\BookAIM{\BookAIInt0{+\infty}{t^2\mathrm e^{-t^2}}t=\dfrac{\sqrt\pi}{4}}．}
+\end{bookexample}
+\BookAIG{2.9}
+\BookAIPolarSub{极坐标系与直角坐标系的互相转化}{coordinate-change}
+\BookAIG{1.95}
+\indent 一是用好\BookAIM{\begin{cases}x=r\cos\theta\text{，}\\y=r\sin\theta\end{cases}}这个公式；
+ 二是画出区域$D$的边界图形，做好上限、下限的转化．\par
+\BookAIG{2.95}
+\begin{bookexample}{ex-l14-014}
+\BookAIM{\BookAIIter01{1-x}{\sqrt{1-x^2}}x{\dfrac{x+y}{x^2+y^2}}y=\BookZZBlank}．\par
+\BookAIG{1.65}
+\noindent\begin{minipage}[c]{.793\linewidth}\setlength\parindent{2em}
+ \BookAnalysis{本题乍一看，也许我们会先考虑题目是否在积分次序上设置了障碍，是否需要交换积分次序再做积分，
+ 但是，细致做来，我们会发现不管是先对$x$积分，还是先对$y$积分，都不容易计算．
+ 看来这不是积分次序上的问题，这时想想看是不是选择何种坐标系的问题呢？
+ 被积函数中含有$x^2+y^2$的形式，且积分区域是圆的一部分，如\BookAIFig{009}所示，
+ 显然应该优先考虑极坐标系，题目给出的却是直角坐标系，我们需要改变一下．}
+\end{minipage}\hfill%
+\begin{minipage}[c]{.196\linewidth}\BookAIPlot{009}{p399-circle-segment}\end{minipage}\par
+\BookAIG{.75}
+{\bookkai\indent 即使发现区域$D$关于$y=x$对称，使用轮换对称性$f(x,y)+f(y,x)$的等式仍复杂，
+ 所以不用轮换对称性，只需要放在极坐标下计算即可．\par}
+\BookAIG{1.20}
+\begin{booksolution}
+应填\BookAIM{2-\dfrac\pi2}．\par
+\BookAIG{2.55}
+\BookAID{\begin{aligned}
+ \text{原式}&=\int_0^{\frac\pi2}\mathrm d\theta\int_{\BookAIUnder{ai399-polar-lower}{\frac1{\cos\theta+\sin\theta}}}^{1}\!
+   \dfrac{r(\cos\theta+\sin\theta)}{r^2}r\,\mathrm dr\\[2.65mm]
+ &=\BookAIInt0{\frac\pi2}{(\cos\theta+\sin\theta)\dfrac{\cos\theta+\sin\theta-1}{\cos\theta+\sin\theta}}\theta\\[2.65mm]
+ &=\BookAIInt0{\frac\pi2}{\cos\theta}\theta+\BookAIInt0{\frac\pi2}{\sin\theta}\theta
+ -\BookAIInt0{\frac\pi2}{}\theta\\[2.50mm]
+ &=1+1-\dfrac\pi2=2-\dfrac\pi2\text{．}
+ \end{aligned}}
+\BookNOverlay{%
+ \coordinate(ai399-eqedge)at([xshift=-12.5mm]current page.east);
+ \coordinate(ai399-turndown)at([yshift=-1.9mm]ai399-polar-lower.south east);
+ \coordinate(ai399-turnright)at([xshift=-53mm]current page.east);
+ \coordinate(ai399-level)at([yshift=9.55mm]ai399-polar-lower.south east);
+ \node[aibluelabel,inner sep=.15mm,anchor=north east](ai399-conversion)at(ai399-eqedge |- ai399-level)
+  {\BookAIBlue{\shortstack[l]{由$x+y=1$得$r\cos\theta+r\sin\theta=1$，故\\[.3mm]
+   \(r=\displaystyle\frac1{\cos\theta+\sin\theta}\)．}}};
+ \draw[harr](ai399-polar-lower.south east)
+  to[out=-16,in=175](ai399-turnright |- ai399-turndown)to[out=82,in=-72](ai399-conversion.south west);}
+\end{booksolution}
+\BookAIG{1.45}
+\BookMethod{当题目是累次积分时，通常考虑换积分顺序或者换坐标系．}

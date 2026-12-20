@@ -1,0 +1,69 @@
+% Example 6.14's answer choices and solution were not printed on 223.
+\BookRTop{224}{18.9}{-.25}
+\BookRCompactChoiceGrid{ex-l06-014}{无实根}{有且仅有一个实根}{有且仅有两个实根}{有无穷多个实根}
+\begin{booksolution}
+\BookRPace{22.8}应选\BookQChoiceReturn{ex-l06-014}{C}．\par
+\vspace{.38mm}
+记 \(f(x)=|x|^{\frac14}+|x|^{\frac12}-\cos x\)，易知 \(f(x)\) 为偶函数，又因为\BookRUnder{r224Positive}{当 \(x>1\) 时，\(f(x)>0\)}，故只需判断 \(f(x)=0\) 在 \([0,1]\) 内有无实根即可．因为 \BookRUnder{r224FZero}{\(f(0)\)}\(=-1<0\)，\BookRUnder{r224FOne}{\(f(1)\)}\(=2-\cos 1>0\)，且当 \BookRUnder{r224Only}{\(x\in(0,1)\)} 时，
+\(f'(x)=\dfrac14 x^{-\frac34}+\dfrac12x^{-\frac12}+\sin x>0\)，所以 \(f(x)=0\) 在 \((0,+\infty)\) 内有且仅有一个实根．故在 \BookRUnder{r224Sym}{\((-\infty,+\infty)\) 内 \(f(x)=0\)} 有且仅有两个实根．故答案选\BookQChoiceReturn{ex-l06-014}{C}．%
+\BookRCallout{r224Positive.north}{0}{6.1}{south}{south}{93}{265}{因 \(|x|^{1/4}>1,|x|^{1/2}>1,|x|^{1/4}+|x|^{1/2}-\cos x>0\)}%
+\BookRLabelAt{r224Positive.south west}{5.6}{-1.55}{north west}{故无实根}%
+\BookNOverlay{%
+ \node[anchor=north,inner sep=.05mm](r224Nonroots)at([xshift=6.4mm,yshift=-.90mm]r224FZero.south east){\BookRInk{不是方程的根}};
+ \draw[r-arrow](r224FZero.south east)to[out=-51,in=170](r224Nonroots.west);
+ \draw[r-arrow](r224FOne.south)to[out=-138,in=4](r224Nonroots.east);
+}%
+\BookNOverlay{\node[anchor=east,inner sep=.12mm](r224OnlyText)at([xshift=-3.8mm,yshift=-3.0mm]r224Only.south){\BookRInk{故只需研究}};\draw[r-arrow](r224OnlyText.east)to[out=9,in=-90](r224Only.south);}%
+\BookRLabelAt{r224Sym.south}{0}{-1.7}{north}{对称区间上的偶函数}\par
+\end{booksolution}
+\BookRPace{18.9}
+\begin{booknote}[before skip=4.95mm,after skip=2.4mm,top=3.0mm,bottom=3.75mm]
+此题若换元，令 \(|x|^{\frac14}=t\)，方程变为 \(t+t^2-\cos t^4=0\)，计算时看起来更“舒服”．
+\end{booknote}
+\end{bookexample}
+
+\BookRPace{18.65}
+\begin{bookexample}{ex-l06-015}
+若 \(3a^2-5b<0\)，则方程 \BookRUnder{r224Odd}{\(x^5+2ax^3+3bx+4c=0\)} （\BookNOpenAnswer） ．%
+\BookRLabelAt{r224Odd.south}{0}{-1.25}{north}{实系数奇次方程}\par
+\BookRCompactChoiceGrid{ex-l06-015}{无实根}{有唯一实根}{有三个不同实根}{有五个不同实根}
+\begin{booksolution}
+应选\BookQChoiceReturn{ex-l06-015}{B}．\par
+\noindent\BookIAlignedRow[2em]{由于 \(f(x)=x^5+2ax^3+3bx+4c\) 是奇次多项式，故方程 \(f(x)=0\) \BookRUnder{r224Conclusion}{至少有一个实根}，令 \(f'(x)=0\)，可知}\par
+\noindent\BookIAlignedRow{双二次方程 \BookRMark{r224Diag}{\(5x^4+6ax^2+3b=0\)} 对应于 \(x^2\) 的判别式 \(\Delta=12(3a^2-5b)<0\)，则\BookRUnder{r224Rolle}{方程 \(f'(x)=0\) 无实根}，\(f(x)\) 单调，}\par
+\noindent 所以方程 \(f(x)=0\) 有唯一实根．故答案选\BookQChoiceReturn{ex-l06-015}{B}．%
+\BookRLabelAt{r224Conclusion.north}{0}{.6}{south}{结论}%
+\BookNOverlay{%
+ \coordinate(r224RolleActual)at([xshift=-21.5mm]r224Rolle.south east);
+ \node[anchor=east,inner sep=.1mm](r224RolleText)at([xshift=-4.1mm,yshift=-3.5mm]r224RolleActual){\BookRInk{\BookNRef{minor-l06-rolle-words}{罗尔定理的推论}}};
+ \draw[r-arrow](r224RolleActual)to[out=-120,in=12](r224RolleText.east);
+}%
+\BookNOverlay{%
+ % Preserve the source's arrow, leaving a break where the live conclusion occupies its lane.
+ \node[inner sep=.1mm,anchor=north west](r224FlowText)at([yshift=-10.9mm]r224Diag.south){\BookRInk{令 \(t=x^2\)，则 \(5t^2+6at+3b=0\)，\(\Delta=36a^2-60b=12(3a^2-5b)<0\)}};
+ \draw[r-arrow,-](r224Diag.south)--([yshift=-3.0mm]r224Diag.south);
+ \draw[r-arrow]([yshift=-7.5mm]r224Diag.south)--(r224FlowText.north west);}\par
+\end{booksolution}
+\vspace{4.3mm}
+\end{bookexample}
+\BookRPace{18.65}
+\begin{bookexample}{ex-l06-016}
+证明 \(2^x-x^2-1=0\) 有且仅有三个根．
+\begin{bookiproof}
+\BookRItems\BookRItem{ex-l06-016-existence}存在性．\par
+令 \(f(x)=2^x-x^2-1=0\)，\BookRUnder{r224Observe}{显然 \(x_1=0,x_2=1\) 为根}，又 \(f(2)=-1<0\)，\(f(5)=2^5-25-1=6>0\)，则 \(f(x)=0\) 在 \((2,5)\) 内\BookRMark{r224Exist}{至少有一个根}，即 \(f(x)=0\) 至少有三个根．%
+\BookRLabelAt{r224Observe.north}{0}{2.25}{south}{观察法}%
+\BookRCallout{r224Exist.south west}{9.1}{-5.15}{west}{west}{-68}{179}{\BookRZeroth，不具唯一性}\par
+\indent\BookRItem{ex-l06-016-uniqueness}唯一性．\par
+由 \BookRUnder{r224Continue}{\(f'(x)=2^x\cdot\ln2-2x\)}，\(f''(x)=2^x\cdot\ln^2 2-2\)，\BookRUnder{r224Third}{\(f'''(x)=2^x\cdot\ln^3 2\ne0\)}，知 \(f(x)=0\) 至多有三个根，即 \(f(x)=0\) 有且仅有三个根．%
+\BookRCallout{r224Continue.south east}{6.6}{-4.2}{west}{west}{-54}{177}{单调性不好判断就继续求导}%
+\BookRCallout{r224Third.south}{-3.5}{-4.0}{west}{west}{-78}{180}{\(f'''(x)=0\) 至多 \(0\) 个根\(\mathop{\Longrightarrow}\limits_{\text{个数}}^{\text{阶数换}}\)\(f(x)=0\) 至多 \(0+3=3\) 个根}\par
+\end{bookiproof}
+\end{bookexample}
+
+\begin{bookexample}{ex-l06-017}
+已知方程 \(\mathrm e^x=kx\) 有且仅有一个实根，则 \(k\) 的取值范围是\BookBlank ．\par
+\BookAnalysis{含参方程（不等式）的讨论．题中“有且仅有一个实根”表示 \(y=\dfrac{\mathrm e^x}{x}\) 与 \(y=k\) 两条曲线的交点仅有一个．}
+\begin{booksolution}
+应填 \(k=\mathrm e\) 或 \(k<0\)．\par
+% This same solution has two methods on original 225.

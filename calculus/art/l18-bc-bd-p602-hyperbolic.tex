@@ -1,0 +1,32 @@
+% 图2，两图共享同一双曲函数定义。虚线是两个半指数渐近参照。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-48,-11.5)rectangle(48,38.0);
+\begin{scope}[shift={(-24,0)}]
+ \draw[bc axis](-21,0)--(22.4,0)node[bc mark,below left]{\(x\)};
+ \draw[bc axis](0,-10.8)--(0,32.05)node[bc mark,right]{\(y\)};
+ \foreach \s in {-1,1}{\draw[bc dash,smooth,domain=-2.52:4.1,samples=91,variable=\p]
+    plot({\s*5.03*\p},{4.72*.5*exp(-\p)});}
+ \draw[bc ink,smooth,domain=-2.50:2.50,samples=91,variable=\p]
+  plot({5.03*\p},{2.36*(exp(\p)+exp(-\p))});
+ \foreach \v in {-1.62,-.72,.79,1.62}{
+  \draw[bc dash]({\v*5.03},0)--({\v*5.03},{2.36*(exp(\v)+exp(-\v))});}
+ \node[bc mark,above right]at(0,4.75){\(1\)};
+ \node[bc mark,below right]at(0,0){\(O\)};
+ \node[bc mark,anchor=east]at(-10.35,31.6){\(y=\frac12\BookBDE^{-x}\)};
+ \node[bc mark,anchor=west]at(8.8,33.05){\(y=\frac12\BookBDE^x\)};
+ \node[bc mark,right]at(2.58,17.0){\(y=\BookBDCh x\)};
+\end{scope}
+\begin{scope}[shift={(23.5,0)}]
+ \draw[bc axis](-21,0)--(23.75,0)node[bc mark,below left]{\(x\)};
+ \draw[bc axis](0,-10.8)--(0,32.05)node[bc mark,right]{\(y\)};
+ \foreach \s in {-1,1}{\draw[bc dash,smooth,domain=-2.57:4.1,samples=91,variable=\p]
+    plot({\s*5.03*\p},{4.72*.5*exp(-\p)});}
+ \draw[bc ink,smooth,domain=-1.52:2.55,samples=84,variable=\p]
+  plot({5.03*\p},{2.36*(exp(\p)-exp(-\p))});
+ \node[bc mark,above right]at(.5,7.1){\(\frac12\)};
+ \node[bc mark,below right]at(0,0){\(O\)};
+ \node[bc mark,anchor=east]at(-8.7,35.25){\(y=\frac12\BookBDE^{-x}\)};
+ \node[bc mark,anchor=west]at(9,35.25){\(y=\frac12\BookBDE^x\)};
+ \node[bc mark,right]at(8.0,7.1){\(y=\BookBDSh x\)};
+\end{scope}
+\end{tikzpicture}

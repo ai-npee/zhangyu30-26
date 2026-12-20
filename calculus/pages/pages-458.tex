@@ -1,0 +1,61 @@
+% 原印458：例16.3补注，比较判别法、例16.4两法和跨页调和定义注1。
+\BookAOPage{458}{17.25}{.05}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.55mm,bottom=2.55mm]
+\BookAOLiteralNote{19.65}这个级数的和是著名的欧拉数$\mathrm e$．可在
+ \BookAOM{\mathrm e^x=\BookAOSum{n=0}{\dfrac{x^n}{n!}}}中，令$x=1$，则有
+ \BookAOM{\BookAOSum{n=0}{\dfrac1{n!}}=\mathrm e}．
+\end{booknote}
+\end{bookexample}
+\BookAOG{3.25}
+\BookAOPart{comparison}{2}{比较判别法．}
+\BookAOG{2.7}
+\indent 给出两个正项级数\BookAOM{\BookAOSum{n=1}{u_n}}和\BookAOM{\BookAOSum{n=1}{v_n}}，
+ 如果\BookNUnder{ao458-tail}{从某项起}有$u_n\leqslant v_n$成立，则\par
+\BookAOArrow{ao458-tail.north}{7.3}{6.5}{west}{67}{182}{前有限项不影响敛散性}
+\BookAOG{2.6}
+\indent\BookAOTarget{part-l16-comparison-convergent}\BookCirc{1}若\BookAOM{\BookAOSum{n=1}{v_n}}收敛，
+ 则\BookAOM{\BookAOSum{n=1}{u_n}}也收敛；\par
+\BookAOG{2.45}
+\indent\BookAOTarget{part-l16-comparison-divergent}\BookCirc{2}若\BookAOM{\BookAOSum{n=1}{u_n}}发散，
+ 则\BookAOM{\BookAOSum{n=1}{v_n}}也发散．\par
+\BookAOG{1.95}
+\indent 有人通俗地念成：\textbf{两个正项级数，若大的收敛，则小的必收敛；若小的发散，则大的必发散}．
+ 对于记忆来讲，这种念法未尝不可．\par
+\BookAOG{1.45}
+\begin{bookexample}{ex-l16-004}
+以下结论，正确的是\BookALChoiceBlank．\par
+\BookAOG{2.4}
+\BookACTwoCol{ex-l16-004}
+ {\BookAOM{\BookAOSum{n=1}{\ln\left(1+\dfrac1n\right)}}收敛，\BookAOM{\BookAOSum{n=1}{\dfrac1n}}收敛}
+ {\BookAOM{\BookAOSum{n=1}{\ln\left(1+\dfrac1n\right)}}收敛，\BookAOM{\BookAOSum{n=1}{\dfrac1n}}发散}
+ {\BookAOM{\BookAOSum{n=1}{\ln\left(1+\dfrac1n\right)}}发散，\BookAOM{\BookAOSum{n=1}{\dfrac1n}}收敛}
+ {\BookAOM{\BookAOSum{n=1}{\ln\left(1+\dfrac1n\right)}}发散，\BookAOM{\BookAOSum{n=1}{\dfrac1n}}发散}
+\begin{booksolution}
+应选\BookNRef{ex-l16-004-choice-D}{(D)}．\par
+\BookAOG{1.6}
+\indent\textbf{方法一}\quad 当$x>0$时，有$x>\ln(1+x)>0$，所以对任意的正整数$n$，
+ 显然也有\BookAOM{\dfrac1n>\ln\left(1+\dfrac1n\right)}．我们可以先研究
+ \BookAOM{\BookAOSum{n=1}{\ln\left(1+\dfrac1n\right)}}的敛散性，若发散，可用\BookNRef{part-l16-comparison}{比较判别法}得出结论．\par
+\BookAOG{2.1}
+\BookAOD{\BookAOSum{n=1}{\ln\left(1+\dfrac1n\right)}=\BookAOSum{n=1}{\ln\dfrac{n+1}{n}}\text{，}}
+\BookAOG{1.55}
+\noindent 其部分和\par
+\BookAOG{1.65}
+\BookAOD{S_n=\ln\dfrac21+\ln\dfrac32+\cdots+\ln\dfrac{n+1}{n}
+ =(\ln2-\ln1)+(\ln3-\ln2)+\cdots+[\ln(n+1)-\ln n]=\ln(n+1)\text{．}}
+\BookAOG{1.1}
+\indent 因为\BookAOM{\BookAOLim S_n=\BookAOLim\ln(n+1)=+\infty}，所以
+ \BookAOM{\BookAOSum{n=1}{\ln\left(1+\dfrac1n\right)}}发散，
+ 根据正项级数的\BookNRef{part-l16-comparison}{比较判别法}，有\BookAOM{\BookAOSum{n=1}{\dfrac1n}}发散．\par
+\BookAOG{.85}
+\indent 选\BookNRef{ex-l16-004-choice-D}{(D)}．\par
+\BookAOG{1.75}
+\indent\textbf{方法二}\quad\BookAOM{\BookAOSum{n=1}{\ln\left(1+\dfrac1n\right)}}发散见
+ \BookNRef{ex-l16-001}{例16.1}的\BookNRef{note-l16-telescoping-application}{应用}．
+\end{booksolution}
+\end{bookexample}
+\BookAOG{2.05}
+\begin{bookAOcontinuednote}{series-l16-harmonic}{1}
+ \BookAOM{\BookAOSum{n=1}{\dfrac1n}=1+\dfrac12+\dfrac13+\cdots+\dfrac1n+\cdots}，
+ 这个级数从第二项起，每项都是其左右两个相邻项的\textbf{调和平均数}．
+ 所谓数$c$是数$a$与数$b$的调和平均数就是指它们之间满足下面这个式子：\par

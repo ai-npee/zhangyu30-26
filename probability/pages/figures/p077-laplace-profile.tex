@@ -1,0 +1,15 @@
+% Source's blue shaded peak; density curve drawn from (1/2)e^{-|x|}.
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.48pt,>=Latex,
+ every node/.style={font=\bookbrush\fontsize{8.2bp}{9.6bp}\selectfont,inner sep=.26mm,text=annotblue}]
+ \useasboundingbox(0,-.8)rectangle(49.82,30.5);
+ \begin{scope}[shift={(19.2,16.0)}]
+  \path[fill=wash!85!pressblue](-11.2,0)--plot[domain=-11.2:15.5,variable=\s,samples=75]
+   ({\s},{4.95*exp(-abs(\s)/8.5)})--(15.5,0)--cycle;
+  \draw[annotblue]plot[domain=-11.2:15.5,variable=\s,samples=75]({\s},{4.95*exp(-abs(\s)/8.5)});
+  \draw[annotblue,->](-11.0,0)--(22.3,0)node[right]{$x$};
+  \draw[annotblue,->](0,-7.0)--(0,14.5)node[left]{$y$};
+  \node[below left]at(0,0){$O$};
+ \end{scope}
+ \node[align=left,anchor=west]at(8.5,2.80){积分收敛的部分面积为$1$，\\[1.2mm]
+ 最好记住，即$\displaystyle\int_{-\infty}^{0}\mathrm e^x\,\mathrm dx=1$};
+\end{tikzpicture}

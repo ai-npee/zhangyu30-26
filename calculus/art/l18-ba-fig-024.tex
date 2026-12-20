@@ -1,0 +1,13 @@
+% 原图18-24，Ω内封闭Σ1包奇点，画两内外法向。
+\begin{tikzpicture}[x=.78mm,y=.79mm]
+ \coordinate(O)at(0,0);
+ \draw[ba line](O)circle(11.75);
+ \draw[ba line](-11.75,0)arc(180:360:11.75 and 5.32);
+ \draw[ba hidden](-11.75,0)arc(180:0:11.75 and 5.32);
+ \draw[ba hidden](O)circle(6.16);
+ \draw[ba hidden](O)ellipse(6.16 and 2.6);
+ \draw[ba axis](3.62,11.15)--(5.10,16.32);
+ \draw[ba axis](2.16,5.45)--(4.01,9.05);
+ \node[ba lab,anchor=west]at(11,10.80){\(\Sigma\)};
+ \node[ba lab,anchor=west]at(4.75,-4.08){\(\Sigma_1\)};
+\end{tikzpicture}

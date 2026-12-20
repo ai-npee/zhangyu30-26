@@ -1,0 +1,37 @@
+% Printed 64, source physical 72. The one genuine long double-line equality carries 「记」.
+\LinCanvasBegin{226}
+\LTLine{0}{8.83}{从而有}
+\LTMathFit{73.92}{20.24}{138.9}{(\BS A\BS E_{12})\BS E_{23}(1)=\BS A\BS E_{12}\BS E_{23}(1)
+ =\BS A\BTSwap\BTShift=\BS A\BTFourteen=\BS A\BS Q=\BS C\text{，}}
+\LTLine{0}{39.62}{其中 \(\displaystyle\BS Q=\BTFourteen\)，故应选 (D)．}
+
+\LTLine{6.65}{53.35}{\BFQuestion{bf-ex-2-15}设}
+\LTMath{73.15}{69.39}{\BS A=\BTFive\text{，}}
+\LTLine{0}{88.11}{求 \(\BSInv{\BS A}\)．}
+\BFNoteLimit{6.65}{95.52}{145.3}{\bookanalysis\bookwordspace 观察发现矩阵左上方一块和右下方一块都为零矩阵，我们可以运用分块矩阵的知识求逆，将矩阵分}
+\BFNoteLine{0}{105.20}{为 \(\displaystyle\BTZeroBlocks\)，则 \(\displaystyle\BTZeroBlocks^{-1}=\BTZeroInverse\)．}
+\LTLine{6.65}{114.67}{\BFAnswer{bf-ex-2-15}将 \(\BS A\) 分块如下，}
+\LTMath{74.15}{132.69}{%
+ \BS A=\BFTightMat{bt-a5blocks}{4.73}{0\&0\&0\&2\&-1\\0\&0\&1\&1\&2\\0\&0\&-1\&-1\&-1\\
+ 1\&3\&0\&0\&0\\-1\&2\&0\&0\&0\\}{
+  \draw[black!85,line width=.145mm,densely dashed]
+   ($(bt-a5blocks-1-2.north east)!.5!(bt-a5blocks-1-3.north west)$)--
+   ($(bt-a5blocks-5-2.south east)!.5!(bt-a5blocks-5-3.south west)$)
+   ($(bt-a5blocks-3-1.south west)!.5!(bt-a5blocks-4-1.north west)$)--
+   ($(bt-a5blocks-3-5.south east)!.5!(bt-a5blocks-4-5.north east)$);}
+ \BookTransformEquals{记}\BTZeroBlocks\text{，}}
+\LTLine{0}{150.7}{其中，}
+\LTMath{73.25}{162.52}{\BS B=\BTEleven\text{，}\BS C=\LinMat{1&3\\-1&2}\text{．}}
+\LTLine{6.65}{175.99}{由\BTRefE 知}
+\LTMath{73.23}{191.59}{\BSInv{\BS B}=\BTElevenInv\text{，}}
+\LTPen{92.85}{183.51}{利用 \(\displaystyle[\BS B:\BSId]
+ \xrightarrow{\substack{\text{将 }\BS B\text{ 化成 }\BSId\\\text{此时 }\BSId\text{ 就变成 }\BSInv{\BS B}}}
+ [\BSId:\BSInv{\BS B}]\)}
+\LTLine{0}{220.11}{又}
+\LTMath{73.24}{219.61}{\BSInv{\BS C}=\LinMat{\dfrac25&-\dfrac35\\\dfrac15&\dfrac15}\text{，}}
+\LTPen{43.95}{216.03}{\(\displaystyle\BSInv{\BS C}=\frac{\BSAdj{\BS C}}{|\BS C|}\)}
+\LinBlueArrow(74.93,228.55)..controls(66.22,231.28)and(56.72,229.39)..(51.30,224.21);
+\LTPen{87.45}{214.84}{主对调，副变号，乘行列式的倒数\\[.7mm]
+ \(\displaystyle\BSInv{\BS C}=\frac15\LinMat{2&-3\\1&1}\)}
+\LinCanvasEnd
+

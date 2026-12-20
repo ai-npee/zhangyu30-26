@@ -1,0 +1,52 @@
+% 原印35 = PDF物理43。九、克拉默法则。
+\LinCanvasBegin{226}
+% LR35QR：节题右侧无图说，位置可选，不读取扫码内容。
+\LTOriginalQRMark{134.4}{8.3}
+\LTSection{0}{8.2}{lin-b4-cramer}{克拉默法则}
+\LinBlueArrow(31.1,10.05)to[bend left=14](36.55,10.58);
+\LTPen{37.4}{8.05}{随着计算机的发展，克拉默法则的地位逐\\渐降低，能对结论作简单识记即可}
+\LTLine{6.65}{25.65}{(1) 对\LinUnderline{\(n\)个方程\(n\)个未知数}（这是前提）的\LinUnderline{非齐次线性方程组}}
+\LTPen{25.2}{29.15}{使用条件}
+\LTPen{102.6}{26.15}{指自由项\(b_1,b_2,\cdots,b_n\)\\不全为0的线性方程组}
+\LinBlueArrow(83.95,27.3)to[bend right=17](101.95,28.15);
+\LTMath{72.2}{40.5}{\LVsys{a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n&=b_1,\\[-1.65mm]
+ a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n&=b_2,\\[-1.65mm]
+ \hfill\cdots\cdots\hfill&\\[-1.65mm]a_{n1}x_1+a_{n2}x_2+\cdots+a_{nn}x_n&=b_n,}}
+\LTLine{0}{64.5}{若系数行列式 \(D=\LinDet{a_{11}&a_{12}&\cdots&a_{1n}\\a_{21}&a_{22}&\cdots&a_{2n}\\
+ \vdots&\vdots&&\vdots\\a_{n1}&a_{n2}&\cdots&a_{nn}}\ne0\)，则方程组有唯一解，且解为}
+\LTMath{72.5}{82.8}{x_i=\frac{D_i}{D},\qquad i=1,2,\cdots,n\text{，}}
+\LTLine{0}{91.4}{式中，\(D_i\)是由常数项\(b_1,b_2,\cdots,b_n\)替换\(D\)中第\(i\)列元素得到的行列式．}
+\LTPen{114.85}{78.3}{用\(\LinMat{b_1\\b_2\\\vdots\\b_n}\)替换\(\LinMat{a_{1i}\\a_{2i}\\\vdots\\a_{ni}}\)得\(D_i\)}
+\LinBlueArrow(15.1,93.45)..controls(55.0,101.5)and(99.4,98.7)..(114.0,89.55);
+\LTNote{0}{98.55}{151.95}{9.7}{}{1.65}{若行列式\(D=0\)，则非齐次方程组无解或有无穷多解，这一点要切记．}
+\LTLine{6.65}{120.55}{\LTDemoPlain\bookwordspace
+ \(\LVsys{x_1-2x_2+x_3&=1,\\x_1+0x_2+0x_3&=2,\\0x_1+x_2+0x_3&=5,}\)}
+\LTPen{50.35}{117.25}{这个题比较好的是可以口算验证
+ \(\LVsys{x_1&=2,\\x_2&=5}\Rightarrow x_3=9\)}
+\LTLine{6.65}{138.95}{由\(D=|\LinV A|=\LinDet{1&-2&1\\1&0&0\\0&1&0}=1\ne0\)，推出这个方程组有唯一解
+ \(x_i=\dfrac{D_i}{D}\)，则}
+\LTPen{115.5}{128.45}{克拉默法则的意义就在于无\\论这个方阵多么复杂，只要\\方阵的行列式不为0，就可\\以用这个法则求解未知数}
+\LinBlueArrow(108.1,124.8)to[out=-67,in=91](114.3,145.2);
+\LTMathFit{76.0}{158.55}{147}{%
+ x_1=\frac{D_1}{D}=\frac{\LinDet{1&-2&1\\2&0&0\\5&1&0}}{1}
+   =\frac{2}{1}=2\text{，}\quad
+ x_2=\frac{D_2}{D}=\frac{\LinDet{1&1&1\\1&2&0\\0&5&0}}{1}
+   =\frac{5}{1}=5\text{，}\quad
+ x_3=\frac{D_3}{D}=\frac{\LinDet{1&-2&1\\1&0&2\\0&1&5}}{1}
+   =\frac{9}{1}=9\text{．}}
+\LTLine{6.65}{177.0}{(2) 对\(n\)个方程\(n\)个未知数（这是前提）的齐次线性方程组}
+\LTMath{73.1}{192.95}{\LVsys{a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n&=\mskip2mu0,\\[-1.65mm]
+ a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n&=\mskip2mu0,\\[-1.65mm]
+ \hfill\cdots\cdots\hfill&\\[-1.65mm]a_{n1}x_1+a_{n2}x_2+\cdots+a_{nn}x_n&=\mskip2mu0,}}
+\path[draw=LinR3Pen,densely dashed,rounded corners=1.07mm,line width=.149mm](90.4,182.5)rectangle(96.6,203.35);
+\LinBlueArrow(96.65,182.85)to[bend left=23](102.3,184.5);
+\LTPen{102.2}{185.8}{\(b_1,b_2,\cdots,b_n\)都为0\\我们称这样的方程组为\\齐次线性方程组}
+\LTLine{0}{207.3}{若\(D\ne0\)，则齐次方程组只有零解；若\(D=0\)，则齐次方程组有非零解．}
+\LTPen{14.4}{213.4}{如果用克拉默法则：\(x_i=\dfrac{D_i}{D}\)中\(D_i\)的\\
+ 第\(i\)列都为0，由行列式的线性性质\\
+ 可知\(D_i=0\Rightarrow x_i=0\Rightarrow\)只有零解}
+\LTPen{71.0}{213.4}{以后研究的问题（有无穷多解）\\克拉默不解决它}
+\LinBlueArrow(5.6,208.55)to[bend right=17](13.5,215.95);
+\LinBlueArrow(61.8,208.55)to[bend right=16](70.45,215.65);
+\LinCanvasEnd
+

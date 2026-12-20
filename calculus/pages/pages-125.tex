@@ -1,0 +1,46 @@
+% Original printed 125. Same open note as 124, to continue again in 126.
+\noindent 这两个子列的项在原数列中交错出现．
+\BookHNotePart{2}等差数列．
+
+首项为\BookHM{a_1}，公差为\BookHM{d(d\ne0)}的数列
+\BookHM{a_1,a_1+d,a_1+2d,\cdots,a_1+(n-1)d,\cdots}．
+\BookHNoteItem{1}通项公式\BookHM{a_n=a_1+(n-1)d}．
+\BookHNoteItem{2}前\BookHM n项的和\BookHM{S_n=\frac n2[2a_1+(n-1)d]=\frac n2(a_1+a_n)}．
+\BookHNotePart{3}等比数列．
+
+首项为\BookHM{a_1}，公比为\BookHM{r(r\ne0)}的数列
+\BookHM{a_1,a_1r,a_1r^2,\cdots,a_1r^{n-1},\cdots}．
+\BookHNoteItem{1}通项公式\BookHM{a_n=a_1r^{\,n-1}}．
+\BookHNoteItem{2}前\BookHM n项的和\BookHM{S_n=
+ \begin{cases}na_1,&r=1,\\[.7mm]\dfrac{a_1(1-r^n)}{1-r},&r\ne1.\end{cases}}
+\BookHNoteItem{3}常用\BookHM{1+r+r^2+\cdots+r^{n-1}=\frac{1-r^n}{1-r}\ (r\ne1)}．%
+ \hspace{.7mm}\BookHCyan{\fontsize{7.28bp}{9bp}\selectfont$\longrightarrow$ 有限项和不会发散，收敛和发散的概念，只在无穷项时会涉及}
+\BookHBlueBlock{\(\lhook\joinrel\longrightarrow\) 这两个求和公式针对的前\BookHM n项和，即有限项和，当讨论无穷项和时，需要使用无穷级数理论}
+\BookHGap{1.75}\BookHNotePart{4}单调数列．
+
+若对所有正整数\BookHM n，有\BookHM{a_{n+1}\ge a_n(a_{n+1}\le a_n)}，则称数列\BookHM{\{a_n\}}为单调不减（不增）数列．将\BookHM{\ge(\le)}换成\BookHM{>(<)}，则称为单调递增（递减）数列．单调递增数列与单调递减数列统称为单调数列．
+\BookHGap{1.65}\BookHNotePart{5}有界数列．
+
+若对所有正整数\BookHM n，存在正实数\BookHM M，有\BookHM{|a_n|\le M}，则称数列\BookHM{\{a_n\}}为有界数列．
+
+证明数列有界的几种方法：\BookHM{\left[\begin{aligned}
+&\text{\BookCirc{1}找 }M\text{，使得 }|a_n|\le M\text{；}\\
+&\text{\BookCirc{2}放缩法；}\\
+&\text{\BookCirc{3}找最值；}\\
+&\text{\BookCirc{4}基本不等式法．}
+\end{aligned}\right.}
+\BookHGap{1.70}\BookHNotePart{6}一些常见数列前\BookHM n项的和．
+\BookHNoteItem{1}\BookHM{\sum_{k=1}^{n}k=1+2+3+\cdots+n=\frac{n(n+1)}2}．
+\BookHNoteItem{2}\BookHM{\sum_{k=1}^{n}k^2=1^2+2^2+3^2+\cdots+n^2=\frac{n(n+1)(2n+1)}6}．
+
+\noindent\begin{minipage}[t]{.654\linewidth}\vspace{0pt}\fontsize{9.21bp}{18bp}\selectfont\setlength\parindent{1.18em}\indent
+ \BookStar\,\BookCirc{3}\BookHM{\sum_{k=1}^{n}\frac1{k(k+1)}=
+ \frac1{1\times2}+\frac1{2\times3}+\frac1{3\times4}+\cdots+\frac1{n(n+1)}
+ =\mathord{\tikz[baseline=(term.base)]{\node[ellipse,draw=bookline,line width=.17mm,inner sep=.36mm](term){\BookHM{\frac n{n+1}}};}}}．\par
+ \BookHGap{1.45}\noindent\hspace{7.9mm}\BookHCyan{$\searrow\
+ \displaystyle\BookHLN\sum_{k=1}^n\frac1{k(k+1)}=\BookHLN\frac n{n+1}=1$}\par
+\end{minipage}\hfill
+\begin{minipage}[t]{.321\linewidth}\vspace{0pt}\BookHCyan{\fontsize{7.32bp}{10.8bp}\selectfont$\nearrow$ 怎么算出来的？裂项相消\par
+ \(\displaystyle =1-\frac12+\frac12-\frac13+\frac13-\frac14+\cdots+\frac1n-\frac1{n+1}\)\par
+ \(\displaystyle =1-\frac1{n+1}\)}\par
+\end{minipage}\par

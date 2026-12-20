@@ -1,0 +1,70 @@
+% 原印521：例17.7的最后一句，17.8–9，场论初步与方向导数定义；推广码省去。
+\BookAUPage{521}{16.55}{.45}{18.2}
+\indent 故所求法平面方程为 \(x+3z-3f(0,0)=0\)．\par
+\end{booksolution}
+\end{bookexample}
+\BookAUFlow{521}{16.55}
+\BookAUG{1.78}
+\begin{bookexample}{ex-l17-008}
+曲面 \(z-\mathrm e^z+2xy=3\) 在点 \((1,2,0)\) 处的切平面方程为\BookBlank．\par
+\BookAUG{1.64}
+\begin{booksolution}
+应填 \(2x+y-4=0\)．\par
+\BookAUG{2.07}
+\indent 令 \(F(x,y,z)=z-\mathrm e^z+2xy-3\)，则
+ \(\BookAUV n=\left.(F'_x,F'_y,F'_z)\right|_{(1,2,0)}\)，其中\par
+\BookAUG{1.96}
+\BookAUD{\left.F'_x\right|_{(1,2,0)}=\left.2y\right|_{(1,2,0)}=4,\quad
+ \left.F'_y\right|_{(1,2,0)}=\left.2x\right|_{(1,2,0)}=2,\quad
+ \left.F'_z\right|_{(1,2,0)}=\left.(1-\mathrm e^z)\right|_{(1,2,0)}=0\text{．}}
+\BookAUG{1.9}
+\indent 故切平面方程为 \(4(x-1)+2(y-2)+0\cdot(z-0)=0\)，即 \(2x+y-4=0\)．\par
+\end{booksolution}
+\end{bookexample}
+\BookAUG{2.05}
+\begin{bookexample}[star]{ex-l17-009}
+设 \(f\) 可微，则曲面 \(\mathrm e^{2x-z}=f(\pi y-\sqrt{2}\,z)\) 是\BookALChoiceBlank．\par
+\BookAUG{1.82}
+\BookAQFourChoice{ex-l17-009}{\BookAURef{sol-ex-l17-009}{旋转抛物面}}{\BookAURef{sol-ex-l17-009}{双叶双曲面}}{\BookAURef{sol-ex-l17-009}{单叶双曲面}}{\BookAURef{sol-ex-l17-009}{柱面}}
+\BookAUG{1.62}
+\begin{booksolution}
+\BookAUKey{sol-ex-l17-009}应选\BookACChoiceRef{ex-l17-009}{D}．\par
+\BookAUG{1.4}
+\indent 设 \(F=f(\pi y-\sqrt{2}\,z)-\mathrm e^{2x-z}\)，则曲面上任一点处的法向量为\par
+\BookAUG{1.46}
+\noindent\hspace*{42.0mm}\BookAUM{\BookAUV n=(-2\mathrm e^{2x-z},\pi f',-\sqrt2 f'+\mathrm e^{2x-z})}．\par
+\BookAUFixed{au521-cylinder-direction}{136.55}{94.30}{\BookAUKey{diagram-l17-cylinder-direction}%
+ \BookAURef{ex-l17-009}{\BookAUArt{cylinder-normal}}}
+\BookAUG{1.58}
+\indent 设某定向量 \(\BookAUV\tau=(a,b,c)\)（\(a,b,c\) 不同时为零）与 \(\BookAUV n\) 垂直，即\par
+\BookAUG{1.50}
+\noindent\hspace*{30.1mm}\BookAUM{\BookAUV n\cdot(a,b,c)=-2a\mathrm e^{2x-z}
+ +\pi bf'+(-\sqrt2 f'+\mathrm e^{2x-z})c\equiv0}，\par
+\BookAUG{1.75}
+\noindent 解得 \BookAUM{a=\dfrac c2,\ b=\dfrac{\sqrt2}{\pi}c}，令 \(c=1\)，则
+ \BookAUM{a=\dfrac12,\ b=\dfrac{\sqrt2}{\pi}}，这样曲面上任一点处的法向量 \(\BookAUV n\) 均与定向量
+ \BookAUM{\left(\dfrac12,\dfrac{\sqrt2}{\pi},1\right)} 垂直，这说明该曲面是柱面．\par
+\end{booksolution}
+\end{bookexample}
+\BookAUFlow{521}{16.55}
+\BookAUG{17.12}
+\BookATMajor{场论初步}{field}
+\BookAUG{8.00}
+\indent 什么叫“场”？从数学上说，场就是空间区域 \(\Omega\) 上的一种对应法则．\par
+\BookAUG{1.55}
+\BookAUStartParts
+\BookAUPart{scalar-field}{如果 \(\Omega\) 上的每一点 \(M(x,y,z)\) 都对应着一个数量 \(u\)，则在 \(\Omega\) 上就确定了一个数量函数
+ \(u=u(x,y,z)\)，它表示一个\textbf{数量场}．数量场的例子很多，比如温度场，温度场只讲大小，不讲方向．}
+\BookAUG{1.35}
+\BookAUPart{vector-field}{如果 \(\Omega\) 上的每一点 \(M(x,y,z)\) 都对应着一个向量 \(\BookAUV F\)，则在 \(\Omega\) 上就确定了一个向量函数}
+\BookAUG{1.49}
+\BookAUD{\BookAUV F(x,y,z)=P(x,y,z)\BookAUV i+Q(x,y,z)\BookAUV j+R(x,y,z)\BookAUV k\text{，}}
+\BookAUG{1.23}
+\noindent 它表示一个\textbf{向量场}．向量场的例子也很多，比如引力场，引力场既讲大小，也讲方向．\par
+\BookAUG{3.86}
+\BookATMinor{方向导数}{directional-derivative}
+\BookAUG{2.55}
+\indent\BookAUKey{def-l17-directional-derivative}\BookAURef{formula-l17-directional-definition}{\textbf{定义}}\quad
+ 设三元函数 \(u=u(x,y,z)\) 在点 \(P_0(x_0,y_0,z_0)\) 的某空间邻域 \(U\subset\mathbf R^3\) 内有定义，
+ \(l\) 为从点 \(P_0\) 出发的射线，\(P(x,y,z)\) 为 \(l\) 上且在 \(U\) 内的任一点，则\par
+% 522续这一定义（无开放环境），首三行cases，随后真图17-4。

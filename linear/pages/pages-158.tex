@@ -1,0 +1,33 @@
+% Printed 158, physical 166. Continuation of 5.14 (2), genuine (3), and opening of 5.15 Method I.
+\LinCanvasBegin{226}
+\LTMathFit{74.06}{9.69}{139.70}{|\lambda\BFourteenEW-\BS B|=\LinDet{\lambda-1&0&0\\-1&\lambda-2&-2\\-1&-1&\lambda-3}
+ =(\lambda-1)(\lambda^2-5\lambda+4)=(\lambda-1)^2(\lambda-4)=0\text{，}}
+\LTLine{0}{23.06}{故 \(\BS B\) 的特征值为 \(1,1,4\)，所以 \(\BS A\) 的特征值也为 \(1,1,4\)．}
+\LTLine{6.65}{30.90}{\BElevenPartMark{a}{b16-ex514}{3}对于矩阵 \(\BS B\)，当 \(\lambda_1=\lambda_2=1\) 时，由
+ \((\BFourteenEW-\BS B)\BS x=\BNZeroVec\)，即}
+\LTMath{75.03}{44.45}{\LinMat{0&0&0\\-1&-1&-2\\-1&-1&-2}\LinMat{x_1\\x_2\\x_3}
+ =\LinMat{0\\0\\0}\text{，}}
+\LTLine{0}{57.99}{得基础解系 \(\BElevenXi1=[1,-1,0]^{\mathrm T},\ \BElevenXi2=[-2,0,1]^{\mathrm T}\)；}
+\LTLine{6.65}{66.47}{当 \(\lambda_3=4\) 时，由 \((4\BFourteenEW-\BS B)\BS x=\BNZeroVec\)，即}
+\LTMath{75.03}{79.80}{\LinMat{3&0&0\\-1&2&-2\\-1&-1&1}\LinMat{x_1\\x_2\\x_3}
+ =\LinMat{0\\0\\0}\text{，}}
+\LTLine{0}{93.24}{得基础解系 \(\BElevenXi3=[0,1,1]^{\mathrm T}\)．}
+\BFRichline{6.65}{107.02}{145.35}{令
+ \(\displaystyle\BS Q=[\BElevenXi1,\BElevenXi2,\BElevenXi3]=\LinMat{1&-2&0\\-1&0&1\\0&1&1}\)，有
+ \(\displaystyle\BS Q^{-1}\BS B\BS Q=\BSixteenLambda=\LinMat{1&0&0\\0&1&0\\0&0&4}\)，故有}
+\LTMath{77.02}{125.86}{\BS Q^{-1}\BS B\BS Q=\BS Q^{-1}\BS C^{-1}\BS A\BS C\BS Q
+ =\BSixteenLambda=\LinMat{1&0&0\\0&1&0\\0&0&4}\text{．}}
+\BFRichline{6.65}{144.27}{145.35}{取 \(\displaystyle\BS P=\BS C\BS Q=\BSixteenBasis\LinMat{1&-2&0\\-1&0&1\\0&1&1}
+ =[\BSixteenAlpha1-\BSixteenAlpha2,-2\BSixteenAlpha1+\BSixteenAlpha3,\BSixteenAlpha2+\BSixteenAlpha3]\)，则有}
+\LTMath{77.46}{164.01}{\BS P^{-1}\BS A\BS P=\LinMat{1&0&0\\0&1&0\\0&0&4}\text{．}}
+\BFRichline{6.65}{176.77}{145.35}{\BFQuestion{b16-ex515}设 \(\BS A\) 是3阶矩阵，已知
+ \(\BS A\BElevenXi i=i\BElevenXi i(i=1,2,3)\)，其中
+ \(\BElevenXi1=[1,0,0]^{\mathrm T}\)，\(\BElevenXi2=[1,1,0]^{\mathrm T}\)，}
+\LTLine{0}{185.26}{\(\BElevenXi3=[1,1,1]^{\mathrm T}\)，则矩阵 \(\BS A=\)\rule[-.57ex]{10.35mm}{.46pt}．}
+\LTLine{6.65}{198.18}{\BFAnswer{b16-ex515}应填 \(\displaystyle\LinMat{1&1&1\\0&2&1\\0&0&3}\)．}
+\BFRichline{6.65}{211.33}{145.35}{\LinAt{b16-ex515-method1}\bookmark[level=3,dest=b16-ex515-method1]{例 5.15 方法一}%
+ \BNTerm{方法一}\quad 由题设 \(\BS A\BElevenXi i=i\BElevenXi i(i=1,2,3)\) 知，3阶矩阵
+ \(\BS A\) 有3个互不相同的特征值，所以 \(\BS A\) 可以相似于}
+\BFRichline{0}{219.28}{151.99}{对角矩阵，且 \(\BElevenXi1,\BElevenXi2,\BElevenXi3\) 是3个线性无关的特征向量，
+ 故存在可逆矩阵 \(\BS P=[\BElevenXi1,\BElevenXi2,\BElevenXi3]\)，使得}
+\LinCanvasEnd

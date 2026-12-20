@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=19.45mm,y=16.7mm,baseline=(current bounding box.center)]
+ \path[ahgrey](0,0)plot[samples=51,domain=0:1,variable=\t]({\t*\t},{\t})--(1,0)--cycle;
+ \draw[ahline](0,0)plot[samples=51,domain=0:1,variable=\t]({\t*\t},{\t})--(1,0);
+ \draw[ahguide](0,0)plot[samples=51,domain=0:1](\x,{\x*\x}) (0,1)--(1,1);
+ \draw[ahaxis](-.17,0)--(1.39,0)node[ahlabel,below]{\(x\)};\draw[ahaxis](0,-.23)--(0,1.44)node[ahlabel,right]{\(y\)};
+ \node[ahlabel,anchor=north east]at(0,0){\(O\)};
+ \node[ahlabel,left]at(0,1){\(1\)};\node[ahlabel,below]at(1,0){\(1\)};
+ \node[ahlabel]at(.54,.52){\(D_{21}\)};\node[ahlabel]at(.67,.22){\(D_{22}\)};
+ \draw[ahline](.67,.815)..controls(.77,.95)and(1.02,1.13)..(1.14,1.04)node[ahlabel,right]{\(y=\sqrt x\)}
+ (.758,.574)..controls(.947,.50)and(1.17,.44)..(1.24,.51)node[ahlabel,right]{\(y=x^2\)};
+\end{tikzpicture}

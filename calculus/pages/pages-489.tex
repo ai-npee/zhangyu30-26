@@ -1,0 +1,57 @@
+% 承 p488 的大注(5)，后例16.32；例16.33的解跨页。
+\BookARPage{489}{17.75}{0}
+\BookVNoteSpace{18.95}{.55}
+\BookAPGap{1.5}
+\noindent\hfill \(\displaystyle\BookARS{\BookNMark{ar489-decomp}{\((an^3+bn^2+cn+d)\)}x^n}\)
+ \quad\BookAPBlue{\(\displaystyle an^3+bn^2+cn+d=\BookARSlot{a}n(n-1)(n-2)+
+ \BookARSlot{3a+b}n(n-1)+\BookARSlot{a+b+c}n+\BookARSlot{d}\)}\par
+\BookNOverlay{\draw[harr] (ar489-decomp.north east)to[out=39,in=188]++(10mm,.2mm);}
+\BookAPGap{1.7}
+\BookARD{\begin{aligned}
+ &=a\BookARS[3]{n(n-1)(n-2)x^n}+(3a+b)\BookARS[2]{n(n-1)x^n}+(a+b+c)\BookARS[1]{nx^n}+d\BookARS{x^n}\\[2.2mm]
+ &=\frac{6ax^3}{(1-x)^4}+\frac{2(3a+b)x^2}{(1-x)^3}
+ +\frac{(a+b+c)x}{(1-x)^2}+\frac{d}{1-x}(-1<x<1)\text{．}
+\end{aligned}}
+\BookAPGap{2.9}
+\indent 例如 \(\displaystyle\BookARS{(n^3-1)x^{2n}}=\BookARS{(n^3-1)(x^2)^n}
+=\BookNMark{ar489-example}{\(\dfrac{6x^6}{(1-x^2)^4}\)}
++\dfrac{6x^4}{(1-x^2)^3}+\dfrac{x^2}{(1-x^2)^2}-\dfrac1{1-x^2}(-1<x<1)\)．\par
+\BookAPPoint{ar489-example}{28}{8.2}{south west}{north}{49}{\(a=1,b=c=0,d=-1\)}
+\end{bookhcontinuednote}
+\BookAPPace{17.75}
+\BookAPGap{2.6}
+\begin{bookexample}{ex-l16-032}
+求幂级数 \(\BookARZ[1]{\frac{(-1)^{n-1}}{2n-1}x^{2n}}\) 的和函数．
+\BookAPGap{1.5}
+\begin{booknanalysis}
+\(2n-1\) 为分母，应先求导、后积分，注意求导前，应先提一个 \(x\)，变为
+ \(x\BookARZ[1]{\frac{(-1)^{n-1}}{2n-1}x^{2n-1}}\)，求导
+ \(\BookARZ[1]{\frac{(-1)^{n-1}}{2n-1}x^{2n-1}}\) 这部分，然后对其和函数进行积分．
+\end{booknanalysis}
+\begin{booksolution}
+由\BookARJ{ex-l16-023}{例16.23}知该级数的收敛域为 \([-1,1]\)．\par
+\BookAPGap{1.7}
+\indent 设 \(\displaystyle S(x)=\BookARS[1]{\frac{(-1)^{n-1}}{2n-1}x^{2n-1}}(-1\leqslant x\leqslant1)\)，
+ 由于 \(\displaystyle S'(x)=\BookARS[1]{(-1)^{n-1}x^{2n-2}}=\frac1{1+x^2}\)，且 \(S(0)=0\)，
+ 因此 \(\displaystyle S(x)=\int_0^x\frac{\mathrm dt}{1+t^2}+S(0)=\arctan x\)，从而\par
+\BookAPGap{1.7}
+\BookARD{\BookARS[1]{\frac{(-1)^{n-1}}{2n-1}x^{2n}}=xS(x)=x\arctan x(-1\leqslant x\leqslant1)\text{．}}
+\end{booksolution}
+\BookAPGap{1.4}
+\BookARMethod{求和函数，先求收敛域，结合 \(\dfrac{(-1)^{n-1}}{2n-1}\) 的特点，应先求导化为简单的幂级数，然后再积分．}
+\BookAPGap{1.2}
+\BookARFormula{formula-l16-arctan-derived}{\(\displaystyle\left[\BookARS[1]{\frac{(-1)^{n-1}}{2n-1}x^{2n-1}}\right]'
+ =\frac1{1+x^2},\ -1\leqslant x\leqslant1\)．}
+\end{bookexample}
+\BookAPPace{17.75}
+\BookAPGap{1.7}
+\begin{bookexample}{ex-l16-033}
+设数列 \(\{a_n\}\) 满足 \(a_1=1,(n+1)a_{n+1}=\left(n+\dfrac12\right)a_n\)，证明：当 \(\lvert x\rvert<1\) 时，
+ 幂级数 \(\BookARZ[1]{a_nx^n}\) 收敛，并求其和函数．
+\begin{booknanalysis}
+本题给出的是幂级数系数的递推关系式，因为不缺项，故利用 \(\displaystyle\BookAPLim\left|\frac{a_{n+1}}{a_n}\right|\)
+ 研究收敛区间（域），又 \(S(x)=\BookARZ[1]{a_nx^n}\) 是抽象形式下的和函数，所以采用定义法，结合已知的递推公式对
+ \(S(x)\) 求导，然后再求解微分方程即可．
+\end{booknanalysis}
+\begin{booksolution}
+由条件可知，\(a_n\ne0\)，且\par

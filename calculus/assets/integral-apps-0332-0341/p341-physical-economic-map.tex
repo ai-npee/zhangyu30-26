@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0pt,
+ amap/.style={draw=bookteal!67!bookline,densely dotted,line width=.20mm,
+  fill=booknotefill!89!white,inner xsep=1.70mm,inner ysep=1.45mm,
+  anchor=west,font=\normalfont\fontsize{10.45bp}{12bp}\selectfont,text=black}]
+ \path[use as bounding box](0,-1.1)rectangle(144.0,36.5);
+ \node[amap](main)at(32.1,20.6){\BookACMapNode{physics}{section-l12-physics}{物理应用（仅数学一、数学二）}};
+ \node[amap](eco)at(32.1,12.3){\BookACMapNode{economics}{section-l12-economics}{经济应用（仅数学三）}};
+ \node[amap](force)at(92.0,33.4){\BookACMapNode{variable-force}{part-l12-variable-force}{变力沿直线做功}};
+ \node[amap](pump)at(92.0,25.2){\BookACMapNode{pumping}{part-l12-pumping-work}{抽水做功}};
+ \node[amap](water)at(92.0,17.0){\BookACMapNode{hydrostatic}{part-l12-hydrostatic}{静水压力}};
+ \node[amap](grav)at(92.0,8.55){\BookACMapNode{gravitation}{part-l12-gravitation}{引力}};
+ \draw[zzdraw](main.west)--(28.98,20.6)--(28.98,12.3)--(eco.west);
+ \draw[zzdraw](main.east)--(88.8,20.6)
+  (88.8,33.4)--(88.8,8.55)
+  (88.8,33.4)--(force.west)(88.8,25.2)--(pump.west)
+  (88.8,17.0)--(water.west)(88.8,8.55)--(grav.west);
+ \node[acbluelabel,anchor=west](topics)at(32.0,3.25){涉及：\BookCirc{1}平均值；
+  \BookCirc{2}边际与总量关系（用牛顿－莱布尼茨公式处理问题）};
+ \draw[harr]([xshift=-8.15mm]eco.south)--([xshift=-8.15mm,yshift=-4.3mm]eco.south);
+\end{tikzpicture}

@@ -1,0 +1,54 @@
+% Printed (b) and (c); editable axes, radial vectors, transformed ellipse and discrete dots.
+\begin{tikzpicture}[x=1mm,y=-1mm,annotblue,line width=.47pt,line cap=round,>=Straight Barb]
+ \begin{scope}[shift={(43.0,12.4)}]
+  \draw[->](-11.5,0)--(13.0,0)node[below,inner sep=0pt]{\bookannotation{\(x\)}};
+  \draw[->](0,13.2)--(0,-13.3)node[right,inner sep=.28mm]{\bookannotation{\(y\)}};
+  \draw(0,0)circle[radius=6.0mm] (0,0)circle[radius=8.75mm];
+  \draw[->](0,0)--(-5.2,-4.0);
+  \draw[->](0,0)--(4.65,-4.3);
+  \node[inner sep=0pt,anchor=north east]at(-.58,.45){\bookannotation{\(O\)}};
+  \node[inner sep=0pt,anchor=north]at(0,14.2){\bookannotation{(b)}};
+ \end{scope}
+ \node[anchor=north west,inner sep=0pt]at(1,30.0){\bookannotation{\bookcircled{2}\(\,(\symbf X-\symbf\mu)^{\mathsf T}
+  \symbf\Sigma^{-1}(\symbf X-\symbf\mu)
+    =\left\|A^{-1/2}V^{\mathsf T}(\symbf X-\symbf\mu)\right\|^2\)}};
+ \draw[->](20.9,28.8)to[out=-57,in=151](33.2,23.1);
+ \draw[->](39.4,30.2)to[out=-55,in=152](46.4,26.7);
+ \node[anchor=west,inner sep=0pt]at(46.9,26.3){\bookannotation{旋转}};
+ \draw[densely dotted](28.2,37.0)--(36,37.0) (38,37.0)--(51,37.0);
+ \draw[->](31.3,37.7)to[out=92,in=172](34.5,40.7);
+ \draw[->](45.2,37.7)to[out=95,in=172](48.0,40.7);
+ \node[anchor=west,inner sep=.1mm]at(34.8,40.6){\bookannotation{放缩}};
+ \node[anchor=west,inner sep=.1mm]at(48.3,40.6){\bookannotation{平移}};
+ \node[anchor=north west,inner sep=0pt]at(8.4,43.45){\bookannotation{称为马氏距离．在一维时，}};
+ \node[anchor=north west,inner sep=0pt]at(8.4,48.65){\bookannotation{\(\bigl\|A^{-1/2}V^{\mathsf T}(\symbf X-\symbf\mu)\bigr\|\)}};
+ \node[anchor=north west,inner sep=0pt]at(6.4,55.90){\bookannotation{\(\displaystyle
+   =\sqrt{(\symbf X-\symbf\mu)^{\mathsf T}\frac1{\sigma^2}
+        (\symbf X-\symbf\mu)}=\left\|\frac{\symbf X-\symbf\mu}{\sigma}\right\|\)}};
+ \node[anchor=north west,inner sep=0pt,align=left]at(4.05,65.75){\bookannotation{对集中数据值按普通距离}\\
+  \bookannotation{\(A\)近，\(B\)近；但按马氏距}\\
+  \bookannotation{离，\(A\)近，\(B\)远。}\\
+  \bookannotation{故马氏更科学。}};
+ \begin{scope}[shift={(36.7,83.6)}]
+  \draw[->](-12.1,0)--(13.4,0)node[below,inner sep=0pt]{\bookannotation{\(x\)}};
+  \draw[->](0,11.2)--(0,-13.6)node[right,inner sep=.3mm]{\bookannotation{\(y\)}};
+  \draw(0,0)circle[radius=6.65mm];
+  \draw[rotate=36] (.15,-.25)ellipse[x radius=12.25mm,y radius=4.15mm];
+  \begin{scope}
+   \clip(0,0) rectangle (6.65,-6.65);
+   \clip(0,0)circle[radius=6.65mm];
+   \foreach \xx in {.65,1.9,3.15,4.4,5.65,6.9}{\foreach \yy in {.8,2.05,3.3,4.55,5.8}{%
+     \fill(\xx,{-\yy-.30*sin(\xx*130)})circle[radius=.22mm];}}
+  \end{scope}
+  \node[anchor=north east,inner sep=.1mm]at(-.45,.2){\bookannotation{\(O\)}};
+  \fill(-6.1,2.25)circle[radius=.36mm];\fill(5.6,3.5)circle[radius=.36mm];
+  \node[anchor=east,inner sep=.3mm]at(-10.5,4.0){\bookannotation{\(A\)}};
+  \node[anchor=west,inner sep=.1mm]at(6.2,4.7){\bookannotation{\(B\)}};
+  \draw[->](-6.05,2.32)--(-9.05,9.1);
+  \draw[->](5.62,3.6)--(8.3,9.9);
+  \draw[->](-8.9,-5.9)--(-13.4,-8.8);
+  \node[anchor=north]at(0,10.5){\bookannotation{(c)}};
+  \node[anchor=north east,inner sep=0pt]at(-6.0,10.7){\bookannotation{此点更靠近。}};
+  \node[anchor=north west,inner sep=0pt,align=left]at(3.4,12.0){\bookannotation{此点不如}\\\bookannotation{\(A\)靠近。}};
+ \end{scope}
+\end{tikzpicture}

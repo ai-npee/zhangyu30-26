@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+\draw[adaxis](0,7.7)--(0,-38.3)node[adlabel,below left]{$x$};
+\draw[adaxis](-13.7,0)--(20.8,0)node[adlabel,right]{$y$};
+\draw[adguide](-9.17,-3.22)--(11.05,-3.22) (-11.4,-6.0)--(9.1,-6.0);
+\draw[adline](-10.15,-8.08)--(9.11,-8.08)
+ ..controls(7.85,-15.16)and(9.4,-14.14)..(11.06,-16.24)
+ ..controls(13.5,-18.33)and(11.4,-22.26)..(10.91,-24.04)--(-8.74,-24.04)
+ ..controls(-6.85,-20.0)and(-6.36,-16.8)..(-9.19,-15.5)
+ ..controls(-11.14,-13.95)and(-10.97,-10.86)..(-10.15,-8.08);
+\node[adlabel,above left]at(0,0){$O$};\node[adlabel,above left]at(0,-8.08){$a$};\node[adlabel,below left]at(0,-24.04){$b$};
+\node[adlabel,left]at(-10.08,-14.99){$y=f_1(x)$};\node[adlabel,right]at(12.85,-16.55){$y=f_2(x)$};
+\end{tikzpicture}

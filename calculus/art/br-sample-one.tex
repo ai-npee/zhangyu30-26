@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=3.75mm,y=3.75mm,font=\fontsize{7.3bp}{8.0bp}\selectfont,text=bookteal,
+ every node/.style={inner sep=.17mm,outer sep=0pt}]
+ \draw[br blueaxis](-.95,0)--(7.05,0)node[right]{$x$};
+ \draw[br blueaxis](0,-1.82)--(0,1.65)node[above left]{$y$};
+ \draw[br bluegeom]plot[smooth,variable=\u,samples=91,domain=0:6.28318](\u,{1.22*sin(\u r)});
+ \draw[br bluegeom](-1.47,1.47)--(2.78,-2.78)node[above right]{$y=-x$};
+ \draw[br bluegeom](1.571,-1.571)--(3.142,0);
+ \node[below left]at(0,0){$O$};\node[above right]at(3.18,.05){$(\pi,0)$};
+ \node[above]at(1.85,-.91){$r$};
+\end{tikzpicture}
+

@@ -1,0 +1,50 @@
+\bookbody{9.62}{21.9}
+\begin{probanswer}[(C)]
+$A\cup B$与$C$相互独立，即$P[(A\cup B)\cap C]=P(A\cup B)P(C)$．
+\probEqPrefix{\hspace{2em}由}{\begin{aligned}[t]
+ P[(A\cup B)\cap C]&=P(AC\cup BC)\\[.75mm]
+ &=P(AC)+P(BC)-P(AC\cap BC)\\[.75mm]
+ &=P(A)P(C)+P(B)P(C)-P(ABC),
+\end{aligned}}
+\probEqPrefix{而}{\begin{aligned}[t]
+ P(A\cup B)P(C)&=[P(A)+P(B)-P(AB)]P(C)\\[.75mm]
+ &=P(A)P(C)+P(B)P(C)-P(AB)P(C),
+\end{aligned}}
+\par\noindent 所以$A\cup B$与$C$相互独立的充分必要条件为$P(ABC)=P(AB)P(C)$，即$AB$与$C$相互独立．应选(C)．
+\end{probanswer}
+\vspace{2.1mm}
+\begin{probanswer}[$\dfrac12+\dfrac1\pi$]
+\hangindent=-39.55mm\hangafter=-3
+由题设，半圆与直线$y=x$的交点坐标为$(a,\ a)$，如\phantomsection\label{anglefigtext}\mbox{\hyperref[anglefig]{图 \ref*{anglefig}}}所示，阴影区域$D$内任意点与原点连线同$x$轴的夹角$\theta\leqslant\dfrac\pi4$，因此所求概率为
+\probFloatArt{127.1mm}{79.75mm}{44.65mm}{pages/figures/p028-angle}{\probfigurelabel{anglefig}{anglefigtext}}
+\par\vspace{5.55mm}
+\probDisplay{P\{(x,\ y)\in D\}=\left(\frac{\pi a^2}{4}+\frac{a^2}{2}\right)\Big/\frac{\pi a^2}{2}=\frac12+\frac1\pi\text{．}}
+\end{probanswer}
+\vspace{5.25mm}
+\begin{probanswer}[$\dfrac{15}{32}-\dfrac12\ln2$]
+\hangindent=-33.9mm\hangafter=-3
+从$[0,1]$中随机地取两个数$x$与$y$，可以看成从\phantomsection\label{productfigtext}\hyperref[productfig]{图 \ref*{productfig}}所示正方形区域中任取一点，满足\hyperref[conceptgeo]{几何概型}的两个特点．记$\Omega=\{(x,y)\mid 0\leqslant x\leqslant1,\ 0\leqslant y\leqslant1\},\ A=\left\{(x,y)\,\middle\vert\,x+y<\dfrac54,\ xy>\dfrac14\right\}$，对应\hyperref[productfig]{图 \ref*{productfig}}中阴影部分．
+\probFloatArt{138mm}{117.2mm}{30.8mm}{pages/figures/p028-product-sum}{\probfigurelabel{productfig}{productfigtext}}
+\vspace{4.4mm}
+\probDisplay{\begin{aligned}
+ P(A)&=\frac{S_A}{S_\Omega}
+  =\frac{\displaystyle\int_{\frac14}^{1}\left(\frac54-x-\frac1{4x}\right)\mathrm{d}x}{1}
+  =\left.\left(\frac54x-\frac12x^2-\frac14\ln x\right)\right|_{\frac14}^{1}\\[2.85mm]
+ &=\frac{15}{32}-\frac12\ln2\text{．}
+\end{aligned}}
+\end{probanswer}
+\vspace{4.0mm}
+\begin{probanswer}[$1-p$]
+因为
+\probDisplay{P(AB)=P(\overline A\cap\overline B)=P(\overline{A\cup B})=1-P(A\cup B)=1-P(A)-P(B)+P(AB),}
+\probEqPrefix{由此得}{1-P(A)-P(B)=0,}
+\probEqPrefix{所以}{P(B)=1-P(A)=1-p\text{．}}
+\end{probanswer}
+\vspace{2.40mm}\begin{probanswer}[$0.6$]
+因为$0.3=P(A-B)=P(A)-P(AB)=0.7-P(AB)$，由此得$P(AB)=0.7-0.3=0.4$，
+\par\noindent 所以
+\probDisplay{P(\overline{AB})=1-P(AB)=0.6\text{．}}
+\end{probanswer}
+\vspace{3.55mm}
+\begin{probanswer}[$0.25$]
+由\hyperref[pcondlaw]{条件概率}的定义知$\displaystyle P(B\mid A\cup\overline B)=\frac{P(AB)}{P(A\cup\overline B)}$，其中

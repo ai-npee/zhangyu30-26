@@ -1,0 +1,67 @@
+% Printed 148, physical 156. Finish 5.5; genuine Section IV and 2 subgroup anchors into the source map.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.983]
+\LTLine{6.65}{6.43}{\BFAnswer{b15-ex55}应填 \(\displaystyle\frac32\)．}
+\BFRichline{6.65}{22.08}{145.35}{由 \(\displaystyle\BS A\BFifteenUThree=2\BFifteenUThree\)，得
+ \(\BS A\) 的一个特征值 \(\lambda=2\)，其对应的特征向量为
+ \(\displaystyle\BS\alpha=\BFifteenUThree\)，则 \(\BFifteenAdj A\) 的一个特征值为 \(\displaystyle\frac{|\BS A|}{\lambda}\)，}
+\BFRichline{0}{42.44}{151.99}{其对应的特征向量也为 \(\displaystyle\BS\alpha=\BFifteenUThree\)．由
+ \(\displaystyle\BFifteenAdj A\BS\alpha=\frac{|\BS A|}{\lambda}\BS\alpha\)，
+ \(\displaystyle\BFifteenAdj A=\LinMat{A_{11}&A_{21}&A_{31}\\A_{12}&A_{22}&A_{32}\\A_{13}&A_{23}&A_{33}}\)，
+ 得 \(\displaystyle\BFifteenAdj A\BFifteenUThree=
+ \LinMat{A_{11}+A_{21}+A_{31}\\A_{12}+A_{22}+A_{32}\\A_{13}+A_{23}+A_{33}}=\frac{|\BS A|}{\lambda}\BFifteenUThree\)，}
+\LTLine{0}{54.35}{即}
+\LTMath{73.67}{64.63}{A_{11}+A_{21}+A_{31}=\frac32\text{．}}
+\BFourteenMain{0}{79.73}{sim-matrix}{矩阵的相似}
+\LTOriginalQRMark{134.15}{77.12}
+\LTPen{86.37}{78.88}{\(\BS A\) 与 \(\BS B\) 等价：\\[.44mm]
+ 要求 \(\BS A\) 与 \(\BS B\) 同型，\(\BS Q\BS A\BS P=\BS B\)，\\[.44mm]
+ 且 \(\BS Q\) 与 \(\BS P\) 是可逆矩阵．\\[.44mm]
+ 现在我们将条件严格限制一下：\\[.44mm]
+ \(\BS A\) 与 \(\BS B\) 不仅同型且是方阵，可以\\[.44mm]看出相似是特殊化的等价．}
+\BFifteenMinor{6.65}{97.46}{sim-definition}{定义}
+\LTPen{33.63}{97.10}{等价的前提下 \(\BS P\) 与 \(\BS Q\) 没关系，\\[.55mm]
+ 相似的前提下 \(\BS P\) 与 \(\BS Q\) 互为逆矩阵}
+\LinBlueArrow(87.77,105.74)..controls(78.86,100.33)and(78.28,95.45)..(85.18,90.83);
+\BFRichline{6.65}{108.91}{145.35}{设 \(\BS A,\BS B\) 是两个 \(n\) 阶方阵，若存在 \(n\) 阶可逆矩阵 \(\BS P\)，使得
+ \(\BFifteenSim\)，则称 \(\BS A\) 相似于 \(\BS B\)，记成 \(\BS A\sim\BS B\)．}
+\BThirteenNoteBox{0}{117.29}{152.00}{139.57}
+\BFNoteLine{8.60}{121.15}{\booknoteicon\bookwordspace (1) \(\BS A\sim\BS A\)；（反身性）}
+\BFNoteLine{8.60}{128.07}{(2) 若 \(\BS A\sim\BS B\)，则 \(\BS B\sim\BS A\)；（对称性）}
+\BFNoteLine{8.60}{135.23}{\LinAt{b15-sim-transitive}(3) 若 \(\BS A\sim\BS B,\BS B\sim\BS C\)，则 \(\BS A\sim\BS C\)．（传递性）这个性质以后常用．}
+\LTPen{64.31}{126.68}{性质 (3) 最重要}
+\LTPen{103.32}{123.42}{如何证明矩阵相似？\\[.51mm]
+ \BFPointSmall1\,定义法；\\[.51mm]\BFPointSmall2\,传递法．}
+\LinBlueArrow(98.04,133.12)..controls(99.67,130.90)and(101.22,130.08)..(103.07,129.93);
+\BFifteenMinor{6.65}{145.51}{sim-properties}{相似矩阵的性质}
+\LTPen{63.00}{145.11}{考研中用传递性证明相似时一般证 \(\BS A\) 相似于对角矩阵 \(\BS A_1\)，\(\BS B\) 相\\[.57mm]
+ 似于对角矩阵 \(\BS A_2\)，相似的对角矩阵 \(\BS A_1\) 与 \(\BS A_2\) 一样，则 \(\BS A\) 与 \(\BS B\) 相似．}
+\LTArrow{116.60,135.72}{116.60,143.76}
+\LTLine{6.65}{156.97}{若 \(\BS A\sim\BS B\)，则}
+\LTLine{6.65}{164.40}{\BElevenEqMark{b15-sim1}{list}{\bookpoint{1}}\(|\BS A|=|\BS B|\)．}
+\LTPen{30.74}{160.14}{因为 \(\BFifteenSim\)，有 \(|\BS P^{-1}\BS A\BS P|=|\BS B|\)，从而 \(|\BS A|=|\BS B|\)．}
+\LinBlueArrow(24.54,164.79)..controls(26.76,162.31)and(27.48,161.76)..(30.28,161.74);
+\LTLine{6.65}{172.83}{\BElevenEqMark{b15-sim2}{list}{\bookpoint{2}}\(r(\BS A)=r(\BS B)\)．}
+\LTPen{36.51}{169.52}{\BFPointSmall1\,相似是特殊化等价，所以 \(r(\BS A)=r(\BS B)\)；\\[.56mm]
+ \BFPointSmall2\,\(\BFifteenSim\)，\(\BS A\) 右乘矩阵 \(\BS P\)，左乘矩阵 \(\BS P^{-1}\)，秩不变．}
+\LTArrow{30.14,172.62}{35.95,172.62}
+\LTLine{6.65}{181.16}{\BElevenEqMark{b15-sim3}{list}{\bookpoint{3}}\(\BFifteenTrace A=\BFifteenTrace B\)．}
+\LTPen{39.61}{179.56}{因为 \(\BS A\) 与 \(\BS B\) 的特征值一样，特征值之和等于主对角线元素之和．}
+\LTPen{73.72}{184.05}{相似矩阵特征值一样，见\LinGo{b15-common-spectra}{“三”的“3”}}
+\LTArrow{32.79,181.75}{38.84,181.75}
+\LinBlueArrow(66.99,183.13)..controls(67.44,185.05)and(69.19,185.82)..(73.20,185.94);
+\LTLine{6.65}{189.36}{\BElevenEqMark{b15-sim4}{list}{\bookpoint{4}}\(\lambda_A=\lambda_B\)
+ （或 \(|\BFourteenChar|=|\lambda\BFourteenEW-\BS B|\)）．}
+\LTPen{59.92}{196.26}{\(\begin{aligned}
+ |\lambda\BFourteenEW-\BS B|&=|\lambda\BFourteenEW-\BS P^{-1}\BS A\BS P|\\
+ &=|\BS P^{-1}\lambda\BFourteenEW\BS P-\BS P^{-1}\BS A\BS P|\\
+ &=|\BS P^{-1}(\BFourteenChar)\BS P|\\
+ &=|\BFourteenChar|\,.
+ \end{aligned}\)}
+\LinBlueArrow(45.54,192.50)..controls(45.13,198.07)and(49.70,201.97)..(55.90,203.26);
+\LTLine{6.65}{223.75}{\BElevenEqMark{b15-sim5}{list}{\bookpoint{5}}\(r(\BFourteenChar)=r(\lambda\BFourteenEW-\BS B)\)．}
+\LTPen{53.68}{222.40}{\(\BS A\) 与 \(\BS B\) 相似，则 \(\BFourteenChar\) 与 \(\lambda\BFourteenEW-\BS B\) 相似．}
+\LTArrow{47.88,223.70}{53.06,223.70}
+\LTLine{6.65}{231.35}{\BElevenEqMark{b15-sim6}{list}{\bookpoint{6}}\(\BS A,\BS B\) 的各阶主子式之和分别相等．}
+\end{scope}
+\LinCanvasEnd

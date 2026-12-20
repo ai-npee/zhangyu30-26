@@ -1,0 +1,45 @@
+% Printed 59, physical 67. Answer to 2.9, and complete Examples 2.10 and 2.11.
+\LinCanvasBegin{226}
+\LTLine{6.65}{13.28}{\BFAnswer{bf-ex-2-9}应填 \(\displaystyle -\frac1{10}\BSACthree\)．}
+\LTMath{73.22}{31.17}{|\BS A|=\LinDet{1&2&0\\2&2&0\\3&4&5}=-10\ne0\text{，}}
+\LTLine{0}{50.28}{由公式 \(\BS A\BSAdj{\BS A}=|\BS A|\BSId\)，得
+ \(\displaystyle\frac{\BS A}{|\BS A|}\BSAdj{\BS A}=\BSId\)，故 \(\BSAdj{\BS A}\) 可逆，且
+ \(\displaystyle(\BSAdj{\BS A})^{-1}=\frac{\BS A}{|\BS A|}=-\frac1{10}\BSACthree\)．}
+
+\BFRichline{6.65}{63.91}{144.97}{\BFQuestion{bf-ex-2-10}设 \(\BS A,\BS B\) 均为2阶方阵，\(\BSAdj{\BS A},\BSAdj{\BS B}\) 分别为 \(\BS A,\BS B\) 的伴随矩阵，若 \(|\BS A|=2,\ |\BS B|=3\)，则分块}
+\LTLine{0}{74.75}{矩阵 \(\displaystyle\BSCross\) 的伴随矩阵为（\hspace{7.85mm}）．}
+\LTLine{6.65}{88.34}{(A)\(\displaystyle\LinMat{\BSZero&3\BSAdj{\BS B}\\2\BSAdj{\BS A}&\BSZero}\)}
+\LTLine{79.85}{88.34}{(B)\(\displaystyle\LinMat{\BSZero&2\BSAdj{\BS B}\\3\BSAdj{\BS A}&\BSZero}\)}
+\LTLine{6.65}{101.73}{(C)\(\displaystyle\LinMat{\BSZero&3\BSAdj{\BS A}\\2\BSAdj{\BS B}&\BSZero}\)}
+\LTLine{79.85}{101.73}{(D)\(\displaystyle\LinMat{\BSZero&2\BSAdj{\BS A}\\3\BSAdj{\BS B}&\BSZero}\)}
+\BFNoteLine{6.65}{114.50}{\bookanalysis\bookwordspace 令 \(\displaystyle\BS C=\BSCross\)，设
+ \(\displaystyle\BSInv{\BS C}=\LinMat{\BS X_1&\BS X_2\\\BS X_3&\BS X_4}\)，则 \(\BSAdj{\BS C}=|\BS C|\cdot\BSInv{\BS C}\)．}
+\BFNoteLine{6.65}{124.65}{\bookpoint{1}\(|\BS C|=(-1)^{2\times2}|\BS A||\BS B|\)；}
+\BFNoteLimit{6.65}{138.97}{144.97}{\bookpoint{2}由
+ \(\displaystyle\BSCross\LinMat{\BS X_1&\BS X_2\\\BS X_3&\BS X_4}
+   =\LinMat{\BSId&\BSZero\\\BSZero&\BSId}\)，得
+ \(\displaystyle\BSLeftBraces{\BS A\BS X_3=\BSId\text{，}\\\BS B\BS X_1=\BSZero\text{，}\\
+ \BS A\BS X_4=\BSZero\text{，}\\\BS B\BS X_2=\BSId\text{，}}\) 则
+ \(\displaystyle\BSLeftBraces{\BS X_1=\BSZero\text{，}\\\BS X_2=\BSInv{\BS B}\text{，}\\
+ \BS X_3=\BSInv{\BS A}\text{，}\\\BS X_4=\BSZero\text{，}}\) 故
+ \(\displaystyle\BSInv{\BS C}=\LinMat{\BSZero&\BSInv{\BS B}\\\BSInv{\BS A}&\BSZero}\)．}
+\LTLine{6.65}{152.50}{\BFAnswer{bf-ex-2-10}应选 (B)．}
+\LTLine{6.65}{162.09}{\(\displaystyle\LinDet{\BSZero&\BS A\\\BS B&\BSZero}
+ =(-1)^{2\times2}|\BS A|\cdot|\BS B|=6\)，则 \(\displaystyle\BSCross\) 可逆，于是}
+\LTMathFit{73.9}{174.89}{145.75}{\BSCross^*=\LinDet{\BSZero&\BS A\\\BS B&\BSZero}\cdot\BSCross^{-1}
+ =6\LinMat{\BSZero&\BSInv{\BS B}\\\BSInv{\BS A}&\BSZero}
+ =\LinMat{\BSZero&\BSBlueUnder{2\times3\BSInv{\BS B}}\\\BSBlueUnder{3\times2\BSInv{\BS A}}&\BSZero}
+ =\LinMat{\BSZero&2\BSAdj{\BS B}\\3\BSAdj{\BS A}&\BSZero}\text{，}}
+\LTPen{93.85}{166.60}{\(2\times|\BS B|\BSInv{\BS B}\)}
+\LTPen{81.40}{181.29}{\(3\times|\BS A|\BSInv{\BS A}\)}
+\LinBlueArrow(95.10,171.65)..controls(92.87,171.40)and(92.16,170.06)..(93.65,168.13);
+\LinBlueArrow(92.52,177.86)..controls(94.35,178.18)and(96.81,179.71)..(95.21,181.64);
+\LTLine{0}{186.12}{选 (B)．}
+\LTLine{6.65}{193.48}{\BFQuestion{bf-ex-2-11}设 \(\BS A,\BS B\) 是 \(n\) 阶方阵，
+ \(|\BS A|=2,\ |\BS B|=-4\)，则 \(\bigl|2\BSAdj{\BS B}\BSInv{\BS A}\bigr|=\LVblank\)．}
+\LTLine{6.65}{201.83}{\BFAnswer{bf-ex-2-11}应填 \((-8)^{n-1}\)．}
+\LTLine{6.65}{211.88}{因 \(\displaystyle |k\BS A|=k^n|\BS A|\text{，}\ |\BS A\BS B|=|\BS A||\BS B|\text{，}\
+ |\BSInv{\BS A}|=\frac1{|\BS A|}\text{，}\ |\BSAdj{\BS B}|=|\BS B|^{n-1}\)，故}
+\LTMath{74.13}{223.65}{\bigl|2\BSAdj{\BS B}\BSInv{\BS A}\bigr|=2^n|\BSAdj{\BS B}||\BSInv{\BS A}|
+ =2^n|\BS B|^{n-1}\cdot\frac1{|\BS A|}=(-8)^{n-1}\text{．}}
+\LinCanvasEnd

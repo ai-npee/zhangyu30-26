@@ -1,0 +1,62 @@
+% 原印265：8.13尾青注、证明题8.14及蓝批，第四节接真实第8讲导图。
+\BookRVPage{265}{19.1}{0}
+\begin{booknote}[before skip=0pt,after skip=4.35mm,top=2.05mm,bottom=2.05mm]
+当$a\ne1$时，$F'(0)=1\ne a=f(0)$，在包含$x=0$的区间上，$F(x)$不是$f(x)$的原函数．
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}{ex-l08-014}
+\BookCBoundedLine{\dimexpr\linewidth-2em-21.5mm\relax}{设$a>0$，函数$f(x)$在$[0,+\infty)$内连续有界，$C$为任意常数，证明：$y=\mathrm e^{-ax}\left[\BookRVdt0x{f(t)\mathrm e^{at}}+C\right]$}\par
+\noindent 有界．\par
+\indent\BookProofBadge\hspace{.44em}由$f(x)$在$[0,+\infty)$内有界，设$|f(x)|\le M$，则当$x\ge0$时，有\par
+\vspace{2.5mm}
+\BookPIndentedDisplay{31.0mm}{|y(x)|=\left|\mathrm e^{-ax}\left[C+\BookRVdt0x{f(t)\mathrm e^{at}}\right]\right|
+ \leqslant |C\mathrm e^{-ax}|+\mathrm e^{-ax}\left|\BookRVdt0x{f(t)\mathrm e^{at}}\right|
+ \BookSNotes{\node[anchor=west,inner sep=0pt](t)at(8.2mm,1.1mm){\BookRVBlue{使用$|a\pm b|\leqslant|a|+|b|$}};
+ \draw[bookbluedir](.7mm,1.1mm)--(t.west);}}
+\vspace{3.0mm}
+\BookPIndentedDisplay{42.0mm}{\leqslant |C|+\mathrm e^{-ax}\BookRVdt0x{|f(t)\mathrm e^{at}|}
+ \leqslant|C|+M\mathrm e^{-ax}\BookRVdt0x{\mathrm e^{at}}}
+\vspace{3.0mm}
+\BookPIndentedDisplay{42.0mm}{=|C|+\dfrac Ma\BookRVLine{expo265}{(1-\mathrm e^{-ax})}\leqslant|C|+\dfrac Ma\text{，}
+ \BookSNotes{\node[anchor=west,inner sep=0pt](expoProof265)at([xshift=34.5mm,yshift=-2.2mm]expo265.south){%
+ \BookRVBlue{$\BookRVdt0x{\mathrm e^{at}}=\dfrac1a\int_0^x\!\mathrm e^{at}\,\mathrm d(at)=\dfrac1a(\mathrm e^{ax}-1)$}};
+ \draw[bookbluedir]([yshift=-.60mm]expo265.south)to[out=-28,in=177](expoProof265.west);}}
+\vspace{2.26mm}
+\noindent 得证．
+\end{bookexample}
+\vspace{6.2mm}
+\BookRVMain{反常积分}{section-l08-improper}{improper}
+\vspace{7.65mm}
+\BookRVSub{概念}{minor-l08-improper-definition}{improper-definition}
+\vspace{2.8mm}
+\indent 前面已经指出，定积分存在有两个必要条件：一是积分区间有限，二是被积函数有界．如果破坏了积分区间的有限性，就引出\BookSMark{infinite265}{无穷区间上的反常积分}；如果破坏了被积函数的有界性，就引出无界函数的反常积分．\par
+\vspace{1.6mm}
+\noindent\hspace{30mm}\BookSMark{classes265}{\BookRVBlue{$\left\{\begin{array}{l}
+ \text{定积分（常义积分）}\left\{\begin{array}{l}\text{区间有限}\\\text{被积函数有界}\end{array}\right.\\[-.2mm]
+ \text{反常积分（广义积分）}
+ \end{array}\right.$}}%
+ \BookSNotes{\draw[bookbluedir]([xshift=1.5mm]infinite265.south)to[out=-69,in=54]([xshift=37mm]classes265.north west);}\par
+\vspace{2.6mm}
+\indent (1) 无穷区间上反常积分的概念与敛散性．\par
+\indent \textbf{定义\,1}\quad 设$F(x)$是$f(x)$在相应区间上的一个原函数．\par
+\vspace{1.7mm}
+\BookPInlineGraph{.690}{%
+ \BookPLeadDisplay{\hspace{2em}\BookRVAnchor{def-l08-improper-inf-1}\BookCirc{1}}{\BookRVInt a{+\infty}{f(x)}
+ =\lim_{x\to+\infty}F(x)-F(a)\text{，}}
+ \vspace{2.25mm}
+ \noindent 若上述极限存在，则称反常积分收敛，否则称发散．\par
+ \vspace{2.05mm}
+ \BookPLeadDisplay{\hspace{2em}\BookRVAnchor{def-l08-improper-inf-2}\BookCirc{2}}{\BookRVInt{-\infty}b{f(x)}
+ =F(b)-\lim_{x\to-\infty}F(x)\text{，}}
+ \vspace{2.25mm}
+ \noindent 若上述极限存在，则称反常积分收敛，否则称发散．\par
+ \vspace{2.05mm}
+ \BookPLeadDisplay{\hspace{2em}\BookRVAnchor{def-l08-improper-inf-3}\BookCirc{3}}{\BookRVInt{-\infty}{+\infty}{f(x)}
+ =\BookRVInt{-\infty}{x_0}{f(x)}+\BookRVInt{x_0}{+\infty}{f(x)}\text{，}}
+ \vspace{2.25mm}
+ \noindent 若右端两个积分都收敛，则称反常积分收敛，\BookSBox{otherwise265}{否则}称发散．%
+ \BookSNotes{\node[anchor=north,inner sep=0pt](n)at([xshift=-2.15mm,yshift=-2.8mm]otherwise265.south)
+  {\BookRVBlue{只要有一个发散，则原反常积分就发散}};
+  \draw[bookbluedir]([yshift=-.76mm]otherwise265.south)--(n.north);
+ }\par
+}{\input{pages/figures/figure-265-improper-infinite}}

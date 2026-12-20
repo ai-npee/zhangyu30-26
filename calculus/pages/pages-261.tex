@@ -1,0 +1,59 @@
+% Original 261 begins with (C)/(D) under the same ex-l08-010.
+\BookUTop{261}{20.75}{.45}
+\BookUChoicePair{\(N<M<1\)}{\(1<M<N\)}
+\BookAnalysis{考查复合函数 \(f[g(x)]\)．}
+涉及知识点：\(\BookUI0{\frac\pi2}{f(\sin x)}x=\BookUMark{u261Dummy}{\(\displaystyle\BookUI0{\frac\pi2}{f(\cos x)}x\)}\)．\par
+\vspace{-1.90mm}
+\noindent\hspace*{5.55mm}\BookUInk{令 \(x=\dfrac\pi2-t\)，则有
+ \(\displaystyle\BookUI0{\frac\pi2}{f(\sin x)}x\)\(=\)%
+ \BookUMark{u261IntegrationLetter}{\(\displaystyle\BookUI0{\frac\pi2}{f(\cos t)}t\)}．}%
+\BookNOverlay{\draw[u-arrow]([xshift=-.52mm,yshift=.06mm]u261Dummy.south east)
+ to[out=-105,in=23]([xshift=-1.55mm,yshift=.25mm]u261IntegrationLetter.north east);}%
+\BookUCallout{u261IntegrationLetter.south west}{-5.10}{-8.05}{north east}{north east}{231}{58}{积分与字母无关}%
+\BookNOverlay{%
+ \draw[u-graph]([xshift=.1mm,yshift=-.35mm]u261IntegrationLetter.south) -- ++(0,-5.5mm);
+ \draw[u-graph]([xshift=.86mm,yshift=-.35mm]u261IntegrationLetter.south) -- ++(0,-5.5mm);
+ \node[anchor=north west,inner sep=.09mm]at([xshift=-2.15mm,yshift=-6.05mm]u261IntegrationLetter.south)
+ {\BookUInk{\(\displaystyle\BookUI0{\frac\pi2}{f(\cos x)}x\)}};%
+}\par
+\vspace{11.45mm}
+\begin{booksolution}
+应选\BookUSelect{ex-l08-010}{A}．\par
+\(\sin(\sin x),\cos(\cos x)\) 均在 \(\left[0,\dfrac\pi2\right]\) 上连续，由 \(\sin x\leqslant x\) 知
+ \(\sin(\sin x)\leqslant\sin x\)，且 \(\sin(\sin x)\not\equiv\sin x\)
+ \(\left(x\in\left[0,\dfrac\pi2\right]\right)\)，故
+\vspace{1.1mm}
+\BookUMath{\BookUI0{\frac\pi2}{\sin(\sin x)}x<\BookUI0{\frac\pi2}{\sin x}x=1,\quad\text{即 }M<1\text{．}}
+\vspace{1.35mm}
+\BookUPrompt{\hspace{2em}又}{\BookUI0{\frac\pi2}{\cos(\cos x)}x
+ \BookTransformEquals{令 \(x=\dfrac\pi2-t\)}
+ \BookUI0{\frac\pi2}{\cos(\sin t)}t>\BookUI0{\frac\pi2}{\cos t}t=1,\quad \text{即 }N>1,}
+\vspace{.75mm}
+\noindent 因此选\BookUSelect{ex-l08-010}{A}．\par
+\end{booksolution}
+\end{bookexample}
+
+\BookUPace{21.05}
+\vspace{7.5mm}
+\BookUMajor{变限积分}{section-l08-variable}{map-l08-variable}{u261Variable}%
+\BookNOverlay{%
+ \node[anchor=west,inner sep=.10mm](u261VarTip)at([xshift=7.40mm,yshift=2.65mm]u261Variable.north east)
+  {\BookUInk{本质是一个由定积分定义的函数．}};
+ \draw[u-arrow]([xshift=-3.15mm,yshift=-.57mm]u261Variable.north east)
+  to[out=81,in=180](u261VarTip.west);}\par
+\vspace{7.9mm}
+\BookQMinor{概念}{minor-l08-variable-definition}{map-l08-variable-definition}
+\vspace{2.2mm}
+当 \(x\) 在 \([a,b]\) 上变动时，对应于每一个 \(x\) 值，积分 \(\BookUI ax{f(t)}t\) 都有一个确定的值，因此
+ \(\BookUI ax{f(t)}t\) 是一个关于 \(x\) 的函数，记作
+\vspace{.9mm}
+\BookUMath{F(x)=\BookUI ax{f(t)}t\,(a\leqslant x\leqslant b),}
+\noindent 称函数 \(F(x)\) 为\textbf{变上限的定积分}．同理可以定义变下限的定积分和\BookUUnder{u261Both}{上、下限都变化的定积分}，这些都称为\textbf{变限积分}．事实上，变限积分就是定积分的推广．%
+ \BookUCallout{u261Both.south}{0}{-5.10}{north}{north}{270}{90}{如 \(\displaystyle\BookUI{x^2}{\mathrm e^x}{f(t)}t\)}\par
+\vspace{1.5mm}
+\BookQMinor{性质}{minor-l08-variable-properties}{map-l08-variable-properties}
+\vspace{1.9mm}
+\indent\BookUVariablePart{part-l08-variable-integrable}函数 \(f(x)\) 在 \(I\) 上可积，则函数 \(F(x)=\BookUI ax{f(t)}t\) 在 \(I\) 上连续．%
+ \BookUInk{\(f(x)\) 可导 \(\Rightarrow\) 连续 \(\Rightarrow\) 可积 \(\Rightarrow\) 有界}\par
+\(F(x)\) 若存在，则其一定连续．与 \(f(x)\) 作区分：\(f(x)\) 存在但其并不一定连续．\par
+% Printed 262 begins the same property list's (2), but no example or note remains open.

@@ -1,0 +1,55 @@
+% 例7、8均真闭在这一页。下页752另开(3)，不是这里的开放解答。
+\BookBSPage{751}{17.80}{0}
+\begin{bookBSExample}{007}
+证明：\(\displaystyle\BookBSI0{\sqrt{2\pi}}{\sin x^2}x>0\)．
+\end{bookBSExample}
+\BookBSg{2.4}
+\begin{bookBSSolution}{007}[proof]
+令\(x^2=u\)，则\par
+\BookBSg{3.6}
+\BookBSD{\BookBSI0{\sqrt{2\pi}}{\sin x^2}x
+ =\BookBSI0{2\pi}{\frac{\sin u}{2\sqrt u}}u
+ =\BookBSI0\pi{\frac{\sin u}{2\sqrt u}}u+\BookBSI\pi{2\pi}{\frac{\sin u}{2\sqrt u}}u\text{．}}
+\BookBSg{4.11}
+\BookBST[6.7mm]{令\(u=t+\pi\)，则\(\displaystyle\BookBSI\pi{2\pi}{\frac{\sin u}{2\sqrt u}}u
+ =\BookBSI0\pi{\frac{-\sin t}{2\sqrt{t+\pi}}}t\)，故}
+\BookBSg{3.17}
+\BookBSD{\BookBSI0{\sqrt{2\pi}}{\sin x^2}x
+ =\BookBSI0\pi{\left(\frac1{2\sqrt t}-\frac1{2\sqrt{t+\pi}}\right)\sin t}t\text{．}}
+\BookBSg{3.80}
+\BookBST[6.7mm]{因\(\displaystyle\lim_{t\to0^+}\frac{\sin t}{2\sqrt t}=0\)，知积分非反常积分，在\((0,\pi)\)内，
+ \(\displaystyle\left(\frac1{2\sqrt t}-\frac1{2\sqrt{t+\pi}}\right)\sin t>0\)，故}
+\BookBSg{4.11}
+\BookBSD{\BookBSI0{\sqrt{2\pi}}{\sin x^2}x>0\text{．}}
+\end{bookBSSolution}
+\BookBSg{3.45}
+\begin{bookBSExample}{008}
+设函数\(f(x)\)具有二阶导数，\(f'(x)<0,\ f''(x)>0\)，记\par
+\BookBSg{3.75}
+\BookBSD{I_1=\BookBSI{-\pi}{\pi}{f(x)\sin x}x\text{，}\quad
+  I_2=\BookBSI{-\pi}{\pi}{f(x)\cos x}x\text{，}}
+\BookBSg{3.25}
+\BookBST{则\BookBSopenblank．}
+\BookBSChoices{008}{\(I_1>0,\ I_2<0\)}{\(I_1<0,\ I_2>0\)}{\(I_1>0,\ I_2>0\)}{\(I_1<0,\ I_2<0\)}
+\end{bookBSExample}
+\BookBSg{1.15}
+\begin{bookBSSolution}{008}
+应选 \BookBSSelected{008}{D}．\par
+\BookBSg{3.35}
+\BookBSR[48.2mm]{I_1=\BookBSI{-\pi}{0}{f(x)\sin x}x+\BookBSI0\pi{f(x)\sin x}x}
+\BookBSg{3.45}
+\BookBSR[52.05mm]{\BookBSeq{\(\text{令 }x=-u\)}-\BookBSI0\pi{f(-u)\sin u}u+\BookBSI0\pi{f(x)\sin x}x}
+\BookBSg{3.65}
+\BookBSR[52.05mm]{=\BookBSI0\pi{\bigl[\BookBSmark{decreasing}{f(x)-f(-x)}\bigr]\sin x}x<0\text{．}}
+\BookBSWave{decreasing}{\(<0\)}
+\BookBSg{4.3}
+\BookBST[6.7mm]{亦可用第一积分中值定理，}
+\BookBSg{3.15}
+\BookBSD{I_1=f(\xi)\BookBSI{-\pi}{0}{\sin x}x+f(\eta)\BookBSI0\pi{\sin x}x
+ =2[f(\eta)-f(\xi)]<0\,(\xi\in(-\pi,0),\ \eta\in(0,\pi))\text{．}}
+\BookBSg{3.17}
+\BookBSD{I_2=f(x)\sin x\bigg|_{-\pi}^{\pi}-\BookBSI{-\pi}{\pi}{f'(x)\sin x}x
+ =-\BookBSI{-\pi}{\pi}{f'(x)\sin x}x\text{．}}
+\BookBSg{4.05}
+\BookBST[6.7mm]{由题可知，\(-f'(x)\)单调递减．又由\(I_1\)的结论可知，\(I_2<0\)，故选 \BookBSSelected{008}{D}．}
+\end{bookBSSolution}

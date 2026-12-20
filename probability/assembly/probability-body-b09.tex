@@ -1,0 +1,24 @@
+% Native roles for continued notes, paired solution parts, and wider proof tables.
+\newcommand{\probBNineQ}[2]{\stepcounter{probstep}\probmarklabel{#1}{probstep}%
+ \probWhenLinked{#2}{(\arabic{probstep})}\nobreak\hspace{.25em}}
+\newcommand{\probBNineansf}[1]{\ensuremath{\displaystyle #1}}
+\newcommand{\probBNineTextLink}[3]{\probFigurePoint{#1}\probWhenLinked{#2}{#3}}
+\newcommand{\probBNineJointGrid}[7]{%
+ \begin{tikzpicture}[x=1mm,y=-1mm,line cap=round,line width=.47pt,
+   every node/.style={inner sep=.10mm,outer sep=0pt,font=\fontsize{9.48bp}{10.5bp}\selectfont}]
+  \useasboundingbox(0,-.27)rectangle(152.10,#1);
+  \draw(0,0)--(152,0) (0,#2)--(152,#2) (0,#3)--(152,#3) (0,#1)--(152,#1)
+       (#4,0)--(#4,#1) (121.8,0)--(121.8,#1) (0,0)--(#4,#2);
+  #5\relax
+  \foreach \X/\Y/\E in {#6}{\node at(\X,\Y){\E};}
+  #7\relax
+ \end{tikzpicture}}
+\newcommand{\probBNineChoices}[5]{%
+ \par\setcounter{probchoice}{0}%
+ \noindent\hspace{1.96em}%
+ \probchoicecell{\dimexpr(\linewidth-1.96em)/2\relax}{}{#2}%
+ \probchoicecell{\dimexpr(\linewidth-1.96em)/2\relax}{}{#3}\par
+ \vspace{#1}\noindent\hspace{1.96em}%
+ \probchoicecell{\dimexpr(\linewidth-1.96em)/2\relax}{}{#4}%
+ \probchoicecell{\dimexpr(\linewidth-1.96em)/2\relax}{}{#5}\par}
+\endinput

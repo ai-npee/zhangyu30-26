@@ -1,0 +1,57 @@
+% 原印181：例4.18结尾；例4.19解已完成，公式和注续原182。
+\BookNTop{181}{17.49}{.75}
+由于 $\displaystyle f(x)=\sum_{n=0}^{\infty}\dfrac{f^{(n)}(0)}{n!}x^n$，根据函数展开式的唯一性，比较系数，有 $n=m+3$，所以
+\BookHGap{2.90}
+\BookNMathCentre{\dfrac{f^{(n)}(0)}{n!}=-\dfrac1{m+1}\text{，}}
+\BookHGap{2.22}
+\noindent 即 $\displaystyle f^{(n)}(0)=-\dfrac{n!}{n-2}$．\par
+\end{booksolution}
+\BookHGap{1.45}
+\BookMethod{对于 $g(x)=x^k f(x)$ 型，可以考虑用泰勒公式求 $g^{(n)}(0)$．}
+\BookHGap{1.65}
+\BookFormula{$\displaystyle\ln(1+x)=\sum_{n=1}^{\infty}(-1)^{n-1}\dfrac{x^n}{n}=
+ x-\dfrac{x^2}2+\dfrac{x^3}3-\dfrac{x^4}4+\cdots+(-1)^{n-1}\dfrac{x^n}{n}+\cdots$，$-1<x\le1$．}
+\BookHGap{2.30}
+\begin{booknote}[top=2.35mm,bottom=2.42mm]
+\BookNCentreFromNote{f(x)=x^2\ln(1-x)=x^2\left(-x-\dfrac{x^2}2-\cdots-\dfrac{x^{n-2}}{n-2}-\cdots\right)\text{．}}
+\BookHGap{7.57}
+\noindent\BookIAlignedRow[\parindent]{又 $\displaystyle f(x)=f(0)+f'(0)x+\dfrac{f''(0)}{2!}x^2+\cdots+\dfrac{f^{(n)}(0)}{n!}x^n+\cdots$，根据展开式的唯一性，对比 $x^n$ 的系数，得}\par
+\BookHGap{4.53}
+\noindent $\displaystyle-\dfrac1{n-2}=\dfrac{f^{(n)}(0)}{n!}$，故 $\displaystyle f^{(n)}(0)=-\dfrac{n!}{n-2}$．\par
+\end{booknote}
+\end{bookexample}
+\BookHGap{1.80}
+
+\begin{bookexample}{ex-l04-019}
+设 $f(x)=x^2 2^x$，则当 $n\ge1$ 时，$f^{(n)}(0)=$\BookLBlank．
+\BookAnalysis{本题可以用莱布尼茨求导公式，也可以用泰勒公式．
+\BookHGap{1.45}
+莱布尼茨法：$x^2$ 幂次较低，$f^{(n)}(x)$ 只有 $3$ 项．
+\BookHGap{1.42}
+泰勒公式：$2^x$ 没有泰勒展开式，需要对其变形后再展开．}
+\begin{booksolution}
+应填 $n(n-1)(\ln2)^{n-2}$．
+\BookHGap{1.55}
+\BookNSolutionMethod{利用泰勒公式展开，有}
+\BookHGap{2.58}
+\BookNMathCentre{f(x)=x^2 2^x=x^2\BookNE^{x\ln2}=x^2\sum_{n=0}^{\infty}\dfrac{(x\ln2)^n}{n!}=
+ \sum_{n=0}^{\infty}\dfrac{(\ln2)^n}{n!}x^{n+2}
+ =\sum_{n=2}^{\infty}\dfrac{(\ln2)^{n-2}}{(n-2)!}x^n\text{，}}
+\BookHGap{2.82}
+\noindent 又 $\displaystyle f(x)=\sum_{n=0}^{\infty}\dfrac{f^{(n)}(0)}{n!}x^n$，由泰勒展开式的唯一性，得
+ $\displaystyle\dfrac{(\ln2)^{n-2}}{(n-2)!}=\dfrac{f^{(n)}(0)}{n!}$．又 $f'(0)=0$，故\par
+\BookHGap{2.50}
+\BookNMathCentre{f^{(n)}(0)=\dfrac{(\ln2)^{n-2}}{(n-2)!}n!=n(n-1)(\ln2)^{n-2}(n=1,\,2,\,3,\,\ldots)\text{．}}
+\BookHGap{3.37}
+\BookNSolutionMethod{利用莱布尼茨高阶求导公式，有}
+\BookHGap{1.53}
+\BookNMathCentre{f^{(n)}(x)=\BookNCombo n0 x^2(2^x)^{(n)}+\BookNCombo n1\cdot2x\cdot(2^x)^{(n-1)}
+ +\BookNCombo n2\cdot2\cdot(2^x)^{(n-2)}}
+\BookHGap{1.63}
+\BookNMathLeft{36.0}{=x^2\cdot2^x\cdot(\ln2)^n+n\cdot2x\cdot2^x\cdot(\ln2)^{n-1}+
+ \dfrac{n(n-1)}2\cdot2\cdot2^x\cdot(\ln2)^{n-2}\text{，}}
+\BookHGap{1.50}
+\noindent 当 $x=0$ 时，$f^{(n)}(0)=n(n-1)(\ln2)^{n-2}(n=1,\,2,\,3,\,\ldots)$．\par
+\end{booksolution}
+\BookNMethodLine{对于 $g(x)=x^k f(x)$ 型，$k$ 取值较小，本题可以用莱布尼茨求导公式，也可以用泰勒公式．}
+% 合订仍开放真实的 bookexample{ex-l04-019}。原182先接公式角色和注再闭例。

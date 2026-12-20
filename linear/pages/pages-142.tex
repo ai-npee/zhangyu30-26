@@ -1,0 +1,76 @@
+% Printed 142, physical 150. Chapter 5 section III and its first subsection, with the complete eight-term expansion.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.951]
+\BFourteenMain{0}{3.79}{eig-properties}{特征值、特征向量的性质与重要结论}
+\LTOriginalQRMark{134.91}{4.67}
+\LTSubTitle{6.65}{22.76}{b15-eigenvalue-property}{特征值的性质与重要结论}
+\LTPen{67.90}{27.91}{已知特征值，求参数}
+\LinBlueArrow(61.97,33.08)..controls(62.34,30.34)and(64.38,29.52)..(67.53,29.55);
+\BFRichline{6.65}{36.14}{145.35}{(1) \(\lambda_0\) 是 \(\BS A\) 的特征值
+ \(\Leftrightarrow|\lambda_0\BFourteenEW-\BS A|=0\)（建立方程求参数或证明行列式
+ \(|\lambda_0\BFourteenEW-\BS A|=0\)）；}
+\LTLine{6.65}{44.97}{\(\lambda_0\) 不是 \(\BS A\) 的特征值 \(\Leftrightarrow|\lambda_0\BFourteenEW-\BS A|\ne0\)
+ （矩阵可逆，满秩）．}
+\LTPen{94.17}{46.33}{\((\lambda_0\BFourteenEW-\BS A)^{-1}\) 存在}
+\LinBlueArrow(41.29,47.55)..controls(52.68,51.36)and(81.96,51.94)..(93.52,48.87);
+\BThirteenNoteBox{0}{52.80}{152.00}{66.08}
+\BFNoteLimit{8.23}{60.28}{140.52}{\booknoteicon\bookwordspace 这里常见的命题方法：若
+ \(|a\BS A+b\BFourteenEW|=0\)（或 \(a\BS A+b\BFourteenEW\) 不可逆），\(a\ne0\)，则
+ \(\displaystyle-\frac ba\) 是 \(\BS A\) 的特征值．}
+\LTLine{6.65}{73.48}{\LinAt{b15-principal-sum}(2) 若 \(\lambda_1,\lambda_2,\cdots,\lambda_n\) 是 \(\BS A\) 的 \(n\) 个特征值，则}
+\BThirteenMathInk{119.78}{74.36}{|b\BFourteenEW-(-a\BS A)|=(-a)^n\left|
+ \text{\BTwelveInkOval{\(\displaystyle-\frac ba\)}}\BFourteenEW-\BS A\right|=0
+ \text{\booknotefont ，则 }\lambda_0=-\frac ba}
+\LinBlueArrow(80.44,62.41)..controls(81.52,67.21)and(86.46,70.81)..(91.70,73.13);
+\LTMath{73.75}{85.09}{\BElevenSystem{|\BS A|=\lambda_1\lambda_2\cdots\lambda_n,\\
+ \operatorname{tr}(\BS A)=\lambda_1+\lambda_2+\cdots+\lambda_n.}}
+\LTPen{98.35}{85.22}{如果有一个特征值为零\\[.46mm]\(\Rightarrow|\BS A|=0\Rightarrow\BS A\) 不可逆．}
+\LinBlueArrow(69.61,78.46)..controls(80.31,77.55)and(99.41,80.07)..(107.94,83.62);
+\BThirteenNoteBox{0}{94.39}{152.00}{238.86}
+\BFNoteLine{8.30}{99.84}{\booknoteicon\bookwordspace 以3阶矩阵为例，证明并作推广．}
+\LTPen{74.78}{97.52}{主子式：主对角线下标相同的行列式．\\[.46mm]子式：下标任意的行列式．}
+\BFNoteLimit{8.34}{113.97}{140.99}{设 \(\displaystyle\BS A=\LinMat{a_{11}&a_{12}&a_{13}\\a_{21}&a_{22}&a_{23}\\a_{31}&a_{32}&a_{33}}\)，
+ 并定义3阶矩阵的 \(k\) 阶\LinUnderline{主子式}为
+ \(\displaystyle\LinDet{a_{i_1i_1}&\cdots&a_{i_1i_k}\\\vdots&&\vdots\\a_{i_ki_1}&\cdots&a_{i_ki_k}}\)，则 \(|\BFourteenChar|=\)}
+\LinBlueArrow(85.08,111.74)..controls(81.22,109.36)and(81.87,106.17)..(85.79,105.15);
+\LinBlueArrow(83.55,116.62)..controls(80.51,119.65)and(79.74,122.67)..(83.97,124.61);
+\LTPen{54.28}{125.43}{保证第1个元素两个下标相同，最后1个元素两个下标相同}
+\BFNoteLimit{2.46}{133.74}{147.25}{\(\displaystyle\BFifteenCommonChar\) 是 \(\lambda\) 的一元三次多项式，且
+ 1阶主子式为 \(a_{11},a_{22},a_{33}\)；2阶主子式为
+ \(\displaystyle\LinDet{a_{22}&a_{23}\\a_{32}&a_{33}}=\)}
+\BFNoteLimit{2.46}{150.36}{147.25}{\(\displaystyle A_{11},\LinDet{a_{11}&a_{13}\\a_{31}&a_{33}}=A_{22},
+ \LinDet{a_{11}&a_{12}\\a_{21}&a_{22}}=A_{33}\)；3阶主子式为 \(|\BS A|\)，则}
+\LTMathFit{73.65}{166.42}{143.00}{|\BFourteenChar|=\BFifteenCommonChar
+ =\LinDet{\lambda-a_{11}&0-a_{12}&0-a_{13}\\0-a_{21}&\lambda-a_{22}&0-a_{23}\\
+ 0-a_{31}&0-a_{32}&\lambda-a_{33}}\text{，}}
+\LTPen{123.43}{159.73}{任取3列里面的2列，\\[.41mm]拼成8个行列式}
+\LinBlueArrow(116.48,161.95)..controls(118.55,160.57)and(121.10,160.18)..(123.11,161.96);
+\BFNoteLine{2.46}{179.00}{将上述行列式全部拆开，得}
+\LTPen{94.84}{179.45}{按零元素最多的列进行代数余子式展开．}
+\LTMathFit{72.99}{192.57}{143.20}{|\BFourteenChar|=
+ \BFourteenDet{b15-sa}{\lambda\&0\&0\\0\&\lambda\&0\\0\&0\&\lambda\\}{}
+ +\BFourteenDet{b15-sb}{\lambda\&0\&-a_{13}\\0\&\lambda\&-a_{23}\\0\&0\&-a_{33}\\}{}
+ +\BFourteenDet{b15-sc}{\lambda\&-a_{12}\&0\\0\&-a_{22}\&0\\0\&-a_{32}\&\lambda\\}{}
+ +\BFourteenDet{b15-sd}{\lambda\&-a_{12}\&-a_{13}\\0\&-a_{22}\&-a_{23}\\0\&-a_{32}\&-a_{33}\\}{%
+  \BFifteenMarkBlock{b15-sd-2-2}{b15-sd-3-3}{\BFifteenExpandCol{b15-sd}{1}\BFifteenExpandRow{b15-sd}{1}}}+{}}
+\LTMathFit{84.24}{211.64}{135.00}{\BFourteenDet{b15-se}{-a_{11}\&0\&0\\-a_{21}\&\lambda\&0\\-a_{31}\&0\&\lambda\\}{}
+ +\BFourteenDet{b15-sf}{-a_{11}\&0\&-a_{13}\\-a_{21}\&\lambda\&-a_{23}\\-a_{31}\&0\&-a_{33}\\}{%
+  \BFifteenExpandCol{b15-sf}{2}\BFifteenExpandRow{b15-sf}{2}}
+ +\BFourteenDet{b15-sg}{-a_{11}\&-a_{12}\&0\\-a_{21}\&-a_{22}\&0\\-a_{31}\&-a_{32}\&\lambda\\}{%
+  \BFifteenMarkBlock{b15-sg-1-1}{b15-sg-2-2}{\BFifteenExpandCol{b15-sg}{3}\BFifteenExpandRow{b15-sg}{3}}}
+ +\BFourteenDet{b15-sh}{-a_{11}\&-a_{12}\&-a_{13}\\-a_{21}\&-a_{22}\&-a_{23}\\-a_{31}\&-a_{32}\&-a_{33}\\}{}}
+\LTPen{122.90}{202.14}{\(-\BS A\)的2阶主子式}
+\LinBlueArrow(117.34,199.49)..controls(120.28,199.35)and(121.82,199.93)..(122.70,201.66);
+\LinBlueArrow(71.24,205.33)..controls(88.23,200.77)and(106.43,200.56)..(122.24,202.13);
+\LinBlueArrow(97.86,204.65)..controls(104.35,201.30)and(111.87,200.99)..(122.14,202.66);
+\LTLine{33.63}{225.05}{\(=\lambda^3-\)\LinUnderline{\((a_{11}+a_{22}+a_{33})\)}\(\lambda^2+\)
+ \LinUnderline{\((A_{11}+A_{22}+A_{33})\)}\(\lambda-\)\LinUnderline{\(|\BS A|\)}．}
+\LTLine{148.18}{225.03}{\BElevenEqMark{b15-char1}{compare}{\bookpoint{1}}}
+\LTPen{43.44}{232.89}{1阶主子式之和}
+\LTPen{69.05}{232.89}{2阶主子式之和}
+\LTPen{96.68}{232.89}{3阶主子式之和}
+\LTArrow{46.31,227.78}{45.60,232.02}
+\LTArrow{76.17,227.78}{75.47,232.02}
+\LTArrow{96.20,227.78}{95.53,232.02}
+\end{scope}
+\LinCanvasEnd

@@ -1,0 +1,14 @@
+% 例18.27补面，球下半部取上侧，补面的法线朝下。
+\begin{tikzpicture}[x=.91mm,y=.91mm]
+ \draw[ba arrow](0,0)--(13.9,0)node[ba text,right]{\(y\)};
+ \draw[ba arrow](0,0)--(0,12.1)node[ba text,right]{\(z\)};
+ \draw[ba arrow](0,0)--(-10.3,-11.8)node[ba text,below right]{\(x\)};
+ \path[ba cyan](0,0)ellipse(8.15 and 3.30);
+ \draw[ba ink](0,0)ellipse(8.15 and 3.30);
+ \draw[ba ink](-8.15,0)arc(180:360:8.15 and 10.5);
+ \draw[ba ink](0,0)--(8.15,0);
+ \draw[ba arrow](-4.9,2.0)--(-4.9,-1.7);
+ \draw[ba arrow](-3.95,-9.2)--(-2.53,-6.72)
+  (0,-10.43)--(0,-6.98) (3.89,-9.25)--(2.46,-6.6);
+ \node[ba text,anchor=south east]at(-.12,-.10){\(O\)};
+\end{tikzpicture}

@@ -1,0 +1,46 @@
+% 原印270：例8.17后半与原对称区间附注，例8.18解析首。
+\BookRVPage{270}{19.65}{.1}
+\BookPDisplay{\lim_{x\to+\infty}\dfrac{\dfrac{\ln x}{1+x^2}}{\dfrac1{x^{\frac32}}}=0\text{，}}
+\vspace{4.4mm}
+\noindent 且反常积分$\BookRVInt1{+\infty}{\dfrac1{x^{\frac32}}}$收敛，所以反常积分$\BookRVInt1{+\infty}{\dfrac{\ln x}{1+x^2}}$收敛．\par
+\vspace{2.95mm}
+\indent 综上可知，反常积分$\BookRVInt0{+\infty}{\dfrac{\ln x}{1+x^2}}$收敛．\par
+\vspace{3.20mm}
+\indent 对于\BookRVChoiceGo{ex-l08-017}{C}，由于$\lim\limits_{x\to0^+}\dfrac{\dfrac1{\sin x}}{\dfrac1x}=1$，因此
+ $\BookRVInt01{\dfrac1{\sin x}}$发散．而$\BookRVInt{-1}1{\dfrac1{\sin x}}
+ =\BookRVInt{-1}0{\dfrac1{\sin x}}+\BookRVInt01{\dfrac1{\sin x}}$，可知$\BookRVInt{-1}1{\dfrac1{\sin x}}$发散．\par
+\vspace{3.2mm}
+\indent 对于\BookRVChoiceGo{ex-l08-017}{D}，$\BookRVInt{-\infty}{+\infty}{\dfrac{\sin x}{1+x^2}}
+ =\BookRVInt{-\infty}0{\dfrac{\sin x}{1+x^2}}+\BookRVInt0{+\infty}{\dfrac{\sin x}{1+x^2}}$，且有\par
+\vspace{2.4mm}
+\BookPDisplay{\BookRVInt0{+\infty}{\dfrac{\sin x}{1+x^2}}
+ \leqslant\BookRVInt0{+\infty}{\left|\dfrac{\sin x}{1+x^2}\right|}
+ \leqslant\BookRVInt0{+\infty}{\dfrac1{1+x^2}}=\left.\arctan x\right|_0^{+\infty}=\dfrac\pi2\text{，}}
+\vspace{3.30mm}
+\noindent 由\BookJRef{note-l08-improper-symmetry}{对称区间反常积分结论（见下面的注）}，可知
+ $\BookRVInt{-\infty}{+\infty}{\dfrac{\sin x}{1+x^2}}$收敛．
+\end{booksolution}
+\BookRVAnchor{note-l08-improper-symmetry}
+\begin{booknote}[before skip=4.10mm,after skip=4.4mm,top=2.35mm,bottom=2.05mm]
+当$f(x)$为偶函数且$\BookRVInt0{+\infty}{f(x)}$收敛时，\par
+\vspace{2.55mm}
+\BookPDisplay{\BookRVInt{-\infty}{+\infty}{f(x)}=2\BookRVInt0{+\infty}{f(x)}\text{．}}
+\vspace{2.65mm}
+\indent 当$f(x)$为奇函数且$\BookRVInt0{+\infty}{f(x)}$收敛时，\par
+\vspace{2.70mm}
+\BookPDisplay{\BookRVInt{-\infty}{+\infty}{f(x)}=0\text{．}}
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}{ex-l08-018}
+已知$\alpha>0$，则对于反常积分$\BookRVInt01{\dfrac{\ln x}{x^\alpha}}$的敛散性的判别，正确的是$\BookJHalfOpen$．
+\BookRVTwoCol{ex-l08-018}{当$\alpha\ge1$时，积分收敛}{当$\alpha<1$时，积分收敛}
+ {敛散性与$\alpha$的取值无关，必收敛}{敛散性与$\alpha$的取值无关，必发散}
+\BookAnalysis{比较判别法$\left\{\begin{array}{@{}l@{}}
+ \text{\BookCirc{1}放缩 }0\leqslant f(x)\leqslant g(x)\text{；}\\[.5mm]
+ \text{\BookCirc{2}计算极限 }\begin{cases}
+   \dfrac00\text{，}\\[.5mm]\dfrac{\infty}{\infty}\text{．}
+ \end{cases}
+ \end{array}\right.$}
+\begin{booksolution}
+应选\BookRVChoiceGo{ex-l08-018}{B}．\par
+\indent 当$\alpha<1$时，取充分小的正数$\varepsilon$，使得$\alpha+\varepsilon<1$，由于\par

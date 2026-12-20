@@ -1,0 +1,72 @@
+% 原印567：(*)换路径真青注、图18-18，例18.19；路径无关和图18-19，末公式同段续568。
+\BookAZPage{567}{16.15}{.43}
+\begin{booknote}[before skip=0pt,after skip=2.3mm,top=2.3mm,bottom=2.55mm]
+ \BookAZK{note-l18-green-singular-proof}\BookAYPanelSpace{16.2}{.47}{2}
+ \hangindent=-37mm\hangafter=-2
+ \BookNMark{az567-blue-lead}{\BookAZJ{eq-l18-green-singular-star}{(*)}处得来过程}如\BookAZFign{018}{18} 所示，
+ 若 \(L\) 所围区域 \(D\) 内有奇点 \(Q\)，则用 \(L_1\) “挖去”它，并记挖去奇点后的阴影区域为 \(D'\)，于是\par
+ \begingroup\sbox{\BookATArtBoxTmp}{\parbox[t]{36.1mm}{%
+  \BookAZFigd{018}{p567-annulus}\BookNCentre{\BookAZArt{p567-bypass}}}}
+ \BookNOverlay{\node[anchor=north west,inner sep=0pt]at([xshift=81.0mm,yshift=2.3mm]az567-blue-lead.east)
+  {\usebox{\BookATArtBoxTmp}};}\endgroup
+ \BookAZG{1.40}
+ \BookAASpread{.77}{%
+  \BookAZD{\begin{aligned}
+   \BookAZo L{\BookAZPQ}
+   &=\BookAZo{L+L'_1}{\BookAZPQ}\BookNMark{az567-minus}{\(-\)}\BookNMark{az567-negatives}{\(\displaystyle\oint_{L'_1}\)}\BookAZPQ\\[1.2mm]
+   &=\BookNUnder{az567-zero}{\(\displaystyle\BookAZu{D'}{\left(\BookAZq-\BookAZp\right)\BookAYsig}\)}
+     +\BookNMark{az567-bypass-integral}{\(\displaystyle\BookAZo{L_1}{\BookAZPQ}\)}\\[1.35mm]
+   &=\BookAZo{L_1}{\BookAZPQ}\text{．}
+  \end{aligned}}
+  \BookNOverlay{\node[at text,anchor=south](az567-negatives-note)at([xshift=-1.35mm,yshift=4.95mm]az567-negatives.north){负负得正};
+   \draw[at arrow](az567-negatives-note.south west)--(az567-minus.north);
+   \draw[at arrow](az567-negatives-note.south east)--(az567-negatives.north);}
+  \BookAPPoint{az567-zero}{8.95}{-4.15}{north west}{south east}{15}{\(0\)}
+ }{}
+ \BookNOverlay{\node[at text,anchor=north west,text width=27.5mm]at([xshift=-4.4mm,yshift=-1.15mm]az567-bypass-integral.south east)
+ {在边界线上做功换为在里面的线 \(L_1\) 上做功，对于 \(L_1\)，一般令分母 \(=\varepsilon\)};}
+ \BookAZG{.95}
+\end{booknote}
+\BookATPace{16.15}
+\BookAZG{1.55}
+\begin{bookexample}{ex-l18-019}
+计算曲线积分 \(\displaystyle I=\BookAZo L{\frac{4x-y}{4x^2+y^2}\BookAZvx+\frac{x+y}{4x^2+y^2}\BookAZvy}\)，
+ 其中 \(L\) 是 \(x^2+y^2=2\)，方向为逆时针方向．
+\begin{booknanalysis}
+分母 \(4x^2+y^2\) 在 \((0,0)\) 处为零，即在积分区域内有奇点，影响一阶偏导数连续这一条件，因此不可用格林公式．
+\end{booknanalysis}
+\begin{booksolution}
+经计算有\par
+\BookAZG{1.55}
+\BookAZD{\frac{\partial}{\partial x}\left(\frac{x+y}{4x^2+y^2}\right)
+ =\frac{y^2-4x^2-8xy}{(4x^2+y^2)^2}
+ =\BookNMark{az567-irrotational}{\(\displaystyle\frac{\partial}{\partial y}\left(\frac{4x-y}{4x^2+y^2}\right)\)}\text{，}\hspace{18.5mm}}
+\BookAZLineNote{az567-irrotational}{6.6}{4.8}{\(\displaystyle\BookAZq=\BookAZp\)（无旋场）}
+\BookAZG{1.5}
+\noindent 但是这里不能用格林公式，因为在 \(L\) 围成的区域内点 \(O(0,0)\) 处，\(P,Q\) 均不连续，
+ 故在该区域内作一曲线 \(L_1:4x^2+y^2=\varepsilon^2(\varepsilon>0)\)，取逆时针方向，从而\par
+\BookAZG{1.75}
+\BookAZD{\begin{aligned}
+ &\BookAZo L{\frac{4x-y}{4x^2+y^2}\BookAZvx+\frac{x+y}{4x^2+y^2}\BookAZvy}\\[1.45mm]
+ &=\BookAZo{L_1}{\frac{4x-y}{4x^2+y^2}\BookAZvx+\frac{x+y}{4x^2+y^2}\BookAZvy}\\[1.45mm]
+ &=\frac{1}{\varepsilon^2}\BookAZo{L_1}{(4x-y)\BookAZvx+(x+y)\BookAZvy}\\[1.45mm]
+ &=\frac{1}{\varepsilon^2}\BookAZu{D_1}{2\BookAZvx\BookAZvy}=\pi\text{，}
+\end{aligned}}
+\BookAZG{1.1}
+\noindent 其中 \(D_1\) 为 \(L_1\) 围成的区域．\par
+\end{booksolution}
+\end{bookexample}
+\BookATPace{16.15}
+\BookAZG{2.5}
+\BookAYPart{curve-second-path-independent}{(3) \BookNMark{az567-path-title}{平面曲线积分与路径无关}．}\par
+\BookAZLineNote{az567-path-title}{8.0}{.45}{\parbox{76mm}{与格林公式联系紧密（若 \(\displaystyle\BookAZq=\BookAZp\)，则平面\\旋度为 \(0\)，也即曲线积分与路径无关）}}
+\BookAZConditionStart
+\indent\BookAZCondition{def-l18-curve-second-path-independent}概念．\par
+\BookAZG{1.8}
+\BookAASpread{.78}{%
+ \indent 设 \(G\) 是一个区域，\(P(x,y)\) 以及 \(Q(x,y)\) 在区域 \(G\) 内具有一阶连续偏导数．
+ 如果对于 \(G\) 内任意指定的两个点 \(A,B\) 以及 \(G\) 内从点 \(A\) 到点 \(B\) 的任意两条曲线 \(L_1,L_2\)
+ （见\BookAZFign{019}{19}），等式\par
+ \BookAZG{.85}
+ \BookAZD{\BookAZs{L_1}{\BookAZPQ}=\BookAZs{L_2}{\BookAZPQ}}
+}{\BookAZFigd{019}{p567-two-paths}}

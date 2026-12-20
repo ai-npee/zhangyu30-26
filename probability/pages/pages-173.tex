@@ -1,0 +1,78 @@
+% Final substituted normal calculation, then the genuine fifth elective section.
+\bookbody{9.55}{16.75}\vspace*{-1.10mm}
+\probBSevPanel{24.7mm}{2.45mm}{16.4}
+\probDisplay{\begin{aligned}
+ E(Y\mid X=2)&=\mu_2+\rho\frac{\sigma_2}{\sigma_1}(2-\mu_1)\\[2.1mm]
+ &=2-\frac13\times\frac43(2-1)=2-\frac49=\frac{14}{9}.
+ \end{aligned}}
+\probBSevEndPanel
+\vspace{8.45mm}
+\probBSixteenElectiveSection{elective-adam-eve}{亚当夏娃公式}
+\vspace{8.5mm}
+\setcounter{bookconcept}{0}
+\probBSevConcept[elect-adam-proof]{elective-adam}{亚当公式}
+\probAside{\probAt{55.7mm}{73.8mm}{全概率分解思想的又一个重要应用}%
+ \probBSevIto{49.8}{75.6}{55.5}{75.6}{0}}
+\vspace{2.55mm}
+\par 设\((X,Y)\)是二维随机变量，且\(EX\)存在，则
+\vspace{.55mm}
+\probDisplay{\mbox{\probBSevTxt{bsevadamformula}{$EX=E[E(X\mid Y)]$}}\text{．}}
+\probAside{\probAt{111.5mm}{93.95mm}{直接记住公式，证明过程不要求掌握}\probBSevIto{108}{94.8}{111.1}{95.8}{-4}}
+\begin{booknote}[height=146.5mm,before skip=1.55mm,after skip=0mm,top=2.0mm,bottom=1.5mm]
+\bookbody{9.42}{15.3}
+\probBNineTextLink{elect-adam-proof}{elective-adam}{\bookterm{证}}\quad
+ (1) 以连续型为例，设\((X,Y)\sim f(x,y)\)，\(E(X\mid Y=y)=g(y)\)，则
+\vspace{1.10mm}
+\probDisplay{\begin{aligned}
+ EX&=\int_{-\infty}^{+\infty}\!\int_{-\infty}^{+\infty} xf(x,y)\,\mathrm dx\mathrm dy\\[1.15mm]
+ &=\mbox{\probBSevTxt{bsevadamjoint}{$\displaystyle\int_{-\infty}^{+\infty}\!\int_{-\infty}^{+\infty}
+   xf_{X\mid Y}(x\mid y)f_Y(y)\,\mathrm dx\mathrm dy$}}\\[1.15mm]
+ &=\int_{-\infty}^{+\infty}
+  \left(\mbox{\probBSevTxt{bsevadaminner}{$\displaystyle\int_{-\infty}^{+\infty}xf_{X\mid Y}(x\mid y)\,\mathrm dx$}}\right)f_Y(y)\,\mathrm dy\\[1.15mm]
+ &=\int_{-\infty}^{+\infty} E(X\mid Y=y)\cdot f_Y(y)\,\mathrm dy\\[1.15mm]
+ &=\mbox{\probBSevTxt{bsevadammean}{$\displaystyle\int_{-\infty}^{+\infty} g(y)f_Y(y)\,\mathrm dy$}}\\[1.15mm]
+ &=E[g(Y)]=\mbox{\probBSevTxt{bsevadamlast}{$E[E(X\mid Y)]$}}.
+ \end{aligned}}
+\vspace{.3mm}
+\probBSevRow{离散型同理可得．}
+\probBSevRow{(2) 上述证明表明：}
+\vspace{.8mm}
+\probBSevRow{连续型下，\(\displaystyle EX=\int_{-\infty}^{+\infty}
+ E(X\mid Y=y)\mbox{\probBSevTxt{bsevadamFy}{$f_Y(y)$}}\,\mathrm dy\)；}
+\vspace{.8mm}
+\probBSevRow{\llap{\probBSevStu\kern.2em}离散型下，\(\displaystyle
+ EX=\sum_j E(X\mid Y=y_j)\mbox{\probBSevTxt{bsevadamPY}{$P\{Y=y_j\}$}}\)．}
+\vspace{.5mm}
+\probBSevRow{用好这些公式，可能会对复杂事件下的期望计算带来方便．}
+\probBSevRow{(3) 之所以称其为亚当公式，是因为后面还配有一个夏娃公式：}
+\vspace{.2mm}
+\probDisplay{DX=E[D(X\mid Y)]+D[E(X\mid Y)],}
+\vspace{.5mm}
+\par\noindent \(D\)亦写成\(\operatorname{Var}\)．于是等号右边为\(E(V(\cdots))+V(E(\cdots))\)，
+ 而 eve 的发音刚好同“夏娃”eve，而此处\(EX=E[E(X\mid Y)]\)中的“\(X\mid Y\)”也出现在
+ \(DX=E[D(X\mid Y)]+D[E(X\mid Y)]\)中，像骨架支撑起整个公式，
+ 而传说夏娃是由亚当的一根肋骨形成，所以
+\vspace{1.25mm}
+\probwide{\input{pages/figures/b17-p173-adam-chart.tex}}
+\end{booknote}
+\probAside{\probAt{110.2mm}{109.1mm}{（原始公式）}%
+ \probBSevAbsWave{78.5}{120.3}{118.15}%
+ \probAt{125.6mm}{120.1mm}{联合概率密度=条件概率密度\(\times\)\\边缘概率密度}%
+ \probBSevIto{119.4}{118.7}{125.3}{121.6}{-7}%
+ \probBSevAbsWave{86}{113.5}{127.5}%
+ \probAt{124.3mm}{129.0mm}{\(Y=y\)条件下，\(X\)的期望计算公式}%
+ \probBSevIto{113.2}{127.9}{124}{130.7}{-12}%
+ \probAt{105.2mm}{140.5mm}{\(=g(Y)\)的期望}%
+ \probBSevAbsWave{93.5}{109.3}{151.1}%
+ \probAt{113mm}{152.8mm}{直接用这个结果}%
+ \probBSevIto{107.4}{151.2}{112.7}{154.0}{-17}%
+ \probBSevAbsWave{73.4}{81.5}{167.9}%
+ \probAt{87mm}{162.1mm}{可被省}%
+ \probBSevIto{79.2}{165.8}{86.6}{163.9}{-39}%
+ \probBSevAbsWave{75.5}{85.8}{174.6}%
+ \probAt{90.7mm}{172.3mm}{全概率分解思想：\(Y=y_j\)的条件下，\(EX\)的所有情况加起来。}%
+ \probAt{90.4mm}{175.8mm}{\(Y=y_j\)的概率}%
+ \probBSevIto{85.0}{174.5}{89.8}{176.3}{-12}%
+ \probAt{58.7mm}{119.5mm}{过程没有\\超纲}%
+ \probBSevIto{70.0}{120.2}{73.7}{146.5}{-84}%
+ \probBSevIto{69.4}{123.0}{64.6}{163.6}{-82}}

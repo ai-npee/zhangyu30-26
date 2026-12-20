@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,line width=.20mm,font=\fontsize{7.8bp}{9bp}\selectfont]
+ \draw[->](-13.5,0)--(20.2,0)node[right,inner sep=.2mm]{$y$};
+ \draw[->](0,-14.2)--(0,14.6)node[above right,inner sep=.2mm]{$z$};
+ \draw[domain=.37:3.45,samples=55]plot({5.55*\x},{7.2*ln(\x)});
+ \draw[domain=.41:3.08,samples=55]plot({5.55*\x},{5.1*(2/\x-2)});
+ \node[below left,inner sep=.1mm]at(0,0){$O$};
+ \node[below,inner sep=.75mm]at(5.55,0){$1$};
+ \node[above right,inner sep=.05mm]at(15.7,7.6){$z=\ln y$};
+ \node[below right,inner sep=.05mm]at(13.7,-7.8){$z=\dfrac2y-2$};
+\end{tikzpicture}

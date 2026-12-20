@@ -1,0 +1,10 @@
+
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(u.base)]
+ \node[anchor=base west,inner sep=0pt](u)at(0,0){$\displaystyle\lim_{x\to0}\sin x=0,$};
+ \node[anchor=base west,inner sep=0pt]at(0,-8.9){$\displaystyle\lim_{x\to0}(\mathrm e^x-1)=0,$};
+ \node[anchor=base west,inner sep=0pt]at(0,-17.8){$\displaystyle\lim_{x\to0}\tan x=0,$};
+ \node[anchor=base west,inner sep=0pt]at(0,-26.7){$\displaystyle\lim_{x\to0}\ln(1+x)=0\BookDText{．}$};
+ \draw[bookDline](-.50,3.15)--(11.75,3.15)--(11.75,-5.6)--(14.6,-5.6)--(14.6,-11.0)
+ --(12.35,-11.0)--(12.35,-19.8)--(16.47,-19.8)--(16.47,-30.0)--(-.5,-30.0)--cycle;
+ \draw[bookDarrow](13.35,-30.05)to[out=-40,in=176](19.2,-32.5)node[bookDlabel,right]{不是实数};
+\end{tikzpicture}

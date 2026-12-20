@@ -1,0 +1,42 @@
+% 原印60，接59青注（同一 owner，无第二个注签）。
+\BookBodyPacing{16.85}
+\vspace*{-.70mm}\begin{booknotetail}[top=3.0mm,bottom=2.3mm]
+\fontsize{9.92bp}{16.90bp}\selectfont\setlength\parskip{.85mm}
+\noindent\hspace*{2em}$\left\{\begin{aligned}
+ &\text{奇[偶]}\Rightarrow\text{偶．如}\ \sin x^2\text{．}\\[.7mm]
+ &\text{偶[奇]}\Rightarrow\text{偶．如}\ \cos(\sin x),|\sin x|\text{．}\\[.7mm]
+ &\text{奇[奇]}\Rightarrow\text{奇．如}\ \sin\dfrac1x,\sqrt[3]{\tan x}\text{．}\\[.7mm]
+ &\text{偶[偶]}\Rightarrow\text{偶．如}\ \cos|x|,|\cos x|\text{．}\\[.7mm]
+ &\text{非奇非偶[偶]}\Rightarrow\text{偶．如}\ \mathrm e^{x^2},\ln|x|\text{．}
+\end{aligned}\right.$\par
+\indent\BookBodyPoint 一个特色：\BookBodyHandMark{$\left[\ln\!\left(x+\sqrt{x^2+1}\right)\right]'$}{奇}
+$=\dfrac1{\sqrt{x^2+1}}$．\hspace{2.3mm}\input{pages/figures/figure-060-small-asinh.tex}\par
+\vspace{1.1mm}\indent\BookStar\,\BookBodyPoint
+$f(x)\text{奇}\Rightarrow f'(x)\text{偶}\Rightarrow f''(x)\text{奇}\Rightarrow\cdots$．
+见\BookFutureExampleRef{ex-l03-001}{3.1}．\BookBodyArrow{后面再讲证明．}\par
+\noindent\hspace{13mm}（偶）\hspace{7.8mm}（奇）\hspace{8.5mm}（偶）\par
+求导一次，奇偶性互换．\par
+\indent\BookSmallHand{从直观上解析：（数与形）}\par
+\noindent\hspace{6.0mm}\input{pages/figures/figure-060-parity-derivative.tex}\par
+\vspace{.75mm}\indent\BookBodyPoint$f(x)\text{奇}\Rightarrow\displaystyle\int_0^x f(t)\,\mathrm dt\text{偶．}$\quad
+\BookSmallHand{微积分的研究主体：导数、积分}\par
+\noindent\hspace*{13mm}（偶）\hspace*{13.2mm}（奇）\par
+\vspace{.8mm}\indent\BookBodyPoint 设对任意的$x,y$，都有$f(x+y)=f(x)+f(y)$，则$f(x)$是奇函数，证明见\BookFutureExampleRef{ex-l01-008}{1.8}．
+\end{booknotetail}
+\end{booknoteowner}
+\BookBodyPacing{16.85}
+\vspace{5.1mm}
+\begin{bookexample}{ex-l01-008}
+\BookBoxHand{设对任意$x,y$}{隐含条件}，都有
+\BookBodyHandMark{$f(x+y)=f(x)+f(y)$}{恒等式}，证明：$f(x)$是奇函数．
+\BookAnalysis{用定义法．}
+\begin{bookbodyproof}
+令$x=y=0$，则$f(0)=f(0)+f(0)$，于是$f(0)=0$，再令$y=-x$，则$f(0)=f(x)+f(-x)$，
+即$f(-x)=-f(x)$，故$f(x)$是奇函数．
+\end{bookbodyproof}
+\BookMethod{用定义法证明$f(-x)=-f(x)$．}
+\BookFormula{$f(x)+f(-x)=0$，则$f(x)$为奇函数．}
+\end{bookexample}
+\vspace{3.3mm}
+\BookPropertyHeading[\input{pages/figures/figure-060-repeat.tex}]{周期性}{prop-l01-period}
+设$f(x)$的定义域为$D$，如果存在一个正数$T$，使得对于任一$x\in D$，有$x\pm T\in D$，且$f(x+T)=f(x)$，则称$f(x)$为\textbf{周期函数}，$T$称为$f(x)$的\textbf{周期}，一般指最小正周期．\par

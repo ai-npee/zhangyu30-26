@@ -1,0 +1,76 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zy30-print-components}[2026/12/20 v0.1 Foundation30 cross-volume note and map paint pilot]
+% Load after the approved native class and its color definitions. This module
+% owns ink/line/font recipes only, never labels, content, or page dimensions.
+\RequirePackage{xcolor}
+\RequirePackage{tikz}
+\usetikzlibrary{arrows.meta}
+\newcommand\ZYThirtyPrintProfile{}
+\DeclareOption{calculus}{\def\ZYThirtyPrintProfile{calculus}}
+\DeclareOption{linear}{\def\ZYThirtyPrintProfile{linear}}
+\DeclareOption{probability}{\def\ZYThirtyPrintProfile{probability}}
+\DeclareOption*{\PackageError{zy30-print-components}{Unknown native book profile}{Load with calculus, linear, or probability.}}
+\ProcessOptions\relax
+\newcommand\ZYThirtyPrintcalculus{%
+  \colorlet{ZYThirtyNoteFill}{booknotefill}%
+  \colorlet{ZYThirtyNoteStroke}{bookline}%
+  \def\ZYThirtyNoteRule{.28mm}\def\ZYThirtyNoteRadius{1.68mm}%
+  \colorlet{ZYThirtyMapFill}{bookmapwash}%
+  \colorlet{ZYThirtyMapRim}{bookline}%
+  \colorlet{ZYThirtyMapTrunk}{bookline}%
+  \colorlet{ZYThirtyMapPen}{bookline}%
+  \tikzset{zy30 map dash/.style={densely dotted}}%
+  \def\ZYThirtyMapRule{.21mm}%
+}
+\newcommand\ZYThirtyPrintlinear{%
+  \colorlet{ZYThirtyNoteFill}{LTNoteBG}%
+  \colorlet{ZYThirtyNoteStroke}{bookoutline}%
+  \def\ZYThirtyNoteRule{.185mm}\def\ZYThirtyNoteRadius{1.85mm}%
+  \colorlet{ZYThirtyMapFill}{LinR3BandPaper!73!white}%
+  \colorlet{ZYThirtyMapRim}{LinR3BandHair}%
+  \colorlet{ZYThirtyMapTrunk}{LinR3BandInk}%
+  \colorlet{ZYThirtyMapPen}{LinR3Pen}%
+  \tikzset{zy30 map dash/.style={dash pattern=on .75mm off .38mm}}%
+  \def\ZYThirtyMapRule{.15mm}%
+}
+\newcommand\ZYThirtyPrintprobability{%
+  % Scanned blank note interiors (p.3/4/34) center near RGB 129,210,236.
+  % Saturated map frames (p.1/2/33) and dark orthogonal ink are separate.
+  \definecolor{ZYThirtyNoteFill}{HTML}{B8E3ED}%
+  \definecolor{ZYThirtyNoteStroke}{HTML}{3E95C3}%
+  \def\ZYThirtyNoteRule{.62pt}\def\ZYThirtyNoteRadius{1.38mm}%
+  \definecolor{ZYThirtyMapFill}{HTML}{D1EBF3}%
+  \definecolor{ZYThirtyMapRim}{HTML}{579BBF}%
+  \definecolor{ZYThirtyMapTrunk}{HTML}{2D78B7}%
+  \colorlet{ZYThirtyMapPen}{annotblue}%
+  \tikzset{zy30 map dash/.style={dash pattern=on .36pt off .50pt}}%
+  \def\ZYThirtyMapRule{.27pt}%
+  % Original native families and point sizes; small synthetic weight only.
+  \IfFontExistsTF{STFangsong}{%
+    \newCJKfontfamily\ZYThirtyNoteFace[FakeBold=.43]{STFangsong}%
+  }{%
+    \newCJKfontfamily\ZYThirtyNoteFace[FakeBold=.43]{FangSong}%
+  }%
+  \newCJKfontfamily\ZYThirtyMapTextFace[FakeBold=.62]{SimSun}%
+  \newCJKfontfamily\ZYThirtyMapPrimaryFace[FakeBold=.88]{SimSun}%
+}
+\ifx\ZYThirtyPrintProfile\@empty
+  \PackageError{zy30-print-components}{Missing native print profile}{Load with calculus, linear, or probability.}%
+\else
+  \csname ZYThirtyPrint\ZYThirtyPrintProfile\endcsname
+\fi
+\providecommand\ZYThirtyNoteFace{}
+\providecommand\ZYThirtyMapTextFace{}
+\providecommand\ZYThirtyMapPrimaryFace{\ZYThirtyMapTextFace}
+\@ifpackageloaded{tcolorbox}{%
+  \tcbset{zy30 note/.style={colback=ZYThirtyNoteFill,colframe=ZYThirtyNoteStroke,
+    boxrule=\ZYThirtyNoteRule,arc=\ZYThirtyNoteRadius}}%
+}{}
+\tikzset{%
+  zy30 note path/.style={draw=ZYThirtyNoteStroke,fill=ZYThirtyNoteFill,
+    rounded corners=\ZYThirtyNoteRadius,line width=\ZYThirtyNoteRule},
+  zy30 map plate/.style={draw=ZYThirtyMapRim,fill=ZYThirtyMapFill,line width=\ZYThirtyMapRule,zy30 map dash},
+  zy30 map branch/.style={draw=ZYThirtyMapTrunk,line width=#1},
+  zy30 map annotation/.style 2 args={draw=ZYThirtyMapPen,line width=#1,-{#2}}
+}
+\endinput

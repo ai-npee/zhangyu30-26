@@ -1,0 +1,16 @@
+% 图18-27：半球与斜截弧L、A/B端与有向投影；采用编辑曲线、辅助虚轴。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-21,-10.4)rectangle(22,13.7);
+\draw[bb axis](0,0)--(20.5,0)node[bb small,right]{\(y\)};
+\draw[bb axis](0,0)--(0,13)node[bb small,above right]{\(z\)};
+\draw[bb axis](-5.7,-2.8)--(-13.0,-8.6)node[bb small,below]{\(x\)};
+\draw[bb hidden](-11.3,0)--(11.4,0)(0,0)--(-8,-4.6)(0,0)--(0,8.8);
+\draw[bb line](-11.3,0)..controls(-6.8,12.2)and(7.4,12.0)..(11.4,0)
+ ..controls(4.6,-5.3)and(-5.1,-5.3)..(-11.3,0)
+ ..controls(-5.3,5.25)and(4.6,5.5)..(11.4,0);
+\draw[bb dir](5.55,3.02)..controls(4.55,3.53)and(3.42,3.7)..(2.05,3.85);
+\draw[bb line](9.15,2.7)--(17.6,6.15)node[bb small,right]{\(L\)};
+\node[bb small,below right]at(11.4,0){\(A\)};
+\node[bb small,left]at(-11.3,.09){\(B\)};
+\node[bb small,below right]at(0,-.25){\(O\)};
+\end{tikzpicture}

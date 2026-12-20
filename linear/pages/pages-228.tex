@@ -1,0 +1,49 @@
+% Original 228, continues Example 10, then Examples 11 and 12.
+\LinCanvasBegin{226}
+\LTLine{6.66}{13.91}{\BTwentyThreeResultFrom{ex10}{若 \(\BS A\BS x=\BS b\) 有解}，则 \(r(\BS A)=r([\BS A:\BS b])\)，即
+ \(\displaystyle r(\BS A^{\mathrm T})=\BTwentyThreeRankCol{\BS A^{\mathrm T}}{\BS b^{\mathrm T}}\)，故}
+\LTMath{76.9}{28.28}{r\left(\LinMat{\BS A^{\mathrm T}&\BS0\\\BS b^{\mathrm T}&1}\right)
+ \ge r(\BS A^{\mathrm T})+1=\BTwentyThreeRankCol{\BS A^{\mathrm T}}{\BS b^{\mathrm T}}+1
+ >\BTwentyThreeRankCol{\BS A^{\mathrm T}}{\BS b^{\mathrm T}}\text{，}}
+\LTLine{0}{43.79}{即 \(\displaystyle\BTwentyThreeBTB\BS x=\BTwentyThreePair01\) 无解．}
+\LTPencil{41.95,34.8}{71.65,34.8}
+\LinBlueArrow(55.96,34.8)..controls(58.8,38.32)and(63.42,40.34)..(68.10,41.21);
+% 原刊右上蓝批确印 B；未把原刊的一般性误写静默改成 0。
+\BTwentyThreeSmallEq{68.8}{41.44}{42.58}{r\left(\LinMat{\BS A&\BS B\\\BS C&\BS D}\right)\ge r(\BS A)+r(\BS D)}
+\LTLine{6.66}{58.1}{若方程组 \(\displaystyle\BTwentyThreeBTB\BS x=\BTwentyThreePair01\) 无解，则
+ \(\displaystyle\BTwentyThreeRankCol{\BS A^{\mathrm T}}{\BS b^{\mathrm T}}+1
+ =r\left(\LinMat{\BS A^{\mathrm T}&\BS0\\\BS b^{\mathrm T}&1}\right)\)．}
+\BFRichline{6.66}{72.8}{145.17}{又由 \(\displaystyle\LinMat{\BS A^{\mathrm T}&\BS0\\\BS b^{\mathrm T}&1}
+ \LinMat{\BS E_m&\BS0\\-\BS b^{\mathrm T}&1}=\LinMat{\BS A^{\mathrm T}&\BS0\\\BS0&1}\) 知，
+ \(\displaystyle r\left(\LinMat{\BS A^{\mathrm T}&\BS0\\\BS b^{\mathrm T}&1}\right)=r(\BS A^{\mathrm T})+1\)，
+ 于是 \(\displaystyle\BTwentyThreeRankCol{\BS A^{\mathrm T}}{\BS b^{\mathrm T}}=r(\BS A^{\mathrm T}),\ r(\BS A)=\)}
+\LTLine{0}{84.76}{\(r([\BS A:\BS b])\)，即 \(\BS A\BS x=\BS b\) 有解，选(D)．}
+\BFRichline{6.65}{95.7}{145.19}{\BTwentyThreeClearStar\BTwentyOneExampleQ{11}设 \(\BS A\) 是 4 阶实对称矩阵，
+ \(r(\BS A)=2\)，\(\BS\alpha,\BS\beta\) 是 4 维非零列向量，\(\displaystyle\BS B=\BTwentyThreeBlockB\)，则}
+\LTLine{0}{109.2}{\(r(\BS B)=2\) 是方程组 \(\displaystyle\BTwentyThreeSysB\) 有解的（\hspace{7mm}）．}
+\LTPencil{0.35,110.85}{12.4,110.85}
+\LinBlueArrow(6.66,105.83)..controls(24.67,98.91)and(45.84,98.66)..(65.02,101.67);
+\BTwentyThreeSmallEq{66.78}{103.22}{27.2}{r\left(\BTwentyThreeBlockB\right)=2}
+\LTLine{6.64}{119.45}{(A) 充分非必要条件}
+\LTLine{77.28}{119.45}{(B) 必要非充分条件}
+\LTLine{6.64}{125.71}{(C) 充要条件}
+\LTLine{77.28}{125.71}{(D) 既非充分也非必要条件}
+\LTLine{6.64}{133.07}{\BTwentyOneExampleA{11}应选(A)．}
+\BFRichline{6.65}{144.1}{145.12}{若 \(r(\BS B)=r(\BS A)=2\)，即
+ \(\displaystyle r\left(\BTwentyThreeBlockB\right)=2\)．又
+ \(\displaystyle 2=r(\BS A)\le\BTwentyThreeRankCol{\BS A}{\BS\alpha^{\mathrm T}}
+ \le r\left(\BTwentyThreeBlockB\right)=2\)，于是 \(\displaystyle\BTwentyThreeRankCol{\BS A}{\BS\alpha^{\mathrm T}}=2=\)}
+\LTLine{0}{158.03}{\(\displaystyle r\left(\BTwentyThreeBlockB\right)\)，即 \(\displaystyle\BTwentyThreeSysB\) 有解．}
+\BFRichline{6.66}{171.65}{145.1}{反过来，若 \(\displaystyle\BTwentyThreeSysB\) 有解，即
+ \(\displaystyle r\left(\BTwentyThreeBlockB\right)=\BTwentyThreeRankCol{\BS A}{\BS\alpha^{\mathrm T}}\)，
+ 且 \(\displaystyle r([\BS A:\BS\beta])=r(\BS A)=2\)，但 \(\displaystyle\BTwentyThreeRankCol{\BS A}{\BS\alpha^{\mathrm T}}\) 并不一定等}
+\LTLine{0}{186.3}{于 \(\displaystyle\BTwentyThreeRankCol{\BS A}{\BS\beta^{\mathrm T}}=
+ \BTwentyThreeRankCol{\BS A^{\mathrm T}}{\BS\beta^{\mathrm T}}=r([\BS A:\BS\beta])=2\)，故为充分非必要条件，选(A)．}
+\BFRichline{6.65}{198.63}{145.12}{\BTwentyOneExampleQ{12}设 \(\BS A\) 是 \(n\) 阶矩阵，\(\BS b\) 是 \(n\) 维列向量且与
+ \(\BS A^{\mathrm T}\BS x=\BS0\) 的解均正交，则（\hspace{7.6mm}）．}
+\LTLine{6.64}{208.27}{(A) \(\BS A^{\mathrm T}\BS x=\BS0\) 的解与 \(\BS A\) 的行向量正交}
+\LTLine{77.28}{208.27}{(B) \(\BS A\BS x=\BS0\) 的解与 \(\BS A\) 的列向量正交}
+\LTLine{6.64}{215.99}{(C) \(\BS A^{\mathrm T}\BS x=\BS b\) 有解}
+\LTLine{77.28}{215.99}{(D) \(\BS A\BS x=\BS b\) 有解}
+\LTLine{6.64}{223.58}{\BTwentyOneExampleA{12}应选\BTwentyThreeResultTo{ex12}{(D)}{．}}
+\LinCanvasEnd

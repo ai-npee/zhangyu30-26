@@ -1,0 +1,8 @@
+% Figure 3-2. Triangle stated by 0<y<x<1, with the actual line y=x.
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.51pt,>=Latex,every node/.style={font=\fontsize{8.1bp}{9.45bp}\selectfont,inner sep=.18mm}]
+ \path[use as bounding box](-3,-4.30)rectangle(35.8,36.3);
+ \path[fill=black!39](0,0)--(25.35,0)--(25.35,25.35)--cycle;
+ \draw[->](-1.95,0)--(34.2,0)node[below]{$x$};\draw[->](0,-4.08)--(0,33.55)node[left]{$y$};
+ \draw(0,0)--(27.6,27.6);\draw(25.35,0)--(25.35,24.75);
+ \node[below left]at(0,0){$O$};\node[below]at(25.35,0){$1$};\node[anchor=west]at(25.65,23.7){$y=x$};
+\end{tikzpicture}

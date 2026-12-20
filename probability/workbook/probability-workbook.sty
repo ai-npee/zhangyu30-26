@@ -1,0 +1,155 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{probability-workbook}[2026/12/20 B32 probability workbook native layer]
+\RequirePackage{array,etoolbox}
+\newif\ifProbWBBody
+\newcount\ProbWBOpeningSheet
+\newcounter{probWBCue}
+\newcounter{probWBStep}
+\def\ProbWBHeadNo{}
+\def\ProbWBStarCount{0}
+\def\ProbWBStemTitle{}
+\def\ProbWBBadgeRole{regular}
+\newcommand\ProbWBStemMeta[3]{\def\ProbWBStarCount{#1}\def\ProbWBStemTitle{#2}\def\ProbWBBadgeRole{#3}}
+
+% Only stem syntax; do not load the original answer-bearing body modules.
+\newcommand\ProbWBResetCue{\setcounter{probWBCue}{0}}
+\newcommand\ProbWBResetStep{\setcounter{probWBStep}{0}}
+\newcommand\ProbWBCue{\stepcounter{probWBCue}\bookcircled{\arabic{probWBCue}}\nobreak\hspace{.12em}}
+\newcommand\ProbWBStep{\stepcounter{probWBStep}(\arabic{probWBStep})\nobreak\hspace{.22em}}
+\newcommand\ProbWBMark[1]{\phantomsection\label{prwb:#1}}
+\newcommand\ProbWBLink[2]{\IfRefUndefinedExpandable{prwb:#1}{#2}{\hyperref[prwb:#1]{#2}}}
+\newcommand\probDisplay[1]{\par\smallskip\noindent\makebox[\linewidth][c]{$\displaystyle #1$}\par\smallskip}
+\newcommand\probwide[1]{\par\smallskip\noindent\makebox[\linewidth][c]{#1}\par\smallskip}
+\newcommand\probblank{\rule[-.34ex]{2.55em}{.30pt}}
+\newcommand\probblankwide[1]{\rule[-.34ex]{#1}{.30pt}}
+\newcommand\probblankchoice{(\hspace*{1.45em})}
+\newcommand\probBTenFormula[1]{\ensuremath{\displaystyle #1}}
+\newcommand\probBNineansf[1]{\ensuremath{\displaystyle #1}}
+\newenvironment{probcompactcases}{\left\{\renewcommand\arraystretch{1.0}\begin{array}{@{}l@{\quad}l@{}}}{\end{array}\right.}
+\newlength\ProbWBMassWidth
+\newcommand\probMassTable[3][\linewidth]{%
+ \probwide{\begingroup\ProbWBMassWidth=#1\relax
+ \setlength\tabcolsep{0pt}\setlength\arrayrulewidth{.52pt}%
+ \begin{tabular}{@{}>{\centering\arraybackslash}p{\dimexpr.30\ProbWBMassWidth-\arrayrulewidth\relax}|
+ >{\centering\arraybackslash}p{.19\ProbWBMassWidth}>{\centering\arraybackslash}p{.255\ProbWBMassWidth}>{\centering\arraybackslash}p{.255\ProbWBMassWidth}@{}}
+ \hline\rule[-2.65mm]{0pt}{7.05mm}#2\\\hline\rule[-3.0mm]{0pt}{7.55mm}#3\\\hline
+ \end{tabular}\endgroup}}
+\newcommand\probBNineJointGrid[7]{%
+ \begin{tikzpicture}[x=1mm,y=-1mm,line cap=round,line width=.47pt,
+ every node/.style={inner sep=.10mm,outer sep=0pt,font=\fontsize{9.48bp}{10.5bp}\selectfont}]
+ \useasboundingbox(0,-.27)rectangle(152.10,#1);
+ \draw(0,0)--(152,0) (0,#2)--(152,#2) (0,#3)--(152,#3) (0,#1)--(152,#1)
+       (#4,0)--(#4,#1) (121.8,0)--(121.8,#1) (0,0)--(#4,#2);
+ #5\relax\foreach \X/\Y/\E in {#6}{\node at(\X,\Y){\E};}#7\relax
+ \end{tikzpicture}}
+\NewDocumentCommand{\probBTenTable}{O{1mm} m m m m m}{%
+ \begin{tikzpicture}[x=1mm,y=-#1,line cap=round,line width=.48pt,
+ every node/.style={inner sep=.13mm,outer sep=0pt,font=\fontsize{9.50bp}{10.7bp}\selectfont}]
+ \useasboundingbox(0,-.25)rectangle(152.1,#2);
+ \foreach \G in {#3}{\draw(0,\G)--(152.0,\G);}
+ \foreach \G in {#4}{\draw(\G,0)--(\G,#2);}
+ \foreach \X/\Y/\E in {#5}{\node at(\X,\Y){\E};}
+ #6\relax\end{tikzpicture}}
+
+% Keep the signed cover, live chapter contents, native scroll and example badges.
+% Unnumbered extensions stay unnumbered in print and in the outline.
+\newcommand\ProbWBReturn[1]{\begingroup\colorlet{ProbWBHeadInk}{.}%
+ \ZYFRLink{toc}{\textcolor{ProbWBHeadInk}{#1}}\endgroup}
+\renewcommand\WBFrontmatter{%
+ \pagenumbering{roman}\ProbWBBodyfalse
+ \ZYUJFrontCover{30-probability}[\pdfbookmark[0]{封面}{probwbCover}]%
+ \ZYFRTableOfContents
+ \clearpage\pagenumbering{arabic}\ProbWBBodytrue\bookbody{9.67}{18.2}\emergencystretch=.95em}
+\renewcommand\WBChapterOutlineTitle[3]{\ifstrempty{#2}{#3}{第#2讲\space#3}}
+
+\newcommand\ProbWBElectiveBanner{%
+ \par\noindent\makebox[\linewidth][c]{%
+  \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round]
+  \useasboundingbox(0,0)rectangle(43.8,19.3);
+  \fill[ruleblue!75] (2.4,2.65)--(42.9,2.65)--(42.9,16.95)--(2.4,16.95)--cycle;
+  \fill[white,rounded corners=.73mm] (4.5,3.85)rectangle(41.42,15.8);
+  \draw[pressblue,line width=.85pt](43.05,2.15)--(43.05,17.25);
+  \fill[ruleblue] (.00,1.38)rectangle(4.82,17.91);
+  \fill[badgeblue,rounded corners=.85mm] (.77,.40)rectangle(3.85,19.2);
+  \fill[pressblue!80!ruleblue] (.00,1.38)rectangle(1.1,18.00);
+  \node[inner sep=.1mm,anchor=center,font=\bookbrush\fontsize{19.1bp}{21.1bp}\selectfont,text=pressblue]
+   at(22.9,9.75){\ProbWBReturn{选学内容}};
+  \end{tikzpicture}}\par\medskip}
+
+\renewcommand\WBChapterTitle[3]{%
+ \global\ProbWBOpeningSheet=\value{page}\relax
+ \gdef\ProbWBHeadNo{#2}\gdef\booklecturetitle{#3}%
+ \ifstrempty{#2}{\ZYFRTargetLabel{elective}\vspace*{4mm}\ProbWBElectiveBanner}{%
+ \ZYFRTargetLabel{l#2}%
+ \begingroup
+ \ifcase#2\relax\or\or
+ \def\ZYThirtyLectureX{31.6}\def\ZYThirtyLectureY{36.25}\or
+ \def\ZYThirtyLectureX{29.45}\def\ZYThirtyLectureY{35.80}\or
+ \def\ZYThirtyLectureX{36.65}\def\ZYThirtyLectureY{34.65}\or
+ \def\ZYThirtyLectureX{25.0}\def\ZYThirtyLectureY{35.95}\or
+ \def\ZYThirtyLectureX{61.4}\def\ZYThirtyLectureY{36.05}\fi
+ \ZYLectureHeading{#2}{\ProbWBReturn{#3}}%
+ \endgroup
+ \par\vspace*{35mm}}%
+ \bookbody{9.67}{18.2}}
+\renewcommand\bookprintchrome{%
+ \ifProbWBBody
+ \ifnum\value{page}=\ProbWBOpeningSheet\relax
+  \ZYThirtyRenderPageChrome{1}{\ProbWBHeadNo}{\booklecturetitle}{\thepage}%
+ \else
+  \ifx\ProbWBHeadNo\empty
+    \ZYThirtyRenderPageChrome{0}{}{\booklecturetitle}{\thepage}%
+  \else
+    \ZYThirtyRenderPageChrome{0}{\ProbWBHeadNo}{\booklecturetitle}{\thepage}%
+  \fi
+ \fi\fi}
+
+\newcommand\ProbWBPracticeLabel{%
+ \par\noindent\makebox[\linewidth][c]{%
+ \tikz[baseline=(tx.base),x=1mm,y=1mm]{%
+  \fill[wash](0,0)rectangle(25.8,6.95);
+  \draw[ruleblue,line width=.52pt](.24,.24)rectangle(25.56,6.71);
+  \draw[pressblue,line width=.44pt](1.80,1.01)--(23.99,1.01)to[out=87,in=180](24.78,1.73)
+   --(24.78,5.14)to[out=180,in=-88](23.99,5.92)--(1.80,5.92)
+   to[out=-85,in=0](1.01,5.14)--(1.01,1.73)to[out=0,in=90](1.80,1.01);
+  \node[inner sep=0pt,text=pressblue,font=\bookbrush\fontsize{11.9bp}{13.1bp}\selectfont]
+   (tx) at(12.9,3.47){\ziju{.35}习题};}}\par\smallskip}
+\newcommand\ProbWBEGroup[3]{%
+ \ZYFRTargetLabel{e#1}\par\noindent\ZYThreeMainHeading{#2}{\ProbWBReturn{#3}}\par\medskip}
+\renewcommand\WBGroupTitle[2]{%
+ \ifstrequal{#1}{prob-elective-1}{\ProbWBEGroup{1}{一}{#2}}{%
+ \ifstrequal{#1}{prob-elective-2}{\ProbWBEGroup{2}{二}{#2}}{%
+ \ifstrequal{#1}{prob-elective-5}{\ProbWBEGroup{5}{五}{#2}}{\ProbWBPracticeLabel}}}}
+\ExplSyntaxOn
+\NewDocumentCommand\ProbWBTocElective{m m m}
+ {\int_set:Nn \l__zyfr_toc_option_int {#1-1}\ZYFRTocElective{#2}{#3}}
+\ExplSyntaxOff
+
+\newcommand\ProbWBStar{\tikz[baseline=.05ex,x=.67mm,y=.67mm]{%
+ \fill[badgeblue](0:1.3)--(36:.55)--(72:1.3)--(108:.55)--(144:1.3)--(180:.55)--(216:1.3)--(252:.55)--(288:1.3)--(324:.55)--cycle;}}
+\newcommand\ProbWBStars{\ifnum\ProbWBStarCount>0\relax
+ \leavevmode\scalebox{1.27}{\ifnum\ProbWBStarCount=1\relax\ProbWBStar\else
+   \ProbWBStar\kern.08em\ProbWBStar\kern.08em\ProbWBStar\fi}\kern.32em\fi}
+\newcommand\ProbWBPlainBadge[1]{\tikz[baseline=(tx.base)]{%
+ \node[anchor=base west,inner xsep=1.55mm,inner ysep=.75mm,minimum width=16.7mm,minimum height=3.55mm,
+ fill=badgeblue,text=white,font=\songti\fontsize{9.85bp}{12bp}\selectfont](tx){例~#1};}}
+\renewcommand\WBQuestionMark[2]{%
+ \ProbWBResetCue\ProbWBResetStep
+ \ifstrequal{#1}{example}{%
+  \ProbWBStars
+  \ifdefstring{\ProbWBBadgeRole}{plain}{\ProbWBPlainBadge{#2}}{\ifx\ProbWBHeadNo\empty\ZYExampleBadge{#2}\else\ZYThreeExampleBadge{#2}\fi}\enspace
+ }{\ifstrequal{#2}{示例}{\ZYDemoBadge{}\enspace}{%
+  \ifstrequal{#2}{引例}{\bookterm{引例}\enspace}{%
+  \ifstrequal{#2}{补充练习}{}{\makebox[7.2mm][l]{\bfseries#2}\enspace}}}}%
+}
+% \pdfbookmark expands this title immediately. Keep it plain selectable text.
+\ExplSyntaxOn
+\RenewExpandableDocumentCommand\WBQuestionOutlineTitle{m m}
+ {
+  \str_if_eq:nnTF{#1}{example}{例\c_space_tl#2}
+   {\str_case:nnF{#2}
+    {{示例}{示例\c_space_tl\ProbWBStemTitle}{引例}{引例}{补充练习}{补充练习}}
+    {习题\c_space_tl#2}}
+ }
+\ExplSyntaxOff
+\endinput

@@ -1,0 +1,21 @@
+% 图18-1：关于 xOz 面的普通对称，原半体投影、同号点及蓝剖面。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-22,-13.4)rectangle(25,18.0);
+ \draw[aw kar](-9.6,-5.15)--(-20.2,-12.55)node[aw ktext,below]{\(x\)};
+ \draw[aw kar](-20.1,0)--(21.3,0)node[aw ktext,right]{\(y\)};
+ \draw[aw kar](0,7.78)--(0,17.45)node[aw ktext,right=.04mm]{\(z\)};
+ \draw[aw black](-12.05,0)arc[start angle=180,end angle=360,x radius=12.05,y radius=4.2];
+ \draw[aw kback](-12.05,0)arc[start angle=180,end angle=0,x radius=12.05,y radius=4.2];
+ \draw[aw black](-12.05,0)to[out=67,in=180](0,9.95)to[out=0,in=109](12.05,0);
+ \draw[aw kback](0,0)--(0,9.90) (-12,0)--(12,0) (-9.6,-5.15)--(5.1,3.80);
+ \begin{scope}
+  \clip(-6.80,-3.6)to[out=68,in=121](4.60,3.0)to[out=138,in=45](0,9.95)to[out=-123,in=97](-6.8,-3.6);
+  \foreach \v in {-10,-8,-6,-4,-2,0,2,4,6,8,10}{
+   \draw[aw blue,line width=.39pt](-9,\v)--(8,\v+8);}
+ \end{scope}
+ \draw[aw blue](-6.80,-3.6)to[out=63,in=249](0,9.95)to[out=-34,in=115](4.60,3.0)--(-6.8,-3.6);
+ \filldraw[fill=bookpaper,aw black](-4.3,6.06)circle(.91) (5.73,5.51)circle(.91);
+ \draw[aw black](-5.1,6.80)--(-12.6,11.4)node[aw ktext,left=.6mm]{\((x,-y,z)\)};
+ \draw[aw black](6.49,6.14)--(15.07,10.25)node[aw ktext,right=.63mm]{\((x,y,z)\)};
+ \node[aw ktext,anchor=north west]at(-.28,-.53){\(O\)};
+\end{tikzpicture}

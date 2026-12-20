@@ -1,0 +1,50 @@
+% Figures called on the preceding leaf; the first figure series of Lecture 2.
+\bookbody{9.63}{20.15}\vspace*{-7.65mm}
+\noindent\begin{minipage}[t]{.56\linewidth}\vspace{0pt}\centering
+ \input{pages/figures/p042-uniform-density}\par\smallskip \probfigurelabel{uniformPDF}{uniformPDF-text}
+\end{minipage}\begin{minipage}[t]{.40\linewidth}\vspace{0pt}\centering
+ \input{pages/figures/p042-uniform-cdf}\par\smallskip \probfigurelabel{uniformCDF}{uniformCDF-text}
+\end{minipage}\par
+\begin{booknote}[before skip=3.45mm,after skip=3.05mm,top=2.45mm,bottom=2.55mm]
+\bookbody{9.58}{21.45}
+区间$(a,\ b)$可以是闭区间$[a,\ b]$，记为$X\sim U[a,\ b]$；几何概型是均匀分布的实际背景，几何概型可以用均匀分布函数计算概率．\enspace\bookannotation{对于连续型随机变量，取一点的概率是测不到的}
+\end{booknote}
+\probTaggedDist{l2exponential}{指数分布}{\bookwordanchor{exponlawhead}{$E(\lambda)$}．}
+\probAside{\booklinkaside{exponlawhead.north east}{10.9mm}{.95mm}{15}{连续型等待分布}}
+\par 如果$X$的概率密度和分布函数（见\probFigurePoint{expPDF-text}\probFigureText{expPDF}，\probFigurePoint{expCDF-text}\probFigureText{expCDF}）分别为
+\probDisplay{f(x)=\begin{cases}\lambda\mathrm e^{-\lambda x},&x>0,\\0,&\text{其他},\end{cases}
+ \quad F(x)=\begin{cases}1-\mathrm e^{-\lambda x},&x\geqslant0,\\
+ \bookwordanchor{expdistribzero}{$0$},&x<0\end{cases}
+ \ (\bookwordanchor{exponlambdapos}{$\lambda>0$}),}
+\probAside{\booklinkaside{exponlambdapos.north east}{10.8mm}{12.2mm}{43}
+ {\shortstack[l]{$\lambda$叫失效频率，后\\面会知道$EX=\dfrac1\lambda$}}
+ \probArrow{expdistribzero.south east}{151.8mm}{118.10mm}{-14}{158}}
+\par\noindent 则称$X$服从参数为$\lambda$的\bookterm{指数分布}，记为$X\sim E(\lambda)$．
+\vspace{-.50mm}
+\par\noindent\hspace*{35.75mm}\begin{minipage}[t]{52.0mm}\vspace{0pt}\centering
+ \input{pages/figures/p042-exponential-density}\par\vspace{-.65mm} \probfigurelabel{expPDF}{expPDF-text}\par
+ \vspace{.85mm}
+ \input{pages/figures/p042-exponential-cdf}\par\vspace{-.65mm} \probfigurelabel{expCDF}{expCDF-text}
+\end{minipage}\hfill%
+\begin{minipage}[t]{63.6mm}\vspace{.25mm}
+ \bookbody{8.1}{11.1}\bookbrush\color{annotblue}\raggedright\setlength{\parindent}{0pt}
+ 记$\{N_t,\ t\geqslant0\}$，$N_t$——质点来流的个数．泊松分布中$\lambda$表示单位时间质点来流的强度，所以$t$时间内质点来流的强度为$\lambda t$．\par
+ 令$T$表示等待时间（第一个质点出现），则\par
+ \hspace{7.3mm}$T\sim F(t)=P\{T\leqslant t\}=1-P\{T>t\}$，\par
+ 由$\{N_t,\ t\geqslant0\}$知$[0,\ t]$时，\par
+ \hspace{7.3mm}$P\{T>t\}=P\{N_t=0\}=\mathrm e^{-\lambda t}$，\par
+ 故$T\sim F(t)=P\{T<t\}=1-P\{T>t\}$\par
+ \hspace{12.0mm}$\displaystyle=\begin{cases}1-\mathrm e^{-\lambda t},&t>0,\\[.8mm]0,&t<0.\end{cases}$
+\end{minipage}\par
+\begin{booknote}[before skip=4.75mm,after skip=4.05mm,top=3.2mm,bottom=4.55mm]
+\bookbody{8.40}{19.6}
+当$t>0,\ s>0$时，$P\{X\geqslant t+s\mid X\geqslant t\}=P\{X\geqslant s\}$称为指数分布的\bookwordanchor{memorylesstrued}{无记忆性}（{\bfseries\fontsize{8.1bp}{9bp}\selectfont Memoryless Property}）．
+\probAside{\probAt{101mm}{197.7mm}{这是由于$\lambda$是常数，失效频率不变，也即研究对象\\（如元件、产品等）被视为理想状态，无任何损耗}
+ \probArrow{memorylesstrued.south}{100.5mm}{198.9mm}{-80}{82}}
+\end{booknote}
+\vspace{3.8mm}\probTaggedDist{l2normal}{正态分布}{ $N(\mu,\ \sigma^2)$．}
+\par 如果$X$的概率密度为
+\vspace{7.65mm}
+\probDisplay{f(x)=\frac1{\sqrt{2\pi}\sigma}\mathrm e^{-\frac12(\frac{x-\mu}{\sigma})^2}
+ \ (-\infty<x<+\infty),}
+\vspace{2.7mm}\par\noindent 其中$-\infty<\mu<+\infty,\ \sigma>0$，则称$X$服从参数为$(\mu,\ \sigma^2)$的\bookterm{正态分布}或称$X$为\bookterm{正态变量}，记为$X\sim N(\mu,\ \sigma^2)$．此时$f(x)$的图形关于直线$x=\mu$对称，即$f(\mu-x)=f(\mu+x)$，并在$x=\mu$处有唯一最大

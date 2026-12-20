@@ -1,0 +1,79 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0222-0231}[2026/12/19 Editable original folios 222--231]
+\RequirePackage{foundationcalculus-body-0212-0221}
+\RequirePackage{zy30-transform-equals}
+\tikzset{r-arrow/.style={draw=bookteal,line width=.183mm,-{Stealth[length=1.30mm,width=1.01mm]}},r-under/.style={draw=bookteal,line width=.177mm}}
+\newcommand\BookRTop[3]{\BookQTop{#1}{#2}{#3}}
+\newcommand\BookRPace[1]{\BookNPace{#1}}
+\newcommand\BookRNotePace[1]{\BookNoteFont\fontsize{9.86bp}{#1bp}\selectfont
+ \setlength{\parskip}{.52mm}\setlength{\parindent}{2em}}
+\newcommand\BookRMath[1]{\BookNMathCentre{#1}}
+\newcommand\BookRPrompt[2]{\BookNPromptMath{#1}{#2}}
+\newcommand\BookRLeft[1]{\BookNMathLeft{30}{#1}}
+\newcommand\BookRInk[1]{{\bookkai\color{bookteal}\fontsize{7.48bp}{10.0bp}\selectfont #1}}
+\newcommand\BookRRolle{\BookQMeanLink{006}{罗尔定理}}
+\newcommand\BookRLagrange{\BookQMeanLink{007}{拉格朗日中值定理}}
+\newcommand\BookRCauchy{\BookQMeanLink{008}{柯西中值定理}}
+\newcommand\BookRTaylor{\BookQMeanLink{009}{泰勒公式}}
+\newcommand\BookRZeroth{\BookQMeanLink{004}{零点定理}}
+\newcommand\BookRIntermediary{\BookQMeanLink{002}{介值定理}}
+\newcommand\BookRMark[2]{\BookNMark{#1}{#2}}
+\newcommand\BookRUnder[2]{\BookNUnder{#1}{#2}}
+\newcommand\BookRUnderBlue[4]{\BookRUnder{#1}{#2}\BookNNoteText{#1}{#3}{#4}{north}{\BookRInk{}}}
+\newcommand\BookRLabelAt[5]{\BookNOverlay{%
+ \node[inner sep=.10mm,anchor=#4]at([xshift=#2mm,yshift=#3mm]#1){\BookRInk{#5}};}}
+\newcommand\BookRCallout[8]{\BookNOverlay{%
+ \node[inner sep=.1mm,anchor=#4](rFlowText)at([xshift=#2mm,yshift=#3mm]#1){\BookRInk{#8}};
+ \draw[r-arrow](#1)to[out=#6,in=#7](rFlowText.#5);}}
+\newcommand\BookRInlineBlueBelow[2]{%
+ #1\llap{\raisebox{-4.38mm}[0pt][0pt]{\makebox[13.5mm][c]{\BookRInk{#2}}}}}
+\newcommand\BookRCompactChoiceGrid[5]{\BookIChoiceStart{#1}\par\begingroup
+ \BookRPace{16.45}\noindent\hspace*{2em}\makebox[.48\linewidth][l]{\BookHChoiceTag{#2}}\BookHChoiceTag{#3}\par
+ \noindent\hspace*{2em}\makebox[.48\linewidth][l]{\BookHChoiceTag{#4}}\BookHChoiceTag{#5}\par
+ \endgroup}
+\newcommand\BookRGraphCallout[8]{\BookNOverlay{%
+ \node[inner sep=0pt,anchor=#4](rGraph)at([xshift=#2mm,yshift=#3mm]#1){#8};
+ \draw[r-arrow](#1)to[out=#6,in=#7](rGraph.#5);}}
+\newcommand\BookRFigure[2]{\par\noindent\begin{minipage}{\linewidth}\centering
+ \setlength{\parskip}{0pt}\setlength{\baselineskip}{10.1bp}%
+ \refstepcounter{bookfigure}\label{#1}#2\par\vspace{.95mm}
+ {\bookhei\fontsize{9.0bp}{10.0bp}\selectfont\BookNRef{back-#1}{图\,\thebookfigure}}\par
+ \end{minipage}\par}
+\newcommand\BookRFigRef[2]{\phantomsection\label{back-#1}\BookNRef{#1}{图\,#2}}
+\newcounter{bookritemowner}[booklecture]
+\newcounter{bookritem}[bookritemowner]
+\renewcommand\theHbookritem{\arabic{booklecture}.\arabic{bookritemowner}.\arabic{bookritem}}
+\newcommand\BookRItems{\stepcounter{bookritemowner}}
+\newcommand\BookRItem[1]{\refstepcounter{bookritem}\label{#1}\BookCirc{\arabic{bookritem}}}
+\newcounter{bookrcaseowner}[booklecture]
+\newcounter{bookrcase}[bookrcaseowner]
+\renewcommand\theHbookrcase{\arabic{booklecture}.\arabic{bookrcaseowner}.\arabic{bookrcase}}
+\newcommand\BookRCases{\stepcounter{bookrcaseowner}}
+\newcommand\BookRCase[1]{\refstepcounter{bookrcase}\label{#1}(\arabic{bookrcase})\,}
+\newcommand\BookRMethod[2]{\par\refstepcounter{booknsolutionmethod}\label{#1}
+ \indent\textbf{方法\chinese{booknsolutionmethod}}\quad#2\ignorespaces}
+\newcommand\BookRFirstMethod[2]{\refstepcounter{booknsolutionmethod}\label{#1}
+ \textbf{方法\chinese{booknsolutionmethod}}\quad#2\ignorespaces}
+\newcommand\BookRPracticeBand{\par\hypertarget{l06-practice-unit}{}\bookmark[level=1,dest=l06-practice-unit]{基础习题精练}%
+ {\advance\linewidth by-.85pt\relax\BookFExerciseBand{基础习题精练}}}
+\newcommand\BookRProblemHeading{\BookFPracticeHeading{l06-questions}{习题}{l06-answers}}
+\newcommand\BookRAnswerHeading{\BookFPracticeHeading{l06-answers}{解答}{l06-questions}}
+\NewDocumentEnvironment{bookRPracticeQuestion}{m}{%
+ \par\refstepcounter{bookpractproblem}\label{exr-l06-#1}\bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}%
+ \def\BookRCurrentNumber{#1}\indent\textbf{\BookNRef{ans-l06-#1}{\thebookpractproblem}}\hspace{.87em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookRPracticeAnswer}{m o}{%
+ \par\refstepcounter{bookpractanswer}\label{ans-l06-#1}\bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}%
+ \def\BookRCurrentNumber{#1}\indent\textbf{\BookNRef{exr-l06-#1}{\thebookpractanswer}}\hspace{.90em}%
+ \IfValueT{#2}{\BookRPracticeChoiceRef{#2}\hspace{.95em}}\ignorespaces}{\par}
+\newcommand\BookRClaimPracticeAnswer{\begingroup\def\@currenvir{bookRPracticeAnswer}}
+\newcommand\BookRPracticeChoice[2]{\phantomsection\label{exr-l06-\BookRCurrentNumber-#1}(#1)\,#2}
+\newcommand\BookRPracticeChoiceRef[1]{\BookNRef{exr-l06-\BookRCurrentNumber-#1}{(#1)}}
+\newcommand\BookRPracticeChoices[4]{\par\noindent\hspace{2em}\makebox[\dimexpr\linewidth-3em\relax][s]{%
+ \BookRPracticeChoice{A}{#1}\hfil\BookRPracticeChoice{B}{#2}\hfil\BookRPracticeChoice{C}{#3}\hfil
+ \BookRPracticeChoice{D}{#4}\hspace{12.0mm}}\par}
+\newcommand\BookRPracticeQuestionPart[1]{\par\indent\phantomsection\label{exr-l06-\BookRCurrentNumber-p#1}%
+ \BookNRef{ans-l06-\BookRCurrentNumber-p#1}{(#1)}\,\ignorespaces}
+\newcommand\BookRPracticeAnswerPart[1]{\phantomsection\label{ans-l06-\BookRCurrentNumber-p#1}%
+ \BookNRef{exr-l06-\BookRCurrentNumber-p#1}{(#1)}\,\ignorespaces}
+\input{art/l06-r-small.tex}
+\endinput

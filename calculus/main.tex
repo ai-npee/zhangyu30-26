@@ -1,0 +1,2048 @@
+\PassOptionsToPackage{hypertexnames=false}{hyperref}
+\newif\ifZYBOneBody
+\def\BookSharedStyleRoot{../shared/latex}
+\documentclass{foundationcalculus}
+\usepackage{zy30-transform-equals}
+\usepackage{foundationcalculus-body-0052-0061}
+\usepackage{book-body-r3-calculus}
+\usepackage{foundationcalculus-body-0072-0081}
+\usepackage{foundationcalculus-body-0082-0091}
+\usepackage{foundationcalculus-body-0092-0101}
+\usepackage{foundationcalculus-body-0102-0111}
+% Independent F helper is unused; G owns its own different \BookFMark semantics.
+\let\BookFMark\relax
+\usepackage{foundationcalculus-body-0112-0121}
+\usepackage{foundationcalculus-body-0122-0131}
+\usepackage{foundationcalculus-body-0132-0141}
+\usepackage{foundationcalculus-body-0142-0151}
+\usepackage{foundationcalculus-body-0152-0161}
+\usepackage{foundationcalculus-body-0162-0171}
+\usepackage{foundationcalculus-body-0172-0181}
+\usepackage{foundationcalculus-body-0182-0191}
+\usepackage{foundationcalculus-body-0192-0201}
+\usepackage{foundationcalculus-body-0202-0211}
+\usepackage{foundationcalculus-body-0212-0221}
+\usepackage{foundationcalculus-body-0222-0231}
+\usepackage{foundationcalculus-body-0232-0241}
+\usepackage{foundationcalculus-body-0242-0251}
+\usepackage{foundationcalculus-body-0252-0261}
+\usepackage{foundationcalculus-body-0262-0271}
+\usepackage{foundationcalculus-body-0272-0281}
+\usepackage{foundationcalculus-body-0282-0291}
+\usepackage{foundationcalculus-body-0292-0301}
+\usepackage{foundationcalculus-body-0302-0311}
+\usepackage{foundationcalculus-body-0312-0321}
+\usepackage{foundationcalculus-body-0322-0331}
+\usepackage{foundationcalculus-body-0332-0341}
+\usepackage{foundationcalculus-body-0342-0351}
+\usepackage{foundationcalculus-body-0352-0361}
+\usepackage{foundationcalculus-body-0362-0371}
+\usepackage{foundationcalculus-body-0372-0381}
+\usepackage{foundationcalculus-body-0382-0391}
+\usepackage{foundationcalculus-body-0392-0401}
+\usepackage{foundationcalculus-body-0402-0411}
+\usepackage{foundationcalculus-body-0412-0421}
+\usepackage{foundationcalculus-body-0422-0431}
+\usepackage{foundationcalculus-body-0432-0441}
+\usepackage{foundationcalculus-body-0442-0451}
+\usepackage{foundationcalculus-body-0452-0461}
+\usepackage{foundationcalculus-body-0462-0471}
+\usepackage{foundationcalculus-body-0472-0481}
+\usepackage{foundationcalculus-body-0482-0491}
+\usepackage{foundationcalculus-body-0492-0501}
+\usepackage{foundationcalculus-body-0502-0511}
+\usepackage{foundationcalculus-body-0512-0521}
+\usepackage{foundationcalculus-body-0522-0531}
+\usepackage{foundationcalculus-body-0532-0541}
+\usepackage{foundationcalculus-body-0542-0551}
+\usepackage{foundationcalculus-body-0552-0561}
+\usepackage{foundationcalculus-body-0562-0571}
+\usepackage{foundationcalculus-body-0572-0581}
+\usepackage{foundationcalculus-body-0582-0591}
+\usepackage{foundationcalculus-body-0592-0601}
+\usepackage{foundationcalculus-body-0602-0611}
+\usepackage{foundationcalculus-body-0612-0621}
+\usepackage{foundationcalculus-body-0622-0631}
+\usepackage{foundationcalculus-body-0632-0641}
+\usepackage{foundationcalculus-body-0642-0651}
+\usepackage{foundationcalculus-body-0652-0661}
+\usepackage{foundationcalculus-body-0662-0671}
+\usepackage{foundationcalculus-body-0672-0681}
+\usepackage{foundationcalculus-body-0682-0691}
+\usepackage{foundationcalculus-body-0692-0701}
+\usepackage{foundationcalculus-body-0702-0711}
+\usepackage{foundationcalculus-body-0712-0721}
+\usepackage{foundationcalculus-body-0722-0731}
+\usepackage{foundationcalculus-body-0732-0741}
+\usepackage{foundationcalculus-body-0742-0751}
+\usepackage{foundationcalculus-body-0752-0761}
+\usepackage{foundationcalculus-body-0762-0771}
+\usepackage{foundationcalculus-body-0772-0781}
+\usepackage{foundationcalculus-body-0782-0791}
+\usepackage{foundationcalculus-body-0792-end}
+\def\ZYThirtyIntegralFitPath{../shared/fonts/}
+\usepackage[gridfit]{zy30-integral-glyph}
+\hypersetup{pdftitle={考研数学基础30讲·高等数学分册（完整校样，正文原印48–795）}}
+ \providecommand\songti{\CJKfamily{b01frontsong}}
+\providecommand\heiti{\CJKfamily{b01fronthei}}
+\providecommand\kaishu{\CJKfamily{b01frontkai}}
+\providecommand\fangsong{\CJKfamily{b01frontfang}}
+\setCJKfamilyfont{b01frontsong}{SimSun}[BoldFont=SimHei]
+\setCJKfamilyfont{b01fronthei}{SimHei}
+\setCJKfamilyfont{b01frontkai}{KaiTi}
+\setCJKfamilyfont{b01frontfang}{FangSong}
+\def\ZYFRRoot{../shared/frontmatter}
+\usepackage{zhangyu30-frontmatter}
+\newcommand\ZYBOneReturn[2]{\begingroup\colorlet{ZYBOneReturnInk}{.}\ZYFRLink{#1}{\textcolor{ZYBOneReturnInk}{#2}}\endgroup}
+\input{\ZhangyuStyleRoot/profiles/30/cover-background.tex}
+\usepackage{zhangyu30-proof-pages}
+ \def\ZYUJRoot{../shared/cover}
+ \usepackage{zhangyu-unified-jacket}
+\renewcommand\ZYEditionCover[1]{%
+ \ZYCoverCanvas{#1}{\ZYThirtyFrontScene}{%
+  \begin{scope}[x=1mm,y=-1mm]\FrontVolumeMarks\end{scope}}}
+\newcommand\ZYBOneCover{%
+  \pagenumbering{roman}%
+  \ZYUJFrontCover{30-calculus}[{\pdfbookmark[0]{封面}{b01Cover}}]%
+  \ZYUJDedication[{\pdfbookmark[0]{献辞}{b01Dedication}}]%
+  \ZYThirtyBlueTitle[{\pdfbookmark[0]{扉页}{b01BlueTitle}}]%
+  \ZYThirtyCopyright[{\pdfbookmark[0]{版权页}{b01Copyright}}]%
+  \ZYBOneFrontModules\clearpage%
+  \pagenumbering{arabic}\ZYBOneBodytrue}
+\newcommand\ZYBOneBack{%
+  \par\clearpage\ZYBOneBodyfalse\pagenumbering{Alph}%
+  \ZYUJBackCover{30-calculus}[{\pdfbookmark[0]{封底}{b01BackCover}}]}
+\usepackage{zy30-calculus-numbering}
+\let\ZYThirtyDisplayFolio\BookEditionFolio
+\renewcommand\ZYFRTocFolio[2]{%
+  \if\relax\detokenize{#1}\relax 原书第#2页（未收录）%
+  \else\BookEditionRefFolio{\ZYFRBodyKey{#1}}{#2}\fi}
+\ZYFRUseVolume{calculus}{ca}
+\newcommand\ZYBOneFrontModules{\input{\ZYFRRoot/calculus/front.tex}}
+\let\ZYBOneSavedLectureHeading\ZYLectureHeading
+% Break the printed title before opening per-line GoTo boxes. No link crosses an alignment return.
+\long\def\ZYBOneLinkedTitle#1{\ZYBOneLinkedTitleSplit#1\\\ZYBOneEndTitle}
+\long\def\ZYBOneLinkedTitleSplit#1\\#2\ZYBOneEndTitle{%
+ \ZYBOneReturn{toc}{#1}%
+ \if\relax\detokenize{#2}\relax\expandafter\ZYBOneLinkTitleDone
+ \else\expandafter\ZYBOneLinkTitleMore\fi{#2}}
+\long\def\ZYBOneLinkTitleDone#1{}
+\long\def\ZYBOneLinkTitleMore#1{\\\ZYBOneLinkedTitleSplit#1\ZYBOneEndTitle}
+\renewcommand\ZYLectureHeading[2]{\ZYBOneSavedLectureHeading{#1}{\ZYBOneLinkedTitle{#2}}}
+\makeatletter
+\newcommand\BookBTwentySixCaptureDefaultPace{%
+ \xdef\BookBTwentySixRestoreDefaultPace{%
+  \noexpand\fontsize{\f@size pt}{\f@baselineskip}\noexpand\selectfont
+  \parskip=\the\parskip\relax
+  \abovedisplayskip=\the\abovedisplayskip\relax
+  \belowdisplayskip=\the\belowdisplayskip\relax
+  \abovedisplayshortskip=\the\abovedisplayshortskip\relax
+  \belowdisplayshortskip=\the\belowdisplayshortskip\relax
+  \jot=\the\jot\relax
+  \thinmuskip=\the\thinmuskip\relax
+  \medmuskip=\the\medmuskip\relax
+  \thickmuskip=\the\thickmuskip\relax
+  \mathsurround=\the\mathsurround\relax}}
+\AtBeginDocument{\BookBTwentySixCaptureDefaultPace}
+\makeatother
+\AtBeginDocument{\input{layout/continuation-672-682.tex}\input{layout/continuation-712.tex}}
+\usepackage{zy30-limit-placement}
+\begin{document}
+\ZYBOneCover
+\setcounter{page}{48}
+\BookEditionBodyNumbers
+\ZYFRTargetLabel{l1}
+\input{pages/pages-048}
+\BookProofTurn
+\input{pages/pages-049}
+\BookProofTurn
+\input{pages/pages-050}
+\BookProofTurn
+\input{pages/pages-051}
+\BookProofTurn
+\input{pages/pages-052}
+\BookProofTurn
+\input{pages/pages-053}
+\BookProofTurn
+\input{pages/pages-054}
+\BookProofTurn
+\input{pages/pages-055}
+\BookProofTurn
+\input{pages/pages-056}
+\BookProofTurn
+\input{pages/pages-057}
+\BookProofTurn
+\input{pages/pages-058}
+\BookProofTurn
+\input{pages/pages-059}
+\BookProofTurn
+\input{pages/pages-060}
+\BookProofTurn
+\input{pages/pages-061}
+\typeout{B01-CALC boundary: example=\arabic{bookexample} figure=\arabic{bookfigure} section=\arabic{booksubheading} minor=\arabic{bookminor} item=\arabic{bookbodypart}}
+\ifnum\value{bookexample}=9\relax\else\PackageError{foundationbatch}{Unexpected middle example counter}{}\fi
+\ifnum\value{bookfigure}=6\relax\else\PackageError{foundationbatch}{Unexpected middle figure counter}{}\fi
+\setcounter{bookelementary}{\value{bookbodypart}}
+\BookProofTurn
+\begingroup
+\BookBodyTypography
+\input{pages/pages-062}
+\BookBodyTurn
+\input{pages/pages-063}
+\BookBodyTurn
+\input{pages/pages-064}
+\BookBodyTurn
+\input{pages/pages-065}
+\BookBodyTurn
+\input{pages/pages-066}
+\BookBodyTurn
+\input{pages/pages-067}
+\BookBodyTurn
+\input{pages/pages-068}
+\BookBodyTurn
+\input{pages/pages-069}
+\BookBodyTurn
+\input{pages/pages-070}
+\BookBodyTurn
+\input{pages/pages-071}
+\typeout{B02 CA HANDOFF: example=\arabic{bookexample}; figure=\arabic{bookfigure}; section=\arabic{booksubheading}; minor=\arabic{bookminor}; elementary=\arabic{bookelementary}}
+\ifnum\value{bookexample}=12\relax\else\PackageError{foundationbatch}{Unexpected example at folio 71}{}\fi
+\ifnum\value{bookfigure}=16\relax\else\PackageError{foundationbatch}{Unexpected figure at folio 71}{}\fi
+\ifnum\value{bookelementary}=6\relax\else\PackageError{foundationbatch}{Unexpected second item sequence at folio 71}{}\fi
+\BookBodyTurn
+\endgroup
+\ifnum\value{page}=72\relax\else\PackageError{foundationbatch}{Second batch does not begin at printed folio 72}{}\fi
+\input{pages/pages-072}
+\BookProofTurn
+\input{pages/pages-073}
+\BookProofTurn
+\input{pages/pages-074}
+\BookProofTurn
+\input{pages/pages-075}
+\BookProofTurn
+\input{pages/pages-076}
+\BookProofTurn
+\input{pages/pages-077}
+\BookProofTurn
+\input{pages/pages-078}
+\BookProofTurn
+\input{pages/pages-079}
+\BookProofTurn
+\input{pages/pages-080}
+\BookProofTurn
+\input{pages/pages-081}
+\BookProofTurn
+\typeout{B02 CA FINAL: example=\arabic{bookexample};figure=\arabic{bookfigure};section=\arabic{booksubheading};minor=\arabic{bookminor};part=\arabic{bookbodypart};case=\arabic{bookcitem};letter=\arabic{bookcletter}}
+\ifnum\value{page}=82\relax\else\PackageError{foundationbatch}{Second batch does not end at printed folio 81}{}\fi
+% Real C>D handoff, preserving counters and all three inherited list levels.
+\begingroup
+\input{pages/pages-082}
+\BookDTurn
+\input{pages/pages-083}
+\BookDTurn
+\input{pages/pages-084}
+\BookDTurn
+\input{pages/pages-085}
+\BookDTurn
+\input{pages/pages-086}
+\BookDTurn
+\input{pages/pages-087}
+\BookDTurn
+\input{pages/pages-088}
+\BookDTurn
+\input{pages/pages-089}
+\BookDTurn
+\input{pages/pages-090}
+\BookDTurn
+\input{pages/pages-091}
+\BookProofTurn
+\typeout{B03 CA HANDOFF D>E: ex=\arabic{bookexample}; figure=\arabic{bookfigure}; section=\arabic{booksubheading}; minor=\arabic{bookminor}}
+\endgroup
+\ifnum\value{page}=92\relax\else\PackageError{foundationbatch}{Expected printed folio 92}{}\fi
+\ifnum\value{bookexample}=18\relax\else\PackageError{foundationbatch}{Expected examples through 1.18 at printed 91}{}\fi
+\ifnum\value{bookfigure}=26\relax\else\PackageError{foundationbatch}{Expected figures through 1-26 at printed 91}{}\fi
+\ifnum\value{booksubheading}=3\relax\else\PackageError{foundationbatch}{Expected section 3 at printed 91}{}\fi
+\ifnum\value{bookminor}=8\relax\else\PackageError{foundationbatch}{Expected minor 8 at printed 91}{}\fi
+\begingroup
+\BookDBodyTypography
+\input{pages/pages-092}
+\BookBodyTurn
+\input{pages/pages-093}
+\BookBodyTurn
+\input{pages/pages-094}
+\BookBodyTurn
+\input{pages/pages-095}
+\BookBodyTurn
+\input{pages/pages-096}
+\BookBodyTurn
+\input{pages/pages-097}
+\BookBodyTurn
+\input{pages/pages-098}
+\BookBodyTurn
+\input{pages/pages-099}
+\BookBodyTurn
+\input{pages/pages-100}
+\BookBodyTurn
+\input{pages/pages-101}
+\BookBodyTurn
+\typeout{B03 CA FINAL: ex=\arabic{bookexample}; figure=\arabic{bookfigure}; section=\arabic{booksubheading}; minor=\arabic{bookminor}; methods=\arabic{booklimitmethod}}
+\endgroup
+\ifnum\value{page}=102\relax\else\PackageError{foundationbatch}{Third batch does not end at printed folio 101}{}\fi
+% B04: actual body, not single-window test counters.
+\ifnum\value{booklimitcircle}=1\relax\else\PackageError{foundationbatch}{Wrong booklimitcircle at 101 (expected 1)}{}\fi
+\begingroup
+\input{pages/pages-102}
+\BookProofTurn
+\input{pages/pages-103}
+\BookProofTurn
+\input{pages/pages-104}
+\BookProofTurn
+\input{pages/pages-105}
+\BookProofTurn
+\input{pages/pages-106}
+\BookProofTurn
+\input{pages/pages-107}
+\BookProofTurn
+\input{pages/pages-108}
+\BookProofTurn
+\input{pages/pages-109}
+\BookProofTurn
+\input{pages/pages-110}
+\BookProofTurn
+\input{pages/pages-111}
+\ifnum\value{bookexample}=35\relax\else\PackageError{foundationbatch}{Wrong bookexample at 111 (expected 35)}{}\fi
+\ifnum\value{bookfigure}=28\relax\else\PackageError{foundationbatch}{Wrong bookfigure at 111 (expected 28)}{}\fi
+\ifnum\value{booksubheading}=5\relax\else\PackageError{foundationbatch}{Wrong booksubheading at 111 (expected 5)}{}\fi
+\ifnum\value{bookminor}=1\relax\else\PackageError{foundationbatch}{Wrong bookminor at 111 (expected 1)}{}\fi
+\BookProofTurn
+\endgroup
+\ifnum\value{page}=112\relax\else\PackageError{foundationbatch}{Wrong page at start G (expected 112)}{}\fi
+\begingroup
+\BookFBodyTypography
+\input{pages/pages-112}
+\BookBodyTurn
+\input{pages/pages-113}
+\BookBodyTurn
+\input{pages/pages-114}
+\BookBodyTurn
+\input{pages/pages-115}
+\BookBodyTurn
+\input{pages/pages-116}
+\BookBodyTurn
+\input{pages/pages-117}
+\BookBodyTurn
+\input{pages/pages-118}
+\BookBodyTurn
+\input{pages/pages-119}
+\BookBodyTurn
+\input{pages/pages-120}
+\BookBodyTurn
+\input{pages/pages-121}
+\ifnum\value{bookexample}=38\relax\else\PackageError{foundationbatch}{Wrong bookexample at 121 (expected 38)}{}\fi
+\ifnum\value{bookfigure}=29\relax\else\PackageError{foundationbatch}{Wrong bookfigure at 121 (expected 29)}{}\fi
+\ifnum\value{booksubheading}=5\relax\else\PackageError{foundationbatch}{Wrong booksubheading at 121 (expected 5)}{}\fi
+\ifnum\value{bookminor}=2\relax\else\PackageError{foundationbatch}{Wrong bookminor at 121 (expected 2)}{}\fi
+\ifnum\value{bookpractproblem}=16\relax\else\PackageError{foundationbatch}{Wrong bookpractproblem at 121 (expected 16)}{}\fi
+\ifnum\value{bookpractanswer}=15\relax\else\PackageError{foundationbatch}{Wrong bookpractanswer at 121 (expected 15)}{}\fi
+\BookBodyTurn
+\endgroup
+\ifnum\value{page}=122\relax\else\PackageError{foundationbatch}{Wrong page at start H (expected 122)}{}\fi
+\begingroup
+\input{pages/pages-122}
+\BookHTurn
+\input{pages/pages-123}
+\BookHTurn
+\input{pages/pages-124}
+\BookHTurn
+\input{pages/pages-125}
+\BookHTurn
+\input{pages/pages-126}
+\BookHTurn
+\input{pages/pages-127}
+\BookHTurn
+\input{pages/pages-128}
+\BookHTurn
+\input{pages/pages-129}
+\BookHTurn
+\input{pages/pages-130}
+\BookHTurn
+\input{pages/pages-131}
+\ifBookHNoteOpen\else\PackageError{foundationbatch}{Printed 131 must leave the blue note open}{}\fi
+\BookHTurn
+\ifnum\value{page}=132\relax\else\PackageError{foundationbatch}{Unexpected page at start I; original note must still be open}{}\fi
+\input{pages/pages-132}
+\BookHTurn
+\input{pages/pages-133}
+\BookHTurn
+\input{pages/pages-134}
+\BookHTurn
+\input{pages/pages-135}
+\BookHTurn
+\input{pages/pages-136}
+\BookHTurn
+\input{pages/pages-137}
+\BookHTurn
+\input{pages/pages-138}
+\BookHTurn
+\input{pages/pages-139}
+\BookHTurn
+\input{pages/pages-140}
+\BookHTurn
+\input{pages/pages-141}
+\ifnum\value{booklecture}=2\relax\else\PackageError{foundationbatch}{Unexpected booklecture at 141}{}\fi
+\ifnum\value{booksubheading}=1\relax\else\PackageError{foundationbatch}{Unexpected booksubheading at 141}{}\fi
+\ifnum\value{bookminor}=8\relax\else\PackageError{foundationbatch}{Unexpected bookminor at 141}{}\fi
+\ifnum\value{bookexample}=16\relax\else\PackageError{foundationbatch}{Unexpected bookexample at 141}{}\fi
+\ifnum\value{bookfigure}=5\relax\else\PackageError{foundationbatch}{Unexpected bookfigure at 141}{}\fi
+\ifnum\value{bookhtheorem}=4\relax\else\PackageError{foundationbatch}{Unexpected bookhtheorem at 141}{}\fi
+\BookProofTurn
+\ifnum\value{page}=142\relax\else\PackageError{foundationbatch}{Unexpected page at I to J}{}\fi
+\input{pages/pages-142}
+\BookProofTurn
+\input{pages/pages-143}
+\BookProofTurn
+\input{pages/pages-144}
+\BookProofTurn
+\input{pages/pages-145}
+\BookProofTurn
+\input{pages/pages-146}
+\BookProofTurn
+\input{pages/pages-147}
+\BookProofTurn
+\input{pages/pages-148}
+\BookProofTurn
+\input{pages/pages-149}
+\BookProofTurn
+\input{pages/pages-150}
+\BookProofTurn
+\input{pages/pages-151}
+\ifnum\value{booklecture}=3\relax\else\PackageError{foundationbatch}{Unexpected booklecture at 151}{}\fi
+\ifnum\value{bookexample}=4\relax\else\PackageError{foundationbatch}{Unexpected bookexample at 151}{}\fi
+\ifnum\value{bookfmethod}=2\relax\else\PackageError{foundationbatch}{Unexpected bookfmethod at 151}{}\fi
+\BookProofTurn
+\ifnum\value{page}=152\relax\else\PackageError{foundationbatch}{Expected original folio 152 after true J continuation}{}\fi
+\input{pages/pages-152}
+\BookProofTurn
+\input{pages/pages-153}
+\BookProofTurn
+\input{pages/pages-154}
+\BookProofTurn
+\input{pages/pages-155}
+\BookProofTurn
+\input{pages/pages-156}
+\BookProofTurn
+\input{pages/pages-157}
+\BookProofTurn
+\input{pages/pages-158}
+\BookProofTurn
+\input{pages/pages-159}
+\BookProofTurn
+\input{pages/pages-160}
+\BookProofTurn
+\input{pages/pages-161}
+\BookProofTurn
+\ifnum\value{page}=162\relax\else\PackageError{foundationbatch}{Expected folio 162 after K}{}\fi
+\ifnum\value{bookexample}=11\relax\else\PackageError{foundationbatch}{Expected example 3.11 at K exit}{}\fi
+\ifnum\value{bookfigure}=15\relax\else\PackageError{foundationbatch}{Expected figure 3-15 at K exit}{}\fi
+\input{pages/pages-162}
+\BookHTurn
+\input{pages/pages-163}
+\BookHTurn
+\input{pages/pages-164}
+\BookHTurn
+\input{pages/pages-165}
+\BookHTurn
+\input{pages/pages-166}
+\BookHTurn
+\input{pages/pages-167}
+\BookHTurn
+\input{pages/pages-168}
+\BookHTurn
+\input{pages/pages-169}
+\BookHTurn
+\input{pages/pages-170}
+\BookHTurn
+\input{pages/pages-171}
+\ifnum\value{booklecture}=4\relax\else\PackageError{foundationbatch}{Expected chapter 4 at L exit}{}\fi
+\ifnum\value{bookexample}=6\relax\else\PackageError{foundationbatch}{Expected example 4.6 at L exit}{}\fi
+\BookHTurn
+\ifnum\value{page}=172\relax\else\PackageError{foundationbatch}{Unexpected page; expected 172}{}\fi
+\input{pages/pages-172}
+\BookHTurn
+\input{pages/pages-173}
+\BookHTurn
+\input{pages/pages-174}
+\BookHTurn
+\input{pages/pages-175}
+\BookHTurn
+\input{pages/pages-176}
+\BookHTurn
+\input{pages/pages-177}
+\BookHTurn
+\input{pages/pages-178}
+\BookHTurn
+\input{pages/pages-179}
+\BookHTurn
+\input{pages/pages-180}
+\BookHTurn
+\input{pages/pages-181}
+\BookHTurn
+\ifnum\value{page}=182\relax\else\PackageError{foundationbatch}{Unexpected page; expected 182}{}\fi
+\ifnum\value{booklecture}=4\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 4}{}\fi
+\ifnum\value{bookminor}=10\relax\else\PackageError{foundationbatch}{Unexpected bookminor; expected 10}{}\fi
+\ifnum\value{bookexample}=19\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 19}{}\fi
+\input{pages/pages-182}
+\BookProofTurn
+\input{pages/pages-183}
+\BookProofTurn
+\input{pages/pages-184}
+\BookProofTurn
+\input{pages/pages-185}
+\BookProofTurn
+\input{pages/pages-186}
+\BookProofTurn
+\input{pages/pages-187}
+\BookProofTurn
+\input{pages/pages-188}
+\BookProofTurn
+\input{pages/pages-189}
+\BookProofTurn
+\input{pages/pages-190}
+\BookProofTurn
+\input{pages/pages-191}
+\ifnum\value{booklecture}=5\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 5}{}\fi
+\ifnum\value{booksubheading}=2\relax\else\PackageError{foundationbatch}{Unexpected booksubheading; expected 2}{}\fi
+\ifnum\value{bookminor}=5\relax\else\PackageError{foundationbatch}{Unexpected bookminor; expected 5}{}\fi
+\ifnum\value{bookexample}=4\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 4}{}\fi
+\ifnum\value{bookfigure}=1\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 1}{}\fi
+\BookProofTurn
+\ifnum\value{page}=192\relax\else\PackageError{foundationbatch}{Unexpected page; expected 192}{}\fi
+\input{pages/pages-192}
+\BookProofTurn
+\input{pages/pages-193}
+\BookProofTurn
+\input{pages/pages-194}
+\BookProofTurn
+\input{pages/pages-195}
+\BookProofTurn
+\input{pages/pages-196}
+\BookProofTurn
+\input{pages/pages-197}
+\BookProofTurn
+\input{pages/pages-198}
+\BookProofTurn
+\input{pages/pages-199}
+\BookProofTurn
+\input{pages/pages-200}
+\BookProofTurn
+\input{pages/pages-201}
+\BookProofTurn
+\ifnum\value{page}=202\relax\else\PackageError{foundationbatch}{Unexpected page; expected 202}{}\fi
+\ifnum\value{bookexample}=9\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 9}{}\fi
+\input{pages/pages-202}
+\BookProofTurn
+\input{pages/pages-203}
+\BookProofTurn
+\input{pages/pages-204}
+\BookProofTurn
+\input{pages/pages-205}
+\BookProofTurn
+\input{pages/pages-206}
+\BookProofTurn
+\input{pages/pages-207}
+\BookProofTurn
+\input{pages/pages-208}
+\BookProofTurn
+\input{pages/pages-209}
+\BookProofTurn
+\input{pages/pages-210}
+\BookProofTurn
+\input{pages/pages-211}
+\BookProofTurn
+\ifnum\value{booklecture}=6\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 6}{}\fi
+\ifnum\value{page}=212\relax\else\PackageError{foundationbatch}{Unexpected page; expected 212}{}\fi
+\input{pages/pages-212}
+\BookHTurn
+\input{pages/pages-213}
+\BookHTurn
+\input{pages/pages-214}
+\BookHTurn
+\input{pages/pages-215}
+\BookHTurn
+\input{pages/pages-216}
+\BookHTurn
+\input{pages/pages-217}
+\BookHTurn
+\input{pages/pages-218}
+\BookHTurn
+\input{pages/pages-219}
+\BookHTurn
+\input{pages/pages-220}
+\BookHTurn
+\input{pages/pages-221}
+\BookHTurn
+\ifnum\value{page}=222\relax\else\PackageError{foundationbatch}{Unexpected page; expected 222}{}\fi
+\ifnum\value{bookexample}=13\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 13}{}\fi
+\input{pages/pages-222}
+\BookProofTurn
+\input{pages/pages-223}
+\BookProofTurn
+\input{pages/pages-224}
+\BookProofTurn
+\input{pages/pages-225}
+\BookProofTurn
+\input{pages/pages-226}
+\BookProofTurn
+\input{pages/pages-227}
+\BookProofTurn
+\input{pages/pages-228}
+\BookProofTurn
+\input{pages/pages-229}
+\BookProofTurn
+\input{pages/pages-230}
+\BookProofTurn
+\input{pages/pages-231}\BookProofTurn
+\ifnum\value{page}=232\relax\else\PackageError{foundationbatch}{Unexpected page; expected 232}{}\fi
+\input{pages/pages-232}
+\BookHTurn
+\input{pages/pages-233}
+\BookHTurn
+\input{pages/pages-234}
+\BookHTurn
+\input{pages/pages-235}
+\BookHTurn
+\input{pages/pages-236}
+\BookHTurn
+\input{pages/pages-237}
+\BookHTurn
+\input{pages/pages-238}
+\BookHTurn
+\input{pages/pages-239}
+\BookHTurn
+\input{pages/pages-240}
+\BookHTurn
+\input{pages/pages-241}
+\BookHTurn
+\input{pages/pages-242}
+\BookHTurn
+\input{pages/pages-243}
+\BookHTurn
+\input{pages/pages-244}
+\BookHTurn
+\input{pages/pages-245}
+\BookHTurn
+\input{pages/pages-246}
+\BookHTurn
+\input{pages/pages-247}
+\BookHTurn
+\input{pages/pages-248}
+\BookHTurn
+\input{pages/pages-249}
+\BookHTurn
+\input{pages/pages-250}
+\BookHTurn
+\input{pages/pages-251}
+\BookHTurn
+\ifnum\value{page}=252\relax\else\PackageError{foundationbatch}{Unexpected page; expected 252}{}\fi
+\ifnum\value{booklecture}=8\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 8}{}\fi
+\ifnum\value{bookexample}=2\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 2}{}\fi
+\input{pages/pages-252}
+\BookProofTurn
+\input{pages/pages-253}
+\BookProofTurn
+\input{pages/pages-254}
+\BookProofTurn
+\input{pages/pages-255}
+\BookProofTurn
+\input{pages/pages-256}
+\BookProofTurn
+\input{pages/pages-257}
+\BookProofTurn
+\input{pages/pages-258}
+\BookProofTurn
+\input{pages/pages-259}
+\BookProofTurn
+\input{pages/pages-260}
+\BookProofTurn
+\input{pages/pages-261}
+\BookProofTurn
+\ifnum\value{page}=262\relax\else\PackageError{foundationbatch}{Unexpected page; expected 262}{}\fi
+\ifnum\value{bookuvariablepart}=1\relax\else\PackageError{foundationbatch}{Unexpected bookuvariablepart; expected 1}{}\fi
+\input{pages/pages-262}
+\BookProofTurn
+\input{pages/pages-263}
+\BookProofTurn
+\input{pages/pages-264}
+\BookProofTurn
+\input{pages/pages-265}
+\BookProofTurn
+\input{pages/pages-266}
+\BookProofTurn
+\input{pages/pages-267}
+\BookProofTurn
+\input{pages/pages-268}
+\BookProofTurn
+\input{pages/pages-269}
+\BookProofTurn
+\input{pages/pages-270}
+\BookProofTurn
+\input{pages/pages-271}
+\BookHTurn
+\ifnum\value{page}=272\relax\else\PackageError{foundationbatch}{Unexpected page; expected 272}{}\fi
+\ifnum\value{bookexample}=19\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 19}{}\fi
+\ifnum\value{bookfigure}=6\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 6}{}\fi
+\input{pages/pages-272}
+\BookHTurn
+\input{pages/pages-273}
+\BookHTurn
+\input{pages/pages-274}
+\BookHTurn
+\input{pages/pages-275}
+\BookHTurn
+\input{pages/pages-276}
+\BookHTurn
+\ifnum\value{page}=277\relax\else\PackageError{foundationbatch}{Unexpected page; expected 277}{}\fi
+\ifnum\value{booklecture}=8\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 8}{}\fi
+\input{pages/pages-277}
+\BookHTurn
+\input{pages/pages-278}
+\BookHTurn
+\input{pages/pages-279}
+\BookHTurn
+\input{pages/pages-280}
+\BookHTurn
+\input{pages/pages-281}
+\BookHTurn
+\ifnum\value{page}=282\relax\else\PackageError{foundationbatch}{Unexpected page; expected 282}{}\fi
+\ifnum\value{booklecture}=9\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 9}{}\fi
+\ifnum\value{bookexample}=2\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 2}{}\fi
+\ifnum\value{bookicirc}=1\relax\else\PackageError{foundationbatch}{Unexpected bookicirc; expected 1}{}\fi
+\input{pages/pages-282}
+\BookHTurn
+\input{pages/pages-283}
+\BookHTurn
+\input{pages/pages-284}
+\BookHTurn
+\input{pages/pages-285}
+\BookHTurn
+\input{pages/pages-286}
+\BookHTurn
+\input{pages/pages-287}
+\BookHTurn
+\input{pages/pages-288}
+\BookHTurn
+\input{pages/pages-289}
+\BookHTurn
+\input{pages/pages-290}
+\BookHTurn
+\input{pages/pages-291}
+\BookHTurn
+\ifnum\value{page}=292\relax\else\PackageError{foundationbatch}{Unexpected page; expected 292}{}\fi
+\ifnum\value{booklecture}=9\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 9}{}\fi
+\ifnum\value{bookexample}=11\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 11}{}\fi
+\ifnum\value{booknnotepart}=3\relax\else\PackageError{foundationbatch}{Unexpected booknnotepart; expected 3}{}\fi
+\input{pages/pages-292}
+\BookHTurn
+\input{pages/pages-293}
+\BookHTurn
+\input{pages/pages-294}
+\BookHTurn
+\input{pages/pages-295}
+\BookHTurn
+\input{pages/pages-296}
+\BookHTurn
+\input{pages/pages-297}
+\BookHTurn
+\input{pages/pages-298}
+\BookHTurn
+\input{pages/pages-299}
+\BookHTurn
+\input{pages/pages-300}
+\BookHTurn
+\input{pages/pages-301}
+\BookHTurn
+\ifnum\value{page}=302\relax\else\PackageError{foundationbatch}{Unexpected page; expected 302}{}\fi
+\ifnum\value{bookexample}=28\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 28}{}\fi
+\input{pages/pages-302}
+\BookHTurn
+\input{pages/pages-303}
+\BookHTurn
+\input{pages/pages-304}
+\BookHTurn
+\input{pages/pages-305}
+\BookHTurn
+\input{pages/pages-306}
+\BookHTurn
+\input{pages/pages-307}
+\BookHTurn
+\input{pages/pages-308}
+\BookHTurn
+\input{pages/pages-309}
+\BookHTurn
+\ifnum\value{page}=310\relax\else\PackageError{foundationbatch}{Unexpected page; expected 310}{}\fi
+\ifnum\value{booklecture}=9\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 9}{}\fi
+\ifnum\value{bookpractproblem}=17\relax\else\PackageError{foundationbatch}{Unexpected bookpractproblem; expected 17}{}\fi
+\ifnum\value{bookpractanswer}=17\relax\else\PackageError{foundationbatch}{Unexpected bookpractanswer; expected 17}{}\fi
+\input{pages/pages-310}
+\BookHTurn
+\input{pages/pages-311}
+\BookHTurn
+\ifnum\value{page}=312\relax\else\PackageError{foundationbatch}{Unexpected page; expected 312}{}\fi
+\ifnum\value{booklecture}=10\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 10}{}\fi
+\ifnum\value{bookexample}=1\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 1}{}\fi
+\input{pages/pages-312}
+\BookHTurn
+\input{pages/pages-313}
+\BookHTurn
+\input{pages/pages-314}
+\BookHTurn
+\input{pages/pages-315}
+\BookHTurn
+\input{pages/pages-316}
+\BookHTurn
+\input{pages/pages-317}
+\BookHTurn
+\input{pages/pages-318}
+\BookHTurn
+\input{pages/pages-319}
+\BookHTurn
+\input{pages/pages-320}
+\BookHTurn
+\input{pages/pages-321}
+\BookHTurn
+\ifnum\value{page}=322\relax\else\PackageError{foundationbatch}{Unexpected page; expected 322}{}\fi
+\ifnum\value{booklecture}=10\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 10}{}\fi
+\ifnum\value{bookexample}=12\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 12}{}\fi
+\input{pages/pages-322}
+\BookHTurn
+\input{pages/pages-323}
+\BookHTurn
+\input{pages/pages-324}
+\BookHTurn
+\input{pages/pages-325}
+\BookHTurn
+\input{pages/pages-326}
+\BookHTurn
+\input{pages/pages-327}
+\BookHTurn
+\input{pages/pages-328}
+\BookHTurn
+\input{pages/pages-329}
+\BookHTurn
+\input{pages/pages-330}
+\BookHTurn
+\input{pages/pages-331}
+\BookHTurn
+\ifnum\value{page}=332\relax\else\PackageError{foundationbatch}{Unexpected page; expected 332}{}\fi
+\ifnum\value{booklecture}=11\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 11}{}\fi
+\ifnum\value{bookexample}=2\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 2}{}\fi
+\input{pages/pages-332}
+\BookHTurn
+\input{pages/pages-333}
+\BookHTurn
+\input{pages/pages-334}
+\BookHTurn
+\input{pages/pages-335}
+\BookHTurn
+\input{pages/pages-336}
+\BookHTurn
+\input{pages/pages-337}
+\BookHTurn
+\input{pages/pages-338}
+\BookHTurn
+\input{pages/pages-339}
+\BookHTurn
+\input{pages/pages-340}
+\BookHTurn
+\input{pages/pages-341}
+\BookHTurn
+\ifnum\value{page}=342\relax\else\PackageError{foundationbatch}{Unexpected page; expected 342}{}\fi
+\ifnum\value{booklecture}=12\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 12}{}\fi
+\ifnum\value{bookexample}=0\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 0}{}\fi
+\input{pages/pages-342}
+\BookHTurn
+\input{pages/pages-343}
+\BookHTurn
+\input{pages/pages-344}
+\BookHTurn
+\input{pages/pages-345}
+\BookHTurn
+\input{pages/pages-346}
+\BookHTurn
+\input{pages/pages-347}
+\BookHTurn
+\input{pages/pages-348}
+\BookHTurn
+\input{pages/pages-349}
+\BookHTurn
+\input{pages/pages-350}
+\BookHTurn
+\input{pages/pages-351}
+\BookHTurn
+\ifnum\value{page}=352\relax\else\PackageError{foundationbatch}{Unexpected page; expected 352}{}\fi
+\ifnum\value{booklecture}=13\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 13}{}\fi
+\ifnum\value{bookexample}=1\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 1}{}\fi
+\input{pages/pages-352}
+\BookHTurn
+\input{pages/pages-353}
+\BookHTurn
+\input{pages/pages-354}
+\BookHTurn
+\input{pages/pages-355}
+\BookHTurn
+\input{pages/pages-356}
+\BookHTurn
+\input{pages/pages-357}
+\BookHTurn
+\input{pages/pages-358}
+\BookHTurn
+\input{pages/pages-359}
+\BookHTurn
+\input{pages/pages-360}
+\BookHTurn
+\input{pages/pages-361}
+\BookHTurn
+\ifnum\value{page}=362\relax\else\PackageError{foundationbatch}{Unexpected page; expected 362}{}\fi
+\ifnum\value{booklecture}=13\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 13}{}\fi
+\ifnum\value{bookexample}=9\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 9}{}\fi
+\ifnum\value{bookfigure}=6\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 6}{}\fi
+\input{pages/pages-362}
+\BookHTurn
+\input{pages/pages-363}
+\BookHTurn
+\input{pages/pages-364}
+\BookHTurn
+\input{pages/pages-365}
+\BookHTurn
+\input{pages/pages-366}
+\BookHTurn
+\input{pages/pages-367}
+\BookHTurn
+\input{pages/pages-368}
+\BookHTurn
+\input{pages/pages-369}
+\BookHTurn
+\input{pages/pages-370}
+\BookHTurn
+\input{pages/pages-371}
+\BookHTurn
+\ifnum\value{page}=372\relax\else\PackageError{foundationbatch}{Unexpected page; expected 372}{}\fi
+\ifnum\value{booklecture}=13\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 13}{}\fi
+\ifnum\value{bookexample}=19\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 19}{}\fi
+\ifnum\value{bookfigure}=6\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 6}{}\fi
+\ifnum\value{bookaflagrangestep}=3\relax\else\PackageError{foundationbatch}{Unexpected bookaflagrangestep; expected 3}{}\fi
+\input{pages/pages-372}
+\BookHTurn
+\input{pages/pages-373}
+\BookHTurn
+\input{pages/pages-374}
+\BookHTurn
+\input{pages/pages-375}
+\BookHTurn
+\input{pages/pages-376}
+\BookHTurn
+\input{pages/pages-377}
+\BookHTurn
+\input{pages/pages-378}
+\BookHTurn
+\input{pages/pages-379}
+\BookHTurn
+\input{pages/pages-380}
+\BookHTurn
+\input{pages/pages-381}
+\BookHTurn
+\ifnum\value{page}=382\relax\else\PackageError{foundationbatch}{Unexpected page; expected 382}{}\fi
+\ifnum\value{booklecture}=13\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 13}{}\fi
+\ifnum\value{bookexample}=22\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 22}{}\fi
+\ifnum\value{bookpractproblem}=14\relax\else\PackageError{foundationbatch}{Unexpected bookpractproblem; expected 14}{}\fi
+\ifnum\value{bookpractanswer}=14\relax\else\PackageError{foundationbatch}{Unexpected bookpractanswer; expected 14}{}\fi
+\input{pages/pages-382}
+\BookHTurn
+\input{pages/pages-383}
+\BookHTurn
+\input{pages/pages-384}
+\BookHTurn
+\input{pages/pages-385}
+\BookHTurn
+\input{pages/pages-386}
+\BookHTurn
+\input{pages/pages-387}
+\BookHTurn
+\input{pages/pages-388}
+\BookHTurn
+\input{pages/pages-389}
+\BookHTurn
+\input{pages/pages-390}
+\BookHTurn
+\input{pages/pages-391}
+\BookHTurn
+\ifnum\value{page}=392\relax\else\PackageError{foundationbatch}{Unexpected page; expected 392}{}\fi
+\ifnum\value{booklecture}=14\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 14}{}\fi
+\ifnum\value{bookexample}=4\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 4}{}\fi
+\ifnum\value{bookfigure}=5\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 5}{}\fi
+\ifnum\value{booksubheading}=2\relax\else\PackageError{foundationbatch}{Unexpected booksubheading; expected 2}{}\fi
+\ifnum\value{bookminor}=1\relax\else\PackageError{foundationbatch}{Unexpected bookminor; expected 1}{}\fi
+\input{pages/pages-392}
+\BookHTurn
+\input{pages/pages-393}
+\BookHTurn
+\input{pages/pages-394}
+\BookHTurn
+\input{pages/pages-395}
+\BookHTurn
+\input{pages/pages-396}
+\BookHTurn
+\input{pages/pages-397}
+\BookHTurn
+\input{pages/pages-398}
+\BookHTurn
+\input{pages/pages-399}
+\BookHTurn
+\input{pages/pages-400}
+\BookHTurn
+\input{pages/pages-401}
+\BookHTurn
+\ifnum\value{page}=402\relax\else\PackageError{foundationbatch}{Unexpected page; expected 402}{}\fi
+\ifnum\value{booklecture}=14\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 14}{}\fi
+\ifnum\value{booksubheading}=2\relax\else\PackageError{foundationbatch}{Unexpected booksubheading; expected 2}{}\fi
+\ifnum\value{bookminor}=4\relax\else\PackageError{foundationbatch}{Unexpected bookminor; expected 4}{}\fi
+\ifnum\value{bookexample}=15\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 15}{}\fi
+\ifnum\value{bookfigure}=11\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 11}{}\fi
+\input{pages/pages-402}
+\BookHTurn
+\input{pages/pages-403}
+\BookHTurn
+\input{pages/pages-404}
+\BookHTurn
+\input{pages/pages-405}
+\BookHTurn
+\input{pages/pages-406}
+\BookHTurn
+\input{pages/pages-407}
+\BookHTurn
+\input{pages/pages-408}
+\BookHTurn
+\input{pages/pages-409}
+\BookHTurn
+\input{pages/pages-410}
+\BookHTurn
+\input{pages/pages-411}
+\BookHTurn
+\ifnum\value{page}=412\relax\else\PackageError{foundationbatch}{Unexpected page; expected 412}{}\fi
+\ifnum\value{booklecture}=14\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 14}{}\fi
+\ifnum\value{booksubheading}=3\relax\else\PackageError{foundationbatch}{Unexpected booksubheading; expected 3}{}\fi
+\ifnum\value{bookminor}=3\relax\else\PackageError{foundationbatch}{Unexpected bookminor; expected 3}{}\fi
+\ifnum\value{bookexample}=15\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 15}{}\fi
+\ifnum\value{bookfigure}=11\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 11}{}\fi
+\ifnum\value{bookajregion}=12\relax\else\PackageError{foundationbatch}{Unexpected bookajregion; expected 12}{}\fi
+\input{pages/pages-412}
+\BookHTurn
+\input{pages/pages-413}
+\BookHTurn
+\input{pages/pages-414}
+\BookHTurn
+\input{pages/pages-415}
+\BookHTurn
+\input{pages/pages-416}
+\BookHTurn
+\input{pages/pages-417}
+\BookHTurn
+\input{pages/pages-418}
+\BookHTurn
+\input{pages/pages-419}
+\BookHTurn
+\input{pages/pages-420}
+\BookHTurn
+\input{pages/pages-421}
+\BookHTurn
+\ifnum\value{page}=422\relax\else\PackageError{foundationbatch}{Unexpected page; expected 422}{}\fi
+\ifnum\value{booklecture}=15\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 15}{}\fi
+\ifnum\value{booksubheading}=1\relax\else\PackageError{foundationbatch}{Unexpected booksubheading; expected 1}{}\fi
+\ifnum\value{bookminor}=6\relax\else\PackageError{foundationbatch}{Unexpected bookminor; expected 6}{}\fi
+\ifnum\value{bookexample}=1\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 1}{}\fi
+\ifnum\value{bookfigure}=0\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 0}{}\fi
+\input{pages/pages-422}
+\BookHTurn
+\input{pages/pages-423}
+\BookHTurn
+\input{pages/pages-424}
+\BookHTurn
+\input{pages/pages-425}
+\BookHTurn
+\input{pages/pages-426}
+\BookHTurn
+\input{pages/pages-427}
+\BookHTurn
+\input{pages/pages-428}
+\BookHTurn
+\input{pages/pages-429}
+\BookHTurn
+\input{pages/pages-430}
+\BookHTurn
+\input{pages/pages-431}
+\BookHTurn
+\ifnum\value{page}=432\relax\else\PackageError{foundationbatch}{Unexpected page; expected 432}{}\fi
+\ifnum\value{booklecture}=15\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 15}{}\fi
+\ifnum\value{booksubheading}=3\relax\else\PackageError{foundationbatch}{Unexpected booksubheading; expected 3}{}\fi
+\ifnum\value{bookminor}=1\relax\else\PackageError{foundationbatch}{Unexpected bookminor; expected 1}{}\fi
+\ifnum\value{bookexample}=16\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 16}{}\fi
+\ifnum\value{bookfigure}=0\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 0}{}\fi
+\input{pages/pages-432}
+\BookHTurn
+\input{pages/pages-433}
+\BookHTurn
+\input{pages/pages-434}
+\BookHTurn
+\input{pages/pages-435}
+\BookHTurn
+\input{pages/pages-436}
+\BookHTurn
+\input{pages/pages-437}
+\BookHTurn
+\input{pages/pages-438}
+\BookHTurn
+\input{pages/pages-439}
+\BookHTurn
+\input{pages/pages-440}
+\BookHTurn
+\input{pages/pages-441}
+\BookHTurn
+\ifnum\value{page}=442\relax\else\PackageError{foundationbatch}{Unexpected page; expected 442}{}\fi
+\ifnum\value{booklecture}=15\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 15}{}\fi
+\ifnum\value{booksubheading}=5\relax\else\PackageError{foundationbatch}{Unexpected booksubheading; expected 5}{}\fi
+\ifnum\value{bookexample}=22\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 22}{}\fi
+\ifnum\value{bookfigure}=4\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 4}{}\fi
+\input{pages/pages-442}
+\BookHTurn
+\input{pages/pages-443}
+\BookHTurn
+\input{pages/pages-444}
+\BookHTurn
+\input{pages/pages-445}
+\BookHTurn
+\input{pages/pages-446}
+\BookHTurn
+\input{pages/pages-447}
+\BookHTurn
+\input{pages/pages-448}
+\BookHTurn
+\input{pages/pages-449}
+\BookHTurn
+\input{pages/pages-450}
+\BookHTurn
+\ifnum\value{page}=451\relax\else\PackageError{foundationbatch}{Unexpected page; expected 451}{}\fi
+\ifnum\value{booklecture}=15\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 15}{}\fi
+\ifnum\value{booksubheading}=6\relax\else\PackageError{foundationbatch}{Unexpected booksubheading; expected 6}{}\fi
+\ifnum\value{bookminor}=2\relax\else\PackageError{foundationbatch}{Unexpected bookminor; expected 2}{}\fi
+\ifnum\value{bookexample}=25\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 25}{}\fi
+\ifnum\value{bookpractproblem}=15\relax\else\PackageError{foundationbatch}{Unexpected bookpractproblem; expected 15}{}\fi
+\ifnum\value{bookpractanswer}=15\relax\else\PackageError{foundationbatch}{Unexpected bookpractanswer; expected 15}{}\fi
+\input{pages/pages-451}
+\BookHTurn
+\ifnum\value{page}=452\relax\else\PackageError{foundationbatch}{Unexpected page; expected 452}{}\fi
+\ifnum\value{booklecture}=16\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 16}{}\fi
+\ifnum\value{bookexample}=0\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 0}{}\fi
+\ifnum\value{bookfigure}=0\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 0}{}\fi
+\input{pages/pages-452}
+\BookHTurn
+\input{pages/pages-453}
+\BookHTurn
+\input{pages/pages-454}
+\BookHTurn
+\input{pages/pages-455}
+\BookHTurn
+\input{pages/pages-456}
+\BookHTurn
+\input{pages/pages-457}
+\BookHTurn
+\input{pages/pages-458}
+\BookHTurn
+\input{pages/pages-459}
+\BookHTurn
+\input{pages/pages-460}
+\BookHTurn
+\input{pages/pages-461}
+\BookHTurn
+\ifnum\value{page}=462\relax\else\PackageError{foundationbatch}{Unexpected page; expected 462}{}\fi
+\ifnum\value{booklecture}=16\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 16}{}\fi
+\ifnum\value{booksubheading}=2\relax\else\PackageError{foundationbatch}{Unexpected booksubheading; expected 2}{}\fi
+\ifnum\value{bookminor}=1\relax\else\PackageError{foundationbatch}{Unexpected bookminor; expected 1}{}\fi
+\ifnum\value{bookexample}=10\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 10}{}\fi
+\ifnum\value{bookfigure}=0\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 0}{}\fi
+\input{pages/pages-462}
+\BookHTurn
+\input{pages/pages-463}
+\BookHTurn
+\input{pages/pages-464}
+\BookHTurn
+\input{pages/pages-465}
+\BookHTurn
+\input{pages/pages-466}
+\BookHTurn
+\input{pages/pages-467}
+\BookHTurn
+\input{pages/pages-468}
+\BookHTurn
+\input{pages/pages-469}
+\BookHTurn
+\input{pages/pages-470}
+\BookHTurn
+\input{pages/pages-471}
+\ifnum\value{booknnotepart}=1\relax\else\PackageError{foundationbatch}{Unexpected booknnotepart; expected 1}{}\fi
+\BookHTurn
+\ifnum\value{page}=472\relax\else\PackageError{foundationbatch}{Unexpected page; expected 472}{}\fi
+\ifnum\value{booklecture}=16\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 16}{}\fi
+\ifnum\value{booksubheading}=2\relax\else\PackageError{foundationbatch}{Unexpected booksubheading; expected 2}{}\fi
+\ifnum\value{bookminor}=3\relax\else\PackageError{foundationbatch}{Unexpected bookminor; expected 3}{}\fi
+\ifnum\value{bookexample}=20\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 20}{}\fi
+\ifnum\value{bookfigure}=0\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 0}{}\fi
+\input{pages/pages-472}
+\BookHTurn
+\input{pages/pages-473}
+\BookHTurn
+\input{pages/pages-474}
+\BookHTurn
+\input{pages/pages-475}
+\BookHTurn
+\input{pages/pages-476}
+\BookHTurn
+\input{pages/pages-477}
+\BookHTurn
+\input{pages/pages-478}
+\BookHTurn
+\input{pages/pages-479}
+\BookHTurn
+\input{pages/pages-480}
+\BookHTurn
+\input{pages/pages-481}
+\BookHTurn
+\ifnum\value{page}=482\relax\else\PackageError{foundationbatch}{Unexpected page; expected 482}{}\fi
+\ifnum\value{booklecture}=16\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 16}{}\fi
+\ifnum\value{booksubheading}=3\relax\else\PackageError{foundationbatch}{Unexpected booksubheading; expected 3}{}\fi
+\ifnum\value{bookminor}=4\relax\else\PackageError{foundationbatch}{Unexpected bookminor; expected 4}{}\fi
+\ifnum\value{bookexample}=26\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 26}{}\fi
+\ifnum\value{bookfigure}=0\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 0}{}\fi
+\input{pages/pages-482}
+\BookHTurn
+\input{pages/pages-483}
+\BookHTurn
+\input{pages/pages-484}
+\BookHTurn
+\input{pages/pages-485}
+\BookHTurn
+\input{pages/pages-486}
+\BookHTurn
+\input{pages/pages-487}
+\BookHTurn
+\input{pages/pages-488}
+\BookHTurn
+\input{pages/pages-489}
+\BookHTurn
+\input{pages/pages-490}
+\BookHTurn
+\input{pages/pages-491}
+\BookHTurn
+\ifnum\value{page}=492\relax\else\PackageError{foundationbatch}{Unexpected page; expected 492}{}\fi
+\ifnum\value{booklecture}=16\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 16}{}\fi
+\ifnum\value{booksubheading}=5\relax\else\PackageError{foundationbatch}{Unexpected booksubheading; expected 5}{}\fi
+\ifnum\value{bookminor}=1\relax\else\PackageError{foundationbatch}{Unexpected bookminor; expected 1}{}\fi
+\ifnum\value{bookexample}=34\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 34}{}\fi
+\ifnum\value{bookfigure}=0\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 0}{}\fi
+\input{pages/pages-492}
+\BookHTurn
+\input{pages/pages-493}
+\BookHTurn
+\input{pages/pages-494}
+\BookHTurn
+\input{pages/pages-495}
+\BookHTurn
+\input{pages/pages-496}
+\BookHTurn
+\input{pages/pages-497}
+\BookHTurn
+\input{pages/pages-498}
+\BookHTurn
+\input{pages/pages-499}
+\BookHTurn
+\input{pages/pages-500}
+\BookHTurn
+\input{pages/pages-501}
+\BookHTurn
+\ifnum\value{page}=502\relax\else\PackageError{foundationbatch}{Unexpected page; expected 502}{}\fi
+\ifnum\value{booklecture}=16\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 16}{}\fi
+\ifnum\value{booksubheading}=6\relax\else\PackageError{foundationbatch}{Unexpected booksubheading; expected 6}{}\fi
+\ifnum\value{bookminor}=4\relax\else\PackageError{foundationbatch}{Unexpected bookminor; expected 4}{}\fi
+\ifnum\value{bookexample}=39\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 39}{}\fi
+\ifnum\value{bookpractproblem}=17\relax\else\PackageError{foundationbatch}{Unexpected bookpractproblem; expected 17}{}\fi
+\ifnum\value{bookpractanswer}=11\relax\else\PackageError{foundationbatch}{Unexpected bookpractanswer; expected 11}{}\fi
+\input{pages/pages-502}
+\BookHTurn
+\input{pages/pages-503}
+\BookHTurn
+\input{pages/pages-504}
+\BookHTurn
+\input{pages/pages-505}
+\BookHTurn
+\ifnum\value{page}=506\relax\else\PackageError{foundationbatch}{Unexpected page; expected 506}{}\fi
+\ifnum\value{booklecture}=16\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 16}{}\fi
+\ifnum\value{bookpractproblem}=17\relax\else\PackageError{foundationbatch}{Unexpected bookpractproblem; expected 17}{}\fi
+\ifnum\value{bookpractanswer}=17\relax\else\PackageError{foundationbatch}{Unexpected bookpractanswer; expected 17}{}\fi
+\input{pages/pages-506}
+\BookHTurn
+\input{pages/pages-507}
+\BookHTurn
+\input{pages/pages-508}
+\BookHTurn
+\input{pages/pages-509}
+\BookHTurn
+\input{pages/pages-510}
+\BookHTurn
+\input{pages/pages-511}
+\BookHTurn
+\ifnum\value{page}=512\relax\else\PackageError{foundationbatch}{Unexpected page; expected 512}{}\fi
+\ifnum\value{booklecture}=17\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 17}{}\fi
+\ifnum\value{booksubheading}=2\relax\else\PackageError{foundationbatch}{Unexpected booksubheading; expected 2}{}\fi
+\ifnum\value{bookminor}=3\relax\else\PackageError{foundationbatch}{Unexpected bookminor; expected 3}{}\fi
+\ifnum\value{bookexample}=1\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 1}{}\fi
+\ifnum\value{bookfigure}=0\relax\else\PackageError{foundationbatch}{Unexpected bookfigure; expected 0}{}\fi
+\ifnum\value{bookpractproblem}=0\relax\else\PackageError{foundationbatch}{Unexpected bookpractproblem; expected 0}{}\fi
+\ifnum\value{bookpractanswer}=0\relax\else\PackageError{foundationbatch}{Unexpected bookpractanswer; expected 0}{}\fi
+\input{pages/pages-512}
+\BookHTurn
+\input{pages/pages-513}
+\BookHTurn
+\input{pages/pages-514}
+\BookHTurn
+\input{pages/pages-515}
+\BookHTurn
+\input{pages/pages-516}
+\BookHTurn
+\input{pages/pages-517}
+\BookHTurn
+\input{pages/pages-518}
+\BookHTurn
+\input{pages/pages-519}
+\BookHTurn
+\input{pages/pages-520}
+\BookHTurn
+\input{pages/pages-521}
+\BookHTurn
+\ifnum\value{page}=522\relax\else\PackageError{B24Batch}{Unexpected real page; expected 522}{}\fi
+\ifnum\value{booklecture}=17\relax\else\PackageError{B24Batch}{Unexpected real booklecture; expected 17}{}\fi
+\ifnum\value{booksubheading}=5\relax\else\PackageError{B24Batch}{Unexpected real booksubheading; expected 5}{}\fi
+\ifnum\value{bookminor}=1\relax\else\PackageError{B24Batch}{Unexpected real bookminor; expected 1}{}\fi
+\ifnum\value{bookexample}=9\relax\else\PackageError{B24Batch}{Unexpected real bookexample; expected 9}{}\fi
+\ifnum\value{bookfigure}=3\relax\else\PackageError{B24Batch}{Unexpected real bookfigure; expected 3}{}\fi
+\ifnum\value{bookpractproblem}=0\relax\else\PackageError{B24Batch}{Unexpected real bookpractproblem; expected 0}{}\fi
+\ifnum\value{bookpractanswer}=0\relax\else\PackageError{B24Batch}{Unexpected real bookpractanswer; expected 0}{}\fi
+\input{pages/pages-522}
+\BookHTurn
+\input{pages/pages-523}
+\BookHTurn
+\input{pages/pages-524}
+\BookHTurn
+\input{pages/pages-525}
+\BookHTurn
+\input{pages/pages-526}
+\BookHTurn
+\input{pages/pages-527}
+\BookHTurn
+\input{pages/pages-528}
+\BookHTurn
+\input{pages/pages-529}
+\BookHTurn
+\ifnum\value{page}=530\relax\else\PackageError{B24Batch}{Unexpected real page; expected 530}{}\fi
+\ifnum\value{booklecture}=17\relax\else\PackageError{B24Batch}{Unexpected real booklecture; expected 17}{}\fi
+\ifnum\value{booksubheading}=5\relax\else\PackageError{B24Batch}{Unexpected real booksubheading; expected 5}{}\fi
+\ifnum\value{bookminor}=5\relax\else\PackageError{B24Batch}{Unexpected real bookminor; expected 5}{}\fi
+\ifnum\value{bookexample}=13\relax\else\PackageError{B24Batch}{Unexpected real bookexample; expected 13}{}\fi
+\ifnum\value{bookfigure}=5\relax\else\PackageError{B24Batch}{Unexpected real bookfigure; expected 5}{}\fi
+\ifnum\value{bookpractproblem}=10\relax\else\PackageError{B24Batch}{Unexpected real bookpractproblem; expected 10}{}\fi
+\ifnum\value{bookpractanswer}=10\relax\else\PackageError{B24Batch}{Unexpected real bookpractanswer; expected 10}{}\fi
+\input{pages/pages-530}
+\BookHTurn
+\input{pages/pages-531}
+\BookHTurn
+\ifnum\value{page}=532\relax\else\PackageError{B24Batch}{Unexpected real page; expected 532}{}\fi
+\ifnum\value{booklecture}=18\relax\else\PackageError{B24Batch}{Unexpected real booklecture; expected 18}{}\fi
+\ifnum\value{booksubheading}=0\relax\else\PackageError{B24Batch}{Unexpected real booksubheading; expected 0}{}\fi
+\ifnum\value{bookminor}=0\relax\else\PackageError{B24Batch}{Unexpected real bookminor; expected 0}{}\fi
+\ifnum\value{bookexample}=0\relax\else\PackageError{B24Batch}{Unexpected real bookexample; expected 0}{}\fi
+\ifnum\value{bookfigure}=0\relax\else\PackageError{B24Batch}{Unexpected real bookfigure; expected 0}{}\fi
+\ifnum\value{bookpractproblem}=0\relax\else\PackageError{B24Batch}{Unexpected real bookpractproblem; expected 0}{}\fi
+\ifnum\value{bookpractanswer}=0\relax\else\PackageError{B24Batch}{Unexpected real bookpractanswer; expected 0}{}\fi
+\input{pages/pages-532}
+\BookHTurn
+\input{pages/pages-533}
+\BookHTurn
+\input{pages/pages-534}
+\BookHTurn
+\input{pages/pages-535}
+\BookHTurn
+\input{pages/pages-536}
+\BookHTurn
+\input{pages/pages-537}
+\BookHTurn
+\input{pages/pages-538}
+\BookHTurn
+\input{pages/pages-539}
+\BookHTurn
+\input{pages/pages-540}
+\BookHTurn
+\input{pages/pages-541}
+% Real pages 541/542: the same two owners stay open until original leaf 542 closes both.
+\BookHTurn
+\ifnum\value{page}=542\relax\else\PackageError{B24Batch}{Unexpected real page; expected 542}{}\fi
+\ifnum\value{booklecture}=18\relax\else\PackageError{B24Batch}{Unexpected real booklecture; expected 18}{}\fi
+\ifnum\value{booksubheading}=1\relax\else\PackageError{B24Batch}{Unexpected real booksubheading; expected 1}{}\fi
+\ifnum\value{bookminor}=4\relax\else\PackageError{B24Batch}{Unexpected real bookminor; expected 4}{}\fi
+\ifnum\value{bookexample}=1\relax\else\PackageError{B24Batch}{Unexpected real bookexample; expected 1}{}\fi
+\ifnum\value{bookfigure}=6\relax\else\PackageError{B24Batch}{Unexpected real bookfigure; expected 6}{}\fi
+\ifnum\value{bookpractproblem}=0\relax\else\PackageError{B24Batch}{Unexpected real bookpractproblem; expected 0}{}\fi
+\ifnum\value{bookpractanswer}=0\relax\else\PackageError{B24Batch}{Unexpected real bookpractanswer; expected 0}{}\fi
+\input{pages/pages-542}
+\BookHTurn
+\input{pages/pages-543}
+\BookHTurn
+\input{pages/pages-544}
+\BookHTurn
+\input{pages/pages-545}
+\BookHTurn
+\input{pages/pages-546}
+\BookHTurn
+\input{pages/pages-547}
+\BookHTurn
+\input{pages/pages-548}
+\BookHTurn
+\input{pages/pages-549}
+\BookHTurn
+\input{pages/pages-550}
+\BookHTurn
+\input{pages/pages-551}
+\BookHTurn
+\ifnum\value{page}=552\relax\else\PackageError{B25Batch}{Unexpected real page; expected 552}{}\fi
+\ifnum\value{booklecture}=18\relax\else\PackageError{B25Batch}{Unexpected real booklecture; expected 18}{}\fi
+\ifnum\value{booksubheading}=2\relax\else\PackageError{B25Batch}{Unexpected real booksubheading; expected 2}{}\fi
+\ifnum\value{bookminor}=4\relax\else\PackageError{B25Batch}{Unexpected real bookminor; expected 4}{}\fi
+\ifnum\value{bookexample}=7\relax\else\PackageError{B25Batch}{Unexpected real bookexample; expected 7}{}\fi
+\ifnum\value{bookfigure}=10\relax\else\PackageError{B25Batch}{Unexpected real bookfigure; expected 10}{}\fi
+\ifnum\value{bookpractproblem}=0\relax\else\PackageError{B25Batch}{Unexpected real bookpractproblem; expected 0}{}\fi
+\ifnum\value{bookpractanswer}=0\relax\else\PackageError{B25Batch}{Unexpected real bookpractanswer; expected 0}{}\fi
+\input{pages/pages-552}
+\BookHTurn
+\input{pages/pages-553}
+\BookHTurn
+\input{pages/pages-554}
+\BookHTurn
+\input{pages/pages-555}
+\BookHTurn
+\input{pages/pages-556}
+\BookHTurn
+\input{pages/pages-557}
+\BookHTurn
+\input{pages/pages-558}
+\BookHTurn
+\input{pages/pages-559}
+\BookHTurn
+\input{pages/pages-560}
+\BookHTurn
+\input{pages/pages-561}
+\BookHTurn
+\ifnum\value{page}=562\relax\else\PackageError{B25Batch}{Unexpected real page; expected 562}{}\fi
+\ifnum\value{booklecture}=18\relax\else\PackageError{B25Batch}{Unexpected real booklecture; expected 18}{}\fi
+\ifnum\value{booksubheading}=4\relax\else\PackageError{B25Batch}{Unexpected real booksubheading; expected 4}{}\fi
+\ifnum\value{bookminor}=3\relax\else\PackageError{B25Batch}{Unexpected real bookminor; expected 3}{}\fi
+\ifnum\value{bookexample}=14\relax\else\PackageError{B25Batch}{Unexpected real bookexample; expected 14}{}\fi
+\ifnum\value{bookfigure}=13\relax\else\PackageError{B25Batch}{Unexpected real bookfigure; expected 13}{}\fi
+\ifnum\value{bookpractproblem}=0\relax\else\PackageError{B25Batch}{Unexpected real bookpractproblem; expected 0}{}\fi
+\ifnum\value{bookpractanswer}=0\relax\else\PackageError{B25Batch}{Unexpected real bookpractanswer; expected 0}{}\fi
+\input{pages/pages-562}
+\BookHTurn
+\input{pages/pages-563}
+\BookHTurn
+\input{pages/pages-564}
+\BookHTurn
+\input{pages/pages-565}
+\BookHTurn
+\input{pages/pages-566}
+\BookHTurn
+\input{pages/pages-567}
+\BookHTurn
+\input{pages/pages-568}
+\BookHTurn
+\input{pages/pages-569}
+\BookHTurn
+\input{pages/pages-570}
+\BookHTurn
+\input{pages/pages-571}
+\BookHTurn
+\ifnum\value{page}=572\relax\else\PackageError{B25Batch}{Unexpected real page; expected 572}{}\fi
+\ifnum\value{booklecture}=18\relax\else\PackageError{B25Batch}{Unexpected real booklecture; expected 18}{}\fi
+\ifnum\value{booksubheading}=5\relax\else\PackageError{B25Batch}{Unexpected real booksubheading; expected 5}{}\fi
+\ifnum\value{bookminor}=3\relax\else\PackageError{B25Batch}{Unexpected real bookminor; expected 3}{}\fi
+\ifnum\value{bookexample}=21\relax\else\PackageError{B25Batch}{Unexpected real bookexample; expected 21}{}\fi
+\ifnum\value{bookfigure}=20\relax\else\PackageError{B25Batch}{Unexpected real bookfigure; expected 20}{}\fi
+\ifnum\value{bookpractproblem}=0\relax\else\PackageError{B25Batch}{Unexpected real bookpractproblem; expected 0}{}\fi
+\ifnum\value{bookpractanswer}=0\relax\else\PackageError{B25Batch}{Unexpected real bookpractanswer; expected 0}{}\fi
+\ifnum\value{bookayproperty}=1\relax\else\PackageError{B25Batch}{Expected first surface property at actual print 571}{}\fi
+\input{pages/pages-572}
+\BookHTurn
+\input{pages/pages-573}
+\BookHTurn
+\input{pages/pages-574}
+\BookHTurn
+\input{pages/pages-575}
+\BookHTurn
+\input{pages/pages-576}
+\BookHTurn
+\input{pages/pages-577}
+\BookHTurn
+\input{pages/pages-578}
+\BookHTurn
+\input{pages/pages-579}
+\BookHTurn
+\input{pages/pages-580}
+\BookHTurn
+\input{pages/pages-581}
+\BookHTurn
+\ifnum\value{page}=582\relax\else\PackageError{B26Batch}{Unexpected real page; expected 582}{}\fi
+\ifnum\value{booklecture}=18\relax\else\PackageError{B26Batch}{Unexpected real booklecture; expected 18}{}\fi
+\ifnum\value{booksubheading}=6\relax\else\PackageError{B26Batch}{Unexpected real booksubheading; expected 6}{}\fi
+\ifnum\value{bookminor}=0\relax\else\PackageError{B26Batch}{Unexpected real bookminor; expected 0}{}\fi
+\ifnum\value{bookexample}=30\relax\else\PackageError{B26Batch}{Unexpected real bookexample; expected 30}{}\fi
+\ifnum\value{bookfigure}=26\relax\else\PackageError{B26Batch}{Unexpected real bookfigure; expected 26}{}\fi
+\ifnum\value{bookpractproblem}=0\relax\else\PackageError{B26Batch}{Unexpected real bookpractproblem; expected 0}{}\fi
+\ifnum\value{bookpractanswer}=0\relax\else\PackageError{B26Batch}{Unexpected real bookpractanswer; expected 0}{}\fi
+\input{pages/pages-582}
+\BookHTurn
+\input{pages/pages-583}
+\BookHTurn
+\input{pages/pages-584}
+\BookHTurn
+\input{pages/pages-585}
+\BookHTurn
+\input{pages/pages-586}
+\BookHTurn
+\input{pages/pages-587}
+\BookHTurn
+\ifnum\value{page}=588\relax\else\PackageError{B26Batch}{Unexpected real page; expected 588}{}\fi
+\ifnum\value{booklecture}=18\relax\else\PackageError{B26Batch}{Unexpected real booklecture; expected 18}{}\fi
+\ifnum\value{booksubheading}=6\relax\else\PackageError{B26Batch}{Unexpected real booksubheading; expected 6}{}\fi
+\ifnum\value{bookminor}=0\relax\else\PackageError{B26Batch}{Unexpected real bookminor; expected 0}{}\fi
+\ifnum\value{bookexample}=30\relax\else\PackageError{B26Batch}{Unexpected real bookexample; expected 30}{}\fi
+\ifnum\value{bookfigure}=28\relax\else\PackageError{B26Batch}{Unexpected real bookfigure; expected 28}{}\fi
+\ifnum\value{bookpractproblem}=11\relax\else\PackageError{B26Batch}{Unexpected real bookpractproblem; expected 11}{}\fi
+\ifnum\value{bookpractanswer}=11\relax\else\PackageError{B26Batch}{Unexpected real bookpractanswer; expected 11}{}\fi
+\input{pages/pages-588}
+\BookHTurn
+\input{pages/pages-589}
+\BookHTurn
+\input{pages/pages-590}
+\BookHTurn
+\input{pages/pages-591}
+\BookHTurn
+\ifnum\value{page}=592\relax\else\PackageError{B26Batch}{Unexpected real page; expected 592}{}\fi
+\ifnum\value{bookbbappenditem}=4\relax\else\PackageError{B26Batch}{Unexpected real bookbbappenditem; expected 4}{}\fi
+\input{pages/pages-592}
+\BookHTurn
+\input{pages/pages-593}
+\BookHTurn
+\input{pages/pages-594}
+\BookHTurn
+\input{pages/pages-595}
+\BookHTurn
+\input{pages/pages-596}
+\BookHTurn
+\input{pages/pages-597}
+\BookHTurn
+\input{pages/pages-598}
+\BookHTurn
+\input{pages/pages-599}
+\BookHTurn
+\input{pages/pages-600}
+\BookHTurn
+\input{pages/pages-601}
+\BookHTurn
+\ifnum\value{page}=602\relax\else\PackageError{B26Batch}{Unexpected real page; expected 602}{}\fi
+\ifnum\value{bookbcappsection}=2\relax\else\PackageError{B26Batch}{Unexpected real bookbcappsection; expected 2}{}\fi
+\ifnum\value{bookbcappfigure}=1\relax\else\PackageError{B26Batch}{Unexpected real bookbcappfigure; expected 1}{}\fi
+\input{pages/pages-602}
+\BookHTurn
+\input{pages/pages-603}
+\BookHTurn
+\input{pages/pages-604}
+\BookHTurn
+\ifnum\value{page}=605\relax\else\PackageError{B27Batch}{Unexpected real page; expected 605}{}\fi
+\ifnum\value{booklecture}=18\relax\else\PackageError{B27Batch}{Unexpected real booklecture; expected 18}{}\fi
+\ifnum\value{bookbcappsection}=2\relax\else\PackageError{B27Batch}{Unexpected real bookbcappsection; expected 2}{}\fi
+\ifnum\value{bookbcappfigure}=4\relax\else\PackageError{B27Batch}{Unexpected real bookbcappfigure; expected 4}{}\fi
+\ifnum\value{bookbdapequation}=12\relax\else\PackageError{B27Batch}{Unexpected real bookbdapequation; expected 12}{}\fi
+\input{pages/pages-605}
+\BookHTurn
+\input{pages/pages-606}
+\BookHTurn
+\input{pages/pages-607}
+\BookHTurn
+\input{pages/pages-608}
+\BookHTurn
+\input{pages/pages-609}
+\BookHTurn
+\input{pages/pages-610}
+\BookHTurn
+\input{pages/pages-611}
+\BookHTurn
+\ifnum\value{page}=612\relax\else\PackageError{B27Batch}{Unexpected real page; expected 612}{}\fi
+\ifnum\value{bookbdoptmajor}=1\relax\else\PackageError{B27Batch}{Unexpected real bookbdoptmajor; expected 1}{}\fi
+\ifnum\value{bookbdoptminor}=1\relax\else\PackageError{B27Batch}{Unexpected real bookbdoptminor; expected 1}{}\fi
+\ifnum\value{bookbdoptexample}=6\relax\else\PackageError{B27Batch}{Unexpected real bookbdoptexample; expected 6}{}\fi
+\input{pages/pages-612}
+\BookHTurn
+\input{pages/pages-613}
+\BookHTurn
+\input{pages/pages-614}
+\BookHTurn
+\input{pages/pages-615}
+\BookHTurn
+\input{pages/pages-616}
+\BookHTurn
+\input{pages/pages-617}
+\BookHTurn
+\input{pages/pages-618}
+\BookHTurn
+\input{pages/pages-619}
+\BookHTurn
+\input{pages/pages-620}
+\BookHTurn
+\input{pages/pages-621}
+\BookHTurn
+\ifnum\value{page}=622\relax\else\PackageError{B27Batch}{Unexpected real page; expected 622}{}\fi
+\ifnum\value{bookbdoptmajor}=2\relax\else\PackageError{B27Batch}{Unexpected real bookbdoptmajor; expected 2}{}\fi
+\ifnum\value{bookbdoptminor}=1\relax\else\PackageError{B27Batch}{Unexpected real bookbdoptminor; expected 1}{}\fi
+\ifnum\value{bookbdoptexample}=14\relax\else\PackageError{B27Batch}{Unexpected real bookbdoptexample; expected 14}{}\fi
+\ifnum\value{bookbeantiexample}=1\relax\else\PackageError{B27Batch}{Unexpected real bookbeantiexample; expected 1}{}\fi
+\input{pages/pages-622}
+\BookHTurn
+\input{pages/pages-623}
+\BookHTurn
+\input{pages/pages-624}
+\BookHTurn
+\input{pages/pages-625}
+\BookHTurn
+\input{pages/pages-626}
+\BookHTurn
+\input{pages/pages-627}
+\BookHTurn
+\input{pages/pages-628}
+\BookHTurn
+\input{pages/pages-629}
+\BookHTurn
+\input{pages/pages-630}
+\BookHTurn
+\input{pages/pages-631}
+% True continuing owner from 631 to 632. No preview-only environment closing.
+\BookHTurn
+\ifnum\value{page}=632\relax\else\PackageError{B27Batch}{Unexpected real page; expected 632}{}\fi
+\ifnum\value{bookbdoptmajor}=3\relax\else\PackageError{B27Batch}{Unexpected real bookbdoptmajor; expected 3}{}\fi
+\ifnum\value{bookbdoptminor}=3\relax\else\PackageError{B27Batch}{Unexpected real bookbdoptminor; expected 3}{}\fi
+\ifnum\value{bookbdoptexample}=14\relax\else\PackageError{B27Batch}{Unexpected real bookbdoptexample; expected 14}{}\fi
+\ifnum\value{bookbfmeanexample}=3\relax\else\PackageError{B27Batch}{Unexpected real bookbfmeanexample; expected 3}{}\fi
+\ifnum\value{bookbfmeanfigure}=4\relax\else\PackageError{B27Batch}{Unexpected real bookbfmeanfigure; expected 4}{}\fi
+\input{pages/pages-632}
+\BookHTurn
+\input{pages/pages-633}
+\BookHTurn
+\input{pages/pages-634}
+\BookHTurn
+\input{pages/pages-635}
+\BookHTurn
+\input{pages/pages-636}
+\BookHTurn
+\input{pages/pages-637}
+\BookHTurn
+\input{pages/pages-638}
+\BookHTurn
+\input{pages/pages-639}
+\BookHTurn
+\input{pages/pages-640}
+\BookHTurn
+\input{pages/pages-641}
+\BookHTurn
+\ifnum\value{page}=642\relax\else\PackageError{B28Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbdoptmajor}=5\relax\else\PackageError{B28Batch}{Unexpected real bookbdoptmajor}{}\fi
+\ifnum\value{bookbdoptminor}=2\relax\else\PackageError{B28Batch}{Unexpected real bookbdoptminor}{}\fi
+\ifnum\value{bookbgimpropercase}=6\relax\else\PackageError{B28Batch}{Unexpected real bookbgimpropercase}{}\fi
+\input{pages/pages-642}
+\BookHTurn
+\input{pages/pages-643}
+\BookHTurn
+\ifnum\value{page}=644\relax\else\PackageError{B28Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbdoptmajor}=5\relax\else\PackageError{B28Batch}{Unexpected real bookbdoptmajor}{}\fi
+\ifnum\value{bookbgimpropercase}=10\relax\else\PackageError{B28Batch}{Unexpected real bookbgimpropercase}{}\fi
+\ifnum\value{bookbhimproperexample}=2\relax\else\PackageError{B28Batch}{Unexpected real bookbhimproperexample}{}\fi
+\input{pages/pages-644}
+\BookHTurn
+\input{pages/pages-645}
+\BookHTurn
+\input{pages/pages-646}
+\BookHTurn
+\input{pages/pages-647}
+\BookHTurn
+\input{pages/pages-648}
+\BookHTurn
+\input{pages/pages-649}
+\BookHTurn
+\input{pages/pages-650}
+\BookHTurn
+\input{pages/pages-651}
+\BookHTurn
+\ifnum\value{page}=652\relax\else\PackageError{B28Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbdoptmajor}=6\relax\else\PackageError{B28Batch}{Unexpected real bookbdoptmajor}{}\fi
+\ifnum\value{bookbhintegralgroup}=3\relax\else\PackageError{B28Batch}{Unexpected real bookbhintegralgroup}{}\fi
+\ifnum\value{bookbhintegralformula}=24\relax\else\PackageError{B28Batch}{Unexpected real bookbhintegralformula}{}\fi
+\input{pages/pages-652}
+\BookHTurn
+\input{pages/pages-653}
+\BookHTurn
+\input{pages/pages-654}
+\BookHTurn
+\input{pages/pages-655}
+\BookHTurn
+\input{pages/pages-656}
+\BookHTurn
+\input{pages/pages-657}
+\BookHTurn
+\input{pages/pages-658}
+\BookHTurn
+\input{pages/pages-659}
+\BookHTurn
+\input{pages/pages-660}
+\BookHTurn
+\input{pages/pages-661}
+\BookHTurn
+\ifnum\value{page}=662\relax\else\PackageError{B28Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbdoptmajor}=6\relax\else\PackageError{B28Batch}{Unexpected real bookbdoptmajor}{}\fi
+\ifnum\value{bookbhintegralgroup}=6\relax\else\PackageError{B28Batch}{Unexpected real bookbhintegralgroup}{}\fi
+\ifnum\value{bookbhintegralformula}=6\relax\else\PackageError{B28Batch}{Unexpected real bookbhintegralformula}{}\fi
+\input{pages/pages-662}
+\BookHTurn
+\ifnum\value{page}=663\relax\else\PackageError{B29Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbhintegralgroup}=7\relax\else\PackageError{B29Batch}{Unexpected real bookbhintegralgroup}{}\fi
+\ifnum\value{bookbhintegralformula}=13\relax\else\PackageError{B29Batch}{Unexpected real bookbhintegralformula}{}\fi
+\input{pages/pages-663}
+\BookHTurn
+\ifnum\value{page}=664\relax\else\PackageError{B29Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbhintegralgroup}=7\relax\else\PackageError{B29Batch}{Unexpected real bookbhintegralgroup}{}\fi
+\ifnum\value{bookbhintegralformula}=21\relax\else\PackageError{B29Batch}{Unexpected real bookbhintegralformula}{}\fi
+\ifnum\value{bookbjanswergroup}=1\relax\else\PackageError{B29Batch}{Unexpected real bookbjanswergroup}{}\fi
+\input{pages/pages-664}
+\BookHTurn
+\input{pages/pages-665}
+\BookHTurn
+\input{pages/pages-666}
+\BookHTurn
+\input{pages/pages-667}
+\BookHTurn
+\input{pages/pages-668}
+\BookHTurn
+\input{pages/pages-669}
+\BookHTurn
+\input{pages/pages-670}
+\BookHTurn
+\input{pages/pages-671}
+\BookHTurn
+\ifnum\value{page}=672\relax\else\PackageError{B29Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbjanswergroup}=2\relax\else\PackageError{B29Batch}{Unexpected real bookbjanswergroup}{}\fi
+\ifnum\value{bookbjintegralanswer}=7\relax\else\PackageError{B29Batch}{Unexpected real bookbjintegralanswer}{}\fi
+\input{pages/pages-672}
+\BookHTurn
+\input{pages/pages-673}
+\BookHTurn
+\input{pages/pages-674}
+\BookHTurn
+\input{pages/pages-675}
+\BookHTurn
+\input{pages/pages-676}
+\BookHTurn
+\input{pages/pages-677}
+\BookHTurn
+\input{pages/pages-678}
+\BookHTurn
+\input{pages/pages-679}
+\BookHTurn
+\input{pages/pages-680}
+\BookHTurn
+\input{pages/pages-681}
+\BookHTurn
+\ifnum\value{page}=682\relax\else\PackageError{B29Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbjanswergroup}=2\relax\else\PackageError{B29Batch}{Unexpected real bookbjanswergroup}{}\fi
+\ifnum\value{bookbjintegralanswer}=46\relax\else\PackageError{B29Batch}{Unexpected real bookbjintegralanswer}{}\fi
+\input{pages/pages-682}
+\BookHTurn
+\input{pages/pages-683}
+\BookHTurn
+\input{pages/pages-684}
+\BookHTurn
+\input{pages/pages-685}
+\BookHTurn
+\input{pages/pages-686}
+\BookHTurn
+\input{pages/pages-687}
+\BookHTurn
+\input{pages/pages-688}
+\BookHTurn
+\input{pages/pages-689}
+\BookHTurn
+\input{pages/pages-690}
+\BookHTurn
+\input{pages/pages-691}
+\BookHTurn
+\ifnum\value{page}=692\relax\else\PackageError{B29Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbjanswergroup}=3\relax\else\PackageError{B29Batch}{Unexpected real bookbjanswergroup}{}\fi
+\ifnum\value{bookbjintegralanswer}=56\relax\else\PackageError{B29Batch}{Unexpected real bookbjintegralanswer}{}\fi
+\input{pages/pages-692}
+\BookHTurn
+\input{pages/pages-693}
+\BookHTurn
+\input{pages/pages-694}
+\BookHTurn
+\input{pages/pages-695}
+\BookHTurn
+\input{pages/pages-696}
+\BookHTurn
+\input{pages/pages-697}
+\BookHTurn
+\input{pages/pages-698}
+\BookHTurn
+\input{pages/pages-699}
+\BookHTurn
+\input{pages/pages-700}
+\BookHTurn
+\input{pages/pages-701}
+\BookHTurn
+\ifnum\value{page}=702\relax\else\PackageError{B30Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbjanswergroup}=3\relax\else\PackageError{B30Batch}{Unexpected real bookbjanswergroup}{}\fi
+\ifnum\value{bookbjintegralanswer}=96\relax\else\PackageError{B30Batch}{Unexpected real bookbjintegralanswer}{}\fi
+\input{pages/pages-702}
+\BookHTurn
+\ifnum\value{page}=703\relax\else\PackageError{B30Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbjanswergroup}=3\relax\else\PackageError{B30Batch}{Unexpected real bookbjanswergroup}{}\fi
+\input{pages/pages-703}
+\BookHTurn
+\input{pages/pages-704}
+\BookHTurn
+\input{pages/pages-705}
+\BookHTurn
+\input{pages/pages-706}
+\BookHTurn
+\input{pages/pages-707}
+\BookHTurn
+\input{pages/pages-708}
+\BookHTurn
+\input{pages/pages-709}
+\BookHTurn
+\input{pages/pages-710}
+\BookHTurn
+\input{pages/pages-711}
+\BookHTurn
+\ifnum\value{page}=712\relax\else\PackageError{B30Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbjanswergroup}=5\relax\else\PackageError{B30Batch}{Unexpected real bookbjanswergroup}{}\fi
+\ifnum\value{bookbjintegralanswer}=20\relax\else\PackageError{B30Batch}{Unexpected real bookbjintegralanswer}{}\fi
+\input{pages/pages-712}
+\BookHTurn
+\input{pages/pages-713}
+\BookHTurn
+\input{pages/pages-714}
+\BookHTurn
+\input{pages/pages-715}
+\BookHTurn
+\input{pages/pages-716}
+\BookHTurn
+\input{pages/pages-717}
+\BookHTurn
+\input{pages/pages-718}
+\BookHTurn
+\input{pages/pages-719}
+\BookHTurn
+\ifnum\value{page}=720\relax\else\PackageError{B30Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbjanswergroup}=6\relax\else\PackageError{B30Batch}{Unexpected real bookbjanswergroup}{}\fi
+\input{pages/pages-720}
+\BookHTurn
+\input{pages/pages-721}
+% B31 true continuation of the open ninth integral answer onto 722.
+\BookHTurn
+\ifnum\value{page}=722\relax\else\PackageError{B30Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbjanswergroup}=7\relax\else\PackageError{B30Batch}{Unexpected real bookbjanswergroup}{}\fi
+\ifnum\value{bookbjintegralanswer}=9\relax\else\PackageError{B30Batch}{Unexpected real bookbjintegralanswer}{}\fi
+\input{pages/pages-722}
+\BookHTurn
+\input{pages/pages-723}
+\BookHTurn
+\input{pages/pages-724}
+\BookHTurn
+\input{pages/pages-725}
+\BookHTurn
+\input{pages/pages-726}
+\BookHTurn
+\input{pages/pages-727}
+\BookHTurn
+\input{pages/pages-728}
+\BookHTurn
+\input{pages/pages-729}
+\BookHTurn
+\input{pages/pages-730}
+\BookHTurn
+\input{pages/pages-731}
+\BookHTurn
+\ifnum\value{page}=732\relax\else\PackageError{B31Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbdoptmajor}=7\relax\else\PackageError{B31Batch}{Unexpected real bookbdoptmajor}{}\fi
+\input{pages/pages-732}
+\BookHTurn
+\input{pages/pages-733}
+\BookHTurn
+\input{pages/pages-734}
+\BookHTurn
+\input{pages/pages-735}
+\BookHTurn
+\input{pages/pages-736}
+\BookHTurn
+\input{pages/pages-737}
+\BookHTurn
+\input{pages/pages-738}
+\BookHTurn
+\input{pages/pages-739}
+\BookHTurn
+\input{pages/pages-740}
+\BookHTurn
+\input{pages/pages-741}
+\BookHTurn
+\ifnum\value{page}=742\relax\else\PackageError{B31Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbdoptmajor}=8\relax\else\PackageError{B31Batch}{Unexpected real bookbdoptmajor}{}\fi
+\ifnum\value{bookbrpappusexample}=3\relax\else\PackageError{B31Batch}{Unexpected real bookbrpappusexample}{}\fi
+\input{pages/pages-742}
+\BookHTurn
+\input{pages/pages-743}
+\BookHTurn
+\input{pages/pages-744}
+\BookHTurn
+\input{pages/pages-745}
+\BookHTurn
+\input{pages/pages-746}
+\BookHTurn
+\input{pages/pages-747}
+\BookHTurn
+\input{pages/pages-748}
+\BookHTurn
+\input{pages/pages-749}
+\BookHTurn
+\input{pages/pages-750}
+\BookHTurn
+\input{pages/pages-751}
+\BookHTurn
+\ifnum\value{page}=752\relax\else\PackageError{B31Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbdoptmajor}=9\relax\else\PackageError{B31Batch}{Unexpected real bookbdoptmajor}{}\fi
+\ifnum\value{bookbsintegralexample}=8\relax\else\PackageError{B31Batch}{Unexpected real bookbsintegralexample}{}\fi
+\input{pages/pages-752}
+\BookHTurn
+\input{pages/pages-753}
+\BookHTurn
+\input{pages/pages-754}
+\BookHTurn
+\input{pages/pages-755}
+\BookHTurn
+\input{pages/pages-756}
+\BookHTurn
+\input{pages/pages-757}
+\BookHTurn
+\input{pages/pages-758}
+\BookHTurn
+\input{pages/pages-759}
+\BookHTurn
+\input{pages/pages-760}
+\BookHTurn
+\input{pages/pages-761}
+\BookHTurn
+\normalfont\normalcolor\rmfamily\CJKfamily{rm}
+\ifnum\value{page}=762\relax\else\PackageError{B32Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbdoptmajor}=11\relax\else\PackageError{B32Batch}{Unexpected real bookbdoptmajor}{}\fi
+\input{pages/pages-762}
+\BookHTurn
+\input{pages/pages-763}
+\BookHTurn
+\input{pages/pages-764}
+\BookHTurn
+\input{pages/pages-765}
+\BookHTurn
+\input{pages/pages-766}
+\BookHTurn
+\input{pages/pages-767}
+\BookHTurn
+\input{pages/pages-768}
+\BookHTurn
+\input{pages/pages-769}
+\BookHTurn
+\input{pages/pages-770}
+\BookHTurn
+\input{pages/pages-771}
+\BookHTurn
+\ifnum\value{page}=772\relax\else\PackageError{B32Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbdoptmajor}=11\relax\else\PackageError{B32Batch}{Unexpected real bookbdoptmajor}{}\fi
+\input{pages/pages-772}
+\BookHTurn
+\input{pages/pages-773}
+\BookHTurn
+\input{pages/pages-774}
+\BookHTurn
+\input{pages/pages-775}
+\BookHTurn
+\input{pages/pages-776}
+\BookHTurn
+\input{pages/pages-777}
+\BookHTurn
+\input{pages/pages-778}
+\BookHTurn
+\input{pages/pages-779}
+\BookHTurn
+\input{pages/pages-780}
+\BookHTurn
+\input{pages/pages-781}
+\BookHTurn
+\ifnum\value{page}=782\relax\else\PackageError{B32Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbdoptmajor}=11\relax\else\PackageError{B32Batch}{Unexpected real bookbdoptmajor}{}\fi
+\input{pages/pages-782}
+\BookHTurn
+\input{pages/pages-783}
+\BookHTurn
+\input{pages/pages-784}
+\BookHTurn
+\input{pages/pages-785}
+\BookHTurn
+\input{pages/pages-786}
+\BookHTurn
+\input{pages/pages-787}
+\BookHTurn
+\input{pages/pages-788}
+\BookHTurn
+\input{pages/pages-789}
+\BookHTurn
+\input{pages/pages-790}
+\BookHTurn
+\input{pages/pages-791}
+\BookHTurn
+\ifnum\value{page}=792\relax\else\PackageError{B32Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbdoptmajor}=12\relax\else\PackageError{B32Batch}{Unexpected real bookbdoptmajor}{}\fi
+\input{pages/pages-792}
+\BookHTurn
+\input{pages/pages-793}
+\BookHTurn
+\input{pages/pages-794}
+\BookHTurn
+\input{pages/pages-795}
+\BookHTurn
+\ifnum\value{page}=796\relax\else\PackageError{B32Batch}{Unexpected real page}{}\fi
+\ifnum\value{bookbdoptmajor}=12\relax\else\PackageError{B32Batch}{Unexpected real bookbdoptmajor}{}\fi
+\ifnum\value{bookbdoptminor}=3\relax\else\PackageError{B32Batch}{Unexpected real bookbdoptminor}{}\fi
+\ifnum\value{booklecture}=18\relax\else\PackageError{B32Batch}{Unexpected real booklecture}{}\fi
+\endgroup
+\ZYBOneBodyfalse
+\input{layout/back-cover}
+\end{document}

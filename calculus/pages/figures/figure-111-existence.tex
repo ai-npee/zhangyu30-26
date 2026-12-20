@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,line width=.18mm,font=\fontsize{7.7bp}{9bp}\selectfont]
+ \node[above,inner sep=.10mm]at(6.35,15.10){无牵无挂};
+ \draw[->](-3.05,0)--(15.7,0)node[right,inner sep=.22mm]{$x$};
+ \draw[->](0,-3.65)--(0,11.55)node[above left,inner sep=.20mm]{$y$};
+ \node[below left,inner sep=.16mm]at(0,0){$O$};
+ \foreach \xx/\yy/\XX/\YY in {4.35/5.9/X_1/Y_1,6.95/7.35/x/y,9.75/8.80/X_2/Y_2}{
+  \draw[dashed](\xx,0)--(\xx,\yy);
+  \fill(\xx,0)circle(.46) (\xx,\yy)circle(.46);
+  \node[below,inner sep=.35mm]at(\xx,0){$\XX$};
+  \node[above,inner sep=.35mm]at(\xx,\yy){$\YY$};}
+ \node[overlay,anchor=east,align=left,inner sep=.24mm,text=bookteal]at(-4.9,4.35)
+  {\BookSmallHand{（存在）}\\\BookSmallHand{$f(x)=y$}\\\BookSmallHand{$f(X)=Y$}};
+\end{tikzpicture}
+

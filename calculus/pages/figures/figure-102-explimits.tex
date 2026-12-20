@@ -1,0 +1,32 @@
+\begin{tikzpicture}[x=1mm,y=1mm,color=bookteal,line width=.19mm,>=Stealth,
+font=\fontsize{8.2bp}{10bp}\selectfont]
+ \node at(11.2,23.5){$\displaystyle\lim_{x\to0}(1+x)^{\frac1x}=\mathrm e$};
+ \node at(38.0,23.5){$\displaystyle\lim_{x\to\infty}(1+\frac1x)^x=\mathrm e$};
+ \begin{scope}
+ \draw[->](-4.7,0)--(22.5,0)node[right,inner sep=.25mm]{$x$};
+ \draw[->](0,-3.2)--(0,15.5)node[above right,inner sep=.18mm]{$y$};
+ \draw[dashed](0,2.3)--(20.6,2.3);
+ \draw[domain=.01:20,samples=75]plot(\x,{2.3+4.6*(exp(ln(1+\x)/\x)-1)});
+ \filldraw[draw=bookteal,fill=booknotefill](0,10.205)circle(.48);
+ \node[left,inner sep=.55mm]at(0,10.22){$\mathrm e$};
+ \node[left,inner sep=.55mm]at(0,2.3){$1$};
+ \node[below left,inner sep=.12mm]at(0,0){$O$};
+ \node[below,inner sep=.3mm]at(9.5,-3.4){(a)};
+ \node[above,inner sep=.45mm]at(12.5,5.85){$(1+x)^{\frac1x}$};
+ \end{scope}
+ \begin{scope}[shift={(33.0,0)}]
+ \draw[->](-5,0)--(23,0)node[right,inner sep=.25mm]{$x$};
+ \draw[->](0,-3.2)--(0,15.5)node[above right,inner sep=.18mm]{$y$};
+ \draw[dashed](0,10.20)--(21.6,10.20);
+ \draw[domain=.01:22,samples=70]plot(\x,{2.3+4.6*(exp(\x*.29*ln(1+1/(\x*.29)))-1)});
+ \draw[<-](2.05,5.28)--(4.6,6.67);
+ \filldraw[draw=bookteal,fill=booknotefill](0,2.3)circle(.48);
+ \node[left,inner sep=.55mm]at(0,10.2){$\mathrm e$};
+ \node[left,inner sep=.55mm]at(0,2.3){$1$};
+ \node[below left,inner sep=.12mm]at(0,0){$O$};
+ \node[below,inner sep=.3mm]at(9.5,-3.4){(b)};
+ \node[below,inner sep=.45mm]at(20,7.4){$(1+\frac1x)^x$};
+ \end{scope}
+ \node[anchor=west,inner sep=.2mm]at(61.7,4.0){\BookSmallHand{掌握这两个图}};
+\end{tikzpicture}
+

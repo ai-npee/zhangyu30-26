@@ -1,0 +1,62 @@
+% 接例16.29；例16.30；16.31方法总结留同例，公式在488首。
+\BookARPage{487}{17.95}{.65}
+\noindent 故 \(\BookARZ[1]{a_n}=\dfrac{\BookYE^{-\pi}}{5(1-\BookYE^{-\pi})}
+ =\dfrac1{5(\BookYE^\pi-1)}\)．\par
+\end{booksolution}
+\end{bookexample}
+\BookAPPace{17.95}
+\BookAPGap{5.0}
+\indent 下面介绍求复杂级数的和函数的方法．\par
+\BookAPGap{1.1}
+\indent 思路：\BookNMark{ar487-thought}{把复杂级数转化为简单级数！}\par
+\BookAPPoint{ar487-thought}{23.0}{.2}{west}{east}{46}
+ {\(\left\{\begin{array}{l}\text{\BookCirc{1}解微分方程．}\\\text{\BookCirc{2}求不定积分．}\\\text{\BookCirc{3}级数求和．}\end{array}\right.\)}
+\BookAPGap{3.2}
+\indent 基本公式：\(\BookARZ{x^n}=\dfrac1{1-x},\ \lvert x\rvert<1;\quad
+ \BookARZ[1]{x^n}=\dfrac x{1-x},\ \lvert x\rvert<1\)．\par
+\BookAPGap{2.5}
+\begin{bookexample}{ex-l16-030}
+求级数 \(\BookARZ[1]{\frac{x^n}{n}}\) 的和函数．
+\begin{booknanalysis}
+由于 \((x^n)'=nx^{n-1}\)，因此本题应先求导，约掉 \(n\)，然后再积分，\BookHBreak 但要注意
+ \(S(x)\ne\displaystyle\int S'(x)\,\mathrm dx\)，应写为
+ \(\displaystyle\int_{x_0}^xS'(t)\,\mathrm dt=\left.S(t)\right|_{x_0}^x=S(x)-S(x_0)\)，即
+ \BookHUnderline{\(\displaystyle S(x)=S(x_0)+\int_{x_0}^x S'(t)\,\mathrm dt\)}（先导后积公式）．
+ \(x_0\) 点一般选择展开点，例如 \(\displaystyle\sum a_nx^n\)，\(x_0\) 取0，
+ \(\displaystyle\sum a_n(x-m)^n\)，\(x_0\) 取 \(m\)．
+\end{booknanalysis}
+\begin{booksolution}
+设 \(S(x)=\BookARZ[1]{\frac{x^n}{n}}\)，\BookARJ{property-l16-sum-derivative}{逐项求导}，得
+ \(\displaystyle S'(x)=\BookARS[1]{\left(\frac{x^n}{n}\right)'}=\BookARS[1]{x^{n-1}}=\frac1{1-x}\)，
+ \(\lvert x\rvert<1\)，然后两边积分，得
+ \(S(x)-S(0)=\displaystyle\int_0^x\frac{\mathrm dt}{1-t}=-\ln(1-x)\)．
+ 又因为 \(S(0)=0\)，且当 \(x=-1\) 时，级数 \(\BookARZ[1]{\frac{(-1)^n}{n}}\) 收敛，
+ 故和函数 \(S(x)=-\ln(1-x)+S(0)=-\ln(1-x),x\in[-1,1)\)．
+\end{booksolution}
+\BookAPGap{1.1}
+\BookARMethod{求和函数，先求收敛域，然后根据幂级数 \(\BookARZ[1]{\frac1n x^n}\) 的特点，
+ 选择先求导变为简单的幂级数，便于求和函数，然后用积分还原．}
+\BookAPGap{1.2}
+\BookARFormula{formula-l16-log-sum}{\(\BookARZ[1]{x^{n-1}}=\dfrac1{1-x},\ \lvert x\rvert<1;\quad
+ \BookARZ[1]{\frac{x^n}{n}}=-\ln(1-x),\ x\in[-1,1)\)．}
+\end{bookexample}
+\BookAPPace{17.95}
+\BookAPGap{2.2}
+\begin{bookexample}{ex-l16-031}
+求级数 \(\BookARZ[1]{nx^n}\) 的和函数．
+\BookAPGap{.85}
+\begin{booknanalysis}
+本题 \(\BookARZ[1]{nx^n}\)，\(n\) 在分子上，所以应该先积分，后求导．
+\end{booknanalysis}
+\begin{booksolution}
+\(\BookARZ[1]{nx^n}=x\BookARZ[1]{nx^{n-1}}\)，设 \(S(x)=\BookARZ[1]{nx^{n-1}}\)，则原级数
+ \(\BookARZ[1]{nx^n}=xS(x)\)．\par
+\BookAPGap{1.85}
+\indent 对 \(S(x)=\BookARZ[1]{nx^{n-1}}\) 两边积分，得
+ \(\displaystyle\int_0^xS(t)\,\mathrm dt=\BookARS[1]{\int_0^xnt^{n-1}\,\mathrm dt}
+ =\BookARS[1]{x^n}=\frac{x}{1-x}\)，\(\lvert x\rvert<1\)．再两边求导，得
+ \(\displaystyle\left[\int_0^x S(t)\,\mathrm dt\right]'=\left(\frac{x}{1-x}\right)'=\frac1{(1-x)^2}\)，
+ 所以 \(\displaystyle\BookARS[1]{nx^n}=xS(x)=\frac{x}{(1-x)^2}\)，\(\lvert x\rvert<1\)．
+\end{booksolution}
+\BookAPGap{1.6}
+\BookARMethod{求和函数，先求收敛域，本题幂函数的特点为 \(nx^n\)，应先积分化为简单的幂级数，然后再求导．}

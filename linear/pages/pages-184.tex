@@ -1,0 +1,70 @@
+% Original folio 184. Continuation of Example 6.3; Example 6.4 starts below the note.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\LTMath{75.25}{13.33}{\BNineteenTermMark{\BNineteenXChange}\text{与}\BNineteenTermMark{\BNineteenYChange}}
+\LTLine{0}{32.88}{得}
+\LTMath{72.66}{31.68}{\BElevenSystem{x_1=z_1+z_2+z_3,\\x_2=z_1-z_2-z_3,\\x_3=z_3\text{．}}}
+\LTLine{6.65}{45.93}{用矩阵表示为}
+\LTMathFit{74.72}{57.10}{67.89}{\BSeventeenXcol=\LinMat{1&1&1\\1&-1&-1\\0&0&1}
+ \LinMat{z_1\\z_2\\z_3}\BookTransformEquals<6.80mm>{记}\BS C\BS z\text{，}}
+\BNineteenBlueMatrix{119.23}{20.54}{38.06}{\BNineteenTermMark{\BSeventeenXcol=\LinMat{1&1&0\\1&-1&0\\0&0&1}\LinMat{y_1\\y_2\\y_3}}}
+\BNineteenBlueMatrix{130.88}{34.49}{40.04}{=\LinMat{1&1&0\\1&-1&0\\0&0&1}
+ \BNineteenTermMark{\LinMat{1&0&0\\0&1&1\\0&0&1}\LinMat{z_1\\z_2\\z_3}}}
+\BNineteenBlueMatrix{123.24}{48.35}{35.45}{=\LinMat{1&1&1\\1&-1&-1\\0&0&1}\LinMat{z_1\\z_2\\z_3}}
+\BSixteenWave{112.99,55.54}{130.10,55.54}
+\LinBlueArrow(66.46,21.39)..controls(76.53,24.98)and(92.08,24.73)..(102.31,22.26);
+\LinBlueArrow(90.78,5.41)..controls(122.06,2.54)and(152.28,7.56)..(137.55,26.97);
+\LinBlueArrow(112.56,55.32)..controls(106.53,51.43)and(99.26,51.67)..(94.01,55.14);
+\BFRichline{0}{75.31}{152}{其中 \(\displaystyle|\BS C|=\LinDet{1&1&1\\1&-1&-1\\0&0&1}=-2\ne0\)，故 \(\BS x=\BS C\BS z\) 是可逆线性变换．}
+\BThirteenNoteBox{0}{86.10}{152}{154.64}
+\BFNoteLimit{8.70}{92.71}{141.50}{\booknoteicon\bookwordspace\BNineteenP1 用配方法化二次型为标准形、规范形，若有平方项，应将平方项及其有关混合项配成}
+\BFNoteLimit{2.23}{104.87}{148.44}{完全平方（如\BNineteenSamePageEx{62}{2}）．没有平方项时，作可逆线性变换
+ \(\displaystyle\BNineteenXChange\)使其出现平方项，然后再配完全}
+\BFNoteLimit{2.23}{118.64}{148.44}{平方（如本题）．这样，任何二次型总可以用配方法化成标准形、规范形，且所作变换均是可逆线性}
+\BFNoteLimit{2.23}{126.23}{148.44}{变换．用矩阵的语言表述：任何实对称矩阵 \(\BS A\)，必存在可逆矩阵 \(\BS C\)，使得
+ \(\BS C^{\mathrm T}\BS A\BS C=\BSixteenLambda\)，其中 \(\BSixteenLambda\) 是对角}
+\BFNoteLimit{2.23}{133.07}{148.44}{矩阵，或是对角元素取值范围为 \(\{1,-1,0\}\) 的对角矩阵．}
+\BFNoteLimit{8.70}{140.80}{141.50}{\BNineteenP2 配方是中学已经掌握的内容，并不难，但为我们提供了
+ \bookpoint1所作的可逆线性变换；\bookpoint2与 \(\BS A\) 合同}
+\BFNoteLimit{2.23}{147.40}{148.44}{的对角矩阵；\bookpoint3二次型（或 \(\BS A\)）的秩；\bookpoint4正、负惯性指数；\bookpoint5是否正定等二次型的重要信息，故在解}
+\BFNoteLimit{2.23}{152.68}{148.44}{决上述问题时，别忘了有一招是配方法．}
+\LTLine{6.65}{161.57}{\BFQuestion{b19-ex64}用正交变换化二次型}
+\LTMathFit{73.07}{176.45}{92.26}{\BEighteenThree=\BNineteenTermMark2 x_1^2+\BNineteenTermMark5 x_2^2+\BNineteenTermMark5 x_3^2
+ +\BNineteenTermMark4 x_1x_2\BNineteenTermMark{-4}x_1x_3\BNineteenTermMark{-8}x_2x_3}
+\LTPen{52.66}{167.85}{\(a_{11}\)}\LTPen{60.33}{167.85}{\(a_{22}\)}\LTPen{68.12}{167.85}{\(a_{33}\)}
+\LinBlueArrow(55.91,171.48)--(57.87,174.47);
+\LinBlueArrow(63.21,171.48)--(66.54,174.47);
+\LinBlueArrow(71.59,171.48)--(75.34,174.47);
+\LTPen{82.27}{164.09}{\(a_{12}\)}\LTPen{90.07}{164.09}{\(a_{21}\)}
+\LTPen{103.09}{164.09}{\(a_{23}\)}\LTPen{113.42}{164.09}{\(a_{32}\)}
+\LinBlueArrow(85.17,167.64)--(87.99,170.83);
+\LinBlueArrow(92.96,167.64)--(95.84,170.83);
+\LinBlueArrow(106.11,167.64)--(109.48,170.83);
+\LinBlueArrow(116.03,167.64)--(119.12,170.83);
+\LTPen{79.55}{170.54}{分成“2”和“2”}\LTPen{103.54}{170.54}{分成“\(-4\)”和“\(-4\)”}
+\LTPencil{55.49,179.20}{77.53,179.20}
+\LTPen{53.07}{179.84}{对应主对角线元素}
+\LTPen{81.45}{179.71}{分成“\(-2\)”和“\(-2\)”}
+\LTPen{84.55}{185.00}{\(a_{13}\)}\LTPen{94.44}{185.03}{\(a_{31}\)}
+\LinBlueArrow(87.38,184.57)--(90.72,181.81);
+\LinBlueArrow(96.37,184.57)--(100.45,181.81);
+\LTLine{0}{190.42}{为标准形，并求所作的正交变换．}
+\LTLine{6.65}{197.35}{\BFAnswer{b19-ex64}二次型的对应矩阵为}
+\LTMath{75.57}{208.50}{\BS A=\BNineteenASecond\text{，}}
+\LTPen{43.04}{207.43}{\bookpoint1加头：写}
+\LTPen{19.19}{216.14}{\bookpoint2求特征值、特征向量}
+\LTLine{0}{222.72}{由\BNineteenEarlierFiveOne{}知 \(\BS A\) 有\LinUnderline{特征值} \(\lambda_1=\lambda_2=1,\,\lambda_3=10\)．}
+\LTPen{100.90}{184.39}{\bookpoint1加头：由 \(f\) 写出}
+\BNineteenBlueMatrix{137.24}{187.25}{35.86}{\BS A=\BNineteenASecond\text{；}}
+\LTPen{100.90}{194.07}{\bookpoint2求 \(\BS A\) 的 \(\lambda\) 与 \(\xi\)；}
+\LinBlueArrow(50.35,188.02)..controls(73.23,186.51)and(92.49,192.32)..(99.59,194.41);
+\LTPen{100.90}{199.24}{\bookpoint3 \(\LinV{\xi}_1,\LinV{\xi}_2,\ldots,\LinV{\xi}_n
+ \xrightarrow[\text{单位化}]{\text{正交化}}
+ \LinV{\eta}_1,\LinV{\eta}_2,\ldots,\LinV{\eta}_n\)，}
+\LTPen{100.90}{204.75}{令 \(\BS Q=[\LinV{\eta}_1,\LinV{\eta}_2,\ldots,\LinV{\eta}_n]\)；}
+\LTPen{100.90}{209.74}{\bookpoint4加尾：令 \(\BS x=\BS Q\BS y\Rightarrow\)}
+\LTPen{100.90}{214.88}{\(f=\BS x^{\mathrm T}\BS A\BS x=(\BS Q\BS y)^{\mathrm T}\BS A\BS Q\BS y=\BS y^{\mathrm T}\BS Q^{\mathrm T}\BS A\BS Q\BS y\)}
+\LTPen{103.45}{219.91}{\(=\BS y^{\mathrm T}\BS Q^{-1}\BS A\BS Q\BS y=\BS y^{\mathrm T}\BSixteenLambda\BS y\)}
+\LTPen{103.45}{225.03}{\(=\lambda_1y_1^2+\cdots+\lambda_ny_n^2\text{．}\)}
+\end{scope}
+\LinCanvasEnd

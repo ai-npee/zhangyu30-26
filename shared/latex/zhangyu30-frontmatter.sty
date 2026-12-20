@@ -1,0 +1,69 @@
+
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{zhangyu30-frontmatter}[2026/12/19 Zhang Yu 30 series front matter]
+\RequirePackage{tikz,hyperref,bookmark,pifont}
+\usetikzlibrary{arrows.meta}
+\providecommand\ZYFRRoot{.}
+\providecommand\ZYFRVolume{probability}
+\newif\ifZYFRActive
+\newcommand\ZYFRUseVolume[2]{\def\ZYFRVolume{#1}\def\ZYFRAlias{#2}}
+\providecommand\ZYFRAlias{pr}
+\newcommand\ZYFRBodyKey[1]{zyfr\ZYFRAlias#1}
+\newcommand\ZYFRTargetLabel[1]{\phantomsection\label{\ZYFRBodyKey{#1}}}
+% A catalog entry is not a destination. Activate only on a real target in the host AUX.
+\newcommand\ZYFRLink[2]{%
+ \if\relax\detokenize{#1}\relax#2%
+ \else\@ifundefined{r@\ZYFRBodyKey{#1}}{#2}{\hyperref[\ZYFRBodyKey{#1}]{#2}}\fi}
+\newcommand\ZYFRStart[2]{%
+ \clearpage\begingroup\ZYFRActivetrue
+ \thispagestyle{empty}%
+ \if\relax\detokenize{#1}\relax
+ \else\pdfbookmark[0]{#2}{zyfr\ZYFRAlias#1Bookmark}\ZYFRTargetLabel{#1}\fi}
+\newcommand\ZYFREnd{\par\clearpage\endgroup}
+\newcommand\ZYFRCanvas[1]{%
+ \null\noindent\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm]
+ \begin{scope}[shift={(current page.north west)}]#1\end{scope}
+ \end{tikzpicture}\par}
+\newcommand\ZYFRRectoFolio[3]{%
+ \begingroup\def\ZYThirtyOddFolioX{#2}\def\ZYThirtyFolioY{#3}%
+ \ZYThirtyPrintedOdd{#1}\endgroup}
+\newcommand\ZYFRVersoFolio[3]{%
+ \begingroup\def\ZYThirtyEvenFolioX{#2}\def\ZYThirtyFolioY{#3}%
+ \ZYThirtyPrintedEven{#1}\endgroup}
+\newcommand\ZYFRVersoHead[2]{%
+ \begingroup\def\ZYThirtyEvenHeadX{#1}\def\ZYThirtyEvenHeadY{#2}%
+ \ZYThirtyRunningEven{\ZYThirtyBookRunningTitle}\endgroup}
+\newCJKfontfamily\ZYFRHeavyTitle[AutoFakeBold=3.15]{SimHei}
+\newCJKfontfamily\ZYFRHand[AutoFakeBold=1.60]{KaiTi}
+\definecolor{ZYFRScrollBlue}{HTML}{0D81DE}
+\definecolor{ZYFRScrollEnd}{HTML}{056CD3}
+\definecolor{ZYFRScrollRibbon}{HTML}{60C3DF}
+\definecolor{ZYFRTitleBlue}{HTML}{0752E5}
+\definecolor{ZYFROvBadgeTitle}{HTML}{0666C5}
+\providecommand\ZYFRTocSetTitleInk{}
+\definecolor{ZYFROvLine}{HTML}{1F89C5}
+\definecolor{ZYFROvInk}{HTML}{077BC4}
+\definecolor{ZYFROvBadgeBlue}{HTML}{086BE8}
+\definecolor{ZYFROvBadgePaper}{HTML}{84CEEC}
+\newcommand\ZYFRTitleFace{\normalfont\ZYFRHeavyTitle\bfseries\fontsize{22.4bp}{24bp}\selectfont}
+% Center x/y, measured width, actual visible title; shared by preface, contents and overview.
+\newcommand\ZYFRScrollAt[4]{%
+ \begin{scope}[shift={(#1,#2)}]
+ \pgfmathsetmacro{\ZYFRScrollHalf}{.5*#3}
+ \fill[ZYFRScrollRibbon] ({-\ZYFRScrollHalf+3.7},-6.5) rectangle ({\ZYFRScrollHalf-3.7},-5.1);
+ \fill[ZYFRScrollRibbon] ({-\ZYFRScrollHalf+3.7},5.1) rectangle ({\ZYFRScrollHalf-3.7},6.5);
+ \foreach \edge in {-\ZYFRScrollHalf,\ZYFRScrollHalf-5.02}{%
+  \begin{scope}[shift={(\edge,0)}]
+  \fill[ZYFRScrollEnd,rounded corners=.42mm] (1.08,-9.53) rectangle (4.04,9.53);
+  \fill[ZYFRScrollBlue,rounded corners=.85mm] (0,-8.30) rectangle (5.02,8.30);
+  \fill[ZYFRScrollEnd,rounded corners=.50mm] (0,-8.30) rectangle (5.02,-7.30);
+  \fill[ZYFRScrollEnd,rounded corners=.50mm] (0,7.30) rectangle (5.02,8.30);
+  \end{scope}}
+ \node[inner sep=0pt,outer sep=0pt,text=ZYFRTitleBlue,font=\ZYFRTitleFace] at (0,0.06) {#4};
+ \end{scope}}
+\newcommand\ZYFRPrefaceTitle{前\hspace{.70em}言}
+\newcommand\ZYFRTocTitle{目\hspace{.70em}录}
+\input{\ZYFRRoot/shared/overview-roles.tex}
+\input{\ZYFRRoot/shared/toc-roles.tex}
+\input{\ZYFRRoot/shared/preface-roles.tex}
+\endinput

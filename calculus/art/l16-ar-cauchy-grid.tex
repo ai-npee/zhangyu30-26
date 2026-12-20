@@ -1,0 +1,21 @@
+% 原p483蓝色柯西划线法：对角线按总次幂分组，符号与表格均可编辑。
+\begin{tikzpicture}[x=.95mm,y=-.91mm,line cap=round,line join=round]
+\path[use as bounding box](0,0)rectangle(123,52);
+\node[anchor=west,inner sep=0pt]at(2,2){\BookAPBlue{\BookARJ{formula-l16-cauchy-product}{柯西划线法：}}};
+\foreach \j in {0,1,2}{
+ \node at({28+12*\j},8){\BookAPBlue{\(b_{\j}\)}};
+ \node at(22,{13+10*\j}){\BookAPBlue{\(a_{\j}\)}};
+ \foreach \k in {0,1,2}{\node[inner sep=0pt](arg-\j-\k)at({28+12*\k},{13+10*\j}){\BookAPBlue{\(a_{\j}b_{\k}\)}};}
+}
+\node at(63,8){\BookAPBlue{\(\cdots\)}};
+\node at(22,42){\BookAPBlue{\(\vdots\)}};
+\foreach \j/\k in {0/0,0/1,1/0,0/2,1/1,2/0}
+ \draw[hline](arg-\j-\k)ellipse(2.8mm and 2.1mm);
+\draw[hline](23,17)--(32,9);
+\draw[hline](22,27)--(45,9);
+\draw[hline](23,36)--(58,9);
+\node[anchor=west,inner sep=0pt]at(2,49)
+ {\BookAPBlue{\(\Rightarrow a_0b_0x^0+(a_0b_1+a_1b_0)x^1+(a_0b_2+a_1b_1+a_2b_0)x^2+\cdots
+=\displaystyle\BookARS{\left(\sum_{i=0}^n a_ib_{n-i}\right)x^n}\)}};
+\draw[harr](20,56)--(20,52);
+\end{tikzpicture}

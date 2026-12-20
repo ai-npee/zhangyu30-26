@@ -1,0 +1,76 @@
+% Example 3.6's note is part of the same example, not a new question.
+\bookbody{9.54}{20.75}
+\begin{booknote}[before skip=0pt,after skip=7.2mm,top=2.75mm,bottom=4.35mm]
+ \bookbody{9.54}{22.85}本题中$x_0$可取任意正数．
+ \par 作为选择题时，可以口算
+ \probDisplay{P\{X\leqslant1,|X|\leqslant1\}=P\{|X|\leqslant1\},}
+ \par\noindent 而\bookwordanchor{absproba}{$P\{X\leqslant1\}$}$\cdot$\bookwordanchor{absprobb}{$P\{|X|\leqslant1\}$}
+ 显然是$P\{|X|\leqslant1\}$乘上一个小于$1$的正数．故必然有
+ \probAside{\tikz[remember picture,overlay]{
+  \node[anchor=west,inner sep=.15mm](bothproperprob)at([xshift=4.0mm,yshift=4.8mm]absproba.north east)
+  {\bookannotation{概率$\in(0,1)$}};
+  \draw[annotblue,line width=.44pt,-{Straight Barb[length=.9mm]}](absproba.north)to[out=44,in=180](bothproperprob.west);
+  \draw[annotblue,line width=.44pt,-{Straight Barb[length=.9mm]}](absprobb.north)to[out=128,in=3](bothproperprob.east);}}
+ \probDisplay{P\{X\leqslant1,|X|\leqslant1\}\ne P\{X\leqslant1\}\cdot P\{|X|\leqslant1\}\text{．}}
+ \par 基础阶段先学好基础知识，强化阶段慢慢总结做题技巧．
+\end{booknote}
+\end{probstarexample}
+\bookbody{9.54}{20.75}
+\vspace{4.05mm}
+\refstepcounter{booksection}
+\par\noindent\probheadstars{3}\ZYThreeMainHeading{\chinese{booksection}}{\probRhoMark{l3transform}{多维随机变量函数的分布}}
+\enspace\bookannotation{随机事件和概率，没有统一化的研究对象}\par
+\pdfbookmark[1]{多维随机变量函数的分布}{prob-l3-transform}
+\probAside{\probAt{54.6mm}{94.85mm}{\shortstack[l]{对分布函数的考查达到顶峰。既是知识的一脉相承，也是对\\前边所有知识的总结。此部分内容需要考生好好掌握}}
+ \tikz[remember picture,overlay]{\draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}]
+ ([xshift=48.4mm,yshift=-91.65mm]current page.north west)to[out=-70,in=177]
+ ([xshift=54.4mm,yshift=-96.15mm]current page.north west);}}
+% The adjacent QR block is not part of the mathematical content.
+\setcounter{bookconcept}{0}
+\vspace{16.0mm}
+\bookconcept{l3transformconcept}{概念}
+\par 设$X,\ Y$为随机变量，$g(x,\ y)$是二元函数，则以随机变量\bookwordmark{bifuncdims}{$X,\ Y$}作为变量的函数
+ \bookwordmark{bivarzsolo}{$Z$}$=$\bookwordmark{bivargmap}{$g(X,\ Y)$}也是随机变量，
+ \bookwordmark{bivfuncdefinition}{称为\bookterm{随机变量$X,\ Y$的函数}}．例如：$Z=X+Y$，
+ $Z=\begin{probcompactcases}1,&X<Y,\\0,&X\geqslant Y\end{probcompactcases}$等．%
+ \enspace\bookannotation{输入$(X,Y)$，输出一个$Z$值}
+\probAside{\booklinkaside{bifuncdims.south}{5.7mm}{-4.10mm}{-11}{拼一起是二维}
+ \booklinkaside{bivargmap.north west}{4.7mm}{4.85mm}{21}{对应法则}
+ \booklinkaside{bivarzsolo.south}{4.15mm}{-5.1mm}{-18}{是一维}
+ \tikz[remember picture,overlay]{
+  \node[anchor=north,inner sep=0pt](arithbivar)at([yshift=-6.45mm]bivfuncdefinition.south){\bookannotation{加减乘除}};
+  \node[anchor=west,inner sep=0pt](linearbivar)at([xshift=-10.15mm,yshift=-6.95mm]arithbivar.south){\bookannotation{有很好的实际背景，很多问题都可以抽象成线性组合}};
+  \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}](bivfuncdefinition.south)--(arithbivar.north);
+  \draw[annotblue,line width=.44pt]([yshift=-.32mm]arithbivar.south west)--([yshift=-.32mm]arithbivar.south east);
+  \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}](arithbivar.south)to[out=-137,in=30]([xshift=12.0mm]linearbivar.north west);}}
+\vspace{13.15mm}
+\par 常考问题：已知$(X,\ Y)$的分布，\bookwordanchor{unclearsingledist}{求$Z=g(X,\ Y)$的分布}；又$U=h(X,\ Y)$，\bookwordmark{uzjointdist}{求$(Z,\ U)$的分布}．
+\probAside{\booklinkaside{unclearsingledist.south west}{-12.3mm}{-6.4mm}{18}{由于$Z$是一维的，求$Z$的分布，即求一维随机变量的分布}
+ \booklinkaside{uzjointdist.south east}{2.5mm}{-5.35mm}{-21}{\shortstack[l]{联合\\分布\\函数}}}
+\vspace{7.0mm}
+\bookconcept{l3transformmethod}{求法}
+\par 已知$(X,\ Y)$的分布，求函数$Z=g(X,\ Y)$的分布．首先要确定$X,\ Y$的类型，然后采用相应的公式\linebreak[4]计算．
+\probresetsteps
+\par\probstep[l3discretefunction]如果$(X,\ Y)$是二维离散型随机变量，则$Z=\probboxed{gdisccontinuous}{g}(X,\ Y)$也是离散型的，
+先确定$Z$的值，而后求其相应的概率，\bookwordmark{discubivaranswer}{即可求得$Z$的分布}，具体见\hyperref[sumdiffmails]{例3.7}．
+\probAside{\booklinkaside{gdisccontinuous.south}{5.7mm}{-5.50mm}{-17}{即使$g$是连续的}
+ \tikz[remember picture,overlay]{\node[anchor=north west,inner sep=.25mm]at([xshift=-2mm,yshift=-.5mm]discubivaranswer.south west){\bookannotation{此类问题比较简单}};}}
+\vspace{4.5mm}
+\par\probheadstars{3}\probstep[l3mixedfunction]如果$X,\ Y$其中一个是离散型的，另一个是\bookwordmark{notdisc}{$\text{非离散型}$}的，
+ \bookwordmark{toteventunder}{将事件对离散型的一切可能值}\linebreak[4]
+ \bookwordmark{totpartitionunder}{进行全集分解}，而后应用\hyperref[pfulllaw]{全概率公式}求得$Z$的分布，
+ \probboxed{examthreeten}{\text{\probWhenLinked{mixednewfunc}{具体见例3.10}}}．
+\probAside{\booklinkaside{totpartitionunder.south}{4.25mm}{-6.30mm}{-17}{很重要}
+ \tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](pdfgroups)at([xshift=1mm,yshift=-20.7mm]totpartitionunder.south west)
+  {\bookannotation{考研重点考$\left\{\begin{aligned}
+    (\overset{\text{离}}X,\overset{\text{离}}Y)&\sim p_{ij},\\
+    (\overset{\text{连}}X,\overset{\text{连}}Y)&\sim f(x,y),
+    \end{aligned}\right.$}};
+ \node[anchor=west,inner sep=0pt](pdfmix)at([xshift=2.45mm,yshift=-.5mm]pdfgroups.east)
+  {\bookannotation{若$(\overset{\text{离}}X,\overset{\text{连}}Y)$，便没有$p_{ij}$，也没有$f(x,y)$，问题会复杂一些}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}]([xshift=9mm]pdfgroups.north west)
+  to[out=32,in=-124]([xshift=-2mm]examthreeten.south east);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}]([xshift=-14mm]pdfmix.north east)
+  to[out=25,in=-106](toteventunder.south);}}
+% Printed 79 continues with type (3).

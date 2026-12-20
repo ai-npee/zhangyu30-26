@@ -1,0 +1,26 @@
+% 原印177蓝框的公式和印刷手写旁注；原页标号与推导内容均保留。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,-53.8)rectangle(145,3.3);
+ \node[anchor=west,inner sep=0pt,font=\fontsize{9.7bp}{13bp}\selectfont] at (63,-.95)
+   {$\displaystyle(\BookNE^{ax+b})^{(n)}=\BookNUnder{p177-acoeff-e}{$a^n$}\BookNE^{ax+b}$；};
+ \node[anchor=west,inner sep=0pt,font=\fontsize{9.7bp}{13bp}\selectfont] at (63,-11.0)
+   {$\displaystyle[\sin(ax+b)]^{(n)}=\BookNUnder{p177-acoeff-sin}{$a^n$}\sin\left(ax+b+\dfrac{n\pi}2\right)$；};
+ \node[anchor=west,inner sep=0pt,font=\fontsize{9.7bp}{13bp}\selectfont](p177-cosine-note) at (63,-22.45)
+   {$\displaystyle[\cos(ax+b)]^{(n)}=\BookNUnder{p177-acoeff-cos}{$a^n$}\cos\left(ax+b+\dfrac{n\pi}2\right)$；};
+ \node[anchor=west,inner sep=0pt,font=\fontsize{9.7bp}{13bp}\selectfont] at (63,-34.05)
+   {$\displaystyle[\ln(ax+b)]^{(n)}=(-1)^{n-1}\BookNUnder{p177-acoeff-log}{$a^n$}\dfrac{(n-1)!}{(ax+b)^n}$；};
+ \node[anchor=west,inner sep=0pt,font=\fontsize{9.7bp}{13bp}\selectfont](p177-rec-note) at (63,-47.2)
+   {$\displaystyle\BookNUnder{p177-recip}{\ensuremath{\displaystyle\left(\dfrac1{ax+b}\right)^{(n)}
+        =(-1)^n\BookNUnder{p177-acoeff-r}{$a^n$}\dfrac{n!}{(ax+b)^{n+1}}}}$．};
+ \node[n-blue-note,anchor=west](p177-a-each) at (122.2,-21.2)
+   {\BookHCyan{每次求 $(ax+b)'=a$}\\\BookHCyan{就多一个 $a$．}};
+ \draw[harr]([xshift=-1.8mm,yshift=1.45mm]p177-cosine-note.east)to[bend left=18](p177-a-each.west);
+ \node[n-blue-note,anchor=west](p177-as-log) at (111.3,-42.75)
+   {{\color{bookteal}\bookkai\fontsize{7.0bp}{8.9bp}\selectfont 也可以理解为 $\displaystyle\frac1a[\ln(ax+b)]^{(n+1)}$}};
+ \draw[harr]([yshift=-.42mm]p177-as-log.west)to[bend right=14]([xshift=-6.2mm,yshift=.58mm]p177-rec-note.north east);
+ \node[anchor=west,inner sep=0pt,align=left,text=bookteal,font=\bookkai\fontsize{7.75bp}{11.85bp}\selectfont](p177-math-blue) at (2.20,-33.25) {%
+ 推导：$\displaystyle\left(\dfrac1{ax+b}\right)'=(-1)\dfrac1{(ax+b)^2}\cdot a$；\\[.9mm]
+ \hphantom{推导：}$\displaystyle\left(\dfrac1{ax+b}\right)''=(-1)(-2)\dfrac1{(ax+b)^3}\cdot a\cdot a$；\\[.9mm]
+ \hphantom{推导：}$\displaystyle\left(\dfrac1{ax+b}\right)^{(n)}=(-1)(-2)\cdots(-n)a^n\cdot\dfrac1{(ax+b)^{n+1}}$};
+ \draw[harr]([yshift=-.30mm]p177-rec-note.west)to[bend left=13]([xshift=-13.2mm,yshift=-.45mm]p177-math-blue.south east);
+\end{tikzpicture}

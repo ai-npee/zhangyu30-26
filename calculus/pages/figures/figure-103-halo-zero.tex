@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=1mm,y=.825mm,color=bookteal,line width=.20mm,font=\fontsize{8.3bp}{9.7bp}\selectfont,>=Stealth]
+ \draw(-34,0)--(42.5,0); \draw(0,0)--(0,2.0);
+ \node[below,inner sep=.60mm]at(0,0){$0$};
+ \foreach \m in {6,10,14,18}{%
+ \draw[shift={(-.85*\m,.58*\m)}](-1.6,-.8)to[out=75,in=192](-.1,.85);
+ \draw[shift={(.86*\m,.57*\m)}](.1,.85)to[out=-16,in=112](1.65,-.8);
+ \draw[shift={(-.85*\m,-.58*\m)}](-1.6,.8)to[out=-77,in=169](-.1,-.85);
+ \draw[shift={(.86*\m,-.57*\m)}](.1,-.85)to[out=18,in=248](1.65,.8);}
+ \node[anchor=east,inner sep=.18mm]at(-16.3,12.3){$x-\ln(1+x)$};
+ \node[anchor=west,inner sep=.10mm]at(17.1,12.3){$\tan x$};
+ \node[anchor=east,inner sep=.18mm]at(-12.8,-16.1){$\sin x$};
+ \node[anchor=west,inner sep=.18mm,align=left]at(43.7,10.0)
+  {\BookSmallHand{周围自带光环，到处}\\\BookSmallHand{都是它的追随者}};
+ \node[anchor=west,inner sep=.20mm](z)at(2.15,-17.5)
+  {$-\dfrac{\mathrm e}2x\quad(1+x)^{\frac1x}-\mathrm e$};
+ \node[anchor=west,inner sep=.2mm]at(30,-18.5){\BookSmallHand{又多了一个好朋友}};
+ \draw[->]([xshift=-1.8mm,yshift=.4mm]z.south)to[bend left=15]([xshift=8.3mm]z.south west);
+ \node[below,inner sep=.18mm]at(18,-21.2){\BookSmallHand{多积累}};
+\end{tikzpicture}
+

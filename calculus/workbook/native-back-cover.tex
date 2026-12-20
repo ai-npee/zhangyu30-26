@@ -1,0 +1,11 @@
+% 在原印795已出之后追加。封底不参与原印页码，不修改共用书衣。
+% 导言区需加载冻结的 zhangyu-unified-jacket，并将 \ZYUJRoot 指向 cover-unified。
+\clearpage
+\RemoveFromHook{shipout/foreground}[calculus/pageart]
+\begingroup
+  % 重现批准校样的 CJK 边距及 Latin Modern 光学字体，不能沿用正文 Termes 与小间距。
+  \renewcommand\rmdefault{lmr}\renewcommand\familydefault{\rmdefault}\normalfont
+  \xeCJKsetup{CJKecglue={~},xCJKecglue=false}
+  \hypersetup{pageanchor=false}
+  \ZYUJBackCover{30-calculus}[{\thispdfpagelabel{封底}\pdfbookmark[0]{封底}{calculus-back-cover}}]
+\endgroup

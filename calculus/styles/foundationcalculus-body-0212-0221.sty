@@ -1,0 +1,52 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0212-0221}[2026/12/19 Editable original folios 212--221]
+\RequirePackage{foundationcalculus-body-0172-0181}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{decorations.pathmorphing}
+\makeatletter
+\newcommand\BookQExplanation{\par\phantomsection\label{explain-l06}\bookmark[level=1,dest=\@currentHref]{基础内容精讲}\ZYThirtyColumnBand{explanation}{calculusexplanation}}
+\newcommand\BookQMajor[3]{\BookMainHeading{\BookNRef{#3}{#1}}{#2}\bookmark[level=1,dest=\@currentHref]{#1}}
+\newcommand\BookQMinor[3]{\par\refstepcounter{bookminor}\label{#2}%
+ \indent\BookNRef{#3}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}\par
+ \bookmark[level=2,dest=\@currentHref]{#1}}
+\newcommand\BookQTheorem[2]{\par\refstepcounter{bookhtheorem}\label{thm-l06-#2}%
+ \bookmark[level=3,dest=\@currentHref]{定理\space\arabic{bookhtheorem}（#1）}%
+ \indent\BookNRef{l06-map-thm-#2}{\textbf{定理 \arabic{bookhtheorem}（#1）}}\nobreak\hspace{.44em}\ignorespaces}
+\newcommand\BookQMapNode[3]{\phantomsection\label{map-l06-#1}\BookNRef{#2}{#3}}
+\newcommand\BookQMapReturn[2]{\BookNRef{map-l06-#1}{#2}}
+\newcounter{bookqnotecount}
+\newcommand\BookQResetNotes{\setcounter{bookqnotecount}{0}}
+\newenvironment{bookqnumberednote}[1]{\BookHNoteOpentrue\par\phantomsection\label{#1}%
+ \stepcounter{bookqnotecount}%
+ \begin{BookHNotePanel}\BookHInsideNote\indent\BookJNoteIndexBadge{\arabic{bookqnotecount}}\,\ignorespaces}
+ {\end{BookHNotePanel}\par}
+\newcounter{bookqletterowner}
+\newcounter{bookqletter}[bookqletterowner]
+\renewcommand\theHbookqletter{\arabic{bookqletterowner}.\arabic{bookqletter}}
+\newcommand\BookQLetters{\stepcounter{bookqletterowner}}
+\NewDocumentCommand\BookQLetter{o}{\refstepcounter{bookqletter}\IfValueT{#1}{\label{#1}}\alph{bookqletter}.\,\ignorespaces}
+\makeatother
+\newcommand\BookQTop[3]{\BookNTop{#1}{#2}{#3}}
+\newcommand\BookQAsset[1]{\input{assets/meanvalue-212-221/#1.tex}}
+\newcommand\BookQDiagram[4]{\BookNAttachedText{#1}{#1-diagram}{west}{#2}{#3}{west}{\BookQAsset{#4}}}
+\newcommand\BookQPortrait[5]{\BookNAttachedText{#1}{#1-portrait}{west}{#2}{#3}{north}{\BookQAsset{#4}}\relax}
+\newcommand\BookQPortraitCaption[2]{\node[anchor=north,font=\bookhei\fontsize{9.9bp}{13.3bp}\selectfont,align=center]at(0,-.8){#1\\[.35mm]（#2）};}
+\newcommand\BookQIntegral[3]{\int_{#1}^{#2}\!#3\,\BookND x}
+\newcommand\BookQShadowNote[2]{\BookNLeft{#1}{\BookHCyan{#2}}}
+\newcommand\BookQMeanLink[2]{\BookNRef{thm-l06-#1}{#2}}
+\newcommand\BookQComment[2]{\BookNNoteText{#1}{0}{-4.55}{north}{\BookHCyan{#2}}}
+\newcommand\BookQWavy[2]{\tikz[remember picture,baseline=(#1.base)]{%
+ \node[inner sep=0pt,outer sep=0pt](#1){#2};
+ \draw[hline,decorate,decoration={snake,amplitude=.19mm,segment length=1.8mm}]
+ ([yshift=-.56mm]#1.south west)--([yshift=-.56mm]#1.south east);}}
+\newcommand\BookQChoiceGrid[5]{\BookIChoiceStart{#1}\BookHChoiceGrid{#2}{#3}{#4}{#5}}
+\newcommand\BookQChoiceReturn[2]{\BookNChoiceRef{#1}{#2}}
+\newcommand\BookQCaseCirc{\hbox{\BookICirc}}
+\newcommand\BookQPartStart{\BookIPartStart}
+\newcommand\BookQPart{\BookIPart}
+\tikzset{qaxis/.style={draw=bookteal,line width=.22mm,line cap=round,-{Stealth[length=1.36mm,width=1.0mm]}},
+ qcurve/.style={draw=bookteal,line width=.24mm,line cap=round,line join=round},
+ qguide/.style={draw=bookteal,densely dashed,line width=.17mm},
+ qtick/.style={draw=bookteal,line width=.22mm,line cap=round},
+ qplottext/.style={text=bookteal,inner sep=.17mm,font=\fontsize{8.05bp}{9.6bp}\selectfont}}
+\endinput

@@ -1,0 +1,74 @@
+% Continue variance/covariance, true Example 5, and the discrete r-th occurrence law.
+\bookbody{9.48}{19.35}\vspace*{-1.35mm}
+\probBSevRow{同理，\(DV_j=p_2(1-p_2)\)，
+ \(\displaystyle\begin{cases}
+ DX_1=nDU_i=\mbox{\probBSevTxt{bsevvarmone}{$np_1(1-p_1)$}},\\
+ DX_2=nDV_j=\mbox{\probBSevTxt{bsevvarmtwo}{$np_2(1-p_2)$}}.
+ \end{cases}\)
+ \quad\probBSevBlue{与二项分布中表达情况一样}}
+\probBSevRow{(iii) \(i=j\)时，\probBSevTxt{bsevusame}{\(\operatorname{Cov}(U_i,V_j)\)}
+ \(=E(U_iV_j)-EU_iEV_j=0-p_1p_2\)；}
+\vspace{3.25mm}
+\probBSevRow{\(i\neq j\)时，\(U_i\)与\(V_j\)独立．}
+\probBSevRow{\(\operatorname{Cov}(U_i,V_j)=0\)，故}
+\probDisplay{\begin{aligned}
+ \operatorname{Cov}(X_1,X_2)&=\operatorname{Cov}(U_1+U_2+\cdots+U_n,V_1+V_2+\cdots+V_n)\\[.65mm]
+ &=\sum_{i=1}^n\operatorname{Cov}(U_i,V_i)=n\operatorname{Cov}(U_i,V_i)=-np_1p_2.
+ \end{aligned}}
+\vspace{1.65mm}
+\probBSevRow{(iv) \(\displaystyle\rho_{X_1,X_2}=
+ \frac{-np_1p_2}{\sqrt{np_1(1-p_1)}\sqrt{np_2(1-p_2)}}
+ =-\sqrt{\frac{p_1p_2}{(1-p_1)(1-p_2)}}\)．}
+\vspace{1.25mm}
+\probBSevRow{更一般地，对于\((X_1,\ X_2,\ \cdots,\ X_m)\)服从\(m\)次多项式分布，有}
+\probresetcues
+\probBSevRow{\probcue[electMultiMomOne]\probBSevTxt{bsevfeature}{\(EX_i=np_i\)}，}
+\probBSevRow{\probcue[electMultiMomTwo]\(DX_i=np_i(1-p_i)\)，}
+\probBSevRow{\probcue[electMultiMomThree]\(\operatorname{Cov}(X_i,X_j)=-np_ip_j\)，}
+\vspace{1.0mm}
+\probBSevRow{\probcue[electMultiMomFour]\probBSevTxt{bsevrho}{\(\rho_{X_i,X_j}\)}
+ \(\displaystyle=-\sqrt{\frac{p_ip_j}{(1-p_i)(1-p_j)}}\)，\(i=1,2,\cdots,m;\ j=1,2,\cdots,m,\ i\ne j\)．}
+\probAside{\probBSevWave{bsevvarmone}\probBSevWave{bsevvarmtwo}\probBSevWave{bsevusame}
+ \probBSevWave{bsevrho}\probBSevJointBrace{bsevfeature}%
+ \booklinkaside{bsevusame.south}{9.6mm}{-4.2mm}{23}{%
+  $\displaystyle U_i\sim\begin{pmatrix}1&0\\p_1&1-p_1\end{pmatrix},
+ V_i\sim\begin{pmatrix}1&0\\p_2&1-p_2\end{pmatrix},
+ U_iV_i\sim\begin{pmatrix}1&0\\0&1\end{pmatrix}$}%
+ \probAt{25.2mm}{126.4mm}{相关系数}}
+\vspace{1.55mm}
+\probBSevRow{故\hyperref[electivemulti]{引例答案}为\(\displaystyle
+ -\sqrt{\frac{\frac12\times\frac13}{\frac12\times\frac23}}=-\frac{\sqrt2}2\)，选(B)．}
+\vspace{.55mm}
+\begin{bookexample}\probnewex{elective-example-five}
+随机试验\(E\)有四种两两不相容的结果\(A_1,\ A_2,\ A_3,\ A_4\)，且四种结果发生具有等可能性，
+将试验\(E\)独立重复做\(3\)次，\(X\)表示\(3\)次试验中结果\(A_2\)发生的次数，\(Y\)表示\(3\)次试验中结果\(A_3\)发生的次数，
+\(Z\)表示\(3\)次试验中结果\(A_4\)发生的次数，则
+\probBNineTextLink{electex5-q}{electex5-a}{\(X+Y\)与\(Z\)的协方差为}\probblankwide{14mm}．
+\begin{booksolution}\probBNineTextLink{electex5-a}{electex5-q}{应填\(\dfrac{-3}{8}\)}．
+\par 由\hyperref[elective-distributions]{二}、\hyperref[electivemulti]{(1)}\hyperref[electMultiMarginal]{\bookcircled{1}}知，
+ \(X+Y\sim B\bigl(3,\dfrac12\bigr)\)，\(Z\sim B\bigl(3,\dfrac14\bigr)\)，
+ 且\(\displaystyle\operatorname{Cov}(X+Y,Z)=-3\times\frac12\times\frac14=-\frac38\)．
+\end{booksolution}
+\end{bookexample}
+\vspace{1.6mm}
+\probBSevRow{\probstep[elective-pascal]离散型第\probBSevTxt{bsevpascalh}{\(r\)次冲击}分布（帕斯卡分布）．}
+\par 在伯努利试验序列中，\(P(A)=p\)，\(P(\overline A)=1-p\)，第\(r\)次出现\(A\)即停止（即第\(r\)次冲击便失效）．令\(X\)为试验次数，则
+\vspace{3.8mm}
+\probDisplay{P\{X=k\}=\probC{k-1}{r-1}\cdot p^{r-1}\cdot p\cdot
+ \mbox{\probBSevTxt{bsevpascalpow}{$(1-p)^{k-r}$}},\quad k=r,r+1,\cdots.}
+\probAside{\probBSevWave{bsevpascalh}%
+ \booklinkaside{bsevpascalh.north}{5mm}{3.3mm}{31}{掉地上第$r$次才坏}%
+ \booklinkaside{bsevpascalpow.north}{7mm}{5.2mm}{30}{$r=1$变为几何分布}%
+ \probBSevWave{bsevpascalpow}}
+\probBFifteenArt{47.5mm}{190.6mm}{%
+  \begin{tikzpicture}[x=1mm,y=-1mm,annotblue,line width=.36pt,line cap=round]
+   \node[anchor=west,inner sep=0pt]at(0,0){\bookannotation{$\times\times\checkmark\times\times\checkmark\times\times\checkmark\checkmark\times\times$}};
+   \draw[rounded corners=1.1mm](.4,1.85)--(.4,3.45)--(12.8,3.45)--(14.1,4.55)--(15.4,3.45)--(30.5,3.45)--(30.5,1.85);
+   \node[anchor=north]at(15.05,3.95){\bookannotation{$k-1$次}};
+  \end{tikzpicture}}
+\vspace{.9mm}
+\par 令\(X_i\)表示出现第\(i\)次冲击的试验次数（从第\(i-1\)次冲击后算起），如\(X_1\)表示第\(1\)次出现\(A\)的试验次数，
+\(X_2\)表示第\(2\)次出现\(A\)的试验次数（从第\(1\)次\(A\)出现后算起），
+\(\cdots\)，\(X_r\)表示第\(r\)次出现\(A\)的试验次数（从第\(r-1\)次\(A\)出现后算起），
+即将总过程分解为\(r\)个子过程，且因试验独立重复进行，故这\(r\)个子过程依然是独立同分布的，于是就有
+\(X=X_1+X_2+\cdots+X_r\)，且

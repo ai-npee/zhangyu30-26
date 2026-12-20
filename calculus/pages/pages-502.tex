@@ -1,0 +1,48 @@
+% 接原501习题答案16.11中的黑字分析，后原解收；16.12开至503。
+\BookATPage{502}{18.15}{.80}
+\noindent 掌握一般项 \(u_n=\ln\left[1+\dfrac{(-1)^n}{\sqrt n}\right]\) 的阶数，需使用
+ \BookATJ{formula-l16-expansion-log}{泰勒公式}．\par
+\BookATGap{3.0}
+\indent\BookATRole{解} 由泰勒公式得，\hfill
+ \(\displaystyle\ln\left[1+\frac{(-1)^n}{\sqrt n}\right]=\frac{(-1)^n}{\sqrt n}-\frac1{2n}+o\left(\frac1n\right)\)，\hfill\mbox{}\par
+\BookATGap{8.1}
+\noindent 由\BookATJ{part-l16-comparison}{比较判别法}，
+ \(\displaystyle\BookAPLim\frac{\frac1{2n}-o\left(\frac1n\right)}{\frac1n}=\frac12\)，而级数
+ \(\BookARZ[2]{\frac{(-1)^n}{\sqrt n}}\) 是（条件）收敛的，故原级数发散．\par
+\end{bookASanswer}
+\BookATPace{18.15}
+\BookATGap{7.6}
+\begin{bookATanswer}{012}
+\BookATRole{分析} \(\displaystyle\BookAPLim\sqrt[n]{\lvert a_n\rvert}=\BookAPLim\frac{3+(-1)^n}{\sqrt[n]n}\) 不存在．\par
+\BookATGap{4.55}
+\indent \(\displaystyle\BookAPLim\left|\frac{a_{n+1}}{a_n}\right|=
+\BookAPLim\frac{[3+(-1)^{n+1}]^{n+1}}{n+1}\cdot\frac n{[3+(-1)^n]^n}
+=\BookAPLim\frac{[3+(-1)^{n+1}]^n}{[3+(-1)^n]^n}\cdot[3+(-1)^{n+1}]\cdot\frac n{n+1}\) 不存在（因为当 \(n\) 为奇数，且 \(n\to\infty\) 时，
+ \(\dfrac n{n+1}\to1,\dfrac{[3+(-1)^{n+1}]^n}{[3+(-1)^n]^n}\to+\infty,\ 3+(-1)^{n+1}\to4\)）．\par
+\BookATGap{4.4}
+\indent 但 \(\displaystyle\BookAPLim\sqrt[n]{\lvert a_n\rvert}\) 及 \(\displaystyle\BookAPLim\left|\dfrac{a_{n+1}}{a_n}\right|\) 都不存在，并不能判定原级数的收敛半径一定不存在．\par
+\BookATGap{2.15}
+\indent\BookATRole{解} 现考虑原级数的奇、偶项级数．\par
+\BookATGap{3.45}
+\indent 由于 \(\displaystyle a_n=\frac{[3+(-1)^n]^n}{n}
+ =\begin{cases}\dfrac{4^n}{n},&n\text{ 为偶数，}\\[1mm]\dfrac{2^n}{n},&n\text{ 为奇数，}\end{cases}\)
+ 故原级数的奇、偶项级数分别为
+ \(\displaystyle\sum_{k=1}^{\infty}\frac{2^{2k-1}}{2k-1}\cdot x^{2k-1}\) 与
+ \(\displaystyle\sum_{k=1}^{\infty}\frac{4^{2k}}{2k}\cdot x^{2k}\)．\par
+\BookATGap{5.1}
+\indent\BookAAPin{ans-l16-012-case-001}\BookCirc{1}由\BookATJ{part-l16-ratio}{比值判别法}求出级数
+ \(\displaystyle\sum_{k=1}^{\infty}\frac{2^{2k-1}}{2k-1}\cdot x^{2k-1}\) 的收敛半径 \(R_1=\dfrac12\)，级数
+ \(\displaystyle\sum_{k=1}^{\infty}\frac{4^{2k}}{2k}\cdot x^{2k}\) 的收敛半径 \(R_2=\dfrac14\)，
+ 则原级数的收敛半径 \(R=\min\{R_1,R_2\}=\dfrac14\)．\par
+\BookATGap{3.15}
+\indent\BookAAPin{ans-l16-012-case-002}\BookCirc{2}当 \(x=\dfrac14\) 时，原级数化为
+ \(\BookARZ[1]{\dfrac{[3+(-1)^n]^n}{n}\cdot\dfrac1{4^n}}\)，且\BookHBreak
+ \(\displaystyle\frac{[3+(-1)^n]^n}{n}\cdot\frac1{4^n}=
+ \begin{cases}\dfrac1{(2k-1)\cdot2^{2k-1}},&n=2k-1,\\[1.3mm]\dfrac1{2k},&n=2k\text{．}\end{cases}\)\par
+\BookATGap{2.1}
+\indent 由于 \(\displaystyle\sum_{k=1}^\infty\frac1{(2k-1)\cdot2^{2k-1}}\) 收敛，
+ \(\displaystyle\sum_{k=1}^\infty\frac1{2k}\) 发散，因此
+ \(\BookARZ[1]{\frac{[3+(-1)^n]^n}{n}\cdot\frac1{4^n}}\) 发散．\par
+\BookATGap{3.6}
+\indent\BookAAPin{ans-l16-012-case-003}\BookCirc{3}当 \(x=-\dfrac14\) 时，原级数为
+ \(\BookARZ[1]{\dfrac{[3+(-1)^n]^n}{n}\cdot\dfrac{(-1)^n}{4^n}}\)，且\par

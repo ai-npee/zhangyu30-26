@@ -1,0 +1,31 @@
+% 图4(a)两扇中心对称二次曲线；(b)两条曲线为同一曲线交换横纵坐标。
+\begin{tikzpicture}[x=1mm,y=.745mm]
+\path[use as bounding box](-53,-25.0)rectangle(53,19.5);
+\begin{scope}[shift={(-31,0)}]
+ \draw[bb axis](-12.1,0)--(22.2,0)node[bb small,below left]{\(x\)};
+ \draw[bb axis](0,-17.0)--(0,17.7)node[bb small,left]{\(y\)};
+ \node[bb small,below left]at(0,0){\(O\)};
+ \foreach \sgn in {-1,1}{\draw[bb curve,domain=2.35:13.10,samples=31,variable=\p]
+    plot({\sgn*\p},{\sgn*(2.12+.50*(\p-7.8)^2)});}
+ \draw[bb hidden](-4.1,-8.95)--(4.1,8.95);
+ \node[bb small,right]at(4.45,8.3){\((x,y)\)};
+ \node[bb small,left]at(-4.55,-8.3){\((-x,-y)\)};
+ \node[bb small,right]at(13.4,11.25){\(y=f(x)\)};
+ \node[bb small,below]at(-2.8,-16.05){\(y=-f(-x)\)};
+ \node[bb small,below]at(7.1,-20.25){\BookBBSubCaption{4}{a}};
+\end{scope}
+\begin{scope}[shift={(17,-7.3)}]
+ \draw[bb axis](-12.1,0)--(22.4,0)node[bb small,below left]{\(x\)};
+ \draw[bb axis](0,-8)--(0,24.0)node[bb small,left]{\(y\)};
+ \node[bb small,below right]at(0,0){\(O\)};
+ \draw[bb line](-7.8,-7.8)--(21.1,21.1)node[bb small,right]{\(y=x\)};
+ \draw[bb curve,domain=-7.4:9.01,samples=38,variable=\p]plot({\p},{8.2+3.45*exp(.164*\p)});
+ \draw[bb curve,domain=-9.0:9.0,samples=42,variable=\p]plot({8.2+3.45*exp(.164*\p)},{\p});
+ \draw[bb hidden](5.7,17.0)--(17.0,5.7);
+ \node[bb small,below right]at(5.85,17.25){\((x,y)\)};
+ \node[bb small,above right]at(16.8,3.2){\((y,x)\)};
+ \node[bb small,anchor=west]at(-12.85,13.1){\(y=f(x)\)};
+ \node[bb small,right]at(21.5,9.35){\(y=f^{-1}(x)\)};
+ \node[bb small,below]at(7.1,-12.92){\BookBBSubCaption{4}{b}};
+\end{scope}
+\end{tikzpicture}

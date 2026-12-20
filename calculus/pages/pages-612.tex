@@ -1,0 +1,59 @@
+% 真续原印611的例6同一解（草稿引号此前已闭）。青注属于同例。
+\BookBEPage{612}{18.90}{.34}
+\indent 记 \(A=\sqrt2-1\)，于是 \BookBEM{A=\frac{1-A^2}{2}}，则\par
+\BookBEG{3.20}
+\BookBED{\lvert x_{n+1}-A\rvert
+ =\left\lvert\frac{1-x_n^2}{2}-\frac{1-A^2}{2}\right\rvert
+ =\frac12\lvert x_n^2-A^2\rvert=\frac12\lvert x_n+A\rvert\cdot\lvert x_n-A\rvert\text{．}}
+\BookBEG{4.40}
+\indent 又当 \(n>1\) 时，\BookBEM{x_n<\frac12}，故
+ \BookBEM{x_n+A<\frac12+\sqrt2-1=\sqrt2-\frac12}，于是\par
+\BookBEG{3.25}
+\BookBED{\begin{aligned}
+ \lvert x_{n+1}-A\rvert
+ &<\frac12\left(\sqrt2-\frac12\right)\cdot\lvert x_n-A\rvert
+ =\frac{2\sqrt2-1}{4}\lvert x_n-A\rvert\\[.56mm]
+ &<\left(\frac{2\sqrt2-1}{4}\right)^2\lvert x_{n-1}-A\rvert<
+ \cdots<\left(\frac{2\sqrt2-1}{4}\right)^n\lvert x_1-A\rvert\text{，}
+ \end{aligned}}
+\BookBEG{3.95}
+\noindent 当 \(n\to\infty\) 时，\BookBEM{\left(\frac{2\sqrt2-1}{4}\right)^n\to0^+}，
+ 故 \BookBEM{\BookBEL{x_{n+1}}=A}，即 \BookBEM{\BookBEL{x_n}=\sqrt2-1}．\par
+\BookBEG{4.55}
+\begin{bookhcontinuednote}{note-opt-ex006-contraction}
+\BookBBPanel{32.4}
+事实上，由 \(2x_{n+1}+x_n^2=1\)，可令 \BookBEM{f(x)=\frac{1-x^2}{2}}，
+ 则 \(f'(x)=-x\)，由上述数学归纳法已证得 \BookBEM{0<x_n<\frac12}，
+ 即 \BookBEM{\lvert f'(x)\rvert<1\left(0<x<\frac12\right)}，
+ 由\BookBDContraction，亦可得答案．\par\vspace{1.10mm}
+\end{bookhcontinuednote}
+\end{booksolution}
+\end{bookBDexample}
+\BookBEslow{18.80}
+\BookBEG{6.65}
+\BookBDPart{sequence-monotone}{(2) 若 \(x_{n+1}=f(x_n)\)，\(f(x)\)不易求导或
+ \(f'(x)\)不满足\(\lvert f'(x)\rvert\leqslant k<1\)．}{(2) 不易求导或不满足压缩条件}
+\BookBEG{1.93}
+\BookBDPart{sequence-direct}{{\mdseries\BookCirc{1}}直接比较 \(x_{n+1}\) 与 \(x_n\) 大小，定单调．}{直接比较定单调}
+\BookBEG{1.99}
+\begin{bookBDexample}{007}
+若 \(0<x_n<1\)，\(x_{n+1}=1-\sqrt{1-x_n}\ \BookBExr\)，求：\par
+\BookBEG{3.50}
+\indent\BookBEQuestion{ex-optional-007}{1}\,\BookBEM{\BookBEL{x_n}}；\par
+\BookBEG{3.62}
+\indent\BookBEQuestion{ex-optional-007}{2}\,\BookBEM{\BookBEL{\frac{x_{n+1}}{x_n}}}．\par
+\BookBEG{3.27}
+\BookBDSolution{007}
+\begin{booksolution}
+\BookBEAnswerPart{ex-optional-007}{1} 由
+ \BookBEM{x_{n+1}=1-\sqrt{1-x_n}=\frac{x_n}{1+\sqrt{1-x_n}}<x_n}，
+ \(0<x_n<1\)，知数列 \(\{x_n\}\) 单调减少且有下界，故数列 \(\{x_n\}\) 收敛．\par
+\BookBEG{3.07}
+\indent 设 \BookBEM{\BookBEL{x_n}=a}，则有 \(a=1-\sqrt{1-a}\)，解得 \(a=0\)
+ （\(a=1\)舍去），故 \BookBEM{\BookBEL{x_n}=0}．\par
+\BookBEG{3.04}
+\indent\BookBEAnswerPart{ex-optional-007}{2} 由\BookBESeeAnswer{ex-optional-007}{1}可知，
+ \BookBEM{\BookBEL{\frac{x_{n+1}}{x_n}}=
+ \BookBEL{\frac{1-\sqrt{1-x_n}}{x_n}}=\BookBEL{\frac{1}{1+\sqrt{1-x_n}}}=\frac12}．\par
+\end{booksolution}
+\end{bookBDexample}

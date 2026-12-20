@@ -1,0 +1,61 @@
+% 原印153：例3.6选项续、分析和解；三个因式分解是真蓝批，位置留白不压正文。
+\BookKPage{153}{19.75}\vspace*{-.20mm}
+\BookKChoiceRow{$n_3<n_2<n_1$}{$n_2<n_3<n_1$}
+\BookAnalysis{该题是\BookJRef{ex-l03-005}{例3.5}结论的具体应用．}
+\begin{booksolution}应选\BookCChoiceRef{A}．\par
+由\BookJRef{ex-l03-005}{例3.5}可知，若$\varphi(x)$在$x=x_0$处连续，则$f(x)=|x-x_0|\varphi(x)$在点$x_0$处可导的充分必要条件是$\varphi(x_0)=0$．\par
+\noindent\hspace{.46\linewidth}%
+\begin{tikzpicture}[remember picture,baseline=(kfact1note.base)]
+ \node[anchor=base west,inner sep=.1mm](kfact1note){\BookKFactorInk{\begin{aligned}[t]
+ &|x^3+x^2-2x-2|\\[-.22mm]
+ &=|x^2(x+1)-2(x+1)|\\[-.22mm]
+ &=|(x^2-2)(x+1)|\\[-.22mm]
+ &=|x+1||x+\sqrt2||x-\sqrt2|
+ \end{aligned}}};
+\end{tikzpicture}\par
+\vspace{.7mm}
+\BookFDisplay{\begin{aligned}
+ f_1(x)&=(x^2-1)\BookDBlueUnderline{kfact1}{$|x^3+x^2-2x-2|$}=(x+1)(x-1)|(x+\sqrt2)(x-\sqrt2)(x+1)|\\[2.15mm]
+ &=(x+1)(x-1)|x+\sqrt2||x-\sqrt2||x+1|\text{．}
+ \end{aligned}}
+\noindent\BookKFactorArrow{kfact1}{kfact1note}{57}%
+\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{当$f_1(x)=|x+\sqrt2|\bigl[(x+1)(x-1)|x-\sqrt2||x+1|\bigr]=|x+\sqrt2|Q_1(x)$时，$Q_1(-\sqrt2)\ne0$，故$x=-\sqrt2$是$f_1(x)$的不}\par
+\noindent 可导点．\par
+当$f_1(x)=|x-\sqrt2|\bigl[(x+1)(x-1)|x+\sqrt2||x+1|\bigr]=|x-\sqrt2|Q_2(x)$时，$Q_2(\sqrt2)\ne0$，故$x=\sqrt2$是$f_1(x)$的不可导点．\par
+\noindent\hspace{2em}\begin{minipage}[c]{.65\linewidth}
+ \BookFDisplay{\begin{aligned}
+ f_2(x)&=(x^2-1)\BookDBlueUnderline{kfact2}{$|x^3-2x^2-x+2|$}=(x+1)(x-1)|(x+1)(x-1)(x-2)|\\[2.15mm]
+ &=(x+1)(x-1)|x-2||x-1||x+1|\text{．}
+ \end{aligned}}
+\end{minipage}\hfill
+\begin{minipage}[c]{.26\linewidth}
+ \begin{tikzpicture}[remember picture,baseline=(kfact2note.base)]
+ \node[anchor=base west,inner sep=.1mm](kfact2note){\BookKFactorInk{\begin{aligned}[t]
+ &|x^3-2x^2-x+2|\\[-.22mm]&=|x^2(x-2)-(x-2)|\\[-.22mm]
+ &=|(x-2)(x^2-1)|\\[-.22mm]&=|(x-2)(x-1)(x+1)|
+ \end{aligned}}};
+ \end{tikzpicture}
+\end{minipage}\par
+\noindent\BookKFactorArrow[north west]{kfact2}{kfact2note}{13}%
+\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{当$f_2(x)=|x-2|\bigl[(x+1)(x-1)|x-1||x+1|\bigr]=|x-2|Q_3(x)$时，$Q_3(2)\ne0$，故$x=2$是$f_2(x)$的不可导点．}\par
+\noindent\hspace{2em}\begin{minipage}[c]{.65\linewidth}
+ \BookFDisplay{\begin{aligned}
+ f_3(x)&=(x^2-1)\BookDBlueUnderline{kfact3}{$|x^3+3x^2-2x-6|$}=(x+1)(x-1)|(x+\sqrt2)(x-\sqrt2)(x+3)|\\[2.15mm]
+ &=(x+1)(x-1)|x-\sqrt2||x+\sqrt2||x+3|\text{．}
+ \end{aligned}}
+\end{minipage}\hfill
+\begin{minipage}[c]{.22\linewidth}
+ \begin{tikzpicture}[remember picture,baseline=(kfact3note.base)]
+ \node[anchor=base west,inner sep=.1mm](kfact3note){\BookKFactorInk{\begin{aligned}[t]
+ &|x^3+3x^2-2x-6|\\[-.22mm]&=|x^2(x+3)-2(x+3)|\\[-.22mm]
+ &=|(x^2-2)(x+3)|\\[-.22mm]&=|(x-\sqrt2)(x+\sqrt2)(x+3)|
+ \end{aligned}}};
+ \end{tikzpicture}
+\end{minipage}\par
+\noindent\BookKFactorArrow[north west]{kfact3}{kfact3note}{5}%
+\hspace{2em}当$f_3(x)=|x+\sqrt2|\bigl[(x+1)(x-1)|x-\sqrt2||x+3|\bigr]=|x+\sqrt2|Q_4(x)$时，$Q_4(-\sqrt2)\ne0$，故$x=-\sqrt2$是$f_3(x)$的不可导点．\par
+当$f_3(x)=|x-\sqrt2|\bigl[(x+1)(x-1)|x+\sqrt2||x+3|\bigr]=|x-\sqrt2|Q_5(x)$时，$Q_5(\sqrt2)\ne0$，故$x=\sqrt2$是$f_3(x)$的不可导点．\par
+\noindent\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{当$f_3(x)=|x+3|\bigl[(x+1)(x-1)|x-\sqrt2||x+\sqrt2|\bigr]=|x+3|Q_6(x)$时，$Q_6(-3)\ne0$，故$x=-3$是$f_3(x)$的不可导点．}\par
+\vspace{.8mm}所以$f_1(x)$有两个不可导点$x=-\sqrt2$，$x=\sqrt2$；$f_2(x)$有一个不可导点$x=2$；$f_3(x)$有三个不可导点$x=-\sqrt2$，$x=\sqrt2$，$x=-3$．于是，$n_2<n_1<n_3$，应选\BookCChoiceRef{A}．\par
+\end{booksolution}
+

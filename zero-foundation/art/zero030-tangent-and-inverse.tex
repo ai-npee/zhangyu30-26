@@ -1,0 +1,25 @@
+\begin{tikzpicture}[zeroCplot,x=4.0mm,y=4.7mm]
+  \begin{scope}
+    \ZeroCAxes{-3.40}{5.77}{-2.85}{3.95}
+    \node[below right=-.44mm] at (0,0) {$O$};
+    \foreach \xx in {-1.571,1.571,4.712}
+      {\draw[zeroCguide] (\xx,-2.86)--(\xx,3.40);}
+    \foreach \xx in {-1.571,1.571}{\draw[zeroCtick] ([yshift=-.47mm]\xx,0)--([yshift=.47mm]\xx,0);}
+    \node[anchor=north east,inner sep=0pt] at ([xshift=-.62mm,yshift=-.56mm]-1.571,0) {$-\dfrac\pi2$};
+    \node[anchor=north east,inner sep=0pt] at ([xshift=-.62mm,yshift=-.56mm]1.571,0) {$\dfrac\pi2$};
+    \foreach \offset in {0,3.1416}
+      {\draw[zeroCcurve,variable=\z,domain=-1.239:1.239,samples=95,smooth] plot({\z+\offset},{tan(deg(\z))});}
+    \node[anchor=south] at (1.30,3.22) {$y=\tan x$};
+    \node at (.72,-3.34) {\ZeroCSubCaption{012}{a}};
+  \end{scope}
+  \begin{scope}[xshift=40.2mm,x=3.7mm,y=4.9mm]
+    \ZeroCAxes{-3.70}{4.10}{-2.88}{3.91}
+    \node[below right=-.45mm] at (0,0) {$O$};
+    \draw[zeroCguide] (-3.63,1.571)--(3.88,1.571) (-3.63,-1.571)--(3.88,-1.571);
+    \node[anchor=south east] at (0,1.60) {$\dfrac\pi2$};
+    \node[anchor=north east] at (0,-1.60) {$-\dfrac\pi2$};
+    \draw[zeroCcurve,domain=-3.28:3.53,samples=110,smooth] plot(\x,{rad(atan(\x))});
+    \node[anchor=south west] at (1.19,.40) {$y=\arctan x$};
+    \node at (.30,-3.20) {\ZeroCSubCaption{012}{b}};
+  \end{scope}
+\end{tikzpicture}

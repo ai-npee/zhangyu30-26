@@ -1,0 +1,39 @@
+\begin{tikzpicture}[x=1mm,y=-1mm,
+ route/.style={draw=bookline!78,line width=.47pt,line join=round},
+ node role/.style={draw=bookline,line width=.67pt,rounded corners=1.62mm,fill=bookmapwash,
+  text=bookblue,align=center,font=\bookhei\fontsize{11.5bp}{14bp}\selectfont,inner xsep=2.1mm,inner ysep=1.45mm},
+ node formula/.style={draw=bookline!51,line width=.40pt,rounded corners=1.8mm,fill=bookmapwash,
+  align=left,anchor=north,font=\fontsize{9.3bp}{12.5bp}\selectfont,inner xsep=1.6mm,inner ysep=1.85mm},
+ small ink/.style={bv note ink,font=\bookkai\fontsize{8.55bp}{10bp}\selectfont}]
+ \path[use as bounding box](0,0)rectangle(150,72);
+ \node[node role,font=\bookhei\fontsize{13.25bp}{15.7bp}\selectfont,minimum height=12.05mm](goal)at(86.6,6.72)
+   {\BookBVcall{optional-map-sumformula}{optional-sumformula}{求级数和函数的公式法（仅数学一、数学三）}};
+ \node[small ink,anchor=west]at(12.35,3.1){盯住目标};
+ \draw[bv note arrow,line width=.63pt](12.05,6.7)--(goal.west);
+ \node[node role,minimum height=8.95mm](kind)at(81.8,22.63){和函数类型};
+ \node[small ink,anchor=west]at(100.95,19.25){细节处理};
+ \draw[bv note arrow,line width=.53pt](114.0,22.9)--(kind.east);
+ \draw[route](81.8,12.75)--(kind.north) (kind.south)--(81.8,36.5);
+ \node[node role,minimum height=8.35mm](poly)at(36.60,41.25)
+  {\BookBVcall{optional-map-sumformula-polynomial}{optional-sumformula-polynomial}{\BookCirc1 先积后导}};
+ \node[node role,minimum height=8.35mm](rat)at(81.8,41.25)
+  {\BookBVcall{optional-map-sumformula-rational}{optional-sumformula-rational}{\BookCirc2 先导后积}};
+ \node[node role,minimum height=8.35mm](fac)at(128.9,41.25)
+  {\BookBVcall{optional-map-sumformula-factorial}{optional-sumformula-factorial}{\BookCirc3 拆项后用\BookCirc1 和\BookCirc2}};
+ \draw[route](poly.north)--(36.6,32.4)--(128.9,32.4)--(fac.north)
+    (poly.south)--(36.6,50.75) (rat.south)--(81.8,50.75) (fac.south)--(128.9,50.75);
+ \node[node formula,minimum width=38.2mm,minimum height=18.95mm]at(36.6,50.75){%
+  \BookBGJ{optional-sumformula-polynomial}{\shortstack[l]{\(\displaystyle\BookBVS{n=0}{(an^3+bn^2+cn+d)x^n}\)\\[1.15mm]的和函数}}};
+ \node[node formula,minimum width=28.2mm,minimum height=18.95mm]at(81.8,50.75){%
+  \BookBGJ{optional-sumformula-rational}{\shortstack[l]{\(\displaystyle\BookBVS{n=0}{\frac1{an^2+bn+c}x^n}\)\\[1.15mm]的和函数}}};
+ \node[node formula,minimum width=28.4mm,minimum height=18.95mm]at(128.9,50.75){%
+  \BookBGJ{optional-sumformula-factorial}{\shortstack[l]{\(\displaystyle\BookBVS{n=0}{\frac{cn^2+dn+e}{(an+b)!}x^n}\)\\[1.15mm]的和函数}}};
+ \path[fill=bookblue] (5.15,1.4)..controls(4.76,11)and(5.06,23)..(4.95,37)
+ ..controls(4.92,49)and(5.02,59)..(5.05,68.13)
+ ..controls(5.28,65.73)and(5.33,59.6)..(5.50,55)
+ ..controls(5.82,42)and(5.49,18)..(5.15,1.4);
+ \draw[bookblue,line cap=round,line width=.58mm](4.00,66.45)--(5.14,68.28)--(6.26,66.19)
+   (5.14,68.27)--(5.17,69.05);
+ \node[small ink,anchor=east,text=bookblue,font=\bookkai\fontsize{11.3bp}{16.1bp}\selectfont]at(3.65,34.3)
+   {检\\[4.9mm]索\\[4.9mm]思\\[4.9mm]路};
+\end{tikzpicture}

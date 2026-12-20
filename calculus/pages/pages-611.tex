@@ -1,0 +1,68 @@
+% 选学例4接解；例5与青注；真实例6开解留612的同一所有者。
+\BookBDOptionalPage{611}{24.2}{.52}
+\BookBDSolution{004}
+\begin{booksolution}
+令 \BookBDM{f(x)=\frac{\pi}{2}+\frac12\cos x}，则 \BookBDM{f\left(\frac{\pi}{2}\right)=\frac{\pi}{2}}，
+ \BookBDM{\lvert f'(x)\rvert=\left|-\frac12\sin x\right|\leqslant\frac12<1}，则有\par
+\BookBDG{2.7}
+\BookBDD{\left|x_{n+1}-\frac{\pi}{2}\right|
+ =\left|f(x_n)-f\left(\frac{\pi}{2}\right)\right|\leqslant\frac12\left|x_n-\frac{\pi}{2}\right|\text{，}}
+\BookBDG{3.4}
+\par\noindent\makebox[0pt][l]{从而有}\makebox[\linewidth][c]{\(\displaystyle
+ \left|x_{n+1}-\frac{\pi}{2}\right|\leqslant\frac12\left|x_n-\frac{\pi}{2}\right|
+ \leqslant\cdots\leqslant\left(\frac12\right)^n\left|x_1-\frac{\pi}{2}\right|\text{，}\)}\par
+\BookBDG{2.80}
+\noindent 又当 \(n\to\infty\) 时，\BookBDM{\left(\frac12\right)^n\to0^+}，故数列 \(\{x_n\}\) 收敛，且
+ \BookBDM{\BookBDAim{x_n}=\frac{\pi}{2}}．\par
+\end{booksolution}
+\end{bookBDexample}
+\BookBAPace{24.2}
+\BookBDG{6.10}
+\begin{bookBDexample}{005}
+\BookBBLeadFit{21.5}{若 \BookBDM{x_{n+1}=\frac{a+ax_n}{a+x_n}\ \BookBDRepeat}，且 \(a>1\)，\(x_1=b>0\)，证明数列 \(\{x_n\}\) 收敛，并求 \BookBDM{\BookBDAim{x_n}}．}\par
+\BookBDSolution{005}
+\begin{booksolution}
+\BookBDK{method-optional-005-first}\textbf{方法一}\quad 令 \BookBDM{f(x)=\frac{a(1+x)}{a+x}}，\(x>0\)，则\par
+\BookBDG{3.00}
+\BookBDD{\lvert f'(x)\rvert=\frac{a(a-1)}{(a+x)^2}<\frac{a(a-1)}{a^2}=1-\frac1a<1\text{，}}
+\BookBDG{2.80}
+\noindent 故由\BookBDContraction，数列 \(\{x_n\}\) 收敛．\par
+\BookBDG{2.4}
+\indent 设 \BookBDM{\BookBDAim{x_n}=A}，则有 \BookBDM{A=\frac{a+aA}{a+A}}，解得 \(A=\pm\sqrt a\)．
+ 由题意知 \(A>0\)，故 \(A=\sqrt a\)，即 \BookBDM{\BookBDAim{x_n}=\sqrt a}．\par
+\BookBDG{1.35}
+\indent\BookBDK{method-optional-005-second}\textbf{方法二}\quad 由题设可知，\par
+\BookBDG{1.9}
+\BookBDD{\begin{aligned}
+ \left|x_{n+1}-\sqrt a\right|
+ &=\left|\frac{a+ax_n-\sqrt a\cdot a-\sqrt a x_n}{a+x_n}\right|
+ =\left|\frac{(a-\sqrt a)x_n-(a-\sqrt a)\cdot\sqrt a}{a+x_n}\right|\\[2.25mm]
+ &=\frac{a-\sqrt a}{a+x_n}\lvert x_n-\sqrt a\rvert
+ \leqslant\frac{a-\sqrt a}{a}\lvert x_n-\sqrt a\rvert
+ \leqslant\cdots\leqslant\left(\frac{a-\sqrt a}{a}\right)^n\lvert x_1-\sqrt a\rvert\text{．}
+ \end{aligned}}
+\BookBDG{3.0}
+\indent 又因为 \BookBDM{\frac{a-\sqrt a}{a}<1}，所以当 \(n\to\infty\) 时，
+ \BookBDM{\left(\frac{a-\sqrt a}{a}\right)^n\to0^+}，故 \BookBDM{\BookBDAim{x_n}=\sqrt a}．\par
+\end{booksolution}
+\end{bookBDexample}
+\BookBDG{3.4}
+\begin{bookhcontinuednote}{note-opt-ex005-contraction}
+\BookBBPanel{17.65}
+ \BookBDJ{method-optional-005-second}{方法二}构造“\BookBDJ{optional-sequence-contraction}{压缩映射}”，亦是一种重要方法，再来看
+ \BookBDJ{ex-optional-006}{例\,6}．
+\end{bookhcontinuednote}
+\BookBAPace{24.2}
+\BookBDG{3.8}
+\begin{bookBDexample}{006}
+已知 \BookBDM{x_1=\frac12}，\(2x_{n+1}+x_n^2=1\ \BookBDRepeat\)，求 \BookBDM{\BookBDAim{x_n}}．\par
+\BookBDSolution{006}
+\begin{booksolution}
+“先斩后奏”，以下打引号的过程不应出现在答题卡上，而应出现在草稿纸上．\par
+\BookBDG{2.05}
+\indent “若 \BookBDM{\BookBDAim{x_n}=A}（存在），则 \(2A+A^2=1\)，即 \(A^2+2A-1=0\)，
+ 解得 \BookBDM{A=\frac{-2\pm\sqrt{4+4}}2=-1\pm\sqrt2}，由
+ \BookBDM{x_{n+1}=\frac{1-x_n^2}{2}}，得 \BookBDM{0<x_2=\frac{1-x_1^2}{2}=\frac38<\frac12}，
+ 设 \BookBDM{0<x_k<\frac12}，则 \BookBDM{0<x_{k+1}=\frac{1-x_k^2}{2}<\frac12}，
+ 于是 \(x_n>0\)，\(A\geqslant0\)，取 \(A=\sqrt2-1\)．”\par
+% 612真接例6的解，不能把草稿引号误判为体裁关闭。

@@ -1,0 +1,54 @@
+% 原印447：续答15.3、答15.4~15.6；答15.7开到特征方程，末同题。
+\BookANPage{447}{18.20}{.57}
+\noindent 积分得\par
+\BookANG{2.27}
+\BookAND{\ln|\ln y|=\ln|\sin x|+C_1,}
+\BookANG{2.30}
+\noindent 故通解为 \(\ln y=C\sin x\) 或 \(y=\BookYE^{C\sin x}\)，其中 \(C\) 为任意常数．
+\end{bookANanswer}
+\BookANG{2.37}
+\begin{bookANanswer}{004}[\(C\sqrt{x^2+y^2}=\BookYE^{\frac yx\arctan\frac yx}\)，其中 \(C\) 为任意正常数]
+所求微分方程为\BookNRef{minor-l15-homogeneous}{齐次型微分方程}，只要作代换 \(u=\dfrac yx\) 解之即可．\par
+\BookANG{3.02}
+\indent 将方程变形为
+ \(\BookANPrime yx=\dfrac1{\arctan\dfrac yx}+\dfrac yx\)，令 \(u=\dfrac yx\)，则有 \(\arctan u\,\mathrm du=\dfrac{\mathrm dx}{x}\)，
+ 两边积分，得\par
+\BookANG{2.77}
+\BookAND{u\arctan u-\int\dfrac u{1+u^2}\,\mathrm du=\int\dfrac{\mathrm dx}{x},}
+\BookANG{2.82}
+\noindent 所以有 \(u\arctan u-\dfrac12\ln(1+u^2)=\ln|x|+\ln C\)，
+ 即 \(u\arctan u=\ln(C\cdot|x|\sqrt{1+u^2})\)．\par
+\BookANG{2.17}
+\indent 回代 \(u=\dfrac yx\)，得 \(\dfrac yx\arctan\dfrac yx=\ln(C\sqrt{x^2+y^2})\)，
+ 即得原方程的通解 \(C\sqrt{x^2+y^2}=\BookYE^{\frac yx\arctan\frac yx}\)，其中 \(C\) 为任意正常数．
+\begin{booknote}[before skip=2.30mm,after skip=3.15mm,top=1.7mm,bottom=1.8mm]
+变量代换是求解微分方程问题的重要方法．
+\end{booknote}
+\end{bookANanswer}
+\begin{bookANanswer}{005}[\(\BookYE^y=\BookYE^{-x}[\dfrac12\BookYE^x(\sin x-\cos x)+C]\)，其中 \(C\) 为任意常数]
+将方程 \(y'+1=\BookYE^{-y}\sin x\) 变形为 \((\BookYE^y)'+\BookYE^y=\sin x\)，
+ 这是关于 \(\BookYE^y\) 的一阶线性微分方程．利用一阶非齐次线性微分方程的通解公式，得\par
+\BookANG{2.72}
+\BookAND{\BookYE^y=\BookYE^{-\int\mathrm dx}
+ \left(\int\sin x\cdot\BookYE^{\int\mathrm dx}\,\mathrm dx+C\right)
+ =\BookYE^{-x}\left(\int\BookYE^x\sin x\,\mathrm dx+C\right)}
+\BookANG{2.42}
+\BookANL{41.8}{=\BookYE^{-x}\left[\dfrac12\BookYE^x(\sin x-\cos x)+C\right]\text{，其中 \(C\) 为任意常数．}}
+\end{bookANanswer}
+\BookANG{2.57}
+\begin{bookANanswer}{006}[\(y=C_1+\dfrac{C_2}{x^2}\)（\(C_1,C_2\) 为任意常数）]
+这是 \(y''=f(x,y')\) 型的可降阶微分方程．令 \(p=y'\)，则\par
+\BookANG{2.97}
+\BookAND{p'+\dfrac3xp=0,\quad p=Cx^{-3},}
+\BookANG{2.82}
+\noindent 因此，\par
+\BookANG{2.97}
+\BookAND{y=\int Cx^{-3}\,\mathrm dx=C_1-\dfrac C2x^{-2}
+ =C_1+\dfrac{C_2}{x^2}\text{（\(C_1,C_2\) 为任意常数）．}}
+\end{bookANanswer}
+\BookANG{2.92}
+\begin{bookANanswer}{007}[\(y=C_1\BookYE^{-2x}+C_2\BookYE^{2x}+\dfrac14x\BookYE^{2x}\)，其中 \(C_1,C_2\) 为任意常数]
+对应的齐次方程为 \(y''-4y=0\)，\par
+\BookANG{2.37}
+\BookVRow{特征方程}{r^2-4=0,}
+% 448首保留答案15.7的特征根。

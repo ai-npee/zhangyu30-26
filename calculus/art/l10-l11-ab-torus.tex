@@ -1,0 +1,16 @@
+% Source page: pages-325, Figure 10-15.
+\begin{tikzpicture}[x=1mm,y=.93mm,every node/.style={ablabel}]
+ \path[use as bounding box](-14.2,-7.2)rectangle(22.7,34.6);
+ \begin{scope}
+  \clip(0,18.06)circle(11.30);
+  \fill[black!28](4.85,0)rectangle(6.76,31);
+ \end{scope}
+ \draw[abink](0,18.06)circle(11.30);
+ \draw[abaxis](-13.65,0)--(20.75,0)node[below right]{$x$};
+ \draw[abaxis](0,-5.45)--(0,34.3)node[right]{$y$};
+ \draw[abink](4.85,0)--(4.85,28.26)(6.76,0)--(6.76,27.11);
+ \fill(0,18.06)circle(.37mm);
+ \node[below left]at(0,-.08){$O$};\node[below]at(4.42,-.10){$x$};
+ \node[below right]at(6.4,-.1){$x+\mathrm dx$};
+\end{tikzpicture}
+

@@ -1,0 +1,59 @@
+% 原印369：概念尾，例13.17和例13.18第一部分，例13.18解续370。
+\BookAFPage{369}{16.7}{-.55}
+\noindent 成立，则称$f(x_0,y_0)$为$f(x,y)$的\textbf{最大值}（或\textbf{最小值}）．\par
+\BookAFG{2.65}
+\begin{bookexample}{ex-l13-017}
+二元函数$f(x,y)$在点$(x_0,y_0)$处取得极值是一元函数$f(x,y_0)$和$f(x_0,y)$分别在$x_0$和$y_0$处取得极值的
+ \ensuremath{\BookJHalfOpen}．\par
+\BookAFG{1.6}
+{\setlength\parskip{0pt}\fontsize{10.2bp}{13.4bp}\selectfont
+ \renewcommand\arraystretch{.88}\BookACTwoCol{ex-l13-017}{充分条件}{必要条件}{充要条件}{既非充分也非必要条件}}
+\BookAFG{.90}
+\begin{booksolution}
+应选\BookACChoiceRef{ex-l13-017}{A}．\par
+\BookAFG{.75}
+\BookZZFit{不妨设二元函数$f(x,y)$在点$(x_0,y_0)$处取得极小值，则在点$(x_0,y_0)$的某邻域内处处有$f(x,y)\geqslant$}
+\BookZZFit[0pt]{$f(x_0,y_0)$，显然在此邻域内固定$y=y_0$时有$f(x,y_0)\geqslant f(x_0,y_0)$，这表明一元函数$f(x,y_0)$在点$x_0$处取}
+\BookZZFit[0pt]{得极小值，同理，固定$x=x_0$时有$f(x_0,y)\geqslant f(x_0,y_0)$，这表明一元函数$f(x_0,y)$在点$y_0$处取得极小值．}
+\BookAFG{1.65}
+\indent 反之，若一元函数$f(x,y_0)$和$f(x_0,y)$分别在$x_0$和$y_0$处取得极值，
+此时未必有二元函数$f(x,y)$在点$(x_0,y_0)$处取得极值，比如二元函数$f(x,y)=x^4+y^4-(x+y)^2$
+在点$(0,0)$处不取极值（取$y=-x$路径有$f(x,-x)=2x^4>0$，
+取$y=x$路径有$f(x,x)=2x^4-4x^2<0$，而$f(0,0)=0$，于是$f(x,y)$在点$(0,0)$处不取极值），
+但是一元函数$f(x,0)=x^4-x^2<0=f(0,0)$，即一元函数$f(x,0)$在$x=0$处取极大值，
+$f(0,y)=y^4-y^2<0=f(0,0)$，即一元函数$f(0,y)$在$y=0$处取极大值．
+\end{booksolution}
+\end{bookexample}
+\BookAFG{3.0}
+\begin{bookexample}{ex-l13-018}
+{\fontsize{9.53bp}{16.7bp}\selectfont
+\BookAFInkMark{af369-valid}{设函数}$f(x,y)$具有二阶连续偏导数，且在点$(x_0,y_0)$处取极大值，
+记\BookAFM{a=\BookAFV{\BookAFP{^2f}{x^2}}{(x_0,y_0)}}，\par}
+\BookAFArrow{af369-valid.south west}{11.5}{-6.25}{west}{-69}{172}{本题可以当作结论记住}
+\BookAFG{2.7}
+\noindent\BookAFM{b=\BookAFV{\BookAFP{^2f}{y^2}}{(x_0,y_0)}}，则 \ensuremath{\BookJHalfOpen}．\par
+\BookAFG{2.55}
+\BookAFChoicesFour{ex-l13-018}{$a>0$，$b>0$}{$a\geqslant0$，$b\geqslant0$}{$a<0$，$b<0$}{$a\leqslant0$，$b\leqslant0$}
+\BookAFG{.95}
+\begin{booksolution}
+应选\BookACChoiceRef{ex-l13-018}{D}．\par
+\BookAFG{.85}
+\indent 此题用举特例的方法比较简便．\par
+\BookAFG{1.05}
+\indent\phantomsection\label{ex-l13-018-demo-1}\BookCirc{1}取$f(x,y)=-(x^2+y^2)$，则点$(0,0)$为极大值点．\par
+\BookAFG{2.2}
+\BookAFLead{\hspace*{2em}此时，}{\begin{aligned}[t]
+ a&=\BookAFV{f''_{xx}(x,y)}{(0,0)}=-2<0\text{，}\\[2.3mm]
+ b&=\BookAFV{f''_{yy}(x,y)}{(0,0)}=-2<0\text{，}
+ \end{aligned}}
+\BookAFG{1.4}
+\noindent 排除\BookACChoiceRef{ex-l13-018}{A}，\BookACChoiceRef{ex-l13-018}{B}．\par
+\BookAFG{1.1}
+\indent\phantomsection\label{ex-l13-018-demo-2}\BookCirc{2}再取$f(x,y)=-(x^4+y^4)$，则点$(0,0)$为极大值点．\par
+\BookAFG{2.05}
+\BookAFLead{\hspace*{2em}此时，}{\begin{aligned}[t]
+ a&=\BookAFV{f''_{xx}(x,y)}{(0,0)}=\BookAFV{-12x^2}{(0,0)}=0\text{，}\\[2.3mm]
+ b&=\BookAFV{f''_{yy}(x,y)}{(0,0)}=\BookAFV{-12y^2}{(0,0)}=0\text{，}
+ \end{aligned}}
+\BookAFG{1.25}
+\noindent 排除\BookACChoiceRef{ex-l13-018}{C}，选\BookACChoiceRef{ex-l13-018}{D}．\par

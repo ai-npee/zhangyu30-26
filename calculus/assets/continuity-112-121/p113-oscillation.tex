@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=7.6mm,y=6.05mm,baseline=0mm]
+ \draw[bookbluedir](-2.5,0)--(2.65,0)node[bookbluegraph,below]{$x$};
+ \draw[bookbluedir](0,-1.35)--(0,1.50)node[bookbluegraph,left]{$y$};
+ \draw[bookbluecurve,domain=.28:20,samples=280]plot({.54/\x},{sin(deg(\x))});
+ \draw[bookbluecurve,domain=.28:20,samples=280]plot({-.54/\x},{-sin(deg(\x))});
+ \node[bookbluegraph,below right]at(0,0){$O$};
+ \node[bookbluegraph,left]at(-.14,1){$1$};
+ \node[bookbluegraph,right]at(.14,-1.02){$-1$};
+ \node[bookbluegraph,left]at(2.99,.71){$y=\sin\dfrac1x$};
+\end{tikzpicture}

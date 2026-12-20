@@ -1,0 +1,66 @@
+% 原印269：续例8.15，例8.16与例8.17前半；蓝推导的拉格朗日长等号。
+\BookRVPage{269}{20.40}{0}
+\noindent $x^a+x^b\sim x^b$，于是$I_1$与$\BookRVInt01{\frac1{x^b}}$同敛散，则$b<1$．\par
+\vspace{2.1mm}
+\indent 对于$I_2$，盯着$x\to+\infty$看，由于$a>b>0$，因此$x^a$趋于$+\infty$的“速度”快于$x^b$趋于$+\infty$的“速度”，$x^a+x^b$与$x^a$为等价无穷大量，于是$I_2$与$\BookRVInt1{+\infty}{\frac1{x^a}}$同敛散，则$a>1$．\par
+\vspace{2.0mm}
+\indent 综上，$a>1$且$b<1$，故选\BookRVChoiceGo{ex-l08-015}{B}．
+\end{booksolution}
+\end{bookexample}
+\vspace{1.6mm}
+\begin{bookexample}{ex-l08-016}
+若反常积分$\BookRVInt1{+\infty}{\left(\mathrm e^{-\cos\frac1x}-\mathrm e^{-1}\right)x^k}$收敛，则$k$的取值范围是\BookJQuestionBlank．
+\begin{booksolution}
+应填$k<1$．\par
+\vspace{2.6mm}
+\indent 盯着$x\to+\infty$看，由$\mathrm e^{-\cos\frac1x}-\mathrm e^{-1}=\mathrm e^{-1}\left(\mathrm e^{-\cos\frac1x+1}-1\right)$，又当$x\to+\infty$时，\par
+\vspace{2.35mm}
+\BookPDisplay{\mathrm e^{-\cos\frac1x+1}-1\sim1-\cos\dfrac1x\sim\dfrac12\cdot\dfrac1{x^2}\text{，}}
+\vspace{3.80mm}
+\noindent 故原反常积分与$\BookRVInt1{+\infty}{\dfrac1{x^{2-k}}}$同敛散，故当$2-k>1$，即$k<1$时，原反常积分收敛．
+\end{booksolution}
+\end{bookexample}
+\vspace{1.45mm}
+\begin{bookexample}{ex-l08-017}
+以下反常积分发散的是$\BookJHalfOpen$．
+\BookRVTwoCol{ex-l08-017}{$\BookRVInt1{+\infty}{\left[\ln\left(1+\dfrac1x\right)-\dfrac1{1+x}\right]}$}
+ {$\BookRVInt0{+\infty}{\dfrac{\ln x}{1+x^2}}$}
+ {$\BookRVInt{-1}1{\dfrac1{\sin x}}$}
+ {$\BookRVInt{-\infty}{+\infty}{\dfrac{\sin x}{1+x^2}}$}
+\begin{booksolution}
+应选\BookRVChoiceGo{ex-l08-017}{C}．\par
+\indent 对于\BookRVChoiceGo{ex-l08-017}{A}，对$x\in[1,+\infty)$，有\par
+\vspace{2.25mm}
+\BookPDisplay{0<\BookRVArg{ln269}{\ln\left(1+\dfrac1x\right)}-\dfrac1{1+x}
+ <\dfrac1x-\dfrac1{x+1}=\dfrac1{x(x+1)}<\dfrac1{x^2}\text{．}%
+ \BookSNotes{\node[anchor=south west,inner sep=0pt,align=left](r)at([xshift=19.35mm,yshift=2.9mm]ln269.north)
+  {\BookRVBlue{$\ln\left(1+\dfrac1x\right)=\ln\dfrac{x+1}{x}=\ln(x+1)-\ln x
+   \BookTransformEquals{\BookJRef{thm-l06-007}{拉格朗日中值定理}}\dfrac1\xi$，$x<\xi<x+1$．}\\[.45mm]
+    \BookRVBlue{故$\dfrac1{x+1}<\dfrac1\xi<\dfrac1x$，即$\dfrac1{x+1}<\ln\left(1+\dfrac1x\right)<\dfrac1x$．}};
+  \draw[bookbluedir]([yshift=.65mm]ln269.north east)to[out=53,in=205]([yshift=-2.7mm]r.west);
+ }}
+\vspace{2.35mm}
+\indent 由$\BookRVInt1{+\infty}{\dfrac1{x^2}}$收敛，可知
+ $\BookRVInt1{+\infty}{\left[\ln\left(1+\dfrac1x\right)-\dfrac1{1+x}\right]}$收敛．\par
+\vspace{2.25mm}
+\BookPLeadDisplay{\hspace{2em}对于\BookRVChoiceGo{ex-l08-017}{B}，}{\BookRVInt0{+\infty}{\dfrac{\ln x}{1+x^2}}
+ =\BookRVInt01{\dfrac{\ln x}{1+x^2}}+\BookRVLine{alt269}{\BookRVInt1{+\infty}{\dfrac{\ln x}{1+x^2}}}\text{．}%
+ \BookSNotes{\node[anchor=north west,inner sep=0pt,align=left](method)at([xshift=4.35mm,yshift=4.35mm]alt269.north east)
+  {\BookRVBlue{方法二：当$x\to+\infty$时，$\lim\limits_{x\to+\infty}
+     \dfrac{\frac{\ln x}{1+x^2}}{\frac{\ln x}{x^2}}=1$，}\\[1.2mm]
+   \BookRVBlue{故$\BookRVInt1{+\infty}{\frac{\ln x}{1+x^2}}$等价于$\BookRVInt1{+\infty}{\frac{\ln x}{x^2}}$，此式收}\\[1.0mm]
+   \BookRVBlue{敛，则$\BookRVInt1{+\infty}{\frac{\ln x}{1+x^2}}$收敛}};
+  \draw[bookbluedir](alt269.south)to[out=-10,in=-114]([xshift=1.45mm]method.north west);
+ }}
+\vspace{1.56mm}
+\indent 因为\par
+\vspace{1.65mm}
+\BookPDisplay{\lim_{x\to0^+}\dfrac{\dfrac{\ln x}{1+x^2}}{\ln x}=1\text{，}}
+\vspace{2.90mm}
+\noindent 且反常积分\BookRVArg{lnx269}{\BookRVInt01{\ln x}}收敛，所以反常积分$\BookRVInt01{\dfrac{\ln x}{1+x^2}}$收敛．%
+ \BookSNotes{\node[anchor=north west,inner sep=0pt](q)at([xshift=11.2mm,yshift=-4.05mm]lnx269.south east)
+  {\BookRVBlue{$\lim\limits_{x\to0^+}\dfrac{\ln x}{\frac1{\sqrt x}}=\lim\limits_{x\to0^+}\sqrt x\ln x=0$，而
+    $\BookRVInt01{\frac1{\sqrt x}}$收敛，故$\BookRVInt01{\ln x}$收敛．}};
+  \draw[bookbluedir]([xshift=8.2mm]lnx269.south east)--++(0,-4.5mm);
+ }\par
+\indent 又因为\par

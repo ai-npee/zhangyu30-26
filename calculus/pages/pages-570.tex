@@ -1,0 +1,62 @@
+% 原印570：例18.20同解完；例18.21三法（直线、折线、凑微分），页末全闭。
+\BookAZPage{570}{17.55}{.51}
+\noindent 则\par
+\BookAZD{\BookAZp=\frac{-2xy}{(x^2+y^2-1)^2}\text{，}\quad
+ \BookAZq=\frac{2axy}{(x^2+y^2-1)^2}\text{．}}
+\BookAZG{1.7}
+\indent 由在 \(D\) 内曲线积分与路径无关知\par
+\BookAZG{1.35}
+\BookAZD{\BookAZq=\BookAZp\text{，}}
+\BookAZG{1.5}
+\noindent 解得 \(a=-1\)．\par
+\end{booksolution}
+\end{bookexample}
+\BookATPace{17.55}
+\BookAZG{1.5}
+\begin{bookexample}{ex-l18-021}
+设曲线积分 \(\displaystyle\BookAZs C{xy^2\BookAZvx+y\varphi(x)\BookAZvy}\) 与路径无关，其中 \(\varphi(x)\) 具有连续的导数，
+ 且 \(\varphi(0)=0\)．计算 \(\displaystyle\int_{(0,0)}^{(1,1)}xy^2\BookAZvx+y\varphi(x)\BookAZvy\) 的值．
+\begin{booknanalysis}
+由曲线积分与路径无关 \(\Leftrightarrow\displaystyle\BookAZq=\BookAZp\)，求出 \(\varphi(x)\)．
+\end{booknanalysis}
+\begin{booksolution}
+由 \(P(x,y)=xy^2,Q(x,y)=y\varphi(x)\)，\(\displaystyle\BookAZp=\BookAZq\)，得\par
+\BookAZG{1.15}
+\BookAZD{2xy=y\varphi'(x),\quad\varphi(x)=x^2+C\text{．}}
+\BookAZG{1.2}
+\indent 再由 \(\varphi(0)=0\)，得 \(C=0\)，故 \(\varphi(x)=x^2\)，所以\par
+\BookAZG{1.1}
+\BookAZD{\int_{(0,0)}^{(1,1)}xy^2\BookAZvx+y\varphi(x)\BookAZvy
+ =\int_{(0,0)}^{(1,1)}xy^2\BookAZvx+x^2y\BookAZvy\text{．}}
+\BookAZG{1.6}
+\BookAZMethodStart
+\indent\BookAZMethod{method-l18-ex21-first}沿直线 \(y=x\) 从点 \((0,0)\) 到点 \((1,1)\) 积分，得\par
+\BookAZG{1.15}
+\BookAZD{\int_{(0,0)}^{(1,1)}xy^2\BookAZvx+y\varphi(x)\BookAZvy
+ =\int_0^1 2x^3\BookAZvx=\frac12\text{．}}
+\BookAZG{1.85}
+\BookAASpread{.76}{%
+ \indent\BookAZMethod{method-l18-ex21-second}利用折线法求积分．\par
+ \BookAZG{1.45}
+ \BookAZD{\begin{aligned}
+ \text{原式}
+ &=\BookAZs{L_1}{xy^2\BookAZvx+x^2y\BookAZvy}+\BookAZs{L_2}{xy^2\BookAZvx+x^2y\BookAZvy}\\[1.4mm]
+ &=0+\int_0^1 x\BookAZvx\\[1.35mm]
+ &=\frac12\text{．}
+ \end{aligned}}
+}{\BookNCentre{\BookAZArt{p570-l-path}}}
+\BookAZG{1.8}
+\indent\BookAZMethod{method-l18-ex21-third}利用凑微分找全微分．\par
+\BookAZG{2.2}
+\BookAZD{\begin{aligned}
+ \text{原式}
+ &=\BookAZs C{\BookNMark{az570-x}{\(xy^2\BookAZvx\)}+\BookNMark{az570-y}{\(yx^2\BookAZvy\)}}\\[1.55mm]
+ &=\int_C y^2\BookAZd\left(\frac12x^2\right)+x^2\BookAZd\left(\frac12y^2\right)\BookNMark{az570-product}{\(\vphantom{x}\)}\\[1.55mm]
+ &=\BookAZs C{\BookAZd\left(\frac12x^2y^2\right)}
+ =\left.\frac12x^2y^2\right|_{(0,0)}^{(1,1)}=\frac12\text{．}
+\end{aligned}}
+\BookNOverlay{\draw[at arrow]([xshift=-2.8mm]az570-x.north)to[out=23,in=144]([xshift=2.7mm]az570-x.north);
+ \draw[at arrow]([xshift=-2.8mm]az570-y.north)to[out=23,in=144]([xshift=2.7mm]az570-y.north);}
+\BookAZLineNote{az570-product}{6.2}{.45}{\(u\BookAZd v+v\BookAZd u=\BookAZd(uv)\)}
+\end{booksolution}
+\end{bookexample}

@@ -1,0 +1,20 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{core-publication}[2026/12/20 Native series jacket, separate Core edition evidence]
+\providecommand\CoreJacketRoot{../jacket}
+\providecommand\CorePublicationRoot{.}
+\edef\ZYUJRoot{\CoreJacketRoot}
+\RequirePackage{zhangyu-unified-jacket}
+\providecommand\CoreCoverJump[1]{#1}
+\newcommand\CorePublicationFront{%
+ \global\CorePrintedfalse\pagenumbering{Alph}%
+ \input{\CorePublicationRoot/front/cover.tex}%
+ % 这是五册统一版的新增前置，不是核心原刊的一页。
+ \begingroup\hypersetup{pageanchor=false}%
+  \ZYUJDedication[\thispdfpagelabel{献词}\pdfbookmark[0]{献词}{coreFrontDedication}]%
+ \endgroup
+ \input{\CorePublicationRoot/front/copyright.tex}%
+ \pagenumbering{arabic}}
+\newcommand\CorePublicationBack{%
+ \CoreTurn\global\CorePrintedfalse\pagenumbering{alph}%
+ \input{\CorePublicationRoot/back/back-cover.tex}}
+\endinput

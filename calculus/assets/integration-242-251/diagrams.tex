@@ -1,0 +1,77 @@
+% 本文件供各页复用真实示意图的可编辑构件；只在第一次访问定义。
+\ifdefined\BookVPlotArea\expandafter\endinput\fi
+\gdef\BookVPlotSlice{\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \fill[vbluefill](12.9,0)--(12.9,6.9)..controls(15.8,6.1)and(16.2,7.5)..(17.7,8.5)--(17.7,0)--cycle;
+ \draw[qaxis](-2,0)--(22,0)node[right,vlabel,text=bookteal]{$x$};
+ \draw[qaxis](0,-4.7)--(0,12.1)node[right,vlabel,text=bookteal]{$y$};
+ \draw[qcurve](2.45,0)--(2.45,7.5)..controls(6.3,12.0)and(8.1,8.25)..(12.9,6.9)
+ ..controls(15.8,6.1)and(16.2,7.5)..(17.7,8.5)--(17.7,0);
+ \draw[qcurve](12.9,0)--(12.9,6.9);
+ \foreach \x/\s in {0/O,2.45/a,12.9/x,17.7/{x+\Delta x}}{\node[below,vlabel,text=bookteal]at(\x,0){$\s$};}
+ \end{tikzpicture}}
+\gdef\BookVPlotNear{\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[qcurve](-9,1.2)--(-9,0)--(9,0)--(9,1.2); \draw[qcurve](0,-.4)--(0,1.2);
+ \foreach \x/\s in {-9/x,0/\xi,9/{x+\Delta x}}{\node[below,vlabel,text=bookteal]at(\x,0){$\s$};}
+ \draw[qaxis](4.0,-3.15)--(-3.4,-3.15);
+ \end{tikzpicture}}
+\gdef\BookVPlotArea{\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \fill[vbluefill](11,0)--(11,8.25)..controls(20.5,19.3)and(24,7.6)..(32,10.7)--(32,0)--cycle;
+ \draw[qaxis](0,0)--(36.5,0)node[right,vlabel,text=bookteal]{$x$};
+ \draw[qaxis](8,-2.5)--(8,15.45)node[right,vlabel,text=bookteal]{$y$};
+ \draw[qcurve](11,0)--(11,8.25)..controls(20.5,19.3)and(24,7.6)..(32,10.7)--(32,0);
+ \node[above,vlabel,text=bookteal]at(29,11.6){$f(x)$};
+ \foreach \x/\s in {6/O,11/a,32/b}{\node[below,vlabel,text=bookteal]at(\x,0){$\s$};}
+ \end{tikzpicture}}
+\gdef\BookVPlotVariableArea{\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \fill[vbluefill](10.6,0)--(10.6,10.9)..controls(26.0,25.1)and(24.0,2.6)..(40.9,14.3)
+ ..controls(41.6,14.7)and(44.7,16.1)..(46.1,15.7)--(46.1,0)--cycle;
+ \draw[qaxis](0,0)--(50.5,0)node[right,vlabel,text=bookteal]{$x$};
+ \draw[qaxis](3.6,-5.2)--(3.6,15.5)node[right,vlabel,text=bookteal]{$y$};
+ \draw[qcurve](10.6,0)--(10.6,10.9)..controls(26.0,25.1)and(24.0,2.6)..(40.9,14.3)
+ ..controls(41.6,14.7)and(44.7,16.1)..(46.1,15.7)--(46.1,0);
+ \draw[qcurve](38.3,0)--(38.3,12.6);
+ \node[above,vlabel,text=bookteal]at(30,15.1){$f(x)$};
+ \foreach \x/\s in {1.8/O,10.6/a,30.4/x,38.3/x,46.1/x}{\node[below,vlabel,text=bookteal]at(\x,0){$\s$};}
+ \draw[qaxis](37.0,-1.9)--(31.8,-1.9);\draw[qaxis](39.5,-1.9)--(44.55,-1.9);
+ \end{tikzpicture}}
+\gdef\BookVPlotMeanArea{\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \fill[vbluefill](11.2,0)--(11.2,7.1)..controls(15.3,15.8)and(20.0,13.7)..(24.0,9.0)
+ ..controls(29.3,2.9)and(34.8,.5)..(37,9.0)--(37,0)--cycle;
+ \draw[qaxis](-.4,0)--(42.2,0)node[right,vlabel,text=bookteal]{$x$};
+ \draw[qaxis](3,-8.1)--(3,17.0)node[right,vlabel,text=bookteal]{$y$};
+ \draw[qcurve](11.2,0)--(11.2,7.1)..controls(15.3,15.8)and(20.0,13.7)..(24,9)
+ ..controls(29.3,2.9)and(34.8,.5)..(37,9)--(37,0);
+ \draw[qcurve](11.2,0)rectangle(37,9);\draw[qguide](24,0)--(24,9);
+ \foreach \x/\s in {1.5/O,11.2/a,24/\xi,37/b}{\node[below,vlabel,text=bookteal]at(\x,0){$\s$};}
+ \node[above,vlabel,text=bookteal]at(24,12.6){$f(x)$};\end{tikzpicture}}
+\gdef\BookVPlotMeanRect{\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \fill[vbluefill](11.2,0)rectangle(36.4,9);
+ \draw[qaxis](0,0)--(42,0)node[right,vlabel,text=bookteal]{$x$};
+ \draw[qaxis](3.2,-8.1)--(3.2,17)node[right,vlabel,text=bookteal]{$y$};
+ \draw[qcurve](11.2,0)rectangle(36.4,9);
+ \draw[qguide](3.2,9)--(11.2,9);
+ \node[left,vlabel,text=bookteal]at(3.2,9){$f(\xi)$};
+ \foreach \x/\s in {1.7/O,11.2/a,36.4/b}{\node[below,vlabel,text=bookteal]at(\x,0){$\s$};}
+ \end{tikzpicture}}
+\gdef\BookVPlotDiscontTypes{\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \node[hlabel,anchor=east]at(0,0){《全国硕士研究生招生考试数学考试大纲》考查四类间断点};
+ \draw[hline,decorate,decoration={brace,amplitude=.95mm}](3,-6.6)--(3,6.6);
+ \foreach \i/\s in {5.9/可去间断点,2/跳跃间断点,-2/无穷间断点,-5.9/振荡间断点}
+   {\node[hlabel,anchor=west]at(4,\i){\s};}
+ \draw[hline,decorate,decoration={brace,amplitude=.93mm}](18.9,7.1)--(18.9,.4);
+ \draw[hline,decorate,decoration={brace,amplitude=.93mm}](18.9,-.4)--(18.9,-7.1);
+ \node[hlabel,anchor=west]at(21.0,3.9){第一类间断点};
+ \node[hlabel,anchor=west]at(21.0,-3.9){第二类间断点};
+ \end{tikzpicture}}
+\gdef\BookVPlotSlopeApproach{\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[qaxis](0,0)--(39,0)node[right,vlabel,text=bookteal]{$x$};
+ \draw[qaxis](4,-6.2)--(4,17.1)node[right,vlabel,text=bookteal]{$y$};
+ \node[below left,vlabel,text=bookteal]at(4,0){$O$};
+ \foreach \x/\h/\belowmark/\abovemark in {20.7/10.6/X_1/Y_1,22.9/11.6/x/y,25.1/12.9/X_2/Y_2}{
+  \draw[qguide](\x,0)--(\x,\h);\fill[bookteal](\x,\h)circle[radius=.42mm];
+  \node[below,vlabel,text=bookteal]at(\x,0){$\belowmark$};
+  \node[above,vlabel,text=bookteal]at(\x,\h){$\abovemark$};}
+ \end{tikzpicture}}
+\input{assets/integration-242-251/oscillation-diagrams.tex}
+
+\input{assets/integration-242-251/note-figures.tex}

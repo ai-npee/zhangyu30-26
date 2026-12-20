@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=1mm,y=-1mm]
+ \path[use as bounding box](0,0)rectangle(149.0,70.0);
+ \node[be title]at(74.0,6.3){三向解题法};
+ \draw[be longarrow](5.78,19.45)--(5.78,66.95);
+ \foreach \t/\v in {检/21.9,索/35.0,思/48.2,路/61.45}
+  {\node[be rail text]at(1.55,\v){\t};}
+ \node[be target](a)at(87.4,27.1){\BookBGJ{optional-improper-comprehensive}{判断具体型反常积分的敛散性}};
+ \node[bg ink,anchor=south west]at([xshift=-17.55mm,yshift=.85mm]a.west){盯住目标};
+ \draw[be arrow]([xshift=-18.0mm]a.west)--([xshift=-1.4mm]a.west);
+ \node[be target,font=\bookhei\fontsize{12.3bp}{15.0bp}\selectfont](b)at(87.4,42.0)
+  {\BookBGJ{optional-improper-tooling}{恒等变形}};
+ \BookBEDetailArrow{b}
+ \node[be target,font=\bookhei\fontsize{12.9bp}{16.0bp}\selectfont](c)at(87.4,57.8)
+  {\BookBGJ{optional-improper-basic}{向 \(\displaystyle\int\frac1{x^p}\,\mathrm dx,\int\frac{\ln x}{x^p}\,\mathrm dx\) 靠近}};
+ \draw[be wire](a.south)--(b.north) (b.south)--(c.north);
+\end{tikzpicture}

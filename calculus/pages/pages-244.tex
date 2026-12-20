@@ -1,0 +1,56 @@
+% 原印244：例8.2承上，不补例牌。连续函数证明的青框跨原印245。
+\BookVPage{244}{15.8}{-.6}{16.8}
+\BookQChoiceGrid{ex-l08-002}{\BookHM{F(x)=\begin{cases}\ln\!\left(\sqrt{1+x^2}-x\right)\text{，}&x\le0\text{，}\\[.8mm](x+1)\cos x-\sin x\text{，}&x>0\end{cases}}}%
+ {\BookHM{F(x)=\begin{cases}\ln\!\left(\sqrt{1+x^2}-x\right)+1\text{，}&x\le0\text{，}\\[.8mm](x+1)\cos x-\sin x\text{，}&x>0\end{cases}}}%
+ {\BookHM{F(x)=\begin{cases}\ln\!\left(\sqrt{1+x^2}+x\right)\text{，}&x\le0\text{，}\\[.8mm](x+1)\sin x+\cos x\text{，}&x>0\end{cases}}}%
+ {\BookHM{F(x)=\begin{cases}\ln\!\left(\sqrt{1+x^2}+x\right)+1\text{，}&x\le0\text{，}\\[.8mm](x+1)\sin x+\cos x\text{，}&x>0\end{cases}}}
+\BookHGap{2.3}
+\begin{booknanalysis}
+$F'(x)=f(x)$．由 $f(x)$ 处处有定义得 $F(x)$ 处处可导，推出 $F(x)$ 处处连续．
+\end{booknanalysis}
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l08-002}{D}．\par
+\BookVTightLine{对于选项 \BookNChoiceRef{ex-l08-002}{A}：\BookHM{\lim_{x\to0^-}F(x)=0}，\BookHM{\lim_{x\to0^+}F(x)=1}，由于 $F(x)$ 在 $x=0$ 处左右极限不同，故 $F(x)$ 不连续．}
+\BookVTightLine{对于选项 \BookNChoiceRef{ex-l08-002}{C}：\BookHM{\lim_{x\to0^-}F(x)=0}，\BookHM{\lim_{x\to0^+}F(x)=1}，由于 $F(x)$ 在 $x=0$ 处左右极限不同，故 $F(x)$ 不连续．}
+由 $F'(x)=f(x)$ 知，$F(x)$ 必连续，故可排除 \BookNChoiceRef{ex-l08-002}{A}，\BookNChoiceRef{ex-l08-002}{C}．\par
+\BookVTightLine{对于选项 \BookNChoiceRef{ex-l08-002}{B}：当 $x>0$ 时，$F'(x)=\cos x-(x+1)\sin x-\cos x=-(x+1)\sin x\ne(x+1)\cos x$，故可排除 \BookNChoiceRef{ex-l08-002}{B}．}
+因此选 \BookNChoiceRef{ex-l08-002}{D}．
+\end{booksolution}
+\end{bookexample}
+\BookHGap{2.3}
+\BookQMinor{原函数（不定积分）存在定理}{minor-l08-indef-existence}{map-l08-indef-existence}
+\BookHGap{2.1}
+\BookIPartStart
+\BookIPart[part-l08-antiderivative-continuous]连续函数 $f(x)$ 必有原函数 $F(x)$．\par
+\BookHGap{2.65}
+\begin{bookhcontinuednote}{note-l08-primitive-proof}
+\BookNNoteLine{\BookNMark{v244-proof}{证明：}如果函数 $f(x)$ 在 $[a,b]$ 上连续，则函数 $F(x)=\BookVInt a x{f(t)}t$ 在 $[a,b]$ 上可导，且 \BookNUnder{v244-Fprime}{$F'(x)=f(x)$}．}\par
+\BookNAttachedText{v244-proof}{v244-paper}{west}{58.7}{10.0}{west}{\BookHCyan{不作要求，但最好在草稿本上写一遍，大致思路要懂}}
+\BookNOverlay{\draw[harr]([xshift=-4.1mm]v244-proof.north west)to[bend left=3](v244-paper.west);}
+\BookNArrowNote{v244-Fprime}{-15.7}{-5.2}{north}{south}{\BookHCyan{说明 $\BookVIndef{f(x)}=\BookVInt a x{f(t)}t+C$}}
+\BookHGap{2.15}
+\BookINoteCue{证}若 $x\in(a,b)$，取 $\Delta x$ 使 $x+\Delta x\in(a,b)$，则\par
+\BookHGap{1.8}
+\par\noindent\hbox to\linewidth{\hspace*{38.1mm}\BookHM{\begin{aligned}
+ \Delta F&=F(x+\Delta x)-F(x)=\BookVInt a {x+\Delta x}{f(t)}t-\BookVInt a x{f(t)}t\\[2.35mm]
+ &=\BookVInt a x{f(t)}t+\BookVInt x{x+\Delta x}{f(t)}t-\BookVInt a x{f(t)}t
+   =\BookVBoxedMath{v244-slice}{\BookVInt x{x+\Delta x}{f(t)}t}\text{，}
+\end{aligned}}\hfil\llap{\BookNMark{v244-sliceplot}{\scalebox{.74}{\BookVAsset{Slice}}}\hspace*{.92mm}}}\par
+\BookNOverlay{\draw[harr]([yshift=.18mm]v244-slice.north east)to[out=18,in=165]([xshift=5.95mm,yshift=.78mm]v244-slice.north east);}
+\BookHGap{2.45}
+\BookVZeroLine{使用\BookNRef{thm-l08-integral-mean}{积分中值定理}，有 \BookHM{\BookVInt x{x+\Delta x}{f(t)}t=f(\xi)\Delta x}，其中 $\xi$ 介于 $x$ 与 $x+\Delta x$ 之间，当 $\Delta x\to0$ 时，$\xi\to x$，于是}
+\BookHGap{8.1}
+\BookNMathCentre{F'(x)=\lim_{\Delta x\to0}\frac{\BookVBoxedMath{v244-dF}{\Delta F}}{\BookVBoxedMath{v244-dx}{\Delta x}}
+ =\lim_{\Delta x\to0}f(\xi)=
+ \lim_{\BookVBoxedMath{v244-xi}{\scriptstyle\xi\to x}}f(\xi)
+ \mathrel{\BookVBoxedMath{v244-eq}{=}}f(x)\text{．}}
+\BookNArrowNote{v244-dF}{4.0}{7.6}{south}{north}{\BookHCyan{积分形式}}
+\BookNArrowNote{v244-dx}{-1.8}{-4.2}{north}{south}{\BookHCyan{函数形式}}
+\BookNArrowNote{v244-eq}{.12}{8.8}{south}{north}{\BookHCyan{因为 $f(x)$ 连续}}
+\BookNAttachedText{v244-xi}{v244-near}{south}{0}{-1.85}{north}{\BookVAsset{Near}}
+\BookNOverlay{\draw[harr](v244-xi.south)--([yshift=.32mm]v244-near.north);}
+\BookHGap{6.8}
+若 $x=a$，取 $\Delta x>0$，则同理可证 $F'_+(a)=f(a)$；若 $x=b$，取 $\Delta x<0$，则同理可证 $F'_-(b)=f(b)$．\par
+\BookVTightLine{\textbf{注意：}当四则运算中出现不同形式的表达式时，需要化为统一的形式，本题借助了积分中值定理．}
+\BookICircStart
+\BookICirc[note-l08-primitive-aspects-1]\BookHM{\BookVIndef {f(x)}} 称为不定积分，表示全体原函数．

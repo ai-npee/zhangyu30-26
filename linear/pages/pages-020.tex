@@ -1,0 +1,76 @@
+% Source: printed 20 = PDF 28. Three expansions continue printed 19.
+\LinCanvasBegin{226}
+\LTMathFit{76.3}{13.25}{149.0}{%
+ \LinDet{a_{11}&a_{12}&a_{13}\\0&a_{22}&a_{23}\\0&0&a_{33}}
+ =+a_{11}a_{22}a_{33}+a_{12}a_{23}\mathbin{\cdot}0+a_{13}\mathbin{\cdot}0\mathbin{\cdot}0
+ -a_{13}a_{22}\mathbin{\cdot}0-a_{12}\mathbin{\cdot}0\mathbin{\cdot}a_{33}
+ -a_{11}\mathbin{\cdot}a_{23}\mathbin{\cdot}0=a_{11}a_{22}a_{33}\text{．}}
+\LTMathFit{76.3}{32.0}{149.0}{%
+ \LinDet{a_{11}&0&0\\a_{21}&a_{22}&0\\a_{31}&a_{32}&a_{33}}
+ =+a_{11}a_{22}a_{33}+0\mathbin{\cdot}0\mathbin{\cdot}a_{31}
+ +0\mathbin{\cdot}a_{21}\mathbin{\cdot}a_{32}
+ -0\mathbin{\cdot}a_{22}\mathbin{\cdot}a_{31}-0\mathbin{\cdot}a_{21}\mathbin{\cdot}a_{33}
+ -a_{11}\mathbin{\cdot}0\mathbin{\cdot}a_{32}=a_{11}a_{22}a_{33}\text{．}}
+\LTMathFit{76.3}{50.6}{149.0}{%
+ \LinDet{a_{11}&0&0\\0&a_{22}&0\\0&0&a_{33}}
+ =+a_{11}a_{22}a_{33}+0\mathbin{\cdot}0\mathbin{\cdot}0+0\mathbin{\cdot}0\mathbin{\cdot}0
+ -0\mathbin{\cdot}a_{22}\mathbin{\cdot}0-0\mathbin{\cdot}0\mathbin{\cdot}a_{33}
+ -a_{11}\mathbin{\cdot}0\mathbin{\cdot}0=a_{11}a_{22}a_{33}\text{．}}
+\LTSubTitle{6.65}{63.9}{lin-b2-antidiag}{副对角线行列式}
+\LTMathFit{76.15}{81.25}{149}{%
+ \LTDetGrid{antiUp}{4.63}{
+ a_{11}\&\cdots\&a_{1,n-1}\&a_{1n}\\a_{21}\&\cdots\&a_{2,n-1}\&0\\
+ \vdots\&\&\vdots\&\vdots\\a_{n1}\&\cdots\&0\&0\\}{
+ \LTDiag{antiUp-4-1}{antiUp-1-4}
+ \draw[LinR3Pen,line width=.147mm](antiUp-4-1.center)--(antiUp-1-1.center)--(antiUp-1-4.center);}
+ =
+ \LTDetGrid{antiLow}{4.63}{
+ 0\&\cdots\&0\&a_{1n}\\0\&\cdots\&a_{2,n-1}\&a_{2n}\\
+ \vdots\&\&\vdots\&\vdots\\a_{n1}\&\cdots\&a_{n,n-1}\&a_{nn}\\}{
+ \LTDiag{antiLow-4-1}{antiLow-1-4}
+ \draw[LinR3Pen,line width=.147mm](antiLow-4-1.center)--(antiLow-4-4.center)--(antiLow-1-4.center);}
+ =
+ \LTDetGrid{antiPure}{4.63}{
+ 0\&\cdots\&0\&a_{1n}\\0\&\cdots\&a_{2,n-1}\&0\\
+ \vdots\&\&\vdots\&\vdots\\a_{n1}\&\cdots\&0\&0\\}{\LTDiag{antiPure-4-1}{antiPure-1-4}}
+ =(-1)^{\frac{n(n-1)}2}a_{1n}a_{2,n-1}\cdots a_{n1}\text{．}}
+\LTPen{18.8}{93.0}{左上三角行列式}
+\LTPen{49.0}{93.0}{右下三角行列式}
+\LTPen{82.0}{93.0}{副对角线行列式}
+\LinBlueArrow(20.05,83.9)to[bend left=29](23.9,92.75);
+\LinBlueArrow(48.05,90.0)to[bend right=21](48.6,93.4);
+\LinBlueArrow(84.17,84.30)to[bend left=26](87.4,92.75);
+\LTLine{6.65}{99.8}{同样，可用\LinGo{lin-leibniz-def}{逆序数法}证明．}
+\LTLine{6.65}{106.2}{除了副对角线外，剩下的所有项，至少都会有一个0元素，故只有一项，且为}
+\LTMath{76.55}{113.0}{(-1)^{\tau(n(n-1)\cdots1)}
+ a_{1n}a_{2,n-1}\cdots a_{n1}
+ =(-1)^{\frac{n(n-1)}2}a_{1n}a_{2,n-1}\cdots a_{n1}\text{，}}
+\LTLine{0}{125.85}{其中\(\displaystyle \tau(n(n-1)\cdots1)=(n-1)+(n-2)+\cdots+1=\frac{(n-1+1)(n-1)}2=\frac{n(n-1)}2\)．}
+\LTSubTitle{6.65}{134.9}{lin-b2-laplace}{拉普拉斯展开式}
+\LTArrow{42.7,137.6}{46.2,137.6}
+\LTPen{47.0}{136.1}{分块矩阵求行列式}
+\LTLine{6.65}{146.6}{设\(\LinV A\)为\(m\)阶矩阵，\(\LinV B\)为\(n\)阶矩阵，则}
+\LTMath{75.3}{156.3}{%
+ \LinDet{\LinV A&\LinV O\\\LinV O&\LinV B}
+ =\LinDet{\LinV A&\LinV C\\\LinV O&\LinV B}
+ =\LinDet{\LinV A&\LinV O\\\LinV C&\LinV B}=|\LinV A||\LinV B|\text{，}}
+\LTMath{76.0}{169.15}{%
+ \LinDet{\LinV O&\LinV A\\\LinV B&\LinV O}
+ =\LinDet{\LinV C&\LinV A\\\LinV B&\LinV O}
+ =\LinDet{\LinV O&\LinV A\\\LinV B&\LinV C}=(-1)^{mn}|\LinV A||\LinV B|\text{．}}
+\LTPen{109.0}{161.3}{副对角线上元素换到主\\对角线上，交换的次数}
+\LinBlueArrow(92.0,167.5)to[bend left=11](108.4,163.1);
+\LTLine{6.65}{182.9}{\LTDemoPlain\bookwordspace
+ \(\LTMatGrid{ldblock}{4.8}{1\&0\\0\&2\\}{
+ \draw[LinR3Pen,dashed,line width=.15mm]($(ldblock-1-1.south west)!.5!(ldblock-2-1.north west)$)--
+ ($(ldblock-1-2.south east)!.5!(ldblock-2-2.north east)$);
+ \draw[LinR3Pen,dashed,line width=.15mm]($(ldblock-1-1.north east)!.5!(ldblock-1-2.north west)$)--
+ ($(ldblock-2-1.south east)!.5!(ldblock-2-2.south west)$);}\)．}
+\LTMath{76}{201.2}{%
+ \LTMatGrid{blockfive}{4.64}{1\&0\&1\&0\&0\\2\&0\&4\&0\&0\\5\&1\&1\&0\&0\\0\&0\&0\&2\&3\\0\&0\&0\&7\&9\\}{
+  \LTFrame{blockfive-1-1}{blockfive-3-3}\LTFrame{blockfive-4-4}{blockfive-5-5}
+  \node[text=LinR3Pen,anchor=south,inner sep=0pt]at(blockfive-1-2.north){$\LinV A$};
+  \node[text=LinR3Pen,anchor=north,inner sep=0pt]at($(blockfive-5-4.south)!.5!(blockfive-5-5.south)$){$\LinV B$};}
+ =\LinMat{\LinV A_{3\times3}&\LinV O\\\LinV O&\LinV B_{2\times2}}\text{．}}
+\LinCanvasEnd
+

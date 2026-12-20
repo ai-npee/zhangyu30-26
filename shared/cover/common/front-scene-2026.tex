@@ -1,0 +1,35 @@
+% Colors and measured affine locations for this 30-lecture print only.
+\ZYUJThirtySetColour{SkyA}{21213B}
+\ZYUJThirtySetColour{SkyB}{24243E}
+\ZYUJThirtySetColour{Mid}{2D3050}
+\ZYUJThirtySetColour{Wash}{3D547F}
+\ZYUJThirtySetColour{Lake}{272744}
+\ZYUJThirtySetColour{LakeLow}{242541}
+\ZYUJThirtySetColour{Ripple}{456292}
+\ZYUJThirtySetColour{Hull}{101522}
+\ZYUJThirtySetColour{BoatSky}{A0AFC3}
+\ZYUJThirtySetColour{BoatBlue}{415575}
+\ZYUJThirtySetColour{Dark}{182034}
+\ZYUJThirtySetColour{Dawn}{282C44}
+\ZYUJThirtySetColour{Dusk}{292D4C}
+\ZYUJThirtySetColour{Night}{22223F}
+\ZYUJThirtySetColour{Glow}{384567}
+\def\ZYUJThirtyBrushPlacement{\ZYUJThirtySharedBrush{6.6}{7.4}{0.89}{0.848}}
+\def\ZYUJThirtySkiffPlacement{\ZYUJThirtySharedSkiff{2.01}{6.9}{1.4335}{0.91}}
+\def\ZYUJThirtyWaterOpacity{1.14}
+\def\ZYUJThirtyRidges{%
+\shade[top color=ZYUJCoverGlow,bottom color=ZYUJCoverSkyB,opacity=.32]
+ (0,3.6).. controls (9.2,4.8) and (13.2,3.37)..(18,4.2)
+ .. controls (22,5.7) and (28.7,4.25)..(33.7,4.93)
+ .. controls (40.2,6.72) and (51.9,6.88)..(59.2,7.6)
+ .. controls (76,5.9) and (91.6,4.25)..(100,5.2)
+ --(100,14)..controls(67,12.8)and(32,13.4)..(0,12)--cycle;
+\shade[top color=ZYUJCoverSkyB,middle color=ZYUJCoverGlow,bottom color=ZYUJCoverDawn,opacity=.33]
+ (0,24)..controls(26,23.1)and(39,28.6)..(59,29.6)
+ ..controls(72,28.2)and(89,30.8)..(100,29.7)
+ --(100,37)..controls(64,37.5)and(32,37.2)..(0,38)--cycle;
+\shade[top color=ZYUJCoverDusk,bottom color=ZYUJCoverLakeLow,opacity=.58]
+ (0,50)..controls(20,53.1)and(35,48.8)..(57,51.2)
+ ..controls(79,47.2)and(90,46.4)..(100,45.2)
+ --(100,68)..controls(76,63.2)and(26,61.3)..(0,63)--cycle;
+}

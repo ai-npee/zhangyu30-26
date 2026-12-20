@@ -1,0 +1,70 @@
+% Finish maximum likelihood, then two actual sections of estimator assessment, then 6.7's table only.
+\bookbody{9.54}{20.25}
+\par\probstep[p6ml-parameter]求参数
+ $\left\{\begin{array}{@{}l@{}}
+ \text{若似然函数\bookwordmark{p6mlecritical}{有驻点}，则令}
+ \displaystyle\frac{\mathrm dL}{\mathrm d\theta}=0\text{或}
+ \displaystyle\frac{\mathrm d(\ln L)}{\mathrm d\theta}=0\text{，解出$\widehat\theta$，}\\[1.15mm]
+ \text{若似然函数\bookwordmark{p6mlenocritical}{无驻点（单调）}，则用定义求$\widehat\theta$，}\\[1.15mm]
+ \text{若似然函数为\bookwordmark{p6mleconstant}{常数}，则用定义求$\widehat\theta$，此时$\widehat\theta$不唯一．}
+ \end{array}\right.$
+\vspace{.95mm}
+\par\probstep[p6ml-invariance]最大似然估计量的不变性原则．
+\par 设$\widehat\theta$是总体分布中未知参数$\theta$的最大似然估计，函数
+ \bookwordanchor{p6invCondition}{$u=u(\theta)$具有反函数}，\bookwordanchor{p6invResult}{则}$\widehat u=u(\widehat\theta)$是$u(\theta)$的最大似然估计，
+如$\widehat\theta$是$\theta$的最大似然估计，则$\mathrm e^{\widehat\theta}$是$\mathrm e^\theta$的最大似然估计．
+\probAside{\probShapeMark{p6invCondition}
+ \tikz[remember picture,overlay]{
+  \node[anchor=south,inner sep=.1mm](p6invLogic)at([xshift=10.45mm,yshift=7.85mm]p6invCondition.north)
+    {\bookannotation{充分条件}};
+  \draw[probsixarrow]([yshift=.6mm]p6invCondition.north)
+   ..controls([xshift=-5.2mm,yshift=.4mm]p6invLogic.south west)
+   and([xshift=3.9mm,yshift=.4mm]p6invLogic.south east)
+   ..([xshift=.07mm,yshift=1.14mm]p6invResult.north east);}}
+\vspace{5.25mm}
+\bookconcept{l6criterion}{估计量的评价标准（仅数学一）}
+\probresetsteps
+\par\probBTenMapStep{l6unbiased}{无偏性}．
+\par 对于估计量$\widehat\theta$，若$E\widehat\theta=\theta$，则称$\widehat\theta$为$\theta$的无偏估计量．
+\par\probBTenMapStep{l6efficient}{有效性（最小方差性）}．
+\par 若$E\widehat\theta_1=\theta,\ E\widehat\theta_2=\theta$，即$\widehat\theta_1,\ \widehat\theta_2$
+ \bookwordanchor{p6criterionpre}{均是$\theta$的无偏估计量}，当$D\widehat\theta_1<D\widehat\theta_2$时，称$\widehat\theta_1$比$\widehat\theta_2$有效．
+\probAside{\booklinkaside{p6criterionpre.north}{8.45mm}{7.25mm}{25}{判断有效性的前提}}
+\vspace{.95mm}
+\par\probBTenMapStep{l6consistent}{一致性（相合性）}（\bookwordanchor{p6inftycons}{只针对大样本$n\to\infty$}）．
+\par 若$\widehat\theta$为$\theta$的估计量，对任意$\varepsilon>0$，有
+\probAside{\probShapeMark{p6inftycons}
+ \tikz[remember picture,overlay]{\draw[probsixarrow](p6inftycons.east)to[out=-3,in=171]
+  ([xshift=113.2mm,yshift=-119.25mm]current page.north west);}
+ \probAt{113.7mm}{112.3mm}{\shortstack[l]{一般用以下两种方法：\\[1.65mm]
+  \bookcircled{1}\hyperref[l4cheb]{切比雪夫不等式}$\displaystyle P\{|X-EX|\geqslant\varepsilon\}\leqslant\frac{DX}{\varepsilon^2}$；\\[1.7mm]
+  \bookcircled{2}\hyperref[l5khinchin]{辛钦大数定律}（独立同分布、$EX$存在）\\[1.7mm]
+  \hspace{3.35mm}$\Rightarrow\overline X\probPto EX$\\[1.7mm]
+  均值依概率收敛到数学期望}}}
+\vspace{2.6mm}
+\probDisplay{\hspace{-12.2mm}\text{\probheadstars{1}}\lim_{n\to\infty}P\{|\widehat\theta-\theta|\geqslant\varepsilon\}=0,}
+\vspace{2.95mm}
+\par\noindent 或
+\vspace{2.35mm}
+\probDisplay{\text{\probheadstars{1}}\lim_{n\to\infty}P\{|\widehat\theta-\theta|<\varepsilon\}=1,}
+\vspace{1.2mm}
+\par\noindent 即当\bookwordmark{p6consnotation}{$\widehat\theta\probPto\theta$}时，称$\widehat\theta$为$\theta$的一致（或相合）估计．
+\probAside{\probAt{16.65mm}{163.6mm}{$\widehat\theta$依概率收敛到$\theta$}}
+\vspace{8.45mm}
+\bookconcept{l6estmoments}{估计量的数字特征与收敛性（仅数学三）}
+\probAside{\probAt{91.25mm}{180.2mm}{主要考计算}
+ \tikz[remember picture,overlay]{\draw[probsixarrow]([xshift=86.55mm,yshift=-178.7mm]current page.north west)
+  to[out=-48,in=163]([xshift=90.3mm,yshift=-181.15mm]current page.north west);}}
+\probresetsteps
+\par\probBTenMapStep{l6estmean}{求$E\widehat\theta$}．
+\par\probBTenMapStep{l6estvar}{求$D\widehat\theta$}．
+\par\probBTenMapStep{l6estconverge}{验证$\widehat\theta$是否依概率收敛到$\theta$}，即是否有$\widehat\theta\probPto\theta$，即对任意$\varepsilon>0$，有
+\vspace{1.35mm}
+\probDisplay{\lim_{n\to\infty}P\{|\widehat\theta-\theta|\geqslant\varepsilon\}=0
+ \text{或}\lim_{n\to\infty}P\{|\widehat\theta-\theta|<\varepsilon\}=1\text{．}}
+\vspace{2.6mm}
+\begin{bookexample}\probnewex{prob6-est-discrete}
+设总体$X$的\probBNineTextLink{p67table-text}{p67table}{概率分布}为
+\vspace{1.05mm}
+\probwide{\input{pages/figures/p141-ex67-mass-table}}
+% The parameter condition, sample values and the question are on printed 142.

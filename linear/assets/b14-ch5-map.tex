@@ -1,0 +1,61 @@
+% Original logic, labels and handwritten connectors, without scanned ink.
+\tikzset{b14map/.style={anchor=west,inner xsep=1.63mm,inner ysep=1.20mm,outer sep=0,
+ font=\fontsize{10.06bp}{11bp}\selectfont,draw=LinR3BandHair,fill=LinR3BandPaper!73!white,
+ line width=.145mm,dash pattern=on .59mm off .37mm},
+ b14wire/.style={draw=LinR3BandInk,line width=.172mm}}
+\node[b14map](b14-eig)at(18.57,69.61){\BFourteenMapHere{eig-main}{特征值与特征向量}};
+\node[b14map](b14-ed)at(56.54,62.03){\BFourteenMapHere{eig-definition}{定义}};
+\node[b14map](b14-em)at(56.54,69.61){\BFourteenMapHere{eig-solve}{求法}};
+\node[b14map](b14-ep)at(56.54,77.07){\BFourteenMapHere{eig-properties}{性质与重要结论}};
+\node[b14map](b14-sim)at(18.57,145.23){\BFourteenMapHere{sim-main}{相似}};
+\node[b14map](b14-simm)at(34.71,105.23){\BFourteenMapHere{sim-matrix}{矩阵的相似}};
+\node[b14map](b14-sd)at(63.13,90.18){\BFourteenMapHere{sim-definition}{定义}};
+\node[b14map](b14-sp)at(63.13,97.73){\BFourteenMapHere{sim-properties}{性质}};
+\node[b14map](b14-st)at(63.13,105.23){\BFourteenMapHere{sim-theory}{重要结论}};
+\node[b14map](b14-sq)at(63.13,112.98){\BFourteenMapHere{sim-criteria}{两个矩阵是否相似的判别}};
+\node[b14map](b14-sa)at(63.13,120.26){\BFourteenMapHere{sim-parameter}{反求参数}};
+\node[b14map](b14-diag)at(34.71,145.23){\BFourteenMapHere{diag-matrix}{矩阵的相似对角化}};
+\node[b14map](b14-dd)at(74.11,129.70){\BFourteenMapHere{diag-definition}{定义}};
+\node[b14map](b14-dc)at(74.11,137.68){\BFourteenMapHere{diag-criteria}{可相似对角化的条件}};
+\node[b14map](b14-tn)at(117.42,133.54){\BFourteenMapHere{diag-necessary}{两个充要}};
+\node[b14map](b14-ts)at(117.42,141.66){\BFourteenMapHere{diag-sufficient}{两个充分}};
+\node[b14map](b14-ds)at(74.11,145.23){\BFourteenMapHere{diag-steps}{基本步骤}};
+\node[b14map](b14-da)at(74.11,153.28){\BFourteenMapHere{diag-back-a}{反求\(\BS A\)}};
+\node[b14map](b14-dpow)at(74.11,161.20){\BFourteenMapHere{diag-power}{求\(\BS A^k\)与\(f(\BS A)\)}};
+\node[b14map](b14-real)at(34.71,170.40){\BFourteenMapHere{diag-real-symmetric}{\LinUnderline{实对称矩阵}的相似对角化}};
+\draw[b14wire]
+ (b14-eig.west)--(15.53,69.61)--(15.53,145.23)--(b14-sim.west)
+ (b14-eig.east)--(53.76,69.61)
+ (b14-ed.west)--(53.76,62.03)--(53.76,77.07)--(b14-ep.west)
+ (53.76,69.61)--(b14-em.west)
+ (b14-sim.east)--(31.80,145.23)
+ (b14-simm.west)--(31.80,105.23)--(31.80,170.40)--(b14-real.west)
+ (31.80,145.23)--(b14-diag.west)
+ (b14-simm.east)--(60.09,105.23)
+ (b14-sd.west)--(60.09,90.18)--(60.09,120.26)--(b14-sa.west)
+ (60.09,97.73)--(b14-sp.west) (60.09,105.23)--(b14-st.west) (60.09,112.98)--(b14-sq.west)
+ (b14-diag.east)--(71.36,145.23)
+ (b14-dd.west)--(71.36,129.70)--(71.36,161.20)--(b14-dpow.west)
+ (71.36,137.68)--(b14-dc.west) (71.36,145.23)--(b14-ds.west) (71.36,153.28)--(b14-da.west)
+ (b14-dc.east)--(114.28,137.68)
+ (b14-tn.west)--(114.28,133.54)--(114.28,141.66)--(b14-ts.west);
+\LTPen{21.94}{50.60}{最重要的是求解特征值、特征向量}
+\LinBlueArrow(26.61,66.37)..controls(25.92,62.35)and(28.12,57.29)..(32.31,55.47);
+\LTPen{72.76}{82.77}{相似是比等价（同型、秩相等）更复杂的关系\\[.39mm]
+ （什么是相似？为什么相似？怎么相似？）}
+\LinBlueArrow(42.76,101.60)..controls(45.22,90.40)and(54.31,80.42)..(72.40,84.20);
+\BThirteenMathInk{43.11}{114.07}{\BS A\sim\text{\BTwelveInkBox{\(\BS B\)}}}
+\LinBlueArrow(46.04,108.69)..controls(47.30,110.22)and(46.71,111.22)..(46.35,111.72);
+\BThirteenMathInk{50.55}{135.46}{\text{\BTwelveInkBox{\(\BS A\)}}\sim\text{\BTwelveInkBox{\(\BS\Lambda\)}}}
+\LTPen{42.06}{123.50}{特殊化}
+\LinBlueArrow(46.13,115.97)..controls(50.91,119.33)and(53.71,125.52)..(53.15,133.58);
+\LinBlueArrow(43.87,141.94)..controls(42.22,137.81)and(43.58,136.22)..(46.94,135.59);
+\BThirteenMathInk{51.21}{162.70}{\text{\BTwelveInkBox{\(\BS A^{\mathrm T}=\BS A\)}}\sim\BS\Lambda}
+\LTPen{52.58}{150.21}{特殊化}
+\LinBlueArrow(48.23,137.29)..controls(54.43,143.66)and(52.22,154.08)..(49.56,160.40);
+\LinBlueArrow(41.11,167.18)..controls(40.95,164.36)and(42.05,162.13)..(43.85,162.39);
+\LTPen{15.84}{177.55}{\BFPointSmall1\,初等变换化标准形}
+\BThirteenMathInk{35.78}{186.79}{\BS A\to\BS B_1\to\BS B_2\to\cdots\to\LinMat{\BS E_r&\BSZero\\\BSZero&\BSZero}}
+\LTPen{15.84}{191.76}{\BFPointSmall2\,相似对角化}
+\BThirteenMathInk{31.11}{200.92}{\BS A\sim\BS B_1\sim\BS B_2\sim\LinMat{\lambda_1&&\\&\ddots&\\&&\lambda_n}}
+\LinBlueArrow(34.85,146.06)..controls(21.42,152.43)and(18.88,162.31)..(28.65,176.27);

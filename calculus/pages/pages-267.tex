@@ -1,0 +1,62 @@
+% 原印267：无穷区间、无界函数两种比较判别法，末注「两个重要结论」续268。
+\BookRVPage{267}{19.28}{.15}
+\BookRVSub{敛散性的判别法}{minor-l08-improper-test}{improper-test}
+\vspace{2.2mm}
+\indent (1) 无穷区间．\par
+\indent \BookRVAnchor{def-l08-comparison-infinite}\textbf{比较判别法}\quad 设函数$f(x)$，$g(x)$在区间$[a,+\infty)$上连续，并且$0\leqslant
+ \BookRVBox{ineq267a}{f(x)\leqslant g(x)}(a\leqslant x<+\infty)$，则%
+ \BookRVBlueNoteOn{ineq267a.north}{7.15}{5.65}{53}{利用不等式放缩}%
+ \BookSNotes{\draw[bookbluecurve]([xshift=-6.1mm,yshift=-1.50mm]ineq267a.south west)--([xshift=20.8mm,yshift=-1.50mm]ineq267a.south east);}\par
+\vspace{1.15mm}
+\BookPInlineGraph{.573}{%
+ \indent\BookCirc{1}当$\BookRVInt a{+\infty}{g(x)}$收敛时，$\BookRVInt a{+\infty}{f(x)}$收敛；\par
+ \vspace{2.25mm}
+ \indent\BookCirc{2}当$\BookRVInt a{+\infty}{f(x)}$发散时，$\BookRVInt a{+\infty}{g(x)}$发散．
+}{\input{pages/figures/figure-267-compare-infinite}}
+\vspace{.85mm}
+\noindent\hspace*{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{\BookStar\,\BookRVAnchor{def-l08-comparison-infinite-limit}\textbf{比较判别法的极限形式}\quad
+ 设函数$f(x)$，$g(x)$在区间$[a,+\infty)$上连续，且$f(x)\geqslant0$，$g(x)>0$，
+ \BookRVBoxDown{\lim_{x\to+\infty}\dfrac{f(x)}{g(x)}}{计算极限}$=\lambda$}\par
+\noindent （有限或$\infty$），则\par
+\vspace{4.75mm}
+\indent\BookCirc{1}当\BookSBox{a1267}{$\lambda\ne0$且$\lambda\ne\infty$}时，
+ $\BookRVInt a{+\infty}{f(x)}$与$\BookRVInt a{+\infty}{g(x)}$有相同的敛散性；%
+ \BookRVBlueNoteOn{a1267.north}{14.75}{5.22}{40}{说明$f(x)$，$g(x)$是同阶无穷小}\par
+\vspace{4.35mm}
+\indent\BookCirc{2}当\BookRVBox{a2267}{\lambda=0}时，若$\BookRVInt a{+\infty}{g(x)}$收敛，则$\BookRVInt a{+\infty}{f(x)}$也收敛；%
+ \BookRVBlueNoteOn{a2267.north}{8.75}{5.5}{45}{$f(x)$趋于$0$的速度比$g(x)$更快}\par
+\vspace{4.05mm}
+\indent\BookCirc{3}当\BookRVBox{a3267}{\lambda=\infty}时，若$\BookRVInt a{+\infty}{g(x)}$发散，则$\BookRVInt a{+\infty}{f(x)}$也发散．%
+ \BookRVBlueNoteOn{a3267.north}{8.35}{5.20}{50}{$g(x)$趋于$0$的速度比$f(x)$更快}\par
+\vspace{2.65mm}
+\indent (2) 无界函数．\par
+\indent \BookRVAnchor{def-l08-comparison-singular}\textbf{比较判别法}\quad 设$f(x)$，$g(x)$在$(a,b]$上连续，瑕点同为$x=a$，并且$0\leqslant
+ \BookRVBox{ineq267b}{f(x)\leqslant g(x)}(a<x\leqslant b)$，则%
+ \BookRVBlueNoteOn{ineq267b.north}{8.0}{5.05}{57}{利用不等式放缩}%
+ \BookSNotes{\draw[bookbluecurve]([xshift=-6.1mm,yshift=-1.50mm]ineq267b.south west)--([xshift=20.8mm,yshift=-1.50mm]ineq267b.south east);}\par
+\vspace{1.15mm}
+\BookPInlineGraph{.573}{%
+ \indent\BookCirc{1}当$\BookRVInt ab{g(x)}$收敛时，$\BookRVInt ab{f(x)}$收敛；\par
+ \vspace{2.5mm}
+ \indent\BookCirc{2}当$\BookRVInt ab{f(x)}$发散时，$\BookRVInt ab{g(x)}$发散．
+}{\input{pages/figures/figure-267-compare-singular}}
+\vspace{1.3mm}
+\indent \BookRVAnchor{def-l08-comparison-singular-limit}\textbf{比较判别法的极限形式}\quad
+ 设$f(x)$，$g(x)$在$(a,b]$上连续，瑕点同为$x=a$，并且$f(x)\geqslant0$，$g(x)>0(a<x\leqslant b)$，
+ \BookRVBox{calc267b}{\lim_{x\to a^+}\dfrac{f(x)}{g(x)}}$=\lambda$（有限或$\infty$），则%
+ \BookRVBlueNoteOn{calc267b.north east}{35.8}{-1.23}{-2}{计算极限}\par
+\vspace{4.55mm}
+\indent\BookCirc{1}当\BookSBox{b1267}{$\lambda\ne0$且$\lambda\ne\infty$}时，
+ $\BookRVInt ab{f(x)}$与$\BookRVInt ab{g(x)}$有相同的敛散性；%
+ \BookRVBlueNoteOn{b1267.north}{15.0}{5.26}{43}{说明$f(x)$，$g(x)$是同阶无穷大}\par
+\vspace{4.45mm}
+\indent\BookCirc{2}当\BookRVBox{b2267}{\lambda=0}时，若$\BookRVInt ab{g(x)}$收敛，则$\BookRVInt ab{f(x)}$也收敛；%
+ \BookRVBlueNoteOn{b2267.north}{8.85}{5.05}{48}{$g(x)$趋于$\infty$的速度比$f(x)$更快}\par
+\vspace{4.05mm}
+\indent\BookCirc{3}当\BookRVBox{b3267}{\lambda=\infty}时，若$\BookRVInt ab{g(x)}$发散，则$\BookRVInt ab{f(x)}$也发散．%
+ \BookRVBlueNoteOn{b3267.north}{8.8}{4.95}{42}{$f(x)$趋于$\infty$的速度比$g(x)$更快}\par
+\vspace{3.9mm}
+\begin{bookUcontinuednote}{note-l08-improper-p-tests}
+\begin{booknote}[before skip=2.25mm,after skip=0pt,top=1.9mm,bottom=1.82mm]
+两个重要结论．
+\end{booknote}

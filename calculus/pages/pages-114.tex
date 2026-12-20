@@ -1,0 +1,45 @@
+% 原印114，物理123。两例完整；例1.15的两处引用保留真目标（合订有效）。
+\BookFPage{114}\vspace*{-1.45mm}
+\begin{bookexample}{ex-l01-036}
+已知 $\displaystyle f(x)=\begin{cases}
+   (\cos x)^{x^{-2}},&x\ne0,\\[1.1mm]
+   a,&x=0
+ \end{cases}$，在 $x=0$ 处连续，则 $a=\BookBlank$．
+\BookAnalysis{$\displaystyle\lim_{x\to x_0}f(x)=f(x_0)\Leftrightarrow f(x)$ 在 $x_0$ 处连续．}
+\begin{booksolution}
+应填 $\mathrm e^{-\frac12}$．
+\par\vspace{2.95mm}\indent $\displaystyle\lim_{x\to0}f(x)=\lim_{x\to0}(\cos x)^{x^{-2}}\BookFReason{“$1^\infty$”}\mathrm e^A$，式中
+ $\displaystyle A=\lim_{x\to0}\dfrac{\cos x-1}{x^2}=-\dfrac12$，故 $\displaystyle\lim_{x\to0}f(x)=\mathrm e^{-\frac12}$．
+\par\vspace{2.95mm}\indent 又 $f(x)$ 在 $x=0$ 处连续，所以 $\displaystyle a=\lim_{x\to0}f(x)=\mathrm e^{-\frac12}$．
+\end{booksolution}
+\BookMethod{计算 $\displaystyle\lim_{x\to x_0}f(x)$ 即可．}
+\BookFormula{$\lim u(x)^{v(x)}=\mathrm e^{\lim v(x)[u(x)-1]}$．}
+\end{bookexample}
+\vspace{4.15mm}
+\begin{bookexample}{ex-l01-037}
+函数 $\displaystyle f(x)=\BookFDiscontRatio$ 的\BookFLine{p114second}{第二类间断点}的个数为（\hspace{5.2mm}）．
+\BookFOptionsLine{$1$}{$2$}{$3$}{$4$}
+\BookAnalysis{找无定义点和分段函数的分界点，求 $\displaystyle\lim_{x\to x_0}f(x)$，进而判断间断点类型．}
+\begin{booksolution}
+应选(C).
+\par
+本题考查初等函数的连续性、间断点、间断点分类等基本概念，考查利用等价无穷小替换及洛必达法则求极限的方法，是一道考查基本概念和简单运算的题目．
+\par\vspace{.75mm}
+$f(x)$ 的定义域为 $\{x\mid x\in(-\infty,+\infty),x\ne-1,x\ne0,x\ne1,x\ne2\}$，而初等函数在定义域内是连续的，所以该函数的所有间断点是 $-1,\ 0,\ 1,\ 2$．由于
+\par\vspace{3.05mm}
+\BookBodyMath{\lim_{x\to-1}f(x)=\lim_{x\to-1}\BookFDiscontRatio=\infty\text{，}}
+\vspace{4.20mm}
+\BookBodyMath{\lim_{x\to2}f(x)=\lim_{x\to2}\BookFDiscontRatio=\infty\text{，}}
+\par\vspace{2.50mm}\noindent 由\BookFLink{ex-l01-015}{例1.15}知，
+\vspace{1.05mm}
+\BookBodyMath{\lim_{x\to1^+}f(x)=\infty\text{，}}
+\vspace{3.55mm}
+\BookBodyMath{\lim_{x\to0}f(x)=\lim_{x\to0}\BookFDiscontRatio
+  =-\dfrac1{2\mathrm e}\lim_{x\to0}\dfrac{\ln(1+x)}{\mathrm e^x-1}=-\dfrac1{2\mathrm e}\text{，}}
+\par\vspace{.7mm}\noindent 因此 $x=0$ 是函数的可去间断点，而其余3个点均为函数的第二类间断点，故选(C).
+\end{booksolution}
+\BookMethod{间断点找无定义点和分段函数的分界点．}
+\BookFormula{$\mathrm e^\infty$ 要分 $\mathrm e^{+\infty}$，$\mathrm e^{-\infty}$．}
+\end{bookexample}
+\noindent\tikz[overlay,remember picture]{
+ \node[anchor=south,inner sep=0pt]at([yshift=1.50mm,xshift=4.1mm]p114second.north){\BookSmallHand{回忆：\BookFLink{ex-l01-015}{例1.15}}};}\par

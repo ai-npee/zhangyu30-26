@@ -1,0 +1,14 @@
+\par\noindent\hspace{5.3mm}%
+\begin{tikzpicture}[bookbluegraph,x=5.15mm,y=6.1mm]
+ \node[align=left,anchor=east]at(-2.65,.62){\BookBodyBlueInline{如 $\displaystyle\int_{\frac34\pi}^{\frac54\pi}|\sin x|\,\mathrm dx=2-\sqrt2$}};
+ \draw[bookbluedir](-2.73,.63)--(-.70,.63);
+ \path[fill=bookline!52!white] (2.3562,0)--(2.3562,.7071)
+  -- plot[domain=2.3562:pi,samples=26](\x,{sin(deg(\x))})--(pi,0)--cycle;
+ \path[fill=bookline!52!white] (pi,0)
+  plot[domain=pi:3.927,samples=26](\x,{-sin(deg(\x))})--(3.927,0)--cycle;
+ \draw[bookbluecurve,domain=0:2*pi,samples=100]plot(\x,{abs(sin(deg(\x)))});
+ \draw[bookbluecurve](2.3562,0)--(2.3562,.7071) (3.927,0)--(3.927,.7071);
+ \draw[bookbluedir](-.63,0)--(7.72,0)node[below]{$x$};
+ \draw[bookbluedir](0,-.97)--(0,2.22)node[left]{$y$};
+ \node[below left]at(0,0){$O$};\node[below]at(2.3562,0){$\frac34\pi$};\node[below]at(3.927,0){$\frac54\pi$};
+\end{tikzpicture}\par

@@ -1,0 +1,80 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0132-0141}[2026/12/19 Source-native numbered limits continuation]
+\RequirePackage{foundationcalculus-body-0122-0131}
+\newcommand\BookIPace{\BookHPace{17.0}\setlength\parskip{.70mm}}
+\newcommand\BookIEnterIngress{}
+\newcommand\BookIExitIngress{\end{bookhcontinuednote}}
+\newcommand\BookILeaf[1]{\hypertarget{calculus-print-#1}{}}
+\newcommand\BookIMark[1]{\tikz[overlay,remember picture,baseline=0pt]{\coordinate (#1)at(0,0);}}
+\newcommand\BookILine[2]{\tikz[remember picture,baseline=(#1.base)]{%
+ \node[inner sep=0pt,outer sep=0pt,anchor=base](#1){#2};
+ \draw[hline]([yshift=-.48mm]#1.south west)--([yshift=-.48mm]#1.south east);}}
+\newcommand\BookIBox[2]{\tikz[remember picture,baseline=(#1.base)]{%
+ \node[anchor=base,inner sep=.48mm,outer sep=0pt,draw=bookline,line width=.19mm](#1){#2};}}
+\newcommand\BookIBlue[1]{\BookHCyan{#1}}
+\newcommand\BookIHop[3]{\tikz[remember picture,overlay]{\draw[harr](#1)to[bend right=#3](#2);}}
+\newcommand\BookILim{\lim_{n\to\infty}}
+\newcommand\BookIRefEx[2]{\BookHRef{#1}{例#2}}
+\newcounter{bookimethod}
+\newcounter{bookicircowner}
+\newcounter{bookicirc}[bookicircowner]
+\renewcommand\theHbookicirc{\arabic{bookicircowner}.\arabic{bookicirc}}
+\newcounter{bookipartowner}
+\newcounter{bookipart}[bookipartowner]
+\renewcommand\theHbookipart{\arabic{bookipartowner}.\arabic{bookipart}}
+\newcounter{bookiprinciple}
+\newcommand\BookICircStart{\stepcounter{bookicircowner}}
+\NewDocumentCommand\BookICirc{o}{\refstepcounter{bookicirc}\IfValueT{#1}{\label{#1}}%
+ \BookCirc{\value{bookicirc}}\ignorespaces}
+\newcommand\BookIPartStart{\stepcounter{bookipartowner}}
+\NewDocumentCommand\BookIPart{o}{\refstepcounter{bookipart}\IfValueT{#1}{\label{#1}}%
+ (\arabic{bookipart})\hspace{.22em}\ignorespaces}
+\NewDocumentCommand\BookIMethod{o}{\par\stepcounter{bookimethod}\indent
+ \IfValueT{#1}{\BookStar\,}\alph{bookimethod}.\hspace{.22em}\ignorespaces}
+\newcommand\BookIPrinciple{\stepcounter{bookiprinciple}\textbf{原理\chinese{bookiprinciple}}\quad\ignorespaces}
+\newcommand\BookIProofMark{\tikz[x=1mm,y=1mm,baseline=2.25mm]{
+ \fill[ZYThirtyBadgeInk](.02,.25)--(.02,5.05)..controls(.02,5.49)and(.36,5.79)..(.81,5.79)
+ --(4.42,5.79)..controls(4.86,5.79)and(5.20,5.49)..(5.20,5.05)--(5.20,.25)
+ ..controls(5.20,.06)and(5.03,.02)..(4.89,.10)--(2.60,1.18)--(.31,.10)
+ ..controls(.17,.02)and(.02,.06)..(.02,.25)--cycle;
+ \node[anchor=base,inner sep=0pt,outer sep=0pt,text=white,
+ font=\normalfont\ZYThirtyKaiti\fontsize{10.55bp}{11bp}\selectfont]at(2.61,2.25){证};}}
+\newenvironment{bookiproof}{\par\smallskip\indent\BookIProofMark\nobreak\hspace{.38em}\ignorespaces}{\par}
+\newcommand\BookISelfBadge{\tikz[x=1mm,y=1mm,baseline=1.10mm]{
+ \fill[bookblue,rounded corners=.54mm](0,0)rectangle(14.7,4.30);
+ \fill[bookpaper] (7.33,.33)rectangle(14.18,3.97);
+ \node[anchor=base,text=white,inner sep=0pt,font=\bookkai\fontsize{8.65bp}{9.2bp}\selectfont]at(3.73,1.1){一题};
+ \node[anchor=base,text=bookteal,inner sep=0pt,font=\bookkai\bfseries\fontsize{8.65bp}{9.2bp}\selectfont]at(10.8,1.1){一练};}}
+\newenvironment{bookiselfcheck}[1]{\par\phantomsection\label{#1}\indent\BookISelfBadge\,\ignorespaces}{\par}
+\newcommand\BookITonly[2]{\hbox to#1{\hfil#2\hfil}}
+\newdimen\BookIQuarter
+\newcommand\BookIChoiceStart[1]{\def\BookBodyChoiceLabel{#1-ch-}\setcounter{bookbodychoice}{0}}
+\newcommand\BookIFour[4]{%
+ \par\smallskip\noindent\BookIQuarter=\dimexpr(\linewidth-2em)/4\relax
+ \hbox to\linewidth{\hspace*{2em}%
+ \hbox to\BookIQuarter{\BookHChoiceTag{#1}\hfil}%
+ \hbox to\BookIQuarter{\BookHChoiceTag{#2}\hfil}%
+ \hbox to\BookIQuarter{\BookHChoiceTag{#3}\hfil}%
+ \hbox to\BookIQuarter{\BookHChoiceTag{#4}\hfil}}\par}
+\newcommand\BookIFig[3]{\par\noindent\makebox[\linewidth][c]{\hyperlink{#2}{#3}}%
+ \refstepcounter{bookfigure}\label{#1}\par
+ \noindent\makebox[\linewidth][c]{\hyperlink{#2}{\bookhei\fontsize{9bp}{10bp}\selectfont 图\,\thebookfigure}}\par}
+\newcommand\BookIFigRef[2]{\BookHRef{#1}{图#2}}
+\newcommand\BookINoteCue[1]{\textbf{#1}\quad\ignorespaces}
+\tikzset{iaxes/.style={line cap=round,line width=.18mm,-{Stealth[length=1.39mm,width=1.08mm]}},
+ icurve/.style={line width=.18mm,line cap=round,line join=round,smooth},
+ idash/.style={line width=.14mm,dash pattern=on .58mm off .46mm},
+ itxt/.style={font=\fontsize{8.15bp}{9.1bp}\selectfont,inner sep=.20mm},
+ idir/.style={line width=.17mm,-{Stealth[length=1.35mm,width=1.00mm]}}}
+\newsavebox{\BookIAlignedBox}
+% Preserve genuine source rows without breaking a math expression across a semantic paragraph.
+% Width normalization is limited to the handful of illustrated source lines that need it.
+\NewDocumentCommand\BookIAlignedRow{O{0pt} m}{%
+ \begingroup
+ \sbox{\BookIAlignedBox}{#2}%
+ \hspace*{#1}%
+ \ifdim\wd\BookIAlignedBox>\dimexpr\linewidth-#1-1.52mm\relax
+ \resizebox{\dimexpr\linewidth-#1-1.52mm\relax}{\ht\BookIAlignedBox}{\usebox{\BookIAlignedBox}}%
+ \else\usebox{\BookIAlignedBox}\fi\endgroup}
+\newcommand\BookIFormulaAt[2]{\par\noindent\makebox[\linewidth][l]{\hspace*{#1}$\displaystyle #2$}\par}
+\endinput

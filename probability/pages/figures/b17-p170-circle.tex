@@ -1,0 +1,12 @@
+% Printed (a): ordinary distance, three equally centred level circles.
+\begin{tikzpicture}[x=1mm,y=1mm,annotblue,line width=.47pt,line cap=round,>=Straight Barb]
+ \draw[->](-13,0)--(13.5,0)node[right,inner sep=0pt]{\bookannotation{\(x\)}};
+ \draw[->](0,-12.5)--(0,13.4)node[right,inner sep=.3mm]{\bookannotation{\(y\)}};
+ \foreach \rr in {3.8,6.5,8.9}{\draw(0,0)circle[radius=\rr mm];}
+ \draw[->](0,0)--(3.0,2.2)node[below right,inner sep=-.1mm]{\bookannotation{\(d\)}};
+ \node[inner sep=0pt,anchor=north east]at(-.25,-.3){\bookannotation{\(O\)}};
+ \node[anchor=west,inner sep=.07mm]at(6.9,9.1){\bookannotation{\(\|\symbf X-\symbf\mu\|=d\)}};
+ \node[inner sep=0pt,anchor=north]at(0,-13.2){\bookannotation{(a)}};
+ \node[align=left,anchor=north west,inner sep=0mm]at(-22,-17.2){\bookannotation{\bookcircled{1}\(\ (\symbf X-\symbf\mu)^{\mathsf T}(\symbf X-\symbf\mu)=\|\symbf X-\symbf\mu\|^2\)}\\\bookannotation{称普通距离}};
+ \draw[->,line width=.43pt](-22,-16.2)to[out=57,in=211](-15.2,-11.0);
+\end{tikzpicture}

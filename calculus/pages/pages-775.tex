@@ -1,0 +1,52 @@
+% 原印775：接29真解，30真解与两处青注；新 f(a_n,a_{n+1}) 后，31题干续向776。
+\BookBUPage{775}{17.20}{1.78}{1.260}
+ \begin{bookBTsolution}{029}
+ 由于 \BookBUm{\BookBUL\frac{\BookBUExpTwentyNine}{\frac1n}=1}，
+ 因此由正项级数比较判别法的极限形式知，级数 \BookBUm{\BookBUone{\BookBUExpTwentyNine}} 发散．
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBTRPace{17.20}
+\BookBUG{7.70}
+\BookBUOneNote{29}{\BookBUm{\BookBUL\BookBUP{1+\frac1n}=1}．}
+\BookBUG{3.20}
+\begin{bookBTseries}{030}
+ 判断级数 \BookBUm{\BookBUtwo{\BookBUExpThirty}} 的敛散性．\par
+ \BookBUG{2.50}
+ \begin{bookBTsolution}{030}
+ \BookBTSlab{}{38.0mm}{\BookBUExpThirty=\frac1{n\cdot\BookBUe^{\ln n\cdot\frac1{\sqrt{\ln n}}}}
+ =\frac1{n\cdot\BookBUe^{\sqrt{\ln n}}}\text{，}}\par
+ \BookBUG{4.15}
+ \BookBUr{令 \BookBUm{f(x)=\frac{1}{x\BookBUe^{\sqrt{\ln x}}}}，由于 \(f(x)\) 在 \([2,+\infty)\) 上非负连续且单调递减，
+ 故级数 \BookBUm{\BookBUtwo{\BookBUExpThirty}} 与反常积分
+ \BookBUm{\int_2^{+\infty}\frac{1}{x\BookBUe^{\sqrt{\ln x}}}\,\mathrm dx} 敛散性相同．又因为}
+ \BookBUG{2.6}
+ \BookBUat{34.3}{\int_2^{+\infty}\frac{1}{x\BookBUe^{\sqrt{\ln x}}}\,\mathrm dx
+  =\int_2^{+\infty}\frac1{\BookBUe^{\sqrt{\ln x}}}\,\mathrm d(\ln x)
+  \BookTransformEquals<11.6mm>{\(\sqrt{\ln x}=t\)}
+  \int_{\sqrt{\ln2}}^{+\infty}\frac{2t\,\mathrm dt}{\BookBUe^t}}
+ \BookBUG{2.11}
+ \BookBUat{54.0}{=\left.(-2t\BookBUe^{-t}-2\BookBUe^{-t})\right\rvert_{\sqrt{\ln2}}^{+\infty}
+       =2(\sqrt{\ln2}+1)\BookBUe^{-\sqrt{\ln2}}\text{，}}
+ \BookBUG{3.62}
+ \BookBUr{所以 \BookBUm{\BookBUtwo{\BookBUExpThirty}} 收敛．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBUG{3.35}
+\BookBUOneNote{30}{\BookBUm{\BookBUL\BookBUP{1+\frac1{\sqrt{\ln n}}}=1}．}
+\BookBUG{3.12}
+\BookBTKind{05}{\(f(a_n,a_{n+1})\)}{f(aₙ,aₙ₊₁)}
+\BookBUG{2.49}
+\BookBUItem{05}{1}{\textbf{对于所给条件 \(f(a_n,a_{n+1})\) 为等式或不等式关系，首先要通过恒等变形捋清关系，
+ 尤以找出 \(f(a_n)\) 与 \(f(a_{n+1})\) 的递推等式或不等式为方向．}}
+\BookBUG{3.95}
+\begin{bookBTseries}{031}
+ 设 \(\{a_n\}\) 为正项数列，且 \BookBUm{\frac{a_{n+1}}{a_n}+\frac1n>1}．则以下 \(4\) 个命题：\par
+ \BookBUG{2.21}
+ \BookBUt{\BookBUQcirc{031}{1}\BookBUm{\BookBUone{a_n}} 收敛；
+ \BookBUQcirc{031}{2}\BookBUm{\BookBUone{a_n}} 发散；
+ \BookBUQcirc{031}{3}\BookBUm{\BookBUL a_n=0}；
+ \BookBUQcirc{031}{4}\BookBUm{\BookBUL a_n^2=+\infty}．}
+ \BookBUG{2.7}
+ \BookBUt{正确命题的个数为 \BookBUChoiceBlank．}
+% 31选项实印776首，例题仍开。
+

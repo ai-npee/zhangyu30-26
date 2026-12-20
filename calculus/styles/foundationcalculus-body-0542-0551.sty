@@ -1,0 +1,61 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0542-0551}[2026/12/20 Editable printed folios 542--551]
+\RequirePackage{foundationcalculus-body-0522-0531}
+\RequirePackage{zy30-transform-equals}
+\newcommand\BookAXPage[3]{\BookAVPage{#1}{#2}{#3}}
+\newcommand\BookAXG[1]{\BookAVG{#1}}
+\newcommand\BookAXD[1]{\BookAVD{#1}}
+\newcommand\BookAXJ[2]{\BookAVJ{#1}{#2}}
+\newcommand\BookAXd{\mathrm d}
+\newcommand\BookAXI[2]{\iiint\limits_{#1}#2}
+\newcommand\BookAXII[2]{\iint\limits_{#1}#2}
+\newcommand\BookAXS[2]{\int_{#1}#2}
+\newcommand\BookAXds{\mathrm ds}
+\newcommand\BookAXdv{\mathrm dv}
+\newcommand\BookAXSphere{r\sin\varphi\cos\theta,\ r\sin\varphi\sin\theta,\ r\cos\varphi}
+\newcommand\BookAXSphJ{r^2\sin\varphi}
+\newcommand\BookAXJac[1]{\frac{\partial(x,y,z)}{\partial(#1)}}
+\newcommand\BookAXMtx[3]{\begin{vmatrix}
+\BookAVDiff x{#1}&\BookAVDiff x{#2}&\BookAVDiff x{#3}\\
+\BookAVDiff y{#1}&\BookAVDiff y{#2}&\BookAVDiff y{#3}\\
+\BookAVDiff z{#1}&\BookAVDiff z{#2}&\BookAVDiff z{#3}
+\end{vmatrix}}
+\newcommand\BookAXBlue[1]{\BookAVBlue{#1}}
+\newcommand\BookAXArt[1]{\input{art/l18-ax-#1.tex}}
+\newcommand\BookAXFigRef[2]{\BookAAPin{fig-l18-#1-callout}\BookAXJ{fig-l18-#1}{图\,18-#2}}
+\newcommand\BookAXFigure[2]{\refstepcounter{bookfigure}\label{fig-l18-#1}%
+ \BookNCentre{\BookAXJ{fig-l18-#1-callout}{\BookAXArt{#2}}}%
+ \par\centerline{\bookhei\fontsize{9.2bp}{11.7bp}\selectfont\BookAXJ{fig-l18-#1-callout}{图\,\thebookfigure}}\par}
+\newcommand\BookAXFigTag[1]{\refstepcounter{bookfigure}\label{fig-l18-#1}\BookAXJ{fig-l18-#1-callout}{图\,\thebookfigure}}
+\newcommand\BookAXPart[2]{\par\indent\BookAAPin{part-l18-#1}\BookAXJ{map-l18-#1}{#2}\ignorespaces}
+\newcommand\BookAXSpot[2]{\BookAAPin{#1}\BookCirc{#2}}
+\newcommand\BookAXBlueOverlay[4]{\BookNOverlay{\node[at text,anchor=west](#1-blue)at([xshift=#2mm,yshift=#3mm]#1.east){#4};
+ \draw[at arrow](#1.north east)to[out=15,in=167](#1-blue.west);}}
+\newcommand\BookAXFlow[6]{%
+ \BookAXD{\begin{aligned}
+ &\BookNMark{#1-int}{\(\displaystyle\int_{#2}\)}\BookNMark{#1-f}{\(#3\)}\BookNMark{#1-ds}{\(\BookAXds\)}\\[3.65mm]
+ ={}&\BookNMark{#1-limits}{\(\displaystyle#4\)}
+ \BookNMark{#1-new-f}{\(\displaystyle#5\)}
+ \BookNMark{#1-new-ds}{\(\displaystyle#6\)}\text{．}
+ \end{aligned}}%
+ \BookNOverlay{
+  \draw[at arrow](#1-int.south)to[out=-86,in=85](#1-limits.north);
+  \draw[at arrow](#1-f.south)to[out=-87,in=135](#1-new-f.north west);
+  \draw[at arrow](#1-ds.south)to[out=-29,in=125](#1-new-ds.north west);
+  \node[at text,anchor=west]at([xshift=1.25mm,yshift=-2.4mm]#1-int.south){\BookAXJ{note-l18-curve-three-step}{一投}};
+  \node[at text,anchor=west]at([xshift=1.25mm,yshift=-2.25mm]#1-f.south){\BookAXJ{note-l18-curve-three-step}{二代}};
+  \node[at text,anchor=west]at([xshift=4.5mm,yshift=-2.0mm]#1-ds.south){\BookAXJ{note-l18-curve-three-step}{三计算}};}%
+}
+\makeatletter
+\newcommand\BookAXEnterInheritedExample{\begingroup\def\@currenvir{bookexample}\begingroup\def\@currenvir{booksolution}}
+\newcommand\BookAXMajor[2]{\BookMainHeading{\BookAXJ{map-l18-#2}{#1}}{section-l18-#2}%
+ \bookmark[level=2,dest=\@currentHref]{#1}}
+\newcommand\BookAXMinor[2]{\par\refstepcounter{bookminor}\label{minor-l18-#2}%
+ \bookmark[level=3,dest=\@currentHref]{#1}%
+ \indent\BookAXJ{map-l18-#2}{\BookNMark{ax-minor-#2}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}}\par}
+\makeatother
+\tikzset{ax line/.style={av line},
+ ax axis/.style={av axis},ax label/.style={av label},ax mark/.style={av knot},
+ ax soft/.style={draw=black!62,line width=.14mm,densely dashed},
+ ax wash/.style={fill=violet!30!black!27,draw=none}}
+\endinput

@@ -1,0 +1,117 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0632-0641}[2026/12/20 Optional printed folios 632--641]
+\RequirePackage{foundationcalculus-body-0622-0631}
+\newcommand\BookBGPage[3]{\BookBFPage{#1}{#2}{#3}}
+\newcommand\BookBGG[1]{\BookBFG{#1}}
+\newcommand\BookBGD[1]{\BookBFD{#1}}
+\newcommand\BookBGM[1]{\BookBFM{#1}}
+\newcommand\BookBGK[1]{\BookBFK{#1}}
+\newcommand\BookBGJ[2]{\BookBFJ{#1}{#2}}
+\newcommand\BookBGPace[1]{\BookBFPace{#1}}
+\newcommand\BookBGI[3]{\BookBFI{#1}{#2}{#3}}
+\newcommand\BookBGT[3]{\BookBFt{#1}{#2}{#3}}
+\newcommand\BookBGd{\mathrm d}
+\newcommand\BookBGe{\mathrm e}
+\newcommand\BookBGL[1]{\lim_{n\to\infty}#1}
+\newcommand\BookBGArt[1]{\input{art/bg-#1.tex}}
+\newcommand\BookBGm{\frac{a+b}{2}}
+\newcommand\BookBGBlank[1][12.7mm]{\leavevmode\makebox[#1]{\hrulefill}}
+\newcommand\BookBGOpenMark{\textup{（}\hspace{7.25mm}\textup{）}}
+\newcommand\BookBGChoices[5]{%
+ \par\indent\makebox[.46\linewidth][l]{\BookBGChoice{#1}{A}{#2}}\BookBGChoice{#1}{B}{#3}\par
+ \vspace{.70mm}\indent\makebox[.46\linewidth][l]{\BookBGChoice{#1}{C}{#4}}\BookBGChoice{#1}{D}{#5}\par}
+\newcommand\BookBGChoice[3]{\BookBGK{#1-choice-#2}\BookBGJ{sol-#1}{(#2)}\,#3}
+\newcommand\BookBGSelected[2]{\BookBGJ{#1-choice-#2}{(#2)}}
+\newcommand\BookBGPanel[1]{\BookBFPanel{#1}}
+\newcommand\BookBGIntro[2]{\BookBFIntro{#1}{#2}}
+\newcommand\BookBGfit[2]{\BookBBLeadFit{#1}{#2}}
+\newcommand\BookBGStarRow[3]{%
+ \par\noindent\makebox[0pt][l]{\makebox[\linewidth][r]{\BookBGK{eq-opt-mean-rectangle-#1}%
+  \BookBGJ{call-opt-mean-rectangle-#1}{(#2)}}}%
+ \BookIAlignedRow[32.1mm]{\(\displaystyle=#3\)}\par}
+\newcommand\BookBGStarRef[2]{\BookBGK{call-opt-mean-rectangle-#1}\BookBGJ{eq-opt-mean-rectangle-#1}{(#2)}}
+\newcommand\BookBGNoteTip[3]{\tikz[overlay,baseline=0pt]{%
+ \node[be ink,anchor=west,align=left](ti)at(#1,#2){#3};
+ \draw[be arrow]([xshift=-3.4mm]ti.west)to[out=-81,in=42](.25,.12);}}
+\newsavebox{\BookBGDisplayCaption}
+\makeatletter
+% Enlarged fraction badge appears only where the scan prints a two-level fraction in the label.
+\newcommand\BookBGDisplayMinor[3]{%
+ \par\refstepcounter{bookbdoptminor}\label{optional-#1}%
+ \bookmark[level=2,dest=\@currentHref]{#3}%
+ \sbox{\BookBGDisplayCaption}{{\color{white}\bookhei\fontsize{11.05bp}{13.2bp}\selectfont\BookBGJ{optional-map-#1}{#2}}}%
+ \indent\begin{tikzpicture}[x=1mm,y=1mm,baseline=(bgcaption.base)]
+  \pgfmathsetmacro{\bgcaptionW}{\wd\BookBGDisplayCaption/1mm+13.2}%
+  \path[fill=bookblue,rounded corners=4.02mm](4.0,0)rectangle(\bgcaptionW,9.90);
+  \path[fill=bookmapwash,draw=bookline,line width=.51pt,rounded corners=1.02mm]
+     (5.055,-.15)--(10.19,4.95)--(5.055,10.06)--(-.071,4.95)--cycle;
+  \node[draw=none,inner sep=.13mm,text=bookblue,font=\sffamily\fontsize{10.7bp}{11.8bp}\selectfont]
+      at(5.0,4.95){\BookBGJ{optional-map-#1-map}{\arabic{bookbdoptminor}}};
+  \node[anchor=base west,inner sep=0pt](bgcaption) at(10.45,3.66){\usebox{\BookBGDisplayCaption}};
+ \end{tikzpicture}\par}
+\makeatother
+\newcounter{bookbgsumexample}[bookbdoptmajor]
+\newcounter{bookbgimpropercase}[bookbdoptminor]
+\providecommand\theHbookbgsumexample{}
+\renewcommand\theHbookbgsumexample{\arabic{bookbdoptmajor}.\arabic{bookbgsumexample}}
+\providecommand\theHbookbgimpropercase{}
+\renewcommand\theHbookbgimpropercase{\arabic{bookbdoptmajor}.\arabic{bookbdoptminor}.\arabic{bookbgimpropercase}}
+\makeatletter
+\newcommand\BookBGEntryNote{%
+ \begingroup\def\@currenvir{bookhcontinuednote}\BookHNoteOpentrue
+ \begin{BookHNotePanel}\BookHInsideNote}
+\NewDocumentEnvironment{bookBGSum}{m}{%
+ \par\refstepcounter{bookbgsumexample}\label{ex-optional-sum-#1}%
+ \bookmark[level=4,dest=\@currentHref]{例 \arabic{bookbgsumexample}}%
+ \indent\BookBGJ{sol-ex-optional-sum-#1}{\BookExampleBadge{\arabic{bookbgsumexample}}}%
+ \nobreak\hspace{.53em}\ignorespaces}{\par}
+\newcommand\BookBGParamRow[2]{%
+ \par\indent\refstepcounter{bookbgimpropercase}\label{optional-improper-case-#1}%
+ \BookBGJ{optional-map-improper-case-#1}{\BookCirc{\arabic{bookbgimpropercase}}}#2\par}
+\makeatother
+\newcommand\BookBGCaseLess[1]{\begin{cases}\text{收敛，}&0<#1<1,\\\text{发散，}&#1\geqslant1.\end{cases}}
+\newcommand\BookBGCaseBelow[1]{\begin{cases}\text{收敛，}&#1<1,\\\text{发散，}&#1\geqslant1.\end{cases}}
+\newcommand\BookBGCaseGreater[1]{\begin{cases}\text{收敛，}&#1>1,\\\text{发散，}&#1\leqslant1.\end{cases}}
+\newcommand\BookBGCaseExp{\begin{cases}\text{收敛，}&a>0,\\\text{发散，}&a<0.\end{cases}}
+\newcommand\BookBGCasePQ{\begin{cases}
+ \text{收敛，}&p>1,\ q\text{任意，}\\
+ \text{发散，}&p<1,\ q\text{任意，}\\
+ \text{收敛，}&p=1,\ q>1,\\
+ \text{发散，}&p=1,\ q\leqslant1.
+ \end{cases}}
+\newcommand\BookBGImproper[1]{%
+ \ifcase#1\relax\or
+ \BookBGI{1}{2}{\frac1{x\ln^p x}}\BookBGCaseLess p\or
+ \BookBGI{2}{+\infty}{\frac1{x\ln^p x}}\BookBGCaseGreater p\or
+ \BookBGI{1}{+\infty}{\frac1{x\ln^p x}}\text{必发散}\or
+ \BookBGI{A}{+\infty}{\BookBGe^{-ax}\cdot f(x)}\BookBGCaseExp\or
+ \BookBGI{1}{2}{\frac1{x^p\ln^q x}}\BookBGCaseLess q\or
+ \BookBGI{2}{+\infty}{\frac1{x^p\ln^q x}}\BookBGCasePQ\or
+ \BookBGI{0}{1}{\frac1{\lvert\ln x\rvert^p}}\BookBGCaseBelow p\or
+ \BookBGI{1}{2}{\frac1{\lvert\ln x\rvert^p}}\BookBGCaseLess p\or
+ \BookBGI{0}{2}{\frac1{\lvert\ln x\rvert^p}}\BookBGCaseBelow p\or
+ \BookBGI{2}{+\infty}{\frac1{\lvert\ln x\rvert^p}}\text{必发散}\fi}
+\newcommand\BookBGParamRef[2]{\BookBGJ{optional-improper-case-#1}{\BookCirc{#2}}}
+\newcommand\BookBGParamMap[2]{\BookBGK{optional-map-improper-case-#1}\BookBGParamRef{#1}{#2}}
+\newcommand\BookBGTool[2]{\BookBGK{optional-improper-tool-#1}\BookBGJ{optional-map-improper-tool-#1}{\BookCirc{#1}}#2}
+\newcommand\BookBGToolMap[2]{\BookBGK{optional-map-improper-tool-#1}\BookBGJ{optional-improper-tool-#1}{\BookCirc{#1}#2}}
+\newcommand\BookBGBasic[4]{%
+ \BookBGK{optional-improper-basic-#1-#2}\BookBGJ{optional-map-improper-basic-#1-#2}{#2.}\,\BookBGM{#3#4}}
+\newcommand\BookBGBasicMap[4]{%
+ \BookBGK{optional-map-improper-basic-#1-#2}\BookBGJ{optional-improper-basic-#1-#2}{\(\displaystyle#3#4\)}}
+\newcommand\BookGBMapLine[2]{\BookBGK{optional-map-#1-map}\BookBGJ{optional-#1}{#2}}
+\newcommand\BookBGTag[1]{\BookBGJ{optional-map-#1-map}{\BookCirc{1}}}
+\newcommand\BookBGSqDen[1]{1+\frac{#1}{n^2}}
+\newcommand\BookBGSumTerm[1]{\frac1{\BookBGSqDen{#1}}\cdot\frac1n}
+\tikzset{
+ bg ink/.style={text=bookteal,font=\bookkai\fontsize{8.6bp}{11.0bp}\selectfont,inner sep=.15mm,align=left},
+ bg small/.style={text=bookteal,font=\fontsize{8.75bp}{10.75bp}\selectfont,inner sep=.10mm,align=left},
+ bg eq/.style={font=\fontsize{9.52bp}{12.1bp}\selectfont,inner xsep=.12mm,align=left},
+ bg dashed/.style={draw=bookline,line width=.53pt,densely dashed,fill=white,rounded corners=1.56mm,inner xsep=1.5mm,inner ysep=1.5mm,align=left}
+}
+% Same inherited cyan palette, but reduced padding for short, tall-case reference notes.
+\newtcolorbox{BookBGShortPanel}{enhanced,breakable,colback=booknotefill,colframe=bookline,boxrule=.28mm,arc=1.68mm,
+ left=1.65mm,right=1.65mm,top=1.46mm,bottom=1.53mm,boxsep=0pt,before skip=1.06mm,after skip=1.36mm}
+\newenvironment{bookBGShortNote}[1]{\BookBGK{#1}\begin{BookBGShortPanel}\BookHInsideNote
+ \indent\BookNoteBadge\,\ignorespaces}{\end{BookBGShortPanel}\par}
+\endinput

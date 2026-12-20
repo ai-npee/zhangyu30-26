@@ -1,0 +1,65 @@
+% Source page: pages-290.
+\BookXTop{290}{18.8}{2.65}{17.55}
+\BookXLeftEq{57.4}{=\ln(x^2-x+1)+4\int
+ \frac{1}{\left(x-\dfrac12\right)^2+\left(\dfrac{\sqrt3}2\right)^2}
+ \BookXD\!\left(x-\frac12\right)}
+\BookHGap{1.7}
+\BookXLeftEq{57.4}{=\ln(x^2-x+1)+\frac{8\sqrt3}3\arctan\frac{2x-1}{\sqrt3}+C\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookHGap{7.55}
+\BookXMajor{定积分的计算}{section-l09-def-computation}{map-l09-def-computation}{x290Head}
+\BookXPointer{x290Head}{east}{9.0}{.2}{west}{0}{180}{牛顿－莱布尼茨公式及其推广}
+\BookNOverlay{\node[anchor=north east,inner sep=0pt]at([xshift=-.75mm,yshift=11.45mm]x290Head-right)
+ {\BookXPortrait{newton}{牛顿}{1643—1727}};}
+\BookHGap{10.8}
+设函数 \(F(x)\) 是连续函数 \(f(x)\) 在 \([a,b]\) 上的一个原函数，则\par
+\BookHGap{2.2}
+\phantomsection\label{formula-l09-newton-leibniz}
+\BookXEq{\BookXDef ab{f(x)}x=\left.F(x)\right|_a^b=F(b)-F(a)\text{．}}
+\BookHGap{2.6}
+\BookXIndexStart
+\begin{bookxindexednote}[before skip=2.0mm,after skip=2.7mm,top=2.75mm,bottom=3.05mm]
+\BookXNotePace{18.5}
+\BookINoteCue{证}令 \(G(x)=\BookXDef ax{f(t)}t,\ a\leqslant x\leqslant b\)，则有\par
+\BookHGap{2.35}
+\BookXEq{\BookXCalcMark{x290Mean}{G(b)=\BookXDef ab{f(t)}t,\ G(a)=0\text{，}}}
+\BookXTip{x290Mean}{east}{25.80}{.36}{west}{\shortstack[l]{小故事：莱布尼茨\\写信给康熙皇帝请\\求在北京创立研究\\院被拒绝，否则可\\能此公式会被称为\\康熙公式}}
+\BookHGap{2.2}
+\noindent 又 \(F'(x)=f(x)\) 且 \(G(x)=F(x)+C\)，则\par
+\BookHGap{1.95}
+\BookXEq{\BookXDef ab{f(x)}x=G(b)-G(a)=F(b)-F(a)\text{．}}
+\end{bookxindexednote}
+\BookHGap{1.95}
+\noindent\begin{minipage}[t]{.803\linewidth}
+\begin{bookxindexednote}[before skip=.5mm,after skip=0pt,top=2.90mm,bottom=3.75mm]
+\BookXNotePace{18.9}
+\BookNMark{x290Extension}{牛顿－莱布尼茨公式推广}．\par
+\BookNOverlay{\node[anchor=north east,inner sep=0pt]at([xshift=136.7mm,yshift=5.0mm]x290Extension.north west)
+ {\BookXPortrait{leibniz}{莱布尼茨}{1646—1716}};}
+\BookNNotePartStart
+\BookHGap{1.20}
+\indent\BookXNoteAnchor{note-l09-newton-regular}若 \(f(x)\) 在 \([a,b]\) 上有原函数 \(F(x)\)，则
+ \(\BookXDef ab{f(x)}x=F(b)-F(a)\)．\par
+\BookHGap{1.35}
+\indent\BookStar\,\BookXNoteAnchor{note-l09-newton-piecewise}若 \(f(x)\) 在 \([a,b]\) 上分段有原函数，如
+ \([a,c)\) 上有原函数 \(F_1(x)\)，\((c,b]\) 上有原函数 \(F_2(x)\)，则\par
+\BookHGap{1.55}
+\BookXLeftEq{23.5}{\BookXCalcMark{x290Primitives}{\BookXDef ab{f(x)}x
+   =\BookXDef ac{f(x)}x+\BookXDef cb{f(x)}x}}
+\BookNOverlay{\node[anchor=west,inner sep=0pt]at([xshift=18.7mm,yshift=4.50mm]x290Primitives.east)
+ {\BookXGraphic{jump-area}};}
+\BookHGap{2.1}
+\BookXLeftEq{38.2}{=F_1(c-0)-F_1(a)+F_2(b)-F_2(c+0)\text{．}}
+\BookHGap{1.9}
+若 \(F_1(c-0),F_2(c+0)\) 存在，则 \(\BookXDef ab{f(x)}x\) 收敛，见\BookXRef{exr-l09-010}{习题9.10}．\par
+\BookHGap{1.4}
+若 \(F_1(c-0),F_2(c+0)\) 至少有一个不存在，则 \(\BookXDef ab{f(x)}x\) 发散．
+\end{bookxindexednote}
+\end{minipage}\par
+\BookHGap{1.95}
+\begin{bookexample}{ex-l09-011}
+设 \(f\!\left(x+\dfrac1x\right)=\dfrac{x+x^3}{1+x^4}\)，则
+ \(\displaystyle\BookXDef2{2\sqrt2}{f(x)}x=\) \BookWBlank ．
+\BookAnalysis{求 \(f(x)\)\(\to\)计算积分．}
+

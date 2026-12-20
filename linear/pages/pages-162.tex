@@ -1,0 +1,58 @@
+% Printed 162, physical 170. Genuine property (3), handwritten comparison of eigen- and orthogonal bases, genuine subsection 2.
+\LinCanvasBegin{226}
+\LTPen{38.39}{3.13}{\bookstar 普通矩阵不存在正交矩阵 \(\BS Q\)，使其相似对角化\\[.47mm]
+ [反证法] 已知 \(\BS A^{\mathrm T}\ne\BS A\)，\\[.47mm]
+ 设存在正交矩阵 \(\BS Q\)（\(\BS Q^{\mathrm T}=\BS Q^{-1}\)），\\[.47mm]
+ 使 \(\BS Q^{\mathrm T}\BS A\BS Q=\BSixteenLambda\)，则
+ \(\BS A=(\BS Q^{\mathrm T})^{-1}\BSixteenLambda\BS Q^{-1}=\BS Q\BSixteenLambda\BS Q^{\mathrm T}\)，\\[.47mm]
+ 于是 \(\BS A^{\mathrm T}=(\BS Q\BSixteenLambda\BS Q^{\mathrm T})^{\mathrm T}
+ =\BS Q\BSixteenLambda\BS Q^{\mathrm T}=\BS A\)．\\[.47mm]
+ 矛盾，则不存在正交矩阵 \(\BS Q\)，\\[.47mm]
+ 使 \(\BS Q^{\mathrm T}\BS A\BS Q=\BSixteenLambda\)．}
+\LinBlueArrow(29.82,40.19)..controls(24.13,30.88)and(30.13,24.33)..(35.24,20.89);
+\LTLine{6.65}{43.01}{\BSeventeenRealNumber{(3)} 对任意的 \LinUnderline{\(n\) 阶实对称矩阵 \(\BS A\)}，存在
+ \(n\) 阶\LinUnderline{正交矩阵 \(\BS Q\)}，使得}
+\LTPen{86.97}{43.99}{\bookpoint{1}\(\BS Q\BS Q^{\mathrm T}=\BFourteenEW,\ \BS Q^{-1}=\BS Q^{\mathrm T}\)．\\[.66mm]
+ \bookpoint{2}正交矩阵 \(\BS Q\) 是由规范正交基组成的．}
+\LinBlueArrow(76.40,45.14)..controls(78.49,48.27)and(82.73,49.43)..(86.18,48.78);
+\LTMath{72.64}{64.04}{\BS Q^{\mathrm T}\BS A\BS Q=\BS Q^{-1}\BS A\BS Q=\BSixteenLdiag\text{，}}
+\LTPencil{45.53,76.62}{97.02,76.62}
+\LinBlueArrow(86.11,76.62)--(86.11,91.05);
+\LTLine{0}{81.40}{这里 \(\lambda_i(1\leq i\leq n)\) 是 \(\BS A\) 的全部特征值（不用说明）．}
+\BSeventeenBlueTight{80.87}{92.57}{92.85}{\BS A\,\xrightarrow{\text{\booknotefont \(n\) 个线性无关的 \(\xi\)}}\,
+ \BS A\sim\BSixteenLambda\Rightarrow
+ \BSeventeenXtriple^{-1}\BS A\BSeventeenXtriple=\BSixteenDiagThree{\lambda_1}{\lambda_2}{\lambda_3}\text{，}}
+\BSeventeenBlueTight{75.14}{107.48}{85.66}{\BS A^{\mathrm T}=\BS A\xrightarrow{\text{\booknotefont 无条件}}
+ \BS A\sim\BSixteenLambda\Rightarrow
+ \BSeventeenXtriple^{-1}\BS A\BSeventeenXtriple=\BSixteenDiagThree{\lambda_1}{\lambda_2}{\lambda_3}\text{，}}
+\draw[LinR3Pen,line width=.15mm,double,-{Stealth[length=1.52mm]}](80.69,111.84)--(80.69,124.16);
+\LTPen{77.22}{113.97}{正\\[-.24mm]交\\[-.24mm]化}
+\LTPen{82.12}{113.97}{单\\[-.24mm]位\\[-.24mm]化}
+\LinBlueArrow(75.92,119.21)--(69.11,119.21);
+\LinBlueArrow(25.52,125.00)--(35.03,128.92);\BThirteenMathInk{35.27}{129.49}{\BElevenXi1}
+\LinBlueArrow(25.52,125.00)--(35.76,122.97);\BThirteenMathInk{36.84}{121.95}{\BElevenXi2}
+\LinBlueArrow(25.52,125.00)--(32.69,115.95);\BThirteenMathInk{32.97}{114.48}{\BElevenXi3}
+\LinBlueArrow(58.27,124.13)--(53.66,131.31);\BThirteenMathInk{53.43}{132.93}{\BElevenEta1}
+\LinBlueArrow(58.27,124.13)--(66.79,124.13);\BThirteenMathInk{68.04}{124.25}{\BElevenEta2}
+\LinBlueArrow(58.27,124.13)--(58.27,116.59);\BThirteenMathInk{58.23}{114.69}{\BElevenEta3}
+\draw[LinR3Pen,line width=.15mm,double,-{Stealth[length=1.35mm]}](41.17,122.01)--(54.29,122.01);
+\LTPen{42.99}{118.98}{正交化}
+\LTPen{43.18}{122.93}{单位化}
+\BSeventeenBlueTight{100.04}{129.27}{63.60}{\BSeventeenEtriple^{-1}\BS A\BSeventeenEtriple
+ =\BSixteenDiagThree{\lambda_1}{\lambda_2}{\lambda_3}\text{，}}
+\BSeventeenBlueTight{100.04}{144.49}{65.26}{\BSeventeenEtriple^{\mathrm T}\BS A\BSeventeenEtriple
+ =\BSixteenDiagThree{\lambda_1}{\lambda_2}{\lambda_3}\text{．}}
+\LTSubTitle{6.65}{159.01}{b17-real-steps}{实对称矩阵相似对角化的基本步骤}
+\LTLine{6.65}{171.05}{若 \(\BS A\) 为 \(n\) 阶实对称矩阵，则其用正交矩阵 \(\BS Q\) 相似对角化的基本步骤如下．}
+\LTLine{6.65}{179.10}{(1) 求 \(\BS A\) 的特征值 \(\lambda_1,\lambda_2,\ldots,\lambda_n\)．}
+\LTLine{6.65}{187.18}{(2) 求 \(\BS A\) 的对应于特征值 \(\lambda_1,\lambda_2,\ldots,\lambda_n\)
+ 的特征向量 \(\BElevenXi1,\BElevenXi2,\ldots,\BElevenXi n\)．}
+\LTPen{52.70}{190.62}{\LinAt{b17-sgm-see}\LinGoInk{LinR3Pen}{b17-sgm-note}{见下面的注}}
+\LinBlueArrow(41.18,194.68)..controls(42.59,192.65)and(46.66,192.28)..(49.95,192.22);
+\BFRichline{6.65}{197.05}{145.35}{(3) 将 \LinUnderline{\(\BElevenXi1,\BElevenXi2,\ldots,\BElevenXi n\)}
+ 正交化（若需要的话）、单位化为 \(\BElevenEta1,\BElevenEta2,\ldots,\BElevenEta n\)．}
+\LTPen{30.90}{201.96}{相同特征值对应的线性无关的特征向量才需要正交化}
+\LinBlueArrow(27.18,199.57)..controls(27.00,202.57)and(28.94,203.27)..(30.51,203.66);
+\LTLine{6.65}{208.62}{(4) 令 \(\BS Q=[\BElevenEta1,\BElevenEta2,\ldots,\BElevenEta n]\)，则 \(\BS Q\)
+ 为正交矩阵，且 \(\BS Q^{-1}\BS A\BS Q=\BS Q^{\mathrm T}\BS A\BS Q=\BSixteenLambda\)．}
+\LinCanvasEnd

@@ -1,0 +1,16 @@
+% y=sqrt(2ax-x^2); a is the graph's normalized x=1 unit.
+\begin{tikzpicture}[x=17.3mm,y=15.1mm,line width=.57pt,>=Latex,
+ every node/.style={font=\fontsize{8.65bp}{9.2bp}\selectfont,inner sep=.50mm}]
+ \useasboundingbox(-.21,-.29)rectangle(2.36,1.33);
+ \path[fill=black!30](0,0)--(1,1)
+ arc[start angle=90,end angle=0,x radius=17.3mm,y radius=15.1mm]--cycle;
+ \draw(0,0)arc[start angle=180,end angle=0,x radius=17.3mm,y radius=15.1mm];
+ \draw[->](-.18,0)--(2.31,0)node[below right]{$x$};
+ \draw[->](0,-.21)--(0,1.38)node[left]{$y$};
+ \draw(0,0)--(1.15,1.15);
+ \draw[dash pattern=on 1.25pt off 1.1pt,line width=.38pt](1,0)--(1,1);
+ \path (0,0)node[below left]{$O$} (1,0)node[below]{$a$} (2,0)node[below]{$2a$}
+  (1,1)node[above left,inner sep=.28mm]{$A(a,a)$} (1.11,.45)node{$D$};
+ \draw(.23,0)arc[start angle=0,end angle=41,x radius=.23*17.3mm,y radius=.23*15.1mm];
+ \node at(.37,.23){$\theta$};
+\end{tikzpicture}

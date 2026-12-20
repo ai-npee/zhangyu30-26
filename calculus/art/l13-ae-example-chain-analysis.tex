@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=27.2mm,every node/.style=ablabel]
+ \path[use as bounding box](-13,0)rectangle(58.65,38.45);
+ \foreach \a/\b/\c/\head in {0.0/29.4/4.2/z,-11.5/7.6/4.2/{f_1'}} {
+ \begin{scope}[shift={(\a,\b)}]
+  \BookAEChainGraph{\(\head\)}{\BookAEChainBox{\(\mathrm e^x\sin y\)}}{\BookAEChainBox{\(x^2+y^2\)}}{\(x\)}{\(y\)}{abink}
+  \node[abinklabel]at(8.4,8.45){1号位置};
+  \node[abinklabel]at(8.4,-8.45){2号位置};
+  \node at(26,0){．};
+ \end{scope}}
+ \node[abinklabel,anchor=west](ae361structures)at(28.7,8.0){\(f'_2\) 的结构图同 \(f'_1\)};
+ \draw[abarrow](20.6,8.0)--(ae361structures.west);
+\end{tikzpicture}
+

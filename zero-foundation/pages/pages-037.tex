@@ -1,0 +1,40 @@
+% 原印例61及两个正反复合图；解的取整函数末式顺延38。
+\ZeroPage{37}{17.70}{.65}
+\begin{zeroexample}{061}
+设\(f(x)=\arctan x,\ g(x)=\tan x\)，求\(g[f(x)]\)与\(f[g(x)]\)，并作它们的图像．\par
+\ZeroGap{3.35}
+\begin{zerosolution}{061}
+当\(f(x)\in\ZeroMath{\left(-\frac\pi2,\frac\pi2\right)}\)时，\(g=f^{-1}\)，故\par
+\ZeroGap{3.60}
+\ZeroPThirtyD{g[f(x)]=f^{-1}[f(x)]=x(x\in\mathbb R)\text{．}}
+\ZeroGap{2.95}
+\ZeroNo{所以\(g[f(x)]\)的图像如\ZeroFigRef{019}所示．}
+\ZeroGap{3.25}
+\ZeroFigure{019}{\ZeroPThirtyArt{037-figure019}}
+\ZeroGap{3.45}
+\ZeroInd{又\(g(x+\pi)=g(x)\)，故}
+\ZeroGap{3.20}
+\ZeroPThirtyD{f[g(x+\pi)]=f[g(x)]\text{，}}
+\ZeroGap{3.30}
+\ZeroNo{即\(f[g(x)]\)也是周期为\(\pi\)的周期函数，只要作出函数在一个周期上的图像即可．
+ 当\(x\in\ZeroMath{\left(-\frac\pi2,\frac\pi2\right)}\)时，}
+\ZeroGap{2.35}
+\ZeroNo{\(f=g^{-1}\)，于是}
+\ZeroGap{3.25}
+\ZeroPThirtyD{f[g(x)]=g^{-1}[g(x)]=x\left(-\frac\pi2<x<\frac\pi2\right)\text{，}}
+\ZeroGap{3.90}
+\ZeroNo{\ZeroPThirtyFit{\linewidth}{所以函数\(f[g(x)]\)的图像（见\ZeroFigRef{020}）为无穷多条平行的直线段．于是\(f[g(x)]=\ZeroMath{
+ \begin{cases}
+ x,&x\in\left(-\frac\pi2,\frac\pi2\right),\\
+ x-\pi,&x\in\left(\frac\pi2,\frac{3\pi}2\right),\\
+ \cdots
+ \end{cases}}\)}}
+\ZeroGap{3.25}
+\ZeroFigure{020}{\ZeroPThirtyArt{037-figure020}}
+\ZeroGap{5.50}
+\ZeroNo{\ZeroPThirtyFit{\linewidth}{事实上，当\(x\in\ZeroMath{\left(\frac\pi2,\frac{3\pi}2\right)}\)时，
+ \(\ZeroMath{\frac{x+\frac\pi2}{\pi}}\in(1,2)\)，\(\ZeroMath{\left[\frac{x+\frac\pi2}{\pi}\right]}=1\)；
+ 当\(x\in\ZeroMath{\left(k\pi+\frac\pi2,k\pi+\frac{3\pi}2\right)}\)，\(k\in\mathbb Z\)时，有}}
+\ZeroGap{2.85}
+\ZeroNo{\(\ZeroMath{\frac{x+\frac\pi2}{\pi}}\in(k+1,k+2)\)，故
+ \(\ZeroMath{\left[\frac{x+\frac\pi2}{\pi}\right]}=k+1\)，于是利用取整数部分的记号，有}

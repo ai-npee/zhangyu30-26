@@ -1,0 +1,70 @@
+% 附录1末叶，同一青注自③到⑦，实例辨轴和三种伸缩叙述。
+\BookBBAppendPage{590}{16.45}{.45}
+\BookBBPanel{15.3}
+\indent\BookBBK{ap01-symmetry-condition-3}\BookCirc{3}若 \(F(x,y)=F(x,-y)\)，则 \(y=f(x)\)
+  \BookNMark{bb590-x-axis}{关于 \(x\) 轴 \((y=0)\) 对称}．\par
+\BookBBG{1.10}
+\indent\BookBBK{ap01-symmetry-condition-4}\BookCirc{4}若 \(F(x,y)=F(x,2T-y)\) 或 \(F(x,T+y)=F(x,T-y)\)，则 \(y=f(x)\) 关于
+ \BookNUnder{bb590-yT}{\(y=T\)} 对称．\par
+\BookBBG{1.1}
+\indent\BookBBK{ap01-symmetry-condition-5}\BookCirc{5}若 \(F(x,y)=F(-x,-y)\)，则 \(y=f(x)\) 关于
+ \BookNUnder{bb590-zero}{\((0,0)\)} 点对称．\par
+\BookBBG{1.1}
+\indent\BookBBK{ap01-symmetry-condition-6}\BookCirc{6}若 \(F(a+x,y)=F(a-x,-y)\)，则 \(y=f(x)\) 关于
+ \BookNUnder{bb590-a0}{\((a,0)\)} 点对称．\par
+\BookBBG{1.1}
+\indent\BookBBK{ap01-symmetry-condition-7}\BookCirc{7}若 \(F(x,y)=F(y,x)\)，则 \(y=f(x)\) 关于 \(y=x\) 对称．\par
+\BookNOverlay{
+ \node[bb note,anchor=south]at([xshift=-10mm,yshift=4.4mm]bb590-yT.north){对应};
+ \draw[bb arrow]([yshift=2mm]bb590-yT.north)to[out=160,in=-5]([xshift=1.5mm]bb590-x-axis.east);
+ \node[bb note,anchor=west]at([xshift=.25mm,yshift=2.1mm]bb590-a0.north){对应};
+ \draw[bb arrow]([xshift=.8mm,yshift=1.25mm]bb590-a0.north)to[out=155,in=-43](bb590-zero.south);}
+\BookBBG{1.00}
+\indent 以上结论中，\BookBBJ{ap01-symmetry-condition-2}{\BookCirc{2}}，
+ \BookBBJ{ap01-symmetry-condition-4}{\BookCirc{4}}，\BookBBJ{ap01-symmetry-condition-6}{\BookCirc{6}}分别是
+ \BookBBJ{ap01-symmetry-condition-1}{\BookCirc{1}}，\BookBBJ{ap01-symmetry-condition-3}{\BookCirc{3}}，
+ \BookBBJ{ap01-symmetry-condition-5}{\BookCirc{5}}的更一般结论，将原对称性进行“平移”，要重视．\par
+\BookBBG{.9}
+\noindent\hspace*{2em}如\hspace*{9mm}\BookNUnder{bb590-sym-a}{\(y^2=x^3-x^4\)}，
+ \BookNUnder{bb590-sym-b}{\(y^2=(1-x^2)^3\)}，
+ \BookNUnder{bb590-sym-c}{\(x^3+y^3-3xy=0\)}．\par
+\BookBBG{3.20}
+\noindent\hspace*{7.5mm}\BookNMark{bb590-note-a}{\BookBACompact{35}{关于 \(x\) 轴对称，\\
+ 令 \(F(x,y)=x^3-x^4-y^2\)，\\得 \(F(x,y)=F(x,-y)\)}}\hfill
+ \BookNMark{bb590-note-b}{\BookBACompact{43}{关于 \(x\) 轴、\(y\) 轴、\((0,0)\) 点对称：\\
+ 令 \(F(x,y)=(1-x^2)^3-y^2\)．\\得 \(F(x,y)=F(-x,y)\)，\\
+ \(F(x,y)=F(x,-y)\)，\\ \(F(x,y)=F(-x,-y)\)}}\hfill
+ \BookNMark{bb590-note-c}{\BookBACompact{37}{关于 \(y=x\) 对称：\\
+ 令 \(F(x,y)=x^3+y^3-3xy\)，\\得 \(F(x,y)=F(y,x)\)}}\hspace*{5.0mm}\par
+\BookNOverlay{
+ \draw[bb arrow](bb590-sym-a.south)to[out=-145,in=12]([yshift=.12mm]bb590-note-a.north);
+ \draw[bb arrow](bb590-sym-b.south)to[out=-62,in=121]([yshift=.07mm]bb590-note-b.north);
+ \draw[bb arrow](bb590-sym-c.south)to[out=-66,in=120]([yshift=.12mm]bb590-note-c.north west);}
+\BookBBG{.7}
+\noindent\hspace*{1.8em}\BookNMark{bb590-param}{\(\begin{cases}x=t-\sin t,\\y=1-\cos t.\end{cases}\)}\par
+\BookBBG{1.05}
+\noindent\hspace*{19mm}\BookNMark{bb590-param-proof}{\BookBABlue{\(
+ \begin{cases}
+ x_2=(2\pi-t)-\sin(2\pi-t)=2\pi-(t-\sin t)=2\pi-x_1,\\
+ y_2=1-\cos(2\pi-t)=1-\cos t=y_1,
+ \end{cases}
+ \text{即 }F(x_1,y_1)=F(2\pi-x_1,y_1)\)}}\par
+\BookBBG{.60}
+\noindent\hspace*{2.8mm}\BookNMark{bb590-param-axis}{\BookBABlue{关于 \(x=\pi\) 对称}}\par
+\BookNOverlay{
+ \draw[bb arrow]([xshift=3.5mm]bb590-param.south west)--([xshift=3.5mm]bb590-param-axis.north);
+ \draw[bb arrow](bb590-param-proof.west)--++(-8.5mm,0);}
+\end{bookhcontinuednote}
+\BookBAPace{16.65}
+\BookBBG{2.55}
+\BookBBAppendItem{ap01-rescaling}{伸缩变换}
+\BookBBG{1.75}
+\indent \BookBBK{ap01-rescale-x}\BookCirc{1}水平伸缩：\(y=f(kx)\,(k>1)\) 的图像，可由 \(y=f(x)\) 的图像上每点的横坐标缩短到原来的
+ \(\dfrac1k\) 倍且纵坐标不变得到［见\BookBBSubRef{6}{a}］；
+ \(y=f(kx)\,(0<k<1)\) 的图像，可由 \(y=f(x)\) 的图像上每点的横坐标伸长到原来的
+ \(\dfrac1k\) 倍且纵坐标不变得到．\par
+\BookBBG{1.85}
+\indent \BookBBK{ap01-rescale-y}\BookCirc{2}垂直伸缩：\(y=kf(x)\,(k>1)\) 的图像，可由 \(y=f(x)\) 的图像上每点的纵坐标伸长到原来的 \(k\) 倍且横坐标不变得到［见\BookBBSubRef{6}{b}］；
+ \(y=kf(x)\,(0<k<1)\) 的图像，可由 \(y=f(x)\) 的图像上每点的纵坐标缩短到原来的 \(k\) 倍且横坐标不变得到．\par
+\BookBBG{2.6}
+\BookBBPair{6}{p590-rescale}

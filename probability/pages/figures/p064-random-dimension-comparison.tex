@@ -1,0 +1,15 @@
+% Author's blue comparison table: one and two random variables.
+\begin{tikzpicture}[x=1mm,y=1mm,draw=annotblue,text=annotblue,line width=.43pt,font=\bookbrush\fontsize{8.25bp}{10.13bp}\selectfont,>=Latex]
+ \useasboundingbox(0,-.45)rectangle(91.4,26.5);
+ \node[inner sep=.22mm]at(33.0,24.45){随机变量（r.v.）};
+ \draw(3.0,22.05)--(66.0,22.05) (28.42,22.05)--(28.42,1.3);
+ \node[inner sep=.22mm]at(14.40,18.63){一维 r.v.};
+ \node[inner sep=.22mm]at(46.15,18.63){二维 r.v.};
+ \node[anchor=west,inner sep=.22mm]at(5.72,13.72){$X\sim F(x)$};
+ \node[anchor=west,inner sep=.22mm](dimjointpro)at(35.4,14.0){$(X,\ Y)\sim F(x,\ y)$};
+ \draw[->](dimjointpro.east)--(65.65,14.0)node[right,inner sep=.27mm]{联合分布函数};
+ \node[anchor=west,align=left,inner sep=.10mm](dimsides)at(34.75,5.28){%
+  $X\sim F_X(x)=F(x,+\infty),$\\[-.1mm]$Y\sim F_Y(y)=F(+\infty,y)$};
+ \draw[decorate,decoration={brace,amplitude=.5mm}](dimsides.south east)--(dimsides.north east);
+ \node[anchor=west,inner sep=.3mm]at([xshift=1.3mm]dimsides.east){多了边缘分布函数};
+\end{tikzpicture}

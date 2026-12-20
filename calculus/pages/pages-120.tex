@@ -1,0 +1,55 @@
+% 原印120，物理129。接解1.11及图1-29；末解1.13方法二继续到121。
+\BookFPage{120}\vspace*{-.58mm}
+\indent 故在 $\left[-\dfrac\pi2,\dfrac32\pi\right)$ 上，
+$\displaystyle f(x)=\begin{cases}
+ x,&x\in\left[-\dfrac\pi2,\dfrac\pi2\right),\\[2.35mm]
+ \pi-x,&x\in\left[\dfrac\pi2,\dfrac32\pi\right),
+\end{cases}$
+于是在 $(-\infty,+\infty)$ 上，
+\par\vspace{4.4mm}
+\BookBodyMath{f(x)=\arcsin(\sin x)=
+\begin{cases}
+ x-2k\pi,&x\in\left[-\dfrac\pi2+2k\pi,\dfrac\pi2+2k\pi\right),\\[2.35mm]
+ (2k+1)\pi-x,&x\in\left[\dfrac\pi2+2k\pi,\dfrac32\pi+2k\pi\right),
+\end{cases}~ k\text{为整数．}}
+\par\vspace{2.15mm}\indent \hypertarget{fig-l01-arcsin-sin-source}{}其图形如\BookBodyFigRef{fig-l01-arcsin-sin-triangle}{}所示．
+\par\vspace{2.36mm}
+\BookFSolFigures{fig-l01-arcsin-sin-triangle}{\hyperlink{fig-l01-arcsin-sin-source}{\input{assets/continuity-112-121/p120-triangle-wave}}}
+\end{bookpracticeanswer}
+\vspace{3.60mm}
+\begin{bookpracticeanswer}{012}
+\BookFAnswerCue{解}利用等价无穷小量代换，$\mathrm e^x-1\sim x\ (x\to0)$，则
+\vspace{3.40mm}
+\BookBodyMath{\lim_{x\to0}\left(\dfrac{\mathrm e^x+x\mathrm e^x}{\mathrm e^x-1}-\dfrac1x\right)
+ =\lim_{x\to0}\dfrac{x\mathrm e^x(1+x)+1-\mathrm e^x}{x(\mathrm e^x-1)}
+ =\lim_{x\to0}\dfrac{x\mathrm e^x(1+x)+1-\mathrm e^x}{x^2}}
+\vspace{3.75mm}
+\BookBodyMath{=\lim_{x\to0}\dfrac{3x\mathrm e^x+x^2\mathrm e^x}{2x}
+ =\lim_{x\to0}\dfrac{3\mathrm e^x+x\mathrm e^x}{2}=\dfrac32\text{．}}
+\vspace{3.25mm}
+\begin{booknote}[top=3.1mm,bottom=3.58mm]
+下面的做法是错误的：
+\vspace{3.75mm}
+\BookBodyMath{\lim_{x\to0}\left(\dfrac{\mathrm e^x+x\mathrm e^x}{\mathrm e^x-1}-\dfrac1x\right)
+ =\lim_{x\to0}\left(\dfrac{\mathrm e^x+x\mathrm e^x}{x}-\dfrac1x\right)}
+\vspace{3.25mm}
+\BookBodyMath{\qquad=\lim_{x\to0}\dfrac{\mathrm e^x+x\mathrm e^x-1}{x}
+ =\lim_{x\to0}(2\mathrm e^x+x\mathrm e^x)=2\text{．}}
+\end{booknote}
+\end{bookpracticeanswer}
+\vspace{2.45mm}
+\begin{bookpracticeanswer}{013}
+\BookFAnswerCue{解}因为 $\displaystyle\lim_{x\to0}a_i^x=1$，所以原极限为“$1^\infty$”型未定式．
+\par
+\BookFMethodReset\BookFPracticeMethod{使用洛必达法则求极限．}
+\vspace{2.65mm}
+\BookBodyMath{\lim_{x\to0}\BookFPowerMean^{\frac n x}
+=\exp\left\{\lim_{x\to0}\dfrac nx\left(\dfrac{\BookFPowerSum}{n}-1\right)\right\}}
+\vspace{3.15mm}
+\BookBodyMath{\qquad\qquad=\exp\left\{\lim_{x\to0}\dfrac{a_1^x-1}{x}
+ +\lim_{x\to0}\dfrac{a_2^x-1}{x}+\cdots+\lim_{x\to0}\dfrac{a_n^x-1}{x}\right\}}
+\vspace{2.65mm}
+\BookBodyMath{\qquad\qquad\quad =\exp\left\{\lim_{x\to0}a_1^x\ln a_1+a_2^x\ln a_2+\cdots+a_n^x\ln a_n\right\}
+ =a_1a_2\cdots a_n\text{．}}
+\par\vspace{2.54mm}\indent
+\BookFPracticeMethod{凑成第二个重要极限（“$1^\infty$”型未定式都可以凑成第二个重要极限），在计算过程中使用洛必达法则．}

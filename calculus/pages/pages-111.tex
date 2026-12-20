@@ -1,0 +1,44 @@
+% 原印111先续例1.35。五「函数的连续与间断」，图1-27、1-28各自真双向；所有语义在叶尾闭合。
+\BookFPacing{18.45}\BookDPageAnchor{111}\vspace*{-.3mm}
+故选\BookCChoiceRef{A}．\par
+\BookFMethod[lim-l01-035-factor]由题设可得在$x=0$处
+\vspace{1.6mm}\BookFDisplay{\sin x=(1+x^2)(ax+bx^2+cx^3+\cdots)\text{，}}
+\vspace{1.7mm}\BookFWithLabel{所以}{\lim_{x\to0}\dfrac{\sin x}{x}
+=\lim_{x\to0}(1+x^2)(a+bx+cx^2+\cdots)=a\text{，}}
+\noindent 故$a=1$．\par
+又因为$\sin x$为奇函数，所以$b=0$，从而可得
+\vspace{1.6mm}\BookFDisplay{\sin x=(1+x^2)(x+cx^3+\cdots)\text{，}}
+\vspace{1.65mm}\BookFWithLabel{故}{c=\lim_{x\to0}\dfrac{\sin x-(1+x^2)x}{x^3}
+=\lim_{x\to0}\dfrac{\sin x-x}{x^3}-1=\lim_{x\to0}\dfrac{\cos x-1}{3x^2}-1=-\dfrac76\text{．}}
+故选\BookCChoiceRef{A}．\par
+\end{booksolution}
+\begin{booknote}[top=2.2mm,bottom=2.17mm,before skip=4.1mm,after skip=6.3mm]
+此题$f(x)$是奇函数，既然写“$=$”，则两边性质是一样的，相同的函数，即左边是奇函数，所以右边不能有偶次方，故$b=0$，\BookCChoiceRef{C}，\BookCChoiceRef{D}排除．
+\end{booknote}
+\end{bookexample}
+\vspace{4.1mm}
+\BookBodyMainHeading{函数的连续与间断}{sectioncontinuity}
+\noindent\begin{tikzpicture}[overlay,x=1mm,y=1mm,baseline=0pt,>=Stealth]
+ \node[anchor=west,align=left,inner sep=.16mm] (tips)at(57,4.9)
+  {\BookSmallHand{\BookCirc{1}讨论间断点只看
+    $\left\{\begin{array}{l}
+      \text{无定义点（必间断）；}\\[1.05mm]
+      \text{分段点（未必间断）．}
+      \end{array}\right.$}\\[-.15mm]
+   \BookSmallHand{\BookCirc{2}连续与间断的判别本质上是极限计算}};
+ \draw[bookbluedir](42,7.7)to[out=26,in=163]([yshift=2.25mm]tips.west);
+\end{tikzpicture}\par\nointerlineskip
+\vspace{4.00mm}\BookBodySubHeading{连续点的定义}{mincontinuous-point}
+\vspace{1.10mm}
+设函数$f(x)$在\BookBodyHandMark[above]{点$x_0$的某一邻域内有定义}{点$x_0$的附近}，且有$\lim\limits_{x\to x_0}f(x)=f(x_0)$，则称函数$f(x)$在点$x_0$处\textbf{连续}．\par
+\noindent\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{什么叫函数连续？先说什么叫函数存在．存在是说，给了一个$x$，就有一个$y$对应在那里（见\BookCPlotMention{fig-l01-existence}），}\linebreak 它附近的点$X$们所对应的$Y$们也是如此，它们只是在那里，无牵无挂；连续是说，$Y$们充分靠近$y$\allowbreak\mbox{（见\BookCPlotMention{fig-l01-continuous-near}）}，它们彼此的距离小到无法用任何小的正实数表达，只能用超实数“无穷小”来衡量，它们并不只是在那里，它们相依相偎．\par
+\vspace{.30mm}
+\noindent\makebox[\linewidth][c]{%
+ \begin{minipage}[t]{28mm}\centering\vspace{0pt}%
+ \BookPlotStart{fig-l01-existence}\input{pages/figures/figure-111-existence.tex}\BookCPlotCaption{fig-l01-existence}
+ \end{minipage}\hspace{.55mm}%
+ \begin{minipage}[t]{28mm}\centering\vspace{0pt}%
+ \BookPlotStart{fig-l01-continuous-near}\input{pages/figures/figure-111-nearness.tex}\BookCPlotCaption{fig-l01-continuous-near}
+ \end{minipage}}\par
+所以，函数存在，是$y$和$Y$们无牵无挂地待在那里；函数连续，是$y$和$Y$们充分靠近．连续并不是真的连着，连续只是$Y$们彼此充分靠近而已，也可以说，连续就是一种离散，连续曲线不是曲线不断开，恰恰相反，它每一个位置都是断开的．我们对于客观事物的刻画，严格说来，都是一种近似，只是看这种近似的代价是不是可以被接受．\par
+

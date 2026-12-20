@@ -1,0 +1,54 @@
+% 本页真实②七况蓝号与例54玩转；注跨788，仅在787打印注徽。
+\BookBVPage{787}{16.9}{.1}
+\BookBVR[6.78mm]{\mbox{\BookCirc2}\,\BookBVS{n=2}{\frac{(-1)^n}{n^p\ln^q n}}
+\begin{bookBVLogCases}[.955]
+ \text{绝对收敛，}&p>1,\ q\text{任意，}&\mbox{\BookBVblueCase{2}{1}{}}\\
+ \text{绝对收敛，}&p=1,\ q>1,&\mbox{\BookBVblueCase{2}{2}{}}\\
+ \text{条件收敛，}&p=1,\ q\leq1,&\mbox{\BookBVblueCase{2}{3}{}}\\
+ \text{条件收敛，}&0<p<1,\ q\text{任意，}&\mbox{\BookBVblueCase{2}{4}{bv-logcase-use-2-4}}\\
+ \text{条件收敛，}&p=0,\ q>0,&\mbox{\BookBVblueCase{2}{5}{bv-logcase-use-2-5}}\\
+ \text{发散，}&p=0,\ q\leq0,&\mbox{\BookBVblueCase{2}{6}{}}\\
+ \text{发散，}&p<0,\ q\text{任意．}&\mbox{\BookBVblueCase{2}{7}{bv-logcase-use-2-7}}
+\end{bookBVLogCases}}
+\BookBVg{4.05}
+\begin{bookBTseries}{054}
+若级数 \BookBVmath{\BookBVS{n=2}{(-1)^n\cdot\frac1{n^p\ln^2n}}} 条件收敛，则\(p\)的取值范围为\BookBVBlank．
+\end{bookBTseries}
+\BookBVg{2.5}
+\begin{bookBTsolution}{054}
+应填\(0\leq p<1\)．\par
+\BookBVg{1.37}
+\BookBVT{由上述结论\BookBVblueRef{7}，当\(p<0\)时，发散．
+ 由上述结论\BookBVblueRef{4}、\BookBVblueRef{5}，\(q=2\)，且条件收敛，故\(0<p<1\)与\(p=0\)均符合要求，故\(0\leq p<1\)．}
+\end{bookBTsolution}
+\BookBVg{2.25}
+\begin{bookhcontinuednote}{note-opt-logseries-054}
+\BookBVnfont{18.7}
+在这个注里，给出详细的证明过程，供考生练习参考．
+\BookBVg{4.15}
+\BookBVT{当\(p=0\)时，\BookBVmath{\BookBVS{n=2}{(-1)^n\frac1{\ln^2n}}} 显然条件收敛．}
+\BookBVg{5.0}
+\BookBVT{当\(0<p<1\)时，由于}
+\BookBVg{5.60}
+\BookBVC{\BookBVL\frac{\frac1{n^p\ln^2n}}{\frac1n}
+ =\BookBVL\frac{n^{1-p}}{\ln^2n}=+\infty\text{，}}
+\BookBVg{6.45}
+\BookBVN{又 \BookBVmath{\BookBVS{n=2}{\frac1n}} 发散，因此
+ \BookBVmath{\BookBVS{n=2}{\frac1{n^p\ln^2n}}} 发散．}
+\BookBVg{4.0}
+\BookBVT{\BookBVfit{\dimexpr\linewidth-\parindent\relax}{由于 \BookBVmath{\BookBVL\frac1{n^p\ln^2n}=0}，
+ \BookBVmath{\frac1{(n+1)^p\ln^2(n+1)}\leq\frac1{n^p\ln^2n}}，
+ 因此由莱布尼茨判别法知，级数
+ \BookBVmath{\BookBVS{n=2}{(-1)^n\frac1{n^p\ln^2n}}}}}
+\BookBVN{条件收敛．}
+\BookBVg{4.15}
+\BookBVT{当\(p=1\)时，令 \BookBVmath{f(x)=\frac1{x\ln^2x}}，由于
+ \BookBVmath{f(x)=\frac1{x\ln^2x}} 在\([2,+\infty)\)上非负连续且单调递减，故级数
+ \BookBVmath{\BookBVS{n=2}{\frac1{n\ln^2n}}} 与反常积分
+ \BookBVmath{\BookBVI2{+\infty}{\frac1{x\ln^2x}}x} 敛散性相同．又因为}
+\BookBVg{6.45}
+\BookBVC{\BookBVI2{+\infty}{\frac1{x\ln^2x}}x
+ =-\frac1{\ln x}\bigg|_2^{+\infty}=\frac1{\ln2}\text{，}}
+\BookBVg{6.60}
+\BookBVN{所以原级数 \BookBVmath{\BookBVS{n=2}{\frac1{n\ln^2n}}} 收敛，故
+ \BookBVmath{\BookBVS{n=2}{(-1)^n\frac1{n\ln^2n}}} 绝对收敛．}

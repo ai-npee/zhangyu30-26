@@ -1,0 +1,64 @@
+% 原印174；页首接原173参数方程一阶式，页尾例4.10解未完。
+\BookNTop{174}{17.42}{2.9}
+\BookNMathCentre{\BookNFrac yx=
+ \BookNMark{p174-middle}{$\displaystyle\dfrac{\BookND y/\BookND t}{\BookND x/\BookND t}$}=
+ \dfrac{\psi'(t)}{\varphi'(t)}\text{．}}
+\BookNNoteText{p174-middle}{19.2}{5.8}{west}{\BookHCyan{$t$ 是中间变量，要把 $t$ 拉进来}}
+\BookNOverlay{\draw[harr]([xshift=1.05mm,yshift=.82mm]p174-middle.north)to[out=33,in=158]([xshift=-.36mm]p174-middle-text.west);}
+\BookHGap{2.00}
+\begin{booknote}[top=2.15mm,bottom=2.24mm]
+由参数方程确定的函数的二阶导数．\BookNBlueParen{不要背}
+\BookHGap{.22}
+\noindent\BookIAlignedRow[\parindent]{设函数 $y=y(x)$ 由参数方程 $\begin{cases}x=\varphi(t),\\[.50mm]y=\psi(t)\end{cases}$确定，其中 $t$ 是参数，且 $\varphi(t)$，$\psi(t)$ 均二阶可导，$\varphi'(t)\ne0$，}\BookHBreak 则\par
+\BookHGap{8.40}
+\BookNMathCentre{\BookNFrac yx=\dfrac{\BookND y/\BookND t}{\BookND x/\BookND t}=\dfrac{\psi'(t)}{\varphi'(t)}\text{，}\;
+ \BookNSecond yx=
+ \dfrac{\BookND\BookNRect{p174-deriv}{$\displaystyle\left(\BookNFrac yx\right)$}}{\BookND x}=
+ \dfrac{\BookND\left(\BookNFrac yx\right)/\BookND t}{\BookND x/\BookND t}
+ =\dfrac{\psi''(t)\varphi'(t)-\psi'(t)\varphi''(t)}{[\varphi'(t)]^3}\text{．}}
+\BookNArrowNote{p174-deriv}{20.3}{8.6}{south west}{north east}{%
+ \BookHCyan{若 $\displaystyle\BookNFrac yx=w(t)$，则}\\
+ \BookHCyan{$\displaystyle \BookNSecond yx=\dfrac{\BookND(\BookND y/\BookND x)}{\BookND x}
+ =\dfrac{\BookND[w(t)]/\BookND t}{\BookND x/\BookND t}
+ =\dfrac{w'(t)}{\varphi'(t)}$}}
+\end{booknote}
+\BookHGap{2.88}
+
+\begin{bookexample}{ex-l04-009}
+设 $y=y(x)$ 由参数方程 $\begin{cases}x=\sin t,\\[.52mm]y=t\sin t+\cos t\end{cases}$确定，则
+ $\displaystyle\left.\BookNSecond yx\right|_{t=\frac{\pi}{4}}=$\BookLBlank．
+\BookAnalysis{本题是参数方程求导，将 $\displaystyle\BookNFrac yx$ 转化为
+ $\displaystyle\dfrac{\BookND y/\BookND t}{\BookND x/\BookND t}=t$，二阶导
+ $\displaystyle\BookNSecond yx=\dfrac{\BookND\left(\BookNFrac yx\right)}{\BookND x}
+ =\BookNFrac{}t\left(\BookNFrac yx\right)\cdot\BookNFrac tx$．}
+\begin{booksolution}
+应填 $\sqrt2$．
+\BookHGap{4.3}
+\BookNPromptMath{\hspace*{\parindent}因为}{\BookNFrac yx=\dfrac{\BookND y/\BookND t}{\BookND x/\BookND t}=t\text{，}}
+\BookHGap{2.8}
+\BookNMathCentre{\BookNSecond yx=\BookNFrac{}x\left(\BookNFrac yx\right)=\BookNFrac{}t\left(\BookNFrac yx\right)\cdot\BookNFrac tx
+ =\dfrac1{\cos t}\text{，}}
+\BookHGap{3.6}
+\BookNPromptMath{所以}{\left.\BookNSecond yx\right|_{t=\frac{\pi}{4}}
+ =\dfrac1{\cos\frac\pi4}=\sqrt2\text{．}}
+\end{booksolution}
+\BookFormula{$(\sin t)'=\cos t$，$(\cos t)'=-\sin t$．}
+\end{bookexample}
+\BookHGap{2.8}
+
+\begin{bookexample}{ex-l04-010}
+设函数 $y=y(x)$ 由 \BookNUnder{p174-second-eq}{$\begin{cases}x=\arctan t,\\[.52mm]2y-ty^2+\BookNE^t=5\end{cases}$} 所确定，则 $\displaystyle\BookNFrac yx=$\BookLBlank．
+\BookNOverlay{%
+ \coordinate (p174-param-origin) at ($(p174-second-eq.north west)!.66!(p174-second-eq.north east)+(0,-1.4mm)$);
+ \node[n-blue-note,anchor=south west](p174-param-explanation)at([xshift=19.4mm,yshift=6.1mm]p174-param-origin){%
+ \BookHCyan{参数方程求导的题目与其他知识}\\\BookHCyan{综合考查，提升难度．}};
+ \draw[harr](p174-param-origin)to[bend left=17](p174-param-explanation.south west);}
+\BookAnalysis{本题是参数方程的求导，第二个方程 $2y-ty^2+\BookNE^t=5$ 是 $y$ 关于 $t$ 的隐函数，直接两端对 $t$ 求导得 $\BookND y/\BookND t$，然后利用参数方程的求导公式 $\displaystyle\BookNFrac yx=\dfrac{\BookND y/\BookND t}{\BookND x/\BookND t}$．}
+\begin{booksolution}
+应填 $\displaystyle\dfrac{(y^2-\BookNE^t)(1+t^2)}{2(1-ty)}$．
+\BookHGap{2.05}
+\BookNMathCentre{\BookNFrac xt=\dfrac1{1+t^2}\text{，}}
+\BookHGap{2.85}
+\noindent 由 $\displaystyle 2\BookNFrac yt-y^2-2ty\BookNFrac yt+\BookNE^t=0$，得
+ $\displaystyle\BookNFrac yt=\dfrac{y^2-\BookNE^t}{2(1-ty)}$，因而\par
+% 原175收束该解、继续同一例的总结和公式。

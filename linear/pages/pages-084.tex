@@ -1,0 +1,33 @@
+% Printed 84, physical 92. Orthogonal rotations by pi/4 and the first vector span concepts.
+\LinCanvasBegin{226}
+\setcounter{ltdemonstration}{0}% source explicitly starts the numbered examples anew here
+\BFRichline{6.65}{15.77}{145.35}{\LTDemoNumber 若 \(\displaystyle\theta=\frac{\pi}{4}\)，则正交矩阵为
+ \(\displaystyle\BNRotM\)，将 \(\displaystyle\BNRotM\LinMat{1\\1}=\LinMat{0\\\sqrt2}\) 形象表达，如 \BNFigRef{rotation}{1}}
+\LTLine{0}{30.03}{所示．}
+\LTPen{100.08}{26.56}{在正交矩阵作用下，向量\\[.61mm]模长不变，形状不变，仅\\[.61mm]改变位置．}
+\LinBlueArrow(118.85,19.55)..controls(117.64,24.69)and(111.99,27.07)..(109.46,20.44);
+
+\BFRichline{6.65}{69.79}{145.35}{\LTDemoNumber 如 \BNFigRef{extrema}{2} 所示，黑色图形是一个平面曲线，通过正交矩阵的作用，旋转到恰当位置（蓝}
+\LTLine{0}{77.13}{色图形），此时可以通过图形，观察出最值．}
+\BFNoteBG{0}{121.77}{152.01}{29.01}
+\BFNoteLimit{8.25}{126.99}{125.3}{\ZYThreeNoteBadge\enspace (1) 2维坐标系下，两个坐标轴上的单位向量，同时朝着一个方向旋转，得到}
+\BFNoteLine{2.13}{133.74}{的仍是单位向量，且构成一个正交矩阵．}
+\BFNoteLimit{8.25}{140.30}{125.3}{(2) 3维坐标系同理．三个坐标轴上的单位向量，同时朝着一个方向旋转，得到的}
+\BFNoteLine{2.13}{146.99}{仍是单位向量，且构成一个正交矩阵．}
+\input{assets/b9-rotation-figures}
+
+\LTSubTitle{6.65}{155.79}{bn-span-topic}{向量组的线性表示与线性相关的概念}
+\LTLine{6.65}{166.63}{\BNBack{lin-combo}{\BNTerm{线性组合}}\quad
+ 设有 \(m\) 个 \(n\) 维向量 \(\BNAlist{m}\) 及 \(m\) 个数 \(k_1,k_2,\cdots,k_m\)，则向量}
+\LTMath{73.61}{174.35}{\BNCombo{k}{m}}
+\LTLine{0}{182.42}{称为向量组 \(\BNAlist{m}\) 的线性组合．}
+\BFRichline{6.65}{190.54}{145.35}{若有两个向量 \(\BNAlpha1=[1,0],\ \BNAlpha2=[0,1]\)，对任意的 \(k_1,k_2\)，
+ 线性组合 \(k_1\BNAlpha1+k_2\BNAlpha2\) 是2维平面内的所有向量，}
+\LTLine{0}{198.45}{也就表示了平面内的所有点，称 \(\BNAlpha1,\BNAlpha2\) 张成一个2维平面．}
+\BFRichline{6.65}{206.63}{145.35}{\BNBack{lin-span}{\BNTerm{线性表示}}\quad 若向量 \(\BS\beta\) 能表示成向量组 \(\BNAlist{m}\)
+ 的线性组合，即存在 \(m\) 个数 \(k_1,k_2,\cdots,k_m\)，使得}
+\LTMath{73.58}{214.65}{\BS\beta=\BNCombo{k}{m}\text{，}}
+\LTLine{0}{222.43}{则称向量 \(\BS\beta\) 能被向量组 \(\BNAlist{m}\) 线性表示．}
+\LTPen{77.74}{220.30}{即 \(\BS\beta\) 就在由 \(\BNAlist{m}\) 张成的空间中}
+\LinBlueArrow(52.21,224.19)..controls(62.24,228.25)and(74.56,228.55)..(82.01,223.73);
+\LinCanvasEnd

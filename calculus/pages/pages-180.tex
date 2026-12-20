@@ -1,0 +1,62 @@
+% 原印180：泰勒式例库接原179的②，③用真实圈号双目标；例4.18解续181。
+\BookNTop{180}{16.15}{2.20}
+\BookNMathLeft{7.2}{\BookNMark{p180-series-top}{$\BookNE^x$}=\sum_{n=0}^{\infty}\dfrac{x^n}{n!}
+ =1+x+\dfrac{x^2}{2!}+\cdots+\dfrac{x^n}{n!}+\cdots\text{，}-\infty<x<+\infty\text{．}}
+\BookHGap{1.84}
+\BookNMathLeft{7.2}{\dfrac1{1+x}=\sum_{n=0}^{\infty}(-1)^nx^n
+ =1-x+x^2-x^3+\cdots+(-1)^nx^n+\cdots\text{，}-1<x<1\text{．}}
+\BookHGap{1.84}
+\BookNMathLeft{7.2}{\dfrac1{1-x}=\sum_{n=0}^{\infty}x^n
+ =1+x+x^2+\cdots+x^n+\cdots\text{，}-1<x<1\text{．}}
+\BookHGap{1.84}
+\BookNMathLeft{7.2}{\ln(1+x)=\sum_{n=1}^{\infty}(-1)^{n-1}\dfrac{x^n}{n}
+ =x-\dfrac{x^2}2+\dfrac{x^3}3-\dfrac{x^4}4+\cdots+(-1)^{n-1}\dfrac{x^n}{n}+\cdots\text{，}-1<x\le1\text{．}}
+\BookHGap{1.84}
+\BookNMathLeft{7.2}{\sin x=\sum_{n=0}^{\infty}(-1)^n\dfrac{x^{2n+1}}{(2n+1)!}
+ =x-\dfrac{x^3}{3!}+\dfrac{x^5}{5!}-\dfrac{x^7}{7!}+\cdots+(-1)^n\dfrac{x^{2n+1}}{(2n+1)!}+\cdots\text{，}-\infty<x<+\infty\text{．}}
+\BookHGap{1.84}
+\BookNMathLeft{7.2}{\cos x=\sum_{n=0}^{\infty}(-1)^n\dfrac{x^{2n}}{(2n)!}
+ =1-\dfrac{x^2}{2!}+\dfrac{x^4}{4!}-\dfrac{x^6}{6!}+\cdots+(-1)^n\dfrac{x^{2n}}{(2n)!}+\cdots\text{，}-\infty<x<+\infty\text{．}}
+\BookHGap{2.14}
+\BookNMathLeft{7.2}{(1+x)^\alpha=1+\alpha x+\dfrac{\alpha(\alpha-1)}{2!}x^2+\cdots+
+ \dfrac{\alpha(\alpha-1)\cdots(\alpha-n+1)}{n!}x^n+\cdots,\,
+ \begin{cases}
+ x\in(-1,1), &\alpha\le-1,\\[.52mm]
+ x\in(-1,1], &-1<\alpha<0,\\[.52mm]
+ x\in[-1,1], &\alpha>0,\ \alpha\notin\mathbf N_+,\\[.52mm]
+ x\in\mathbf R,&\alpha\in\mathbf N_+.
+ \end{cases}}
+\BookHGap{2.1}
+\BookNMathLeft{7.2}{\tan x=x+\dfrac13x^3+\cdots\text{．}}
+\BookHGap{2.59}
+\BookNMathLeft{7.2}{\arcsin x=x+\dfrac16x^3+\cdots\text{．}}
+\BookHGap{2.59}
+\BookNMathLeft{7.2}{\BookNMark{p180-series-end}{$\arctan x$}=x-\dfrac13x^3+\cdots\text{．}}
+\BookNOverlay{%
+ \coordinate(p180-bracket-top)at([xshift=-1.18mm,yshift=1.98mm]p180-series-top.north west);
+ \coordinate(p180-bracket-end)at([xshift=-1.18mm,yshift=-2.17mm]p180-series-end.south west);
+ \coordinate(p180-series-mid)at($(p180-bracket-top)!.52!(p180-bracket-end)$);
+ \draw[hline,rounded corners=.36mm]([xshift=.56mm]p180-bracket-top)--(p180-bracket-top)--
+ (p180-bracket-end)--([xshift=.56mm]p180-bracket-end);
+ \draw[hline]([xshift=-.72mm]p180-series-mid)--(p180-series-mid);
+ \node[n-blue-note,anchor=east,inner sep=.15mm,align=center](p180-remember)at([xshift=-.84mm]p180-series-mid)
+ {\BookHCyan{要}\\[-.16mm]\BookHCyan{熟}\\[-.16mm]\BookHCyan{记}};}
+\BookHGap{.80}
+\indent\BookICirc[taylor-l04-uniqueness]\BookNMark{p180-unique}{函数泰勒展开式的唯一性}：无论 $f(x)$ 由何种方法展开，其泰勒展开式具有唯一性．于是我们可以通过比较 \BookNRef{taylor-l04-generic}{\BookCirc{1}}，
+ \BookNRef{taylor-l04-specific}{\BookCirc{2}} 中公式的系数，获得 $f^{(n)}(x_0)$ 或者 $f^{(n)}(0)$．\par
+\BookNArrowNote{p180-unique}{29.2}{6.15}{west}{north}{\BookHCyan{由唯一性，比系数}}
+\BookHGap{.30}
+\begin{bookexample}{ex-l04-018}
+设 $f(x)=x^2\ln(1-x)$，则当 $n\ge3$ 时，$f^{(n)}(0)=$（\BookNOpenAnswer）．
+\BookNFour{ex-l04-018}{$\displaystyle-\dfrac{n!}{n-2}$}{$\displaystyle\dfrac{n!}{n-2}$}{$\displaystyle-\dfrac{(n-2)!}{n}$}{$\displaystyle\dfrac{(n-2)!}{n}$}
+\BookHGap{1.75}
+\BookAnalysis{本题可以用莱布尼茨求导公式，也可以用泰勒公式．
+\BookHGap{.7}
+若用泰勒公式，先抽象展开，$\displaystyle f(x)=\sum_{n=0}^{\infty}\frac{f^{(n)}(0)}{n!}x^n$，然后具体展开，$\displaystyle f(x)=-\sum_{m=0}^{\infty}\frac{x^{m+3}}{m+1}$，最后令 $x^n$ 的系数相等．}
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l04-018}{A}．
+\par\indent 利用泰勒公式展开，有
+\BookHGap{1.58}
+\BookNMathCentre{f(x)=x^2\ln(1-x)=x^2\cdot\sum_{m=1}^{\infty}(-1)^{m-1}\cdot\dfrac{(-1)^mx^m}{m}
+ =-\sum_{m=1}^{\infty}\dfrac{x^{m+2}}m=-\sum_{m=0}^{\infty}\dfrac{x^{m+3}}{m+1}\text{．}}
+% 例4.18的同一解续原181。

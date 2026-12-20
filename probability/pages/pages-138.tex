@@ -1,0 +1,64 @@
+% Complete the split Example 6.3; complete 6.4; print only the real 6.5 stem and its options.
+\bookbody{9.54}{20.8}
+\probDisplay{=\left(\frac{X_1-2X_2}{\frac1{\sqrt a}}\right)^2+
+              \left(\frac{3X_3-4X_4}{\frac1{\sqrt b}}\right)^2\sim\chi^2(2)\text{．}}
+\end{bookanalysis}
+\vspace{5.4mm}
+\begin{booksolution}应填$\dfrac1{2000}$．
+\probAside{\probAt{126.45mm}{43.55mm}{$D(X_1-2X_2)=DX_1+4DX_2=20$}}
+\vspace{3.65mm}
+\par 由条件知$X_1,\ X_2,\ X_3,\ X_4$相互独立且同服从正态分布$N(0,\ 2^2)$．因此
+ \bookwordanchor{p63firstn}{$X_1-2X_2$}服从正态分布$N(0,\ 20)$，
+而\bookwordanchor{p63secondn}{$3X_3-4X_4$}服从正态分布$N(0,\ 100)$，并且相互独立．由
+ \hyperref[l6chi]{$\chi^2$分布}的概念，知
+\probAside{\tikz[remember picture,overlay]{
+ \draw[probsixarrow](p63firstn.north)to[out=68,in=-125]([xshift=144.3mm,yshift=-48.3mm]current page.north west);
+ \draw[probsixarrow](p63secondn.south)to[out=-55,in=99]([xshift=44.4mm,yshift=-66.95mm]current page.north west);}
+ \probAt{26.2mm}{67.1mm}
+ {\shortstack[l]{$D(3X_3-4X_4)=9DX_3+16DX_4$\\[.6mm]$\qquad\qquad=100$}}}
+\vspace{3.8mm}
+\probDisplay{\hspace{8.4mm}T=\frac{(X_1-2X_2)^2}{20}+\frac{(3X_3-4X_4)^2}{100}}
+\vspace{3.15mm}
+\par\noindent 服从自由度为$2$的$\chi^2$分布，从而$a=\dfrac1{20}$，$b=\dfrac1{100}$，于是$ab=\dfrac1{2000}$．
+\end{booksolution}
+\end{bookexample}
+\vspace{4.35mm}
+\begin{bookexample}\probnewex{prob6-sum-over-variance}
+设总体$X\sim N(0,\ 3^2)$，$X_1,\ X_2,\ \cdots,\ X_8$是来自总体$X$的简单随机样本，则统计量
+\vspace{1.15mm}
+\probDisplay{Y=\frac{X_1+X_2+X_3+X_4}{\sqrt{X_5^2+X_6^2+X_7^2+X_8^2}}}
+\probAside{\probAt{128.35mm}{100.9mm}{\shortstack[l]{若$X\sim N(0,\ 1),\ Y\sim\chi^2(n)$，\\[.9mm]
+ 则$\displaystyle\frac X{\sqrt{Y/n}}\sim t(n)$}}}
+\vspace{1.1mm}
+\par\noindent 服从\probblankchoice．
+\bookchoices[mode=four]{$\chi^2(4)$}{$t(4)$}{$F(4,\ 4)$}{$N(0,\ 4^2)$}
+\begin{booksolution}应选(B)．
+\par 由于相互独立且服从正态分布的随机变量的线性组合仍然服从正态分布，易见
+\vspace{.6mm}
+\probDisplay{\begin{aligned}[t]
+ U&=\frac{X_1+X_2+X_3+X_4}{\sqrt{D(X_1+X_2+X_3+X_4)}}\\[2.05mm]
+ &=\frac{X_1+X_2+X_3+X_4}{6}\sim N(0,\ 1)\text{．}
+ \end{aligned}}
+\vspace{2.05mm}
+\par 作为相互独立且服从标准正态分布的随机变量的平方和，
+\vspace{1.25mm}
+\probDisplay{V=\frac{X_5^2}{9}+\frac{X_6^2}{9}+\frac{X_7^2}{9}+\frac{X_8^2}{9}}
+\vspace{2.1mm}
+\par\noindent 服从$\chi^2$分布，自由度为$4$．随机变量$U$和$V$显然相互独立，且随机变量$Y$可以表示为
+\vspace{1.05mm}
+\probDisplay{Y=\frac{(X_1+X_2+X_3+X_4)/6}{\sqrt{\dfrac{X_5^2+X_6^2+X_7^2+X_8^2}{9}/4}}
+ =\frac U{\sqrt{V/4}},}
+\par\noindent 由\hyperref[l6t]{$t$分布}的概念，可知随机变量$Y$服从自由度为$4$的$t$分布，故选(B)．
+\end{booksolution}
+\end{bookexample}
+\vspace{1.0mm}
+\begin{bookexample}\probnewex{prob6-two-variance-ratio}
+设\bookwordmark{p65sample}{$X_1,\ X_2,\ \cdots,\ X_{15}$}是来自正态总体$N(0,\ 9)$的简单随机样本，则统计量
+\vspace{1.15mm}
+\probDisplay{Y=\frac12\frac{X_1^2+X_2^2+\cdots+X_{10}^2}{X_{11}^2+X_{12}^2+\cdots+X_{15}^2}}
+\probAside{\probAt{27.9mm}{222.8mm}{\scalebox{.91}{$\displaystyle\frac{X_i-0}{3}\sim N(0,\ 1),\ \left(\frac{X_i}{3}\right)^2\sim\chi^2(1)$}}
+ \tikz[remember picture,overlay]{\draw[probsixarrow](p65sample.south)to[out=-68,in=69]
+ ([xshift=46.95mm,yshift=-223.15mm]current page.north west);}}
+\par\noindent 服从\probblankchoice．
+\bookchoices[mode=four]{$t(10)$}{$t(15)$}{$F(10,\ 5)$}{$F(5,\ 10)$}
+% The answer and solution start on 139.

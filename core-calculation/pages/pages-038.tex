@@ -1,0 +1,53 @@
+% 核心计算原印 38，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{38}{17.3}{3.10}
+ \BookBJCenter{\begin{aligned}
+ \BookBJInt{\sqrt{\frac{x-a}{x-b}}}
+ &=(x-b)\sqrt{\frac{x-a}{x-b}}+\frac{b-a}{2}
+ \ln\BookBJAbs{\frac{1+\sqrt{\dfrac{x-a}{x-b}}}{1-\sqrt{\dfrac{x-a}{x-b}}}}+C_2\\[4.1pt]
+ &=(x-b)\sqrt{\frac{x-a}{x-b}}+(b-a)\ln\bigl(\sqrt{\lvert x-a\rvert}+\sqrt{\lvert x-b\rvert}\bigr)+C\text{．}
+ \end{aligned}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.430}
+\begin{bookBJIntegralAnswer}{044}
+ 令 \BookBJM{t=\sqrt{\frac{x-a}{b-x}}}，则 \BookBJM{x=\frac{a+bt^2}{1+t^2}}，
+ \BookBJM{\BookBJd x=\frac{2t(b-a)}{(1+t^2)^2}\BookBJd t}，则\par
+ \BookBJGap{5.447}
+ \BookBJCarry[16.9mm]{\BookBJInt{\sqrt{\frac{x-a}{b-x}}}
+ =\BookBJVar{t\cdot\frac{2t(b-a)}{(1+t^2)^2}}t
+ =2(b-a)\BookBJVar{\frac{t^2}{(1+t^2)^2}}t
+ =2(b-a)\BookBJVar{\left[\frac1{1+t^2}-\frac1{(1+t^2)^2}\right]}t}
+ \BookBJGap{4.453}
+ \BookBJCarry[34.5mm]{=2(b-a)\arctan t-2(b-a)\BookBJVar{\frac1{(1+t^2)^2}}t\text{，}}
+ \noindent 令 \(t=\tan k\)，\BookBJM{\BookBJd t=\sec^2 k\,\BookBJd k}，则\par
+ \BookBJGap{4.397}
+ \BookBJCarry[22.6mm]{\BookBJVar{\frac1{(1+t^2)^2}}t
+ =\BookBJVar{\frac1{\sec^4k}\sec^2k}k
+ =\BookBJVar{\cos^2k}k=\frac12\BookBJVar{(1+\cos2k)}k=\frac k2+\frac14\sin2k+C_1}
+ \BookBJGap{3.414}
+ \BookBJCarry[36mm]{=\frac k2+\frac14\cdot2\sin k\cos k+C_1
+ =\frac12\arctan t+\frac12\cdot\frac1{\sqrt{t^2+1}}\cdot\frac{t}{\sqrt{t^2+1}}+C_1}
+ \BookBJGap{3.582}
+ \BookBJCarry[36mm]{=\frac12\arctan t+\frac{t}{2(t^2+1)}+C_1\text{．}}
+ \BookBJGap{4.190}
+ \BookBKLeft{所以}{\BookBJInt{\sqrt{\frac{x-a}{b-x}}}
+ =2(b-a)\arctan t-2(b-a)\left[\frac12\arctan t+\frac{t}{2(t^2+1)}+C_1\right]\text{．}}
+ \BookBJGap{4.565}
+ \indent 将 \BookBJM{t=\sqrt{\frac{x-a}{b-x}}} 反代回去，得\par
+ \BookBJGap{4.293}
+ \BookBJCenter{\BookBJInt{\sqrt{\frac{x-a}{b-x}}}
+ =(b-a)\arctan\sqrt{\frac{x-a}{b-x}}+(x-b)\sqrt{\frac{x-a}{b-x}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.681}
+\begin{bookBJIntegralAnswer}{045}
+ \hspace{24.0mm}\BookBJLead{\BookBJDen{\sqrt{(x-a)(b-x)}}=\BookBHInt{\frac1{\lvert x-a\rvert}\cdot\sqrt{\frac{x-a}{b-x}}}\text{．}}
+ \BookBJGap{4.461}
+ \indent 令 \BookBJM{t=\sqrt{\frac{x-a}{b-x}}}，则 \BookBJM{x=\frac{a+bt^2}{1+t^2}}，
+ \BookBJM{\BookBJd x=\frac{2t(b-a)}{(1+t^2)^2}\BookBJd t}，
+ 因为 \(b>a\)，所以 \BookBJM{\lvert x-a\rvert=(b-a)\cdot\frac{t^2}{1+t^2}}，于是\par
+ \BookBJGap{4.177}
+ \BookBJCenter{\begin{aligned}
+ \BookBHInt{\frac1{\lvert x-a\rvert}\cdot\sqrt{\frac{x-a}{b-x}}}
+ &=\BookBJVar{\frac1{b-a}\cdot\frac{1+t^2}{t^2}\cdot t\cdot\frac{2t(b-a)}{(1+t^2)^2}}t
+ =2\BookBJVar{\frac1{1+t^2}}t\\[3.45pt]
+ &=2\arctan t+C=2\arctan\sqrt{\frac{x-a}{b-x}}+C\text{．}
+ \end{aligned}}

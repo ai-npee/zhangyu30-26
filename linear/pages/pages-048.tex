@@ -1,0 +1,72 @@
+% Printed 48, source physical 56. The last note continues with (3) on print 49.
+\LinCanvasBegin{226}
+\LTLine{6.65}{9.58}{其中，\LinUnderline{\(\BFv A,\BFv B,\BFv C\) 是同型矩阵，\(k,l\) 是任意常数}．\LinBlueText{（使用条件）}}
+\LTPen{119.15}{8.45}{（作乘法的条件）}
+\BFRichline{6.65}{16.6}{145.0}{\BFOp{4}{multiply}{\textbf{矩阵的乘法}}\quad 设 \(\BFv A\) 是 \LinUnderline{\(m\times s\)} 矩阵，\(\BFv B\) 是 \(s\times n\) 矩阵（\LinUnderline{矩阵 \(\BFv A\) 的列数必须与矩阵 \(\BFv B\) 的行数相等}），}
+\LTPen{48.2}{17.83}{\(m\) 行 \(s\) 列}
+\BFRichline{0}{23.95}{151.8}{则 \(\BFv A,\BFv B\) 可以相乘，乘积 \(\BFv A\BFv B\) 是 \(m\times n\) 矩阵，记 \(\BFv C=\BFv A\BFv B=(c_{ij})_{m\times n}\)．\(\BFv C\) 的第 \(i\) 行第 \(j\) 列元素 \(c_{ij}\) 是 \(\BFv A\) 的第 \(i\) 行}
+\LTLine{0}{31.75}{的 \(s\) 个元素与 \(\BFv B\) 的第 \(j\) 列的 \(s\) 个对应元素两两乘积之和，即}
+\LTMath{74.0}{39.83}{c_{ij}=\sum_{k=1}^{s}a_{ik}b_{kj}=a_{i1}b_{1j}+a_{i2}b_{2j}+\cdots+a_{is}b_{sj}
+ (i=1,2,\cdots,m;\ j=1,2,\cdots,n)\text{．}}
+\LTLine{52.35}{50.84}{\(\BFv C=\BFv A\times\BFv B\)}
+\LTLine{55.85}{63.2}{\(=\)}
+\begin{scope}[shift={(58.4,55.58)}]
+ \draw[line width=.16mm](1.18,0)--(0,0)--(0,13.45)--(1.18,13.45);
+ \draw[line width=.16mm](12.51,0)--(13.69,0)--(13.69,13.45)--(12.51,13.45);
+ \foreach \x in {2.50,8.03}{\foreach \y in {1.12,5.37,9.62}
+   {\draw[line width=.15mm](\x,\y)rectangle(\x+3.10,\y+3.02);}}
+ \LTLine{13.75}{13.55}{\(\scriptstyle 3\times2\)}
+\end{scope}
+\LTLine{75.80}{63.21}{\(\times\)}
+\begin{scope}[shift={(78.02,58.26)}]
+ \draw[line width=.16mm](1.18,0)--(0,0)--(0,8.75)--(1.18,8.75);
+ \draw[line width=.16mm](22.18,0)--(23.36,0)--(23.36,8.75)--(22.18,8.75);
+ \foreach \x in {2.02,7.47,12.92,18.37}{\foreach \y in {.79,5.0}
+   {\draw[line width=.15mm](\x,\y)rectangle(\x+3.1,\y+3.02);}}
+ \LTLine{23.41}{8.79}{\(\scriptstyle 2\times4\)}
+\end{scope}
+\LTPen{92.42}{69.10}{多行乘多列}
+\LinBlueArrow(69.36,69.22)..controls(70.55,71.2)and(83.35,71.6)..(92.15,70.95);
+\LTMath{72.82}{81.87}{%
+ ={\LTMatGrid{bf-mul-grid}{4.15}{c_{11}\&c_{12}\&c_{13}\&c_{14}\\
+ c_{21}\&c_{22}\&c_{23}\&c_{24}\\c_{31}\&c_{32}\&c_{33}\&c_{34}\\}{
+ \LTFrame{bf-mul-grid-1-1}{bf-mul-grid-1-1}}}_{3\times4}\text{，}}
+\LTPen{33.65}{70.46}{\(\BFv A\) 的第1行乘 \(\BFv B\) 的第1列}
+\LinBlueArrow(63.45,75.20)..controls(64.9,74.7)and(66.35,72.8)..(64.84,72.14);
+\BFRichline{0}{95.2}{151.7}{其中，\(c_{11}\) 代表 \(\BFv A\) 的第1行与 \(\BFv B\) 的第1列对应元素相乘之和，\(c_{ij}\) 代表 \(\BFv A\) 的第 \(i\) 行与 \(\BFv B\) 的第 \(j\) 列对应元素相}
+\LTLine{0}{102.25}{乘之和．}
+\LTPen{76.7}{98.05}{行向量与列向量作内积}
+\LinBlueArrow(72.67,96.2)..controls(73.24,98.22)and(74.68,99.0)..(76.25,99.2);
+\LTLine{6.65}{108.6}{回想前面的 \LinAt{bf-ref-gram}\LinGo{bf-sec-gram}{Gram 矩阵}．}
+\LTMath{76.24}{117.66}{[\BFv\alpha_1,\BFv\alpha_2]^{\mathrm T}[\BFv\alpha_1,\BFv\alpha_2]
+ =\LinMat{\BFv\alpha_1^{\mathrm T}\\\BFv\alpha_2^{\mathrm T}}[\BFv\alpha_1,\BFv\alpha_2]
+ =\LinMat{(\BFv\alpha_1,\BFv\alpha_1)&(\BFv\alpha_1,\BFv\alpha_2)\\
+ (\BFv\alpha_2,\BFv\alpha_1)&(\BFv\alpha_2,\BFv\alpha_2)}}
+\LTPencil{38.67,120.15}{62.1,120.15}
+\LTPen{82.50}{125.05}{乘法之后得到的每一个元素都是向量内积的结果}
+\LinBlueArrow(56.2,120.2)..controls(67.75,125.74)and(89.33,125.23)..(100.45,122.34);
+\LTLine{6.65}{129.0}{矩阵乘法满足下列运算规律：}
+\LTLine{6.65}{136.18}{\bookpoint{1}\textbf{结合律}\quad
+ \((\BFv A_{m\times s}\BFv B_{s\times r})\BFv C_{r\times n}=\BFv A_{m\times s}(\BFv B_{s\times r}\BFv C_{r\times n})\)；}
+\LTLine{6.65}{144.02}{\bookpoint{2}\textbf{分配律}\quad
+ \(\BFv A_{m\times s}(\BFv B_{s\times n}+\BFv C_{s\times n})=\BFv A_{m\times s}\BFv B_{s\times n}
+  +\BFv A_{m\times s}\BFv C_{s\times n}\)，}
+\LTLine{24.45}{152.14}{\((\BFv A_{m\times s}+\BFv B_{m\times s})\BFv C_{s\times n}=
+ \BFv A_{m\times s}\BFv C_{s\times n}+\BFv B_{m\times s}\BFv C_{s\times n}\)；}
+\LTLine{6.65}{159.22}{\bookpoint{3}\textbf{数乘与矩阵乘积的结合律}}
+\LTMath{74.58}{165.7}{(k\BFv A_{m\times s})\BFv B_{s\times n}=\BFv A_{m\times s}(k\BFv B_{s\times n})
+ =k(\BFv A_{m\times s}\BFv B_{s\times n})\text{．}}
+\BFNoteBG{0}{172.15}{152.2}{54.61}
+\BFNoteLine{8.25}{178.16}{\ZYThreeNoteBadge\enspace (1) 矩阵的乘法一般情况下不满足交换律，即
+ \LinUnderline{\(\BFv A\BFv B\ne\BFv B\BFv A\)}．}
+\draw[LinR3Pen,dashed,line width=.145mm,rounded corners=1.1mm](54.4,173.88)rectangle(65.0,178.95);
+\LTPen{101.0}{175.38}{\bookstar（一定要牢记，极易弄错）}
+\BFNoteLine{8.75}{187.13}{例如}
+\LTMath{73.10}{186.3}{\BFv A=\LinMat{1&1\\-1&-1}\text{，}\BFv B=\LinMat{1&-1\\-1&1}\text{，}}
+\BFNoteLine{2.3}{200.24}{则}
+\LTMath{72.97}{199.8}{\BFv A\BFv B=\LinMat{1&1\\-1&-1}\LinMat{1&-1\\-1&1}=\LinMat{0&0\\0&0}\text{，}}
+\LTMath{72.90}{212.65}{\BFv B\BFv A=\LinMat{1&-1\\-1&1}\LinMat{1&1\\-1&-1}=\LinMat{2&2\\-2&-2}\text{，}\BFv A\BFv B\ne\BFv B\BFv A\text{．}}
+\LTPen{114.6}{216.52}{\bookstar\bookstar\bookstar（经常出考题）}
+\BFNoteLine{8.75}{223.02}{(2) 由上面的例子知，存在 \(\BFv A\ne\BFv O,\BFv B\ne\BFv O\)，而 \(\BFv A\BFv B=\BFv O\) 的情况，故
+ \LinUnderline{\(\BFv A\BFv B=\BFv O\nRightarrow \BFv A=\BFv O\) 或 \(\BFv B=\BFv O\)}．}
+\LinCanvasEnd

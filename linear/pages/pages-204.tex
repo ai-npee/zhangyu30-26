@@ -1,0 +1,68 @@
+% Original printed 204. Genuine unnumbered elective opening; Chapter 6 has ended.
+\BTwentyOneOptionalStart
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BTwentyOneScroll
+\BFRichline{6.65}{32.52}{145.3}{为目标分数较高、学有余力或对代数内容有浓厚兴趣的考生设立此部分选学内容．考生可在前面内}
+\BFRichline{0}{39.14}{152}{容学习过程中或全部学完后研读选学内容，以期达到更为全面深刻的理解和较强的解题能力．}
+\BTwentyOneMain{0}{51.15}{一}{行列式的综合计算}
+\LTLine{6.65}{66.66}{计算行列式，有三大法宝：\bookpoint{1}观察特点；\bookpoint{2}初等变换；\bookpoint{3}用好公式．}
+\BTwentyOneMinor{6.65}{73.18}{1}{\BTwentyOneStar}{分块矩阵的初等变换法（舒尔公式）}{分块矩阵的初等变换法（舒尔公式）}
+\LTPen{109.17}{76.98}{重点：}
+\BTwentyOneInkWest{117.42}{78.01}{35}{\LinMat{0&1\\1&0}\LinMat{a&b\\c&d}=\LinMat{c&d\\a&b}}
+\LinBlueArrow(74.22,74.92)..controls(85.89,74.20)and(100.28,74.04)..(108.64,77.79);
+\BTwentyOneRow{87.04}{\BTwentyOneOpMark{1}{yes}{}}{\LinMat{\BTwentyOneO&\BS E_{n-r}\\\BS E_r&\BTwentyOneO}\BTwentyOneBlockA
+ =\LinMat{\BS C&\BS D\\\BS A&\BS B}\text{．}}
+\LTPen{71.99}{82.99}{将分块矩阵的第\\[.34mm]1，2行互换}
+\LinBlueArrow(39.30,82.75)..controls(44.49,78.31)and(57.70,79.71)..(71.34,84.71);
+\draw[LinR3Pen,line width=.146mm,{Stealth[length=1.15mm,open]}-{Stealth[length=1.15mm,open]}](38.96,84.82)..controls(40.38,85.15)and(40.48,88.54)..(39.08,89.11);
+\BTwentyOneRow{100.89}{\BTwentyOneOpMark{2}{yes}{}}{%
+ \BTwentyOneM{b21-op-two-l}{\BS A\&\BS B\\\BS C\&\BS D\\}{%
+  \BTwentyOneFitBox{b21-op-two-l-1-1}{b21-op-two-l-2-1}\BTwentyOneFitBox{b21-op-two-l-1-2}{b21-op-two-l-2-2}}
+ \LinMat{\BTwentyOneO&\BS E_r\\\BS E_{n-r}&\BTwentyOneO}
+ =\BTwentyOneM{b21-op-two-r}{\BS B\&\BS A\\\BS D\&\BS C\\}{%
+  \BTwentyOneFitBox{b21-op-two-r-1-1}{b21-op-two-r-2-1}\BTwentyOneFitBox{b21-op-two-r-1-2}{b21-op-two-r-2-2}}\text{．}}
+\LTPen{70.49}{97.02}{将分块矩阵的第1，2列互换}
+\LinBlueArrow(18.07,95.54)..controls(24.19,92.04)and(52.26,93.57)..(69.70,98.26);
+\draw[LinR3Pen,line width=.145mm,{Stealth[length=1.12mm,open]}-{Stealth[length=1.12mm,open]}](14.48,95.33)..controls(15.40,93.96)and(18.10,94.0)..(19.17,95.38);
+\BTwentyOneRow{114.53}{\BTwentyOneOpMark{3}{}{}}{\LinMat{\BTwentyOneO&\BS E_{n-r}\\\BS E_r&\BTwentyOneO}
+ \BTwentyOneBlockA\LinMat{\BTwentyOneO&\BS E_r\\\BS E_{n-r}&\BTwentyOneO}
+ =\LinMat{\BS D&\BS C\\\BS B&\BS A}\text{．}}
+\LTPen{76.12}{109.34}{综合使用上述\BTwentyOneOpRef{1}，\BTwentyOneOpRef{2}的手段}
+\LinBlueArrow(56.70,111.93)..controls(59.21,106.24)and(66.71,107.95)..(75.59,110.72);
+\BTwentyOneRow{128.48}{\BTwentyOneOpMark{4}{yes}{}}{\LinMat{k_1\BS E_r&\BTwentyOneO\\\BTwentyOneO&k_2\BS E_{n-r}}
+ \BTwentyOneBlockA=\LinMat{k_1\BS A&k_1\BS B\\k_2\BS C&k_2\BS D}\text{．}}
+\LTPen{75.29}{123.10}{分块矩阵的第1行乘 \(k_1\) 倍，第2行乘 \(k_2\) 倍}
+\LinBlueArrow(37.95,124.81)..controls(47.61,121.49)and(64.68,121.74)..(74.73,124.63);
+\BTwentyOneRow{142.52}{\BTwentyOneOpMark{5}{yes}{}}{\BTwentyOneBlockA
+ \LinMat{k_1\BS E_r&\BTwentyOneO\\\BTwentyOneO&k_2\BS E_{n-r}}
+ =\LinMat{k_1\BS A&k_2\BS B\\k_1\BS C&k_2\BS D}\text{．}}
+\LTPen{72.50}{136.74}{分块矩阵的第1列乘 \(k_1\) 倍，第2列乘 \(k_2\) 倍}
+\LinBlueArrow(14.70,138.02)..controls(29.24,134.32)and(56.25,134.92)..(71.93,137.97);
+\BTwentyOneRow{156.58}{\BTwentyOneOpMark{6}{}{}}{\LinMat{k_1\BS E_r&\BTwentyOneO\\\BTwentyOneO&k_2\BS E_{n-r}}
+ \BTwentyOneBlockA\LinMat{k_1\BS E_r&\BTwentyOneO\\\BTwentyOneO&k_2\BS E_{n-r}}
+ =\LinMat{k_1^2\BS A&k_1k_2\BS B\\k_1k_2\BS C&k_2^2\BS D}\text{．}}
+\LTPen{97.88}{148.76}{综合使用上述\BTwentyOneOpRef{4}，\BTwentyOneOpRef{5}的手段}
+\LinBlueArrow(68.38,153.42)..controls(69.64,143.65)and(86.39,147.21)..(97.24,149.90);
+\LTLine{6.65}{167.25}{当 \(\BS A\) 可逆时，}
+\LTPen{8.39}{173.17}{我们想把 \(\displaystyle\BTwentyOneBlockA\) 化成右上三角形分块矩阵（常用来观察分块矩阵的秩）}
+\LinBlueArrow(12.65,176.49)--(12.65,185.14);
+\BTwentyOneRow{189.64}{\BTwentyOneOpMark{7}{yes}{}}{\LinMat{\BS E_r&\BTwentyOneO\\-\BS C\BS A^{-1}&\BS E_{n-r}}\BTwentyOneBlockA
+ =\LinMat{\BS A&\BS B\\\BTwentyOneO&\BS D-\BS C\BS A^{-1}\BS B}\text{．}}
+\LTPen{76.06}{184.08}{将分块矩阵第1行的 \LinUnderline{\(-\BS C\BS A^{-1}\) 倍}\\[.43mm]加至第2行，使 \(\BS C\) 处为 \(\BTwentyOneO\)}
+\LinBlueArrow(44.73,184.52)..controls(51.95,179.17)and(63.46,181.09)..(75.49,185.06);
+\LinBlueArrow(45.13,186.41)..controls(47.27,187.43)and(46.18,190.48)..(44.57,192.17);
+\LTPen{122.82}{171.05}{想要去掉 \(\BS C\)，我们发\\[.38mm]现 \(\BS C\BS A^{-1}\) 右边乘 \(\BS A\) 就变成\\[.38mm]了 \(\BS C\)，所以用第2行减\\[.38mm]第1行的 \(\BS C\BS A^{-1}\) 倍}
+\LinBlueArrow(115.04,183.11)..controls(115.76,177.81)and(119.64,173.89)..(122.60,172.72);
+\BTwentyOneRow{203.09}{\BTwentyOneOpMark{8}{yes}{}}{\BTwentyOneBlockA\LinMat{\BS E_r&-\BS A^{-1}\BS B\\\BTwentyOneO&\BS E_{n-r}}
+ =\LinMat{\BS A&\BTwentyOneO\\\BS C&\BS D-\BS C\BS A^{-1}\BS B}\text{．}}
+\LTPen{86.61}{196.73}{将分块矩阵的第1列的 \(-\BS A^{-1}\BS B\) 倍加\\[.44mm]至第2列，使 \(\BS B\) 处为 \(\BTwentyOneO\)}
+\LinBlueArrow(15.45,199.81)..controls(23.65,194.06)and(64.00,196.51)..(85.99,198.59);
+\LinBlueArrow(18.19,197.87)..controls(19.38,197.59)and(20.36,198.21)..(20.61,200.03);
+\BTwentyOneRow{217.59}{\BTwentyOneOpMark{9}{}{}}{\LinMat{\BS E_r&\BTwentyOneO\\-\BS C\BS A^{-1}&\BS E_{n-r}}\BTwentyOneBlockA
+ \LinMat{\BS E_r&-\BS A^{-1}\BS B\\\BTwentyOneO&\BS E_{n-r}}
+ =\LinMat{\BS A&\BTwentyOneO\\\BTwentyOneO&\BS D-\BS C\BS A^{-1}\BS B}\text{．}}
+\LTPen{97.94}{211.94}{综合使用上述\BTwentyOneOpRef{7}，\BTwentyOneOpRef{8}的手段}
+\LinBlueArrow(64.48,216.51)..controls(63.48,207.62)and(77.15,207.49)..(97.40,213.31);
+\end{scope}
+\LinCanvasEnd

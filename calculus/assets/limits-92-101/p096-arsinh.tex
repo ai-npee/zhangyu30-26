@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=4mm,y=3.35mm,baseline=0mm]
+ % y = asinh x = ln(x+sqrt(1+x^2)).
+ \draw[bookbluedir](-4.1,0)--(4.3,0)node[bookbluegraph,right]{$x$};
+ \draw[bookbluedir](0,-3.6)--(0,4.5)node[bookbluegraph,right]{$y$};
+ \draw[bookbluecurve,domain=-4.3:4.18,samples=57]plot(\x,{.91*ln(\x+sqrt(1+(\x)^2))});
+ \node[bookbluegraph,below right]at(0,0){$O$};
+ \node[bookbluegraph,anchor=west]at(1.28,2.72){\scriptsize $y=\ln(x+\sqrt{1+x^2})$};
+\end{tikzpicture}

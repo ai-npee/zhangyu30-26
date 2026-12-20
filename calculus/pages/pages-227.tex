@@ -1,0 +1,61 @@
+% Continues the concavity proof of example 6.19.
+\BookRTop{227}{21.0}{.45}
+\noindent 所以曲线 \(f(x)=\sin x-\dfrac{2x}{\pi}\) 在 \(\left(0,\dfrac\pi2\right)\) 内是凸的．又 \(f(0)=f\left(\dfrac\pi2\right)=0\)，所以\BookRMark{r227Pos}{\(f(x)=\sin x-\dfrac{2x}{\pi}>0\)}，即%
+\BookRGraphCallout{r227Pos.south west}{11.0}{-15.3}{west}{west}{-87}{141}{\BookRSineCap}\par
+\vspace{2.45mm}
+\BookRMath{\sin x>\frac{2x}{\pi},\quad x\in\left(0,\frac\pi2\right)\text{．}}
+\end{bookiproof}
+\end{bookexample}
+
+\BookRPace{21.0}
+\vspace{2.7mm}
+\begin{bookexample}{ex-l06-020}
+证明： \(\left(\ln\dfrac{1+x}{x}-\dfrac1{1+x}\right)^2<\dfrac1{x(1+x)^2}\,(x>0)\)．\par
+\vspace{1.1mm}
+\begin{bookiproof}
+只要证明当 \(x>0\) 时，
+\BookRUnder{r227Abs}{\(\left|\ln\dfrac{1+x}{x}-\dfrac1{1+x}\right|\)}
+\(-\dfrac1{\sqrt{x}(1+x)}<0\) 即可．%
+\BookRCallout{r227Abs.south east}{35.4}{.20}{west}{west}{-12}{180}{带绝对值无法求导}\par
+令
+\vspace{1.45mm}
+\BookRMath{f(x)=\ln\frac{1+x}{x}-\frac1{1+x}=\ln(1+x)-\ln x-\frac1{1+x},}
+\vspace{1.95mm}
+\noindent 则\BookRMark{r227LagrangeNote}{}\par
+\BookRLabelAt{r227LagrangeNote.east}{104.0}{2.70}{north west}{%
+ \begin{tabular}{@{}l@{}}补充中值定理结论：\\
+ 令 \(f(t)=\ln t\)，则存在 \(\xi\in[x,x+1]\)，\\[.8mm]
+ 使得 \(\ln(1+x)-\ln x=\dfrac1\xi\cdot1\)．\\[1.42mm]
+ 又因为 \(\dfrac1{1+x}<\dfrac1\xi<\dfrac1x\)，\\[1.3mm]
+ 所以 \(\dfrac1{1+x}<\ln\left(1+\dfrac1x\right)<\dfrac1x\)，记住！！！\end{tabular}}
+\vspace{1.0mm}
+\BookRMath{\begin{aligned}
+ f'(x)&=\frac1{1+x}-\frac1x+\frac1{(1+x)^2}\\[1.9mm]
+ &=\frac{(1+x)x-(1+x)^2+x}{x(1+x)^2}\\[1.9mm]
+ &=\frac{-1}{x(1+x)^2}<0,
+ \end{aligned}}
+\vspace{1.8mm}
+\noindent 又 \(\displaystyle\lim_{x\to+\infty} f(x)=0\)，所以 \(f(x)>0\)．\par
+令
+\vspace{.8mm}
+\BookRMath{g(x)=\ln\frac{1+x}{x}-\frac1{1+x}-\frac1{\sqrt{x}(1+x)},}
+\vspace{1.3mm}
+\noindent 则
+\vspace{.4mm}
+\BookRMath{\begin{aligned}
+ g'(x)&=\frac1{1+x}-\frac1x+\frac1{(1+x)^2}
+ +\frac{\dfrac1{2\sqrt{x}}\cdot(1+x)+\sqrt{x}}{x(1+x)^2}\\[2.1mm]
+ &=\frac{-2\sqrt{x}+1+x+2x}{2x^{\frac32}(1+x)^2}=
+ \frac{1+3x-2\sqrt{x}}{\BookRMark{r227Den}{$2x^{\frac32}(1+x)^2$}}\text{．}
+ \end{aligned}%
+ \BookRCallout{r227Den.south east}{7.0}{5.8}{west}{west}{33}{215}{分母 \(>0\)}}
+\vspace{1.65mm}
+再令 \(h(x)=1+3x-2\sqrt{x}\)，则 \(h'(x)=3-\dfrac1{\sqrt{x}}\BookTransformEquals{令}0\)，得
+ \BookRMark{r227Station}{\(x=\dfrac19\)}，为唯一极小值点，也即最小值点，且 \(h_{\min}=\dfrac23>0\)，故 \(h(x)>0\)，于是 \(g'(x)>0\)，即 \(g(x)\) 在 \((0,+\infty)\) 上单调增加，且 \(\displaystyle\lim_{x\to+\infty}g(x)=0\)，所以 \(g(x)<0\)，证毕．%
+ \BookRCallout{r227Station.north east}{25.5}{15.25}{south west}{south west}{350}{244}{%
+ \begin{tabular}{@{}l@{}}为 \(h(x)\) 的驻点，\\[.8mm]
+ \BookCirc{1}当 \(x>\dfrac19\) 时，\(h'(x)>0\)；\\[1mm]
+ \BookCirc{2}当 \(x<\dfrac19\) 时，\(h'(x)<0\)；\\[1mm]
+ 唯一的极小值为最小值\end{tabular}}\par
+\end{bookiproof}
+\end{bookexample}

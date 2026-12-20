@@ -1,0 +1,56 @@
+% Printed 259 continues ex-l08-007's proof, then proves the integration mean value theorem.
+\BookUTop{259}{20.95}{.35}
+由连续函数的局部保号性知，存在 \(\delta>0\) 与 \(\eta>0\)，使得当 \(x\in[x_0-\delta,x_0+\delta]\subset[a,b]\) 时，恒有 \(f(x)\geqslant\eta>0\)．\par
+根据定积分的\BookURef{property-l08-order}{不等式性质}，有
+ \(\displaystyle\BookUF\geqslant\BookUI{x_0-\delta}{x_0+\delta}{f(x)}x\geqslant
+ \eta\BookUI{x_0-\delta}{x_0+\delta}{}x=2\eta\delta>0\)．\par
+\end{bookiproof}
+\BookUPace{20.95}
+\begin{booknote}[before skip=3.95mm,after skip=3.85mm,top=2.75mm,bottom=2.65mm]
+\BookUNotePace{20.4}
+该命题的推论：若连续函数 \(f(x),g(x)\) 满足 \BookUUnder{u259Comparison}{\(f(x)\geqslant g(x)\)}，且 \(f(x)\) 不恒等于 \(g(x)\)，又 \(a<b\)，则必有严格不等式 \(\BookUF>\BookUI ab{g(x)}x\)．%
+ \BookUCallout{u259Comparison.south west}{-10.45}{-14.75}{north west}{north west}{253}{64}{%
+ \begin{tabular}{@{}l@{}}\(f(x)-g(x)\geqslant0\)\\[-.06mm]
+ \(\quad\Downarrow\)\\[.55mm]
+ \(\displaystyle\BookUI ab{[f(x)-g(x)]}x\geqslant0\)\\[.55mm]
+ \(\quad\Downarrow\)\\[.55mm]
+ \(\displaystyle\BookUF\geqslant\BookUI ab{g(x)}x\)\\[.55mm]
+ 若 \(f(x),g(x)\) 连续、不恒等，则满足严格不等式．\end{tabular}}\par
+\vspace{36.45mm}
+\end{booknote}
+\end{bookexample}
+
+\BookUPace{20.6}
+\begin{bookexample}{ex-l08-008}
+设 \(f(x)\) 在 \([a,b]\) 上连续，证明存在 \(\xi\in[a,b]\)，使得
+\vspace{2.35mm}
+\BookUMath{\BookUF=f(\xi)(b-a)\text{．}}
+\vspace{.95mm}
+\begin{bookiproof}
+因为 \(f(x)\) 在 \([a,b]\) 上连续，所以 \(f(x)\) 在 \([a,b]\) 上存在最大值 \(M\) 与最小值 \(m\)，使得
+\vspace{2.3mm}
+\BookUMath{m(b-a)\leqslant\BookUF\leqslant M(b-a),}
+\noindent 故
+\vspace{.95mm}
+\BookUMath{m\leqslant\frac1{b-a}\BookUF\leqslant M\text{．}}
+\vspace{2.30mm}
+由\BookQMeanLink{002}{介值定理}可知，存在 \(\xi\in[a,b]\)，使得 \(f(\xi)=\dfrac1{b-a}\BookUF\)，得证．\par
+\end{bookiproof}
+\begin{bookUcontinuednote}{note-l08-ex-008-openinterval}
+\begin{booknote}[before skip=3.35mm,after skip=0pt,top=2.75mm,bottom=3.1mm]
+\BookUNotePace{21.9}
+如何证明 \(\xi\in(a,b)\) 时，结论仍成立？\par
+设 \(f(x)\) 在 \([a,b]\) 上连续，证明存在 \(\xi\in(a,b)\)，使得 \(\BookUF=f(\xi)(b-a)\)．\par
+\textbf{证}\quad\BookUNoteMethod 令 \(F(x)=\BookUI ax{f(t)}t\)，在 \([a,b]\) 上用\BookQMeanLink{007}{拉格朗日中值定理}，则 \(F(b)-F(a)=F'(\xi)(b-a)\)，即
+\vspace{1.0mm}
+\BookUMath{\BookUMark{u259Integral}{$\displaystyle\BookUF$}-0=f(\xi)(b-a),\quad \xi\in(a,b),%
+ \BookUCallout{u259Integral.south east}{4.05}{-15.0}{west}{west}{-121}{172}{%
+ 见到 \(\displaystyle\BookUF\)
+ \(\left\{\begin{aligned}
+ &\text{\BookCirc{1}用积分中值定理，}\BookUF=f(\xi)(b-a)\text{；}\\[1.0mm]
+ &\text{\BookCirc{2}设成 }\BookUI ax{f(t)}t\text{：辅助法．}
+ \end{aligned}\right.\)}}
+\noindent 得证．\par
+\vspace{14.55mm}
+\end{booknote}
+% The same note remains semantically open; original 260 opens with Method 2.

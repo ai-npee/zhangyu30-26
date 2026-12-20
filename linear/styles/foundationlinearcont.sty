@@ -1,0 +1,146 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearcont}[2026/12/19 R3, original folios 1--11]
+\RequirePackage{bookmark}
+\RequirePackage{zy30-badges-number-example}
+\RequirePackage{zhangyu30-r3-note-heading}
+\RequirePackage{zhangyu30-r3-method-formula}
+\usetikzlibrary{angles,quotes,decorations.pathreplacing}
+\definecolor{LinR3BandInk}{HTML}{047AB7}
+\definecolor{LinR3BandHair}{HTML}{60AFC3}
+\definecolor{LinR3BandPaper}{HTML}{C9E9EB}
+\definecolor{LinR3Pen}{HTML}{137FB6}
+\definecolor{LinR3NumberBlue}{HTML}{0767F2}
+\definecolor{LinR3NumberRim}{HTML}{83C1CE}
+\colorlet{ZYThreeNEBlue}{LinR3NumberBlue}
+\colorlet{ZYThreeNEDiamondRim}{LinR3NumberRim}
+\colorlet{ZYThreeNEBookInk}{booklabelblue}
+\renewcommand\ZYThreeNEExampleNumberWeight{\bfseries}% linear example numbers: true print samples 22/34
+\renewcommand\booksectiontag[1]{%
+  \refstepcounter{booksection}\setcounter{booksubsection}{0}%
+  \noindent\ZYThreeMainHeading{\zhnumber{\arabic{booksection}}}{#1}%
+}
+\renewcommand\booksubtag[1]{%
+  \refstepcounter{booksubsection}%
+  \ZYThreeNumberHeading{\arabic{booksubsection}}{#1}%
+}
+\renewcommand\bookexampletag{%
+  \refstepcounter{bookexample}%
+  \ZYThreeExampleBadge{\arabic{booklecture}.\arabic{bookexample}}%
+}
+\renewcommand\booknoteicon{\ZYThreeNoteBadge}
+\renewcommand\bookmethod{\ZYThreeMethodBadge}
+% Proof bookkeeping does not reset the semantic owners at page boundaries.
+\newcommand\LinTurn[1]{%
+  \par\clearpage\bookopeningfalse
+  \ifnum\value{page}=#1\relax\else
+  \PackageError{foundationlinearcont}{Page break drift at original folio #1}{The previous original page must fit one output leaf.}\fi
+}
+\providecommand\theHbooksection{}
+\providecommand\theHbooksubsection{}
+\providecommand\theHbookexample{}
+\renewcommand\theHbooksection{\arabic{booklecture}.\arabic{booksection}}
+\renewcommand\theHbooksubsection{\theHbooksection.\arabic{booksubsection}}
+\renewcommand\theHbookexample{\arabic{booklecture}.\arabic{bookexample}}
+\newcounter{linfig}[booklecture]
+\renewcommand\thelinfig{\arabic{booklecture}-\arabic{linfig}}
+\newcounter{linpart}
+\newcounter{lintransform}
+\newcounter{lincase}
+\newcounter{lindemo}[booklecture]
+\newcommand\LinNewLecture[1]{%
+ \bookopeningtrue\refstepcounter{booklecture}%
+ \setcounter{booksection}{0}\setcounter{booksubsection}{0}\setcounter{bookexample}{0}%
+ \def\booktitletext{第\arabic{booklecture}讲　#1}%
+ \bookmark[level=0,dest=\@currentHref]{第\arabic{booklecture}讲　#1}%
+}
+\newcommand\LinAt[1]{\hypertarget{#1}{}}
+\newcommand\LinGo[2]{\hyperlink{#1}{#2}}
+\newcommand\LinGoInk[3]{\hyperlink{#2}{\textcolor{#1}{#3}}}
+\newcommand\LinMain[3][]{%
+ \par\noindent\LinAt{#2}\if\relax\detokenize{#1}\relax
+   \booksectiontag{#3}%
+ \else
+   \booksectiontag{\LinGoInk{ZYThreeHeadingInk}{#1}{#3}}%
+ \fi
+ \bookmark[level=1,dest=\@currentHref]{\zhnumber{\arabic{booksection}}、#3}%
+ \par
+}
+\newcommand\LinMinor[3][]{%
+ \par\indent\LinAt{#2}%
+ \if\relax\detokenize{#1}\relax\booksubtag{#3}\else\booksubtag{\LinGoInk{white}{#1}{#3}}\fi
+ \bookmark[level=2,dest=\@currentHref]{\arabic{booksubsection} #3}\par
+}
+\newcommand\LinClause[2]{\stepcounter{bookclause}\par\indent\LinAt{#1}\bookpoint{\arabic{bookclause}}#2\par}
+\newcommand\LinPart[2]{\stepcounter{linpart}\par\indent\LinAt{#1}(\arabic{linpart})\,#2\par}
+\newcommand\LinScenario[2]{%
+ \refstepcounter{lintransform}\setcounter{lincase}{0}\LinAt{#1}\bookpoint{\arabic{lintransform}}#2%
+ \bookmark[level=3,dest=\@currentHref]{\texorpdfstring{\arabic{lintransform} }{}#2}%
+}
+\newcommand\LinAlpha[2]{\stepcounter{lincase}\LinAt{#1}{\alph{lincase}.}\enspace$#2$．}
+\newcommand\LinFigRef[1]{\LinAt{back-#1}图~\ref{#1}}
+\newcommand\LinFigCap[1]{%
+ \refstepcounter{linfig}\label{#1}%
+ \bookmark[level=2,dest=\@currentHref]{图 \thelinfig}%
+ {\CJKfamily{linearhei}\LinGo{back-#1}{图~{\bfseries\thelinfig}}}%
+}
+\newcommand\LinBlueText[1]{{\booknotefont\color{LinR3Pen}#1}}
+\newcommand\LinBlueArrow[1][]{\draw[LinR3Pen,-{Stealth[length=1.37mm]},line width=.14mm,#1]}
+\newcommand\LinUnderline[1]{\tikz[baseline=(u.base)]{\node[inner sep=0pt,outer sep=0pt](u){#1};\draw[LinR3Pen,line width=.13mm]([yshift=-.34mm]u.south west)--([yshift=-.34mm]u.south east);}}
+\newcommand\LinMat[1]{\begin{bmatrix}#1\end{bmatrix}}
+\newcommand\LinDet[1]{\begin{vmatrix}#1\end{vmatrix}}
+\newcommand\LinV[1]{\symbfit{#1}}
+\newcommand\LinGap[1]{\par\vspace*{#1}}
+\newcommand\LinLead[2]{%
+ \par\noindent\makebox[0pt][l]{#1}\makebox[\linewidth][c]{$\displaystyle #2$}\par
+}
+\newcommand\LinPriceMatrix{%
+ \tikz[baseline=(mat.base),x=1mm,y=1mm]{
+  \node[inner sep=0pt,outer sep=0pt](mat){$\LinMat{40&15\\12&8}$};
+  \node[anchor=south,inner sep=0pt,align=center]at([xshift=-3mm,yshift=.4mm]mat.north)
+    {\LinBlueText{商品}\\[-.25mm]\LinBlueText{价格}};
+  \node[anchor=south,inner sep=0pt]at([xshift=4.2mm,yshift=.4mm]mat.north){\LinBlueText{卡路里}};
+ }}
+\newcommand\LinDemo[1]{%
+ \refstepcounter{lindemo}\LinAt{#1}%
+ \tikz[x=1mm,y=1mm,baseline=1.44mm]{
+    \path[use as bounding box](0,0)rectangle(14.56,5.5);
+    \path[fill=bookblue](.7,0)--(11.81,0)arc[start angle=-90,end angle=90,radius=2.75mm]--(.7,5.5)
+      ..controls(.3,5.5)and(0,5.2)..(0,4.8)--(0,.7)..controls(0,.3)and(.3,0)..(.7,0)--cycle;
+    \node[anchor=base west,inner sep=0pt,text=white,font=\CJKfamily{linearhead}\fontsize{9.9bp}{11bp}\selectfont]
+     at(2.1,1.44){示例\,{\bfseries\arabic{lindemo}}};
+ }%
+ \bookmark[level=2,dest=\@currentHref]{示例 \arabic{lindemo}}%
+}
+\newcommand\LinExtension{%
+ \ZYThreeRoleCapsule{12.82}{4.17}{拓展}{%
+   \begin{scope}[shift={(1.36,2.14)}]
+   \draw[ZYThreeRoleGlyph,line width=.16mm,line join=round] (0,-.10)--(.75,.62)--(1.42,.10)--(1.49,-.58)--(.74,-.87)--cycle;
+   \fill[ZYThreeRoleGlyph](1.00,.03) circle (.20mm);
+   \end{scope}}%
+}
+% Chapter bar images are vector; no link to any absent QR target.
+\colorlet{bookteal}{LinR3BandInk}
+\colorlet{bookline}{LinR3BandHair}
+\colorlet{bookpaper}{LinR3BandPaper}
+\newcommand\bookkai{\CJKfamily{linearhead}}
+% Shared column bands now come from zhangyu30.
+\newcommand\LinLectureOneHead{%
+ \par\noindent\begin{tikzpicture}[x=1mm,y=-1mm]
+ \path[use as bounding box](0,0)rectangle(\linewidth,26);
+ \begin{scope}[shift={(35.7,0)}]
+ \fill[bookcloud,rounded corners=.55mm] (13.7,3.63) rectangle (45.2,17.36);
+ \fill[white,rounded corners=.65mm] (18.91,5.07) rectangle (43.5,15.94);
+ \fill[bookblue,rounded corners=.45mm] (14.72,1.08) rectangle (18.24,20.14);
+ \fill[booklabelblue,rounded corners=.6mm] (13.97,2.31) rectangle (19.08,18.84);
+ \fill[bookblue!87!booklabelblue,rounded corners=.16mm] (44.96,3.03) rectangle (45.63,17.77);
+ \node[font=\CJKfamily{linearchapter}\fontsize{18.05bp}{18bp}\selectfont,text=booktitleblue]
+ at(31.3,10.70){第\hspace{.055em}\textit{\arabic{booklecture}}\hspace{.055em}讲};
+ \node[anchor=west,inner sep=0pt,font=\CJKfamily{linearchapter}\fontsize{17bp}{19.4bp}\selectfont,text=booktitleblue]
+ at(48.16,11.39){\ZYBOneReturn{toc}{行列式}};
+ \end{scope}
+ \end{tikzpicture}\par
+}
+\input{assets/linear-transform.tex}
+\input{assets/determinant-figures.tex}
+\endinput
+

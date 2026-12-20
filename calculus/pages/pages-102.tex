@@ -1,0 +1,67 @@
+% 原印102。首句接101化简c；保留题型②③、例1.24和同一跨页青注。
+\BookFPacing{16.8}\BookDPageAnchor{102}\vspace*{.07mm}
+{\fontsize{9.65bp}{16.8bp}\selectfont\noindent 合并、分子分母同除变量的最高次幂等，\BookDBlueUnderline{ff102substitutions}{高级的恒等变形法如变量代换，也叫换元法等}）．需要强调的是，很多问题如果不化简就计算，可能计算会很复杂，甚至可能计算不出结果．\par}
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=north,inner sep=.1mm](ff102subtext)at([xshift=35.8mm,yshift=-3.55mm]ff102substitutions.south)
+  {\BookSmallHand{如负代换、倒代换}};
+ \draw[bookbluedir]([xshift=26.5mm]ff102substitutions.south)to[out=-36,in=91](ff102subtext.north);
+\end{tikzpicture}\par
+如：$\lim\limits_{x\to0}\left(\dfrac{1+\sin x}{x}-\dfrac1{\mathrm e^x-1}\right)
+=\lim\limits_{x\to0}\left(\dfrac1x-\dfrac1{\mathrm e^x-1}\right)+
+\BookDBlueBox{ff102sinc}{$\displaystyle\lim_{x\to0}\dfrac{\sin x}{x}$}$解题的方法，我们不能蛮干，一定要注意这些细节，细节决定成败．\par
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=north west,inner sep=.20mm]at(ff102sinc.south east){\BookSmallHand{$=1$}};
+\end{tikzpicture}
+\par\indent\BookDCircle[lim-l01-type-decide]判断类型（运算类型）．\par
+\indent\BookDCircle[lim-l01-method-select]选择方法（洛必达法则、\BookDBlueUnderline{ff102taylor}{泰勒公式}、\BookDBlueUnderline{ff102squeeze}{夹逼准则等}）．\par
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=west,align=left,inner sep=.1mm](ff102squeezenote)at([xshift=5.2mm,yshift=6.7mm]ff102squeeze.north east)
+  {\BookSmallHand{用在函数中，难度就很高了，对于这种问题呢，《考研}\\\BookSmallHand{数学基础30讲》里面也会涉及，我会给大家一个完整的}\\\BookSmallHand{全面的归纳}};
+ \draw[bookbluedir](ff102squeeze.north)to[out=36,in=194](ff102squeezenote.west);
+ \node[anchor=west,inner sep=.1mm](ff102taylorcomment)at([xshift=2mm,yshift=-2.25mm]ff102taylor.south east)
+  {\BookSmallHand{太重要了，“火眼金睛”泰勒}};
+ \draw[bookbluedir](ff102taylor.south west)to[out=-70,in=180](ff102taylorcomment.west);
+\end{tikzpicture}\par
+\vspace{2.6mm}\BookDCaseStart
+\par\indent\BookDCase[lim-l01-case-zero-inf]“$\dfrac00$”，“$\dfrac{\infty}{\infty}$”，“$0\cdot\infty$”．\par
+\vspace{1.05mm}
+\begin{bookexample}{ex-l01-024}
+$\lim\limits_{x\to0^+}\dfrac{(1+x)^{\frac1x}-\mathrm e}{x}=$\BookFOpenChoice{ans-l01-024}．
+\hfill\BookSmallHand{这是考研中喜欢出的一种类型（提前告诉存在了，实际上问是几）}\par
+\vspace{2.75mm}
+\BookAnalysis{“$\dfrac00$”，先做恒等变形，$u(x)^{v(x)}=\mathrm e^{v(x)\ln u(x)}$．碰到幂指函数，一定用$\mathrm e$抬起来．}
+\begin{booksolution}
+应填$-\dfrac{\mathrm e}2$．\par
+\BookFDisplay{\text{原极限}=\lim_{x\to0^+}\dfrac{\mathrm e^{\frac1x\ln(1+x)}-\mathrm e}{x}
+=\mathrm e\lim_{x\to0^+}\dfrac{\mathrm e^{\frac1x\ln(1+x)-1}-1}{x}
+\BookDEqual{$\mathrm e^{\BookDDog}-1\sim\BookDDog(\BookDDog\to0)$}
+\mathrm e\lim_{x\to0^+}\dfrac{\frac1x\ln(1+x)-1}{x}}
+\vspace{1.8mm}
+\noindent\hspace*{28mm}$\displaystyle\BookDEqual{通分}
+ \mathrm e\BookDBlueBox{ff102core}{$\displaystyle\lim_{x\to0^+}\dfrac{\ln(1+x)-x}{x^2}$}
+ =\mathrm e\lim_{x\to0^+}\dfrac{-\frac12 x^2}{x^2}=-\dfrac12\mathrm e$．\par
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=north west,inner sep=.15mm,align=left](ff102hop)at([xshift=35.05mm,yshift=1.55mm]ff102core.north east)
+ {\color{bookteal}\fontsize{7.4bp}{9bp}\selectfont\(\displaystyle
+  \begin{aligned}
+  &\lim_{x\to0^+}\frac{\ln(1+x)-x}{x^2}\BookFBlueEqual{洛必达法则}\lim_{x\to0^+}\frac{\frac1{1+x}-1}{2x}\\
+  &\qquad\BookFBlueEqual{洛必达法则}\lim_{x\to0^+}\frac{-\frac1{(1+x)^2}}2\\
+  &\qquad=-\frac12
+  \end{aligned}\)};
+ \draw[bookbluedir](ff102core.north east)to[out=16,in=159,looseness=.77](ff102hop.north west);
+\end{tikzpicture}\par
+\end{booksolution}
+\BookMethod{碰到幂指函数，用$\mathrm e$抬起来，$u(x)^{v(x)}=\mathrm e^{v(x)\ln u(x)}$．}
+\BookFormula{当$x\to0$时，$\ln(1+x)-x\sim-\dfrac12x^2$．}
+\begin{booknoteowner}{note-l01-power-exp}
+\begin{booknote}[top=2.05mm,bottom=1.9mm,before skip=2.05mm,after skip=0pt]
+$ f(x)=(1+x)^{\frac1x}$在$x>0$时有以下性质：\par
+\BookBodyNoteCircleStart
+\par\indent\BookCirc{1}$f(x)$单调减少；\BookCirc{2}\BookDBlueUnderline{ff102explim}{$\lim\limits_{x\to0^+} f(x)=\mathrm e$}；\par
+\vspace{4.4mm}\BookBodyDiagram{\input{pages/figures/figure-102-explimits.tex}}
+\vspace{3.9mm}
+\par\indent\BookStar\,\BookCirc{3}$(1+x)^{\frac1x}-\mathrm e\sim-\dfrac{\mathrm e}2x(x\to0^+)$．
+\BookSmallHand{\hyperref[ex-l01-024]{刚才的例1.24}}\par
+\indent 这个结论太重要了，$0$是一个重要的实数．\par
+\end{booknote}
+

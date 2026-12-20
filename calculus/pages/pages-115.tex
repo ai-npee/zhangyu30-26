@@ -1,0 +1,50 @@
+% 原印115，物理124。例1.38后开启基础习题。习题1.2选项(A)在本叶，(B)–(D)续116。
+\BookFPage{115}\vspace*{-1.65mm}
+\begin{booknote}[top=1.60mm,bottom=1.58mm]
+这个题目的计算量还是比较大的，对于极限计算，命题老师的要求还是比较高的．
+\end{booknote}
+\vspace{1.12mm}
+\begin{bookexample}[star]{ex-l01-038}
+设函数 $\displaystyle f(x)=\lim_{n\to\infty}\dfrac{x^2+nx(1-x)\sin^2\pi x}{1+n\sin^2\pi x}$，则 $f(x)$（\hspace{5.65mm}）．
+\BookFOptionsGrid{处处连续}{只有第一类间断点}{只有第二类间断点}{既有第一类间断点，又有第二类间断点}
+\BookAnalysis{去掉极限符号，找出对应法则．}
+\begin{booksolution}
+应选(B).\BookFMark{p115piecep}
+\vspace{1.40mm}
+\BookFLeadMath{\hspace*{2em}由\BookFLink{ex-l01-026}{例1.26}可知，}{%
+ f(x)=\begin{cases}x^2,&x=0,\pm1,\pm2,\ldots\text{，}\\[1.0mm]x(1-x),&\text{其他．}\end{cases}}
+\vspace{1.15mm}
+可见 $f(x)$ 有第一类间断点，没有第二类间断点，故选(B).
+\end{booksolution}
+\noindent\begin{minipage}{122mm}
+ \setlength{\parindent}{2em}\setlength{\parskip}{.4mm}
+ \BookMethod{求分段函数的分界点的极限值，进而判定间断点类型．若 $\displaystyle\lim_{x\to x_0}f(x)$ 存在，但 $\displaystyle\lim_{x\to x_0}f(x)\ne f(x_0)$，则 $x_0$ 为 $f(x)$ 的可去间断点．}
+\end{minipage}\tikz[remember picture,overlay]{
+ \node[anchor=north west,inner sep=0pt]at([xshift=92.6mm,yshift=2.47mm]p115piecep){\input{assets/continuity-112-121/p115-integer-branches}};
+ }\par
+\end{bookexample}
+\vspace{1.35mm}
+\begingroup\renewcommand\BookNoteFont{\booknotefang\fontsize{9.35bp}{18.3bp}\selectfont\xeCJKsetup{CJKecglue={\hskip 0pt plus .018em}}}
+\begin{booknote}[top=2.0mm,bottom=1.5mm]
+学好基础知识任重道远，数学成绩的提高，第一要靠理解，第二要通过做题，逐渐提高解题能力．
+\par\vspace{1.25mm}\indent 第1讲就到这里，考生们需要做几个工作：%
+\BookBodyNoteCircleStart\stepcounter{booknotecircle}\BookCirc{\value{booknotecircle}}%
+要把我们整个第1讲讲的内容好好地进行复习，复盘，熟练地掌握讲过的各种概念、知识、定理、方法；%
+\stepcounter{booknotecircle}\BookCirc{\value{booknotecircle}}要把《张宇考研数学题源探析经典1000题》基础篇全部做完．
+\end{booknote}\endgroup
+\vspace{10.05mm}
+\BookFPracticeUnit
+\vspace{8.1mm}
+\BookFPracticeHeading{l01-questions}{习题}{l01-answers}
+\vspace{7.35mm}
+\begin{bookpractice}{001}
+若 $\displaystyle\lim_{x\to0}\dfrac{\sin x+xf(x)}{x^3}=0$，则 $\displaystyle\lim_{x\to0}\dfrac{1+f(x)}{x^2}$ 为（\hspace{5.4mm}）．
+\BookFOptionsLine{$0$}{$\dfrac13$}{$\dfrac16$}{$\infty$}
+\end{bookpractice}
+\vspace{2.35mm}
+\begin{bookpractice}{002}
+设 $f(x)$ 在 $(-\infty,+\infty)$ 内有定义，且 $\displaystyle\lim_{x\to\infty}f(x)=a$，$g(x)=\begin{cases}
+ f\left(\dfrac1x\right),&x\ne0,\\[1.1mm]0,&x=0,
+ \end{cases}$
+则（\hspace{5.4mm}）．
+\BookFChoicesBegin\BookFOptionLine{$x=0$ 必是 $g(x)$ 的第一类间断点}

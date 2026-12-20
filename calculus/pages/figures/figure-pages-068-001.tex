@@ -1,0 +1,30 @@
+\BookBodyDiagram{%
+\begin{tikzpicture}[bookgraphtext]
+\begin{scope}[x=.057mm,y=4.65mm]
+ \foreach \q in {-270,-90,90,270}{\draw[bookguide](\q,-3.15)--(\q,3.27);}
+ \foreach \r in {-1,1}{\draw[bookguide](-360,\r)--(361,\r);}
+ \draw[bookax](-397,0)--(459,0)node[below]{$x$};
+ \draw[bookax](0,-3.55)--(0,3.60)node[left]{$y$};
+ \node[below left]at(0,0){$O$};
+ \node[below right]at(0,1){$1$};\node[below right]at(0,-1){$-1$};
+ \foreach \xx/\qt in {-270/{-\frac{3\pi}{2}},-90/{-\frac{\pi}{2}},90/{\frac{\pi}{2}},270/{\frac{3\pi}{2}}}
+   \node[below left]at(\xx,0){$\qt$};
+ \foreach \l/\r in {-359/-288,-252/-108,-72/72,108/252,288/359}
+  \draw[bookcurve,domain=\l:\r,samples=60]plot(\x,{1/cos(\x)});
+ \node[above right]at(75,3.26){$y=\sec x$};
+ \node at(0,-4.14){\BookBodyPanel};
+\end{scope}
+\begin{scope}[x=.051mm,y=4.65mm,xshift=60.5mm]
+ \foreach \q in {-360,-180,180,360}{\draw[bookguide](\q,-3.35)--(\q,3.35);}
+ \foreach \r in {-1,1}{\draw[bookguide](-360,\r)--(359,\r);}
+ \draw[bookax](-426,0)--(457,0)node[below]{$x$};
+ \draw[bookax](0,-3.52)--(0,3.65)node[left]{$y$};
+ \node[below left]at(0,0){$O$};
+ \node[below right]at(0,1){$1$};\node[below right]at(0,-1){$-1$};
+ \foreach \xx/\qt in {-360/{-2\pi},-180/{-\pi},180/{\pi},360/{2\pi}} \node[below left]at(\xx,0){$\qt$};
+ \foreach \l/\r in {-342/-198,-162/-18,18/162,198/342}
+   \draw[bookcurve,domain=\l:\r,samples=56]plot(\x,{1/sin(\x)});
+ \node[above right]at(100,3.3){$y=\csc x$};
+ \node at(0,-4.14){\BookBodyPanel};
+\end{scope}
+\end{tikzpicture}}

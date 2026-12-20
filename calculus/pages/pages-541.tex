@@ -1,0 +1,41 @@
+% 原印541，例18.1真解及两法，最后方法二只留正文语义续到542。
+\BookAWPage{541}{18.0}{.43}{17.8}
+\BookAWLinkedSolutionBadge{ex-l18-001}
+\begin{booksolution}
+应填 \BookAWM{\dfrac14}．\par
+\BookAWG{2.36}
+\BookAWMethod{first}{积分区域如\BookAWKey{fig-l18-006-callout}\BookAWFigSub{006}{a}所示．}
+\BookAWG{1.65}
+\BookAWDrawFig{006}{fig-006}
+\BookAWG{2.35}
+\indent 由\BookAWJ{part-l18-triple-cyclic-symmetry}{轮换对称性}知，\par
+\BookAWG{2.66}
+\BookAWD{\BookAWTriple{x\BookAWd v}=\BookAWTriple{y\BookAWd v}=\BookAWTriple{z\BookAWd v}\text{，}}
+\BookAWG{1.81}
+\noindent 则\hfill
+ \BookAWM{I=\BookAWTriple{(x+2y+3z)\BookAWd v}=6\BookAWTriple{z\BookAWd v}\text{．}}\hfill\mbox{}\par
+\BookAWFixed{aw541-cut}{141.1}{100.34}{\BookAWArt{p541-section}}
+\BookAWG{1.98}
+\BookAQInlinePanel{117.2}{\indent 记 \(\Omega:\ 0\leqslant z\leqslant1,\ (x,y)\in D(z)\)，
+ \(D(z)\) 是过 \(z\) 轴上 \([0,1]\) 中任一点 \(z\) 作垂直于 \(z\) 轴的平面截 \(\Omega\) 所得平面区域
+ ［平移到 \(xOy\) 平面上，见\BookAWFigSub{006}{b}］，其面积为
+ \BookAQUnder{aw541-area}{\BookAWM{\dfrac12(1-z)^2}}，于是由\BookAWJ{part-l18-triple-two-then-one}{先二后一法（定限截面法）}，得\par}
+\BookAWG{2.01}
+\noindent\makebox[\linewidth][c]{\BookAWM{\BookAWTriple{z\BookAWd v}=\int_0^1 z\BookAWd z}%
+ \BookAQBox{aw541-Dz}{\BookAWDouble[D(z)]{\BookAWd x\BookAWd y}}%
+ \BookAWM{{}=\int_0^1\dfrac12(1-z)^2z\BookAWd z}}\par
+\BookAWArrow{aw541-Dz.north east}{4.05}{4.65}{west}{57}{201}{\(D(z)\) 的面积}
+\BookAWG{2.91}
+\BookAWD{{}=\int_0^1\dfrac12(z-2z^2+z^3)\BookAWd z}
+\BookAWG{2.88}
+\BookAWD{{}=\left.\dfrac12\left(\dfrac12z^2-\dfrac23z^3+\dfrac14z^4\right)\right|_0^1=\dfrac1{24}\text{，}}
+\BookAWG{1.98}
+\noindent 因此 \BookAWM{I=6\times\dfrac1{24}=\dfrac14}．\par
+\BookAWG{2.95}
+\BookAWMethod{second}{\BookAWJ{method-l18-ex1-first}{同方法一}，有
+ \BookAWM{I=6\BookAWTriple{z\BookAWd v}}．}
+\BookAWG{2.10}
+\indent 记 \(\Omega:\ 0\leqslant z\leqslant1-x-y,\ (x,y)\in D_{xy},\ 
+ D_{xy}=\{(x,y)\mid 0\leqslant x\leqslant1,\ 0\leqslant y\leqslant1-x\}\)，如\BookAWFigSub{006}{c}所示．
+ 于是由\BookAWJ{part-l18-triple-one-then-two}{先一后二法（投影穿线法）}，得\par
+% 542延续同一例的第二方法计算；例和解直到542结束公式才闭合。

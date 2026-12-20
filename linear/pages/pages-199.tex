@@ -1,0 +1,33 @@
+% Original folio 199. Final line of 6.8, then most of 6.9 before its standard form on 200.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\LTLine{0}{8.57}{\(f\) 的矩阵表达式同方法一．}
+\LTLine{6.65}{16.04}{\BTwentyA9\BSeventeenAnswerRole\BTwentyPartA{9}{1} 二次型 \(f\) 的对应矩阵为}
+\LTMath{73.71}{29.08}{\BS A=\LinMat{k&0&m\\0&2&0\\m&0&-2}\text{．}}
+\LTLine{6.65}{42.62}{设 \(\BS A\) 的特征值为 \(\lambda_1,\lambda_2,\lambda_3\)，由题设条件，得}
+\LTMath{74.13}{51.54}{\lambda_1+\lambda_2+\lambda_3=k+2-2=1\text{，}}
+\LTMath{74.13}{60.04}{\lambda_1\lambda_2\lambda_3=|\BS A|=-4k-2m^2=-12\text{，}}
+\LTLine{0}{67.22}{解得 \(k=1,m=\pm2\)，已知 \(m>0\)，故 \(m=2\)，即 \(k=1,m=2\)．}
+\LTLine{6.65}{74.31}{\BTwentyPartA{9}{2} 由矩阵 \(\BS A\) 的特征方程}
+\LTMathFit{74.68}{88.35}{132.70}{|\lambda\BS E-\BS A|=
+ \BFourteenDet{b20-a9}{\lambda-1\&0\&-2\\0\&\lambda-2\&0\\-2\&0\&\lambda+2\\}{%
+  \node[overlay,fit=(b20-a9-2-1)(b20-a9-2-3),rounded corners=.61mm,draw=LinR3Pen,
+   inner xsep=.43mm,inner ysep=.34mm,line width=.137mm,dash pattern=on .46mm off .32mm](b20-a9-band){};
+  \BTwentyRowArrow{b20-a9-band}{17.8mm}{5.6mm}}
+ =(\lambda-2)(\lambda^2+\lambda-6)=(\lambda-2)^2(\lambda+3)=0\text{，}}
+\BFRichline{0}{101.40}{152}{知 \(\BS A\) 的特征值为 \(\lambda_1=\lambda_2=2,\,\lambda_3=-3\)，故二次型的标准形为 \(2y_1^2+2y_2^2-3y_3^2\)．}
+\LTLine{6.65}{109.73}{对 \(\lambda_1=\lambda_2=2\)，由}
+\LTMath{73.88}{123.47}{(2\BS E-\BS A)\BS x=\LinMat{1&0&-2\\0&0&0\\-2&0&4}\BSeventeenXcol=\BS 0\text{，}}
+\LTLine{0}{136.85}{解得基础解系为 \(\LinV{\xi}_1=\BSeventeenTri{0}{1}{0},\,\LinV{\xi}_2=\BSeventeenTri{2}{0}{1}\)．}
+\LTLine{6.65}{145.29}{对 \(\lambda_3=-3\)，由}
+\LTMath{73.85}{159.08}{(-3\BS E-\BS A)\BS x=\LinMat{-4&0&-2\\0&-5&0\\-2&0&-1}\BSeventeenXcol=\BS 0\text{，}}
+\LTLine{0}{172.43}{解得基础解系为 \(\LinV{\xi}_3=\BSeventeenTri{1}{0}{-2}\)．}
+\LTLine{6.65}{180.68}{因 \(\LinV{\xi}_1,\LinV{\xi}_2,\LinV{\xi}_3\) 已两两正交，故只需单位化，得}
+\LTMathFit{73.83}{191.48}{126}{\LinV{\xi}_1^\circ=\BSeventeenTri{0}{1}{0},\
+ \LinV{\xi}_2^\circ=\BSeventeenTri{\frac2{\sqrt5}}{0}{\frac1{\sqrt5}},\
+ \LinV{\xi}_3^\circ=\BSeventeenTri{\frac1{\sqrt5}}{0}{-\frac2{\sqrt5}}\text{，}}
+\LTLine{0}{201.45}{则所求正交矩阵}
+\LTMath{73.86}{217.52}{\BS Q=[\LinV{\xi}_1^\circ,\LinV{\xi}_2^\circ,\LinV{\xi}_3^\circ]
+ =\LinMat{0&\dfrac2{\sqrt5}&\dfrac1{\sqrt5}\\[1.65mm]1&0&0\\[1.65mm]0&\dfrac1{\sqrt5}&-\dfrac2{\sqrt5}}\text{，}}
+\end{scope}
+\LinCanvasEnd

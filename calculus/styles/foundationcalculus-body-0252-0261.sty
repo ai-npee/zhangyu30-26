@@ -1,0 +1,88 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0252-0261}[2026/12/19 Editable original folios 252--261]
+\RequirePackage{foundationcalculus-body-0242-0251}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{patterns.meta}
+\tikzset{u-arrow/.style={draw=bookteal,line width=.170mm,-{Stealth[length=1.30mm,width=1mm]}},
+ u-graph/.style={draw=bookteal,line width=.185mm,line cap=round,line join=round},
+ u-bluefill/.style={draw=bookteal,fill=bookteal!42!booknotefill,line width=.14mm},
+ u-axis/.style={draw=bookteal,line width=.178mm,-{Stealth[length=1.28mm,width=.92mm]}},
+ u-guide/.style={draw=bookteal,densely dashed,line width=.135mm},
+ u-smalltext/.style={font=\fontsize{7.6bp}{9.2bp}\selectfont,text=bookteal,inner sep=.11mm},
+ u-blackgraph/.style={draw=black,line cap=round,line join=round,line width=.175mm},
+ u-blackaxis/.style={draw=black,line width=.18mm,-{Stealth[length=1.43mm,width=1.04mm]}},
+ u-blacktext/.style={font=\fontsize{8.15bp}{9.5bp}\selectfont,text=black,inner sep=.1mm},
+ u-gray/.style={fill=black!32,line width=.16mm,draw=black}}
+\newcommand\BookUTop[3]{\BookQTop{#1}{#2}{#3}}
+\newcommand\BookUPace[1]{\BookNPace{#1}}
+\newcommand\BookUNotePace[1]{\BookNoteFont\fontsize{9.82bp}{#1bp}\selectfont
+ \setlength{\parskip}{.52mm}\setlength{\parindent}{2em}}
+\newcommand\BookUMath[1]{\BookNMathCentre{#1}}
+\newcommand\BookUPrompt[2]{\BookNPromptMath{#1}{#2}}
+\newcommand\BookUI[4]{\int_{#1}^{#2}\!#3\,\mathrm d#4}
+\newcommand\BookUF{\BookUI ab{f(x)}x}
+\newcommand\BookUInk[1]{{\bookkai\color{bookteal}\fontsize{7.46bp}{10.0bp}\selectfont #1}}
+\newcommand\BookUInkLine[1]{\par\noindent\BookUInk{#1}\par}
+\newcommand\BookURef[2]{\BookNRef{#1}{#2}}
+\newcommand\BookUMark[2]{\BookNMark{#1}{#2}}
+\newsavebox\BookUVectorBox
+\newcommand\BookUVectorMark[2]{\sbox\BookUVectorBox{\input{#2}}\BookUMark{#1}{\usebox\BookUVectorBox}}
+\newcommand\BookUUnder[2]{\BookNUnder{#1}{#2}}
+\newcommand\BookUCallout[8]{\BookNOverlay{%
+ \node[anchor=#4,inner sep=.10mm](uCallout)at([xshift=#2mm,yshift=#3mm]#1){\BookUInk{#8}};
+ \draw[u-arrow](#1)to[out=#6,in=#7](uCallout.#5);}}
+\newcommand\BookUTip[5]{\BookNOverlay{%
+ \node[anchor=#4,inner sep=.08mm]at([xshift=#2mm,yshift=#3mm]#1){\BookUInk{#5}};}}
+\newcommand\BookUGraphTo[8]{\BookNOverlay{%
+ \node[anchor=#4,inner sep=0pt](uGraph)at([xshift=#2mm,yshift=#3mm]#1){#8};
+ \draw[u-arrow](#1)to[out=#6,in=#7](uGraph.#5);}}
+\newsavebox\BookUMajorBadge
+\newcommand\BookUMajor[4]{%
+ \par\refstepcounter{booksubheading}\label{#2}%
+ \bookmark[level=1,dest=\@currentHref]{#1}%
+ \sbox\BookUMajorBadge{\BookNRef{#3}{\ZYThreeMainHeading{\chinese{booksubheading}}{#1}}}%
+ \noindent\BookUMark{#4}{\usebox\BookUMajorBadge}\ignorespaces}
+\newcounter{bookuitemowner}[booklecture]
+\newcounter{bookuitem}[bookuitemowner]
+\renewcommand\theHbookuitem{\arabic{booklecture}.\arabic{bookuitemowner}.\arabic{bookuitem}}
+\newcommand\BookUItems{\stepcounter{bookuitemowner}}
+\newcommand\BookUItem[1]{\refstepcounter{bookuitem}\label{#1}\BookCirc{\arabic{bookuitem}}}
+\newcommand\BookUItemRef[2]{\BookURef{#1}{\BookCirc{#2}}}
+\newcounter{bookuproperty}[booklecture]
+\newcommand\BookUProperty[2]{\par\refstepcounter{bookuproperty}\label{#2}%
+ \bookmark[level=3,dest=\@currentHref]{性质 \arabic{bookuproperty}（#1）}%
+ \indent\textbf{性质\,\arabic{bookuproperty}（#1）}\quad\ignorespaces}
+\newcommand\BookUStarProperty[2]{\par\refstepcounter{bookuproperty}\label{#2}%
+ \bookmark[level=3,dest=\@currentHref]{性质 \arabic{bookuproperty}（#1）}%
+ \indent\BookStar\BookStar\BookStar\,\textbf{性质\,\arabic{bookuproperty}（#1）}\quad\ignorespaces}
+\newcounter{bookuvariablepart}[booklecture]
+\newcommand\BookUVariablePart[1]{\refstepcounter{bookuvariablepart}\label{#1}(\arabic{bookuvariablepart})\,\ignorespaces}
+\newenvironment{bookUcontinuednote}[1]{\par\phantomsection\label{#1}\ignorespaces}{\par}
+\newcounter{bookunotemethod}[bookexample]
+\newcommand\BookUNoteMethod{\stepcounter{bookunotemethod}\textbf{方法\chinese{bookunotemethod}}\quad\ignorespaces}
+\newcommand\BookUChoiceStart[1]{\BookIChoiceStart{#1}}
+\newcommand\BookUChoicePair[2]{\par\noindent\hspace*{2em}\makebox[.48\linewidth][l]{\BookHChoiceTag{#1}}\BookHChoiceTag{#2}\par}
+\newcommand\BookUChoiceGrid[5]{\BookUChoiceStart{#1}\BookUChoicePair{#2}{#3}\BookUChoicePair{#4}{#5}}
+\newcommand\BookUChoiceFour[5]{\BookNFour{#1}{#2}{#3}{#4}{#5}}
+\newcommand\BookUSelect[2]{\BookNChoiceRef{#1}{#2}}
+\newcommand\BookUBlank{（\BookNOpenAnswer）}
+\newcommand\BookUFolioPart[3]{\phantomsection\label{back-#1-#3}%
+ \ifstrequal{#3}{a}{\phantomsection\label{back-#1}}{}%
+ \mbox{\BookURef{#1}{图\,#2}\hyperlink{#1-#3}{(#3)}}}
+\newcommand\BookUFigureMention[2]{\phantomsection\label{back-#1}\BookURef{#1}{图\,#2}}
+\newcommand\BookUFigureReturn[2]{\BookURef{#1}{图\,#2}}
+\newcommand\BookUFigTag[2]{\hypertarget{#1-#2}{}\BookURef{back-#1-#2}{(#2)}}
+\newcommand\BookUCaption[1]{\par {\bookhei\fontsize{9bp}{10bp}\selectfont
+ \BookURef{back-#1}{图\,\thebookfigure}}\par}
+\newcommand\BookUFigure[2]{\par\noindent\refstepcounter{bookfigure}\label{#1}%
+ \begin{minipage}{\linewidth}\centering\setlength{\parskip}{0pt}\setlength{\baselineskip}{10.4bp}%
+ \BookIAlignedRow{#2}\par\vspace{.85mm}\BookUCaption{#1}\end{minipage}\par}
+\newcommand\BookUInsetFigure[5]{\BookNOverlay{%
+ \node[anchor=#4,inner sep=0pt](uSideFigure) at([xshift=#2mm,yshift=#3mm]#1){%
+  \begin{minipage}{34.4mm}\centering\setlength{\parskip}{0pt}\setlength{\baselineskip}{10.4bp}#5\end{minipage}};}}
+\newcommand\BookUFixedFig[3]{\refstepcounter{bookfigure}\label{#1}%
+ #2\par\vspace{#3mm}\BookUCaption{#1}}
+\newcommand\BookUStepEqual[2]{\mathord{\phantomsection\label{#2}}\BookTransformEquals{\BookCirc{#1}}}
+\newcommand\BookULeftLine[2]{\BookNMathLeft{#1}{#2}}
+\input{art/l08-u-small.tex}
+\endinput

@@ -1,0 +1,74 @@
+% 原印477：R 区间图、阿贝尔半径青注，收敛域求法小节起。
+\BookAQPage{477}{17.30}{.38}{17.55}
+\noindent\BookIAlignedRow[\parindent]{\BookAQM{\left.\begin{array}{l}\text{收敛点往外扩}\\[.2mm]\text{发散点往里收}\end{array}\right\}}
+ 一定可以找到一个确定的点 \(R\)，使得级数在 \((-R,R)\) 内绝对收敛，在 \((-\infty,-R)\)，}\par
+\noindent \((R,+\infty)\) 上发散．\par
+\BookAQG{2.35}
+\noindent\makebox[\linewidth][c]{\begingroup\def\BookAQRangeMode{2}\resizebox{94mm}{14.4mm}{\BookAQArt{range}}\endgroup}\par
+\BookAQG{1.45}
+\indent 在两个端点 \(R\) 和 \(-R\) 处的敛散性如何呢？阿贝尔没有讲就去世了．\par
+\BookAQG{.6}
+\indent 现在明白为什么阿贝尔要12块钱了吧，数学家是量化好的，两个端点值两块钱．从此以后，再也没有任何方法告诉我们两个端点的敛散性情况了，
+ 只能将这两个端点代入级数中，按数项级数的方法认认真真地判断，而这两个端点是考研数学中必考无疑的，这就是我们追悔莫及的原因．\par
+\BookAQG{.6}
+\indent 关于收敛域，我们会遇到两种题：\BookCirc{1}具体型级数的收敛域；\BookCirc{2}抽象型问题，已知一个级数的收敛域，
+ 去推导另外一个级数的收敛域，这两个级数之间是有关系的，要通过关系转化找到答案．\par
+\BookAQG{1.65}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.65mm,bottom=2.25mm]
+\BookAQCyan{17.0}\BookAQKey{note-l16-power-radius}根据\BookAQRef{minor-l16-power-abel}{阿贝尔定理}，已知
+ \BookAQUnder{aq477-center}{\BookAQM{\BookAQS[0]{a_n(x-x_0)^n}}} 在某点 \(x_1(x_1\ne x_0)\) 的敛散性，
+ 确定该幂级数的收敛半径可分为以下三种情况．\par
+\BookAQArrow{aq477-center.south east}{5.35}{-2.75}{west}{-20}{177}{收敛区间关于 \(x_0\) 对称，\(x_0\) 为收敛中心点}
+\BookAQG{2.0}
+\indent\BookAQKey{note-l16-power-radius-001}(1) 若在 \(x_1\) 处收敛，则收敛半径
+ \BookAQUnder{aq477-ge}{\(R\geqslant\lvert x_1-x_0\rvert\)}．\par
+\BookNOverlay{%
+ \node[anchor=west,inner sep=.05mm](aq477-caseproof)at([xshift=2.72mm,yshift=1.08mm]aq477-ge.south east)
+ {\BookAQBlueTight{64.0}{假设 \(R<\lvert x_1-x_0\rvert\)，则由阿贝尔定理，\(x_1\) 处发散，从而 \(R\geqslant\lvert x_1-x_0\rvert\)}};
+ \draw[aq arrow]([yshift=-.62mm]aq477-ge.south east)to[out=-10,in=207]([yshift=-.8mm]aq477-caseproof.west);}
+\BookAQG{1.35}
+\indent\BookAQKey{note-l16-power-radius-002}(2) 若在 \(x_1\) 处发散，则\BookAQMark{aq477-le}{收敛半径}
+ \(R\leqslant\lvert x_1-x_0\rvert\)．\par
+\BookAQArrow{aq477-le.south}{2.1}{-4.0}{north}{-84}{100}{}
+\BookAQG{1.1}
+\noindent\hspace*{15.2mm}\BookAQBlue{假设 \(R>\lvert x_1-x_0\rvert\)，则由阿贝尔定理，\(x_1\) 处绝对收敛，矛盾，
+ 从而 \(R\leqslant\lvert x_1-x_0\rvert\)．能取到等号．}\par
+\BookAQG{1.2}
+\indent\BookAQKey{note-l16-power-radius-003}(3) 若在 \(x_1\) 处条件收敛，则 \(R=\lvert x_1-x_0\rvert\)．\textbf{【重要考点】}\par
+\BookAQG{1.9}
+\indent 例如，对于抽象型问题，若级数 \BookAQM{\BookAQS[0]{a_n(x-2)^n}} 在 \(x=4\) 处条件收敛，则 \(R=2\)．\par
+\BookAQG{.6}
+\noindent\makebox[\linewidth][c]{%
+ \begin{tikzpicture}[x=1mm,y=1mm]
+  \path[use as bounding box](-33,-4.1)rectangle(38,1.45);
+  \draw[aq arrow](-32,0)--(37,0);
+  \foreach \x/\t in {-15/0,0/2,15/4}{\draw[aq blue](\x,0)--++(0,1.30); \node[aq text,below=.47mm]at(\x,0){\(\t\)};}
+ \end{tikzpicture}}\par
+\end{booknote}
+\BookAQG{2.6}
+\BookAQMinor{收敛域的求法}{power-domain}
+\BookAQG{1.85}
+\indent\BookAQMark{aq477-specific}{先看具体型幂级数收敛域的问题．}\par
+\BookNOverlay{%
+ \node[anchor=west,inner sep=0pt](aq477-method) at([xshift=4.1mm,yshift=-.66mm]aq477-specific.east)
+ {\BookAQBlueBlock{88}{\BookCirc{1}找 \(R\Rightarrow\) 中心点在原点时，确定 \((-R,R)\)，若中心点不在原点，平移即可；\\
+ \BookCirc{2}看 \(-R,R\)（端点情况，单独讨论）}};
+ \draw[aq arrow]([xshift=-1.6mm,yshift=1.3mm]aq477-specific.north east)to[out=22,in=90]
+ ([xshift=-.4mm,yshift=-.1mm]aq477-method.north west);}
+\BookAQG{2.55}
+\indent\BookAQKey{part-l16-power-domain-full}(1) 对于不缺项幂级数
+ \BookAQUnder{aq477-missing}{\BookAQM{\BookAQS[0]{a_nx^n}}}．\par
+\BookAQArrow{aq477-missing.south east}{10.25}{-.8}{west}{-15}{179}{如 \BookAQM{\BookAQS[0]{a_{2n}x^{2n}}}只有偶次幂，就是缺项级数}
+\BookAQG{1.7}
+\indent\BookAQKey{part-l16-power-domain-radius}\BookCirc{1}收敛半径的求法．\par
+\BookAQG{2.0}
+\noindent\BookIAlignedRow[\parindent]{若 \BookAQM{\BookAQL\left|\dfrac{a_{n+1}}{a_n}\right|=\rho} 或
+ \BookAQM{\BookAQL\sqrt[n]{\lvert a_n\rvert}=\rho}，则
+ \BookAQM{\BookAQS[0]{a_nx^n}} 的收敛半径 \(R\) 的表达式为
+ \BookAQM{R=\begin{cases}
+ \dfrac1\rho,&\rho\ne0,\ \rho\ne+\infty,\\[.40mm]
+ +\infty,&\rho=0,\\[.25mm]
+ 0,&\rho=+\infty.
+ \end{cases}}}\par
+\BookAQG{.9}
+\indent\BookAQKey{part-l16-power-domain-interval}\BookCirc{2}收敛区间与收敛域．\par

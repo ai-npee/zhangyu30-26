@@ -1,0 +1,75 @@
+% 原印26 = PDF物理34。上接类对称公式例子，下有例1.6和拓展。
+\LinCanvasBegin{226}
+\LTMath{72.2}{13.6}{\LinDet{1&x&\cdots&x\\-1&1&\cdots&x\\\vdots&\vdots&&\vdots\\-1&-1&\cdots&1}_n
+ =\frac{x\cdot2^n+1\cdot(1-x)^n}{x+1}\text{．}}
+\LTLine{6.65}{34.0}{\LTEx{lin-b3-ex-16}计算行列式\(\displaystyle\LinDet{a&b&c\\a^2&b^2&c^2\\b+c&a+c&a+b}\)．}
+\LUAnalysis{44.5}{将第1行加到第3行，即可产生规律．}
+\LUSolution{58.1}{}
+\LTMath{79.9}{59.2}{\LinDet{a&b&c\\a^2&b^2&c^2\\b+c&a+c&a+b}
+ =\LTDetGrid{sumcoef}{5.0}{a\&b\&c\\a^2\&b^2\&c^2\\a+b+c\&a+b+c\&a+b+c\\}{\LTFrame{sumcoef-3-1}{sumcoef-3-3}}}
+\LTPen{31.0}{58.2}{1倍加至}
+\LinBlueArrow(43.95,54.3)to[bend right=16](43.65,64.2);
+\LTPen{59.0}{69.9}{提出 \((a+b+c)\)}
+\LinBlueArrow(80.5,66.7)to[out=107,in=-70](79.5,76.0);
+\LTMath{87.1}{78.35}{=(a+b+c)
+ \LTDetGrid{vandone}{4.72}{a\&b\&c\\a^2\&b^2\&c^2\\1\&1\&1\\}{
+  \draw[LinR3Pen,line width=.14mm](vandone-2-1.south west)--(vandone-2-3.south east)
+  (vandone-3-1.south west)--(vandone-3-3.south east);}}
+\LTPen{113.2}{71.55}{“\(12+1\)” 型，范德蒙德\\行列式是我们的目标}
+\LinBlueArrow(95.3,71.7)to[bend left=24](112.6,71.5);
+\LTPen{106.0}{80.0}{互换，行列式变换两行，添负号}
+\LinBlueArrow(104.4,77.9)to[bend left=26](104.4,83.1);
+\LTMath{90.45}{96.4}{=(a+b+c)(-1)
+ \LTDetGrid{vandtwo}{4.72}{a\&b\&c\\1\&1\&1\\a^2\&b^2\&c^2\\}{
+  \draw[LinR3Pen,line width=.14mm](vandtwo-1-1.south west)--(vandtwo-1-3.south east)
+  (vandtwo-2-1.south west)--(vandtwo-2-3.south east);}}
+\LTPen{112.5}{92.0}{互换，行列式变换两行，添负号}
+\LinBlueArrow(110.15,90.9)to[bend left=24](110.15,96.8);
+\LTMath{91.1}{115.4}{=(a+b+c)(-1)^2
+ \LTDetGrid{vandthree}{4.72}{1\&1\&1\\a\&b\&c\\a^2\&b^2\&c^2\\}{
+  \LUSolidBox{vandthree-1-1}{vandthree-3-3}}}
+\LTMath{90.35}{128.35}{=(a+b+c)(b-a)(c-b)(c-a)\text{．}}
+\LTLine{6.65}{135.15}{\LinExtension\bookwordspace{\bookrolefont 范德蒙德行列式实际用处：}}
+\LTPen{-2.05}{130.55}{简单\\应用}
+\LinBlueArrow(28.4,133.75)..controls(8.0,124.8)and(-5.2,136.6)..(6.2,147.0);
+\LTLine{6.65}{141.75}{研究二次函数\(f(x)\)（可表示质点的运动轨迹、发射导弹的运动轨迹）的表达式．}
+\LTLine{6.65}{148.6}{例如，已知质点\((x,y)\)的运动轨迹为\(f(x)=a+bx+cx^2\)，现有3个点}
+\LTLine{0}{155.7}{在曲线 \(y=f(x)\) 上，求\(f(x)\)表达式．}
+\LTLine{6.65}{162.0}{代入3个点得到方程组：}
+\begin{scope}[shift={(116.0,157.0)},x=1mm,y=1mm]
+ \draw[draw=LinR3Pen,line width=.146mm,smooth,domain=-13:13,samples=36]plot(\x,{6-.04*\x*\x});
+ \foreach \i/\xx/\dy in {1/-10/2,2/0/5,3/10/1.5}{
+   \fill[LinR3Pen](\xx,{6-.04*\xx*\xx})circle(.47mm);
+   \node[text=LinR3Pen,font=\booknotefont,anchor=south,inner sep=0]at(\xx,{6-.04*\xx*\xx+\dy}){$(x_{\i},y_{\i})$};
+ }
+\end{scope}
+\LTMath{73.8}{173.5}{\left\{
+ \begin{aligned}
+ a+bx_1+cx_1^2&=y_1,\\[-.08mm]
+ a+bx_2+cx_2^2&=y_2,\\[-.08mm]
+ a+bx_3+cx_3^2&=y_3
+ \end{aligned}\right.
+ \quad\xRightarrow{\text{由点积法}}\quad
+ \LTMatGrid{vandpoint}{4.55}{1\&x_1\&x_1^2\\1\&x_2\&x_2^2\\1\&x_3\&x_3^2\\}{
+  \LTFrame{vandpoint-1-1}{vandpoint-3-3}
+  \draw[LinR3Pen,line width=.143mm](vandpoint-1-1.south west)--(vandpoint-1-3.south east);}
+ \LinMat{a\\b\\c}=\LinMat{y_1\\y_2\\y_3}\text{，}}
+\LTPen{115.7}{168.9}{矩阵作用于向量\\得到的新向量}
+\LinBlueArrow(111.2,169.85)to[bend left=23](115.2,169.9);
+\draw[LinR3Pen,line width=.145mm,{Stealth[length=1.27mm]}-{Stealth[length=1.27mm]}]
+ (115.6,116.0)..controls(132.0,120.3)and(150.4,130.0)..(148.8,142.5)
+ ..controls(146.8,155.5)and(121.4,162.8)..(94.8,164.7);
+\LTPen{141.0}{141.15}{转置}
+\foreach \xx/\T in {89.25/\LinV A,100.0/\LinV x,108.1/\LinV b}{
+ \LTArrow{\xx,181.0}{\xx,185.3}
+ \node[font=\booknotefont,text=LinR3Pen,inner sep=0pt]at(\xx,187.4){$\T$};}
+\LTPen{103.05}{185.95}{\(=\)}
+\LTPencil{88.2,189.9}{109.5,189.9}
+\LTArrow{100,190.0}{100,194.2}
+\LTPen{71.5}{195.1}{若\(\LinV A\)可逆，两端同时在左边乘\(\LinV A^{-1}\)，可得\(\LinV A^{-1}\LinV A\LinV x=\LinV A^{-1}\LinV b\)}
+\LTArrow{127.2,199.4}{127.2,203.0}
+\LTPen{125.8}{204.1}{\(\LinV x=\LinV A^{-1}\LinV b\)}
+\LTLine{0}{209.1}{其中系数行列式为
+ \(\LinDet{1&x_1&x_1^2\\1&x_2&x_2^2\\1&x_3&x_3^2}\)，且 \(\LinMat{a\\b\\c}\)相当于自变量．}
+\LinCanvasEnd
+

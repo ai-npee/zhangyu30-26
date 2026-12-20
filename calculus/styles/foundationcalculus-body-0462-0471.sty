@@ -1,0 +1,46 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0462-0471}[2026/12/20 Editable folios 462--471]
+\RequirePackage{foundationcalculus-body-0442-0451}
+\RequirePackage{foundationcalculus-body-0332-0341}
+\RequirePackage{zy30-transform-equals}
+\makeatletter
+% Standalone synthetic opener for a real prior-page proof. Not used by composite books.
+\newcommand\BookAPEnterInheritedProof{\begingroup\def\@currenvir{bookACproof}}
+\makeatother
+\newcommand\BookAPPage[3]{\BookVPage{#1}{#2}{#3}{16.25}}
+\newcommand\BookAPPace[1]{\BookNPace{#1}}
+\newcommand\BookAPGap[1]{\par\vspace{#1mm}}
+\newcommand\BookAPM[1]{\ensuremath{\displaystyle#1}}
+\newcommand\BookAPD[1]{\BookAHE{#1}}
+\newcommand\BookAPJ[2]{\BookNRef{#1}{#2}}
+\newcommand\BookAPS[2][1]{\sum_{n=#1}^{\infty}#2}
+\newcommand\BookAPLim[1][n]{\lim_{#1\to\infty}}
+\newcommand\BookAPCase[3]{\par\indent\BookNMark{ap-ch16-#2}{\BookAAPin{part-l16-#2}\BookAPJ{map-l16-#2}{(#1) #3}}\par}
+\newcommand\BookAPMinor[3]{\par\refstepcounter{bookminor}\label{#2}%
+  \indent\BookAPJ{map-l16-#3}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}\par\noindent}
+\newcommand\BookAPBlue[1]{{\bookkai\color{bookteal}\fontsize{7.50bp}{12.40bp}\selectfont#1}}
+\newcommand\BookAPBluePar[1]{\par\noindent\BookAPBlue{#1\par}}
+\newcommand\BookAPPoint[7]{\BookAACyanArrow{#1}{#2}{#3}{#4}{#5}{\parbox{#6mm}{\BookAPBlue{#7}}}}
+\newcommand\BookAPPortrait[4]{\BookNOverlay{%
+  \node[inner sep=0pt,anchor=north]at([xshift=#2mm,yshift=#3mm]#1.west){\input{art/l16-ap-#4.tex}};}}
+\newcommand\BookAPPortraitLabel[2]{\node[anchor=north,font=\bookhei\fontsize{9.45bp}{13.5bp}\selectfont,align=center]
+  at(0,-.47){#1\\[.55mm]（#2）};}
+\newcommand\BookAPProofWord{\textbf{证}\quad}
+\newcommand\BookAPNotePart[3]{\par\indent\BookAAPin{#1-#2}\BookNNotePart\ignorespaces#3\par}
+\newcommand\BookAPNoteRef[3]{\BookAPJ{#1-#2}{#3}}
+\newcommand\BookAPMarkChoices{%
+ \BookHChoiceTag{当 \(0<a<\BookYE\) 时，原级数收敛；当 \(a\geqslant\BookYE\) 时，原级数发散}\par
+ \BookHChoiceTag{当 \(0<a<\BookYE\) 时，原级数发散；当 \(a\geqslant\BookYE\) 时，原级数收敛}\par
+ \BookHChoiceTag{当 \(0<a<\BookYE\) 时，原级数收敛；当 \(a\geqslant\BookYE\) 时，原级数收敛}\par
+ \BookHChoiceTag{当 \(0<a<\BookYE\) 时，原级数发散；当 \(a\geqslant\BookYE\) 时，原级数发散}\par}
+\newcommand\BookAPNumberNote[1]{\ifcsname BookAMNumberBadge\endcsname
+ \BookAMNumberBadge{#1}\else
+ \begin{tikzpicture}[x=1mm,y=-1mm,baseline=(nnbase)]
+ \coordinate(nnbase)at(0,3.22);
+ \path[use as bounding box](0,0)rectangle(6.84,4.54);
+ \path[fill=ZYThreeNoteCover,rounded corners=.27mm](.05,.52)--(6.8,.52)--(6.8,4.35)--(3.63,4.35)--(3.42,4.53)--(3.21,4.35)--(.05,4.35)--cycle;
+ \path[fill=ZYThreeNoteCore,rounded corners=.20mm](.46,.05)--(3.12,.05)--(3.42,.29)--(3.72,.05)--(6.36,.05)--(6.36,3.86)--(3.70,3.86)--(3.42,4.06)--(3.14,3.86)--(.46,3.86)--cycle;
+ \draw[ZYThreeNoteHair,line width=.15mm](.42,.59)--(.42,4.0)--(3.13,4.0)--(3.42,4.2)--(3.71,4.0)--(6.39,4.0)--(6.39,.59);
+ \node[anchor=base,inner sep=0pt,text=ZYThreeNoteWhite,font=\normalfont\ZYThreeNoteFace\fontsize{8bp}{9.2bp}\selectfont]at(3.42,3.04){注#1};
+ \end{tikzpicture}\fi}
+\endinput

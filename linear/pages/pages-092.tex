@@ -1,0 +1,50 @@
+% Printed 92, physical 100. Continues the proof of Example 3.2(2), no duplicated badge.
+\LinCanvasBegin{226}
+\LTMath{73.57}{7.25}{\BNAlpha{s+1}=\BNCombo{\lambda}{s}\text{，}}
+\LTLine{0}{14.49}{由 (1)，将 \BTenPrevStar 式代入上式，得}
+\LTPen{86.50}{12.27}{当我们在证明时，若正着想不好想，可以用反证法}
+\LinBlueArrow(73.91,9.81)..controls(77.46,13.46)and(81.27,15.14)..(85.57,14.05);
+\LTMath{73.55}{22.23}{\BNAlpha{s+1}=(\lambda_1l_2+\lambda_2)\BNAlpha2
+ +(\lambda_1l_3+\lambda_3)\BNAlpha3+\cdots+(\lambda_1l_s+\lambda_s)\BNAlpha s\text{，}}
+\BFRichline{0}{30.15}{151.95}{则 \(\BNAlpha2,\BNAlpha3,\cdots,\BNAlpha{s+1}\) 线性相关，这和已知矛盾，
+ 故 \(\BNAlpha{s+1}\) 不能由 \(\BNAlist s\) 线性表示．}
+\BFNoteBG{0}{38.69}{152.03}{23.91}
+\BFNoteLimit{8.25}{44.89}{141.60}{\ZYThreeNoteBadge\enspace 考研真题 “设向量组 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性相关，
+ 向量组 \(\BNAlpha2,\BNAlpha3,\BNAlpha4\) 线性无关．问：(1) \(\BNAlpha1\) 能否由}
+\BFNoteLimit{2.13}{52.44}{147.6}{\(\BNAlpha2,\BNAlpha3\) 线性表示？证明你的结论．(2) \(\BNAlpha4\) 能否由
+ \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性表示？证明你的结论．” 是由本题改编}
+\BFNoteLine{2.13}{59.04}{而得，而考生做得并不理想．}
+
+\LTLine{6.65}{69.85}{\BTenQ{3}设 \(\BNAlist s\) 是 \(s\) 个 \(n\) 维向量，下列论断正确的是 \(\BEOptBlank\)．}
+\LTLine{6.65}{78.31}{(A) 若 \(\BNAlpha s\) 不能由 \(\BNAlist{s-1}\) 线性表示，则向量组 \(\BNAlist s\) 线性无关}
+\BFRichline{6.65}{86.47}{145.35}{(B) 已知存在不全为零的数 \(k_1,k_2,\cdots,k_{s-1}\)，使得
+ \(\BNCombo{k}{s-1}+0\BNAlpha s=\BNZeroVec\)，则 \(\BNAlpha s\) 不能由}
+\LTLine{0}{94.06}{\(\BNAlist{s-1}\) 线性表示}
+\LTLine{6.65}{102.38}{(C) 若 \(\BNAlist s\) 线性相关，则任一向量均可由其余向量线性表示}
+\BFRichline{6.65}{110.63}{145.35}{(D) 若 \(\BNAlist s\) 线性相关，\(\BNAlpha s\) 不能由 \(\BNAlist{s-1}\) 线性表示，
+ 则 \(\BNAlist{s-1}\) 线性相关}
+\LTLine{6.65}{118.95}{\BTenA{3}应选 (D)．}
+
+\BFRichline{6.65}{127.51}{145.35}{(A) 不正确．因 \(\BNAlpha s\) 不能由 \(\BNAlist{s-1}\) 线性表示，并不能排除别的向量能由其余向量线性表示，}
+\BFRichline{0}{135.33}{151.95}{如 \(\BNAlpha1=[1,0],\BNAlpha2=[2,0],\BNAlpha3=[0,2]\)，虽然 \(\BNAlpha3\) 不能由
+ \(\BNAlpha1,\BNAlpha2\) 线性表示，但 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性相关．}
+\BFRichline{6.65}{143.70}{145.35}{(B) 不正确．因使 \(\BNAlist s\) 线性相关的线性组合系数不唯一（特别是 \(\BNAlpha s=\BNZeroVec\) 时，显然 \(\BNAlpha s\) 仍可由}
+\BFRichline{0}{151.42}{151.95}{\(\BNAlist{s-1}\) 线性表示）．当存在另一组不全为零的数 \(l_1,l_2,\cdots,l_s(l_s\ne0)\)，使等式}
+\LTMath{73.58}{159.84}{\BNCombo{l}{s}=\BNZeroVec}
+\BFRichline{0}{167.24}{151.95}{成立时，\(\BNAlpha s\) 仍可由 \(\BNAlist{s-1}\) 线性表示．例如：\(\BNAlpha1=[1,1],\BNAlpha2=[2,2],\BNAlpha3=[3,3]\)，
+ 有 \(2\BNAlpha1-\BNAlpha2+\)}
+\LTLine{0}{175.28}{\(0\BNAlpha3=\BNZeroVec\)，但又有 \(\BNAlpha3=\BNAlpha1+\BNAlpha2\)．}
+\BFRichline{6.65}{183.39}{145.35}{(C) 不正确．例如 \(\BNAlpha1=[0,0],\BNAlpha2=[1,0]\) 线性相关，\(\BNAlpha1\) 可由
+ \(\BNAlpha2\) 线性表示，但 \(\BNAlpha2\) 不能由 \(\BNAlpha1\) 线性表示．}
+\BFRichline{6.65}{191.39}{145.35}{(D) 正确．因若 \(\BNAlist{s-1}\) 线性无关，而已知 \(\BNAlist s\) 线性相关，
+ 故由 \BTenPrevThmTwo 知，\(\BNAlpha s\) 必可}
+\BFRichline{0}{199.37}{151.95}{由 \(\BNAlist{s-1}\) 线性表示（且表示法唯一），这和已知矛盾，故 \(\BNAlist{s-1}\) 线性相关．}
+\LTPen{27.88}{203.32}{4个4维列向量 \(\to\) 方阵 \(\to\) 行列式}
+\LinBlueArrow(72.08,208.51)..controls(72.00,206.71)and(70.50,205.60)..(68.27,204.55);
+\BFRichline{6.65}{209.48}{145.35}{\BTenQ{4}已知4维列向量组 \(\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4\) 线性无关，
+ 则下列向量组中线性无关的是 \(\BEOptBlank\)．}
+\BEChoiceRow{217.63}{(A) \(\BNAlpha1-\BNAlpha2,\BNAlpha2-\BNAlpha3,\BNAlpha3-\BNAlpha4,\BNAlpha4-\BNAlpha1\)}
+ {(B) \(\BNAlpha1+\BNAlpha2,\BNAlpha2+\BNAlpha3,\BNAlpha3+\BNAlpha4,\BNAlpha4+\BNAlpha1\)}
+\BEChoiceRow{225.38}{(C) \(\BNAlpha1+\BNAlpha2,\BNAlpha2+\BNAlpha3,\BNAlpha3-\BNAlpha4,\BNAlpha4-\BNAlpha1\)}
+ {(D) \(\BNAlpha1+\BNAlpha2,\BNAlpha2+\BNAlpha3,\BNAlpha3+\BNAlpha4,\BNAlpha4-\BNAlpha1\)}
+\LinCanvasEnd

@@ -1,0 +1,88 @@
+% Printed 50, original physical 58. Note ⑥ closes the determinant laws of 49.
+\LinCanvasBegin{226}
+\BFNoteBG{0}{4.96}{151.9}{9.66}
+\BFNoteLine{8.75}{10.53}{\bookpoint{6}设 \(\BFv A,\BFv B\) 是同阶方阵，则 \(|\BFv A\BFv B|=|\BFv A||\BFv B|\)．}
+\BFRichline{6.65}{21.54}{145.15}{{\bookrolefont\LTRoleName{总结}\enspace 矩阵的加减法需要是同型矩阵，数乘矩阵要乘到矩阵的每个元素上，加减法和数乘运算与中学的代}}
+\BFNoteLimit{0}{27.47}{151.8}{数运算是一样的，都满足加法的交换律、结合律还有分配律，但矩阵乘法不满足交换律．\(\BFv A\BFv B\) 相当于 \(\BFv A\) 矩阵的每一}
+\BFNoteLimit{0}{33.30}{151.8}{行都要乘上 \(\BFv B\) 矩阵的每一列，而每一行乘每一列都是内积，结果体现出向量的大小，也体现出向量夹角的余弦（即}
+\BFNoteLine{0}{38.96}{位置关系）．}
+\LTLine{6.65}{45.17}{\BFOp{8}{types}{\textbf{几种重要矩阵}}．}
+\LTLine{6.65}{51.94}{\bookpoint{1}\textbf{零矩阵}\quad 每个元素均为零的矩阵，记为 \(\BFv O\)．}
+\BFRichline{6.65}{58.59}{145.38}{\bookpoint{2}\textbf{单位矩阵}\quad 主对角线元素均为1，其余元素全为零的 \(n\) 阶方阵，称为 \(n\) 阶单位矩阵，记成 \(\BFv E\)（或 \(\BFv I\)）．}
+\LTPen{100.12}{47.08}{\(\BFv E_n\)：代表 \(n\) 阶单位矩阵}
+\LinBlueArrow(139.3,55.65)..controls(139.95,51.3)and(137.25,49.16)..(132.30,48.28);
+\LTLine{6.65}{65.33}{\bookpoint{3}\textbf{数量矩阵}\quad \LinUnderline{数 \(k\) 和单位矩阵的乘积}称为数量矩阵．
+ \LinBlueText{（与任何矩阵相乘都可交换，\(k\BFv E\BFv A=\BFv A k\BFv E\)．）}}
+\LTPen{38.87}{59.39}{\(k\BFv E\)}
+\LinBlueArrow(31.88,63.13)..controls(32.51,61.07)and(35.67,60.51)..(37.84,60.40);
+\LTLine{6.65}{72.0}{\bookstar\,\bookstar\,\bookstar\,\bookpoint{4}\textbf{对角矩阵}\quad 非主对角线元素均为零的矩阵称为\LinUnderline{对角矩阵}．}
+\LinBlueArrow(100.48,73.64)..controls(104.17,77.87)and(111.37,80.40)..(117.68,78.60);
+\LTPen{118.88}{70.32}{\(\displaystyle \BFv A=\LinMat{\lambda_1&&&\\&\lambda_2&&\\&&\ddots&\\&&&\lambda_n}\)}
+\LTLine{6.65}{85.58}{\bookpoint{5}\textbf{上（下）三角矩阵}\quad 当 \(i>(<)j\) 时，\(a_{ij}=0\) 的矩阵称为上（下）三角矩阵．}
+\foreach \a/\b/\xa/\ya/\xb/\yb/\xc/\yc/\tx in {
+ 12.1/89.20/1.22/0/11.3/12.43/8.62/4.1/左下三角矩阵,
+ 30.92/89.20/.12/0/10.83/12.43/3.63/8.40/右上三角矩阵,
+ 12.1/106.1/1.10/12.43/11.16/0/3.54/4.04/右下三角矩阵,
+ 30.92/106.1/.96/12.43/10.92/0/8.70/8.23/左上三角矩阵}{%
+ \begin{scope}[shift={(\a,\b)}]
+ \draw[LinR3Pen,line width=.154mm](.9,0)--(0,0)--(0,12.43)--(.9,12.43)
+   (11.33,0)--(12.20,0)--(12.20,12.43)--(11.33,12.43);
+ \draw[LinR3Pen,line width=.15mm](\xa,\ya)--(\xb,\yb)--(\xa,\yb)--cycle;
+ \draw[LinR3Pen,line width=.154mm](\xc,\yc)circle(1.68mm);
+ \LTPen{-2.77}{13.12}{\tx}
+ \end{scope}}
+\LTPen{89.73}{105.78}{如 \(\displaystyle \BFv A=\LinMat{1&-2&1\\-2&0&3\\1&3&-1}\)，}
+\LTPen{89.77}{120.05}{\((\BFv A^{\mathrm T}\BFv A)^{\mathrm T}=\BFv A^{\mathrm T}(\BFv A^{\mathrm T})^{\mathrm T}=\BFv A^{\mathrm T}\BFv A\)．\\
+ \(\BFv A^{\mathrm T}\BFv A\) 必为对称矩阵，无论\\\(\BFv A\) 是不是方阵}
+\LTPen{34.6}{124.88}{后面经常会遇到，有很多性质}
+\LinBlueArrow(26.85,134.7)..controls(27.7,131.52)and(30.55,128.10)..(33.52,126.93);
+\LTPen{62.0}{129.65}{转置后还是它本身}
+\LinBlueArrow(53.4,134.22)..controls(55.43,131.77)and(58.94,130.13)..(61.26,131.05);
+\LTLine{6.65}{137.16}{\bookstar\,\bookstar\,\bookstar\,\bookpoint{6}\LinAt{bsixteen-symmetric-definition}\textbf{对称矩阵}\quad 满足条件 \(\BFv A^{\mathrm T}=\BFv A\) 的矩阵 \(\BFv A\) 称为对称矩阵，
+ \(\BFv A^{\mathrm T}=\BFv A\iff a_{ij}=a_{ji}\)．}
+\LTPencil{19.70,138.88}{125.0,138.88}
+\LinBlueArrow(125.3,136.90)..controls(135.17,131.25)and(136.46,124.28)..(125.66,117.23);
+\LTLine{6.65}{144.95}{\bookpoint{7}\textbf{反对称矩阵}\quad 满足条件 \(\BFv A^{\mathrm T}=-\BFv A\) 的矩阵 \(\BFv A\) 称为反对称矩阵，}
+\LTMath{73.0}{156.46}{\BFv A^{\mathrm T}=-\BFv A\iff\begin{cases}a_{ij}=-a_{ji},&i\ne j,\\a_{ii}=0.&\end{cases}}
+\LTPen{101.0}{143.06}{如 \(\displaystyle \BFv A=\LinMat{0&-2&1\\2&0&3\\-1&-3&0}\)，}
+\LTPen{101.05}{155.50}{主对角线元素都是零，对称位置互为相\\反数}
+\LinBlueArrow(89.18,157.63)..controls(92.28,161.16)and(95.75,162.41)..(100.16,160.26);
+
+\LTLine{6.65}{169.0}{\bookpoint{8}\textbf{行矩阵}\quad 只有一行元素的矩阵，也称行向量．}
+\LTLine{6.65}{175.37}{\bookpoint{9}\textbf{列矩阵}\quad 只有一列元素的矩阵，也称列向量．}
+\draw[LinR3Pen,line width=.15mm](80.10,166.96)rectangle(89.95,170.57)
+ (83.50,173.09)rectangle(85.58,180.72)
+ (115.72,176.59)rectangle(125.98,179.80)
+ (130.10,170.15)rectangle(133.26,179.80)
+ (138.86,176.44)rectangle(142.22,179.80)
+ (115.48,180.3)rectangle(118.60,189.81)
+ (122.58,186.76)rectangle(132.89,189.81)
+ (137.95,180.70)rectangle(147.15,189.81);
+\LTPen{90.28}{169.8}{\(\scriptstyle1\times n\)}
+\LTPen{86.15}{180.0}{\(\scriptstyle n\times1\)}
+\LTPen{94.95}{166.23}{线性代数中，向量 \(\BFv\alpha\) 一般为列向量，\(\BFv\alpha^{\mathrm T}\) 为\\行向量}
+\LTPen{95.10}{176.25}{\((\BFv\alpha,\BFv\alpha)=\BFv\alpha^{\mathrm T}\BFv\alpha=\)}
+\LTPen{126.34}{179.16}{\(\scriptstyle1\times n\)}
+\LTPen{133.68}{179.16}{\(\scriptstyle n\times1\)}
+\LTPen{136.72}{176.75}{\(=\)}
+\LTPen{142.65}{179.16}{\(\scriptstyle1\times1\)}
+\LTPen{106.55}{185.55}{\(\BFv\alpha\BFv\alpha^{\mathrm T}=\)}
+\LTPen{118.99}{188.95}{\(\scriptstyle n\times1\)}
+\LTPen{133.20}{188.95}{\(\scriptstyle 1\times n\)}
+\LTPen{136.02}{186.16}{\(=\)}
+\LTPen{147.65}{188.95}{\(\scriptstyle n\times n\)}
+
+\LTLine{6.65}{181.57}{\bookstar\,\bookstar\,\bookstar\ \BFOp{9}{block}{\textbf{分块矩阵}}．}
+\LTLine{6.65}{187.62}{\bookpoint{1}矩阵的分块．}
+\BFRichline{6.65}{193.96}{145.38}{用几条纵线和横线把一个矩阵分成若干小块，每一小块称为原矩阵的子块．把子块看作原矩阵的一}
+\LTLine{0}{200.12}{个元素，就得到了分块矩阵．}
+\LTLine{6.65}{206.48}{如 \(\BFv A\) 按行分块：}
+\LTMath{72.1}{220.7}{\BFv A=\LTMatGrid{bf-block-rows}{4.44}{a_{11}\&a_{12}\&\cdots\&a_{1n}\\
+ a_{21}\&a_{22}\&\cdots\&a_{2n}\\ \vdots\&\vdots\&\&\vdots\\
+ a_{m1}\&a_{m2}\&\cdots\&a_{mn}\\}{
+ \LTFrame{bf-block-rows-1-1}{bf-block-rows-1-4}\LTFrame{bf-block-rows-2-1}{bf-block-rows-2-4}
+ \LTFrame{bf-block-rows-4-1}{bf-block-rows-4-4}}
+ =\LinMat{\BFv A_1\\\BFv A_2\\\vdots\\\BFv A_m}\text{，}}
+\LTPen{84.9}{205.69}{把子块当作元素 \(\BFv A_i\) 看}
+\LinBlueArrow(72.00,210.84)..controls(75.31,207.00)and(79.33,205.57)..(84.02,206.91);
+\LinCanvasEnd

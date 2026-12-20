@@ -1,0 +1,22 @@
+\begin{tikzpicture}[x=1mm,y=.87mm,baseline=(current bounding box.center)]
+ \draw[ahbaxis,overlay](-56,31.2)..controls(-22,36.0)and(5,28.7)..(20.0,28.2);
+ \node[ahblabel,anchor=west]at(20.45,28.2){概念可以联系前面所学的定积分！};
+ \node[ahblabel,anchor=east]at(25.9,15.1){设有界函数};
+ \draw[ahblue,decoration={brace,amplitude=1.3mm,mirror},decorate](27.9,22.25)--(27.9,7.0);
+ \node[ahblabel,anchor=west]at(29.4,20.65){\(f(x)\)};
+ \draw[ahblue](34.1,18.15)--(41.09,18.15)
+  (34.1,20.45)..controls(37.0,24.4)and(38.5,18.45)..(41.09,21.29);
+ \draw[ahbguide](34.1,18.15)--(34.1,20.45) (41.09,18.15)--(41.09,21.29);
+ \node[ahblabel,anchor=north]at(34.01,18.01){\(a\)};
+ \node[ahblabel,anchor=north]at(41.09,18.01){\(b\)};
+ \node[ahblabel,anchor=west]at(29.4,9.0){\(f(x,y)\)};
+ \draw[ahbaxis](42.9,6.55)--(42.9,16.5);
+ \draw[ahbaxis](42.9,6.55)--(55.8,6.55)node[ahblabel,right]{\(y\)};
+ \draw[ahbaxis](42.9,6.55)--(37.4,-.3)node[ahblabel,below]{\(x\)};
+ \node[ahblabel,anchor=east]at(42.8,7.0){\(O\)};
+ \draw[ahblue,fill=bookline!53!white,rotate around={20:(48.46,5.1)}](48.46,5.1)ellipse(5.25 and 2.10);
+ \draw[ahblue](44.0,11.45)..controls(47.3,15.8)and(51.6,17.55)..(54.2,11.53)
+  ..controls(53.35,12)and(50.2,11.54)..(48.7,10.14)..controls(47.0,11.3)and(45.2,11.72)..(44.0,11.45);
+ \draw[ahbguide](44.0,11.45)--(44.0,3.6)(54.2,11.53)--(54.2,6.7)(48.7,10.1)--(48.7,3.8);
+ \node[ahblabel]at(50.75,4.98){\(D\)};
+\end{tikzpicture}

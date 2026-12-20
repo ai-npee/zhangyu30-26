@@ -1,0 +1,12 @@
+% Analytic Bernoulli lemniscate. The gray domain is only the upper right quadrant.
+\begin{tikzpicture}[x=12.65mm,y=12.65mm,baseline=(current bounding box.center)]
+\draw[vaxis](-1.49,0)--(1.44,0) node[vlabel,below left]{$x$};
+\draw[vaxis](0,-1.03)--(0,1.06)node[vlabel,left]{$y$};
+\fill[aashade] (0,0)--(1,0)
+ plot[variable=\g,domain=0:45,samples=75]({sqrt(max(0,cos(2*\g)))*cos(\g)},{sqrt(max(0,cos(2*\g)))*sin(\g)})--cycle;
+\foreach \direction in {-1,1}{
+ \draw[aablack] plot[variable=\g,domain=-45:45,samples=150]
+ ({\direction*sqrt(max(0,cos(2*\g)))*cos(\g)},{sqrt(max(0,cos(2*\g)))*sin(\g)});
+}
+\node[vlabel,below left]at(0,0){$O$};\node[vlabel,below] at(1.12,0){$a$};
+\end{tikzpicture}

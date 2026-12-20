@@ -1,0 +1,28 @@
+% Rotation geometry. The old and new perpendicular-foot symbols are real right angles.
+\begin{tikzpicture}[zero tail diagram]
+ \coordinate (o) at (0,0);
+ \coordinate (xx) at (31.8,11.9);
+ \coordinate (yy) at (-8.25,22.0);
+ \coordinate (m) at (19.85,20.25);
+ \coordinate (p) at (19.85,0);
+ \coordinate (pp) at ($(o)!(m)!(xx)$);
+ \draw[zero tail axis](-5.9,0)--(34.5,0)node[below left=.10mm and -.12mm]{$x$};
+ \draw[zero tail axis](0,-3.15)--(0,30.8)node[below right=-.35mm and -.08mm]{$y$};
+ \draw[zero tail axis](-2.7,-1.01)--(xx)node[right=.04mm]{$X$};
+ \draw[zero tail axis](0,0)--(yy)node[left=.08mm]{$Y$};
+ \draw[zero tail dash](o)--(m)--(p) (m)--(pp);
+ \draw[zero tail curve]($(p)+(0,1.38)$)--++(1.37,0)--++(0,-1.38);
+ \draw[zero tail curve]($(pp)!1.40mm!(m)$)--++(1.29,.48)--++(.48,-1.29);
+ \draw[zero tail axis,line width=.42pt](4.9,0)arc[start angle=0,end angle=20.51,radius=4.9mm];
+ \draw[zero tail axis,line width=.42pt](20.51:5.65mm)arc[start angle=20.51,end angle=45.57,radius=5.65mm];
+ \draw[zero tail axis,line width=.42pt](9.25,0)arc[start angle=0,end angle=45.57,radius=9.25mm];
+ \fill[white](m)circle[radius=.75pt];\draw[zero tail curve](m)circle[radius=.75pt];
+ \node[below right=.14mm and .16mm]at(o){$O$};
+ \node[above=.18mm]at(m){$M$};
+ \node[above left=.12mm and .09mm]at(11.7,11.9){$r$};
+ \node[below=.19mm]at(p){$P$};
+ \node[below=.70mm]at(pp){$P'$};
+ \node at(7.45,1.36){$\theta$};
+ \node at(10.7,5.45){$\varphi$};
+ \node[inner sep=.07mm]at(5.65,4.63){$\varphi'$};
+\end{tikzpicture}

@@ -1,0 +1,147 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0072-0081}[2026/12/19 Folio 72-81 semantic roles]
+\usetikzlibrary{patterns}
+% Use the B-batch elementary sequence in a combined book; only the standalone entry seeds its value.
+\@ifundefined{c@bookelementary}{\newcounter{bookelementary}}{}
+\providecommand\BookElementaryItem[1]{\par\refstepcounter{bookelementary}\indent
+  (\arabic{bookelementary})\hspace{.28em}#1\par}
+\newcounter{bookcchoice}[bookexample]
+\newcounter{bookcitemserial}
+\newcounter{bookcitem}\newcounter{bookcletter}\newcounter{bookcroman}
+\renewcommand\theHbookcitem{\arabic{bookcitemserial}}
+\renewcommand\theHbookcletter{\arabic{bookcitemserial}}
+\renewcommand\theHbookcroman{\arabic{bookcitemserial}}
+\providecommand\BookCCompactMath[1]{\begingroup\fontsize{9.72bp}{12.4bp}\selectfont$\displaystyle#1$\endgroup}
+\providecommand\BookCBookmark[2]{\bookmark[level=#1,dest=\@currentHref]{#2}}
+\providecommand\BookCItemReset{\setcounter{bookcitem}{0}}
+\providecommand\BookCItem[2]{\par\stepcounter{bookcitemserial}\refstepcounter{bookcitem}\label{#2}\indent
+ \BookCirc{\value{bookcitem}}#1\par}
+\providecommand\BookCLetterReset{\setcounter{bookcletter}{0}}
+\providecommand\BookCLetter[1]{\par\stepcounter{bookcitemserial}\refstepcounter{bookcletter}\label{#1}\indent\alph{bookcletter}.\,}
+\providecommand\BookCRomanReset{\setcounter{bookcroman}{0}}
+\providecommand\BookCRoman[1]{\par\stepcounter{bookcitemserial}\refstepcounter{bookcroman}\label{#1}\indent(\roman{bookcroman})\,}
+\providecommand\BookCRomanRef[1]{\hyperref[#1]{(\getrefnumber{#1})}}
+\providecommand\BookCLetterRef[1]{\hyperref[#1]{\getrefnumber{#1}}}
+\renewcommand\thebookcroman{\roman{bookcroman}}
+\renewcommand\thebookcletter{\alph{bookcletter}}
+\providecommand\BookCChoice[1]{\refstepcounter{bookcchoice}\label{choose-l\arabic{booklecture}-\arabic{bookexample}-\Alph{bookcchoice}}(\Alph{bookcchoice})\,#1}
+\providecommand\BookCChoicesTwo[4]{\par\noindent\hspace{2em}\makebox[.48\linewidth][l]{\BookCChoice{#1}}\BookCChoice{#2}\par
+ \noindent\hspace{2em}\makebox[.48\linewidth][l]{\BookCChoice{#3}}\BookCChoice{#4}\par}
+\providecommand\BookCChoiceRef[1]{\hyperref[choose-l\arabic{booklecture}-\arabic{bookexample}-#1]{(#1)}}
+\newsavebox\BookCComposedLine
+\providecommand\BookCBoundedLine[2]{%
+  \sbox\BookCComposedLine{#2}%
+  \ifdim\wd\BookCComposedLine>#1\relax\resizebox{#1}{\height}{\usebox\BookCComposedLine}%
+  \else\usebox\BookCComposedLine\fi}
+\providecommand\BookCVerticalTag[2]{\tikz[x=1mm,y=1mm,baseline=(t.base)]{%
+ \node[draw=bookline,line width=.16mm,inner sep=.35mm,outer sep=0pt](t){#1};
+ \draw[overlay,bookline,line width=.16mm,-{Stealth[length=1.1mm]}](t.north)--++(0,4.1)
+  node[above,inner sep=.18mm]{\BookSmallHand{#2}};}}
+\providecommand\BookCVectorConnector[2]{\tikz[overlay,remember picture,x=1mm,y=1mm]{%
+ \draw[bookline,line width=.16mm,-{Stealth[length=1.15mm]}]([yshift=2.7mm]#1)to[out=78,in=211](#2);}}
+\providecommand\BookCPlotMention[1]{\phantomsection\label{back-#1}\BookPlotRef{#1}}
+\providecommand\BookCPlotCaption[1]{\par\centering{\bookhei\fontsize{9bp}{10bp}\selectfont
+ \ifcsname r@back-#1\endcsname\hyperref[back-#1]{图\,\thebookfigure}\else 图\,\thebookfigure\fi}\par}
+\providecommand\BookCPlot[2]{\BookPlotStart{#1}\par\begingroup\centering #2\par
+  \BookCPlotCaption{#1}\endgroup}
+\providecommand\BookCArrowUnder[2]{%
+  \tikz[x=1mm,y=1mm,baseline=(a.base)]{%
+   \node[inner sep=0pt,outer sep=0pt](a){#1};
+   \begin{scope}[overlay]
+    \draw[bookline,line width=.15mm]([yshift=-.43mm]a.south west)--([yshift=-.43mm]a.south east);
+    \node[anchor=north,inner sep=.25mm]at([yshift=-.85mm]a.south){\BookSmallHand{#2}};
+   \end{scope}}}
+\providecommand\BookCMathMark[2]{\BookCArrowUnder{$\displaystyle#1$}{#2}}
+\providecommand\BookCDisplay[1]{\par\noindent\makebox[\linewidth][c]{$\displaystyle#1$}\par}
+\providecommand\BookCContinuation[1]{\par\noindent #1\par}
+\providecommand\BookCBlueLine[1]{\par\noindent\hspace*{2em}{\bookkai\color{bookteal}\fontsize{7.55bp}{10.1bp}\selectfont #1}\par}
+
+\newcommand\BookCLimitCell[4]{%
+ \begin{minipage}[c][#1mm][c]{31.65mm}\centering
+ \fontsize{9.0bp}{14bp}\selectfont
+ $#2$\par\vspace{1mm}使得当$#3$时，\par\vspace{1mm}有$#4$
+ \end{minipage}%
+}
+\newcommand\BookCLimitCellTop[3]{%
+ \begin{minipage}[c][25.25mm][c]{31.65mm}\centering
+ \fontsize{9.0bp}{14bp}\selectfont
+ $#1$\par\vspace{1mm}使得当$#2$\par\vspace{1mm}时，有$#3$
+ \end{minipage}%
+}
+\newcommand\BookCLimitCellExtra{%
+ \begin{minipage}[c][25.25mm][c]{31.65mm}\centering
+ \fontsize{9.0bp}{12.55bp}\selectfont
+ $\forall M>0,\exists\delta>0$，\par\vspace{.45mm}使得当$0<|x-x_0|<\delta$\par
+ 时，有$f(x)<-M$\par
+ \BookSmallHand{以$-\infty$为核，}\\[-.34mm]\BookSmallHand{无限靠近“$-\infty$”}%
+ \end{minipage}%
+}
+\newcommand\BookCLimitRowFinite[2]{%
+ #1 & \BookCLimitCellTop{\forall\varepsilon>0,\exists\delta>0\text{，}}{#2}{|f(x)-A|<\varepsilon}
+ & \BookCLimitCellTop{\forall M>0,\exists\delta>0\text{，}}{#2}{|f(x)|>M}
+ & \BookCLimitCellTop{\forall M>0,\exists\delta>0\text{，}}{#2}{f(x)>M}
+ & \BookCLimitCellTop{\forall M>0,\exists\delta>0\text{，}}{#2}{f(x)<-M}\\\hline
+}
+\newcommand\BookCLimitRowInfinite[2]{%
+ #1 & \BookCLimitCell{22.75}{\forall\varepsilon>0,\exists X>0\text{，}}{#2}{|f(x)-A|<\varepsilon}
+ & \BookCLimitCell{22.75}{\forall M>0,\exists X>0\text{，}}{#2}{|f(x)|>M}
+ & \BookCLimitCell{22.75}{\forall M>0,\exists X>0\text{，}}{#2}{f(x)>M}
+ & \BookCLimitCell{22.75}{\forall M>0,\exists X>0\text{，}}{#2}{f(x)<-M}\\\hline
+}
+\newcommand\BookCLimitTableHead{%
+ \hline\raisebox{0pt}[4.0mm][2.6mm]{}&$f(x)\to A$&$f(x)\to\infty$&$f(x)\to+\infty$&$f(x)\to-\infty$\\\hline
+}
+\newcommand\BookCBlueBrace[2]{\begin{tikzpicture}[overlay,draw=bookline,color=bookteal,x=1mm,y=1mm,line width=.16mm,baseline=0mm]
+ \draw(2.9,0)..controls(2.28,0)and(2.30,-1)..(2.30,-1.7)--(2.30,{-#1/2+1.1})
+ ..controls(2.3,{-#1/2+.26})and(1.2,{-#1/2+.19})..(1.2,{-#1/2})
+ ..controls(1.2,{-#1/2-.18})and(2.3,{-#1/2-.30})..(2.3,{-#1/2-1.1})
+ --(2.30,{-#1+1.5})..controls(2.3,{-#1+.55})and(2.4,-#1)..(2.9,-#1);
+ \node[anchor=east,align=center,inner sep=.15mm,font=\bookkai\fontsize{7bp}{7.7bp}\selectfont]at(1.05,{-#1/2}){#2};
+ \end{tikzpicture}}
+\newcommand\BookCLimitTableA{%
+ \noindent\raisebox{33.5mm}[0pt][0pt]{\BookCBlueBrace{75.10}{显\\微\\镜}}\makebox[\linewidth][c]{\begingroup\setlength\tabcolsep{0pt}\setlength\arrayrulewidth{.50pt}%
+ \ifcsname arrayrulecolor\endcsname\let\BookCOldRuleColor\CT@arc@\arrayrulecolor{black}\fi
+ \begin{tabular}{@{}>{\centering\arraybackslash}m{13.5mm}|*{3}{>{\centering\arraybackslash}m{31.65mm}|}>{\centering\arraybackslash}m{31.65mm}@{}}
+ \BookCLimitTableHead
+ $x\to x_0$ & \BookCLimitCellTop{\forall\varepsilon>0,\exists\delta>0\text{，}}{0<|x-x_0|<\delta}{|f(x)-A|<\varepsilon}
+ & \BookCLimitCellTop{\forall M>0,\exists\delta>0\text{，}}{0<|x-x_0|<\delta}{|f(x)|>M}
+ & \BookCLimitCellTop{\forall M>0,\exists\delta>0\text{，}}{0<|x-x_0|<\delta}{f(x)>M}
+ & \BookCLimitCellExtra\\\hline
+ \BookCLimitRowFinite{\shortstack{$x\to x_0^+$\\[1.2mm]（右极限）}}{0<x-x_0<\delta}
+ \BookCLimitRowFinite{\shortstack{$x\to x_0^-$\\[1.2mm]（左极限）}}{0<x_0-x<\delta}
+ \end{tabular}%
+ \ifcsname BookCOldRuleColor\endcsname\global\let\CT@arc@\BookCOldRuleColor\fi
+ \endgroup}%
+}
+\newcommand\BookCLimitTableB{%
+ \noindent\raisebox{30.2mm}[0pt][0pt]{\BookCBlueBrace{67.65}{望\\远\\镜}}\makebox[\linewidth][c]{\begingroup\setlength\tabcolsep{0pt}\setlength\arrayrulewidth{.50pt}%
+ \ifcsname arrayrulecolor\endcsname\let\BookCOldRuleColor\CT@arc@\arrayrulecolor{black}\fi
+ \begin{tabular}{@{}>{\centering\arraybackslash}m{13.5mm}|*{3}{>{\centering\arraybackslash}m{31.65mm}|}>{\centering\arraybackslash}m{31.65mm}@{}}
+ \BookCLimitTableHead
+ \BookCLimitRowInfinite{$x\to\infty$}{|x|>X}
+ \BookCLimitRowInfinite{$x\to+\infty$}{x>X}
+ \BookCLimitRowInfinite{$x\to-\infty$}{x<-X}
+ \end{tabular}%
+ \ifcsname BookCOldRuleColor\endcsname\global\let\CT@arc@\BookCOldRuleColor\fi
+ \endgroup}%
+}
+
+
+\providecommand\BookCItemInline[1]{\stepcounter{bookcitemserial}\refstepcounter{bookcitem}\label{#1}\BookCirc{\value{bookcitem}}}
+\providecommand\BookCChoicesFour[4]{\par\noindent\hspace{2em}\makebox[\dimexpr\linewidth-3em\relax][s]{%
+  \BookCChoice{#1}\hfil\BookCChoice{#2}\hfil\BookCChoice{#3}\hfil\BookCChoice{#4}\hspace{7mm}}\par}
+
+
+\providecommand\BookCOutline[2]{\tikz[remember picture,baseline=(T.base)]{
+ \node[draw=bookline,line width=.16mm,inner sep=.35mm,outer sep=0pt](T){$\textstyle #1$};
+ \coordinate (#2) at (T.north);}}
+\providecommand\BookCArcJoin[3][1]{\tikz[remember picture,overlay]{\draw[bookline,line width=.16mm] (#2) to[out=30,in=157,looseness=#1] (#3);}}
+\providecommand\BookCLeftMathCaption[2]{\tikz[x=1mm,y=1mm,baseline=(a.base)]{
+ \node[inner sep=0pt,outer sep=0pt](a){$\displaystyle#1$};
+ \begin{scope}[overlay]
+  \draw[bookline,line width=.15mm]([yshift=-.43mm]a.south west)--([yshift=-.43mm]a.south east);
+  \node[anchor=north west,inner sep=.18mm] at([yshift=-.85mm]a.south west){\BookSmallHand{#2}};
+ \end{scope}}}
+\newenvironment{bookcleafowner}{}{}
+
+\endinput

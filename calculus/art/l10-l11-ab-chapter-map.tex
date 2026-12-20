@@ -1,0 +1,45 @@
+% Source page: pages-329, Chapter 11 authentic knowledge map.
+\begin{tikzpicture}[x=1mm,y=1mm,
+ abmap/.style={draw=bookblue!70!bookline,fill=bookfaint,densely dotted,line width=.19mm,
+  font=\bookhei\fontsize{9.55bp}{10.6bp}\selectfont,inner xsep=1.55mm,inner ysep=1.35mm,anchor=west}]
+ \path[use as bounding box](0,-1)rectangle(129.5,61.8);
+ \node[abmap](abEq)at(38.35,48.65)
+  {\BookABMapNode{equality}{section-l11-integral-equality}{积分等式}};
+ \node[abmap](abMean)at(61.2,56.12)
+  {\BookABMapNode{eq-mean}{minor-l11-equality-mean}{用中值定理}};
+ \node[abmap](abSqueeze)at(61.2,48.65)
+  {\BookABMapNode{eq-squeeze}{minor-l11-equality-squeeze}{用夹逼准则}};
+ \node[abmap](abIntegrate)at(61.2,41.00)
+  {\BookABMapNode{eq-integration}{minor-l11-equality-integration}{用积分法}};
+ \node[abmap](abIneq)at(38.35,17.70)
+  {\BookABMapNode{inequality}{section-l11-integral-inequality}{积分不等式}};
+ \node[abmap](abMono)at(65.4,32.55)
+  {\BookABMapNode{ineq-monotonicity}{minor-l11-ineq-monotonicity}{用函数的单调性}};
+ \node[abmap](abLagr)at(65.4,25.05)
+  {\BookABMapNode{ineq-mean}{minor-l11-ineq-mean}{用拉格朗日中值定理}};
+ \node[abmap](abTaylor)at(65.4,17.70)
+  {\BookABMapNode{ineq-taylor}{minor-l11-ineq-taylor}{用泰勒公式}};
+ \node[abmap](abIint)at(65.4,10.25)
+  {\BookABMapNode{ineq-integration}{minor-l11-ineq-integration}{用积分法}};
+ \node[abmap](abNewton)at(65.4,2.65)
+  {\BookABMapNode{ineq-newton}{minor-l11-ineq-newton}{用牛顿－莱布尼茨公式}};
+ \draw[draw=bookblue,line width=.19mm](abEq.west)--++(-2.8,0)|-(abIneq.west);
+ \draw[draw=bookblue,line width=.19mm](abEq.east)--(abSqueeze.west)
+  ([xshift=-3.25mm]abSqueeze.west)|-(abMean.west)
+  ([xshift=-3.25mm]abSqueeze.west)|-(abIntegrate.west);
+ \draw[draw=bookblue,line width=.19mm](abIneq.east)--(abTaylor.west)
+  ([xshift=-3.22mm]abTaylor.west)|-(abMono.west)
+  ([xshift=-3.22mm]abTaylor.west)|-(abLagr.west)
+  ([xshift=-3.22mm]abTaylor.west)|-(abIint.west)
+  ([xshift=-3.22mm]abTaylor.west)|-(abNewton.west);
+ \draw[abarrow]([xshift=9.5mm,yshift=.65mm]abEq.north west)to[out=143,in=47](27,56.95);
+ \node[abinklabel,anchor=west]at(1.8,47.80){考点，常考
+  \(\left\{\begin{aligned}
+   &\text{\BookCirc{1}}\int_a^b\\[.55mm]
+   &\text{\BookCirc{2}}\lim_{n\to\infty}\int_a^b
+   \end{aligned}\right.\)};
+ \node[abinklabel,below]at([yshift=-.50mm]abEq.south){重中之重};
+ \draw[abblue,line width=.18mm](106.8,59.15)--(107.55,59.15)--(107.55,.0)--(106.8,0);
+ \node[abinklabel,anchor=west,align=left]at(108.65,30.0){会出大题或者\\难度大的小题};
+\end{tikzpicture}
+

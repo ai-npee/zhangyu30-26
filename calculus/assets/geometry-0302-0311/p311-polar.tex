@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=-.8mm]
+ \path[use as bounding box](-7.5,-3.15)rectangle(37.5,19.6);
+ \coordinate(O)at(1,0);
+ \draw[zzaxis](O)--(34.5,0)node[zzlabel,right]{$x$};
+ \draw[zzdraw](O)--++(23.8:20.5) (O)--++(81.5:19.7);
+ \draw[zzdraw]([shift={(O)}]23.8:20.5)..controls(17.25,16.22)and(10.3,19.39)..([shift={(O)}]81.5:19.7);
+ \draw[zzdraw](23.1:9.64)..controls(9.49,7.69)and(7.44,9.39)..(2.49,10.14);
+ \path[zzshaded]([shift={(O)}]42.2:10.05)--([shift={(O)}]42.2:20.3)
+  ..controls(13.75,15.48)and(10.2,17.35)..([shift={(O)}]62.0:19.9)
+  --([shift={(O)}]62.0:9.89)..controls(6.7,8.08)and(7.6,7.46)..cycle;
+ \node[zzlabel,below left]at(O){$O$};\node[zzlabel,above right]at(20.55,7.0){$\theta=\alpha$};
+ \node[zzlabel,left]at(3.45,17.66){$\theta=\beta$};
+ \node[zzlabel,below right]at(17.95,6.78){$r_2(\theta)$};
+ \node[zzlabel,below right]at(8.48,3.73){$r_1(\theta)$};
+ \node[zzlabel,left](delta)at(-3.0,4.28){$\mathrm d\theta$};
+ \draw[zzaxis](delta.east)to[out=27,in=171](5.15,5.25);
+ \draw[zzaxis,overlay](-22.9,12.25)..controls(-16.05,15.17)and(-9.45,15.95)..(-5.05,14.3);
+\end{tikzpicture}

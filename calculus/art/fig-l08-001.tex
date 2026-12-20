@@ -1,0 +1,32 @@
+% Three genuine area configurations from the original geometry explanation.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={inner sep=.12mm,font=\fontsize{8.1bp}{9.6bp}\selectfont}]
+ \begin{scope}
+  \draw[u-blackaxis](-6.9,0)--(28.7,0)node[below right,xshift=-.45mm]{$x$};
+  \draw[u-blackaxis](0,-11.35)--(0,12.7)node[left]{$y$};
+  \node[below left]at(0,0){$O$};
+  \path[u-gray](6.5,0)--(6.5,5.6)..controls(10.5,10.2)and(17.8,13.25)..(25.0,12.2)--(25.0,0)--cycle;
+  \node at(11.2,-14.0){定积分=面积};
+  \node at(11.2,-17.6){\BookUFigTag{fig-l08-001}{a}};
+ \end{scope}
+ \begin{scope}[xshift=43.0mm]
+  \draw[u-blackaxis](-6.9,2.5)--(28.35,2.5)node[below right,xshift=-.45mm]{$x$};
+  \draw[u-blackaxis](0,-8.9)--(0,14.9)node[left]{$y$};
+  \node[below left]at(0,2.5){$O$};
+  \path[u-gray](6.5,2.5)--(6.5,-3.05)..controls(10.6,-7.75)and(17.8,-10.4)..(25.0,-9.8)--(25.0,2.5)--cycle;
+  \node at(11.2,-14.0){定积分=面积的负值};
+  \node at(11.2,-17.6){\BookUFigTag{fig-l08-001}{b}};
+ \end{scope}
+ \begin{scope}[xshift=105.0mm,yshift=-4.2mm]
+  \draw[u-blackaxis](-22.2,0)--(25.8,0)node[below right,xshift=-.5mm]{$x$};
+  \draw[u-blackaxis](0,-6.2)--(0,12.25)node[left]{$y$};
+  \node[below right]at(0,0){$O$};
+  \path[u-gray](-18.9,0)--(-18.9,6.1)..controls(-12.8,6.2)and(-13.15,4.1)..(-11.0,0)
+    ..controls(-9.0,-2.7)and(-4.2,-3.7)..(-1.35,0)
+    ..controls(3.1,5.3)and(5.85,5.4)..(10.15,5.2)
+    ..controls(13.45,5.2)and(15.7,7.2)..(17.4,7.0)--(17.4,0)--cycle;
+  \node[below]at(-18.9,0){$a$};\node[below]at(17.4,0){$b$};
+  \node[above]at(8.4,5.6){$y=f(x)$};
+  \node at(.3,-9.8){定积分=面积的代数和\(=S_{\text{上}}-S_{\text{下}}\)};
+  \node at(.3,-13.4){\BookUFigTag{fig-l08-001}{c}};
+ \end{scope}
+\end{tikzpicture}

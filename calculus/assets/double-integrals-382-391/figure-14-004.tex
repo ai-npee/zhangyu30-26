@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \draw[ahaxis](-16.8,0)--(18.43,0)node[ahlabel,below]{\(x\)};
+ \draw[ahaxis](0,-13.4)--(0,20.50)node[ahlabel,left]{\(y\)};
+ \draw[ahline](0,0)..controls(-1.85,3.82)and(-7.8,4.80)..(-9.35,10.45)
+ ..controls(-12.65,18.02)and(-7.25,20.55)..(0,14.42)
+ ..controls(7.25,20.55)and(12.65,18.02)..(9.35,10.45)
+ ..controls(7.8,4.80)and(1.85,3.82)..(0,0);
+ \draw[ahline](-5.8,12.85)ellipse(.62 and .38)(5.8,12.85)ellipse(.62 and .38);
+ \draw[ahaxis](-5.8,12.85)--(-6.8,18.3)node[ahlabel,above]{\(\mathrm d\sigma\)};
+ \draw[ahaxis](5.8,12.85)--(6.8,18.3)node[ahlabel,above]{\(\mathrm d\sigma\)};
+ \node[ahlabel]at(-5.4,8.92){\((-x,y)\)};
+ \node[ahlabel]at(5.5,8.92){\((x,y)\)};
+ \node[ahlabel,anchor=south west]at(.2,1.8){\(D\)};
+ \node[ahlabel,anchor=north east]at(0,0){\(O\)};
+\end{tikzpicture}

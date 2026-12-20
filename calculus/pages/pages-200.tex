@@ -1,0 +1,43 @@
+% The first tinted panel is the native flow chart of p199 Note 3.
+\BookOStart{200}{19.9}{.15}
+\begin{booknotetail}[top=2.75mm,bottom=2.7mm,after skip=2.8mm]
+\par\phantomsection\label{l05-asymptote-flow}
+\hypertarget{l05-asymptote-flow-plot}{}\bookmark[level=4,dest=l05-asymptote-flow-plot]{寻找渐近线的程序}
+\noindent\makebox[\linewidth][c]{\BookCBoundedLine{\linewidth}{\input{art/l05-asymptote-flow}}}\par
+\end{booknotetail}
+\end{bookOcontinuednote}
+
+\BookOPace{20.2}
+\begin{bookjindexednote}[before skip=3.0mm,after skip=3.65mm,top=2.7mm,bottom=2.8mm]{4}
+\BookONotePace{20.65}
+\BookOItemGroup
+\BookOItem{l05-note-slant-a-and-b}求斜渐近线时，\(a\) 与 \(b\) 均应求出来才可以，仅求出 \(a\) 不能确定有斜渐近线．\par
+\vspace{.95mm}
+如 \(y=x+\sin x\)，\(a=\BookOLim{x\to\infty}{\frac yx}=1\)，而 \(b=\BookOLim{x\to\infty}{(y-1\cdot x)=\lim_{x\to\infty}\sin x}\) 不存在．\par
+\vspace{.80mm}
+所以 \(y=x+\sin x\) 无斜渐近线．\par
+\vspace{1.1mm}
+\indent\BookOItem{l05-note-slant-may-cross}曲线与渐近线可能会有交点，如 \(y=\dfrac{\sin x}{x}\)．\par
+\vspace{3.8mm}
+\noindent\makebox[\linewidth][c]{\BookOSincInk}\par
+\end{bookjindexednote}
+
+\begin{bookexample}{ex-l05-009}
+求曲线 \(y=\dfrac1x+\ln(1+\mathrm e^x)\) 的渐近线．\par
+\vspace{.7mm}
+\BookAnalysis{按铅直、水平与斜渐近线的顺序依次去找，注意极限的计算．}
+\begin{booksolution}
+因为
+\vspace{1.5mm}
+\BookOMath{\lim_{x\to0}\left[\frac1x+\ln(1+\mathrm e^x)\right]=\infty,}
+\vspace{2.0mm}
+\noindent 所以直线 \(x=0\) 是曲线 \(y=\dfrac1x+\ln(1+\mathrm e^x)\) 的一条铅直渐近线．\par
+\vspace{1.45mm}
+因为
+\vspace{1.55mm}
+\BookOMath{\lim_{x\to-\infty}\left[\frac1x+\ln(1+\mathrm e^x)\right]=0,}
+\vspace{1.65mm}
+\noindent 所以直线 \(y=0\) 是曲线 \(y=\dfrac1x+\ln(1+\mathrm e^x)\) 在 \(x\to-\infty\) 时的一条水平渐近线．\par
+\vspace{1.25mm}
+因为\par
+% Example 5.9 solution continues on 201, no repeated solution badge.

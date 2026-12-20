@@ -1,0 +1,51 @@
+\BookBGPage{637}{18.45}{.40}
+\BookBGD{\text{原式}=\BookBGL{\sum_{i=0}^{n-1}\frac n{n^2+1+i^2}}
+ =\BookBGL{\sum_{i=0}^{n-1}\BookBGSumTerm{i^2+1}}\text{，}}
+\BookBGG{4.61}
+\noindent 因为 \BookBGM{\frac{i^2}{n^2}<\frac{i^2+1}{n^2}<\frac{(i+1)^2}{n^2}}，
+ 所以 \BookBGM{\frac1{\BookBGSqDen{(i+1)^2}}<\frac1{\BookBGSqDen{i^2+1}}<\frac1{\BookBGSqDen{i^2}}}，从而\par
+\BookBGG{4.33}
+\BookBGD{\sum_{i=0}^{n-1}\BookBGSumTerm{(i+1)^2}
+ <\sum_{i=0}^{n-1}\BookBGSumTerm{i^2+1}<\sum_{i=0}^{n-1}\BookBGSumTerm{i^2}\text{，}}
+\BookBGG{4.70}
+\BookBGIntro{其中}{\BookBGL{\sum_{i=0}^{n-1}\BookBGSumTerm{(i+1)^2}}
+ =\BookBGL{\sum_{i=1}^n\BookBGSumTerm{i^2}}
+ =\int_0^1\frac{\BookBGd x}{1+x^2}=\frac\pi4\text{，}}
+\BookBGG{4.40}
+\BookBGD{\BookBGL{\sum_{i=0}^{n-1}\BookBGSumTerm{i^2}}
+ =\int_0^1\frac{\BookBGd x}{1+x^2}=\frac\pi4\text{，}}
+\BookBGG{4.37}
+\noindent 故 \BookBGM{\BookBGL{\sum_{i=0}^{n-1}\BookBGSumTerm{i^2+1}}=\frac\pi4}，即原式 \(=\frac\pi4\)．\par
+\end{booksolution}
+\end{bookBGSum}
+\BookBGPace{18.45}
+\BookBGG{4.72}
+\begin{bookBGSum}{004}
+设 \(a\in(0,1)\)，则
+ \BookBGM{\BookBGL{\sum_{i=1}^n\frac{i}{ni+a}\sin\frac in}=}\BookBGOpenMark．\par
+\BookBGG{3.95}
+\BookBGChoices{ex-optional-sum-004}{\(a-\cos a\)}{\(a-\sin a\)}{\(1-\cos1\)}{\(1-\sin1\)}
+\BookBGG{3.21}
+\BookBDSolution{sum-004}
+\begin{booksolution}
+应选 \BookBGSelected{ex-optional-sum-004}{C}．\par
+\BookBGG{3.63}
+\indent 由于 \(a>0\)，于是
+ \BookBGM{\frac1{n+a}=\frac i{ni+ai}<\frac i{ni+a}<\frac i{ni}=\frac1n}，又\par
+\BookBGG{4.27}
+\BookBGD{\BookBGL{\sum_{i=1}^n\frac1n\sin\frac in}=\BookBGI{0}{1}{\sin x}=1-\cos1\text{，}}
+\BookBGG{4.66}
+\BookBGD{\BookBGL{\sum_{i=1}^n\frac1{n+a}\sin\frac in}
+ =\BookBGL{\frac n{n+a}\sum_{i=1}^n\frac1n\sin\frac in}
+ =\BookBGI{0}{1}{\sin x}=1-\cos1\text{，}}
+\BookBGG{4.18}
+\noindent 由夹逼准则，知\par
+\BookBGG{4.38}
+\BookBGD{\BookBGL{\sum_{i=1}^n\frac i{ni+a}\sin\frac in}=1-\cos1\text{．}}
+\end{booksolution}
+\end{bookBGSum}
+\BookBGG{4.26}
+\BookBGDisplayMinor{sequence-sum-variable}{变量型\(\displaystyle\left(\frac xn i\right)\)}{变量型}
+\BookBGG{2.70}
+\indent 若通项中含 \BookBGM{\frac xn i}，则考虑下面的式子：\par
+% 638先续公式，无开例／解。

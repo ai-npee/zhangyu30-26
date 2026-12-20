@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,line width=.18mm,color=bookteal,font=\fontsize{6.2bp}{8bp}\selectfont]
+ \node[align=left,anchor=west,inner sep=.1mm]at(-13,13.7){\BookSmallHand{$\ln y+\mathrm e^{y-1}=1$，显然可看}\\[-.10mm]\BookSmallHand{出，$y=1$时成立，画草图}};
+ \draw[->](-13,0)--(15.3,0)node[right,inner sep=.1mm]{$y$};
+ \draw[->](0,-10.1)--(0,9.4)node[right,inner sep=.1mm]{$z$};
+ \draw[domain=.18:3.05,samples=56]plot({3.53*\x},{5.37*ln(\x)});
+ \draw[domain=-3.6:2.35,samples=63]plot({3.53*\x},{4.1*(1-exp(\x-1))});
+ \node[below right,inner sep=.16mm]at(0,0){$O$};
+ \node[above right,inner sep=.1mm]at(9,6.15){$z=\ln y$};
+ \node[below right,inner sep=.1mm]at(5.8,-5.65){$z=1-\mathrm e^{y-1}$};
+ \draw[->,bookline] (7.8,-11.1)to[bend right=20](8.1,-8.4);
+\end{tikzpicture}

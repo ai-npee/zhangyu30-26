@@ -1,0 +1,36 @@
+% p506上半图，未编号。树线与图结点分离，所有可点项仅条件跳真目标。
+\begin{tikzpicture}[x=1mm,y=-1.12mm]
+\path[use as bounding box](0,0)rectangle(143,82);
+\newcommand{\atbranch}[5]{%
+ \coordinate (p-\detokenize{#1})at(#2,0);
+ \draw[at trunk](#1.east)--(#1.east-|p-\detokenize{#1})
+ (#3.west-|p-\detokenize{#1})--(#4.west-|p-\detokenize{#1});
+ \foreach \w in {#5}{\draw[at trunk](\w.west-|p-\detokenize{#1})--(\w.west);}}
+\node[at map,anchor=west](vec)at(19,18){\BookATMap{vector}{section}{向量代数}};
+\node[at map,anchor=west](vre)at(47,6){\BookATMap{vector-representation}{minor}{向量及其表达形式}};
+\node[at map,anchor=west](vop)at(47,18){\BookATMap{vector-operations}{minor}{向量的运算及其应用}};
+\node[at map,anchor=west](vdc)at(47,30){\BookATMap{direction-cosines}{minor}{向量的方向角和方向余弦}};
+\node[at map,anchor=west](vdot)at(98,10){\BookATMap{dot-product}{part}{数量积及其应用}};
+\node[at map,anchor=west](vcross)at(98,18){\BookATMap{cross-product}{part}{向量积及其应用}};
+\node[at map,anchor=west](vmix)at(98,26){\BookATMap{mixed-product}{part}{混合积及其应用}};
+\node[at map,anchor=west](pla)at(19,59){\BookATMap{plane-line}{section}{空间平面与直线}};
+\node[at map,anchor=west](pe)at(59,45){\BookATMap{plane-equation}{minor}{平面方程}};
+\node[at map,anchor=west](pl)at(59,72){\BookATMap{line-equation}{minor}{直线方程}};
+\foreach \k/\textval/\y [remember=\y as \lasty (initially 35)] in {
+ {plane-general}/一般式/35,{plane-point-normal}/点法式/41,{plane-three-points}/三点式/47,{plane-intercepts}/截距式/53,{plane-pencil}/平面束方程/59,
+ {line-general}/一般式/65,{line-point-direction}/点向式/71,{line-parametric}/参数式/77,{line-two-points}/两点式/83} {
+  \node[at map,anchor=west](\k)at(94,\y){\BookATMap{\k}{part}{\textval}};
+}
+\draw[at trunk](vec.west)--(15,18)--(15,59)--(pla.west);
+\atbranch{vec}{43}{vre}{vdc}{vre,vop,vdc}
+\atbranch{vop}{93}{vdot}{vmix}{vdot,vcross,vmix}
+\atbranch{pla}{54}{pe}{pl}{pe,pl}
+\atbranch{pe}{90}{plane-general}{plane-pencil}{plane-general,plane-point-normal,plane-three-points,plane-intercepts,plane-pencil}
+\atbranch{pl}{90}{line-general}{line-two-points}{line-general,line-point-direction,line-parametric,line-two-points}
+\node[at text,anchor=west](dotnote)at(114,2.2){点乘};
+\draw[at arrow]([xshift=-7.8mm]vdot.north)to[out=63,in=171](dotnote.west);
+\node[at text,anchor=west](crossnote)at(130,22.8){叉乘};
+\draw[at arrow]([xshift=-20.2mm,yshift=.12mm]vcross.south east)to[out=-14,in=169](crossnote.west);
+\node[at text,anchor=east](nrmnote)at(52,39){重点：法向量};
+\draw[at arrow](pe.west)to[out=-161,in=16](nrmnote.east);
+\end{tikzpicture}

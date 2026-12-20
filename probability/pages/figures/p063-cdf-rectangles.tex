@@ -1,0 +1,40 @@
+% The four named cumulative corners and the left-lower cumulative area.
+\begin{tikzpicture}[x=1mm,y=1mm,draw=annotblue,text=annotblue,line width=.48pt,
+ line cap=round,line join=round,>=Latex,font=\bookbrush\fontsize{8.0bp}{10bp}\selectfont]
+\useasboundingbox(0,-.4)rectangle(57.2,56.5);
+\tikzset{pt/.style={inner sep=.35mm,outer sep=.1mm},artsay/.style={anchor=west,inner sep=.1mm,align=left}}
+ \node[artsay](fourcornerexplain)at(3.2,55.2){\bookcircled{1}实质上是$(x,\ y)\in$%
+  \probFigurePoint{cornerZero-text}\hyperref[cornerZero-graph]{$D_0$}的概率$\geqslant0$．};
+ \draw[line width=.43pt,-{Straight Barb[length=.9mm]}](29.4,54.2)to[out=-79,in=175](34.18,50.7);
+ \node[artsay]at(34.7,50.7){非0区域，有面积};
+ \begin{scope}[shift={(17.3,28.8)}]
+  \path[fill=wash!83](10.5,9.4)rectangle(16.5,15.1);
+  \draw[->](-4.2,0)--(23.35,0)node[below]{$x$};
+  \draw[->](0,-3.8)--(0,20.75)node[left]{$y$};
+  \draw(-2.8,9.4)--(16.5,9.4)--(16.5,0)
+       (-2.8,15.1)--(16.5,15.1)--(16.5,-2.8)
+       (10.5,15.1)--(10.5,-2.8);
+  \node[pt,below left]at(0,0){$O$};
+  \node[pt,below]at(11.25,0){$x_1$}; \node[pt,below]at(17.78,0){$x_2$};
+  \node[pt,left]at(.0,8.47){$y_1$};\node[pt,left]at(.0,14.18){$y_2$};
+  \node[pt,anchor=east]at(9.45,7.46){$(x_1,y_1)$};
+  \node[pt,anchor=west]at(16.90,14.83){$(x_2,y_2)$};
+  \node[pt,above]at(16.5,15.10){\probFigurePoint{cornerA-graph}\hyperref[cornerA-text]{$A$}};
+  \node[pt,above]at(10.3,15.10){\probFigurePoint{cornerB-graph}\hyperref[cornerB-text]{$B$}};
+  \node[pt,above left]at(10.45,9.12){\probFigurePoint{cornerC-graph}\hyperref[cornerC-text]{$C$}};
+  \node[pt,below right]at(16.5,9.65){\probFigurePoint{cornerD-graph}\hyperref[cornerD-text]{$D$}};
+  \node[pt]at(13.65,12.17){\probFigurePoint{cornerZero-graph}\hyperref[cornerZero-text]{$D_0$}};
+ \end{scope}
+ \node[artsay]at(4.25,19.6){\bookcircled{2}$F(x,\ y)=P\{X\leqslant x,\ Y\leqslant y\}$};
+ \begin{scope}[shift={(9.05,3.95)}]
+  \path[fill=wash!84](-3.9,-2.75)rectangle(10.20,6.75);
+  \draw[->](-4.0,0)--(17.1,0)node[below]{$x$};
+  \draw[->](0,-2.85)--(0,12)node[left]{$y$};
+  \draw(-4.0,6.75)--(10.2,6.75)--(10.2,-2.75);
+  \draw[->](5.9,6.74)--(5.9,4.1);\draw[->](10.2,3.02)--(7.75,3.02);
+  \node[pt,below left]at(0,0){$O$};\node[pt,below]at(5.30,5.05){$D$};
+  \node[pt,above right](rightlowpt)at(10.65,7.10){$(x,\ y)$};
+  \node[artsay](rightdown)at(26.55,9.4){看此点左下方\\区域的概率};
+  \draw[->](rightlowpt.east)--(rightdown.west);
+ \end{scope}
+\end{tikzpicture}

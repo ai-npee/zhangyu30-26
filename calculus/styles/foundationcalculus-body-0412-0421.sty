@@ -1,0 +1,63 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0412-0421}[2026/12/20 Editable printed folios 412--421]
+\RequirePackage{foundationcalculus-body-0382-0391}
+\RequirePackage{foundationcalculus-body-0402-0411}
+\RequirePackage{zy30-transform-equals}
+\newcommand\BookAKPage[3]{\BookVPage{#1}{#2}{#3}{15.25}}
+\newcommand\BookAKG[1]{\par\vspace{#1mm}}
+\newcommand\BookAKArt[1]{\input{assets/differential-transition-412-421/#1.tex}}
+\newcommand\BookAKDouble[3]{\BookAHD{#1}{#2}{#3}}
+\newcommand\BookAKXY[2]{\BookAHXY{#1}{#2}}
+\newcommand\BookAKTwoInt[7]{\int_{#1}^{#2}\!\mathrm d#3\int_{#4}^{#5}\!#6\,\mathrm d#7}
+\newcommand\BookAKInt[4]{\int_{#1}^{#2}\!#3\,\mathrm d#4}
+\newcommand\BookAKE[1]{\BookAHE{#1}}
+\newcommand\BookAKEL[2]{\BookAHL{#1}{#2}}
+\newcommand\BookAKHTwo[5]{\BookIChoiceStart{#1}\par\begingroup
+  \setlength\parskip{0pt}\setlength\lineskiplimit{0pt}\setlength\lineskip{1.05mm}%
+  \noindent\hspace*{2em}\makebox[.49\dimexpr\linewidth-2em\relax][l]{\BookHChoiceTag{#2}}%
+  \makebox[.49\dimexpr\linewidth-2em\relax][l]{\BookHChoiceTag{#3}}\par
+  \noindent\hspace*{2em}\makebox[.49\dimexpr\linewidth-2em\relax][l]{\BookHChoiceTag{#4}}%
+  \makebox[.49\dimexpr\linewidth-2em\relax][l]{\BookHChoiceTag{#5}}\par\endgroup}
+\newcommand\BookAKMath[1]{\ensuremath{\displaystyle #1}}
+\newcommand\BookAKChoices[5]{\BookNFour{#1}{#2}{#3}{#4}{#5}}
+\newcommand\BookAKAnsChoice[2]{\BookNChoiceRef{exr-l14-#1}{#2}}
+\newcommand\BookAKSubQ[2]{\par\indent\BookAAPin{exr-l14-012-p#1}\BookNRef{ans-l14-012-p#1}{(#1)}~#2\par}
+\newcommand\BookAKSubA[1]{\BookAAPin{ans-l14-012-p#1}\BookNRef{exr-l14-012-p#1}{(#1)}}
+\newcommand\BookAKQuestions{\BookFPracticeHeading{l14-questions}{习题}{l14-answers}}
+\newcommand\BookAKAnswers{\BookFPracticeHeading{l14-answers}{解答}{l14-questions}}
+\makeatletter
+\newcommand\BookAKPracticeBand{\par\phantomsection\label{l14-practice-unit}%
+ \bookmark[level=1,dest=\@currentHref]{基础习题精练}%
+ {\advance\linewidth by-.85pt\BookFExerciseBand{基础习题精练}}}
+\NewDocumentEnvironment{bookAKquestion}{m}{\par\refstepcounter{bookpractproblem}\label{exr-l14-#1}%
+ \bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}%
+ \indent\textbf{\BookNRef{ans-l14-#1}{\thebookpractproblem}}\hspace{.82em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookAKanswer}{m o}{\par\refstepcounter{bookpractanswer}\label{ans-l14-#1}%
+ \bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}%
+ \indent\textbf{\BookNRef{exr-l14-#1}{\thebookpractanswer}}\hspace{.83em}%
+ \IfValueT{#2}{#2\hspace{.75em}}\textbf{解}\hspace{.68em}\ignorespaces}{\par}
+\newcommand\BookAKFigure[1]{{\par\centering\refstepcounter{bookfigure}\label{fig-l14-#1}%
+ \BookAKArt{figure-14-#1}\par\vspace{.7mm}{\bookhei\fontsize{9bp}{10bp}\selectfont
+ \BookNRef{fig-l14-#1-callout}{图\,\thebookfigure}}\par}}
+\newcommand\BookAKMain[3]{\BookMainHeading{\BookNRef{map-l15-#3}{#1}}{#2}\bookmark[level=2,dest=\@currentHref]{#1}}
+\newcommand\BookAKMinor[3]{\par\refstepcounter{bookminor}\label{#2}%
+ \bookmark[level=3,dest=\@currentHref]{#1}\indent
+ \BookNRef{map-l15-#3}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}\par}
+\newcommand\BookAKExplain{\par\phantomsection\label{explain-l15}%
+ \bookmark[level=1,dest=\@currentHref]{基础内容精讲}\ZYThirtyColumnBand{explanation}{calculusexplanation}}
+\makeatother
+\newcommand\BookAKMap[3]{\phantomsection\label{map-l15-#1}\BookNRef{#2}{#3}}
+\newcommand\BookAKExamTable[4]{\par\noindent{%
+ \arrayrulecolor{bookline!82!white}\setlength{\dashlinedash}{.36mm}\setlength{\dashlinegap}{.30mm}%
+ \setlength\tabcolsep{1.15mm}\renewcommand\arraystretch{1.04}%
+ \bookexamfont\fontsize{9.41bp}{12.30bp}\selectfont
+ \renewcommand{\tabularxcolumn}[1]{m{##1}}%
+ \begin{tabularx}{\dimexpr\linewidth-2.2pt\relax}{|>{\centering\arraybackslash\columncolor{booknotefill}\color{bookteal}\bookhei}m{12.95mm}:>{\raggedright\arraybackslash}X|}
+ \hline 考题&#1\\\hdashline 题型&#2\\\hdashline 目标&\BookGoalsBegin #3\\\hdashline 重难点&#4\\\hline
+ \end{tabularx}}\par}
+\newcommand\BookAKSum{\sum_{i=1}^n\sum_{j=1}^n}
+\newcommand\BookAKSmallText[1]{\BookAHBlue{#1}}
+\newcommand\BookAKFigRef[2]{\BookAHFigRef{#1}{#2}}
+\tikzset{akmap/.style={ahmap,font=\fontsize{9.85bp}{11.05bp}\selectfont,inner xsep=1.65mm,inner ysep=.86mm},
+ akline/.style={ahline}, akaxis/.style={ahaxis}, akguide/.style={ahguide}, aklabel/.style={ahlabel}}
+\endinput

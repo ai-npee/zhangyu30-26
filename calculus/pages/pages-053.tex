@@ -1,0 +1,38 @@
+% 原印53，接52的例题；解在本页首次出现。
+\BookBodyPacing{17.9}\vspace*{-.10mm}
+\begin{booksolution}
+直接由$y=\ln\!\left(x+\sqrt{x^2+1}\right)$解出$x=f^{-1}(y)$会很麻烦，现采用下述方法．\par\vspace{1.0mm}
+\BookBodyDisplay{\begin{aligned}
+-y&=-\ln\!\left(x+\sqrt{x^2+1}\right)=\ln\frac1{x+\sqrt{x^2+1}}\\[4.0mm]
+  &\BookTransformEquals<17.4mm>{分母有理化}\ln
+  \frac{\sqrt{x^2+1}-x}{\left(\sqrt{x^2+1}+x\right)\left(\sqrt{x^2+1}-x\right)}
+  =\ln\!\left(\sqrt{x^2+1}-x\right)\text{，}
+\end{aligned}}
+\vspace{1.1mm}\noindent 所以\par
+\BookEq{eq-l01-hyperbolic-neg}{\mathrm e^{-y}=\sqrt{x^2+1}-x\text{，}}
+\vspace{1.85mm}\noindent 再由$y=f(x)$的表达式有\par
+\BookEq{eq-l01-hyperbolic-pos}{\mathrm e^y=\sqrt{x^2+1}+x\text{，}}
+\vspace{1.7mm}\noindent \BookEqRef{eq-l01-hyperbolic-pos}$-$\BookEqRef{eq-l01-hyperbolic-neg}，得
+\hfill$\displaystyle x=\frac12\left(\mathrm e^y-\mathrm e^{-y}\right)\text{，}$\hfill\null\par
+\vspace{1.1mm}\noindent 交换上式中$x,y$的位置后就是$y=f(x)$的反函数，即\par\vspace{1.15mm}
+\BookBodyDisplay{y=f^{-1}(x)=\tfrac12(\mathrm e^x-\mathrm e^{-x}),\quad-\infty<x<+\infty\text{．}}
+\end{booksolution}
+\vspace{.32mm}\BookMethod{利用对数的性质，巧妙地反解$x$．}
+\vspace{.80mm}\BookFormula{$\ln(x+\sqrt{x^2+1})$是常见奇函数．}
+\begin{booknoteowner}{note-l01-inverse-three}
+\begin{booknote}[top=1.5mm,bottom=3.5mm,before skip=1.5mm]\BookBodyPartReset
+\BookBodyPart 函数\BookBodyHandMark[below]{$y=\ln\!\left(x+\sqrt{x^2+1}\right)$}{奇}叫作反双曲正弦函数，其图像如\BookPlotPartRef{fig-l01-hyperbolic-pair}{fig-l01-hyperbolic-inverse}所示．函数
+\BookBodyHandMark[below]{$y=\dfrac{\mathrm e^x-\mathrm e^{-x}}2$}{奇}叫作双曲正弦函数，其图像如\BookPlotPartRef{fig-l01-hyperbolic-pair}{fig-l01-hyperbolic-sine}所示．考生应记住这两个函数的图像．\par
+\vspace{1.15mm}\BookPlotStart{fig-l01-hyperbolic-pair}%
+\noindent\begin{minipage}[c]{\linewidth}\centering
+\input{pages/figures/figure-053-asinh.tex}\hspace{3.2mm}\input{pages/figures/figure-053-sinh.tex}\BookPlotCaption
+\end{minipage}\par
+\vspace{4.3mm}\BookPlotStart{fig-l01-catenary}%
+\noindent\begin{minipage}[t]{.71\linewidth}
+\indent\BookBodyPart \BookBodyHandMark{$y=\dfrac{\mathrm e^x+\mathrm e^{-x}}2$}{偶}叫作双曲余弦函数，其图像如\BookPlotRef{fig-l01-catenary}所示，它是偶函数，是一种特殊的悬链线．达·芬奇在画《抱银貂的女子》时，曾仔细思索过女子的脖子上戴的项链的形状是什么函数，可惜他一生都未能明白，在他去世近$200$年后，约翰·伯努利解决了这个问题．那不是抛物线$y=x^2$，而是悬链线
+$\displaystyle y=\frac a2\left(\mathrm e^{\frac xa}+\mathrm e^{-\frac xa}\right)$，取$a=1$，便是$\displaystyle y=\frac{\mathrm e^x+\mathrm e^{-x}}2$．
+\end{minipage}\hfill\begin{minipage}[t]{.28\linewidth}\centering\vspace{13.8mm}
+\input{pages/figures/figure-053-catenary.tex}\BookPlotCaption
+\end{minipage}
+\end{booknote}
+

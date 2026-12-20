@@ -1,0 +1,61 @@
+% Original 437. Start the existing example 15.17's solution; leave the next question open.
+\BookAMPage{437}{17.6}{-4.45}{16.4}
+\begin{booksolution}
+特征方程为 \(r^2-3r+2=0\)，其解为 \(r_1=2,r_2=1\)，因此对应的齐次微分方程的通解是\par
+\BookAMG{.90}
+\BookAMM{\bar y=C_1\BookAME^x+C_2\BookAME^{2x}\text{．}}
+\BookAMG{.98}
+下面用两种方法求特解．\par
+\BookAMG{.90}
+\BookAMMethod{017-undetermined}{一}\BookAMR{part-l15-nonhomogeneous-particular}{待定系数法}．\par
+\BookAMG{2.62}
+方程的一个特解可设为
+ \BookAMx{y^*=\BookAMBox{am437-copy}{\BookAME^{-x}}(\BookAMMM{am437-A}{A}\cos x+\BookAMMM{am437-B}{B}\sin x)}，求得\par
+\BookAMA{am437-copy.north}{3.55}{4.60}{west}{63}{177}{照抄}
+\BookAMA{am437-B.north}{5.80}{5.25}{west}{45}{182}{同次}
+\BookNOverlay{\draw[harr](am437-A.north)to[out=26,in=176]([xshift=9.30mm,yshift=4.7mm]am437-B.north);}
+\BookAMG{2.47}
+\BookAMM{y^{*\prime}=\BookAME^{-x}[(B-A)\cos x-(A+B)\sin x]\text{，}}
+\BookAMG{2.59}
+\BookAMM{y^{*\prime\prime}=\BookAME^{-x}(-2B\cos x+2A\sin x)\text{，}}
+\BookAMG{2.71}
+\noindent 代入方程解得 \(A=\dfrac15,\ B=-\dfrac15\)，即 \(y^*=\dfrac{\BookAME^{-x}}5(\cos x-\sin x)\)．\par
+\BookAMG{2.24}
+\BookAMMethod{017-operator}{二}\BookAMR{note-l15-operator}{微分算子法}．\par
+\BookAMG{2.54}
+\BookAMLeft{56.2}{y^*=\dfrac1{\BookAMop^2-3\BookAMop+2}2\BookAME^{-x}\cos x}
+\BookAMG{3.04}
+\BookAMLeft{60.2}{=2\BookAME^{-x}\BookAMMM{am437-shift}{\dfrac1{(\BookAMop-1)^2-3(\BookAMop-1)+2}}\cos x}
+\BookAMA{am437-shift.south east}{13.0}{-.9}{west}{-13}{181}{\(2\BookAME^{-x}\)移到前面，\(\BookAMop\)变成 \(\BookAMop-1\)}
+\BookAMG{3.04}
+\BookAMLeft{60.2}{=2\BookAME^{-x}\dfrac1{\BookAMop^2-5\BookAMop+6}\cos x}
+\BookAMG{3.04}
+\BookAMLeft{60.2}{=2\BookAME^{-x}\dfrac1{-5\BookAMop+5}\cos x}
+\BookAMG{3.04}
+\BookAMLeft{60.2}{=-\dfrac25\BookAME^{-x}\dfrac1{\BookAMop-1}\cos x}
+\BookAMG{3.04}
+\BookAMLeft{60.2}{=-\dfrac25\BookAME^{-x}\dfrac{\BookAMop+1}{\BookAMop^2-1}\cos x}
+\BookAMG{3.04}
+\BookAMLeft{60.2}{=\dfrac15\BookAME^{-x}(\BookAMop+1)\cos x}
+\BookAMG{3.04}
+\BookAMLeft{60.2}{=\dfrac15\BookAME^{-x}(-\sin x+\cos x)\text{．}}
+\BookAMG{2.89}
+从而原方程的通解为\par
+\BookAMG{2.54}
+\BookAMM{y=\bar y+y^*=C_1\BookAME^x+C_2\BookAME^{2x}
+ +\dfrac15\BookAME^{-x}(\cos x-\sin x)\text{，}}
+\BookAMG{2.84}
+\noindent 其中 \(C_1,C_2\) 为任意常数．\par
+\end{booksolution}
+\BookAMG{2.39}
+\begin{bookhcontinuednote}{note-l15-017-methods}
+\BookAMN{15.5}
+待定系数法易设出形式，难点在于计算量大，建议考生作为练习尝试书写过程．\par
+微分算子法计算量较小，难点在于记住大量形式．\par
+\end{bookhcontinuednote}
+\end{bookexample}
+\BookNPace{17.6}
+\BookAMG{1.89}
+\begin{bookexample}{ex-l15-018}
+设二阶常系数线性微分方程 \(y''+\alpha y'+\beta y=\gamma\BookAME^x\) 的一个特解为
+ \(y^*=\BookAME^{2x}+(1+x)\BookAME^x\)．确定常数 \(\alpha,\beta,\gamma\)，并求该方程的通解．\par

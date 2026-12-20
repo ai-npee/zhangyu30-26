@@ -1,0 +1,12 @@
+% 原印497矢量抛物线，横轴原有 ±π 标刻、±1零点；画出原采样范围。
+\begin{tikzpicture}[x=4.06mm,y=4.1mm]
+ \path[use as bounding box](-3.7,-1.95)rectangle(4.03,1.62);
+ \draw[aq arrow](-3.58,0)--(3.87,0) node[aq text,right=.16mm]{\(x\)};
+ \draw[aq arrow](0,-1.75)--(0,1.48)node[aq text,left=.20mm]{\(y\)};
+ \draw[aq blue,samples=31,domain=-1.62:1.62]plot(\x,{1-\x*\x});
+ \foreach \i/\j in {-3.14/{-\pi},3.14/\pi}{\draw[aq blue](\i,0)--++(0,.27); \node[aq text,above=.41mm]at(\i,0){\(\j\)};}
+ \node[aq text,below left=-.13mm]at(0,0){\(O\)};
+ \node[aq text,below=.27mm]at(-1,0){\(-1\)};
+ \node[aq text,below=.27mm]at(1,0){\(1\)};
+ \node[aq text,right=.35mm]at(0,1.30){1};
+\end{tikzpicture}

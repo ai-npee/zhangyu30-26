@@ -1,0 +1,24 @@
+\begin{tikzpicture}[x=1mm,y=-1mm,every node/.style={anchor=center,inner sep=0pt},anno/.style={font=\booknotefont,text=bookink},guide/.style={bookink,line width=.39pt,-{Stealth[length=1.22mm,width=.8mm]}},
+ det/.style={anchor=center,matrix of math nodes,ampersand replacement=\&,left delimiter=|,right delimiter=|,inner sep=.25mm,nodes={font=\booksmallmath,inner xsep=.2mm,minimum width=3.75mm,minimum height=4.78mm},column sep=.12mm,row sep=.03mm}]
+\path[use as bounding box] (0,0) rectangle (151.92,31.7);
+\matrix[det,nodes={font=\booksmallmath,inner xsep=.5mm,minimum width=5.1mm,minimum height=4.78mm}] (m) at (24.60,13.62){1\&-1\&1\&x-1\\1\&-1\&x+1\&-1\\1\&x-1\&1\&-1\\x+1\&-1\&1\&-1\\};
+\foreach \i/\xx in {2/44.4,3/59.15,4/62.75}{
+ \coordinate (colguide) at (\xx,0);\draw[guide] (m-1-4.east)--(colguide |- m-1-4.east)--(colguide |- m-\i-4.east)--(m-\i-4.east);
+}
+\node[anno] at (51.8,9.1){\((-1)\)倍加至};\node[anno] at (51.8,13.5){\((-1)\)倍加至};\node[anno] at (51.8,17.9){\((-1)\)倍加至};
+\node at (66.07,13.62){\(=\)};
+\matrix[det] (t) at (80.27,13.65){1\&-1\&1\&x-1\\0\&0\&x\&-x\\0\&x\&0\&-x\\x\&0\&0\&-x\\};
+\node at (92.87,13.66){\(=\)};
+\matrix[det] (f) at (104.71,13.66){1\&-1\&1\&x\\0\&0\&x\&0\\0\&x\&0\&0\\x\&0\&0\&0\\};
+\draw[bookink,densely dashed,line width=.4pt] (t-1-1.south west)--(t-1-4.south west)--(t-4-4.west) (t-1-4.south west)--(t-4-1.south west);
+\draw[guide] (t-1-2.north) to[out=17,in=124] (t-1-4.north);
+\node[anno] at (81,1.8){1倍加至};
+\draw[guide] ([xshift=-.5mm]t-4-1.south west)
+   .. controls +(5.85mm,-4.55mm) and +(-.40mm,-8.2mm) .. ([xshift=1.08mm]t-4-4.south east);
+\draw[guide] ([xshift=-1.1mm]t-4-3.south west)
+   .. controls +(3.25mm,-1.72mm) and +(-2.30mm,-3.95mm) .. ([xshift=.37mm]t-4-4.south west);
+\node[anno,anchor=center,rotate=-25] at (71.80,27.18){1倍加至};
+\node[anno,anchor=center,rotate=-16] at (81.42,24.28){1倍加至};
+\draw[guide] (t-1-4.north east) to[out=74,in=172] ++(6.0,-4.0) node[anchor=west,anno]{爪形行列式};
+\node[anchor=west] at (115.55,13.67){\(\overset{\text{\LUStarPair{lin-b3-claw-star-origin}{lin-b3-claw-star-proof}}}{=\joinrel=}(-1)^{\frac{4(4-1)}2}\cdot x^4=x^4\)．};
+\end{tikzpicture}

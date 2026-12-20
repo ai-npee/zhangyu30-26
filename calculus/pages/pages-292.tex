@@ -1,0 +1,59 @@
+% 原印292：接291“在计算定积分时…”同一个青注的(3)尾；(4)至(7)连续。
+\BookVPage{292}{17.65}{.0}{18.0}
+\BookYCompactNote{17.55}{.92}
+\noindent\BookYPin{note-l09-def-periodic-cont}即在长度为一个周期的区间上的定积分，与该区间的起点位置无关，其证明见\BookYExRef{016}{16}．\par
+\BookHGap{1.65}
+\BookYPart{note-l09-def-interval-recurrence}设 $f(x)$ 为连续函数，则\par
+\BookHGap{1.1}
+\BookNMathCentre{\BookYI a b{f(x)}x=\BookYI a b{f(a+b-x)}x\text{，}}
+\BookHGap{1.50}
+\noindent 这叫“区间再现公式”，其证明见\BookYExRef{017}{17}．\par
+\BookHGap{2.15}
+\BookVTightLine{\BookStar\,\BookYPart{note-l09-wallis-half}\BookHM{\BookYI0{\frac\pi2}{\sin^n x}x=\BookYI0{\frac\pi2}{\cos^n x}x=
+ \begin{cases}
+ \dfrac{n-1}n\cdot\dfrac{n-3}{n-2}\cdots\dfrac23\cdot1\text{，}&\text{\(n\) 为大于1的奇数，}\\[1.55mm]
+ \dfrac{n-1}n\cdot\dfrac{n-3}{n-2}\cdots\dfrac12\cdot\dfrac\pi2\text{，}&\text{\(n\) 为正偶数．}
+ \end{cases}}}
+\BookHGap{2.35}
+\BookVTightLine{\BookStar\,\BookYPart{note-l09-wallis-whole}\BookHM{\BookYI0\pi{\sin^n x}x=
+ \begin{cases}2\cdot\dfrac{n-1}n\cdot\dfrac{n-3}{n-2}\cdots\dfrac23\cdot1\text{，}&\text{\(n\) 为大于1的奇数，}\\[1.45mm]
+ 2\cdot\dfrac{n-1}n\cdot\dfrac{n-3}{n-2}\cdots\dfrac12\cdot\dfrac\pi2\text{，}&\text{\(n\) 为正偶数，}
+ \end{cases}}}
+\BookHGap{2.25}
+\BookNMathLeft{12.8}{\BookYI0\pi{\cos^n x}x=
+ \begin{cases}0\text{，}&\text{\(n\) 为正奇数，}\\[1.20mm]
+ 2\cdot\dfrac{n-1}n\cdot\dfrac{n-3}{n-2}\cdots\dfrac12\cdot\dfrac\pi2\text{，}&\text{\(n\) 为正偶数．}
+ \end{cases}}
+\BookHGap{2.15}
+\BookVTightLine{\BookStar\,\BookYPart{note-l09-wallis-full}\BookHM{\BookYI0{2\pi}{\cos^n x}x=\BookYI0{2\pi}{\sin^n x}x=
+ \begin{cases}0\text{，}&\text{\(n\) 为正奇数，}\\[1.30mm]
+ 4\cdot\dfrac{n-1}n\cdot\dfrac{n-3}{n-2}\cdots\dfrac12\cdot\dfrac\pi2\text{，}&\text{\(n\) 为正偶数．}
+ \end{cases}}}
+\BookHGap{1.8}
+\BookNRef{note-l09-wallis-half}{(5)}，\BookNRef{note-l09-wallis-whole}{(6)}，\BookNRef{note-l09-wallis-full}{(7)} 叫华里士公式，利用华里士公式可快速计算某些特殊的定积分，如\par
+\BookHGap{1.30}
+\BookNMathCentre{\BookVMathMark{y292-wallis-a}{\BookYI0{\frac\pi2}{\sin^8x}x=\dfrac78\cdot\dfrac56\cdot\dfrac34\cdot\dfrac12\cdot\dfrac\pi2=\dfrac{35\pi}{256}\text{，}}}
+\BookHGap{2.20}
+\BookNMathCentre{\BookVMathMark{y292-wallis-b}{\BookYI0\pi{\sin^9x}x=2\BookYI0{\frac\pi2}{\sin^9x}x
+ =2\cdot\dfrac89\cdot\dfrac67\cdot\dfrac45\cdot\dfrac23\cdot1=\dfrac{256}{315}\text{．}}}
+\BookNAttachedText{y292-wallis-b}{y292-fire}{east}{13.25}{5.3}{west}{\BookHCyan{“点火公式”}}
+\BookNOverlay{\draw[hline]([xshift=9.1mm]y292-wallis-a.east)--([xshift=-1.45mm]y292-fire.west)--([xshift=2.0mm]y292-wallis-b.east);}
+\end{bookhcontinuednote}
+\BookHGap{2.35}
+\begin{bookexample}{ex-l09-012}
+\BookHM{\lim_{n\to\infty}\dfrac1n\sum_{i=1}^n[\ln(3n-2i)-\ln(n+2i)]=\BookWBlank}\,．
+\begin{booknanalysis}
+\BookHM{\ln(3n-2i)-\ln(n+2i)=\ln\dfrac{3n-2i}{n+2i}
+ =\ln\dfrac{3-2\dfrac in}{1+2\dfrac in}}\;．
+\end{booknanalysis}
+\begin{booksolution}
+应填0．\par
+\BookHGap{2.0}
+\BookNMathLeft{33.8}{\begin{aligned}
+ \text{原式}&=\lim_{n\to\infty}\dfrac1n\sum_{i=1}^n\ln\dfrac{3n-2i}{n+2i}
+ =\lim_{n\to\infty}\dfrac1n\sum_{i=1}^n \ln\dfrac{3-2\dfrac in}{1+2\dfrac in}\\[1.70mm]
+ &=\BookYI01{\ln\dfrac{3-2x}{1+2x}}x=\BookYI01{\ln\dfrac{\dfrac32-x}{\dfrac12+x}}x
+ \BookTransformEquals{令 \(x-\frac12=t\)}
+ \BookYI{-\frac12}{\frac12}{\ln\dfrac{1-t}{1+t}}t\text{，}
+ \end{aligned}}
+% 293续同一解，同一例，不重复解牌。

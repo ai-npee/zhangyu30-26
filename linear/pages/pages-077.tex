@@ -1,0 +1,37 @@
+% Printed 77, physical 85. 2.8 continues, then answers 2.9 to 2.13.
+\LinCanvasBegin{226}
+\LTLine{0}{10.28}{所以}
+\LTMath{73.68}{10.16}{\BS A^n=\BEEightPower{\BS A^2}{\BS A}\text{．}}
+\BFRichline{6.65}{23.18}{145.35}{\BEAnswer{9}{\(\displaystyle\tfrac12(\BS A+2\BSId)\)}本题考查的要点是矩阵的简单运算．给出某矩阵方程，来求某矩阵（或其}
+\BFRichline{0}{32.65}{152.00}{逆矩阵）的表达式，或给出某数字矩阵，来求另一个与此相关的矩阵或其逆矩阵的具体答案，是常}
+\BFRichline{0}{39.55}{152.00}{考题．本题是其中比较容易的一种形式．最简单的做法是，将一定倍数的 \(\BSId\) 移到等号右边，使左边留}
+\BFRichline{0}{46.69}{152.00}{下的项能提出因式 \(\BS A-\BSId\)．按此思路，将原式写成 \(\BS A^2+\BS A-2\BSId=2\BSId\)，
+ 即 \((\BS A-\BSId)(\BS A+2\BSId)=2\BSId\)．从而}
+\LTLine{0}{56.71}{\(\displaystyle(\BS A-\BSId)^{-1}=\frac12(\BS A+2\BSId)\)．}
+\LTLine{6.65}{74.61}{\BEAnswer{10}{\(\displaystyle\BETenB\)}因为}
+\LTMath{73.40}{96.80}{\begin{aligned}
+ \BS B+\BSId&=(\BSId+\BS A)^{-1}(\BSId-\BS A)+\BSId\\
+ &=(\BSId+\BS A)^{-1}(\BSId-\BS A+\BSId+\BS A)\\
+ &=2(\BSId+\BS A)^{-1}\text{，}
+ \end{aligned}}
+\LTLine{0}{117.57}{所以}
+\LTMath{73.51}{116.89}{(\BSId+\BS B)^{-1}=\frac12(\BSId+\BS A)=\BETenB\text{．}}
+\BFRichline{6.65}{135.41}{145.35}{\BEAnswer{11}{\(\displaystyle\frac{\sqrt3}{3}\)}由矩阵 \(\BS A\) 与
+ \(\BSAdj{\BS A}\) 之间的关系，有 \(\BS A\BSAdj{\BS A}=\BSAdj{\BS A}\BS A=|\BS A|\BSId\)，
+ 其中 \(\BSId\) 为3阶单位矩阵．由题}
+\BFRichline{0}{145.71}{152.00}{设 \(\BSAdj{\BS A}=\BSTr{\BS A}\)，得 \(\BS A\BSTr{\BS A}=\BSTr{\BS A}\BS A=|\BS A|\BSId\)．
+ 两边取行列式有 \(|\BS A|^2=|\BS A|^3\)，从而 \(|\BS A|=0\) 或 \(1\)．又由题设 \(a_{11}=a_{12}=a_{13}>\)}
+\BFRichline{0}{156.65}{152.00}{\(0\) 知，将 \(|\BS A|\) 按第一行展开，得 \(|\BS A|=a_{11}^2+a_{12}^2+a_{13}^2=3a_{11}^2\)，
+ 从而 \(|\BS A|\ne0\)，即 \(|\BS A|=1\)．故 \(3a_{11}^2=1\)，即 \(\displaystyle a_{11}=\frac{\sqrt3}{3}\)．}
+\LTLine{6.65}{166.65}{\BEAnswer{12}{\(2\)}矩阵 \(\BS A,\BS B\) 等价 \(\Leftrightarrow r(\BS A)=r(\BS B)\)．}
+\LTLine{6.65}{180.16}{因为 \(\displaystyle r(\BS B)=r\left(\BETwelveB\right)=2\)，所以
+ \(\displaystyle |\BS A|=\LinDet{a&-1&-1\\-1&a&-1\\-1&-1&a}=(a-2)(a+1)^2=0\)．}
+\BFRichline{6.65}{193.19}{145.35}{当 \(a=-1\) 时，\(r(\BS A)=1\)；当 \(a=2\) 时，\(r(\BS A)=2\)．所以当 \(a=2\) 时，矩阵 \(\BS A\) 和 \(\BS B\) 等价．}
+\LTLine{6.65}{201.01}{\BEProof{13}\BEPartA{1}
+ \(\BSTr{\BS A}=(\BSId-2\BS\xi\BSTr{\BS\xi})^{\mathrm T}=\BSTr{\BSId}-2(\BS\xi\BSTr{\BS\xi})^{\mathrm T}=\BSId-2\BS\xi\BSTr{\BS\xi}=\BS A\)，故 \(\BS A\) 是对称矩阵．}
+\LTLine{6.65}{208.95}{\BEPartA{2}}
+\LTMathFit{82.77}{208.76}{132.0}{\BS A^2=(\BSId-2\BS\xi\BSTr{\BS\xi})(\BSId-2\BS\xi\BSTr{\BS\xi})
+ =\BSId-2\BS\xi\BSTr{\BS\xi}-2\BS\xi\BSTr{\BS\xi}
+ +4\BS\xi\BSTr{\BS\xi}\BS\xi\BSTr{\BS\xi}}
+\LTMath{74.55}{216.81}{=\BSId-4\BS\xi\BSTr{\BS\xi}+4\BS\xi(\BSTr{\BS\xi}\BS\xi)\BSTr{\BS\xi}=\BSId\text{．}}
+\LinCanvasEnd

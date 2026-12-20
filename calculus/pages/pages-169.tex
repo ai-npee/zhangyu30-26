@@ -1,0 +1,39 @@
+% 原印169，物理178；复合函数求导及小蓝字，例4.3仅题干。
+\BookLPace{16.7}\BookLPage{169}\vspace*{-1.9mm}
+\BookLMinor{复合函数的导数与微分形式不变性}{minor-l04-composition}{composition}
+\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](p169-header-guide)at([xshift=90.5mm,yshift=-25.25mm]current page.north west){\BookHCyan{微分不变性是微分学中最重要的计算方法，要认识规则，严守规则．}};
+ \draw[harr]([xshift=80.4mm,yshift=-25.95mm]current page.north west)to[bend right=21](p169-header-guide.west);}\vspace{-2.9mm}
+\BookHGap{1.25}
+\indent\BookIMark{p169-headmark}设 $u=g(x)$ 在点 $x$（没有下标是泛指的点，下同）处可导，$y=f(u)$ 在点 $u=g(x)$ 处可导，则
+\BookHGap{1.10}
+\noindent\makebox[\linewidth][c]{\BookILine{p169-chain-main}{$\{f[g(x)]\}'=f'[g(x)]g'(x)$}，}\par
+\BookHGap{.85}
+\noindent\input{assets/sequences-162-171/p169-chain-differentials.tex}\par
+\BookHGap{.68}
+\BookHDisplay{\BookLD\{f[g(x)]\}=f'[g(x)]g'(x)\BookLD x=f'[g(x)]\BookLD[g(x)]\text{．}}
+\par\vspace{1.15mm}\indent 上式就是微分形式的不变性——无论 $u$ 是中间变量还是自变量，$\BookLD y=f'(u)\BookLD u$ 都成立．
+\BookHGap{1.25}
+\begin{bookexample}{ex-l04-002}
+设 $y=\ln(x+\sqrt{x^2+a^2})(a\ne0)$，求 $y'\big|_{x=0}$．
+\BookAnalysis{当 $a=1$ 时，就是反双曲正弦函数．本题是复合函数，外层 $y=\ln u$，内层 $u=x+\sqrt{x^2+a^2}$，所求的导数等于外层导数乘以内层导数．}
+\begin{booksolution}
+因为
+\BookHGap{1.45}
+\BookHDisplay{y'=\dfrac1{x+\sqrt{x^2+a^2}}\cdot(x+\sqrt{x^2+a^2})'}
+\BookHGap{1.62}
+\BookIFormulaAt{49.9mm}{=\dfrac1{x+\sqrt{x^2+a^2}}\left[1+\dfrac1{2\sqrt{x^2+a^2}}\cdot(x^2+a^2)'\right]}
+\BookHGap{1.73}
+\BookIFormulaAt{49.9mm}{=\dfrac1{x+\sqrt{x^2+a^2}}\left(1+\dfrac{x}{\sqrt{x^2+a^2}}\right)=\dfrac1{\sqrt{x^2+a^2}}\text{，}}
+\par\vspace{1.45mm}\noindent 所以
+\BookHGap{1.45}
+\BookHDisplay{y'\big|_{x=0}=\dfrac1{\sqrt{x^2+a^2}}\bigg|_{x=0}=\dfrac1{|a|}(a\ne0)\text{．}}
+\end{booksolution}
+\BookMethod{对于复合函数的求导，直接使用链式求导法则．}
+\BookFormula{$\displaystyle(\ln x)'=\dfrac1x$，$\displaystyle(\sqrt{x^2+a^2})'=\dfrac1{2\sqrt{x^2+a^2}}\cdot2x$．}
+\end{bookexample}
+\BookHGap{.95}
+\begin{bookexample}{ex-l04-003}
+设函数 $f(x)=\begin{cases}\ln\sqrt{x},&x\ge1,\\[.94mm]2x-1,&x<1,\end{cases}$且 $y=f[f(x)]$，则
+ \BookILine{p169-e-not-break}{$\displaystyle\left.\dfrac{\BookLD y}{\BookLD x}\right|_{x=\mathrm e}$}$=\BookLBlank$．
+ \BookLArrowText{p169-e-not-break}{3.05mm}{-5.85mm}{$x=\mathrm e$ 不是分段点！}\par

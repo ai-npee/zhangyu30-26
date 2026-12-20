@@ -1,0 +1,34 @@
+\bookbody{9.65}{19.6}
+\par 文氏图：事件的关系与运算可以用\bookterm{文氏图}形象地表示出来（见\phantomsection\label{venntext}图 \ref{vennfig}），图中的矩形表示必然事件$\Omega$．
+\probwide{\input{pages/figures/p006-venn}}
+\probwide{\probfigurelabel{vennfig}{venntext}}
+\probresetsteps\setcounter{probstep}{1}
+\par\probstep 运算．
+\begin{bookpoints}
+\item\phantomsection\label{absorb}\probback{mapabsorb}{吸收律}\quad 若$A\subset B$，则$A\cup B=B,\ A\cap B=A$．
+\item\phantomsection\label{exchange}\probback{mapexchange}{交换律}\quad $A\cup B=B\cup A,\ A\cap B=B\cap A$．
+\item\phantomsection\label{associate}\probback{mapassociate}{结合律}\quad $(A\cup B)\cup C=A\cup(B\cup C),\ (A\cap B)\cap C=A\cap(B\cap C)$．
+\item\phantomsection\label{distribute}\probback{mapdistribute}{分配律}\quad $A\cap(B\cup C)=(A\cap B)\cup(A\cap C),\ A\cup(B\cap C)=(A\cup B)\cap(A\cup C),$
+ \par\noindent\hspace{6.7em}$A\cap(B-C)=(A\cap B)-(A\cap C)$．
+\item\leavevmode\llap{\probStars\kern1.3em}\phantomsection\label{demorgan}\probback{mapdemorgan}{对偶律（德·摩根律）}\quad
+ $\overline{A\cup B}=\overline A\cap\overline B,\ \bookwordanchor{demorganmath}{$\overline{A\cap B}=\overline A\cup\overline B$}$．
+\end{bookpoints}
+\begin{bookblueaside}
+\hspace*{.57\linewidth}口诀：长杠变短杠，开口换方向．
+\par\noindent\hspace*{.57\linewidth}如 $\overline{\overline A\cap B}=\overline{\overline A}\cup\overline B=A\cup\overline B$．
+\end{bookblueaside}
+\probAside{\probArrow{demorganmath.south east}{106.0mm}{131.7mm}{-50}{129}}
+\begin{booknote}[before skip=3.2mm,after skip=4.4mm,top=2.0mm,bottom=1.45mm]
+\probresetsteps
+\probstep 事件运算顺序约定为先进行逆运算，然后进行交运算，最后进行并或差运算．
+\par\probstep 事件的关系、运算与集合的关系、运算相当，且具有相同的运算法则，所以可以对比着理解记忆，并要学会用集合关系去考虑事件关系．
+\end{booknote}
+\bookconcept{conceptdef}{概率的定义}
+\probresetsteps
+\par\probstep\phantomsection\label{description}\probback{mapdescription}{描述性定义}．
+\par 通常将随机事件$A$发生的可能性大小的度量（非负值）称为事件$A$发生的\bookterm{概率}，记为$P(A)$．
+\vspace{14.4mm}
+\probAside{\probAt{117mm}{193.3mm}{如：抛硬币$1\,000$次，正面朝上的次数\\为$527$，那么 $\dfrac{527}{1\,000}$ 称为这$1\,000$次试\\验中，硬币正面朝上的频率}}
+\par\probstep\phantomsection\label{statdef}\probback{mapstatdef}{统计性定义}．
+\par 在相同条件下做重复试验，事件$A$出现的次数$k$和总的试验次数$n$之比\bookwordanchor{freqratio}{$\dfrac kn$}称为事件$A$在这$n$次试验中出现的\bookterm{频率}．当试验次数$n$充分大时，频率将\bookwordmark{statstable}{“稳定”}于某常数$p$．$n$越大，频率偏离这个常数$p$的可能性越小．这个常数$p$就称为事件$A$的\bookterm{概率}．
+\probAside{\probArrow{freqratio.north}{133mm}{212.1mm}{103}{221}\probAt{98.8mm}{235.5mm}{不断趋近$p$}\probArrow{statstable.south}{98.5mm}{236.6mm}{-60}{165}}

@@ -1,0 +1,62 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBten}[2026/12/19 Original folios 92--101]
+\RequirePackage{foundationlinearBnine}
+% Preserve cross-boundary wording; switch links on only when the matching original folios are assembled.
+\newcommand\BTenPrevStar{\LinAt{bn-ex32-star-return}\mbox{\ifLinBNNext\LinGo{bn-ex32-star}{(*)}\else(*)\fi}}
+\newcommand\BTenPrevThmTwo{\mbox{\ifLinBNNext\LinGo{bn-theorem-2}{定理2}\else 定理2\fi}}
+\newif\ifLinBTenNext
+\newcommand\BTenQnext[1]{\LinAt{bten-q312-#1}\ifLinBTenNext\LinGo{bten-a312-#1}{(#1)}\else(#1)\fi}
+% Chapter 3 overview marks that become genuine only through printed p101. Do not enable p102 material early.
+\newif\ifLinBTenMapJoined
+\forcsvlist{\BNMapAvailable}{independent-rank,equiv-vectors,independent-definition,independent-set,independent-method,vector-rank,vector-rank-def,vector-rank-rules,equiv-definition,equiv-test,equiv-matrix-diff}
+\newcommand\BTenBack[2]{\ifLinBTenMapJoined\BEBack{#1}{#2}\else\LinAt{be-sec-#1}#2\fi}
+\newcommand\BTenBackPen[2]{\LinAt{be-sec-#1}\ifLinBTenMapJoined\LinGoInk{LinR3Pen}{be-map-#1}{#2}\else #2\fi}
+\newcommand\BTenMinor[4]{%
+ \ifLinBTenMapJoined
+  \node[anchor=north west,inner sep=0pt]at(#1,#2){\refstepcounter{booksubsection}\LinAt{be-sec-#3}%
+   \ZYThreeNumberHeading{\arabic{booksubsection}}{\LinGoInk{white}{be-map-#3}{#4}}%
+   \bookmark[level=2,dest=\@currentHref]{\arabic{booksubsection} #4}};%
+ \else\LTSubTitle{#1}{#2}{be-sec-#3}{#4}\fi}
+\newcommand\BTenMain[4]{%
+ \ifLinBTenMapJoined
+  \node[anchor=north west,inner sep=0pt]at(#1,#2){\LinMain[be-map-#3]{be-sec-#3}{#4}};%
+ \else\LTSection{#1}{#2}{be-sec-#3}{#4}\fi}
+\newcommand\BTenProof[1]{\BSProofA{bten-ex-3-#1}}
+\newcommand\BTenQ[1]{\BFQuestion{bten-ex-3-#1}}
+\newcommand\BTenA[1]{\BFAnswer{bten-ex-3-#1}}
+\newcommand\BTenAquoteFive{\LinAt{bten-ex7-note5}\LinGo{bten-ex8-note-return}{(5)}}
+\newcommand\BTenBquoteFive{\LinAt{bten-ex8-note-return}\LinGo{bten-ex7-note5}{例3.7的注(5)}}
+\newcommand\BTenExEightRef{\LinAt{bten-from-note-to8}\LinGo{bten-ex-3-8-q}{例3.8}}
+\newcommand\BTenSetI{\text{（I）}}
+\newcommand\BTenSetII{\text{（II）}}
+\newcommand\BTenSetIII{\text{（III）}}
+\newcommand\BTenIndex[1]{\BNAlpha{i_{#1}}}
+\newcommand\BTenBetaIndex[1]{\BNBeta{i_{#1}}}
+\newcommand\BTenFourMat{\LinMat{1&0&0&-1\\1&1&0&0\\0&1&1&0\\0&0&1&1}}
+\newcommand\BTenVandMain{1\&1\&\cdots\&1\\ a_1\&a_2\&\cdots\&a_s\\a_1^2\&a_2^2\&\cdots\&a_s^2\\
+ \vdots\&\vdots\&\&\vdots\\a_1^{s-1}\&a_2^{s-1}\&\cdots\&a_s^{s-1}\\
+ \vdots\&\vdots\&\&\vdots\\a_1^{n-1}\&a_2^{n-1}\&\cdots\&a_s^{n-1}\\}
+\newcommand\BTenVShort[1]{\LinMat{1\\a_{#1}\\a_{#1}^2\\\vdots\\a_{#1}^{s-1}}}
+\newcommand\BTenVLong[1]{\LinMat{1\\a_{#1}\\a_{#1}^2\\\vdots\\a_{#1}^{s-1}\\\vdots\\a_{#1}^{n-1}}}
+\newcommand\BTenVSmall[1]{{\renewcommand\arraystretch{.84}#1}}
+\newcommand\BTenCirc[2]{\LinAt{bten-equation-#1}\LinGo{bten-reference-#1-#2}{\bookpoint{#1}}}
+\newcommand\BTenCircRef[2]{\LinAt{bten-reference-#1-#2}\LinGo{bten-equation-#1}{\bookpoint{#1}}}
+\newcommand\BTenRankM{\LinMat{1&0&3&0&2\\0&1&1&0&1\\0&0&0&1&0\\0&0&0&0&0}}
+\newcommand\BTenB{\LinMat{-1&-2\\-2&-3\\-2&-2\\-1&-1}}
+\newcommand\BTenC{\LinMat{-1&0&1&0\\0&1&0&-1}}
+\newcommand\BTenCprod{\LinMat{-1&0\\-1&-2}}
+\newcommand\BTenABCcol[1]{\LinMat{\BS{#1}_1\\\BS{#1}_2\\\vdots\\\BS{#1}_m}}
+% Three by six augmented matrices from real original rows, with the separator between columns 3 and 4.
+\newcommand\BTenAug[3]{%
+ \left[\vcenter{\hbox{\begin{tikzpicture}[inner sep=0pt,outer sep=0pt,ampersand replacement=\&]
+ \matrix[matrix of math nodes,nodes={anchor=center,inner xsep=.85mm,inner ysep=.43mm,minimum height=4.30mm},
+   row sep=.14mm,column sep=.53mm](#1){#2};
+ \node[overlay,fit={(#1-1-3)(#1-2-3)(#1-3-3)}](#1-ll){};
+ \node[overlay,fit={(#1-1-4)(#1-2-4)(#1-3-4)}](#1-rr){};
+ \coordinate[overlay](#1-split) at ($(#1-ll.east)!.5!(#1-rr.west)$);
+ \draw[overlay,black!79,dash pattern=on .36mm off .34mm,line width=.136mm]
+   (#1-split |- #1.north)--(#1-split |- #1.south);
+ #3
+ \end{tikzpicture}}}\right]}
+\input{assets/b10-steps-rank.tex}
+\endinput

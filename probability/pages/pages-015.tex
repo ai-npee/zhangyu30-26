@@ -1,0 +1,53 @@
+\bookbody{9.56}{18.65}
+\probsection{laws}{maplaws}{概率的性质与公式}
+\setcounter{bookconcept}{0}
+\vspace{9.3mm}\bookconcept{conceptproperty}{性质}
+\probresetsteps
+\par\probstep[bounded]\probback{mapbounded}{有界性}：对于任一事件$A$，有$0\leqslant P(A)\leqslant 1$，且
+\bookwordmark{pnull}{$P(\varnothing)$}$=0$，\bookwordmark{pomega}{$P(\Omega)$}$=1$．
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=south east,inner sep=0pt] (npnull) at([xshift=-7.2mm,yshift=2.5mm]pnull.north west){\bookannotation{不可能事件的概率}};
+ \node[anchor=south west,inner sep=0pt] (npall) at([xshift=3.2mm,yshift=2.5mm]pomega.north east){\bookannotation{全集，也就是必然事件的概率}};
+ \draw[annotblue,line width=.45pt,-{Straight Barb[length=1mm]}](pnull.north)to[out=117,in=-15](npnull.east);
+ \draw[annotblue,line width=.45pt,-{Straight Barb[length=1mm]}](pomega.north)to[out=67,in=180](npall.west);}}
+\par\noindent\makebox[\linewidth][c]{\input{pages/figures/p015-certain-zero}}\par
+\begin{booknote}[before skip=5.2mm,after skip=3.35mm,top=2.75mm,bottom=6mm]
+\bookbody{9.54}{19.1}
+\phantomsection\label{notnulldeduction}$P(A)=0$，\bookwordmark{nonnullcase}{不能断言$A=\varnothing$}；$P(A)=1$，\bookwordmark{notfullcase}{不能断言$A=\Omega$}．
+\probAside{\tikz[remember picture,overlay]{
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}](nonnullcase.north west)to[out=105,in=187](zeroeventexample.west);
+ \node[anchor=west,inner sep=0pt](annnotfull)at([xshift=3mm,yshift=-4.4mm]notfullcase.south)
+ {\bookannotation{从对立事件理解，$\overline A=\{\text{不在 }8{:}30\text{ 进入教室}\}$}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}](notfullcase.south)to[out=-90,in=181](annnotfull.west);}}
+\vspace{4.1mm}
+\par 对于\hspace{.34\linewidth}$A=\varnothing\probOneWay P(A)=0,$
+\par\noindent 要知道，在非测度论的基础上，有可能会测不到那个概率．这是我们在现在这个概率学的基础上，数学工具不够完善所导致的，即明明是可能发生的事情，但是测不到它，故它的概率是零了．但是\bookwordmark{zeroidentity}{概率是零的事件}，却不一定是不可能事件．
+\begin{bookblueaside}
+\probresetcues
+\noindent\hspace*{.16\linewidth}\bookwordanchor{identitynote}{两种身份}\quad
+$\left\{\begin{array}{l}
+ \text{\probcue 它确确实实是不可能事件，所以空集里面什么元素都没有；}\\
+ \text{\probcue 在我们现在所学习的基础上，}A\text{事件的测量是测不到它的，}\\
+ \text{\quad 测不到它，那概率依然是零．}
+\end{array}\right.$
+\end{bookblueaside}
+\probAside{\probnoteoutline{zeroidentity.south}{identitynote.west}}
+\setcounter{bookdemo}{0}
+\begin{bookdemonstration}假如，一个男生追求一个女生或者一个女生追求一个男生．如果对方说我们在一起的概率为零．我们知道，这不一定是不可能事件，还有一丝希望，只要有一丝希望，就要做百倍努力坚持追求下去．\end{bookdemonstration}
+\begin{bookdemonstration}有的同学跟你讲，你考上研究生的概率为零．但这也不是不可能实现的．只要有一丝希望，我们都要尽百倍努力，这样才能够在未来越来越好．\end{bookdemonstration}
+\end{booknote}
+\bookbody{9.52}{18.5}
+\par\probheadstars{1}\probstep[monotone]\probback{mapmono}{单调性}：设$A,\ B$是两个事件，若$A\subset B$，则有
+\probDisplay{P(B-A)=P(B)-P(A),\quad P(B)\geqslant P(A)\text{．}}
+\vspace{3.5mm}
+\bookconcept{conceptformula}{公式}
+\probresetsteps
+\par\probstep[pcomplaw]\probback{mappcomp}{逆事件概率公式}：对于任一事件$A$，有\bookwordmark{reverseform}{$P(\overline A)=1-P(A)$}．
+\probAside{\booklinkaside{reverseform.north}{5.0mm}{4.0mm}{23}{看谁好算，灵活运用}}
+\par\probstep[paddlaw]\probback{mappadd}{加法公式}：对于任意两个事件$A,\ B$，有
+\par\noindent\begin{minipage}[t]{.81\linewidth}\vspace{0pt}\bookbody{9.34}{19.4}
+\probDisplay{P(A\cup B)=P(A)+P(B)-P(AB),}
+\probDisplay{P(A\cup B)=P(A\overline B\cup AB\cup B\overline A)=\bookwordmark{add3sum}{$P(A\overline B)+P(AB)+P(B\overline A)$}\text{．}}
+\end{minipage}\hfill\begin{minipage}[t]{.18\linewidth}\vspace{-17.2mm}\input{pages/figures/p015-addition}\end{minipage}\par
+\probAside{\tikz[remember picture,overlay]{\draw[annotblue,line width=.45pt,-{Straight Barb[length=.95mm]}](add3sum.south)
+   to[out=-22,in=228](unionareas.west);}}

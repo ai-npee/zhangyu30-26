@@ -1,0 +1,61 @@
+% Example 3.4. Full use of the actual source question parts and diagram.
+\bookbody{9.53}{20.95}
+\vspace*{1.50mm}
+\begin{bookexample}\probnewex{uniformconditional}
+已知随机变量\bookwordmark{conduniX}{$X$}在区间\bookwordmark{condunione}{$[0,\ 1]$}上服从均匀分布，在
+ \bookwordmark{condunfixed}{$X=x(0<x<1)$的条件下}，随机变量$Y$在区间$[0,\ x]$上服从均匀分布，求：\probresetsteps
+\probAside{\booklinkaside{conduniX.north}{-19.7mm}{5.3mm}{23}{无条件分布}
+ \booklinkaside{condunione.south}{9.9mm}{-4.75mm}{-17}{一般写$(0,1)$}
+ \booklinkaside{condunfixed.north}{-12.4mm}{6.65mm}{23}{$0$到$1$内任意实数}}
+\par\probPairedStep{condone-q}{condone-a}$(X,\ Y)$的概率密度；
+\par\probPairedStep{condtwo-q}{condtwo-a}$Y$的概率密度；
+\par\probPairedStep{condthree-q}{condthree-a}概率\bookwordanchor{sumcondquest}{$P\{X+Y>1\}$}．
+\probAside{\booklinkaside{sumcondquest.east}{12.2mm}{-.45mm}{0}
+ {很重要、典型问题$\ \left\{\begin{aligned}\text{一维：}\ &P\{X\in I\}=\int_I f(x)\,\mathrm dx,\\[.4mm]
+ \text{二维：}\ &P\{(X,Y)\in D\}=\iint_D f(x,y)\,\mathrm d\sigma\end{aligned}\right.$}}
+\begin{booksolution}\probresetsteps
+\probPairedStep{condone-a}{condone-q}由题设，$X$的边缘概率密度为
+\probDisplay{f_X(x)=\begin{probcompactcases}1,&0<x<1,\\0,&\text{其他}.\end{probcompactcases}}
+\par 在$X=x(0<x<1)$的条件下，随机变量$Y$的条件概率密度为
+\probDisplay{\bookwordanchor{onevarcond}{$f_{Y|X}(y|x)$}=\begin{probcompactcases}
+ \dfrac1x,&\bookwordanchor{condxconst}{$0<y<x<1$},\\0,&\text{其他}.\end{probcompactcases}}
+\probAside{\booklinkaside{onevarcond.north west}{5.45mm}{4.0mm}{19}{一元}
+ \booklinkaside{condxconst.north}{5.3mm}{3.9mm}{18}{常数}}
+\par\noindent 因此，当$0<y<x<1$时，$f(x,\ y)=\bookwordanchor{condmergef}{$f_X(x)f_{Y|X}(y|x)$}=\dfrac1x$，故$(X,\ Y)$的概率密度为
+\probDisplay{\bookwordanchor{twovarcond}{$f(x,\ y)$}=\begin{probcompactcases}
+ \dfrac1x,&\bookwordanchor{condxvar}{$0<y<x<1$},\\0,&\text{其他}.\end{probcompactcases}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](condmeaning)at([xshift=6.95mm,yshift=-6.1mm]condxconst.south east)
+ {\bookannotation{相同的表达式含义不同}};
+ \node[anchor=north,inner sep=0pt](condconsistent)at([yshift=-3.6mm]condmergef.south west){\bookannotation{统一}};
+ \node[anchor=south,inner sep=0pt](condyvariable)at([yshift=2.60mm]condxvar.north){\bookannotation{变量}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}](condxconst.east)to[out=-3,in=92](condmeaning.north west);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}](condxvar.east)to[out=16,in=-93](condmeaning.south east);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}](condconsistent.north west)--++(0,3.1mm);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}](condconsistent.north east)--++(0,3.1mm);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}](condxvar.north west)--++(0,2.0mm);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}](condxvar.north)--++(0,2.0mm);}
+ \booklinkaside{twovarcond.south west}{2.2mm}{-5.3mm}{-15}{二元}}
+\vspace{1.7mm}
+\par\probPairedStep{condtwo-a}{condtwo-q}$(X,\ Y)$的正概率密度区域如\probFigurePoint{trirestrfig-text}\probFigureText{trirestrfig}所示．
+\probFloatArtTight{128.0mm}{138.0mm}{39.5mm}{pages/figures/p073-tri-restricted}{\probfigurelabel{trirestrfig}{trirestrfig-text}}
+\par 当$0<y<1$时，$\displaystyle f_Y(y)=\int_{-\infty}^{+\infty}f(x,\ y)\,\mathrm dx=\int_y^1\frac1x\,\mathrm dx=-\ln y$；
+\par 当$y\leqslant0$或$y\geqslant1$时，$f_Y(y)=0$．
+\probEqPrefix{\hspace{2em}从而有}{\hspace{-8.0mm}f_Y(y)=\begin{probcompactcases}-\ln y,&0<y<1,\\0,&\text{其他}.\end{probcompactcases}}
+\vspace{8.80mm}
+\par\probheadstars{3}\probPairedStep{condthree-a}{condthree-q}$\displaystyle
+ P\{X+Y>1\}=\iint_{x+y>1}f(x,\ y)\,\mathrm dx\mathrm dy
+ =\int_{\frac12}^1\mathrm dx\int_{1-x}^{x}\probboxed{trirestrwidth}{\frac1x}\,\mathrm dy
+ =\int_{\frac12}^1(2x-1)\frac1x\,\mathrm dx=1-\ln2$．
+\probAside{\tikz[remember picture,overlay]{
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](trirestrwidth.south west)
+  to[out=-160,in=-27]++(-9.5mm,.3mm);}}
+\end{booksolution}
+\begin{booknote}[before skip=7.4mm,after skip=0pt,top=2.9mm,bottom=5.95mm]
+ \bookbody{9.54}{20.45}\probresetsteps
+ \probstep 第\hyperref[condone-q]{(1)}问中，当$f_X(x)>0$时，才有$f_{Y|X}(y|x)=\dfrac{f(x,\ y)}{f_X(x)}$，
+ 所以$f(x,\ y)=f_X(x)\cdot f_{Y|X}(y|x)$是在$f_X(x)>0$时的表达式，故最终结果要加上
+ $f_X(x)=0$时的定义，一般说来，会归类到分段表达式的“其他”中，这样就定义全面了．
+ \par\probstep 连续型：$(X,\ Y)\sim f(x,\ y)$．
+\end{booknote}
+% The same note continues in the captionless frame on 74.

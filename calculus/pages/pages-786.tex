@@ -1,0 +1,57 @@
+% 例52真终，(4)绝对值判别法及例53；本页仅列①正项四况，②始于787。
+\BookBVPage{786}{16.9}{2.95}
+\BookBVN{\BookBVfit{\linewidth}{又 \BookBVmath{\BookBVS{n=1}{(-1)^{n-1}\frac1{\sqrt[10]n}}} 显然条件收敛，
+ \BookBVmath{\BookBVS{n=1}{(-1)^{n-1}\frac2{(n+1)\sqrt[10]n}}} 绝对收敛，所以级数
+ \BookBVmath{\BookBVS{n=1}{(-1)^{n-1}\cdot\frac{n-1}{n+1}\cdot\frac1{\sqrt[10]n}}} 条件收敛．}}
+\end{bookBTsolution}
+\end{bookBTseries}
+\BookBVPace{16.9}
+\BookBVg{7.1}
+\BookBVSub{09}{4}{绝对值判别法．}{绝对值判别法}
+\BookBVg{3.15}
+\begin{bookBTseries}{053}
+设 \BookBVmath{a_n^+=\frac12(a_n+|a_n|)\geq0}，
+ \BookBVmath{a_n^-=\frac12(a_n-|a_n|)\leq0}．\par
+\BookBVg{3.15}
+\BookBVT{\BookBTQPart{053}{1} 证明：\BookBVmath{\BookBVS{n=1}{a_n}} 绝对收敛 \(\Longleftrightarrow\)
+ \BookBVmath{\BookBVS{n=1}{a_n^+}} 与 \BookBVmath{\BookBVS{n=1}{a_n^-}} 均收敛；}
+\BookBVg{4.80}
+\BookBVT{\BookBTQPart{053}{2} 若 \BookBVmath{\BookBVS{n=1}{a_n}} 条件收敛，证明：
+ \BookBVmath{\BookBVS{n=1}{a_n^+}=+\infty,\quad\BookBVS{n=1}{a_n^-}=-\infty}．}
+\end{bookBTseries}
+\BookBVg{3.25}
+\begin{bookBVproof}{053}
+\BookBTAPart{053}{1} 若 \BookBVmath{\BookBVS{n=1}{a_n}} 绝对收敛，由题设条件可知，
+ \BookBVmath{\BookBVS{n=1}{a_n^+}} 与 \BookBVmath{\BookBVS{n=1}{a_n^-}} 均收敛．\par
+\BookBVg{3.8}
+\BookBVT{若 \BookBVmath{\BookBVS{n=1}{a_n^+}} 与 \BookBVmath{\BookBVS{n=1}{a_n^-}} 均收敛，又由于}
+\BookBVg{4.25}
+\BookBVC{a_n=a_n^++a_n^-\text{，}\quad |a_n|=a_n^+-a_n^-\text{，}}
+\BookBVg{4.20}
+\BookBVN{因此 \BookBVmath{\BookBVS{n=1}{a_n}} 绝对收敛．}
+\BookBVg{4.0}
+\BookBVT{\BookBTAPart{053}{2} 因为 \BookBVmath{\BookBVS{n=1}{a_n}} 条件收敛，所以
+ \BookBVmath{\BookBVS{n=1}{a_n}\BookBVEq[记为]{存在}A}，
+ \BookBVmath{\BookBVS{n=1}{|a_n|}} 发散，因此有}
+\BookBVg{3.75}
+\BookBVC{\BookBVS{n=1}{|a_n|}=+\infty\text{，}}
+\BookBVg{4.45}
+\BookBVN{所以 \BookBVmath{\BookBVS{n=1}{a_n^+}=+\infty\text{，}\quad
+ \BookBVS{n=1}{a_n^-}=-\infty}．}
+\end{bookBVproof}
+\BookBVg{4.45}
+\begin{booknote}[height=17.05mm,before skip=1.65mm,after skip=1.45mm,top=2.3mm,bottom=1.4mm]
+ \BookBVnfont{17.25}在 (2) 中，\BookBVmath{\BookBVS{n=1}{a_n^+}=+\infty} 和
+ \BookBVmath{\BookBVS{n=1}{a_n^-}=-\infty} 仅仅是
+ \BookBVmath{\BookBVS{n=1}{a_n}} 条件收敛的必要条件．
+\end{booknote}
+\BookBVg{3.15}
+\BookBVKind{10}{\(f(n^p,\ln^q n)\)}{含 n 的幂与对数的级数}
+\BookBVg{3.8}
+\BookBVR[6.8mm]{\mbox{\BookCirc1}\,\BookBVS{n=2}{\frac1{n^p\ln^q n}}
+ \begin{bookBVLogCases}
+  \text{收敛，}&p>1,\ q\text{任意，}&\mbox{\BookBVblueCase{1}{1}{}}\\
+  \text{发散，}&p<1,\ q\text{任意，}&\mbox{\BookBVblueCase{1}{2}{}}\\
+  \text{收敛，}&p=1,\ q>1,&\mbox{\BookBVblueCase{1}{3}{}}\\
+  \text{发散，}&p=1,\ q\leq1.&\mbox{\BookBVblueCase{1}{4}{}}
+ \end{bookBVLogCases}}

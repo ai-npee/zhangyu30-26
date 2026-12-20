@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.185mm,>=Stealth,
+ font=\fontsize{7.45bp}{8.8bp}\selectfont]
+ \foreach \dx/\model/\part in {0/1/a,19.2/2/b}{
+  \begin{scope}[xshift=\dx mm]
+   \draw[->](-5.9,0)--(6.0,0)node[below right,inner sep=.10mm]{$x$};
+   \draw[->](0,-5.2)--(0,7.15)node[above left,inner sep=.1mm]{$y$};
+   \node[below left,inner sep=.10mm]at(0,0){$O$};
+   \ifnum\model=1
+      \draw[domain=-3.3:3.3,samples=31,variable=\t]plot({\t},{.47*\t*\t});
+      \node[anchor=west,inner sep=.04mm]at(3.3,5.86){$y=x^2$};
+   \else
+      \draw(-6.05,4.9)--(0,0)--(6.1,4.9);
+      \node[anchor=west,inner sep=.04mm]at(2.1,6.18){$y=|x|$};
+      \node[anchor=north east,overlay,inner sep=.1mm](g189vnc)at(8.15,-17.2){\BookGeoBlue{极小值点，但不可导．}};
+      \draw[bookbluedir,overlay](.42,-.60)to[out=-48,in=80](g189vnc.north east);
+   \fi
+   \node[anchor=north,inner sep=.13mm]at(0,-6.6){\BookKPanelTag{fig-l05-stationary-vs-corner}{\part}};
+  \end{scope}
+ }
+\end{tikzpicture}
+

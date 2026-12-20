@@ -1,0 +1,20 @@
+% Right-continuous dice CDF: six jumps, each exactly 1/6, closed on the right branches.
+\begin{tikzpicture}[x=4.20mm,y=21.7mm,line width=.43pt,draw=annotblue,text=annotblue,
+ >=Latex,every node/.style={font=\fontsize{7.9bp}{8.9bp}\selectfont,inner sep=.52mm}]
+ \useasboundingbox(-2.95,-.14)rectangle(8.16,1.20);
+ \draw[->](-2.85,0)--(8.0,0)node[below]{$x$};
+ \draw[->](0,-.09)--(0,1.20)node[above left]{$F(x)$};
+ \node at(-.45,-.067){$O$};
+ \path(1,-.067)node{$1$}(2,-.067)node{$2$}(0,.999)node[left]{$1$}
+  (0,.333333)node[left]{$\frac13$}(0,.166667)node[left]{$\frac16$};
+ \draw[dash pattern=on .72pt off .75pt,line width=.34pt](0,.166667)--(1,.166667) (0,.333333)--(2,.333333);
+ \foreach \i in {1,...,6}{
+  \pgfmathsetmacro{\low}{(\i-1)/6}
+  \pgfmathsetmacro{\high}{\i/6}
+  \pgfmathsetmacro{\last}{\i+(.92+(.03*(\i==6)))}
+  \draw (\i,\high)--(\last,\high);
+  \draw[dash pattern=on .8pt off .56pt,line width=.38pt] (\i,\low)--(\i,\high);
+  \draw[fill=white](\i,\low)circle[radius=.46mm];
+  \fill[annotblue](\i,\high)circle[radius=.53mm];
+ }
+\end{tikzpicture}

@@ -1,0 +1,53 @@
+% 真接例1余证；牛顿插值第二情形图2；原例2证明延续至629。
+\BookBFPage{628}{17.20}{.55}
+\indent 根据罗尔定理，存在 \(\xi_1\in(0,x_0)\)，\(\xi_2\in(x_0,1)\)，使得
+ \(F'(\xi_1)=F'(\xi_2)=0\)．故存在 \(\xi\in(\xi_1,\xi_2)\subset(0,1)\)，使得 \(F''(\xi)=0\)，
+ 即 \BookBFM{f''(\xi)-\frac{2}{x_0(1-x_0)}=0}，则\par
+\BookBFG{1.75}
+\BookBFD{f''(\xi)=\frac{2}{x_0(1-x_0)}
+ \geqslant\frac{2}{\left[\dfrac{x_0+(1-x_0)}{2}\right]^2}=8\text{．}}
+\end{bookBFproof}
+\end{bookBFexample}
+\BookBFPace{17.20}
+\BookBFG{2.15}
+\BookBDPart{mean-newton-case-two}{(2) 第二种情形：给出两个点和第三点的导数值 \(f'(x_3)=y_3\)．}{(2) 第二种情形：两个点和第三点的导数值}
+\BookBFG{1.60}
+\indent 步骤：\par
+\BookBFG{1.1}
+\BookBFDetail{mean-newton-line-2}{1}{用两点法写直线方程．}
+\BookBFG{1.35}
+\BookAASpread{.738}{\indent 设两点 \((x_1,y_1)\)，\((x_2,y_2)\)，\(x_1\ne x_2\)，则过此两点的直线方程为
+ \BookBFM{\BookBFLine1=\BookBFSecant}，即用 \(y\) 关于 \(x\) 的一次多项式近似函数 \(f(x)\)，是最粗糙的近似，如\BookBFMeanRef{002}所示．\par
+}{\BookBFMeanFig{002}{p628-newton2}}
+\BookBFG{1.6}
+\BookBFDetail{mean-newton-quadratic-2}{2}{增加 \(x\) 的二次项．}
+\BookBFG{1.75}
+\BookBFIntro{\hspace{\parindent}令}{\BookBFLine2=\BookBFSecant+b(x-x_1)(x-x_2)\text{，}}
+\BookBFG{1.85}
+\noindent 若满足 \(f'(x_3)=y_3\)，则求出 \(b\)，即用 \(\BookBFLine2\) 近似 \(f(x)\)．\par
+\BookBFG{1.65}
+\BookBFDetail{mean-newton-cubic-2}{3}{增加 \(x\) 的三次项．}
+\BookBFG{1.65}
+\indent 若\BookBFJ{optional-mean-newton-quadratic-2}{\BookCirc{2}}中的函数 \(\BookBFLine2\) 不满足 \(f'(x_3)=y_3\)，则令\par
+\BookBFG{2.15}
+\BookBFD{\BookBFLine3=\BookBFSecant+b(x-x_1)(x-x_2)+c(x-x_1)(x-x_2)(x-d)\text{，}}
+\BookBFG{2.10}
+\noindent 根据 \(f'(x_3)=y_3\)，将 \(\BookBFLine3\) 中的待定参数化至最简即可．\par
+\BookBFG{2.15}
+\begin{bookBFexample}{002}
+\BookBFMeanFit{设函数 \(f(x)\) 在区间 \([-1,1]\) 上具有三阶连续导数，且 \(f(-1)=0,\ f(1)=1,\ f'(0)=0\)．证明：在区间}\\
+ \((-1,1)\) 内至少存在一点 \(\xi\)，使 \(f'''(\xi)=3\)．\par
+\BookBFG{1.7}
+\begin{bookBFproof}{ex-optional-mean-002}
+根据题意，设 \(g(-1)=0,\ g(1)=1,\ g'(0)=0\)．\par
+\BookBFG{1.35}
+\indent 由\BookBFJ{optional-mean-newton}{牛顿插值辅助法}，令\par
+\BookBFG{1.65}
+\BookBFD{\begin{aligned}
+ g(x)&=0+\frac{1-0}{1-(-1)}[x-(-1)]+b[x-(-1)](x-1)+c[x-(-1)](x-1)(x-d)\\[1.8mm]
+ &=\frac12(x+1)+b(x^2-1)+c(x^3-dx^2-x+d)\text{，}
+ \end{aligned}}
+\BookBFG{1.60}
+\noindent 则 \BookBFM{g'(x)=\frac12+2bx+3cx^2-2cdx-c}．\par
+\BookBFG{1.8}
+\indent 又 \BookBFM{g'(0)=\frac12-c=0}，则 \BookBFM{c=\frac12}．故\par

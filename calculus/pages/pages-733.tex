@@ -1,0 +1,62 @@
+% 原印733：对数螺线及双曲螺线。注明的两次真实换元保持长等号。
+\BookBRPage{733}{16.90}{-0.85}{1.220}
+\begin{bookBPexample}{004}
+ 如\BookBPFigCall{008}{图\,8}所示，求对数螺线 \(r=\mathrm e^{a\theta}(a>0,0\leqslant\theta\leqslant2\pi)\) 的弧长
+ \textbf{（仅数学一、数学二）}、与极轴所围图形的面积．\par
+ \BookBRGap{1.65}
+ \BookBRGeoDraw{008}{spiral-e}{12.1}{9.15}
+ \BookBRGap{1.40}
+ \begin{bookBPsolution}{004}
+ \BookBPStep{004}{1}所求曲线的弧长为\par
+ \BookBRGap{2.12}
+ \BookBRMath{s=\BookBRD{0}{2\pi}{\sqrt{r^2(\theta)+[r'(\theta)]^2}}{\theta}
+ =\BookBRD{0}{2\pi}{\sqrt{1+a^2}\,\mathrm e^{a\theta}}{\theta}
+ =\frac{\sqrt{1+a^2}}{a}(\mathrm e^{2a\pi}-1)\text{．}}
+ \BookBRGap{2.05}
+ \BookBRText{\BookBPStep{004}{2}所围图形的面积为}
+ \BookBRGap{2.05}
+ \BookBRMath{S=\BookBRD{0}{2\pi}{\frac12(\mathrm e^{a\theta})^2}{\theta}
+  =\frac1{4a}\BookBRD{0}{2\pi}{\mathrm e^{2a\theta}}{(2a\theta)}
+  =\BookBREval{\frac1{4a}\mathrm e^{2a\theta}}{0}{2\pi}
+  =\frac1{4a}(\mathrm e^{4a\pi}-1)\text{．}}
+ \end{bookBPsolution}
+\end{bookBPexample}
+\BookBRGap{2.80}
+\begin{bookBPexample}{005}
+ 如\BookBPFigCall{009}{图\,9}所示，求双曲螺线 \(r\theta=a(a>0,1\leqslant\theta\leqslant\sqrt3)\) 的弧长
+ \textbf{（仅数学一、数学二）}及与 \(\theta=1,\ \theta=\sqrt3\) 所围图形的面积．\par
+ \BookBRGap{1.42}
+ \BookBRGeoDraw{009}{spiral-h}{11.65}{9.1}
+ \BookBRGap{1.35}
+ \begin{bookBPsolution}{005}
+ \BookBPStep{005}{1}所求曲线的弧长为\par
+ \BookBRGap{2.25}
+ \BookBRAt{31}{s=\BookBRD{1}{\sqrt3}{\sqrt{[r(\theta)]^2+[r'(\theta)]^2}}{\theta}
+  =\BookBRD{1}{\sqrt3}{\sqrt{\BookBRParen{\frac a\theta}^2+
+     \BookBRParen{-\frac a{\theta^2}}^2}}{\theta}
+  =a\BookBRD{1}{\sqrt3}{\frac{\sqrt{\theta^2+1}}{\theta^2}}{\theta}}
+ \BookBRGap{2.5}
+ \BookBRAt{34.25}{\BookTransformEquals<7.4mm>{\(\theta=\tan t\)}a
+ \BookBRD{\frac\pi4}{\frac\pi3}{\frac{\sec^3t}{\tan^2t}}t
+  =a\BookBRD{\frac\pi4}{\frac\pi3}{\frac{\cos t}{\cos^2t\sin^2t}}t
+  =a\int_{\frac\pi4}^{\frac\pi3}
+  \frac{\BookBRd(\sin t)}{(1-\sin^2t)\sin^2t}}
+ \BookBRGap{2.8}
+ \BookBRAt{34.25}{\BookTransformEquals<7.4mm>{\(u=\sin t\)}a
+ \int_{\BookBRu}^{\BookBRv}\frac{\BookBRd u}{(1-u^2)u^2}
+  =a\BookBRParen{\BookBRD{\BookBRu}{\BookBRv}{\frac1{u^2}}u-
+    \BookBRD{\BookBRu}{\BookBRv}{\frac1{u^2-1}}u}
+  =a\BookBRParen{\BookBREval{-\frac1u}{\BookBRu}{\BookBRv}
+   -\frac12\BookBREval{\ln\BookBRAbs{\frac{u-1}{u+1}}}{\BookBRu}{\BookBRv}}}
+ \BookBRGap{2.4}
+ \BookBRAt{34.25}{=\BookBRBracket{\sqrt2-\frac{2\sqrt3}{3}
+   -\ln(2-\sqrt3)(2+\sqrt2)+\frac12\ln2}a\text{．}}
+ \BookBRGap{2.4}
+ \BookBRText{\BookBPStep{005}{2}所围图形的面积为}
+ \BookBRGap{1.85}
+ \BookBRAt{58.6}{S=\frac12\BookBRD{1}{\sqrt3}{\BookBRParen{\frac a\theta}^2}{\theta}
+   =\frac{a^2}{2}\int_1^{\sqrt3}\frac{\BookBRd\theta}{\theta^2}}
+ \BookBRGap{1.7}
+ \BookBRAt{61.2}{=\frac{a^2}{2}\BookBRParen{1-\frac{\sqrt3}{3}}\text{．}}
+ \end{bookBPsolution}
+\end{bookBPexample}

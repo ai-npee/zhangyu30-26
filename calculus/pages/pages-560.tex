@@ -1,0 +1,60 @@
+% 原印560：续第一型曲面积分应用(3)，例18.14两问解和真图18-13。
+\BookAYPage{560}{18.1}{.43}
+\indent\BookAYSub{part-l18-surface-first-inertia}{formula-l18-surface-first-inertia}
+ 对于光滑曲面薄片 \(\Sigma\)，若面密度为 \(\rho(x,y,z)\)，则计算该薄片对 \(x\) 轴、\(y\) 轴、\(z\) 轴和原点
+ \(O\) 的转动惯量 \(I_x,I_y,I_z\) 和 \(I_O\) 的公式分别为\par
+\BookAYG{2.0}
+\BookAYK{formula-l18-surface-first-inertia}
+\BookAYD{\begin{gathered}
+ I_x=\BookAYSurf\Sigma{(y^2+z^2)\rho(x,y,z)\BookAYdS},\quad
+ I_y=\BookAYSurf\Sigma{(z^2+x^2)\rho(x,y,z)\BookAYdS}\text{，}\\[1.1mm]
+ I_z=\BookAYSurf\Sigma{(x^2+y^2)\rho(x,y,z)\BookAYdS},\quad
+ I_O=\BookAYSurf\Sigma{(x^2+y^2+z^2)\rho(x,y,z)\BookAYdS}\text{．}
+\end{gathered}}
+\BookAYG{2.0}
+\begin{bookexample}{ex-l18-014}
+设薄片形物体 \(\Sigma\) 是圆锥面 \(z=\sqrt{x^2+y^2}\) 被柱面 \(z^2=2x\) 割下的有限部分，
+ 其上任一点的密度为 \(\mu(x,y,z)=9\sqrt{x^2+y^2+z^2}\)．记圆锥面与柱面的交线为 \(C\)．\par
+ \BookAYResetItems
+ \indent\BookAYSub{ex-l18-014-part-1}{ex-l18-014-solution-1}求 \(C\) 在 \(xOy\) 平面上的投影曲线的方程；\par
+ \indent\BookAYSub{ex-l18-014-part-2}{ex-l18-014-solution-2}求 \(\Sigma\) 的质量 \(M\)．
+\begin{booknanalysis}
+ \BookAYResetItems
+ \BookAYSub{ex-l18-014-analysis-1}{ex-l18-014-part-1}联立锥面与柱面，得到交线 \(C\)，将其投影到 \(xOy\) 面，也就是消去交线中的 \(z\)，且让其与 \(xOy\) 面（即平面 \(z=0\)）联立．\par
+ \indent\BookAYSub{ex-l18-014-analysis-2}{ex-l18-014-part-2}\(\Sigma\) 的质量
+ \(M=\displaystyle\BookAYSurf\Sigma{\BookAYd m}=\BookAYSurf\Sigma{\BookNMark{ay560-density}{\(\mu\)}\BookAYdS}\)．\par
+ \BookAPPoint{ay560-density}{6.75}{-3.1}{north west}{south east}{34}{面密度}
+\end{booknanalysis}
+\BookAYG{1.7}
+\begin{booksolution}
+ \BookAYResetItems
+ \BookAYSub{ex-l18-014-solution-1}{ex-l18-014-part-1}如\BookAYFign{013}{13} 所示，圆锥面与柱面的交线 \(C\) 的方程为
+ \(\begin{cases}z=\sqrt{x^2+y^2},\\z^2=2x,\end{cases}\)
+ 消去 \(z\)，得 \(C\) 在 \(xOy\) 平面上的投影柱面为 \(x^2+y^2=2x\)，故所求投影曲线的方程为
+ \(\begin{cases}x^2+y^2=2x,\\z=0.\end{cases}\)\par
+ \BookAYG{2.15}
+ \BookAASpread{.745}{%
+ \indent\BookAYSub{ex-l18-014-solution-2}{ex-l18-014-part-2}因为 \(\Sigma\) 的点密度为
+ \(\mu(x,y,z)=9\sqrt{x^2+y^2+z^2}\)，所以 \(\Sigma\) 的质量为\par
+ \BookAYG{2.4}
+ \BookAYD{M=\BookAYSurf\Sigma{9\BookNUnder{ay560-substitute}{\(\sqrt{x^2+y^2+z^2}\)}%
+ \BookNUnder{ay560-surface}{\(\BookAYdS\)}}\text{．}}
+ \BookNOverlay{\node[at text,anchor=east](ay560-substitute-note)at([xshift=-4.35mm,yshift=-4.45mm]ay560-substitute.west)
+ {“代” 曲面方程 \(z=\sqrt{x^2+y^2}\)};
+ \draw[at arrow](ay560-substitute.south)to[out=-151,in=-16](ay560-substitute-note.south east);}
+ \BookAPPoint{ay560-surface}{4.9}{-1.95}{west}{east}{38}{\(\sqrt2\BookAYd x\BookAYd y\)．见\BookAYEx{012}{12}\\中注 \BookAYJ{note-l18-012-cone}{(2)\,\BookCirc{3}}}
+ \BookAYG{5.2}
+ \indent 又 \(\Sigma\) 在 \(xOy\) 面上的投影区域为
+ \(D_{xy}=\{(x,y)\mid x^2+y^2\leqslant2x\}\)，所以\par
+ }{\BookAYFigure{013}{p560-cone}}
+ \BookAYG{1.65}
+ \BookAYD{\begin{aligned}
+ M&=9\BookAYSurf{D_{xy}}{\sqrt{2(x^2+y^2)}
+ \sqrt{1+\left(\frac{x}{\sqrt{x^2+y^2}}\right)^2+\left(\frac{y}{\sqrt{x^2+y^2}}\right)^2}\BookAYd x\BookAYd y}\\[2.1mm]
+ &=18\BookAYSurf{D_{xy}}{\sqrt{x^2+y^2}\BookAYd x\BookAYd y}
+ =18\int_{-\frac\pi2}^{\frac\pi2}\BookAYd\theta\int_0^{2\cos\theta} r\cdot r\BookAYd r\\[1.75mm]
+ &=48\int_{-\frac\pi2}^{\frac\pi2}\cos^3\theta\BookAYd\theta
+ =96\int_0^{\frac\pi2}\cos^3\theta\BookAYd\theta=64\text{．}
+ \end{aligned}}
+\end{booksolution}
+\end{bookexample}

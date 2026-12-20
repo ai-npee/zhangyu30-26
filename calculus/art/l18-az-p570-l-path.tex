@@ -1,0 +1,12 @@
+% 例18.21第二法中先沿y轴再沿y=1。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-8,-8)rectangle(26.5,17.1);
+ \draw[at arrow](-7.5,0)--(24.0,0)node[at text,right]{\(x\)};
+ \draw[at arrow](0,-7.5)--(0,16)node[at text,right]{\(y\)};
+ \draw[az ink](0,0)--(0,9.7)--(9.7,9.7);
+ \draw[at arrow](0,2.8)--(0,6.7);\draw[at arrow](2.6,9.7)--(6.6,9.7);
+ \fill[bookteal](9.7,9.7)circle(.49);
+ \node[at text,below left]at(0,0){\(O\)};
+ \node[at text,left]at(0,9.7){\((0,1)\)};\node[at text,right]at(9.7,9.7){\((1,1)\)};
+ \node[at text,left]at(0,4.6){\(L_1\)};\node[at text,above]at(4.4,9.7){\(L_2\)};
+\end{tikzpicture}

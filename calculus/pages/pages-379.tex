@@ -1,0 +1,72 @@
+% Source page: pages-379. 13.9 continuation, 13.10–11, and start 13.12.
+\BookAGPage{379}{18.20}{.50}{17.7}
+\BookAGM{\BookABMathMark{ag379star}{\BookAGP zx
+ =-\frac{F_x'}{F_z'}=-\frac{(z+y)^x\ln(z+y)-2x}{x(z+y)^{x-1}}}\text{．}}
+\BookAGPinRight{ag379star}{eq-l13-ans-009-star}{(*)}
+\BookAGG{3.20}
+当 \(x=1,y=1\) 时，由原方程可得 \(z=0\)，代入\BookABRef{eq-l13-ans-009-star}{(*)}式可得
+ \(\displaystyle\BookAEPdAt zx{(1,1)}=2\)．\par
+\end{bookAGanswer}
+\BookAGG{2.70}
+\begin{bookAGanswer}{010}
+\hspace*{21.5mm}\(\displaystyle z_x'=f_1'\cdot2xy^2+f_2'\cdot y\mathrm e^{xy},\
+ z_y'=f_1'\cdot2x^2y+f_2'\cdot x\mathrm e^{xy}\)．\par
+\BookAGG{2.00}
+\BookAGFit{13.9}{\(\displaystyle z_{xx}''=f_{11}''\cdot(2xy^2)^2+
+ f_{12}''\cdot y\mathrm e^{xy}\cdot2xy^2+f_1'\cdot2y^2+
+ f_{21}''\cdot2xy^2\cdot y\mathrm e^{xy}+f_{22}''\cdot(y\mathrm e^{xy})^2+
+ f_2'\cdot y^2\mathrm e^{xy}\)}
+\BookAGG{1.80}
+\BookAGLeft{19.3}{=f_{11}''\cdot4x^2y^4+f_{22}''\cdot y^2\mathrm e^{2xy}
+ +f_{12}''\cdot4xy^3\mathrm e^{xy}+f_1'\cdot2y^2+f_2'\cdot y^2\mathrm e^{xy}\text{．}}
+\BookAGG{1.95}
+同理可得\par
+\BookAGG{1.80}
+\BookAGM{z_{yy}''=f_{11}''\cdot4x^4y^2+f_{22}''\cdot x^2\mathrm e^{2xy}
+ +f_{12}''\cdot4x^3y\mathrm e^{xy}+f_1'\cdot2x^2+f_2'\cdot x^2\mathrm e^{xy}\text{，}}
+\BookAGG{2.02}
+\BookAGFit{10.35}{\(\displaystyle z_{xy}''=
+ f_{11}''\cdot2x^2y\cdot2xy^2+f_{12}''\cdot x\mathrm e^{xy}\cdot2xy^2+f_1'\cdot4xy+
+ f_{21}''\cdot2x^2y\cdot y\mathrm e^{xy}+f_{22}''\cdot x\mathrm e^{xy}\cdot y\mathrm e^{xy}
+ +f_2'\cdot(\mathrm e^{xy}+xy\mathrm e^{xy})\)}
+\BookAGG{1.90}
+\BookAGLeft{16.3}{=f_{11}''\cdot4x^3y^3+f_{22}''\cdot xy\mathrm e^{2xy}
+ +f_{12}''\cdot4x^2y^2\mathrm e^{xy}+f_1'\cdot4xy+f_2'\cdot(1+xy)\mathrm e^{xy}\text{．}}
+\end{bookAGanswer}
+\BookAGG{2.25}
+\begin{bookAGanswer}{011}
+复合函数 \(u=f(x^2,xy,xz)\) 两边对 \(x\) 求导数得\par
+\BookAGG{2.10}
+\BookAGM{\BookABMathMark{ag379d1}{\BookAGD ux=f_1'\cdot2x+
+ f_2'\cdot\left(y+x\frac{\mathrm dy}{\mathrm dx}\right)+
+ f_3'\cdot\left(z+x\frac{\mathrm dz}{\mathrm dx}\right)}\text{．}}
+\BookAGEqCircle{ag379d1}{eq-l13-ans-011-1}{1}
+\BookAGG{2.20}
+由隐函数 \(\sin xy=y\) 求 \(\dfrac{\mathrm dy}{\mathrm dx}\)．等式 \(\sin xy=y\) 两边对 \(x\) 求导数得\par
+\BookAGG{2.38}
+\BookAGM{(\cos xy)\cdot\left(y+x\BookAGD yx\right)=\BookAGD yx\text{，}}
+\BookAGG{2.60}
+\BookAGPrompt{解得}{\BookABMathMark{ag379d2}{\BookAGD yx=\frac{y\cos xy}{1-x\cos xy}}\text{．}}
+\BookAGEqCircle{ag379d2}{eq-l13-ans-011-2}{2}
+\BookAGG{2.50}
+由隐函数 \(\mathrm e^z=\BookABI0{xz}{\sin t}t\) 求 \(\dfrac{\mathrm dz}{\mathrm dx}\)．等式
+ \(\mathrm e^z=\BookABI0{xz}{\sin t}t\) 两边对 \(x\) 求导数得\par
+\BookAGG{2.20}
+\BookAGM{\mathrm e^z\BookAGD zx=(\sin xz)\cdot\left(z+x\BookAGD zx\right)\text{，}}
+\BookAGG{2.50}
+\BookAGPrompt{解得}{\BookABMathMark{ag379d3}{\BookAGD zx=\frac{z\sin xz}{\mathrm e^z-x\sin xz}}\text{．}}
+\BookAGEqCircle{ag379d3}{eq-l13-ans-011-3}{3}
+\BookAGG{2.20}
+将\BookAGCircleRef{eq-l13-ans-011-2}{2}、\BookAGCircleRef{eq-l13-ans-011-3}{3}式代入\BookAGCircleRef{eq-l13-ans-011-1}{1}式，得\par
+\BookAGG{2.10}
+\BookAGM{\BookAGD ux=f_1'\cdot2x+f_2'\cdot\left(y+x\frac{y\cos xy}{1-x\cos xy}\right)
+ +f_3'\cdot\left(z+x\frac{z\sin xz}{\mathrm e^z-x\sin xz}\right)\text{．}}
+\end{bookAGanswer}
+\BookAGG{2.40}
+\begin{bookAGanswer}{012}
+\hspace*{14.1mm}\(\displaystyle f_x'(x,y)=2xy^2+1+\ln x,\ f_y'(x,y)=2x^2y\)．\par
+\BookAGG{2.03}
+\BookAGPrompt{\hspace*{2em}令}{\begin{cases} f_x'(x,y)=0\text{，}\\[-.65mm]f_y'(x,y)=0\text{，}\end{cases}}
+\BookAGG{1.65}
+\noindent 解得唯一驻点 \(\left(\dfrac1{\mathrm e},0\right)\)．由\par
+

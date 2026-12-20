@@ -1,0 +1,44 @@
+% 原印150续例3.1的(C)/(D)解，再同例的注1、注2；例3.2解跨151。
+\BookJPacing{19.0}\BookJPage{150}\vspace*{-.45mm}
+\BookFDisplay{\begin{aligned}
+ &\BookDEqual{$f(x+T)=f(x)$}\lim_{\Delta x\to0}\dfrac{f(x+\Delta x)-f(x)}{\Delta x}\\[4.5mm]
+ &\quad=f'(x)\text{，}
+\end{aligned}}
+\noindent 故$f'(x)$也是以$T$为周期的周期函数．\par
+\vspace{1.6mm}
+对于选项\BookCChoiceRef{D}，举反例：$f(x)=\sqrt{x}(x\in(0,1])$有界，而$f'(x)=\dfrac1{2\sqrt{x}}(x\in(0,1])$无界．应选\BookCChoiceRef{D}．\par
+\end{booksolution}
+\vspace{4.5mm}
+\begin{bookjindexednote}[top=2.0mm,bottom=3.2mm,before skip=1.8mm,after skip=6.7mm]{1}
+\fontsize{9.75bp}{22.35bp}\selectfont\setcounter{bookjsubnote}{0}
+选项\BookCChoiceRef{A}，\BookCChoiceRef{B}结论的应用见\BookJNoteExampleRef{ex-l03-001-note-example-one}{1}和\BookJNoteExampleRef{ex-l03-001-note-example-two}{2}．\par
+\BookJNoteExample{ex-l03-001-note-example-one}
+设$f(x)=\ln(1-x)-\ln(1+x)$，$-1<x<1$，则$f''(0)=$\BookJQuestionBlank．
+\par\vspace{3.85mm}\indent
+\BookFAnswerCue{解}$f(x)=\BookBoxHand[above]{$\displaystyle\ln\dfrac{1-x}{1+x}$}{奇}$（每求导一次，奇偶性互换一次），故$f''(x)$是奇函数，所以$f''(0)=0$．\par
+\vspace{3.0mm}
+\BookJNoteExample{ex-l03-001-note-example-two}
+设$f(x)=\dfrac1{2^x+1}$，$x\in\mathbf R$，则$f^{(4)}(0)=$\BookJQuestionBlank．\par
+\vspace{3.8mm}\indent
+\BookFAnswerCue{解}$f(x)=\dfrac1{2^x+1}-\dfrac12+\dfrac12=g(x)+\dfrac12$．\par
+\vspace{3.6mm}
+因为$g(-x)+g(x)=\dfrac1{2^{-x}+1}-\dfrac12+\dfrac1{2^x+1}-\dfrac12
+=\dfrac{2^x}{2^x+1}+\dfrac1{2^x+1}-1=0$，所以$g(x)$是奇函数，于是$g^{(4)}(x)$是奇函数，即$g^{(4)}(0)=0$，所以$f^{(4)}(0)=g^{(4)}(0)=0$．\par
+\end{bookjindexednote}
+\begin{bookjindexednote}[top=2.4mm,bottom=3.25mm,before skip=2.3mm,after skip=3.7mm]{2}
+由\BookJRef{ex-l03-001}{例3.1}结论，若$f(x)=\sin(\cos x)+\cos(\sin x)$，则$f^{(5)}(2\pi)=$\BookJQuestionBlank．\par
+\indent\BookFAnswerCue{分析}利用函数的奇偶性、周期性．\par
+\indent 复合函数奇偶性：外偶则偶，外奇内奇为奇，外奇内偶为偶．\par
+\indent\BookFAnswerCue{解}$f(x)={}$\BookCArrowUnder{$\sin(\cos x)$}{偶}$+{}$\BookCArrowUnder{$\cos(\sin x)$}{偶}为偶函数，故$f^{(5)}(x)$为奇函数，因为$f(x)$的周期为$2\pi$，故$f^{(5)}(2\pi)=f^{(5)}(0)=0$．
+\end{bookjindexednote}
+\end{bookexample}
+\begin{bookexample}{ex-l03-002}
+设$f(x)$是二阶可导且以$2$为周期的奇函数，$f\left(\dfrac12\right)>0$，$f'\left(\dfrac12\right)>0$，记
+$M=f\left(-\dfrac12\right)$，$N=f'\left(\dfrac32\right)$，$K=f''(0)$．则（\hspace{2em}）．
+\BookCChoicesFour{$M<N<K$}{$M>N>K$}{$M<K<N$}{$M>K>N$}
+\begin{booksolution}应选\BookCChoiceRef{C}．\par
+\vspace{1.35mm}
+\noindent\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{由$f(x)$为奇函数，则$f\left(-\dfrac12\right)=-f\left(\dfrac12\right)<0$．根据\BookJRef{choose-l3-1-B}{例3.1(B)}选项的结论，知$f'(x)$为偶函数，由\BookJRef{choose-l3-1-A}{例3.1(A)}}\par
+\noindent\BookCBoundedLine{\linewidth}{选项的结论，知$f''(x)$为奇函数（事实上，\BookCArrowUnder{若$f(x)$无穷阶可导，则每求导一次，奇偶性即互换一次}{必背结论}），}\par
+\noindent 由$f''(x)$存在，故$f''(0)=0$．\par
+

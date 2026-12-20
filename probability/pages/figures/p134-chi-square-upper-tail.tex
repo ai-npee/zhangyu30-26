@@ -1,0 +1,17 @@
+% Figure 6-1: a chi-square density at representative n=6; source labels keep generic n>2.
+\begin{tikzpicture}[x=2.96mm,y=10.8mm,line cap=round,line join=round,line width=.47pt]
+ \useasboundingbox(-.42,-.92)rectangle(12.3,2.18);
+ \fill[black!19] (7.50,0)--plot[domain=7.5:11.85,samples=38,smooth,variable=\z]
+  ({\z},{.60*\z*\z*exp(-\z/2)})--(11.85,0)--cycle;
+ \draw[line width=.58pt] plot[domain=0:11.87,samples=91,smooth,variable=\z]
+  ({\z},{.60*\z*\z*exp(-\z/2)});
+ \draw[-{Straight Barb[length=1.25mm]},line width=.48pt](-.15,0)--(12.3,0);
+ \draw[-{Straight Barb[length=1.25mm]},line width=.48pt](0,-.03)--(0,2.12);
+ \draw[line width=.42pt](7.50,0)--(7.50,{.60*7.5*7.5*exp(-7.5/2)});
+ \node[anchor=west,inner sep=.32mm,font=\fontsize{8.35bp}{9.6bp}\selectfont]at(.1,1.97){$f(x)$};
+ \node[anchor=north east,inner sep=.13mm,font=\fontsize{8.35bp}{9.6bp}\selectfont]at(.04,-.04){$O$};
+ \node[anchor=west,inner sep=.10mm,font=\fontsize{8.35bp}{9.6bp}\selectfont]at(12.25,-.15){$x$};
+ \node[anchor=north,inner sep=.11mm,font=\fontsize{8.3bp}{9.6bp}\selectfont]at(7.58,-.06){$\chi_\alpha^2(n)$};
+ \node[inner sep=.08mm,font=\fontsize{8.2bp}{9.5bp}\selectfont]at(8.5,.24){$\alpha$};
+ \node[inner sep=.06mm,font=\fontsize{8.25bp}{9.6bp}\selectfont]at(6.0,-.64){$(n>2)$};
+\end{tikzpicture}

@@ -1,0 +1,21 @@
+% The author's separate blue annotation is the standard normal curve and its upper quantile.
+\begin{tikzpicture}[x=5.4mm,y=6.6mm,annotblue,line cap=round,line join=round,line width=.44pt]
+ \useasboundingbox(-2.8,-.95)rectangle(7.0,2.35);
+ \fill[annotblue!26](1.13,0)--plot[domain=1.13:2.57,samples=34,smooth,variable=\z]
+  ({\z},{.97*exp(-\z*\z/2)})--(2.57,0)--cycle;
+ \draw[line width=.53pt]plot[domain=-2.55:2.57,samples=67,smooth,variable=\z]
+  ({\z},{.97*exp(-\z*\z/2)});
+ \draw[probsixarrow](-2.75,0)--(2.88,0);
+ \draw[probsixarrow](0,-.82)--(0,2.04);
+ \draw(1.13,0)--(1.13,{.97*exp(-1.13*1.13/2)});
+ \node[anchor=east,inner sep=.28mm,font=\bookbrush\fontsize{8.14bp}{9.7bp}\selectfont]at(-.10,1.83){$f(x)$};
+ \node[anchor=west,inner sep=.16mm,font=\bookbrush\fontsize{8.14bp}{9.7bp}\selectfont]at(.51,1.8){标准正态分布};
+ \node[anchor=north east,inner sep=.08mm,font=\bookbrush\fontsize{8.15bp}{9.7bp}\selectfont]at(-.04,-.08){$O$};
+ \node[anchor=north,inner sep=.10mm,font=\bookbrush\fontsize{8.15bp}{9.7bp}\selectfont]at(1.12,-.045){$u_\alpha$};
+ \node[anchor=west,inner sep=.12mm,font=\bookbrush\fontsize{8.15bp}{9.7bp}\selectfont]at(2.65,-.15){$x$};
+ \node[anchor=west,inner sep=.11mm,font=\bookbrush\fontsize{8.15bp}{9.7bp}\selectfont]at(1.51,.89){$\alpha$};
+ \draw[line width=.33pt](1.52,.69)--(1.47,.43);
+ \node[anchor=west,inner sep=.20mm,font=\bookbrush\fontsize{8.15bp}{9.7bp}\selectfont]at(3.85,.68){$P\{X>u_\alpha\}=\alpha$，};
+ \node[anchor=west,inner sep=.20mm,font=\bookbrush\fontsize{8.15bp}{9.7bp}\selectfont]at(3.85,-.18)
+  {\probBNineTextLink{chi6normalcurve}{chi6alpha-proof}{称$u_\alpha$为上$\alpha$分位数}};
+\end{tikzpicture}

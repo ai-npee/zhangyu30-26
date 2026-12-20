@@ -1,0 +1,12 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zy30-calculus-numbering}[2026/12/20 Foundation30 calculus reading folios]
+\RequirePackage{refcount}
+% The page counter, geometry, packet guards and recto/verso art keep the
+% original folio. Only the exported reading number moves (printed 48 -> 1).
+\newcommand*\BookEditionFolio[1]{\number\numexpr#1-47\relax}
+\newcommand*\BookEditionBodyNumbers{\gdef\thepage{\BookEditionFolio{\value{page}}}}
+\makeatletter
+\newcommand*\BookEditionRefFolio[2]{%
+  \@ifundefined{r@#1}{\BookEditionFolio{#2}}{\getpagerefnumber{#1}}}
+\makeatother
+\endinput

@@ -1,0 +1,22 @@
+% Three mutually disjoint areas for a < phi(b). In native coordinates f(x) = .105 x^2.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={inner sep=.12mm,font=\fontsize{8.15bp}{9.55bp}\selectfont}]
+ \def\ra{9.2}\def\rb{12.3}
+ \pgfmathsetmacro{\fa}{.105*\ra*\ra}
+ \pgfmathsetmacro{\fb}{.105*\rb*\rb}
+ \path[draw=none,fill=black!39](0,0)--(\ra,0)--(\ra,\fa)
+  plot[domain=9.2:0,samples=60](\x,{.105*\x*\x})--cycle;
+ \path[draw=none,fill=black!33](0,0)--(0,\fb)--(\ra,\fb)--(\ra,\fa)
+  plot[domain=9.2:0,samples=60](\x,{.105*\x*\x})--cycle;
+ \path[draw=none,fill=black!55](\ra,\fa)--(\ra,\fb)--(\rb,\fb)
+  plot[domain=12.3:9.2,samples=60](\x,{.105*\x*\x})--cycle;
+ \draw[u-blackaxis](-7.65,0)--(25.5,0)node[below right,xshift=-.47mm]{$x$};
+ \draw[u-blackaxis](0,-8.7)--(0,21.0)node[left]{$y$};
+ \draw[u-blackgraph,domain=0:13.5,samples=81]plot(\x,{.105*\x*\x});
+ \draw[densely dashed,line width=.135mm](0,\fa)--(\ra,\fa)--(\ra,0)(0,\fb)--(\rb,\fb)--(\rb,0);
+ \node[below left]at(0,0){$O$};\node[left]at(0,\fa){$f(a)$};\node[left]at(0,\fb){$b$};
+ \node[below left]at(\ra+.43,0){$a$};\node[below right]at(\rb-.48,0){$\varphi(b)$};
+ \node[right]at(13.4,19.35){$y=f(x)$（或 \(x=\varphi(y)\)）};
+ \node at(5.55,-5.0){$S_1$};\draw[u-blackgraph](5.7,-3.85)--(7.2,2.0);
+ \node at(4.15,21.05){$S_2$};\draw[u-blackgraph](4.1,19.55)--(3.63,12.9);
+ \node at(11.0,19.08){$S_3$};\draw[u-blackgraph](10.92,17.8)--(10.52,14.5);
+\end{tikzpicture}

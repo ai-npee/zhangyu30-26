@@ -1,0 +1,41 @@
+% Editable coordinate charts, drawn from printed folio 402.
+\BookAJGraph{line}{1}{%
+\BookAJP{14.3}{14.3}{-0.36}{1.75}{-0.43}{1.56}{%
+\path[ajarea](0,0)rectangle(1,1);
+ \BookAJLabel{north west}{(.015,-.014)}{O}\BookAJLabel{north}{(1,-.029)}1\BookAJLabel{east}{(0,1)}1}}
+
+\BookAJGraph{line}{2}{%
+\BookAJP{14.6}{14.6}{-0.41}{1.63}{-0.33}{1.6}{%
+\path[ajarea](0,0)--(0,1)--(1,0)--cycle;
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}1\BookAJLabel{north}{(1,0)}1
+ \BookAJLabel{south west}{(.52,.46)}{x+y=1}}}
+
+\BookAJGraph{line}{3}{%
+\BookAJP{16.5}{16.5}{-0.24}{1.58}{-0.23}{1.56}{%
+\path[ajarea](0,0)--(1,0)--(1,1)--cycle;
+ \draw[ajedge](-.19,-.19)--(1.16,1.16) (1,-.22)--(1,1.16);
+ \BookAJLabel{north west}{(0,0)}O\BookAJLabel{north}{(1.09,-.01)}1
+ \BookAJLabel{west}{(1.04,.98)}{y=x}}}
+
+\BookAJGraph{line}{4}{%
+\BookAJP{6.1}{6.15}{-0.82}{3.28}{-1.35}{3.53}{%
+\path[ajarea](0,0)--(2,2)--(2,{2*sqrt(3)})--cycle;
+ \draw[ajedge](-1.27,-1.27)--(2,2) (-.64,{-sqrt(3)*.64})--(2,{2*sqrt(3)}) (2,0)--(2,2);
+ \BookAJLabel{south east}{(0,0)}O\BookAJLabel{north}{(2,0)}2
+ \BookAJLabel{west}{(2.13,1.58)}{y=x}\BookAJLabel{west}{(.15,3.20)}{y=\sqrt3 x}}}
+
+\BookAJGraph{line}{5}{%
+\BookAJP{11.4}{10.55}{-0.69}{3.76}{-0.78}{1.72}{%
+\path[ajarea](0,0)rectangle(3.141593,1);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}1
+ \BookAJLabel{north}{(3.141593,0)}{\pi}}}
+
+\BookAJGraph{line}{6}{%
+\BookAJP{8.05}{8}{-0.68}{3}{-0.67}{2.71}{%
+\path[ajarea](0,1)--(0,2)--(2,0)--(1,0)--cycle;
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}1\BookAJLabel{east}{(0,2)}2
+ \BookAJLabel{north}{(1.06,-.01)}1\BookAJLabel{north}{(2.06,-.01)}2
+ \BookAJLabel{south west}{(1.07,.95)}{x+y=2}
+ \draw[ajedge](.59,-.40)--(.50,.50);
+ \BookAJLabel{north}{(.58,-.39)}{x+y=1}}}
+

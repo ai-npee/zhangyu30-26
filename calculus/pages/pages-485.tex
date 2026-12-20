@@ -1,0 +1,65 @@
+% 逐项求导式承484，无开放环境，后接重要展开式与跨页注。
+\BookARPage{485}{17.3}{.70}
+\BookARD{S'(x)=\left(\BookARS{a_nx^n}\right)'=\BookARS{(a_nx^n)'}=\BookARS[1]{na_nx^{n-1}}(\lvert x\rvert<R)\text{，}}
+\BookAPGap{1.65}
+\noindent 逐项求导后所得到的幂级数与原级数有\BookHUnderline{相同的收敛半径}，但\BookHUnderline{收敛域可能缩小}．\par
+\BookAPGap{2.2}
+\BookARMinor{重要展开式}{sum-important}
+\BookNOverlay{\node[anchor=west,inner sep=0pt]at([xshift=5.1mm]ar-m-sum-important.east){%
+ \BookAPBlue{左 \(\underset{\text{求和}}{\overset{\text{展开}}{\rightleftarrows}}\) 右\qquad 通过重要展开式间接求无穷级数的和函数}};}
+\BookAPGap{2.45}
+\BookARType{formula-l16-expand-exponential}{1}{\(\BookYE^x=\BookARZ{\frac{x^n}{n!}}
+ =1+x+\dfrac{x^2}{2!}+\cdots+\dfrac{x^n}{n!}+\cdots,\ -\infty<x<+\infty\)．}
+\BookAPGap{3.25}
+\BookARType{formula-l16-expand-geometric-plus}{2}{\BookNMark{ar485-plus}{\(\dfrac1{1+x}\)}
+ \(=\BookARZ{(-1)^nx^n}=1-x+x^2-x^3+\cdots+(-1)^nx^n+\cdots,\ -1<x<1\)．}
+\BookAPGap{3.25}
+\BookARType{formula-l16-expand-geometric-minus}{3}{\(\dfrac1{1-x}=\BookARZ{x^n}=1+x+x^2+\cdots+x^n+\cdots,\ -1<x<1\)．}
+\BookAPGap{2.85}
+\BookARType{formula-l16-expand-log}{4}{\BookNMark{ar485-log}{\(\ln(1+x)\)}
+ \(=\BookARZ[1]{(-1)^{n-1}\dfrac{x^n}{n}}=x-\dfrac{x^2}2+\dfrac{x^3}3-\dfrac{x^4}4
+ +\cdots+(-1)^{n-1}\dfrac{x^n}{n}+\cdots,\ \BookHUnderline{\(-1<x\leqslant1\)}\)．}
+\BookNOverlay{%
+ \draw[harr]([xshift=-4.6mm]ar485-plus.west) to[bend right=11]
+ node[left,inner sep=.35mm] {\BookAPBlue{\shortstack{逐\\项\\积\\分}}}
+ ([xshift=-4.6mm]ar485-log.west);
+ \node[anchor=north west,inner sep=0pt,align=left]at([xshift=116.4mm,yshift=-.25mm]ar485-log.west)
+ {\BookAPBlue{\shortstack[l]{\(\Rightarrow\BookARZ[1]{\frac{(-x)^n}{n}}=-\ln(1+x)\text{，}\)\\[1mm]
+ \(\BookARZ[1]{(-1)^{n-1}\frac{(-x)^n}{n}}=\ln(1-x)\text{，}\)\\[1mm]
+ \(\BookARZ[1]{\frac{x^n}{n}}=-\ln(1-x)\)}}};}
+\BookAPGap{3.1}
+\BookARType{formula-l16-expand-sine}{5}{\BookNMark{ar485-sine}{\(\sin x\)}\(=\BookARZ{(-1)^n\frac{x^{2n+1}}{(2n+1)!}}\)}
+\BookARD{=x-\frac{x^3}{3!}+\frac{x^5}{5!}-\frac{x^7}{7!}+\cdots+(-1)^n\frac{x^{2n+1}}{(2n+1)!}
+ +\cdots,\quad -\infty<x<+\infty\text{．}}
+\BookAPGap{2.95}
+\BookARType{formula-l16-expand-cosine}{6}{\BookNMark{ar485-cos}{\(\cos x\)}\(=\BookARZ{(-1)^n\frac{x^{2n}}{(2n)!}}\)}
+\BookARD{=1-\frac{x^2}{2!}+\frac{x^4}{4!}-\frac{x^6}{6!}+\cdots+(-1)^n\frac{x^{2n}}{(2n)!}
+ +\cdots,\quad -\infty<x<+\infty\text{．}}
+\BookNOverlay{\draw[harr]([xshift=-4.8mm]ar485-sine.west) to[bend right=12]
+ node[left,inner sep=.3mm] {\BookAPBlue{\shortstack{逐\\项\\求\\导}}}([xshift=-4.8mm]ar485-cos.west);}
+\BookAPGap{4.0}
+\noindent\hspace*{1.9em}\BookAAPin{formula-l16-expand-binomial}(7)\,
+\begin{minipage}{.565\linewidth}
+\resizebox{.99\linewidth}{!}{\(\displaystyle\BookHUnderline{\BookNMark{ar485-first}{\((1+x)^\alpha=1+\alpha x+\dfrac{\alpha(\alpha-1)}{2!}x^2\)}}+\cdots+
+ \frac{\alpha(\alpha-1)\cdots(\alpha-n+1)}{n!}x^n+\cdots\text{，}\)}
+\end{minipage}\hfill
+\begin{minipage}{.35\linewidth}
+\resizebox{.98\linewidth}{!}{\(\begin{cases}
+ x\in(-1,1),&\text{当 }\alpha\leqslant-1\text{ 时，}\\
+ x\in(-1,1],&\text{当 }-1<\alpha<0\text{ 时，}\\
+ x\in[-1,1],&\text{当 }\alpha>0\text{ 且 }\alpha\notin\mathbb N_+\text{ 时，}\\
+ x\in(-\infty,+\infty),&\text{当 }\alpha\in\mathbb N_+\text{ 时．}
+ \end{cases}\)}
+\end{minipage}\par
+\BookAPPoint{ar485-first}{-3.2}{-6.3}{north west}{south}{38}{记住前3项就行}
+\BookAPGap{3.3}
+\begin{bookhcontinuednote}{note-l16-binomial-domains}
+(1)～(6)右端 \(x\) 的取值范围是指收敛域，而对于 \BookARJ{formula-l16-expand-binomial}{(7)}，问题比较复杂，
+ 其收敛区间的端点是否收敛与 \(\alpha\) 的取值有关，可以证明（这里不证）：\par
+\BookAPGap{1.1}
+\indent 当 \(\alpha\leqslant-1\) 时，收敛域为 \((-1,1)\)；\par
+\indent 当 \(-1<\alpha<0\) 时，收敛域为 \((-1,1]\)；\par
+\indent 当 \(\alpha>0\) 且 \(\alpha\notin\mathbb N_+\) 时，收敛域为 \([-1,1]\)；\par
+\indent 当 \(\alpha\in\mathbb N_+\) 时，收敛域为 \((-\infty,+\infty)\)．\par
+\indent 比如，当 \(\alpha=-1\) 时，得到\par
+\BookARD{\frac1{1+x}=1-x+x^2-x^3+\cdots+(-1)^nx^n+\cdots,\quad -1<x<1\text{；}}

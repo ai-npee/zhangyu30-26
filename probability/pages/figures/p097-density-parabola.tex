@@ -1,0 +1,10 @@
+% Fig. 3-5 uses the exact analytic curve rather than a scan or arbitrary path.
+\begin{tikzpicture}[x=1mm,y=1mm,>=Latex,line width=.49pt,
+ every node/.style={font=\normalfont\fontsize{9.08bp}{10.85bp}\selectfont,inner sep=.17mm}]
+ \useasboundingbox(-23.5,-5.1)rectangle(24.0,34.95);
+ \path[fill=gray!42](-15.6,0)--plot[domain=-15.6:15.6,samples=65,variable=\u]({\u},{16.35*(1-(\u/15.6)^2)})--(15.6,0)--cycle;
+ \draw plot[domain=-15.6:15.6,samples=65,variable=\u]({\u},{16.35*(1-(\u/15.6)^2)});
+ \draw[->](-22.5,0)--(22.5,0)node[below right]{$x$};\draw[->](0,-4.2)--(0,30.6)node[above right]{$y$};
+ \node[below]at(-16.1,0){$-1$};\node[below]at(16.0,0){$1$};\node[below left]at(0,0){$O$};
+ \node[anchor=west]at(8.1,17.3){$y=1-x^2$};
+\end{tikzpicture}

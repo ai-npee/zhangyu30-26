@@ -1,0 +1,54 @@
+% Original printed 129. Ends Example 2.4, properties (Theorems 2–4), Example 2.5, arithmetic.
+\BookHPace{17.10}\vspace*{-2.85mm}
+\noindent 可知\BookHM{\BookHLN x_{2n}\ne\BookHLN x_{2n-1}}，因此\BookHM{\BookHLN x_n}不存在，
+且当\BookHM{n\to\infty}时，\BookHM{\{x_n\}}既不是无穷大量，也不是无穷小量，它是无界变量，故选\BookHChoiceRef{D}．
+\end{booksolution}
+\end{bookexample}
+\BookHGap{.8}
+\BookHMinor{收敛数列的性质}{seq-l02-properties}{properties}
+
+\BookHTheorem{（唯一性）}{seq-l02-theorem-2}{uniqueness}
+给出数列\BookHM{\{x_n\}}，若\BookHM{\BookHLN x_n=a}（存在），则\BookHM a是唯一的．\par
+
+\BookHTheorem{（有界性）}{seq-l02-theorem-3}{boundedness}
+若数列\BookHM{\{x_n\}}极限存在，则数列\BookHM{\{x_n\}}有界．\par
+
+\BookHTheorem{（保号性）}{seq-l02-theorem-4}{sign}
+设\BookHM{\BookHLN x_n=a\BookHSign>{<}b}，则存在\BookHM{N>0}，当\BookHM{n>N}时，有\BookHM{x_n\BookHSign>{<}b}．若数列\BookHM{\{x_n\}}从某项起有\BookHM{x_n\BookHSign{\ge}{\le}b}，且\BookHM{\BookHLN x_n=a}，则\BookHM{a\BookHSign{\ge}{\le}b}，其中\BookHM b为任意实数．常考\BookHM{b=0}的情形．\par
+\BookHBlueBlock{\hfill\BookHCyan{\(\searrow\)\ 区别于函数的局部有界性和局部保号性}}
+
+脱帽解法：\BookHM{\BookHLN x_n\BookHSign>{<}a\Rightarrow x_n\BookHSign>{<}a}（严格不等）．
+
+戴帽解法：\BookHM{x_n\BookHSign{\ge}{\le}a\Rightarrow\BookHLN x_n\BookHSign{\ge}{\le}a}（非严格不等）．%
+\hfill\BookHCyan{\(\nearrow\)\ 例如：\BookHM{\BookHLN x_n>1\Rightarrow x_n>1,\quad x_n>-1\Rightarrow
+  \tikz[baseline=(exists.base)]{\node[inner sep=0pt](exists){\BookHM{\BookHLN x_n\ge-1}};\node[overlay,hlabel,below]at(exists.south){存在};}}．}\par
+
+\begin{bookexample}{ex-l02-005}
+已知\BookHM{a_n=1-\frac{(-1)^n}{n}(n=1,2,\cdots)}，则\BookHM{\{a_n\}}\BookHBlank．
+\BookHChoiceGrid{有最大值，有最小值}{有最大值，没有最小值}{没有最大值，有最小值}{没有最大值，没有最小值}
+\BookAnalysis{写出开头几项：\BookHM{1+\frac11,1-\frac12,1+\frac13,\cdots}，观察规律，发现在“\BookHM1”的附近摆动．}
+\begin{booksolution}
+应选\BookHChoiceRef{A}．
+
+\BookHM{\BookHLN a_n=1}，\BookHM{a_1=2>1}，\BookHM{a_2=1-\frac12<1}．由于\BookHM{\BookHLN(a_n-a_1)<0}，则存在\BookHM{N_1>0}，当\BookHM{n>N_1}时，
+\BookHM{a_n<a_1}．又由于\BookHM{\BookHLN(a_n-a_2)>0}，则存在\BookHM{N_2>0}，当\BookHM{n>N_2}时，
+\BookHM{a_n>a_2}．取\BookHUnderline{\BookHM{N=\max\{N_1,N_2\}}}，当\BookHM{n>N}时，\BookHM{a_n}不可能是最大、最小值，故前有限项必存在最大、最小值．
+\BookHBlueBlock{\hfill\(\nearrow\)\ 目的是保证\BookHM{N\ge N_1}且\BookHM{N\ge N_2}，于是\BookHM{n>N}时，有\BookHM{n>N_1}且\BookHM{n>N_2}\hspace{1.0mm}}
+\end{booksolution}
+\begin{bookhcontinuednote}{seq-l02-note-extrema}
+(1)\,最值是比较出来的．
+\BookHNotePart{2}此题用保号性说明了\BookHM{n>N}后的项没有资格参与比较，故前有限项必有最大、最小值．
+\end{bookhcontinuednote}
+\end{bookexample}
+
+\BookHMinor{极限四则运算规则}{seq-l02-rules}{rules}
+\noindent\begin{minipage}[t]{.335\linewidth}\vspace{0pt}\setlength\parindent{2em}
+ \indent 设\BookHM{\BookHLN x_n=a}，\BookHM{\BookHLN y_n=b}，则\par
+ \BookHGap{1.35}
+ \indent(1)\ \BookHM{\BookHLN(x_n\pm y_n)=a\pm b}；\par
+ \BookHGap{1.35}
+ \indent(2)\ \BookHM{\BookHLN x_ny_n=ab}；\par
+ \BookHGap{1.35}
+ \indent(3)\ 若\BookHM{b\ne0}，则\BookHM{\BookHLN\frac{x_n}{y_n}=\frac ab}．\par
+\end{minipage}\hfill
+\begin{minipage}[t]{.63\linewidth}\vspace{0pt}\input{figures/fig-p129-four-rules.tex}\end{minipage}\par

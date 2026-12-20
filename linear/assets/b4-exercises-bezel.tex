@@ -1,0 +1,28 @@
+% Vector reconstruction of printed 37/38 exercise/answer ornaments.
+\newcommand\LVPracticeBand[2]{%
+ \LinAt{lin-b4-practice}
+ \pdfbookmark[1]{基础习题精练}{lin-b4-practice-bm}
+ \begin{scope}[shift={(#1,#2)},x=1mm,y=1mm]
+  \draw[LinR3Pen!67,rounded corners=.20mm,line width=.145mm]
+      (-1.05,.7)--(-1.40,.7)--(-1.40,1.45)--(.28,1.45)--(.28,0)--(153,0)--(153,1.95)--(154.15,1.95)--(154.15,.95)--(153.8,.95);
+  \draw[LinR3Pen!62,line width=.114mm](81.1,-1.07)--(149.35,-1.07);
+  \path[fill=white,draw=LinR3Pen!55,rounded corners=.32mm,line width=.64mm]
+      (2.65,-1.2)..controls(6.9,-1.46)and(9.4,-.65)..(12.3,.34)
+          --(10.25,6.30)..controls(7.0,5.0)and(4.65,4.65)..(1.05,4.75)--cycle;
+  \draw[LinR3Pen,line width=.76mm,line cap=round](6.25,1.45)--(12.35,7.55);
+  \fill[bookblue!73!white](6.25,1.45)--(6.55,2.70)--(7.41,2.06)--cycle;
+  \node[anchor=base west,font=\CJKfamily{linearchapter}\fontsize{13.85bp}{14.7bp}\selectfont,text=booklabelblue]at(13.75,2.55){基础习题精练};
+ \end{scope}}
+\newcommand\LVPracticeTile[4]{%
+  \LinAt{#4}\pdfbookmark[1]{#3}{#4-bm}
+  \begin{scope}[shift={(#1,#2)},x=1mm,y=-1mm]
+   \path[fill=LTNoteBG](-13.1,-3.45)rectangle(13.1,3.45);
+   \draw[LinR3Pen,line width=.19mm,rounded corners=.16mm]
+     (-10.85,-2.68)--(10.85,-2.68)..controls(10.9,-2.08)and(11.3,-1.56)..(12.11,-1.45)
+     --(12.11,1.45)..controls(11.30,1.56)and(10.9,2.08)..(10.85,2.68)
+     --(-10.85,2.68)..controls(-10.9,2.08)and(-11.3,1.56)..(-12.11,1.45)
+     --(-12.11,-1.45)..controls(-11.30,-1.56)and(-10.9,-2.08)..(-10.85,-2.68)--cycle;
+   \foreach\x in{-12.15,12.15}\foreach\y in{-2.48,2.48}{\fill[LinR3Pen](\x,\y)circle(.18mm);}
+   \node[font=\CJKfamily{linearchapter}\fontsize{12.25bp}{13.1bp}\selectfont,text=booklabelblue]at(0,.02){#3};
+  \end{scope}}
+

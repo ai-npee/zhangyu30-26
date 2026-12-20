@@ -1,0 +1,47 @@
+% Printed 141, physical 149. End numbered Note 2. Source p142 actually starts new Section III.
+\LinCanvasBegin{226}
+\BThirteenNoteBox{0}{3.35}{152.00}{226.20}
+\BFNoteLimit{8.48}{7.71}{140.95}{\LinAt{b14-note141-star}\LinGo{b14-note140-star}{(*)} 处提出公因子 \(\lambda-1\) 是重要的，
+ 有了这一步下面就能将特征多项式完全分解，从而求出 \(\BS A\) 的}
+\BFNoteLimit{2.40}{15.76}{147.17}{全部特征值．如有考生忽略了提出公因子，或在计算 \(|\BFourteenChar|\) 时用其他方法得出}
+\LTMath{73.60}{24.14}{f(\lambda)=|\BFourteenChar|=\BFourteenCubicTwo\text{，}}
+\BFNoteLine{2.40}{32.38}{可利用上面介绍的试根法求根．因}
+\LTMath{73.60}{39.29}{1+(-6)+3+2=0\text{，}}
+\BFNoteLimit{2.40}{47.00}{147.17}{故1是 \(f(\lambda)=0\) 的一个根，从而 \(\lambda-1\) 是 \(f(\lambda)\) 的一个因式．
+ 再用多项式的带余除法}
+\LTPen{2.22}{65.00}{试出了一个根后，也可以尝试这样的思路：\\[.57mm]
+ 在行列式 \(|\BFourteenChar|=0\) 中凑出 \(\lambda-1\)}
+\LinBlueArrow(16.09,49.69)..controls(21.23,50.96)and(25.88,55.87)..(26.05,63.42);
+\begin{b14division}{72.56}{53.82}
+\BFourteenDivRow{-.89}{}{\lambda^2}{-5\lambda}{-2}
+\BFourteenDivRow{3.52}{\lambda^3}{-6\lambda^2}{+3\lambda}{+2}
+\BFourteenDivRow{7.39}{\lambda^3}{-\lambda^2}{}{}
+\BFourteenDivRow{11.32}{}{-5\lambda^2}{+3\lambda}{}
+\BFourteenDivRow{14.85}{}{-5\lambda^2}{+5\lambda}{}
+\BFourteenDivRow{18.60}{}{}{-2\lambda}{+2}
+\BFourteenDivRow{21.47}{}{}{-2\lambda}{+2}
+\BFourteenDivRow{25.41}{}{}{}{0}
+\end{b14division}
+\LTLine{98.75}{67.25}{，}
+\BFNoteLine{2.40}{88.04}{可得}
+\LTMath{73.47}{95.64}{f(\lambda)=(\lambda-1)(\lambda^2-5\lambda-2)\text{，}}
+\BFNoteLine{2.40}{106.02}{同样可求得 \(\BS A\) 的3个特征值为 \(1,\displaystyle\BFourteenRadRoot{+},\displaystyle\BFourteenRadRoot{-}\)．}
+\BFNoteLine{8.48}{115.84}{其实，还有一个定理可供考生试根：}
+\BFNoteLine{8.48}{122.24}{\LinAt{b14-rational-root-thm}\LinGo{b14-rational-root-firstuse}{\BNTerm{定理}}\quad 设}
+\LTMath{73.94}{129.71}{f(x)=1\cdot x^k+a_{k-1}x^{k-1}+\cdots+a_1x+a_0}
+\BFNoteLimit{2.40}{138.03}{147.17}{是系数 \(a_i(i=0,1,2,\cdots,k-1)\) 都是整数的多项式，则 \(f(x)=0\)
+ 的有理根都是整数，且均是 \(a_0\) 的因子．}
+\BFNoteLine{8.48}{145.73}{例如，设3阶方阵 \(\BS A\) 的特征多项式为}
+\LTMath{73.59}{153.24}{f(\lambda)=|\BFourteenChar|=\BFourteenCubicThree\text{，}}
+\BFNoteLine{2.40}{161.36}{求矩阵 \(\BS A\) 的特征值．}
+\BFNoteLimit{8.48}{168.62}{140.95}{\BNTerm{解}\quad 根据\LinAt{b14-rational-root-firstuse}
+ \LinGo{b14-rational-root-thm}{上述定理}，\(f(\lambda)=0\) 的有理根只可能是 \(\pm1,\pm2\)．计算得}
+\LTMath{73.57}{176.12}{f(1)=2\ne0\text{，}\ f(-1)=-6\ne0\text{，}}
+\LTMath{73.57}{183.80}{f(2)=0\text{，}\ f(-2)=-28\ne0\text{，}}
+\BFNoteLimit{2.40}{192.11}{147.17}{故 \(f(\lambda)=0\) 的有理根只有一个，即 \(\lambda_1=2\)．从而
+ \(\lambda-2\) 是 \(f(\lambda)\) 的一个因式．用多项式的带余除法可得}
+\LTMath{73.52}{200.00}{f(\lambda)=(\lambda-2)(\lambda^2-2\lambda-1)\text{．}}
+\BFNoteLine{8.48}{208.03}{对二次多项式方程 \(\lambda^2-2\lambda-1=0\) 用求根公式得出两个根为}
+\LTMath{73.55}{216.08}{\lambda_2=1+\sqrt2\text{，}\ \lambda_3=1-\sqrt2\text{．}}
+\BFNoteLine{8.48}{223.04}{综上可知，\(\BS A\) 的3个特征值为 \(2,1+\sqrt2,1-\sqrt2\)．}
+\LinCanvasEnd

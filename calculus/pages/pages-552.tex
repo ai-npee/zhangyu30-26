@@ -1,0 +1,95 @@
+% 原印552：例18.8–18.10，真正一个带(*)的连续长等，末青注续553。
+\BookAYPage{552}{15.25}{.32}
+\begin{bookexample}{ex-l18-008}
+已知曲线 \(L:y=x^2(0\leqslant x\leqslant\sqrt2)\)，则
+ \(\displaystyle\BookAYS L{x\BookAYds}=\)\BookWBlank．
+\begin{booknanalysis}
+利用\BookAYJ{note-l18-curve-three-step}{“一投二代三计算”}的口诀计算\BookAYJ{part-l18-curve-first-explicit}{直角坐标系下的第一型曲线积分}．
+\end{booknanalysis}
+\begin{booksolution}
+应填 \(\dfrac{13}{6}\)．\par
+\BookAYG{3.5}
+\BookAYD{\begin{aligned}
+\BookAYS L{x\BookAYds}&=\int_0^{\sqrt2}\BookNMark{ay552-differential}{\(x\sqrt{1+(2x)^2}\BookAYd x\)}
+ =\frac18\int_0^{\sqrt2}\BookNMark{ay552-differential-new}{\(\sqrt{1+4x^2}\BookAYd(1+4x^2)\)}\\[1.55mm]
+ &=\left.\frac1{12}(1+4x^2)^{\frac32}\right|_0^{\sqrt2}=\frac{13}{6}\text{．}
+\end{aligned}}
+\BookNOverlay{\draw[at arrow]([yshift=1.2mm]ay552-differential.north east)to[out=31,in=156]([yshift=1.1mm]ay552-differential-new.north west);
+ \node[at text,anchor=south]at([xshift=11.5mm,yshift=5.1mm]ay552-differential.north east){凑微分};}
+\end{booksolution}
+\end{bookexample}
+\BookATPace{15.25}
+\BookAYG{1.9}
+\begin{bookexample}{ex-l18-009}
+设 \(L:x^2+y^2=-2y\)，则
+ \(\displaystyle I=\BookNMark{ay552-closed}{\(\displaystyle\oint_L\)}\sqrt{x^2+y^2}\BookAYds=\)\BookWBlank．
+\BookNOverlay{\node[at text,anchor=north west]at([xshift=3mm,yshift=-2.0mm]ay552-closed.south east){\(\oint\to\)封闭曲线的专用符号};}
+\BookAYG{6.0}
+\begin{booknanalysis}
+根据曲线 \(L\) 及被积函数的表达式，不难发现都含有平方和，所以本题不宜用直角坐标计算，故采用\BookAYJ{part-l18-curve-first-polar}{极坐标解题}．
+\end{booknanalysis}
+\begin{booksolution}
+应填 \(8\)．\par
+\BookAYG{1.75}
+\indent 将曲线方程用极坐标表示：
+ \(r=\BookNUnder{ay552-polar-source}{\(-2\sin\theta\)}(-\pi\leqslant\theta\leqslant0)\)，则\par
+\BookAPPoint{ay552-polar-source}{5.4}{9.8}{south west}{north}{81}{\(r\) 是 \(\theta\) 的函数．\\
+ 由 \(x^2+y^2=-2y\Rightarrow r^2=-2r\sin\theta\Rightarrow r=-2\sin\theta\)}
+\BookAYG{1.1}
+\BookAYD{\BookNUnder{ay552-polar-sub}{\(x=r\cos\theta,\ y=r\sin\theta\)}\,,\ 
+ \BookNUnder{ay552-polar-ds}{\(\displaystyle\BookAYds=\sqrt{[r(\theta)]^2+[r'(\theta)]^2}\BookAYd\theta
+ =\sqrt{4\sin^2\theta+4\cos^2\theta}\BookAYd\theta=2\BookAYd\theta\)}\text{．}}
+\BookAPPoint{ay552-polar-ds}{8.25}{6.0}{south west}{north}{23}{三计算}
+\BookAYG{.95}
+\BookAASpread{.745}{%
+ \noindent 故\par
+ \BookAYG{2.45}
+ \BookAYD{I=\BookNMark{ay552-proj}{\(\displaystyle\int_{-\pi}^0\)}
+ \BookNUnder{ay552-polar-target}{\((-2\sin\theta)\)}\cdot2\BookAYd\theta
+ =-4\BookNUnder{ay552-polar-arc}{\(\displaystyle\int_{-\pi}^0\sin\theta\BookAYd\theta\)}=8\text{．}}
+ \BookAPPoint{ay552-proj}{7.9}{7.8}{south west}{north}{52}{一投，\(\displaystyle I=\int_{-\pi}^0 r\cdot2\BookAYd\theta\)}
+ \BookNOverlay{\draw[at arrow,rounded corners=3.8mm](ay552-polar-sub.south)
+ --([xshift=-10.7mm,yshift=-10.8mm]ay552-polar-sub.south)
+ --([xshift=-10.7mm,yshift=-19.2mm]ay552-polar-sub.south)
+ --([xshift=-2.0mm,yshift=-4.2mm]ay552-polar-target.south)
+ --([xshift=1.25mm]ay552-polar-target.south);
+ \node[at text,anchor=north]at([xshift=-13.8mm,yshift=-9.95mm]ay552-polar-sub.south){二代};
+ \node[at text,anchor=north]at([yshift=-1.3mm]ay552-polar-arc.south){一个拱的面积是\(2\)};}
+}{\BookNCentre{\BookAYArt{p552-polar}}}
+\end{booksolution}
+\end{bookexample}
+\BookATPace{15.25}
+\BookAYG{2.05}
+\begin{bookexample}{ex-l18-010}
+设 \(\Gamma\) 是空间曲线
+ \(\begin{cases}x^2+y^2+z^2=1,\\x+y+z=0,\end{cases}\)
+ 则 \(\displaystyle\BookAYCircInt\Gamma{(x^2+y^2)\BookAYds}=\)\BookWBlank．
+\begin{booknanalysis}
+空间曲线是过原点的平面切球心在原点的单位球面所切出的一个大圆，且 \(x,y,z\) 地位相等，故可以考虑用\BookAYJ{part-l18-curve-first-cyclic-symmetry}{轮换对称性}．后续所有积分，首先考虑用性质进行化简．
+\end{booknanalysis}
+\begin{booksolution}
+应填 \(\dfrac43\pi\)．\par
+\BookAYG{1.15}
+\indent 由轮换对称性知 \(\displaystyle\BookAYCircInt\Gamma{x^2\BookAYds}
+ =\BookAYCircInt\Gamma{y^2\BookAYds}=\BookAYCircInt\Gamma{z^2\BookAYds}\)，于是\par
+\BookAYG{1.05}
+\BookAYD{\begin{aligned}
+ \BookAYCircInt\Gamma{(x^2+y^2)\BookAYds}&=\BookAYCircInt\Gamma{x^2\BookAYds}+\BookAYCircInt\Gamma{y^2\BookAYds}\\[1.45mm]
+ &=2\BookAYCircInt\Gamma{x^2\BookAYds}=\frac23\left(\BookAYCircInt\Gamma{x^2\BookAYds}
+      +\BookAYCircInt\Gamma{y^2\BookAYds}+\BookAYCircInt\Gamma{z^2\BookAYds}\right)\\[1.45mm]
+ &=\frac23\BookAYCircInt\Gamma{(x^2+y^2+z^2)\BookAYds}
+ \BookAYK{eq-l18-010-star}\BookTransformEquals<7.4mm>{\BookAYJ{note-l18-010-curve-on-sphere}{\(\text{(*)}\)}}
+ \frac23\BookAYCircInt\Gamma{1\BookAYds}=\frac23\times2\pi\times1=\frac43\pi\text{．}
+\end{aligned}}
+\end{booksolution}
+\end{bookexample}
+\BookATPace{15.25}
+\begin{bookhcontinuednote}{note-l18-010-solid-vs-curve}
+ \BookAYPanelSpace{15.7}{.37}{2}
+ \BookNNotePartStart\BookAYK{note-l18-010-ball}\BookNNotePart
+ \hangindent=-28mm\hangafter=-2
+ \BookNMark{ay552-ball-note}{\(\Omega:x^2+y^2+z^2\leqslant1\)}，不止包括曲面 \(x^2+y^2+z^2=1\)，还包括曲面内部，
+ 即三重积分的积分区域 \(\Omega:x^2+y^2+z^2\leqslant1\) 为实心球体．\par
+ \begingroup\sbox{\BookATArtBoxTmp}{\def\BookAYBallMode{1}\BookAYArt{p552-553-spheres}}
+ \BookNOverlay{\node[anchor=west,inner sep=0pt]at([xshift=104.15mm,yshift=-2.90mm]ay552-ball-note.west){\usebox{\BookATArtBoxTmp}};}
+ \endgroup

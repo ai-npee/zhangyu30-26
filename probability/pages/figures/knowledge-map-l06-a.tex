@@ -1,0 +1,78 @@
+% The genuine first leaf of the Lecture 6 map. All untranscribed subsection targets remain guarded.
+\begin{tikzpicture}[remember picture,overlay,line cap=round,line join=round]
+\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+ \ZYThirtyColumnAt{structure}{16.95,76.9}{149.85mm}
+
+ \probSixMapRoot{l6population}{16.95}{99.35}{总体与样本}
+ \probSixNode{l6populationconcept}{44.2}{90.05}{总体}
+ \probSixNode{l6sample}{44.2}{99.35}{样本}
+ \probSixNode{l6samplelaw}{44.2}{107.8}{样本的分布（iid）}
+ \probSixMapRoot{l6statistics}{16.95}{143.3}{统计量及其分布}
+ \probSixNode{l6statdefinition}{51.2}{117.2}{统计量}
+ \probSixNode{l6commonstat}{51.2}{127.0}{常用统计量}
+ \probSixNode{l6samplefeatures}{77.25}{117.2}{样本数字特征}
+ \probSixNode{l6order}{77.25}{125.35}{顺序统计量}
+ \probSixNode{l6statproperties}{77.25}{133.45}{性质}
+ \probSixNode{l6sampmean}{109.1}{101.1}{样本均值}
+ \probSixNode{l6sampvar}{109.1}{109.0}{样本方差}
+ \probSixNode{l6sampstd}{109.1}{117.2}{样本标准差}
+ \probSixNode{l6rawmoment}{109.1}{125.35}{样本$k$阶（原点）矩}
+ \probSixNode{l6centralmoment}{109.1}{133.45}{样本$k$阶中心矩}
+ \probSixNode{l6three}{51.2}{152.1}{三大分布}
+ \probSixNode{l6chi}{74.9}{143.7}{$\chi^2$分布}
+ \probSixNode{l6t}{74.9}{152.1}{$t$分布}
+ \probSixNode{l6f}{74.9}{160.25}{$F$分布}
+ \probSixNode{l6normalresults}{51.2}{168.85}{正态总体下的常用结论}
+
+ \probSixMapRoot{l6point}{16.95}{204.45}{参数的点估计}
+ \probSixNode{l6pointconcept}{47.35}{179.3}{概念}
+ \probSixNode{l6pointmethods}{47.35}{190.55}{方法}
+ \probSixNode{l6momentestimate}{63.65}{186.5}{矩估计法}
+ \probSixNode{l6mle}{63.65}{194.1}{最大似然估计法}
+ \probSixNode{l6criterion}{47.35}{204.45}{估计量的评价标准（仅数学一）}
+ \probSixNode{l6unbiased}{105.45}{197.05}{无偏性}
+ \probSixNode{l6efficient}{105.45}{204.45}{有效性（最小方差性）}
+ \probSixNode{l6consistent}{105.45}{212.3}{一致性（相合性）}
+ \probSixNode{l6estmoments}{47.35}{229.45}{估计量的数字特征与收敛性（仅数学三）}
+ \probSixNode{l6estmean}{120.0}{221.5}{求$E\hat\theta$}
+ \probSixNode{l6estvar}{120.0}{229.45}{求$D\hat\theta$}
+ \probSixNode{l6estconverge}{120.0}{237.22}{验证是否有$\hat\theta\probPto\theta$}
+
+ \begin{scope}[on background layer]
+  \draw[zy30 map branch=.48pt](13.65,99.35)--(13.65,204.45);
+  \foreach \N in {l6population,l6statistics,l6point}{\probSixLeaf{13.65}{\N}}
+  \probSixBranch{l6population}{40.95}{l6populationconcept}{l6samplelaw}
+  \foreach \N in {l6populationconcept,l6sample,l6samplelaw}{\probSixLeaf{40.95}{\N}}
+  \probSixBranch{l6statistics}{47.9}{l6statdefinition}{l6normalresults}
+  \foreach \N in {l6statdefinition,l6commonstat,l6three,l6normalresults}{\probSixLeaf{47.9}{\N}}
+  \probSixBranch{l6commonstat}{74.15}{l6samplefeatures}{l6statproperties}
+  \foreach \N in {l6samplefeatures,l6order,l6statproperties}{\probSixLeaf{74.15}{\N}}
+  \probSixBranch{l6samplefeatures}{106.1}{l6sampmean}{l6centralmoment}
+  \foreach \N in {l6sampmean,l6sampvar,l6sampstd,l6rawmoment,l6centralmoment}{\probSixLeaf{106.1}{\N}}
+  \probSixBranch{l6three}{71.8}{l6chi}{l6f}
+  \foreach \N in {l6chi,l6t,l6f}{\probSixLeaf{71.8}{\N}}
+  \probSixBranch{l6point}{44.23}{l6pointconcept}{l6estmoments}
+  \foreach \N in {l6pointconcept,l6pointmethods,l6criterion,l6estmoments}{\probSixLeaf{44.23}{\N}}
+  \probSixBranch{l6pointmethods}{60.65}{l6momentestimate}{l6mle}
+  \foreach \N in {l6momentestimate,l6mle}{\probSixLeaf{60.65}{\N}}
+  \probSixBranch{l6criterion}{102.45}{l6unbiased}{l6consistent}
+  \foreach \N in {l6unbiased,l6efficient,l6consistent}{\probSixLeaf{102.45}{\N}}
+  \probSixBranch{l6estmoments}{116.85}{l6estmean}{l6estconverge}
+  \foreach \N in {l6estmean,l6estvar,l6estconverge}{\probSixLeaf{116.85}{\N}}
+ \end{scope}
+ \node[probsixnote](l6sampleblue)at(64.15,100.9){简单随机抽样\\（独立同分布）};
+ \draw[probsixarrow](l6sample.east)--(l6sampleblue.west);
+ \draw[decorate,decoration={brace,amplitude=2.0mm},ruleblue,line width=.53pt](89.2,140.9)--(89.2,163.2);
+ \node[probsixnote](l6fourdists)at(93.7,151.75){+正态分布，称为四大分布};
+ \node[probsixnote](l6examask)at(109.7,145.08){考研常考};
+ \draw[probsixarrow]([xshift=8.0mm]l6fourdists.north west)to[out=28,in=179](l6examask.west);
+ \node[probsixnote](l6decisionblue)at(98.9,168.7){用于解决区间估计和\\假设检验的问题};
+ \draw[probsixarrow](l6normalresults.east)--(l6decisionblue.west);
+ \begin{scope}[on background layer]
+ \draw[probsixbranch](l6unbiased.east)to[out=4,in=34,looseness=1.65](l6estmean.east);
+ \draw[probsixbranch](l6efficient.east)to[out=-48,in=36,looseness=1.1](l6estvar.east);
+ \draw[probsixbranch](l6consistent.east)to[out=-15,in=90,looseness=1.25](l6estconverge.north east);
+ \end{scope}
+ \node[probsixnote]at(148.55,211.12){这几个连线\\相互对应，\\数学一无偏性\\对应数学三$E\hat\theta$，\\以此类推};
+\end{scope}
+\end{tikzpicture}

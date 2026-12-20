@@ -1,0 +1,59 @@
+% 原印710：第五组12、13及14起；两处“令”保留说明式连续长等号。
+\BookBNPage{710}{16.6}{-0.65}{1.244}
+\begin{bookBJIntegralAnswer}{012}
+ \BookBNMethod{一}换元法．\par
+ \BookBNG{1.55}
+ \BookBNT{令 \(\BookBNcsc ax=t,\ ax=\csc t\)，}
+ \BookBNG{2.55}
+ \BookBNAt{30.50}{\BookBNorig=\frac1a\BookBNJ{t}{(\csc t)}
+  =\frac1a\BookBNp{t\csc t-\BookBNJ{\csc t}{t}}
+  =\frac1at\csc t-\frac{\ln\BookBNAb{\csc t-\cot t}}{a}+C\text{．}}
+ \BookBNG{3.05}
+ \BookBNT{回代，\(\displaystyle\BookBNorig=x\BookBNcsc ax+\frac1a\ln\BookBNAb{ax+\BookBNro}+C\)．}
+ \BookBNG{2.95}
+ \BookBNT{\BookBNMethod{二}分部积分法．}
+ \BookBNG{3.05}
+ \BookBNAt{37.8}{\BookBNorig=x\BookBNcsc ax-\BookBNI{(\BookBNcsc ax)'x}
+  =x\BookBNcsc ax+\BookBNI{\frac{x}{x\BookBNro}}}
+ \BookBNG{3.25}
+ \BookBNAt{45.3}{=x\BookBNcsc ax+\frac1a\ln\BookBNAb{ax+\BookBNro}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBNG{4.9}
+\begin{bookBJIntegralAnswer}{013}
+ \BookBJLead{\BookBNI{x\arcsin ax}=\frac12\BookBNJ{\arcsin ax}{(x^2)}
+ =\frac12\BookBNp{x^2\arcsin ax-\frac1a\BookBNI{\frac{a^2x^2}{\BookBNri}}}}
+ \BookBNG{3.15}
+ \BookBNAt{44.2}{=\frac12\BookBNp{x^2\arcsin ax-\frac1a\BookBNI{\frac{a^2x^2-1}{\BookBNri}}
+ -\frac1a\BookBNF{x}{\BookBNri}}}
+ \BookBNG{2.95}
+ \BookBNAt{44.2}{=\frac{x^2}{2}\arcsin ax+\frac1{2a}\BookBNI{\BookBNri}
+ -\frac1{2a^2}\arcsin ax\text{．}}
+ \BookBNG{3.05}
+ \BookBNAt{6.8}{\text{而}\ \BookBNI{\BookBNri}\BookTransformEquals<12.5mm>{令 \(ax=\sin t\)}
+  \BookBNJ{\frac{\cos^2t}{a}}{t}
+ =\frac1{2a}\BookBNJ{(1+\cos2t)}t=\frac t{2a}+\frac{\sin2t}{4a}+C_0
+ =\frac{\arcsin ax}{2a}+\frac{x\BookBNri}{2}+C_0\text{，}}
+ \BookBNG{2.85}
+ \BookBNWhere{回代，}{33.1}{\BookBNorig=\frac{x^2}{2}\arcsin ax+\frac{\arcsin ax}{4a^2}
+  +\frac{x\BookBNri}{4a}-\frac{\arcsin ax}{2a^2}+C}
+ \BookBNG{2.45}
+ \BookBNAt{42.0}{=\frac1{4a^2}\BookBNb{(2a^2x^2-1)\arcsin ax+ax\BookBNri}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBNG{4.65}
+\begin{bookBJIntegralAnswer}{014}
+ \BookBJLead{\BookBNI{x\arccos ax}=\frac12\BookBNJ{\arccos ax}{(x^2)}
+  =\frac12\BookBNp{x^2\arccos ax+\frac1a\BookBNI{\frac{a^2x^2}{\BookBNri}}}}
+ \BookBNG{3.15}
+ \BookBNAt{44.2}{=\frac12\BookBNp{x^2\arccos ax+\frac1a\BookBNI{\frac{a^2x^2-1}{\BookBNri}}
+   +\frac1a\BookBNF{x}{\BookBNri}}}
+ \BookBNG{3.0}
+ \BookBNAt{44.2}{=\frac{x^2\arccos ax}{2}-\frac1{2a}\BookBNI{\BookBNri}
+  -\frac1{2a^2}\arccos ax\text{．}}
+ \BookBNG{3.05}
+ \BookBNAt{6.85}{\text{而}\ \BookBNI{\BookBNri}\BookTransformEquals<12.5mm>{令 \(ax=\cos t\)}
+  \frac{-1}{a}\BookBNJ{\frac{1-\cos2t}{2}}{t}
+  =-\frac t{2a}+\frac{\sin2t}{4a}+C_0
+  =-\frac{\arccos ax}{2a}+\frac{x\BookBNri}{2}+C_0\text{，回代，}}
+ \BookBNG{2.9}
+ \BookBNAt{39.0}{\BookBNorig=\frac{x^2}{2}\arccos ax+\frac{\arccos ax}{4a^2}
+    -\frac{x\BookBNri}{4a}-\frac{\arccos ax}{2a^2}+\BookBNExit{g05-014}{C}}

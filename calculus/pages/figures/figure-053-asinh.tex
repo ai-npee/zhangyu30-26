@@ -1,0 +1,7 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.19mm,>=Stealth,font=\fontsize{7.6bp}{9bp}\selectfont]
+ \draw[->](-8.6,0)--(9.6,0)node[right]{$x$};
+ \draw[->](0,-8.5)--(0,8.4)node[left]{$y$};
+ \draw[domain=-1.9:1.9,samples=51]plot({3.45*\x},{2.55*ln(\x+sqrt(1+\x*\x))});
+ \node[below right,inner sep=.3mm]at(0,0){$O$};
+ \node[below,inner sep=.15mm]at(0,-8.75){\BookPlotPart{fig-l01-hyperbolic-inverse}};
+\end{tikzpicture}

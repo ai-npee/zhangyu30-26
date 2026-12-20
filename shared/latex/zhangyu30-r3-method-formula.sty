@@ -1,0 +1,83 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zhangyu30-r3-method-formula}[2026/12/19 v0.3 Foundation 30 calculus role badges, print proof]
+\RequirePackage{tikz,xcolor,xeCJK}
+% 原印51两组实物证据：胶囊总宽18.73/12.66mm，高4.13/4.10mm。
+% 轮廓与字/图符是两种蓝；正常白底，不使用图片或透明叠色。
+\definecolor{ZYThreeRoleRim}{HTML}{407C98}
+\definecolor{ZYThreeRoleText}{HTML}{1065A9}
+\definecolor{ZYThreeRoleGlyph}{HTML}{126EAF}
+\IfFontExistsTF{Noto Sans SC Bold}
+  {\newCJKfontfamily\ZYThreeRoleFace[FakeStretch=.968]{Noto Sans SC Bold}}
+  {\IfFontExistsTF{Microsoft YaHei Bold}
+    {\newCJKfontfamily\ZYThreeRoleFace[FakeStretch=.968]{Microsoft YaHei Bold}}
+    {\IfFontExistsTF{SimHei}
+      {\newCJKfontfamily\ZYThreeRoleFace[FakeBold=1.08,FakeStretch=.968]{SimHei}}
+      {\newCJKfontfamily\ZYThreeRoleFace{FandolHei-Bold.otf}}}}
+% 叠页图符：先画斜背页和它的短隔线，再画独有的弧底前片和中心墨点。
+\newcommand\ZYThreeMethodIcon{%
+  \path[draw=ZYThreeRoleGlyph,fill=white,line width=.245mm,line join=round]
+    (1.87,1.83) .. controls (1.78,2.09) and (1.68,2.44) .. (1.72,2.64)
+    .. controls (1.74,2.77) and (1.86,2.87) .. (2.03,2.97)
+    -- (2.58,3.25) .. controls (2.72,3.34) and (2.83,3.24) .. (2.90,3.10)
+    -- (3.12,2.67) -- (2.61,2.40) -- cycle;
+  \draw[ZYThreeRoleGlyph,line width=.205mm,line cap=round]
+    (1.87,2.62) .. controls (2.02,2.76) and (2.36,2.93) .. (2.68,3.03);
+  \draw[white,line width=.102mm,line cap=round] (1.96,2.75)--(2.62,3.09);
+  \path[draw=ZYThreeRoleGlyph,fill=white,line width=.267mm,line join=round]
+    (2.01,2.46) .. controls (2.13,2.63) and (2.42,2.82) .. (2.67,2.86)
+    .. controls (2.90,2.87) and (3.11,2.69) .. (3.27,2.46)
+    .. controls (3.42,2.25) and (3.43,2.03) .. (3.37,1.80)
+    -- (3.23,1.16)
+    .. controls (2.92,1.18) and (2.60,1.32) .. (2.36,1.49)
+    .. controls (2.10,1.68) and (1.96,1.98) .. (1.94,2.17)
+    .. controls (1.92,2.29) and (1.95,2.39) .. (2.01,2.46) -- cycle;
+  \fill[ZYThreeRoleGlyph] (2.67,2.09)
+    .. controls (2.82,2.12) and (2.94,2.02) .. (2.96,1.90)
+    .. controls (2.96,1.73) and (2.87,1.65) .. (2.74,1.65)
+    .. controls (2.60,1.65) and (2.47,1.76) .. (2.46,1.90)
+    .. controls (2.43,2.03) and (2.54,2.10) .. (2.67,2.09) -- cycle;
+}
+% 两个规格相同的斜链环，各为空心、圆端；中段短桥是两环真正套合的位置。
+\newcommand\ZYThreeFormulaIcon{%
+  \begin{scope}[shift={(2.71,2.08)},rotate=43,
+    draw=ZYThreeRoleGlyph,line width=.275mm,line cap=round,line join=round]
+    \draw (-.78,-.365) -- (-.19,-.365)
+      arc[start angle=-90,end angle=90,radius=.365mm] -- (-.78,.365)
+      arc[start angle=90,end angle=270,radius=.365mm] -- cycle;
+    \draw (.18,-.292) -- (.78,-.292)
+      arc[start angle=-90,end angle=90,radius=.365mm] -- (.18,.438)
+      arc[start angle=90,end angle=270,radius=.365mm] -- cycle;
+    % On the lower crossing the left ring is in front, on the upper the right is.
+    \begin{scope}
+      \clip (-.18,-.43) rectangle (.16,-.06);
+      \draw[white,line width=.480mm] (-.28,-.365) -- (-.19,-.365)
+        arc[start angle=-90,end angle=0,radius=.365mm];
+      \draw (-.28,-.365) -- (-.19,-.365)
+        arc[start angle=-90,end angle=0,radius=.365mm];
+    \end{scope}
+  \end{scope}%
+}
+\newcommand\ZYThreeRoleCapsule[4]{%
+  % #1/#2 physical width/height in mm, including the centered stroke.
+  % #3 fixed semantic label, #4 vector glyph.
+  \tikz[x=1mm,y=1mm,baseline=1.11mm]{%
+    \pgfmathsetmacro\ztrcenter{#2/2}
+    \pgfmathsetmacro\ztrright{#1-#2/2}
+    \pgfmathsetmacro\ztrradius{#2/2-.09}
+    \path[use as bounding box] (0,0) rectangle (#1,#2);
+    \begin{scope}[overlay]
+      \path[draw=ZYThreeRoleRim,fill=white,line width=.18mm]
+        (\ztrcenter,.09) -- (\ztrright,.09)
+        arc[start angle=-90,end angle=90,radius=\ztrradius mm] --
+        (\ztrcenter,{#2-.09})
+        arc[start angle=90,end angle=270,radius=\ztrradius mm] -- cycle;
+      #4%
+      \node[anchor=west,inner sep=0pt,outer sep=0pt,text=ZYThreeRoleText,
+        font=\normalfont\ZYThreeRoleFace\fontsize{9.10bp}{10.5bp}\selectfont]
+        at (4.52,\ztrcenter) {#3};
+    \end{scope}
+  }%
+}
+\newcommand\ZYThreeMethodBadge{\ZYThreeRoleCapsule{18.73}{4.13}{方法总结}{\ZYThreeMethodIcon}}
+\newcommand\ZYThreeFormulaBadge{\ZYThreeRoleCapsule{12.66}{4.10}{公式}{\ZYThreeFormulaIcon}}
+\endinput

@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=-1mm,line width=.49pt,
+ every node/.style={inner sep=.15mm,outer sep=0pt,font=\fontsize{9.43bp}{11.4bp}\selectfont}]
+ \useasboundingbox(0,-.25)rectangle(152.1,45.2);
+ \draw (0,0)--(152,0) (0,12.2)--(152,12.2) (0,45.2)--(152,45.2)
+       (50.61,0)--(50.61,45.2) (0,0)--(50.61,12.2);
+ \node at(37.9,3.48){\probBNineTextLink{ex311table}{ex311table-text}{$Y$}};\node at(14.0,9.6){$X$};
+ \foreach \X/\Y/\E in {75.9/6.2/{$-1$},126.6/6.2/{$1$},
+  25.1/17.8/{$-1$},75.9/17.8/{\probBNineansf{\frac16}},126.6/17.8/{\probBNineansf{\frac16}},
+  25.1/28.8/{$0$},75.9/28.8/{\probBNineansf{\frac13}},126.6/28.8/{\probBNineansf{\frac16}},
+  25.1/39.85/{$1$},75.9/39.85/{$0$},126.6/39.85/{\probBNineansf{\frac16}}}{\node at(\X,\Y){\E};}
+\end{tikzpicture}

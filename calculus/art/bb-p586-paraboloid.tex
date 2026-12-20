@@ -1,0 +1,17 @@
+% 图18-28：真实圆截口 z=4，投影圆截距1，隐侧虚线与坐标轴。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-15,-14)rectangle(15,24);
+ \draw[bb hidden](0,-.15)ellipse[x radius=7.0,y radius=4.7];
+ \draw[bb hidden](-7,17.8)--(-7,0)(7,17.8)--(7,0)(0,-8.5)--(0,17.8);
+ \draw[bb hidden](-7,17.8)--(7,17.8);
+ \draw[bb line](-7,17.8)..controls(-5.3,7.6)and(-2.4,1.4)..(0,0)
+ ..controls(2.5,1.4)and(5.4,7.5)..(7,17.8);
+ \draw[bb line](0,17.8)ellipse[x radius=7,y radius=2.43];
+ \draw[bb axis](-14.2,0)--(14.2,0)node[bb small,below]{\(y\)};
+ \draw[bb axis](0,17.8)--(0,24.2)node[bb small,right]{\(z\)};
+ \draw[bb axis](0,0)--(-10.5,-11.5)node[bb small,right]{\(x\)};
+ \node[bb small,below right]at(0,0){\(O\)};
+ \node[bb small,below right]at(7,0){\(1\)};
+ \node[bb small,below]at(-3.4,-4.1){\(1\)};
+ \node[bb small,below right]at(.23,17.8){\(4\)};
+\end{tikzpicture}

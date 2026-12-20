@@ -1,0 +1,37 @@
+% 原印72。此首“(7)”接71之前的基本初等函数上层列项，不是71注中(7)。
+\BookBodyPacing{16.3}\vspace*{.18mm}
+\fontsize{9.72bp}{16.3bp}\selectfont\setlength\parskip{.38mm}\xeCJKsetup{CJKecglue={\hskip0pt plus .012em}}
+\BookElementaryItem{初等函数．}\label{elem-l01-elementary}\BookCBookmark{3}{初等函数}
+由基本初等函数经过有限次的四则运算，以及有限次的复合步骤所构成的并且可以由一个式子所表示的函数称为\textbf{初等函数}．\par
+\begin{booknotetail}[top=2.7mm,bottom=2.8mm,before skip=2.65mm,after skip=4.3mm]
+\BookBodyPartReset
+\begin{minipage}[t]{.827\linewidth}
+\BookNoteFont\fontsize{9.55bp}{17.0bp}\selectfont\setlength\parindent{2em}%
+\indent\BookNoteBadge\,\BookBodyPart 初等函数的定义域可以是一个区间，也可以是几个区间的并集，甚至可以是一些孤立的点．例如，$y=\sqrt{\cos\pi x-1}$的定义域是$x=0,\pm2,\pm4,\cdots$．\par
+\vspace{1.85mm}\noindent\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{%
+\BookStar\,\BookBodyPart 幂指函数$u(x)^{v(x)}=\mathrm e^{v(x)\ln u(x)}$也是初等函数，如$x>0$时，\BookCArrowUnder{$f(x)=x^x=\mathrm e^{x\ln x}$}{}}\linebreak
+\BookCArrowUnder{是初等函数，其图形如\BookCPlotMention{fig-l01-powpower}所示．}{}具体作图过程见\BookFutureExampleRef{ex-l05-012}{5.12}．\par
+\vspace{2.85mm}\noindent\BookSmallHand{等到学完工具后再画图，如$x^x$，$x^{2x}$，$x^{3x}$的图像都类似．}
+\end{minipage}\hfill\begin{minipage}[t]{.155\linewidth}
+\vspace{0pt}\centering\BookPlotStart{fig-l01-powpower}%
+\input{pages/figures/figure-072-powpower.tex}\BookCPlotCaption{fig-l01-powpower}
+\end{minipage}\par
+\end{booknotetail}
+\BookBodySubHeading[\BookBodyArrow{有别于初等函数的另一种重要的函数．}]{分段函数}{minpiecewise}
+\vspace{1.85mm}
+在自变量的不同变化范围中，对应法则用不同式子来表示的函数称为\textbf{分段函数}．需要强调一句，分段函数是用几个式子来表示的一个（不是几个）函数．一般来说，它不是初等函数．分段函数的典型形式如下：
+\begingroup\fontsize{9.72bp}{12.4bp}\selectfont
+\BookCDisplay{f(x)=\begin{cases}\varphi_1(x),&x>x_0,\\a,&x=x_0,\\\varphi_2(x),&x<x_0\end{cases}
+ \text{或}\ f(x)=\begin{cases}\varphi(x),&x\ne x_0,\\a,&x=x_0.\end{cases}}\endgroup
+分段函数很重要，原因在于其形式的复杂性所带来的命题的丰富性．后面会看到，不论是求极限、求导数，还是求积分，出现最多的研究对象之一便是分段函数．\par
+\vspace{.6mm}\noindent\hspace{35mm}\tikz[x=1mm,y=1mm,baseline=(n.base)]{
+ \node[inner sep=0pt](n){\BookSmallHand{分段函数是非常重要的一个命题素材．}};
+ \draw[overlay,bookline,line width=.15mm,-{Stealth[length=1.12mm]}]([xshift=5.2mm,yshift=4.2mm]n.east)to[out=-94,in=18](n.east);}\par
+下面列出三个重要的分段函数．\par\BookCItemReset
+\BookPlotStart{fig-l01-abs-sign}
+\BookCItem{\BookCCompactMath{y=|x|=\begin{cases}x,&x\geqslant0,\\-x,&x<0\end{cases}}称为\textbf{绝对值函数}，如\BookPlotPartRef{fig-l01-abs-sign}{fig-l01-absolute}所示．}{func-l01-absolute}
+\BookCBlueLine{$|x|$既然是分段函数，那它是不是初等函数呢？是，因为$|x|=\sqrt{x^2}$．一般来讲，分段函数不是初等函数，但$|x|$是一个特例．}
+\BookCItem{\BookCCompactMath{y=\operatorname{sgn}x=\begin{cases}1,&x>0,\\0,&x=0,\\-1,&x<0\end{cases}}称为\textbf{符号函数}，如\BookPlotPartRef{fig-l01-abs-sign}{fig-l01-sign}所示．对于任意实数$x$，有$x=|x|\operatorname{sgn}x$．}{func-l01-sign}
+\par\begingroup\centering\input{pages/figures/figure-072-abs-sign.tex}\par\BookPlotCaption\endgroup
+\begin{bookcleafowner}
+\BookCItem{$y=[x]$称为\textbf{取整函数}．先给出定义：设$x$为任一实数，不超过$x$的最大整数称为$x$的整数部分，记作$[x]$．如}{func-l01-floor}

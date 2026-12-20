@@ -1,0 +1,47 @@
+% Printed 128 has exercises 5.2–5.5, then the original answers divider, 5.1 and 5.2.
+\bookbody{9.54}{23.65}
+\begin{probexercise}
+设$X_1,\ X_2,\ \cdots,\ X_{100}$为来自总体$X$的简单随机样本，其中$\displaystyle P\{X=0\}=P\{X=1\}=\frac12$．
+ $\Phi(x)$表示\\
+标准正态分布函数，则利用中心极限定理可得
+ $\displaystyle P\left\{\sum_{i=1}^{100}X_i\leqslant55\right\}$的近似值为\probblankchoice．
+\bookchoices[mode=four]{$1-\Phi(1)$}{$\Phi(1)$}{$1-\Phi(0.2)$}{$\Phi(0.2)$}
+\end{probexercise}
+\begin{probexercise}
+设某种电气元件不能承受超负荷试验的概率为$0.05$．现在对$100$个这样的元件进行超负荷试验，
+以$X$表示“不能承受试验而烧毁的元件数”，则根据中心极限定理，$P\{5\leqslant X\leqslant10\}\approx$\probblank．
+\par\noindent （$\Phi(2.29)=0.989$）
+\end{probexercise}
+\begin{probexercise}
+将一枚骰子重复掷$n$次，则当$n\to\infty$时，$n$次掷出点数的算术平均值$\overline X_n$依概率收敛于\probblank．
+\end{probexercise}
+\begin{probexercise}
+假设$X_1,\ X_2,\ \cdots,\ X_n$是来自总体$X$的简单随机样本，已知$E(X^k)=\alpha_k(k=1,\ 2,\ 3,\ 4)$．
+\par 证明：当$n$充分大时，随机变量$\displaystyle Z_n=\frac1n\sum_{i=1}^nX_i^2$近似服从正态分布，并指出其分布参数．
+\end{probexercise}
+\vspace{9.9mm}
+\probPracticeTab{answers-five}{2}{解答}
+\vspace{10.0mm}
+\begin{probanswer}[(C)]
+由于$\displaystyle E\left(\sum_{i=1}^nX_i\right)=\frac n\lambda$，
+$\displaystyle D\left(\sum_{i=1}^nX_i\right)=\frac n{\lambda^2}$，因此
+$\displaystyle\lim_{n\to\infty}P\left\{\frac{\displaystyle\sum_{i=1}^nX_i-\frac n\lambda}{\frac{\sqrt n}{\lambda}}\leqslant x\right\}=\Phi(x)$，即
+\vspace{1.85mm}
+\probDisplay{\lim_{n\to\infty}P\left\{\frac{\displaystyle\lambda\sum_{i=1}^nX_i-n}{\sqrt n}\leqslant x\right\}=\Phi(x),}
+\vspace{3.5mm}
+\par\noindent 故选择(C)．
+\end{probanswer}
+\vspace{1.35mm}
+\begin{probanswer}[(B)]
+由总体的概率分布得总体的期望、方差分别为$EX=\dfrac12$，$DX=\dfrac14$，故
+\vspace{2.0mm}
+\probDisplay{E\left(\sum_{i=1}^{100}X_i\right)=50,\ D\left(\sum_{i=1}^{100}X_i\right)=25\text{．}}
+\vspace{2.0mm}
+\par 由\hyperref[l5clt]{中心极限定理}，$\displaystyle\sum_{i=1}^{100}X_i$近似服从正态分布$N(50,\ 25)$，从而有
+\vspace{2.0mm}
+\probDisplay{P\left\{\sum_{i=1}^{100}X_i\leqslant55\right\}
+ =P\left\{\frac{\displaystyle\sum_{i=1}^{100}X_i-50}{5}\leqslant\frac{55-50}{5}\right\}
+ \approx\Phi\left(\frac{55-50}{\sqrt{25}}\right)=\Phi(1),}
+\vspace{3.15mm}
+\par\noindent 故选(B)．
+\end{probanswer}

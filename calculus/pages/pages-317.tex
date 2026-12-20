@@ -1,0 +1,63 @@
+% 原印317；例10.7在解(2)“从而”处真跨页。
+\BookVPage{317}{18.25}{.62}{15.1}
+\BookAAGraph{007}
+\begin{bookhcontinuednote}{note-l10-fixed-axis-only}
+掌握住此结论，会套公式即可．\par
+\end{bookhcontinuednote}
+\BookHGap{3.35}
+\BookFormula{\(|B^3|=|B|B^2=B^2|B|\)．}
+\BookHGap{2.65}
+\begin{bookexample}{ex-l10-007}
+过坐标原点作曲线 \(y=\BookYE^x\) 的切线，该切线与曲线 \(y=\BookYE^x\) 以及 \(x\) 轴围成的向 \(x\) 轴负向无限伸展的平面图形记为 \(D\)．求：
+\BookHGap{1.9}
+\par\indent\BookAAPin{ex-l10-007-part-1}\BookNRef{sol-l10-007-part-1}{(1)}\,\(D\) 的面积 \(A\)；
+\BookHGap{1.35}
+\par\indent\BookAAPin{ex-l10-007-part-2}\BookNRef{sol-l10-007-part-2}{(2)}\,\(D\) 绕直线 \(x=1\) 旋转一周所成的旋转体的体积 \(V\)．
+\begin{booknanalysis}
+先求切点与切线方程，进而套面积公式和旋转体体积公式．
+\end{booknanalysis}
+\begin{booksolution}
+设切点坐标为 \(P(x_0,y_0)\)，于是曲线 \(y=\BookYE^x\) 在点 \(P\) 的切线斜率为
+\BookHGap{3.05}
+\BookNMathCentre{y'(x_0)=\BookYE^{x_0},}
+\noindent 切线方程为
+\BookHGap{2.15}
+\BookAASpread{.715}{%
+ \BookNMathCentre{y-y_0=\BookYE^{x_0}(x-x_0)\text{．}}
+ \indent 因为该切线\BookNUnder{aa317-through}{经过点 \((0,0)\)}，所以 \(-y_0=-x_0\BookYE^{x_0}\)．又因为 \(y_0=\BookYE^{x_0}\)，代入求得 \(x_0=1\)，从而 \(y_0=\BookYE^{x_0}=\BookYE\)，切线方程为 \(y=\BookYE x\)，如\BookAAFig{008}{8}所示．
+ \BookAACyanArrow{aa317-through}{-1.6}{8.3}{west}{north}{\(y(0)=0\)}
+ \par\indent \BookAAPin{sol-l10-007-part-1}\BookNRef{ex-l10-007-part-1}{(1)}\,取\BookNUnder{aa317-area-unit}{水平条面积微元}，则 \(D\) 的面积\par
+}{\BookAAGraph{008}}
+\BookHGap{4.8}
+\BookAASpread{.31}{%
+ \BookAAIndentBlue{5}{\BookNMark{aa317-vslice-note}{若取垂直条面积微元：}}\par
+ \BookAAIndentBlue{5}{\(\Delta S_1=\BookYE^x\BookND x,\ \Delta S_2=(\BookYE^x-\BookYE x)\BookND x\)．}\par
+ \BookAAIndentBlue{5}{\advance\linewidth by-5mm\BookIAlignedRow{再积分：\(\displaystyle S=\BookYI{-\infty}0{\BookYE^x}x+\BookYI01{(\BookYE^x-\BookYE x)}x\)．}}
+ \BookAAIndentBlue{5}{则较为麻烦，故不建议}
+}{%
+ \BookNMathLeft{5}{A=\BookYI0{\BookYE}{\BookVMathMark{aa317-lny}{\left(\dfrac y{\BookYE}-\ln y\right)}}y}
+ \BookNMathLeft{5}{=\dfrac1{\BookYE}\cdot\BookYAt{\dfrac{y^2}2}0{\BookYE}
+  -\BookYAt{(y\ln y-y)}{\hbox{\BookNRect{aa317-zero}{\(0\)}}}{\BookYE}}
+ \BookNMathLeft{5}{=\dfrac{\BookYE}2+
+  \hbox{\BookNUnder{aa317-lim}{$\displaystyle \lim_{y\to0^+}y\ln y$}}
+  =\dfrac{\BookYE}2\text{．}}
+}
+\BookNOverlay{\draw[harr](aa317-area-unit.south)--(aa317-vslice-note.north);}
+\BookNAttachedText{aa317-lny}{aa317-log-calculation}{north east}{8.05}{-2.8}{west}
+ {\BookAAInBlue{\int\ln y\,\BookND y=y\ln y-\int y\cdot\dfrac1y\,\BookND y=y\ln y-y+C}}
+\BookNOverlay{\draw[harr](aa317-lny.north) to[bend left=22] (aa317-log-calculation.west);}
+\BookNAttachedText{aa317-lny}{aa317-log-conv}{south east}{8.90}{-1.90}{west}
+ {\BookHCyan{收敛的反常积分}}
+\BookNOverlay{\draw[harr](aa317-log-conv.west)to[bend left=16](aa317-lny.south);}
+\BookAACyanArrow{aa317-zero}{4.80}{-3.1}{north west}{south}{求极限 \(y\to0^+\)}
+\BookAACyanArrow{aa317-lim}{24.9}{-2.56}{west}{south}{\BookNRef{note-l01-example-028-positive-power}{见例1.28的注}}
+\BookHGap{4.1}
+\indent\BookAAPin{sol-l10-007-part-2}\BookNRef{ex-l10-007-part-2}{(2)}\,\(D\) 绕直线 \(x=1\) 旋转一周所成的旋转体的体积微元为
+\BookHGap{2.0}
+\BookNMathCentre{\BookVMathMark{aa317-micro}{\BookND V=\left[\pi(1-\ln y)^2
+ -\pi\left(1-\dfrac y{\BookYE}\right)^2\right]\BookND y},}
+\BookNAttachedText{aa317-micro}{aa317-in-out}{west}{-3.65}{-.35}{east}
+ {\BookHCyan{先取微元：用“大体积”\(-\)“小体积”}}
+\BookNOverlay{\draw[harr](aa317-micro.south west)to[bend left=22](aa317-in-out.south east);}
+\BookNAttachedText{aa317-micro}{aa317-cross-shell}{east}{6.75}{-1.45}{west}{\BookAACounterShell}
+\noindent 从而

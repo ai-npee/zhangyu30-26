@@ -1,0 +1,21 @@
+% Styles only. The existing running counters and hyperlinks stay in foundationcalculus.cls.
+\RequirePackage{zhangyu30-r3-note-heading}
+\RequirePackage{zy30-badges-number-example}
+\RequirePackage{zhangyu30-r3-method-formula}
+\renewcommand\BookMainHeading[2]{%
+  \par\refstepcounter{booksubheading}\label{#2}\noindent
+  \ZYThreeMainHeading{\chinese{booksubheading}}{#1}\par}
+\renewcommand\BookMinorHeading[2]{%
+  \par\refstepcounter{bookminor}\label{#2}\indent
+  \ZYThreeNumberHeading{\arabic{bookminor}}{#1}\par}
+\renewcommand\BookNoteBadge{\ZYThreeNoteBadge}
+\renewcommand\BookExampleBadge[1]{\ZYThreeExampleBadge{#1}}
+\let\BookInheritedRoleBadge\BookRoleBadge
+\renewcommand\BookRoleBadge[2]{%
+  \ifcase#1\relax
+    \BookInheritedRoleBadge{#1}{#2}%
+  \or \BookInheritedRoleBadge{#1}{#2}%
+  \or \ZYThreeMethodBadge%
+  \or \ZYThreeFormulaBadge%
+  \else \BookInheritedRoleBadge{#1}{#2}%
+  \fi}

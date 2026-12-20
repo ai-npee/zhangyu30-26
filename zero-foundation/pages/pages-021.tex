@@ -1,0 +1,55 @@
+% Original printed folio 21. Continuation of the genuinely open example 25 and solution.
+\ZeroPage{21}{22.5}{0.65}
+\ZeroInd{\ZeroMark{zeroEx025Resume}\ZeroRef{zeroEx025Lead}{$\dfrac{x^2-x-6}{x-1}=\dfrac{(x-3)(x+2)}{x-1}>0$}，即 $(x-3)(x+2)(x-1)>0$，故 $-2<x<1$ 或 $x>3$．}
+\end{zerosolution}
+\end{zeroexample}
+\ZeroPace{22.4}
+\ZeroGap{2.85}
+\begin{zeroexample}{026}
+证明：$x_1^2+(x_2-x_1)^2+(x_3-x_2)^2+\cdots+(a-x_{n-1})^2\geqslant\dfrac{a^2}{n}\ (n\geqslant2)$．\par
+\begin{zeroproof}{026}
+\ZeroCProofDisplay{\begin{aligned}[t]
+&x_1^2+(x_2-x_1)^2+(x_3-x_2)^2+\cdots+(a-x_{n-1})^2\\[6pt]
+={}&\frac1n\bigl[x_1^2+(x_2-x_1)^2+(x_3-x_2)^2+\cdots+(a-x_{n-1})^2\bigr]
+     (1^2+1^2+\cdots+1^2)\\[8pt]
+\geqslant{}&\frac1n(x_1+x_2-x_1+x_3-x_2+\cdots+a-x_{n-1})^2
+ =\frac{a^2}{n}\,.
+\end{aligned}}
+\end{zeroproof}
+\end{zeroexample}
+\ZeroGap{1.10}
+
+\begin{zeroexample}{027}
+证明 $(a+b+c+d)^2\leqslant3\bigl(a^2+b^2+c^2+d^2\bigr)+6ab$．\par
+\begin{zeroproof}{027}
+不等式左边有 $4$ 项，右边有系数 $3$，应考虑将左边 $4$ 项看作 $3$ 项，故\par
+\ZeroDisplay{\begin{aligned}
+(a+b+c+d)^2&=[(a+b)+c+d]^2=[(a+b)\cdot1+c\cdot1+d\cdot1]^2\\[6pt]
+&\leqslant\bigl[(a+b)^2+c^2+d^2\bigr](1^2+1^2+1^2)\\[2pt]
+&=3\bigl(a^2+b^2+c^2+d^2\bigr)+6ab\,.
+\end{aligned}}
+\end{zeroproof}
+\end{zeroexample}
+\ZeroGap{0.65}
+
+\begin{zeroexample}{028}
+关于 $x$ 的方程 $2kx^2-2x-3k-2=0$ 的两个实根一个小于 $1$，另一个大于 $1$，求实数 $k$ 的取值范围．\par
+\begin{zerosolution}{028}
+设 $f(x)=2kx^2-2x-3k-2$，由题设知：$k\ne0$．\par
+\ZeroInd{\ZeroMark{zeroEx028Case1}\ZeroRef{zeroEx028Case1Use}{\ZeroCirc{1}}当 $k>0$ 时，二次函数 $f(x)$ 图像开口向上，与 $x$ 轴的交点位于 $x=1$ 的两侧，则 $f(1)<0$．}
+\ZeroInd{\ZeroMark{zeroEx028Case2}\ZeroRef{zeroEx028Case2Use}{\ZeroCirc{2}}当 $k<0$ 时，同上讨论知 $f(1)>0$．}
+\ZeroInd{由\ZeroMark{zeroEx028Case1Use}\ZeroRef{zeroEx028Case1}{\ZeroCirc{1}}，\ZeroMark{zeroEx028Case2Use}\ZeroRef{zeroEx028Case2}{\ZeroCirc{2}}知 $k\cdot f(1)<0$，即 $k\cdot(2k-2-3k-2)<0$，整理得 $k^2+4k>0$，解得 $k<-4$ 或 $k>0$，故 $k$ 的取值范围是 $k<-4$ 或 $k>0$．}
+\end{zerosolution}
+\end{zeroexample}
+\begin{zeronote}{zeroEx028Note}[top=2.9mm,bottom=2.9mm,before skip=2.7mm,after skip=2.6mm]
+一般地，设一元二次方程 $ax^2+bx+c=0$ 有两个实根，且一个大于 $m$，另一个小于 $m$，则有 $a\cdot f(m)<0$（其中 $f(x)=ax^2+bx+c$）．
+\end{zeronote}
+\ZeroGap{0.7}
+
+\begin{zeroexample}{029}
+设二次函数 $f(x)=ax^2+bx+c(a>0)$，方程 $f(x)-x=0$ 的两个实根 $x_1$，$x_2$ 满足 $0<x_1<x_2<\dfrac1a$．\par
+\ZeroGap{0.30}
+\ZeroInd{\ZeroPart{1}当 $x\in(0,x_1)$ 时，证明：$x<f(x)<x_1$；}
+\ZeroGap{0.90}
+\ZeroInd{\ZeroPart{2}设函数 $f(x)$ 的图像关于直线 $x=x_0$ 对称，证明：$x_0<\dfrac{x_1}{2}$．}
+% Example 29's proof starts at the top of printed folio 22.

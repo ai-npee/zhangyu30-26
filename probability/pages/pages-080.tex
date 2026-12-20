@@ -1,0 +1,47 @@
+% Convolution identities for sum and difference. The original prints 独立 above equality.
+\bookbody{9.54}{22.25}
+\bookconcept{l3conv}{相互独立随机变量函数的分布及卷积公式}\probresetsteps
+\par\probstep[l3convsum]和的分布．
+\par 设$(X,\ Y)\sim f(x,\ y)$，则$Z=X+Y$的概率密度为
+\probDisplay{\begin{aligned}
+ f_Z(z)&=\int_{-\infty}^{+\infty}f(x,\ z-x)\,\mathrm dx=\int_{-\infty}^{+\infty} f(z-y,\ y)\,\mathrm dy\\[1.25mm]
+ &\probIndEquals\int_{-\infty}^{+\infty}f_X(x)f_Y(z-x)\,\mathrm dx
+ =\int_{-\infty}^{+\infty}f_X(z-y)f_Y(y)\,\mathrm dy\text{．}
+ \end{aligned}}
+\vspace{6.3mm}\par\probstep[l3convdiff]差的分布．
+\par 设$(X,\ Y)\sim f(x,\ y)$，则$Z=X-Y$的概率密度为
+\probDisplay{\begin{aligned}
+ f_Z(z)&=\int_{-\infty}^{+\infty} f(x,\ x-z)\,\mathrm dx=\int_{-\infty}^{+\infty}f(y+z,\ y)\,\mathrm dy\\[1.25mm]
+ &\probIndEquals\int_{-\infty}^{+\infty}f_X(x)f_Y(x-z)\,\mathrm dx
+ =\int_{-\infty}^{+\infty}f_X(y+z)f_Y(y)\,\mathrm dy\text{．}
+ \end{aligned}}
+\begin{probnotepanel}[before skip=6.1mm,after skip=5.0mm,top=3.0mm,bottom=3.6mm]{1}
+ 令$\begin{probcompactcases}u=x-y,&\\v=y,&\end{probcompactcases}$则$\begin{probcompactcases}x=u+v,&\\y=v,&\end{probcompactcases}$
+ 雅可比行列式为$\displaystyle J=\begin{vmatrix}1&1\\0&1\end{vmatrix}$，由
+ \probDisplay{f_{U,V}(u,\ v)=\bookwordanchor{convdiffjoint}{$f(u+v,\ v)$}\cdot1,}
+ \vspace{3.1mm}\probEqPrefix{得}{f_U(u)=\int_{-\infty}^{+\infty}\bookwordanchor{convdifffactorone}{$f_X(u+v)$}
+ \cdot\bookwordanchor{convdifffactortwo}{$f_Y(v)$}\,\mathrm dv\text{．}}
+ \probAside{\tikz[remember picture,overlay]{
+  \node[anchor=west,inner sep=0pt]at([xshift=2.85mm,yshift=-2.75mm]convdiffjoint.south east){\bookannotation{独立性}};
+  \draw[annotblue,line width=.44pt,-{Straight Barb[length=.9mm]}](convdiffjoint.south)to[out=-120,in=82](convdifffactorone.north);
+  \draw[annotblue,line width=.44pt,-{Straight Barb[length=.9mm]}](convdiffjoint.south east)to[out=-52,in=81](convdifffactortwo.north);}}
+\end{probnotepanel}
+\begin{probnotepanel}[before skip=0pt,after skip=4.4mm,top=3.0mm,bottom=3.45mm]{2}
+ 由此处可知，卷积公式均可由换元法经简单计算得出，无须再记卷积公式，也省去了使用卷积公式后关于变量和区域的复杂讨论．
+ 如$X\sim f_X(x)$，$Y\sim f_Y(y)$，$X,\ Y$相互独立，$Z={}$\linebreak[4]$aX+bY(ab\ne0)$．
+ \vspace{4.15mm}\par 令$\begin{probcompactcases}u=ax+by,&\\v=y,&\end{probcompactcases}$，
+ 则有$\begin{probcompactcases}x=\dfrac{u-bv}{a},&\\y=v.&\end{probcompactcases}$，
+ $\displaystyle J=\begin{vmatrix}\dfrac{\partial x}{\partial u}&\dfrac{\partial x}{\partial v}\\[.8mm]
+ \dfrac{\partial y}{\partial u}&\dfrac{\partial y}{\partial v}\end{vmatrix}
+ =\begin{vmatrix}\dfrac1a&-\dfrac ba\\[.8mm]0&1\end{vmatrix}=\frac1a$．
+ \vspace{4.15mm}\par 故$\displaystyle
+ f_{U,V}(u,v)=f\left(\frac{u-bv}{a},v\right)\cdot\frac1{|a|}
+ =f_X\left(\frac{u-bv}{a}\right)\cdot f_Y(v)\cdot\frac1{|a|}$，则
+ $\displaystyle f_U(u)=\int_{-\infty}^{+\infty}f_X\left(\frac{u-bv}{a}\right)f_Y(v)\cdot\frac1{|a|}\,\mathrm dv$，
+ \vspace{2.3mm}\par\noindent 将$u$换为$z$，$f_Z(z)$即为$Z=aX+bY$的概率密度．
+\end{probnotepanel}
+\par\probstep[l3convprod]积的分布．
+\par 设$(X,\ Y)\sim f(x,\ y)$，则$Z=XY$的概率密度为
+\probDisplay{f_Z(z)=\int_{-\infty}^{+\infty}\frac1{|x|}f\left(x,\frac zx\right)\,\mathrm dx
+ =\int_{-\infty}^{+\infty}\frac1{|y|}f\left(\frac zy,y\right)\,\mathrm dy}
+% Printed 81 has the labeled independence form of the same product formula.

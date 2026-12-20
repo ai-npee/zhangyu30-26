@@ -1,0 +1,60 @@
+% 原印579：高斯换面结论、例18.28及(*)同注反跳、新例18.29分析跨页。
+\BookBAPage{579}{16.55}{.28}
+\BookBAD{\BookBAK{formula-l18-gauss-hollow-surfaces}
+ \BookBAC\Sigma{P\BookBAyz+Q\BookBAzx+R\BookBAxy}
+ =\BookBAMathMark{ba579-inner}{\oiint\limits_{\Sigma_1}}P\BookBAyz+Q\BookBAzx+R\BookBAxy\text{．}}
+\BookBAArrow{ba579-inner.south east}{39.50}{-.90}{west}{-5}{182}{对于 \(\Sigma_1\)，一般让分母 \(=\varepsilon^2\)}
+\BookBAG{1.12}
+\indent 如果后一积分比前一积分容易计算，就达到化难为易的目的了．\par
+\BookBAG{1.75}
+\BookBAExample{028}
+\begin{bookexample}{ex-l18-028}
+\BookBAShortStem{118.9}{设 \(\Sigma\) 是椭球面 \BookBAM{\frac{x^2}{a^2}+\frac{y^2}{b^2}+\frac{z^2}{c^2}=1}，
+ 法向量指向外侧，则 \BookBAM{\BookBAC\Sigma{\frac{x\BookBAyz+y\BookBAzx+z\BookBAxy}{(x^2+y^2+z^2)^{3/2}}}=}}\par
+\BookBAG{1.15}
+\noindent\BookBlank．\par
+\BookAnalysis{与\BookBAJ{part-l18-greens-formula}{格林公式}的挖洞法是一样的，除奇点外，通量全是零，包围奇点的任一曲面的积分都是相等的．}
+\BookBASolution{028}
+\begin{booksolution}
+应填 \(4\pi\)．\par
+\indent 经计算有\par
+\BookBAG{1.6}
+\BookBAD{\BookBADiv PQR\equiv0\text{，当 }(x,y,z)\ne(0,0,0)\text{．}}
+\BookBAG{1.55}
+\indent 但是这里不能用\BookBAJ{formula-l18-gauss}{高斯公式}，因为在 \(\Sigma\) 内部的点 \(O(0,0,0)\) 处，\(P,Q,R\) 都不连续，故在 \(\Sigma\) 内部作一球面\par
+\BookBAG{1.82}
+\BookBAD{\Sigma_1:x^2+y^2+z^2=r^2(r>0)\text{，}}
+\BookBAFixed{151.8}{103.8}{\BookBAArt{p579-shell}}
+\BookBAG{1.60}
+\noindent 它的法向量指向球面外侧，于是有\par
+\BookBAG{2.35}
+\BookBAD{\begin{aligned}
+ &\BookBAC\Sigma{\frac{x\BookBAyz+y\BookBAzx+z\BookBAxy}{(x^2+y^2+z^2)^{3/2}}}\\[2.5mm]
+ &\quad=\BookBAC{\Sigma_1}{\frac{x\BookBAyz+y\BookBAzx+z\BookBAxy}{(x^2+y^2+z^2)^{3/2}}}\\[2.5mm]
+ &\quad=\frac{1}{r^3}\BookBAC{\Sigma_1}{x\BookBAyz+y\BookBAzx+z\BookBAxy}\\[2.5mm]
+ &\quad\BookBAK{eq-l18-spherical-flux-step}\BookTransformEquals{\BookBAJ{note-l18-spherical-flux-star}{\((*)\)}}\frac{1}{r^3}\BookBAIII{\Omega_1}{3\BookBAdv}
+ =\frac{1}{r^3}\cdot3\cdot\frac43\pi r^3=4\pi\text{，}
+ \end{aligned}}
+\BookBAG{1.70}
+\noindent 其中\BookBAK{note-l18-spherical-flux-star}\BookBAJ{eq-l18-spherical-flux-step}{\((*)\)}处来自\BookBAJ{formula-l18-gauss}{高斯公式}，
+ \(\Omega_1\) 为 \(\Sigma_1\) 所包围的闭球域．\par
+\end{booksolution}
+\BookMethod{挖洞后利用\BookBAJ{formula-l18-gauss}{高斯公式}，在包围奇点的任一曲面上的积分都是相等的．}
+\end{bookexample}
+\BookBAG{1.26}
+\BookBAExample{029}
+\begin{bookexample}{ex-l18-029}
+计算\par
+\BookBAG{1.50}
+\noindent\makebox[99mm][r]{\BookBAM{I=\BookBAC\Sigma{|xy|z^2\BookBAxy+{}}}%
+ \BookBARect{ba579-term}{\(\lvert x\rvert y^2z\BookBAyz\)}，}\par
+\BookNOverlay{\node[ba text,anchor=north west,align=left]
+ at([xshift=2.7mm,yshift=.35mm]ba579-term.north east)
+ {在平面 \(z=1\) 和曲面 \(z=x^2+y^2\) 上，\\[.6mm]由通量的概念可得
+ \(\displaystyle\BookBAC\Sigma{|x|y^2z\BookBAyz}=0\)};}
+\BookBAG{1.45}
+\noindent 其中 \(\Sigma\) 为 \(z=x^2+y^2\) 与 \(z=1\) 所围区域 \(\Omega\) 的表面，方向向外．\par
+\BookAnalysis{这个题稍难，但并非难题，可以利用概念解题，一个卦限的通量 \(\times4\) 即可．}
+\BookBAG{2.0}
+\BookBAD{I=4\left(\BookBAII{\Sigma_1}{}+\BookBAII{\Sigma_2}{}\right)}
+% 580续分析末式，再在同一例名下真正启解。

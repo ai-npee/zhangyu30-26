@@ -1,0 +1,23 @@
+% 图17-5：两方向、带尺度坐标与带方向箭头的连接。
+\begin{tikzpicture}[x=1mm,y=.945mm]
+\path[use as bounding box](-3.2,-4.0)rectangle(44,51);
+\draw[av axis](-2.2,0)--(43.9,0)node[av label,below]{\(x\)};
+\draw[av axis](0,-2.9)--(0,50.5)node[av label,left]{\(y\)};
+\node[av label,below left]at(0,0){\(O\)};
+\foreach \x/\n in {14.1/1,28.2/2}
+ \draw[av line](\x,0)--(\x,1.02)node[av label,below=1.25mm]{\(\n\)};
+\foreach \y/\n in {12.65/1,25.3/2,37.95/3}
+ \draw[av line](0,\y)--(-.95,\y)node[av label,left]{\(\n\)};
+\coordinate (P0) at(14.1,25.3);
+\coordinate (P1) at(28.2,37.95);
+\coordinate (P2) at(14.1,0);
+\draw[av line](0,0)--(P0)--(P1) (P0)--(P2);
+\draw[av axis](P0)--($(P0)!.61!(P2)$);
+\draw[av axis](P0)--($(P0)!.62!(P1)$);
+\draw[av axis](P0)--($(P0)!.63!(0,0)$);
+\draw[av axis](0,26.8)--(0,30.15);
+\node[av knot]at(P0){}; \node[av knot]at(P1){}; \node[av knot]at(P2){};
+\node[av label,right=1mm]at(P0){\(P_0(1,2)\)};
+\node[av label,right=1mm]at(P1){\(P_1(2,3)\)};
+\node[av label,above right]at(P2){\(P_2(1,0)\)};
+\end{tikzpicture}

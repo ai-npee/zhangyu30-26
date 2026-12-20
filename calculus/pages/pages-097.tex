@@ -1,0 +1,62 @@
+% 原印97。先完例1.23，再进入泰勒公式。
+\BookDPageAnchor{097}%
+\vspace*{-0.65mm}
+因为 $\displaystyle\lim_{x\to+\infty}\dfrac{g(x)}{f(x)}=+\infty$，$\displaystyle\lim_{x\to+\infty}\dfrac{h(x)}{g(x)}=+\infty$，所以当 $x$ 充分大时，有 $f(x)<g(x)<h(x)$．
+\par\vspace{2.75mm}\indent 故选项(C)正确．
+\end{booksolution}
+\end{bookexample}
+\vspace{1.15mm}
+\begin{booknote}[top=1.3mm,bottom=1.55mm]
+\BookDBlueUnderline{d97growth1}{\BookDCircleStart\BookDCircle 当 $x\to+\infty$ 时，有 $\ln^\alpha x\ll x^\beta\ll a^x$，其中 $\alpha,\beta>0$，$a>1$，符号“$\ll$”叫远远小于；}
+\par\indent\BookDBlueUnderline{d97growth2}{\BookDCircle 当 $n\to\infty$ 时，有 $\ln^\alpha n\ll n^\beta\ll a^n\ll n!\ll n^n$，其中 $\alpha,\beta>0$，$a>1$．}\quad\BookSmallHand{记住，考试时直接用}
+\end{booknote}
+像上面这些公式必须要记住．在微积分中，有一个很要紧的问题，就是趋于零的函数，谁快谁慢，趋于无穷大的函数，谁快谁慢，这些问题解决好了，很多难题就迎刃而解．知识是有连续性的，它总是一环扣一环，其他方向如果欠缺，可能是因为这里的题目就掌握得不是太好．
+\BookDMethodItem{lim-l01-taylor}{泰勒公式．}
+\noindent\begin{minipage}[t]{118mm}\vspace{0pt}\setlength\parindent{2em}
+ 设 $f(x)$ 在点 $x=0$ 处 $n$ 阶可导，则存在 $x=0$ 的一个邻域，对于该邻域内的任一点 $x$，有
+ \BookBodyMath{f(x)=f(0)+f'(0)x+\dfrac{f''(0)}{2!}x^2+\cdots+
+  \dfrac{f^{(n)}(0)}{n!}x^n+o(x^n)\text{．}}
+\end{minipage}\hfill%
+\begin{minipage}[t]{31.1mm}\vspace{-10.0mm}\centering
+ \input{assets/limits-92-101/p097-taylor}%
+ \par{\bookhei\fontsize{8.95bp}{11.5bp}\selectfont 泰勒（1685—1731）\par\makebox[\linewidth][c]{\fontsize{8.5bp}{10.6bp}\selectfont 牛顿学生（英国教育家）}\par}
+\end{minipage}\par
+\vspace{4.4mm}
+泰勒公式背后的思想比拉格朗日更精确．泰勒有一个非常直接的观点，就是可以用多项式（表达式最简单的）来表达任何一个函数（当然这个函数可导性要好）．
+\par 泰勒有一双火眼金睛，一眼看穿所有函数．
+\vspace{2.2mm}
+\par\indent {\fontsize{9.74bp}{15.8bp}\selectfont
+如 $\displaystyle\sin x=\sin0+(\sin x)'\!\mid_{x=0}\cdot x+
+ \dfrac{(\sin x)''\!\mid_{x=0}}{2!}x^2+\dfrac{(\sin x)'''\!\mid_{x=0}}{3!}x^3+o(x^3)$，
+即 $\sin x=$\BookDBlueBox{d97test}{$\displaystyle x-\dfrac16x^3$}$\mathord{+}$\BookDBlueUnderline{d97peano}{$o(x^3)$}．\par}
+\vspace{3.0mm}
+\par\indent {\fontsize{9.74bp}{15.8bp}\selectfont
+\fontsize{9.40bp}{15.8bp}\selectfont 再如 $\displaystyle\sec x=\sec0+(\sec x)'\!\mid_{x=0}\cdot x+
+ \dfrac{(\sec x)''\!\mid_{x=0}}{2!}x^2+\dfrac{(\sec x)'''\!\mid_{x=0}}{3!}x^3+o(x^3)$，
+即 $\displaystyle\sec x=1+\dfrac{x^2}2+o(x^3)$．\par}
+\par\vspace{2.25mm} 下面给同学们看个真题．
+\vspace{1.7mm}
+\par 当 $x\to0$ 时，$\sec x$ 与2次泰勒多项式 $g(x)$ 之差为 $o(x^2)$，则 $g(x)=\underline{\displaystyle 1+\dfrac12x^2}$．
+\vspace{2.1mm}
+\par 另：$\sec x$ 在 $x=0$ 处的2次泰勒多项式为 $\underline{\displaystyle 1+\dfrac12x^2}$．
+\par 同理可得如下重要函数的泰勒公式．\par
+\vspace{1.65mm}
+\noindent\hspace*{1.75em}\begin{minipage}[t]{108.5mm}\vspace{0pt}\fontsize{9.1bp}{11.8bp}\selectfont
+\begin{tabular}{@{}l@{\hspace{2.9mm}}l@{}}
+$\displaystyle\sin x=x-\dfrac{x^3}{3!}+o(x^3)$，&$\displaystyle\cos x=1-\dfrac{x^2}{2!}+\dfrac{x^4}{4!}+o(x^4)$，\\[3.65mm]
+$\displaystyle\arcsin x=x+\dfrac{x^3}{3!}+o(x^3)$，&$\displaystyle\tan x=x+\dfrac{x^3}{3}+o(x^3)$，\\[3.65mm]
+$\displaystyle\arctan x=x-\dfrac{x^3}{3}+o(x^3)$，&$\displaystyle\ln(1+x)=x-\dfrac{x^2}2+\dfrac{x^3}3+o(x^3)$，\\[3.65mm]
+$\displaystyle\mathrm e^x=1+x+\dfrac{x^2}{2!}+\dfrac{x^3}{3!}+o(x^3)$，&
+$\displaystyle(1+x)^\alpha=1+\alpha x+\dfrac{\alpha(\alpha-1)}{2!}x^2+o(x^2)$．
+\end{tabular}
+\end{minipage}\hspace{.5mm}%
+\begin{minipage}[t]{33.4mm}\vspace{0pt}
+ \tikz[x=1mm,y=1mm,baseline=-1mm]{\draw[bookbluecurve](0,0)--(.75,0)--(.75,-41.25)--(0,-41.25);
+ \node[anchor=west,text width=29.6mm,align=left,inner sep=.11mm]at(2.8,-20.6){\BookSmallHand{8个都要“背”．泰勒公式熟记于心，都要“一站直达”}};}
+\end{minipage}\par
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=south west,inner sep=0pt] (d97testmsg) at([xshift=.75mm,yshift=.4mm]d97test.north east){\BookSmallHand{考研常考到这里}};
+ \node[anchor=south west,inner sep=0pt] (d97peanomsg) at([xshift=-.9mm,yshift=-3.75mm]d97peano.south west){\BookSmallHand{佩亚诺余项}};
+ \draw[bookbluedir](d97test.east)to[bend right=20](d97testmsg.west);
+ \draw[bookbluedir](d97peano.south east)to[bend right=25](d97peanomsg.south);
+\end{tikzpicture}

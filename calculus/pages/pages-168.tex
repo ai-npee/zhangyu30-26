@@ -1,0 +1,55 @@
+% 原印168，物理177，续积的导数长青注；例4.1当页完。
+\BookLPace{18.63}\BookLPage{168}
+\BookIFormulaAt{16mm}{=\lim_{\Delta x\to0}\dfrac{u(x+\Delta x)v(x+\Delta x)-u(x)v(x+\Delta x)+u(x)v(x+\Delta x)-u(x)v(x)}{\Delta x}}
+\BookHGap{3.55}
+\noindent\hspace*{16mm}$=$%
+ \BookIBox{p168-u}{$\displaystyle\lim_{\Delta x\to0}\dfrac{u(x+\Delta x)-u(x)}{\Delta x}$}$\cdot v(x+\Delta x)+$%
+ \BookIBox{p168-v}{$\displaystyle\lim_{\Delta x\to0}\dfrac{v(x+\Delta x)-v(x)}{\Delta x}$}$\cdot u(x)$\par
+\BookHGap{3.8}
+\noindent\hspace*{16mm}$=\BookIMark{p168-u-end}u'(x)\cdot v(x)+u(x)\cdot v'(x)$．\BookIMark{p168-v-end}
+\tikz[remember picture,overlay]{
+ \draw[harr]([xshift=4.05mm]p168-u.south west)to([xshift=4.6mm,yshift=3.0mm]p168-u-end);
+ \draw[harr]([xshift=7.4mm]p168-v.south west)to[bend left=14]([xshift=-1.5mm,yshift=1.1mm]p168-v-end);}\par
+\BookHGap{1.6}
+\indent(2) \BookILine{p168-product3}{$[u(x)v(x)w(x)]'=u'(x)v(x)w(x)+u(x)v'(x)w(x)+u(x)v(x)w'(x)$}，如果遇到因式超过三个的式子，一般不要直接求导，而要另谋他法．
+\tikz[remember picture,overlay]{\node[anchor=north west,text width=72mm,align=left,inner sep=0pt](p168-p3-mn)at([xshift=-58mm,yshift=-6.65mm]p168-product3.south east){\BookHCyan{公式巧记，3个人排一排，第一个人一巴掌加中间人一巴掌再加最后一人一巴掌．}};
+ \draw[harr]([xshift=-71mm]p168-product3.south east)to[bend right=19](p168-p3-mn.west);}\par
+\BookHGap{7.9}
+\end{bookhcontinuednote}
+\BookHGap{3.1}
+\indent\textbf{商的导数（微分）}\hspace{1.95mm}%
+ $\displaystyle\left[\dfrac{u(x)}{v(x)}\right]'=\dfrac{u'(x)v(x)-u(x)v'(x)}{[v(x)]^2}$，$v(x)\ne0$，\BookIMark{p168-quotient}
+\par\vspace{3.50mm}\noindent\hspace*{35mm}$\displaystyle
+ \BookLD\left[\dfrac{u(x)}{v(x)}\right]=\dfrac{v(x)\BookLD[u(x)]-u(x)\BookLD[v(x)]}{[v(x)]^2}$，$v(x)\ne0$．
+\tikz[remember picture,overlay]{\node[anchor=north west,align=left,inner sep=0pt]at([xshift=4.55mm,yshift=5.65mm]p168-quotient){%
+ \BookHCyan{巩固：}\\[.52mm]\BookHCyan{$(u\pm v)'=u'\pm v'$．}\\[.52mm]\BookHCyan{$(uv)'=u'v+uv'$．}\\[.7mm]%
+ \BookHCyan{$\displaystyle\left(\dfrac uv\right)'=\left(u\cdot\dfrac1v\right)'$}\\[.95mm]%
+ \BookHCyan{$\displaystyle\qquad=u'\cdot\dfrac1v+u\cdot\left(-\dfrac1{v^2}\right)\cdot v'$}\\[1.0mm]%
+ \BookHCyan{$\displaystyle\qquad=\dfrac{u'v-uv'}{v^2}$}};}\par
+\BookHGap{3.55}
+\begin{bookexample}{ex-l04-001}
+设 $\displaystyle f(x)=\prod_{n=1}^{100}\left(\tan\dfrac{\pi x^n}{4}-n\right)$，则 $f'(1)=\BookLBlank$．
+\BookAnalysis{此题是100项相乘！}
+\BookHGap{2.95}
+\indent $\displaystyle f(x)=\left(\tan\dfrac\pi4x-1\right)\left(\tan\dfrac\pi4x^2-2\right)\cdots\left(\tan\dfrac\pi4x^{100}-100\right)$．
+\par\vspace{3.6mm}\indent 若用乘法求导公式计算，计算量十分大．如果因式超过3项，不要直接求导，另寻他法．把它转化为两项相乘，往“经典形式”转化．
+\begin{booksolution}
+应填 $\displaystyle-\dfrac{\pi\cdot99!}{2}$．
+\par\vspace{3.75mm}\indent 本题的研究对象 $f(x)$ 是多因式相乘，如果直接对其使用导数定义或者先求导再代值，都比较麻烦．本题希望考生发现，当把 $x=1$ 代入每个因式后，只有第一项 $\tan\dfrac\pi4-1=0$，而其余所有项都不等于0，抓住第一项这个“特立独行”的主要条件，记 $\displaystyle g(x)=\prod_{n=2}^{100}\left(\tan\dfrac{\pi x^n}{4}-n\right)$，于是
+\BookHGap{3.55}
+\noindent\makebox[\linewidth][c]{$\displaystyle f(x)=$\BookILine{p168-pres-u}{$\displaystyle\left(\tan\dfrac{\pi x}{4}-1\right)$}$\cdot$\BookILine{p168-pres-v}{$g(x)$}$,$}%
+\tikz[remember picture,overlay]{
+ \node[anchor=north,inner sep=0pt]at([yshift=-2.4mm]p168-pres-u.south){\BookHCyan{$u$}};
+ \node[anchor=north,inner sep=0pt]at([yshift=-1.7mm]p168-pres-v.south){\BookHCyan{$v$}};
+ \node[align=left,anchor=west,inner sep=0pt](p168-classic)at([xshift=5.4mm,yshift=-7.55mm]p168-pres-v.south east){%
+ \BookHCyan{“经典形式”，乘法求导公式．}\\[1.1mm]%
+ \BookHCyan{$\displaystyle f'(x)=\sec^2\dfrac{\pi x}4\cdot\dfrac\pi4\cdot g(x)+\left(\tan\dfrac{\pi x}4-1\right)\cdot g'(x)$}};
+ \draw[harr](p168-pres-v.south)to[bend right=13](p168-classic.west);}\par
+\BookHGap{5.8}
+\noindent 故
+\BookHGap{4.92}
+\BookHDisplay{f'(1)=\dfrac\pi4\sec^2\dfrac{\pi x}{4}\bigg|_{x=1}\cdot g(1)=-\dfrac{\pi\cdot99!}{2}\text{．}}
+\end{booksolution}
+\BookLMethodOneRow{多因式相乘的题目不要直接用乘法求导公式计算，而是巧妙地变化为“经典形式”再去算．}
+\BookFormula{$(\tan x)'=\sec^2x$．}
+\end{bookexample}

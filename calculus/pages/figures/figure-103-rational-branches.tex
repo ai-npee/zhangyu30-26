@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.18mm,>=Stealth]
+ \node[anchor=base west,inner sep=0pt](up)at(0,0){若$n>m$，则$\displaystyle I=\lim_{x\to\infty}
+  \dfrac{x^{n-m}\left(a_nx^m+a_{n-1}x^{m-1}+\cdots+a_1x^{m-n+1}+a_0x^{m-n}\right)}
+    {b_mx^m+b_{m-1}x^{m-1}+\cdots+b_1x+b_0}
+=\lim_{x\to\infty}x^{n-m}\cdot\dfrac{a_n}{b_m}=\BookBlueBox{$\infty$}$；};
+ \node[anchor=base west,inner sep=0pt](dn)at(0,-15.1){若$n<m$，则$\displaystyle I=\lim_{x\to\infty}
+ \dfrac{a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0}
+   {x^{m-n}\left(b_mx^n+b_{m-1}x^{n-1}+\cdots+b_1x^{n-m+1}+b_0x^{n-m}\right)}
+=\lim_{x\to\infty}\dfrac1{x^{m-n}}\cdot\dfrac{a_n}{b_m}=0$．};
+ \node[anchor=west,align=left,inner sep=.15mm](head)at([xshift=3.7mm,yshift=4.0mm]up.east)
+  {\BookSmallHand{超实数，特殊的}\\[-1.0mm]\BookSmallHand{不存在}};
+ \draw[bookbluedir]([xshift=-3.2mm,yshift=1.35mm]up.east)to[out=62,in=193](head.west);
+ \draw[bookbluecurve]([xshift=2.4mm,yshift=-1mm]up.east)--++(0,-18.05)--++(-1.45,0);
+ \node[anchor=west,align=left,inner sep=.18mm]at([xshift=3.7mm,yshift=-10.3mm]up.east)
+  {\BookSmallHand{这两种情况出}\\[-1.0mm]\BookSmallHand{现概率很小}};
+\end{tikzpicture}

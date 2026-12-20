@@ -1,0 +1,47 @@
+% 原印96。例1.22完整；例1.23的解从本页一直连到97。
+\BookDPageAnchor{096}%
+\vspace*{-4.15mm}
+\begin{bookexample}{lim-l01-ex-lhopital-pairs}
+证明：\BookDMark{d96graphstart}
+\BookDCaseStart
+\par\vspace{3mm}\indent\BookDCase 当 $x\to0$ 时，$\ln\left(x+\sqrt{1+x^2}\right)\sim x$；
+\par\vspace{3mm}\indent\BookDCase 当 $x\to0$ 时，$1-(\cos x)^a\sim\dfrac12ax^2$，$a\ne0$．
+\BookAnalysis{求极限“$\dfrac00$”型，用\hyperref[lim-l01-lhopital]{洛必达法则}．}
+\begin{booklimitproof}
+{\fontsize{9.57bp}{16.4bp}\selectfont\BookDCaseStart\BookDCase 由于 $\displaystyle\lim_{x\to0}
+\dfrac{\ln\left(x+\sqrt{1+x^2}\right)}{x}\BookDEqual{洛必达\\法则}
+\lim_{x\to0}\dfrac{\dfrac1{\sqrt{1+x^2}}}{1}=1$，因此当 $x\to0$ 时，$\ln\left(x+\sqrt{1+x^2}\right)\sim x$．\par}
+\par\vspace{8.75mm}\indent\BookDCase 当 $x\to0$ 时，$\displaystyle\lim_{x\to0}
+ \dfrac{1-(\cos x)^a}{\dfrac12ax^2}
+ \BookDEqual{洛必达\\法则}\lim_{x\to0}\dfrac{-a(\cos x)^{a-1}(-\sin x)}{ax}
+ =\lim_{x\to0}(\cos x)^{a-1}=1$．证毕．
+\end{booklimitproof}
+\BookMethod{用洛必达法则解决“$\dfrac00$”型未定式．}
+\BookFormula{当 $x\to0$ 时，$\ln(x+\sqrt{1+x^2})\sim x\sim\sin x\sim\tan x\sim\arctan x\sim\mathrm e^x-1\sim\ln(1+x)$．}
+\vspace{2.4mm}
+当 $x\to0$ 时，$1-(\cos x)^a\sim\dfrac12ax^2$，$a\ne0$，如：当 $x\to0$ 时，$1-\cos x\sim\dfrac12x^2$，$1-\sqrt{\cos x}\sim\dfrac14x^2$．
+\end{bookexample}
+这个题目的价值：\BookDCircleStart\BookDCircle 练习了洛必达法则；\BookDCircle 得到了两个重要结论．
+\par
+这两个重要结论，在未来会经常出现．
+\par
+凡是在《考研数学基础30讲》中给出的结论，都可以直接用，不必证明，这都是一些常见的、经典的结论．
+\vspace{3.45mm}
+\par
+下面还有一个话题．当遇到“$\dfrac00$”型未定式时，是看分子、分母中谁趋于零的速度快，在超实数体系中，以0作为标准实数部分的超实数它们的比值是多少？比如：
+\vspace{1.3mm}
+\BookBodyMath{\operatorname{std}\!\left(\dfrac{x-\sin x}{x^3}\right)=\dfrac16\text{，}}
+\vspace{3.5mm}
+\BookBodyMath{\lim_{x\to0}\dfrac{x-\sin x}{x^3}=\dfrac16\text{．}}
+\vspace{2.7mm}
+在考研数学中，无穷小的关键是阶数，无穷小争先恐后趋于0，趋于0的速度是不一样的．接下来我们讨论无穷大的比阶问题，用\BookBodyExampleRef{lim-l01-ex-log-power-exp}来说明．
+\begin{bookexample}{lim-l01-ex-log-power-exp}
+设 $f(x)=\ln^{10}x$，$g(x)=x$，$h(x)=\mathrm e^{\frac{x}{10}}$，则当 $x$ 充分大时，有（\hspace{5.4mm}）．
+\bookchoices[mode=two,content=math]{g(x)<h(x)<f(x)}{h(x)<g(x)<f(x)}{f(x)<g(x)<h(x)}{g(x)<f(x)<h(x)}
+\BookAnalysis{用洛必达法则，计算极限．}
+\begin{booksolution}
+应选(C).
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=north west,inner sep=0pt] at([xshift=79.2mm,yshift=-1.65mm]d96graphstart)
+ {\input{assets/limits-92-101/p096-arsinh}};
+\end{tikzpicture}%

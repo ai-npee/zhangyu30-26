@@ -1,0 +1,5 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[qaxis](-2,0)--(34,0)node[qplottext,right]{$x$};
+ \foreach \x/\t in {0/a,3/x_1,6.4/x_2,28/x_n,31.5/b}{\draw[qtick](\x,0)--(\x,1.04);\node[qplottext,below]at(\x,-.25){$\t$};}
+ \node[qplottext,below]at(17,-.18){$\cdots$};
+\end{tikzpicture}

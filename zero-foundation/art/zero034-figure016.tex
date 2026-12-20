@@ -1,0 +1,41 @@
+\ZeroSubFigure{016}{a}{%
+\begin{tikzpicture}[x=11.15mm,y=11.15mm,zpt math]
+ \path[use as bounding box](-1.1,-1.61)rectangle(1.20,1.42);
+ \coordinate(O)at(0,0);\coordinate(A)at(1,0);
+ \coordinate(P)at(34:1);\coordinate(M)at(P |- O);
+ \coordinate(D)at($(O)!(M)!(P)$);
+ \draw[zpt curve](O)circle[radius=1];
+ \draw[zpt curve](-1,0)--(A) (O)--(P)--(M)--(D);
+ \draw[zpt axis](O)--(0,1.40);
+ \ZeroPThirtyRightAngle{M}{P}{O}
+ \ZeroPThirtyRightAngle{D}{M}{O}
+ \draw[zpt curve](.23,0)arc[start angle=0,end angle=34,radius=.23];
+ \node[anchor=south west]at(.24,.020){\(x\)};
+ \node[anchor=north]at(O){\(O\)};
+ \node[anchor=north]at(M){\(M\)};
+ \node[anchor=west]at(A){\(A\)};
+ \node[anchor=south west]at(P){\(P\)};
+ \node[anchor=south east]at(D){\(D\)};
+ \node at(0,-1.40){\(\displaystyle x\in\left[0,\frac\pi2\right)\)};
+\end{tikzpicture}}%
+\hspace{9.8mm}%
+\ZeroSubFigure{016}{b}{%
+\begin{tikzpicture}[x=11.15mm,y=11.15mm,zpt math]
+ \path[use as bounding box](-1.2,-1.61)rectangle(1.22,1.42);
+ \coordinate(O)at(0,0);\coordinate(A)at(1,0);
+ \coordinate(P)at(146:1);\coordinate(M)at(P |- O);
+ \coordinate(D)at($(O)!(M)!(P)$);
+ \draw[zpt curve](O)circle[radius=1];
+ \draw[zpt curve](-1,0)--(A) (O)--(P)--(M)--(D);
+ \draw[zpt axis](O)--(0,1.40);
+ \ZeroPThirtyRightAngle{M}{P}{O}
+ \ZeroPThirtyRightAngle{D}{M}{O}
+ \draw[zpt curve](.12,0)arc[start angle=0,end angle=146,radius=.12];
+ \node[anchor=south west]at(.043,.054){\(x\)};
+ \node[anchor=north]at(O){\(O\)};
+ \node[anchor=north]at(M){\(M\)};
+ \node[anchor=west]at(A){\(A\)};
+ \node[anchor=south east]at(P){\(P\)};
+ \node[anchor=south west]at(D){\(D\)};
+ \node at(0,-1.40){\(\displaystyle x\in\left[\frac\pi2,\pi\right]\)};
+\end{tikzpicture}}

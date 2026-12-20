@@ -1,0 +1,34 @@
+\begin{tikzpicture}[baseline=0mm,x=7.23mm,y=6.45mm]
+ \pgfmathdeclarefunction{sequenceLogCurve}{1}{\pgfmathparse{2*ln(1+#1)}}
+ \ifnum\BookILogCobVariant=1 \def\Ix{5.4}\def\Iextent{6.65}\def\Iy{4.5}\else\def\Ix{.67}\def\Iextent{4.85}\def\Iy{3.72}\fi
+ \def\Aroot{2.51286242}
+ \pgfmathsetmacro{\Ixx}{sequenceLogCurve(\Ix)}
+ \pgfmathsetmacro{\Ixxx}{sequenceLogCurve(\Ixx)}
+ \pgfmathsetmacro{\Ixxxx}{sequenceLogCurve(\Ixxx)}
+ \draw[iaxes](-.90,0)--(\Iextent,0)node[itxt,right]{$x$};
+ \draw[iaxes](0,-1.1)--(0,\Iy)node[itxt,left]{$y$};
+ \draw[icurve](0,0)--(\Iy,\Iy)node[itxt,above]{$y=x$};
+ \draw[icurve,domain=0:\Iextent-.49,samples=88]plot(\x,{sequenceLogCurve(\x)})node[itxt,right]{$y=2\ln(1+x)$};
+ \draw[idash](\Aroot,0)--(\Aroot,\Aroot)
+   (\Ix,0)--(\Ix,\Ixx) (\Ixx,0)--(\Ixx,\Ixx) (\Ixxx,0)--(\Ixxx,\Ixxx);
+ \draw[idir](\Ix,\Ixx)--(\Ixx,\Ixx);
+ \draw[idir](\Ixx,\Ixx)--(\Ixx,\Ixxx);
+ \draw[idir](\Ixx,\Ixxx)--(\Ixxx,\Ixxx);
+ \draw[idir](\Ixxx,\Ixxx)--(\Ixxx,\Ixxxx);
+ \ifnum\BookILogCobVariant=1
+  \draw[idash](0,\Ixx)--(\Ixx,\Ixx) (0,\Ixxx)--(\Ixxx,\Ixxx);
+  \node[itxt,left]at(0,\Ixx){$x_2$};
+  \node[itxt,left]at(0,\Ixxx){$x_3$};
+  \node[itxt,below]at(\Ix,0){$x_1$};
+  \node[itxt,below]at(\Ixx,0){$x_2$};
+  \node[itxt,below]at(\Ixxx,0){$x_3$};
+ \else
+  \node[itxt,below,xshift=-1.35mm](ione)at(\Ix,0){$x_1$};
+  \node[itxt,below,xshift=1.20mm](itwo)at(\Ixx,0){$x_2$};
+  \node[itxt,below,inner sep=.19mm](ixi)at(\Aroot,0){$\xi$};
+  \draw[idir,-{Stealth[length=.70mm,width=.52mm]}]([xshift=.18mm]ione.east)--([xshift=-.20mm]itwo.west);
+  \draw[idir]([xshift=.46mm]itwo.east)--([xshift=-.50mm]ixi.west);
+ \fi
+ \ifnum\BookILogCobVariant=1 \node[itxt,below,inner sep=.19mm]at(\Aroot,0){$\xi$};\fi
+ \node[itxt,below left]at(0,0){$O$};
+\end{tikzpicture}

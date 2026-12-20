@@ -1,0 +1,55 @@
+% Printed 122 = physical 130. The entire Example 4.8 begins here.
+\LinCanvasBegin{226}
+\BFRichline{6.65}{9.12}{145.35}{\BTwelveQ{8}设
+ \(\displaystyle\BS A=\LinMat{\lambda&1&1\\0&\lambda-1&0\\1&1&\lambda}\)，
+ \(\displaystyle\BS b=\LinMat{a\\1\\1}\)．已知线性方程组 \(\BTwelveAx=\BS b\)\BTwelveInkBox{存在两个不同的解}．}
+\LTPen{105.69}{15.89}{说明 \(\BTwelveAx=\BS b\) 有无穷多解\\[.36mm]
+ \(\Rightarrow r(\BS A)=r([\BS A,\BS b])<3\)}
+\LTArrow{120.38,11.28}{120.38,15.16}
+\LTLine{6.65}{22.69}{\BThirteenPart{q}{ex48}{1}求 \(\lambda,a\) 的值；}
+\LTLine{6.65}{29.80}{\BThirteenPart{q}{ex48}{2}求方程组 \(\BTwelveAx=\BS b\) 的通解．}
+\BFRichline{6.65}{36.72}{145.35}{\BTwelveA{8}\BThirteenPart{a}{ex48}{1}因为非齐次线性方程组
+ \(\BTwelveAx=\BS b\) 有两个不同的解，所以系数行列式}
+\LTMath{73.12}{50.19}{|\BS A|=\LinDet{\lambda&1&1\\0&\lambda-1&0\\1&1&\lambda}
+ =(\lambda-1)^2(\lambda+1)=0\text{，}}
+\LTLine{0}{62.99}{解得 \(\lambda=-1\) 或 \(1\)．}
+\LTLine{6.65}{70.05}{当 \(\lambda=1\) 时，对方程组 \(\BTwelveAx=\BS b\) 的增广矩阵作初等行变换，有}
+\LTLine{20.47}{83.63}{\([\BS A:\BS b]=\)}
+\LTMath{41.13}{83.61}{\BThirteenAugThree{btt-aa}{1\&1\&1\&a\\0\&0\&0\&1\\1\&1\&1\&1\\}{%
+ \BElevenRowRule{btt-aa}{1}{4}\BElevenRowRule{btt-aa}{3}{4}
+ \BThirteenSwap{btt-aa}{1}{3}{3.22}}}
+\LTMath{57.73}{83.71}{\to}
+\LTMath{71.27}{83.61}{\BThirteenAugThree{btt-ab}{1\&1\&1\&1\\0\&0\&0\&1\\1\&1\&1\&a\\}{%
+ \BElevenRowArrow{btt-ab}{east}{1}{3}{3.80}}}
+\LTPen{54.52}{79.02}{互换}
+\LTPen{80.10}{76.52}{\((-1)\)倍加至}
+\LTMath{91.65}{83.71}{\to}
+\LTMath{108.15}{83.61}{\BThirteenAugThree{btt-ac}{1\&1\&1\&1\\0\&0\&0\&1\\0\&0\&0\&a-1\\}{}\text{，}}
+\BFRichline{0}{96.78}{151.99}{则其增广矩阵的秩为2，系数矩阵 \(\BS A\) 的秩为1，方程组
+ \(\BTwelveAx=\BS b\) 无解，故 \(\lambda=1\) 应舍去．}
+\LTLine{6.65}{103.29}{当 \(\lambda=-1\) 时，对方程组 \(\BTwelveAx=\BS b\) 的增广矩阵作初等行变换，有}
+\LTLine{34.48}{116.76}{\([\BS A:\BS b]=\)}
+\LTMath{57.67}{116.58}{\BThirteenAugThree{btt-ad}{-1\&1\&1\&a\\0\&-2\&0\&1\\1\&1\&-1\&1\\}{%
+ \BElevenRowRule{btt-ad}{1}{4}\BElevenRowRule{btt-ad}{3}{4}
+ \BThirteenSwap{btt-ad}{1}{3}{3.06}}}
+\LTPen{73.33}{112.05}{互换}
+\LTMath{75.84}{116.77}{\to}
+\LTMath{91.08}{116.58}{\BThirteenAugThree{btt-ae}{1\&1\&-1\&1\\0\&-2\&0\&1\\-1\&1\&1\&a\\}{%
+ \BElevenRowArrow{btt-ae}{east}{1}{3}{14.63}\BElevenRowArrow{btt-ae}{east}{2}{3}{2.26}}}
+\LTPen{112.20}{110.45}{1倍加至}
+\LTPen{105.59}{116.05}{1倍加至}
+\LTMath{45.24}{136.03}{\to}
+\LTMath{60.80}{135.92}{\BThirteenAugThree{btt-af}{1\&1\&-1\&1\\0\&-2\&0\&1\\0\&0\&0\&a+2\\}{%
+ \BElevenSideCalc{btt-af}{2}{5.01}{\times(-1)}}}
+\LTMath{91.07}{136.03}{\to}
+\LTMath{110.30}{135.92}{\BThirteenAugThree{btt-ag}{1\&1\&-1\&1\\0\&2\&0\&-1\\0\&0\&0\&a+2\\}{}
+ =\BS B\text{．}}
+\LTLine{6.65}{148.88}{因为方程组 \(\BTwelveAx=\BS b\) 有解，所以 \(a+2=0\)，即 \(a=-2\)．}
+\LTLine{6.65}{156.38}{综上，\(\lambda=-1,a=-2\)．}
+\LTLine{6.65}{164.00}{\BThirteenPart{a}{ex48}{2}当 \(\lambda=-1,a=-2\) 时，继续对 \LinGo{bel-a-part-btt-ex48-1}{(1)} 中的矩阵 \(\BS B\) 作初等行变换，得}
+\LTMath{74.09}{181.49}{\BS B\to
+ \BThirteenAugThree{btt-ah}{1\&0\&-1\&\dfrac32\\0\&1\&0\&-\dfrac12\\0\&0\&0\&0\\}{}\text{，}}
+\LTLine{0}{198.05}{于是方程组 \(\BTwelveAx=\BS b\) 的通解为}
+\LTMath{73.52}{211.15}{\BS x=\frac12\LinMat{3\\-1\\0}+k\LinMat{1\\0\\1}\text{，}}
+\LTLine{0}{224.44}{其中 \(k\) 为任意常数．}
+\LinCanvasEnd

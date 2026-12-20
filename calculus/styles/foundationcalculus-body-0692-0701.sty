@@ -1,0 +1,61 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0692-0701}[2026/12/20 Optional original pages 692--701]
+\RequirePackage{foundationcalculus-body-0662-0671}
+\newcommand\BookBMHalf{\dfrac{ax}{2}}
+\newcommand\BookBMUcos{借助万能公式，令 \BookBJM{t=\tan\BookBMHalf}，则
+ \BookBJM{x=\frac2a\arctan t}，\BookBJM{\cos ax=\frac{1-t^2}{1+t^2}}，故}
+\newcommand\BookBMUsin{借助万能公式，令 \BookBJM{t=\tan\BookBMHalf}，则
+ \BookBJM{x=\frac2a\arctan t}，\BookBJM{\sin ax=\frac{2t}{1+t^2}}，故}
+\newcommand\BookBMFormulaRef[2]{\BookBGJ{integral-opt-g03-#1}{#2}}
+\newcommand\BookBMAnswerRef[2]{\BookBGJ{integral-opt-solve-g03-#1}{#2}}
+\newcommand\BookBMPace[1]{\BookBAPace{#1}}
+\newcommand\BookBMLong[1]{\BookTransformEquals{令 \(#1\)}}
+\newcommand\BookBMFirstRef[2]{\BookBGJ{integral-opt-g01-#1}{#2}}
+\newcommand\BookBMLeft[2]{\par\noindent\makebox[0pt][l]{#1}%
+ \hspace*{13mm}\makebox[\dimexpr\linewidth-13mm\relax][c]{%
+ \BookBFMaxWidth{\dimexpr\linewidth-13.2mm\relax}{\(\displaystyle#2\)}}\par}
+\newcommand\BookBMTextFit[1]{\par\indent\BookBFMaxWidth{\dimexpr\linewidth-\parindent-1mm\relax}{#1}}
+\newcommand\BookBMLineText[2]{\par\noindent#1\hspace{.8mm}%
+ \BookBFMaxWidth{\dimexpr\linewidth-8.6mm\relax}{\(\displaystyle#2\)}\par}
+\newcommand\BookBMABMin{\sqrt{\dfrac{a+b}{b-a}}}
+\newcommand\BookBMABPos{\sqrt{\dfrac{a+b}{a-b}}}
+\newcommand\BookBMABNeg{\sqrt{\dfrac{a-b}{a+b}}}
+\newcommand\BookBMSinD{a+b\sin x}
+\newcommand\BookBMCosD{a+b\cos x}
+\newcommand\BookBMComb{a\cos cx+b\sin cx}
+\newcommand\BookBMSystem[4]{\text{由比较系数法，得}
+ \left\{\begin{aligned}Bb-Aac&=#1,\\ Abc+Ba&=#2,\end{aligned}\right.
+ \text{整理得}\left\{\begin{aligned}A&=\frac{#3}{c(a^2+b^2)},\\[.9pt]B&=\frac{#4}{a^2+b^2},\end{aligned}\right.\text{故}}
+% Named source text is retained; art has no effect on the source formula.
+\tikzset{bm blue/.style={draw=bookblue!57!bookline,line cap=round,line width=.23mm},
+ bm arrow/.style={bm blue,-{Stealth[length=1.65mm,width=1.18mm]}},
+ bm wave/.style={bm blue,line width=.21mm,decorate,decoration={snake,amplitude=.25mm,segment length=1.92mm}}}
+\newcommand\BookBMDescendLocal[1]{\text{\tikz[overlay,baseline=0pt,x=1mm,y=1mm]{%
+ \draw[bm arrow](-5.8,12.1)to[out=-117,in=147](-.60,.17);
+ \node[anchor=east,inner sep=0pt]at(-8.4,6.1){\BookSmallHand{#1}};}}}
+\newcommand\BookBMUnderEquals[1]{\mathrel{\text{\tikz[baseline=(bme.base),x=1mm,y=1mm]{%
+ \node[inner sep=0pt,outer sep=0pt](bme){\(=\)};
+ \begin{scope}[overlay,shift={(bme.center)}]
+  \draw[bm arrow](-4.8,-3.9)to[out=-25,in=-154](10.2,-3.85);
+  \node[anchor=north,inner sep=0pt]at(2.55,-6.2){\BookSmallHand{#1}};
+ \end{scope}}}}}
+\newcommand\BookBMHorizontal[1]{\text{\hspace{1.55mm}\tikz[baseline=-.55mm]{\draw[bm arrow](0,0)--++(5.6mm,0);}
+ \hspace{.7mm}\BookSmallHand{#1}}}
+\newcommand\BookBMBlueUnder[4]{\text{\tikz[baseline=(bb.base)]{%
+ \node[inner sep=0pt,outer sep=0pt](bb){\(\displaystyle#4\)};
+ \draw[bm wave]([yshift=-.63mm]bb.south west)--([yshift=-.63mm]bb.south east);
+ \node[anchor=north,inner sep=0pt]at([yshift=-1.37mm]bb.south){\BookSmallHand{%
+ \BookBGK{bm-mark-#1}\BookBGJ{bm-def-#2}{\( #3 \)}}};}}}
+\newcommand\BookBMDef[2]{\text{\BookBGK{bm-def-#1}\BookBGJ{bm-mark-#1-origin}{\( #2 \)}}}
+\newcommand\BookBMCross[1]{\text{\tikz[baseline=(bmc.base)]{%
+ \node[inner sep=0pt,outer sep=0pt](bmc){\(\displaystyle#1\)};
+ \draw[bm blue,line width=.16mm] ([xshift=.03mm,yshift=.15mm]bmc.north west)--
+   ([xshift=-.03mm,yshift=-.14mm]bmc.south east);}}}
+\newcommand\BookBMWavyNote[3]{\text{\tikz[baseline=(bmwn.base)]{%
+ \node[inner sep=0pt,outer sep=0pt](bmwn){\(\displaystyle#3\)};
+ \draw[bm wave]([yshift=-.55mm]bmwn.south west)--([yshift=-.55mm]bmwn.south east);
+ \begin{scope}[overlay]
+  \node[anchor=west,inner sep=0pt](bmwn-tip)at([xshift=#1mm,yshift=.28mm]bmwn.east){\BookSmallHand{#2}};
+  \draw[bm arrow]([yshift=-.87mm]bmwn.south)to[out=-15,in=-149]([yshift=.46mm]bmwn-tip.south);
+ \end{scope}}}}
+\endinput

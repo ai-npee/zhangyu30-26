@@ -1,0 +1,8 @@
+% 阿基米德 r=aθ（θ≥0），坐标方向与原图一致。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-15,-17.9)rectangle(23,16.4);
+\draw[bb axis](0,0)--(21.1,0)node[bb small,below left]{\(x\)};
+\draw[bb curve,domain=0:407,variable=\p,samples=113]plot({.046*\p*cos(\p)},{.046*\p*sin(\p)});
+\node[bb small,below left]at(0,0){\(O\)};
+\node[bb small,below]at(3.3,-13.95){\(r=a\theta\;(a>0,\;\theta\geqslant0)\)};
+\end{tikzpicture}

@@ -1,0 +1,63 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0552-0561}[2026/12/20 Editable printed folios 552--561]
+\RequirePackage{foundationcalculus-body-0542-0551}
+\newcommand\BookAYPage[3]{\BookAXPage{#1}{#2}{#3}}
+\newcommand\BookAYG[1]{\BookAXG{#1}}
+\newcommand\BookAYD[1]{\BookAXD{#1}}
+\newcommand\BookAYJ[2]{\BookAXJ{#1}{#2}}
+\newcommand\BookAYK[1]{\BookAAPin{#1}}
+\newcommand\BookAYBlue[1]{\BookAXBlue{#1}}
+\newcommand\BookAYArt[1]{\input{art/l18-ay-#1.tex}}
+\newcommand\BookAYS[2]{\BookAXS{#1}{#2}}
+\newcommand\BookAYSurf[2]{\BookAXII{#1}{#2}}
+\newcommand\BookAYCircInt[2]{\oint_{#1}#2}
+\newcommand\BookAYd{\BookAXd}
+\newcommand\BookAYds{\BookAXds}
+\newcommand\BookAYdS{\mathrm dS}
+\newcommand\BookAYsig{\mathrm d\sigma}
+\newcommand\BookAYVec[1]{\BookAVV{#1}}
+\newcommand\BookAYPrime[2]{#1'_{#2}}
+\newcommand\BookAYBoxGlyph[1]{\hspace{.22em}\BookCirc{#1}\hspace{.13em}}
+\newcommand\BookAYNoteCentroid[3]{\indent 由
+ \(\displaystyle\bar{#1}=\frac{#2{\Sigma}{#1#3}}{#2{\Sigma}{1#3}}\)，得
+ \(\displaystyle#2{\Sigma}{#1#3}=\bar{#1}\cdot A\)，其中
+ \(\displaystyle A=#2{\Sigma}{1#3}\) 为曲面 \(\Sigma\) 的面积\ignorespaces}
+\newcommand\BookAYNoteLine[1]{\indent 由
+ \(\displaystyle\bar{#1}=\frac{\BookAYS L{#1\BookAYds}}{\BookAYS L{1\BookAYds}}\)，得
+ \(\displaystyle\BookAYS L{#1\BookAYds}=\bar{#1}\cdot l\)，其中
+ \(\displaystyle l=\BookAYS L{1\BookAYds}\) 为曲线 \(L\) 的长度\ignorespaces}
+\newcommand\BookAYPanelSpace[3]{\BookVNoteSpace{#1}{#2}\setlength\parindent{#3em}}
+\newcommand\BookAYFign[2]{\BookAXFigRef{#1}{#2}}
+\newcommand\BookAYFigd[2]{\BookAXFigure{#1}{#2}}
+\newcommand\BookAYFigure[2]{\refstepcounter{bookfigure}\label{fig-l18-#1}%
+ \BookNCentre{\BookAYJ{fig-l18-#1-callout}{\BookAYArt{#2}}}\par
+ \centerline{\bookhei\fontsize{9.2bp}{11.7bp}\selectfont
+ \BookAYJ{fig-l18-#1-callout}{图\,\thebookfigure}}\par}
+\newcommand\BookAYFigureInk[2]{\BookAYFigure{#1}{#2}}
+\newcommand\BookAYPart[2]{\BookAXPart{#1}{#2}}
+\makeatletter
+\newcommand\BookAYMajor[2]{\par\refstepcounter{booksubheading}\label{section-l18-#2}%
+ \bookmark[level=2,dest=\@currentHref]{#1}%
+ \noindent\BookNMark{ay-major-#2}{\ZYThreeMainHeading{\chinese{booksubheading}}{\BookAYJ{map-l18-#2}{#1}}}\par}
+\newcommand\BookAYRightNote[4]{\BookNOverlay{
+ \node[at text,anchor=west](#1-right-note)at([xshift=#2mm,yshift=#3mm]#1.east){#4};
+ \draw[at arrow]([xshift=.5mm]#1.east)--([xshift=-.8mm]#1-right-note.west);}}
+\makeatother
+\newcommand\BookAYMinor[2]{\BookAXMinor{#1}{#2}}
+\newcounter{bookayproperty}
+\newcommand\BookAYResetProps{\setcounter{bookayproperty}{0}}
+\newcommand\BookAYProp[2]{\par\stepcounter{bookayproperty}\indent\BookAYK{property-l18-#1}\BookAVRole{性质\arabic{bookayproperty}（#2）}}
+\newcommand\BookAYvds{\mathrm d\BookAYVec s}
+\newcommand\BookAYArc[1]{\overset{\scriptstyle\frown}{#1}}
+\newcommand\BookAYCurveMoment[1]{{\displaystyle\BookAYS L{#1\rho(x,y,z)\BookAYds}}}
+\newcommand\BookAYSurfMoment[1]{{\displaystyle\BookAYSurf\Sigma{#1\rho(x,y,z)\BookAYdS}}}
+\newcounter{bookaysubitem}
+\newcommand\BookAYResetItems{\setcounter{bookaysubitem}{0}}
+\newcommand\BookAYSub[2]{\stepcounter{bookaysubitem}\BookAYK{#1}\BookAYJ{#2}{(\arabic{bookaysubitem})}\,}
+\newcommand\BookAYCircStep[2]{\stepcounter{bookaysubitem}\BookAYK{#1}\BookAYJ{#2}{\BookCirc{\arabic{bookaysubitem}}}}
+\newcommand\BookAYNotePair[2]{\BookAYK{#1}\BookAYJ{#2}{\BookNNotePart}}
+\newcommand\BookAYEx[2]{\BookAYJ{ex-l18-#1}{例\,18.#2}}
+\tikzset{ay line/.style={ax line},ay axis/.style={ax axis},ay label/.style={ax label},
+ ay guide/.style={draw=bookteal,line width=.14mm,densely dashed},ay ink/.style={draw=bookteal,line width=.17mm,line cap=round,line join=round},
+ ay wash/.style={fill=bookteal!42,draw=none},ay shade/.style={ax wash}}
+\endinput

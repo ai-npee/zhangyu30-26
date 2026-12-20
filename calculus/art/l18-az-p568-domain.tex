@@ -1,0 +1,11 @@
+% 两种连通域的小蓝图，逆向旋转的椭圆和可见点洞区别。
+\begin{tikzpicture}[x=1mm,y=1mm,rotate=32]
+ \path[use as bounding box](-6.5,-4)rectangle(6.5,4);
+ \ifnum\BookAZHoleMode=1
+ \fill[ay wash,even odd rule](0,0)ellipse(6.25 and 3.45)(0,0)ellipse(1.85 and 1.25);
+ \draw[az ink](0,0)ellipse(6.25 and 3.45)(0,0)ellipse(1.85 and 1.25);
+ \else
+ \fill[ay wash](0,0)ellipse(6.25 and 3.45);
+ \draw[az ink](0,0)ellipse(6.25 and 3.45);
+ \fi
+\end{tikzpicture}

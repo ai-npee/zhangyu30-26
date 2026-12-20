@@ -1,0 +1,33 @@
+\begin{tikzpicture}[x=1mm,y=1mm,font=\fontsize{9.6bp}{11.8bp}\selectfont,>=Stealth]
+ \foreach \row/\circ in {0/1,-16.45/2,-32.9/3}{
+  \node[anchor=west,inner sep=.12mm]at(0,{\row+3.1}){\BookCirc{\circ}$I_{\circ}$：};
+  \begin{scope}[shift={(13.2,\row)}]
+   \draw[bookbluedir](-2.8,0)--(17.3,0)node[right,inner sep=.26mm,bookbluegraph]{$t$};
+   \draw[bookbluedir](0,-2.7)--(0,10.2)node[right,inner sep=.10mm,bookbluegraph]{$f$};
+   \node[anchor=north east,bookbluegraph]at(0,0){$O$};
+   \ifnum\circ=1
+    \draw[bookbluecurve](0,0)..controls(3.4,.6)and(8.85,4.4)..(9.13,12.05);
+    \draw[bookbluecurve](4.77,0)--(4.77,2.55) (8.65,0)--(8.65,7.45);
+    \node[below,bookbluegraph]at(4.55,0){$t$};\node[below,bookbluegraph]at(9.35,0){$t+\Delta t$};
+   \fi
+   \ifnum\circ=2 \draw[bookbluecurve](4.15,5.55)--(11.2,5.55);\fi
+   \ifnum\circ=3
+    \draw[bookbluecurve](8.1,8.82)--(15.38,0);
+    \draw[bookbluecurve](8.1,0)--(8.1,8.82) (12.25,0)--(12.25,3.79)
+      (8.1,3.79)--(12.25,3.79) (12.25,1.47)--(14.15,1.47);
+    \draw[bookbluecurve](10.12,3.79)arc(174:123:.90);
+    \node[below,bookbluegraph]at(8.1,0){$t$};\node[below,bookbluegraph]at(12.78,0){$t+\Delta t$};
+   \fi
+  \end{scope}}
+ \node[anchor=west,inner sep=.12mm](inst)at(34.75,4.05)
+  {$\displaystyle\lim_{\Delta t\to0}\frac{f(t+\Delta t)-f(t)}{\Delta t}\BookDEqual{存在}a$．};
+ \node[anchor=west,align=left,inner sep=.13mm,text=bookteal,font=\bookkai\fontsize{7.45bp}{8.75bp}\selectfont](instnote)at(85.05,3.05)
+  {注意：$a$是瞬时变化率，不是平均变化率．\\线性函数变化率不变};
+ \draw[bookbluedir]([xshift=-1.0mm,yshift=-1mm]inst.south east)to[out=-40,in=175](instnote.west);
+ \node[anchor=west,inner sep=.12mm]at(34.75,-13.0)
+  {$\displaystyle\lim_{\Delta t\to0}\frac{f(t+\Delta t)-f(t)}{\Delta t}
+   =\lim_{\Delta t\to0}\frac0{\Delta t}=0$．};
+ \node[anchor=west,inner sep=.12mm]at(34.75,-29.15)
+  {$\displaystyle\lim_{\Delta t\to0}\frac{f(t+\Delta t)-f(t)}{\Delta t}=\text{定值}$．};
+\end{tikzpicture}
+

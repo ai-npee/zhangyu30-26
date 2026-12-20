@@ -1,0 +1,49 @@
+\bookbody{9.62}{22.25}
+\vspace*{8.7mm}
+\ZYThirtyColumnBand{explanation}{probability}
+\vspace{11.6mm}
+\probsection{l2randomsection}{mapl2randomsection}{随机变量及其分布函数的概念、性质及应用}
+\pdfbookmark[1]{随机变量及其分布函数的概念、性质及应用}{prob-l2-rv-and-cdf}
+\vspace{7.25mm}
+\bookconcept{l2rvconcept}{随机变量的概念}
+\par 对$y=y(x)$而言，$x$是确定性变量，$y$是确定性函数值．
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=north west,inner sep=0pt]at([xshift=106.9mm,yshift=-72.7mm]current page.north west)
+  {\input{pages/figures/p034-random-variable}};}}
+\par 对$X=X(\omega)$而言，\bookwordmark{notdeterminate}{$X$是不确定性变量}．
+\probAside{\booklinkaside{notdeterminate.south}{20.1mm}{2.15mm}{15}{具有可能性，例如投篮是否投中}}
+\par 随机变量就是“其值会随随机而定”的变量．设随机试验$E$的样本空间为$\Omega=\{\omega\}$，如果对每一个$\omega\in\Omega$，都有唯一的实数$X(\omega)$与之对应，并且对任意实数$x$，$\{\omega\mid X(\omega)\leqslant x,\ \omega\in\Omega\}$是随机事件，则称定义在$\Omega$上的实值单值函数$X(\omega)$为随机变量，简记为随机变量$X$．一般用大写字母$X,\ Y,\ Z,\ \cdots$或希腊字母$\xi,\ \eta,\ \zeta,\ \cdots$来表示随机变量．
+\begin{booknote}[before skip=4.0mm,after skip=5.0mm,top=2.6mm,bottom=1.9mm]
+\bookbody{9.63}{18.45}\probresetsteps
+\probstep 随机事件是从静态的观点来研究随机现象，而随机变量则是一种动态的观点，如高等数学中常量与变量的区别．
+\par\probstep 随机变量的实质是“\bookwordanchor{rvrealonly}{实值单值函数}”，这一定义不同于高等数学中\bookwordanchor{regularfunctions}{函数的定义}（其“定义域”一般是实数集），它的“定义域”不一定是实数集，这点需要考生注意．
+\probAside{\booklinkaside{rvrealonly.north}{4.2mm}{5.8mm}{25}{$X=X(\omega)$}
+ \tikz[remember picture,overlay]{
+  \node[anchor=east,inner sep=0pt](othermathfun) at([xshift=-3.9mm,yshift=5.3mm]regularfunctions.north){\bookannotation{$y=y(x)$}};
+  \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}](regularfunctions.north)to[out=131,in=1](othermathfun.east);}}
+\end{booknote}
+\bookbody{9.60}{22.1}
+\bookconcept{l2cdfconcept}{分布函数的概念及性质}
+\probresetsteps
+\par\probstep[l2cdfdefinition]\probback{mapl2cdfdefinition}{概念}．
+\par 设$X$是随机变量，$x$是任意实数，称函数$F(x)=P\{\bookwordmark{cdfdefprob}{$X\leqslant x$}\}(x\in\mathbf R)$为随机变量$X$的分布函数，或称$X$服从$F(x)$分布，记为$X\sim F(x)$．
+\probAside{\probAt{78.0mm}{171.0mm}{当$x$从$-\infty$到$+\infty$取遍所有实数时，$\{X\leqslant x\}$就相应从不可能事件$\varnothing$\\取到必然事件$\Omega$，即分布函数完整地描述了随机变量的概率规律}
+ \probArrow{cdfdefprob.north east}{102.5mm}{177.8mm}{74}{245}
+ \probAt{76.25mm}{191.1mm}{$\Omega:\{\omega_1,\omega_2,\cdots,\omega_i\},\ X=X(\omega)\leqslant x$}
+ \probArrow{cdfdefprob.south}{98.6mm}{191.5mm}{-124}{57}
+ \probAt{125.7mm}{192.15mm}{如掷骰子，$\Omega:\{\omega_1,\ \omega_2,\ \cdots,\ \omega_6\}$，\\分布函数$F(x)$图像如图所示}}
+\par\probstep[l2cdfproperties]\probback{mapl2cdfproperties}{\bookwordanchor{cdfpropheading}{性质}}．
+\probAside{\booklinkaside{cdfpropheading.east}{13.6mm}{0mm}{-4}{必要条件}
+ \tikz[remember picture,overlay]{\node[anchor=north west,inner sep=0pt]at([xshift=120.6mm,yshift=-202.9mm]current page.north west)
+   {\input{pages/figures/p034-dice-cdf}};}}
+\probresetcues
+\par\probcue[cdfmonotone]$F(x)$是$x$的单调不减函数，即对任意实数$x_1<x_2$，有$F(x_1)\leqslant F(x_2)$；
+\vspace{18.55mm}
+\par\probcue[cdfcontinuous]$F(x)$是$x$的\bookwordmark{cdfcontword}{右连续函数}，即对任意$x_0\in\mathbf R$，有$\displaystyle\lim_{x\to x_0^+}F(x)=F(x_0+0)=F(x_0)$；
+\probAside{\tikz[remember picture,overlay]{
+ \begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.95mm]}](cdfcontword.south)
+ ..controls(76,250.7)and(117.2,248.5)..(136.2,245.2)
+ ..controls(142.2,244.2)and(147.2,240)..(150,235.7);
+ \end{scope}}}
+% Third property continues on printed 35. This proof ends at printed 34.

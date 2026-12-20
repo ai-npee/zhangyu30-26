@@ -1,0 +1,39 @@
+% Original printed 252 starts by completing the sentence on 251.
+\BookUTop{252}{20.85}{-2.25}
+\noindent 无关，则称函数 \(f(x)\) 在区间 \([a,b]\) 上可积，即\par
+\vspace{3.1mm}
+\BookULeftLine{6.6}{\BookUMark{u252RiemannSum}{$\displaystyle\BookUF=\lim_{\lambda\to0}\sum_{k=1}^n f(\xi_k)\Delta x_k$}\text{．}%
+ \BookUGraphTo{u252RiemannSum.east}{29.8}{.7}{west}{west}{23}{171}{\BookUIntegralPieces}}
+\vspace{5.25mm}
+\noindent\BookUMark{u252Question}{\BookUInk{如果你问我，积分号“\(\int\)”是怎么来的，我情愿你这样看：}}%
+\BookNOverlay{\draw[u-arrow]([xshift=38.0mm,yshift=9.00mm]u252Question.north east)
+  to[out=-169,in=36]([xshift=-24.15mm,yshift=.45mm]u252Question.north east);}\par
+\vspace{1.15mm}
+\noindent\makebox[\linewidth][c]{\BookUMeaningGraphic}\par
+\vspace{.95mm}
+\noindent{\BookUInk{但事实上，积分号“\(\int\)”是莱布尼茨给出的，在德国小城汉诺威（莱布尼茨在这里度过了人生的最后时光）的莱布尼茨纪念馆的\linebreak{}一份他的手稿中，明确写到：\(\int\) 来自“summa”的首字母 \(s\) 拉长，写成了“\BookUMark{u252ScriptSym}{\(\int\)}”．}}\par
+\vspace{.62mm}
+\noindent\makebox[\linewidth][c]{\BookUVectorMark{u252Script}{art/l08-leibniz-handtrace}}%
+\BookNOverlay{\draw[u-arrow]([xshift=.85mm,yshift=.15mm]u252ScriptSym.east)
+  to[out=-34,in=80]([xshift=-2.74mm,yshift=1.65mm]u252Script.east);}\par
+\vspace{.30mm}
+\noindent\begin{minipage}[t]{.848\linewidth}
+\begin{booknote}[before skip=.75mm,after skip=0pt,top=2.42mm,bottom=2.64mm]
+\BookUNotePace{19.8}
+定积分的定义是由德国数学家波恩哈德·黎曼（Bernhard Riemann）给出的，故这种积分又被称为\textbf{黎曼积分}．
+\end{booknote}
+\end{minipage}\hfill\BookUMark{u252Portrait}{}%
+\BookNOverlay{\node[anchor=east,inner sep=0pt]at([xshift=-.15mm,yshift=1.65mm]u252Portrait){%
+ \begin{minipage}{22.8mm}\centering\input{art/l08-riemann-portrait}\par
+ \vspace{.15mm}{\bookhei\mdseries\fontsize{8.9bp}{10.1bp}\selectfont 黎曼\\[-.15mm]（1826—1866）}\end{minipage}};}\par
+\vspace{.65mm}
+\indent\BookIPart[part-l08-def-geometric]几何意义．\par
+\BookUItems
+在 \([a,b]\) 上，\BookUItem{part-l08-def-geom-positive}若 \(f(x)\geqslant0\)，定积分 \(\BookUF\) 表示由曲线 \(y=f(x)\)、直线 \(x=a\)、直线 \(x=b\) 与 \(x\) 轴所围成的曲边梯形的面积［见\BookUFolioPart{fig-l08-001}{8-1}{a}］；
+\BookUItem{part-l08-def-geom-negative}若 \(f(x)\leqslant0\)，定积分 \(\BookUF\) 表示由曲线 \(y=f(x)\)、直线 \(x=a\)、直线 \(x=b\) 与 \(x\) 轴所围成的曲边梯形面积的负值［见\BookUFolioPart{fig-l08-001}{8-1}{b}］；
+\BookUItem{part-l08-def-geom-signed}若 \(f(x)\) 既有正值又有负值，定积分 \(\BookUF\) 表示 \(x\) 轴上方图形的面积减去 \(x\) 轴下方图形的面积［见\BookUFolioPart{fig-l08-001}{8-1}{c}］．\par
+\vspace{.8mm}
+\BookUFigure{fig-l08-001}{\input{art/fig-l08-001}}
+\vspace{.55mm}
+\indent\BookIPart[part-l08-def-precise]定积分的精确定义．\par
+\noindent\BookIAlignedRow[\parindent]{当定积分存在时，存在两个“任取”：分点 \(x_i\) 任取，一点 \(\xi_i\in(x_{i-1},x_i)\) 任取．故可作两个“特取”：}\par

@@ -1,0 +1,59 @@
+\BookBGPage{640}{18.0}{.39}
+\BookBFMinor{improper-basic}{基本结论}{基本结论}
+\BookBGG{1.55}
+\indent \BookCirc{1}\,
+ \BookBGBasic{1}{a}{\BookBGI{0}{1}{\frac1{x^p}}}{\BookBGCaseLess p}；
+ \BookBGBasic{1}{b}{\BookBGI{0}{1}{\frac{\ln x}{x^p}}}{\BookBGCaseLess p}\par
+\BookBGG{1.48}
+\indent \BookCirc{2}\,
+ \BookBGBasic{2}{a}{\BookBGI{1}{+\infty}{\frac1{x^p}}}{\BookBGCaseGreater p}；
+ \BookBGBasic{2}{b}{\BookBGI{1}{+\infty}{\frac{\ln x}{x^p}}}{\BookBGCaseGreater p}\par
+\BookBGG{1.38}
+\indent\BookBGK{optional-improper-tooling}\BookBGfit{.25}{对于题设含参积分，可通过以下手段，向基础结论靠近，
+ 并抹去无关因式，用基础结论作判定．}\par
+\BookBGG{5.14}
+\indent\BookBGTool{1}{积分可拆性．}\BookBGM{\BookBGI{a}{b}{f(x)}
+ =\BookBGI{a}{c}{f(x)}+\BookBGI{c}{b}{f(x)}}．\par
+\BookBGG{1.35}
+\indent\BookBGTool{2}{分母设置法．}如 \BookBGM{x^p=\frac1{x^{-p}},\ \ln^q x=\frac1{\ln^{-q}x}}．\par
+\BookBGG{0.95}
+\indent\BookBGTool{3}{换元法．}如 \(1-x=t,\ \ln x=t\)．\par
+\BookBGG{0.89}
+\indent\BookBGTool{4}{分部积分法．}如\par
+\BookBGG{0.73}
+\BookNCentre{\resizebox{125.2mm}{!}{\(\displaystyle\BookBGI{1}{+\infty}{\frac{\sin x}x}
+ =-\left.\frac{\cos x}x\right|_1^{+\infty}-\BookBGI{1}{+\infty}{\frac{\cos x}{x^2}}
+ =\cos1-\BookBGI{1}{+\infty}{\frac{\cos x}{x^2}}\text{，}\quad
+ \BookBGI{1}{+\infty}{\left\lvert\frac{\cos x}{x^2}\right\rvert}\leqslant\BookBGI{1}{+\infty}{\frac1{x^2}}=1\text{，}\)}}\par
+\BookBGG{1.17}
+\noindent 故 \BookBGM{\BookBGI{1}{+\infty}{\frac{\cos x}{x^2}}} 绝对收敛，从而
+ \BookBGM{\BookBGI{1}{+\infty}{\frac{\sin x}x}} 收敛．\par
+\BookBGG{1.10}
+\indent\BookBGTool{5}{等价代换．}如当 \(x\to0\) 时，\(\ln(1+x)\sim x,\ \arctan x\sim x\)．\par
+\BookBGG{0.88}
+\indent\BookBGTool{6}{加绝对值，用绝对值判敛法等．}\par
+\BookBGG{1.68}
+\begin{bookhcontinuednote}{note-opt-improper-absolute}
+\BookBGPanel{19.25}
+绝对值判敛法．\par
+\BookBGG{4.40}
+\indent\textbf{定理}\quad 设函数 \(f(x)\) 在 \([a,+\infty)\) 上连续，若
+ \BookBGM{\BookBGI{a}{+\infty}{\lvert f(x)\rvert}} 收敛，则
+ \BookBGM{\BookBGI{a}{+\infty}{f(x)}} 收敛．\par
+\BookBGG{4.29}
+\indent\textbf{证}\quad 因为 \(0\leqslant f(x)+\lvert f(x)\rvert\leqslant2\lvert f(x)\rvert\)，且
+ \BookBGM{\BookBGI{a}{+\infty}{\lvert f(x)\rvert}} 收敛，所以根据比较判敛法可知\par
+\BookBGG{4.42}
+\BookBGD{\BookBGI{a}{+\infty}{[f(x)+\lvert f(x)\rvert]}}
+\BookBGG{3.92}
+\noindent 收敛，从而 \BookBGM{\BookBGI{a}{+\infty}{f(x)}
+ =\BookBGI{a}{+\infty}{\{[f(x)+\lvert f(x)\rvert]-\lvert f(x)\rvert\}}} 收敛．%
+\tikz[overlay,baseline=0pt]{\node[bg ink,anchor=west](p640tip)at(16.6mm,2.1mm){这个证明方法一定要会．};
+ \draw[be arrow](.85mm,2.05mm)to[out=28,in=158](p640tip.west);}
+\end{bookhcontinuednote}
+\BookBGPace{17.9}
+\BookBGG{1.65}
+\BookBFMinor{improper-parametric}{含参反常积分敛散性结论大观}{含参反常积分敛散性结论大观}
+\BookBGG{2.90}
+\BookBGParamRow{001}{\BookBGM{\BookBGImproper{1}}}
+% 641重新开启真实注解释第①，本页无开放注。

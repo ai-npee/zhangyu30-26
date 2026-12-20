@@ -1,0 +1,60 @@
+% Source: printed 19 = PDF 27. Formal example 1.1; important determinants §5.
+\LinCanvasBegin{226}
+\LTLine{6.65}{15.8}{\LTEx{lin-b2-ex-11}\(\displaystyle D_4=
+ \LinDet{2&-1&0&0\\0&2&-1&0\\0&0&2&-1\\-1&0&0&2}=(\hspace{8mm})\)．}
+\LTLine{6.65}{30.4}{\makebox[72.7mm][l]{(A)17}(B)15}
+\LTLine{6.65}{36.45}{\makebox[72.7mm][l]{(C)13}(D)11}
+\LTLine{6.65}{42.8}{\booksolution\bookwordspace 应选 (B).}
+\LTMath{37.1}{57.0}{D_4=
+ \LTDetGrid{l4ch}{4.70}{2\&-1\&0\&0\\0\&2\&-1\&0\\0\&0\&2\&-1\\-1\&0\&0\&2\\}{
+   \LTFrame{l4ch-1-1}{l4ch-4-1}}}
+\LTPen{.40}{48.4}{按此列展开}
+\LinBlueArrow(27.15,47.6)to[bend right=16](12.15,48.0);
+\LTMathFit{81.4}{79.0}{141.5}{%
+ =2\LinDet{2&-1&0\\0&2&-1\\0&0&2}
+ +0\times(-1)^{2+1}\LinDet{-1&0&0\\0&2&-1\\0&0&2}
+ +0\times(-1)^{3+1}\LinDet{-1&0&0\\2&-1&0\\0&0&2}
+ -1\times(-1)^{4+1}\LinDet{-1&0&0\\2&-1&0\\0&2&-1}}
+\LTPen{12.65}{89.0}{\LinGoInk{LinR3Pen}{lin-b2-diag-up}{右上三角行列式}}
+\LTPen{117.0}{89.0}{\LinGoInk{LinR3Pen}{lin-b2-diag-low}{左下三角行列式}}
+\LinBlueArrow(29.9,85.9)to[bend left=10](24.6,89.0);
+\LinBlueArrow(134.7,85.7)to[bend left=11](132.4,89.0);
+\LTLine{21.7}{98.7}{\(\displaystyle=16-1=15\)，}
+\LTLine{0}{105.4}{故选 (B).}
+\LTLine{6.65}{112.15}{\bookmethod\bookwordspace{\bookrolefont\LinUnderline{高阶具体型行列式}，通常找0元素最多的行（列），运用行列式的展开定理．}}
+\LTLine{6.65}{118.4}{{\bookrolefont 当展开到“\LinGo{lin-b2-12plus1}{12+1}”型行列式时，就不用再展开了，用“12+1”型行列式公式即可．}}
+\LTPen{44.25}{104.2}{计算4阶具体型行列式，属于必会题目}
+\LinBlueArrow(37.35,109.8)to[bend left=14](43.6,105.4);
+% 区域审计 LR19QR：右侧原有未加图说的扫码标记；扫描内容及去向未读取。
+\LTOriginalQRMark{133.6}{121.45}
+\LTSection{0}{130.4}{lin-b2-special}{几个重要的行列式}
+\LTArrow{43.75,133.7}{47.2,133.7}
+\LTPen{48.1}{132.0}{“\LinGoInk{LinR3Pen}{lin-b2-12plus1}{12+1}” 型行列式}
+\LTSubTitle{6.65}{147.2}{lin-b2-diag-main}{主对角线行列式（上（下）三角形行列式）}
+\LTMathFit{74.0}{167.9}{141}{%
+ \LTDetGrid{triUp}{4.70}{a_{11}\&a_{12}\&\cdots\&a_{1n}\\0\&a_{22}\&\cdots\&a_{2n}\\
+ \vdots\&\vdots\&\&\vdots\\0\&0\&\cdots\&a_{nn}\\}{
+ \LTDiag{triUp-1-1}{triUp-4-4}\draw[LinR3Pen,line width=.145mm](triUp-1-1.center)--(triUp-1-4.center)--(triUp-4-4.center);}
+ =
+ \LTDetGrid{triLow}{4.70}{a_{11}\&0\&\cdots\&0\\a_{21}\&a_{22}\&\cdots\&0\\
+ \vdots\&\vdots\&\&\vdots\\a_{n1}\&a_{n2}\&\cdots\&a_{nn}\\}{
+ \LTDiag{triLow-1-1}{triLow-4-4}\draw[LinR3Pen,line width=.145mm](triLow-1-1.center)--(triLow-4-1.center)--(triLow-4-4.center);}
+ =
+ \LTDetGrid{triDiag}{4.70}{a_{11}\&0\&\cdots\&0\\0\&a_{22}\&\cdots\&0\\
+ \vdots\&\vdots\&\&\vdots\\0\&0\&\cdots\&a_{nn}\\}{\LTDiag{triDiag-1-1}{triDiag-4-4}}
+ =\prod_{i=1}^{n}a_{ii}\text{．}}
+\LTPen{23}{179.9}{\LinAt{lin-b2-diag-up}右上三角行列式}
+\LTPen{55}{179.9}{\LinAt{lin-b2-diag-low}左下三角行列式}
+\LTPen{84.1}{179.9}{主对角线行列式}
+\LTPencil{38.1,168.1}{32.3,179.3}
+\LTPencil{68.0,175.7}{65.6,179.9}
+\LTPencil{96.9,168.8}{95.05,179.2}
+\LTLine{6.65}{190.4}{可用\LinGo{lin-leibniz-def}{逆序数法}证明：}
+\LTMath{79.4}{199.1}{\sum_{j_1j_2\cdots j_n}(-1)^{\tau(j_1j_2\cdots j_n)}
+     a_{1j_1}a_{2j_2}\cdots a_{nj_n}\text{，}}
+\LTLine{0}{207.5}{除了主对角线外，剩下所有的项，至少都会有1个0元素，故只有1项，且为}
+\LTMath{77.4}{215.5}{a_{11}a_{22}\cdots a_{nn}=\prod_{i=1}^{n}a_{ii}\text{．}}
+\LTLine{6.65}{223.9}{以3阶为例：}
+\LinCanvasEnd
+% No invented filler: all three explicit expansions begin on original folio 20.
+

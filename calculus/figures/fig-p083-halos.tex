@@ -1,0 +1,15 @@
+
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \path[use as bounding box] (-21,-16) rectangle (15,12);
+ \draw[bookDline] (-12,0)--(14,0);
+ \node[bookDlabel,below] at (0,0){$0$};
+ \foreach \r in {2.4,4.1,5.9,7.6,9.2}{
+  \foreach \a in {0,45,90,135,180,225,315}{
+   \draw[bookDline] ({\a-12}:\r) arc[start angle=\a-12,end angle=\a+12,radius=\r mm];}}
+ \draw[bookDarrow] (-9,-4)node[bookDlabel,left]{$x$}--(-2.1,-1.5);
+ \draw[bookDarrow] (-5,-10)node[bookDlabel,below]{$\sin x$}--(-.91,-3.0);
+ \draw[bookDarrow] (4.5,-9.4)node[bookDlabel,right]{$\tan x$}--(1.28,-2.35);
+ \node[draw=bookteal,circle,inner sep=.59mm,font=\bookkai\fontsize{8bp}{9bp}\selectfont,text=bookteal] (g) at(-10.4,-16.1){$x-1$};
+ \node[bookDlabel,left]at(g.west){$x\to1$};
+ \draw[bookDarrow] (g.east)to[out=33,in=-106](.24,-3.05);
+\end{tikzpicture}

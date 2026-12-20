@@ -1,0 +1,60 @@
+% The original two-part note, Example 5.4, then the prompt and selection of Example 5.5.
+\bookbody{9.54}{19.75}
+\begin{booknote}[before skip=0pt,after skip=3.0mm,top=3.15mm,bottom=3.0mm]
+ \bookbody{9.54}{22.45}\probresetsteps
+ \probstep 如果记$X_i\sim B(1,\ p)(0<p<1,\ i=1,\ 2,\ \cdots)$，
+ 即$X_i\sim\begin{pmatrix}1&0\\p&1-p\end{pmatrix}$且相互独立，则
+ \vspace{2.4mm}
+ \probDisplay{Y_n=\sum_{i=1}^nX_i\sim B(n,\ p),}
+ \par\noindent 由\hyperref[l5lindeberg]{列维-林德伯格定理}推出\hyperref[l5laplace]{棣莫弗-拉普拉斯定理}．
+ \par\probstep 二项分布概率计算的三种方法．
+ \par 设$X\sim B(n,\ p)$．
+ \probresetcues
+ \par\probcue[p5binomdirect]当$n$不太大时$(n\leqslant10)$，直接计算
+ \vspace{1.2mm}
+ \probDisplay{P\{X=k\}=C_n^kp^k(1-p)^{n-k},\quad k=0,\ 1,\ \cdots,\ n\,;}
+ \par\probcue[p5binompois]当$n$较大且$p$较小时$(n>10,\ p<0.1)$，$\lambda=np$适中，根据
+ \hyperref[l2poisson]{泊松定理}有近似公式
+ \vspace{1.65mm}
+ \probDisplay{P\{X=k\}=C_n^kp^k(1-p)^{n-k}\approx\frac{\lambda^k}{k!}\mathrm e^{-\lambda},
+ \quad k=0,\ 1,\ \cdots,\ n\,;}
+ \par\probcue[p5binomclt]当$n$较大而$p$不太大时$(p<0.1,\ np\geqslant10)$，根据
+ \hyperref[l5clt]{中心极限定理}，有近似公式
+ \vspace{1.9mm}
+ \probDisplay{P\{a<X<b\}\approx
+ \Phi\left(\frac{b-np}{\sqrt{np(1-p)}}\right)-\Phi\left(\frac{a-np}{\sqrt{np(1-p)}}\right)\text{．}}
+\end{booknote}
+\begin{bookexample}\probnewex{prob5iid-condition}
+设随机变量$X_1,\ X_2,\ \cdots,\ X_n$相互独立，$S_n=X_1+X_2+\cdots+X_n$，则根据
+ \hyperref[l5lindeberg]{列维-林德伯格定理}，当$n$充分大时，$S_n$近似服从正态分布，只要$X_1,\ X_2,\ \cdots,\ X_n$\probblankchoice．
+\bookchoices{\bookwordanchor{p5choiceA}{有相同的期望和方差}}
+ {\bookwordanchor{p5choiceB}{服从同一离散型分布}}
+ {服从同一指数分布}
+ {\bookwordanchor{p5choiceD}{服从同一连续型分布}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=.04mm](p5choicesB)at([xshift=6.2mm,yshift=.1mm]p5choiceB.east)
+  {\bookannotation{同分布但期望或方差}};
+ \node[anchor=west,inner sep=.04mm]at([xshift=6.2mm,yshift=.2mm]p5choiceD.east){\bookannotation{不一定存在}};
+ \node[anchor=west,inner sep=.04mm](p5choicesA)at([xshift=6.7mm,yshift=.15mm]p5choiceA.east)
+  {\bookannotation{不一定同分布}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](p5choicesA.west)to[out=170,in=7]([xshift=.65mm]p5choiceA.east);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](p5choicesB.west)to[out=170,in=6]([xshift=.75mm]p5choiceB.east);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}]([yshift=-1.45mm]p5choicesB.west)
+  to[out=-114,in=15]([xshift=.75mm]p5choiceD.east);}}
+\begin{booksolution}应选(C)．
+\par 列维-林德伯格定理的条件：随机变量$X_1,\ X_2,\ \cdots,\ X_n$独立同分布，并且其数学期望和方差均存在．
+由于有相同的数学期望和方差未必服从相同的分布，可见选项(A)不满足定理条件．满足选项(B)和选项(D)的随机变量的
+数学期望或方差未必存在，故选项(B)和选项(D)也不满足定理条件．于是，只有选项(C)成立（指数分布的数学期望和方差都存在）．
+\end{booksolution}
+\end{bookexample}
+\vspace{1.35mm}
+\begin{bookexample}\probnewex{prob5coin-limit}
+设$X_n$表示将一枚硬币随意投掷$n$次出现“正面”的次数，则\probblankchoice．
+\vspace{1.2mm}
+\probTallChoices{2.45mm}{\probBTenFormula{\lim_{n\to\infty}P\left\{\frac{X_n-n}{\sqrt n}\leqslant x\right\}=\Phi(x)}}
+ {\probBTenFormula{\lim_{n\to\infty}P\left\{\frac{2X_n-n}{\sqrt n}\leqslant x\right\}=\Phi(x)}}
+ {\probBTenFormula{\lim_{n\to\infty}P\left\{\frac{X_n-2n}{\sqrt n}\leqslant x\right\}=\Phi(x)}}
+ {\probBTenFormula{\lim_{n\to\infty}P\left\{\frac{2X_n-2n}{\sqrt n}\leqslant x\right\}=\Phi(x)}}
+\vspace{1.05mm}
+\begin{booksolution}应选(B)．
+% The actual explanation starts at the top of original 127.

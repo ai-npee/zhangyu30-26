@@ -1,0 +1,51 @@
+\begin{tikzpicture}[x=1mm,y=-1mm]
+ \path[use as bounding box](0,0)rectangle(150,213.5);
+ \BookBTSearchArrow{211.1}{92.5}
+ \node[bt chart words,anchor=north]at(67.0,9.1)
+ {\BookBTRoute{01-1}{1.1 恒等变形与不等放缩}};
+ \draw[bt junction](67,14.0)--(67,18.1) (24.9,21.4)--(24.9,18.1)--(109.8,18.1)--(109.8,21.4)
+ (58.3,18.1)--(58.3,21.4);
+ \node[bt chart words]at(25.6,23.3){\BookBGJ{bt-series-body-01-1-a}{\(\displaystyle
+ \begin{aligned}
+ a^n-b^n&=a^n\left[1-\left(\frac ba\right)^n\right],\\[1.20mm]
+ a^n-1^n&=a^n\left[1-\left(\frac1a\right)^n\right]
+ \end{aligned}\)}};
+ \node[bt chart words,anchor=north west]at(46.1,23.5){\BookBGJ{bt-series-body-01-1-b}{\(\displaystyle
+ \begin{aligned}
+ &\ln b-\ln a=\ln\frac ba,\\[.25mm]
+ &\ln b+\ln a=\ln ba,\\[.25mm]
+ &\ln b^a=a\ln b,\\[.25mm]
+ &\ln n<n,\\[.25mm]
+ &\ln(1+n)<n
+ \end{aligned}\)}};
+ \node[bt chart words,anchor=north west,text width=74.5mm,font=\fontsize{9.75bp}{17.7bp}\selectfont]
+  at(75.8,23.25){\BookBGJ{bt-series-body-01-1-c}{见到“\(f(n)\)”或“\(f(n)\pm g(n)\)”，且 \(f(n),g(n)\) 为基本展开型函数（注意 \( \BookBTE^{f(n)}\)），作泰勒展开，与 \(\dfrac1{n^p}\) 比阶．若更综合些，在题设引导下，推导出 \(f(n)\) 与 \(\dfrac1{n^p}\) 的关系，亦可作判定}};
+ \node[bt chart words]at(69.5,63.4){\BookBTRoute{01-2}{1.2 泰勒展开}};
+ \draw[bt junction](69.5,68.2)--(69.5,72.6);
+ \node[bt chart words]at(69.5,74.0){\BookBTBodyGo{01-2}{\(\displaystyle
+ f(x)=f(0)+f'(0)x+\cdots\Rightarrow f\left(\frac1n\right)=f(0)+f'(0)\frac1n+\cdots\)}};
+ \node[bt chart words]at(70.5,93.4){\BookBTRoute{01-3}{1.3 处理 \((-1)^n\)}};
+ \draw[bt junction](70.5,98.1)--(70.5,102.2)
+ (35.4,105.5)--(35.4,102.2)--(106.4,102.2)--(106.4,105.5);
+ \node[bt chart words,align=center]at(35.4,106.9)
+  {\BookBGJ{bt-series-body-01-3-a}{\shortstack[c]{不等放缩，如 \((-1)^n\le1\)，\\[.55mm]\(\cos n\pi=(-1)^n\le1\)}}};
+ \node[bt chart words,align=center]at(106.1,106.8)
+  {\BookBGJ{bt-series-body-01-3-b}{\shortstack[c]{恒等变形，如\\[1.1mm]\(\displaystyle
+ \sum_{n=2}^\infty\frac{(-1)^n}{\sqrt n+(-1)^n}
+ =\sum_{n=2}^\infty\frac{(-1)^n[\sqrt n-(-1)^n]}{n-1}
+ =\sum_{n=2}^\infty\frac{(-1)^n\sqrt n}{n-1}-\sum_{n=2}^\infty\frac1{n-1}\)}}};
+ \node[bt route title] (btr2)at(74.4,137.8)
+  {\BookBTRouteBody{02}{2.}{见到 \(f(n)\) 与 \(f'(n)\)}};
+ \draw[bt junction](btr2.south)--(74.4,147.4)
+  (46.3,151.7)--(46.3,147.4)--(102.5,147.4)--(102.5,151.7);
+ \node[bt chart words,align=center]at(46.3,153.0)
+  {\BookBTBodyGo{02}{\shortstack[c]{拉格朗日中值定理\\[1.0mm]\(f(n)-f(n-1)=f'(\xi)\)}}};
+ \node[bt chart words,align=center]at(102.5,152.9)
+  {\BookBTBodyGo{02}{\shortstack[c]{前 \(n\) 项和\\[1.05mm]\(\displaystyle\sum_{k=1}^{n}[f(k+1)-f(k)]=f(n+1)-f(1)\)}}};
+ \node[bt route title](btr3)at(79.2,190.2)
+   {\BookBTRouteBody{03}{3.}{见到 \(f(n)-f(n-1)\)}};
+ \draw[bt junction](btr3.south)--(79.2,199.7)
+ (51.2,204.0)--(51.2,199.7)--(107.5,199.7)--(107.5,204.0);
+ \node[bt chart words]at(51.2,205.7){\BookBTBodyGo{03}{有理化（重点在分子）}};
+ \node[bt chart words]at(107.5,205.7){\BookBTBodyGo{03}{通分（重点在分母）}};
+\end{tikzpicture}

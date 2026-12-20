@@ -1,0 +1,48 @@
+% Original folio 10, PDF page 18. End of 2D derivation; separate demonstration numbering.
+\LinCanvasBegin{224.25}
+\node[anchor=base west] at(0,7.4){于是};
+\node[anchor=base]at(74.8,16.8){$\LinDet{a_{11}&a_{12}\\a_{21}&a_{22}}=a_{11}a_{22}-a_{12}a_{21}=S_{\LinParaSub}\text{．}$};
+\LinBlueArrow (54.2,12.85)to[bend left=15](65.2,8.68);
+\node[anchor=west,align=left,font=\booknotefont,text=LinR3Pen]at(66.1,8.68)
+ {2阶行列式特殊算法（巧合）：\\主对角线元素之积减去副对角线元素之积};
+\node[anchor=north west]at(0,23.0){%
+ \begin{minipage}{\linewidth}
+ \setlength{\parindent}{6.65mm}\bookbodyfont
+ 我们看到了一个极其直观有趣的结论：\textbf{2阶行列式是由两个2维向量组成的，其（运算规则的）结果为以这两个向量为邻边的平行四边形的面积}．这不仅得出了2阶行列式的计算规则，也能够清楚地看到其几何意义．\par
+ \end{minipage}%
+};
+\draw[LinR3Pen,line width=.13mm](63.1,28.9)--(151.4,28.9) (0,35.2)--(67.2,35.2);
+\LinBlueArrow (55.75,35.35)to[bend right=15](58.4,39.6);
+\node[anchor=west,font=\booknotefont,text=LinR3Pen] at(59.05,39.6)
+ {行列式的本质属性是测度——体积（面积是特殊的体积）};
+\node[anchor=north west]at(0,42.2){\begin{minipage}{\linewidth}
+ \LinDemoRow{111.0}{0}{%
+  \noindent\hspace*{6.65mm}\LinDemo{lin-demo101}\bookwordspace 对于行列式\(\LinDet{1&2\\2&5}\)，利用2阶行列式计算方式，有\par
+  \LinLead{}{5\times1-2\times2=1\text{．}}
+  也可画出以向量\([1,2]\)和\([2,5]\)为邻边的平行四边形，求其面积，即为行列式的值，如\LinFigRef{lin-fig-area-positive}所示．（求面积较复杂）\par
+ }{\LinDemoGraph{1}}{lin-fig-area-positive}
+ \end{minipage}};
+\node[anchor=north west]at(0,96.4){\begin{minipage}{\linewidth}
+ \LinDemoRow{115.4}{0}{%
+  \noindent\hspace*{6.65mm}\LinDemo{lin-demo102}\bookwordspace 行列式\(\LinDet{1&2\\2&3}=-1\)．\par
+  向量\([1,2]\)，\([2,3]\)如\LinFigRef{lin-fig-area-negative}所示．这里行列式是负值，因为从向量\([1,2]\)到\([2,3]\)是顺时针走的．\par
+ }{\LinDemoGraph{2}}{lin-fig-area-negative}
+ \end{minipage}};
+\LinBlueArrow (68.3,118.8)to[bend right=21](71.7,116.0);
+\node[anchor=west,font=\booknotefont,text=LinR3Pen]at(50.55,120.8){要注意，代数学里面积可以是负值．};
+\node[anchor=north west]at(0,140.0){\begin{minipage}{\linewidth}
+ \LinDemoRow{116.9}{0}{%
+  \noindent\hspace*{6.65mm}\LinDemo{lin-demo103}\bookwordspace 行列式\(\LinDet{1&2\\2&4}=0\)．\par
+  向量\([1,2]\)，\([2,4]\)如\LinFigRef{lin-fig-area-parallel}所示，两个向量重合，夹角为0，故平行四边形面积为0．\par
+  这也反映了行列式的一个性质：若行列式两行成比例，则行列式为0．\par
+ }{\LinDemoGraph{3}}{lin-fig-area-parallel}
+ \end{minipage}};
+\node[anchor=north west]at(0,177.5){\begin{minipage}{\linewidth}
+ \LinDemoRow{120.1}{0}{%
+  \noindent\hspace*{6.65mm}\LinDemo{lin-demo104}\bookwordspace 行列式\(\LinDet{1&2\\0&0}=0\)．\par
+  从\LinFigRef{lin-fig-area-collapse}可以看出，图中只有一个向量\([1,2]\)，另一个向量缩回原点，无法组成平行四边形，此时2维平面退化为1维直线段，是没有2维测度的．同样地，2维平面无3维测度——体积．\par
+  也就是说，低维物体是不能用高维来衡量的，用高维测度低维必然为0．这也反映了行列式的一个性质：若行列式中有一行或一列为0，则行列式为0．\par
+ }{\vspace*{11.0mm}\LinDemoGraph{4}}{lin-fig-area-collapse}
+ \end{minipage}};
+\LinCanvasEnd
+

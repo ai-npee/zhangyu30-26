@@ -1,0 +1,55 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zero-workbook}[2026/12/20 Pure questions from the zero-foundation volume]
+\usetikzlibrary{arrows.meta,calc}
+\newcommand\ZeroWBMajorNumber[1]{\ifcase\numexpr#1\relax\or 一\or 二\or 三\or 四\or 五\or 六\fi}
+\renewcommand\WBFrontmatter{%
+ \hypersetup{pageanchor=false}\pagenumbering{roman}%
+ \input{front/cover}\input{front/dedication}\input{front/copyright}%
+ \clearpage\pagenumbering{arabic}\hypersetup{pageanchor=true}%
+ \ZeroPace{17.6}\global\ZeroPrintedtrue}
+\renewcommand\WBChapterTitle[3]{%
+ \par\noindent\ZYThreeMainHeading{\ZeroWBMajorNumber{#2}}{#3}\par\medskip}
+\renewcommand\WBChapterOutlineTitle[3]{\ZeroWBMajorNumber{#2}、#3}
+\renewcommand\WBQuestionMark[2]{\ifstrequal{#1}{example}%
+ {\BookExampleBadge{#2}\nobreak\hspace{.48em}}{\ZeroPart{#2}\nobreak\enspace}}
+\newcommand\ZeroWBOutlineexample[1]{例 #1}
+\newcommand\ZeroWBOutlineexercise[1]{(#1)}
+\renewcommand\WBQuestionOutlineTitle[2]{\csname ZeroWBOutline#1\endcsname{#2}}
+\newcommand\ZeroWBPracticeBadge{\tikz[baseline=(l.base),x=1mm,y=1mm]{
+ \fill[bookblue,rounded corners=.65mm](0,-1.2)rectangle(12.4,3.22);
+ \fill[white,rounded corners=.35mm](6.10,-.78)rectangle(12.02,2.78);
+ \node[inner sep=0pt,anchor=base,text=white,font=\bookhei\fontsize{7.45bp}{8.2bp}\selectfont](l)at(3.02,0){一题};
+ \node[inner sep=0pt,anchor=base,text=bookblue,font=\bookhei\fontsize{7.45bp}{8.2bp}\selectfont]at(9.04,0){一练};}}
+\renewcommand\WBGroupTitle[2]{\ifstrequal{#1}{zero-wb-PracticeMultiplication}{\noindent\ZeroWBPracticeBadge\par\smallskip}{}}
+\newcommand\ZeroBChoiceBlank{\textnormal{(\hspace{2.15em})}}
+\newcommand\ZeroBAnswerBlank{\ZeroBlank[3.15em]}
+\newcommand\ZeroCBlankChoice{\mbox{(\hspace{1.7em})}}
+\newcommand\ZeroCBlank{\ZeroBlank}
+\newcommand\ZeroPThirtyBlank{\textnormal{（}\hspace{6.8mm}\textnormal{）}}
+\newcommand\ZeroTailBlank{\ZeroBlank[10.8mm]}
+\newcommand\ZeroCTight[1]{#1}
+\newcommand\ZeroTailQuestion[2]{\ZeroPart{#2}}
+\newcommand\ZeroCCircPair[2]{\ZeroMark{zeroEx045q#1}\ZeroCirc{#1}}
+\newcommand\ZeroPThirtyCircPart[3]{\ZeroMark{zeroEx#1Circ#2}\ZeroCirc{#2}#3}
+\newcommand\ZeroPThirtyClaim[2]{\ZeroRef{zeroEx#1Circ#2}{\ZeroCirc{#2}}}
+\newcommand\ZeroPThirtyArt[1]{\input{art/zero#1.tex}}
+\newcommand\ZeroWBFigure[2]{%
+ \par\ZeroMark{zeroFig#1}\noindent\makebox[\linewidth][c]{#2}\par
+ \noindent\makebox[\linewidth][c]{\bookhei\fontsize{9bp}{10.5bp}\selectfont
+   \ZeroRef{zeroFig#1Call}{图\,\number\numexpr#1\relax}}\par}
+\newcommand\ZeroWBGraphOption[2]{%
+ \begin{minipage}[t]{.230\linewidth}\centering\setlength\parskip{0pt}%
+ \ZeroPThirtyArt{#2}\par\smallskip(#1)\par\end{minipage}}
+\newcommand\ZeroPThirtyGraphicChoices[5]{\par\smallskip\noindent\makebox[\linewidth][c]{%
+ \ZeroWBGraphOption{A}{#2}\hspace{.009\linewidth}%
+ \ZeroWBGraphOption{B}{#3}\hspace{.009\linewidth}%
+ \ZeroWBGraphOption{C}{#4}\hspace{.009\linewidth}%
+ \ZeroWBGraphOption{D}{#5}}\par}
+\tikzset{zpt axis/.style={black,line width=.49pt,-{Stealth[length=1.34mm,width=.90mm]}},
+ zpt curve/.style={black,line width=.46pt,line cap=round,line join=round},
+ zpt guide/.style={black,line width=.36pt,dash pattern=on .88mm off .62mm},
+ zpt math/.style={font=\fontsize{8.25bp}{9.5bp}\selectfont,inner sep=.115mm,outer sep=.07mm}}
+\newcommand\ZeroPThirtyRightAngle[3]{%
+ \coordinate(zptrOne)at($(#1)!.88mm!(#2)$);\coordinate(zptrTwo)at($(#1)!.88mm!(#3)$);
+ \draw[zpt curve](zptrOne)--($(zptrOne)+(zptrTwo)-(#1)$)--(zptrTwo);}
+\endinput

@@ -1,0 +1,13 @@
+% Original pages-291: the three substitutions in the instructor note.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={xsketch}]
+ \path[use as bounding box](0,0)rectangle(79,12.45);
+ \node[anchor=west]at(0,10.3){换元要三换：};
+ \node at(24.7,10.3){\BookCirc{1}被积函数要换；};
+ \node at(47.6,10.3){\BookCirc{2}积分变量要换；};
+ \node at(67.1,10.3){\BookCirc{3}上下限要换};
+ \foreach \x in {24.7,47.6,68.4}{\draw[xvector](\x,8.65)--(\x,5.0);}
+ \node[below]at(24.7,4.9){$f(x)\to f[\varphi(t)]$};
+ \node[below]at(47.6,4.9){$\BookXD x\to\varphi'(t)\BookXD t$};
+ \node[below]at(68.4,4.9){$\displaystyle\int_a^b\to\int_\alpha^\beta$};
+\end{tikzpicture}
+

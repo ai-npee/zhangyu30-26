@@ -1,0 +1,39 @@
+\begin{tikzpicture}[x=5.35mm,y=4.65mm,baseline=0mm,color=bookteal]
+ % The source's f is unspecified. These are qualitative, order-preserving curves.
+ \pgfmathdeclarefunction{semanticseq}{1}{\pgfmathparse{2.25*ln(1+#1)/ln(3.25)}}
+ \draw[iaxes](0,0)--(4.5,0)node[itxt,right]{$x$};
+ \draw[iaxes](0,0)--(0,4.70)node[itxt,left]{$y$};
+ \node[itxt,below left]at(0,0){$O$};
+ \draw[icurve](0,0)--(4.18,4.18)node[itxt,above]{$y=x$};
+ \draw[icurve,domain=0:4.25,samples=65]plot(\x,{semanticseq(\x)});
+ \ifnum\BookICobUses=1\relax
+  \def\Cx{.54}\node[itxt,above]at(1.35,2.50){$y=f(x)$};
+ \else
+  \def\Cx{3.70}\node[itxt,left]at(1.29,1.76){$y=f(x)$};
+ \fi
+ \pgfmathsetmacro{\Cy}{semanticseq(\Cx)}
+ \pgfmathsetmacro{\Cz}{semanticseq(\Cy)}
+ \pgfmathsetmacro{\Cw}{semanticseq(\Cz)}
+ \draw[idash](0,\Cy)--(\Cx,\Cy) (0,\Cz)--(\Cy,\Cz) (2.25,0)--(2.25,2.25);
+ \ifnum\BookICobUses=1
+  \pgfmathsetmacro{\labelCy}{\Cy-.32}\pgfmathsetmacro{\labelCz}{\Cz+.38}
+ \else
+  \pgfmathsetmacro{\labelCy}{\Cy+.42}\pgfmathsetmacro{\labelCz}{\Cz-.36}
+ \fi
+ \node[itxt,left,outer sep=0pt,font=\fontsize{7.12bp}{8bp}\selectfont]at(-.26,\labelCy){$x_2=f(x_1)$};
+ \node[itxt,left,outer sep=0pt,font=\fontsize{7.12bp}{8bp}\selectfont]at(-.26,\labelCz){$x_3=f(x_2)$};
+ \draw[idash](-.22,\labelCy)--(0,\Cy) (-.22,\labelCz)--(0,\Cz);
+ \draw[idash](\Cx,0)--(\Cx,\Cy) (\Cy,0)--(\Cy,\Cy) (\Cz,0)--(\Cz,\Cz);
+ \draw[idir](\Cx,\Cx)--(\Cx,\Cy);
+ \draw[idir](\Cx,\Cy)--(\Cy,\Cy);
+ \draw[idir](\Cy,\Cy)--(\Cy,\Cz);
+ \draw[idir](\Cy,\Cz)--(\Cz,\Cz);
+ \draw[idir](\Cz,\Cz)--(\Cz,\Cw);
+ \draw[idir](\Cz,\Cw)--(\Cw,\Cw);
+ \node[itxt,below]at(2.25,0){$a$};
+ \ifnum\BookICobUses=1\relax
+  \node[itxt,below right]at(.40,-.52){$x_1\to x_2\to x_3\to\cdots$};
+ \else
+  \node[itxt,below right]at(1.2,-.52){$\cdots\leftarrow x_3\leftarrow x_2\leftarrow x_1$};
+ \fi
+\end{tikzpicture}

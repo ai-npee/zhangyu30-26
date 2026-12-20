@@ -1,0 +1,119 @@
+% Blue working and unnumbered original sketches. No image input.
+\newcommand\BookAACylinder[1]{%
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+\ifnum#1=0
+ \draw[aaaxis](-4.4,0)--(25.9,0)node[aalabel,right]{$x$};
+ \draw[aaaxis](0,-7.3)--(0,10.8)node[aalabel,above left]{$y$};
+ \fill[aablueshade](11.9,-8.15)..controls(9.96,-5.9)and(9.9,6.8)..(11.9,9.0)
+  --(14.35,7.93).. controls(13.0,5.8)and(13,-4.94)..(14.35,-7.2)--cycle;
+ \draw[aablue](4.3,7.9).. controls(10.2,12.6)and(15.8,4.7)..(21.4,4.3)
+  (4.3,-7.9).. controls(10.2,-12.6)and(15.8,-4.7)..(21.4,-4.3);
+ \draw[aablue](4.3,-7.9)arc[start angle=-90,end angle=-270,x radius=2.2,y radius=7.9];
+ \draw[aaguide](4.3,-7.9)arc[start angle=-90,end angle=90,x radius=2.2,y radius=7.9];
+ \draw[aablue](21.4,0)ellipse(1.65 and 4.3);
+ \draw[aablue](11.9,-8.15).. controls(9.96,-5.9)and(9.9,6.8)..(11.9,9.0)
+  (14.35,-7.2).. controls(13,-4.94)and(13.0,5.8)..(14.35,7.93);
+ \draw[aaguide](14.35,-7.2).. controls(16.1,-4.9)and(16.1,5.5)..(14.35,7.93);
+ \node[aalabel,below left]at(0,0){$O$};\node[aalabel,below]at(4.2,0){$a$};\node[aalabel,below]at(22.4,0){$b$};
+ \node[aalabel,above]at(10.8,9.6){$y=y(x)$};
+\else
+ \draw[aaaxis](-4.9,0)--(24.0,0)node[aalabel,right]{$x$};
+ \fill[aablueshade](9,-6.40)to[out=108,in=248](9,5.9)--(11.1,5.36)to[out=238,in=117](11.1,-5.9)--cycle;
+ \draw[aablue](2,6.45)..controls(12,6.5)and(16,3.8)..(18.0,3.9)
+  (2,-6.45)..controls(12,-6.5)and(16,-3.8)..(18.0,-3.9)
+  (2,0)ellipse(1.21 and 6.45) (18,0)ellipse(1.30 and 3.9);
+ \draw[aablue](9,-6.40)to[out=108,in=248](9,5.9)
+  (11.1,5.36)to[out=238,in=117](11.1,-5.9);
+ \draw[aaguide](11.1,-5.9)to[out=61,in=290](11.1,5.36);
+ \draw[aaaxis](7.45,6.10)--(9.96,8.9)node[aalabel,above right]{$f(x)$};
+ \draw[aaaxis](10.55,-6.1)--(10.16,-9.85)node[aalabel,below]{$\BookND s$};
+ \draw[aaaxis](12.05,-5.45)--(15.15,-7.1)node[aalabel,below right]{$\BookND x$};
+\fi
+\end{tikzpicture}}
+\newcommand\BookAADisc{%
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[aablue](1.7,0)ellipse(2.1 and 5.45);
+ \draw[aablue](1.7,5.45)--(4.0,5.45)(1.7,-5.45)--(4.0,-5.45)
+ (4.0,-5.45)arc[start angle=270,end angle=90,x radius=2.1,y radius=5.45];
+ \draw[aaguide](4.0,5.45)arc[start angle=90,end angle=-90,x radius=2.1,y radius=5.45];
+ \fill[bookteal](4,0)circle(.33mm);
+ \draw[aaaxis](4,0)--(4.0,4.2)to[out=24,in=168](8.3,5.75)node[aalabel,right]{$y(x)$};
+ \draw[aaaxis](2.3,-5.4)to[out=-56,in=169](5.7,-8.1)node[aalabel,right]{$\BookND x$};
+\end{tikzpicture}}
+\newcommand\BookAAVolBlock{%
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \node[inner sep=0,anchor=west](disk)at(24,.4){\BookAADisc};
+ \node[aalabel,anchor=west]at(0,13.4){这是怎么推导出来的呢？};
+ \node[aalabel,anchor=west]at(0,1.8){用微元法：\BookCirc{1}取微元};
+ \node[aalabel,anchor=west]at(42,2.1){“小硬币”};
+ \node[aalabel,anchor=west]at(0,-8.9){\BookCirc{2}\(\Delta V=\pi y^2(x)\BookND x\)．};
+ \node[aalabel,anchor=west]at(0,-14.0){\BookCirc{3}积分：\(\displaystyle V_x=\BookYI ab{\pi y^2(x)}x\)．};
+ \node[inner sep=0,anchor=west](cylinder)at(72,9.0){\BookAACylinder{0}};
+ \draw[aaaxis](73.5,5.4)to[out=209,in=0](53.3,2.55);
+\end{tikzpicture}}
+\newcommand\BookAASwapAxes{%
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+\draw[aaaxis](-9,0)--(16.6,0)node[aalabel,below]{$x$};
+\draw[aaaxis](0,-12.2)--(0,12.58)node[aalabel,above right]{$y$};
+\draw[aablue](0,2.70)--(8.92,2.70)to[out=35,in=-32](8.92,6.85)--(0,6.85);
+\draw[aaaxis](9.25,5.42)--(16.08,11.35)node[aalabel,above right]{$y=f(x)$};
+\draw[aaaxis](10.98,2.8)..controls(9.65,-8.3)and(12.03,-3.92)..(12.82,-2.14);
+\node[aalabel,left]at(0,2.78){$\frac12$};\node[aalabel,left]at(0,6.78){$\frac{\sqrt3}{2}$};
+\node[aalabel,below left]at(0,0){$O$};
+\node[aalabel]at(25.67,1.21){$\Rightarrow$};
+\begin{scope}[xshift=44mm]
+ \draw[aaaxis](-9,0)--(16.6,0)node[aalabel,below]{$y$};
+ \draw[aaaxis](0,-12.2)--(0,9.25)node[aalabel,above left]{$x$};
+ \fill[aablueshade](6.0,0)rectangle(7.65,7.28);
+ \draw[aablue](3.45,0)--(3.45,6.64)to[out=25,in=157](9.38,6.78)--(9.38,0)
+ (6.0,0)--(6.0,7.17) (7.65,0)--(7.65,7.22);
+ \draw[aaaxis](7.20,7.46)--(14.16,11.55)node[aalabel,above right]{$x=\varphi(y)$};
+ \node[aalabel,below]at(3.45,0){$\frac12$};\node[aalabel,below]at(9.38,0){$\frac{\sqrt3}{2}$};
+ \node[aalabel,below left]at(0,0){$O$};
+\end{scope}
+\end{tikzpicture}}
+\newcommand\BookAAMultiMeet{%
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[aaaxis](-5.5,0)--(17.8,0)node[aalabel,right]{$x$};
+ \draw[aaaxis](0,-4.15)--(0,10.7)node[aalabel,left]{$y$};
+ \draw[aablue](2.40,6.35)--(13.5,11.55)node[aalabel,right]{$L_0$};
+ \draw[aablue](7.97,8.9)--(10.31,3.84)
+  (8.27,8.04)--(9.39,8.55)--(9.09,9.41)
+  (12.2,4.34)..controls(8.45,.79)and(6.15,5.75)..(11.6,7.15);
+ \node[aalabel,right]at(12.4,6.25){$L$};\node[aalabel,below left]at(0,0){$O$};
+\end{tikzpicture}}
+\newcommand\BookAACounterShell{%
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[aaaxis](-16.1,0)--(27,0)node[aalabel,right]{$x$};
+ \draw[aaaxis](0,-8.70)--(0,17.7)node[aalabel,above left]{$y$};
+ \fill[aablueshade](-14.9,0)..controls(-2.7,2.01)and(.48,6.75)..(7.0,14.02)
+ ..controls(14.0,6.15)and(19.08,3.33)..(25.7,2.27)--(24.75,0)--(15.48,0)
+ --(7.0,14.02)--(1.06,0)--cycle;
+ \draw[aablue](-14.9,.64)..controls(-3.2,2.45)and(.9,7.3)..(7.0,14.02)
+ ..controls(14.0,6.15)and(19.08,3.33)..(25.7,2.27);
+ \draw[aablue](1.05,0)--(7.0,14.02)--(15.48,0) (7,-9.2)--(7,17.28);
+ \draw[aablue](3.22,5.05)..controls(6.68,1.28)and(12.9,2.45)..(14.19,5.58)
+  (4.63,7.85)..controls(6.92,5.05)and(9.71,5.06)..(11.61,7.82);
+ \draw[aaguide](3.22,5.05).. controls(6.78,7.56)and(10.71,7.34)..(14.19,5.58)
+  (0,14.02)--(7,14.02);
+ \node[aalabel,left]at(0,14.02){$\BookYE$};\node[aalabel,below left]at(0,0){$O$};
+ \node[aalabel,above]at(-9.82,3.41){$x=\ln y$};\node[aalabel,below right]at(.7,0){$x=\frac y{\BookYE}$};
+ \node[aalabel,below right]at(7,-6.45){$x=1$};
+\end{tikzpicture}}
+\newcommand\BookAAArcDifferential{%
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[aablue](0,0)..controls(6,3.82)and(10.4,7.8)..(13.63,12.5);
+ \draw[aaaxis](9.29,7.58)--(9.29,2.76)--(4.17,2.76);
+ \draw[aaaxis](9.29,2.76)--(9.29,7.58);
+ \node[aalabel,right]at(9.62,4.82){$\BookND y$};\node[aalabel,below]at(6.91,2.61){$\BookND x$};
+ \node[aalabel,above left]at(8.18,5.45){$\BookND s$};
+ \draw[aaaxis](3.2,6.91)--(-2.63,11.68)node[aalabel,above]{无穷小量};
+\end{tikzpicture}}
+\newcommand\BookAASecTriangle{%
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[aablue](0,0)--(8.40,0)--(8.40,8.65)--cycle (7.32,0)--(7.32,1.08)--(8.40,1.08);
+ \draw[aablue](1.54,0)arc[start angle=0,end angle=46,radius=1.54];
+ \node[aalabel,below]at(4.9,0){$1$};\node[aalabel,right]at(8.4,4.0){$\theta$};
+ \node[aalabel,left]at(3.82,5.9){$\sqrt{1+\theta^2}$};\node[aalabel,above]at(3.81,.4){$t$};
+\end{tikzpicture}}
+\endinput

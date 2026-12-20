@@ -1,0 +1,76 @@
+% Printed 150, physical 158. Four full transformation claims and proofs; the fifth begins on p151.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.969]
+\BFifteenMinor{6.65}{4.20}{sim-theory}{重要结论}
+\LTPen{37.86}{6.13}{若 \(\BS A\sim\BS B\)，则
+ \(\BS A^2-2\BS A+3\BFourteenEW\sim\BS B^2-2\BS B+3\BFourteenEW\)}
+\LinBlueArrow(53.98,14.20)..controls(55.16,12.20)and(56.88,10.04)..(57.89,9.42);
+\LTLine{6.65}{17.07}{\LinAt{b15-sim-thm1}(1) 若 \(\BS A\sim\BS B\)，则
+ \(\BS A^k\sim\BS B^k,\ f(\BS A)\sim f(\BS B)\)（其中 \(f(x)\) 是多项式）．}
+\BThirteenNoteBox{0}{24.40}{152.00}{111.31}
+\BFNoteLimit{8.54}{29.05}{140.88}{\booknoteicon\bookwordspace \BNTerm{证}\quad
+ \BElevenEqMark{b15-simpower1}{poly}{\bookpoint{1}}因 \(\BS A,\BS B\) 相似，故有可逆矩阵 \(\BS P\)，使得 \(\BFifteenSim\)．}
+\BFNoteLine{8.54}{39.13}{由}
+\LTMathFit{78.66}{39.42}{83.18}{\BS B^k=\BFAboveBrace{\BS B\BS B\cdots\BS B\BS B}{\(k\)个}
+ =\BFAboveBrace{(\BS P^{-1}\BS A\BS P)(\BS P^{-1}\BS A\BS P)\cdots(\BS P^{-1}\BS A\BS P)}{\(k\)个}}
+\LTMathFit{78.38}{49.90}{82.30}{=\BS P^{-1}\BS A(\BS P\BS P^{-1})\BS A(\BS P\BS P^{-1})\cdots\BS A\BS P
+ =\BS P^{-1}\BS A^k\BS P\text{，}}
+\LTPen{113.47}{35.75}{\(\BS P^{-1}\)\BTwelveInkBox{\(\BS A\)}\(\BS P=\)\BTwelveInkBox{\(\BS B\)}}
+\BThirteenMathInk{122.42}{49.73}{\begin{array}{c@{\qquad}c}
+ \BFifteenAdj A&\BFifteenAdj B\\
+ \BS A^{-1}&\BS B^{-1}\\
+ f(\BS A)&f(\BS B)\\
+ \BS A^{\mathrm T}&\BS B^{\mathrm T}
+ \end{array}}
+\LTPen{132.43}{44.21}{考虑相似手段\\[.57mm]是否相同}
+\BFNoteLine{2.49}{57.51}{知 \(\BS A^k\sim\BS B^k\)．}
+\BFNoteLine{8.54}{65.59}{\bookpoint{2}设 \(f(x)=a_kx^k+a_{k-1}x^{k-1}+\cdots+a_1x+a_0\)，由于}
+\LTMath{73.82}{74.46}{\BS P^{-1}(a_0\BFourteenEW)\BS P=a_0\BFourteenEW\text{，}}
+\BFNoteLine{2.49}{82.99}{并且由\BElevenRefMark{b15-simpower1}{poly}{\bookpoint{1}}可知}
+\LTMath{73.82}{82.99}{\BS P^{-1}(a_1\BS A)\BS P=a_1\BS B,\cdots,\
+ \BS P^{-1}(a_k\BS A^k)\BS P=a_k\BS B^k\text{．}}
+\BFNoteLine{8.54}{90.74}{等式两边全部相加，得}
+\LTMath{73.82}{98.32}{\BS P^{-1}(a_k\BS A^k+\cdots+a_1\BS A+a_0\BFourteenEW)\BS P
+ =a_k\BS B^k+\cdots+a_1\BS B+a_0\BFourteenEW\text{，}}
+\BFNoteLine{2.49}{106.68}{即 \(\BS P^{-1}f(\BS A)\BS P=f(\BS B)\)，故 \(f(\BS A)\sim f(\BS B)\)．}
+\BFRichline{6.65}{118.08}{145.35}{\LinAt{b15-sim-thm2}(2) 若 \(\BS A\sim\BS B\)，且 \(\BS A\) 可逆，则
+ \(\BS A^{-1}\sim\BS B^{-1},\ f(\BS A^{-1})\sim f(\BS B^{-1})\)（其中 \(f(x)\) 是多项式）．}
+\BThirteenNoteBox{0}{126.72}{152.00}{142.65}
+\BFNoteLimit{8.54}{130.27}{140.88}{\booknoteicon\bookwordspace \BNTerm{证}\quad 若 \(\BS A\sim\BS B\)，则
+ 存在可逆矩阵 \(\BS P\)，使得 \(\BFifteenSim\)，两边取逆，有 \(\BS P^{-1}\BS A^{-1}\BS P=\BS B^{-1}\)，故}
+\BFNoteLine{2.49}{138.29}{\(\BS A^{-1}\sim\BS B^{-1}\)，由 \LinGo{b15-sim-thm1}{(1)} 知 \(f(\BS A^{-1})\sim f(\BS B^{-1})\)．}
+\LTLine{6.65}{149.52}{\LinAt{b15-sim-thm3}(3) 若 \(\BS A\sim\BS B\)，则 \(\BFifteenAdj A\sim\BFifteenAdj B\)．}
+\LTPen{100.25}{149.73}{这里用的是穿脱原则：\((\BS A\BS B)^*=\BFifteenAdj B\BFifteenAdj A\)}
+\BThirteenNoteBox{0}{155.83}{152.00}{207.72}
+\LinBlueArrow(128.39,157.84)..controls(126.31,156.85)and(126.05,154.67)..(127.69,153.18);
+\BFNoteLimit{8.54}{160.94}{140.88}{\booknoteicon\bookwordspace \bookpoint{1}\BNTerm{证}\quad
+ 若 \(\BS A\sim\BS B\)，则存在可逆矩阵 \(\BS P\)，使得 \(\BFifteenSim\)，两边取伴随，有
+ \(\BFifteenAdj P\BFifteenAdj A(\BS P^{-1})^*=\BFifteenAdj B\)，}
+\BFNoteLimit{2.49}{171.39}{147.00}{即 \(\BFifteenAdj P\BFifteenAdj A(\BS P^*)^{-1}=\BFifteenAdj B\)，故
+ \(\BFifteenAdj A\sim\BFifteenAdj B\)．事实上，由于 \(\BFifteenAdj P=|\BS P|\BS P^{-1}\)，即
+ \(\displaystyle|\BS P|\BS P^{-1}\BFifteenAdj A\frac1{|\BS P|}\BS P=\BFifteenAdj B\)，也即
+ \(\BS P^{-1}\BFifteenAdj A\BS P=\BFifteenAdj B\)．}
+\LTPen{30.66}{180.20}{看到伴随矩阵，大家得能想到逆矩阵，因为它们仅相差个行列式}
+\LinBlueArrow(75.53,174.65)..controls(74.09,176.09)and(74.46,177.59)..(74.67,178.90);
+\BFNoteLimit{8.54}{188.76}{140.88}{\bookpoint{2}由 \LinGo{b15-sim-thm1}{(1)} \(\sim\) \LinGo{b15-sim-thm3}{(3)} 可知，
+ 若 \(\BFifteenSim\)，则 \(\BS P^{-1}f(\BS A)\BS P=f(\BS B),\
+ \BS P^{-1}\BS A^{-1}\BS P=\BS B^{-1},\
+ \BS P^{-1}\BFifteenAdj A\BS P=\BFifteenAdj B\)，即 \(f(\BS A)\)}
+\BFNoteLimit{2.49}{196.46}{147.00}{与 \(f(\BS B)\)，\(\BS A^{-1}\) 与 \(\BS B^{-1}\)，\(\BFifteenAdj A\) 与
+ \(\BFifteenAdj B\) 相似的手段相同，也即
+ \(\BS P^{-1}[af(\BS A)+b\BS A^{-1}+c\BFifteenAdj A]\BS P=af(\BS B)+b\BS B^{-1}+c\BFifteenAdj B\)．}
+\LTPen{11.32}{203.40}{\(\BS A^{\mathrm T}\sim\BS B^{\mathrm T}\) 相似手段与上面不同}
+\LinBlueArrow(29.38,198.00)..controls(30.59,199.33)and(30.93,201.05)..(30.24,202.09);
+\LTLine{6.65}{214.20}{\LinAt{b15-sim-thm4}(4) 若 \(\BS A\sim\BS B\)，则 \(\BS A^{\mathrm T}\sim\BS B^{\mathrm T}\)．}
+\begin{scope}[shift={(0,-2.65)}]
+\BThirteenNoteBox{0}{220.53}{152.00}{238.05}
+\BFNoteLimit{8.54}{225.28}{140.88}{\booknoteicon\bookwordspace \BNTerm{证}\quad 若 \(\BS A\sim\BS B\)，则存在可逆矩阵
+ \(\BS P\)，使得 \(\BFifteenSim\)，两边取转置，有 \(\BS P^{\mathrm T}\BS A^{\mathrm T}
+ (\BS P^{-1})^{\mathrm T}=\BS B^{\mathrm T}\)，}
+\BFNoteLimit{2.49}{233.92}{147.00}{即
+ \(\BS P^{\mathrm T}\BS A^{\mathrm T}(\BS P^{\mathrm T})^{-1}=\BS B^{\mathrm T}\)，故 \(\BS A^{\mathrm T}\sim\BS B^{\mathrm T}\)．
+ 由此可知，\(\BS A^{\mathrm T}\) 与 \(\BS B^{\mathrm T}\) 相似的手段与
+ \LinGo{b15-sim-thm1}{(1)} \(\sim\) \LinGo{b15-sim-thm3}{(3)} 不同．}
+\end{scope}
+\end{scope}
+\LinCanvasEnd

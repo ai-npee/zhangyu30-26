@@ -1,0 +1,41 @@
+% Source page: pages-013.
+\ZeroPage{13}{24.0}{-3.7}
+\ZeroChoices[twoby]{\(\sqrt n+\sqrt{n+1}\)}{\(\sqrt{n+1}\)}{\(\sqrt{n+1}-1\)}{\(\sqrt{n+1}+1\)}
+\begin{zerosolution}{012}
+应选\ZeroAnswerChoice{C}.
+\ZeroInd{\(\displaystyle f(n)=\frac1{\sqrt n+\sqrt{n+1}}
+ =\frac{\sqrt{n+1}-\sqrt n}{(\sqrt{n+1})^2-(\sqrt n)^2}
+ =\sqrt{n+1}-\sqrt n\)，则}
+\ZeroDisplay{\text{原式}=(\sqrt2-1)+(\sqrt3-\sqrt2)+\dotsb+(\sqrt{n+1}-\sqrt n)=\sqrt{n+1}-1\text{．}}
+\end{zerosolution}
+\end{zeroexample}
+\ZeroPace{24.4}\ZeroGap{1.6}
+\begin{zeroexample}{013}
+\(\displaystyle\frac{\sqrt[3]{a^2b}-\sqrt[3]{ab^2}}{\sqrt[3]{ax}-\sqrt[3]{bx}}=\)\ZeroBChoiceBlank．
+\ZeroChoices[four]{\(\dfrac{\sqrt[3]{abx}}x\)}{\(\dfrac{\sqrt[3]{a^2bx}}x\)}{\(\dfrac{\sqrt[3]{ab^2x}}x\)}{\(\dfrac{\sqrt[3]{abx^2}}x\)}
+\begin{zerosolution}{013}
+应选\ZeroAnswerChoice{D}.
+\ZeroDisplay{\begin{aligned}
+ \frac{\sqrt[3]{a^2b}-\sqrt[3]{ab^2}}{\sqrt[3]{ax}-\sqrt[3]{bx}}&=
+ \frac{\bigl(\sqrt[3]{a^2b}-\sqrt[3]{ab^2}\bigr)\bigl[\sqrt[3]{(ax)^2}+\sqrt[3]{abx^2}+\sqrt[3]{(bx)^2}\bigr]}{(a-b)x}\\[2.0mm]
+ &=\frac{\sqrt[3]{a^4bx^2}-\sqrt[3]{ab^4x^2}}{(a-b)x}\\[2.0mm]
+ &=\frac{(a-b)\cdot\sqrt[3]{abx^2}}{(a-b)x}=\frac{\sqrt[3]{abx^2}}{x}\text{．}
+\end{aligned}}
+\end{zerosolution}
+\end{zeroexample}
+\ZeroGap{16.2}
+\ZeroMajor{Equations}{方程与不等式}
+\ZeroGap{7.0}
+\ZeroMinor{PolynomialEquation}{\texorpdfstring{一元 \(n\) 次方程}{一元 n 次方程}}
+\ZeroPace{27.3}
+\ZeroInd{\ZeroPart{1}一元二次方程及其解．}
+\ZeroInd{\(ax^2+bx+c=0(a\ne0)\)为一元二次方程，记\(\Delta=b^2-4ac\)．}
+\ZeroInd{\ZeroCirc{1}当\(\Delta>0\)时，\(\displaystyle x_1=\frac{-b+\sqrt\Delta}{2a},\ x_2=\frac{-b-\sqrt\Delta}{2a}\)，为两个互异实根；}
+\ZeroInd{\ZeroCirc{2}当\(\Delta=0\)时，\(\displaystyle x_1=x_2=-\frac{b}{2a}\)，为两个相等实根；}
+\ZeroInd{\ZeroCirc{3}当\(\Delta<0\)时，\(\displaystyle\sqrt\Delta=\sqrt{i^2\cdot(-\Delta)}=\sqrt{-\Delta}i,\ 
+ x_{1,2}=\frac{-b\pm\sqrt{-\Delta}\,i}{2a}\)，为一对共轭复根．}
+\ZeroGap{.75}
+\begin{zeronote}{zeroNotePolynomial}[top=2.9mm,bottom=2.9mm]
+\ZeroBNoteSize{8.86}{17.8}
+一元\(n(n>2)\)次方程一般用换元法降次再解，见《考研数学基础30讲·高等数学分册》例6.15．
+\end{zeronote}

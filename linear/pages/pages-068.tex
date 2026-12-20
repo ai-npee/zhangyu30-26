@@ -1,0 +1,45 @@
+% Printed 68, physical 76. Example 2.18 parts have real split-page answer paths.
+\LinCanvasBegin{226}
+\LTLine{0}{9.16}{标准形．等价标准形是唯一的，即若 \(r(\BS A)=r\)，则存在可逆矩阵 \(\BS P,\BS Q\)，使得}
+\LTMath{73.56}{18.92}{\BS P\BS A\BS Q=\LinMat{\BSId_r&\BSZero\\\BSZero&\BSZero}\text{．}}
+\LTPen{91.68}{10.73}{\(\BS P\BS A\BS Q\) 不再看成3个矩阵相乘，而是看作将 \(\BS P\) 作\\[.60mm]
+ 用在 \(\BS A\) 上，使得 \(\BS A\) 作相应的初等行变换，得到\\[.60mm]
+ 新矩阵 \(\BS P\BS A\)．再将 \(\BS Q\) 作用在新矩阵 \(\BS P\BS A\) 上，使得\\[.60mm]
+ 作了行变换的矩阵继续作列变换}
+\LinBlueArrow(63.56,20.42)..controls(71.82,26.71)and(83.0,26.6)..(90.55,21.47);
+\BFRichline{6.65}{32.71}{145.35}{\LTDemoPlain\hspace{1.74mm}
+ 已知可逆矩阵 \(\BS P_1,\ \BS P_2,\ \BS P_3,\ \BS Q_1,\ \BS Q_2,\ \BS Q_3\)，若
+ \(\displaystyle\BS P_1\BS A\BS Q_1=\LinMat{\BSId_r&\BSZero\\\BSZero&\BSZero}\)，且
+ \(\BS P_2\BS A\BS Q_2=\BS B,\ \BS P_3\BS B\BS Q_3=\)}
+\LTLine{0}{45.66}{\(\displaystyle\LinMat{\BSId_r&\BSZero\\\BSZero&\BSZero}\)，则有}
+\LTMath{73.57}{55.54}{\BS P_1\BS A\BS Q_1=\BS P_3\BS B\BS Q_3\Rightarrow
+ \BS P_3^{-1}\BS P_1\BS A\BS Q_1\BS Q_3^{-1}=\BS B\Rightarrow
+ \BS P_2=\BS P_3^{-1}\BS P_1\text{，}\BS Q_2=\BS Q_1\BS Q_3^{-1}\text{．}}
+\LTLine{6.65}{64.77}{\BFQuestion{bf-ex-2-18}设矩阵}
+\LTMath{73.59}{78.02}{\BS A=\BTVarMatrix{a}\text{，}\BS B=\BTRankB\text{．}}
+\LTLine{6.65}{91.71}{\BTSubQ{1} 当 \(a\) 为何值时，矩阵 \(\BS A\) 和 \(\BS B\) 等价；}
+\LTLine{6.65}{98.31}{\BTSubQ{2} 当 \(\BS A\) 和 \(\BS B\) 等价时，求一个可逆矩阵 \(\BS P\)，使得 \(\BS P\BS A=\BS B\)．}
+\BFNoteLine{6.65}{104.82}{\bookanalysis\bookwordspace 当 \(\BS A\) 和 \(\BS B\) 等价时，\(\BS A\) 的秩和 \(\BS B\) 的秩相同．}
+\BFNoteLimit{6.65}{111.74}{144.89}{我们可以算出 \(\BS B\) 的秩，发现 \(r(\BS B)=2\)，则 \(|\BS B|=0\)，故 \(|\BS A|=0\)，计算 \(\BS A\) 的行列式，可以算出 \(a\)，再把 \(a\) 代入 \(\BS A\)，}
+\BFNoteLimit{0}{118.73}{151.65}{计算 \(\BS A\) 的秩，看是否符合 \(r(\BS A)=2\)，有的题目会求出多个 \(a\)，但并不是每个 \(a\) 都符合题目中的条件．}
+\BFNoteLine{6.65}{124.71}{也可以利用等价标准形来求 \(a\)．因为}
+\LTMath{73.25}{135.09}{\BS B=\BTRankB\to\LinMat{1&0&0\\0&1&0\\0&0&0}
+ =\LinMat{\BSId_2&\BSZero\\\BSZero&\BSZero}\text{，}}
+\LTMath{73.25}{151.71}{\BS A=\BTVarMatrix{a}\to\LinMat{1&0&0\\0&1&0\\0&0&a+4}\text{，}}
+\BFNoteLine{0}{163.65}{所以 \(a+4=0\)，故 \(a=-4\)．}
+
+\LTLine{6.65}{170.28}{\BFAnswer{bf-ex-2-18}\BTSubA{1} \(\BS A,\BS B\) 同型，\(\BS A\) 等价于 \(\BS B\Leftrightarrow r(\BS A)=r(\BS B)\)．}
+\LTLine{6.65}{177.48}{对于 \(\BS B\)，显然有 \(r(\BS B)=2\)．}
+\LTLine{6.65}{187.54}{对于 \(\BS A\)，因 \(\displaystyle\LinDet{1&0\\-1&-1}\ne0\)，要求 \(r(\BS A)=r(\BS B)=2\)，故应有}
+\LTPen{25.01}{193.31}{设 \(\BS A_{n\times n}\)，若 \(r(\BS A)<n\)，则 \(|\BS A|=0\)}
+\LinBlueArrow(14.04,188.99)..controls(13.59,192.64)and(17.57,194.81)..(24.20,194.58);
+\LTMath{73.31}{211.76}{|\BS A|=\LinDet{1&0&1\\-1&-1&1\\0&2&a}
+ =\LinDet{1&0&1\\0&-1&2\\0&2&a}
+ =\LinDet{1&0&1\\0&-1&2\\0&0&a+4}=-(a+4)=0\text{，}}
+\LTPen{50.9}{200.43}{1倍加至}
+\LinBlueArrow(53.97,205.9)--(54.81,205.9)--(54.81,211.28)--(53.73,211.28);
+\LTPen{65.98}{219.68}{2倍加至}
+\LinBlueArrow(72.88,211.82)--(73.93,211.82)--(73.93,217.04)--(72.83,217.04);
+\LTLine{0}{224.48}{解得 \(a=-4\)．}
+\LinCanvasEnd
+

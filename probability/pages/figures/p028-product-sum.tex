@@ -1,0 +1,17 @@
+% Feasible area in [0,1]^2: xy>1/4 and x+y<5/4.
+\begin{tikzpicture}[x=18.05mm,y=17.85mm,line width=.52pt,>=Latex,
+ every node/.style={font=\fontsize{7.75bp}{8.7bp}\selectfont,inner sep=.35mm}]
+ \useasboundingbox(-.28,-.34)rectangle(1.39,1.33);
+ \path[fill=black!29](.25,1)--(1,.25)
+ plot[domain=1:.25,samples=38,variable=\x]({\x},{.25/\x})--cycle;
+ \draw(0,0)rectangle(1,1);
+ \draw(.25,1)--(1,.25);
+ \draw plot[domain=.25:1,samples=38,variable=\x]({\x},{.25/\x});
+ \draw[dashed,line width=.33pt](.25,0)--(.25,1);
+ \draw[->](-.19,0)--(1.39,0)node[below]{$x$};
+ \draw[->](0,-.26)--(0,1.30)node[left]{$y$};
+ \path (0,0)node[below left]{$O$} (0,1)node[left]{$1$} (1,0)node[below]{$1$}
+  (.25,-.055)node[below]{$\frac14$};
+ \node[anchor=west,font=\fontsize{6.15bp}{7.25bp}\selectfont]at(.35,.86){$x+y=\frac54$};
+ \node[anchor=west,font=\fontsize{6.65bp}{7.25bp}\selectfont]at(.26,.137){$xy=\frac14$};
+\end{tikzpicture}

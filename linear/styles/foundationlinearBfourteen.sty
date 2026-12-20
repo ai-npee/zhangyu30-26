@@ -1,0 +1,87 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBfourteen}[2026/12/19 Original folios 132--141]
+\RequirePackage{foundationlinearBthirteen}
+\newif\ifLinBFourteenPrevQuestions
+\newcommand\BFourteenLoadPrevQuestions{\LinBFourteenPrevQuestionstrue
+ \forcsvlist{\BThirteenEnableAnswer}{4,5,6,7,8,9,10}}
+\newcommand\BFourteenExA[1]{%
+ \stepcounter{bttanswer}%
+ \ifnum\value{bttanswer}=#1\relax\else\PackageError{foundationlinearBfourteen}{Answer sequence drift}{Follow printed Chapter 4 sequence.}\fi
+ \LinAt{btt-exa-#1}\bookmark[level=2,dest=btt-exa-#1]{解答 4.#1}%
+ \leavevmode\mbox{\ifLinBFourteenPrevQuestions\LinGo{btt-exq-#1}{\textbf{4.#1}}\else\textbf{4.#1}\fi}%
+ \hspace{3.55mm}}
+\newsavebox{\BFourteenRomanFixed}
+\newcommand\BFourteenPrevRef[2]{\leavevmode\hbox{%
+ \sbox{\BFourteenRomanFixed}{#2}%
+ \ifLinBFourteenPrevQuestions
+  \BThirteenLocalRef{#1}{\usebox{\BFourteenRomanFixed}}%
+ \else\usebox{\BFourteenRomanFixed}\fi}}
+\newcommand\BFourteenAugFourSeven[3]{\BElevenAug{#1}{4}{3}{4}{#2}{#3}}
+\newcommand\BFourteenAugFourFive[3]{\BElevenAug{#1}{4}{4}{5}{#2}{#3}}
+\newcommand\BFourteenAugThreeFive[2]{%
+ \left[\vcenter{\hbox{\begin{tikzpicture}[inner sep=0pt,outer sep=0pt,ampersand replacement=\&]
+ \matrix[matrix of math nodes,nodes={anchor=center,inner xsep=.54mm,inner ysep=.42mm,minimum height=4.42mm},
+ row sep=.11mm,column sep=.50mm](#1){#2};
+ \node[overlay,fit={(#1-1-4)(#1-2-4)(#1-3-4)}](#1-left){};
+ \node[overlay,fit={(#1-1-5)(#1-2-5)(#1-3-5)}](#1-right){};
+ \coordinate[overlay](#1-mid)at($(#1-left.east)!.5!(#1-right.west)$);
+ \draw[overlay,black!79,dash pattern=on .33mm off .34mm,line width=.134mm](#1-mid|-#1.north)--(#1-mid|-#1.south);
+ \end{tikzpicture}}}\right]}
+\newcommand\BFourteenXiTwo{\left[-\frac12,\frac12,0\right]^{\mathrm T}}
+\newcommand\BFourteenXiThree{\left[-\frac12,0,0\right]^{\mathrm T}}
+\newcommand\BFourteenAnsFourSix{\BThirteenRn{-9,1,2,11}
+ +k_1\BThirteenRn{-10,6,-11,11}+k_2\BThirteenRn{8,4,-11,-11}}
+\newcommand\BFourteenMapActivate[1]{\csdef{B14MapOK@#1}{1}}
+\newcommand\BFourteenMapHere[2]{\LinAt{b14-map-#1}%
+ \ifcsdef{B14MapOK@#1}{\LinGo{b14-sec-#1}{#2}}{#2}}
+% Map availability is tied to actual inserted original leaves rather than figure labels.
+\forcsvlist{\BFourteenMapActivate}{eig-definition,eig-solve}
+\newcommand\BFourteenMain[4]{\ifcsdef{B14MapOK@#3}{%
+ \node[anchor=north west,inner sep=0pt]at(#1,#2){\LinMain[b14-map-#3]{b14-sec-#3}{#4}};%
+ }{\LTSection{#1}{#2}{b14-sec-#3}{#4}}}
+\newcommand\BFourteenEW{\BS E}
+\newcommand\BFourteenChar{\lambda\BFourteenEW-\BS A}
+\newcommand\BFourteenEE[1]{#1\BFourteenEW-\BS A}
+\newcommand\BFourteenDefDet{\LinDet{\lambda-a_{11}&-a_{12}&\cdots&-a_{1n}\\
+ -a_{21}&\lambda-a_{22}&\cdots&-a_{2n}\\\vdots&\vdots&&\vdots\\
+ -a_{n1}&-a_{n2}&\cdots&\lambda-a_{nn}}}
+\newcommand\BFourteenDet[3]{%
+ \left|\vcenter{\hbox{\begin{tikzpicture}[inner sep=0pt,outer sep=0pt,ampersand replacement=\&]
+ \matrix[matrix of math nodes,nodes={anchor=center,inner xsep=.60mm,inner ysep=.30mm,minimum height=4.65mm},
+ row sep=.13mm,column sep=.54mm](#1){#2};#3
+ \end{tikzpicture}}}\right|}
+\newcommand\BFourteenDivLines[2]{%
+ \begin{scope}[shift={(#1,#2)},x=1mm,y=-1mm]
+ \draw[line width=.147mm](.5,-11.08)--(17.6,-11.08)
+   (1.24,-11.08)..controls(.95,-10.1)and(.50,-8.21)..(-.26,-6.86)
+   (1.34,-2.0)--(17.62,-2.0)
+   (1.34,5.95)--(17.62,5.95)
+   (1.34,12.65)--(17.62,12.65);
+ \end{scope}}
+\newif\ifLinBFourteenExNineteen
+\newcommand\BFourteenPreviousExNineteen{\ifLinBFourteenExNineteen
+ \hyperref[lin-b3-ex-19]{\textcolor{LinR3Pen}{例1.9}}\else 例1.9\fi}
+\newcommand\BFourteenDivEntry[3]{%
+ \node[anchor=base east,inner sep=0pt,font=\fontsize{8.7bp}{9.5bp}\selectfont]at(#1,#2){\(#3\)};}
+\newcommand\BFourteenCubicOne{\lambda^3-3\lambda^2-6\lambda+8}
+\newcommand\BFourteenCubicTwo{\lambda^3-6\lambda^2+3\lambda+2}
+\newcommand\BFourteenCubicThree{\lambda^3-4\lambda^2+3\lambda+2}
+\newcommand\BFourteenRadRoot[1]{\frac{5#1\sqrt{33}}{2}}
+% A native polynomial division grid: four fixed right-aligned powers, not a bitmap
+% and not juxtaposed unsized equations that can collide at the division bracket.
+\newenvironment{b14division}[2]{%
+ \begin{scope}[shift={(#1,#2)}]
+ \draw[line width=.147mm](0,0)--(24.95,0)
+ (0,0)..controls(-.17,1.50)and(-.58,3.16)..(-1.76,4.89)
+ (0,8.44)--(24.95,8.44)
+ (0,15.56)--(24.95,15.56)
+ (0,22.50)--(24.95,22.50);
+ \BFourteenDivEntry{-1.89}{3.52}{\lambda-1}%
+}{\end{scope}}
+\newcommand\BFourteenDivRow[5]{%
+ \BFourteenDivEntry{4.98}{#1}{#2}%
+ \BFourteenDivEntry{11.55}{#1}{#3}%
+ \BFourteenDivEntry{18.13}{#1}{#4}%
+ \BFourteenDivEntry{24.35}{#1}{#5}%
+}
+\endinput

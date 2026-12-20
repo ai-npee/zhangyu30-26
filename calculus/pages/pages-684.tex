@@ -1,0 +1,64 @@
+% 同解10续结式，11–18全，19继续到685。
+\BookBLPage{684}{17.6}{0.80}
+\BookBJCarry[45mm]{=\frac1{2(m+n)}\sin(m+n)x+\frac1{2(m-n)}\sin(m-n)x+C,\quad m^2\ne n^2\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{6.59}
+\begin{bookBJIntegralAnswer}{011}
+ \BookBJLead{\BookBJInt{\sin ax\cos ax}=\frac1a\BookBJVar{\sin ax}{(\sin ax)}=\frac1{2a}\sin^2 ax+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.14}
+\begin{bookBJIntegralAnswer}{012}
+ \BookBJLead{\BookBJInt{\sin^2 ax\cos ax}=\frac1a\BookBJVar{\sin^2 ax}{(\sin ax)}=\frac1{3a}\sin^3 ax+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.14}
+\begin{bookBJIntegralAnswer}{013}
+ \BookBJLead{\BookBJInt{\sin^2 ax\cos^2 ax}=\frac1{8a}\BookBJVar{\sin^2 2ax}{(2ax)}
+ =\frac1{8a}\BookBJVar{\frac{1-\cos4ax}2}{(2ax)}=\frac x8-\frac{\sin4ax}{32a}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.14}
+\begin{bookBJIntegralAnswer}{014}
+ \BookBJLead{\BookBJInt{\sin^2 ax\cos^3 ax}=\frac1a\BookBJVar{\sin^2 ax\cos^2 ax}{(\sin ax)}}
+ \BookBJGap{4.19}
+ \BookBJCarry[47mm]{=\frac1a\BookBJVar{\sin^2 ax(1-\sin^2 ax)}{(\sin ax)}
+ =\frac1{3a}\sin^3 ax-\frac1{5a}\sin^5 ax+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.14}
+\begin{bookBJIntegralAnswer}{015}
+ \BookBJLead{\BookBJInt{\sin^3 ax\cos ax}=\frac1a\BookBJVar{\sin^3 ax}{(\sin ax)}=\frac1{4a}\sin^4 ax+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.14}
+\begin{bookBJIntegralAnswer}{016}
+ \BookBJLead{\BookBJInt{\sin^3 ax\cos^2 ax}=-\frac1a\BookBJVar{\sin^2 ax\cos^2 ax}{(\cos ax)}
+ =-\frac1a\BookBJVar{(1-\cos^2 ax)\cos^2 ax}{(\cos ax)}}
+ \BookBJGap{4.19}
+ \BookBJCarry[47mm]{=-\frac1a\left(\frac13\cos^3 ax-\frac15\cos^5 ax\right)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.14}
+\begin{bookBJIntegralAnswer}{017}
+ \BookBJLead{\BookBJInt{\sin^3 ax\cos^3 ax}=\BookBJInt{\frac18\sin^3 2ax}
+ =-\frac1{2a}\cdot\frac18\BookBJVar{\sin^2 2ax}{(\cos2ax)}}
+ \BookBJGap{4.19}
+ \BookBJCarry[47mm]{=-\frac1{16a}\BookBJVar{(1-\cos^2 2ax)}{(\cos2ax)}
+ =-\frac1{16a}\left(\cos2ax-\frac13\cos^3 2ax\right)+C}
+ \BookBJGap{4.19}
+ \BookBJCarry[47mm]{=-\frac1{16a}\cos2ax+\frac1{48a}\cos^3 2ax+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.14}
+\begin{bookBJIntegralAnswer}{018}
+ \BookBJLead{\BookBJInt{\frac{\sin ax}{\cos^2 ax}}=-\frac1a\BookBJVar{\frac1{\cos^2 ax}}{(\cos ax)}
+ =-\frac1a\left(-\frac1{\cos ax}\right)+C=\frac1{a\cos ax}+C=\frac1a\sec ax+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.14}
+\begin{bookBJIntegralAnswer}{019}
+ 令 \BookBJM{I=\BookBJInt{\frac{\sin^2 ax}{\cos^3 ax}}}，则\par
+ \BookBJGap{4.39}
+ \BookBJCarry[27mm]{I=\BookBJInt{\tan^2 ax\cdot\sec ax}=\frac1a\BookBJVar{\tan ax}{(\sec ax)}
+ =\frac1a\left(\tan ax\cdot\sec ax-a\BookBJInt{\sec^3 ax}\right)}
+ \BookBJGap{1.79}
+ \BookBJCarry[30mm]{=\frac1a\tan ax\cdot\sec ax-\BookBJInt{\sec^3 ax}
+ =\frac1a\tan ax\cdot\sec ax-\BookBJInt{(\tan^2 ax+1)\sec ax}}
+ \BookBJGap{1.79}
+ \BookBJCarry[30mm]{=\frac1a\tan ax\cdot\sec ax-I-\BookBJInt{\sec ax}\text{，}}
+ \BookBJGap{4.39}
+ \BookBLSide{故}{23.6mm}{I=\frac1{2a}\tan ax\sec ax-\frac12\BookBJInt{\sec ax}
+ =\frac1{2a}\cdot\frac{\sin ax}{\cos^2 ax}-\frac1{2a}\ln\BookBJAbs{\sec ax+\tan ax}+C}

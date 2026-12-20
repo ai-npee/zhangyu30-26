@@ -1,0 +1,30 @@
+% 伯努利双纽线各两支，每支取真定义域；箭头沿切向。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-47,-17.3)rectangle(47,18.2);
+\begin{scope}[shift={(-25,0)}]
+ \draw[bb axis](0,0)--(22.5,0)node[bb small,below left]{\(x\)};
+ \draw[bb hidden](-15.5,0)--(0,0)(0,-8.1)--(0,7.5);
+ \foreach \aa/\bb in {-45/45,135/225}{
+ \draw[bb curve,domain=\aa:\bb,variable=\p,samples=71]
+  plot({15.3*sqrt(max(0,cos(2*\p)))*cos(\p)},{15.3*sqrt(max(0,cos(2*\p)))*sin(\p)});}
+ \foreach \aa/\bb in {13/24,-26/-15,156/167,195/206,180/186}{
+ \draw[bb dir,domain=\aa:\bb,variable=\p,samples=13]
+  plot({15.3*sqrt(max(0,cos(2*\p)))*cos(\p)},{15.3*sqrt(max(0,cos(2*\p)))*sin(\p)});}
+ \node[bb small,above right]at(15.3,.45){\((a,0)\)};
+ \node[bb small,below left]at(-.23,-2.0){\(O\)};
+ \node[bb small,below]at(0,-10.4){\(r^2=a^2\cos2\theta\;(a>0)\)};
+ \node[bb small,below]at(0,-14.0){(a)};
+\end{scope}
+\begin{scope}[shift={(27,3.75)}]
+ \draw[bb axis](0,0)--(15.4,0)node[bb small,below left]{\(x\)};
+ \draw[bb hidden](-15.1,-15.1)--(15.35,15.35);
+ \foreach \aa/\bb in {0/90,180/270}{\draw[bb curve,domain=\aa:\bb,variable=\p,samples=71]
+  plot({15.42*sqrt(max(0,sin(2*\p)))*cos(\p)},{15.42*sqrt(max(0,sin(2*\p)))*sin(\p)});}
+ \foreach \aa/\bb in {8/18,35/47,70/79,186/198,215/228,251/261}{\draw[bb dir,domain=\aa:\bb,variable=\p,samples=13]
+  plot({15.42*sqrt(max(0,sin(2*\p)))*cos(\p)},{15.42*sqrt(max(0,sin(2*\p)))*sin(\p)});}
+ \node[bb small,right]at(11.4,10.2){\(\left(a,\dfrac{\pi}{4}\right)\)};
+ \node[bb small,below right]at(.15,-.3){\(O\)};
+ \node[bb small,below]at(4,-14.25){\(r^2=a^2\sin2\theta\;(a>0)\)};
+ \node[bb small,below]at(4,-17.92){(b)};
+\end{scope}
+\end{tikzpicture}

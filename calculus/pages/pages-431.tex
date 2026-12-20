@@ -1,0 +1,68 @@
+% 原印431：二阶齐次根的情况②③及说明，例15.15与15.16，全部体裁闭合。
+\BookALPage{431}{17.8}{-1.25}
+\BookZZFit{\BookALTarget{part-l15-characteristic-zero}\BookCirc{2}若$p^2-4q=0$，设$r_1,r_2$是特征方程的两个相等的实根，
+ 即二重根，令$r_1=r_2=r$，可得其通解为}
+\BookALG{1.9}
+\noindent\makebox[\linewidth][c]{\BookALM{y=(C_1+C_2x)\mathrm e^{rx}}．
+ \rlap{\hspace{.80mm}\BookALBlue{\(\displaystyle\dfrac{\mathrm e^{rx}}{x\mathrm e^{rx}}\ne\text{常数}\)}}}\par
+\BookALG{2.7}
+\indent\BookALTarget{part-l15-characteristic-negative}\BookCirc{3}若$p^2-4q<0$，设$\alpha\pm\beta\mathrm i$是特征方程的一对共轭复根，可得其通解为\par
+\BookALG{1.8}
+\noindent\makebox[\linewidth][c]{\BookALM{y=\mathrm e^{\alpha x}(C_1\cos\beta x+C_2\sin\beta x)}．
+ \rlap{\hspace{.75mm}\BookALBlue{\(\displaystyle
+  \dfrac{\mathrm e^{\alpha x}\cos\beta x}{\mathrm e^{\alpha x}\sin\beta x}\ne\text{常数}\)}}}\par
+\BookALG{2.65}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.2mm,bottom=2.25mm]
+\BookALNotePace{16.3}(1) 若解中含有$\mathrm e^{rx}$，则\par
+\BookALG{1.5}
+\indent 当$r>0$时，$\mathrm e^{rx}$在$x\to+\infty$时无界；\par
+\BookALG{1.4}
+\indent 当$r<0$时，$\mathrm e^{rx}$在$x\to-\infty$时无界．\par
+\BookALG{1.4}
+\indent(2) 由于$\cos\beta x$与$\sin\beta x$有周期性，因此若解具有周期性，则$\mathrm e^{\alpha x}=1$，即$\alpha=0$．\par
+\BookALG{1.4}
+\indent 此外，$\cos\beta x$与$\sin\beta x$均有界．
+\end{booknote}
+\BookALG{2.65}
+\begin{bookexample}{ex-l15-015}
+设函数$y=y(x)$是微分方程\BookALUnder{al431-ode}{y''+y'-2y=0}的解，且在$x=0$处$y(x)$取得极值$3$，
+ 则$y(x)={}$\BookBlank．\par
+\BookALArrow{al431-ode.south}{0}{-5.6}{north}{-90}{90}{任意阶可导．}
+\BookALG{1.25}
+\begin{booksolution}
+应填$\mathrm e^{-2x}+2\mathrm e^x$．\par
+\BookALG{1.7}
+\indent 这是二阶常系数齐次线性微分方程，其特征方程为\par
+\BookALG{1.7}
+\BookALD{r^2+r-2=0\text{，}}
+\BookALG{2.1}
+\noindent 可知特征根为$r_1=-2,r_2=1$，故通解为$y(x)=C_1\mathrm e^{-2x}+C_2\mathrm e^x$．\par
+\BookALG{1.85}
+\indent 由于在$x=0$处$y(x)$取得极值$3$，可知$y(0)=C_1+C_2=3$，且\par
+\BookALG{1.6}
+\BookALD{y'(x)=-2C_1\mathrm e^{-2x}+C_2\mathrm e^x\text{，}\quad y'(0)=-2C_1+C_2=0\text{，}}
+\BookALG{1.7}
+\noindent 因此$C_1=1,C_2=2$．故$y(x)=\mathrm e^{-2x}+2\mathrm e^x$．
+\end{booksolution}
+\end{bookexample}
+\BookALG{2.05}
+\begin{bookexample}{ex-l15-016}
+设函数$y=f(x)$满足微分方程$y''+2y'+5y=0$，且$f(0)=1,f'(0)=-1$，则$f(x)={}$\BookBlank．\par
+\BookALG{1.5}
+\begin{booksolution}
+应填$\mathrm e^{-x}\cos2x$．\par
+\BookALG{5.1}
+\indent 特征方程为$r^2+2r+5=0$，\BookALUnder{al431-root}{r_{1,2}=-1\pm2\mathrm i}，故通解为\par
+\BookNOverlay{%
+ \node[inner sep=.14mm,anchor=west](al431-b1)at([xshift=9.7mm,yshift=6.45mm]al431-root.north)
+  {\BookALBlue{\(\displaystyle r_{1,2}=\dfrac{-2\pm\sqrt{2^2-4\times5}}{2}=-1\pm2\mathrm i\)}};
+ \node[inner sep=.15mm,anchor=west](al431-b2)at([xshift=1.0mm,yshift=7.0mm]al431-b1.east)
+  {\BookALBlue{\(\begin{cases}\alpha=-1,\\[.45mm]\beta=2\end{cases}\)}};
+ \draw[harr](al431-root.north)to[out=52,in=190](al431-b1.west);
+ \draw[harr]([xshift=-2.75mm]al431-b1.north east)to[out=74,in=193](al431-b2.west);}
+\BookALG{1.85}
+\BookALD{y=C_1\mathrm e^{-x}\cos2x+C_2\mathrm e^{-x}\sin2x\text{，}}
+\BookALG{2.1}
+\noindent 由$f(0)=1,f'(0)=-1$，得$C_1=1,C_2=0$，即$f(x)=\mathrm e^{-x}\cos2x$．
+\end{booksolution}
+\end{bookexample}

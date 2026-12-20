@@ -1,0 +1,47 @@
+% Printed p120, physical p128. Inhomogeneous conditions, properties and method.
+\LinCanvasBegin{226}
+\LTLine{6.65}{8.79}{其向量形式为 \(\BTwelveLinear=\BS b\)，其中}
+\LTMath{73.34}{24.72}{\BNAlpha j=\BTwelveAj\text{，} j=1,2,\cdots,n\text{；}\BS b=\BTwelveBj\text{．}}
+\LTLine{6.65}{40.34}{其矩阵形式为 \(\BTwelveAx=\BS b\)，其中}
+\LTPen{58.85}{41.77}{系数矩阵}
+\LTMath{73.46}{56.14}{\BS A=\BTwelveAc\text{，}\BS x=\BTwelveXn\text{．}}
+\LTLine{6.65}{79.34}{矩阵}
+\LTMath{31.00}{80.10}{\BElevenAug{bt12-gen120}{4}{4}{5}{a_{11}\&a_{12}\&\cdots\&a_{1n}\&b_1\\
+ a_{21}\&a_{22}\&\cdots\&a_{2n}\&b_2\\\vdots\&\vdots\&\phantom{\cdots}\&\vdots\&\vdots\\
+ a_{m1}\&a_{m2}\&\cdots\&a_{mn}\&b_m\\}{}}
+\LTLine{51.00}{80.39}{称为矩阵 \(\BS A\) 的增广矩阵，简记成 \([\BS A:\BS b]\)．}
+\LTPencil{13.88,91.76}{48.24,91.76}
+\LTPen{62.00}{91.47}{将\LinUnderline{系数矩阵}和\LinUnderline{自由项}拼起来即为增广矩阵}
+\LinBlueArrow(42.30,91.77)..controls(47.18,96.92)and(54.48,94.88)..(60.39,92.67);
+
+\BTwelveMinor{6.65}{101.88}{i-condition}{有解的条件}
+\BFRichline{6.65}{114.36}{145.35}{若 \(r(\BS A)\ne r([\BS A,\BS b])\)（\(\BS b\) 不能由 \(\BNAlist n\) 线性表示），
+ 则方程组 \BTwelveRef{inhom}{none}{（II）} 无解；}
+\BFRichline{6.65}{122.35}{145.35}{若 \(r(\BS A)=r([\BS A,\BS b])=n\)（即 \(\BNAlist n\) 线性无关，\(\BNAlist n,\BS b\) 线性相关），
+ 则方程组 \BTwelveRef{inhom}{unique}{（II）} 有}
+\LTLine{0}{129.54}{唯一解；}
+\LTLine{6.65}{136.57}{若 \(r(\BS A)=r([\BS A,\BS b])=r<n\)，则方程组 \BTwelveRef{inhom}{many}{（II）} 有无穷多解．}
+\BTwelveMinor{6.65}{143.93}{i-properties}{解的性质}
+\BFRichline{6.65}{155.84}{145.35}{设 \(\BElevenEta1,\BElevenEta2,\BS\eta\) 是非齐次线性方程组 \(\BTwelveAx=\BS b\) 的解，
+ \(\BS\xi\) 是对应齐次线性方程组 \(\BTwelveAx=\BNZeroVec\) 的解，则：(1) \(\BElevenEta1-\BElevenEta2\)}
+\LTLine{0}{163.73}{是 \(\BTwelveAx=\BNZeroVec\) 的解；(2) \BTwelveInkBox{\(k\BS\xi+\BS\eta\)} 是 \(\BTwelveAx=\BS b\) 的解．}
+\LTPen{40.78}{168.18}{非齐次方程组的通解形式}
+\LinBlueArrow(33.04,166.82)..controls(33.68,168.64)and(36.62,170.29)..(40.12,169.64);
+
+\BTwelveMinor{6.65}{177.04}{i-steps}{求解方法与步骤}
+\LTLine{6.65}{189.24}{\bookpoint{1}写出 \(\BTwelveAx=\BS b\) 的\LinUnderline{导出方程组 \BTwelveInkBox{\(\BTwelveAx=\BNZeroVec\)}}，
+ 并求 \(\BTwelveAx=\BNZeroVec\) 的通解 \(\BTwelveAllSol\)．}
+\LTPen{50.68}{181.26}{又称非齐次方程组的导出组}
+\LinBlueArrow(49.65,186.46)..controls(48.30,184.89)and(49.16,182.56)..(50.42,182.86);
+\LTPen{8.66}{203.04}{非齐次通解等于齐次通解加非齐次的一个特解}
+\LTPen{74.81}{200.59}{齐次通解}
+\LTPen{87.61}{195.38}{\(\displaystyle\BElevenSystem{
+ \text{\BFPointSmall1}\BS A\to\text{行阶梯形矩阵}\\
+ \text{\BFPointSmall2 确定矩阵的秩、自由变量和非自由变量}\\
+ \text{\BFPointSmall3 求出基础解系}} \)}
+\LTLine{6.65}{211.09}{\bookpoint{2}求出 \(\BTwelveAx=\BS b\) 的一个特解 \(\BS\eta\)．}
+\BFRichline{6.65}{218.57}{145.35}{\BTwelveStarSeq{3}\bookpoint{3}\(\BTwelveAx=\BS b\) 的通解为
+ \BTwelveInkBox{\(\BTwelveAllSol+\BS\eta\)}，其中 \(\BTwelveConst\) 为任意常数．}
+\LTPen{52.75}{224.25}{求解的主要工作}
+\LinBlueArrow(60.51,215.79)..controls(64.89,214.98)and(66.55,210.20)..(65.07,207.82);
+\LinCanvasEnd

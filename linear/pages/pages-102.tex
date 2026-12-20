@@ -1,0 +1,51 @@
+% Printed 102, physical 110. The actual two answers to Example 3.12 and source Section V.
+\LinCanvasBegin{226}
+\LTLine{6.65}{8.92}{\BElevenPrevPart{1} 当 \(a\ne-1\) 且 \(a\ne0\) 时，\(r(\BS A)=r(\BS B)=3\Leftrightarrow\BS A\cong\BS B\)；}
+\LTLine{6.65}{16.18}{当 \(a=-1\) 时，\(r(\BS A)=2\ne r(\BS B)=3\)，\(\BS A\) 不等价于 \(\BS B\)；}
+\LTLine{6.65}{23.63}{当 \(a=0\) 时，\(r(\BS A)=3\ne r(\BS B)=2\)，\(\BS A\) 不等价于 \(\BS B\)．}
+\BFRichline{6.65}{31.74}{145.35}{\BElevenPrevPart{2} 当 \(a\ne-1\) 且 \(a\ne0\) 时，\(r(\BS A)=r(\BS B)=3\)，故由克拉默法则知
+ \([\BNAlpha1,\BNAlpha2,\BNAlpha3]\BS x=\BNBeta i(i=1,2,3)\)，以及}
+\LTLine{0}{39.89}{\([\BNBeta1,\BNBeta2,\BNBeta3]\BS y=\BNAlpha j(j=1,2,3)\) 均有解，故 \(\BTenSetI\)，\(\BTenSetII\) 可相互表示，即 \(\BTenSetI\cong\BTenSetII\)；}
+\BFRichline{6.65}{48.01}{145.35}{当 \(a=-1\) 时，\(r(\BNAlpha1,\BNAlpha2,\BNAlpha3)=2,\ r(\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNBeta3)=3\)，
+ \(\BNBeta3\) 不能由 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性表示，\(\BTenSetI\) 与 \(\BTenSetII\) 不}
+\LTLine{0}{55.04}{等价；}
+\BFRichline{6.65}{62.35}{145.35}{当 \(a=0\) 时，\(r(\BNAlpha1,\BNAlpha2,\BNAlpha3)=3,\ r(\BNBeta1,\BNBeta2,\BNBeta3)=2,\ 
+ r(\BNBeta1,\BNBeta2,\BNBeta3,\BNAlpha j)=3(j=1,2,3)\)，\(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 均不能}
+\LTLine{0}{70.45}{由 \(\BNBeta1,\BNBeta2,\BNBeta3\) 线性表示，故 \(\BTenSetI\) 与 \(\BTenSetII\) 不等价．}
+\BElevenMain{0}{84.62}{vectors-space}{向量空间（仅数学一）}
+\LTPen{53.21}{87.03}{（数学二、数学三的考生也要看）}
+\LTOriginalQRMark{133.52}{84.66}
+\BElevenMinor{6.65}{101.68}{vector-space-concept}{基本概念}
+\BFRichline{6.65}{113.20}{145.35}{若 \(\BElevenXiList\) 是 \(n\) 维向量空间 \(\BElevenReal^n\) 中的线性无关的
+ \LinUnderline{有序}向量组，则任一向量 \(\BS\alpha\in\BElevenReal^n\) 均可由}
+\LTPen{82.32}{104.55}{确定唯一的过渡矩阵 \(\BS C\)}
+\LinBlueArrow(93.25,110.54)..controls(90.67,108.63)and(95.04,107.72)..(95.28,107.35);
+\LTLine{0}{121.40}{\(\BElevenXiList\) 线性表示，记为}
+\LTPen{47.13}{119.06}{即 \(\BElevenXiList\) 可以张成这个 \(n\) 维空间 \(\BElevenReal^n\)}
+\LTMath{73.33}{129.68}{\BS\alpha=a_1\BElevenXi1+a_2\BElevenXi2+\cdots+a_n\BElevenXi n\text{，}}
+\BFRichline{0}{137.42}{151.99}{称有序向量组 \(\BElevenXiList\) 是 \(\BElevenReal^n\) 的一个\BElevenBack{vector-space-basis}{\BNTerm{基}}，
+ 基向量的个数 \(n\) 称为向量空间的\BElevenBack{vector-space-dimension}{\BNTerm{维数}}，而 \([a_1,a_2,\cdots,a_n]\)}
+\BFRichline{0}{145.45}{151.99}{（\([a_1,a_2,\cdots,a_n]^{\mathrm T}\)）称为向量 \(\BS\alpha\) 在基 \(\BElevenXiList\) 下的\BElevenBack{vector-space-coordinate}{\BNTerm{坐标}}，或称为 \(\BS\alpha\) 的坐标行（列）向量．}
+\BElevenMinor{6.65}{152.17}{vector-space-transforms}{基变换、坐标变换}
+\LTLine{6.65}{164.24}{\BNThm{8}若 \(\BElevenEtaList\) 和 \(\BElevenXiList\) 是 \(\BElevenReal^n\) 中的两个基，且有关系}
+\LTMathFit{73.83}{179.43}{129.73}{[\BElevenEtaList]=[\BElevenXiList]
+ \LinMat{c_{11}&c_{12}&\cdots&c_{1n}\\c_{21}&c_{22}&\cdots&c_{2n}\\\vdots&\vdots&&\vdots\\c_{n1}&c_{n2}&\cdots&c_{nn}}
+ =[\BElevenXiList]\BS C\text{，}}
+\LTLine{147.55}{180.07}{\BElevenEqMark{basis}{formula}{(*)}}
+\LTPen{18.78}{192.61}{\(\displaystyle
+ \left\{\begin{aligned}
+ \BElevenEta1&=c_{11}\BElevenXi1+c_{21}\BElevenXi2+\cdots+c_{n1}\BElevenXi n,\quad
+ [c_{11},c_{21},\cdots,c_{n1}]\text{ 为 }\BElevenEta1\text{ 在 }\BElevenXiList\text{ 下的坐标}\\[.45mm]
+ \BElevenEta2&=c_{12}\BElevenXi1+c_{22}\BElevenXi2+\cdots+c_{n2}\BElevenXi n,\quad
+ [c_{12},c_{22},\cdots,c_{n2}]\text{ 为 }\BElevenEta2\text{ 在 }\BElevenXiList\text{ 下的坐标}\\[.25mm]
+ &\;\cdots\cdots\hspace{44.82mm}\cdots\cdots\\[.32mm]
+ \BElevenEta n&=c_{1n}\BElevenXi1+c_{2n}\BElevenXi2+\cdots+c_{nn}\BElevenXi n,\quad
+ [c_{1n},c_{2n},\cdots,c_{nn}]\text{ 为 }\BElevenEta n\text{ 在 }\BElevenXiList\text{ 下的坐标}
+ \end{aligned}\right.\)}
+\LinBlueArrow(18.55,180.54)..controls(9.72,185.22)and(6.17,193.94)..(17.67,199.93);
+\LTPen{18.81}{211.72}{也可理解为矩阵方程 \(\BS A=\BS B\BS C\)}
+\BFRichline{0}{220.25}{151.99}{则 \BElevenRefMark{basis}{formula}{(*)} 式称为由基 \(\BElevenXiList\) 到基 \(\BElevenEtaList\) 的
+ \BElevenBack{vector-space-eqs}{\BNTerm{基变换公式}}，矩阵 \(\BS C\) 称为由基 \(\BElevenXiList\) 到基}
+\BFRichline{0}{227.74}{151.99}{\(\BElevenEtaList\) 的\BElevenBack{vector-space-change-mat}{\BNTerm{过渡矩阵}}，
+ \(\BS C\) 的第 \(i\) 列即是 \(\BElevenEta i\) 在基 \(\BElevenXiList\) 下的坐标，且过渡矩阵 \(\BS C\) 是可逆矩阵．}
+\LinCanvasEnd

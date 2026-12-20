@@ -1,0 +1,46 @@
+% Printed p119, physical p127. End of 4.4, Example 4.5, new title for inhomogeneous systems.
+\LinCanvasBegin{226}
+\BFRichline{0}{7.85}{151.99}{系由三个线性无关解构成．又因 \([1,0,1,0]^{\mathrm T}\) 是方程组 \(\BTwelveAx=\BNZeroVec\) 的一个解，
+ 有 \(1\BNAlpha1+0\BNAlpha2+1\BNAlpha3+0\BNAlpha4=\BNZeroVec\)，知}
+\BFRichline{0}{15.89}{151.99}{\(\BNAlpha1,\BNAlpha3\) 线性相关，从而知 \(\BNAlpha2,\BNAlpha3,\BNAlpha4\) 或 \(\BNAlpha1,\BNAlpha2,\BNAlpha4\)
+ 是 \(\BSAdj{\BS A}\BS x=\BNZeroVec\) 的一个基础解系，故选择 (D)．}
+\BFRichline{6.65}{24.06}{145.35}{\BTwelveQ{5}设 \(\BElevenXi1,\BElevenXi2,\BElevenXi3\) 是方程组 \(\BTwelveAx=\BNZeroVec\) 的基础解系，
+ 则下列向量组中也是方程组 \(\BTwelveAx=\BNZeroVec\) 的基础}
+\LTLine{0}{31.29}{解系的是 \(\BEOptBlank\)．}
+\BEChoiceRow{38.61}{(A) \(\BElevenXi1-\BElevenXi2,\ \BElevenXi2-\BElevenXi3,\ \BElevenXi3-\BElevenXi1\)}{(B) \(\BElevenXi1+\BElevenXi2,\ \BElevenXi2-\BElevenXi3,\ \BElevenXi3+\BElevenXi1\)}
+\BEChoiceRow{46.69}{(C) \(\BElevenXi1+\BElevenXi2-\BElevenXi3,\ \BElevenXi1+2\BElevenXi2+\BElevenXi3,\ 2\BElevenXi1+3\BElevenXi2\)}
+ {(D) \(\BElevenXi1+\BElevenXi2,\ \BElevenXi2+\BElevenXi3,\ \BElevenXi3+\BElevenXi1\)}
+\BFNoteLine{6.65}{60.76}{\bookanalysis\bookwordspace 向量组作为基础解系要满足的3个条件：}
+\LTMath{100.31}{60.53}{\BElevenSystem{%
+ \text{\bookrolefont 向量个数 }s=n-r(\BS A)\text{；}\\
+ \text{\BTwelveStarSeq{4}\bookrolefont 线性无关；}\\
+ \text{\bookrolefont 向量是方程组的解．}}}
+\BFNoteLimit{6.65}{73.65}{145.35}{本题基础解系应由三个线性无关的解向量组成，题设的四个选项，均是三个向量，且由解的性质知，三个向量}
+\BFNoteLine{0}{79.95}{均是解向量，故关键是看哪个选项是线性无关向量组．}
+\LTLine{6.65}{86.11}{\BTwelveA{5}应选 (D)．}
+\LTMath{73.97}{93.35}{(\BElevenXi1-\BElevenXi2)+(\BElevenXi2-\BElevenXi3)+(\BElevenXi3-\BElevenXi1)=\BNZeroVec\text{；}}
+\LTMath{73.97}{101.16}{-(\BElevenXi1+\BElevenXi2)+(\BElevenXi2-\BElevenXi3)+(\BElevenXi3+\BElevenXi1)=\BNZeroVec\text{；}}
+\LTMath{74.05}{109.39}{(\BElevenXi1+\BElevenXi2-\BElevenXi3)+(\BElevenXi1+2\BElevenXi2+\BElevenXi3)
+ -(2\BElevenXi1+3\BElevenXi2)=\BNZeroVec\text{．}}
+\LTLine{6.65}{116.60}{故 (A)，(B)，(C) 中向量组都是线性相关的，由排除法，应选 (D)．}
+\LTLine{6.65}{129.26}{对于 (D)，}
+\LTMathFit{73.88}{129.14}{99.19}{[\BElevenXi1+\BElevenXi2,\BElevenXi2+\BElevenXi3,\BElevenXi3+\BElevenXi1]
+ =[\BElevenXi1,\BElevenXi2,\BElevenXi3]\LinMat{1&0&1\\1&1&0\\0&1&1}\text{，}}
+\LTLine{0}{142.88}{其中 \(\BElevenXi1,\BElevenXi2,\BElevenXi3\) 线性无关，又}
+\LTMath{74.04}{156.54}{\LinDet{1&0&1\\1&1&0\\0&1&1}=2\ne0\text{，}}
+\LTLine{0}{169.58}{因此 \(\BElevenXi1+\BElevenXi2,\BElevenXi2+\BElevenXi3,\BElevenXi3+\BElevenXi1\) 是线性无关的，故应选 (D)．}
+\BTwelveMain{0}{181.69}{inhomogeneous}{非齐次线性方程组}
+\LTOriginalQRMark{134.12}{179.57}
+\LTLine{6.65}{198.04}{方程组}
+\LTMath{74.14}{213.70}{{\renewcommand\arraystretch{.87}\left\{\begin{array}{@{}r@{\;}l@{}}
+ a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n&=b_1,\\
+ a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n&=b_2,\\
+ \multicolumn{2}{c}{\cdots\cdots}\\
+ a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n&=b_m,
+ \end{array}\right.}}
+\LTLine{147.42}{212.89}{\BTwelveEq{inhom}{none}{（II）}}
+\BTDashed{(93.30,203.39)rectangle(98.42,225.15)}
+\LTPen{79.82}{193.00}{非齐次线性方程组的自由项不全为0}
+\LinBlueArrow(98.46,207.31)..controls(101.64,206.82)and(103.38,202.13)..(103.58,196.27);
+\LTLine{0}{228.28}{称为 \(m\) 个方程，\(n\) 个未知量的非齐次线性方程组．}
+\LinCanvasEnd

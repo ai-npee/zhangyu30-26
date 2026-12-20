@@ -1,0 +1,50 @@
+% 原印455：几何级数结语及芝诺回扣；③性质1--3、原青框及旁批。
+\BookAOPage{455}{17.45}{.2}
+\indent 若$q<-1$，\BookAOM{\BookAOLim q^n}不存在，则\BookAOM{\BookAOLim S_n}不存在．\par
+\BookAOG{2.45}
+\indent 综上所述，当$|q|\geqslant1$时，\BookAOM{\BookAOLim S_n}均不存在，则
+ \BookAOM{\BookAOSum{n=1}{aq^{n-1}}}发散．于是有\par
+\BookAOG{2.65}
+\BookAOD{\BookAOSum{n=1}{aq^{n-1}}\begin{cases}
+ \text{发散，}&|q|\geqslant1,\\[1.9mm]
+ \text{收敛，其和为}\dfrac a{1-q}\text{，}&|q|<1,
+ \end{cases}\text{其中 }a\ne0\text{．}}
+\BookAOG{2.7}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.25mm,bottom=2.3mm]
+\BookAOLiteralNote{18.4}显然，在\BookNRef{minor-l16-intro}{引例}中提出的芝诺的问题是几何级数的特例，
+ \BookAOM{T=\BookAOSum{n=1}{\dfrac1{2^n}}=\BookAOSum{n=1}{\dfrac12\cdot\left(\dfrac12\right)^{n-1}}}，
+ 其首项\BookAOM{a=\dfrac12}，公比\BookAOM{q=\dfrac12}，是$|q|<1$的情况，则
+ \BookAOM{\BookAOLim S_n=\dfrac a{1-q}=\dfrac{\dfrac12}{1-\dfrac12}=1}．事实上，此人将恰好用一个小时从$A$点走到$B$点．
+ 上述过程告诉我们，不能用有限项相加去理解和处理无限项相加．
+\end{booknote}
+\BookAOG{3.70}
+\BookAOMinor{性质}{properties}
+\BookAOG{3.95}
+\indent\BookAOProperty{property-l16-linearity}若级数\BookAOM{\BookAOSum{n=1}{u_n}}，\BookAOM{\BookAOSum{n=1}{v_n}}均收敛，
+ 则任给常数$a$，$b$，有\BookAOM{\BookAOSum{n=1}{(au_n\pm bv_n)}}也收敛，且\par
+\BookAOG{2.95}
+\BookAOD{\BookAOSum{n=1}{(au_n\pm bv_n)}=a\BookAOSum{n=1}{u_n}\pm b\BookAOSum{n=1}{v_n}\text{（分配律）．}}
+\BookAOG{3.1}
+\indent 记忆口诀：若\BookAOM{\BookAOSum{n=1}{u_n}}，\BookAOM{\BookAOSum{n=1}{v_n}}均收敛，则其线性组合也收敛．\par
+\BookAOG{3.05}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=1.95mm,bottom=1.95mm]
+\BookAOLiteralNote{17.2}(1) 收敛$\pm$发散$=$发散；(2) 发散$\pm$发散$=$不一定．
+\end{booknote}
+\BookAOG{3.25}
+\indent\BookAOProperty*{property-l16-finite-tail}改变级数任意有限项，不会改变该级数的\BookNMark{ao455-finite}{敛散性}．\par
+\BookAOArrow{ao455-finite.east}{12.4}{.95}{west}{17}{151}{\shortstack[l]{级数的敛散性取决于\\$n\to\infty$时的情况．}}
+\BookAOG{2.6}
+\indent\BookAOProperty*{property-l16-grouping}收敛级数的项任意加括号后所得的新级数仍收敛，且其和不变．\par
+\BookAOG{3.2}
+\indent 如若\BookAOM{\BookAOSum{n=1}{u_n}}收敛，则
+ \BookAOM{\BookAOSum{n=1}{(u_{2n-1}+u_{2n})}=(u_1+u_2)+(u_3+u_4)+\cdots}也收敛．\par
+\BookAOG{3.4}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.20mm,bottom=3.28mm]
+\BookAOLiteralNote{19.1}根据\BookNRef{property-l16-grouping}{性质3}，有如下两个结论需要注意．\par
+\BookAOG{1.7}
+\indent(1) 若加括号后得到的新级数发散，则原级数必然发散（逆否命题）．\par
+\BookAOG{1.8}
+\indent(2) 若加括号后得到的新级数收敛，不能断言原级数一定收敛．如级数
+ \BookAOM{\BookAOSum{n=1}{(-1)^{n-1}a}}，其中常数$a\ne0$，若从第一项起，两项两项地加括号，
+ 可得$(a-a)+(a-a)+\cdots=0$收敛，但原级数是发散的．
+\end{booknote}

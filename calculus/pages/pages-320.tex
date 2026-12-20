@@ -1,0 +1,73 @@
+% 原印320；解完10.9，弧长三形式及例10.10解首句。
+\BookVPage{320}{18.60}{.65}{15.0}
+\begin{booknanalysis}
+直接套公式得
+ \(\displaystyle\bar x=\frac{\BookYI1{\BookYE}{x\left(\frac14x^2-\frac12\ln x\right)}x}
+ {\BookYI1{\BookYE}{\left(\frac14x^2-\frac12\ln x\right)}x}\)．
+\end{booknanalysis}
+\begin{booksolution}
+应填 \(\displaystyle\dfrac{3(\BookYE^2+1)(\BookYE^2-3)}{4(\BookYE^3-7)}\)．\par
+\BookHGap{5.4}
+\indent 平面图形 \(D\) 的形心的横坐标的计算公式为
+ \BookNUnder{aa320-centroid}{\(\bar x\)}\(=\displaystyle
+ \dfrac{\BookYI1{\BookYE}{xy}x}{\BookYI1{\BookYE}{y}x}\)，其中
+\BookAACyanArrow{aa320-centroid}{6.8}{8.0}{west}{north}{\BookNRef{formula-l10-centroid-x}{套公式}}
+\BookHGap{3.35}
+\BookNMathCentre{\BookYI1{\BookYE}{xy}x
+ =\BookYI1{\BookYE}{x\left(\dfrac14x^2-\dfrac12\ln x\right)}x
+ =\BookYAt{\left(\dfrac1{16}x^4-\dfrac14x^2\ln x+\dfrac18x^2\right)}1{\BookYE}
+ =\dfrac1{16}(\BookYE^2+1)(\BookYE^2-3),}
+\BookHGap{3.75}
+\BookNMathCentre{\BookYI1{\BookYE}{y}x=\BookYI1{\BookYE}{\left(\dfrac14x^2-\dfrac12\ln x\right)}x
+ =\BookYAt{\left(\dfrac1{12}x^3-\dfrac12x\ln x+\dfrac12x\right)}1{\BookYE}
+ =\dfrac1{12}\BookYE^3-\dfrac7{12},}
+\BookHGap{2.7}
+\noindent 所以 \(D\) 的形心的横坐标为
+\BookHGap{3.6}
+\BookNMathCentre{\bar x=\dfrac{\dfrac1{16}(\BookYE^2+1)(\BookYE^2-3)}
+ {\dfrac1{12}\BookYE^3-\dfrac7{12}}
+ =\BookVBoxedMath{aa320-computation}{\dfrac{3(\BookYE^2+1)(\BookYE^2-3)}{4(\BookYE^3-7)}}\text{．}}
+\BookAACyanArrow{aa320-computation}{21.5}{.28}{west}{east}{考研题答案未必简洁，要多做计算}
+\end{booksolution}\end{bookexample}
+\BookHGap{8.1}
+\BookAAMinor{平面曲线的弧长}{minor-l10-arc-length}{arc-length}．\par
+\BookHGap{3.0}
+\BookAAWrap{\BookCirc{1}若平面光滑曲线由直角坐标方程 \(y=y(x)(a\leqslant x\leqslant b)\) 给出，则
+ \(\displaystyle s=\BookYI ab{\sqrt{1+[y'(x)]^2}}x\)．}
+\BookHGap{4.65}
+\BookAAWrap{\BookCirc{2}若平面光滑曲线由参数方程
+ \(\BookAAPair{x=x(t)}{y=y(t)}(\alpha\leqslant t\leqslant\beta)\) 给出，则
+ \(\displaystyle s=\BookYI\alpha\beta{\sqrt{[x'(t)]^2+[y'(t)]^2}}t\)．}
+\BookHGap{4.35}
+\BookAAWrap{\BookCirc{3}若平面光滑曲线由极坐标方程 \(r=r(\theta)(\alpha\leqslant\theta\leqslant\beta)\) 给出，则
+ \(\displaystyle s=\BookYI\alpha\beta{\sqrt{[r(\theta)]^2+[r'(\theta)]^2}}\theta\)．}
+\BookHGap{4.25}
+\BookAASpread{.242}{\BookNLeft{6.65}{\BookAAArcDifferential}}{%
+ \BookHCyan{\BookStar 基本微元计算公式：}\par
+ \BookAAInBlue{\BookVMathMark{aa320-ds}{\BookND s}
+ =\BookVMathMark{aa320-dsdydx}{\sqrt{(\BookND x)^2+(\BookND y)^2}}
+ =\begin{cases}
+ \BookVMathMark{aa320-extract}{\sqrt{1+\left(\dfrac{\BookND y}{\BookND x}\right)^2}\,\BookND x},
+    &\text{\bookkai 直角坐标}\\[1.55mm]
+ \sqrt{[x'(t)]^2+[y'(t)]^2}\,\BookND t,&\hbox{\BookNMark{aa320-param}{参数方程}}\\[.9mm]
+ \sqrt{[r(\theta)]^2+[r'(\theta)]^2}\,\BookND\theta,&\text{\bookkai 极坐标}
+ \end{cases}}\par
+ \BookNAttachedText{aa320-ds}{aa320-diff-label}{north east}{2.10}{5.15}{west}{\BookHCyan{弧微分}}
+ \BookNOverlay{\draw[harr](aa320-ds.north)to[bend left=24](aa320-diff-label.south west);}
+ \BookNAttachedText{aa320-extract}{aa320-extract-label}{north west}{-.65}{3.7}{south}{\BookHCyan{提出 \(\BookND x\)}}
+ \BookNOverlay{\draw[harr](aa320-dsdydx.north)to[out=50,in=150](aa320-extract.north);}
+ \BookNAttachedText{aa320-param}{aa320-diffs}{north east}{-1.25}{11.5}{south}
+  {\BookAAInBlue{\BookAAPair{\BookND x=x'(t)\BookND t}{\BookND y=y'(t)\BookND t}}}
+ \BookNOverlay{\draw[harr](aa320-param.north east)to[out=25,in=260](aa320-diffs.south east);}
+ \BookHGap{1.5}
+ \BookAAInBlue{\BookVMathMark{aa320-stotal}{s=\int_a^b\!\sqrt{(\BookND x)^2+(\BookND y)^2}}}\par
+ \BookNOverlay{\draw[harr](aa320-dsdydx.south)--(aa320-stotal.north);}
+}
+\BookHGap{6.20}
+\begin{bookexample}{ex-l10-010}
+曲线 \(y=\ln(1-x^2)\) 上相应于 \(0\leqslant x\leqslant\dfrac12\) 的一段弧的长度为\BookWBlank．
+\begin{booknanalysis}
+只需套公式，做计算即可，不用画图．
+\end{booknanalysis}
+\begin{booksolution}
+应填 \(\ln3-\dfrac12\)．

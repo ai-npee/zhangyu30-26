@@ -1,0 +1,83 @@
+% 原印311：面积公式及原蓝批，例10.1只到题干。上方无标题二维码留空；装饰图原印无图号。
+\BookZZPage{311}{15.85}{2.90}\setlength\parskip{.19mm}
+\BookZZExplanation
+\BookZZRowGap{5.5}
+\noindent\begin{minipage}[t]{.57\linewidth}\vspace{3mm}
+ \setlength{\parindent}{2em}
+ \indent 假设以下曲线都是光滑的．\par
+ \BookZZRowGap{2.85}
+ \BookZZGeometryHeading{用定积分表达和计算平面图形的面积}{section-l10-plane-area}{plane-area}
+\end{minipage}\hfill%
+\begin{minipage}[t]{.419\linewidth}\vspace{0pt}
+ \BookZZWidth{\linewidth}{\BookZZArtwork{p311-systems}}
+\end{minipage}\par
+\BookZZRowGap{.35}
+\noindent\hspace*{2em}\BookZZArtwork{p311-heading-notes}\par
+\BookZZRowGap{1.25}
+\noindent\begin{minipage}[t]{.768\linewidth}\vspace{0pt}
+ \BookZZFit[.55em]{\phantomsection\label{part-l10-rectangular-area}(1) 曲线$y=y_1(x)$与$y=y_2(x)$及
+ $x=a$，$x=b(a<b)$所围成的平面图形的面积}
+ \BookZZRowGap{1.8}
+ \BookZZDisplay{\BookNMark{z311-rect-formula}{\BookZZMath{\BookNRef{fig-l10-unnum-rect-area}{S=\BookZZIX a b{|y_1(x)-y_2(x)|}}}}\text{．}}
+ \noindent\hspace*{38mm}\BookNMark{z311-rect-note}{\BookZZBlue{计算一个带绝对值的函数的定积分}}
+ \BookZZInlineOverlay{\draw[zzaxis]([xshift=1.7mm]z311-rect-formula.south)to[out=-60,in=93]([xshift=-1mm]z311-rect-note.north);}\par
+\end{minipage}\hfill%
+\begin{minipage}[t]{.225\linewidth}\vspace{-1.6mm}
+ \phantomsection\label{fig-l10-unnum-rect-area}
+ \BookZZWidth{.982\linewidth}{\resizebox*{!}{22.05mm}{\BookZZArtwork{p311-two-curves}}}
+\end{minipage}\par
+\BookZZRowGap{1.35}
+\BookZZInkRow{5.3}{小提示：随着学习的进行，知识会遗忘，所以要及时进行复习．因此在学面积之前，可以先回看前面学到的平面图形．}
+\BookZZRowGap{.65}
+\noindent\hspace*{6.7mm}\BookZZWidth{\dimexpr\linewidth-7mm\relax}{\resizebox*{!}{20.00mm}{\BookZZArtwork{p311-recall}}}\par
+\BookZZRowGap{.55}
+\noindent\begin{minipage}[t]{.510\linewidth}\vspace{0pt}\setlength\parindent{2em}
+ \indent 微元法．\par
+ \BookZZRowGap{1.0}
+ \indent\phantomsection\label{part-l10-plane-rect-element}\BookCirc{1}取微元：
+ $\Delta S=|y_1(x)-y_2(x)|\BookND x$\par
+ \BookZZRowGap{1.10}
+ \indent\phantomsection\label{part-l10-plane-rect-integral}\BookCirc{2}积分：
+ \BookZZMath{S=\BookZZIX a b{|y_1-y_2|}}．
+\end{minipage}\hfill%
+\begin{minipage}[t]{.475\linewidth}\vspace{-.35mm}
+ \BookZZWidth{.982\linewidth}{\resizebox*{!}{26.5mm}{\BookZZArtwork{p311-strip}}}
+\end{minipage}\par
+\BookZZRowGap{.80}
+\BookZZFit[.9em]{\phantomsection\label{part-l10-polar-area}(2) 曲线$r=r_1(\theta)$与$r=r_2(\theta)$与两射线
+ $\theta=\alpha$与$\theta=\beta(0<\beta-\alpha\leqslant2\pi)$所围成的曲边扇形的面积}
+\BookZZRowGap{.55}
+\noindent\begin{minipage}[t]{.687\linewidth}\vspace{1.15mm}
+ \BookZZDisplay{\BookNMark{z311-polar-formula}{\BookZZMath{\BookNRef{fig-l10-unnum-polar-area}{S=\dfrac12\BookZZInt\alpha\beta{|r_1^2(\theta)-r_2^2(\theta)|}\theta}}}\text{．}}
+ \noindent\hspace*{43mm}\BookNMark{z311-polar-note}{\BookZZBlue{绝对值：保证差值非负}}
+ \BookZZInlineOverlay{\draw[zzdraw]([yshift=-.55mm]z311-polar-formula.south west)--([yshift=-.55mm]z311-polar-formula.south east); \draw[zzaxis]([yshift=-.57mm]z311-polar-formula.south)--(z311-polar-note.north);}\par
+\end{minipage}\hfill%
+\begin{minipage}[t]{.300\linewidth}\vspace{-.55mm}
+ \phantomsection\label{fig-l10-unnum-polar-area}
+ \BookZZWidth{.982\linewidth}{\resizebox*{!}{18.95mm}{\BookZZArtwork{p311-polar}}}
+\end{minipage}\par
+\BookZZRowGap{.70}
+\BookZZInkRow{5.25}{当$\mathrm d\theta\to0$时，可将扇形区域近似看作三角形，计算三角形面积：
+ $\dfrac12 r_2(\theta)\cdot r_2(\theta)\mathrm d\theta-\dfrac12 r_1(\theta)\cdot r_1(\theta)\mathrm d\theta$}
+\BookZZRowGap{.60}
+\noindent\begin{minipage}[t]{.645\linewidth}\vspace{0pt}\setlength\parindent{2em}
+ \indent 微元法．\par
+ \BookZZRowGap{.95}
+ \indent\phantomsection\label{part-l10-plane-polar-cut}\BookCirc{1}用经过$O$的射线去切分扇形区域．\par
+ \BookZZRowGap{.77}
+ \indent\phantomsection\label{part-l10-plane-polar-element}\BookCirc{2}取微元：用大“三角形”面积$-$小“三角形”面积．\par
+\end{minipage}\hfill%
+\begin{minipage}[t]{.347\linewidth}\vspace{-1.0mm}
+ \BookZZWidth{.982\linewidth}{\resizebox*{!}{13.1mm}{\BookZZArtwork{p311-wedges}}}
+\end{minipage}\par
+\BookZZRowGap{.2}
+\BookZZDisplay{\Delta S=\dfrac12r_2(\theta)\cdot r_2(\theta)\mathrm d\theta
+ -\dfrac12r_1(\theta)\cdot r_1(\theta)\mathrm d\theta
+ =\dfrac12|r_2^2(\theta)-r_1^2(\theta)|\mathrm d\theta\text{．}}
+\BookZZRowGap{1.30}
+\indent\phantomsection\label{part-l10-plane-polar-integral}\BookCirc{3}积分：
+ \BookZZMath{S=\BookZZInt\alpha\beta{\dfrac12|r_2^2(\theta)-r_1^2(\theta)|}\theta}．\par
+\BookZZRowGap{2.05}
+\begin{bookexample}{ex-l10-001}
+\BookZZWidth{\dimexpr\linewidth-2em-25.3mm\relax}{设$A_n$是曲线$y=x^n$与$y=x^{n+1}(n=1,2,\cdots)$所围区域的面积，则\BookZZMath{\lim_{n\to\infty}\left(2\sum_{k=1}^n A_k\right)^n=} }\par
+\noindent\BookZZBlank．

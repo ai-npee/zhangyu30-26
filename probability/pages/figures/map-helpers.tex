@@ -1,0 +1,8 @@
+% Editable map elements in the original normalized art coordinates.
+\newcommand{\mapsource}[3]{\phantomsection\label{#1}\hyperref[#2]{#3}}
+\NewDocumentCommand{\mapleaf}{O{\ZYThirtyMapTextFace}mmmm}{%
+ \node[anchor=west,zy30 map plate,inner xsep=1.50mm,inner ysep=1.16mm,minimum height=6.02mm,
+ text=black,font=#1\fontsize{10.67bp}{11.4bp}\selectfont](#2)at(#3,#4){#5};}
+\newcommand{\maproot}{\mapleaf[\ZYThirtyMapPrimaryFace]}
+\newcommand{\mapcue}[2]{\stepcounter{mapcue}\node[annotblue,font=\rmfamily] at(#1,#2){\bookcircled{\arabic{mapcue}}};}
+\newenvironment{mapcanvas}{\begin{tikzpicture}[remember picture,overlay]\begin{scope}[shift={(current page.north west)},x=.134mm,y=-.1284mm]}{\end{scope}\end{tikzpicture}}

@@ -1,0 +1,35 @@
+% 原印209：续原题5.2下的同一说明，解答5.3—5.6。
+\BookPPage{209}{22.80}{0}
+\begin{booknote}[top=2.3mm,bottom=2.15mm,after skip=4.85mm]\fontsize{9.92bp}{21.55bp}\selectfont
+(1) 本题考查可导函数在端点处取最值的必要条件，总结如下：\par
+\indent 设$f(x)$在$[a,b]$上可导，则$f(x)$在$[a,b]$上必存在最大（小）值，且\par
+\indent \BookCirc{1}若$f(x)$在$x=a$处取$[a,b]$上的最大（小）值，则$f'_+(a)\leqslant0(\geqslant0)$；\par
+\indent \BookCirc{2}若$f(x)$在$x=b$处取$[a,b]$上的最大（小）值，则$f'_-(b)\geqslant0(\leqslant0)$．\par
+\indent (2) 若$f(x)$在$[a,b]$上可导，且在点$x=c\in(a,b)$处取最小或最大值，则必有$f'(c)=0$，此为\BookJRef{thm-l06-005}{费马定理}．\par
+\indent (3) 在考研中，要习惯函数$f(x)$的“升阶”或“降阶”．若本题命制成$F(x)=\int_a^x f(t)\mathrm dt,\ x\in[a,b]$，此谓“升阶”，则$F(x)$是$f(x)$在$[a,b]$上的一个原函数，于是\par
+\indent \BookCirc{1}若$f(x)$在$[a,b]$上可导，且当$f(x)$在$x=a$处取得最大（小）值时，有$F''_+(a)\leqslant0(\geqslant0)$．\par
+\indent \BookCirc{2}若$f(x)$在$[a,b]$上可导，且当$f(x)$在$x=b$处取得最大（小）值时，有$F''_-(b)\geqslant0(\leqslant0)$．\par
+\indent \BookCirc{3}若$f(x)$在$[a,b]$上可导，且当$f(x)$在$x=c\in(a,b)$处取得最大或最小值时，有$F''(c)=0$．
+\end{booknote}
+\end{bookpanswer}
+\begin{bookpanswer}{003}[$2$]
+\BookFAnswerCue{解}因为$y=\dfrac{x^2+x}{x^2-1}=\dfrac{x(x+1)}{(x-1)(x+1)}$，所以$\lim\limits_{x\to1}y=\lim\limits_{x\to1}\dfrac{x(x+1)}{(x-1)(x+1)}=\lim\limits_{x\to1}\dfrac{x}{x-1}=\infty$，故$x=1$是曲线$y=\dfrac{x^2+x}{x^2-1}$的铅直渐近线，且是唯一的铅直渐近线．\par
+\vspace{3.0mm}
+\indent 又因为$\lim\limits_{x\to\infty}y=\lim\limits_{x\to\infty}\dfrac{x^2+x}{x^2-1}=1$，所以$y=1$是曲线$y=\dfrac{x^2+x}{x^2-1}$的一条水平渐近线．同时该曲线无斜渐近线．综上可知，曲线$y=\dfrac{x^2+x}{x^2-1}$有2条渐近线．
+\end{bookpanswer}
+\vspace{2.45mm}
+\begin{bookpanswer}{004}[$y=-2x$]
+\BookFAnswerCue{解}方程变形为$x+y+\dfrac\pi4=\arctan\mathrm e^y$，方程两边对$x$求导得$1+y'=\dfrac{\mathrm e^y}{1+\mathrm e^{2y}}y'$．\par
+\vspace{1.65mm}
+\indent 将点$(0,0)$代入上式得$\left.y'\right|_{(0,0)}=-2$，从而得到曲线在点$(0,0)$处的切线方程为$y=-2x$．
+\end{bookpanswer}
+\vspace{2.7mm}
+\begin{bookpanswer}{005}[$(-1,-6)$]
+\BookFAnswerCue{解}$y=x^{\frac53}-5x^{\frac23}$，$y'=\dfrac53x^{\frac23}-\dfrac{10}3x^{-\frac13}$，$y''=\dfrac{10}9x^{-\frac13}+\dfrac{10}9x^{-\frac43}=\dfrac{10(x+1)}{9\sqrt[3]{x^4}}$．\par
+\vspace{1.5mm}
+\indent 令$y''=0$，得$x=-1$，又$x\to0$时，$y''\to+\infty$．由于在$x=-1$的左、右邻域内$y''$变号，在$x=0$的左、右邻域内$y''$不变号，故拐点为$(-1,-6)$．
+\end{bookpanswer}
+\vspace{2.5mm}
+\begin{bookpanswer}{006}[$\sqrt3+\dfrac\pi6$]
+\BookFAnswerCue{解}$y'=1-2\sin x$，$y''=-2\cos x$，令$y'=0$得$x=\dfrac\pi6$，$y''\left(\dfrac\pi6\right)=-\sqrt3<0$，则$y=x+2\cos x$在$x=\dfrac\pi6$处取得极大值，又该函数在$\left(0,\dfrac\pi2\right)$上极值点唯一，则该极大值点为函数在$\left(0,\dfrac\pi2\right)$上的最大值点，又$y(0)=2$，$y\left(\dfrac\pi2\right)=\dfrac\pi2$，比较得函数在$\left[0,\dfrac\pi2\right]$上的最大值为$y\left(\dfrac\pi6\right)=\sqrt3+\dfrac\pi6$．
+\end{bookpanswer}

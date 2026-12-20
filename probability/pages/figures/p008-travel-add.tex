@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=1mm,y=1mm,>=Straight Barb,
+  every node/.style={inner sep=0pt,font=\bookremark\fontsize{9.5bp}{14.5bp}\selectfont}]
+ \node (orig) at (0,0){$A$地};
+ \node at (11,5){飞机};
+ \node at (11,-5.4){火车};
+ \draw[->,line width=.48pt](3.4,1.95)--(7.2,5.6);
+ \draw[->,line width=.48pt](3.4,-1.7)--(7.2,-5.4);
+ \node[anchor=west] at(15.7,6.0){$\left\{\begin{array}{l}\mathrm{C919}\\\mathrm{C929}\\\mathrm{A330}\end{array}\right.$};
+ \node[anchor=west] at(15.7,-7.1){$\left\{\begin{array}{l}\text{复兴号}\\\text{和谐号}\end{array}\right.$};
+ \draw[decorate,decoration={brace,amplitude=1.03mm},line width=.48pt](30.15,12.85)--(30.15,-13.68);
+ \draw[->,line width=.45pt](31.5,-.42)--(35.0,-.42);
+ \node[anchor=west]at(35.7,-.42){$B$地．};
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-12,-13)rectangle(24,18.8);
+\filldraw[at blue,fill=bookteal!43](0,0)ellipse(6.1 and 3.16);
+\draw[at blue](0,8.8)ellipse(6.1 and 1.72);
+\draw[at blue](-6.1,8.8)..controls(-5.65,4.05)and(-3.5,.52)..(0,.0)
+ ..controls(3.6,.12)and(5.65,4.05)..(6.1,8.8);
+\draw[at blue,densely dashed](-6.1,8.8)--(-6.1,.0)(6.1,8.8)--(6.1,.0)(0,8.8)--(0,.0);
+\draw[at arrow](0,0)--(-5.1,-10.63)node[at text,right]{\(x\)};
+\draw[at arrow](0,0)--(16.4,0)node[at text,right]{\(y\)};
+\draw[at arrow](0,8.8)--(0,17.7)node[at text,right]{\(z\)};
+\node[at text,below right]at(0,0){\(O\)};
+\node[at text,anchor=west]at(8,9.1){投影};
+\draw[at blue](4.5,-2.8)--(6.7,-6.45)node[at text,right]{\(D:x^2+y^2\leqslant1\)};
+\end{tikzpicture}

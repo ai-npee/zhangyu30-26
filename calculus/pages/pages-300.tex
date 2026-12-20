@@ -1,0 +1,65 @@
+% 原印300：9.25证完才进入五；例9.27只出题，301才起解。
+\BookVPage{300}{18.3}{.5}{18.55}
+\noindent \BookHM{\BookYI0T{f(t)}t=0}，即 \BookHM{\BookYI0T{f(x)}x=0} 时，$F(x)$ 以 $T$ 为周期．\par
+\BookHGap{1.55}
+\BookVRow{\hspace*{2em}\BookIPart[proof-l09-025-subtract-mean]记}{\varphi(x)=F(x)-\dfrac{\BookYI0T{f(x)}x}T x
+ =\BookYI a x{f(t)}t-\dfrac{\BookYI0T{f(x)}x}T x\text{，}}
+\BookHGap{2.25}
+\BookVRow{于是}{\varphi(x+T)-\varphi(x)=\BookYI a{x+T}{f(t)}t-\dfrac{\BookYI0T{f(x)}x}T(x+T)
+ -\left[\BookYI a x{f(t)}t-\dfrac{\BookYI0T{f(x)}x}T x\right]}
+\BookHGap{2.25}
+\BookNMathLeft{42.05}{=\BookYI x{x+T}{f(t)}t-\dfrac{\BookYI0T{f(x)}x}T\cdot T=\BookYI0T{f(t)}t-\BookYI0T{f(x)}x=0\text{，}}
+\BookHGap{2.05}
+\noindent 故 \BookHM{\varphi(x)=F(x)-\dfrac{\BookYI0T{f(x)}x}T x} 以 $T$ 为周期．
+\end{bookYproof}
+\end{bookexample}
+\BookHGap{10.05}
+\BookYMarkHeading{反常积分的计算}{section-l09-improper}{map-l09-improper}{y300-title}
+\BookNAttachedText{y300-title}{y300-convergence}{east}{8.20}{.1}{west}{\BookHCyan{往往是在收敛的条件下}}
+\BookNOverlay{\draw[harr]([xshift=1.3mm]y300-title.east)--(y300-convergence.west);}
+\BookHGap{7.20}
+在计算反常积分时，注意识别\BookNMark{y300-singular}{奇点}（端点、\BookNRect{y300-inside}{内部}）．\par
+\BookNAttachedText{y300-inside}{y300-caution}{east}{5.2}{.95}{west}{\BookHCyan{小心！}}
+\BookNOverlay{\draw[harr](y300-inside.north east)to[bend left=14](y300-caution.west);}
+\BookNAttachedText{y300-singular}{y300-types}{south}{19.1}{-4.05}{west}{%
+ \BookHCyan{\BookHM{\left\{\begin{array}{l}\text{瑕点；}\\ \pm\infty\end{array}\right.}}}
+\BookNOverlay{\draw[harr](y300-singular.south)to[bend left=8](y300-types.west);}
+\BookHGap{3.10}
+\begin{bookexample}{ex-l09-026}
+计算反常积分 \BookHM{\int_{\frac12}^{\frac32}\dfrac{\BookWD x}{\sqrt{|x-x^2|}}}．
+\begin{booknanalysis}
+注意内部的点 $x=1$ 为瑕点，\BookHM{\lim_{x\to1}\dfrac1{\sqrt{|x-x^2|}}=\infty}\,$\Rightarrow$ 反常积分拆区间去绝对值．
+\end{booknanalysis}
+\begin{booksolution}
+注意到被积函数含有绝对值符号且 $x=1$ 是其无穷间断点，故\par
+\BookHGap{1.65}
+\BookNMathCentre{\text{原式}=\int_{\frac12}^1\dfrac{\BookWD x}{\sqrt{x-x^2}}+\int_1^{\frac32}\dfrac{\BookWD x}{\sqrt{x^2-x}}\text{．}}
+\BookHGap{2.15}
+\BookVRow{而}{\int_{\frac12}^1\dfrac{\BookWD x}{\sqrt{x-x^2}}
+ =\int_{\frac12}^1\dfrac{\BookWD x}{\sqrt{\dfrac14-\left(x-\dfrac12\right)^2}}
+ =\BookVMathMark{y300-eval-upper}{\BookYAt{\arcsin(2x-1)}{\frac12}1}
+ =\arcsin1=\dfrac\pi2\text{，}}
+\BookNAttachedText{y300-eval-upper}{y300-upper-comment}{north east}{9.9}{2.25}{west}{\BookHCyan{取极限}}
+\BookNOverlay{\draw[hline]([xshift=-1.5mm,yshift=.12mm]y300-eval-upper.north east)rectangle
+ ([xshift=.56mm,yshift=-2.55mm]y300-eval-upper.north east);
+ \draw[harr](y300-eval-upper.north east)to[bend left=16](y300-upper-comment.west);}
+\BookHGap{3.60}
+\BookNMathLeft{26.7}{\begin{aligned}
+ \int_1^{\frac32}\!\dfrac{\BookWD x}{\sqrt{x^2-x}}
+ &=\int_1^{\frac32}\!\dfrac{\BookWD x}{\sqrt{\left(x-\dfrac12\right)^2-\dfrac14}}
+ =\BookVMathMark{y300-eval-lower}{\BookYAt{\ln\left[\left(x-\dfrac12\right)+
+ \sqrt{\left(x-\dfrac12\right)^2-\dfrac14}\right]}1{\frac32}}\\[2.40mm]
+ &=\ln(2+\sqrt3)\text{，}
+ \end{aligned}}
+\BookNAttachedText{y300-eval-lower}{y300-lower-comment}{south east}{10.25}{2.55}{west}{\BookHCyan{取极限}}
+\BookNOverlay{\draw[hline]([xshift=-.90mm,yshift=2.30mm]y300-eval-lower.south east)rectangle
+ ([xshift=.90mm,yshift=-.25mm]y300-eval-lower.south east);
+ \draw[harr](y300-eval-lower.south east)to[bend left=20](y300-lower-comment.west);}
+\BookHGap{1.90}
+\BookVRow{因此}{\int_{\frac12}^{\frac32}\dfrac{\BookWD x}{\sqrt{|x-x^2|}}=\dfrac\pi2+\ln(2+\sqrt3)\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookHGap{1.85}
+\begin{bookexample}{ex-l09-027}
+求 \BookHM{\int_3^{+\infty}\dfrac{\BookWD x}{(x-1)^4\sqrt{x^2-2x}}}．
+% 301首才起解。

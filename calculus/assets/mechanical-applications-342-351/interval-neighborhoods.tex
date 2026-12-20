@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+\node[adblabel,anchor=west]at(-4.35,4.6){一元：};
+\foreach \y in {0,-9.25}{
+ \draw[adblue](-4.35,\y)--(24.48,\y);
+ \draw[adblue](0,\y-1.58)arc[start angle=219,end angle=140,radius=2.25mm];
+ \draw[adblue](21.7,\y-1.58)arc[start angle=-40,end angle=39,radius=2.25mm];
+ \node[adblabel,below]at(0,\y-2.02){$x_0-\delta$};
+ \node[adblabel,below]at(11.4,\y-2.02){$x_0$};
+ \node[adblabel,below]at(21.7,\y-2.02){$x_0+\delta$};
+}
+\draw[adblue](11.4,0)--(11.4,1.67); \draw[adblue,fill=white](11.4,-9.25)circle(.62mm);
+\end{tikzpicture}

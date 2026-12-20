@@ -1,0 +1,60 @@
+% Printed 161, physical 169. Example 5.17 result as printed (incl. 101 in [3,2]), prior 3.8 note, genuine Section VI opening.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.973]
+\LTMath{63.35}{10.37}{=\frac14\LinMat{3^{101}+1&2\times3^{100}-2&3^{100}-1\\
+ 0&4\times3^{100}&0\\3^{101}-3&-2\times3^{101}+6&3^{100}+3}\text{．}}
+\BThirteenNoteBox{0}{23.13}{152.00}{98.22}
+\BFNoteLimit{8.54}{28.70}{140.90}{\booknoteicon\bookwordspace
+ \LinAt{bsixteen-power-note}至此，你能求出在\BSixteenOlderNote{例 3.8 注}中所提及的 \((\BS C\BS B)^8\) 了吗？}
+\BFNoteLimit{8.54}{39.31}{140.90}{\BNTerm{解}\quad 已知
+ \(\displaystyle\BS C\BS B=\LinMat{-1&0\\-1&-2}\)，则
+ \(\displaystyle|\lambda\BFourteenEW-\BS C\BS B|=\LinDet{\lambda+1&0\\1&\lambda+2}
+ =(\lambda+1)(\lambda+2)=0\)，故有特征值 \(\lambda_1=-1\)，}
+\BFNoteLine{2.45}{50.11}{\(\lambda_2=-2\)．}
+\BFNoteLine{8.54}{58.18}{当 \(\lambda_1=-1\) 时，解得特征向量 \(\BElevenXi1=[1,-1]^{\mathrm T}\)；}
+\BFNoteLine{8.54}{66.89}{当 \(\lambda_2=-2\) 时，解得特征向量 \(\BElevenXi2=[0,1]^{\mathrm T}\)．}
+\LTPen{90.52}{50.38}{\(\BS A^9=\BS B\BS C\cdots\BS B\BS C\)\\[.54mm]
+ \hspace{4.08mm}\(=\BS B(\BS C\BS B)^8\BS C\)}
+\BFNoteLimit{8.54}{76.71}{140.85}{于是有可逆矩阵 \(\BS P=[\BElevenXi1,\BElevenXi2]\)，使得
+ \(\displaystyle\BS P^{-1}(\BS C\BS B)\BS P=\BSixteenLambda=\LinMat{-1&0\\0&-2}\)，则
+ \(\BS C\BS B=\BS P\BSixteenLambda\BS P^{-1}\)，故}
+\LTMathFit{75.40}{90.53}{130.45}{(\BS C\BS B)^8=\BS P\BSixteenLambda^8\BS P^{-1}=
+ \LinMat{1&0\\-1&1}\LinMat{-1&0\\0&-2}^8\LinMat{1&0\\1&1}=\LinMat{1&0\\255&256}\text{．}}
+
+\BFourteenMain{0}{110.49}{diag-real-symmetric}{实对称矩阵的相似对角化}
+\LTOriginalQRMark{134.19}{104.53}
+\LTPen{10.63}{122.73}{可相似对角化的充分条件}
+\BFifteenMinor{6.65}{128.12}{diag-real-properties}{实对称矩阵的性质}
+\LTPencil{12.87,133.62}{31.48,133.62}
+\BFRichline{6.65}{141.49}{145.35}{在\BSixteenOlderChapter{第2讲}中已经学过，若 \(\BS A^{\mathrm T}=\BS A\)，则
+ \(\BS A\) 为对称矩阵，进一步，若组成 \(\BS A\) 的元素都是实数，则 \(\BS A\) 为}
+\LTLine{0}{148.07}{实对称矩阵．}
+\LTLine{6.65}{154.95}{(1) \(\BS A\) 是实对称矩阵，则 \(\BS A\) 的特征值是实数，特征向量是实向量（不用证明）．}
+\LTLine{6.65}{161.88}{(2) 实对称矩阵 \(\BS A\) 的属于不同特征值的特征向量相互正交．}
+\LTPen{2.48}{166.13}{正交是比无关更强\\[.45mm]的条件．正交能推\\[.45mm]
+ 出线性无关，线性\\[.45mm]无关不一定正交}
+\LinBlueArrow(28.84,163.10)..controls(28.62,168.69)and(31.85,172.25)..(36.50,172.69);
+\LTPen{36.99}{168.36}{实对称矩阵 \(\displaystyle\BS A
+ \BElevenSystem{\lambda_1\ne\lambda_2\Rightarrow\BElevenXi1\perp\BElevenXi2\\
+ \lambda_1=\lambda_2\overset{\text{\booknotefont 可能}}{\Longrightarrow}
+ \BElevenSystem{\BElevenXi1\perp\BElevenXi2\\\BElevenXi1\text{\booknotefont 与 }\BElevenXi2\text{\booknotefont 线性无关}}}\)}
+\LTPen{93.37}{168.14}{普通矩阵 \(\displaystyle\BS A
+ \BElevenSystem{\lambda_1\ne\lambda_2\Rightarrow\BElevenXi1\text{\booknotefont 与 }\BElevenXi2\text{\booknotefont 线性无关，}\\
+ \lambda_1=\lambda_2\Rightarrow
+ \BElevenSystem{\BElevenXi1\text{\booknotefont 与 }\BElevenXi2\text{\booknotefont 可能线性无关，}\\
+ \BElevenXi1\text{\booknotefont 与 }\BElevenXi2\text{\booknotefont 可能线性相关}}}\)}
+\BThirteenNoteBox{0}{184.64}{152}{226.93}
+\BFNoteLimit{8.54}{190.73}{140.88}{\booknoteicon\bookwordspace \BNTerm{证}\quad 设
+ \(\BS A\BElevenXi i=\lambda_i\BElevenXi i(\BElevenXi i\ne\BNZeroVec,\,i=1,2)\)，
+ \(\lambda_1\ne\lambda_2,\ \BS A^{\mathrm T}=\BS A\)，则}
+\LTMath{78.17}{198.47}{\lambda_1\BElevenXi2^{\mathrm T}\BElevenXi1
+ =\BElevenXi2^{\mathrm T}\BS A\BElevenXi1=\BElevenXi2^{\mathrm T}\BS A^{\mathrm T}\BElevenXi1
+ =(\BS A\BElevenXi2)^{\mathrm T}\BElevenXi1}
+\LTMath{77.68}{206.74}{=(\lambda_2\BElevenXi2)^{\mathrm T}\BElevenXi1
+ =\lambda_2\BElevenXi2^{\mathrm T}\BElevenXi1\text{．}}
+\BFNoteLimit{8.54}{214.93}{140.88}{由于 \(\lambda_1\ne\lambda_2\)，因此
+ \(\BElevenXi2^{\mathrm T}\BElevenXi1=0\)，即 \((\BElevenXi1,\BElevenXi2)=0\)，故当
+ \(\BElevenXi1,\BElevenXi2\) 为实对称矩阵 \(\BS A\) 对应于不同特征值的特}
+\BFNoteLine{2.45}{223.41}{征向量时，\(\BElevenXi1\) 与 \(\BElevenXi2\) 正交．}
+\end{scope}
+\LinCanvasEnd

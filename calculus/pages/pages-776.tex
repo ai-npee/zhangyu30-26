@@ -1,0 +1,63 @@
+% 原印776：例31选项与解，例32全，33解末页间真续。页右上明确公众号推广码不复现。
+\BookBUPage{776}{17.00}{-2.00}{1.180}
+ \BookBUChoicesTwo{031}{0}{1}{2}{3}
+ \BookBUG{1.65}
+ \begin{bookBTsolution}{031}
+ 应选 \BookBTChosen{031}{B}．\par
+ \BookBUG{2.41}
+ \BookBUd{\frac{a_{n+1}}{a_n}+\frac1n>1\Rightarrow
+  \BookBUMark{separate}{(n-1)a_n<na_{n+1}}\text{，}}
+ \BookBUThirtyOneInk
+ \BookBUG{6.82}
+ \BookBUr{故 \(f(n)=na_{n+1}\) 单调递增，于是 \(na_{n+1}\geqslant1\cdot a_2\)，
+ 即 \BookBUm{a_{n+1}\geqslant\frac{a_2}{n}>0}，因此 \BookBUm{\BookBUone{a_n}} 发散，
+ 所以\BookBUAcirc{031}{1}错误，\BookBUAcirc{031}{2}正确．}
+ \BookBUG{2.15}
+ \BookBUt{举例说明\BookBUAcirc{031}{3}和\BookBUAcirc{031}{4}：若 \(a_n\equiv2\)，符合题设，
+ 则\BookBUbackcirc{031}{3}、\BookBUbackcirc{031}{4}都不正确．故选 \BookACChoiceRef{ex-optional-series-031}{B}．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBTRPace{17.00}
+\BookBUG{2.21}
+\BookBUItem{05}{2}{\textbf{对于通项为 \(f(a_n,a_{n+1})\)，\(f\) 较复杂，一时看不清关系时，
+ 根据条件，考虑写其 \(S_n\) 或放缩成 \(f(a_{n+1})-f(a_n)\)，再写 \(S_n\)．}}
+\BookBUG{2.61}
+\begin{bookBTseries}{032}
+ \BookBTProblemLine{设 \(\{a_n\}\) 为正项数列，单调递增且有上界，判别级数
+ \BookBUm{\BookBUone{\BookBUP{\BookBUThirtyTwo{n}}}} 的敛散性．}
+ \BookBUG{2.63}
+ \begin{bookBTsolution}{032}
+ \BookBTSlab{}{20.3mm}{\BookBUThirtyTwo{n}=\frac{a_{n+1}-a_n}{\sqrt{a_{n+1}}}
+  =\frac{(\sqrt{a_{n+1}}+\sqrt{a_n})(\sqrt{a_{n+1}}-\sqrt{a_n})}{\sqrt{a_{n+1}}}\text{，}}\par
+ \BookBUG{3.60}
+ \BookBUSide{又由题设可知，}{54.0}{0<a_n\leqslant a_{n+1}\Rightarrow\frac{a_n}{a_{n+1}}\leqslant1\text{，}}
+ \BookBUG{3.54}
+ \BookBUSide{故}{31.8}{\BookBUThirtyTwo{n}=\BookBUP{1+\sqrt{\frac{a_n}{a_{n+1}}}}
+   (\sqrt{a_{n+1}}-\sqrt{a_n})\leqslant2(\sqrt{a_{n+1}}-\sqrt{a_n})\text{，}}
+ \BookBUG{3.30}
+ \BookBUr{记 \(S_n\) 为级数 \BookBUm{\BookBUone{\BookBUP{\BookBUThirtyTwo{n}}}} 的前 \(n\) 项和，
+ 于是 \BookBUm{S_n\leqslant2\sum_{k=1}^n(\sqrt{a_{k+1}}-\sqrt{a_k})
+   =2(\sqrt{a_{n+1}}-\sqrt{a_1})}．}
+ \BookBUG{3.22}
+ \BookBUt{\BookBFMaxWidth{\dimexpr\linewidth-\parindent-.27mm\relax}{%
+ 又由 \(\{a_n\}\) 单调递增且有上界，因此 \(S_n\) 单调递增且有上界，故 \BookBUm{\BookBUL S_n} 存在，
+ 所以 \BookBUm{\BookBUone{\BookBUP{\BookBUThirtyTwo{n}}}}}}
+ \BookBUr{收敛．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBUG{3.16}
+\begin{bookBTseries}{033}
+ \BookBTProblemLine{设正项数列 \(\{a_n\}\) 满足 \BookBUm{a_{n+1}=\frac12\BookBUP{a_n+\frac1{a_n}}}，
+ 又 \(a_1=2\)，判别级数 \BookBUm{\BookBUone{\BookBUP{\BookBURatioThirtyThree n}}} 的敛散性．}
+ \BookBUG{2.25}
+ \begin{bookBTsolution}{033}
+ 由 \BookBUm{a_{n+1}=\frac12\BookBUP{a_n+\frac1{a_n}}\geqslant1,\
+  a_{n+1}-a_n=\frac12\BookBUP{\frac1{a_n}-a_n}<0}，知 \(\{a_n\}\) 单调递减且有下界 \(1\)，
+ 故 \(\{a_n\}\) 收敛．记 \BookBUm{\BookBUL a_n=a\geqslant1}，则
+ \BookBUm{\BookBURatioThirtyThree n=\frac1{a_{n+1}}(a_n-a_{n+1})\leqslant\frac1a(a_n-a_{n+1})}，
+ 其中 \(a_n\geqslant a\geqslant1\)．设 \BookBUm{\BookBUone{\BookBUP{\BookBURatioThirtyThree n}}} 的前 \(n\) 项和为 \(S_n\)，则\par
+ \BookBUG{7.4}
+ \BookBUat{35.7}{S_n=\sum_{k=1}^n\BookBUP{\BookBURatioThirtyThree k}
+ \leqslant\BookBUExit{33-sum}{\sum_{k=1}^n\frac1a(a_k-a_{k+1})}}
+% 33解留777续其原等式；不在此独立结束。
+

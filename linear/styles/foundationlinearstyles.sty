@@ -1,0 +1,239 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearstyles}[2026/12/18 R2, roles measured on three printed leaves]
+
+% Distinct families are chosen with known-glyph shape comparisons, not text recognition.
+\IfFontExistsTF{SimSun}{%
+  \setCJKmainfont{SimSun}[BoldFont=SimHei,ItalicFont=KaiTi,UprightFeatures={FakeBold=.34}]
+  \setCJKsansfont{SimHei}[BoldFont=SimHei]
+  \setCJKfamilyfont{linearfang}{FangSong}[FakeBold=.42]
+  \setCJKfamilyfont{linearhead}{KaiTi}[FakeBold=.67]
+  \setCJKfamilyfont{linearhei}{SimHei}[FakeBold=.75]
+  \IfFontExistsTF{STKaiti}{%
+    \setCJKfamilyfont{linearchapter}{STKaiti}[FakeBold=1.15]%
+    \setCJKfamilyfont{linearhand}{STKaiti}[FakeBold=.70]%
+  }{%
+    \setCJKfamilyfont{linearchapter}{KaiTi}[FakeBold=1.15]%
+    \setCJKfamilyfont{linearhand}{KaiTi}[FakeBold=.70]%
+  }
+}{%
+  \PackageInfo{foundationlinearstyles}{Windows CJK families absent; using Fandol for portable proof}%
+  \setCJKmainfont{FandolSong-Regular.otf}[BoldFont=FandolHei-Bold.otf,ItalicFont=FandolKai-Regular.otf,UprightFeatures={FakeBold=.13}]
+  \setCJKsansfont{FandolHei-Regular.otf}[BoldFont=FandolHei-Bold.otf]
+  \setCJKfamilyfont{linearfang}{FandolFang-Regular.otf}[FakeBold=.42]
+  \setCJKfamilyfont{linearhead}{FandolKai-Regular.otf}[FakeBold=.67]
+  \setCJKfamilyfont{linearhei}{FandolHei-Regular.otf}[FakeBold=.75]
+  \setCJKfamilyfont{linearchapter}{FandolKai-Regular.otf}[FakeBold=1.15]
+  \setCJKfamilyfont{linearhand}{FandolKai-Regular.otf}[FakeBold=.70]
+}
+\setmainfont{texgyretermes-regular.otf}[
+  BoldFont=texgyretermes-bold.otf,
+  ItalicFont=texgyretermes-italic.otf,
+  BoldItalicFont=texgyretermes-bolditalic.otf]
+\setmathfont{texgyretermes-math.otf}
+\IfFontExistsTF{Arial}{\newfontfamily\bookfolioface{Arial}}{\newfontfamily\bookfolioface{Liberation Sans}}
+\IfFontExistsTF{Segoe UI Symbol}{\newfontfamily\bookglyphface{Segoe UI Symbol}}{\newfontfamily\bookglyphface{DejaVu Sans}}
+
+% Solid blue, outline blue and handwritten ink are not interchangeable.
+\definecolor{bookblue}{HTML}{0462F4}
+\definecolor{booktitleblue}{HTML}{1456CB}
+\definecolor{booklabelblue}{HTML}{1487D6}
+\definecolor{bookoutline}{HTML}{247EC5}
+\definecolor{bookink}{HTML}{287FAD}
+\definecolor{bookcloud}{HTML}{A8DFE6}
+\definecolor{booklight}{HTML}{CCE8EB}
+\definecolor{bookframe}{HTML}{C9E9EB}
+
+\IfFontExistsTF{KaiTi}{\newfontfamily\bookpointface{KaiTi}}{\let\bookpointface\bookglyphface}
+\newcommand{\bookbodyfont}{\fontsize{9.70bp}{18.10bp}\selectfont}
+\newcommand{\booknotefont}{\CJKfamily{linearhand}\fontsize{8.15bp}{9.8bp}\selectfont\color{bookink}}
+\newcommand{\booksmallmath}{\fontsize{9.45bp}{11.3bp}\selectfont}
+\newcommand{\bookrolefont}{\CJKfamily{linearfang}\fontsize{9.4bp}{17.35bp}\selectfont
+  \xeCJKsetup{CJKecglue={\hskip .04em plus .025em minus .02em}}}
+\newcommand{\booktagfont}{\CJKfamily{linearhei}\fontsize{10.05bp}{11pt}\selectfont}
+\newcommand{\bookbannerfont}{\CJKfamily{linearhei}\fontsize{12.1bp}{14bp}\selectfont}
+\newcommand{\bookwordspace}{\nobreak\hspace{1.65mm}}
+
+% Shipout marks keep the margin registers independent of the three sample bodies.
+\AddToHook{shipout/foreground}{%
+ \ifZYBOneBody
+ \begin{tikzpicture}[remember picture,overlay]
+ \begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+ \ifbookopening\else
+    \ifodd\value{page}
+      
+      \node[anchor=east,inner sep=0pt,text=booklabelblue,font=\CJKfamily{linearhead}\fontsize{10.45bp}{11.3bp}\selectfont]
+           (linodd) at (168.0,8.52){\booktitletext}; \begin{scope}[on background layer]\shade[left color=white,right color=bookcloud,rounded corners=2.68mm] ([xshift=-1.3mm,yshift=2.7mm]linodd.west) rectangle (170.40,11.05);\end{scope}
+    \else
+      \shade[left color=bookcloud,right color=white,rounded corners=2.68mm] (14.55,5.63) rectangle (78.8,11.05);
+      \node[anchor=west,inner sep=0pt,text=booklabelblue,font=\CJKfamily{linearhead}\fontsize{10.45bp}{11.3bp}\selectfont]
+           at (19.58,8.54){\scalebox{1.105}[1]{考研数学基础\nobreak\hspace{-0.13em}30\hspace{-0.13em}讲\hspace{.12em}\(\cdot\)\hspace{.12em}线性代数分册}};
+    \fi
+ \fi
+ \ifodd\value{page}
+    \shade[left color=white,right color=bookcloud,rounded corners=2.68mm] (161.4,245.3) rectangle (170.55,250.77);
+    \node[text=booklabelblue,inner sep=0pt,font=\bookfolioface\bfseries\fontsize{9bp}{9bp}\selectfont] at (166.92,248.05){\arabic{page}};
+ \else
+    \shade[left color=bookcloud,right color=white,rounded corners=2.68mm] (14.67,245.3) rectangle (24.41,250.77);
+    \node[text=booklabelblue,inner sep=0pt,font=\bookfolioface\bfseries\fontsize{9bp}{9bp}\selectfont] at (18.48,248.05){\arabic{page}};
+ \fi
+ \end{scope}
+ \end{tikzpicture}%
+ \fi
+}
+\newcommand{\booklecturehead}[1]{%
+ \noindent\begin{tikzpicture}[x=1mm,y=-1mm]
+ \path[use as bounding box] (0,0) rectangle (151,26);
+ \fill[bookcloud,rounded corners=.55mm] (13.7,3.63) rectangle (45.2,17.36);
+ \fill[white,rounded corners=.65mm] (18.91,5.07) rectangle (43.5,15.94);
+ \fill[bookblue,rounded corners=.45mm] (14.72,1.08) rectangle (18.24,20.14);
+ \fill[booklabelblue,rounded corners=.6mm] (13.97,2.31) rectangle (19.08,18.84);
+ \fill[bookblue!87!booklabelblue,rounded corners=.16mm] (44.96,3.03) rectangle (45.63,17.77);
+ \node[font=\CJKfamily{linearchapter}\fontsize{18.05bp}{18bp}\selectfont,text=booktitleblue]
+       at (31.3,10.70){\ZYBOneReturn{toc}{第\hspace{.055em}\textit{\arabic{booklecture}}\hspace{.055em}讲}};
+ \node[anchor=west,align=left,inner sep=0pt,font=\CJKfamily{linearchapter}\fontsize{17bp}{19.4bp}\selectfont,text=booktitleblue]
+       at (48.16,11.39){#1};
+ \end{tikzpicture}\par
+}
+\newlength{\booktitlewidth}
+\newcommand{\booksectiontag}[1]{%
+ \refstepcounter{booksection}\setcounter{booksubsection}{0}\noindent
+ \settowidth{\booktitlewidth}{{\bookbannerfont #1}}%
+ \tikz[x=1mm,y=1mm,baseline=(type.base)]{%
+   \path[use as bounding box] (0,-.48) rectangle ([xshift=\booktitlewidth]9.65,6.50);
+   \path[rounded corners=.43mm,draw=bookoutline,fill=bookframe,line width=.46pt]
+       (5.66,.11) rectangle ([xshift=\booktitlewidth]9.65,5.87);
+   \path[rounded corners=.45mm,fill=bookblue]
+       (0,-.43)--(2.96,.23)--(5.88,-.43)--(5.88,6.18)--(0,6.18)--cycle;
+   \node[anchor=base,inner sep=0pt,text=white,font=\CJKfamily{linearchapter}\fontsize{13.0bp}{13bp}\selectfont] at (2.93,1.63){\zhnumber{\arabic{booksection}}};
+   \node[anchor=base west,inner sep=0pt,text=bookoutline,font=\bookbannerfont] (type) at (7.42,1.67){#1};
+ }%
+}
+\newcommand{\booksubtag}[1]{%
+ \refstepcounter{booksubsection}%
+ \settowidth{\booktitlewidth}{{\fontsize{10.5bp}{12bp}\selectfont #1}}%
+ \tikz[x=1mm,y=1mm,baseline=(type.base)]{%
+   \path[use as bounding box] (0,-.26) rectangle ([xshift=\booktitlewidth]8.14,4.9);
+   \path[fill=booklabelblue,rounded corners=2.12mm] (2.08,.16) rectangle ([xshift=\booktitlewidth]8.14,4.61);
+   \path[fill=bookframe,draw=bookoutline,line width=.38pt,rounded corners=.3mm]
+      (.06,2.39)--(2.51,4.88)--(5.19,2.39)--(2.51,-.13)--cycle;
+   \node[inner sep=0pt,text=bookoutline,font=\bookfolioface\fontsize{9.8bp}{10bp}\selectfont]
+        at (2.51,2.31){\arabic{booksubsection}};
+   \node[anchor=base west,inner sep=0pt,text=white,font=\fontsize{10.5bp}{12bp}\selectfont] (type)
+        at (6.04,1.26){#1};
+ }%
+}
+\newcommand{\bookexampletag}{%
+ \refstepcounter{bookexample}%
+ \tikz[x=1mm,y=1mm,baseline=(type.base)]{%
+   \path[use as bounding box] (0,0) rectangle (19.02,5.52);
+   \path[fill=bookblue] (.77,0)--(16.26,0) arc[start angle=-90,end angle=90,radius=2.76] --(.77,5.52)
+      arc[start angle=90,end angle=180,radius=.77] --(0,.77)
+      arc[start angle=180,end angle=270,radius=.77]--cycle;
+   \fill[white,rounded corners=.76mm] (.72,.55) rectangle (5.4,4.98);
+   \path[fill=booklabelblue] (1.55,1.67)--(1.55,4.16)
+      .. controls (2.21,4.23) and (2.65,4.13) ..(2.98,3.92)
+      --(2.98,1.34)..controls(2.56,1.50) and(2.0,1.69)..cycle;
+   \path[fill=booklabelblue] (3.18,1.34)--(3.18,3.92)
+      .. controls(3.65,4.14) and(4.0,4.23)..(4.56,4.16)
+      --(4.56,1.67)..controls(4.06,1.69) and(3.64,1.50)..cycle;
+   \draw[booklabelblue,line width=.35pt,rounded corners=.35mm]
+      (1.29,3.70)--(1.29,1.27)..controls(1.95,1.40) and(2.51,1.22)..(3.07,1.03)
+       ..controls(3.57,1.27) and(4.18,1.37)..(4.82,1.27)--(4.82,3.70);
+   \node[anchor=base west,inner sep=0pt,white,font=\fontsize{10.15bp}{11bp}\selectfont] (type) at (6.39,1.56)
+      {例\hspace{1.25mm}\bfseries\arabic{booklecture}.\arabic{bookexample}};
+ }%
+}
+\newcommand{\bookoutlinebadge}[3]{%
+ \tikz[x=1mm,y=1mm,baseline=(type.base)]{%
+   \path[use as bounding box] (0,0) rectangle (#2,4.18);
+   \path[draw=bookoutline,line width=.45pt,rounded corners=1.39mm] (.08,.08) rectangle ({#2-.08},4.10);
+   \begin{scope}[draw=bookoutline,fill=bookoutline,line width=.56pt]
+   #3%
+   \end{scope}
+   \node[anchor=base west,inner sep=0pt,text=bookoutline,font=\booktagfont] (type) at (3.96,1.00){\bookfittedline{\dimexpr#2mm-5.5mm\relax}{#1}};
+ }%
+}
+\newcommand{\bookanalysis}{%
+ \bookoutlinebadge{分析}{12.73}{\draw[fill=none] (2.655,2.66) circle (.61);
+ \draw[line width=.83pt,line cap=round] (2.26,2.22)--(1.76,1.52);}%
+}
+\newcommand{\bookmethod}{%
+ \bookoutlinebadge{方法总结}{19.0}{\draw[fill=none,rounded corners=.20mm] (1.60,2.36)--(2.52,3.16)--(3.31,2.34)--(3.44,1.38)--(2.42,1.58)--cycle;
+ \fill (2.75,2.09) circle (.215);}%
+}
+\newcommand{\bookmemory}{%
+ \bookoutlinebadge{必背行列式}{21.80}{\begin{scope}[shift={(2.59,2.11)},rotate=44,rounded corners=.34mm]
+ \draw[fill=none](-1.00,-.36) rectangle(.14,.36);
+ \draw[fill=none](-.14,-.36) rectangle(1.0,.36);\end{scope}}%
+}
+\newcommand{\bookanalysistext}[1]{{\bookrolefont\par\indent\bookanalysis\bookwordspace #1\par}}
+\newcommand{\bookmethodtext}[1]{{\bookrolefont\fontsize{8.9bp}{17.35bp}\selectfont\par\indent\bookmethod\bookwordspace #1\par}}
+\newsavebox{\bookfittedlinebox}
+\newcommand{\bookfittedline}[2]{%
+  \sbox{\bookfittedlinebox}{#2}%
+  \ifdim\wd\bookfittedlinebox>#1\relax
+    \resizebox{#1}{\height}{\usebox{\bookfittedlinebox}}%
+  \else\usebox{\bookfittedlinebox}\fi
+}
+\newcommand{\bookmethodtwolines}[3]{{%
+  \bookrolefont\fontsize{8.9bp}{17.35bp}\selectfont
+  \par\indent\bookmethod\bookwordspace
+  \bookfittedline{\dimexpr\linewidth-\parindent-20.70mm\relax}{#1}\par
+  \noindent\bookfittedline{\linewidth}{#2\hspace{.85mm}{\booknotefont #3}}\par
+}}
+\newcommand{\bookmemorytext}[1]{{\bookrolefont\par\indent\bookmemory\bookwordspace #1\par}}
+\newcommand{\booksolution}{%
+ \tikz[x=1mm,y=1mm,baseline=(type.base)]{%
+   \path[use as bounding box] (0,-.91) rectangle (5.08,5.26);
+   \fill[booklabelblue,rounded corners=.54mm]
+       (0,-.76)--(2.54,.37)--(5.08,-.76)--(5.08,5.18)--(0,5.18)--cycle;
+   \node[inner sep=0pt,anchor=base,white,font=\CJKfamily{linearchapter}\fontsize{11.45bp}{12bp}\selectfont]
+       (type) at (2.54,1.25){解};
+ }%
+}
+\newcommand{\booknoteicon}{%
+ \tikz[x=1mm,y=1mm,baseline=(type.base)]{%
+   \path[use as bounding box] (0,0) rectangle (6.42,4.88);
+   \path[fill=booklabelblue,rounded corners=.26mm]
+        (.53,.72)--(.53,4.62)..controls(1.20,4.72) and(2.63,4.77)..(3.21,4.43)
+        ..controls(3.80,4.77) and(5.23,4.72)..(5.89,4.62)
+        --(5.89,.72)..controls(4.94,.86) and(3.88,.84)..(3.21,.45)
+        ..controls(2.49,.84) and(1.53,.86)..cycle;
+   \draw[booklabelblue,line width=.58pt,rounded corners=.25mm]
+        (.24,4.22)--(.24,.49)..controls(1.35,.55) and (2.45,.53)..(3.21,.26)
+        .. controls(3.97,.53) and(5.04,.55)..(6.18,.49)--(6.18,4.22);
+   \node[anchor=base,inner sep=0pt,white,font=\CJKfamily{linearchapter}\fontsize{10.5bp}{11bp}\selectfont] (type)
+       at (3.24,1.22){注};
+ }%
+}
+\newcommand{\booknotebox}[1]{%
+ \par\noindent\begin{tikzpicture}
+ \node[draw=bookoutline,fill=booklight,rounded corners=2.05mm,line width=.58pt,inner xsep=1.75mm,inner ysep=1.98mm]
+ {\begin{minipage}{\dimexpr\linewidth-3.86mm}
+  \bookrolefont\fontsize{9.60bp}{17.45bp}\selectfont
+  \noindent\hspace*{6.55mm}\booknoteicon\hspace{1.24mm}#1\par\vspace{1.55mm}
+ \end{minipage}};
+ \end{tikzpicture}\par
+}
+\newcommand{\bookpoint}[1]{\raisebox{-.22bp}{{\bookpointface\fontsize{10.95bp}{10.95bp}\selectfont\char\numexpr"245F+#1\relax}}}
+\newcommand{\bookequationtag}[1]{\refstepcounter{bookequation}\label{#1}\bookpoint{\value{bookequation}}}
+\newcommand{\bookequationref}[1]{\hyperref[#1]{\bookpoint{\getrefnumber{#1}}}}
+\newcommand{\booknextpoint}{\stepcounter{bookcallout}\bookpoint{\value{bookcallout}}}
+\newcommand{\bookstar}{\text{\color{bookblue}\bookglyphface\char"2605\relax}}
+\newcommand{\bookclause}[1]{\stepcounter{bookclause}\par\indent\bookpoint{\value{bookclause}}#1\par}
+\newcommand{\bookchoices}[4]{%
+ \par\noindent\hspace{\parindent}%
+ \makebox[36.42mm][l]{\textup{(A)}\,#1}\makebox[36.42mm][l]{\textup{(B)}\,#2}%
+ \makebox[36.42mm][l]{\textup{(C)}\,#3}\textup{(D)}\,#4\par
+}
+\newcommand{\booknumericdet}[1]{{\setlength\arraycolsep{4.0bp}\renewcommand{\arraystretch}{.84}\begin{vmatrix}#1\end{vmatrix}}}
+\newcommand{\bookpolynomialdet}[1]{{\setlength\arraycolsep{2.35bp}\renewcommand{\arraystretch}{.84}\begin{vmatrix}#1\end{vmatrix}}}
+\newcommand{\bookgroupbrace}{%
+ \tikz[x=1mm,y=1mm,baseline=-.76mm]{\draw[line width=.42pt,line cap=round,rounded corners=.4mm]
+   (0,-3.66)--(.75,-3.66)--(.75,-.69)..controls(.75,-.35) and(.83,-.12)..(1.62,0)
+    ..controls(.83,.12) and(.75,.35)..(.75,.69)--(.75,3.66)--(0,3.66);}%
+}
+\newcommand{\bookmarkterm}[2]{\tikz[remember picture,baseline=(#1.base)]\node[inner sep=0pt,outer sep=0pt] (#1){#2};}
+\newcommand{\bookmarkedcell}[2]{\tikz[remember picture,baseline=(#1.base)]\node[inner xsep=.45pt,inner ysep=.30pt,draw=bookink,dash pattern=on 1.0pt off .65pt,rounded corners=2.55pt,line width=.44pt] (#1){\(\m@th#2\)};}
+\newcommand{\bookdrop}[1]{\vspace*{#1}\par}
+\endinput

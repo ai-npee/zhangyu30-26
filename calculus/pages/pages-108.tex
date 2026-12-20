@@ -1,0 +1,48 @@
+% 原印108。首句续107方法总结。例1.32解式在109开始计算。
+\BookFPacing{18.45}\BookDPageAnchor{108}\vspace*{-.9mm}
+\noindent 能体现它的优越性．\par
+\BookFormula{当$x\to0$时，$x-\ln(1+x)\sim\dfrac12x^2$．}
+\begin{booknote}[top=1.85mm,bottom=1.8mm,before skip=.65mm,after skip=6.6mm]
+作为常见考题，在历年的考研数学题中，总会出现什么情况呢？命题老师觉得这个题是送分给你的，送你们一些分数，垫高分数底线，提高点下限，可是很多同学他不要，他说：“老师，我不好意思要这个分数．”这个实在不应该，这是基本问题，它常考，这种分数一定要拿到手．下面我们来看没有分母怎么办．
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}{ex-l01-031}
+求极限$\lim\limits_{x\to+\infty}\left[x^2\left(\mathrm e^{\frac1x}-1\right)-x\right]$．
+\BookAnalysis{对于“$\infty-\infty$”型，若无分母可以考虑倒代换，造出分母，或者考虑提公因式出来．}
+\begin{booksolution}
+\BookFDisplay{\begin{aligned}
+ \text{原式}&=\lim_{x\to+\infty}x\cdot\left[x\left(\mathrm e^{\frac1x}-1\right)-1\right]\\[4.35mm]
+ &=\lim_{x\to+\infty}\frac{x\left(\mathrm e^{\frac1x}-1\right)-1}{\frac1x}\BookDMark{ff108denom}\\[4.75mm]
+ &\BookDEqual{\BookDMark{ff108u}令$u=\frac1x$}\lim_{u\to0^+}\frac{\mathrm e^u-1-u}{u^2}\BookDMark{ff108utaylor}
+ =\lim_{u\to0^+}\frac{\mathrm e^u-1}{2u}=\frac12\text{．}
+\end{aligned}}
+\begin{tikzpicture}[overlay,remember picture,x=1mm,y=1mm]
+ \node[anchor=west,align=left,inner sep=.18mm,
+ font=\bookkai\fontsize{7.25bp}{8.25bp}\selectfont,text=bookteal]
+ (a)at([xshift=7.0mm,yshift=-.85mm]ff108denom)
+ {设置分母有原则，简单\\因子才下放．先不用洛\\必达法则，分子、分母\\求导较烦琐};
+ \draw[bookbluedir](ff108denom)to[out=15,in=186](a.west);
+ \node[anchor=east,inner sep=.18mm](b)at([xshift=-8.0mm,yshift=3.7mm]ff108u)
+     {\BookSmallHand{倒代换，极限里换元要两换}};
+ \draw[bookbluedir](ff108u)to[out=172,in=-5](b.east);
+ \node[anchor=west,inner sep=.15mm](c)at([xshift=6.1mm,yshift=-7.5mm]ff108utaylor)
+     {\BookSmallHand{或者直接用公式：当$u\to0$时，$\mathrm e^u-1-u\sim\dfrac12u^2$}};
+ \draw[bookbluedir]([xshift=-4mm,yshift=-2.2mm]ff108utaylor)to[out=-44,in=174](c.west);
+\end{tikzpicture}\par
+\end{booksolution}
+\vspace{12.65mm}
+\begin{booknote}[top=1.65mm,bottom=1.65mm,before skip=1.8mm,after skip=8.45mm]
+建议考生把这类题也练练，在《张宇考研数学题源探析经典 1000 题》中布置了这类题目，一定要把里面的每一道题反复地练，熟练地掌握这类题目的计算，为全面的综合题的学习、解题打下坚实的基础．
+\end{booknote}
+\end{bookexample}
+\par\indent\BookDCase[lim-l01-case-power-zero]“$\infty^0$”和“$0^0$”．\par
+\vspace{4.45mm}
+\begin{bookexample}{ex-l01-032}
+求极限$\lim\limits_{x\to+\infty}\left(x+\sqrt{1+x^2}\right)^{\frac1x}$．
+\BookAnalysis{幂指函数的恒等变形：$u(x)^{v(x)}=\mathrm e^{v(x)\ln u(x)}$．}
+\begin{booksolution}
+这是“$\infty^0$”型未定式，是幂指函数的极限，对于“$\infty^0$”和“$0^0$”型这两种未定式，一般来说，用恒等变形
+\vspace{2.35mm}\BookFDisplay{\lim u^v=\mathrm e^{\lim v\ln u}\BookDEqual{记}\exp\{\lim v\ln u\}\text{，}}
+\noindent 将其化成“$\dfrac00$”，“$\dfrac\infty\infty$”，“$0\cdot\infty$”这三种类型，然后计算，故原式
+$=\exp\left\{\lim\limits_{x\to+\infty}\dfrac1x\ln\left(x+\sqrt{1+x^2}\right)\right\}$．\par
+

@@ -1,0 +1,49 @@
+% Original 229. Example 12 ends, then true elective Sections 8 and 9.
+\LinCanvasBegin{226}
+\BFRichline{6.66}{17.45}{145.18}{\BTwentyThreeResultFrom{ex12}{设 \(\BS A=[\BTwentyThreeAlpha1,\BTwentyThreeAlpha2,\ldots,\BTwentyThreeAlpha n]\)}，
+ 则 \(\displaystyle\BS A^{\mathrm T}=\LinMat{\BTwentyThreeAlpha1^{\mathrm T}\\\BTwentyThreeAlpha2^{\mathrm T}\\\vdots\\\BTwentyThreeAlpha n^{\mathrm T}}\)．
+ 由 \(\BS A^{\mathrm T}\BS x=\BS0\) 可得 \(\BTwentyThreeAlpha1^{\mathrm T}\BS x=0,\ \BTwentyThreeAlpha2^{\mathrm T}\BS x=0,\ \ldots,\
+ \BTwentyThreeAlpha n^{\mathrm T}\BS x=0\)，即 \(\BS A\) 的列向量}
+\LTLine{0}{32.60}{与 \(\BS x\) 均正交．}
+\BFRichline{6.66}{43.06}{145.1}{又由 \(\BS b\) 是 \(n\) 维列向量，且与 \(\BS A^{\mathrm T}\BS x=\BS0\) 的解均正交，
+ 则 \(\BS b^{\mathrm T}\BS x=0\)．由 \(\displaystyle\BTwentyThreeBTB\BS x=\BS0\)，则
+ \(\displaystyle r(\BS A^{\mathrm T})=r\left(\begin{matrix}\BS A^{\mathrm T}\\\BS b^{\mathrm T}\end{matrix}\right)\)，即 \(\BS b\) 可}
+\LTLine{0}{54.43}{以由 \(\BS A\) 的列向量组线性表示，故 \(r(\BS A)=r([\BS A:\BS b])\)，于是 \(\BS A\BS x=\BS b\) 有解．}
+\BTwentyThreeSecMath{0}{61.78}{eight}{八}{\(\BS A\) 为实对称矩阵的充要条件}{A 为实对称矩阵的充要条件}
+\LTLine{6.68}{81.38}{\(\BS A\) 为 \(n\) 阶实对称矩阵 \(\iff\) \(\BS A\) 有 \(n\) 个相互正交的特征向量．}
+\BThirteenNoteBox{0}{87.91}{152}{188.66}
+\BFNoteLimit{8.14}{94.0}{141.25}{\booknoteicon\bookwordspace (1) \textbf{证}\quad 充分性是考生很熟悉的结论，但其必要性却鲜为人知．}
+\BFNoteLimit{8.13}{100.96}{141.4}{（必要性）设 \(\BTwentyThreeBeta1,\BTwentyThreeBeta2,\ldots,\BTwentyThreeBeta n\) 是
+ \(n\) 阶矩阵 \(\BS A\) 的 \(n\) 个相互正交的特征向量（\BNTerm{注意：}\(n\) 个相互正交的}
+\BFNoteLimit{2.14}{107.82}{147.4}{特征向量必是 \(n\) 个线性无关的特征向量），则该 \(n\) 阶矩阵 \(\BS A\) 必可相似对角化，将相互正交的特征向}
+\BFNoteLimit{2.14}{114.25}{147.4}{量 \(\BTwentyThreeBeta1,\BTwentyThreeBeta2,\ldots,\BTwentyThreeBeta n\) 单位化处理成
+ \(\BS\gamma_1,\BS\gamma_2,\ldots,\BS\gamma_n\)，则 \(\BS\gamma_1,\BS\gamma_2,\ldots,\BS\gamma_n\) 仍是该 \(n\) 阶矩阵 \(\BS A\) 的特征向量．令}
+\BFNoteLimit{2.14}{120.67}{147.4}{\(\BS Q=[\BS\gamma_1,\BS\gamma_2,\ldots,\BS\gamma_n]\)，则
+ \(\BS Q^{-1}\BS A\BS Q=\BS\Lambda\)，从而 \(\BS A=\BS Q\BS\Lambda\BS Q^{-1}\)，进而
+ \(\BS A^{\mathrm T}=(\BS Q\BS\Lambda\BS Q^{-1})^{\mathrm T}=(\BS Q^{-1})^{\mathrm T}\BS\Lambda^{\mathrm T}\BS Q^{\mathrm T}=\)}
+\BFNoteLimit{2.14}{127.07}{147.4}{\((\BS Q^{\mathrm T})^{\mathrm T}\BS\Lambda\BS Q^{-1}
+ =\BS Q\BS\Lambda\BS Q^{-1}=\BS A\)，于是 \(\BS A\) 是实对称矩阵．}
+\BFNoteLimit{8.11}{133.36}{141.3}{(2) 由此，我们也可以回答为什么非实对称矩阵一定不能用正交矩阵进行相似对角化了．}
+\BFNoteLimit{8.11}{142.72}{141.3}{可通过一个实例来看一下：设 \(\displaystyle\BS A=\LinMat{1&1\\0&2}\)，求出
+ \(\lambda_1=1,\ \lambda_2=2\)，及其对应的特征向量 \(\displaystyle\BTwentyThreeXi1=\BTwentyThreePair10\)，}
+\BFNoteLimit{2.15}{156.35}{147.35}{\(\displaystyle\BTwentyThreeXi2=\BTwentyThreePair11\)，若令
+ \(\BS P=[\BTwentyThreeXi1,\BTwentyThreeXi2]\)，则 \(\displaystyle\BS P^{-1}\BS A\BS P=\LinMat{1&0\\0&2}\)．若进一步地，令}
+\LTMath{78.8}{168.28}{\BTwentyThreeBeta1=\BTwentyThreeXi1=\BTwentyThreePair10,\ 
+ \BTwentyThreeBeta2=\BTwentyThreeXi2-\frac{(\BTwentyThreeXi2,\BTwentyThreeBeta1)}{(\BTwentyThreeBeta1,\BTwentyThreeBeta1)}
+ \BTwentyThreeBeta1=\BTwentyThreePair01\text{，}}
+\BTwentyOnePenLimit{112.45}{158.90}{37.9}{注意，这里 \(\BTwentyThreeBeta2\) 已不是 \(\BS A\) 的}
+\BTwentyOnePenLimit{112.45}{163.16}{37.9}{特征向量了！}
+\LinBlueArrow(71.49,164.89)..controls(81.08,157.26)and(101.1,156.75)..(122.8,157.72);
+\BFNoteLimit{2.15}{183.14}{147.38}{令 \(\displaystyle\BS Q=\LinMat{1&0\\0&1}\)，则
+ \(\BS Q^{-1}\BS A\BS Q=\BS E\BS A\BS E=\BS A\ne\BS\Lambda\)．}
+\BTwentyTwoMain{0}{199.27}{nine}{九}{二次型的最值问题}
+\LTLine{6.66}{215.75}{若 \(\BS A\) 的特征值大小排序为 \(\lambda_1\le\lambda_2\le\cdots\le\lambda_n\)，则}
+\LTLine{6.66}{222.38}{\BTwentyThreeEigClaim\(\lambda_1\BTwentyThreeSquares\le\BTwentyThreeQF\le\lambda_n\BTwentyThreeSquares\)．}
+\LTLine{6.66}{228.54}{\BTwentyThreeDot2若 \(\BTwentyThreeSquares=1\)，则 \(f_{\min}=\lambda_1,\ f_{\max}=\lambda_n\)．}
+\BTwentyOnePenLimit{63.52}{219.82}{32.74}{\(\BTwentyThreeSquares\) 为向量 \(\BS x\) 模的平方}
+\BTwentyThreeSmallEq{94.46}{221.18}{23.1}{\lambda_1\le\frac{\BTwentyThreeQF}{\BTwentyThreeSquares}\le\lambda_n}
+\LTPen{79.25}{227.3}{最小特征值}
+\LTPen{112.82}{227.3}{最大特征值}
+\LinBlueArrow(95.10,222.91)..controls(95.02,225.24)and(94.3,226.92)..(93.77,227.00);
+\LinBlueArrow(112.22,222.86)..controls(112.37,224.7)and(112.91,225.96)..(113.38,227.02);
+\LinCanvasEnd

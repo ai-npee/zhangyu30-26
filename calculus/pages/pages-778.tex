@@ -1,0 +1,54 @@
+% 原印778，续35题(2)及真证；36题和解(1)；36解(2)续779。
+\BookBUPage{778}{17.00}{-0.20}{1.535}
+ \BookBUt{\BookBTQPart{035}{2} \BookBUm{\BookBUL\sin x_n} 存在，且其极限值 \(c\) 是方程 \(x^3+2x-1=0\) 的唯一正根．}
+ \BookBUG{2.39}
+ \BookBUProof{035}
+ \BookBTAPart{035}{1} \BookBUm{\sin x_{n+1}=\frac1{\sin^2x_n+2},\ x_0=\frac\pi6}，
+ 故 \BookBUm{\sin x_1=\frac49,\ 0<\sin x_n<\frac12,\ n=1,2,\ldots}，\par
+ \BookBUG{2.62}
+ \BookBUat{27.35}{\BookBUA{\sin x_{n+1}-\sin x_n}
+  =\BookBUA{\frac1{\sin^2x_n+2}-\frac1{\sin^2x_{n-1}+2}}
+  =\frac{\BookBUA{\sin^2x_{n-1}-\sin^2x_n}}{(\sin^2x_n+2)(\sin^2x_{n-1}+2)}}
+ \BookBUG{2.74}
+ \BookBUat{47.8}{<\frac{\sin x_n+\sin x_{n-1}}4\,\BookBUA{\sin x_n-\sin x_{n-1}}}
+ \BookBUG{2.58}
+ \BookBUat{47.8}{<\frac14\BookBUA{\sin x_n-\sin x_{n-1}}<\cdots
+ <\BookBUP{\frac14}^{n}\BookBUA{\sin x_1-\sin x_0}}
+ \BookBUG{2.58}
+ \BookBUat{47.8}{=\BookBUP{\frac14}^{n}\cdot\frac1{18}\text{，}}
+ \BookBUG{2.61}
+ \BookBUr{由于 \BookBUm{\BookBUzero{\BookBUP{\frac14}^{n}}} 收敛，故根据正项级数的比较判别法知，
+ \BookBUm{\BookBUzero{\BookBUA{\sin x_{n+1}-\sin x_n}}} 收敛，即
+ \BookBUm{\BookBUzero{(\sin x_{n+1}-\sin x_n)}} 绝对收敛，所以
+ \BookBUm{\BookBUzero{(\sin x_{n+1}-\sin x_n)}} 收敛．}
+ \BookBUG{2.66}
+ \BookBUt{\BookBTAPart{035}{2} \BookBUm{\BookBUzero{(\sin x_{n+1}-\sin x_n)}} 的前 \(n\) 项和}
+ \BookBUG{2.56}
+ \BookBUat{45.95}{S_n=\sin x_1-\sin x_0+\sin x_2-\sin x_1+\cdots+\sin x_{n+1}-\sin x_n}
+ \BookBUG{2.53}
+ \BookBUat{50.66}{=\sin x_{n+1}-\sin x_0\text{，}}
+ \BookBUG{2.64}
+ \BookBUr{由\BookBUPartRef{035}{1}{(1)}知 \BookBUm{\BookBUL S_n} 存在，故
+ \BookBUm{\BookBUL\sin x_n\BookTransformEquals[记为]{存在}c}，
+ 由题设，有 \(c^3+2c=1\)．令 \(f(x)=x^3+2x-1\)，则 \(f'(x)=3x^2+2>0\)，
+ \(f(x)\) 单调增加，又 \(f(0)=-1<0,\ f(+\infty)>0\)，故 \(c\) 是方程 \(x^3+2x-1=0\) 的唯一正根．}
+ \end{bookACproof}
+\end{bookBTseries}
+\BookBTRPace{17.00}
+\BookBUG{2.33}
+\begin{bookBTseries}{036}
+ 设 \(a_1=1,a_{n+1}=\arctan a_n(n=1,2,\ldots)\)，判定下列级数的敛散性：\par
+ \BookBUG{2.20}
+ \BookBUt{\BookBTQPart{036}{1} \BookBUm{\BookBUone{(-1)^n a_n}}；}
+ \BookBUG{2.26}
+ \BookBUt{\BookBTQPart{036}{2} \BookBUm{\BookBUone{\BookBUTheta}}．}
+ \BookBUG{2.39}
+ \begin{bookBTsolution}{036}
+ \BookBTAPart{036}{1} 已知 \(a_1=1>0\)，假设 \(a_k>0\)，则 \(a_{k+1}=\arctan a_k>0\)．由归纳法原理知，
+ 对任意正整数 \(n\)，有 \(a_n>0\)，故数列 \(\{a_n\}\) 有下界．由于 \(a_{n+1}=\arctan a_n<a_n\)，
+ 因此数列 \(\{a_n\}\) 单调减少．根据单调有界准则知，\BookBUm{\BookBUL a_n} 存在．
+ 设 \BookBUm{\BookBUL a_n=a}，则当 \(n\to\infty\) 时，对等式 \(a_{n+1}=\arctan a_n\) 两边取极限，
+ 得 \(a=\arctan a\)，故 \(a=0\)，从而得 \BookBUm{\BookBUL a_n=0}．根据交错级数的莱布尼茨判别法知，
+ 级数 \BookBUm{\BookBUone{(-1)^n a_n}} 收敛．\par
+% 此叶仅解(1)；779续解(2)。
+

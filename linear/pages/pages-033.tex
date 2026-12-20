@@ -1,0 +1,51 @@
+% 原印33 = PDF物理41。补充与例1.11的注1/注2；不同例题的(*)保持分立。
+\LinCanvasBegin{226}
+\LTLine{6.65}{11.35}{\LVSupplement\bookwordspace{\bookrolefont
+ 设\(\LinV A=\LinMat{a&b\\c&d},\ \LinV B=\LinMat{x_1&x_2\\x_3&x_4}\)．}}
+\LTLine{6.65}{20.1}{\bookfittedline{145.0mm}{对于\(\LinV A,\LinV B\)两个矩阵，若\(\LinV A=\LinV B\)，则两个表格存储的数据相同，与
+ \(\LinV A-\LinV B=\LinV O\)相同，即\(\LinV A=\LinV B\Leftrightarrow\LinV A-\LinV B=\LinV O\)，有}}
+\LTMath{72.8}{34.1}{\LVsys{a-x_1&=0,\\[-1.7mm]b-x_2&=0,\\[-1.7mm]c-x_3&=0,\\[-1.7mm]d-x_4&=0,}}
+\LTLine{0}{51.7}{故\(\LinV A-\LinV B=\LinMat{a&b\\c&d}-\LinMat{a&b\\c&d}=\LinMat{0&0\\0&0}\)．}
+\LTText{0}{57.9}{151.95}{\hspace{6.65mm}注意，要区别于矩阵的加减法，行列式加减要求两个行列式只有对应的某一行（列）不同，加减的是元素不同的行（列），其他元素不动．}
+\LTNote{0}{71.7}{151.95}{52.8}{1}{2.0}{分块矩阵．}
+\LTLine{8.9}{86.1}{{\bookrolefont 例：
+ \(\LTMatGrid{dotsblocks}{3.88}{\bullet\&\bullet\&\bullet\\\bullet\&\bullet\&\bullet\\\bullet\&\bullet\&\bullet\\}{
+ \draw[line width=.16mm]($(dotsblocks-1-2.north east)!.5!(dotsblocks-1-3.north west)$)--
+ ($(dotsblocks-3-2.south east)!.5!(dotsblocks-3-3.south west)$)
+ ($(dotsblocks-2-1.south west)!.5!(dotsblocks-3-1.north west)$)--
+ ($(dotsblocks-2-3.south east)!.5!(dotsblocks-3-3.north east)$);}
+ =\LinMat{\LinV A&\LinV B\\\LinV C&\LinV D}\)，当作\(\LinMat{1&2\\3&4}\)类似具体的数来计算．}}
+\LTPen{32.7}{76.2}{分成4块，每一块都是原来矩阵的子块}
+\LinBlueArrow(28.0,80.25)--(31.95,77.8);
+\LTPen{26.0}{94.15}{当作元素\(a_{ij}\)来看待，进行计算．\\
+ 要习惯这种记法，代数学有这种形式上运算的变化，\\
+ 跟高等数学的计算不是一个方向上的}
+\LinBlueArrow(15.15,92.65)to[bend right=22](25.30,99.45);
+\LTLine{8.9}{113.0}{{\bookrolefont 本题中，向量\(\LUalpha 1,\LUalpha 2,\LUalpha 3\)是列矩阵，即
+ \(\LTMatGrid{dotcols}{3.85}{\bullet\&\bullet\&\bullet\\\bullet\&\bullet\&\bullet\\\bullet\&\bullet\&\bullet\\}{
+ \foreach \n in{1,2,3}{\LUSolidBox{dotcols-1-\n}{dotcols-3-\n}
+  \node[font=\booknotefont,anchor=north,text=LinR3Pen,inner sep=.3mm]at(dotcols-3-\n.south){$\LUalpha{\n}$};}}
+ \)，三个列分块．}}
+\LTPen{7.3}{126.2}{\bookstar 即\LVRoleLinkStar{lin-b4-coeff-star}{(*)}处的处理，一定要搞清楚，解释了背景，但没完全理解也正常，
+ 后边要讲线性空间，变换是它的主旋律}
+\LinBlueArrow(22.6,131.4)--(23.2,129.1);
+\LTNote{0}{132.35}{151.95}{72.0}{2}{2.0}{\LinAt{lin-b4-coeff-discuss}能够熟练地将线性组合表示成矩阵乘积的形式：}
+\LTMath{74.7}{149.8}{%
+ x_1\LUalpha 1+x_2\LUalpha 2+x_3\LUalpha 3
+ =\LVCols{\LUalpha 1,\LUalpha 2,\LUalpha 3}\LinMat{x_1\\x_2\\x_3}\text{．}}
+\LTLine{8.9}{163.6}{{\bookrolefont 本题中，}}
+\LTMathFit{76.0}{172.8}{137.0}{%
+ 0\LUalpha 1-\LUalpha 2+2\LUalpha 3=\LVCols{\LUalpha 1,\LUalpha 2,\LUalpha 3}\LinMat{0\\-1\\2}\text{，}\quad
+ 2\LUalpha 1+2\LUalpha 2-5\LUalpha 3=\LVCols{\LUalpha 1,\LUalpha 2,\LUalpha 3}\LinMat{2\\2\\-5}\text{，}}
+\LTPen{26.25}{178.7}{掌握计算规则}
+\LTPencil{24.0,175.9}{42.7,175.9}
+\LTPencil{44.8,181.0}{69.9,181.0}
+\LinBlueArrow(23.55,174.0)to[bend right=25](25.6,179.35);
+\LTMath{76.5}{190.0}{%
+ \LUalpha 1+2\LUalpha 2-2\LUalpha 3=\LVCols{\LUalpha 1,\LUalpha 2,\LUalpha 3}\LinMat{1\\2\\-2}\text{，}}
+\LTLine{2.05}{200.9}{{\bookrolefont 再合并成矩阵乘积的行列式，\LinUnderline{其中\LinGo{lin-b4-coeff-star}{(*)}处是解决此类问题的关键}．}}
+\LTText{0}{207.65}{151.95}{\hspace{6.65mm}\LinExtension\bookwordspace{\bookrolefont
+ 线性代数与高等数学学习思路和方法不一样，线性代数更多的是讲一种规则，每一个章节出现的概念和方法都是通过某种规则在处理数据，
+ 随着不断学习，处理数据的工具和方法会越来越多，那么对数据的处理就会越来越精彩，现在需掌握计算规则．}}
+\LinCanvasEnd
+

@@ -1,0 +1,32 @@
+\begin{tikzpicture}[x=1mm,y=-1mm,>={Straight Barb[length=.85mm]},
+   bg/.style={anchor=north west,align=left,inner sep=0pt,text=annotblue,font=\bookbrush\fontsize{8.05bp}{10.05bp}\selectfont},
+   eq/.style={anchor=base west,inner sep=0pt,font=\fontsize{9.52bp}{10.6bp}\selectfont},
+   aa/.style={annotblue,line width=.45pt,->}]
+ \path[use as bounding box](0,0)rectangle(151,64.8);
+ \node[eq] (vprob) at(44,11.5){$P(B)=P(B\Omega)=P[B(A_1\cup A_2\cup A_3)]$};
+ \node[eq] (vinter) at(52,20.7){$=P(BA_1\cup BA_2\cup BA_3)$};
+ \node[eq] (vsum) at(52,29.2){$=P(BA_1)+P(BA_2)+P(BA_3)$};
+ \node[eq] (vmult) at(52,37.7){$=P(A_1)P(B\mid A_1)+P(A_2)P(B\mid A_2)+P(A_3)P(B\mid A_3)$};
+ \node[eq] at(52,46.8){$\displaystyle=\frac13\times0+\frac13\times\frac34+\frac13\times\frac16=\frac{11}{36}\text{．}$};
+ \node[bg](vset) at(77,1.8){任何一个集合$B$，交上它的全集$\Omega$，当然还是它本\\身．集合没有变，概率不会变};
+ \node[bg](vcauses)at(124,-7.7){失窃原因的全集};
+ \node[bg](vcomplete)at(0,12.3){完备事件组：保证不重不漏．所\\谓不重，就是任何两个事件的交\\集是空集或者说没有公共的元\\素；不漏也就是所有的事件并起\\来，最后是全集，我们叫这个事\\件组为一个完备事件组};
+ \node[bg](vlaw)at(101.2,17.8){根据事件的基本运算律};
+ \node[bg](vdis)at(103.5,27.4){完备事件组是互斥的};
+ \node[bg](vleft)at(.7,45.2){$P(B\mid A_i)$代表第$i$个\\人偷成功的概率，且\\$\displaystyle\sum P(B\mid A_i)$无要求};
+ \node[bg](vright)at(120.5,42.1){在没有任何附加信息的\\条件下，只好认为三个\\人去偷具有等可能性\\（当然有的题目可能不\\具有等可能性，但具体\\的题目会告知），所以\\[.9mm]$\displaystyle P(A_i)=\frac13,\ i=1,\ 2,\ 3$};
+
+ % All routes share this diagram's millimetre coordinates, not nested TikZ picture anchors.
+ \draw[aa](56.8,9.9)to[out=51,in=185](77,4.2);
+ \draw[aa](122.0,3.0)to[out=83,in=181](124,-5.2);
+ \draw[annotblue,line width=.39pt](75.0,13.4)--(92.5,13.4) (57.0,22.15)--(83.4,22.15)
+ (64.0,39.2)--(72.7,39.2) (89.4,39.2)--(98.3,39.2) (115.0,39.2)--(124.4,39.2);
+ \draw[aa](75.3,13.6)to[out=188,in=15](41.7,20.1);
+ \draw[aa](69.2,22.3)to[out=-15,in=-159](100.6,20.7);
+ \draw[aa](79.8,30.6)to[out=-2,in=-152](102.9,30.1);
+ \draw[aa](64.5,39.5)to[out=195,in=10](27.0,49.0);
+ \draw[aa](69.5,39.5)..controls(83.0,39.95)and(96.0,40.55)..(104.5,42.1)
+   ..controls(111.5,43.0)and(115.3,47.7)..(120.2,49.0);
+ \draw[aa](94.1,39.5)..controls(103.5,39.7)and(113.1,40.3)..(120.2,45.8);
+ \draw[aa](118.9,39.5)to[out=-2,in=171](120.2,42.55);
+\end{tikzpicture}

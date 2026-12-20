@@ -1,0 +1,33 @@
+\begin{tikzpicture}[x=.98mm,y=.96mm,>=Stealth,line width=.195mm,
+ font=\fontsize{8.35bp}{9.75bp}\selectfont]
+ \coordinate(x0)at(11,0);
+ \coordinate(y0)at(0,6.30);
+ \coordinate(pt)at(11,6.30);
+ \coordinate(xt)at(22.5,0);
+ \coordinate(tan)at(22.5,13.000);
+ \coordinate(fun)at(22.5,17.497);
+ \draw[->](0,0)--(32.5,0)node[right,inner sep=.2mm]{$x$};
+ \draw[->](0,0)--(0,19.7)node[right,inner sep=.2mm]{$y$};
+ \node[below left,inner sep=.14mm]at(0,0){$O$};
+ \draw[dashed](y0)--(pt)--(x0) (22.5,6.3)--(xt);
+ \draw[line width=.26mm,domain=5.5:22.5,samples=46,variable=\x]plot({\x},{6.3+.5826*(\x-11)+.034*(\x-11)*(\x-11)});
+ \draw[line width=.23mm](4.75,2.6588)--(tan);
+ \draw(11,6.3)--(32.3,6.3) (tan)--(fun)--(31.75,17.497);
+ \draw(.5,6.3)--(0,6.3) (11,0)--(11,.7) (22.5,0)--(22.5,.7);
+ \node[left,inner sep=.21mm]at(0,6.30){$y_0$};
+ \node[below,inner sep=.21mm]at(x0){$x_0$};
+ \node[below,inner sep=.23mm]at(xt){$x_0+\Delta x$};
+ \node[rotate=41,above,inner sep=.19mm]at(14.46,8.91){$y=f(x)$};
+ \draw[<->](11.1,3.15)--(22.4,3.15)node[midway,fill=booknotefill,inner xsep=.28mm,inner ysep=.11mm]{$\Delta x$};
+ \draw[->](24.1,15.8)--(24.1,13.08);
+ \draw[->](24.1,3.85)--(24.1,6.22);
+ \node[anchor=west,inner sep=.12mm]at(22.95,10.15){$\mathrm dy$};
+ \draw[<->](30.1,6.37)--(30.1,17.42)node[midway,fill=booknotefill,inner sep=.25mm]{$\Delta y$};
+ \node[anchor=west,inner sep=.18mm](kfig160err)at(24.4,18.8){\BookJBlueInk{$o(\Delta x)$}};
+ \draw[bookbluedir]([xshift=-.25mm]fun)to[out=73,in=178](kfig160err.west);
+ \node[anchor=west,inner sep=.1mm](kfig160real)at(35.0,11.42){\BookJBlueInk{函数真实的增量}};
+ \draw[bookbluedir](31.5,13.85)to[out=55,in=117](kfig160real.north west);
+ \node[anchor=east,inner sep=.1mm]at(-8.1,11.15){\BookJBlueInk{微分：$\mathrm dy$}};
+ \node[anchor=east,inner sep=.1mm]at(-7.5,4.9){\BookJBlueInk{导数：$\left.\dfrac{\mathrm dy}{\mathrm dx}\right|_{x=x_0}$}};
+\end{tikzpicture}
+

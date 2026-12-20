@@ -1,0 +1,70 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zy30-column-bands}[2026/12/20 Foundation 30 shared semantic column bands]
+\RequirePackage{tikz}
+\RequirePackage{xcolor}
+\usetikzlibrary{arrows.meta}
+% Both printed categories are painted here; call sites own the original
+% semantic target, crop placement and flow envelope, never individual SVG paths.
+\definecolor{ZYThirtyColumnInk}{HTML}{147BB3}
+\definecolor{ZYThirtyColumnRail}{HTML}{55A6C4}
+\definecolor{ZYThirtyColumnDark}{HTML}{1378AD}
+\definecolor{ZYThirtyColumnPaper}{HTML}{D0EDF2}
+\definecolor{ZYThirtyColumnAccent}{HTML}{0873DC}
+\newCJKfontfamily\zyThirtyColumnFace[FakeBold=.80]{KaiTi}
+\newcommand\ZYThirtyColumnTitlestructure{基础知识结构}
+\newcommand\ZYThirtyColumnTitleexplanation{基础内容精讲}
+\input{zy30-column-art.tex}
+\newdimen\zyThirtyColumnHeight
+\newdimen\zyThirtyColumnDepth
+\newdimen\zyThirtyColumnLift
+\newcommand\ZYThirtyColumnEnvelope[4]{%
+ \expandafter\def\csname zyThirtyColumnEnvelope#1\endcsname{%
+   \zyThirtyColumnHeight=#2\relax
+   \zyThirtyColumnDepth=#3\relax
+   \zyThirtyColumnLift=#4\relax}}
+% Measured native windows boxes, not copies of legacy drawings.
+\ZYThirtyColumnEnvelope{calculusannotated}{0pt}{8.30971pt}{-5.17995pt}
+\ZYThirtyColumnEnvelope{calculusexplanation}{0pt}{9.03957pt}{-5.90981pt}
+\ZYThirtyColumnEnvelope{calculusstructure}{19.79439pt}{10.84038pt}{-6.91394pt}
+\ZYThirtyColumnEnvelope{linear}{41.82530pt}{0pt}{2.20mm}
+\ZYThirtyColumnEnvelope{probability}{33.17574pt}{0pt}{1.36mm}
+\NewDocumentCommand\ZYThirtyColumnPaint{m m m}{%
+  \pgfmathsetmacro{\zySpan}{(#2)/1mm}%
+  \draw[draw=ZYThirtyColumnRail,line width=.50pt]
+     (-1.25,.60)--(-1.25,1.62)--(-.12,1.62)--(-.12,0)--
+     (\zySpan-1.2,0)--(\zySpan-1.2,1.78)--(\zySpan,1.78)--(\zySpan,.94);
+  \draw[draw=ZYThirtyColumnRail,line width=.34pt]({.523*\zySpan},-1.33)--(\zySpan-4.1,-1.33);
+  \csname zyThirtyColumnArt#1\endcsname
+  \if\relax\detokenize{#3}\relax
+   \node[anchor=base west,inner sep=0pt,text=ZYThirtyColumnInk,
+         font=\zyThirtyColumnFace\mdseries\fontsize{13.62bp}{14.5bp}\selectfont]
+     at(16.8,2.82){\csname ZYThirtyColumnTitle#1\endcsname};
+  \else
+   % Only the printed opening whose title itself is boxed and annotated:
+   \node[anchor=base west,inner xsep=1.15mm,inner ysep=.50mm,
+         draw=ZYThirtyColumnRail,line width=.49pt,text=ZYThirtyColumnInk,
+         font=\zyThirtyColumnFace\mdseries\fontsize{13.62bp}{14.5bp}\selectfont]
+      (zyThirtyColumnGuided)at(16.0,2.70){\csname ZYThirtyColumnTitle#1\endcsname};
+   \draw[overlay,draw=ZYThirtyColumnRail,-{Stealth[length=1.22mm]}]
+      ([xshift=7mm]zyThirtyColumnGuided.north west)to[bend right=12](#3.south);
+  \fi}
+\NewDocumentCommand\ZYThirtyColumnBand{O{} m m}{%
+  \par\noindent\begingroup
+    \ifcsname zyThirtyColumnEnvelope#3\endcsname
+      \csname zyThirtyColumnEnvelope#3\endcsname
+    \else
+      \PackageError{zy30-column-bands}{Unknown source envelope #3}{Use a verified native envelope.}%
+    \fi
+    \raisebox{0pt}[\zyThirtyColumnHeight][\zyThirtyColumnDepth]{%
+      \makebox[\linewidth][l]{%
+        \begin{tikzpicture}[overlay,remember picture,baseline=0pt,x=1mm,y=1mm]
+          \begin{scope}[yshift=\zyThirtyColumnLift]
+            \ZYThirtyColumnPaint{#2}{\linewidth}{#1}%
+          \end{scope}
+        \end{tikzpicture}}}%
+  \endgroup\par}
+\NewDocumentCommand\ZYThirtyColumnAt{m m m}{%
+  \begin{scope}[shift={(#2)},x=1mm,y=1mm]
+    \ZYThirtyColumnPaint{#1}{#3}{}%
+  \end{scope}}
+\endinput

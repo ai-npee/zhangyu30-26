@@ -1,0 +1,55 @@
+% Source: printed 16 = PDF 24. Finish the seven properties, start inverse-order definition.
+\LinCanvasBegin{226}
+\LTLine{6.65}{7.6}{\LTProp{lin-det-prop-6}{行列式中的两行（列）元素相等或对应成比例，则行列式为零．}}
+\LTLine{6.65}{17.7}{\LTDemoPlain\bookwordspace
+ \(\LTDetGrid{lp64}{4.85}{1\&2\\2\&4\\}{\LTFrame{lp64-1-1}{lp64-1-2}\LTFrame{lp64-2-1}{lp64-2-2}}=0\)，如\LinFigRef{lin-area-collinear}所示．}
+\LTLine{6.65}{27.2}{几何解释：共线的两个向量，未构成平行四边形，故面积为零．}
+\LTCollinear{130.75}{25.25}
+\LTCap{140.7}{33.1}{lin-area-collinear}
+\LTLine{6.65}{34.3}{\LTProp{lin-det-prop-7}{行列式中某行（列）的\(k\)倍加到另一行（列），行列式不变．}}
+\LTNote{0}{39.1}{151.95}{30.8}{}{2.1}{上述运算称为\textbf{“倍加”性质}．\par
+ 以2阶为例说明：\par\vspace{1.1mm}
+ \noindent\hspace*{4.7mm}\bookfittedline{\dimexpr\linewidth-6mm\relax}{$\displaystyle
+ \LinDet{a_{11}&a_{12}\\ka_{11}+a_{21}&ka_{12}+a_{22}}
+ \LTLinkEqual{lin-det-prop-4}{4}{（拆）}
+ \LinDet{a_{11}&a_{12}\\ka_{11}&ka_{12}}+\LinDet{a_{11}&a_{12}\\a_{21}&a_{22}}
+ \LTLinkEqual{lin-det-prop-3}{3}{}
+ k\LinDet{a_{11}&a_{12}\\a_{11}&a_{12}}+\LinDet{a_{11}&a_{12}\\a_{21}&a_{22}}
+ \LTLinkEqual{lin-det-prop-6}{6}{}
+ \LinDet{a_{11}&a_{12}\\a_{21}&a_{22}}\text{．}$}}
+\LTLine{6.65}{81.3}{\LTDemoPlain\bookwordspace\(\LinDet{1&2\\2&3}=1\times3-2\times2=-1\)．}
+\LTLine{6.65}{94.2}{\(\LinDet{1&2\\2&3}\LTequal{第1行的\(-2\)倍}{加到第2行}\LinDet{1&2\\0&-1}=-1\)．}
+\LTPen{15.0}{99.0}{目的：把0化出来}
+\LinBlueArrow(40.3,96.93)to[bend left=20](38.1,100.4);
+\LTNote{0}{102.7}{151.95}{15.95}{}{2.0}{可以看出，以上\LinGo{lin-b2-prop}{七个性质}均可由“\LinGo{lin-det1}{一、行列式的本质定义（第一种定义）}”所介绍的行列式的几何背景直观地得到，而无须复杂抽象的分析．}
+% 区域审计 LR16QR：右侧原有未加图说的扫码标记；扫描内容及去向未读取。
+\LTOriginalQRMark{134.2}{126.25}
+\LTSection{0}{130.0}{lin-b2-inversion}{行列式的逆序数法定义（第二种定义）}
+\LTSubTitle{6.65}{147.7}{lin-det-permutation}{排列和逆序}
+\LTText{0}{157.6}{151.85}{\hspace{6.65mm}\textbf{排列}\quad 由\(n\)个数\(1,2,\cdots,n\)组成的一个有序数组称为一个\(n\)级排列，如23145是一个5级排列，41352也是一个5级排列．\(n\)级排列共有\(n!\)个．}
+\LTText{0}{171.9}{151.85}{\hspace{6.65mm}\textbf{逆序}\quad 在一个\(n\)级排列\(i_1i_2\cdots i_s\cdots i_t\cdots i_n\)中，若\(i_s>i_t\)，且\(i_s\)排在\(i_t\)前面，则称这两个数构成一个逆序．}
+\LTPen{12.52}{177.16}{顺序的对立}
+\LinBlueArrow(8.15,175.62)to[bend right=17](12.1,178.13);
+\LTPen{81.11}{166.0}{排前面的数大于排后面的数}
+\LinBlueArrow(78.05,173.0)to[bend left=14](80.7,167.55);
+\LTPencil{72.8,177.7}{106.45,177.7}
+\LTText{0}{187.2}{151.85}{\hspace{6.65mm}\textbf{逆序数}\quad 一个排列中，逆序的总数称为该排列的逆序数，记作\(\tau(i_1i_2\cdots i_n)\)，如\(\tau(231546)=3\)，\hspace{.35em}\(\tau(621534)=8\)．由小到大顺排的排列称为自然排序，如12345，显然，自然排序的逆序数为0．}
+\LTPen{113.7}{181.6}{有1个比2小}
+\LTPen{115.2}{177.6}{有1个比3小}
+\LTPen{137.3}{177.6}{有1个比5小}
+\LinBlueArrow(131.0,187.0)to[bend right=17](127.1,183.86);
+\LinBlueArrow(133.4,187.0)to[bend right=17](129.6,180.0);
+\LinBlueArrow(136.84,187.2)to[bend left=17](139.45,180.0);
+\LTPen{143.0}{195.2}{\(1+1+1\)}
+\LinBlueArrow(147.6,191.8)to[bend right=16](148.15,195.0);
+\LTPen{-.35}{201.4}{有5个比6小}
+\LTPen{3.4}{205.0}{有1个比2小}
+\LTPen{20.10}{205.5}{有2个比5小}
+\LTPen{22.7}{201.9}{\(5+1+2\)}
+\LinBlueArrow(4.75,198.16)to[bend left=13](3.1,201.34);
+\LinBlueArrow(7.3,198.2)to[bend left=19](16.30,205.0);
+\LinBlueArrow(8.2,198.1)to[bend left=15](20.7,205.3);
+\LinBlueArrow(20.2,197.9)to[bend left=15](23.7,201.7);
+\LTText{0}{211.0}{151.85}{\hspace{6.65mm}\textbf{奇排列和偶排列}\quad 排列的逆序数为奇数时，该排列称为奇排列；排列的逆序数为偶数时，该排列称为偶排列．}
+\LinCanvasEnd
+

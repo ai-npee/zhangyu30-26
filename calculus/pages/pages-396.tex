@@ -1,0 +1,58 @@
+% 原印396：例14.9解及边界画法青注，方法与公式；例14.10题首。
+\BookAIPage{396}{17.05}{.15}
+\BookZZFit[0pt]{$r^2-r^2\sin\theta\cos\theta=2$，故\BookAIM{r=\BookAIRad2}．又$y=\sqrt3x$，
+得$r\sin\theta=\sqrt3r\cos\theta$，有$\tan\theta=\sqrt3$，则\BookAIM{\theta=\dfrac\pi3}．}
+\BookAIG{1.55}
+\BookAID{\begin{aligned}
+ \BookAIXY D{\dfrac1{3x^2+y^2}}
+ &=\BookAIPolar0{\frac\pi3}{\BookAIRad1}{\BookAIRad2}{\cdot\dfrac1{r^2(3\cos^2\theta+\sin^2\theta)}r}\\[1.8mm]
+ &=\BookAIPolar0{\frac\pi3}{\BookAIRad1}{\BookAIRad2}
+   {\cdot\dfrac1{3\cos^2\theta+\sin^2\theta}\cdot\BookAIMark{ai396-inv-r}{\dfrac1r}}
+ \end{aligned}}
+\BookAIArrow{ai396-inv-r.east}{7.55}{4.85}{west}{14}{171}{%
+ \(\displaystyle\left.\ln r\right|_{\BookAIRad1}^{\BookAIRad2}=\frac{\ln2}{2}\)}
+\BookAIG{1.60}
+\noindent\begin{minipage}[c]{.747\linewidth}
+ \BookAID{\begin{aligned}
+ &=\dfrac{\ln2}{2}\BookAIInt0{\frac\pi3}{\dfrac1{3\cos^2\theta+\sin^2\theta}}\theta\\[2.5mm]
+ &=\dfrac{\ln2}{2}\int_0^{\frac\pi3}\!\dfrac{1}{3+\tan^2\theta}\,\mathrm d(\tan\theta)\\[2.5mm]
+ &=\dfrac{\ln2}{2}\BookAIMark{ai396-atan}{\left.\left(\dfrac{1}{\sqrt3}\arctan\dfrac{\tan\theta}{\sqrt3}\right)\right|_{0}^{\frac\pi3}}\\[2.65mm]
+ &=\dfrac{\sqrt3\ln2}{24}\pi\text{．}
+ \end{aligned}}
+\end{minipage}\hfill
+\begin{minipage}[c]{.245\linewidth}\raggedleft\BookAIArt{p396-elliptic-sector}\end{minipage}\par
+\BookAIArrow{ai396-atan.north west}{-9.5}{4.75}{east}{155}{15}{%
+ \(\displaystyle\int\dfrac{\mathrm dx}{a^2+x^2}=\dfrac1a\arctan\dfrac xa+C(a>0)\)}
+\BookAIG{2.05}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=3.15mm,bottom=3.7mm]
+\phantomsection\label{note-l14-009-two-boundary-methods}本题有两个办法画出$D$的边界图形．\par
+\BookAIG{3.50}
+\indent 第一，描点法．显然，$x^2+y^2-xy=1$与$x^2+y^2-xy=2$分别与$x$轴、$y$轴和$y=x$交于$(1,0)$与
+ $(\sqrt2,0)$，$(0,1)$与$(0,\sqrt2)$，$(1,1)$与$(\sqrt2,\sqrt2)$，将这些点连起来即可得到其大致图形．\par
+\BookAIG{5.40}
+\BookZZFit{\BookNMark{ai396-la-mark}{第二}，事实上，%
+ \BookAIM{x^2+y^2-xy=[x,y]\begin{bmatrix}1&-\dfrac12\\[.5mm]-\dfrac12&1\end{bmatrix}\begin{bmatrix}x\\y\end{bmatrix}}，
+ 其二次型矩阵为\BookAIM{A=\begin{bmatrix}1&-\dfrac12\\[.5mm]-\dfrac12&1\end{bmatrix}}，$|\lambda E-A|=$}
+\BookAIArrow{ai396-la-mark.south}{.12}{-4.35}{north west}{-77}{88}{\shortstack[l]{学完线性代数分册\\再看此处}}
+\BookAIG{4.15}
+\BookZZFit[0pt]{\BookAIM{\begin{vmatrix}\lambda-1&\dfrac12\\[.55mm]\dfrac12&\lambda-1\end{vmatrix}=0}，
+ 得\BookAIM{\lambda_1=\dfrac12}，\BookAIM{\lambda_2=\dfrac32}（或用配方法
+ \BookAIM{x^2+y^2-xy=\left(x-\dfrac12y\right)^2+\dfrac34y^2}）．故$x^2+y^2-xy$可经正}
+\BookAIG{4.45}
+\noindent 交变换化为\BookAIM{\dfrac12y_1^2+\dfrac32y_2^2}，于是\BookAIM{\dfrac12y_1^2+\dfrac32y_2^2=1}与
+ \BookAIM{\dfrac12y_1^2+\dfrac32y_2^2=2}均为椭圆，即可画出图形．\par
+\end{booknote}
+\end{booksolution}
+\BookAIG{2.10}
+\BookMethod{当积分区域给出的不是常见曲线时，可考虑描点法画积分区域图．}
+\BookAIG{1.2}
+\BookFormula{\BookAIM{\int\dfrac1{3\cos^2\theta+\sin^2\theta}\mathrm d\theta
+ =\int\dfrac{\mathrm d(\tan\theta)}{3+\tan^2\theta}
+ =\dfrac1{\sqrt3}\arctan\dfrac{\tan\theta}{\sqrt3}+C}．}
+\end{bookexample}
+\BookAIG{1.5}
+\begin{bookexample}{ex-l14-010}
+\BookZZWidth{\dimexpr\linewidth-2em-22.8mm\relax}{%
+设\BookAIM{f(x)=\BookAIDouble{D(x)}{\dfrac{v\ln\sqrt{u^2+v^2}}{u+v}}{\mathrm du\mathrm dv}}，
+ \BookAIM{D(x)=\left\{(u,v)\,\middle|\,\dfrac14\leqslant u^2+v^2\leqslant x^2,u>0,v>0\right\}}，求曲线$y(x)=$}\par
+\noindent\BookAIM{\BookAIInt1x{f(t)}t\left(x>\dfrac12\right)}的拐点．\par

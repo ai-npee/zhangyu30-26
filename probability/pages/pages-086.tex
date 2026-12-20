@@ -1,0 +1,72 @@
+% Example 3.9's method two and its genuine note, followed by Example 3.10.
+\bookbody{9.54}{24.0}
+\par 当$z\leqslant0$或$z\geqslant2$时，$f_Z(z)=0$；
+\par 当$0<z<2$时，
+\vspace{1.4mm}
+\par\indent $\displaystyle f_Z(z)=\frac12\int_z^2\frac1x\,\mathrm dx=\frac12(\ln2-\ln z)$．
+\probAside{\tikz[remember picture,overlay]{
+ \draw[annotblue,line width=.43pt]([xshift=70.9mm,yshift=-24.4mm]current page.north west)
+  --++(1.1mm,0)--++(0,-21.1mm)--++(-1.1mm,0);}
+ \probAt{73.65mm}{24.4mm}{\shortstack[l]{\bookcircled{3}背口诀。\\求$z$不积$z$，\\不积先定限，\\限内画条线，\\先变写下限，\\后变写上限}}}
+\vspace{2.75mm}
+\par 因此$Z=XY$的概率密度为
+\probDisplay{f_Z(z)=\begin{probcompactcases}\dfrac12(\ln2-\ln z),&0<z<2,\\0,&\text{其他}.\end{probcompactcases}}
+\end{booksolution}
+\begin{booknote}[before skip=5.85mm,after skip=6.0mm,top=2.9mm,bottom=2.05mm]
+ \bookbody{9.53}{22.7}本题亦可用分布函数法．
+ \par 正概率密度区域$D$与所求概率$F_Z(z)=P\{XY\leqslant z\}$的积分区域的公共部分有三种不同的组合形式（见
+ \probFigurePoint{rectproductfig-text}\probFigureText{rectproductfig}），于是
+ \par 当$z\leqslant0$时，$F_Z(z)=0$；
+ \par 当$0<z<2$时，
+ \vspace{1.4mm}
+ \probDisplay{\hspace{-36.0mm}\begin{aligned}[t]F_Z(z)&=\int_0^z\mathrm dx\int_0^1\frac12\,\mathrm dy+\int_z^2\mathrm dx\int_0^{\frac zx}\frac12\,\mathrm dy\\[3.45mm]
+ &=\frac12z(1-\ln z+\ln2)\text{；}\end{aligned}}
+ \vspace{2.15mm}
+ \par 当$z\geqslant2$时，$F_Z(z)=1$．
+ \par 因此$Z=XY$的概率密度为
+ \vspace{1.35mm}
+ \probDisplay{f_Z(z)=\begin{probcompactcases}\dfrac12(\ln2-\ln z),&0<z<2,\\0,&\text{其他}.\end{probcompactcases}}
+ \probFloatArtTight{118.95mm}{98.45mm}{46.85mm}{pages/figures/p086-product-cdf}{\probfigurelabel{rectproductfig}{rectproductfig-text}}
+\end{booknote}
+\end{bookexample}
+\bookbody{9.54}{21.2}
+\begin{bookexample}\probnewex{mixednewfunc}
+\bookwordanchor{mixedexamtopic}{设随机变量$X_1,\ X_2,\ X_3$相互独立}，其中$X_1$与$X_2$均服从标准正态分布，$X_3$的概率分布为
+ \bookwordmark{mixbern}{\(\displaystyle P\{X_3=0\}=P\{X_3=1\}\)}$=\dfrac12$，
+ \bookwordanchor{mixlinear}{$Y=X_3X_1+(1-X_3)X_2$}．
+\probAside{\booklinkaside{mixedexamtopic.north west}{-11.1mm}{5.85mm}{-13}
+ {此类题为考研最后一个大题，但不难}
+ \booklinkaside{mixbern.south west}{-3.65mm}{-7.55mm}{-20}{离散的两点分布，即$0$–$1$分布}
+ \booklinkaside{mixlinear.east}{7.9mm}{-3.4mm}{-11}
+ {\shortstack[l]{$\begin{probcompactcases}X_3=0\text{时},&Y=X_2,\\X_3=1\text{时},&Y=X_1,\end{probcompactcases}$\\
+ 所以$Y$有一半的概率取$X_1$，\\有一半的概率取$X_2$}}}
+\vspace{5.65mm}\probresetsteps
+\par\probPairedStep{mixedjoint-q}{mixedjoint-a}求二维随机变量$(X_1,\ Y)$的分布函数，结果用标准正态分布函数$\Phi(x)$表示；
+\par\probPairedStep{mixednorm-q}{mixednorm-a}证明随机变量$Y$服从标准正态分布．
+\probresetsteps
+\par\noindent\hspace*{2em}\probPairedStep{mixedjoint-a}{mixedjoint-q}\booksolutionbadge\enspace
+ 记$(X_1,\ Y)$的分布函数为$F(x,\ y)$，则对任意实数$x$和$y$，有
+\vspace{2.2mm}
+\probDisplay{\hspace{-87.1mm}\begin{aligned}[t]
+ F(x,y)&=P\{X_1\leqslant x,\ \bookwordmark{mixyinreplace}{$Y$}\leqslant y\}\\[3.7mm]
+ &=\bookwordanchor{mixstartfulldecomp}{$P\{X_1\leqslant x,\ X_3X_1+(1-X_3)X_2\leqslant y\}$}
+ \end{aligned}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[text=annotblue,font=\bookbrush\fontsize{8.05bp}{9.5bp}\selectfont,anchor=west,inner sep=.10mm,align=left](mixbluefull)
+ at([xshift=1.0mm,yshift=4.9mm]mixstartfulldecomp.north east)
+ {$=P\{X_1\leqslant x,\ X_3X_1+(1-X_3)X_2\leqslant y,\ \Omega\}$\\[1.2mm]
+  $=P\{X_1\leqslant x,\ X_3X_1+(1-X_3)X_2\leqslant y,\ \bookwordmark{mixpartitionends}{$(X_3=0\cup X_3=1)$}\}$};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.85mm]}](mixstartfulldecomp.north east)
+ to[out=47,in=182](mixbluefull.west);
+ \node[anchor=east,inner sep=.15mm]at([xshift=-.3mm,yshift=2.8mm]mixstartfulldecomp.north east){\bookannotation{事件复合}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.85mm]}](mixyinreplace.south)to[out=-65,in=76]
+  ++(2.9mm,-5.4mm)node[right,inner sep=.20mm]{\bookannotation{代入}};
+  % Coordinates use the same actual two-line equation box, not nested picture origins.
+ \node[anchor=north,inner sep=.14mm]at([xshift=-10.6mm,yshift=-.95mm]mixbluefull.south east)
+  {\bookannotation{完备事件组}};
+ \node[anchor=west,inner sep=.1mm]at([xshift=-14.7mm,yshift=1.22mm]mixbluefull.north east)
+  {\bookannotation{分解}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.85mm]}]
+  ([xshift=-19.15mm,yshift=-1.75mm]mixbluefull.north east)to[out=12,in=91]
+  ([xshift=-8.8mm,yshift=3.3mm]mixbluefull.south east);}}
+% The equality chain of part (1) continues on printed 87.

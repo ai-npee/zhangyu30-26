@@ -1,0 +1,98 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0352-0361}[2026/12/19 Editable original folios 352--361]
+\RequirePackage{foundationcalculus-body-0322-0331}
+\RequirePackage{foundationcalculus-body-0342-0351}
+\RequirePackage{zy30-transform-equals}
+\newcommand\BookAEPage[4]{\BookABPage{#1}{#2}{#3}{#4}}
+\newcommand\BookAEGap[1]{\BookABGap{#1}}
+\newcommand\BookAEEq[1]{\BookABEq{#1}}
+\newcommand\BookAELeft[2]{\BookABLeftEq{#1}{#2}}
+\newcommand\BookAELim[2]{\lim_{\substack{x\to#1\\y\to#2}}}
+\newcommand\BookAEPd[2]{\frac{\partial #1}{\partial #2}}
+\newcommand\BookAEPdAt[3]{\left.\BookAEPd{#1}{#2}\right|_{#3}}
+\newcommand\BookAESecond[2]{\frac{\partial^2 #1}{#2}}
+\newcommand\BookAEPoint{\substack{x=x_0\\y=y_0}}
+\makeatletter
+\newcommand\BookAEHead[3]{\BookMainHeading{\BookNRef{map-l13-#3}{#1}}{#2}\bookmark[level=2,dest=\@currentHref]{#1}}
+\makeatother
+\newcommand\BookAEArt[1]{\input{art/l13-ae-#1.tex}}
+\newcommand\BookAEPart[2]{\par\indent\BookIPart[#1]#2\par}
+\newcommand\BookAEBoxMark[2]{\hbox{\tikz[remember picture,baseline=(#1.base)]{
+ \node[draw=bookteal,line width=.16mm,inner xsep=.27mm,inner ysep=.28mm,outer sep=0pt](#1){$\displaystyle #2$};}}}
+\makeatletter
+\@namedef{BookAEAnswer@003@A}{1}\@namedef{BookAEAnswer@004@C}{1}
+\@namedef{BookAEAnswer@007@B}{1}\@namedef{BookAEAnswer@008@C}{1}\@namedef{BookAEAnswer@009@B}{1}
+\newcommand\BookAEChoice[3]{\strut\phantomsection\label{ex-l13-#1-#2}%
+ \@ifundefined{BookAEAnswer@#1@#2}{(#2)}{\BookNRef{sol-l13-#1}{(#2)}}\hspace{.40em}#3}
+\newcommand\BookAEChosen[2]{\phantomsection\label{sol-l13-#1}应选\BookNRef{ex-l13-#1-#2}{(#2)}．}
+\makeatother
+\newcommand\BookAEChoices[2]{\par\noindent\hspace*{\parindent}%
+ \makebox[.48\linewidth][l]{#1}#2\par}
+\newcommand\BookAESubCall[3]{\BookAAPin{call-l13-#1-#3}\BookNRef{fig-l13-#1}{图\,13-#2}\BookNRef{fig-l13-#1-#3}{(#3)}}
+\newcommand\BookAESubFig[2]{\phantomsection\label{fig-l13-#1-#2}\BookNRef{call-l13-#1-#2}{(#2)}}
+\newcommand\BookAEGraph[2]{\BookWGraph{fig-l13-#1}{call-l13-#1}{\BookAEArt{#2}}}
+\newcommand\BookAEMaths[1]{\(\displaystyle #1\)}
+\newcommand\BookAENoteSpace[2]{\BookVNoteSpace{#1}{#2}}
+\newcommand\BookAEConcept[2]{\BookADConcept{#1}{minor-l13-#2}{#2}}
+\newcommand\BookAELabelMath[3]{\BookTransformEquals[#1]<#2>{#3}}
+\newcommand\BookAEAsk{\BookYEmpty}
+\newcommand\BookAESurfacePerson[1]{%
+ \begin{scope}[shift={(#1)},scale=.86]
+  \draw[aesurfline](0,6.0)circle(.91) (0,5.07)--(0,2.15) (0,4.85)--(-1.38,4.28)(0,4.87)--(1.15,4.22)
+   (0,2.15)--(-.82,.28) (0,2.15)--(1.24,.34)
+   (-4.39,6.64)..controls(-2.85,6.41)and(-1.87,7.18)..(-.15,6.94)..controls(.99,6.20)and(3.07,6.33)..(4.28,6.80)
+   (-4.39,7.37)..controls(-2.85,7.11)and(-1.76,7.88)..(-.15,7.64)..controls(.99,6.90)and(3.07,7.03)..(4.28,7.51);
+ \end{scope}}
+\newcommand\BookAESurface[1]{%
+ \ifnum#1=0\relax
+  \tikzset{aesurfline/.style={abblue},aesurfaxis/.style={abarrow},aesurfdash/.style={abblueguide},aesurflab/.style={abinklabel}}%
+ \else
+  \tikzset{aesurfline/.style={abink},aesurfaxis/.style={abaxis},aesurfdash/.style={abguide},aesurflab/.style={ablabel}}%
+ \fi
+ \draw[aesurfaxis](0,0)--(-13.2,-12.3)node[below]{\(x\)};
+ \draw[aesurfaxis](0,0)--(33.7,0)node[right]{\(y\)};
+ \draw[aesurfaxis](0,0)--(0,28.7)node[right]{\(z\)};
+ \node[aesurflab,above left]at(0,0){\(O\)};
+ \draw[aesurfline](.57,-9.35)..controls(3.67,2.42)and(12.80,15.65)..(18.10,15.70)
+   ..controls(23.44,15.65)and(29.62,2.42)..(32.18,-9.22);
+ \draw[aesurfline](.57,-9.35)..controls(.75,-15.8)and(29.95,-16.8)..(32.18,-9.22);
+ \draw[aesurfdash](.57,-9.35)..controls(5.7,-3.03)and(27.89,-2.80)..(32.18,-9.22);
+ \foreach \xx/\yy/\cx/\cy in {8.13/8.40/10.4/11.3,13.2/6.68/14.3/11.4,22.52/5.42/21.82/11.8,27.93/8.55/26.22/11.02}
+  \draw[aesurfaxis](18.05,15.63)..controls(\cx,\cy)and(\cx,\cy)..(\xx,\yy);
+ \BookAESurfacePerson{18.06,16.12}
+ \node[aesurflab,anchor=west]at(29.2,17.5){\(z=f(x,y)\)};
+ \ifnum#1=1\relax
+  \draw[aesurfline](8.02,-13.2)--(8.02,21.7)--(24.2,31.0)--(24.2,1);
+  \draw[aesurfline](8.03,-12.3)..controls(9.88,3.9)and(15.20,17.0)..(18.05,15.70)
+    ..controls(23.04,13.1)and(23.79,7.4)..(24.22,.38);
+  \draw[aesurfdash](18.05,15.7)--(18.05,-10.6)(14.3,9.0)--(14.3,-13.0);
+  \fill(18.05,-10.6)circle(.44mm)(14.3,-13.0)circle(.44mm);
+  \node[aesurflab,anchor=west]at(18.27,-9.75){\((x_0,y_0)\)};
+  \node[aesurflab,anchor=west]at(15.2,-16.20){\((x_0+\Delta x,y_0)\)};
+ \fi
+ \ifnum#1=2\relax
+  \draw[aesurfline](.55,-7.4)--(.55,22.80)--(32.55,22.80)--(32.55,-8.5);
+  \draw[aesurfdash](18.05,15.7)--(18.05,-10.6)(25.15,7.0)--(25.15,-10.6)
+     (-10,-10.6)--(30.1,-10.6);
+  \fill(18.05,-10.6)circle(.44mm)(25.15,-10.6)circle(.44mm);
+  \draw[aesurfaxis](24.6,-10.6)--(36.1,-10.6);
+  \node[aesurflab,anchor=west]at(15.25,-16.20){\((x_0,y_0)\)};
+  \node[aesurflab,anchor=west]at(33.2,-7.5){\((x_0,y_0+\Delta y)\)};
+ \fi}
+\newcommand\BookAEDLim{\lim_{\substack{\Delta x\to0\\\Delta y\to0}}}
+\newcommand\BookAEFourChoices[4]{\par\noindent\hspace*{\parindent}%
+ \makebox[.242\linewidth][l]{#1}\makebox[.242\linewidth][l]{#2}\makebox[.242\linewidth][l]{#3}#4\par}
+\newcommand\BookAESideFig[3]{%
+ \begin{minipage}{#3mm}\centering\refstepcounter{bookfigure}\label{fig-l13-#1}%
+  \BookAEArt{#2}\par\vspace{.92mm}{\bookhei\fontsize{9.0bp}{10.2bp}\selectfont
+   \BookABRef{call-l13-#1}{图\,\thebookfigure}}\par
+ \end{minipage}}
+\newcommand\BookAEChainBox[1]{\tikz[baseline=(m.base)]{\node[draw=bookteal,line width=.16mm,inner sep=.34mm](m){#1};}}
+\newcommand\BookAEChainGraph[6]{%
+ \node(aeP)at(0,0){#1};
+ \node(aeU)at(8.6,4.2){#2}; \node(aeV)at(8.6,-4.2){#3};
+ \node(aeX)at(20.6,4.2){#4};\node(aeY)at(20.6,-4.2){#5};
+ \draw[#6](aeP.east)--(aeU.west)(aeP.east)--(aeV.west)
+ (aeU.east)--(aeX.west)(aeU.east)--(aeY.west)(aeV.east)--(aeX.west)(aeV.east)--(aeY.west);}
+\endinput
+

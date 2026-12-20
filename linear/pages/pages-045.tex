@@ -1,0 +1,54 @@
+% Printed 45, source physical 53. Monte Carlo example resumes point ②.
+\LinCanvasBegin{226}
+\BFRichline{6.65}{9.38}{145.40}{\bookpoint{2}取 \(1\,000\) 个点 \((x_i,y_i)\)，随机出现在 \([0,1]\times [0,1]\) 平面内，每个点等可能、均匀地分布（见\BFFigRef{bf-fig-monte}），}
+\LTLine{0}{18.45}{故\(\displaystyle\frac{\text{位于 }f(x)\text{ 下方的点个数}}{\text{总点个数}}\)就是曲边梯形的面积．（精度越高，越准确）}
+\begin{scope}[shift={(50.05,63.27)}]
+ \path[fill=BFMontePaper](0,0) rectangle(38.24,-29.67);
+ \draw[dash pattern=on .64mm off .43mm,line width=.17mm](0,-29.67)--(38.24,-29.67)--(38.24,0);
+ \draw[-{Stealth[length=1.35mm]},line width=.175mm](-3.47,0)--(45.9,0);
+ \draw[-{Stealth[length=1.35mm]},line width=.175mm](0,4.0)--(0,-35.45);
+ \draw[line width=.212mm] plot[smooth,tension=.81] coordinates {
+  (0,-9.25)(4.10,-10.09)(8.37,-13.85)(12.8,-19.30)(16.93,-26.29)(20.97,-29.66)
+  (25.19,-28.68)(29.51,-24.27)(33.93,-21.03)(38.24,-20.18)};
+ \foreach \x/\y in {4.10/-10.09,8.37/-13.85,12.8/-19.30,16.93/-26.29,20.97/-29.66,25.19/-28.68,29.51/-24.27,33.93/-21.03,38.24/-20.18}
+   {\draw[line width=.145mm](\x,0)--(\x,\y);}
+ \LTLine{-.92}{-36.29}{\(y\)}\LTLine{-2.15}{-28.59}{\(1\)}
+ \LTLine{18.11}{-32.18}{\(f(x)\)}\LTLine{-2.97}{3.25}{\(O\)}
+ \LTLine{37.95}{3.50}{\(1\)}\LTLine{46.30}{.62}{\(x\)}
+\end{scope}
+\LTCap{72.03}{72.28}{bf-fig-monte}
+\LTMath{55.12}{81.03}{\int_0^1 f(x)\mathrm dx=F(1)-F(0)=1\cdot\frac{n}{1\,000}\text{．}}
+\path[draw=LinR3Pen,line width=.14mm,dashed,rounded corners=.77mm](73.88,77.05)rectangle(76.38,80.81);
+\LinBlueArrow(76.41,78.06)..controls(80.9,75.38)and(85.5,75.76)..(90.80,78.06);
+\LTPen{85.0}{79.10}{曲线 \(f(x)\) 下面的点的个数}
+\BFRichline{6.65}{90.73}{145.6}{此种方法脱离了分析法，不用去找原函数，也不用去大量计算，交给计算机处理即可（数值模拟}
+\LTLine{0}{96.92}{容易实现）．}
+\BFRichline{6.65}{103.35}{145.08}{{\bookrolefont\bookoutlinebadge{思考}{12.69}{\draw[fill=none](2.58,2.57)circle(.58);\draw[line width=.75pt](2.18,2.12)--(1.72,1.54);}\hspace{1.6mm}但有些时候，数据的出现我们要求它服从某种规律，并不要求是均匀的，这种情况就需要对矩阵}}
+\BFNoteLine{0}{109.35}{表达式进行信息的转换和提取，可能会涉及矩阵中数据与数据之间的关系，那么怎么去找这个关系呢？}
+\BFNoteLine{6.65}{115.32}{\LVSupplement\hspace{1.65mm}\LinAt{bf-sec-gram}\LinGo{bf-ref-gram}{Gram 矩阵}（以下是最简单的矩阵）．}
+\LTLine{6.65}{123.70}{\setcounter{ltdemonstration}{0}\LTDemoNumber 已知\(\displaystyle\BFv A=\LinMat{a\\b}=\BFv\alpha\)，怎么进行研究呢？}
+\LTLine{6.65}{132.57}{不妨取一个转置 \(\BFv A^{\mathrm T}=[a,b]=\BFv\alpha^{\mathrm T}\)，则}
+\LTMath{72.32}{141.34}{\BFv A^{\mathrm T}\BFv A=[a,b]\LinMat{a\\b}
+ =\BFv\alpha^{\mathrm T}\!\cdot\!\BFv\alpha=\lVert\BFv\alpha\rVert^2}
+\LTArrow{93.76,141.34}{99.75,141.34}
+\LTPen{99.30}{139.91}{内积}
+\LTMath{72.61}{157.54}{=\lVert\BFv\alpha\rVert\lVert\BFv\alpha\rVert\!\cdot\!\cos\theta\text{．}}
+\draw[LinR3Pen,dashed,line width=.135mm](64.39,157.5)ellipse (2.9mm and 2.22mm)
+ (76.61,157.5)ellipse(3.65mm and 2.21mm);
+\LTArrow{64.39,155.32}{64.39,152.55}
+\LTPen{59.93}{149.8}{\(\BFv\alpha\) 的模}
+\LTArrow{76.61,159.72}{76.61,162.38}
+\LTPen{72.6}{163.04}{\(\BFv\alpha\) 与 \(\BFv\alpha\) 之间的夹角的余弦，也可表示两个向量间的相关程度}
+\LTLine{6.65}{170.66}{\LTDemoNumber 若 \(\displaystyle\BFv A=\LinMat{a_1&a_2\\b_1&b_2}=[\BFv\alpha_1,\BFv\alpha_2]\)．}
+\LTLine{6.65}{179.37}{则}
+\LTMath{71.72}{187.25}{\BFv A^{\mathrm T}=\LinMat{\BFv\alpha_1^{\mathrm T}\\\BFv\alpha_2^{\mathrm T}}
+ =\LinMat{a_1&b_1\\a_2&b_2}\text{，}}
+\LTLine{0}{196.61}{此时，}
+\LTMath{73.78}{204.69}{\BFv A^{\mathrm T}\BFv A=\LinMat{\BFv\alpha_1^{\mathrm T}\\\BFv\alpha_2^{\mathrm T}}
+ [\BFv\alpha_1,\BFv\alpha_2]=\LinMat{
+ \lVert\BFv\alpha_1\rVert\lVert\BFv\alpha_1\rVert\cos\theta_{11}&
+ \lVert\BFv\alpha_1\rVert\lVert\BFv\alpha_2\rVert\cos\theta_{12}\\
+ \lVert\BFv\alpha_2\rVert\lVert\BFv\alpha_1\rVert\cos\theta_{21}&
+ \lVert\BFv\alpha_2\rVert\lVert\BFv\alpha_2\rVert\cos\theta_{22}}\text{．}}
+\LTNote{0}{213.8}{151.8}{9.54}{1}{1.47}{矩阵的转置与矩阵本身相乘，属于易考点．}
+\LinCanvasEnd

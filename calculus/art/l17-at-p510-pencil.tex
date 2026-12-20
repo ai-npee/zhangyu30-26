@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-1,-1)rectangle(55,26);
+\draw[at blue](0,.1)--(7,3.4)--(14,.2)--(13.7,16.6)--(6.7,21.9)--(0,19.3)--cycle
+ (6.7,21.9)--(7,3.4)
+ (2.45,19.5)--(14.8,25.75)--(15.55,9.0)--(13.9,8.1);
+\node[at text]at(4.3,25.3){\(\pi_1\)};\draw[at blue](4.0,24.4)--(2.1,18.25);
+\node[at text]at(18.7,25.4){\(\pi_2\)};\draw[at blue](17.8,24.3)--(14.6,23.0);
+\begin{scope}[shift={(31,3)}]
+\draw[at blue](0,0)--(4.5,14.2)--(18.3,23.0)--(13.9,8.7)--cycle;
+\draw[at arrow](0,0)--(17.7,22.3);
+\draw[at arrow](0,0)--(2.85,8.5)node[at text,anchor=east]{\(\symbfit{n}_2\)};
+\draw[at arrow](0,0)--(8.82,5.35)node[at text,anchor=north west]{\(\symbfit{n}_1\)};
+\draw[at blue,densely dashed](13.9,8.7)--(17,10.65);
+\end{scope}
+\end{tikzpicture}

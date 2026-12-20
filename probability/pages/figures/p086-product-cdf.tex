@@ -1,0 +1,15 @@
+% Actual Fig. 3-4: the reference hyperbolas are XY=z and XY=2.
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.47pt,>=Latex,
+ every node/.style={font=\normalfont\fontsize{8.75bp}{10.0bp}\selectfont,inner sep=.14mm}]
+ \useasboundingbox(-4.2,-3.6)rectangle(41.2,34.5);
+ \fill[gray!42](0,0)rectangle(34.1,17.55);
+ \draw(0,17.55)--(34.1,17.55)--(34.1,0);
+ \draw[densely dashed](9.1,0)--(9.1,17.55);
+ \draw[->](-2.9,0)--(39.6,0)node[right]{$x$};
+ \draw[->](0,-2.5)--(0,29.15)node[left]{$y$};
+ \draw plot[domain=6.6:34.1,samples=65,variable=\t]({\t},{159.7/\t});
+ \draw plot[domain=30.25:39.5,samples=30,variable=\t]({\t},{598.46/\t});
+ \node[above]at(13.7,18.7){$z=xy$};\node[above left]at(9.1,17.55){$(z,1)$};
+ \node[above right]at(34.15,18.8){$(2,1)$};\node at(22.3,10.0){$D$};
+ \node[left]at(0,17.55){$1$};\node[below]at(9.1,0){$z$};\node[below]at(34.1,0){$2$};\node[below left]at(0,0){$O$};
+\end{tikzpicture}

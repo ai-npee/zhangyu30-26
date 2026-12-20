@@ -1,0 +1,21 @@
+% 原注曲面分割的法向量与z轴，原图无编号。
+\begin{tikzpicture}[x=.88mm,y=.84mm]
+ \path[use as bounding box](-10,-8.5)rectangle(40.5,28);
+ \draw[at arrow](0,0)--(-8,-8)node[at text,below]{\(x\)};
+ \draw[at arrow](0,0)--(25.5,0)node[at text,right]{\(y\)};
+ \draw[at arrow](0,0)--(0,21.45)node[at text,right]{\(z\)};
+ \node[at text,below left]at(0,0){\(O\)};
+ \begin{scope}[rotate around={21:(13,9.5)}]
+ \draw[ay ink](13,9.5)ellipse(12 and 5.85);
+ \draw[ay guide](1,9.5)arc[start angle=180,end angle=0,x radius=12,y radius=2.5];
+ \draw[ay ink](25,9.5)arc[start angle=0,end angle=-180,x radius=12,y radius=2.5];
+ \end{scope}
+ \coordinate(p)at(11,3.9);
+ \draw[at arrow](p)--(11,19.6)node[at text,above]{\((0,0,1)\)};
+ \draw[at arrow](p)--(6.35,-7.2)node[at text,below]{\(\BookAYVec n\)};
+ \node[at text,below right]at(11,2.55){\(P(x,y,z)\)};
+ \node[at text,anchor=west]at(26.85,10.6){拆分曲线 \(\Gamma\)};
+ \draw[ay ink](24.1,12.3)--(26.1,10.6);
+ \node[at text,anchor=west]at(24.2,23.9){曲面 \(\Sigma\)};
+ \draw[ay ink](20,17.3)--(24,23.0);
+\end{tikzpicture}

@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+\foreach \y in {0,-7.0,-16.3}{
+ \draw[adblue](0,\y)--(35.55,\y);
+ \draw[adblue](7.8,\y-1.7)arc[start angle=219,end angle=140,radius=2.56mm];
+ \draw[adblue](30.6,\y-1.7)arc[start angle=-40,end angle=39,radius=2.56mm];
+}
+\draw[adblue](19.6,0)--(19.6,1.35);
+\node[adblabel,below]at(19.6,-.3){$x_0$};
+\node[adblabel,left]at(0,0){\(x_0\) 在内部：};
+\draw[adblueaxis](10.1,2.73)--(17.63,2.73); \draw[adblueaxis](28.6,2.73)--(21,2.73);
+\draw[adblue,fill=white](7.5,-7.0)circle(.57mm)(31.1,-16.3)circle(.57mm);
+\draw[adblueaxis](22.6,-10.1)--(14.9,-10.1); \draw[adblueaxis](15.0,-19.83)--(22.8,-19.83);
+\node[adblabel,below]at(7.5,-8){$x_0$}; \node[adblabel,below]at(30.6,-16.5){$x_0$};
+\node[adblabel,right]at(37,-7){右极限};\node[adblabel,right]at(37,-16.3){左极限};
+\node[adblabel,left]at(-2.8,-11.5){\(x_0\) 在端点};
+\draw[adblue,decorate,decoration={brace,mirror,amplitude=.64mm}](-1.0,-16.3)--(-1.0,-7.0);
+\end{tikzpicture}

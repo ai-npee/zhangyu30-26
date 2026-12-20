@@ -1,0 +1,44 @@
+% Printed 85, physical 93. Dependence, independence; Theorem 1 proof opens here.
+\LinCanvasBegin{226}
+\BFRichline{6.65}{7.55}{145.35}{\BNBack{lin-rel}{\BNTerm{线性相关}}\quad 对于 \(m\) 个 \(n\) 维向量 \(\BNAlist{m}\)，
+ 若存在一组不全为零的数 \(k_1,k_2,\cdots,k_m\)，使得}
+\LTMath{77.26}{15.32}{\BNCombo{k}{m}=\BNZeroVec\text{，}}
+\LTLine{0}{23.26}{则称向量组 \(\BNAlist{m}\) \BNBack{lin-related}{线性相关}．}
+\LTLine{6.65}{30.89}{含有零向量或有成比例的向量的向量组必线性相关．}
+\LTLine{6.65}{37.83}{为了更好理解线性相关，即张成空间为 \(\BNZeroVec\) 这个概念，不妨设 \(k_i\ne0\)，于是}
+\LTMath{77.47}{46.82}{-k_i\BNAlpha i=k_1\BNAlpha1+\cdots+k_{i-1}\BNAlpha{i-1}+k_{i+1}\BNAlpha{i+1}+\cdots+k_m\BNAlpha m\text{，}}
+\LTLine{0}{57.68}{得}
+\LTMath{77.47}{57.51}{\BNAlpha i=-\frac{k_1}{k_i}\BNAlpha1-\cdots-\frac{k_{i-1}}{k_i}\BNAlpha{i-1}
+ -\frac{k_{i+1}}{k_i}\BNAlpha{i+1}-\cdots-\frac{k_m}{k_i}\BNAlpha m\text{，}}
+\BFRichline{0}{68.27}{152.02}{则称 \(\BNAlpha i\) 是由 \(\BNAlpha1,\cdots,\BNAlpha{i-1},\BNAlpha{i+1},\cdots,\BNAlpha m\)
+ 张成空间中的一个向量，即 \(\BNAlpha i\) 可被表示，亦即至少有一个向量可由}
+\LTLine{0}{75.47}{其他向量线性表示．}
+\LTLine{6.65}{83.17}{\(0\times\BNAlpha1+0\times\BNAlpha2+\cdots+1\times\BNZeroVec=\BNZeroVec\)，则含有零向量的向量组一定线性相关．}
+\LTLine{6.65}{91.00}{\(\BS\beta=k\BS\alpha\Rightarrow k\BS\alpha-\BS\beta=\BNZeroVec\)，则有成比例的向量的向量组线性相关．}
+
+\LTPen{24.40}{96.87}{更加重要}
+\LinBlueArrow(14.14,102.88)..controls(15.34,99.67)and(19.14,97.76)..(23.45,98.02);
+\BFRichline{6.65}{105.72}{145.35}{\BNBack{lin-independent}{\BNTerm{线性无关}}\quad
+ 若不存在不全为零的数 \(k_1,k_2,\cdots,k_m\)，使得 \(\BNCombo{k}{m}=\BNZeroVec\) 成立，则称向量组}
+\BFRichline{0}{113.82}{152.01}{\(\BNAlist{m}\) 线性无关；亦即\LinUnderline{只有当 \(k_1=k_2=\cdots=k_m=0\) 时，
+ 才有 \(\BNCombo{k}{m}=\BNZeroVec\) 成立}，则称}
+\LTLine{0}{122.17}{向量组 \(\BNAlist{m}\) 线性无关．}
+\LTPen{95.51}{118.05}{一个向量作为向量组的情形：\\[.55mm]
+ \BFPointSmall{1}如果 \(\BS\alpha=\BNZeroVec\)，叫作线性相关；\\[.55mm]
+ \BFPointSmall{2}如果 \(\BS\alpha\ne\BNZeroVec\)，叫作线性无关．}
+\LTLine{6.65}{129.46}{单个非零向量，两个不成比例的向量均线性无关．}
+\LTLine{6.65}{135.82}{向量组或线性相关或线性无关，二者必居其一且仅居其一．}
+\BFRichline{6.65}{142.10}{145.33}{向量组中不存在任何一个向量可由其他向量线性表示的情况，则向量组线性无关．如果一组向量线}
+\LTLine{0}{148.58}{性无关，说明这组向量没有一个是多余的，这些向量每一个都对它们张成的 \(n\) 维空间有贡献．}
+\LTLine{6.65}{155.24}{线性无关的向量张成空间，与这些向量线性相关的向量在张成的空间中．}
+\BNMinor{6.65}{161.35}{lin-depend-tests}{判别线性相关性的七大定理}
+\LTPen{59.12}{162.00}{\bookstar\enspace（不需要掌握证明）}
+\BFRichline{6.65}{174.13}{145.35}{\BNThm{1}向量组 \(\BNAlist{n}(n\ge2)\) 线性相关的充要条件是向量组中至少有一个向量可由其余的}
+\LTLine{0}{182.40}{\(n-1\) 个向量线性表示．}
+\BFNoteBG{0}{190.99}{152.04}{33.48}
+\BFNoteLimit{8.25}{198.27}{141.55}{\ZYThreeNoteBadge\enspace\BNProofLabel 先证必要性．设向量组
+ \(\BNAlist{n}(n\ge2)\) 线性相关，则存在 \(n\) 个不全为零的数}
+\BFNoteLine{2.13}{205.63}{\(k_1,k_2,\cdots,k_n\)，使得}
+\LTMath{73.54}{212.59}{\BNCombo{k}{n}=\BNZeroVec\text{．}}
+\BFNoteLine{8.75}{220.46}{不妨设 \(k_1\ne0\)，于是由向量的线性运算规则得}
+\LinCanvasEnd

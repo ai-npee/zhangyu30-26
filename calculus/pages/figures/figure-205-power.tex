@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=16.5mm,y=9.85mm,line cap=round,font=\fontsize{10bp}{11bp}\selectfont]
+ \draw[-{Stealth[length=1.6mm]},line width=.21mm](-.44,0)--(1.58,0)node[below left,inner sep=.30mm]{$x$};
+ \draw[-{Stealth[length=1.6mm]},line width=.21mm](0,-1.39)--(0,2.15)node[right,inner sep=.45mm]{$y$};
+ \node[below left,inner sep=.38mm]at(0,0){$O$};
+ \begin{scope}\clip(-.30,-1.45)rectangle(1.59,2.38);
+ \draw[line width=.23mm,domain=.001:1.75,variable=\r,samples=126,smooth] plot({\r},{pow(\r,\r)});
+ \end{scope}
+ \filldraw[fill=white,draw=black,line width=.20mm](0,1)circle(.57mm);
+ \draw[densely dashed,line width=.18mm]({exp(-1)},0)--({exp(-1)},{pow(exp(-1),exp(-1))});
+ \node[below,inner sep=.55mm]at({exp(-1)},0){$\dfrac1{\mathrm e}$};
+\end{tikzpicture}

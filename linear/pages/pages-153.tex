@@ -1,0 +1,70 @@
+% Printed 153, physical 161. True derivation following P and Lambda, two necessary/sufficient and two sufficient tests, plus steps/reconstruction.
+\LinCanvasBegin{226}
+\LTLine{0}{4.50}{则}
+\LTMathFit{58.15}{19.17}{87.34}{\BS A\BSixteenXiBasis=\BSixteenXiBasis\BSixteenLdiag\text{，}}
+\BThirteenMathInk{126.13}{4.45}{\BSixteenXiBasis^{-1}\BS A\BSixteenXiBasis=}
+\BThirteenMathInk{114.03}{19.37}{\BSixteenLdiag\text{，}}
+\LTPen{128.74}{17.78}{记住这个形式．}
+\LinBlueArrow(114.00,28.77)..controls(114.13,30.21)and(114.82,31.15)..(115.08,32.76);
+\LTPen{103.24}{33.79}{\(\lambda\)的位置与特征向量位置是对应的．}
+\LTPen{103.23}{40.52}{如 \(\BS A_{3\times3}\colon \lambda_1=\lambda_2=3,\ \lambda_3=7\)}
+\LinBlueArrow(115.26,44.15)--(115.26,47.36);
+\LinBlueArrow(121.00,44.15)--(121.00,47.36);
+\LinBlueArrow(130.31,44.15)--(130.31,47.36);
+\BThirteenMathInk{115.26}{49.68}{\BElevenXi1}
+\BThirteenMathInk{121.00}{49.68}{\BElevenXi2}
+\BThirteenMathInk{130.31}{49.68}{\BElevenXi3}
+\LTPen{104.45}{54.33}{\(\displaystyle\Rightarrow
+ [\BElevenXi1,\BElevenXi2,\BElevenXi3]^{-1}\BS A[\BElevenXi1,\BElevenXi2,\BElevenXi3]
+ =\BSixteenDiagThree{3}{3}{7}\text{，}\)}
+\LTPen{104.45}{68.99}{\(\displaystyle
+ [\BElevenXi3,\BElevenXi2,\BElevenXi1]^{-1}\BS A[\BElevenXi3,\BElevenXi2,\BElevenXi1]
+ =\BSixteenDiagThree{7}{3}{3}\text{．}\)}
+\LTLine{0}{41.10}{即}
+\LTMathFit{70.04}{40.97}{79.7}{[\BS A\BElevenXi1,\BS A\BElevenXi2,\ldots,\BS A\BElevenXi n]
+ =[\lambda_1\BElevenXi1,\lambda_2\BElevenXi2,\ldots,\lambda_n\BElevenXi n]\text{，}}
+\LTLine{0}{49.45}{也即}
+\LTMath{69.92}{49.56}{\BS A\BElevenXi i=\lambda_i\BElevenXi i,\ i=1,2,\ldots,n\text{．}}
+\LTLine{6.65}{57.58}{由 \(\BS P\) 可逆，则 \(\BElevenXi1,\BElevenXi2,\ldots,\BElevenXi n\) 线性无关．上述过程可逆，于是}
+\LTLine{6.65}{65.02}{\BSixteenMapBegin{diag-necessary}\BSixteenDiagClaim{1}
+ \(n\) 阶矩阵 \(\BS A\) 可相似对角化 \(\Leftrightarrow\) \(\BS A\) 有 \(n\) 个线性无关的特征向量．}
+\LTLine{6.65}{72.11}{由 \BSixteenPrev{b15-evec-multiplicity}{“三、2.(2)\bookpoint{1}”}，
+ \(k\) 重特征值 \(\lambda\) 至多只有 \(k\) 个线性无关的特征向量，得}
+\BFRichline{6.65}{79.41}{145.35}{\BSixteenDiagClaim{2}
+ \(n\) 阶矩阵 \(\BS A\) 可相似对角化 \(\Leftrightarrow\) \(\BS A\) 对应于每个 \(k_i\) 重特征值都有
+ \(k_i\) 个线性无关的特征向量．}
+\LTPen{20.69}{87.90}{单根特征值一定会有一个线性无关的特征向量，\\[.52mm]
+ 重根特征值线性无关的特征向量有可能小于重数}
+\LinBlueArrow(60.30,81.02)..controls(62.77,83.35)and(63.24,85.49)..(61.32,87.22);
+\LTPen{93.47}{86.51}{如 \(\BS A_{5\times5}\)，\quad \(\lambda_1=\lambda_2=7\)\hspace{11.85mm}
+ \(\lambda_3=\lambda_4=\lambda_5=2\)}
+\LinBlueArrow(124.71,81.15)..controls(126.81,83.38)and(126.74,84.36)..(125.33,86.13);
+\foreach \xx/\sub in {106.88/1,112.68/2,132.17/3,137.73/4,143.63/5}{
+ \LinBlueArrow(\xx,90.08)--(\xx,93.45);
+ \BThirteenMathInk{\xx}{95.24}{\BElevenXi\sub}}
+\LTPen{105.08}{99.01}{\(2=5-r(7\BFourteenEW-\BS A)\)\hspace{2.68mm}\(3=5-r(2\BFourteenEW-\BS A)\)}
+\BFRichline{6.65}{100.00}{97.10}{由 \BSixteenPrev{bel-eqn-b15-evec2}{“三、2.(2)\bookpoint{2}”}，
+ 对应于不同特征值的特征向量线性无关，得}
+\LTLine{6.65}{106.60}{\BSixteenMapBegin{diag-sufficient}\BSixteenDiagClaim{3}
+ \(n\) 阶矩阵 \(\BS A\) 有 \(n\) 个不同特征值 \(\Rightarrow\) \(\BS A\) 可相似对角化．}
+\LTLine{6.65}{113.46}{由下面的 \LinGo{b14-sec-diag-real-symmetric}{“六”} 可知：}
+\LTLine{6.65}{120.28}{\BSixteenDiagClaim{4}
+ \(n\) 阶矩阵 \(\BS A\) 为实对称矩阵 \(\Rightarrow\) \(\BS A\) 可相似对角化．}
+\BFRichline{6.65}{127.25}{145.35}{以上\BSixteenDiagCite{1}、\BSixteenDiagCite{2}为 \(\BS A\) 可相似对角化的%
+ \BSixteenMapBack{diag-necessary}{充要条件}；\BSixteenDiagCite{3}、\BSixteenDiagCite{4}为 \(\BS A\) 可相似对角化的%
+ \BSixteenMapBack{diag-sufficient}{充分条件}．}
+\BFifteenMinor{6.65}{133.92}{diag-steps}{\texorpdfstring{求可逆矩阵 \(\BS P\)，使得 \(\BS P^{-1}\BS A\BS P=\BSixteenLambda\)}{求可逆矩阵 P，使得 P⁻¹AP = Λ}}
+\LTLine{6.65}{145.09}{在已知 \(n\) 阶矩阵 \(\BS A\) 可相似对角化的条件下，其基本步骤如下．}
+\LTLine{6.65}{152.82}{\bookpoint{1}求 \(\BS A\) 的特征值 \(\lambda_1,\lambda_2,\ldots,\lambda_n\)．}
+\BFRichline{6.65}{160.82}{145.35}{\bookpoint{2}求 \(\BS A\) 的对应于特征值 \(\lambda_1,\lambda_2,\ldots,\lambda_n\)
+ 的线性无关的特征向量 \(\BElevenXi1,\BElevenXi2,\ldots,\BElevenXi n\)．}
+\LTLine{6.65}{176.54}{\bookpoint{3}令 \(\BS P=\BSixteenXiBasis\)，则 \(\displaystyle\BS P^{-1}\BS A\BS P=\BSixteenLambda=\BSixteenLdiag\)．}
+\BFRichline{6.65}{192.14}{145.35}{需要注意的是，\(\BS P\) 中特征向量 \(\BElevenXi i\) 与
+ \(\BSixteenLambda\) 中特征值 \(\lambda_i\) 对应，且 \(\BS P\) 没有唯一性．}
+\BFifteenMinor{6.65}{198.00}{diag-back-a}{\texorpdfstring{由特征值、特征向量反求 \(\BS A\)}{由特征值、特征向量反求 A}}
+\BFRichline{6.65}{210.54}{145.35}{若有可逆矩阵 \(\BS P\)，使得 \(\BS P^{-1}\BS A\BS P=\BSixteenLambda\)，
+ 则 \(\BS A=\BS P\BSixteenLambda\BS P^{-1}\)，这是反求 \(\BS A\) 的一个基本思路．}
+\BThirteenMathInk{76.72}{221.33}{[\BElevenXi1,\BElevenXi2]^{-1}\BS A[\BElevenXi1,\BElevenXi2]
+ =\LinMat{\lambda_1&\\&\lambda_2}\Rightarrow \BS A=
+ [\BElevenXi1,\BElevenXi2]\LinMat{\lambda_1&\\&\lambda_2}[\BElevenXi1,\BElevenXi2]^{-1}}
+\LinCanvasEnd

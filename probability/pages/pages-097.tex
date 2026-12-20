@@ -1,0 +1,50 @@
+% Finish 3.11; solution 3.12 and the first two paragraphs of 3.13.
+\bookbody{9.54}{21.35}
+\par $U_2V_2$的\probBNineTextLink{a311-product-text}{a311-product-table}{概率分布}为
+\vspace{3.65mm}
+\probwide{\input{pages/figures/p097-a311-product}}
+\end{probanswer}
+\vspace{1.75mm}
+\begin{probanswer}\probresetsteps
+\probAnswerStep{a312first}{q312first}当$x>0$时，有$\displaystyle f_X(x)=\int_x^{+\infty}\mathrm e^{-y}\,\mathrm dy=\mathrm e^{-x}$，
+所以$X$的边缘概率密度为
+\probDisplay{f_X(x)=\begin{probcompactcases}\mathrm e^{-x},&x>0,\\0,&\text{其他},\end{probcompactcases}}
+\vspace{.9mm}
+\par\noindent 这是指数分布$E(1)$．
+\vspace{4.7mm}
+\par 当$y>0$时，有$\displaystyle f_Y(y)=\int_0^y\mathrm e^{-y}\,\mathrm dx=y\mathrm e^{-y}$，
+所以$Y$的边缘概率密度为
+\probDisplay{f_Y(y)=\begin{probcompactcases}y\mathrm e^{-y},&y>0,\\0,&\text{其他}.\end{probcompactcases}}
+\vspace{2.9mm}
+\par\probAnswerStep{a312second}{q312second}因为$f_2(x,\ y)$的非零区域如
+ \probBNineTextLink{densityparab-text}{densityparab-fig}{图3-5}阴影部分所示，所以当$-1<x<1$时，有
+\vspace{1.0mm}
+\par\indent $\displaystyle f_X(x)=\int_0^{1-x^2}\frac54(x^2+y)\,\mathrm dy
+ =\frac54x^2(1-x^2)+\frac58(1-x^2)^2=\frac58(1-x^4)$，
+\par\noindent 所以$X$的边缘概率密度为
+\probDisplay{\hspace{-37.5mm}f_X(x)=\begin{probcompactcases}\dfrac58(1-x^4),&-1<x<1,\\0,&\text{其他}.\end{probcompactcases}}
+\probFloatArtTight{121.2mm}{113.1mm}{48.0mm}{pages/figures/p097-density-parabola}
+ {\probfigurelabel{densityparab-fig}{densityparab-text}}
+\vspace{3.5mm}
+\par 又因为当$0<y<1$时，有
+\probDisplay{\begin{aligned}[t]f_Y(y)&=\int_{-\sqrt{1-y}}^{\sqrt{1-y}}\frac54(x^2+y)\,\mathrm dx
+   =\left.\frac5{12}x^3\right|_{-\sqrt{1-y}}^{\sqrt{1-y}}+\frac52y\sqrt{1-y}\\[3.45mm]
+   &=\frac56\sqrt{1-y}(1+2y),\end{aligned}}
+\vspace{3.55mm}
+\par\noindent 所以$Y$的边缘概率密度为$\displaystyle
+ f_Y(y)=\begin{probcompactcases}\dfrac56\sqrt{1-y}(1+2y),&0<y<1,\\0,&\text{其他}.\end{probcompactcases}$
+\end{probanswer}
+\vspace{4.1mm}
+\begin{probanswer}\probresetsteps
+\probAnswerStep{a313first}{q313first}$f(x,\ y)$的非零区域如\probBNineTextLink{lenssource-a}{lensgraph-a}{图3-6(a)}阴影部分所示．
+\vspace{1.05mm}
+\par 由$k\displaystyle\int_0^1\mathrm dx\int_{x^2}^x\mathrm dy=k\int_0^1(x-x^2)\,\mathrm dx=\dfrac{k}{6}=1$，解得$k=6$．
+\vspace{4.7mm}
+\par\probAnswerStep{a313second}{q313second}$f(x,\ y)$的非零区域与$x>\dfrac12$的交集如
+ \probBNineTextLink{lenssource-b}{lensgraph-b}{图3-6(b)}阴影部分所示，所以
+\vspace{4.65mm}
+\probDisplay{P\left\{X>\frac12\right\}=6\int_{\frac12}^1\mathrm dx\int_{x^2}^x\mathrm dy
+ =6\int_{\frac12}^1(x-x^2)\,\mathrm dx
+ =\left.6\left(\frac12x^2-\frac13x^3\right)\right|_{\frac12}^1
+ =\frac12\text{．}}
+% The y-side probability and Fig. 3-6 are printed on 98.

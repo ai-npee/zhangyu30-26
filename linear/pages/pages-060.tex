@@ -1,0 +1,69 @@
+% Printed 60, physical 68. Section five and the worked row/column multiplication diagrams.
+\LinCanvasBegin{226}
+\BSMain{0}{17.92}{elem}{初等变换与初等矩阵}
+\LTOriginalQRMark{134.5}{6.08}
+\LTPen{53.73}{4.89}{矩阵作用在一个向量或者一个矩阵上，相当于一个对应法\\
+ 则．这个对应法则，在代数学里是怎样提出来的呢？实际\\
+ 上，就像高等数学里学初等函数一样．初等函数是由基本初\\
+ 等函数（如常函数，三角函数，幂函数，对数函数，指数\\
+ 函数，反三角函数）经过有限次的四则运算或有限次的函\\
+ 数复合所构成，并可以用一个解析式表示的函数．那么，初\\
+ 等变换就是代数学里的对应法则，它也有最基本的三种初\\
+ 等变换．}
+\LinBlueArrow(40.05,17.92)..controls(43.86,14.48)and(48.36,13.04)..(52.91,14.36);
+\BSMinor{6.65}{34.43}{elem-trans}{初等变换}
+\LTLine{6.65}{46.48}{(1) 一个非零常数乘矩阵的某一行（列）；}
+\LTLine{6.65}{52.93}{(2) 互换矩阵中某两行（列）的位置；}
+\LTLine{6.65}{59.33}{(3) 将矩阵的某一行（列）的 \(k\) 倍加到另一行（列）．}
+\BFRichline{6.65}{65.85}{145.3}{以上三种变换称为\textbf{矩阵的初等行（列）变换}，且分别称为倍乘、互换、倍加初等行（列）变换．}
+\BFNoteBG{0}{70.4}{152.15}{22.10}
+\BFNoteLimit{8.25}{76.43}{142.09}{\ZYThreeNoteBadge\enspace 不要把矩阵的初等变换与矩阵的运算相混，也不要与行列式的性质、运算相混．要掌握矩}
+\BFNoteLimit{2.15}{82.44}{147.8}{阵的初等变换，应能熟练地用来求秩（行、列变换可混用），求逆矩阵（只用行或只用列变换），求}
+\BFNoteLine{2.15}{88.63}{线性方程组的解（只能用行变换）．}
+\LTLine{6.65}{100.80}{\bookstar\,\bookstar\,\bookstar}
+\BSMinor{17.94}{97.50}{elem-def}{初等矩阵的定义}
+\LTPen{112.65}{94.10}{作用在任何向量上，等于}
+\LTPen{112.65}{98.19}{无作用．如 \(\displaystyle\LinMat{1&0\\0&1}\LinMat{1\\1}=\LinMat{1\\1}\)}
+\LinBlueArrow(17.56,106.28)..controls(40.84,103.42)and(93.58,99.03)..(111.80,101.14);
+\LTLine{6.65}{109.66}{由\LinUnderline{单位矩阵}经过一次初等变换得到的矩阵称为
+ \LinUnderline{\BSInlineMap{elem-matrix}{\textbf{初等矩阵}}}．以3阶矩阵为例．}
+\LTPen{71.99}{114.15}{用它去作变换}
+\LinBlueArrow(81.75,110.65)..controls(83.23,111.68)and(81.67,113.88)..(81.21,113.10);
+\LTLine{6.65}{122.31}{(1) \(\displaystyle\BS E_2(k)=\LinMat{1&0&0\\0&k&0\\0&0&1}\)，
+ \(\BSId\) 的第2行（或第2列）乘 \(k\) 倍，称为倍乘初等矩阵．}
+\BFRichline{6.65}{135.65}{145.3}{定义：\(\BS E_i(k)(k\ne0)\) 表示单位矩阵 \(\BSId\) 的第 \(i\) 行（或第 \(i\) 列）乘以非零常数 \(k\) 所得的初等矩阵．}
+\LTLine{6.65}{145.79}{\LTDemoPlain\enspace\bookpoint{1}}
+\LTMath{72.41}{145.68}{\BFTightMat{bs-e1a}{4.10}{1\&0\\0\&2\\}{}
+ \BFTightMat{bs-e1b}{4.10}{1\\1\\}{\LTFrame{bs-e1b-2-1}{bs-e1b-2-1}}
+ =\BFTightMat{bs-e1c}{4.10}{1\\2\\}{\LTFrame{bs-e1c-2-1}{bs-e1c-2-1}}\text{，}}
+\foreach \ax/\bx/\m in {60.45/69.45/f,70.19/73.35/{(x)},77.58/82.0/y}{
+ \pgfmathsetmacro{\bscenter}{(\ax+\bx)/2}
+ \LTPencil{\ax,150.60}{\bx,150.60}\LTArrow{\bscenter,150.81}{\bscenter,152.20}
+ \node[anchor=north,text=LinR3Pen,inner sep=0pt]at(\bscenter,153.17){\(\m\)};}
+\LTPen{83.9}{153.13}{将向量第2行，即第2个元素乘以 \(2\)}
+\LTLine{6.65}{165.56}{\bookpoint{2}}
+\LTMath{72.16}{165.02}{%
+ \BFTightMat{bs-e2a}{4.10}{1\&0\\0\&2\\}{\LTFrame{bs-e2a-1-1}{bs-e2a-2-2}}
+ \BFTightMat{bs-e2b}{4.10}{1\&1\\1\&1\\}{\LTFrame{bs-e2b-2-1}{bs-e2b-2-2}}
+ =\BFTightMat{bs-e2c}{4.10}{1\&1\\2\&2\\}{\LTFrame{bs-e2c-2-1}{bs-e2c-2-2}}\text{，}}
+\LTPen{30.70}{154.50}{乘在左边是行变换}
+\LinBlueArrow(54.60,161.62)..controls(50.98,161.55)and(48.39,159.99)..(48.69,157.65);
+\LinBlueArrow(67.95,170.30)..controls(72.78,172.23)and(79.38,171.56)..(80.60,168.78);
+\LinBlueArrow(71.55,170.10)..controls(74.82,172.70)and(80.38,172.33)..(85.30,169.45);
+\LTPen{69.73}{173.69}{将矩阵的第2行，即两个列向量的第2个元素乘以 \(2\)}
+\LTLine{6.65}{185.55}{\bookpoint{3}}
+\LTMath{73.00}{184.84}{%
+ \BFTightMat{bs-e3a}{4.10}{1\&1\\1\&1\\}{\LTFrame{bs-e3a-1-2}{bs-e3a-2-2}}
+ \BFTightMat{bs-e3b}{4.10}{1\&0\\0\&2\\}{\LTFrame{bs-e3b-1-1}{bs-e3b-2-2}}
+ =\BFTightMat{bs-e3c}{4.10}{1\&2\\1\&2\\}{\LTFrame{bs-e3c-1-2}{bs-e3c-2-2}}\text{．}}
+\LTPen{35.16}{173.91}{乘在右边是列变换}
+\LinBlueArrow(67.41,179.84)..controls(65.7,177.17)and(63.55,175.39)..(60.94,175.39);
+\LTPen{93.76}{186.72}{将矩阵的第2列乘以 \(2\)}
+\LinBlueArrow(63.05,189.12)..controls(67.82,192.4)and(78.71,192.17)..(83.80,189.64);
+\LinBlueArrow(82.78,190.55)..controls(87.76,193.00)and(98.63,193.17)..(102.95,189.86);
+\BFRichline{6.65}{196.18}{145.3}{(2) 对 \(n\) 阶矩阵 \(\BS A\) 进行初等行变换，相当于在矩阵 \(\BS A\) 的左边乘相应的初等矩阵．同样，对 \(\BS A\) 进行初}
+\LTLine{0}{202.52}{等列变换，相当于在矩阵 \(\BS A\) 的右边乘相应的初等矩阵．}
+\LTLine{6.65}{215.12}{(3) \(\displaystyle\BS E_{12}=\LinMat{0&1&0\\1&0&0\\0&0&1}\)，
+ \(\BSId\) 的第1，2行（或第1，2列）互换，称为互换初等矩阵．}
+\BFRichline{6.65}{228.06}{145.3}{定义：\(\BS E_{ij}\) 表示单位矩阵 \(\BSId\) 交换第 \(i\) 行与第 \(j\) 行（或交换第 \(i\) 列与第 \(j\) 列）所得的初等矩阵．}
+\LinCanvasEnd

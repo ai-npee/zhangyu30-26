@@ -1,0 +1,54 @@
+% 核心计算原印 61，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{61}{17.3}{3.10}
+\def\BookBNGapRatio{1.12}
+ \BookBNAt{44.6}{=\frac1c\BookBNF{(\tan cx)}{a^2\tan^2cx+(a^2+b^2)}
+   =\frac1{(a^2+b^2)c}\BookBNF{(\tan cx)}{\frac{a^2}{a^2+b^2}\tan^2cx+1}}
+ \BookBNG{3.65}
+ \BookBNAt{44.6}{=\frac1{(a^2+b^2)c}\int
+ \frac{\frac{\BookBNrP}{a}\BookBNd\BookBNp{\frac{a}{\BookBNrP}\BookBNt}}
+      {\BookBNp{\frac{a}{\BookBNrP}\BookBNt}^2+1}}
+ \BookBNG{3.65}
+ \BookBNAt{44.6}{=\frac1{ac\BookBNrP}\arctan\frac{a\BookBNt}{\BookBNrP}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBNG{5.25}
+\BookBNThreeDigitAnswer{102}
+ 当 \(a^2>b^2\) 时，\par
+ \BookBNG{3.75}
+ \BookBNAt{22.3}{\BookBNorig=\BookBNI{\frac{\sec^2cx}{a^2\sec^2cx-b^2}}
+ =\BookBNI{\frac{\sec^2cx}{a^2(\tan^2cx+1)-b^2}}
+ =\BookBNExit{g03-102}{\frac1c\BookBNF{(\tan cx)}{a^2\tan^2cx+(a^2-b^2)}}}
+\def\BookBNGapRatio{2.015}
+ \BookBNAt{31.5}{\BookBNEnter{g03-102}{=\frac1{c(a^2-b^2)}}\BookBNF{(\tan cx)}{\frac{a^2}{a^2-b^2}\tan^2cx+1}
+ =\frac1{c(a^2-b^2)}\int
+ \frac{\frac{\BookBNrM}{a}\BookBNd\BookBNp{\frac{a}{\BookBNrM}\BookBNt}}
+      {\BookBNp{\frac{a}{\BookBNrM}\BookBNt}^2+1}}
+ \BookBNG{2.60}
+ \BookBNAt{31.5}{=\frac1{ac\BookBNrM}\arctan\frac{a\BookBNt}{\BookBNrM}+C\text{；}}
+ \BookBNG{2.40}
+ \BookBNT{当 \(a^2<b^2\) 时，}
+ \BookBNG{2.80}
+ \BookBNAt{26.0}{\BookBNorig=\BookBNF{x}{(a-b\cos cx)(a+b\cos cx)}
+  =\frac1{2a}\BookBNp{\mkern5mu\BookBNMark{s102-i1}{\BookBNF{x}{a-b\cos cx}}\mkern8mu
+    +\mkern8mu\BookBNMark{s102-i2}{\BookBNF{x}{a+b\cos cx}}\mkern5mu}\text{，}}
+ \begingroup
+ \renewcommand\BookBNOvalLabel[2]{\BookNOverlay{%
+  \draw[draw=bookline,line width=.48pt]let \p1=(bn-#1.north east),\p2=(bn-#1.south west),
+   \n1={.5*(\x1-\x2)+1.70mm},\n2={.5*(\y1-\y2)+3.20mm}in (bn-#1.center)ellipse[x radius=\n1,y radius=\n2];
+  \node[bn note,anchor=north]at([yshift=-5.10mm]bn-#1.south){#2};}}
+ \BookBNOvalLabel{s102-i1}{\(I_1\)}\BookBNOvalLabel{s102-i2}{\(I_2\)}
+ \endgroup
+ \BookBNG{6.15}
+ \BookBNWhere{其中}{34.6}{I_2=\frac1c\BookBNMark{s102-i2-86}{\BookBNF{(cx)}{a+b\cos cx}}
+  =\frac1{c\BookBNrN}\ln\BookBNAb{\frac{\BookBNrN\tan\BookBNhm+a+b}{\BookBNrN\tan\BookBNhm-a-b}}+C_1\text{，}}
+ \BookBNCite{s102-i2-86}{086}{86}{north}{7.8}{4.10}{76}{169}
+ \BookBNG{4.70}
+ \BookBNAt{34.6}{I_1=\frac1c\BookBNMark{s102-i1-86}{\BookBNF{(cx)}{a+(-b)\cos cx}}
+  =\frac1{c\BookBNrN}\ln\BookBNAb{\frac{\BookBNrN\tan\BookBNhm+a-b}{\BookBNrN\tan\BookBNhm-a+b}}+C_2\text{．}}
+ \BookBNCite{s102-i1-86}{086}{86}{north}{4.0}{4.28}{72}{169}
+ \BookBNG{3.45}
+ \BookBNWhere{\hspace{\parindent}故}{19.9}{\BookBNorig=\frac1{2a}(I_1+I_2)
+ =\frac1{2ac\BookBNrN}\BookBNp{\ln\BookBNAb{\frac{\BookBNrN\tan\BookBNhm+a+b}{\BookBNrN\tan\BookBNhm-a-b}}
+ +\ln\BookBNAb{\frac{\BookBNrN\tan\BookBNhm+a-b}{\BookBNrN\tan\BookBNhm-a+b}}}+C}
+ \BookBNG{3.45}
+ \BookBNAt{28.5}{=\frac1{2ac\BookBNrN}\ln\BookBNAb{\frac{a\BookBNt-\BookBNrN}{a\BookBNt+\BookBNrN}}+C\text{．}}
+\end{bookBJIntegralAnswer}

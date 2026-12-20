@@ -1,0 +1,68 @@
+% Source page: pages-357.
+\BookAEPage{357}{19.05}{.28}{17.85}
+\BookAEConcept{可微}{differentiability}
+\BookAEGap{3.7}
+先看一个引例．如\BookADFig{13}{005}所示，设矩形的长和宽分别为 \(x\) 和 \(y\)，则此矩形的面积为 \(S=xy\)．\par
+\BookAEGap{1.65}
+若 \(x,y\) 分别增长 \(\Delta x,\Delta y\)，则该矩形面积的增量为\par
+\BookAEGap{5.3}
+\BookAEEq{\Delta S=(x+\Delta x)(y+\Delta y)-xy
+ =\BookABMathMark{ae357combo}{\BookAEBoxMark{ae357Sy}{y}\Delta x+\BookAEBoxMark{ae357Sx}{x}\Delta y}+\Delta x\Delta y\text{．}}
+\BookABArrow{ae357Sy}{north west}{-4.45}{4.0}{south east}{149}{-28}{\(S_x'=y\)}
+\BookABArrow{ae357Sx}{north west}{-2.3}{4.5}{south east}{135}{-25}{\(S_y'=x\)}
+\BookABArrow{ae357combo}{south}{0}{-4.65}{north}{270}{87}{\(A\Delta x+B\Delta y\)：是 \(\Delta x,\Delta y\) 的一个线性组合}
+\BookAEGap{5.2}
+\noindent\BookIAlignedRow[\parindent]{上式右端由两部分组成：一部分是 \(y\Delta x+x\Delta y\)，它是关于 \(\Delta x,\Delta y\) 的线性函数；另一部分是
+ \(\BookAEBoxMark{ae357error}{\Delta x\Delta y}\)，因为}\par
+\BookNOverlay{\node[abinklabel,anchor=north]at([xshift=155.0mm,yshift=-75.25mm]current page.north west){误差};}
+\BookAEGap{5.65}
+\noindent\BookIAlignedRow[24.5mm]{\scalebox{.855}[1]{\(\displaystyle
+ \BookAEDLim\frac{\Delta x\Delta y}{\BookAEBoxMark{ae357rho}{\sqrt{(\Delta x)^2+(\Delta y)^2}}}
+ \BookABMathMark{ae357le}{\leqslant}\BookAEDLim\frac{\dfrac{(\Delta x)^2+(\Delta y)^2}2}{\sqrt{(\Delta x)^2+(\Delta y)^2}}
+ =\BookAEDLim\frac{\sqrt{(\Delta x)^2+(\Delta y)^2}}2=0\text{，}\)}}\par
+\BookABArrow{ae357le}{north west}{-6.55}{7.5}{south east}{114}{-22}{\(\displaystyle |ab|\leqslant\frac{a^2+b^2}2\)}
+\BookNOverlay{%
+ \node[abinklabel,anchor=north west](ae357distance)at([xshift=18.5mm,yshift=-84.15mm]current page.north west)
+  {\(\begin{aligned}&(x_0+\Delta x,y_0+\Delta y)\\&\text{与 }(x_0,y_0)\text{ 的距离}\end{aligned}\)};
+ \draw[abarrow](ae357rho.south west)to[out=-173,in=-26](ae357distance.south east);
+ \node[inner sep=0pt,anchor=north east]at([xshift=-13.7mm,yshift=-77.9mm]current page.north east){\BookAESideFig{005}{increment-rectangle}{33.1}};}
+\BookAEGap{2.40}
+\noindent 所以当 \(\Delta x\to0,\Delta y\to0\) 时，\(\Delta x\Delta y\) 是比 \(\rho=\sqrt{(\Delta x)^2+(\Delta y)^2}\) 高阶的无穷小量，即\par
+\BookAEGap{1.45}
+\BookAEEq{\Delta S=y\Delta x+x\Delta y+o(\rho)(\rho\to0)\text{．}}
+\BookAEGap{1.15}
+\(y\Delta x+x\Delta y\) 是 \(\Delta S\) 的主要部分，\(o(\rho)\) 是 \(\Delta S\) 与主要部分 \(y\Delta x+x\Delta y\) 之间的误差，
+ 称 \(y\Delta x+x\Delta y\) 为函数 \(S=xy\) 在点 \((x,y)\) 处的全微分．\par
+\BookAEGap{9.6}
+\BookIPartStart
+\BookAEPart{part-l13-diff-definition}{定义．}
+\BookAEGap{.80}
+设函数 \(z=f(x,y)\) 在点 \((x,y)\) 的某实心邻域内有定义，若 \(z=f(x,y)\) 在该点的\BookABUnder{ae357whole}{全增量}\par
+\BookABArrow{ae357whole}{north east}{-7.2}{10.4}{south east}{109}{-45}{\(\begin{aligned}
+ &\text{对比一元函数 }y=f(x)\\
+ &\Delta y=f(x+\Delta x)-f(x)\BookAELabelMath{}{9.2mm}{可微时} A\cdot\Delta x+o(\Delta x)\text{．}\\
+ &\text{记 }\mathrm dy=A\cdot\Delta x=A\,\mathrm dx,\ A=f'(x)
+ \end{aligned}\)}
+\BookAEGap{1.05}
+\BookAEEq{\Delta z=f(x+\Delta x,y+\Delta y)-f(x,y)}
+\BookAEGap{.60}
+\noindent 可表示为\par
+\BookAEGap{.90}
+\BookAEEq{\Delta z=A\Delta x+B\Delta y+o(\rho)\text{，}}
+\BookAEGap{1.15}
+\noindent 其中 \(A,B\) 仅与点 \((x,y)\) 有关，而与 \(\Delta x,\Delta y\) 无关；
+ \(\rho=\sqrt{(\Delta x)^2+(\Delta y)^2}\)，且当 \(\Delta x\to0,\Delta y\to0\) 时，
+ \(o(\rho)\) 为 \(\rho\) 的高阶无穷小，则称函数 \(z=f(x,y)\) 在点 \((x,y)\) 处\textbf{可微分}，
+ 并称 \(A\Delta x+B\Delta y\) 为函数 \(z=f(x,y)\) 在点 \((x,y)\) 处的全微分，记为\par
+\BookAEGap{.80}
+\BookAEEq{\mathrm dz=A\Delta x+B\Delta y=A\,\mathrm dx+B\,\mathrm dy\text{．}}
+\BookAEGap{.75}
+\BookAEPart{part-l13-diff-necessary}{可微的必要条件．}
+\BookAEGap{.75}
+若函数 \(z=f(x,y)\) 在点 \((x,y)\) 处可微，则该函数在该点处的偏导数必存在，且\par
+\BookAEGap{.75}
+\BookAEEq{A=\BookAEPd zx,\ B=\BookAEPd zy\text{．}}
+\BookAEGap{.80}
+由此可得，若函数 \(z=f(x,y)\) 在点 \((x,y)\) 处可微，则全微分可记为
+ \(\displaystyle\mathrm dz=\BookAEPd zx\,\mathrm dx+\BookAEPd zy\,\mathrm dy\)．\par
+

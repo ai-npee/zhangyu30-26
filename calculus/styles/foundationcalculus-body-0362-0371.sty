@@ -1,0 +1,56 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0362-0371}[2026/12/19 Editable original folios 362--371]
+\RequirePackage{foundationcalculus-body-0332-0341}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{arrows.meta,calc}
+\newcommand\BookAFPage[3]{\BookVPage{#1}{#2}{#3}{18.15}}
+\newcommand\BookAFG[1]{\BookACG{#1}}
+\newcommand\BookAFM[1]{\BookACM{#1}}
+\newcommand\BookAFD[1]{\BookACD{#1}}
+\newcommand\BookAFLead[2]{\BookZZMathLead{#1}{#2}}
+\newcommand\BookAFP[2]{\dfrac{\partial#1}{\partial#2}}
+\newcommand\BookAFR[2]{\dfrac{\mathrm d#1}{\mathrm d#2}}
+\newcommand\BookAFV[2]{\left.#1\right|_{#2}}
+\newcommand\BookAFBlue[1]{\BookACBlue{#1}}
+\newcommand\BookAFInkRow[2]{\BookZZInkRow{#1}{#2}}
+\newcommand\BookAFInkMark[2]{\BookNMark{#1}{#2}}
+\newcommand\BookAFUM[2]{\BookACUnderline{#1}{#2}}
+\newcommand\BookAFBox[2]{\BookACBox{#1}{#2}}
+\newcommand\BookAFArrow[7]{\BookACArrow{#1}{#2}{#3}{#4}{#5}{#6}{#7}}
+\newcommand\BookAFArt[1]{\input{assets/multi-derivative-362-371/#1.tex}}
+\newcommand\BookAFSub[2]{\BookQMinor{#1}{minor-l13-#2}{map-l13-#2}}
+\newcommand\BookAFSubTagged[3]{\BookAFSub{\texorpdfstring{\BookAFInkMark{#3}{#1}}{#1}}{#2}}
+\newcommand\BookAFStarMajor[2]{\par\refstepcounter{booksubheading}\label{section-l13-#2}%
+ \bookmark[level=1,dest=\@currentHref]{#1}\noindent
+ \BookStar\BookStar\BookStar\begin{tikzpicture}[baseline=(h.base)]
+ \node[anchor=base west,fill=bookfaint,draw=bookline,rounded corners=.55mm,text=bookteal,
+  font=\bookhei\fontsize{11.6bp}{13bp}\selectfont,inner ysep=.68mm,inner xsep=1.20mm](h)at(5.25mm,0)
+  {\BookNRef{map-l13-#2}{#1}};
+ \node[anchor=east,fill=bookblue,text=white,inner xsep=.75mm,inner ysep=.60mm,minimum width=5.8mm,
+  font=\bookkai\fontsize{12.1bp}{14bp}\selectfont](as)at([xshift=.1mm]h.west){\chinese{booksubheading}};
+ \fill[bookblue](as.south west)--++(0,-.70mm)--(as.south)--([yshift=-.70mm]as.south east)--(as.south east)--cycle;
+ \end{tikzpicture}\par}
+\newcommand\BookAFThm[2]{\phantomsection\label{#1}%
+  \bookmark[level=3,dest=\@currentHref]{#2}\textbf{#2}\hspace{.91em}}
+\newcommand\BookAFClue[2]{\mathord{\vcenter{\hbox{\BookAFArt{#1}}}}\hspace{#2}}
+\newcommand\BookAFChoicesFour[5]{\par\noindent\hspace*{2em}%
+ \makebox[\dimexpr\linewidth-2em\relax][l]{%
+ \makebox[.245\dimexpr\linewidth-2em\relax][l]{\BookACChoice{#1}{A}{#2}}%
+ \makebox[.245\dimexpr\linewidth-2em\relax][l]{\BookACChoice{#1}{B}{#3}}%
+ \makebox[.245\dimexpr\linewidth-2em\relax][l]{\BookACChoice{#1}{C}{#4}}%
+ \makebox[.245\dimexpr\linewidth-2em\relax][l]{\BookACChoice{#1}{D}{#5}}}\par}
+\newcounter{bookaflagrangestep}[bookminor]
+\newcommand\BookAFStep[1]{\refstepcounter{bookaflagrangestep}\label{part-l13-lagrange-step-#1}%
+ \BookCirc{\arabic{bookaflagrangestep}}\ignorespaces}
+\newcommand\BookAFFormulaStar[2]{{\def\BookACLocalEqMark{(*)}\BookACEqFolio{#1}{#2}}}
+% p362 alone only: close the true 361 example and solution without inventing
+% a second badge, label, title or duplicate counter. Not executed by page input.
+\newcommand\BookAFClaimSolution{\begingroup\def\@currenvir{bookexample}%
+ \begingroup\def\@currenvir{booksolution}}
+\tikzset{afpath/.style={draw=black!92,line width=.20mm,line cap=round,line join=round},
+ afpathblue/.style={afpath,draw=bookteal},
+ afarrow/.style={afpathblue,-{Stealth[length=1.55mm,width=1.15mm]}},
+ afguide/.style={afpathblue,loosely dashed,line width=.15mm},
+ aflabel/.style={inner sep=.14mm,font=\fontsize{8.1bp}{9.3bp}\selectfont,text=black},
+ afblabel/.style={aflabel,text=bookteal,font=\bookkai\fontsize{8.0bp}{9.5bp}\selectfont}}
+\endinput

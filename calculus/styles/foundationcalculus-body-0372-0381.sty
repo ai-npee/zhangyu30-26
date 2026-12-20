@@ -1,0 +1,54 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0372-0381}[2026/12/19 Editable original folios 372--381]
+\RequirePackage{foundationcalculus-body-0352-0361}
+\RequirePackage{foundationcalculus-body-0362-0371}
+\RequirePackage{zy30-transform-equals}
+\newcommand\BookAGPage[4]{\BookAEPage{#1}{#2}{#3}{#4}}
+\newcommand\BookAGG[1]{\BookAEGap{#1}}
+\newcommand\BookAGM[1]{\BookAEEq{#1}}
+\newcommand\BookAGP[2]{\BookAEPd{#1}{#2}}
+\newcommand\BookAGPP[2]{\BookAESecond{#1}{#2}}
+\newcommand\BookAGD[2]{\frac{\mathrm d#1}{\mathrm d#2}}
+\newcommand\BookAGAt[2]{\left.#1\right|_{#2}}
+\newcommand\BookAGN[2]{\BookAENoteSpace{#1}{#2}}
+\newcommand\BookAGMath[1]{\(\displaystyle#1\)}
+\newcommand\BookAGLeft[2]{\BookAELeft{#1}{#2}}
+\newcommand\BookAGArt[1]{\input{art/l13-ag-#1.tex}}
+\newcommand\BookAGStage[2]{\BookAFSubTagged{#1}{#2}{ag-title-#2}}
+\newcommand\BookAGPrompt[2]{\BookABPrompt{#1}{#2}}
+\newcommand\BookAGFit[2]{\noindent\BookIAlignedRow[#1mm]{#2}\par}
+\newcommand\BookAGPractice{\par\phantomsection\label{l13-practice-unit}%
+ \bookmark[level=1,dest=\@currentHref]{基础习题精练}{\advance\linewidth by-.85pt\BookFExerciseBand{基础习题精练}}}
+\newcommand\BookAGQuestions{\BookFPracticeHeading{l13-questions}{习题}{l13-answers}}
+\newcommand\BookAGAnswers{\BookFPracticeHeading{l13-answers}{解答}{l13-questions}}
+\newcommand\BookAGMethod[2]{\phantomsection\label{method-l13-#1}\textbf{方法#2}\hspace{.72em}\ignorespaces}
+\newcommand\BookAGPinRight[3]{\BookNOverlay{%
+ \node[inner sep=.2pt,anchor=east]at([xshift=-15.8mm]current page.east|-#1.center){\phantomsection\label{#2}#3};}}
+\newcommand\BookAGEqCircle[3]{\BookAGPinRight{#1}{#2}{\BookCirc{#3}}}
+\newcommand\BookAGCircleRef[2]{\BookABRef{#1}{\BookCirc{#2}}}
+\newcommand\BookAGAbsolute[4]{\BookNOverlay{\node[inner sep=0pt,anchor=#3](#4-art)
+  at([xshift=#1mm,yshift=-#2mm]current page.north west){\BookAGArt{#4}};}}
+\makeatletter
+\NewDocumentEnvironment{bookAGquestion}{m}{\par\refstepcounter{bookpractproblem}\label{exr-l13-#1}%
+ \bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}%
+ \def\BookAGItem{#1}\indent\textbf{\BookABRef{ans-l13-#1}{\thebookpractproblem}}\hspace{.83em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookAGanswer}{m o}{\par\refstepcounter{bookpractanswer}\label{ans-l13-#1}%
+ \bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}\def\BookAGItem{#1}%
+ \indent\textbf{\BookABRef{exr-l13-#1}{\thebookpractanswer}}\hspace{.83em}%
+ \IfValueT{#2}{#2\hspace{.80em}}\textbf{解}\hspace{.83em}\ignorespaces}{\par}
+\@namedef{BookAGOpt@001@C}{1}\@namedef{BookAGOpt@002@D}{1}\@namedef{BookAGOpt@003@B}{1}
+\@namedef{BookAGOpt@004@B}{1}\@namedef{BookAGOpt@005@D}{1}
+\newcommand\BookAGOption[2]{\phantomsection\label{exr-l13-\BookAGItem-#1}%
+ \@ifundefined{BookAGOpt@\BookAGItem @#1}{(#1)}{\BookABRef{ans-l13-\BookAGItem}{(#1)}}\,#2}
+\makeatother
+\newcommand\BookAGOptionBack[2]{\BookABRef{exr-l13-#1-#2}{(#2)}}
+\newcommand\BookAGOptionsFour[4]{%
+ \par\noindent\hspace*{\parindent}%
+ \makebox[.243\linewidth][l]{\BookAGOption A{#1}}%
+ \makebox[.243\linewidth][l]{\BookAGOption B{#2}}%
+ \makebox[.243\linewidth][l]{\BookAGOption C{#3}}%
+ \BookAGOption D{#4}\par}
+\newcommand\BookAGOptPair[4]{\par\noindent\hspace*{\parindent}%
+ \makebox[.488\linewidth][l]{\BookAGOption{#1}{#2}}\BookAGOption{#3}{#4}\par}
+\endinput
+

@@ -1,0 +1,18 @@
+% 图17-3：圆锥交线 Γ 及 xOy 面灰填充投影。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,0)rectangle(35.4,26.15);
+ \coordinate(o)at(11.25,7.6);
+ \draw[au axis](o)--(34.55,7.6)node[au blacktext,below left]{\(x\)};
+ \draw[au axis](o)--(27.8,21.0)node[au blacktext,above right=-.12mm]{\(y\)};
+ \draw[au axis](11.25,20.13)--(11.25,25.9)node[au blacktext,right]{\(z\)};
+ \draw[au faint](o)--(11.25,20.13);
+ \draw[au black](11.25,20.62)ellipse(10.59 and 1.68);
+ \draw[au black](.66,20.62)--(o)--(21.84,20.62)--(21.84,7.61);
+ \draw[fill=black!22,au black](16.54,7.61)ellipse(5.31 and 1.97);
+ \draw[au faint](o)--(21.84,7.61);
+ \draw[au black]plot[samples=36,domain=0:1]({11.25+10.59*\x},{7.61+13.01*sqrt(\x)});
+ \draw[au faint](o)to[out=67,in=203](21.84,20.62);
+ \node[au blacktext,anchor=north east]at(10.82,7.33){\(O\)};
+ \draw[au black](19.16,5.92)to[out=-79,in=155](22.55,2.34);
+ \node[au blacktext,anchor=west]at(23.20,1.51){\(x^2+y^2=2x\)};
+\end{tikzpicture}

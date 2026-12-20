@@ -1,0 +1,12 @@
+% The observed cloud is shifted by X-EX; no statistical assumptions are added.
+\begin{tikzpicture}[x=1mm,y=1mm,text=annotblue,draw=annotblue,>=Latex,line width=.43pt,
+ every node/.style={inner sep=.12mm,font=\bookbrush\fontsize{8.02bp}{9.5bp}\selectfont}]
+ \useasboundingbox(-5.2,-3.65)rectangle(31.3,14.6);
+ \draw[->](-5.0,0)--(16.1,0)node[below]{$x$};\draw[->](0,-4.1)--(0,13.8)node[left]{$y$};
+ \node[below left]at(0,0){$O$};
+ \foreach \a/\b in {9.77/8.45,10.85/10.9,10.9/7.7,11.95/12.3,12.65/10.35,12.95/8.45,13.75/11.9,14.35/9.95,13.66/13.15,10.1/11.93,
+ -2.8/.84,-1.65/2.2,-.63/-.95,.63/1.71,1.55/-.72,2.6/.65,.21/2.8,3.25/1.58,-1.1/.56,2.1/2.8}
+ {\fill[annotblue](\a,\b)circle[radius=.175mm];}
+ \draw[->] (9.0,8.3)--(3.95,3.5);
+ \node[anchor=west]at(11.2,3.9){$X-EX$后};
+\end{tikzpicture}

@@ -1,0 +1,35 @@
+% 原印241：续解答7.2，7.3附图7-1，7.4完句，下一页独立进入第8讲。
+\BookSPage{241}{21.9}{0}
+\noindent $-\dfrac{Q'}Q P=\varepsilon$，即\par
+\vspace{3.1mm}
+\BookPDisplay{PQ'=-\varepsilon Q\text{．}}
+\vspace{2.4mm}
+\indent 收益函数$R=PQ$，它对价格的边际为$\dfrac{\BookSd R}{\BookSd P}$，由题意，\par
+\vspace{2.4mm}
+\BookPDisplay{s=\dfrac{\BookSd R}{\BookSd P}=Q+PQ'=(1-\varepsilon)Q\text{，}}
+\vspace{2.4mm}
+\noindent 所以$Q=\dfrac s{1-\varepsilon}$．
+\end{bookSanswer}
+\vspace{1.9mm}
+\begin{bookSanswer}{003}
+\BookFAnswerCue{解}设甲车最初在原点$O$处，乙车在$C$处，$OC=10\ \mathrm{km}$，在$t$小时后，甲在$A$点，乙在$B$点，如\BookPGraphRef{fig-l07-001}{7-1}所示．设$AB=s,OA=x,CB=y$，则$s=\sqrt{x^2+(y+10)^2}$，其中$s=s(t),x=x(t),y=y(t)$都是关于$t$的函数．写成\par
+\vspace{1.6mm}
+\BookPInlineGraph{.743}{%
+ \BookPDisplay{s^2=x^2+(y+10)^2\text{，}}
+ \vspace{2.0mm}
+ \noindent 两边对$t$求导，得$2s\cdot\dfrac{\BookSd s}{\BookSd t}=2x\dfrac{\BookSd x}{\BookSd t}+2(y+10)\dfrac{\BookSd y}{\BookSd t}$，即\par
+ \vspace{1.35mm}
+ \BookPDisplay{\dfrac{\BookSd s}{\BookSd t}=\dfrac{x\dfrac{\BookSd x}{\BookSd t}+(y+10)\dfrac{\BookSd y}{\BookSd t}}
+ {\sqrt{x^2+(y+10)^2}}\text{．}}
+}{\BookPGraph{fig-l07-001}{fig-l07-001-callout}{\input{pages/figures/figure-241-cars}}}
+\vspace{3.3mm}
+\indent 上式表达了三个变化率$\dfrac{\BookSd s}{\BookSd t}$，$\dfrac{\BookSd x}{\BookSd t}$，$\dfrac{\BookSd y}{\BookSd t}$之间的关系．已知$\dfrac{\BookSd x}{\BookSd t}=24$，$\dfrac{\BookSd y}{\BookSd t}=20$．当$t=1$时，$x=24,y=20$，代入上式，得$\dfrac{\BookSd s}{\BookSd t}=\dfrac{196}{\sqrt{41}}\approx30.6(\mathrm{km/h})$．
+\end{bookSanswer}
+\vspace{3.6mm}
+\begin{bookSanswer}{004}
+\BookFAnswerCue{解}利润函数$L=R-C=18x-3x^2-4x^3$，边际收入函数$MR=\dfrac{\BookSd R}{\BookSd x}=26-4x-12x^2$，边际成本函数$MC=\dfrac{\BookSd C}{\BookSd x}=8+2x$．\par
+\vspace{2.2mm}
+\indent 令$\dfrac{\BookSd L}{\BookSd x}=18-6x-12x^2=0$得$x=1$，$x=-\dfrac32$（舍去）．又
+ $\left.\dfrac{\BookSd^2 L}{\BookSd x^2}\right|_{x=1}
+ =\left.(-6-24x)\right|_{x=1}=-30<0$，可知当$x=1$时，$L$取得极大值，为$\left.L\right|_{x=1}=\left.(18x-3x^2-4x^3)\right|_{x=1}=11$．因为$x>0$时，$L(x)$只有一个极大值，故此极大值就是最大值．所以当产量为1时利润最大，最大利润为11．
+\end{bookSanswer}

@@ -1,0 +1,73 @@
+% Source page: pages-356.
+\BookAEPage{356}{17.2}{.35}{17.55}
+\begin{bookexample}{ex-l13-006}
+\BookNExampleLine{设函数 \(f(x,y)\)\BookABUnder{ae356diff}{可微}，\(f(0,0)=0\)，
+ \(\dfrac{\partial f}{\partial x}=-f(x,y)\)，\(\dfrac{\partial f}{\partial y}=\mathrm e^{-x}\cos y\)，求 \(f(x,y)\)．}\par
+\BookABArrow{ae356diff}{south east}{14.7}{-4.25}{west}{-31}{179}{保证后面表达式运算有意义}
+\BookAEGap{3.9}
+\BookAnalysis{反问题：告诉 \(f_x',f_y'\)，反求 \(f(x,y)\)．}
+\BookAEGap{.80}
+例如在一元函数中 \(F'(x)=\dfrac{\mathrm d[F(x)]}{\mathrm dx}=\cos x\)，则 \(F(x)=\int \cos x\,\mathrm dx=\sin x+C\)．\par
+\BookAEGap{3.4}
+\noindent\hspace*{\parindent}\(\displaystyle\left\{\begin{aligned}
+ &\varphi'(x)=\varphi(x)\Rightarrow \varphi(x)=C\mathrm e^x\text{，}\\[-.5mm]
+ &\varphi'(x)=-\varphi(x)\Rightarrow \varphi(x)=C\mathrm e^{-x}\text{．}
+ \end{aligned}\right.\)\ \BookABInk{\(C\) 为任意常数}\par
+\BookAEGap{2.30}
+\begin{booksolution}
+由 \(\dfrac{\partial f}{\partial y}=\mathrm e^{-x}\cos y\)，得 \(f(x,y)=\mathrm e^{-x}\sin y+\)\BookABUnder{ae356phi}{\(\varphi(x)\)}，
+ 于是 \(\dfrac{\partial f}{\partial x}=-\mathrm e^{-x}\sin y+\varphi'(x)\)．\par
+\BookABArrow{ae356phi}{north}{0}{4.20}{south}{90}{272}{视为关于 \(y\) 的常数}
+\BookAEGap{2.3}
+又 \(\dfrac{\partial f}{\partial x}=-f(x,y)\)，故\par
+\BookAEGap{2.65}
+\BookAEEq{-\mathrm e^{-x}\sin y+\varphi'(x)=-\mathrm e^{-x}\sin y-\varphi(x)\text{，}}
+\BookAEGap{2.8}
+\noindent 于是有 \(\varphi'(x)+\varphi(x)=0\)，解得 \BookABUnder{ae356ode}{\(\varphi(x)=C\mathrm e^{-x}\)}，
+ 即 \(f(x,y)=\mathrm e^{-x}\sin y+C\mathrm e^{-x}\)．\par
+\BookABInset{ae356ode}{east}{86.1}{4.5}{east}{%
+ \BookABInk{\(\begin{aligned}
+ &\text{利用微分方程 }\frac{\mathrm d[\varphi(x)]}{\mathrm dx}=-\varphi(x)\text{，则}\\[.8mm]
+ &\displaystyle\int\frac1{\varphi(x)}\,\mathrm d[\varphi(x)]=-\int\mathrm dx\\[.40mm]
+ &\Rightarrow\ln|\varphi(x)|=-x+\ln C_0\\
+ &\Rightarrow|\varphi(x)|=C_0\mathrm e^{-x}\\[-.25mm]
+ &\Rightarrow\varphi(x)=\BookAEBoxMark{ae356c}{\pm C_0}\,\mathrm e^{-x}
+      \quad\text{令 }\pm C_0=C\\
+ &\Rightarrow\varphi(x)=C\mathrm e^{-x}
+ \end{aligned}\)}
+ }{\draw[abarrow]([yshift=-.42mm]ae356ode.south east)to[out=-7,in=190]([yshift=-7.2mm]ae356ode-art.west);}
+\BookAEGap{.65}
+由 \(f(0,0)=0\)，得 \(C=0\)，所以 \(f(x,y)=\mathrm e^{-x}\sin y\)．\par
+\end{booksolution}
+\BookAEGap{4.50}
+\begin{bookhcontinuednote}{note-l13-006-rotation}
+\BookAENoteSpace{17.85}{.77}
+\BookNFitAfterBadge{9.3mm}{本题进一步可求\BookABUnder{ae356ff}{\(f(x,x)\)} 在 \([0,+\infty)\) 的部分与 \(x\) 轴围成的图形%
+ \BookABUnder{ae356solid}{绕 \(x\) 轴旋转一周所成的旋转体}}\par
+\noindent 体积，步骤如下：\par
+\BookABArrow{ae356ff}{south east}{2.5}{-3.0}{west}{-25}{175}{\(=\mathrm e^{-x}\sin x\)}
+\BookNOverlay{\node[inner sep=0pt,anchor=north east](ae356solid-art)at([xshift=-20.2mm,yshift=-131.9mm]current page.north east){\BookAEArt{damped-rotation}};
+ \draw[abarrow]([xshift=-9mm]ae356solid.south west)to[out=-18,in=158](ae356solid-art.north west);}
+\BookAEGap{1.12}
+\noindent\BookIAlignedRow[30.5mm]{\scalebox{.90}[1]{\(\displaystyle V=\BookABIX0{+\infty}{\pi[f(x,x)]^2}=\BookABIX0{+\infty}{\pi\mathrm e^{-2x}\sin^2x}
+ =\BookABIX0{+\infty}{\pi\mathrm e^{-2x}\frac{1-\cos2x}{2}}\)}}\par
+\BookAEGap{1.45}
+\BookAELeft{36.20}{=\frac\pi2\BookABIX0{+\infty}{\mathrm e^{-2x}(1-\cos2x)}
+ =\frac\pi2\BookABIX0{+\infty}{\mathrm e^{-2x}}-\frac\pi2\BookABIX0{+\infty}{\mathrm e^{-2x}\cos2x}}
+\BookAEGap{1.25}
+\BookAELeft{36.10}{\BookAELabelMath{}{12.3mm}{令 \(u=2x\)}\frac\pi4-\frac\pi4\BookABI0{+\infty}{\mathrm e^{-u}\cos u}u\text{，}}
+\BookAEGap{1.55}
+\BookABPrompt{其中}{\BookABI0{+\infty}{\mathrm e^{-u}\cos u}u
+ =\left.\frac{{\renewcommand\arraystretch{.71}\begin{vmatrix}(\mathrm e^{-u})'&(\cos u)'\\[-.8mm]\mathrm e^{-u}&\cos u\end{vmatrix}}}{(-1)^2+1^2}\right|_0^{+\infty}}
+\BookAEGap{1.80}
+\BookAELeft{67.80}{=\frac12\left.\bigl(-\mathrm e^{-u}\cos u+\mathrm e^{-u}\sin u\bigr)\right|_0^{+\infty}}
+\BookAEGap{1.55}
+\BookAELeft{67.80}{=\frac12[0-(-1)]=\frac12\text{，}}
+\BookAEGap{2.8}
+\noindent 故\par
+\BookAEGap{4.55}
+\BookAEEq{V=\frac\pi4-\frac\pi4\cdot\frac12=\frac\pi8\text{．}}
+\BookAEGap{1.7}
+\end{bookhcontinuednote}
+\end{bookexample}
+

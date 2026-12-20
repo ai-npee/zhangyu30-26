@@ -1,0 +1,34 @@
+% 原印349；第三组图后真开基本概念/①邻域、图13-1、图13-2。
+\BookVPage{349}{18.95}{.75}{15.0}
+\begin{bookstructure}
+\BookNCentre{\BookADArt{ch13-map-b}}
+\end{bookstructure}
+\BookHGap{9.20}
+\BookADExplain
+\BookHGap{14.45}
+\BookADBasics
+\BookHGap{7.05}
+\BookADConcept{邻域}{minor-l13-neighborhood}{neighborhood}
+
+\BookAASpread{.710}{%
+ \indent\BookNMark{ad349-neighbor}{\textbf{\(\delta\)邻域}}\quad
+ 设 \(P_0(x_0,y_0)\) 是 \(xOy\) 平面上的一个点，\(\delta\) 是某一正数．与点 \(P_0(x_0,y_0)\) 的距离小于 \(\delta\) 的点 \(P(x,y)\) 的全体，称为点 \(P_0\) 的 \(\delta\) 邻域（见\BookADFig{13}{001}），记为 \(U(P_0,\delta)\)，即
+}{\BookADGraph{13}{001}}
+\BookNAttachedText{ad349-neighbor}{ad349-intervals}{north west}{33.9}{14.0}{south west}{\BookADArt{interval-neighborhoods}}
+\BookAAEq{formula-l13-neighborhood}{U(P_0,\delta)=\{P\mid|PP_0|<\delta\}
+ \quad\text{或}\quad U(P_0,\delta)=
+ \left\{(x,y)\,\middle|\,
+ \hbox{\BookNUnder{ad349-distance}{\(\sqrt{(x-x_0)^2+(y-y_0)^2}\)}}<\delta\right\}\text{．}}{}
+\BookAACyanArrow{ad349-distance}{-2.2}{-5.1}{north west}{south}{两点间的距离}
+\BookHGap{1.85}
+\BookAASpread{.710}{%
+ \indent \textbf{去心 \(\delta\) 邻域}\quad 点 \(P_0\) 的去心 \(\delta\) 邻域（见\BookADFig{13}{002}），记作 \(\BookADPunct{P_0,\delta}\)，即
+ \BookNMathLeft{0}{\BookADPunct{P_0,\delta}=\{P\mid0<|PP_0|<\delta\}\text{．}}
+ \indent 特别指出，如果不需要强调邻域的半径 \(\delta\)，则用 \(U(P_0)\) 表示点 \(P_0\) 的某个邻域，点 \(P_0\) 的去心邻域记作 \(\BookADPunct{P_0}\)．
+}{\BookADGraph{13}{002}}
+\indent \textbf{\(\delta\) 邻域的几何意义}\quad \(U(P_0,\delta)\) 表示 \(xOy\) 平面上以点 \(P_0(x_0,y_0)\) 为中心，\(\delta>0\) 为半径的圆内部的点 \(P(x,y)\) 的全体．
+\BookAAIndentBlue{22.3}{\advance\linewidth by-22.3mm\BookIAlignedRow{一元极限：
+ \(\displaystyle\lim_{x\to x_0}f(x)=A\Leftrightarrow\forall\varepsilon>0,\exists\delta>0,\)
+ \(0<|x-x_0|<\delta\) 时，\(|f(x)-A|<\varepsilon\)
+ \(\longrightarrow\)以此刻画 \(f(x)\) 与 \(A\) 的充分靠近}}
+\BookNLeft{28.1}{\BookADArt{interval-limits}}

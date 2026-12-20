@@ -1,0 +1,80 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBnine}[2026/12/19 Original folios 82--91]
+\RequirePackage{foundationlinearBeight}
+\RequirePackage{etoolbox}
+\newcommand\BNZeroVec{\symbf{0}}
+\newcommand\BNAlpha[1]{\BS\alpha_{#1}}
+\newcommand\BNBeta[1]{\BS\beta_{#1}}
+\newcommand\BNAlist[1]{\BNAlpha1,\BNAlpha2,\cdots,\BNAlpha{#1}}
+\newcommand\BNBlist[1]{\BNBeta1,\BNBeta2,\cdots,\BNBeta{#1}}
+\newcommand\BNNorm[1]{\lVert#1\rVert}
+\newcommand\BNCombo[2]{#1_1\BNAlpha1+#1_2\BNAlpha2+\cdots+#1_{#2}\BNAlpha{#2}}
+\newcommand\BNXcol[1]{\LinMat{x_1\\x_2\\\vdots\\x_{#1}}}
+\newcommand\BNGenericcol[2]{\LinMat{#1_{1#2}\\#1_{2#2}\\\vdots\\#1_{n#2}}}
+\newcommand\BNFourCol[1]{\LinMat{#1}}
+\newcommand\BNTerm[1]{{\CJKfamily{linearhei}#1}}
+\newcommand\BNProofLabel{{\CJKfamily{linearhei}证}\hspace{3.6mm}}
+\newcommand\BNRoleReview{\ZYThreeRoleCapsule{18.65}{4.18}{回顾知识}{%
+ \begin{scope}[shift={(1.36,2.14)}]
+ \draw[ZYThreeRoleGlyph,line width=.16mm,line join=round] (0,-.10)--(.75,.62)--(1.42,.10)--(1.49,-.58)--(.74,-.87)--cycle;
+ \fill[ZYThreeRoleGlyph](1.00,.03)circle(.20mm);
+ \end{scope}}}
+% A joined 79--91 build may activate only exact topics added here. The frozen p79
+% asset uses \BELater for further entries too: enabling it globally would be wrong.
+\newif\ifLinBNMapJoined
+\newcommand\BNMapAvailable[1]{\csdef{BNavailable@#1}{1}}
+\forcsvlist{\BNMapAvailable}{inner-ortho,ortho-mat,lin-combo,lin-span,lin-rel,lin-depend-tests,lin-can,lin-cannot,lin-related,lin-independent}
+\renewcommand\BELater[2]{\ifLinBNMapJoined\ifcsdef{BNavailable@#1}{\BEMap{#1}{#2}}{#2}\else #2\fi}
+\newcommand\BNBack[2]{\ifLinBNMapJoined\BEBack{#1}{#2}\else\LinAt{be-sec-#1}#2\fi}
+\newcommand\BNMinor[4]{%
+ \ifLinBNMapJoined
+  \node[anchor=north west,inner sep=0pt]at(#1,#2){%
+   \refstepcounter{booksubsection}\LinAt{be-sec-#3}%
+   \ZYThreeNumberHeading{\arabic{booksubsection}}{\LinGoInk{white}{be-map-#3}{#4}}%
+   \bookmark[level=2,dest=\@currentHref]{\arabic{booksubsection} #4}};%
+ \else\LTSubTitle{#1}{#2}{be-sec-#3}{#4}\fi}
+\newcounter{bnthm}[booklecture]
+\newcommand\BNThm[1]{%
+ \stepcounter{bnthm}%
+ \ifnum\value{bnthm}=#1\relax\else\PackageError{foundationlinearBnine}{Theorem sequence}{Match printed chapter 3.}\fi
+ \LinAt{bn-theorem-#1}\bookmark[level=3,dest=bn-theorem-#1]{定理 #1}%
+ \ifnum#1=4\relax\LinGo{bn-theorem-4-back}{\BNTerm{定理 #1}}%
+ \else \BNTerm{定理 #1}\fi\hspace{3.40mm}}
+\newcommand\BNThmFourRef{\LinAt{bn-theorem-4-back}\LinGo{bn-theorem-4}{定理4}}
+\newcommand\BNFigRef[2]{\LinAt{bn-fig-ref-#1}\LinGo{bn-fig-#1}{图~3-#2}}
+\newcommand\BNFigCap[4]{%
+ \refstepcounter{linfig}%
+ \ifnum\value{linfig}=#4\relax\else\PackageError{foundationlinearBnine}{Printed figure order}{Match Chapter 3 original drawings.}\fi
+ \node[anchor=base,inner sep=0pt]at(#1,#2){\LinAt{bn-fig-#3}%
+  \bookmark[level=3,dest=bn-fig-#3]{图 3-#4}\LinGo{bn-fig-ref-#3}{\BNTerm{图}\,\textbf{3-#4}}};}
+\newcommand\BNTag[2]{\LinAt{bn-#1-star}\LinGo{bn-#1-#2}{(*)}}
+\newcommand\BNStarRef[2]{\LinAt{bn-#1-#2}\LinGo{bn-#1-star}{(*)}}
+\newif\ifLinBNNext
+\newcommand\BNStarFuture{\LinAt{bn-ex32-star}\ifLinBNNext\LinGo{bn-ex32-star-return}{(*)}\else(*)\fi}
+\newcommand\BNQpart[2]{\LinAt{bn-q#1-#2}\LinGo{bn-a#1-#2}{(#2)}}
+\newcommand\BNApart[2]{\LinAt{bn-a#1-#2}\LinGo{bn-q#1-#2}{(#2)}}
+\newcommand\BNRotM{\LinMat{\dfrac{\sqrt2}{2}&-\dfrac{\sqrt2}{2}\\[.7mm]\dfrac{\sqrt2}{2}&\dfrac{\sqrt2}{2}}}
+\newcommand\BNGram[1]{\LinMat{\BNNorm{\BS\alpha}^2&#1\\#1&\BNNorm{\BS\beta}^2}}
+\newcommand\BNCoeff[4][black!77]{%
+ \left[\vcenter{\hbox{\begin{tikzpicture}[inner sep=0,outer sep=0,ampersand replacement=\&]
+ \matrix[matrix of math nodes,nodes={anchor=center,inner xsep=.70mm,inner ysep=.33mm,minimum height=4.54mm},
+  row sep=.12mm,column sep=.49mm](#2){#3};
+ \draw[#1,dash pattern=on .38mm off .35mm,line width=.134mm]
+  ($(#2-1-3.north east)!.5!(#2-1-4.north west)$)--($(#2-4-3.south east)!.5!(#2-4-4.south west)$);
+ #4\end{tikzpicture}}}\right]}
+% Appendix here is only the original analytical matrix-sketch route, not raw pixels.
+\newcommand\BNRectMatrix[6]{%
+ \begin{scope}[shift={(#1,#2)}]
+ \draw[line width=.205mm](0,0)rectangle(#3,#4);
+ \draw[line width=.16mm](#5,0)--(#5,#4) (0,5.88)--(#3,5.88);
+ \LTLine{-1.15}{#4+3.07}{\(x_1\)}
+ \LTLine{#5-1.06}{#4+3.07}{\(x_2\)}
+ \LTLine{.67*#3-1.35}{#4+2.83}{\(\cdots\)}
+ \LTLine{#3-2.06}{#4+3.07}{\(x_m\)}
+ \LTLine{#3+2.05}{.84}{\(1\)}
+ \LTLine{#3+2.05}{6.57}{\(2\)}
+ \LTLine{#3+2.05}{.57*#4+1.17}{\(\vdots\)}
+ \LTLine{#3+2.05}{#4+.66}{\(n\)}
+ \LTLine{#3+11.43}{.52*#4+.40}{\((m#6n)\)}
+ \end{scope}}
+\endinput

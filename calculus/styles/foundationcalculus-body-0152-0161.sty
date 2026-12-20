@@ -1,0 +1,71 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0152-0161}[2026/12/19 Foundation calculus original folios 152--161]
+\newcounter{bookkdrill}[booklecture]
+\newcounter{bookkdrillchoice}[bookkdrill]
+\newcounter{bookknoteowner}[booklecture]
+\newcounter{bookknoteitem}[bookknoteowner]
+\renewcommand\theHbookknoteitem{\arabic{booklecture}.\arabic{bookknoteowner}.\arabic{bookknoteitem}}
+\newcommand\BookKResetNoteItems{\stepcounter{bookknoteowner}}
+\newcommand\BookKPage[2]{\BookJPacing{#2}\BookJPage{#1}}
+\newcommand\BookKMinor[5]{\par\refstepcounter{bookminor}\label{#2}%
+ \indent\begin{tikzpicture}[x=1mm,y=1mm,baseline=(kb.base),remember picture]
+ \node[anchor=base west,inner sep=0pt](kb)at(0,0){%
+  \ifcsname r@structure-l03\endcsname
+    \hyperlink{#3}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}%
+  \else\ZYThreeNumberHeading{\arabic{bookminor}}{#1}\fi};
+ \if\relax\detokenize{#4}\relax\else
+  \node[anchor=base west,inner sep=.1mm]at([xshift=1.35mm]kb.base east){\BookJBlueInk{#4}};
+ \fi
+ \if\relax\detokenize{#5}\relax\else
+  \begin{scope}[overlay]
+   \node[anchor=south west,inner sep=.10mm](kh)at([xshift=12.35mm,yshift=.85mm]kb.north west){\BookJBlueInk{#5}};
+   \draw[bookbluedir]([xshift=8.5mm]kb.north west)to[out=52,in=207](kh.west);
+   \draw[bookbluecurve]([xshift=6.2mm,yshift=-.35mm]kb.south west)--++(8.5,0);
+  \end{scope}
+ \fi
+ \end{tikzpicture}\par\bookmark[level=2,dest=\@currentHref]{#1}}
+\newcommand\BookKAnalysisText[1]{{\bookkai #1}}
+\newcommand\BookKChoiceRow[2]{\par\noindent\hspace{2em}\makebox[.47\linewidth][l]{\BookCChoice{#1}}\BookCChoice{#2}\par}
+\newcommand\BookKNoteItem[1]{\par\refstepcounter{bookknoteitem}\label{#1}\indent(\arabic{bookknoteitem})\,}
+\newcommand\BookKNoteFirst[1]{\refstepcounter{bookknoteitem}\label{#1}(\arabic{bookknoteitem})\,}
+\newcommand\BookKFigText[2]{\BookJRef{#1}{图\,#2}}
+\newcommand\BookKFigFirst[2]{\phantomsection\label{back-#1}\BookKFigText{#1}{#2}}
+\newcommand\BookKFigPanelRef[3]{\mbox{\BookKFigText{#1}{#2}\hyperlink{#1-#3}{(#3)}}}
+\newcommand\BookKFigRange[2]{\mbox{\BookKFigFirst{#1}{#2}\hyperlink{#1-a}{(a)}～\hyperlink{#1-c}{(c)}}}
+\newcommand\BookKPanelFirst[3]{\mbox{\BookKFigFirst{#1}{#2}\hyperlink{#1-#3}{(#3)}}}
+\newcommand\BookKPanelTag[2]{\hypertarget{#1-#2}{}\BookJRef{back-#1}{(#2)}}
+\newcommand\BookKFig[2]{\par\noindent\begin{minipage}{\linewidth}\centering
+ \BookPlotStart{#1}\BookCBoundedLine{\linewidth}{#2}\par
+ \vspace{.85mm}\BookCPlotCaption{#1}\end{minipage}\par}
+\newcommand\BookKLongImp[1]{\mathrel{\tikz[x=1mm,y=1mm,baseline=-.60mm,line width=.17mm]{
+ \draw(0,.29)--(28.1,.29) (0,-.29)--(28.1,-.29) (27.62,1.25)--(29.0,0)--(27.62,-1.25);
+ \node[above,inner sep=.17mm]at(14.2,.31){$\scriptstyle#1$};}}}
+\newcommand\BookKLeadTerm[2]{\BookFWithLabel{\hspace{2em}#1}{#2}}
+\newcommand\BookKNoReverse[1]{\mathrel{\vcenter{\offinterlineskip
+ \hbox{$\scriptstyle #1$}\kern.17mm\hbox{$\scriptstyle\nLeftarrow$}}}}
+\newcommand\BookKMiniSlope[1]{\tikz[baseline=-.35mm,x=1mm,y=1mm,>=Stealth,line width=.16mm]{
+ \ifcase#1\or\def\bp{0/2,2.45/0,5.35/-2.45}\or
+ \def\bp{0/-1.6,3.0/0,6.1/1.8}\or\def\bp{0/1.55,2.5/-1.35,5.8/1.35}\fi
+ \foreach \kx/\ky in \bp {\fill(\kx,\ky)circle(.31);}
+ \ifcase#1\or \draw[->] (0,2)--(4.15,-1.44);
+ \draw (4.15,-1.44)--(5.35,-2.45);
+ \or\draw[->] (0,-1.6)--(4.8,1.04);\draw(4.8,1.04)--(6.1,1.8);
+ \or\draw (0,1.55)--(2.5,-1.35);\draw[->](2.5,-1.35)--(5.32,.96);\draw(5.32,.96)--(5.8,1.35);\fi}}
+\newcommand\BookKFactorInk[1]{{\bookkai\fontsize{7.5bp}{10.9bp}\selectfont\color{bookteal}
+ \begin{tabular}{@{}l@{}}因式分解：\\[-.22mm]$#1$\end{tabular}}}
+\newcommand\BookKFactorArrow[4][west]{\begin{tikzpicture}[overlay,remember picture]
+ \draw[bookbluedir]([yshift=1.5mm]#2.north)to[out=#4,in=182]([xshift=-.33mm]#3.#1);
+ \end{tikzpicture}}
+\newcommand\BookKDrillTag{\tikz[x=1mm,y=1mm,baseline=(z.base)]{
+ \path[use as bounding box](0,-.77)rectangle(14.1,3.55);
+ \draw[draw=bookblue,rounded corners=.43mm,line width=.21mm,fill=white](.12,-.65)rectangle(13.98,3.40);
+ \fill[bookblue,rounded corners=.36mm](.16,-.60)rectangle(7.2,3.36);
+ \node[anchor=base,inner sep=0pt,text=white,font=\bookkai\fontsize{8.65bp}{9.1bp}\selectfont](z)at(3.59,.20){一题};
+ \node[anchor=base,inner sep=0pt,text=bookteal,font=\bookhei\fontsize{8.50bp}{9.1bp}\selectfont]at(10.66,.20){一练};}}
+\newenvironment{bookkdrill}[1]{\par\refstepcounter{bookkdrill}\label{#1}
+ \bookmark[level=3,dest=\@currentHref]{一题一练}\indent\BookKDrillTag\,\ignorespaces}{\par}
+\newcommand\BookKDrillChoice[1]{\refstepcounter{bookkdrillchoice}\label{drill-l03-011-\Alph{bookkdrillchoice}}(\Alph{bookkdrillchoice})\,#1}
+\newcommand\BookKDrillChoices[4]{\par\noindent\hspace{2em}\makebox[.237\linewidth][l]{\BookKDrillChoice{#1}}%
+ \makebox[.237\linewidth][l]{\BookKDrillChoice{#2}}\makebox[.237\linewidth][l]{\BookKDrillChoice{#3}}\BookKDrillChoice{#4}\par}
+\endinput
+

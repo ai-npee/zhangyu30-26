@@ -1,0 +1,16 @@
+% 原印233的唯一思维导图，八个实节点分别返回真实位置。
+\begin{tikzpicture}[x=1mm,y=-1mm, n/.style={anchor=west,outer sep=0pt,inner xsep=1.65mm,inner ysep=1.26mm,
+ fill=bookmapwash,draw=bookteal!77!bookline,line width=.22mm,densely dotted,font=\fontsize{10.6bp}{11.6bp}\selectfont},
+ edge/.style={bookline!80!bookteal,line width=.245mm}]
+ \node[n](ph)at(2.8,7.4){\BookSMap{physics-related-rates}{section-l07-physics-related-rates}{物理应用与相关变化率（仅数学一、数学二）}};
+ \node[n](co)at(2.8,17.45){\BookSMap{compounding}{section-l07-compounding}{复利与连续复利（仅数学三）}};
+ \node[n](ec)at(2.8,34.4){\BookSMap{economics}{section-l07-economics}{导数的经济应用（仅数学三）}};
+ \node[n](p1)at(84.2,3.4){\BookSMap{physics}{minor-l07-physics}{物理应用}};
+ \node[n](p2)at(84.2,11.40){\BookSMap{related-rates}{minor-l07-related-rates}{\BookStar\,相关变化率}};
+ \node[n](e1)at(59.1,26.45){\BookSMap{economic-functions}{minor-l07-economic-functions}{经济学中常见的函数}};
+ \node[n](e2)at(59.1,34.40){\BookSMap{marginal}{minor-l07-marginal}{边际函数与边际分析}};
+ \node[n](e3)at(59.1,43.05){\BookSMap{elasticity}{minor-l07-elasticity}{弹性函数与弹性分析}};
+ \draw[edge](ph.west)--(0,7.4)--(0,34.4)--(ec.west) (0,17.45)--(co.west);
+ \draw[edge](ph.east)--(81.1,7.4) (p1.west)--(81.1,3.4)--(81.1,11.40)--(p2.west);
+ \draw[edge](ec.east)--(e2.west) (e1.west)--(56.1,26.45)--(56.1,43.05)--(e3.west);
+\end{tikzpicture}

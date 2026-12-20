@@ -1,0 +1,95 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0772-0781}[2026/12/20 Optional series challenges, printed original folios 772--781]
+\RequirePackage{foundationcalculus-body-0762-0771}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{calc,arrows.meta,decorations.pathmorphing}
+\newcommand\BookBURatio{1}
+\newcommand\BookBUPage[4]{\BookBTRPage{#1}{#2}{#3}\gdef\BookBURatio{#4}}
+\newcommand\BookBUG[1]{\BookBJGap{\fpeval{round((#1)*\BookBURatio,4)}}}
+\newcommand\BookBULit[1]{\BookBJGap{#1}}
+\newcommand\BookBUt[1]{\BookBTInd{#1}}
+\newcommand\BookBUr[1]{\BookBTNo{#1}}
+\newcommand\BookBUm[1]{\(\displaystyle #1\)}
+\newcommand\BookBUL{\lim_{n\to\infty}}
+\newcommand\BookBUS[2]{\sum_{#1}^{\infty}#2}
+\newcommand\BookBUone[1]{\sum_{n=1}^{\infty}#1}
+\newcommand\BookBUtwo[1]{\sum_{n=2}^{\infty}#1}
+\newcommand\BookBUzero[1]{\sum_{n=0}^{\infty}#1}
+\newcommand\BookBUe{\mathrm e}
+\newcommand\BookBUA[1]{\left\lvert#1\right\rvert}
+\newcommand\BookBUP[1]{\left(#1\right)}
+\newcommand\BookBUB[1]{\left[#1\right]}
+\newcommand\BookBUat[2]{\BookBJCarry[#1mm]{#2}}
+\newcommand\BookBUd[1]{\par\noindent\makebox[\linewidth][c]{\BookBFMaxWidth{\dimexpr\linewidth-.55mm\relax}{\BookBUm{#1}}}\par}
+\newcommand\BookBUSide[3]{\BookBTLMath{#1}{#2mm}{#3}}
+\newcommand\BookBUdW[2]{\par\noindent\makebox[\linewidth][c]{%
+ \BookBFMaxWidth{\dimexpr#1\linewidth\relax}{\BookBUm{#2}}}\par}
+
+\newcommand\BookBUItem[3]{\par\indent\textbf{（#2）} \BookBGK{bt-series-body-#1-#2}#3\par}
+\NewDocumentCommand\BookBUNote{O{18.20} m +m}{%
+ \begingroup\renewcommand\BookHNoteLead{#1}%
+ \begin{bookhcontinuednote}{note-optional-series-#2}#3\par
+ \end{bookhcontinuednote}\endgroup}
+
+\newtcolorbox{BookBUOnePanel}{enhanced,colback=booknotefill,colframe=bookline,boxrule=.28mm,arc=1.68mm,
+ left=1.65mm,right=1.65mm,top=4.85mm,bottom=4.85mm,boxsep=0pt,before skip=2.18mm,after skip=2.25mm}
+\newcommand\BookBUOneNote[2]{%
+ \par\BookBGK{note-optional-series-#1}%
+ \begin{BookBUOnePanel}\BookHInsideNote\indent\BookNoteBadge\,#2\par\end{BookBUOnePanel}\par}
+\newcommand\BookBUProof[1]{%
+ \AddToHookNext{env/bookACproof/begin}{%
+  \let\BookBUProofMarkCurrent\BookACProofMark
+  \def\BookACProofMark{\BookBGJ{ex-optional-series-#1}{\BookBUProofMarkCurrent}}}%
+ \begin{bookACproof}\BookBTProofAnchor{#1}}
+\newcommand\BookBUQcirc[2]{\BookBGK{elect-series-#1-qc-#2}\BookBGJ{elect-series-#1-ac-#2}{\BookCirc{#2}}}
+\newcommand\BookBUAcirc[2]{\BookBGK{elect-series-#1-ac-#2}\BookBGJ{elect-series-#1-qc-#2}{\BookCirc{#2}}}
+\newcommand\BookBUbackcirc[2]{\BookBGJ{elect-series-#1-qc-#2}{\BookCirc{#2}}}
+\newcommand\BookBUPartRef[3]{\BookBGJ{sol-ex-optional-series-#1-#2}{#3}}
+\newcommand\BookBUExit[2]{\BookBGK{elect-series-#1-lead}\BookBGJ{elect-series-#1-resume}{#2}}
+\newcommand\BookBUEnter[2]{\BookBGK{elect-series-#1-resume}\BookBGJ{elect-series-#1-lead}{#2}}
+\newcommand\BookBUChoicesVertical[5]{%
+ \BookBUt{\BookBTChoice{#1}{A}{#2}}\BookBUG{.55}%
+ \BookBUt{\BookBTChoice{#1}{B}{#3}}\BookBUG{.55}%
+ \BookBUt{\BookBTChoice{#1}{C}{#4}}\BookBUG{.55}%
+ \BookBUt{\BookBTChoice{#1}{D}{#5}}}
+\newcommand\BookBUChoicesTwo[5]{\par\indent
+ \makebox[.491\dimexpr\linewidth-\parindent\relax][l]{\BookBTChoice{#1}{A}{#2}}%
+ \makebox[.491\dimexpr\linewidth-\parindent\relax][l]{\BookBTChoice{#1}{B}{#3}}\par
+ \BookBUG{.78}\indent
+ \makebox[.491\dimexpr\linewidth-\parindent\relax][l]{\BookBTChoice{#1}{C}{#4}}%
+ \makebox[.491\dimexpr\linewidth-\parindent\relax][l]{\BookBTChoice{#1}{D}{#5}}\par}
+\newcommand\BookBUChoiceBlank{\BookBGOpenMark}
+\newcommand\BookBUhole{\mathord{\hbox{\tikz[baseline=-.35mm]{\draw[line width=.40pt](0,0)rectangle(1.55mm,1.55mm);}}}}
+\newcommand\BookBUfracAS{\frac{1}{(1+a_n)^n}}
+\newcommand\BookBUExpTwentyNine{\frac{1}{n^{1+\frac1n}}}
+\newcommand\BookBUExpThirty{\frac{1}{n^{1+\frac1{\sqrt{\ln n}}}}}
+\newcommand\BookBUThirtyTwo[1]{\sqrt{a_{#1+1}}-\frac{a_{#1}}{\sqrt{a_{#1+1}}}}
+\newcommand\BookBURatioThirtyThree[1]{\frac{a_{#1}}{a_{#1+1}}-1}
+\newcommand\BookBUThirtyFour[1]{\frac1{a_{#1}}+\frac1{a_{#1+1}}}
+\newcommand\BookBUTheta{\arctan(a_n-a_{n+1})}
+\newcommand\BookBUMark[2]{\mathord{\BookNMark{bu-#1}{\BookBUm{#2}}}}
+\tikzset{bu ink/.style={draw=bookline,line width=.50pt,line cap=round,line join=round},
+ bu arrow/.style={bu ink,-{Stealth[length=1.45mm,width=1.05mm]}},
+ bu note/.style={text=bookline,font=\bookkai\fontsize{7.7bp}{9.6bp}\selectfont,inner sep=.1mm,align=left},
+ bu wave/.style={bu ink,decorate,decoration={snake,segment length=2.1mm,amplitude=.22mm}}}
+\newcommand\BookBUTwentySevenInk{\BookNOverlay{%
+ \foreach \tag/\xp/\yp in {frac/.66/.90,twox/.56/.78}{%
+ \draw[bu ink]let \p1=(bu-\tag.north east),\p2=(bu-\tag.south west),
+ \n1={.5*(\x1-\x2)+\xp mm},\n2={.5*(\y1-\y2)+\yp mm}in
+ (bu-\tag.center)ellipse[x radius=\n1,y radius=\n2];}
+ \draw[bu ink]([xshift=-.70mm,yshift=-.78mm]bu-int-L.south west)
+ rectangle ([xshift=.80mm,yshift=.82mm]bu-int-R.east|-bu-int-L.north);
+ \draw[bu arrow]([xshift=.32mm,yshift=-.92mm]bu-frac.south)
+ to[out=-19,in=-111,looseness=1.45]([yshift=-.55mm]bu-twox.south);
+ \node[bu note,anchor=north] (bu-int-result) at([xshift=-1mm,yshift=-4.95mm]bu-int-R.east|-bu-int-L.south)
+ {\(\displaystyle\frac{2\sqrt2}{3}\cdot\frac{1}{n^{\frac32}}\)};
+ \draw[bu ink]([xshift=-1.15mm,yshift=-.78mm]bu-int-R.east|-bu-int-L.south)
+ --([xshift=.31mm,yshift=.55mm]bu-int-result.north);
+ \draw[bu ink]([xshift=-.53mm,yshift=-.80mm]bu-int-R.east|-bu-int-L.south)
+ --([xshift=.91mm,yshift=.55mm]bu-int-result.north);}}
+\newcommand\BookBUThirtyOneInk{\BookNOverlay{%
+ \draw[bu wave]([yshift=-1.07mm]bu-separate.south west)--([yshift=-1.07mm]bu-separate.south east);
+ \node[bu note,anchor=north] (bu-separate-tip) at([xshift=.80mm,yshift=-6.55mm]bu-separate.south)
+ {分离 \(a_n,\ a_{n+1}\) 至不等号两边};
+ \draw[bu arrow]([xshift=-1.65mm,yshift=-1.64mm]bu-separate.south)to[out=-68,in=111](bu-separate-tip.north);}}
+\endinput

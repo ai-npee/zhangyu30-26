@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=1mm,y=1mm,font=\fontsize{10.55bp}{11.5bp}\selectfont,>=Stealth]
+ \draw[bookbluecurve](0,0)--(0,-37.1);
+ \foreach \y/\k/\dest/\title in {0/derivative/minor-l03-derivative/导数,-12.35/derivative-geometry/minor-l03-derivative-geometry/导数的几何意义,-24.7/higher-derivative/minor-l03-higher-derivative/高阶导数,-37.1/differential/minor-l03-differential/微分的概念}{
+   \node[anchor=west,draw=bookline,fill=booknotefill!64!white,densely dotted,line width=.20mm,inner xsep=1.5mm,inner ysep=.80mm]
+    (\k) at(3.1,\y){\hypertarget{map-l03-\k}{}\BookJRef{\dest}{\title}};
+   \draw[bookbluecurve](0,\y)--(\k.west);
+ }
+ \node[anchor=east,inner sep=.25mm] at(-3.8,-17.9)
+  {\BookJBlueInk{微积分$\left\{\begin{array}{l}\text{极限：工具；}\\[.55mm]
+   \text{微分：必考题；}\\[.55mm]\text{积分：必考题}\end{array}\right.$}};
+ \node[anchor=west,inner sep=.20mm] at([xshift=1.08mm]higher-derivative.east)
+  {\BookJBlueInk{数学二必考（选择题、填空题），数学三结合级数考查}};
+ \node[anchor=west,inner sep=.20mm] at([xshift=1.08mm]differential.east)
+  {\BookJBlueInk{一元函数可导$\Longleftrightarrow$可微（充要条件）}};
+\end{tikzpicture}
+

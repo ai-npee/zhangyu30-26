@@ -1,0 +1,17 @@
+% 印179“ 三角形 ”的数字和连接线；无额外图号或题注。
+\begin{tikzpicture}[x=1mm,y=1mm,
+ sourcepascal/.style={font=\fontsize{9.7bp}{11bp}\selectfont,inner sep=.16mm,outer sep=.08mm}]
+ \node[sourcepascal](p-0)at(0,0){1};
+ \node[sourcepascal](p-1a)at(-4.4,-4.35){1};\node[sourcepascal](p-1b)at(4.4,-4.35){1};
+ \node[sourcepascal](p-2a)at(-8.8,-9.62){1};\node[sourcepascal](p-2b)at(0,-9.62){2};\node[sourcepascal](p-2c)at(8.8,-9.62){1};
+ \node[sourcepascal](p-3a)at(-13.2,-16.85){1};\node[sourcepascal](p-3b)at(-4.4,-16.85){3};\node[sourcepascal](p-3c)at(4.4,-16.85){3};\node[sourcepascal](p-3d)at(13.2,-16.85){1};
+ \node[sourcepascal](p-4a)at(-17.6,-24.70){1};\node[sourcepascal](p-4b)at(-8.8,-24.70){4};
+ \node[sourcepascal](p-4c)at(0,-24.70){6};\node[sourcepascal](p-4d)at(8.8,-24.70){4};\node[sourcepascal](p-4e)at(17.6,-24.70){1};
+ \draw[line width=.21mm,line cap=round,line join=round]
+ (p-1a.south east)--([yshift=.45mm]p-2b.north)--(p-1b.south west)
+ (p-2a.south east)--([yshift=.45mm]p-3b.north)--(p-2b.south west)
+ (p-2b.south east)--([yshift=.45mm]p-3c.north)--(p-2c.south west)
+ (p-3a.south east)--([yshift=.48mm]p-4b.north)--(p-3b.south west)
+ (p-3b.south east)--([yshift=.48mm]p-4c.north)--(p-3c.south west)
+ (p-3c.south east)--([yshift=.48mm]p-4d.north)--(p-3d.south west);
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.50pt,draw=annotblue,text=annotblue,>=Latex,
+ every node/.style={font=\fontsize{8.7bp}{9.2bp}\selectfont,inner sep=.36mm}]
+ \useasboundingbox(0,0)rectangle(35.4,27.0);
+ \path[fill=wash](0.7,9.3)--plot[domain=-10.1:0,samples=35,variable=\s]
+ ({10.8+\s},{9.3+8.0*exp(\s/4.15)})--(10.8,9.3)--cycle;
+ \draw[->](0.1,9.3)--(34.5,9.3)node[right]{$x$};
+ \draw[->](10.8,.4)--(10.8,26.2)node[right]{$F(x)$};
+ \draw plot[domain=-10.1:0,samples=37,variable=\s]
+ ({10.8+\s},{9.3+8.0*exp(\s/4.15)});
+ \draw(10.8,17.30)--(25.2,17.30);
+ \node at(12.6,7.25){$O$};\node at(9.45,18.1){$1$};\node at(4.3,15.3){$\mathrm e^x$};
+\end{tikzpicture}

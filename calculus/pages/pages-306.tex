@@ -1,0 +1,49 @@
+% 原印306：习题9.9尾注；9.10误用原函数剖析；9.11的等式后续307结语。
+\BookZZPage{306}{18.70}{.15}
+\begin{booknote}[before skip=0pt,after skip=5.0mm,top=2.25mm,bottom=2.2mm]
+\phantomsection\label{note-l09-piecewise-antiderivative}%
+事实上，本题是一个分段函数的不定积分，这类问题的关键是分段求出每段上的原函数后，
+适当调整每一段上的常数使其原函数在分段函数的分段点处连续．
+\end{booknote}
+\end{bookZZanswer}
+\begin{bookZZdisplayanswer}{010}
+\BookZZMathLead{\BookZZAnswerPrefix{010}}{\begin{aligned}[t]
+ \BookZZIndef{\dfrac1{1+\cos^2x}}x
+ &=\BookZZIndef{\dfrac{\sec^2x}{2+\tan^2x}}x
+ =\int\dfrac{\sqrt2\BookND\left(\dfrac{\tan x}{\sqrt2}\right)}
+  {2\left[1+\left(\dfrac{\tan x}{\sqrt2}\right)^2\right]}\\[3.70mm]
+ &=\dfrac1{\sqrt2}\arctan\dfrac{\tan x}{\sqrt2}+C\text{，}
+ \end{aligned}}
+\BookZZRowGap{2.70}
+\noindent 取$C=0$即得\BookZZMath{\dfrac1{1+\cos^2 x}}的一个原函数\par
+\BookZZRowGap{3.2}
+\BookZZDisplay{F(x)=\dfrac1{\sqrt2}\arctan\dfrac{\tan x}{\sqrt2}\text{，}}
+\BookZZRowGap{3.70}
+\noindent 于是\BookZZMath{\BookZZIX0{\frac34\pi}{\dfrac1{1+\cos^2 x}}
+ =\BookZZCut{\dfrac1{\sqrt2}\arctan\dfrac{\tan x}{\sqrt2}}0{\frac34\pi}
+ =\dfrac1{\sqrt2}\arctan\dfrac{-1}{\sqrt2}}，根据积分的保号性，这显然是错误的结果，错误的根源在于误用牛顿－莱布尼茨公式，这里\BookZZMath{F(x)=\dfrac1{\sqrt2}\arctan\dfrac{\tan x}{\sqrt2}}
+并不是\BookZZMath{\dfrac1{1+\cos^2 x}}在$\left[0,\dfrac34\pi\right]$上的原函数（$F(x)$在\BookZZMath{x=\dfrac{\pi}{2}}处无意义），应该分区间使用牛顿－莱布尼茨公式．于是\par
+\BookZZRowGap{3.1}
+\BookZZDisplay{\begin{aligned}
+ \BookZZIX0{\frac34\pi}{\dfrac1{1+\cos^2x}}
+ &=\BookZZIX0{\frac12\pi}{\dfrac1{1+\cos^2x}}
+  +\BookZZIX{\frac12\pi}{\frac34\pi}{\dfrac1{1+\cos^2x}}\\[3.15mm]
+ &=\lim_{x\to(\frac\pi2)^-}F(x)-F(0)+F\left(\dfrac34\pi\right)-\lim_{x\to(\frac\pi2)^+}F(x)\\[3.2mm]
+ &=\dfrac1{\sqrt2}\cdot\dfrac\pi2-0+\dfrac1{\sqrt2}\arctan\dfrac{-1}{\sqrt2}
+  -\dfrac1{\sqrt2}\cdot\left(-\dfrac\pi2\right)\\[3.4mm]
+ &=\dfrac{\pi}{\sqrt2}-\dfrac1{\sqrt2}\arctan\dfrac1{\sqrt2}\text{．}
+ \end{aligned}}
+\end{bookZZdisplayanswer}
+\BookZZRowGap{2.5}
+\begin{bookZZdisplayanswer}{011}
+\BookZZMathLead{\BookZZAnswerPrefix{011}}{\begin{aligned}[t]
+ \BookZZIX{-\frac\pi4}{\frac\pi4}{\mathrm e^{\frac x2}\dfrac{\cos x-\sin x}{\sqrt{\cos x}}}
+ &=\BookZZIX{-\frac\pi4}{\frac\pi4}{\mathrm e^{\frac x2}\sqrt{\cos x}}
+  -\BookZZIX{-\frac\pi4}{\frac\pi4}{\mathrm e^{\frac x2}\dfrac{\sin x}{\sqrt{\cos x}}}\\[3.2mm]
+ &=\BookZZIX{-\frac\pi4}{\frac\pi4}{\mathrm e^{\frac x2}\sqrt{\cos x}}
+  +2\int_{-\frac\pi4}^{\frac\pi4}\mathrm e^{\frac x2}\BookND(\sqrt{\cos x})\\[3.3mm]
+ &=\BookZZIX{-\frac\pi4}{\frac\pi4}{\mathrm e^{\frac x2}\sqrt{\cos x}}
+  +\BookZZCut{2\mathrm e^{\frac x2}\sqrt{\cos x}}{-\frac\pi4}{\frac\pi4}
+  -\BookZZIX{-\frac\pi4}{\frac\pi4}{\mathrm e^{\frac x2}\sqrt{\cos x}}\\[3.35mm]
+ &=\sqrt[4]8(\mathrm e^{\frac\pi8}-\mathrm e^{-\frac\pi8})\text{．}
+ \end{aligned}}

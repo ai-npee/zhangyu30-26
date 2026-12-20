@@ -1,0 +1,58 @@
+% The two examples on the final theory leaf; the next page alone has the practice divider.
+\bookbody{9.54}{23.2}
+\begin{bookexample}\probnewex{var410laplacecorr}
+\bookwordanchor{var410intro}{设随机变量$X$的概率密度为}
+\probAside{\booklinkaside{var410intro.north east}{12.5mm}{1.65mm}{18}{常考题，研究$X,\ |X|$的独立性、相关性}}
+\vspace{1.1mm}
+\probDisplay{f(x)=\frac12\mathrm e^{-|x|},\quad x\in(-\infty,\ +\infty),}
+\vspace{1.2mm}
+\par\noindent 则\probblankchoice．
+\bookchoices{$X$与$|X|$不相关，$X$与$|X|$不独立}{$X$与$|X|$不相关，$X$与$|X|$独立}
+ {$X$与$|X|$相关，$X$与$|X|$不独立}{$X$与$|X|$相关，$X$与$|X|$独立}
+\vspace{1.8mm}
+\begin{booksolution}应选(A)．
+\probresetcues
+\par\probcue[var410symmetry]由对称性，有
+\vspace{.65mm}
+\probDisplay{EX=\int_{-\infty}^{+\infty}\bookwordmark{laplacecorrone}{$xf(x)$}\,\mathrm dx=0,\quad
+ E(X|X|)=\int_{-\infty}^{+\infty}\bookwordmark{laplacecorrtwo}{$x|x|f(x)$}\,\mathrm dx=0,}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=.10mm](laplacecorrodd)at([xshift=6.0mm,yshift=6.85mm]laplacecorrone.north east){\bookannotation{奇函数}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](laplacecorrone.north)to[out=58,in=184](laplacecorrodd.west);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](laplacecorrtwo.north)to[out=118,in=-2](laplacecorrodd.east);}}
+\vspace{-.35mm}
+\par\noindent 因此，$\operatorname{Cov}(X,|X|)=E(X|X|)-EXE(|X|)=0$，知$X$与$|X|$不相关．
+\vspace{.55mm}
+\par\probcue[var410cross]由\hyperref[absdependnot]{例3.6}知，$X$与$|X|$不独立，故选(A)．
+\end{booksolution}
+\end{bookexample}
+\vspace{.45mm}
+\begin{bookexample}\probnewex{var411chebbound}
+设$X,\ Y$为随机变量，数学期望都是$2$，方差分别为$1$和$4$，相关系数为$0.5$，则由\\
+\bookwordanchor{l4chebusing}{\hyperref[l4cheb]{切比雪夫不等式}}，\bookwordanchor{chebboundevent}{$P\{|X-Y|\geqslant6\}$}$\leqslant$\probblank．
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=.10mm](examchebevent)at([xshift=0.5mm,yshift=-6.8mm]chebboundevent.south west)
+  {\bookannotation{$P\{|U-EU|\geqslant6\}$}};
+ \node[anchor=west,inner sep=.10mm](examchebform)at([xshift=4.6mm,yshift=-7.0mm]examchebevent.south west)
+  {\bookannotation{\probboxed{examchebbox}{P\{|X-EX|\geqslant\varepsilon\}\leqslant\dfrac{DX}{\varepsilon^2}}}};
+ \node[anchor=west,inner sep=.15mm](chebconsttip)at([xshift=3.2mm,yshift=-6.9mm]examchebform.south)
+  {\bookannotation{常数}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](l4chebusing.south)
+  to[out=-76,in=174](examchebform.west);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}]([xshift=-4.15mm]examchebform.south)
+  to[out=-38,in=155](chebconsttip.west);
+ \draw[annotblue,line width=.43pt](examchebevent.north)++(-.35mm,.5mm)--++(0,1.35mm)
+ (examchebevent.north)++(.35mm,.5mm)--++(0,1.35mm);}}
+\vspace{13.05mm}
+\begin{booksolution}应填$\dfrac1{12}$．
+\vspace{3.1mm}
+\par 已知$EX=EY=2$，$DX=1$，$DY=4$，$\displaystyle\rho_{XY}=0.5=\frac{\operatorname{Cov}(X,Y)}{\sqrt{DX}\cdot\sqrt{DY}}
+ =\frac{\operatorname{Cov}(X,Y)}2$．记$U=X-Y$，则
+\vspace{1.66mm}
+\probDisplay{EU=0,\quad DU=D(X-Y)=DX+DY-2\operatorname{Cov}(X,Y)=1+4-2\times0.5\times2=3\text{．}}
+\vspace{1.1mm}
+\par 取$\varepsilon=6$，由\hyperref[l4cheb]{切比雪夫不等式}，得
+\vspace{1.25mm}
+\probDisplay{P\{|X-Y|\geqslant6\}\leqslant\frac{D(X-Y)}{6^2}=\frac3{36}=\frac1{12}\text{．}}
+\end{booksolution}
+\end{bookexample}

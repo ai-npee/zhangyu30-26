@@ -1,0 +1,43 @@
+\bookbody{9.59}{22.0}
+\setcounter{probstep}{3}
+\vspace*{5.35mm}
+\probTaggedDist{l2geometric}{几何分布}{\bookwordanchor{geomlawhead}{$G(p)$}$(\mathrm{Ber}-E_\infty)$．}
+\probAside{\tikz[remember picture,overlay]{%
+ \node[anchor=west,inner sep=0pt](geomheadcap)at([xshift=-10.0mm,yshift=6.15mm]geomlawhead.north){\bookannotation{参数只有$p$，首中即停止}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}](geomlawhead.north)to[out=114,in=-73]([yshift=-.45mm]geomheadcap.south west);}}
+\par 如果$X$的概率分布为
+\probDisplay{\bookwordanchor{geomfirst}{$P\{X=\probboxed{geomstopk}{k}\}$}=(1-p)^{k-1}p(k=1,\ 2,\ \cdots;\ 0<p<1),}
+\probAside{\booklinkaside{geomfirst.north west}{25.0mm}{13.0mm}{24}
+ {\shortstack[l]{$n$重伯努利试验中，事件$A$首次出现即停止时的试\\验次数，其中$p=P(A)$}}
+ \booklinkaside{geomstopk.south}{7.15mm}{-7.2mm}{-23}
+ {例：记投篮投中为$\checkmark$，投不中为$\times$，即$\underbrace{\times\cdots\times}_{k-1}\checkmark\quad\longrightarrow$第$k$次投中}}
+\vspace{14.4mm}
+\par\noindent 则称$X$服从参数为$p$的\bookterm{几何分布}，记为\bookwordanchor{waitinggeom}{$X\sim G(p)$}．
+\probAside{\booklinkaside{waitinggeom.east}{15.6mm}{.55mm}{19}{离散型等待分布：守株待兔}}
+\probBlueArt{144.3mm}{72.4mm}{pages/figures/p041-waiting-doodle}
+\probTaggedDist{l2hypergeom}{超几何分布}{ $H(n,\ N,\ M)$．}
+\par 如果$X$的概率分布为\bookwordanchor{hypergeomq}{$\displaystyle P\{X=k\}=\frac{\probC M k\probC{N-M}{n-k}}{\probC N n}$}$(\max\{0,\ n-N+M\}\leqslant k\leqslant\min\{M,\ n\};\
+ M,\ N,\ n$为正整数且$M\leqslant N,\ n\leqslant N,\ k\text{为整数})$，则称$X$服从参数为$(n,\ N,\ M)$的\bookterm{超几何分布}，记为$X\sim H(n,\ N,\ M)$．
+\probAside{\booklinkaside{hypergeomq.north}{3.0mm}{6.25mm}{26}{\hyperref[l2hypergeomnote]{见注}}}
+\begin{booknote}[before skip=6.3mm,after skip=5.2mm,top=2.7mm,bottom=4.15mm]
+\bookbody{9.59}{23.6}
+\phantomsection\label{l2hypergeomnote}\bookwordanchor{hypergeomstory}{设由$N$个产品组成的总体}，其中含有$M$个不合格品．若从中随机不放回地抽取$n$个，则其中含有不合格品的个数$X$是一个离散型随机变量．假如$n\leqslant M$，则$X$可能取$0,\ 1,\ \cdots,\ n$；若$n>M$，则$X$可能取$0,\ 1,\ \cdots,\ M$．由\hyperref[conceptclassical]{古典概型}概率公式容易算得
+\probAside{\probArrow{hypergeomstory.north}{44.0mm}{110.9mm}{109}{-124}\probAt{45.25mm}{109.5mm}{古典模型}}
+\probDisplay{P\{X=k\}=\frac{\probC M k\probC{N-M}{n-k}}{\probC N n},}
+\par\noindent 其中$\max\{0,\ n-N+M\}\leqslant k\leqslant\min\{M,\ n\}$；$M,\ N,\ n$为正整数且$M\leqslant N,\ n\leqslant N,\ k$为整数．
+\par 这个分布就是\bookterm{超几何分布}，它含有三个参数$N,\ M$和$n$，记为$H(n,\ N,\ M)$．
+\par 当$n\ll N$（即抽取个数$n$远远小于产品总数$N$）时，每次抽取后，总体中的不合格品率$p=\dfrac MN$改变甚微，这时不放回抽样可近似看作放回抽样，超几何分布可用二项分布近似．
+\end{booknote}
+\bookconcept{l2three}{连续型}
+\probresetsteps
+\probTaggedDist{l2uniform}{均匀分布}{ $U(a,\ b)$．}
+\par 如果随机变量$X$的概率密度和分布函数（见\probFigurePoint{uniformPDF-text}\probFigureText{uniformPDF}，\probFigurePoint{uniformCDF-text}\probFigureText{uniformCDF}）分别为
+\probDisplay{f(x)=\begin{cases}\dfrac1{b-a},&a<x<b,\\0,&\text{其他},\end{cases}
+ \quad F(x)=\begin{cases}0,&x<a,\\[.4mm]\dfrac{x-a}{b-a},&a\leqslant x<b,\\[.65mm]
+ \bookwordanchor{uniformlast}{$1$},&x\geqslant b,\end{cases}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,align=left,inner sep=0pt](uniformareatext)at([xshift=25mm,yshift=6.70mm]uniformlast.east)
+  {\bookannotation{\shortstack[l]{$F(x)=\displaystyle\int_{-\infty}^x f(t)\,\mathrm dt$\\面积的思想}}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}](uniformareatext.south west)
+  to[out=-117,in=5]([xshift=10.55mm,yshift=-2.0mm]uniformlast.south east);}}
+\par\noindent 则称$X$在区间$(a,\ b)$上服从\bookterm{均匀分布}，记为$X\sim U(a,\ b)$．

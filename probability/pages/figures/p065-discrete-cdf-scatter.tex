@@ -1,0 +1,17 @@
+% Blue discrete lower-left diagram; the blue sample points are vector marks.
+\begin{tikzpicture}[x=1mm,y=1mm,draw=annotblue,text=annotblue,>=Latex,line width=.49pt,
+ font=\bookbrush\fontsize{8.2bp}{9.7bp}\selectfont]
+ \useasboundingbox(0,-1)rectangle(59,28.8);
+ \begin{scope}[shift={(5.9,10.0)}]
+  \fill[pressblue!32!wash](-4.0,-6.1)rectangle(10.80,10.70);
+  \draw[->](0,-.5)--(0,16.6)node[left]{$y$};\draw[->](-.05,0)--(18.7,0)node[right]{$x$};
+  \draw[annotblue](-4.0,10.70)--(10.8,10.70)--(10.8,-6.1);
+  \fill[annotblue](-1.88,5.72)circle[radius=.53mm](1.0,-5.6)circle[radius=.53mm]
+   (6.4,-1.6)circle[radius=.53mm](10.8,10.70)circle[radius=.49mm];
+  \node[below left,inner sep=.20mm]at(0,0){$O$};
+  \node[right,inner sep=.3mm](disc-cdf-coordinate)at(11.7,11.45){$(x,\ y)$};
+  \node[right,align=left,inner sep=.12mm](disc-cdf-comment)at(25.1,11.4){左下方所有区域\\所围出概率};
+  \draw[->](disc-cdf-coordinate.east)--(disc-cdf-comment.west);
+  \draw[->](1.0,-5.6)to[out=-70,in=173](8.05,-9.08)node[right]{表概率};
+ \end{scope}
+\end{tikzpicture}

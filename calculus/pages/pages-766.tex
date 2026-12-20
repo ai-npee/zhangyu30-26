@@ -1,0 +1,67 @@
+% 解6先续；两小蓝侧批及例7～12，末12仅开题。
+\BookBTRPage{766}{17.45}{.64}
+\begin{bookBTsolution}{006}
+ 由于 \BookBTMath{\frac1{\ln(n!)}>\BookBLMark{bt766-six-den}{\frac1{n\ln n}}\ (n\ge2)}，
+ 故级数 \BookBTMath{\BookBTSeries{n=2}{\frac1{\ln(n!)}}} 发散．\par
+ \BookBTInkTo{bt766-six-den}{14.0}{-3.45}{\(\ln(n!)<\ln n^n=n\ln n\)}
+\end{bookBTsolution}
+\end{bookBTseries}
+\BookBTRPace{17.45}
+\BookBJGap{6.29}
+\BookBTInd{\BookBGK{bt-series-body-01-1-c}\BookBFMaxWidth{\dimexpr\linewidth-\parindent-12.0mm\relax}{%
+ \BookCirc{3}\textbf{见到“\(f(n)\)”或“\(f(n)\pm g(n)\)”，且 \(f(n),g(n)\) 为基本展开型函数（注意 \(\BookBTE^{f(n)}\)），作泰勒展开，与}}\kern1.05mm%
+ \BookBTMath{\BookBLMark{bt766-power-den}{\frac1{n^p}}}}
+\BookBTInkLeft{bt766-power-den}{-7.5}{-5.25}{\(=\BookBTE^{-p\ln n}\)}
+\BookBJGap{3.54}
+\BookBTNo{\textbf{比阶．若更综合些，在题设引导下，推导出 \(f(n)\) 与 \BookBTMath{\frac1{n^p}} 的关系，亦可作判定．}}
+\BookBJGap{4.35}
+\begin{bookBTseries}{007}
+ 判别级数 \BookBTMath{\BookBTSeries{n=1}{\sin\frac1n}} 的敛散性．\par
+ \BookBJGap{4.05}
+ \begin{bookBTsolution}{007}
+ 当 \(n\to\infty\) 时，\BookBTMath{\sin\frac1n\sim\frac1n}，故级数 \BookBTMath{\BookBTSeries{n=1}{\sin\frac1n}} 发散．\par
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBJGap{4.79}
+\begin{bookBTseries}{008}
+ 判别级数 \BookBTMath{\BookBTSeries{n=1}{\ln\left(1+\frac1{n^2}\right)}} 的敛散性．\par
+ \BookBJGap{4.69}
+ \begin{bookBTsolution}{008}
+ 当 \(n\to\infty\) 时，\BookBTMath{\ln\left(1+\frac1{n^2}\right)\sim\frac1{n^2}}，
+ 故级数 \BookBTMath{\BookBTSeries{n=1}{\ln\left(1+\frac1{n^2}\right)}} 收敛．\par
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBJGap{4.79}
+\begin{bookBTseries}{009}
+ 判别级数 \BookBTMath{\BookBTSeries{n=1}{\left(1-\cos\frac an\right)}}（\(a\) 为非零常数）的敛散性．\par
+ \BookBJGap{4.69}
+ \begin{bookBTsolution}{009}
+ 当 \(n\to\infty\) 时，\BookBTMath{1-\cos\frac an\sim\frac{a^2}2\cdot\frac1{n^2}}，
+ 故级数 \BookBTMath{\BookBTSeries{n=1}{\left(1-\cos\frac an\right)}} 收敛．\par
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBJGap{4.79}
+\begin{bookBTseries}{010}
+ 设常数 \(a>0\)，判别级数 \BookBTMath{\BookBTSeries{n=1}{\frac1{a^{\ln n}}}} 的敛散性．\par
+ \BookBJGap{4.64}
+ \begin{bookBTsolution}{010}\BookBTSlab{由于}{35.0mm}{\frac1{a^{\ln n}}=\frac1{\BookBTE^{\ln n\cdot\ln a}}=
+ \frac1{\left(\BookBTE^{\ln n}\right)^{\ln a}}=\frac1{n^{\ln a}}\text{，}}
+ \BookBJGap{2.79}
+ \BookBTNo{因此当 \(\ln a>1\)，即 \(a>\BookBTE\) 时，原级数收敛；当 \(\ln a\le1\)，即 \(0<a\le\BookBTE\) 时，原级数发散．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBJGap{4.34}
+\begin{bookBTseries}{011}
+ 判别级数 \BookBTMath{\BookBTSeries{n=4}{\frac1{(\ln n)^{\ln n}}}} 的敛散性．\par
+ \BookBJGap{3.69}
+ \begin{bookBTsolution}{011}当 \(n\to\infty\) 时，\par
+ \BookBJGap{2.64}
+ \BookBJCarry[54mm]{\frac1{(\ln n)^{\ln n}}=
+ \frac1{\BookBTE^{\ln n\ln(\ln n)}}=\frac1{n^{\ln(\ln n)}}<\frac1{n^2}\text{，}}
+ \BookBJGap{3.49}
+ \BookBTNo{由于 \BookBTMath{\BookBTSeries{n=4}{\frac1{n^2}}} 收敛，故由比较判别法知，\BookBTMath{\BookBTSeries{n=4}{\frac1{(\ln n)^{\ln n}}}} 收敛．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBJGap{4.74}
+\begin{bookBTseries}{012}
+ 判别级数 \BookBTMath{\BookBTSeries{n=1}{\left(n^{\frac{n^2}{1+\frac1{n^2}}}-1\right)}} 的敛散性．\par

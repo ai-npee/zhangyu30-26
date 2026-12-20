@@ -1,0 +1,53 @@
+% 原印101。方法条(7)夹逼 → 小标②七种未定式。末句语义接原印102，不提前补字。
+\BookDPageAnchor{101}%
+\vspace*{-.75mm}
+\BookDMethodItem{lim-l01-squeeze}{夹逼准则．\BookDMark{d101squeezemark}}
+如果函数 $f(x)$，$g(x)$ 及 $h(x)$ 满足下列条件：
+\BookDCircleStart
+\par\indent\BookDCircle $h(x)\leq f(x)\leq g(x)$；
+\par\indent\BookDCircle $\lim g(x)=A$，$\lim h(x)=A$．\BookDMark{d101squeezelimmark}
+\par 则 $\lim f(x)$ 存在，且 $\lim f(x)=A$．
+\par 夹逼准则，说成两边夹，三明治定理都不太准确，没有突出“逼”，叫“迫敛定理”是可以的．
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=west,inner sep=.15mm] (d101squeezehint) at([xshift=16.8mm,yshift=.50mm]d101squeezemark)
+ {\BookSmallHand{适当放缩 $\left\{\begin{array}{@{}l@{}}
+   \text{已知不等式，}\\\text{题设条件}\end{array}\right.$}};
+ \draw[bookbluedir](d101squeezemark)to[bend left=16](d101squeezehint.west);
+ \node[anchor=west,inner sep=0pt] (d101squeezehinttwo)at([xshift=15.7mm,yshift=3.08mm]d101squeezelimmark)
+ {\BookSmallHand{$h(x)\leq f(x)\leq g(x)$}};
+ \draw[bookbluedir](d101squeezelimmark)to[bend left=15](d101squeezehinttwo.west);
+ \foreach \x in {3.4,11.5,19.8}{\draw[bookbluedir]([xshift=\x mm,yshift=-.24mm]d101squeezehinttwo.south west)--++(0,-2.9mm);}
+ \node[anchor=north west,inner sep=0pt] at([yshift=-3.3mm,xshift=2.5mm]d101squeezehinttwo.south west){\BookSmallHand{$A\Rightarrow A\Leftarrow A$}};
+ \node[anchor=north west,inner sep=0pt] at([yshift=-7.15mm]d101squeezehinttwo.south west){\BookSmallHand{$+\infty\Rightarrow+\infty\Leftarrow+\infty$}};
+\end{tikzpicture}\par\vspace{4.6mm}
+\begin{booknote}[top=1.9mm,bottom=2.5mm]
+常见的一个问题：设任意的 $x$，总有 $h(x)\leq f(x)\leq g(x)$，且 $\lim[g(x)-h(x)]=0$，则 $\lim f(x)$ 是否一定存在？答案是否定的．$\lim[g(x)-h(x)]$ 存在并不能说明 $\lim g(x)$，$\lim h(x)$ 都存在，从而也不能保证 $\lim f(x)$ 存在．
+\par\vspace{2.0mm}\indent 例如，当 $x>0$ 时，取 $h(x)=x+\dfrac1{x+1}$，$f(x)=x+\dfrac2{x+1}$，$g(x)=x+\dfrac3{x+1}$，则 $h(x)<f(x)<g(x)$，且
+\par\vspace{2.0mm}\noindent $\displaystyle\lim_{x\to+\infty}[g(x)-h(x)]=0$，但 $\displaystyle\lim_{x\to+\infty}f(x)$ 不存在．
+\end{booknote}
+\vspace{2.3mm}
+\BookMinorHeading{七种未定式的计算}{lim-l01-seven-indeterminate-types}
+\vspace{1.75mm}
+七种未定式中，都是超实数的状态，我们算过七种超实数是否有一个标准实数部分．
+\par 考研的函数极限计算题一般归纳为七种未定式：\BookDMark{d101sevenfrom}
+\par\vspace{2.25mm}
+\BookBodyDiagram{\input{assets/limits-92-101/p101-seven}}
+\par\vspace{2.7mm}
+\noindent\hspace*{2em}\BookStar\BookStar\BookStar 题型：直接计算、%
+\BookDBlueBox{d101inverse}{反求}参数、\BookDBlueBox{d101given}{已知某一极限求另一极限}、无穷小的比阶等．
+\par\vspace{14.9mm}
+解题思路如下：
+\BookDCircleStart
+\par\indent\BookDCircle[lim-l01-simplify-first] 化简先行．
+\par 拿到极限计算的问题，不要直接开始就洛必达法则，泰勒展开等等．实际上，先做一些化简，有的时候化简完了，这个题目就非常简单了，在考研中是专门出过这种题的，比如说2023年有道大题就是，第一步要化简，如果不知道化简的话，那个题太复杂了．有哪些化简办法呢？
+\par\vspace{1.5mm}\noindent\hspace*{2em}
+\tikz[baseline=(d101example.base),remember picture]{
+ \node[anchor=base west,inner sep=0pt](d101example)at(0,0){$\displaystyle\lim_{x\to0}\cos x\cdot(\cdots)\mathrm e^x$};
+ \node[anchor=base east,inner sep=0pt,xshift=-1.18mm] (d101unit)at(d101example.base west){\BookSmallHand{$1$}};
+ \draw[bookbluedir](d101example.north east)to[bend right=21](d101unit.north);
+ \draw[bookbluedir]([xshift=7.4mm]d101example.south west)to[bend left=28](d101unit.south);
+}\par\vspace{4.1mm}
+\BookDAlphaStart
+\par\indent{\fontsize{9.52bp}{16.1bp}\selectfont\BookDAlpha 提出极限不为0的因式；\BookDAlpha 等价无穷小代换；\BookDAlpha 恒等变形（\BookDBlueBox{d101morph}{基本的恒等变形法如提公因式}、拆项、%
+\input{assets/limits-92-101/p101-annotations}\par}
+% 下一原印102起「合并、分子分母同除变量的最高次幂等……」。下一圈标从②继续。

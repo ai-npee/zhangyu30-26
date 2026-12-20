@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1mm,y=1mm,font=\fontsize{8.75bp}{9.65bp}\selectfont,
+ every node/.style={inner sep=.19mm,outer sep=0pt}]
+ \path[use as bounding box](-9.5,-15.4)rectangle(38.0,27.9);
+ \draw[br openaxis](-3.9,0)--(28.3,0)node[right]{$x$};
+ \draw[br openaxis](0,-6.75)--(0,25.7)node[above right]{$y$};
+ \node[below left]at(0,0){$O$};
+ \draw[br thin](-7.35,22.3)--(13.0,-12.93);
+ \begin{scope}[shift={(17.95,16.0)},rotate=30]\draw[br thin](0,0)ellipse[x radius=10.55,y radius=6.75];\end{scope}
+ \draw[br thin](0,9.61)--(17.75,18.3)
+ (17.75,18.3)--(28.7,27.2)node[right]{$\Delta\sigma_i$}
+ (17.75,18.3)--(25.17,7.65)node[right]{$(\xi_i,\eta_i)$};
+ \draw[br thin](16.52,17.0)rectangle(18.98,19.6);
+ \node at(4.9,8.33){$r_i$};
+ \node[right]at(27,17.4){$D$};
+ \node[right]at(13.1,-13.77){$L_0\colon ax+by+c=0$};
+\end{tikzpicture}
+

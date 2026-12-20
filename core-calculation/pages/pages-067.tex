@@ -1,0 +1,60 @@
+% 核心计算原印 67，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{67}{17.3}{3.10}
+\def\BookBNGapRatio{1.12}
+\begin{bookBJIntegralAnswer}{011}
+ \BookBNMethod{一}换元法．\par
+ \BookBNG{1.60}
+ \BookBNT{令 \(\BookBNsec ax=t,\ ax=\sec t\)，}
+ \BookBNG{3.40}
+ \BookBNAt{29.1}{\BookBNI{\BookBNsec ax}=\frac1a\BookBNJ{t}{(\sec t)}
+  =\frac1a\BookBNp{t\sec t-\BookBNJ{\sec t}{t}}
+  =\frac{t\sec t}{a}-\frac{\ln\BookBNAb{\sec t+\tan t}}{a}+C\text{．}}
+ \BookBNG{3.45}
+ \BookBNT{回代 \(t=\BookBNsec ax,\ \sec t=ax\)，可得}
+ \BookBNG{3.15}
+ \BookBNWide{\BookBNorig=x\BookBNsec ax-\frac1a\ln\BookBNAb{ax+\BookBNro}+C\text{．}}
+ \BookBNG{2.85}
+ \BookBNT{\BookBNMethod{二}分部积分法．}
+ \BookBNG{3.15}
+ \BookBNAt{31.5}{\BookBNI{\BookBNsec ax}=x\BookBNsec ax-\BookBNI{(\BookBNsec ax)'x}
+ =x\BookBNsec ax-\int\frac{x\,\BookBNd x}{x\BookBNro}}
+ \BookBNG{3.10}
+ \BookBNAt{48.25}{=x\BookBNsec ax-\frac1a\ln\BookBNAb{ax+\BookBNro}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\def\BookBNGapRatio{1.244}
+\begin{bookBJIntegralAnswer}{012}
+ \BookBNMethod{一}换元法．\par
+ \BookBNG{1.55}
+ \BookBNT{令 \(\BookBNcsc ax=t,\ ax=\csc t\)，}
+ \BookBNG{2.55}
+ \BookBNAt{30.50}{\BookBNorig=\frac1a\BookBNJ{t}{(\csc t)}
+  =\frac1a\BookBNp{t\csc t-\BookBNJ{\csc t}{t}}
+  =\frac1at\csc t-\frac{\ln\BookBNAb{\csc t-\cot t}}{a}+C\text{．}}
+ \BookBNG{3.05}
+ \BookBNT{回代，\(\displaystyle\BookBNorig=x\BookBNcsc ax+\frac1a\ln\BookBNAb{ax+\BookBNro}+C\)．}
+ \BookBNG{2.95}
+ \BookBNT{\BookBNMethod{二}分部积分法．}
+ \BookBNG{3.05}
+ \BookBNAt{37.8}{\BookBNorig=x\BookBNcsc ax-\BookBNI{(\BookBNcsc ax)'x}
+  =x\BookBNcsc ax+\BookBNI{\frac{x}{x\BookBNro}}}
+ \BookBNG{3.25}
+ \BookBNAt{45.3}{=x\BookBNcsc ax+\frac1a\ln\BookBNAb{ax+\BookBNro}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBNG{4.9}
+\begin{bookBJIntegralAnswer}{013}
+ \BookBJLead{\BookBNI{x\arcsin ax}=\frac12\BookBNJ{\arcsin ax}{(x^2)}
+ =\frac12\BookBNp{x^2\arcsin ax-\frac1a\BookBNI{\frac{a^2x^2}{\BookBNri}}}}
+ \BookBNG{3.15}
+ \BookBNAt{44.2}{=\frac12\BookBNp{x^2\arcsin ax-\frac1a\BookBNI{\frac{a^2x^2-1}{\BookBNri}}
+ -\frac1a\BookBNF{x}{\BookBNri}}}
+ \BookBNG{2.95}
+ \BookBNAt{44.2}{=\frac{x^2}{2}\arcsin ax+\frac1{2a}\BookBNI{\BookBNri}
+ -\frac1{2a^2}\arcsin ax\text{．}}
+ \BookBNG{3.05}
+ \BookBNAt{6.8}{\text{而}\ \BookBNI{\BookBNri}\BookTransformEquals<12.5mm>{令 \(ax=\sin t\)}
+  \BookBNJ{\frac{\cos^2t}{a}}{t}
+ =\frac1{2a}\BookBNJ{(1+\cos2t)}t=\frac t{2a}+\frac{\sin2t}{4a}+C_0
+ =\frac{\arcsin ax}{2a}+\frac{x\BookBNri}{2}+C_0\text{，}}
+ \BookBNG{2.85}
+ \BookBNWhere{回代，}{33.1}{\BookBNorig=\frac{x^2}{2}\arcsin ax+\frac{\arcsin ax}{4a^2}
+  +\frac{x\BookBNri}{4a}-\frac{\arcsin ax}{2a^2}+C}

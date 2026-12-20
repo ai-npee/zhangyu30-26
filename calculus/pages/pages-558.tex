@@ -1,0 +1,65 @@
+% 原印558：续例18.12后青注圈②③，例18.13全部及第17讲切平面蓝批。
+\BookAYPage{558}{17.3}{.45}
+\BookAYPanelSpace{17.4}{.56}{2}
+\indent\BookAYCircStep{note-l18-012-sphere}{note-l18-surface-first-differentials}球面 \(x^2+y^2+z^2=a^2\) 的
+ \(\displaystyle\BookAYdS=\frac{a}{\sqrt{a^2-x^2-y^2}}\BookAYd x\BookAYd y\)．\par
+\BookAYG{2.5}
+\indent\BookAYCircStep{note-l18-012-cone}{ex-l18-014}锥面 \(z=\sqrt{x^2+y^2}\) 的
+ \(\BookAYdS=\sqrt2\BookAYd x\BookAYd y\)．\par
+\end{bookhcontinuednote}
+\BookATPace{17.3}
+\BookAYG{2.25}
+\begin{bookexample}{ex-l18-013}
+设 \(\Sigma\) 为椭球面 \(\displaystyle\frac{x^2}{2}+\frac{y^2}{2}+z^2=1\) 的上半部分，点 \(P(x,y,z)\in\Sigma\)，
+ \(\pi\) 为 \(\Sigma\) 在点 \(P\) 处的切平面，\(\rho(x,y,z)\) 为点 \(O(0,0,0)\) 到平面 \(\pi\) 的距离，
+ 求 \(\displaystyle\BookAYSurf\Sigma{\frac{z}{\rho(x,y,z)}\BookAYdS}\)．
+\begin{booknanalysis}
+ \BookCirc{1}求 \(\rho(x,y,z)\)；\quad\BookCirc{2}代入 \(\displaystyle\BookAYSurf\Sigma{\frac{z}{\rho}\BookAYdS}\)．
+\end{booknanalysis}
+\begin{booksolution}
+设 \((X,Y,Z)\) 为 \(\pi\) 上任意一点，则 \(\pi\) 的方程为\par
+\BookAYG{1.85}
+\BookAYK{step-l18-013-tangent}
+\BookAYD{\BookNMark{ay558-plane}{\(\displaystyle\frac{xX}{2}+\frac{yY}{2}+zZ=1\)}\text{，}\hspace{49mm}}
+\BookNOverlay{\node[at text,anchor=north west](ay558-plane-origin)at([xshift=28.4mm,yshift=17.7mm]ay558-plane.north east)
+ {\parbox{50mm}{\raggedright 由第17讲的“\BookAYJ{part-l17-surface-tangent-implicit}{四、2.(1)}”，令
+ \(F(x,y,z)=\frac{x^2}{2}+\frac{y^2}{2}+z^2-1\)，则
+ \(F'_x=x,F'_y=y,F'_z=2z\)．故 \(\pi\) 的法向量为 \((x,y,2z)\)，\(\pi\) 的方程为
+ \(x(X-x)+y(Y-y)+2z(Z-z)=0\)．又因为 \(P(x,y,z)\in\Sigma\)，所以
+ \(\frac{x^2}{2}+\frac{y^2}{2}+z^2=1\)，代入 \(\pi\) 的方程化简可得 \(\frac{xX}{2}+\frac{yY}{2}+zZ=1\)．}};
+ \draw[at arrow](ay558-plane.north east)to[out=19,in=194]([yshift=-1.7mm]ay558-plane-origin.west);}
+\BookAYG{2.2}
+\noindent 从而知\par
+\BookAYD{\rho(x,y,z)=
+ \frac{|0+0+0-1|}{\sqrt{\left(\frac{x}{2}\right)^2+\left(\frac{y}{2}\right)^2+z^2}}
+ =\BookNMark{ay558-rho}{\(\displaystyle\left(\frac{x^2}{4}+\frac{y^2}{4}+z^2\right)^{-\frac12}\)}\text{．}\hspace{13mm}}
+\BookAPPoint{ay558-rho}{10.2}{-8.1}{north west}{south}{54}{二代，把 \(z\) 换了，得 \(\displaystyle\rho=\left(1-\frac{x^2}{4}-\frac{y^2}{4}\right)^{-\frac12}\)}
+\BookAYG{1.55}
+\indent 由\par
+\BookAYD{z=\sqrt{1-\left(\frac{x^2}{2}+\frac{y^2}{2}\right)}\text{，}}
+\BookAYG{.65}
+\noindent 有\par
+\BookAYD{\BookAVDiff z x=\frac{-x}{2\sqrt{1-\left(\frac{x^2}{2}+\frac{y^2}{2}\right)}}\text{，}\quad
+ \BookAVDiff z y=\frac{-y}{2\sqrt{1-\left(\frac{x^2}{2}+\frac{y^2}{2}\right)}}\text{，}}
+\BookAYG{1.75}
+\noindent 于是\par
+\BookAYG{1.25}
+\BookAYD{\begin{aligned}
+ \BookAYdS&=\sqrt{1+\left(\BookAVDiff z x\right)^2+\left(\BookAVDiff z y\right)^2}\BookAYsig
+ =\sqrt{1+\frac{x^2}{4\left(1-\frac{x^2}{2}-\frac{y^2}{2}\right)}
+ +\frac{y^2}{4\left(1-\frac{x^2}{2}-\frac{y^2}{2}\right)}}\BookAYsig\\[1.15mm]
+ &=\sqrt{\frac{4-2x^2-2y^2+x^2+y^2}{4\left(1-\frac{x^2}{2}-\frac{y^2}{2}\right)}}\BookAYsig
+ =\BookNMark{ay558-metric}{\(\displaystyle\frac{\sqrt{4-x^2-y^2}}{2\sqrt{1-\left(\frac{x^2}{2}+\frac{y^2}{2}\right)}}\BookAYsig\)}\text{，}
+\end{aligned}}
+\BookAYRightNote{ay558-metric}{6.1}{1.3}{\(\BookAYdS\) 有时可与被积函数约掉}
+\BookAYG{1.15}
+\noindent 所以\par
+\BookAYG{.85}
+\BookAYD{\BookAYSurf\Sigma{\frac{z\BookAYdS}{\rho(x,y,z)}}=
+ \frac14\BookAYSurf{D_{xy}}{(4-x^2-y^2)\BookAYsig}
+ =\frac14\int_0^{2\pi}\BookAYd\theta\int_0^{\sqrt2}(4-r^2)r\BookAYd r
+ =\frac32\pi\text{，}}
+\BookAYG{1.15}
+\noindent 其中 \(D_{xy}=\{(x,y)\mid x^2+y^2\leqslant2\}\)．\par
+\end{booksolution}
+\end{bookexample}

@@ -1,0 +1,47 @@
+% 核心计算原印 56，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{56}{17.3}{3.10}
+ \BookBJCarry[34.1mm]{=-\frac1{\sqrt{b^2-a^2}}\ln\BookBJAbs{\frac{t-\BookBMABMin}{t+\BookBMABMin}}+C
+ =-\frac1{\sqrt{b^2-a^2}}\ln\BookBJAbs{\frac{\tan\dfrac{x}{2}-\BookBMABMin}{\tan\dfrac{x}{2}+\BookBMABMin}}+C}
+ \BookBJGap{3.650}
+ \BookBJCarry[32.8mm]{=\frac1{\sqrt{b^2-a^2}}\ln\BookBJAbs{\frac{\tan\dfrac{x}{2}+\BookBMABMin}{\tan\dfrac{x}{2}-\BookBMABMin}}+C
+ =\frac1{\sqrt{b^2-a^2}}\ln\BookBJAbs{\frac{\sqrt{b^2-a^2}\tan\dfrac{x}{2}+\lvert a+b\rvert}{\sqrt{b^2-a^2}\tan\dfrac{x}{2}-\lvert a+b\rvert}}+C\text{；}}
+ \BookBJGap{4.387}
+ \indent 当 \(a=b\) 时，\par
+ \BookBJGap{3.896}
+ \BookBJCenter{\text{原式}=2\BookBJFVar{t}{a+a}=\frac1a\tan\dfrac{x}{2}+C\text{；}}
+ \BookBJGap{4.153}
+ \indent 当 \(a=-b\) 时，\par
+ \BookBJGap{3.872}
+ \BookBJCenter{\text{原式}=\frac1a\BookBJFVar{t}{t^2}=-\frac1a\frac1t+C=-\frac1a\cot\dfrac{x}{2}+C\text{；}}
+ \BookBJGap{4.153}
+ \indent 当 \(a^2>b^2\) 时，\par
+ \BookBJGap{3.919}
+ \BookBJCenter{\text{原式}=2\BookBJFVar{t}{a+b+(a-b)t^2}
+ =\frac2{a+b}\BookBJFVar{t}{1+\dfrac{a-b}{a+b}t^2}
+ =\frac2{a+b}\BookBMABPos\BookBJFVar{\left(\BookBMABNeg t\right)}{1+\left(\BookBMABNeg t\right)^2}}
+ \BookBJCarry[31.0mm]{=\frac{2\operatorname{sgn}(a+b)}{\sqrt{a^2-b^2}}
+ \arctan\left(\frac{\sqrt{a^2-b^2}}{\lvert a+b\rvert}\tan\dfrac{x}{2}\right)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.575}
+\begin{bookBJIntegralAnswer}{087}
+ \hspace{17.6mm}\BookBJLead{\BookBMBlueUnder{087-I-origin}{087-I}{I}{\BookBJDen{(\BookBMSinD)^2}}
+ =\BookBMBlueUnder{087-I1-origin}{087-I1}{I_1}{\int\frac{\cos^2 x\,\BookBJd x}{(\BookBMSinD)^2}}
+ +\BookBMBlueUnder{087-I2-origin}{087-I2}{I_2}{\int\frac{\sin^2 x\,\BookBJd x}{(\BookBMSinD)^2}}\text{，}}
+ \BookBJGap{4.612}
+ \BookBJCarry[8.4mm]{\BookBMDef{087-I1}{I_1}
+ =\BookBHInt{\frac{\cos x}{(\BookBMSinD)^2}\cos x}
+ =\BookBJVar{\frac{\cos x}{(\BookBMSinD)^2}}{(\sin x)}
+ =\BookBJVar{\frac{\dfrac1b\cos x}{(\BookBMSinD)^2}}{(a+b\sin x)}}
+ \BookBJGap{3.988}
+ \BookBJCarry[12.20mm]{=-\frac1b\BookBJVar{\cos x}{\left(\frac1{\BookBMSinD}\right)}
+ =-\frac1b\frac{\cos x}{\BookBMSinD}+\frac1b\BookBHInt{\frac{-\sin x}{\BookBMSinD}}
+ =-\frac1b\frac{\cos x}{\BookBMSinD}-\frac1b\BookBHInt{\frac{\sin x}{\BookBMSinD}}}
+ \BookBJGap{3.988}
+ \BookBJCarry[12.20mm]{=-\frac1b\frac{\cos x}{\BookBMSinD}-\frac1{b^2}\BookBHInt{\frac{b\sin x+a-a}{\BookBMSinD}}
+ =-\frac1b\frac{\cos x}{\BookBMSinD}-\frac{x}{b^2}+\frac a{b^2}\BookBHInt{\frac1{\BookBMSinD}}\text{，}}
+ \BookBJGap{4.013}
+ \BookBJCarry[34.7mm]{\BookBMDef{087-I2}{I_2}=\int\frac{\sin^2 x\,\BookBJd x}{(\BookBMSinD)^2}
+ =\frac1{b^2}\BookBHInt{\frac{(a+b\sin x)^2-a^2-2ab\sin x}{(\BookBMSinD)^2}}}
+ \BookBJGap{3.817}
+ \BookBJCarry[38.2mm]{=\frac{x}{b^2}-\frac{a^2}{b^2}\BookBHInt{\frac1{(\BookBMSinD)^2}}
+ -\BookBHInt{\frac{2a(a+b\sin x)-2a^2}{b^2(\BookBMSinD)^2}}}

@@ -1,0 +1,40 @@
+% Native plots of strictly concave-up/down illustrative functions and their actual secants.
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,line width=.20mm,
+  every node/.style={inner sep=0pt,outer sep=.20mm,font=\fontsize{8.9bp}{10bp}\selectfont}]
+  \begin{scope}
+  \draw[->](-4.4,0)--(33.6,0) node[below right,xshift=-.47mm,yshift=-.20mm]{$x$};
+  \draw[->](0,-4.7)--(0,25.8) node[left]{$y$};
+  \node[below left]at(0,0){$O$};
+  \draw[domain=5.7:28.2,samples=85] plot(\x,{13.3+.427*(\x-9)+.047*(\x-9)*(\x-26)});
+  \draw(9,13.3)--(26,20.559);
+  \draw[densely dashed,line width=.15mm](9,0)--(9,13.3)(26,0)--(26,20.559)
+     (17.5,0)--(17.5,16.9295);
+  \fill(17.5,16.9295)circle(.39)(17.5,13.53375)circle(.39);
+  \node[below]at(9,0){$x_1$};
+  \node[below]at(17.5,-.33){$\dfrac{x_1+x_2}{2}$};
+  \node[below]at(26,0){$x_2$};
+  \node[above]at(17.35,18.6){$\dfrac{f(x_1)+f(x_2)}2$};
+  \node[below left,text=black]at(27.1,13.05){$f\!\left(\dfrac{x_1+x_2}{2}\right)$};
+  \node[font=\fontsize{8.85bp}{10bp}\selectfont]at(14.15,-9.1){图形上任意弧段位于弦的下方};
+  \node at(14.15,-15.25){$\dfrac{f(x_1)+f(x_2)}2>f\!\left(\dfrac{x_1+x_2}{2}\right)$};
+  \node at(14.15,-21.05){\BookOPanelDrawTag{fig-l05-002}{a}};
+  \end{scope}
+  \begin{scope}[xshift=54.6mm]
+  \draw[->](-4.4,0)--(33.6,0) node[below right,xshift=-.47mm,yshift=-.20mm]{$x$};
+  \draw[->](0,-4.7)--(0,25.8) node[left]{$y$};
+  \node[below left]at(0,0){$O$};
+  \draw[domain=4.7:27.1,samples=85] plot(\x,{14.05+.345*(\x-6.6)-.054*(\x-6.6)*(\x-25.4)});
+  \draw(6.6,14.05)--(25.4,20.536);
+  \draw[densely dashed,line width=.15mm](6.6,0)--(6.6,14.05)(25.4,0)--(25.4,20.536)
+   (16,0)--(16,22.06444);
+  \fill(16,17.293)circle(.39)(16,22.06444)circle(.39);
+  \node[below]at(6.6,0){$x_1$};
+  \node[below]at(16,-.33){$\dfrac{x_1+x_2}{2}$};
+  \node[below]at(25.4,0){$x_2$};
+  \node[above right]at(7.25,22.55){$f\!\left(\dfrac{x_1+x_2}{2}\right)$};
+  \node[below right]at(11.4,16.45){$\dfrac{f(x_1)+f(x_2)}2$};
+  \node[font=\fontsize{8.85bp}{10bp}\selectfont]at(14.15,-9.1){图形上任意弧段位于弦的上方};
+  \node at(14.15,-15.25){$\dfrac{f(x_1)+f(x_2)}2<f\!\left(\dfrac{x_1+x_2}{2}\right)$};
+  \node at(14.15,-21.05){\BookOPanelDrawTag{fig-l05-002}{b}};
+  \end{scope}
+\end{tikzpicture}

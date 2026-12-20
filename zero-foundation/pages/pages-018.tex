@@ -1,0 +1,38 @@
+% Source page: pages-018.
+\ZeroPage{18}{24.9}{-2.5}
+\ZeroInd{\ZeroPart{2}\(\displaystyle\frac{a^2}b+\frac{b^2}c+\frac{c^2}a\ge1\)．}
+\begin{zeroproof}{016}
+\ZeroPart{1}因为\(a^2+b^2\ge2ab,\ b^2+c^2\ge2bc,\ c^2+a^2\ge2ac\)，所以\(2(a^2+b^2+c^2)\ge2(ab+bc+ca)\)，即
+\ZeroNo{\(a^2+b^2+c^2\ge ab+bc+ca\)．}
+\ZeroInd{又\((a+b+c)^2=1\)，即}
+\ZeroDisplay{1=a^2+b^2+c^2+2ab+2bc+2ca\ge3(ab+bc+ca)\text{，}}
+\ZeroNo{即\(\displaystyle ab+bc+ca\le\frac13\)．}
+\ZeroInd{\ZeroPart{2}\(\displaystyle\frac{a^2}b+b\ge2a,\quad\frac{b^2}c+c\ge2b,\quad\frac{c^2}a+a\ge2c\)，故}
+\ZeroDisplay{\frac{a^2}b+\frac{b^2}c+\frac{c^2}a+(a+b+c)\ge 2(a+b+c)\text{，}}
+\ZeroNo{即\(\displaystyle\frac{a^2}b+\frac{b^2}c+\frac{c^2}a\ge a+b+c=1\)，得证．}
+\end{zeroproof}
+\end{zeroexample}
+\ZeroPace{24.9}\ZeroGap{2.15}
+\begin{zeroexample}{017}
+已知\(x,y\)为正数，且\(x+y=1\)．证明：
+\ZeroInd{\ZeroPart{1}\(\displaystyle0<xy\le\frac14\)；}
+\ZeroInd{\ZeroPart{2}\(\displaystyle\left(1+\frac1x\right)\left(1+\frac1y\right)\ge9\)．}
+\begin{zeroproof}{017}
+\ZeroPart{1}由\(\displaystyle xy\le\left(\frac{x+y}{2}\right)^2=\left(\frac12\right)^2\)，故\(\displaystyle0<xy\le\frac14\)．
+\ZeroInd{\ZeroPart{2}\(\displaystyle\left(1+\frac1x\right)\left(1+\frac1y\right)=\frac{1+x}{x}\cdot\frac{1+y}{y}
+ =\frac{x+x+y}{x}\cdot\frac{y+y+x}{y}\ge\frac{3\sqrt[3]{x^2y}\cdot3\sqrt[3]{xy^2}}{xy}=9\)．}
+\end{zeroproof}
+\end{zeroexample}
+\ZeroGap{2.55}
+\begin{zeroexample}{018}
+若\(a>0,b>0\)，且\(\displaystyle\frac1a+\frac1b=\sqrt{ab}\)．
+\ZeroInd{\ZeroPart{1}求\(a^3+b^3\)的最小值；}
+\ZeroInd{\ZeroPart{2}是否存在\(a,b\)，使得\(2a+3b=6\)？说明理由．}
+\begin{zerosolution}{018}
+\ZeroMark{zeroEx018Part1}\ZeroPart{1}由题意，\(\displaystyle\sqrt{ab}=\frac1a+\frac1b\ge\frac{2}{\sqrt{ab}}\)，于是有\(ab\ge2\)，当且仅当\(a=b=\sqrt2\)时，等号成立，故
+ \(a^3+b^3\ge2\sqrt{a^3\cdot b^3}\ge4\sqrt2\)，当且仅当\(a=b=\sqrt2\)时，等号成立，于是\(a^3+b^3\)的最小值为\(4\sqrt2\)．
+\ZeroInd{\ZeroPart{2}因\(6=2a+3b\ge2\sqrt{6ab}\)，故\(\displaystyle ab\le\frac32\)，由\ZeroRef{zeroEx018Part1}{\ZeroPart{1}}知\(ab\ge2\)，矛盾，故不存在\(a,b\)，使得\(2a+3b=6\)成立．}
+\end{zerosolution}
+\end{zeroexample}
+\begin{zeroexample}{019}
+设\(f(x)=\ln x\)，若\(\displaystyle p=f\bigl(\sqrt{ab}\bigr),\quad q=f\left(\frac{a+b}2\right),\ r=\frac12[f(a)+f(b)],\quad0<a<b\)，则下

@@ -1,0 +1,65 @@
+% Source page: pages-286.
+\BookXTop{286}{18.45}{.30}{17.20}
+\begin{bookexample}{ex-l09-006}
+设 \(f(\ln x)=\dfrac{\ln(1+x)}x\)，计算 \(\BookXI{f(x)}x\)．
+\BookHGap{1.75}
+\BookAnalysis{首先，本题要求出 \(f(x)\) 的表达式，一般方法是令 \(t=\ln x\)．其次，计算具体积分，或先凑微分再分部积分，或换元再分部积分．}
+\begin{booksolution}
+设 \(\ln x=t\)，则 \(x=\mathrm e^t\)，\(f(t)=\dfrac{\ln(1+\mathrm e^t)}{\mathrm e^t}\)，故\par
+\BookHGap{2.3}
+\BookXLeftEq{34.0}{\BookXI{f(x)}x=\BookXI{\frac{\ln(1+\mathrm e^x)}{\mathrm e^x}}x
+ =-\int\ln(1+\mathrm e^x)\BookXD(\mathrm e^{-x})}
+\BookHGap{3.10}
+\BookXLeftEq{46.45}{=-\mathrm e^{-x}\ln(1+\mathrm e^x)+\BookXI{\frac1{1+\mathrm e^x}}x}
+\BookHGap{3.15}
+\BookXLeftEq{46.45}{=-\mathrm e^{-x}\ln(1+\mathrm e^x)+\int\left(1-\frac{\mathrm e^x}{1+\mathrm e^x}\right)\BookXD x}
+\BookHGap{3.15}
+\BookXLeftEq{46.45}{=-\mathrm e^{-x}\ln(1+\mathrm e^x)+x-\ln(1+\mathrm e^x)+C}
+\BookHGap{1.75}
+\BookXLeftEq{46.45}{=x-(1+\mathrm e^{-x})\ln(1+\mathrm e^x)+C\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookHGap{1.85}
+\begin{bookexample}{ex-l09-007}
+计算不定积分 \(\displaystyle\BookXI{\mathrm e^{2x}(\tan x+1)^2}x\)．
+\BookAnalysis{展开平方，利用三角函数公式化简．}
+\begin{booksolution}
+\BookNFitAfterBadge{23.8mm}{\hspace{21.2mm}\(\displaystyle\BookXI{\mathrm e^{2x}(\tan x+1)^2}x
+ =\BookXI{\mathrm e^{2x}(\sec^2x+2\tan x)}x\)}\par
+\BookHGap{2.2}
+\BookXLeftEq{59.05}{=\BookXI{\mathrm e^{2x}\sec^2 x}x+2\BookXI{\mathrm e^{2x}\tan x}x}
+\BookHGap{2.1}
+\BookXLeftEq{59.05}{=\int\mathrm e^{2x}\BookXD(\tan x)+2\BookXI{\mathrm e^{2x}\tan x}x}
+\BookHGap{2.15}
+\BookXLeftEq{59.05}{=\mathrm e^{2x}\tan x
+ \BookVBoxedMath{x286cancel}{-2\BookXI{\mathrm e^{2x}\tan x}x+2\BookXI{\mathrm e^{2x}\tan x}x}%
+ \BookXPointer{x286cancel}{east}{4.85}{.1}{west}{0}{180}{\shortstack[l]{通过分部积分，出现正\\负相反的积分}}}
+\BookHGap{1.65}
+\BookXLeftEq{59.05}{=\mathrm e^{2x}\tan x+C\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookHGap{2.25}
+\BookQMinor{有理函数的积分}{minor-l09-rational}{map-l09-rational}
+\BookHGap{2.65}
+\BookIPartStart
+\indent\BookXParenLabel{part-l09-rational-definition}定义．\par
+\BookHGap{1.25}
+形如 \(\displaystyle\int\BookXCalcMark{x286fraction}{\frac{P_n(x)}{Q_m(x)}}\BookXD x\,(n<m)\)
+ 的积分称为\textbf{有理函数的积分}，其中 \(P_n(x)\)，\(Q_m(x)\) 分别是 \(x\) 的 \(n\) 次多项式和 \(m\) 次多项式．%
+ \BookXPointer{x286fraction}{south east}{30.25}{-4.95}{west}{349}{177}{%
+ {\fontsize{7.18bp}{9.35bp}\selectfont\(\displaystyle\frac{P_n(x)}{Q_m(x)}
+  \left\{\begin{aligned} &n<m\ \text{真分式，}\\[-.02mm]
+  &n\geqslant m\ \text{假分式}=\text{多项式}+\text{真分式．比如： }
+   \frac{x^2}{x+1}=\frac{x^2-1+1}{x+1}=x-1+\frac1{x+1}\text{．}
+ \end{aligned}\right.\)}}\par
+\BookHGap{1.65}
+\indent\BookXParenLabel{part-l09-rational-principle}思想．\par
+\BookHGap{1.45}
+若 \(Q_m(x)\) 在实数域内可因式分解，则因式分解后再把 \(\dfrac{P_n(x)}{Q_m(x)}\) 拆成若干项最简有理分式之和．\par
+\BookHGap{.95}
+\noindent\BookIAlignedRow[\parindent]{有理式\(=\)\BookNRect{x286simple}{最简有理分式之和}，其中最简有理分式分为
+ \(\dfrac A{ax+b}\)，\(\dfrac{A_k}{(ax+b)^k}\)，\(\dfrac{Ax+B}{px^2+qx+r}\)，
+ \(\dfrac{A_kx+B_k}{(px^2+qx+r)^k}\)}%
+ \BookXPointer{x286simple}{south}{.0}{-4.5}{north}{270}{90}{积分易算}\\
+ \((k>0,\ k\ne1)\)．\par
+

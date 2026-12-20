@@ -1,0 +1,15 @@
+% Optional after local class and r2 profile. Call only from the host's sole shipout hook.
+% The caller decides opening vs. normal pages and supplies the visible printed folio.
+% #1 true iff opening (0/1), #2 Arabic lecture, #3 current lecture title, #4 printed folio.
+\providecommand\ZYThirtyDisplayFolio[1]{#1}
+\newcommand\ZYThirtyRenderPageChrome[4]{%
+  \ZYThirtyOverlay{%
+   \ifodd\numexpr#4\relax
+    \ifnum#1=0\relax\ZYThirtyOddHeadNode{#2}{#3}\fi\ZYThirtyOddFolioNode{\ZYThirtyDisplayFolio{#4}}%
+   \else
+    \ifnum#1=0\relax\ZYThirtyEvenHeadNode{\ZYThirtyBookRunningTitle}\fi\ZYThirtyEvenFolioNode{\ZYThirtyDisplayFolio{#4}}%
+   \fi}}
+\RequirePackage{tcolorbox}
+% Append actual frame dimensions to the host shell; do not capture a streaming note body.
+\tcbset{foundationthirtynote/.style={colback=ZYThirtyNotePaper,colframe=ZYThirtyNoteRim,boxrule=.24mm,arc=2.02mm,boxsep=0pt}}
+\endinput

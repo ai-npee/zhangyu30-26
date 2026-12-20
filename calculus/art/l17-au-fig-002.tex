@@ -1,0 +1,15 @@
+% 图17-2：绕 z 轴，P 与 M1 同纬圆，长度箭头可编辑。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,0)rectangle(35.20,33.30);
+ \coordinate(o)at(14.6,8.7);\coordinate(p)at(7.40,26.72);\coordinate(m)at(22.05,26.72);
+ \draw[au axis](14.6,4.65)--(14.6,32.0)node[au blacktext,left]{\(z\)};
+ \draw[au axis](o)--(34.85,8.7)node[au blacktext,below left]{\(y\)};
+ \draw[au axis](o)--(1.7,1.89)node[au blacktext,below]{\(x\)};
+ \draw[au black](14.72,26.7)ellipse(7.31 and 2.40);
+ \draw[au axis](o)--(p) (o)--(m) (m)--(p);
+ \draw[au black](21.99,30.17)to[out=-91,in=154](28.5,14.83);
+ \node[au blacktext,anchor=west]at(29.32,15.96){\(\Gamma\)};
+ \node[au blacktext,anchor=north west]at(14.8,8.53){\(O\)};
+ \node[au blacktext,anchor=south east]at(7.34,25.55){\(P\)};
+ \node[au blacktext,anchor=west]at(22.50,26.23){\(M_1\)};
+\end{tikzpicture}

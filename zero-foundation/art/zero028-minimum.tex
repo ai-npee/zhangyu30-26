@@ -1,0 +1,10 @@
+\begin{tikzpicture}[zeroCplot,x=3.2mm,y=3.18mm]
+  \ZeroCAxes{-1.96}{9.48}{-2.10}{6.12}
+  \node[below left=-.50mm] at (0,0) {$O$};
+  \draw[zeroCguide] (0,5)--(3,5)--(3,0);
+  \draw[zeroCguide] (2,0)--(2,4);
+  \ZeroCTickX{2}{$2$}\ZeroCTickX{3}{$3$}\ZeroCTickX{8}{$8$}
+  \ZeroCTickY{1}{$1$}\ZeroCTickY{5}{$5$}
+  \draw[zeroCcurve,domain=0:2,samples=60,smooth] plot (\x,{2^\x});
+  \draw[zeroCcurve] (2,4)--(3,5)--(8.3,-.30);
+\end{tikzpicture}

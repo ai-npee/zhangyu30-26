@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \node[n-blue-note,anchor=east]at(-1,0){\BookHCyan{因为 $F(x)$ 有三个零点}};
+ \draw[qaxis](-1,0)--(24.5,0)node[qplottext,below]{$x$};
+ \draw[qcurve](0,0)--(0,1.45)..controls(2.8,6.0)and(7.3,5.9)..(9.55,1.45)
+  ..controls(12.25,6.1)and(17.25,5.95)..(19.98,1.45)--(19.98,0);
+ \draw[qcurve](4.4,.0)..controls(7.25,-7.1)and(11.65,-7.1)..(14.6,.0);
+ \foreach \x/\t in {0/0,4.4/\xi_1,9.55/c,14.6/\xi_2,19.98/1}{\draw[qtick](\x,0)--(\x,1.55);\node[qplottext,below]at(\x,0){$\t$};}
+\end{tikzpicture}

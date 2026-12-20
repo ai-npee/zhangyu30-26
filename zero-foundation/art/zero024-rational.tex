@@ -1,0 +1,23 @@
+\begin{tikzpicture}[zeroCplot,x=4.40mm,y=4.57mm]
+  \ZeroCAxes{-2.95}{3.65}{-3.14}{3.99}
+  \ZeroCOrigin
+  \draw[zeroCguide] (0,2)--(1,2)--(1,0);
+  \ZeroCTickX{-1}{$-1$}
+  \ZeroCTickX{1}{$1$}
+  \ZeroCTickY{2}{$2$}
+  \draw[zeroCcurve] (-2.75,-1.75)--(-1,0)--(1,-2);
+  \draw[zeroCcurve] (1,2)--(3.08,4.08);
+  \draw[zeroCextra] (-1.36,-1.904)--(3.07143,4.30);
+  \draw[zeroCextra] (-2.96,-.888)--(3.59,1.077);
+  % Original Fig. 5 distinguishes the four true intersections and the
+  % two excluded endpoints at x=1.  k=1.4 and k=.3 are illustrative slopes.
+  \foreach \X/\Y in {-1.42857/-.42857,-.76923/-.23077,-.41667/-.58333,2.5/3.5}
+    {\fill (\X,\Y) circle[radius=.92pt];}
+  \draw[zeroCcurve,fill=white] (1,2)circle[radius=.92pt] (1,-2)circle[radius=.92pt];
+  \node[anchor=west] at (-2.97,-2.25) {$y=x+1$};
+  \node[anchor=west] at (1.24,-2.33) {$y=-(x+1)$};
+  \node[anchor=west] at (2.49,3.33) {$y=x+1$};
+  \node[zeroCextraLabel,anchor=west,align=left] at (1.98,2.57) {$y=kx$\\[-.6mm]$1<k<2$};
+  \node[zeroCextraLabel,anchor=south west,inner sep=0pt] at (2.18,1.20) {$y=kx$};
+  \node[zeroCextraLabel,anchor=north west,inner sep=0pt] at (2.50,.61) {$0<k<1$};
+\end{tikzpicture}

@@ -1,0 +1,55 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBeighteen}[2026/12/19 Original folios 172--181]
+\RequirePackage{foundationlinearBseventeen}
+\newif\ifBEighteenPriorExercises
+\newif\ifBEighteenEarlierExample
+\newcommand\BEighteenLoadPreviousExercises{\BEighteenPriorExercisestrue
+ \BSeventeenLoadLaterAnswers\BSeventeenLoadNextReduction}
+\newcommand\BEighteenLoadExampleFiveFifteen{\BEighteenEarlierExampletrue}
+\newsavebox{\BEighteenFixedInk}
+\newcommand\BEighteenOptionalEq{\mathrel{\hbox{%
+ \LinAt{b18-q13-continued-reduction}\sbox{\BEighteenFixedInk}{\(\displaystyle=\)}%
+ \ifBEighteenPriorExercises\LinGo{b17-q13-early-reduction}{\usebox{\BEighteenFixedInk}}\else\usebox{\BEighteenFixedInk}\fi}}}
+\newcommand\BEighteenTailAnswer[1]{%
+ \stepcounter{bseventeenanswer}%
+ \ifnum\value{bseventeenanswer}=#1\relax\else\PackageError{foundationlinearBeighteen}{Chapter 5 answer sequence drift}{Check actual folios 172-174.}\fi
+ \LinAt{b17-a-#1}\bookmark[level=2,dest=b17-a-#1]{解答 5.#1}%
+ \leavevmode\hbox{\sbox{\BEighteenFixedInk}{\textbf{5.#1}}%
+ \ifBEighteenPriorExercises\LinGo{b17-q-#1}{\usebox{\BEighteenFixedInk}}\else\usebox{\BEighteenFixedInk}\fi}%
+ \hspace{3.55mm}}
+\newcommand\BEighteenExFiveFifteen{\leavevmode\hbox{\sbox{\BEighteenFixedInk}{例5.15}%
+ \ifBEighteenEarlierExample\LinGo{b16-ex515-q}{\usebox{\BEighteenFixedInk}}\else\usebox{\BEighteenFixedInk}\fi}}
+\newcommand\BEighteenEnableMap[1]{\csdef{BEighteenMap@#1}{true}}
+\forcsvlist{\BEighteenEnableMap}{quadratic,canonical,squares,ortho,congruence,inertia}
+\newcommand\BEighteenMapHere[2]{\LinAt{b18-map-#1}%
+ \ifcsdef{BEighteenMap@#1}{\LinGo{b18-sec-#1}{#2}}{#2}}
+\newcommand\BEighteenMain[4]{%
+ \node[anchor=north west,inner sep=0pt]at(#1,#2){\LinMain[b18-map-#3]{b18-sec-#3}{#4}};}
+\newcommand\BEighteenSub[4]{%
+ \node[anchor=north west,inner sep=0pt]at(#1,#2){\refstepcounter{booksubsection}\LinAt{b18-sec-#3}%
+ \ZYThreeNumberHeading{\arabic{booksubsection}}{\LinGoInk{white}{b18-map-#3}{#4}}%
+ \bookmark[level=2,dest=\@currentHref]{\arabic{booksubsection} #4}};}
+\newcommand\BEighteenBackMap[2]{\LinAt{b18-sec-#1}\LinGo{b18-map-#1}{#2}}
+\newcommand\BEighteenF{\ensuremath{f(x_1,x_2,\ldots,x_n)}}
+\newcommand\BEighteenThree{\ensuremath{f(x_1,x_2,x_3)}}
+\newcommand\BEighteenXrow{[x_1,x_2,x_3]}
+\newcommand\BEighteenMOne{\LinMat{1&4&0\\0&1&0\\0&0&1}}
+\newcommand\BEighteenMTwo{\LinMat{1&1&0\\3&1&0\\0&0&1}}
+\newcommand\BEighteenMThree{\LinMat{1&2&0\\2&1&0\\0&0&1}}
+\newcommand\BEighteenExampleMatrix{\LinMat{2&-1&1\\-1&2&-1\\1&-1&2}}
+\newcommand\BEighteenP{\LinMat{1&2&-1\\1&2&1\\1&1&0}}
+\newcommand\BEighteenCol[1]{\LinMat{#1_1\\#1_2\\\vdots\\#1_n}}
+\newcommand\BEighteenDashed[4]{\draw[LinR3Pen,line width=.135mm,rounded corners=.72mm,dash pattern=on .45mm off .30mm](#1,#2)rectangle(#3,#4);}
+\newcommand\BEighteenDashMath[1]{\tikz[baseline=(b18formula.base)]{%
+ \node[inner sep=0pt,outer sep=0pt](b18formula){\(\displaystyle #1\)};
+ \node[overlay,fit=(b18formula),rounded corners=.60mm,inner xsep=.42mm,inner ysep=.44mm,
+ draw=LinR3Pen,line width=.13mm,dash pattern=on .45mm off .31mm]{};}}
+\newcommand\BEighteenDashedText[1]{\tikz[baseline=(b18textmark.base)]{%
+ \node[inner sep=0pt,outer sep=0pt](b18textmark){#1};
+ \node[overlay,fit=(b18textmark),rounded corners=.60mm,inner xsep=.40mm,inner ysep=.42mm,
+ draw=LinR3Pen,line width=.13mm,dash pattern=on .45mm off .31mm]{};}}
+\newcommand\BEighteenFigureRef[2]{\LinAt{b18-ref-fig-#1}\LinGo{b18-fig-#1}{#2}}
+\newcommand\BEighteenFigureCaption[1]{\LinAt{b18-fig-#1}\bookmark[level=3,dest=b18-fig-#1]{图 6-#1}%
+ \LinGo{b18-ref-fig-#1}{\BNTerm{图}~\textbf{6-#1}}}
+\newcommand\BEighteenCong{\simeq}
+\endinput

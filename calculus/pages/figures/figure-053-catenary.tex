@@ -1,0 +1,7 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.19mm,>=Stealth,font=\fontsize{7.6bp}{9bp}\selectfont]
+ \draw[->](-10.2,0)--(11.6,0)node[right]{$x$};\draw[->](0,-3.2)--(0,13.5)node[left]{$y$};
+ \draw[domain=-1.55:1.55,samples=51]plot({5.18*\x},{2.95*(exp(\x)+exp(-\x))/2});
+ \node[below right,inner sep=.2mm]at(0,0){$O$}; \node[above left,inner sep=.35mm]at(0,2.95){$1$};
+ \draw[bookline,->](6.2,6.2)to[bend right=17](12.7,7.6)
+   node[right,inner sep=.2mm,align=left]{\BookSmallHand{这个函数没}\\[-.13mm]\BookSmallHand{有反函数}};
+\end{tikzpicture}

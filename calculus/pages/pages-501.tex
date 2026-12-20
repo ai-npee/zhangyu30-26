@@ -1,0 +1,61 @@
+% 原印501，新解答16.6–16.10全闭，16.11保持同一 bookASanswer，只印黑分析至“为了能”。
+\BookASPage{501}{18.48}{.25}{18.0}
+\begin{bookASanswer}{006}
+\BookASAnswerCue{\((-2,4)\)}\BookASBlackRole{解}用\BookASRef{part-l16-ratio}{比值判别法}，因为\par
+\BookASG{4.35}
+\BookASD{\BookASL\left|\dfrac{\dfrac{(n+1)(x-1)^{n+1}}{3^{n+1}}}
+ {\dfrac{n(x-1)^n}{3^n}}\right|
+ =\BookASL\dfrac{n+1}{3n}\lvert x-1\rvert
+ =\dfrac13\lvert x-1\rvert\text{，}}
+\BookASG{4.65}
+\noindent 所以当 \BookASM{\dfrac13\lvert x-1\rvert<1}，即 \(\lvert x-1\rvert<3\) 时，幂级数
+ \BookASM{\BookASS{\dfrac n{3^n}(x-1)^n}} 绝对收敛；当 \BookASM{\dfrac13\lvert x-1\rvert>1}，即 \(\lvert x-1\rvert>3\) 时，
+ 幂级数 \BookASM{\BookASS{\dfrac n{3^n}(x-1)^n}} 发散．\par
+\BookASG{4.20}
+\indent 根据\BookASRef{def-l16-convergence-radius}{收敛半径的定义}可知收敛半径 \(R=3\)，收敛区间为 \((-2,4)\)．\par
+\BookASG{4.20}
+\indent 又因为当 \(x=4\) 时，幂级数为 \BookASM{\BookASS n}，发散；当 \(x=-2\) 时，幂级数为
+ \BookASM{\BookASS{(-1)^n n}}，发散，所以收敛域为 \((-2,4)\)．
+\end{bookASanswer}
+\BookASG{4.65}
+\begin{bookASanswer}{007}
+\BookASAnswerCue{\BookASM{\dfrac{\pi^2-5}{2}}}\BookASBlackRole{解}
+由\BookASRef{minor-l16-fourier-dirichlet}{狄利克雷收敛定理}可知，\(f(x)\) 在 \(x=\pm\pi\) 处的傅里叶级数收敛于\par
+\BookASG{4.55}
+\BookASD{\dfrac{f(-\pi^+)+f(\pi^-)}{2}\text{．}}
+\BookASG{4.50}
+\indent 因为 \(f(\pi^-)=-5\)，\BookASM{f(-\pi^+)=\left.x^2\right|_{x=-\pi}=\pi^2}，故
+ \BookASM{S(\pm\pi)=\dfrac{f(-\pi^+)+f(\pi^-)}{2}=\dfrac{\pi^2-5}{2}}．
+\end{bookASanswer}
+\BookASG{4.55}
+\begin{bookASanswer}{008}
+\BookASAnswerCue{\BookASM{\dfrac23\pi}}\BookASBlackRole{解}
+ \BookASM{b_3=\dfrac1\pi\BookASIntegral{-\pi}{\pi}{f(x)\sin3x}
+ =\dfrac1\pi\BookASIntegral{-\pi}{\pi}{(\pi x+x^2)\sin3x}
+ =2\BookASIntegral0\pi{x\sin3x}=\dfrac23\pi}．
+\end{bookASanswer}
+\BookASG{4.65}
+\begin{bookASanswer}{009}
+\BookASBlackRole{解}由正项数列 \(\{a_n\}\) 单调减少知 \BookASM{\BookASL a_n} 存在，记为 \(a,\ a\geqslant0\)，且对任意 \(n\in\mathrm N_+\) 都有 \(a_n\geqslant a\)．
+ 从而 \BookASM{\dfrac1{a_n+1}\leqslant\dfrac1{a+1}(n=1,2,\cdots)}．另一方面，已知 \BookASM{\BookASS{(-1)^n a_n}} 发散，故 \(a>0\)．
+ 因若 \(a=0\)，则由\BookASRef{part-l16-leibniz}{莱布尼茨判别法}知 \BookASM{\BookASS{(-1)^n a_n}} 应收敛．既然常数 \(a>0\)，故等比级数
+ \BookASM{\BookASS{\left(\dfrac1{a+1}\right)^n}} 的公比 \BookASM{\dfrac1{a+1}<1}，
+ \BookASM{\BookASS{\left(\dfrac1{a+1}\right)^n}} 收敛．由\BookASRef{part-l16-comparison}{比较判别法}知
+ \BookASM{\BookASS{\left(\dfrac1{a_n+1}\right)^n}} 亦收敛．
+\end{bookASanswer}
+\BookASG{4.65}
+\begin{bookASanswer}{010}
+\BookASBlackRole{解}
+ \BookASM{\prod_{n=2}^{\infty}2^{\frac{\ln n}{n^\alpha}}=2^{\sum_{n=2}^\infty\frac{\ln n}{n^\alpha}}}，
+ 根据指数函数的连续性可知 \BookASM{\prod_{n=2}^{\infty}2^{\frac{\ln n}{n^\alpha}}} 与
+ \BookASM{\BookASS[2]{\dfrac{\ln n}{n^\alpha}}} 同敛散．\par
+\BookASG{4.32}
+\indent 以下同\BookASRef{ex-l16-008}{例16.8}．故当 \(0<\alpha\leqslant1\) 时，
+ \BookASM{\prod_{n=2}^{\infty}2^{\frac{\ln n}{n^\alpha}}} 发散；当 \(\alpha>1\) 时，
+ \BookASM{\prod_{n=2}^{\infty}2^{\frac{\ln n}{n^\alpha}}} 收敛．
+\end{bookASanswer}
+\BookASG{4.55}
+\begin{bookASanswer}{011}
+\BookASBlackRole{分析}\begingroup\fontsize{9.54bp}{18.48bp}\selectfont
+ 这是交错级数，但不易判别 \(\{\lvert u_n\rvert\}\) 的单调性，因此不能使用\BookASRef{part-l16-leibniz}{莱布尼茨判别法}．为了能\par\endgroup
+% 502续“掌握一般项……”并新印黑“解”，本页不合此环境。

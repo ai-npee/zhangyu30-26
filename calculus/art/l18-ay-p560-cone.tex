@@ -1,0 +1,18 @@
+% 图18-13，圆锥及其柱面截线和xOy投影。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-13,-9.5)rectangle(31,29.0);
+ \fill[ay shade](7.0,0)ellipse(7 and 2.85);
+ \draw[ay line](14,0)arc[start angle=0,end angle=-180,x radius=7,y radius=2.85];
+ \draw[ax soft](0,0)arc[start angle=180,end angle=0,x radius=7,y radius=2.85];
+ \draw[ay line](-13.1,17.3)arc[start angle=180,end angle=540,x radius=13.55,y radius=1.8]
+ (-13.1,17.3)--(0,0)--(14,17.3)--(14,0);
+ \draw[ax soft](0,0)--(0,17.3);
+ \draw[ay axis](0,17.3)--(0,25.6)node[ay label,right]{\(z\)};
+ \draw[ay axis](14,0)--(29.5,0)node[ay label,right]{\(x\)};
+ \draw[ay axis](14,13.8)--(20.8,18.15)node[ay label,right]{\(y\)};
+ \draw[ay line](0,0)..controls(2.15,6.3)and(6.55,13.1)..(14,17.3);
+ \draw[ax soft](0,0)..controls(5.9,4.0)and(10.6,9.5)..(14,17.3);
+ \node[ay label,below left]at(0,0){\(O\)};
+ \draw[ay line](10,-2.1)..controls(11.75,-5.2)and(13.6,-6.35)..(15.1,-6.8);
+ \node[ay label,anchor=west]at(15.7,-7.7){\(x^2+y^2=2x\)};
+\end{tikzpicture}

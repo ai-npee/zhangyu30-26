@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=8mm,y=19.9mm,line width=.48pt,draw=annotblue,text=annotblue,>=Latex,
+ every node/.style={font=\fontsize{8.05bp}{9.05bp}\selectfont,inner sep=.34mm}]
+ \useasboundingbox(-.95,-.38)rectangle(4.6,1.24);
+ \draw[->](-1.0,0)--(4.46,0)node[right]{$x$};
+ \draw[->](0,-.35)--(0,1.22)node[above]{$F(x)$};
+ \node at(-.19,-.11){$O$};
+ \foreach \i/\lo/\hi in {1/0/.25,2/.25/.75,3/.75/1}{
+  \draw[line width=.38pt,dashed](\i,0)--(\i,\hi);
+  \draw(\i,\hi)--({\i+.985},\hi);
+  \draw[fill=white](\i,\lo)circle[radius=.48mm];
+  \fill[annotblue](\i,\hi)circle[radius=.58mm];
+  \node at(\i,-.119){\i};}
+ \draw[line width=.37pt,dashed](0,.25)--(1,.25);
+ \path(0,.25)node[left]{$\frac14$}(0,.75)node[left]{$\frac34$}(0,1)node[left]{$1$};
+\end{tikzpicture}

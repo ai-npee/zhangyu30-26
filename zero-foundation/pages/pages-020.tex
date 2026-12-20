@@ -1,0 +1,45 @@
+% Source page: pages-020.
+\ZeroPage{20}{21.35}{-0.25}
+\begin{zeroexample}{022}
+若\(a,b\in\mathbf R,ab>0\)，则\(\displaystyle\frac{a^4+4b^4+1}{ab}\)的最小值为\ZeroBChoiceBlank．
+\ZeroChoices[four]{\(1\)}{\(2\)}{\(4\)}{\(8\)}
+\begin{zerosolution}{022}
+应选\ZeroAnswerChoice{C}.
+\ZeroInd{因为\(a,b\in\mathbf R,ab>0\)，所以}
+\ZeroDisplay{\frac{a^4+4b^4+1}{ab}\ge\frac{2\sqrt{a^4\cdot4b^4}+1}{ab}
+ =\frac{4a^2b^2+1}{ab}=4ab+\frac1{ab}\ge2\sqrt{4ab\cdot\frac1{ab}}=4\text{．}}
+\end{zerosolution}
+\begin{zeronote}{zeroNoteExample22}
+当且仅当\(\displaystyle\begin{cases}a^4=4b^4,\\[1mm]4ab=\dfrac1{ab}\end{cases}\)时，等号成立，解得
+\(\displaystyle\begin{cases}a=\dfrac1{\sqrt[4]2},\\[1mm]b=\dfrac1{\sqrt[4]8}\end{cases}\)
+或\(\displaystyle\begin{cases}a=-\dfrac1{\sqrt[4]2},\\[1mm]b=-\dfrac1{\sqrt[4]8}.\end{cases}\)
+\end{zeronote}
+\end{zeroexample}
+\begin{zeroexample}{023}
+已知函数\(f(x)=|x-a^2|+|x-2a+1|\)．
+\ZeroInd{\ZeroMark{zeroEx023PromptOne}\ZeroRef{zeroEx023WorkOne}{\ZeroPart{1}}当\(a=2\)时，求不等式\(f(x)\ge4\)的解集；}
+\ZeroInd{\ZeroMark{zeroEx023PromptTwo}\ZeroRef{zeroEx023WorkTwo}{\ZeroPart{2}}若\(f(x)\ge4\)，求\(a\)的取值范围．}
+\begin{zerosolution}{023}
+\ZeroMark{zeroEx023WorkOne}\ZeroRef{zeroEx023PromptOne}{\ZeroPart{1}}当\(a=2\)时，\(\displaystyle
+ f(x)=|x-4|+|x-3|=\begin{cases}7-2x,&x\le3,\\1,&3<x<4,\\2x-7,&x\ge4,\end{cases}\)
+ 即\(\displaystyle\begin{cases}7-2x\ge4,&x\le3,\\1\ge4,&3<x<4,\\2x-7\ge4,&x\ge4.\end{cases}\)
+ 解得\(\displaystyle\left\{x\,\middle|\,x\le\frac32\text{或}x\ge\frac{11}{2}\right\}\)．
+\ZeroInd{\ZeroMark{zeroEx023WorkTwo}\ZeroRef{zeroEx023PromptTwo}{\ZeroPart{2}}由
+ \(f(x)=|x-a^2|+|x-2a+1|\ge\big|(x-a^2)-(x-2a+1)\big|=|-a^2+2a-1|=(a-1)^2\ge4\)，得\(a\le-1\)或\(a\ge3\)，}
+\ZeroNo{即\(a\)的取值范围为\((-\infty,-1]\cup[3,+\infty)\)．}
+\end{zerosolution}
+\end{zeroexample}
+\begin{zeroexample}{024}
+若关于\(x\)的不等式\(|a|\ge|x+1|+|x-2|\)存在实数解，则实数\(a\)的取值范围是\ZeroBAnswerBlank．
+\begin{zerosolution}{024}
+应填\((-\infty,-3]\cup[3,+\infty)\)．
+\ZeroInd{因为\(|x+1|+|x-2|\ge|(x+1)-(x-2)|=3\)，当且仅当\((x+1)(x-2)\le0\)，即\(-1\le x\le2\)时等号成立．}
+\ZeroInd{故\(|a|\ge3\)即可，\(a\)的取值范围是\((-\infty,-3]\cup[3,+\infty)\)．}
+\end{zerosolution}
+\end{zeroexample}
+\begin{zeroexample}{025}
+不等式\(\displaystyle\frac{x^2-x-6}{x-1}>0\)的解集为\ZeroBChoiceBlank．
+\ZeroChoices[twoby]{\(\{x\mid x<-2\text{或}x>3\}\)}{\(\{x\mid x<-2\text{或}1<x<3\}\)}
+ {\(\{x\mid-2<x<1\text{或}x>3\}\)}{\(\{x\mid-2<x<1\text{或}1<x<3\}\)}
+\begin{zerosolution}{025}
+\ZeroMark{zeroEx025Lead}\ZeroRef{zeroEx025Resume}{应选}\ZeroAnswerChoice{C}.

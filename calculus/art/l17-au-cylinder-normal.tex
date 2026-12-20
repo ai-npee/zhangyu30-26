@@ -1,0 +1,14 @@
+% 原印521柱面判别：定直线、法向量、平行母线方向。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,0)rectangle(37.1,24.1);
+ \draw[au blue](1.1,4.25)to[out=45,in=198](6.15,5.75)
+  to[out=-24,in=170](9.86,3.85)to[out=-4,in=-146](14.55,4.25)--(14.55,17.15)
+  to[out=216,in=2](9.9,16.38)to[out=166,in=-16](6.16,18.40)
+  to[out=163,in=28](1.1,17.30)--cycle;
+ \draw[au blue](8.15,8.25)--(12.95,9.93)--(12.95,13.07)--(8.15,11.34)--cycle;
+ \draw[au arrow](10.45,10.4)--(17.28,9.25)node[au text,above=.25mm]{\(\BookAUV n\)};
+ \draw[au blue](20.02,1.15)--(20.02,21.35);
+ \node[au text,anchor=south]at(22.36,22.25){定直线 \(L\)};
+ \draw[au arrow](22.29,9.0)--(22.29,14.79)
+ node[au text,anchor=west]{\(\BookAUV\tau=(a,b,c)\)};
+\end{tikzpicture}

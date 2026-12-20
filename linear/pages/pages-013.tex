@@ -1,0 +1,36 @@
+% Source: printed 13 = PDF 21. Property 1 continued; property 2 starts.
+\LinCanvasBegin{226}
+\LTNote{0}{4.8}{151.95}{9.7}{}{1.7}{该性质的几何意义是转置之后图形的测度保持不变．}
+\LTLine{6.65}{26.8}{\setcounter{ltdemonstration}{0}\LTDemoNumber 把
+ \(\LinV A=\LTMatGrid{trleft}{4.3}{1\&2\\2\&5\\}{\LTFrame{trleft-1-1}{trleft-1-2}\LTFrame{trleft-2-1}{trleft-2-2}}\)
+ 的行列互换，得 \(\LinV A^{\rm T}=\LTMatGrid{trright}{4.3}{1\&2\\2\&5\\}{\LTFrame{trright-1-1}{trright-2-1}\LTFrame{trright-1-2}{trright-2-2}}\)．}
+\LTPen{43.9}{16.9}{将行向量竖着写}
+\LinBlueArrow(40.1,24.4)to[bend left=13](84.2,21.5);
+\LinBlueArrow(40.1,29.78)to[bend right=14](90.4,31.1);
+\LTPen{96.6}{22.6}{\(\LinV A\)的转置}
+\LTPencil{96.4,25.8}{108.4,25.8}
+\LinBlueArrow(92.8,26.3)to[bend left=16](96.2,23.7);
+\LinBlueArrow(99.3,25.8)to[bend right=10](101.0,28.45);
+\LTPen{101.3}{27.4}{新概念，字母T意为转置，指交换行与列}
+\LTText{0}{34.5}{151.3}{\hspace{6.65mm}一般地，\(n\)阶矩阵\(\LinV A\)与\(\LinV A^{\rm T}\)表达的系统信息不一定相同，即\(\LinV A\ne\LinV A^{\rm T}\)，但\(|\LinV A|=|\LinV A^{\rm T}|\)．但此例属于特殊情况，有\(\LinV A=\LinV A^{\rm T}\)，且\(|\LinV A|=|\LinV A^{\rm T}|\)．}
+\LTText{0}{50.6}{107.9}{\hspace{6.65mm}角度：\(|\LinV A|\)表示以\(\LinV A\)的两个行向量\([1,2]\)，\([2,5]\)为邻边拼成的平行四边形的面积，如\LinFigRef{lin-b2-trans-area}所示．\(|\LinV A^{\rm T}|\)也表示一个平行四边形的面积．如果换一个角度，把\(\LinV A\)的两列看成两个行向量，那这两个向量同样也是\([1,2]\)，\([2,5]\)．可知两个平行四边形面积一致，故\(|\LinV A|=|\LinV A^{\rm T}|\)．\par
+\hspace{6.65mm}此例中，\(\LinV A\)满足\(\LinV A=\LinV A^{\rm T}\)，称\(\LinV A\)为对称矩阵．}
+\node[anchor=north west,inner sep=0pt]at(112.1,41.5){\LinDemoGraph{1}};
+\LTCap{130.6}{93.4}{lin-b2-trans-area}
+\LinBlueArrow(38.5,82.7)to[bend left=15](76.40,81.9);
+\LTPen{76.9}{80.6}{常见于二次型大题中}
+\LTText{0}{92.3}{107}{\hspace{6.65mm}\LTDemoNumber
+ \(\LinV A=\LinMat{1&2\\3&7}\)，其转置矩阵为\(\LinV A^{\rm T}=\LinMat{1&3\\2&7}\)，它们的行向量组成的平行四边形如\LinFigRef{lin-b2-trans-pair}所示．}
+\LTTransArea{37.9}{161.7}{2}{3}{1,2,3,4}{1,2,3,4,5,6,7,8,9}
+\LTTransArea{100.2}{161.7}{3}{2}{2,4}{2,4,6,8,10}
+\node[anchor=base]at(48.1,167.1){\LTPanel{lin-b2-trans-pair}{a}};
+\node[anchor=base]at(111.5,167.1){\LTPanel{lin-b2-trans-pair}{b}};
+\LTCap{76.3}{173.45}{lin-b2-trans-pair}
+\LTText{0}{178.3}{151.7}{\hspace{6.65mm}\LTPanelRef{lin-b2-trans-pair}{a}，\LTPanelBare{lin-b2-trans-pair}{b}所示的平行四边形的面积分别为\(1\times7-3\times2\)，\(1\times7-2\times3\)，即行列式行向量组成的平行四边形的面积和列向量组成的平行四边形的面积相等，故\(|\LinV A|=|\LinV A^{\rm T}|\)．}
+\LTLine{6.65}{193.6}{\LTProp{lin-det-prop-2}{若行列式中某行（列）元素全为零，则行列式为零．}}
+\LTPen{99.0}{190.0}{\(\LinDet{&*&\\0&\cdots&0\\&*&}_{n\times n}
+ \left(\LinDet{&0&\\ *&\vdots&*\\&0&}_{n\times n}\right)\ \longrightarrow\) 至少有1个\\[-.4mm]\hspace{34mm}零行（列）}
+\LinBlueArrow(94.0,192.6)to[bend left=16](98.5,191.2);
+\LTNote{0}{205.0}{151.95}{16.1}{}{2.1}{至少有1个零行（列）意味着\(n\)维空间图形至少降一维，故行列式直接为零．因为高维空间中是测不出低维测度的．比如，3维空间中测不出平面的体积，2维平面里测不出直线的面积．}
+\LinCanvasEnd
+

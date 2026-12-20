@@ -1,0 +1,57 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBseventeen}[2026/12/19 Original folios 162--171]
+\RequirePackage{foundationlinearBsixteen}
+\newcounter{bseventeenquestion}
+\newcounter{bseventeenanswer}
+\newcommand\BSeventeenActivateAnswer[1]{\csdef{BSeventeenAnswer@#1}{yes}}
+\forcsvlist{\BSeventeenActivateAnswer}{1,2,3,4,5,6,7,8,9,10,11,12,13}
+\newcommand\BSeventeenLoadLaterAnswers{\forcsvlist{\BSeventeenActivateAnswer}{14,15}}
+\newsavebox{\BSeventeenCounterInk}
+\newcommand\BSeventeenQ[1]{%
+ \stepcounter{bseventeenquestion}%
+ \ifnum\value{bseventeenquestion}=#1\relax\else
+  \PackageError{foundationlinearBseventeen}{Question series drift}{Follow the real print sequence of 5.x.}\fi
+ \LinAt{b17-q-#1}\bookmark[level=2,dest=b17-q-#1]{习题 5.#1}%
+ \leavevmode\hbox{\sbox{\BSeventeenCounterInk}{\textbf{5.#1}}%
+ \ifcsdef{BSeventeenAnswer@#1}{\LinGo{b17-a-#1}{\usebox{\BSeventeenCounterInk}}}{\usebox{\BSeventeenCounterInk}}}%
+ \hspace{3.55mm}}
+\newcommand\BSeventeenA[1]{%
+ \stepcounter{bseventeenanswer}%
+ \ifnum\value{bseventeenanswer}=#1\relax\else
+  \PackageError{foundationlinearBseventeen}{Answer series drift}{Follow the real print sequence of 5.x.}\fi
+ \LinAt{b17-a-#1}\bookmark[level=2,dest=b17-a-#1]{解答 5.#1}%
+ \LinGo{b17-q-#1}{\textbf{5.#1}}\hspace{3.55mm}}
+\newcommand\BSeventeenAnswerRole{\BNTerm{解}\hspace{3.33mm}}
+\newcommand\BSeventeenAChoice[2]{\BSeventeenA{#1}#2\hspace{3.55mm}\BSeventeenAnswerRole}
+\newcommand\BSeventeenPractice[2]{\begingroup
+ \let\BSeventeenSavedAnchor\LinAt\let\BSeventeenSavedBookmark\pdfbookmark
+ \def\LinAt##1{\BSeventeenSavedAnchor{b17-practice}}
+ \def\pdfbookmark[##1]##2##3{\BSeventeenSavedBookmark[##1]{##2}{b17-practice-bm}}
+ \BEPracticeBand{#1}{#2}
+ \endgroup}
+\newcommand\BSeventeenBlank{\rule[-.66ex]{10.35mm}{.46pt}．}
+\newcommand\BSeventeenXcol{\LinMat{x_1\\x_2\\x_3}}
+\newcommand\BSeventeenOrthMatrix{\LinMat{0&-1&4\\-1&3&-1\\4&-1&0}}
+\newcommand\BSeventeenEigenDiag{\LinMat{2&0&0\\0&5&0\\0&0&-4}}
+\newcommand\BSeventeenTestA{\LinMat{a&-1&c\\5&b&3\\1-c&0&-a}}
+\newcommand\BSeventeenBeta[1]{\BS\beta_{#1}}
+\newcommand\BSeventeenProj[2]{\frac{(\BSeventeenBeta#1,\BSixteenAlpha#2)}{(\BSeventeenBeta#1,\BSeventeenBeta#1)}\BSeventeenBeta#1}
+\newcommand\BSeventeenTri[3]{\left[#1,#2,#3\right]^{\mathrm T}}
+\newcommand\BSeventeenXtriple{[\BElevenXi1,\BElevenXi2,\BElevenXi3]}
+\newcommand\BSeventeenEtriple{[\BElevenEta1,\BElevenEta2,\BElevenEta3]}
+\newcommand\BSeventeenBlueTight[4]{%
+ \node[inner sep=0pt,anchor=center,text=LinR3Pen,font=\booknotefont]at(#1,#2)
+ {\bookfittedline{#3mm}{\(\displaystyle #4\)}};}
+\newcommand\BSeventeenDenseDiag[3]{\LinMat{#1&0&0\\0&#2&0\\0&0&#3}}
+
+\newif\ifBSeventeenPrevRealSection
+\newif\ifBSeventeenNextReduction
+\newcommand\BSeventeenLoadPrevRealSection{\BSeventeenPrevRealSectiontrue}
+\newcommand\BSeventeenLoadNextReduction{\BSeventeenNextReductiontrue}
+\newcommand\BSeventeenRealNumber[1]{\leavevmode\hbox{%
+ \sbox{\BSeventeenCounterInk}{#1}%
+ \ifBSeventeenPrevRealSection\LinGo{b14-sec-diag-real-properties}{\usebox{\BSeventeenCounterInk}}\else\usebox{\BSeventeenCounterInk}\fi}}
+\newcommand\BSeventeenLateReduction[1]{\mathord{\hbox{%
+ \sbox{\BSeventeenCounterInk}{\(\displaystyle #1\)}%
+ \ifBSeventeenNextReduction\LinGo{b18-q13-continued-reduction}{\usebox{\BSeventeenCounterInk}}\else\usebox{\BSeventeenCounterInk}\fi}}}
+\endinput

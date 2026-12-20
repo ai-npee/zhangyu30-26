@@ -1,0 +1,60 @@
+% 原印312；接311的例10.1题干，不重出题牌。
+\BookVPage{312}{18.95}{.6}{14.95}
+\begin{booknanalysis}
+\BookCirc{1}求交点．
+\(\BookAAPair{y=x^n}{y=x^{n+1}}\Rightarrow x^n=x^{n+1}\Rightarrow x=0\text{或}x=1\)．\par
+\noindent\hspace*{\parindent}\parbox[c]{29.1mm}{
+\BookCirc{2}画图（见\BookAAFig{001}{1}）．
+}\parbox[c]{38.7mm}{\BookAAGraph{001}}\par
+\BookCirc{3}套公式，做计算，得到 \(A_n\) 的具体表达式．\par
+\BookCirc{4}代入 \(A_n\)，求极限．
+\end{booknanalysis}
+\begin{booksolution}
+应填 \(\BookYE^{-2}\)．\par
+由
+\BookNMathCentre{\BookAAPair{y=x^n}{y=x^{n+1}}\Rightarrow
+ x^{n+1}-x^n=0\Rightarrow x^n(x-1)=0\Rightarrow x=0,\ x=1,}
+\noindent 得 \(y=x^n\) 与 \(y=x^{n+1}\) 的交点为 \((0,0),(1,1)\)，故
+\BookNMathCentre{A_n=\BookYI01{(x^n-x^{n+1})}x
+ =\BookYAt{\left(\dfrac1{n+1}x^{n+1}-\dfrac1{n+2}x^{n+2}\right)}01
+ =\dfrac1{n+1}-\dfrac1{n+2},}
+\BookVRow{则}{\lim_{n\to\infty}\left(2\sum_{k=1}^n A_k\right)^n
+ =\lim_{n\to\infty}\left[\sum_{k=1}^n
+ \left(\dfrac2{k+1}-\dfrac2{k+2}\right)\right]^n}
+\BookNMathLeft{43}{=\lim_{n\to\infty}\left(\dfrac22-\dfrac23+\dfrac23-\dfrac24+\cdots+
+ \dfrac2{n+1}-\dfrac2{n+2}\right)^n=
+ \hbox{\BookNUnder{aa312-limit}{$\displaystyle\lim_{n\to\infty}(1-\dfrac2{n+2})^n$}}
+ =\BookYE^{-2}\text{．}}
+\BookNAttachedText{aa312-limit}{aa312-limit-up}{north east}{5.1}{7.7}{south west}
+ {\BookAAInBlue{\BookYE^{\lim\limits_{n\to\infty}n\left(-\frac{2}{n+2}\right)}}}
+\BookNOverlay{\draw[harr] (aa312-limit.north east) to[bend left=23] (aa312-limit-up.west);}
+\BookNAttachedText{aa312-limit}{aa312-limit-down}{south}{5.3}{-3.8}{north}
+ {\BookHCyan{可以把 \(n\) 当作 \(x\)，无须用归结原则化为函数极限}}
+\BookNOverlay{\draw[harr] (aa312-limit.south)--(aa312-limit-down.north);}
+\BookHGap{5.2}
+\end{booksolution}\end{bookexample}
+\begin{bookYstarred}{ex-l10-002}{3}
+求由摆线 \BookNUnder{aa312-cycloid}{\(\BookAAPair{x=a(t-\sin t)}{y=a(1-\cos t)}\)}
+ (\(a>0\)) 的一拱（见\BookAAFig{002}{2}）与 \(x\) 轴所围平面图形的面积．\par
+\BookAACyanArrow{aa312-cycloid}{14.4}{-5.2}{west}{south}{平摆线}
+\BookAAGraph{002}
+\par\noindent\parbox[c]{.345\linewidth}{\raggedright
+ \BookHCyan{\BookNMark{aa312-param-context}{给定参数方程，}其实是对定积分计算的换元法的变相考查．
+ 当 \(f\) 复杂时，引进一个新的自变量 \(t\) 进行处理。}
+}\hfill
+\parbox[c]{.33\linewidth}{\raggedright
+ \BookHCyan{\BookNRef{part-l10-plane-rect-integral}{\BookNUnder{aa312-param-focus}{参数方程下的问题是重点}}．}\par
+ \BookHCyan{\BookCirc{1}\(\BookAAPair{x=x(t)}{y=\hbox{\BookNRect{aa312-param-y}{$y(t)$}}}
+ \Rightarrow y=\hbox{\BookNRect{aa312-param-f}{$f(x)$}}\)}\par
+ \BookHCyan{\BookCirc{2}\(\displaystyle S=\BookYI0{2\pi a}{f(x)}x\)（直角坐标系）}\par
+ {\BookHCyan{\BookIAlignedRow{\(\displaystyle\BookAATrans{\(x=x(t)\)}
+ \BookYI\alpha\beta{y(t)x'(t)}t
+ =\int_0^{2\pi}y(t)\,\BookND[x(t)]\)}}}\par
+}\hfill
+\parbox[c]{.275\linewidth}{\raggedright
+ \BookHCyan{\BookNMark{aa312-param-target}{它们所有对应点的函数值均相同}}}\par
+\BookNOverlay{
+ \draw[harr](aa312-param-focus.west) to[bend right=13](aa312-param-context.north);
+ \draw[harr](aa312-param-y.east) to[out=-2,in=183]([yshift=-.55mm]aa312-param-target.west);
+ \draw[harr](aa312-param-f.east) to[bend left=11]([yshift=.56mm]aa312-param-target.west);}
+

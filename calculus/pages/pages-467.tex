@@ -1,0 +1,64 @@
+% 绝对、条件收敛；注1和跨467–469的同一注2。
+\BookAPPage{467}{18.3}{3.2}
+\indent \BookAAPin{def-l16-absolute}\BookAAPin{part-l16-absolute}\BookNMark{ap467-defa}{\textbf{定义1}}\quad
+ 设 \(\BookAPM{\BookAPS{u_n}}\) 为任意项级数，若 \(\BookAPM{\BookAPS{\lvert u_n\rvert}}\) 收敛，则称
+ \BookHUnderline{\BookNMark{ap467-absol}{\(\BookAPM{\BookAPS{u_n}}\)\BookAPJ{map-l16-absolute}{\textbf{绝对收敛}}}}．\par
+\BookAPPoint{ap467-defa}{3}{7.8}{south west}{north west}{19}{很重要}
+\BookNOverlay{\draw[harr] (ap467-absol.north)--++(0,6.6mm); \node[anchor=south west,inner sep=0pt]at([xshift=-50mm,yshift=6.95mm]ap467-absol.north){\BookAPBlue{考研中，对于无穷级数的敛散性判别，要求掌握的内容比反常积分多}};}
+\BookAPGap{2.75}
+\indent\BookAAPin{def-l16-conditional}\BookAAPin{part-l16-conditional}\textbf{定义2}\quad 设 \(\BookAPM{\BookAPS{u_n}}\) 为任意项级数，
+ 若 \(\BookAPM{\BookAPS{u_n}}\) 收敛，但 \(\BookAPM{\BookAPS{\lvert u_n\rvert}}\) 发散，则称
+ \(\BookAPM{\BookAPS{u_n}}\)\BookHUnderline{\BookNMark{ap467-cond}{\BookAPJ{map-l16-conditional}{\textbf{条件收敛}}}}．\par
+\BookNOverlay{%
+ \node[anchor=north west,inner sep=0pt] (ap467-cond-clean)
+  at([xshift=-21.0mm,yshift=-4.85mm]ap467-cond.south west)
+   {\parbox{42.5mm}{\BookAPBlue{本身收敛，加绝对值发散，可以理解为收敛程度没那么高的收敛}}};
+ \draw[harr] ([xshift=1mm,yshift=-.66mm]ap467-cond.south west)
+  to[out=-105,in=66] ([xshift=12mm]ap467-cond-clean.north west); }
+\BookAPGap{6.3}
+\begingroup\renewcommand\BookNoteBadge{\BookAPNumberNote{1}}
+\begin{booknote}[before skip=3.5mm,after skip=4.0mm,top=3.1mm,bottom=3.1mm]
+\BookAAPin{note-l16-conditioned-harmonic}\BookVNoteSpace{20.1}{.70}
+再次考查级数 \(\BookAPM{\BookAPS{(-1)^{n-1}\cdot\frac1n}}\)，它是条件收敛还是绝对收敛？\par
+\BookAPGap{2.5}
+\indent \textbf{解}\quad
+ \(\left|(-1)^{n-1}\cdot\dfrac1n\right|=\dfrac1n\)，且 \(\BookAPM{\BookAPS{\dfrac1n}}\) 是发散的；
+ 而由\BookAPJ{ex-l16-014}{例16.14}可知，\(\BookAPM{\BookAPS{(-1)^{n-1}\cdot\dfrac1n}}\) 是收敛的．故此级数条件收敛．
+\end{booknote}
+\endgroup
+\begingroup\renewcommand\BookNoteBadge{\BookAPNumberNote{2}}
+\begin{bookhcontinuednote}{note-l16-combinations}
+\BookNNotePartStart
+\BookAAPin{note-l16-combinations-001}\BookNNotePart
+若 \(\BookAPM{\BookAPS{\lvert u_n\rvert}}\) 收敛（即任意项级数 \(\BookAPM{\BookAPS{u_n}}\) 绝对收敛），则
+ \(\BookAPM{\BookAPS{u_n}}\) 必收敛．\par
+\BookAPGap{1.15}
+\indent 引入级数 \(\BookAPM{\BookAPS{v_n}}\)，其一般项\par
+\BookAPD{v_n=\BookNMark{ap467-positive-method}{\(\frac12(u_n+\lvert u_n\rvert)\)}
+=\begin{cases}u_n,&u_n>0,\\0,&u_n\leqslant0.\end{cases}}
+\BookAPPoint{ap467-positive-method}{6.2}{9.6}{south west}{north}{37}{提正项的方法}
+\BookAPGap{1.7}
+\indent 可见级数 \(\BookAPM{\BookAPS{v_n}}\) 是把级数 \(\BookAPM{\BookAPS{u_n}}\) 中的负项换成0而得到的，也就是级数
+ \(\BookAPM{\BookAPS{u_n}}\) 中的全体正项所构成的级数，类似可知，令\par
+\BookAPD{w_n=\frac12(\lvert u_n\rvert-u_n)
+=\begin{cases}-u_n,&u_n<0,\\0,&u_n\geqslant0,\end{cases}
+=\begin{cases}\lvert u_n\rvert,&u_n<0,\\0,&u_n\geqslant0,\end{cases}}
+\BookAPGap{1.25}
+\noindent 则 \(\BookAPM{\BookAPS{w_n}}\) 为级数 \(\BookAPM{\BookAPS{u_n}}\) 中全体负项的绝对值所构成的级数．
+ 如果级数 \(\BookAPM{\BookAPS{u_n}}\) 绝对收敛，那么级数 \(\BookAPM{\BookAPS{v_n}}\) 与
+ \BookHUnderline{\BookNMark{ap467-conv}{\(\BookAPM{\BookAPS{w_n}}\) 都收敛}}；
+ 如果级数 \(\BookAPM{\BookAPS{u_n}}\) 条件收敛（即 \(\BookAPM{\BookAPS{u_n}}\) 收敛，而 \(\BookAPM{\BookAPS{\lvert u_n\rvert}}\) 发散），
+ 那么级数 \(\BookAPM{\BookAPS{v_n}}\) 与 \BookHUnderline{\BookNMark{ap467-div}{\(\BookAPM{\BookAPS{w_n}}\) 都发散}}．\par
+\BookAPPoint{ap467-conv}{.4}{-3.2}{north west}{south west}{27}{}
+\BookAPPoint{ap467-div}{.4}{-3.2}{north west}{south west}{27}{}
+\BookAPGap{1.2}
+\noindent\begin{minipage}[t]{.34\linewidth}\BookAPBlue{证明：因 \(0\leqslant\BookAPM{\BookAPS{v_n}}\leqslant\BookAPM{\BookAPS{\lvert u_n\rvert}}\)，
+ 由 \(\BookAPM{\BookAPS{\lvert u_n\rvert}}\) 收敛，得 \(\BookAPM{\BookAPS{v_n}}\) 收敛．\\
+ 又 \(\BookAPM{\BookAPS{w_n}=\BookAPS{\lvert u_n\rvert}-\BookAPS{v_n}}\)，故 \(\BookAPM{\BookAPS{w_n}}\) 收敛．\\
+ 因为收敛－收敛＝收敛}\end{minipage}\hfill
+ \begin{minipage}[t]{.40\linewidth}\BookAPBlue{用反证法证明，假设 \(\BookAPM{\BookAPS{v_n}}\) 收敛．\\
+ 由 \(\BookAPM{\BookAPS{u_n}-\BookAPS{v_n}=-\BookAPS{w_n}}\) 得 \(\BookAPM{\BookAPS{w_n}}\) 收敛．\\
+ 而 \(0\leqslant\BookAPM{\BookAPS{\lvert u_n\rvert}=\BookAPS{\lvert v_n-w_n\rvert}\leqslant\BookAPS{v_n}+\BookAPS{w_n}}\)．\\
+ 故 \(\BookAPM{\BookAPS{\lvert u_n\rvert}}\) 收敛，与题干矛盾，故 \(\BookAPM{\BookAPS{v_n}}\) 发散．\\
+ 再由收敛－发散＝发散，得 \(\BookAPM{\BookAPS{w_n}}\) 发散．}\end{minipage}\hfill
+ \begin{minipage}[t]{.22\linewidth}\BookAPBlue{即使不加负的，也收敛。条件收敛级数的正项和负项分别拿出来均发散，条件收敛是由于正项和负项的相互牵扯才收敛的，而绝对收敛不受影响。}\end{minipage}\par

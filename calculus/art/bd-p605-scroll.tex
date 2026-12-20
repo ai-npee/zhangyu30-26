@@ -1,0 +1,11 @@
+% 选学原卷轴：双端笺轴，连续蓝填和可选标题文字。
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(ht.base)]
+\path[use as bounding box](-25,-9.3)rectangle(25,10.4);
+\shade[top color=booknotefill,bottom color=bookline!55!white](-23,-6.4)rectangle(23,7.6);
+\fill[white,rounded corners=.72mm](-20.4,-4.9)rectangle(20.4,6.10);
+\foreach \x in {-22,22}{
+ \fill[bookblue!78!cyan,rounded corners=.62mm]({\x-2.5},-8.1)rectangle({\x+2.5},9.00);
+ \fill[bookblue!91!cyan,rounded corners=.33mm]({\x-1.44},-9.35)rectangle({\x+1.44},-7.91);
+ \fill[bookblue!91!cyan,rounded corners=.33mm]({\x-1.44},8.91)rectangle({\x+1.44},10.28);}
+\node[font=\bookhei\addCJKfontfeatures{FakeBold=1.55}\fontsize{20.5bp}{22.1bp}\selectfont,text=bookblue](ht)at(0,.30){\ZYBOneReturn{toc}{选学内容}};
+\end{tikzpicture}

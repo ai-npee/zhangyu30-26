@@ -1,0 +1,92 @@
+% Local, additive continuation and graph helpers for calculus, from approved r3.
+% Use from the build preamble; the original class and graphic badges are unchanged.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{book-body-r3-calculus}[2026/12/19 Source-aligned body continuations and vector figures]
+\newcounter{bookelementary}
+\newcounter{booktriggroup}
+\newcounter{booknotepoint}
+\newcounter{booknotecircle}
+\newcounter{bookgraphpanel}
+\newcounter{bookrthreechoice}
+\newcommand\BookBodyTypography{\fontsize{10.08bp}{18.65bp}\selectfont
+  \setlength{\parskip}{.55mm}\setlength{\smallskipamount}{4.5pt}%
+  \renewcommand\BookNoteFont{\booknotefang\fontsize{9.35bp}{21.25bp}\selectfont
+  \xeCJKsetup{CJKecglue={\hskip 0pt plus .018em}}%
+  \thinmuskip=2.0mu\medmuskip=2.4mu\thickmuskip=3.3mu}}
+\newcommand\BookElementaryItem[1]{\par\refstepcounter{bookelementary}\indent
+  (\arabic{bookelementary})\hspace{.28em}#1\par}
+\newcommand\BookTrigStart{\setcounter{booktriggroup}{0}}
+\newcommand\BookTrigItem[1]{\par\refstepcounter{booktriggroup}\indent\BookCirc{\value{booktriggroup}}#1\par}
+\newcommand\BookBodyNoteFirst{\setcounter{booknotepoint}{0}\stepcounter{booknotepoint}%
+ (\arabic{booknotepoint})\hspace{.26em}\ignorespaces}
+\newcommand\BookBodyNotePoint{\par\stepcounter{booknotepoint}\indent
+ (\arabic{booknotepoint})\hspace{.29em}\ignorespaces}
+\newcommand\BookBodyNoteCircleStart{\setcounter{booknotecircle}{0}}
+\newcommand\BookBodyNoteCircle[1][]{\par\stepcounter{booknotecircle}\indent%
+ \if\relax\detokenize{#1}\relax\else\BookStar\,\fi%
+ \BookCirc{\value{booknotecircle}}\ignorespaces}
+\newcommand\BookBodyNoteCircSpan[2]{\BookCirc{#1}～\BookCirc{#2}}
+\newcommand\BookBodyBlueBlock[1]{\par\noindent{\hspace{1.9em}\BookSmallHand{#1}}\par}
+\newcommand\BookBodyBlueInline[1]{\BookSmallHand{#1}}
+\newcommand\BookBodyDiagram[1]{\par\noindent\makebox[\linewidth][c]{#1}\par}
+\newcommand\BookBodyMath[1]{\par\noindent\makebox[\linewidth][c]{$\displaystyle #1$}\par}
+% A single semantic note may span printed leaves. Only the internal page-color
+% panel is reset. A second note environment, label, or visible badge is never begun.
+\newif\ifBookBodyNoteActive
+\newtcolorbox{BookBodyNotePanel}[1][]{enhanced,breakable,colback=booknotefill,
+ colframe=bookline,boxrule=.28mm,arc=1.68mm,left=1.65mm,right=1.65mm,
+ top=2.0mm,bottom=2.05mm,boxsep=0pt,before skip=2.1mm,after skip=2.0mm,#1}
+\newcommand\BookBodyNoteInside{\BookNoteFont\setlength{\parindent}{2em}}
+\newenvironment{bookbodycontinuednote}[1][]{%
+ \BookBodyNoteActivetrue\def\BookBodyNotePanelOptions{#1}%
+ \begin{BookBodyNotePanel}[#1]%
+ \BookBodyNoteInside\indent\BookNoteBadge\,\ignorespaces
+}{\end{BookBodyNotePanel}\par}
+\newcommand\BookBodyNotePageTurn{%
+ \par\end{BookBodyNotePanel}%
+ \BookProofTurn\vspace*{-1.0mm}
+ \begin{BookBodyNotePanel}[before skip=0pt,top=2.0mm]%
+ \BookBodyNoteInside\ignorespaces}
+\newcommand\BookBodyTurn{%
+ \ifBookBodyNoteActive\expandafter\BookBodyNotePageTurn\else\expandafter\BookProofTurn\fi}
+\newenvironment{bookbodyfigure}[1]{%
+ \par\def\BookGraphTarget{#1}\setcounter{bookgraphpanel}{0}%
+}{\expandafter\BookFigOwner\expandafter{\BookGraphTarget}{}\par}
+\newcommand\BookBodyPanel{\stepcounter{bookgraphpanel}\hypertarget{\BookGraphTarget-\alph{bookgraphpanel}}{}(\alph{bookgraphpanel})}
+\newcommand\BookBodyFigRef[2]{%
+ \if\relax\detokenize{#2}\relax
+   \hyperref[#1]{图\,\ref*{#1}}%
+ \else
+   \hyperlink{#1-#2}{图\,\ref*{#1}(#2)}%
+ \fi}
+\newcommand\BookBodyExampleRef[1]{\hyperref[#1]{例\,\ref*{#1}}}
+\newcommand\BookBodyChoice[1]{\stepcounter{bookrthreechoice}%
+ (\Alph{bookrthreechoice})\,\(\displaystyle #1\)}
+\newcommand\BookRThreeDisplayChoices[4]{\par\smallskip\noindent
+ \setcounter{bookrthreechoice}{0}%
+ \hbox to \linewidth{\hspace{1.75em}\BookBodyChoice{#1}\hfil
+              \BookBodyChoice{#2}\hfil\BookBodyChoice{#3}\hfil
+              \BookBodyChoice{#4}\hfil}\par\smallskip}
+\makeatletter
+\@ifundefined{bookchoices}{%
+ \NewDocumentCommand\bookchoices{O{}mmmm}{\BookRThreeDisplayChoices{#2}{#3}{#4}{#5}}%
+}{%
+ \NewCommandCopy\BookRThreePreviousChoices\bookchoices
+ \RenewDocumentCommand\bookchoices{O{}mmmm}{%
+  \def\BookRThreeRequestedMode{#1}\def\BookRThreeExactMode{mode=four,content=math}%
+  \ifx\BookRThreeRequestedMode\BookRThreeExactMode
+   \BookRThreeDisplayChoices{#2}{#3}{#4}{#5}%
+  \else
+   \BookRThreePreviousChoices[#1]{#2}{#3}{#4}{#5}%
+  \fi}%
+}
+\makeatother
+\newcommand\BookBodyArcCot{\mathop{\mathrm{arccot}}\nolimits}
+\tikzset{bookax/.style={-{Stealth[length=1.45mm,width=1.20mm]},line width=.17mm},
+ bookcurve/.style={line width=.18mm,smooth,line cap=round},
+ bookguide/.style={dash pattern=on .63mm off .49mm,line width=.145mm},
+ bookgraphtext/.style={font=\fontsize{8.6bp}{9.7bp}\selectfont,inner sep=.32mm},
+ bookbluecurve/.style={draw=bookteal,line width=.19mm,line cap=round},
+ bookbluedir/.style={bookbluecurve,-{Stealth[length=1.30mm,width=.98mm]}},
+ bookbluegraph/.style={bookgraphtext,text=bookteal}}
+\endinput

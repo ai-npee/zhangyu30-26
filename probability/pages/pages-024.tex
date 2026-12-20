@@ -1,0 +1,47 @@
+\bookbody{9.59}{22.7}
+\vspace*{-.80mm}
+\begin{bookexample}\probnewex{faircoin}
+将一枚硬币独立地掷两次，引进事件：
+ $A_1=\{\text{掷第一次出现正面}\}$，
+ $A_2=\{\text{掷第二次出}$\linebreak[4]现正面$\}$，
+ $A_3=\{\text{正反面各出现一次}\}$，
+ $A_4=\{\text{正面出现两次}\}$，则事件\probblankchoice．
+\probAside{\tikz[remember picture,overlay]{%
+ \node[anchor=west,inner sep=0pt](strictdef)at([xshift=39.8mm,yshift=-20mm]current page.north west){\bookannotation{严格按照定义处理．}};
+ \draw[annotblue,line width=.45pt,-{Straight Barb[length=.93mm]}](strictdef.south west)to[out=-128,in=43]([xshift=34.2mm,yshift=-27.1mm]current page.north west);}}
+\bookchoices{$A_1,\ A_2,\ A_3$相互独立}%
+ {$A_2,\ A_3,\ A_4$相互独立}%
+ {$A_1,\ A_2,\ A_3$两两独立}%
+ {$A_2,\ A_3,\ A_4$两两独立}
+\probAside{\tikz[remember picture,overlay]{\foreach \n in {choicelefttop,choicerighttop}{
+ \node[anchor=north,inner sep=0pt] at([xshift=-2.65mm,yshift=-1.1mm]\n.base){\bookannotation{$\Downarrow$}};}}}
+\begin{booksolution}应选(C)．
+\par 由题可知，\hfill $\Omega=\{\text{正正，正反，反正，反反}\},$\hfill\mbox{}\par
+\noindent 则\hfill $\displaystyle P(A_1)=\frac12,\ P(A_2)=\frac12,\ P(A_3)=\frac12,\ P(A_4)=\frac14,$\hfill\mbox{}
+\vspace{3.0mm}
+\probDisplay{P(A_1A_2)=\frac14,\quad P(A_1A_3)=\frac14,\quad P(A_2A_3)=\frac14,}
+\vspace{2.75mm}\par\noindent 但$P(A_1A_2A_3)=0\ne P(A_1)P(A_2)P(A_3)$，故$A_1,\ A_2,\ A_3$两两独立，但三者不相互独立．
+\vspace{1.75mm}\par 又$A_3A_4=\varnothing,\ P(A_4)=\dfrac14,\ P(A_3)=\dfrac12,\ P(A_3A_4)=0\ne P(A_3)P(A_4)$，知$A_2,A_3,A_4$不两两独立，也不相互独立．
+\end{booksolution}
+\end{bookexample}
+\vspace{3.3mm}
+\begin{bookexample}\probnewex{independentthree}
+对同一目标接连进行$3$次独立重复射击，假设至少命中目标一次的概率为$\dfrac78$，则每次射击命中目标的概率$p=$\probblank．
+\vspace{1.8mm}\begin{booksolution}应填$\dfrac12$．
+\par 记$A_i=\{\text{第 }i\text{ 次命中目标}\},\ i=1,\ 2,\ 3$，且$P(A_1\cup A_2\cup A_3)=\dfrac78$，故
+\vspace{4.2mm}
+\probDisplay{\begin{aligned}1-P(\overline A_1\overline A_2\overline A_3)&=1-P(\overline A_1)P(\overline A_2)P(\overline A_3)\\[.9mm]
+&=1-(1-p)^3=\frac78,\end{aligned}}
+\vspace{3.9mm}\noindent 则$p=\dfrac12$．
+\end{booksolution}
+\end{bookexample}
+\vspace{3.0mm}\bookbody{9.59}{20.0}
+\begin{probplainexample}[ex115solution]\probnewex{independentfour}
+某人向同一目标独立重复射击，每次命中目标的概率为$p(0<p<1)$，则此人第$4$次射击恰好第$2$次命中目标的概率为\probblankchoice．
+\bookchoices{$3p(1-p)^2$}{$6p(1-p)^2$}{$3p^2(1-p)^2$}{$6p^2(1-p)^2$}
+\begin{bookanalysis}
+ % The original grid shares the analysis badge's vertical strip, not a new paragraph.
+ \makebox[0pt][l]{\hspace{32.9mm}\raisebox{-16.7mm}[0pt][0pt]{\input{pages/figures/p024-hit-cases}}}
+\end{bookanalysis}
+% No solution is invented here. Printed 25 opens the solution inside probplainexample;
+% the bounded proof entry alone closes this environment after the range.

@@ -1,0 +1,59 @@
+% 17.10同解承上一叶；例17.11全，例17.12解在本页毕，其所属原青注在525。
+\BookAVPage{524}{17.15}{.48}
+\BookAVD{\BookAVAt f x {(1,2,0)}=\left.2xy\right|_{(1,2,0)}=4,\enspace
+ \BookAVAt f y {(1,2,0)}=\left.x^2\right|_{(1,2,0)}=1,\enspace
+ \BookAVAt f z {(1,2,0)}=\left.2z\right|_{(1,2,0)}=0\text{，}}
+\BookAVG{2.05}
+\noindent 与 \(\BookAVV n\) 同方向的单位向量为
+ \(\displaystyle\frac{\BookAVV n}{\lvert\BookAVV n\rvert}=\left(\frac13,\frac23,\frac23\right)\)，所以所求方向导数为\par
+\BookAVG{1.75}
+\BookAVD{\BookAVAt f {\BookAVV n} {(1,2,0)}=4\times\frac13+1\times\frac23+0\times\frac23=2\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookATPace{17.15}
+\BookAVG{2.35}
+\begin{bookexample}{ex-l17-011}
+ 设 \(a,b\) 为实数，函数 \(z=2+ax^2+by^2\) 在点 \((3,4)\) 处的方向导数中，沿方向
+ \(\BookAVV l=-3\BookAVV i-4\BookAVV j\) 的方向导数最大，最大值为10．则 \(a,b\) 的值分别为\BookHBlank．
+ \BookAVTwo{ex-l17-011}{\(-1,-1\)}{\(-1,1\)}{\(1,-1\)}{\(1,1\)}
+ \begin{booknanalysis}
+ \BookAVJ{case-l17-directional-max}{方向导数最大}时，即为梯度方向，值为梯度的模．
+ \end{booknanalysis}
+ \begin{booksolution}
+ 应选 \BookAVChoice{ex-l17-011}{A}．\par
+ \indent 函数 \(z=2+ax^2+by^2\) 在点 \((3,4)\) 处的梯度为\par
+ \BookAVG{1.2}
+ \BookAVD{\BookAVGradAt z {(3,4)}=6a\BookAVV i+8b\BookAVV j\text{．}}
+ \BookAVG{1.1}
+ \indent 由题设条件，知 \(\displaystyle\begin{cases}
+ 6a=-3k,\\
+ 8b=-4k,\\
+ \sqrt{36a^2+64b^2}=10,
+ \end{cases}\) 其中 \(k>0\)，解得 \(a=-1,b=-1\)．\par
+ \end{booksolution}
+\end{bookexample}
+\BookATPace{17.15}
+\BookAVG{2.05}
+\begin{bookexample}{ex-l17-012}
+ 已知函数 \(z=f(x,y)\) 可微，其在点 \(P_0(1,2)\) 处沿从 \(P_0\) 到 \(P_1(2,3)\) 的方向的方向导数为 \(2\sqrt2\)，
+ 沿从 \(P_0\) 到 \(P_2(1,0)\) 的方向的方向导数为 \(-3\)，则 \(z\) 在点 \(P_0\) 处的最大方向导数为\BookWBlank．
+ \begin{booksolution}
+ 应填 \(\sqrt{10}\)．\par
+ \indent 如\BookAVFigRef{005}{5} 所示，\(\BookAVV l_1=\overrightarrow{P_0P_1}=(1,1),\
+ \BookAVV l_2=\overrightarrow{P_0P_2}=(0,-2)\)，且\par
+ \BookAVG{1.0}
+ \BookAVD{\BookAVV l_1^\circ=(\cos\alpha_1,\cos\beta_1)
+ =\left(\frac1{\sqrt2},\frac1{\sqrt2}\right)\text{，}}
+ \BookAASpread{.691}{%
+ \BookAVD{\BookAVV l_2^\circ=(\cos\alpha_2,\cos\beta_2)=(0,-1)\text{．}}
+ \indent 由\BookAVJ{thm-l17-directional-derivative}{方向导数计算公式}，有\par
+ \BookAVG{1.65}
+ \BookAVD{\BookAVAt f x {P_0}\cdot\frac1{\sqrt2}+\BookAVAt f y {P_0}\cdot\frac1{\sqrt2}=2\sqrt2\text{，}}
+ \BookAVG{2.2}
+ \BookAVD{\BookAVAt f x {P_0}\cdot0+\BookAVAt f y {P_0}\cdot(-1)=-3\text{，}}
+ \BookAVG{1.5}
+ \noindent 解得 \(z'_x(P_0)=1,z'_y(P_0)=3\)，故 \(z\) 在点 \(P_0\) 处的最大方向导数为\par
+ \BookAVG{.7}
+ \BookAVD{\lvert\BookAVGradAt z {P_0}\rvert=\sqrt{[z'_x(P_0)]^2+[z'_y(P_0)]^2}=\sqrt{10}\text{．}}
+ }{\BookAVFig{005}{p524-two-directions}}
+ \end{booksolution}

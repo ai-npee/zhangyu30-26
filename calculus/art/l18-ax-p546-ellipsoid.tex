@@ -1,0 +1,36 @@
+% 原两体一参数盒，原蓝字与数值全部为可编辑矢量。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](0,-9.5)rectangle(134,17);
+\newcommand\axellipsoidaxes[4]{
+ \draw[at arrow](0,0)--(-13.2,-9.1)node[at text,left]{#1};
+ \draw[at arrow](0,0)--(21.7,0)node[at text,right]{#2};
+ \draw[at arrow](0,0)--(0,16.7)node[at text,right]{#3};
+ \node[at text,above left]at(0,0){#4};}
+\begin{scope}[shift={(14.0,0)}]
+ \axellipsoidaxes{\(x\)}{\(y\)}{\(z\)}{\(O\)}
+ \draw[at blue,rotate=40](0,0)ellipse(5.8 and 3.5);
+ \draw[at blue,rotate=-12](0,0)arc[start angle=0,end angle=178,x radius=4.85,y radius=1.84];
+ \draw[at blue,densely dashed](0,0)--(8,6.95);
+\end{scope}
+\node[at text,anchor=south](ax546-stretch)at(50.5,1.5){伸缩换元};
+\draw[at arrow](39.6,0)--(57.6,0)node[at text,right]{单位球体};
+\begin{scope}[shift={(82.6,0)}]
+ \axellipsoidaxes{\(x_1\)}{\(y_1\)}{\(z_1\)}{\(O\)}
+ \draw[at blue](0,0)circle(4.8);
+ \draw[at blue](0,0)ellipse(4.8 and 2.04);
+ \draw[at blue,densely dashed](-4.5,-1.9)--(5.4,2.0);
+\end{scope}
+\node[at text]at(110.2,0){\(\Rightarrow\)};
+\begin{scope}[shift={(124.3,1.5)}]
+ \draw[at arrow](0,0)--(-7.8,-12.1)node[at text,left]{\(\theta\)};
+ \draw[at arrow](0,0)--(13.8,0)node[at text,right]{\(\varphi\)};
+ \draw[at arrow](0,0)--(0,12.65)node[at text,right]{\(r\)};
+ \draw[at blue](0,7.1)--(6.1,7.1)--(6.1,0)--(.75,-8.15)--(-5.2,-8.15)
+ --(-5.2,-1.35)--(0,7.1)(6.1,7.1)--(.75,-1.35)--(.75,-8.15)(.75,-1.35)--(-5.2,-1.35);
+ \draw[at blue,densely dashed](0,0)--(-5.2,-8.15);
+ \node[at text,above left]at(0,0){\(O\)};
+ \node[at text,left]at(0,7.95){\(1\)};
+ \node[at text,below right]at(6.0,0){\(\pi\)};
+ \node[at text,below]at(-4.5,-8.15){\(2\pi\)};
+\end{scope}
+\end{tikzpicture}

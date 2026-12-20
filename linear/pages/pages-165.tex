@@ -1,0 +1,33 @@
+% Printed 165, physical 173. End of 5.18; Example 5.19, with the real spectrum citation back to 164.
+\LinCanvasBegin{226}
+\LTMath{71.42}{10.50}{\LinMat{-4&1&-4\\1&-7&1\\-4&1&-4}\BSeventeenXcol=\BNZeroVec\text{，}}
+\BSeventeenBlueTight{124.33}{10.55}{55.15}{\LinMat{-4&1&-4\\1&-7&1\\-4&1&-4}
+ \to\LinMat{1&-7&1\\0&-27&0\\0&0&0}\to\LinMat{1&0&1\\0&1&0\\0&0&0}}
+\LinBlueArrow(74.32,2.73)..controls(81.35,-1.46)and(92.96,-.87)..(97.66,2.86);
+\LTLine{0}{24.08}{得到属于 \(\lambda_3\) 的一个特征向量 \(\BElevenXi3=\BSeventeenTri{-1}{0}{1}\)．}
+\LTLine{6.65}{32.39}{将 \(\BElevenXi2,\BElevenXi3\) 单位化后分别作为 \(\BS Q\) 的第2，3列，可得}
+\LTMath{73.10}{52.46}{\BS Q=\LinMat{\dfrac1{\sqrt6}&\dfrac1{\sqrt3}&-\dfrac1{\sqrt2}\\[2.05mm]
+ \dfrac2{\sqrt6}&-\dfrac1{\sqrt3}&0\\[2.05mm]\dfrac1{\sqrt6}&\dfrac1{\sqrt3}&\dfrac1{\sqrt2}}\text{，}}
+\LTLine{0}{78.42}{且 \(\displaystyle\BS Q^{\mathrm T}\BS A\BS Q=\BSeventeenEigenDiag\)．}
+\BFRichline{6.65}{97.40}{145.35}{\BFQuestion{b17-ex519}设
+ \(\displaystyle\BS A=\BSeventeenOrthMatrix,\ \BS B=\LinMat{5&0&0\\-5&-1&3\\4&3&-1}\)，
+ \(\BS A,\BS B\) 是否相似，说明理由．}
+\BFNoteLimit{6.65}{110.40}{145.35}{\bookanalysis\bookwordspace
+ \bookpoint{1}凑相似定义：\(\BS P^{-1}\BS A\BS P=\BS B\)，但 \(\BS P\) 较难求．}
+\BFNoteLimit{6.65}{117.00}{145.35}{\bookpoint{2}根据相似的传递性，若 \(\BS A\sim\BSixteenLambda,\ \BS B\sim\BSixteenLambda\)，
+ 则 \(\BS A\sim\BS B\)，故优先判断矩阵 \(\BS A,\BS B\) 是否可相似对角化．}
+\LTLine{6.65}{130.46}{\BFAnswer{b17-ex519}因}
+\LTMath{73.11}{130.55}{\BS A=\BSeventeenOrthMatrix\text{，}}
+\BFRichline{0}{149.12}{151.99}{由
+ \LinAt{b17-ex519-uses-spectrum}\LinGo{b17-ex518-spectrum}{例5.18}知，\(\BS A\) 有3个不同的特征值
+ \(\lambda_1=2,\lambda_2=5,\lambda_3=-4\)，故 \(\displaystyle\BS A\sim\BSixteenLambda=\BSeventeenEigenDiag\)．}
+\LTLine{6.65}{168.09}{又}
+\LTMath{73.11}{168.19}{\BS B=\LinMat{5&0&0\\-5&-1&3\\4&3&-1}\text{，}}
+\LTLine{0}{186.63}{有}
+\LTMathFit{73.12}{186.60}{130.65}{|\lambda\BFourteenEW-\BS B|
+ =\LinDet{\lambda-5&0&0\\5&\lambda+1&-3\\-4&-3&\lambda+1}
+ =(\lambda-5)(\lambda^2+2\lambda-8)=(\lambda-5)(\lambda+4)(\lambda-2)=0\text{，}}
+\LTLine{0}{199.89}{所以 \(\BS B\) 有3个不同的特征值 \(\lambda_1=2,\lambda_2=5,\lambda_3=-4\)，故}
+\LTMath{73.12}{213.38}{\BS B\sim\BSixteenLambda=\BSeventeenEigenDiag\text{．}}
+\LTLine{6.65}{225.44}{由相似的传递性知，\(\BS A\sim\BS B\)．}
+\LinCanvasEnd

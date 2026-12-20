@@ -1,0 +1,29 @@
+% Birthday note continues without a second mark.
+\bookbody{9.52}{24.0}
+\par\noindent\hspace*{.17\linewidth}$A_2=\{\text{生日全不相同，且分别为每个月的第一天}\}$；
+\par\noindent\hspace*{.17\linewidth}$B_2=\{\text{生日全不相同}\}$；$\overline B_2=\{\text{至少有两人生日相同}\}$；
+\par\noindent\hspace*{.17\linewidth}$C_2=\{\text{有且仅有三个人的生日分别在劳动节、儿童节、中秋节}\}$，
+\par\noindent 则$A_2,\ B_2,\ C_2$就对应着题中的$A,\ B,\ C$，只不过此时$N=365,\ n=12,\ k=3$．
+\end{booknote}
+\end{bookexample}
+\bookbody{9.60}{20.35}
+\setcounter{probcue}{1}
+\par\probcue[sampling]\probback{mapsampling}{简单随机抽样问题}．
+\par 设$\Omega=\{\omega_1,\ \omega_2,\ \cdots,\ \omega_N\}$含$N$个元素，称$\Omega$为\bookterm{总体}．如果各元素被抽到的可能性相同，则总体$\Omega$的抽样称作\bookterm{简单随机抽样}，突出一个“取”字．
+\par 简单随机抽样分为先后有放回、先后无放回及任取这三种不同的方式．在每种抽样方式下各种不同抽取方法（基本事件）的总数如表所示．
+\probtable[2.04]{
+抽样方式 & 抽取方法总数\\\hline
+先后有放回取$n$次（样本空间始终无变化） & $N^n$（见注\probciteref{samplingfirst}\probcircleref{samplewith}）\\\hline
+先后无放回取$n$次 & $\probP{N}{n}=N(N-1)\cdots(N-n+1)$（见注\probciteref{samplingfirst}\probcircleref{samplewithout}）\\\hline
+任取$n$个 & $\probC{N}{n}$（见注\probciteref{samplingfirst}\probcircleref{sampleany}）\\\hline}
+\begin{booknote}[before skip=7.32mm,top=2.0mm,bottom=2.6mm]
+\bookbody{9.45}{21.35}\probresetsteps\probresetcues
+\probstep[samplingfirst]\probcue[samplewith] 既考虑抽到何元素，又考虑各元素出现的顺序，每次从$\Omega$中随意抽取一个元素，并在抽取下一元素前将其放回$\Omega$，于是每次都有$N$个元素可被抽取，即有$N$种抽取方法，抽取$n$次，即$N^n$．
+\par\probcue[samplewithout] 既考虑抽到何元素，又考虑各元素出现的顺序，凡是抽出的元素均不再放回$\Omega$，于是每次抽取时都比上一次少了一个元素，抽$n(n\leqslant N)$次，即
+\vspace{1.35mm}\probDisplay{\probP{N}{n}=N(N-1)\cdots(N-n+1)\text{．}}
+\vspace{1.35mm}\par\probcue[sampleany] 任取$n(n\leqslant N)$个是指一次性取$n$个元素，相当于将$n$个元素无序且无放回地取走，其抽取方法总数为
+\vspace{1.35mm}\probDisplay{\probC{N}{n}=\frac{\probP{N}{n}}{n!}\text{．}}
+\vspace{1.35mm}\probresetcues
+\par\probstep\probcue 先后有放回与先后无放回的区别．先后有放回取也不意味着是真的放回去了．当产品的数量足够多的时候，拿走一个不放回来，也当作有放回处理（因为若按照先后无放回去计算，可能比较复杂，所以可以当作有放回）．实际上是改变了样本空间，每取走一个，样本空间里就少一个元素，但是如果元素足够多，取走一个可以近似看作原来的样本空间没有变，所以如果样本空间不变，那很多问题研究起来就非常方便了．故先后有放回取，往往是用在样本$n$足够大的情况下．
+\par\probcue 先后无放回与任取的区别．先后无放回，强调“先后”顺序；任取无顺序，故计算公式少了排列$n!$．
+\end{booknote}

@@ -1,0 +1,63 @@
+% End answer 4.4 and start 4.9, keeping the authentic continuations.
+\bookbody{9.54}{21.8}
+\par\noindent 不可能独立，结论(A)不正确．由题设，$EX=0$，
+$\displaystyle E(XY)=\int_{-1}^1x^4\cdot\frac12\,\mathrm dx\ne0$，
+从而知$\operatorname{Cov}(X,\ Y)\ne0$，则$X$与$Y$必相关，也必不相互独立，故选择(D)．
+\end{probanswer}
+\begin{probanswer}[0.24]
+先求$X$的分布列，即有
+\vspace{1.65mm}
+\probDisplay{X\sim\begin{pmatrix}-1&0&1\\0.2&0.6&0.2\end{pmatrix}\text{．}}
+\vspace{2.1mm}
+\par 因此
+\vspace{1.7mm}
+\probDisplay{E(X^2)=(-1)^2\times0.2+0^2\times0.6+1^2\times0.2=0.4,}
+\vspace{1.7mm}
+\probDisplay{E(X^4)=(-1)^4\times0.2+0^4\times0.6+1^4\times0.2=0.4,}
+\vspace{1.2mm}
+\probDisplay{D(X^2)=E(X^4)-[E(X^2)]^2=0.4-0.4^2=0.24\text{．}}
+\end{probanswer}
+\vspace{.85mm}
+\begin{probanswer}[$\dfrac4{45}$]
+因为$\displaystyle E(\mathrm e^{-2X})=\int_0^{+\infty}\mathrm e^{-2x}\mathrm e^{-x}\,\mathrm dx
+ =\int_0^{+\infty}\mathrm e^{-3x}\,\mathrm dx=\frac13$，且
+\vspace{2.9mm}
+\probDisplay{\begin{aligned}[t]
+ E[(\mathrm e^{-2X})^2]&=E(\mathrm e^{-4X})=\int_0^{+\infty}\mathrm e^{-4x}\mathrm e^{-x}\,\mathrm dx\\[5.65mm]
+ &=\int_0^{+\infty}\mathrm e^{-5x}\,\mathrm dx=\frac15,
+ \end{aligned}}
+\vspace{3.45mm}
+\par\noindent 所以$\displaystyle D(\mathrm e^{-2X})=E[(\mathrm e^{-2X})^2]-[E(\mathrm e^{-2X})]^2
+ =\frac15-\left(\frac13\right)^2=\frac4{45}$．
+\end{probanswer}
+\vspace{5.15mm}
+\begin{probanswer}[$\dfrac{\sqrt{2\pi}}{2a}$]
+ \hspace{12.8mm}$\displaystyle EZ=E\left(\frac1Y\right)=\int_{-\infty}^{+\infty}\frac1y\cdot f(y)\,\mathrm dy
+ =\int_0^{+\infty}\frac1{a^2}\mathrm e^{-\frac{y^2}{2a^2}}\,\mathrm dy$\par
+\vspace{3.45mm}
+\probDisplay{\hspace{15mm}=\frac1{2a^2}\int_{-\infty}^{+\infty}\mathrm e^{-\frac{y^2}{2a^2}}\,\mathrm dy
+ =\frac{\sqrt{2\pi}a}{2a^2}\int_{-\infty}^{+\infty}
+ \frac1{\sqrt{2\pi}a}\mathrm e^{-\frac{y^2}{2a^2}}\,\mathrm dy
+ =\frac{\sqrt{2\pi}}{2a}\text{．}}
+\begin{booknote}[before skip=5.8mm,after skip=3.65mm,top=4.2mm,bottom=3.95mm]
+ \bookbody{9.54}{21.0}上面是凑正态分布来处理$\displaystyle\int_0^{+\infty}\frac1{a^2}\mathrm e^{-\frac{y^2}{2a^2}}\,\mathrm dy$的，
+ 也可利用泊松积分$\displaystyle\int_0^{+\infty}\mathrm e^{-x^2}\,\mathrm dx=\frac{\sqrt\pi}{2}$来完成．
+\end{booknote}
+\end{probanswer}
+\begin{probanswer}[$1$]
+由于随机变量$X$服从参数为$\lambda$的泊松分布，因此$EX=DX=\lambda$，从而有
+\probDisplay{\begin{aligned}[t]
+ E[(X-1)(X-2)]&=E(X^2)-3EX+2\\[3.25mm]
+ &=DX+(EX)^2-3EX+2=\lambda^2-2\lambda+2=1,
+ \end{aligned}}
+\par\noindent 解得$\lambda=1$．
+\end{probanswer}
+\vspace{2.5mm}
+\begin{probanswer}[$\dfrac1\pi\ln2+\dfrac12$]
+由对称性知，
+\vspace{1.6mm}
+\probDisplay{\begin{aligned}[t]
+ E(\min\{|X|,\ 1\})&=\int_{-\infty}^{+\infty}\min\{|x|,\ 1\}f(x)\,\mathrm dx\\[3.2mm]
+ &=2\int_0^{+\infty}\min\{x,\ 1\}f(x)\,\mathrm dx
+ \end{aligned}}
+% The remaining equality chain is truly on printed 118.

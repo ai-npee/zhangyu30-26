@@ -1,0 +1,21 @@
+% 图18-19：同一G内任意两路径从A到B。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-3.2,-4.5)rectangle(32.3,30);
+ \draw[az axis](0,0)--(30.8,0)node[az label,right]{\(x\)};
+ \draw[az axis](0,0)--(0,28.6)node[az label,left]{\(y\)};
+ \node[az label,below left]at(0,0){\(O\)};
+ \draw[az line](4.4,8.45)..controls(1.93,14.22)and(8.7,23.8)..(15.9,25.4)
+  ..controls(21.0,27.02)and(28.45,21.9)..(27.65,17)
+  ..controls(26.0,12.06)and(21.8,9.0)..(17.25,6.5)
+  ..controls(10.65,5.13)and(6.8,5.55)..(4.4,8.45);
+ \coordinate (A)at(8.25,8.83);\coordinate (B)at(16.0,16.7);
+ \draw[az line](A)..controls(9.6,13.3)and(10.9,15.75)..(B)
+ (A)..controls(12.1,6.85)and(15.15,10.25)..(B);
+ \draw[az arrow](9.4,11.96)--(10.5,13.53) (13.0,9.21)--(14.7,11.36);
+ \fill[black](A)circle(.52)(B)circle(.52);
+ \node[az label,below left]at(A){\(A\)};
+ \node[az label,right]at(B){\(B\)};
+ \node[az label]at(10.08,16.65){\(L_2\)};
+ \node[az label]at(17.08,10.05){\(L_1\)};
+ \node[az label]at(22.16,20.5){\(G\)};
+\end{tikzpicture}

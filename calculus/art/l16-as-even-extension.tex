@@ -1,0 +1,12 @@
+% 原印496周期偶延拓：同一偶曲线按2l平移，带原图低点标记。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-30.6,-5.5)rectangle(31.6,13.75);
+ \draw[aq arrow](-30.0,0)--(30.7,0);
+ \foreach \u in {-18,0,18}{
+  \draw[aq blue](\u-9,3.9)..controls(\u-5.75,5.45)and(\u-2.12,7.45)..(\u,12.4)
+   ..controls(\u+2.12,7.45)and(\u+5.75,5.45)..(\u+9,3.9);}
+ \foreach \p in {-27,-9,9,27}{\fill[bookteal](\p,3.9)circle(.57mm);}
+ \foreach \a/\b in {-9/{-l},0/O,9/l}{\draw[aq blue](\a,0)--++(0,1.46);
+  \node[aq text,below=.46mm]at(\a,0){\(\b\)};}
+ \node[aq text,anchor=north east]at(30.7,-3.0){周期偶延拓};
+\end{tikzpicture}

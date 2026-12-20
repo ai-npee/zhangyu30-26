@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1mm,y=1mm,
+ every node/.style={font=\bookbrush\fontsize{8.05bp}{9.9bp}\selectfont,inner sep=0pt}, >={Straight Barb[length=.95mm]}]
+\useasboundingbox (0,-.5)rectangle(150,20.0);
+\node[anchor=west,font=\fontsize{9.55bp}{10.6bp}\selectfont]at(19.7,12.4)
+ {$\displaystyle n_B=\probC{N}{n}\cdot n!,\quad P(B)=\frac{\probC{N}{n}\cdot n!}{N^n}$．};
+\draw[annotblue,line width=.46pt,dashed,rounded corners=.55mm](53.15,12.4)rectangle(57.85,17.5);
+\draw[annotblue,line width=.47pt,->](57.7,17.4)to[out=12,in=157](69.5,15.6)
+ node[anchor=west,xshift=.7mm,text=annotblue]{“恰有$n$个”，有$\probC{N}{n}$种情形};
+\draw[annotblue,line width=.51pt](108.6,18.1)--(108.6,16.45)--(144.7,16.45)--(144.7,18.1);
+\foreach \x in {113.1,116.6,122.5,127.2,132.6,136.4}{\draw[annotblue,line width=.48pt](\x,16.45)--(\x,18.05);}
+\draw[annotblue,line width=.47pt,decorate,decoration={brace,mirror,amplitude=.55mm}]
+ (113.2,15.52)--(136.4,15.52) node[below=.81mm,midway,text=annotblue]{$n$};
+\node[anchor=north east,align=left,text=annotblue]at(148.6,8.22)
+ {（$n$个盒子的位置并非唯一确定\\的，是从$N$个里面选出$n$个）};
+\end{tikzpicture}

@@ -1,0 +1,62 @@
+% The original 6.13 analysis and answer, then 6.14 and the start of hypothesis testing.
+\bookbody{9.54}{20.45}
+\vspace*{-1.70mm}
+\begin{bookanalysis}
+\raisebox{.3mm}{\probBFifteenMeanLine{0}}，\enspace$\displaystyle\Delta=\begin{probcompactcases}
+ z_{\frac\alpha2}\dfrac{\sigma}{\sqrt n},&\sigma^2\text{已知},\\[.85mm]
+ t_{\frac\alpha2}(n-1)\dfrac S{\sqrt n},&\sigma^2\text{未知},
+ \end{probcompactcases}$
+故区间长度$L=2\Delta=\probboxed{p615width}{2z_{\frac\alpha2}\frac{\sigma}{\sqrt n}}$．
+\probAside{\booklinkaside{p615width.south east}{5.0mm}{-4.7mm}{-29}{与$\overline X$无关}}
+\end{bookanalysis}
+\vspace{2.55mm}
+\begin{booksolution}\probBNineTextLink{p613-a}{p613-q}{应选(C)}．
+\vspace{3.65mm}
+\par 在给定条件下，未知参数$\mu$的置信区间为$\displaystyle\probBFifteenIntN$，其中
+ $\displaystyle\varPhi\left(z_{\frac\alpha2}\right)=1-\frac\alpha2$，可见该
+区间长度$\displaystyle2\frac{\sigma}{\sqrt n}z_{\frac\alpha2}$与$\overline X$无关，故选择(C)．
+\end{booksolution}
+\end{bookexample}
+\vspace{4.95mm}
+\begin{bookexample}\probnewex{prob6-interval-sample}
+设总体$X$的方差为$1$，根据来自$X$的容量为$100$的简单随机样本测得样本均值为$5$，
+又$\varPhi(1.96)=0.975$，则$X$的数学期望的置信度近似等于$0.95$的\probBNineTextLink{p614-q}{p614-a}{置信区间为\probblank}．
+\vspace{4.5mm}
+\begin{bookanalysis}
+由\hyperref[l5clt]{中心极限定理}，若$X_i\probSixIID F$，则当$n\to\infty$时，$\displaystyle\sum_{i=1}^nX_i$服从$N(n\mu,\ n\sigma^2)$，故
+\vspace{4.1mm}
+\probDisplay{\sum_{i=1}^{100}X_i\sim N(100\mu,\ 100),\
+ \overline X=\frac1{100}\sum_{i=1}^{100}X_i\sim N\left(\mu,\ \frac1{100}\right)\text{．}}
+\vspace{5.45mm}
+\par \raisebox{.4mm}{\probBFifteenMeanLine{1}}，已知$\sigma^2=1$，故$\displaystyle\Delta=z_{\frac\alpha2}\frac{\sigma}{\sqrt n}
+ =z_{\frac\alpha2}\cdot\frac1{10}=1.96\times0.1=0.196$．
+\probBFifteenArt{138.75mm}{113.85mm}{\probBFifteenConfidence{0}{}{z_{0.025}}{z}{1}{4.70mm}}
+\probAside{\probAt{84.4mm}{136.05mm}{$\displaystyle
+ \left.\begin{array}{l}1-\alpha=0.95,\ \alpha=0.05,\ \dfrac\alpha2=0.025\\[.9mm]
+ 1-\varPhi(1.96)=0.025\end{array}\right\}\Rightarrow z_{\frac\alpha2}=z_{0.025}=1.96$}
+ \probBFifteenAr{84.0}{128.2}{84.45}{136.2}{-26}{138}{.90}}
+\end{bookanalysis}
+\vspace{10.8mm}
+\begin{booksolution}\probBNineTextLink{p614-a}{p614-q}{应填$(4.804,\ 5.196)$}．
+\par 尽管未说明$X$是否为正态总体，但是由于样本容量$n=100$属于大样本，因此由\hyperref[l5clt]{中心极限定理}易得
+\vspace{3.45mm}
+\probDisplay{Z=\frac{\overline X-\mu}{1/\sqrt{100}}\overset{\text{近似}}{\sim}N(0,\ 1),}
+\vspace{4.6mm}
+\par\noindent 又由$\varPhi(1.96)=0.975$，故$P\{-1.96<Z<1.96\}=0.95$，即$\mu$的置信度近似为$0.95$的置信区间为
+\vspace{3.6mm}
+\probDisplay{\left(\overline X-\frac1{10}\times1.96,\ \overline X+\frac1{10}\times1.96\right),}
+\vspace{4.7mm}
+\par\noindent 将$\overline x=5$代入上式得置信区间为$(4.804,\ 5.196)$．
+\end{booksolution}
+\end{bookexample}
+\vspace{7.8mm}
+\probBFifteenChapter[3]{l6test}{假设检验（仅数学一）}
+\probAside{\probAt{45.2mm}{212.5mm}{\shortstack[l]{与估计的区别：估计是通过实测数据（样本值）来反映背后客观存在的\\
+ 未知参数；假设检验是对已有的说法（命题）进行检验，判断是否正确}}
+ \probBFifteenAr{37}{208.3}{44.8}{217.1}{-57}{147}{.90}}
+\vspace{9.25mm}
+\bookconcept{l6testconcept}{概念}
+\vspace{.8mm}
+\par 关于总体（分布中的未知参数，分布的类型、特征、不相关性、独立性$\cdots\cdots$）的每一种论断（“看法”）
+称为\bookterm{统计假设}，然后根据样本观察数据或试验结果所提供的信息去推断（检验）这个“看法”（即假设）是否成立，
+这类统计推断问题称为\bookterm{假设检验}．

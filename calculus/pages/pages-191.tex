@@ -1,0 +1,42 @@
+% 原印191：续例5.1；例5.2、5.3；例5.4解首而后同一解续192。
+\BookGeoPage{191}{19.35}{-.35}
+\BookFDisplay{\left[\dfrac12 f^2(x)\right]'=f(x)f'(x)>0\text{，}}
+\vspace{2.65mm}
+\noindent 则$\dfrac12 f^2(x)$单调增加，从而$f^2(x)$单调增加，由此可知$f^2(1)>f^2(-1)$，两端开方得$|f(1)|>|f(-1)|$．故排除\BookCChoiceRef{D}，选\BookCChoiceRef{C}．\par
+取$f(x)=-\mathrm e^x$，$f(x)f'(x)>0$，有$f(1)<f(-1)$；取$f(x)=\mathrm e^x$，$f(x)f'(x)>0$，有$f(1)>f(-1)$．故排除\BookCChoiceRef{A}，\BookCChoiceRef{B}．
+\end{booksolution}
+\begin{booknote}[top=2.9mm,bottom=3.7mm,before skip=2.55mm,after skip=.80mm]
+\BookKResetNoteItems
+\BookKNoteFirst{note-l05-example-1-sqrt}对平方开根号时应注意，$\sqrt{u^2}=|u|$而非$u$．\par
+\BookKNoteItem{note-l05-example-1-eliminate}使用举例方式仅能排除选项而不能证明选项．\par
+\end{booknote}
+\end{bookexample}
+\BookJPacing{19.35}
+\begin{bookexample}{ex-l05-002}
+设函数$f(x)$二阶可导，且在$x=x_0$处取极大值，则有（\hspace{2em}）．
+\BookCChoicesFour{$f''(x_0)<0$}{$f''(x_0)\leqslant0$}{$f''(x_0)>0$}{$f''(x_0)\geqslant0$}
+\BookAnalysis{充分条件：若$f(x)$二阶可导，且在$x=x_0$处取极大值，则
+ $\begin{cases}f'(x_0)=0,\\f''(x_0)\leqslant0.\end{cases}$}
+\begin{booksolution}应选\BookCChoiceRef{B}．\par
+因$f(x)$二阶可导，且$f(x)$在$x=x_0$处取得极值，故$f'(x_0)=0$．根据\BookJRef{minor-l05-second-extremum}{判别极值的第二充分条件}，当$f''(x_0)>0$时，$f(x)$在$x_0$处取得极小值，与已知矛盾．取$f(x)=-x^4$，可知$f(x)$在$x=0$处取极大值，此时$f''(0)=0$，因此$f''(x_0)$可取$0$，故$f''(x_0)\leqslant0$．故选\BookCChoiceRef{B}．
+\end{booksolution}
+\BookMethod{本题是借助\BookJRef{minor-l05-second-extremum}{判别极值的第二充分条件}来解决的．}
+\begin{booknote}[top=3.8mm,bottom=4.05mm,before skip=2.45mm,after skip=2.0mm]
+\BookKResetNoteItems
+\BookKNoteFirst{note-l05-example-2-sufficient}$f''(x_0)<0$（在$f'(x_0)=0$条件下）是$f(x)$在$x_0$处取得极大值的充分不必要条件．\par
+\BookKNoteItem{note-l05-example-2-change}$f''(x_0)=0$并不是$f'(x)$在$x=0$的邻域内无变化，而是变化的幅度很小，进一步分析也只能得出$f(x)$的变化幅度小而不能得出无变化．\par
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}{ex-l05-003}
+设函数$y=y(x)$由方程$y^3+xy^2+x^2y+6=0$确定，求$y(x)$的极值．
+\begin{booksolution}由\BookJRef{ex-l04-008}{例4.8}知$x=1$是函数$y(x)$的极小值点，极小值为$y(1)=-2$．
+\end{booksolution}
+\begin{booknote}[top=1.4mm,bottom=1.05mm,before skip=2.65mm,after skip=3.6mm]
+前面已算过$y'(1)=0$，$y''(1)=\dfrac49>0$，故由\BookJRef{minor-l05-second-extremum}{判断极值的第二充分条件}可知$x=1$为极小值点，代入即可．
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}{ex-l05-004}
+设$f(x)=x\mathrm e^x$，求$f^{(n)}(x)$的极值点和极值．
+\begin{booksolution}由\BookJRef{ex-l04-017}{例4.17}知
+\BookFDisplay{f^{(n)}(x)=(n+x)\mathrm e^x,\quad f^{(n+1)}(x)=(n+1+x)\mathrm e^x,\quad f^{(n+2)}(x)=(n+2+x)\mathrm e^x\text{．}}
+

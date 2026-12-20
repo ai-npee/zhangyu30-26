@@ -1,0 +1,48 @@
+% 原印149，续148青注(6)，三图分别回链；下半例3.1续150。
+\BookJPacing{18.55}\BookJPage{149}\vspace*{-.32mm}
+\begin{booknotetail}[top=1.95mm,bottom=1.75mm,after skip=3.55mm]
+\fontsize{9.35bp}{16.8bp}\selectfont\setlength\parindent{2em}
+正实数表达，只能用超实数“无穷小”来衡量，它们并不只是在那里，它们相依相偎；可导是说，它们不仅依偎在一起，而且$Y$们靠近$y$的速度不会比$X$们靠近$x$的速度慢，也就是速度一样或者速度更快（见\mbox{\BookCPlotMention{fig-l03-deriv-diff}}）．\par
+\vspace{.35mm}
+\noindent\makebox[\linewidth][c]{%
+ \begin{minipage}[t]{28.65mm}\centering\vspace{0pt}\BookPlotStart{fig-l03-deriv-existence}%
+  \def\BookJIntuitionVariant{1}\input{pages/figures/figure-149-deriv-intuition.tex}\BookCPlotCaption{fig-l03-deriv-existence}\end{minipage}%
+ \hspace{4.40mm}%
+ \begin{minipage}[t]{28.65mm}\centering\vspace{0pt}\BookPlotStart{fig-l03-deriv-continuous}%
+  \def\BookJIntuitionVariant{2}\input{pages/figures/figure-149-deriv-intuition.tex}\BookCPlotCaption{fig-l03-deriv-continuous}\end{minipage}%
+ \hspace{2.75mm}%
+ \begin{minipage}[t]{28.65mm}\centering\vspace{0pt}\BookPlotStart{fig-l03-deriv-diff}%
+  \def\BookJIntuitionVariant{3}\input{pages/figures/figure-149-deriv-intuition.tex}\BookCPlotCaption{fig-l03-deriv-diff}\end{minipage}}%
+ \par\vspace{.25mm}
+所以，函数存在是$y$和$Y$们无牵无挂地待在那里；函数连续是$y$和$Y$们充分靠近；导函数存在是$y$和$Y$们不仅充分靠近，且靠近的速度更快．连续曲线不是曲线不断开，恰恰相反，它每一个位置都是断开的．就算$Y$们靠得更近，比如可导，也只是靠得更近而已，依然是断开的．
+\end{booknotetail}
+\end{booknoteowner}
+\begin{bookexample}{ex-l03-001}
+以下命题，错误的是（\hspace{2em}）．\par
+\indent\BookCChoice{若$f(x)$是可导的偶函数，则$f'(x)$是奇函数}\par
+\BookFInsetRight{-2.1mm}{\BookJBlueInk{导数的性质，选项当结论记住，会应用即可}\quad}
+\indent\BookCChoice{若$f(x)$是可导的奇函数，则$f'(x)$是偶函数}\par
+\indent\BookCChoice{若$f(x)$是可导的周期为$T$的周期函数，则$f'(x)$也是以$T$为周期的\BookBodyHandMark[below]{周期函数}{应用见\BookJRef{ex-l03-002}{例3.2}}}\par
+\indent\BookCChoice{若$f(x)$是可导的有界函数，则$f'(x)$是有界函数}\par
+\begin{booksolution}应选\BookCChoiceRef{D}．\par
+对于选项\BookCChoiceRef{A}，由导数定义，得
+\BookFDisplay{\begin{aligned}
+ f'(-x)&=\lim_{\Delta x\to0}\dfrac{f(-x+\Delta x)-f(-x)}{\Delta x}
+ =\lim_{\Delta x\to0}\dfrac{f(x-\Delta x)-f(x)}{\Delta x}\\[2.3mm]
+ &=(-1)\lim_{\BookJBareBoxLabel[below]{$-\!\Delta x$}{狗}\to0}
+ \dfrac{f(x\BookJBareBoxLabel[above]{$-\!\Delta x$}{狗})-f(x)}{\BookJBareBoxLabel[below]{$-\Delta x$}{狗}}=-f'(x)\text{，}
+\end{aligned}}
+\vspace{2.15mm}
+\noindent 故$f'(x)$是奇函数．\par
+对于选项\BookCChoiceRef{B}，由导数定义，得
+\BookFDisplay{\begin{aligned}
+ f'(-x)&=\lim_{\Delta x\to0}\dfrac{f(-x+\Delta x)-f(-x)}{\Delta x}\\[2.5mm]
+ &=\lim_{\Delta x\to0}\dfrac{-f(x-\Delta x)+f(x)}{\Delta x}\\[2.5mm]
+ &=\lim_{-\Delta x\to0}\dfrac{f(x-\Delta x)-f(x)}{-\Delta x}\\[2.85mm]
+ &=f'(x)\text{，}
+\end{aligned}}
+\vspace{1.5mm}
+\noindent 故$f'(x)$是偶函数．\par
+对于选项\BookCChoiceRef{C}，由导数定义，得
+\BookFDisplay{f'(x+T)=\lim_{\Delta x\to0}\dfrac{f(x+T+\Delta x)-f(x+T)}{\Delta x}}
+

@@ -1,0 +1,59 @@
+% 原印318；真接例10.7旋转体计算，方法二用真公式(10-1)。
+\BookVPage{318}{18.55}{.57}{15.4}
+\BookNMathCentre{\BookVMathMark{aa318-integral}{V=\pi\BookYI0{\BookYE}
+ {\left(\ln^2y-2\ln y+\dfrac{2y}{\BookYE}-\dfrac{y^2}{\BookYE^2}\right)}y}}
+\BookAACyanArrow{aa318-integral}{-29.8}{.1}{east}{west}{再积分}
+\BookNMathLeft{42.15}{=\pi\BookYAt{\left(y\ln^2y-4y\ln y+4y+
+ \dfrac{y^2}{\BookYE}-\dfrac{y^3}{3\BookYE^2}\right)}0{\BookYE}
+ =\dfrac53\pi\BookYE\text{．}}
+\begin{booknote}[before skip=4.65mm,after skip=4.2mm,top=3.20mm,bottom=3.3mm]
+\BookAAPin{note-l10-ex-007-method-2}第 \BookNRef{ex-l10-007-part-2}{(2)} 问也可以直接套公式 \BookNRef{formula-l10-axis-general}{(10-1)}，可得方法二．\par
+\BookVNoteSpace{21.65}{.66}
+\indent \(L_0:x=1\Rightarrow Ax+By+C=0\) 中，\(A=1,\ B=0,\ C=-1\)．\par
+\indent \(L:y_{\text{大}}=\BookYE^x,\ y_{\text{小}}=\BookYE x\)．\par
+\BookHGap{1.55}
+\BookVRow{由}{V=\BookAAVolGeneral,}
+\BookHGap{1.55}
+\BookVRow{得}{V_{\text{大}}=\pi\BookYI{-\infty}1{(x-1)^2\BookYE^x}x,\quad
+ V_{\text{小}}=\pi\BookYI01{(x-1)^2\BookYE}x,}
+\BookHGap{1.55}
+\BookVRow{则}{V=V_{\text{大}}-V_{\text{小}}}
+\BookHGap{3.55}
+\BookNMathLeft{52}{=\pi\BookYI{-\infty}1{(x-1)^2\BookYE^x}x
+ -\pi\BookYI01{(x-1)^2\BookYE}x}
+\BookHGap{3.55}
+\BookNMathLeft{52}{=\pi\int_{-\infty}^1(x-1)^2\,\BookND(\BookYE^x)
+ -\BookYE\pi\BookYI01{(x^2-2x+1)}x}
+\BookHGap{3.55}
+\BookNMathLeft{52}{=\pi\BookYAt{\BookYE^x(x-1)^2}{-\infty}1
+ -2\pi\BookYI{-\infty}1{(x-1)\cdot\BookYE^x}x-\dfrac{\pi\BookYE}3}
+\BookHGap{3.55}
+\BookNMathLeft{52}{=-2\pi\int_{-\infty}^1(x-1)\,\BookND(\BookYE^x)-\dfrac{\pi\BookYE}3}
+\BookHGap{3.55}
+\BookNMathLeft{52}{=-2\pi\BookYAt{\BookYE^x\cdot(x-1)}{-\infty}1
+ +2\pi\BookYI{-\infty}1{\BookYE^x}x-\dfrac{\pi\BookYE}3}
+\BookHGap{3.55}
+\BookNMathLeft{52}{=2\pi\BookYAt{\BookYE^x}{-\infty}1-\dfrac{\pi\BookYE}3}
+\BookHGap{3.55}
+\BookNMathLeft{52}{=\dfrac{5\pi\BookYE}3\text{．}}
+\end{booknote}
+\end{booksolution}\end{bookexample}
+\BookAAMajor{用定积分表达和计算函数的平均值}{section-l10-function-average}{function-average}
+\indent 设 \(x\in[a,b]\)，函数 \BookNUnder{aa318-avg-y}{\(y(x)\)} 在 \([a,b]\) 上的平均值为
+ \(\displaystyle\bar y=\dfrac1{b-a}\BookYI ab{y(x)}x
+ \Rightarrow\bar y=y(\xi),\ \xi\in[a,b]\)（由\BookNRef{thm-l08-integral-mean}{积分中值定理}可得）．
+\BookAACyanArrow{aa318-avg-y}{15.6}{-3.65}{west}{south}{一般认为 \(y(x)\) 是连续函数}
+\BookHGap{3.0}
+\begin{bookexample}{ex-l10-008}
+设 \(f(x)\) 连续，且 \BookNUnder{aa318-average-relation}{\(f(x+2)-f(x)=x\)}，
+ \BookNUnder{aa318-average-int}{\(\displaystyle\BookYI02{f(x)}x=0\)}，则 \(f(x)\) 在 \([1,3]\) 上的平均值为\BookWBlank．
+\BookNAttachedText{aa318-average-relation}{aa318-average-relation-t}{south}{0}{-3.3}{north}{\BookHCyan{关系式}}
+\begin{booknanalysis}
+\BookCirc{1}套公式：
+ \(\displaystyle\bar f=\dfrac1{3-1}\BookYI13{f(x)}x=\dfrac12
+ \hbox{\BookNUnder{aa318-average-target}{\(\displaystyle\BookYI13{f(x)}x\)}}\)．
+\BookNAttachedText{aa318-average-target}{aa318-average-note}{east}{17.5}{4.0}{west}
+ {\BookHCyan{观察可知区间长度均为2}}
+\BookNOverlay{%
+ \draw[hline,{Stealth[length=1.22mm]}-{Stealth[length=1.22mm]}]
+  ([yshift=-.50mm]aa318-average-int.south)to[bend left=27]([xshift=.65mm]aa318-average-target.east);}

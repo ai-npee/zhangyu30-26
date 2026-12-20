@@ -1,0 +1,48 @@
+% 原印133，物理142；青注继续，不能在本页再印「注」。
+\BookILeaf{133}
+\BookHGap{4.4}
+\par\indent \BookIMark{p133sumbegin}$\displaystyle\left\{\begin{array}{@{}l@{}}
+ n\cdot u_{\min}\le u_1+u_2+\cdots+u_n\le n\cdot u_{\max},\\[1.62mm]
+ \text{当 }u_i\ge0\text{ 时，}1\cdot u_{\max}\le u_1+u_2+\cdots+u_n\le n\cdot u_{\max}\text{．}
+\end{array}\right.$
+\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](p133forever)at([xshift=9.5mm,yshift=7.55mm]p133sumbegin){\BookIBlue{针对无穷项相加}};
+ \node[anchor=west,inner sep=0pt](p133finite)at([xshift=9.5mm,yshift=-8.25mm]p133sumbegin){\BookIBlue{针对有限项相加}};
+ \draw[harr]([xshift=2.4mm,yshift=4mm]p133sumbegin)to[bend left=27](p133forever.west);
+ \draw[harr]([xshift=3.3mm,yshift=-5mm]p133sumbegin)to[bend right=19](p133finite.west);}\par
+\BookHGap{5.5}
+\indent \BookIPart[seq-l02-squeeze-important-inqualities]利用重要不等式．
+\BookICircStart
+\par\vspace{1.5mm}\indent \BookICirc 设 $a$，$b$ 为实数，则 a. $\lvert a\pm b\rvert\le\lvert a\rvert+\lvert b\rvert$；b. $\bigl\lvert|a|-|b|\bigr\rvert\le|a-b|$．
+\par\vspace{1.95mm}\indent 可以将上述不等式 a. 推广为 $n$ 个实数的情形，即
+\BookHGap{1.60}
+\BookHDisplay{\lvert a_1\pm a_2\pm\cdots\pm a_n\rvert\le|a_1|+|a_2|+\cdots+|a_n|\text{．}}
+\BookHGap{2.55}
+\indent \BookICirc a. $\displaystyle\sqrt{ab}\le\dfrac{a+b}2\le\sqrt{\dfrac{a^2+b^2}{2}}(a,b\ge0)$．
+\par\vspace{2.05mm}\indent 还有 $\displaystyle|ab|\le\dfrac{a^2+b^2}{2}$，例如，若 $u_n>0$，则 $\displaystyle
+\dfrac{u_n}{n}=u_n\cdot\dfrac1n\le\dfrac{u_n^2+\dfrac1{n^2}}{2}$．
+\par\vspace{3.4mm}\indent b. $\displaystyle\sqrt[3]{abc}\le\dfrac{a+b+c}3\le\sqrt{\dfrac{a^2+b^2+c^2}3}(a,b,c\ge0)$．
+\par\vspace{3.15mm}\indent \BookICirc 设 $a\ge b\ge0$，则 $\begin{cases}\text{当 }m>0\text{ 时，}&a^m\ge b^m,\\[1.1mm]\text{当 }m<0\text{ 时，}&a^m\le b^m.\end{cases}$
+\par\vspace{3.25mm}\indent \BookICirc 若 $0<a<x<b$，$0<c<y<d$，则 $\displaystyle\dfrac cb<\dfrac yx<\dfrac da$．
+\par\vspace{2.65mm}\indent 考研中考过：当 $n\pi<x<(n+1)\pi$，$2n<S(x)<2(n+1)$ 时，
+ $\displaystyle\dfrac{2n}{(n+1)\pi}<\dfrac{S(x)}x<\dfrac{2(n+1)}{n\pi}$．
+\par\vspace{2.60mm}\indent \BookINoteCue{注例}当 \BookILine{p133definition}{$n\le x<n+1$} 时，$2n\le f(x)<2(n+1)$，则 $\displaystyle\lim_{x\to+\infty}\dfrac{f(x)}x=\BookBlank$．
+\par\vspace{7.1mm}\indent \BookINoteCue{解}由于 \BookILine{p133left}{$\displaystyle\dfrac{2n}{n+1}$}$<$%
+ \BookILine{p133middle}{$\displaystyle\dfrac{f(x)}x$}$<$%
+ \BookILine{p133right}{$\displaystyle\dfrac{2(n+1)}n$}，当 $x\to+\infty$ 时，$n\to\infty$，根据夹逼准则，得 $\displaystyle\lim_{x\to+\infty}\dfrac{f(x)}x=2$．
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=west,inner sep=0pt](p133recrip) at([xshift=15mm,yshift=-6.55mm]p133definition.south){\BookIBlue{$\displaystyle\dfrac1{n+1}<\dfrac1x\le\dfrac1n$}};
+ \draw[harr](p133definition.south)to[bend right=13](p133recrip.west);
+ \foreach \root in {p133left,p133middle,p133right}{
+ \draw[harr](\root.south)--++(0,-4.4mm)node[below,hlabel]{$2$};}
+ \node[hlabel]at([yshift=-7mm,xshift=-4.7mm]p133middle.south){$\Rightarrow$};
+ \node[hlabel]at([yshift=-7mm,xshift=5.0mm]p133middle.south){$\Leftarrow$};
+\end{tikzpicture}\par
+\BookHGap{8.9}
+\indent \BookICirc $\sin x<x<\tan x\left(0<x<\dfrac\pi2\right)$．
+\par\vspace{.80mm}\indent \BookICirc $\sin x<x(x>0)$．\BookIMark{p133sine}
+\par\vspace{.95mm}\indent 考研中考过：当 $x_n>0$ 时，$x_{n+1}=\sin x_n<x_n$，故 $\{x_n\}$ 单调减少．
+\par\vspace{1.25mm}\indent \BookICirc 当 $0<x<\dfrac\pi4$ 时，$x<\tan x<\dfrac4\pi x$．证明见习题6.9.
+\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](p133sinefig)at([xshift=23.5mm,yshift=3.0mm]p133sine){\input{assets/sequences-132-141/p133-sine}};
+ \draw[harr](p133sine)to[bend left=12](p133sinefig.west);}\par

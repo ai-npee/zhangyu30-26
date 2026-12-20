@@ -1,0 +1,73 @@
+% 例16.18分析承接；两法；例16.19题、分析、解起。
+\BookAPPage{470}{17.7}{.45}
+\BookAPD{\begin{aligned}
+ \BookHUnderline{\BookNMark{ap470-split}{\(\displaystyle\frac1{\sqrt n}-\frac1{\sqrt{n+1}}\)}}
+  &=\frac{\sqrt{n+1}-\sqrt n}{\sqrt n\cdot\sqrt{n+1}}\\[.8mm]
+ &=\frac1{\sqrt n\cdot\sqrt{n+1}(\sqrt{n+1}+\sqrt n)}
+ \sim\frac1{\sqrt n\cdot\sqrt n\cdot(\sqrt n+\sqrt n)}\\[.6mm]
+ &=\frac1{2n^{\frac32}}\text{．}
+\end{aligned}}
+\BookAPPoint{ap470-split}{42.5}{2.0}{west}{south east}{36}{像 \(p\) 级数，故通分处理}
+\end{booknanalysis}
+\BookAPPace{17.7}
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l16-018}{A}．\par
+\BookAPGap{2.55}
+\noindent\hspace*{1em}\BookAAPin{method-l16-018-1}\textbf{方法一}\quad
+ \(\displaystyle\left|\left(\frac1{\sqrt n}-\frac1{\sqrt{n+1}}\right)\sin(n+k)\right|
+\leqslant\frac1{\sqrt n}-\frac1{\sqrt{n+1}}
+=\frac{\sqrt{n+1}-\sqrt n}{\sqrt{n(n+1)}}
+=\frac1{\sqrt{n(n+1)}(\sqrt{n+1}+\sqrt n)}
+\leqslant\frac1{n^{\frac32}}\)，\par
+\BookAPGap{.9}
+\noindent 因而原级数绝对收敛，选 \BookNChoiceRef{ex-l16-018}{A}．\par
+\BookAPGap{2.6}
+\indent\BookAAPin{method-l16-018-2}\textbf{方法二}\quad
+ \(\displaystyle\left|\left(\frac1{\sqrt n}-\frac1{\sqrt{n+1}}\right)\sin(n+k)\right|
+ \leqslant\frac1{\sqrt n}-\frac1{\sqrt{n+1}}\text{．}\)\par
+\BookAPGap{2.55}
+\indent 设 \(u_n=\dfrac1{\sqrt n}-\dfrac1{\sqrt{n+1}}\)，因为 \(\BookAPM{\BookAPLim u_n=0}\)，且\par
+\BookAPGap{2.1}
+\BookAPD{\begin{aligned}
+ S_n&=\frac1{\sqrt1}-\frac1{\sqrt2}+\frac1{\sqrt2}-\frac1{\sqrt3}+\cdots+\frac1{\sqrt n}-\frac1{\sqrt{n+1}}\\[1.5mm]
+ &=1-\frac1{\sqrt{n+1}}\to1(n\to\infty)\text{，}
+\end{aligned}}
+\BookAPGap{1.55}
+\noindent 故 \(\BookAPM{\BookAPS{u_n}=\BookAPLim S_n=1}\)，即级数
+ \(\BookAPM{\BookAPS{\left(\frac1{\sqrt n}-\frac1{\sqrt{n+1}}\right)}}\) 收敛，故原级数绝对收敛．选 \BookNChoiceRef{ex-l16-018}{A}．
+\end{booksolution}
+\end{bookexample}
+\BookAPPace{17.7}
+\BookAPGap{2.55}
+\begin{bookexample}{ex-l16-019}
+若 \(\displaystyle\BookAPS{\BookVBoxedMath{ap470-nun}{nu_n}}\) 绝对收敛，
+ \(\displaystyle\BookAPS{\BookVBoxedMath{ap470-vnn}{\frac{v_n}{n}}}\) 条件收敛，则（\BookNOpenAnswer）．
+\BookAPPoint{ap470-nun}{4.0}{-8.1}{north west}{south east}{43}{相乘之后 \(n\) 就约掉了}
+\BookNOverlay{\draw[harr](ap470-vnn.south west)to[out=-86,in=0]++(-4.0mm,-5.55mm);}
+\BookAPGap{2.7}
+\BookAKHTwo{ex-l16-019}{\(\BookAPM{\BookAPS{u_nv_n}}\) 条件收敛}{\(\BookAPM{\BookAPS{u_nv_n}}\) 绝对收敛}
+ {\(\BookAPM{\BookAPS{(u_n+v_n)}}\) 收敛}{\(\BookAPM{\BookAPS{(u_n+v_n)}}\) 发散}
+\BookAPGap{8.0}
+\begin{booknanalysis}
+ \(u_n\cdot v_n=\BookHUnderline{\BookNMark{ap470-prod}{\(nu_n\)}}\cdot
+ \BookHUnderline{\BookNMark{ap470-fact}{\(\dfrac{v_n}{n}\)}}\)，又
+ \(0\leqslant\lvert u_n\cdot v_n\rvert=\lvert nu_n\rvert\cdot\left|\dfrac{v_n}{n}\right|\)，
+ 由 \(\displaystyle\BookAPLim\BookNMark{ap470-zero}{\(\dfrac{v_n}{n}\)}=0\)，故 \(n\) 充分大时，
+ \(\left|\dfrac{v_n}{n}\right|\leqslant\dfrac12\)，得 \(0\leqslant\lvert u_n\cdot v_n\rvert\leqslant
+ \dfrac12\lvert nu_n\rvert\)，根据比较判别法得 \(\BookAPM{\BookAPS{\lvert u_n\cdot v_n\rvert}}\) 收敛，
+ \BookNMark{ap470-absp}{故原级数绝对收敛}．\par
+\BookAPPoint{ap470-prod}{-19}{9.0}{south west}{north west}{29}{\(\BookAPM{\BookAPS{nu_n}}\) 绝对收敛}
+\BookAPPoint{ap470-fact}{2.5}{9.0}{south west}{north}{35}{\(\BookAPM{\BookAPS{\tfrac{v_n}{n}}}\) 条件收敛}
+\BookAPPoint{ap470-zero}{21.0}{6.9}{south west}{north east}{45}{收敛级数的通项趋于0}
+\BookNNoteText{ap470-absp}{-21}{-4.75}{north west}
+ {\parbox{60mm}{\BookAPBlue{实际上，若 \(\BookAPM{\BookAPS{a_n}}\) 收敛，\(\BookAPM{\BookAPS{b_n}}\) 绝对收敛，
+ 则 \(\BookAPM{\BookAPS{a_nb_n}}\) 绝对收敛。可以当结论记住（证明可以采用反证法）}}}
+\BookNOverlay{\draw[harr] ([xshift=.5mm,yshift=-.52mm]ap470-absp.south east)
+ to[out=-62,in=105] ([xshift=-7mm]ap470-absp-text.north east);}
+\end{booknanalysis}
+\BookAPGap{5.2}
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l16-019}{B}．\par
+\BookAPGap{.95}
+\indent 因为 \(\BookAPM{\BookAPS{\frac{v_n}{n}}}\) 条件收敛，故由\BookAPJ{property-l16-necessary}{级数收敛的必要条件}知
+ \(\BookAPM{\BookAPLim\dfrac{v_n}{n}=0}\)，从而数列 \(\left\{\dfrac{v_n}{n}\right\}\) 有界，即存在 \(M>0\)，\par

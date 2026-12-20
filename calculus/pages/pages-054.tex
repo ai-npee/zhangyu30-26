@@ -1,0 +1,43 @@
+% 原印54，页首青框仍属53的注，第三项无新注签；一并结束例1.3。
+\BookBodyPacing{16.65}
+\vspace*{-.7mm}\begin{booknotetail}[top=4.7mm,bottom=2.55mm]
+\setlength\parskip{2.79mm}
+\noindent\hspace{1.48em}\BookSmallHand{三个重要函数：
+ \BookCirc{1}$y=\ln(x+\sqrt{x^2+1})$，
+ \BookCirc{2}$y=\dfrac{\mathrm e^x-\mathrm e^{-x}}2$，
+ \BookCirc{3}$y=\dfrac{\mathrm e^x+\mathrm e^{-x}}2$（2023年考查过）．}\par
+\vspace{.8mm}\indent\BookBodyPart 以后会知道如下$3$个重要结论．\par
+\BookBodyPointReset
+\indent\BookBodyPoint 当$x\to0$时，\BookBodyHandMark[below]{$\ln\!\left(x+\sqrt{x^2+1}\right)\sim x$}{洛必达法则推出}．即当$x\to0$时，反双曲正弦函数$\ln(x+\sqrt{x^2+1})$与$x$是等价无穷小．\par
+\indent 当$x\to0$时，$\sin x\sim x,\ \tan x\sim x,\ \ln(x+\sqrt{x^2+1})\sim x,\ \cdots$．\par
+\indent\BookBodyPoint $\left[\ln\!\left(x+\sqrt{x^2+1}\right)\right]'=\dfrac1{\sqrt{x^2+1}}$，于是
+ $\displaystyle\int\frac1{\sqrt{x^2+1}}\,\mathrm dx
+ =\ln\!\left(x+\sqrt{x^2+1}\right)+C$．\BookBodyArrow{记住这个结果}\par
+\indent\BookBodyPoint\label{point-l01-hyperbolic-integral} 由于$y=\ln\!\left(x+\sqrt{x^2+1}\right)$是奇函数，于是
+ $\displaystyle\int_{-1}^1\left[\ln\!\left(x+\sqrt{x^2+1}\right)+x^2\right]\mathrm dx=\int_{-1}^1x^2\,\mathrm dx=\frac23$．
+\end{booknotetail}
+\end{booknoteowner}
+\begingroup\setlength{\parindent}{0pt}\fontsize{7.75bp}{9.9bp}\selectfont\bookkai\color{bookteal}
+\hyperref[point-l01-hyperbolic-integral]{\BookCirc{\getrefnumber{point-l01-hyperbolic-integral}}}是在预告未来．未来会用到在第1讲中讲到的知识．同时我们要明白一个道理，我们现在在讲基础，基础要慢慢去打．你所有的东西实际上是一个联系的整体．假如不知道$y=\ln(x+\sqrt{x^2+1})$这个函数，不知道它的图像，不知道它的性质，那么在后面去学习的时候就会遇到困难．反过来说，如果知识掌握得很扎实，那么后面学到极限、导数、积分、面积等，就能很快速地把问题解决了，从而可以掌握强大的基础知识，再学会做题，就可以应对综合题了．\par\endgroup
+\end{bookexample}
+\BookBodyPacing{16.65}
+\vspace{3.05mm}\BookBodySubHeading{复合函数}{mincomposite}
+\vspace{1.1mm}
+设函数$y=f(u)$的定义域为$D_1$，函数$u=g(x)$在$D$上有定义，且$g(D)\subset D_1$，则由
+\BookBodyDisplay{y=f[g(x)](x\in D)}
+\vspace{2.2mm}\noindent 确定的函数称为由函数$u=g(x)$和函数$y=f(u)$构成的\textbf{复合函数}，它的定义域为$D$，$u$称为\textbf{中间变量}．考生要重点掌握复合的方法．\BookSmallHand{三层复合函数$h(f[g(x)])$}\par
+\vspace{1.9mm}\begin{bookexample}{ex-l01-composition-square}\label{ex-l01-004}
+{\fontsize{9.38bp}{16.0bp}\selectfont\xeCJKsetup{CJKecglue={\hskip0pt plus .02em}}\medmuskip=2mu 设$f(x)=x^2$，$f[\varphi(x)]=-x^2+2x+3$，且$\varphi(x)\geqslant0$，求$\varphi(x)$及其定义域与值域．\par}
+\vspace{2.25mm}\begin{booksolution}
+由题设条件知，$f[\varphi(x)]=\varphi^2(x)=-x^2+2x+3$，于是
+\BookBodyRightHand{$\varphi(x)=\sqrt{-x^2+2x+3}$．}{因$\varphi(x)\geqslant0$}\par\vspace{2.2mm}
+由$-x^2+2x+3\geqslant0$，即$(x-3)(x+1)\leqslant0$，知$\varphi(x)$的定义域为$[-1,3]$．\par\vspace{1.75mm}
+又$\sqrt{-x^2+2x+3}={}$\BookBodyHandMark[below]{$\sqrt{-(x-1)^2+4}$}{实际上，$-(x-1)^2+4$的最值可借用导数工具．}，
+当$x=1$时，$\varphi(1)=2$为最大值，显然$\varphi(-1)=\varphi(3)=0$为最小值，故$\varphi(x)$的值域为$[0,2]$．\par\vspace{.8mm}
+\end{booksolution}
+\BookMethod{将$\varphi(x)$视为一个整体$\BookBodyBlockBox$，由$f[\varphi(x)]$已知，可求出$\varphi(x)$．}
+\BookFormula{若$\varphi^2(x)=g(x)$，则$\varphi(x)=\pm\sqrt{g(x)}$．}
+\vspace{3.7mm}\begin{booknote}[top=1.55mm,bottom=2.95mm,before skip=1.2mm]\fontsize{9.92bp}{17.4bp}\selectfont
+这个题目比较简单，可能是我们后面综合题的第一问，我们一定要把《考研数学基础30讲》吃透，把与本书配套的《张宇考研数学题源探析经典1000题》基础篇吃透，把它背下来最好，后面会发现做起题来，越来越顺，为什么呢？因为原材料准备得好，然后加上你高超的烹饪技术，炒菜水平就很高，解题能力和速度都会有一个很大的提高．
+\end{booknote}
+\end{bookexample}

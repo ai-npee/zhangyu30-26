@@ -1,0 +1,57 @@
+% Printed 88, physical 96. Theorem 4 with the two true occurrences of (*).
+\LinCanvasBegin{226}
+\LTMath{72.21}{8.07}{\BNAlpha1=[a_{11},a_{21},\cdots,a_{n1}]^{\mathrm T}\text{，}}
+\LTMath{72.21}{16.27}{\BNAlpha2=[a_{12},a_{22},\cdots,a_{n2}]^{\mathrm T}\text{，}}
+\LTMath{72.21}{23.69}{\cdots\cdots}
+\LTMath{72.21}{31.34}{\BNAlpha m=[a_{1m},a_{2m},\cdots,a_{nm}]^{\mathrm T}\text{．}}
+\LTPen{109.12}{5.50}{方程组形式\\[.55mm]
+ \(\displaystyle\BSShortSystems{a_{11}x_1+a_{12}x_2+\cdots+a_{1m}x_m=0\text{，}\\
+ a_{21}x_1+a_{22}x_2+\cdots+a_{2m}x_m=0\text{，}\\
+ \qquad\qquad\cdots\cdots\\
+ a_{n1}x_1+a_{n2}x_2+\cdots+a_{nm}x_m=0\text{．}}\)\\[.57mm]
+ \(n\) 个方程，\(m\) 个未知量的方程组}
+
+\LTLine{6.65}{39.39}{向量组 \(\BNAlist m\) 线性相关 \(\Leftrightarrow\) 齐次线性方程组}
+\LTMath{72.44}{55.49}{[\BNAlist m]\BNXcol m=\BNCombo{x}{m}=\BNZeroVec}
+\LTLine{147.36}{55.48}{\BNTag{theorem4}{equiv-ref}}
+\LTPen{1.96}{45.62}{存在 \(x_1,x_2,\cdots,x_m\) 不全为零}
+\LinBlueArrow(57.18,46.89)..controls(55.12,43.71)and(50.95,42.36)..(44.13,45.96);
+\LTPen{111.29}{45.25}{向量组形式}
+\LinBlueArrow(98.03,53.48)..controls(101.83,48.51)and(106.69,47.14)..(111.16,46.18);
+\LTArrow{119.64,49.85}{119.64,63.39}
+\LTPen{94.67}{65.10}{\(\displaystyle x_1\BNGenericcol a1+x_2\BNGenericcol a2+\cdots+x_m\BNGenericcol am=\BNZeroVec\)}
+\LTPen{94.67}{85.48}{\(\BNCombo{x}{m}=\BNZeroVec\)}
+\LTPen{94.67}{90.76}{\(x_i\) 在方程组里叫解，在向量组里叫\\[.58mm]组合的系数}
+
+\LTLine{0}{71.82}{\LinUnderline{有非零解} \(\Leftrightarrow r([\BNAlist m])<m\)．}
+\LTPen{14.66}{64.21}{真实的约束个数}
+\LinBlueArrow(36.42,66.40)..controls(37.70,66.60)and(38.55,67.63)..(38.15,69.45);
+\BTDashed{(51.04,70.20)ellipse(1.60mm and 2.29mm)}
+\LTArrow{61.21,70.35}{55.15,70.35}
+\LTPen{61.76}{68.75}{未知数个数}
+\LinBlueArrow(9.15,73.15)..controls(14.39,74.02)and(19.88,76.73)..(16.08,80.38);
+\LTPen{1.31}{76.86}{作为方程组的解向量
+ \(\displaystyle\BNXcol m\ne\LinMat{0\\0\\\vdots\\0}\)，方程组有非零解}
+\BFRichline{6.65}{101.76}{145.35}{\BNThmFourRef 的等价命题：\(\BNAlist m\) 线性无关的充分必要条件是齐次线性方程组
+ \BNStarRef{theorem4}{equiv-ref} 只有零解．}
+\LTLine{11.84}{110.11}{向量组 \(\BNAlist m\) 线性无关}
+\LTLine{6.65}{118.27}{\(\Leftrightarrow\) 只有全为 \(0\) 的 \(x_1,x_2,\cdots,x_m\)，使 \(\BNCombo{x}{m}=\BNZeroVec\) 成立}
+\LTLine{6.65}{134.22}{\(\displaystyle\Leftrightarrow[\BNAlist m]\BNXcol m=\BNZeroVec\) 只有零解}
+\LTLine{6.65}{151.15}{\(\Leftrightarrow r([\BNAlist m])=m\)．}
+
+\BFNoteBG{0}{158.44}{152.03}{33.36}
+\BFNoteLimit{8.25}{164.01}{141.40}{\ZYThreeNoteBadge\enspace (1) 如果 \(n<m\)，即方程个数小于未知数个数，
+ 则齐次线性方程组 \BNStarRef{theorem4}{box-ref} 求解时必有自由未知量，}
+\BFNoteLine{2.13}{170.73}{即必有非零解．因此，任何 \(n+1\) 个 \(n\) 维向量都是线性相关的．}
+\BFNoteLine{8.75}{178.60}{(2) \(n\) 个 \(n\) 维列向量 \(\BNAlist n\) 线性相关 \(\Leftrightarrow |\BNAlist n|=0\)．}
+\BFNoteLine{8.75}{186.32}{（线性无关 \(\Leftrightarrow|\BNAlist n|\ne0\)）}
+\LTPen{115.37}{173.10}{如果 \(n>m\)，\BFPointSmall{1}见第4讲；\\[.55mm]
+ \BFPointSmall{2}用已知的结论解决．}
+\LinBlueArrow(106.20,166.47)..controls(112.21,167.95)and(113.89,170.75)..(118.41,173.03);
+\BFNoteLine{6.65}{198.53}{\BESummary\bookwordspace (1) 方程个数小于未知数个数．}
+\LTPen{79.50}{195.11}{考试中都是 (1) 与 (2) 的出题形式}
+\LinBlueArrow(72.55,191.97)..controls(72.94,196.80)and(74.42,197.08)..(79.07,196.79);
+\LTLine{6.65}{213.51}{形如}
+\BNRectMatrix{45.74}{202.13}{36.64}{15.85}{7.8}{>}
+\LTLine{0}{227.45}{一定有非零解．}
+\LinCanvasEnd

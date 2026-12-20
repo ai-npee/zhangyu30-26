@@ -1,0 +1,54 @@
+
+% Source: pages-082. The two-case list started on the previous leaf: this is item 2.
+\BookDPace{20.2}\setlength{\parskip}{1.44mm}\vspace*{2.45mm}
+\BookCItem{\BookDM{f(x)}，\BookDM{g(x)}均不存在核值．}{lim-l01-combination-both}
+\BookCLetterReset
+
+设\BookDM{\lim_{x\to x_0}f(x)}不存在或为\BookDM{\infty}，
+\BookDM{\lim_{x\to x_0}g(x)}不存在或为\BookDM{\infty}，则
+
+\BookCLetter{lim-l01-combination-d-sum}\BookDM{\lim_{x\to x_0}\BookDUnder{[f(x)\pm g(x)]}{\BookCirc{1}实数运算}
+   =\BookDUnder{\BookDText{不存在}\pm\BookDText{不存在}}{\BookCirc{2}}}．\par
+\BookDGap{4.5}
+这里的趋核运算有多种情况．
+\BookCRomanReset
+\BookCRoman{lim-l01-both-sum-i}如\BookDM{\lim_{x\to0}
+ \BookDUnder{\left(\frac1x-\frac1x\right)}{\shortstack[l]{\BookCirc{1}\ \ $|$\\\hspace{3.5mm}0}}
+ =\BookDUnder{\lim_{x\to0}0=0}{\BookCirc{2}}}，
+ 其中\BookDM{\lim_{x\to0}\frac1x=\infty}．\par
+\BookDGap{6.45}
+此时要明白，应先算实数运算，且因不符合拆开的条件，不能拆开算．
+\BookCRoman{lim-l01-both-sum-ii}如\BookDM{\lim_{x\to0}\BookDUnder{\left(\frac1x-\frac2x\right)}{\BookCirc{1}}
+ =\BookDUnder{-\lim_{x\to0}\frac1x=\infty}{\BookCirc{2}}}．易知，趋核运算可能存在，亦可能不存在．\par
+\BookDGap{3.45}
+\BookCLetter{lim-l01-combination-d-mult}\BookDM{\lim_{x\to x_0}\BookDUnder{f(x)g(x)}{\BookCirc{1}}
+ =\BookDUnder{(\BookDText{不存在或}\,\infty)\cdot(\BookDText{不存在或}\,\infty)}{\BookCirc{2}}}．\par
+\BookDGap{4.15}
+这里的趋核运算有多种情况．
+\BookCRomanReset
+\BookCRoman{lim-l01-both-product-i}若取\BookDCompactMath{f(x)=\left\{\begin{array}{@{}r@{\enspace}l@{}}1,&x\text{为有理数，}\\-1,&x\text{为无理数，}\end{array}\right.}\,
+ \BookDCompactMath{g(x)=\left\{\begin{array}{@{}r@{\enspace}l@{}}1,&x\text{为有理数，}\\-1,&x\text{为无理数，}\end{array}\right.}\,
+ 则\BookDCompactMath{\lim_{x\to0}f(x)}不存在，\BookDCompactMath{\lim_{x\to0}g(x)}不存在，\BookDHardLine
+ 而\BookDM{\BookDUnder{f(x)\cdot g(x)}{实数运算}\equiv1}，故
+ \BookDM{\BookDUnder{\lim_{x\to0}f(x)\cdot g(x)=1}{趋核运算}}．\par
+\BookDGap{4.6}
+\BookCRoman{lim-l01-both-product-ii}若取\BookDM{f(x)=\sin\frac1x}，\BookDM{g(x)=\cos\frac1x}，
+ 则\BookDM{\lim_{x\to0}f(x)}不存在，\BookDM{\lim_{x\to0}g(x)}不存在．
+ 而\BookDCompactMath{\BookDUnder{f(x)g(x)}{实数运算}=\sin\frac1x\cos\frac1x=}\BookDHardLine
+ \BookDM{\frac12\sin\frac2x}，故\BookDM{\BookDUnder{\lim_{x\to0}f(x)g(x)}{趋核运算}}不存在．\par
+\BookDGap{4.5}
+\BookCRoman{lim-l01-both-product-iii}若取\BookDM{f(x)=\sin\frac1x}，\BookDM{g(x)=\frac1x}，则
+ \BookDM{\lim_{x\to0}f(x)}不存在（在\BookDM{-1}到\BookDM{1}之间振荡），
+ \BookDM{\lim_{x\to0}g(x)=\infty}，而\BookDHardLine
+ \BookDM{\lim_{x\to0}f(x)g(x)=\lim_{x\to0}\BookDUnder{\frac1x\sin\frac1x}{实数运算}}．\par
+\BookDGap{4.65}
+若\BookDM{x=\frac{1}{n\pi}}，\BookDM{n=1,2,\cdots}，则实数运算
+\BookDM{\left.\frac1x\sin\frac1x\right|_{x=\frac1{n\pi}}=n\pi\sin n\pi=0,\ 
+ \lim_{x\to0}f(x)g(x)=0}；
+
+若\BookDM{x=\frac{1}{2n\pi+\frac{\pi}{2}}}，\BookDM{n=1,2,\cdots}，则实数运算
+\BookDGap{3.3}\BookBodyDisplay{\left.\frac1x\sin\frac1x\right|_{x=\frac{1}{2n\pi+\frac{\pi}{2}}}
+ =\left(2n\pi+\frac\pi2\right)\sin\left(2n\pi+\frac\pi2\right)
+ =2n\pi+\frac\pi2,\quad \lim_{x\to0}f(x)g(x)=\lim_{n\to\infty}\left(2n\pi+\frac\pi2\right)=\infty\BookDText{．}}
+此处，趋核运算的结果既有实数\BookDM{0}，也有无穷大量，称为“无界变量”．
+\BookCRoman{lim-l01-both-product-iv}显然，\BookDM{\infty\cdot\infty=\infty}．\par

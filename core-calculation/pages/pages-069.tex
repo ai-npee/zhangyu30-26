@@ -1,0 +1,60 @@
+% 核心计算原印 69，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{69}{17.3}{3.10}
+\def\BookBNGapRatio{1.12}
+ \BookBNAt{45.6}{=\frac{x^2}{2}\BookBNcsc ax+\frac1{4a^2}\BookBNJ{\frac1{\BookBNro}}{(a^2x^2)}}
+ \BookBNG{3.1}
+ \BookBNAt{45.6}{=\frac{x^2}{2}\BookBNcsc ax+\frac1{2a^2}\BookBNro+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBNG{4.75}
+\begin{bookBJIntegralAnswer}{019}
+ 令 \(\arcsin ax=t,\ \sin t=ax\)，\par
+ \BookBNG{3.11}
+ \BookBNAt{25.05}{\BookBNorig=\frac1a\BookBNJ{t^2}{(\sin t)}
+  =\frac1a\BookBNb{t^2\sin t+2\BookBNJ{t}{(\cos t)}}
+  =\frac1a\BookBNb{t^2\sin t+2\BookBNp{t\cos t-\BookBNJ{\cos t}{t}}}}
+ \BookBNG{3.05}
+ \BookBNAt{29.8}{=\frac1at^2\sin t+\frac{2t}{a}\cos t-\frac{2\sin t}{a}+C\text{．}}
+ \BookBNG{2.65}
+ \par\noindent 回代 \(\arcsin ax=t\)，可得\par
+ \BookBNG{2.65}
+ \BookBNAt{39.3}{\BookBNorig=x(\arcsin ax)^2+\frac{2\arcsin ax}{a}\BookBNri-2x+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBNG{4.4}
+\begin{bookBJIntegralAnswer}{020}
+ 令 \(\displaystyle t=\arccos ax,\ \BookBGJ{electint-g5-sol-20-resume}{ax=\cos t}\)，\par
+\BookBORow[26.1mm]{\BookBOResumeText=\frac1a\BookBODif{t^2}{\cos t}
+ =\frac1a\!\left[t^2\cos t-2\BookBODif{t}{\sin t}\right]
+ =\frac1a\!\left[t^2\cos t-2\left(t\sin t-\BookBOT{\sin t}\right)\right]}
+\BookBOGap{3.060}
+\BookBORow[33mm]{=\frac1a t^2\cos t-\frac2a t\sin t-\frac2a\cos t+C\text{．}}
+\BookBOGap{3.096}
+\BookBOText{回代\(\arccos ax=t,\ \cos t=ax\)，可得}
+\BookBOGap{2.736}
+\BookBOCenter{\BookBOOrigin=x(\arccos ax)^2-2x-\frac{2\sqrt{1-a^2x^2}}{a}\arccos ax+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.608}
+\begin{bookBJIntegralAnswer}{021}
+ 令\(\arcsin ax=t,\ ax=\sin t\)，\par
+ \BookBOGap{2.808}
+ \BookBORow[30.5mm]{\BookBOOrigin=\BookBODif{\frac{ta^2}{(\sin t)^2}}{\frac{\sin t}a}
+   =-a\BookBODif{t}{\frac1{\sin t}}
+   =-a\!\left(\frac t{\sin t}-\BookBOT{\frac1{\sin t}}\right)}
+ \BookBOGap{2.808}
+ \BookBORow[46.0mm]{=-\frac{at}{\sin t}+a\ln\BookBOA{\csc t-\cot t}+C\text{．}}
+ \BookBOGap{2.916}
+ \BookBOText{回代可得}
+ \BookBOGap{2.700}
+ \BookBOCenter{\BookBOOrigin=-\frac{\arcsin ax}{x}+a\ln\BookBOA{\frac{1-\sqrt{1-a^2x^2}}{ax}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.176}
+\begin{bookBJIntegralAnswer}{022}
+ 令\(\arccos ax=t,\ ax=\cos t\)，\par
+ \BookBOGap{2.808}
+ \BookBORow[12.4mm]{\BookBOOrigin=\BookBODif{\frac{ta^2}{\cos^2t}\cdot\frac1a}{\cos t}
+   =-a\BookBODif{t}{\sec t}=-at\sec t+a\BookBOT{\sec t}
+   =-at\sec t+a\ln\BookBOA{\frac{1+\sin t}{\cos t}}+C\text{．}}
+ \BookBOGap{2.916}
+ \BookBOText{回代可得}
+ \BookBOGap{2.700}
+ \BookBOCenter{\BookBOOrigin=-\frac{\arccos ax}{x}+a\ln\BookBOA{\frac{1+\sqrt{1-a^2x^2}}{ax}}+C\text{．}}
+\end{bookBJIntegralAnswer}

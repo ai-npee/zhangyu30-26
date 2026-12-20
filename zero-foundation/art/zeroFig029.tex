@@ -1,0 +1,20 @@
+% Polar grid of three circles and twelve 30-degree rays, including the pole axis.
+\begin{tikzpicture}[zero tail diagram,every node/.append style={font=\fontsize{7.75bp}{8.9bp}\selectfont,inner sep=.03mm}]
+ \foreach \r in {4.6,9.3,14}{\draw[zero tail curve](0,0)circle[radius=\r mm];}
+ \foreach \ang in {0,30,...,330}{\draw[zero tail axis](0,0)--(\ang:19.55mm);}
+ \node[above left=.08mm and -.13mm]at(0:19.55mm){$x$};
+ \node[right=.13mm]at(30:19.3mm){$\theta=\tfrac\pi6$};
+ \node[above right=.12mm and .01mm]at(60:19.3mm){$\theta=\tfrac\pi3$};
+ \node[above right=.02mm and .06mm]at(90:19.32mm){$\theta=\tfrac\pi2$};
+ \node[above left=.03mm and .11mm]at(120:19.32mm){$\theta=\tfrac23\pi$};
+ \node[left=.18mm]at(150:19.32mm){$\theta=\tfrac56\pi$};
+ \node[left=.22mm]at(180:19.32mm){$\theta=\pi$};
+ \node[below left=.03mm and .11mm]at(210:19.32mm){$\theta=\tfrac76\pi$};
+ \node[below left=.15mm and -.19mm]at(240:19.32mm){$\theta=\tfrac43\pi$};
+ \node[below=.62mm]at(270:19.32mm){$\theta=\tfrac32\pi$};
+ \node[below right=.13mm and -.08mm]at(300:19.32mm){$\theta=\tfrac53\pi$};
+ \node[below right=.02mm and .07mm]at(330:19.32mm){$\theta=\tfrac{11}{6}\pi$};
+ \node[above right=.18mm and .14mm,font=\fontsize{7.15bp}{8.3bp}\selectfont]at(0,6.45){$\scriptstyle r\mathord{=}1$};
+ \foreach \r/\n in {9.3/2,14/3}{\node[above right=.18mm and .22mm]at(0,\r){$r=\n$};}
+ \node[below left=.26mm and .61mm]at(0,0){$O$};
+\end{tikzpicture}

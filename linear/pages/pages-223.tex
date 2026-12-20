@@ -1,0 +1,53 @@
+% Original 223, proof item b above the body is a real continuation of 222.
+\LinCanvasBegin{226}
+\BThirteenNoteBox{0}{5.8}{152}{31.3}
+\BFNoteLimit{8.12}{13.8}{138.6}{\LinAt{b23-proof-223-b}b.}
+\LTMath{78.3}{12.8}{\BS A(k_1\BTwentyThreeAlpha1+k_2\BTwentyThreeAlpha2+\cdots+k_n\BTwentyThreeAlpha n)
+ \BookTransformEquals<8.8mm>{\LinGo{b23-proof-222-a}{由 a.}}\sum_{i=1}^{n}k_i\cdot\BS b=\BS b\text{，}}
+\BFNoteLimit{2.11}{24.7}{148}{于是 \(\displaystyle\sum_{i=1}^{n}k_i=1\)．}
+\BFRichline{6.67}{38.9}{145.12}{\BTwentyThreeDot{2}设 \(\BTwentyThreeEta\) 是非齐次线性方程组
+ \(\BS A_{m\times n}\BS x=\BS b\,(\BS b\ne\BS0)\) 的一个解，\(\BTwentyThreeXi1,\ldots,\BTwentyThreeXi{n-r}\) 是其导出组
+ \(\BS A\BS x=\BS0\) 的一个基础解系，}
+\LTLine{0}{46.9}{且 \(r(\BS A)=r\)，则}
+\LTLine{6.67}{55.2}{a.\ \(\BTwentyThreeEta,\BTwentyThreeEta+\BTwentyThreeXi1,\ldots,\BTwentyThreeEta+\BTwentyThreeXi{n-r}\) 线性无关；}
+\BFRichline{6.67}{63.4}{102.55}{b.\ 方程组 \(\BS A\BS x=\BS b\) 的任一解都可由 \(\BTwentyThreeEta,\BTwentyThreeEta+\BTwentyThreeXi1,\ldots,\BTwentyThreeEta+\BTwentyThreeXi{n-r}\) 线性表示．}
+\BTwentyThreeSmallEq{109.85}{62.45}{41.85}{\BS A(\BTwentyThreeEta+\BTwentyThreeXi i)=\BS A\BTwentyThreeEta+\BS A\BTwentyThreeXi i=\BS b+\BS0=\BS b}
+\BThirteenNoteBox{0}{69.0}{152}{196.72}
+\BFNoteLimit{8.14}{75.07}{141.3}{\BTwentyThreeProof{a.\ 由条件可知 \(\BS A\BTwentyThreeEta=\BS b,\ \BS A\BTwentyThreeXi i=\BS0,\ i=1,2,\ldots,n-r\)．}}
+\BFNoteLimit{8.14}{83.4}{140.8}{设存在数 \(k_0,k_1,\ldots,k_{n-r}\)，使得}
+\LTMath{76.5}{91.27}{k_0\BTwentyThreeEta+k_1(\BTwentyThreeEta+\BTwentyThreeXi1)+k_2(\BTwentyThreeEta+\BTwentyThreeXi2)
+ +\cdots+k_{n-r}(\BTwentyThreeEta+\BTwentyThreeXi{n-r})=\BS0\text{，}}
+\LTLine{145.45}{91.9}{\BTwentyThreeStarTag{b23-223-star-equation}{b23-223-star-first-use}}
+\BFNoteLimit{2.16}{99.1}{147.15}{在 \LinAt{b23-223-star-first-use}\LinGo{b23-223-star-equation}{(*)} 式两端同时左边乘 \(\BS A\)，得}
+\LTMath{76.35}{106.65}{k_0\BS A\BTwentyThreeEta+k_1\BS A\BTwentyThreeEta+k_1\BS A\BTwentyThreeXi1
+ +k_2\BS A\BTwentyThreeEta+k_2\BS A\BTwentyThreeXi2+\cdots+
+ k_{n-r}\BS A\BTwentyThreeEta+k_{n-r}\BS A\BTwentyThreeXi{n-r}=\BS0\text{，}}
+\BFNoteLimit{2.16}{115.02}{147}{则}
+\LTMath{74.85}{114.45}{(k_0+k_1+\cdots+k_{n-r})\BS b=\BS0\text{，}}
+\BFNoteLimit{2.16}{123.0}{147.1}{由 \(\BS b\ne\BS0\)，得 \(k_0+k_1+\cdots+k_{n-r}=0\)，代入 \LinGo{b23-223-star-equation}{(*)} 式，得}
+\LTMath{76.7}{130.5}{k_1\BTwentyThreeXi1+k_2\BTwentyThreeXi2+\cdots+k_{n-r}\BTwentyThreeXi{n-r}=\BS0\text{．}}
+\BFNoteLimit{8.04}{139.16}{141.75}{由于 \(\BTwentyThreeXi1,\BTwentyThreeXi2,\ldots,\BTwentyThreeXi{n-r}\) 是
+ \(\BS A\BS x=\BS0\) 的一个基础解系，故 \(k_1=k_2=\cdots=k_{n-r}=0\)，代入 \LinGo{b23-223-star-equation}{(*)} 式，得
+ \(k_0\BTwentyThreeEta=\BS0\)．又由}
+\BFNoteLimit{2.14}{147.2}{147}{\(\BTwentyThreeEta\ne\BS0\)，故 \(k_0=0\)．}
+\BFNoteLimit{8.1}{155.43}{141.3}{综上，\(\BTwentyThreeEta,\BTwentyThreeEta+\BTwentyThreeXi1,\BTwentyThreeEta+\BTwentyThreeXi2,
+ \ldots,\BTwentyThreeEta+\BTwentyThreeXi{n-r}\) 线性无关．}
+\BFNoteLimit{8.08}{163.4}{141.2}{b.\ 设 \(\BS\eta\) 是 \(\BS A\BS x=\BS b\) 的任一解，则 \(\BS A\BS\eta=\BS b,\ 
+ \BS A(\BS\eta-\BTwentyThreeEta)=\BS b-\BS b=\BS0,\ \BS\eta-\BTwentyThreeEta\) 是 \(\BS A\BS x=\BS0\) 的解．}
+\BFNoteLimit{8.08}{171.4}{141.2}{故 \(\BS\eta-\BTwentyThreeEta\) 可被 \(\BTwentyThreeXi1,\BTwentyThreeXi2,\ldots,\BTwentyThreeXi{n-r}\)
+ 线性表示，即存在数 \(t_1,t_2,\ldots,t_{n-r}\)，使得}
+\LTMath{78.0}{179.0}{\BS\eta-\BTwentyThreeEta=t_1\BTwentyThreeXi1+t_2\BTwentyThreeXi2+\cdots+t_{n-r}\BTwentyThreeXi{n-r}\text{，}}
+\BFNoteLimit{2.12}{187.33}{147}{则}
+\LTMathFit{85.48}{186.55}{128.2}{\BS\eta=(1-t_1-t_2-\cdots-t_{n-r})\BTwentyThreeEta
+ +t_1(\BTwentyThreeEta+\BTwentyThreeXi1)+t_2(\BTwentyThreeEta+\BTwentyThreeXi2)
+ +\cdots+t_{n-r}(\BTwentyThreeEta+\BTwentyThreeXi{n-r})\text{，}}
+\BFNoteLimit{2.12}{193.52}{147}{故 \(\BS\eta\) 可被 \(\BTwentyThreeEta,\BTwentyThreeEta+\BTwentyThreeXi1,\ldots,\BTwentyThreeEta+\BTwentyThreeXi{n-r}\) 线性表示．}
+\BFRichline{6.67}{203.66}{145.0}{{\bookrolefont\BTwentyThreeSummary\BTwentyThreeDot1若 \(\BTwentyThreeXi1,\BTwentyThreeXi2,\ldots,\BTwentyThreeXi{n-r}\) 是
+ \(\BS A\BS x=\BS0\) 的基础解系，\(\BTwentyThreeEta\) 是 \(\BS A\BS x=\BS b\) 的特解，则
+ \(\BTwentyThreeEta,\BTwentyThreeEta+\BTwentyThreeXi1,\ldots,\BTwentyThreeEta+\BTwentyThreeXi{n-r}\) 是 \(\BS A\BS x=\BS b\) 的}}
+\BFNoteLimit{0}{210.18}{152}{广义基础解系．}
+\BFNoteLimit{6.67}{216.40}{145.1}{\BTwentyThreeDot2\(\BS A\BS x=\BS0\) 的基础解系为 \(\BTwentyThreeXi1,\ldots,\BTwentyThreeXi{n-r}\)，
+ 则它们的线性组合构成 \(\BS A\BS x=\BS0\) 的全部解．}
+\BFNoteLimit{6.67}{223.0}{145.1}{\BTwentyThreeDot3\(\BS A\BS x=\BS b\) 有特解 \(\BTwentyThreeEta\)，则
+ \(\BTwentyThreeEta,\BTwentyThreeEta+\BTwentyThreeXi1,\ldots,\BTwentyThreeEta+\BTwentyThreeXi{n-r}\) 的线性组合构成 \(\BS A\BS x=\BS b\) 的全部解．}
+\LinCanvasEnd

@@ -1,0 +1,56 @@
+% Joint mass table, row/column summation, and the author's worked blue annotations.
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round,line width=.52pt,>=Latex,
+ every node/.style={inner sep=.15mm,outer sep=0pt,font=\fontsize{9.15bp}{10.6bp}\selectfont}]
+\useasboundingbox(0,-10.4)rectangle(152.1,79.3);
+ \node[inner sep=0pt]at(74,71.1){\probFigurePoint{l3mass-table}};
+\tikzset{tblblue/.style={text=annotblue,font=\bookbrush\fontsize{7.95bp}{9.8bp}\selectfont,align=left},
+ tblmark/.style={draw=annotblue,line width=.40pt,-{Straight Barb[length=.88mm]}},
+ labelborder/.style={draw=annotblue!80,rounded corners=.75mm,dash pattern=on .33pt off .42pt,line width=.39pt}}
+ \path[fill=wash!86](33.9,50.45)rectangle(117.25,57.34)
+                  (33.9,18.18)rectangle(40.24,52.68)
+                  (33.9,9.35)rectangle(40.24,14.67)
+                  (133.74,50.45)rectangle(141.1,57.34);
+ \draw[draw=wash!88,line width=1.86mm,-{Straight Barb[length=3.10mm,width=3.45mm]}]
+  (117.25,53.93)--(133.0,53.93);
+ \draw[draw=wash!88,line width=1.80mm,-{Straight Barb[length=2.70mm,width=2.85mm]}]
+  (37.07,18.35)--(37.07,14.55);
+ \draw(0,71.1)--(152,71.1) (0,58.3)--(152,58.3) (0,16.85)--(152,16.85) (0,0)--(152,0)
+  (25.0,0)--(25.0,71.1) (124.3,0)--(124.3,71.1) (0,71.1)--(25.0,58.3);
+ \node at(6.70,61.25){$X$};\node at(19.80,67.40){$Y$};
+ \node at(37.20,64.68){$y_1$};\node at(61.75,64.68){$\cdots$};\node at(86.68,64.68){$y_j$};\node at(111.45,64.68){$\cdots$};
+ \node at(138.18,64.68){$P\{X=x_i\}$};
+ \node at(12.35,54.15){$x_1$};\node at(12.35,38.75){$\vdots$};\node at(12.35,30.05){$x_i$};\node at(12.35,20.55){$\vdots$};
+ \node at(37.08,54.02){$p_{11}$};\node at(61.75,54.02){$\cdots$};\node at(86.68,54.02){$p_{1j}$};\node at(111.45,54.02){$\cdots$};
+ \node at(137.39,54.02){$p_{1\cdot}$};
+ \foreach \c in {37.12,86.65,137.29}{\node at(\c,38.75){$\vdots$};\node at(\c,20.55){$\vdots$};}
+ \node at(37.08,30.05){$p_{i1}$};\node at(61.75,30.05){$\cdots$};\node at(86.68,30.05){$p_{ij}$};\node at(111.45,30.05){$\cdots$};
+ \node at(137.29,30.05){$p_{i\cdot}$};
+ \node at(12.35,12.65){$P\{Y=y_j\}$};
+ \node at(37.08,12.65){$p_{\cdot1}$};\node at(61.75,12.65){$\cdots$};\node at(86.68,12.65){$p_{\cdot j}$};
+ \node at(111.45,12.65){$\cdots$};\node at(137.29,12.65){$1$};
+ \draw[labelborder](32.7,61.25)rectangle(116.1,67.78);
+ \draw[labelborder](8.05,18.4)rectangle(16.0,56.80);
+ \draw[labelborder](135.14,10.55)rectangle(139.45,14.75);
+ \draw[tblmark](73.92,67.77)--(73.92,73.15);
+ \node[tblblue,above]at(73.92,73.84){$Y$的可能取值};
+ \draw[tblmark](113.0,54.25)..controls(116.6,61.0)and(118.8,68.0)..(119.15,74.15);
+ \node[tblblue,anchor=west]at(119.25,76.18){表示可列无穷。具体\\问题一般是有限个};
+ \node[tblblue,align=center]at(3.08,37.72){$X$\\的\\可\\能\\取\\值};
+ \draw[tblmark](8.01,37.61)--(5.65,37.61);
+ \node[tblblue,anchor=west](massbyrow)at(47.0,46.70){固定$x_1$，把一行相加，即$y$所有可能取值的概率相加，得到$P\{X=x_1\}$};
+ \node[tblblue,align=center,anchor=north]at(44.21,45.65){固\\定\\$y_1$，\\一\\列\\相\\加};
+ \draw[tblmark](40.02,12.65)to[out=-7,in=90](41.71,8.92);
+ \node[tblblue]at(37.31,6.73){$P\{Y=y_1\}$};
+ \node[tblblue]at(74.0,7.35){\hyperref[l3marg-table-text]{$Y$的边缘分布律}};
+ \draw[annotblue,line width=.38pt] plot[domain=29.0:115.50,samples=145,variable=\u]
+   ({\u},{4.0+.15*sin(360*mod(\u-29,1.6)/1.6)});
+ \draw[tblmark](29.10,4.05)--(26.92,4.05);
+ \node[tblblue,align=center]at(147.0,36.44){$X$\\的\\边\\缘\\分\\布\\律};
+ \draw[annotblue,line width=.38pt] plot[domain=18.25:52.15,samples=80,variable=\u]
+   ({142.85+.13*sin(360*mod(\u,1.52)/1.52)},{\u});
+ \draw[tblmark](142.85,52.02)--(142.85,54.55);
+ \node[tblblue,anchor=west]at(125.92,3.70){所有概率相加具\\有归一性};
+ \node[tblblue,anchor=west](massfulldec)at(29.26,-3.82){利用全集分解$P\{X=x_1\}=P\{X=x_1,\ \Omega\}$．比如$Y$只取值$y_1$和$y_2$，则};
+ \node[tblblue,anchor=west]at(29.26,-8.48){上式$=P\{X=x_1,(Y=y_1\cup Y=y_2)\}=P\{X=x_1,Y=y_1\}+P\{X=x_1,Y=y_2\}$};
+ \draw[tblmark]([xshift=-5.45mm]massbyrow.south east)..controls(129.0,39.5)and(129.2,3.1)..([xshift=2.0mm]massfulldec.east);
+\end{tikzpicture}

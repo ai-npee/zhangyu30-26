@@ -1,0 +1,47 @@
+% Printed 171, physical 179. End of answer 5.11, whole 5.12, and 5.13 beginning before its true determinant continuation.
+\LinCanvasBegin{226}
+\LTLine{6.65}{7.80}{由 \((-\BFourteenEW-\BS A)\BS x=\BNZeroVec\) 得 \(\lambda_2=-1\)
+ 对应的特征向量 \(\displaystyle\BSixteenAlpha2=\BSeventeenTri{-\frac12}{0}{1}\)；}
+\LTLine{6.65}{18.90}{由 \((-2\BFourteenEW-\BS A)\BS x=\BNZeroVec\) 得 \(\lambda_3=-2\)
+ 对应的特征向量 \(\BSixteenAlpha3=\BSeventeenTri{0}{-1}{1}\)．}
+\BFRichline{6.65}{34.31}{145.35}{令 \(\displaystyle\BS P=\BSixteenBasis=\LinMat{4&-\dfrac12&0\\3&0&-1\\1&1&1}\)，
+ \(\displaystyle\BSixteenLambda=\BSeventeenDenseDiag{2}{-1}{-2}\)，则有}
+\LTMath{73.17}{54.92}{\BS P^{-1}\BS A\BS P=\BSeventeenDenseDiag{2}{-1}{-2}\text{．}}
+\LTLine{6.65}{67.64}{\BSeventeenA{12}\BSeventeenAnswerRole
+ \BElevenPartMark{a}{b17-q12}{1}由于矩阵 \(\BS A\) 与矩阵 \(\BS B\) 相似，因此}
+\LTMath{73.65}{75.71}{\BFifteenTrace A=\BFifteenTrace B,\ |\BS A|=|\BS B|\text{，}}
+\LTLine{0}{83.36}{于是}
+\LTMath{73.65}{83.40}{3+a=2+b,\ 2a-3=b\text{，}}
+\LTLine{0}{91.10}{解得}
+\LTMath{73.65}{91.12}{a=4,\ b=5\text{．}}
+\BFRichline{6.65}{104.63}{145.35}{\BElevenPartMark{a}{b17-q12}{2}由
+ \LinGo{bel-a-part-b17-q12-1}{(1)} 知
+ \(\displaystyle\BS A=\LinMat{0&2&-3\\-1&3&-3\\1&-2&4},
+ \ \BS B=\LinMat{1&-2&0\\0&5&0\\0&3&1}\)．}
+\LTLine{6.65}{117.37}{由于矩阵 \(\BS A\) 与矩阵 \(\BS B\) 相似，因此}
+\LTMath{74.11}{124.85}{|\lambda\BFourteenEW-\BS A|=|\lambda\BFourteenEW-\BS B|=(\lambda-1)^2(\lambda-5)\text{，}}
+\LTLine{0}{133.49}{故 \(\BS A\) 的特征值为 \(\lambda_1=\lambda_2=1,\ \lambda_3=5\)．}
+\BFRichline{6.65}{146.57}{145.35}{当 \(\lambda_1=\lambda_2=1\) 时，解方程组
+ \((\BFourteenEW-\BS A)\BS x=\BNZeroVec\)，得线性无关的特征向量
+ \(\displaystyle\BElevenXi1=\LinMat{2\\1\\0},\ \BElevenXi2=\LinMat{-3\\0\\1}\)；}
+\BFRichline{6.65}{165.19}{145.35}{当 \(\lambda_3=5\) 时，解方程组
+ \((5\BFourteenEW-\BS A)\BS x=\BNZeroVec\)，得特征向量
+ \(\displaystyle\BElevenXi3=\LinMat{-1\\-1\\1}\)．}
+\BFRichline{6.65}{184.06}{145.35}{令
+ \(\displaystyle\BS P=\BSeventeenXtriple=\LinMat{2&-3&-1\\1&0&-1\\0&1&1}\)，则
+ \(\displaystyle\BS P^{-1}\BS A\BS P=\BSeventeenDenseDiag115\)，故 \(\BS P\) 为所求可逆矩阵．}
+\LTLine{6.65}{196.68}{\BSeventeenA{13}\BSeventeenAnswerRole 由}
+\LTMathFit{73.72}{208.84}{131.64}{\LinAt{b17-q13-early-reduction}|\lambda\BFourteenEW-\BS A|
+ =\BFourteenDet{b17-171-a}{\lambda-1\&2\&-2\\2\&\lambda+2\&-4\\-2\&-4\&\lambda+2\\}{%
+ \draw[overlay,LinR3Pen,-{Stealth[length=1.31mm]},line width=.14mm]([xshift=-.91mm]b17-171-a-3-1.west)
+ ..controls([xshift=-3.41mm]b17-171-a-3-1.west) and ([xshift=-3.31mm]b17-171-a-2-1.west)..
+ ([xshift=-.98mm]b17-171-a-2-1.west);
+ \node[overlay,anchor=east,inner sep=0pt,text=LinR3Pen,font=\booknotefont]
+ at([xshift=-3.26mm]b17-171-a-3-1.west){1倍加至};}
+ =\BSeventeenLateReduction{\BFourteenDet{b17-171-b}{\lambda-1\&2\&-2\\0\&\lambda-2\&\lambda-2\\-2\&-4\&\lambda+2\\}{%
+ \draw[overlay,LinR3Pen,-{Stealth[length=1.31mm]},line width=.14mm]([yshift=.50mm]b17-171-b-1-2.north)
+ ..controls([xshift=1.90mm,yshift=2.95mm]b17-171-b-1-2.north)
+ and ([xshift=-.84mm,yshift=3.29mm]b17-171-b-1-3.north)..([yshift=.64mm]b17-171-b-1-3.north);
+ \node[overlay,anchor=south,inner sep=.18mm,text=LinR3Pen,font=\booknotefont]
+ at([yshift=3.0mm]b17-171-b-1-2.north){\((-1)\)倍加至};}}}
+\LinCanvasEnd

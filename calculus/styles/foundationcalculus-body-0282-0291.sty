@@ -1,0 +1,58 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0282-0291}[2026/12/19 Editable original folios 282--291]
+\RequirePackage{foundationcalculus-body-0272-0281}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{decorations.pathmorphing,patterns.meta}
+\tikzset{xblue/.style={draw=bookteal,line width=.19mm,line cap=round,line join=round},
+ xvector/.style={xblue,-{Stealth[length=1.32mm,width=.96mm]}},
+ xguide/.style={xblue,densely dashed,line width=.14mm},
+ xaxis/.style={xblue,-{Stealth[length=1.37mm,width=1.04mm]}},
+ xsketch/.style={font=\bookkai\fontsize{7.7bp}{9.45bp}\selectfont,text=bookteal,inner sep=.10mm},
+ xspline/.style={decorate,decoration={snake,amplitude=.21mm,segment length=1.28mm}}}
+\newcommand\BookXTop[4]{\BookVPage{#1}{#2}{#3}{#4}}
+\newcommand\BookXPace[1]{\BookNPace{#1}}
+\newcommand\BookXI[2]{\BookWIn{#1}{#2}}
+\newcommand\BookXDef[4]{\BookWInAB{#1}{#2}{#3}{#4}}
+\newcommand\BookXD{\BookWD}
+\newcommand\BookXEq[1]{\BookNMathCentre{#1}}
+\newcommand\BookXLeftEq[2]{\BookNMathLeft{#1}{#2}}
+\newcommand\BookXPrompt[2]{\BookVRow{#1}{#2}}
+\newcommand\BookXInk[1]{{\bookkai\color{bookteal}\fontsize{7.65bp}{10.0bp}\selectfont #1}}
+\newcommand\BookXBlue[2]{\BookNLeft{#1}{\BookXInk{#2}}}
+\newcommand\BookXGraphic[1]{\input{art/l09-x-#1.tex}}
+\newcommand\BookXTip[6]{\BookNOverlay{%
+ \node[xsketch,anchor=#5](#1-tip)at([xshift=#3mm,yshift=#4mm]#1.#2){\BookXInk{#6}};}}
+\newcommand\BookXPointer[8]{\BookXTip{#1}{#2}{#3}{#4}{#5}{#8}%
+ \BookNOverlay{\draw[xvector](#1.#2)to[out=#6,in=#7](#1-tip.#5);}}
+\newcommand\BookXWave[2]{\BookNMark{#1}{#2}\BookNOverlay{%
+ \draw[xblue,xspline]([yshift=-.28mm]#1.south west)--([yshift=-.28mm]#1.south east);}}
+\newcommand\BookXNotePace[1]{\BookVNoteSpace{#1}{.65}}
+\newcounter{bookxindex}[bookminor]
+\newenvironment{bookxindexednote}[1][]{%
+ \stepcounter{bookxindex}\begin{bookjindexednote}[#1]{\arabic{bookxindex}}%
+ \ignorespaces}{\end{bookjindexednote}}
+\newcommand\BookXNoteAnchor[1]{\BookNNotePart\phantomsection\label{#1}}
+\newcommand\BookXMarks{\BookStar\BookStar\BookStar\,}
+\newcommand\BookXCheck[1]{\BookNRef{#1}{\BookCirc{\getrefnumber{#1}}}}
+\newcommand\BookXRef[2]{\BookNRef{#1}{#2}}
+\newcommand\BookXParenLabel[1]{\BookIPart[#1]}
+\newcommand\BookXCalcMark[2]{\BookVMathMark{#1}{#2}}
+\newcommand\BookXShuttle[1]{\left.#1\right|_a^b}
+\newcommand\BookXNoBreakWord[1]{\mbox{#1}}
+
+\newcommand\BookXIndexStart{\setcounter{bookxindex}{0}}
+\newsavebox\BookXHeadingBox
+\newcommand\BookXMajor[4]{%
+ \par\refstepcounter{booksubheading}\label{#2}%
+ \bookmark[level=1,dest=\@currentHref]{#1}%
+ \sbox\BookXHeadingBox{\BookXRef{#3}{\ZYThreeMainHeading{\chinese{booksubheading}}{#1}}}%
+ \noindent\BookNMark{#4}{\usebox\BookXHeadingBox}\hfill\BookNMark{#4-right}{}\par}
+\newcommand\BookXPortrait[3]{%
+ \begin{minipage}{24.4mm}\centering
+ \BookXGraphic{#1}\par\vspace{.50mm}
+ {\bookhei\mdseries\fontsize{8.85bp}{9.7bp}\selectfont #2\\[-.05mm]（#3）}
+ \end{minipage}}
+\newsavebox\BookXArtBox
+\newcommand\BookXGraphicMark[2]{\sbox\BookXArtBox{\BookXGraphic{#2}}\BookNMark{#1}{\usebox\BookXArtBox}}
+\endinput
+

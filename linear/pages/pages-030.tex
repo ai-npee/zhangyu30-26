@@ -1,0 +1,58 @@
+% 原印30 = PDF物理38。第七节；两种操作次序，图1-16与1-17；BA续印31。
+\LinCanvasBegin{226}
+% LR30QR：段头右侧原有无图说的扫码图，不解码。
+\LTOriginalQRMark{134.0}{26.9}
+\LTPen{89.0}{5.1}{七大性质（最主要的是三种变换的性质）}
+\LTPen{49.2}{11.85}{没有太多新的东西，主要是能够把\LinUnderline{前面讲的性质用好}．}
+\LTPencil{112.7,8.25}{132.8,8.25}
+\LinBlueArrow(109.0,11.0)to[bend left=18](111.3,8.1);
+\LinBlueArrow(127.0,8.25)to[bend right=17](129.0,11.55);
+\LTPen{121.8}{12.2}{[互换、倍乘、倍加]}
+\LTPen{111.4}{17.6}{用性质解决问题，即把\\给出的表达式化简}
+\LinBlueArrow(103.2,14.75)to[bend right=20](110.8,18.85);
+\LTSection{0}{25.4}{lin-b3-abstract}{抽象型行列式的计算}
+\LinBlueArrow(37.3,25.0)to[bend left=14](53.3,21.15);
+\draw[LinR3Pen,line width=.14mm,rounded corners=.58mm](55.05,17.4)--(54.18,17.4)--(54.18,20.55)--(53.68,21.05)--(54.18,21.55)--(54.18,25.5)--(55.05,25.5);
+\LTPen{55.95}{17.65}{\bookpoint{1}用性质}
+\LTPencil{55.95,20.75}{67.3,20.75}
+\LinBlueArrow(67.45,19.5)to[bend right=26](72.95,15.4);
+\LTPen{55.95}{22.0}{\bookpoint{2}用公式 \(|\LinV A\LinV B|=|\LinV A||\LinV B|\)}
+\LTPencil{55.95,25.2}{83.4,25.2}
+\path[draw=LinR3Pen,densely dashed,rounded corners=.83mm,line width=.145mm](53.4,26.85)rectangle(86.1,34.8);
+\LTPen{54.25}{27.45}{一行乘一列 多行乘一列\\一行乘多列 多行乘多列}
+\LTArrow{86.3,30.85}{89.5,30.85}
+\LTPen{90.5}{29.75}{需做这种行列式\\运算的训练，利\\于学习第2讲}
+\LTLine{6.65}{42.45}{对于公式\(|\LinV A\LinV B|=|\LinV A||\LinV B|\)，从变换的角度来看：}
+\LTLine{6.65}{48.94}{\(\LinV B\LinV X\)：\(\LinV B\)作用在\(\LinV X\)上，相当于作一次图像的变换；}
+\LTLine{6.65}{55.85}{\(\LinV A(\LinV B\LinV X)\)：\(\LinV A\)作用在\(\LinV B\LinV X\)上，相当于再作一次图像的变换．}
+\LinBlueArrow(9.35,46.9)to[bend left=33](11.25,47.05);
+\LinBlueArrow(9.05,53.95)to[bend left=28](14.25,54.0);
+\LTText{0}{60.35}{151.95}{\hspace{6.65mm}上述过程相似于高等数学中的复合函数\(f[g(x)]\)：\(g\)先作用在\(x\)上，
+ \(f\)再作用在\(g(x)\)上，作用顺序都是从右向左．}
+\LTText{0}{76.7}{151.95}{\hspace{6.65mm}\setcounter{ltdemonstration}{0}\LTDemoNumber
+ 对于第0讲中讲过的拉伸变换\(\LinV A=\LinMat{2&0\\0&1}\)和对称变换\(\LinV B=\LinMat{1&0\\0&-1}\)，若先把\(\LinV B\)作用在图片\(\LinV X\)上，相当于作了一次对称变换，如
+ \LTPanelRef{lin-b3-reflect-comp}{a}所示，再把\(\LinV A\)作用在图片\(\LinV B\LinV X\)上，相当于作了一次拉伸变换，如
+ \LTPanelRef{lin-b3-reflect-comp}{b}所示．若调换作用顺序，先把\(\LinV A\)作用在\(\LinV X\)上，作一次拉伸变换，如
+ \LTPanelRef{lin-b3-reflect-comp}{c}所示，再把\(\LinV B\)作用在\(\LinV A\LinV X\)上，作一次对称变换，如
+ \LTPanelRef{lin-b3-reflect-comp}{d}所示．}
+\LUCompPanel{36.65}{122.0}{r}{a}
+\LUCompPanel{83.45}{122.0}{r}{b}
+\LUCompPanel{36.65}{154.0}{r}{c}
+\LUCompPanel{83.45}{154.0}{r}{d}
+\LTCapPanel{75.5}{171.25}{lin-b3-reflect-comp}{a}
+\LTLine{6.65}{178.9}{\bookfittedline{145.0mm}{比较
+ \LinGo{panel-lin-b3-reflect-comp-b}{图~\ref*{lin-b3-reflect-comp}(b)}与
+ \LinGo{panel-lin-b3-reflect-comp-d}{图~\ref*{lin-b3-reflect-comp}(d)}可以看出，两种变换顺序的效果是一样的，即
+ \(\LinV A\LinV B\LinV X=\LinV B\LinV A\LinV X\)，这是因为}}
+\LTLine{0}{188.35}{此时恰好有\(\LinV A\LinV B=\LinV B\LinV A\)，即
+ \(\LinMat{2&0\\0&1}\LinMat{1&0\\0&-1}=\LinMat{2&0\\0&-1}
+ =\LinMat{1&0\\0&-1}\LinMat{2&0\\0&1}\)．}
+\LTLine{6.65}{198.75}{那么，对于任意的两个变换，调整顺序前后，是不是都有相同的效果呢？当然不是了．}
+\LTText{0}{202.45}{151.95}{\hspace{6.65mm}\LTDemoNumber 对于第0讲中讲过的拉伸变换
+ \(\LinV A=\LinMat{2&0\\0&1}\)和剪切变换\(\LinV B=\LinMat{1&0\\-1&1}\)，
+ \LUPanelWord{lin-b3-shear-comp}{a}{先剪切变换}再拉伸变换（即\LUPanelWord{lin-b3-shear-comp}{b}{\(\LinV A\LinV B\)}）和
+ \LUPanelWord{lin-b3-shear-comp}{c}{先拉伸变换}再剪切变换（即\LUPanelWord{lin-b3-shear-comp}{d}{\(\LinV B\LinV A\)}）的作用效果是不同的，
+ 如\LinFigRef{lin-b3-shear-comp}所示．这是因为}
+\LTMath{78.1}{224.75}{\LinV A\LinV B=\LinMat{2&0\\0&1}\LinMat{1&0\\-1&1}=\LinMat{2&0\\-1&1}\text{，}}
+\LinCanvasEnd
+

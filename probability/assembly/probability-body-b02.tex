@@ -1,0 +1,45 @@
+% Native reusable pieces for actual probability section III/IV variants.
+\makeatletter
+\newcommand{\probrefstep}[1]{\@ifundefined{r@#1}{}{\probciteref{#1}}}
+\makeatother
+\providecommand\theHbookdemo{}
+\renewcommand\theHbookdemo{\arabic{booklecture}.\arabic{booksection}.\arabic{bookdemo}}
+\newcommand{\probblank}{\leavevmode\hbox to 10.6mm{\leaders\hrule height .33pt\hfill}}
+\newcommand{\probblankchoice}{(\hspace*{1.25em})}
+\newcounter{probchoice}
+\newcommand{\probletter}{\stepcounter{probchoice}(\Alph{probchoice})\nobreak\hspace{.32em}}
+\newcommand{\probchoicecell}[3]{\makebox[#1][l]{\probletter\if\relax\detokenize{#2}\relax\else\bookwordanchor{#2}{}\fi#3}}
+% Use a fixed two-by-two or four-column layout when the printed source does.
+\NewDocumentCommand{\bookchoices}{O{mode=two} m m m m}{%
+ \par\setcounter{probchoice}{0}%
+ \ifstrequal{#1}{mode=four}{%
+  \noindent\hspace{1.96em}%
+  \probchoicecell{\dimexpr(\linewidth-1.96em)/4\relax}{}{#2}%
+  \probchoicecell{\dimexpr(\linewidth-1.96em)/4\relax}{}{#3}%
+  \probchoicecell{\dimexpr(\linewidth-1.96em)/4\relax}{}{#4}%
+  \probchoicecell{\dimexpr(\linewidth-1.96em)/4\relax}{}{#5}\par
+ }{%
+  \noindent\hspace{1.96em}%
+  \probchoicecell{\dimexpr(\linewidth-1.96em)/2\relax}{choicelefttop}{#2}%
+  \probchoicecell{\dimexpr(\linewidth-1.96em)/2\relax}{choicerighttop}{#3}\par
+  \noindent\hspace{1.96em}%
+  \probchoicecell{\dimexpr(\linewidth-1.96em)/2\relax}{choiceleftbottom}{#4}%
+  \probchoicecell{\dimexpr(\linewidth-1.96em)/2\relax}{choicerightbottom}{#5}\par
+ }}
+\newenvironment{probmethodpaper}{\par\indent\ZYThreeMethodBadge\enspace\bookremark\ignorespaces}{\par}
+\newcommand{\probheadstars}[1]{\leavevmode\scalebox{1.27}{\ifnum#1=1\probStars\else\probStars\kern.08em\probStars\kern.08em\probStars\fi}\kern.32em}
+\newcommand{\probOneWay}{\mathrel{\tikz[baseline=-.39ex,x=.53ex,y=.53ex,line width=.49pt,line join=round]{
+ \draw (0,1.78)--(5.7,1.78)--(4.57,2.68) (5.7,.73)--(0,.73)--(1.08,-.15)
+       (3.0,1.31)--(4.27,-.18);}}}
+\newcounter{probeq}[booklecture]
+\renewcommand\theprobeq{\arabic{booklecture}-\arabic{probeq}}
+\newcommand{\probnumdisplay}[2]{\par\noindent\refstepcounter{probeq}\raisebox{-12bp}[0pt][0pt]{\phantomsection\label{#1}}%
+ \makebox[0pt][l]{\makebox[\linewidth][r]{(\theprobeq)}}%
+ \makebox[\linewidth][c]{$\displaystyle #2$}\par}
+\newcommand{\probStarDecision}{\mathrel{\overset{\hyperref[decompstarproof]{(*)}}{\Longleftrightarrow}}}
+\newcommand{\probplainbadge}{\tikz[baseline=(tx.base)]{\node[anchor=base west,inner xsep=1.55mm,inner ysep=.75mm,minimum width=16.7mm,minimum height=3.55mm,
+ fill=badgeblue,text=white,font=\songti\fontsize{9.85bp}{12bp}\selectfont](tx){例~\thebookexample};}}
+\newenvironment{probplainexample}{\refstepcounter{bookexample}\par\indent\probplainbadge\enspace\ignorespaces}{\par}
+\newcommand{\probnewex}[1]{\label{#1}\pdfbookmark[1]{例 \thebookexample}{#1}}
+\newcommand{\probnoteoutline}[2]{\tikz[remember picture,overlay]{\draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}](#1)to[out=12,in=163](#2);}}
+\endinput

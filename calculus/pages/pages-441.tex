@@ -1,0 +1,54 @@
+% Original 441. 15.21 solution continues; then 15.22's problem prose continues on 442.
+\BookAMPage{441}{17.6}{-2.96}{16.3}
+\noindent 点的坐标为 \((x,y)\)，\(P\) 点坐标为 \((0,Y)\)，由 \(\lvert PQ\rvert=1\)，得\par
+\BookAMAbs{141.3}{19.9}{north west}{\parbox{31.4mm}{\BookAMFig{004}{tractrix}}}
+\BookAMG{2.73}
+\BookAMM{x^2+(y-Y)^2=1\text{，即 }y-Y=\BookAMMM{am441-negative}{-\sqrt{1-x^2}}\text{．}}
+\BookAMA{am441-negative.north}{7.95}{1.8}{west}{32}{171}{\(Y>y\)，故取负值}
+\BookAMG{3.12}
+由题意知，\(QP\) 的方向就是曲线 \(y=y(x)\) 在 \((x,y)\) 点的切线方向，故\par
+\BookAMG{2.63}
+\BookAMM{\BookAMD yx=\dfrac{y-Y}{x}=-\dfrac{\sqrt{1-x^2}}{x}\text{，}}
+\BookAMG{3.03}
+\noindent 两边积分得\par
+\BookAMG{2.62}
+\BookAMM{\BookAMMM{am441-integral}{y=-\int\dfrac{\sqrt{1-x^2}}{x}\,\mathrm dx}\text{．}}
+\BookAMA{am441-integral.east}{13.5}{.5}{west}{0}{179}{\shortstack[l]{此处注意到 \(x\) 与 \(\sqrt{1-x^2}\) 的平方关系，也可令\\
+ \(m=x,\ n=\sqrt{1-x^2}\)，利用合分比定理来计算，\\可省去三角换元以及还原}}
+\BookAMG{3.48}
+令 \(x=\sin t\)，则\par
+\BookAMG{2.48}
+\BookAMLeft{47.8}{y=-\int\dfrac{\sqrt{1-x^2}}x\,\mathrm dx=-\int\dfrac{\cos^2t}{\sin t}\,\mathrm dt}
+\BookAMG{3.23}
+\BookAMLeft{51.3}{=-\int\dfrac{1-\sin^2t}{\sin t}\,\mathrm dt}
+\BookAMG{3.23}
+\BookAMLeft{51.3}{=-\int\BookAMMM{am441-csc}{\csc t}\,\mathrm dt+\int\sin t\,\mathrm dt}
+\BookAMA{am441-csc.north}{33.5}{.4}{west}{11}{171}{\(\csc t=\dfrac1{\sin t}\)，此处可灵活运用二倍角公式，如：}
+\BookNOverlay{\node[inner sep=0pt,anchor=north west]at([xshift=112.0mm,yshift=-5.9mm]current page.west|-am441-csc.south){\BookAMBlueMath{\int\dfrac{\mathrm dt}{\sin t}
+ =\int\dfrac{\mathrm dt}{2\sin\frac t2\cos\frac t2}
+ =\int\dfrac{\mathrm d(\tan\frac t2)}{\tan\frac t2}=\ln\left|\tan\frac t2\right|+C}};}
+\BookAMG{3.23}
+\BookAMLeft{51.3}{=-\ln|\csc t-\cot t|-\cos t+C}
+\BookAMG{3.23}
+\BookAMLeft{51.3}{=-\ln\left|\dfrac1x-\dfrac{\sqrt{1-x^2}}x\right|-\sqrt{1-x^2}+C}
+\BookAMG{3.23}
+\BookAMLeft{51.3}{=\ln\left|\dfrac1x+\dfrac{\sqrt{1-x^2}}x\right|-\sqrt{1-x^2}+C}
+\BookAMG{3.23}
+\BookAMLeft{51.3}{=\ln\dfrac{1+\sqrt{1-x^2}}x-\sqrt{1-x^2}+C\text{．}}
+\BookAMG{3.21}
+由 \(x=1\) 时，\(y=0\)，可得 \(C=0\)．故 \(Q\) 点的轨迹方程为\par
+\BookAMG{2.68}
+\BookAMM{y=\ln\dfrac{1+\sqrt{1-x^2}}x-\sqrt{1-x^2}\text{．}}
+\end{booksolution}
+\BookAMG{2.78}
+\begin{bookhcontinuednote}{note-l15-021-tangent}
+\BookAMN{16.5}
+追击的点到被追击点的连线始终为该点的切线方向．\par
+\end{bookhcontinuednote}
+\end{bookexample}
+\BookNPace{17.6}
+\BookAMG{8.03}
+\BookAMMain{微分方程的物理应用（仅数学一、数学二）}{physical}
+\BookAMG{7.33}
+\begin{bookexample}{ex-l15-022}
+飞机在机场降落时，为了减少滑行距离，在触地的瞬间，飞机尾部张开减速伞，以增大阻力，使飞机迅速减速并停下．\par

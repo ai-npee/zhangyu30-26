@@ -1,0 +1,54 @@
+% 原印293：例9.12在首行闭，例9.14方法二标题在尾，等式续294。
+\BookVPage{293}{19.2}{.0}{19.2}
+\noindent 由于 \BookHM{\ln\dfrac{1-t}{1+t}=\ln(1-t)-\ln(1+t)} 为奇函数，故原式 $=0$．
+\end{booksolution}
+\end{bookexample}
+\BookHGap{2.35}
+\begin{bookexample}{ex-l09-013}
+求 \BookHM{\BookYI{-1}1{x^2\sqrt{1-x^2}}x}．
+\begin{booknanalysis}
+\(\sqrt{\vphantom{x}\hspace{3mm}}\) 中含平方项 $\to$ \BookNRef{sub-l09-substitution-trig}{三角函数代换}．
+\end{booknanalysis}
+\begin{booksolution}
+因被积函数为偶函数，故\par
+\BookHGap{2.05}
+\BookNMathCentre{\BookYI{-1}1{x^2\sqrt{1-x^2}}x=2\BookYI01{x^2\sqrt{1-x^2}}x\text{．}}
+\BookHGap{5.30}
+{\BookVDefText 再作三角变换，令 $x=\sin t$，当 $x=0$ 时，可取 $t=0$；当 $x=1$ 时，可取 $t=\dfrac\pi2$，且当 $t\in\left[0,\dfrac\pi2\right]$ 时，$x=\sin t$ 不超出原上、下限的区间 $[0,1]$，在 $\left[0,\dfrac\pi2\right]$ 上，$x'=x'(t)=\cos t$ 连续．于是\par}
+\BookHGap{2.05}
+\BookNMathLeft{36.4}{\begin{aligned}
+ \text{原式}&=2\BookYI01{x^2\sqrt{1-x^2}}x=2\BookYI0{\frac\pi2}{\sin^2t\cos^2t}t\\[2.65mm]
+ &=2\left(\BookYI0{\frac\pi2}{\sin^2t}t-\BookYI0{\frac\pi2}{\sin^4t}t\right)\\[2.65mm]
+ &=2\left(\dfrac12\times\dfrac\pi2-\dfrac34\times\dfrac12\times\dfrac\pi2\right)=\dfrac\pi8\text{．}
+ \end{aligned}}
+\end{booksolution}
+\BookHGap{5.2}
+\begin{bookhcontinuednote}{note-l09-ex013-change-limits}
+\BookYCompactNote{21.8}{.76}
+从原则上讲，作变换 $x=\sin t$ 后，当 $x=0$ 时，可取 $t=0,\pm\pi,\pm2\pi,\cdots$；当 $x=1$ 时，可取 $t=\dfrac\pi2,\dfrac\pi2\pm2\pi,\cdots$，上、下限有多种组合可满足定理条件．但被积函数中 $\sqrt{1-x^2}=\sqrt{1-\sin^2t}=|\cos t|$，在不同组合中，此绝对值的处理有简有繁，应引起注意，不要自找麻烦．
+\end{bookhcontinuednote}
+\end{bookexample}
+\BookHGap{2.4}
+\begin{bookexample}{ex-l09-014}
+\BookHM{\BookYI01{\BookYArcsine x}x=\BookWBlank}\,．
+\begin{booknanalysis}
+\BookCirc{1}\BookHM{\int_0^1\BookVMathMark{y293-parts-u}{\BookYArcsine x}\BookVMathMark{y293-parts-v}{\,\BookWD x}
+ \to\int u\,\BookWD v\text{（难算）}=uv-\int v\,\BookWD u\text{（易算）．}}
+\end{booknanalysis}
+\BookYArrowCirc{y293-parts-u}{0}{-4.7}{$u$}
+\BookYArrowCirc{y293-parts-v}{0}{-4.7}{$v$}
+\BookHGap{7.15}
+\BookCirc{2}\,\(\sqrt{\vphantom{x}\hspace{3mm}}\) 中含平方项 $\to$ \BookNRef{sub-l09-substitution-trig}{三角函数代换}．\par
+\begin{booksolution}
+应填1．\par
+\BookYPin{ex-l09-014-method-a}\BookFAnswerCue{方法一}分部积分法．\par
+\BookHGap{1.45}
+\BookNMathLeft{32.1}{\begin{aligned}
+ \BookYI01{\BookYArcsine x}x&=\BookYAt{x\BookYArcsine x}{0}{1}-\int_0^1 x\,\BookWD(\BookYArcsine x)\\[2.35mm]
+ &=-\int_0^1 x\,\BookWD(\BookYArcsine x)=\BookYI01{x\dfrac1{\sqrt{1-x^2}}}x
+ =-\dfrac12\int_0^1\dfrac{\BookWD(1-x^2)}{\sqrt{1-x^2}}\\[2.35mm]
+ &=-\BookYAt{\sqrt{1-x^2}}01=1\text{．}
+ \end{aligned}}
+\BookHGap{3.75}
+\BookYPin{ex-l09-014-method-b}\BookFAnswerCue{方法二}换元法．
+% 294续方法二之式，例及解仍开。

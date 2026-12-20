@@ -1,0 +1,49 @@
+% Native line diagrams: print 84, figure 3-1 / 3-2 and two unit-coordinate frames.
+\begin{scope}[shift={(59.68,54.42)},line cap=round,line join=round]
+ \draw[line width=.25mm,-{Stealth[length=2.25mm]}](-1.6,0)--(25.37,0);
+ \draw[line width=.25mm,-{Stealth[length=2.25mm]}](0,2.10)--(0,-21.72);
+ \draw[line width=.23mm,-{Stealth[length=1.88mm]}](0,0)--(0,-16.35);
+ \draw[line width=.24mm,-{Stealth[length=2.02mm]}](0,0)--(11.42,-11.42);
+ \draw[line width=.19mm,dash pattern=on .77mm off .75mm](0,-11.42)--(11.42,-11.42)--(11.42,0);
+ \LTLine{25.98}{.82}{\(x\)}\LTLine{-2.42}{-20.39}{\(y\)}
+ \LTLine{-2.28}{2.4}{\(O\)}\LTLine{-3.42}{-10.10}{\(1\)}
+ \LTLine{-5.62}{-14.50}{\(\sqrt2\)}\LTLine{10.72}{3.02}{\(1\)}
+ \LTLine{.68}{-6.20}{\(\displaystyle\frac{\pi}{4}\)}
+ \LinBlueArrow(11.42,-16.1)..controls(10.20,-18.61)and(7.41,-19.83)..(4.92,-19.76);
+ \LTPen{10.89}{-27.26}{可以看到将向量逆\\[.61mm]
+ 时针旋转了 \(\displaystyle\frac{\pi}{4}\)}
+\end{scope}
+\BNFigCap{74.21}{64.97}{rotation}{1}
+\begin{scope}[shift={(68.72,101.81)},line cap=round,line join=round]
+ \draw[LinR3Pen,line width=.25mm](0,0) ellipse[x radius=6.18mm,y radius=12.24mm];
+ \draw[black,line width=.258mm,rotate=45](0,0) ellipse[x radius=12.49mm,y radius=6.16mm];
+ \draw[black,line width=.18mm,dash pattern=on .78mm off .7mm](-8.80,8.80)--(8.80,-8.80);
+ \draw[line width=.25mm,-{Stealth[length=2.25mm]}](-12.69,0)--(13.95,0);
+ \draw[line width=.25mm,-{Stealth[length=2.25mm]}](0,14.40)--(0,-19.79);
+ \LTLine{14.55}{.60}{\(x\)}\LTLine{-2.62}{-18.18}{\(y\)}\LTLine{-2.76}{3.06}{\(O\)}
+ \LinBlueArrow(5.54,-14.41)..controls(3.21,-18.15)and(-.12,-18.33)..(-2.16,-16.65);
+ \LinBlueArrow(0,-12.23)..controls(7.56,-10.85)and(15.94,-10.86)..(23.01,-14.27);
+ \LTPen{23.48}{-16.15}{最大值}
+ \LinBlueArrow(0,12.18)..controls(11.06,13.11)and(20.75,11.31)..(24.21,2.77);
+ \LTPen{22.79}{-1.65}{最小值}
+\end{scope}
+\BNFigCap{68.74}{120.51}{extrema}{2}
+% Smaller blue demonstration axes encode unit arrows, distinct from the graph axes.
+\begin{scope}[shift={(141.42,131.86)},draw=LinR3Pen,text=LinR3Pen,line cap=round]
+ \draw[line width=.20mm,-{Stealth[length=1.91mm]}](-7.93,0)--(8.08,0);
+ \draw[line width=.20mm,-{Stealth[length=1.91mm]}](0,3.06)--(0,-7.12);
+ \draw[line width=.22mm,-{Stealth[length=1.70mm]}](0,0)--(3.83,0);
+ \draw[line width=.22mm,-{Stealth[length=1.70mm]}](0,0)--(0,-3.81);
+ \LTPen{-2.84}{.65}{\(O\)}\LTPen{3.05}{.66}{\(1\)}
+ \LTPen{8.37}{-1.20}{\(x\)}\LTPen{-2.49}{-7.20}{\(y\)}
+\end{scope}
+\begin{scope}[shift={(141.44,143.26)},scale=.89,draw=LinR3Pen,text=LinR3Pen,line cap=round]
+ \draw[line width=.20mm,-{Stealth[length=1.88mm]}](-8.04,0)--(8.15,0);
+ \draw[line width=.20mm,-{Stealth[length=1.88mm]}](0,6.79)--(0,-7.23);
+ \draw[line width=.20mm,-{Stealth[length=1.88mm]}](0,0)--(-6.73,6.78);
+ \draw[line width=.21mm,-{Stealth[length=1.58mm]}](0,0)--(3.75,0);
+ \draw[line width=.21mm,-{Stealth[length=1.58mm]}](0,0)--(0,-3.82);
+ \draw[line width=.21mm,-{Stealth[length=1.58mm]}](0,0)--(-3.32,3.23);
+ \LTPen{-4.29}{5.26}{\(x\)}\LTPen{5.94}{1.42}{\(y\)}
+ \LTPen{1.20}{-7.11}{\(z\)}\LTPen{.33}{.61}{\(O\)}\LTPen{3.25}{.61}{\(1\)}
+\end{scope}

@@ -1,0 +1,66 @@
+% 接790真列两个积分式。末⑬只至部分分式的首式；(12-9)和二段结论在792，不抢印。
+\BookBVPage{791}{16.65}{1.15}
+\BookBVC{\BookBVI0x{\frac1{1-t^4}}t
+ =\frac14\ln\left|\frac{1+x}{1-x}\right|+\frac12\arctan x\text{，}}
+\BookBVg{3.45}
+\BookBVC{\BookBVI0x{\frac{t^4}{1-t^4}}t
+ =\frac14\ln\left|\frac{1+x}{1-x}\right|+\frac12\arctan x-x\text{．}}
+\BookBVg{3.15}
+\BookBVT{有}
+\BookBVg{2.60}
+\BookBVLR[16.85mm]{\hspace*{6.7mm}\BookBVSumNumber{2}{7}}{\BookBVS{n=0}{\frac{(-1)^n\cdot x^{3n+1}}{3n+1}}
+ =\int_0^x\BookBVS{n=0}{(-1)^n\cdot t^{3n}}\,\mathrm dt
+ =\BookBVI0x{\frac1{1+t^3}}t}
+\BookBVg{3.25}
+\BookBVR[35.9mm]{=\frac13\ln(1+x)-\frac16\ln(1-x+x^2)
+ +\frac1{\sqrt3}\left(\arctan\frac{2x-1}{\sqrt3}+\frac\pi6\right),\,-1<x\leq1\text{．}}
+\BookBVg{3.8}
+\BookBVLR[13.65mm]{\hspace*{6.7mm}\BookBVSumNumber{2}{8}}{\BookBVS{n=0}{\frac{(-1)^n\cdot x^{3n+2}}{3n+2}}
+ =\BookBVI0x{\frac{t}{1+t^3}}t=-\frac13\ln(1+x)+\frac16\ln(1-x+x^2)
+ +\frac1{\sqrt3}\left(\arctan\frac{2x-1}{\sqrt3}+\frac\pi6\right),\,-1<x\leq1\text{．}}
+\BookBVg{3.15}
+\BookBVLR[28.95mm]{\hspace*{6.7mm}\BookBVSumNumber{2}{9}}{\BookBVS{n=1}{\frac{x^{4n+1}}{4n+1}}
+ =\BookBVI0x{\frac{t^4}{1-t^4}}t
+ =\frac14\ln\frac{1+x}{1-x}+\frac12\arctan x-x,\,-1<x<1\text{．}}
+\BookBVg{3.15}
+\BookBVLR[31.10mm]{\hspace*{6.7mm}\BookBVSumNumber{2}{10}}{\BookBVS{n=1}{\frac{x^{4n-3}}{4n-3}}
+ =\BookBVI0x{\frac1{1-t^4}}t=\frac14\ln\frac{1+x}{1-x}+\frac12\arctan x,\,-1<x<1\text{．}}
+\BookBVg{2.56}
+\BookBVLR[43.75mm]{\hspace*{6.7mm}且}{\frac1{n(n+1)}=\frac1n-\frac1{n+1}\text{，}\quad
+ \frac1{n(n+2)}=\frac12\left(\frac1n-\frac1{n+2}\right)\text{，}}
+\BookBVg{2.56}
+\BookBVC{\frac{n+2}{n(n+1)}=\frac2n-\frac1{n+1}\text{，}\quad
+ \frac1{n^2-1}=\frac12\left(\frac1{n-1}-\frac1{n+1}\right)\text{，}}
+\BookBVg{3.1}
+\BookBVC{\frac1{2n(2n+1)}=\frac1{2n}-\frac1{2n+1}\text{，}\quad
+ \frac1{(2n+1)(2n-1)}=\frac12\left(\frac1{2n-1}-\frac1{2n+1}\right)\text{，}}
+\BookBVg{3.1}
+\BookBVC{\frac1{2n(2n-1)}=\frac1{2n-1}-\frac1{2n}\text{，}\quad
+ \frac1{(2n+1)(n+1)}=\frac2{2n+1}-\frac1{n+1}\text{，}}
+\BookBVg{3.2}
+\BookBVC{\frac1{n(4n+1)}=\frac1n-\frac4{4n+1}\text{．}}
+\BookBVg{3.75}
+\BookBVN{于是可解决形如 \BookBVmath{\BookBVS{n=0}{\frac1{an^2+bn+c}x^n}} 的和函数问题．}
+\BookBVg{3.15}
+\BookBVLR[13.6mm]{\hspace*{6.7mm}\BookBVSumNumber{2}{11}}{\BookBVS{n=1}{\frac1{n(n+1)}x^{n+1}}
+ =\BookBVS{n=1}{\left(\frac1n-\frac1{n+1}\right)x^{n+1}}
+ =x\cdot\BookBVcont{bv-sumformula-call-2-1}{bv-sumformula-circ-2-1}{\(\displaystyle\BookBVS{n=1}{\frac{x^n}{n}}\)}
+ -\mbox{\BookBGK{eq-opt-sum-cite-2-1}\BookBVcall{bv-sumformula-call-2-2}{eq-optional-sum-12-2}{\(\displaystyle\BookBVS{n=1}{\frac{x^{n+1}}{n+1}}\)}}}
+\BookBVg{3.3}
+\BookBVTagged[35.9mm]{7}{=\begin{cases}
+ -x\ln(1-x)+\ln(1-x)+x,&-1\leq x<1,\\
+ 1,&x=1
+ \end{cases}
+ =\begin{cases}
+ (1-x)\ln(1-x)+x,&-1\leq x<1,\\
+ 1,&x=1,
+ \end{cases}}
+\BookBVg{2.91}
+\BookBVTaggedCirc[39.8mm]{\BookBVSumNumber{2}{12}}{8}{\BookBVS{n=1}{\frac{(-1)^{n+1}}{n(n+1)}x^{n+1}}
+ =\begin{cases}
+ (1+x)\ln(1+x)-x,&-1<x\leq1,\\
+ 1,&x=-1,
+ \end{cases}}
+\BookBVg{2.91}
+\BookBVLR[13.65mm]{\hspace*{6.7mm}\BookBVcall{bv-sumformula-circ-2-13}{eq-optional-sum-12-9}{\BookCirc{13}}}
+ {\BookBVS{n=1}{\frac1{n(n+2)}x^{n+1}}=\BookBVS{n=1}{\frac12\left(\frac1n-\frac1{n+2}\right)x^{n+1}}}

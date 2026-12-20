@@ -1,0 +1,111 @@
+% Native blue sketches found at true in-text locations, with schematic curves drawn mathematically.
+\newcommand\BookUIntegralPieces{\tikz[x=1mm,y=1mm]{
+ \draw[u-axis](-2.9,0)--(26.7,0)node[u-smalltext,below right,xshift=-.58mm]{$x$};
+ \draw[u-axis](0,-1.8)--(0,13.5)node[u-smalltext,left]{$y$};
+ \node[u-smalltext,below left]at(0,0){$O$};
+ \pgfmathdeclarefunction{ublue}{1}{\pgfmathparse{9.6+1.28*sin(21*(##1-4.3))+.086*(##1-8)}}
+ \foreach \l/\r in {4.45/6.72,10.63/12.87,15.46/17.62}{
+  \pgfmathsetmacro{\fL}{ublue(\l)}\pgfmathsetmacro{\fR}{ublue(\r)}
+  \path[u-bluefill] (\l,0)--(\l,\fL)plot[domain=\l:\r,samples=32](\x,{ublue(\x)})--(\r,0)--cycle;
+ }
+ \draw[u-graph,domain=4.45:17.62,samples=70]plot(\x,{ublue(\x)});
+ \node[u-smalltext,below]at(4.45,0){$a$};\node[u-smalltext,below]at(18.60,0){$b$};
+ \node[u-smalltext,above]at(11.5,11.0){$y=f(x)$};
+ \path[u-bluefill](31.0,-1.1)--(31.0,10.4)..controls(31.5,9.5)and(33.15,9.55)..(33.8,10.45)--(33.8,-1.1)--cycle;
+ \node[u-smalltext,above]at(33,10.7){$f(x)$};\node[u-smalltext,below]at(32.4,-1.15){$\mathrm dx$};
+ \draw[u-arrow](15.05,10.4)..controls(18.65,15.5)and(25.9,10.9)..(29.75,8.1);
+}}
+\newcommand\BookUMeaningGraphic{\tikz[x=1mm,y=1mm,every node/.style={u-smalltext}]{
+ \draw[u-axis](-4.2,0)--(22.75,0)node[below right,xshift=-.55mm]{$x$};
+ \draw[u-axis](0,-4.4)--(0,13.4)node[left]{$y$};
+ \node[below left]at(0,0){$O$};
+ \draw[u-graph](3.4,0)--(3.4,5.72)
+  ..controls(7.89,10.62)and(10.5,5.58)..(12.9,6.23)..controls(14.58,6.25)and(16.30,7.02)..(18.75,7.7)--(18.75,0);
+ \draw[u-graph](10.85,0)--(10.85,6.46)(12.95,0)--(12.95,6.23);
+ \node[below]at(3.4,0){$a$};\node[below]at(11.95,0){$\mathrm dx$};\node[below]at(18.75,0){$b$};
+ \node[above]at(12.14,8.10){$y=f(x)$};
+ \draw[u-graph](5.55,8.04)--(17.95,8.04);
+ \draw[u-graph](1.95,-3.55)--(5.1,-3.55)(9.35,-3.55)--(14.4,-3.55)(17.3,-3.55)--(20.5,-3.55);
+ \draw[u-graph] (25.0,4.05)--(30.4,4.05)(25.0,4.75)--(30.4,4.75);
+ \node[font=\fontsize{13.1bp}{14.2bp}\selectfont]at(40.4,4.15){$\displaystyle\int_a^b$};
+ \node at(49.85,4.8){$f(x)$};\node at(57.0,4.8){$\mathrm dx$};
+ \node[anchor=north]at(39.6,-1.7){\BookUInk{起点}};
+ \node[anchor=north]at(49.9,.22){\BookUInk{高}};
+ \node[anchor=north]at(57.7,.22){\BookUInk{底边长}};
+ \node[anchor=south]at(41.4,9.0){\BookUInk{终点}};
+ \draw[u-graph](40.3,8.45)--(42.4,8.45)(39.1,-1.55)--(41.15,-1.55)
+  (47.22,.4)--(52.75,.4)(54.75,.4)--(59.60,.4);
+ \draw[u-graph,{Stealth[length=1.05mm]}-{Stealth[length=1.05mm]}](17.75,9.1)
+  ..controls(24.7,12.58)and(32.75,12.52)..(37.65,8.05);
+ \node at(28.1,13.1){\BookUInk{曲边}};
+}}
+\newcommand\BookUBoundedSketch{\tikz[x=1mm,y=1mm]{
+ \draw[u-axis](-8.8,0)--(25.65,0)node[u-smalltext,below right,xshift=-.55mm]{$x$};
+ \draw[u-axis](0,-10.35)--(0,14.4)node[u-smalltext,left]{$y$};
+ \draw[u-graph](2.95,-7.70)rectangle(22.22,13.55);
+ \draw[u-graph](6.3,0)--(6.3,7.75)..controls(9.38,10.4)and(11.6,6.10)..(15.60,7.55)
+   ..controls(17.95,8.45)and(18.78,10.0)..(19.30,10.25)--(19.30,0);
+ \node[u-smalltext,below left]at(0,0){$O$};
+ \node[u-smalltext,below]at(6.3,0){$a$};\node[u-smalltext,below]at(19.3,0){$b$};
+ \node[u-smalltext,anchor=north]at(7.36,-11.9){\BookUInk{函数与积分区间被限制在框之内．}};
+}}
+\newcommand\BookURectLength{\tikz[x=1mm,y=1mm]{
+ \draw[u-axis](-4.35,0)--(23.15,0)node[u-smalltext,below right,xshift=-.55mm]{$x$};
+ \draw[u-axis](0,-3.8)--(0,14.91)node[u-smalltext,left]{$y$};
+ \path[u-bluefill](5.3,0)rectangle(14.8,10.05);
+ \draw[u-graph](0,10.05)--(5.3,10.05);
+ \node[u-smalltext,below left]at(0,0){$O$};\node[u-smalltext,left]at(0,10.05){$1$};
+ \node[u-smalltext,below]at(5.3,0){$a$};\node[u-smalltext,below]at(14.8,0){$b$};
+ \node[u-smalltext,below]at(7.0,-4.73){$S=(b-a)\cdot1=b-a$};
+}}
+\newcommand\BookUSignedSketch{\tikz[x=1mm,y=1mm]{
+ \draw[u-axis](-7.2,0)--(26.5,0)node[u-smalltext,below right,xshift=-.55mm]{$x$};
+ \draw[u-axis](0,-6.8)--(0,8.55)node[u-smalltext,left]{$y$};
+ \node[u-smalltext,below left]at(0,0){$O$};
+ \draw[u-graph,domain=2.85:12.15,samples=70]plot(\x,{6.20*sin(deg(pi*(\x-2.85)/9.3))});
+ \draw[u-graph,domain=12.15:21.94,samples=70]plot(\x,{-3.53*sin(deg(pi*(\x-12.15)/9.79))});
+ \node[u-smalltext,below]at(2.85,0){$a$};\node[u-smalltext,below]at(21.94,0){$b$};
+ \node[u-smalltext,above]at(6.4,6.51){$f(x)$};
+ \node[u-smalltext,above]at(7.5,.52){$5$};\node[u-smalltext,below]at(16.68,-.16){$3$};
+ \node[u-smalltext,left]at(-8.65,.62){\BookUInk{如}};
+}}
+\newcommand\BookUJumpSketch{\tikz[x=1mm,y=1mm]{
+ \draw[u-axis](-10.35,0)--(13.85,0)node[u-smalltext,below right,xshift=-.41mm]{$x$};
+ \draw[u-axis](0,-9.1)--(0,12.7)node[u-smalltext,right]{$y$};
+ \draw[u-graph](-10.3,-3.55)--(0,-3.55)(0,8.12)--(10.7,8.12);
+ \fill[bookteal](-10.3,-3.55)circle(.47)(0,3.55)circle(.47);
+ \draw[u-graph,fill=white](0,8.12)circle(.52)(0,-3.55)circle(.52);
+ \node[u-smalltext,below left]at(0,0){$O$};
+ \node[u-smalltext,left]at(0,3.55){$1$};\node[u-smalltext,left]at(0,8.12){$2$};
+ \node[u-smalltext,right]at(0,-3.55){$-1$};
+ \node[u-smalltext,anchor=west]at(12.55,10.0){\BookUInk{\(x=0\) 是跳跃间断点}};
+}}
+\newcommand\BookUInfiniteSketch{\tikz[x=1mm,y=1mm]{
+ \draw[u-axis](-8.85,0)--(15.9,0)node[u-smalltext,below right,xshift=-.4mm]{$x$};
+ \draw[u-axis](0,-10.4)--(0,11.47)node[u-smalltext,left]{$y$};
+ \node[u-smalltext,below right]at(0,0){$O$};\fill[bookteal](0,0)circle(.49);
+ \draw[u-graph,domain=.89:8.69,samples=112]plot(\x,{7.60/\x});
+ \draw[u-graph,domain=-8.69:-.89,samples=112]plot(\x,{7.60/\x});
+ \node[u-smalltext,below]at(3.9,-11.2){\BookUInk{\(x=0\) 是无穷间断点}};
+}}
+\newcommand\BookUDampedPlot[1]{\tikz[x=1mm,y=1mm,every node/.style={u-blacktext,font=\fontsize{7.45bp}{8.55bp}\selectfont}]{
+ \draw[u-blackaxis](-2.85,0)--(28.8,0)node[below right,xshift=-.43mm]{$x$};
+ \draw[u-blackaxis](0,-5.25)--(0,8.25)node[left]{$y$};
+ \node[below left]at(0,0){$O$};
+ \ifnum#1=0
+  % The printed sketch has no ordinate scale; preserve its three visible lobes
+  % and exact zero positions while retaining the original qualitative y spacing.
+  \draw[u-blackgraph](0,0)..controls (2.3,5.25) and (5.6,6.15)..(8.01,0)
+    ..controls(9.55,-3.65)and(13.9,-3.65)..(16.02,0)
+    ..controls(18,1.88)and(22.1,1.93)..(24.03,0);
+  \node[above]at(16,3.43){$y=\mathrm e^{-x}\sin x$};
+ \else
+  \draw[u-blackgraph](0,0)..controls (2.3,5.25) and (5.6,6.15)..(8.01,0)
+    ..controls(9.55,3.65)and(13.9,3.65)..(16.02,0)
+    ..controls(18,1.88)and(22.1,1.93)..(24.03,0);
+  \node[above]at(15.3,3.43){$y=|\mathrm e^{-x}\sin x|=\mathrm e^{-x}|\sin x|$};
+ \fi
+ \node[below]at(8.01,-1.10){$\pi$};\node[below]at(15.97,-1.10){$2\pi$};
+ \node[below]at(24.46,-1.10){$3\pi\cdots$};
+}}
+\endinput

@@ -1,0 +1,54 @@
+% Answer 6.9 conclusion, 6.10, 6.11, and the Mathematics I portion of 6.12.
+\bookbody{9.54}{20.15}
+\probEqPrefix{因此$\widehat\theta=2\overline X$的方差为}
+ {D\widehat\theta=D(2\overline X)=4D\overline X=\frac4nDX=\frac{\theta^2}{5n}\text{．}}
+\end{probanswer}
+\vspace{4.75mm}
+\begin{probanswer}
+$\displaystyle\mu_1=EX=\int_{-\infty}^{+\infty}xf(x)\,\mathrm dx=
+ \int_0^1(1+\theta)x^{\theta+1}\,\mathrm dx=\frac{1+\theta}{2+\theta}$，
+ $\displaystyle\overline X=\frac1n\sum_{i=1}^nX_i$．
+\vspace{3.40mm}
+\par 令$\mu_1=\overline X$，即$\displaystyle\frac{1+\theta}{2+\theta}=\overline X$，
+ 解得$\theta$的矩估计量为$\displaystyle\widehat\theta=\frac{2\overline X-1}{1-\overline X}$．
+\vspace{4.25mm}
+\par 设$x_1,\ x_2,\ \cdots,\ x_n$为样本值，则似然函数为
+\vspace{2.8mm}
+\probDisplay{L(\theta)=(1+\theta)^n\prod_{i=1}^n x_i^\theta(0<x_i<1,\ i=1,\ 2,\ \cdots,\ n),}
+\vspace{4.05mm}
+\probEqPrefix{取对数得}{\ln L(\theta)=n\ln(1+\theta)+\theta\sum_{i=1}^n\ln x_i,}
+\vspace{4.25mm}
+\probEqPrefix{令}{\frac{\mathrm d[\ln L(\theta)]}{\mathrm d\theta}=\frac n{1+\theta}+\sum_{i=1}^n\ln x_i=0,}
+\vspace{4.25mm}
+\par\noindent 解得唯一解$\displaystyle\widehat\theta=-\frac n{\displaystyle\sum_{i=1}^n\ln x_i}-1$，
+ 则$\theta$的最大似然估计量为$\displaystyle\widehat\theta=-\frac n{\displaystyle\sum_{i=1}^n\ln X_i}-1$．
+\end{probanswer}
+\vspace{4.1mm}
+\probresetsteps
+\begin{probanswer}
+\probPairedStep{pex611prob-a}{pex611prob-q}
+ $\displaystyle p=P\{0<X<\sqrt\alpha\}=\int_0^{\sqrt\alpha}f(x)\,\mathrm dx=\frac1\alpha$．
+\vspace{2.45mm}
+\par\probPairedStep{pex611est-a}{pex611est-q}
+ 当$0\leqslant x_1\leqslant\alpha$，$0\leqslant x_2\leqslant\alpha$，$\cdots$，$0\leqslant x_n\leqslant\alpha$时，似然函数为
+\vspace{1.7mm}
+\probDisplay{\begin{aligned}
+ L(\alpha)&=f(x_1)f(x_2)\cdots f(x_n)\\[3.3mm]
+ &=\frac{2^n}{\alpha^{2n}}x_1x_2\cdots x_n,
+ \end{aligned}}
+\vspace{2.8mm}
+\par\noindent 显然$L(\alpha)$关于$\alpha$单调减少，且$\alpha\geqslant\max\{x_1,\ x_2,\ \cdots,\ x_n\}$，则$\alpha$的最大似然估计量为
+\vspace{1.85mm}
+\probDisplay{\widehat\alpha=\max\{X_1,\ X_2,\ \cdots,\ X_n\}\text{．}}
+\vspace{2.1mm}
+\par 又由\hyperref[pex611prob-a]{(1)}知$p=\dfrac1\alpha$关于$\alpha$是单调函数，根据\hyperref[p6ml-invariance]{最大似然估计的不变性}，有$p$的最大似然估计量为
+\vspace{1.8mm}
+\probDisplay{\widehat p=\frac1{\max\{X_1,\ X_2,\ \cdots,\ X_n\}}\text{．}}
+\end{probanswer}
+\vspace{3.9mm}
+\probBSixteenAnswerNumber
+\probBFifteenVariant{pex612one-a}{pex612one-q}{一}\bookterm{证明}\enspace 由于
+\vspace{1.35mm}
+\probDisplay{\probBSixteenET{,}}
+\vspace{3.9mm}
+\par\noindent 从而知，$T$是$\mu^2$的无偏估计量．

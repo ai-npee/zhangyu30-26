@@ -1,0 +1,47 @@
+% Printed 52, source physical 60. The cyan area is the note to Example 2.1 on print 51.
+\LinCanvasBegin{226}
+\BFNoteBG{0}{4.13}{152.12}{127.20}
+\BFNoteLimit{8.22}{10.46}{141.55}{\BSNoteA{\ZYThreeNoteBadge}\enspace (1) 矩阵乘法没有交换律，但结合律、分配律是成立的，要充分运用．利用结合律是本题简}
+\BFNoteLine{2.25}{17.41}{化运算的关键，因 \(\BSTr{\BS\beta}\BS\alpha\) 是数（1阶矩阵），故可提到前面．}
+\BFNoteLine{8.75}{24.60}{(2) 本题显然具有代表性．}
+\BFRichline{8.75}{43.01}{142.0}{{\bookrolefont 若
+ \(\displaystyle \BS\alpha=[1,2,3]^{\mathrm T},\
+ \BS\beta=\left[1,\frac12,\frac13\right]^{\mathrm T}\)，则
+ \(\displaystyle (\BS\alpha\BSTr{\BS\beta})^n=(\BSTr{\BS\beta}\BS\alpha)^{n-1}\BS\alpha\BSTr{\BS\beta}
+ =3^{n-1}{\renewcommand{\arraystretch}{1.35}\LinMat{1&\dfrac12&\dfrac13\\2&1&\dfrac23\\3&\dfrac32&1}}\)．}}
+\BFNoteLimit{8.75}{64.72}{142.00}{若 \(\displaystyle\BS\alpha=\BS\beta=[a_1,a_2,a_3]^{\mathrm T}\)，则
+ \(\displaystyle(\BS\alpha\BSTr{\BS\beta})^n=(\BSTr{\BS\alpha}\BS\alpha)^{n-1}
+ \BS\alpha\BSTr{\BS\alpha}=\Bigl(\sum_{i=1}^3 a_i^2\Bigr)^{n-1}\BS\alpha\BSTr{\BS\alpha}\)．}
+\BFNoteLimit{8.75}{81.27}{142.00}{(3) \(\displaystyle r(\BS A)=r\left(\BSCofRows\right)=1\)，行向量（或列向量）成比例，列向量与 \(\BS\alpha=[a_1,a_2,a_3]^{\mathrm T}\) 成}
+\BFNoteLine{2.25}{94.70}{比例，比例系数为 \(b_1,b_2,b_3\)，提出比例系数，有}
+\LTMath{73.45}{105.88}{\BS A=\BSCofRows=\LinMat{a_1\\a_2\\a_3}[b_1,b_2,b_3]\text{．}}
+\LTPen{100.38}{98.0}{也叫矩阵 \(\BS A\) 的满秩分解}
+\LinBlueArrow(91.28,105.15)..controls(93.07,101.79)and(95.62,99.43)..(99.39,99.08);
+\BFNoteLimit{8.75}{120.52}{142.00}{上式从右到左是作乘法，从左到右是将 \(\BS A\) 分解．当 \(r(\BS A)=1\) 时，都可作这种分解．以后可以看到，}
+\BFNoteLine{2.25}{127.05}{众多题目用到这种分解方法，考生需牢记．}
+
+\LTLine{6.65}{145.70}{\BFQuestion{bf-ex-2-2}设 \(\displaystyle\BS A=\BSAii\)，则 \(\BS A^9=\LVblank\)．}
+\BFNoteLine{6.65}{160.69}{\bookanalysis\bookwordspace 计算 \(\BS A^2\) 或 \(\BS A^3\) 等寻找规律．}
+\begin{scope}[shift={(120.15,152.05)},LinR3Pen,line width=.172mm]
+ \draw[-{Stealth[length=1.37mm]}](-16.2,0)--(19.9,0);
+ \draw[-{Stealth[length=1.37mm]}](0,11.4)--(0,-17.2);
+ \foreach \s in {-1,1}{\draw(\s*9.7,-.58)--(\s*9.7,.58)(-.58,\s*9.7)--(.58,\s*9.7);}
+ \foreach \x/\y in {1/1,1/-1,-1/1,-1/-1}
+    \draw[-{Stealth[length=1.49mm]}](0,0)--(\x*9.7,\y*9.7);
+ \draw[-{Stealth[length=1.26mm]}](7.3,-10.1)..controls(3.55,-12.47)and(-2.72,-12.72)..(-7.7,-9.47);
+ \draw(0,-2.33)--(1.23,-1.1)--(0,0)--(-1.23,-1.1)--cycle;
+ \LTPen{11.05}{-11.1}{\((1,1)\)}\LTPen{-21.79}{-11.1}{\((-1,1)\)}
+ \LTPen{11.08}{8.52}{\((1,-1)\)}\LTPen{-24.34}{8.52}{\((-1,-1)\)}
+ \LTPen{17.13}{1.18}{\(x\)}\LTPen{-3.02}{-16.45}{\(y\)}
+ \LTPen{-3.22}{3.14}{\(O\)}
+ \LTPen{9.13}{1.12}{\(1\)}\LTPen{-12.05}{1.10}{\(-1\)}
+ \LTPen{-1.99}{-11.10}{\(1\)}\LTPen{-4.62}{8.35}{\(-1\)}
+\end{scope}
+\BFNoteLine{6.65}{170.31}{如对于2阶矩阵 \(\displaystyle\BSRotate\)，把它作用在向量 \(\LinMat{1\\1}\) 上可得}
+\LTPen{86.2}{165.72}{\(\displaystyle \BSRotate^2\LinMat{1\\1}=\LinMat{-1\\-1}\)}
+\LTPen{127.2}{165.72}{\(\displaystyle \BSRotate^3\LinMat{1\\1}=\LinMat{1\\-1}\)}
+\BFNoteLimit{0}{181.75}{152.12}{\(\displaystyle \BSRotate\LinMat{1\\1}=\LinMat{-1\\1}\)，即向量 \(\LinMat{1\\1}\) 经过变换 \(\BSRotate\) 后旋转了 \(90^\circ\)，那么 \(\BSRotate^4\) 的效果相当于旋转了4次 \(90^\circ\)，又}
+\BFNoteLine{0}{193.61}{回到原来的位置，所以 \(\displaystyle\BSRotate^4=\LinMat{1&0\\0&1}\)．}
+\LTLine{6.65}{203.01}{\BFAnswer{bf-ex-2-2}应填 \(256\BS A\)．}
+\LTLine{6.65}{209.63}{因为}
+\LinCanvasEnd

@@ -1,0 +1,42 @@
+% Original pages-282: three domain diagrams answering the preceding substitution rule.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={xsketch}]
+\path[use as bounding box](0,0)rectangle(112,65.9);
+\node[anchor=west,font=\fontsize{10.05bp}{12bp}\selectfont,text=black]at(.32,29.7){%
+\(\left\{\begin{aligned}
+ &\sqrt{a^2-x^2}\to\text{令 }x=a\sin t,\ |t|<\dfrac\pi2\text{，}\\[2.5mm]
+ &\sqrt{a^2+x^2}\to\text{令 }x=a\tan t,\ |t|<\dfrac\pi2\text{，}\\[2.5mm]
+ &\sqrt{x^2-a^2}\to\text{令 }x=a\sec t,\ \begin{cases}
+  \text{若 }x>0,\text{ 则 }0<t<\dfrac\pi2\text{，}\\[1.05mm]
+  \text{若 }x<0,\text{ 则 }\dfrac\pi2<t<\pi\text{．}
+ \end{cases}
+ \end{aligned}\right.\)};
+\begin{scope}[shift={(68,49.0)}]
+ \draw[xaxis](-11,0)--(13.45,0)node[below right]{$t$};
+ \draw[xaxis](0,-13.7)--(0,16.1)node[left]{$x$};
+ \draw[xblue,domain=-1.5708:1.5708,samples=55]plot({5.75*\x},{6.05*sin(deg(\x))});
+ \draw[xguide](-9.03,0)--(-9.03,-6.05) (9.03,0)--(9.03,6.05);
+ \node[above]at(-8.25,.46){$-\dfrac\pi2$};
+ \node[below]at(8.97,-.49){$\dfrac\pi2$}; \node[below right]at(0,-.18){$O$};
+\end{scope}
+\begin{scope}[shift={(98.75,49.0)}]
+ \draw[xaxis](-11,0)--(13.3,0)node[below right]{$t$};
+ \draw[xaxis](0,-13.9)--(0,16.1)node[left]{$x$};
+ \draw[xguide](-9.03,0)--(-9.03,-14.25) (9.03,0)--(9.03,16.15);
+ \draw[xblue,domain=-1.247:1.253,samples=60]plot({5.75*\x},{4.96*tan(deg(\x))});
+ \node[above]at(-8.55,.46){$-\dfrac\pi2$};
+ \node[below]at(8.74,-.45){$\dfrac\pi2$}; \node[below right]at(0,-.18){$O$};
+\end{scope}
+\begin{scope}[shift={(88.40,14.60)}]
+ \draw[xaxis](-3.6,0)--(23.4,0)node[below right]{$t$};
+ \draw[xaxis](0,-14.0)--(0,16.8)node[left]{$x$};
+ \draw[xguide](9.12,-14.0)--(9.12,16.8) (18.24,0)--(18.24,-3.95);
+ \draw[xblue,domain=0:1.337,samples=50]plot({5.805*\x},{3.85/cos(deg(\x))});
+ \draw[xblue,domain=1.858:3.14159,samples=55]plot({5.805*\x},{3.85/cos(deg(\x))});
+ \node[below left]at(0,0){$O$};\node[below left]at(9.12,-.12){$\dfrac\pi2$};
+ \node[below right]at(18.24,0){$\pi$};
+\end{scope}
+\draw[xvector](49.7,42.2)to[out=-2,in=181](55.65,47.3);
+\draw[xvector](50.2,31.5)to[out=-5,in=208](86.6,39.5);
+\draw[xvector](73.1,20.9)to[out=-9,in=207](85.3,20.1);
+\end{tikzpicture}
+

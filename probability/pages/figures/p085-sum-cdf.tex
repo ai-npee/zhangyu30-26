@@ -1,0 +1,12 @@
+% Actual Fig. 3-3: rectangular strip with the three sections for z=x+y.
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.49pt,>=Latex,
+ every node/.style={font=\normalfont\fontsize{8.95bp}{10.1bp}\selectfont,inner sep=.19mm}]
+ \useasboundingbox(-5,-3.8)rectangle(40.5,32.9);
+ \fill[gray!42](0,0)rectangle(34,18);
+ \draw(0,18)--(34,18)--(34,0); \draw[densely dashed] (0,18)--(18,0) (24.0,0)--(24.0,18);
+ \draw(-1.55,12.4)--(12.4,-1.55) (6.9,19.4)--(26.8,-1.65);
+ \draw[->](-2.4,0)--(38.2,0)node[right]{$x$};
+ \draw[->](0,-2.9)--(0,28.8)node[left]{$y$};
+ \node[above]at(10.45,19.0){$z=x+y$};\node at(18.9,12.18){$D$};
+ \node[left]at(0,18){$1$};\node[below]at(8.35,0){$z$};\node[below left]at(0,0){$O$};
+\end{tikzpicture}

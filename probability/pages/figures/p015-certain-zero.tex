@@ -1,0 +1,11 @@
+% Handwritten three-part time-interval annotation recreated as selectable blue text.
+\begin{tikzpicture}[x=1mm,y=-1mm,remember picture,text=annotblue, every node/.style={align=left,anchor=north west,inner sep=0pt,
+  font=\bookbrush\fontsize{8.20bp}{10.7bp}\selectfont}, >={Straight Barb[length=.9mm]}]
+\useasboundingbox(0,0)rectangle(152,30.7);
+\node (zeroeventexample) at(29.4,12.5){如，用$\Omega$表示一个人在$8{:}00$～$9{:}00$之间进入教室，\\[.5mm]
+ $A=\{8{:}30\text{到达教室}\}$，则$P(A)=\dfrac01=0$．};
+\node (continuoustime) at(71.0,.30){$8{:}00$～$9{:}00$按照时间连续来记，可以认为它是一个可以度量的\\长度，那么任何一个时刻进入这个教室是具有等可能性的};
+\node (zeropoint) at(92.0,22.4){$8{:}00$～$9{:}00$时间长度为$1$，\\$8{:}30$是一个点，长度为$0$．};
+\draw[annotblue,line width=.44pt,->](66.75,12.4)to[out=-87,in=170] (continuoustime.west);
+\draw[annotblue,line width=.44pt,->](69.1,24.75)to[out=32,in=171](zeropoint.west);
+\end{tikzpicture}

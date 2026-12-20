@@ -1,0 +1,62 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0442-0451}[2026/12/20 Editable printed folios 442--451]
+\RequirePackage{foundationcalculus-body-0412-0421}
+\RequirePackage{zy30-transform-equals}
+\RequirePackage{multirow}
+\newcommand\BookANPage[3]{\BookVPage{#1}{#2}{#3}{15.1}}
+\newcommand\BookANG[1]{\par\vspace{#1mm}}
+\newcommand\BookANArt[1]{\input{assets/difference-series-442-451/#1.tex}}
+\newcommand\BookAND[1]{\BookAHE{#1}}
+\newcommand\BookANL[2]{\BookAHL{#1}{#2}}
+\newcommand\BookANM[1]{\ensuremath{\displaystyle#1}}
+\newcommand\BookANPrime[2]{\dfrac{\mathrm d#1}{\mathrm d#2}}
+\newcommand\BookANSecond[2]{\dfrac{\mathrm d^2#1}{\mathrm d#2^2}}
+\newcommand\BookANAnsChoice[2]{\BookNChoiceRef{exr-l15-#1}{#2}}
+\newcommand\BookANQuestions{\BookFPracticeHeading{l15-questions}{习题}{l15-answers}}
+\newcommand\BookANAnswers{\BookFPracticeHeading{l15-answers}{解答}{l15-questions}}
+\makeatletter
+\newcommand\BookANPracticeBand{\par\phantomsection\label{l15-practice-unit}%
+ \bookmark[level=1,dest=\@currentHref]{基础习题精练}%
+ {\advance\linewidth by-.85pt\BookFExerciseBand{基础习题精练}}}
+\NewDocumentEnvironment{bookANquestion}{m}{\par\refstepcounter{bookpractproblem}\label{exr-l15-#1}%
+ \bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}%
+ \indent\textbf{\BookNRef{ans-l15-#1}{\thebookpractproblem}}\hspace{.80em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookANanswer}{m o}{\par\refstepcounter{bookpractanswer}\label{ans-l15-#1}%
+ \bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}%
+ \indent\textbf{\BookNRef{exr-l15-#1}{\thebookpractanswer}}\hspace{.80em}%
+ \IfValueT{#2}{#2\hspace{.67em}}\textbf{解}\hspace{.68em}\ignorespaces}{\par}
+\makeatother
+\newcommand\BookANQuestionPart[1]{\BookAAPin{exr-l15-011-p#1}\BookNRef{ans-l15-011-p#1}{(#1)}}
+\newcommand\BookANAnswerPart[1]{\BookAAPin{ans-l15-011-p#1}\BookNRef{exr-l15-011-p#1}{(#1)}}
+\newcommand\BookANFormulaRef[2]{\BookNRef{eq-l15-difference-#1}{\BookCirc{#2}}}
+\newcommand\BookANDet[2]{\begin{vmatrix}#1&\sin#2\\-\sin#2&#1\end{vmatrix}}
+\newcommand\BookANDifferenceTable{\par\noindent\begingroup
+ \arrayrulecolor{black!91}\renewcommand\arraystretch{1.51}\setlength\tabcolsep{1.0mm}%
+ \fontsize{9.58bp}{13.65bp}\selectfont
+ \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}>{\centering\arraybackslash}p{.321\linewidth}|%
+ >{\centering\arraybackslash}p{.321\linewidth}|>{\centering\arraybackslash}p{.321\linewidth}@{}}
+ \hline
+ \BookANFormulaRef{general}{1}中 \(f(t)\) 的形式&取待定特解的条件&试取特解的形式\\
+ \hline
+ \multirow{2}{*}{\shortstack{\(f(t)=d^t\cdot P_m(t)\)\\[.7mm]\(d\) 为非零常数}}&
+  \(a+d\ne0\)&\(y_t^*=d^t\cdot Q_m(t)\)\\
+ \cline{2-3}
+ &\(a+d=0\)&\(y_t^*=t\cdot d^t\cdot Q_m(t)\)\\
+ \hline
+ \multirow{2}{*}{\shortstack{\(f(t)=b_1\cos\omega t+b_2\sin\omega t\)\\[.7mm]
+  \(\omega\ne0\) 且 \(b_1,b_2\) 为不同时\\[.7mm]为零的常数}}&
+  \(\displaystyle D=\BookANDet{a+\cos\omega}{\omega}\ne0\)&
+  \shortstack{\(y_t^*=\alpha\cos\omega t+\beta\sin\omega t\)\\[.65mm]\(\alpha,\beta\) 为待定常数}\\[1.65mm]
+ \cline{2-3}
+ &\(D=0\)&\(y_t^*=t(\alpha\cos\omega t+\beta\sin\omega t)\)\\
+ \hline
+ \end{tabular*}\par\endgroup}
+\newcommand\BookANExamTable[4]{\par\noindent{%
+ \arrayrulecolor{bookline!82!white}\setlength{\dashlinedash}{.36mm}\setlength{\dashlinegap}{.30mm}%
+ \setlength\tabcolsep{1.15mm}\renewcommand\arraystretch{1.10}%
+ \bookexamfont\fontsize{9.42bp}{17.33bp}\selectfont
+ \renewcommand{\tabularxcolumn}[1]{m{##1}}%
+ \begin{tabularx}{\dimexpr\linewidth-2.2pt\relax}{|>{\centering\arraybackslash\columncolor{booknotefill}\color{bookteal}\bookhei}m{12.95mm}:>{\raggedright\arraybackslash}X|}
+ \hline 考题&#1\\\hdashline 题型&#2\\\hdashline 目标&\BookGoalsBegin #3\\\hdashline 重难点&#4\\\hline
+ \end{tabularx}}\par}
+\endinput

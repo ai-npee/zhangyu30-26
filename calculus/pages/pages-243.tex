@@ -1,0 +1,50 @@
+% 原印243：二维码省略；下端例8.2的四选项与其解续244。
+\BookVPage{243}{17.15}{.15}{18.9}
+\BookVExplanation
+\BookHGap{10.65}
+\BookQMajor{不定积分}{section-l08-indef}{map-l08-indef}
+\BookHGap{8.3}
+\BookQMinor{原函数与不定积分}{minor-l08-indef-definition}{map-l08-indef-definition}
+\BookHGap{2.8}
+{\BookVDefText 设函数 $f(x)$ 定义在某区间 $I$ 上，若存在可导函数 $F(x)$，对于该区间上任意一点都有 $F'(x)=f(x)$ 成立，则称 $F(x)$ 是 $f(x)$ 在区间 $I$ 上的\BookNUnder{v243-one}{一个\textbf{原函数}}．称 \BookNRect{v243-isign}{\BookHM{\BookVIndef{f(x)}}}$=F(x)+C$ 为 $f(x)$ 在区间 $I$ 上的\BookNMark{v243-all}{\textbf{不定积分}}．\par}
+\BookNAttachedText{v243-one}{v243-why}{west}{-23.1}{-9.8}{north west}{%
+ \BookHCyan{\shortstack[l]{问：为什么强调一个？\\答：因为若 $F'(x)=f(x)$，\\
+ 则对于任意常数 $C$，都有 $[F(x)+C]'=F'(x)=f(x)$．\\
+ 故 $F(x)+C$ 也是原函数，所以 $f(x)$ 若有原函数，则原函数\\
+ 一定有无穷多个，$F(x)+C$ 称为全体原函数}}}
+\BookNOverlay{\draw[harr](v243-one.south)to[bend left=4]([xshift=25mm]v243-why.north west);}
+\BookNArrowNote{v243-isign}{5.7}{-4.0}{west}{south east}{\BookHCyan{仅是表达原函数的记号}}
+\BookNArrowNote{v243-all}{.0}{-7.25}{north}{south}{\BookHCyan{全体原函数}}
+\BookHGap{28.4}
+\begin{bookhcontinuednote}{note-l08-scope}
+谈到函数 $f(x)$ 的原函数与不定积分，必须指明 $f(x)$ 所定义的区间．
+\end{bookhcontinuednote}
+\BookHGap{2.65}
+\begin{bookexample}{ex-l08-001}
+设 $0<x<1$，且 $\BookVIndef{(1-x^2)f(x^2)}=\arcsin x+C$，则 $f(x)=\text{（\hspace{8mm}）}$．\par
+\BookHGap{1.45}
+\BookNFour{ex-l08-001}{$(1-x)^{\frac32}$}{$(1-x)^{-\frac32}$}{$(1-x^2)^{\frac32}$}{$(1-x^2)^{-\frac32}$}
+\BookHGap{2.7}
+\begin{booknanalysis}
+按照原函数定义 \BookHM{\int \BookVBoxedMath{v243-anal-f}{f(x)}\,\BookND x=\BookVMathMark{v243-anal-F}{F(x)}+C}．
+\end{booknanalysis}
+\BookNOverlay{\draw[harr](v243-anal-F.south)to[bend left=35](v243-anal-f.south east);}
+\BookNNoteText{v243-anal-f}{2.0}{-5.6}{north}{\BookHCyan{$F'(x)$}}
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l08-001}{B}．\par
+根据原函数 $F(x)$ 的定义 $F'(x)=f(x)$ 求解．\par
+将所给表达式的等式两端分别关于 $x$ 求导，得\par
+\BookNMathCentre{\left[\BookVIndef{(1-x^2)f(x^2)}\right]'=(\arcsin x+C)'\text{，}}
+\BookHGap{2.0}
+\BookVRow{即}{(1-x^2)f(x^2)=\dfrac1{\sqrt{1-x^2}}\text{，}}
+\BookHGap{2.15}
+\BookVRow{故}{f(x^2)=(1-x^2)^{-\frac32}\text{，}}
+\BookHGap{1.9}
+\BookNMathCentre{f(x)=(1-x)^{-\frac32}\text{．}}
+\BookHGap{2.5}
+故选 \BookNChoiceRef{ex-l08-001}{B}．
+\end{booksolution}
+\end{bookexample}
+\BookHGap{2.10}
+\begin{bookexample}{ex-l08-002}
+函数 \BookHM{f(x)=\begin{cases}\dfrac1{\sqrt{1+x^2}}\text{，}&x\le0\text{，}\\[.9mm](x+1)\cos x\text{，}&x>0\end{cases}} 的一个原函数为（\hspace{8mm}）．

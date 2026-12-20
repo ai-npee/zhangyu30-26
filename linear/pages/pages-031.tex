@@ -1,0 +1,67 @@
+% 原印31 = PDF物理39。从 BA 承印30，原刊图1-17；例1.10的后半续原印32。
+\LinCanvasBegin{227.4}
+\LTLine{0}{11.4}{而}
+\LTMath{78.4}{10.5}{\LinV B\LinV A=\LinMat{1&0\\-1&1}\LinMat{2&0\\0&1}=\LinMat{2&0\\-2&1}\text{，}}
+\LTLine{0}{21.0}{显然 \(\LinV A\LinV B\ne\LinV B\LinV A\)．}
+\LUCompPanel{36.20}{38.6}{s}{a}
+\LUCompPanel{83.65}{38.6}{s}{b}
+\LUCompPanel{36.20}{73.30}{s}{c}
+\LUCompPanel{83.65}{69.4}{s}{d}
+\LTCap{74.0}{91.65}{lin-b3-shear-comp}
+\LTText{0}{95.55}{151.95}{\hspace{6.65mm}\LTRoleName{总结}\bookwordspace{\bookrolefont
+ 矩阵中的运算，\(\LinV A\LinV B=\LinV B\LinV A\)不一定成立，这从变换的角度来看很容易理解．而中学代数中，\(ab=ba\)一定成立．}}
+\LTLine{6.65}{110.1}{若 \(\LinV A,\LinV B\)均为方阵，则\(|\LinV A\LinV B|=|\LinV A||\LinV B|\)的意义为}
+\node[anchor=west,inner sep=0pt] at (30.3,121.7){\(\displaystyle
+ \begin{aligned}
+ \text{复合变换之后的面积测度}\,|\LinV A\LinV B|
+   &=\LinV A\text{的面积值}\,|\LinV A|\times\LinV B\text{的面积值}\,|\LinV B|\\[1.18mm]
+   &=\LinV B\text{的面积值}\,|\LinV B|\times\LinV A\text{的面积值}\,|\LinV A|\\[1.18mm]
+   &=|\LinV B\LinV A|\text{．}
+ \end{aligned}\)};
+\LTLine{6.65}{136.9}{\LTEx{lin-b3-ex-110}\bookfittedline{125.9mm}{已知4阶行列式
+ \(\LUDetCols{\LUalpha 1,\LUalpha 2,\LUalpha 3,\LinV{\beta}}=a\)，
+ \(\LUDetCols{\LinV{\beta}+\LinV{\gamma},\LUalpha 2,\LUalpha 3,\LUalpha 1}=b\)，则
+ \(\LUDetCols{\LUalpha 2+\LUalpha 3,\LUalpha 1,\LUalpha 3,\LinV{\gamma}}=\underline{\hspace{10mm}}\)．}}
+\LUAnalysis{141.4}{此题为抽象型行列式（行列式中元素未知，仅仅把4个列用向量表示）．}
+\LTLine{6.65}{151.0}{{\bookrolefont 已知两个抽象型行列式的值，去求另一个抽象型行列式的值，属于抽象型行列式的基本问题．}}
+\LTLine{6.65}{157.2}{{\bookrolefont 现在寻找列与列之间的关系，显然，所求的行列式可以利用行列式的单列可拆性．}}
+\LUSolution{163.55}{应填 \(a+b\)．}
+\LTMathFit{78.0}{170.9}{121}{%
+ \LUDetCols{\LUalpha 2+\LUalpha 3,\LUalpha 1,\LUalpha 3,\LinV{\gamma}}=
+ \LUDetCols{\LUalpha 2,\LUalpha 1,\LUalpha 3,\LinV{\gamma}}+
+ \LVNextResultTerm{\LUDetCols{\LUalpha 3,\LUalpha 1,\LUalpha 3,\LinV{\gamma}}}\text{，}}
+\LTLine{147.5}{171.65}{\LUStarPair{lin-b3-abstract-starone}{lin-b3-abstract-starone-use}}
+\LTText{0}{176.2}{151.8}{同理，
+ \(\LUDetCols{\LinV{\beta}+\LinV{\gamma},\LUalpha 2,\LUalpha 3,\LUalpha 1}=
+ \LUDetCols{\LinV{\beta},\LUalpha 2,\LUalpha 3,\LUalpha 1}+
+ \LUDetCols{\LinV{\gamma},\LUalpha 2,\LUalpha 3,\LUalpha 1}=b\)，
+ 其中\(\LUDetCols{\LinV{\beta},\LUalpha 2,\LUalpha 3,\LUalpha 1}\)与题干中
+ \(\LUDetCols{\LUalpha 1,\LUalpha 2,\LUalpha 3,\LinV{\beta}}\)的顺序不同，但可通过行列式性质把列互换．}
+\LTLine{6.65}{196.5}{对于
+ \(\LUDetCols{\LinV{\beta},\LUalpha 2,\LUalpha 3,\LUalpha 1}=
+ -\LUDetCols{\LUalpha 1,\LUalpha 2,\LUalpha 3,\LinV{\beta}}=-a\)，故有
+ \(b=-a+\LUDetCols{\LinV{\gamma},\LUalpha 2,\LUalpha 3,\LUalpha 1}\)，即}
+\LTPen{21.1}{189.4}{互换}
+\draw[LinR3Pen,line width=.145mm,{Stealth[length=1.05mm]}-{Stealth[length=1.05mm]}]
+ (16.5,194.35)to[bend left=25](31.95,194.55);
+\LTMath{72.65}{204.75}{\LUDetCols{\LinV{\gamma},\LUalpha 2,\LUalpha 3,\LUalpha 1}=a+b\text{．}}
+\LTLine{145.2}{205.1}{\LinAt{lin-b3-abstract-startwo}\LinGo{lin-b3-abstract-startwo-use}{\textbf{(**)}}}
+\LTLine{6.65}{211.7}{对\LUStarPair{lin-b3-abstract-starone-use}{lin-b3-abstract-starone}式等号右边第一个式子作列变换，}
+\LTMathFit{71.05}{219.05}{111.8}{%
+ \LUDetCols{\LUalpha 2,\LUalpha 1,\LUalpha 3,\LinV{\gamma}}=
+ -\LUDetCols{\LinV{\gamma},\LUalpha 1,\LUalpha 3,\LUalpha 2}
+ =\LUDetCols{\LinV{\gamma},\LUalpha 2,\LUalpha 3,\LUalpha 1}\text{．}}
+\LTPen{43.0}{225.55}{互换}
+\LTPen{52.6}{225.55}{加一个负号}
+\LTPen{73.1}{225.55}{互换}
+\LTPen{84.5}{225.55}{变换2次，负负得正}
+\draw[LinR3Pen,line width=.145mm,{Stealth[length=1.05mm]}-{Stealth[length=1.05mm]}]
+ (37.6,221.3)to[bend right=22](54.1,221.5) (69.2,221.4)to[bend right=24](80.8,221.45);
+\LTArrow{60.0,224.85}{60.0,220.45}
+\LTArrow{84.12,224.70}{84.12,220.43}
+\LinBlueArrow(112.2,219.15)--(135.0,219.15);
+\LTPen{114.0}{215.65}{结合\LinAt{lin-b3-abstract-startwo-use}\LinGoInk{LinR3Pen}{lin-b3-abstract-startwo}{(**)}式}
+\LTPen{136.0}{217.15}{\(=a+b\)}
+\LinCanvasEnd
+% 原印32首句继续解释 (*) 右边第二个行列式为0；本批不搬来重复它。
+

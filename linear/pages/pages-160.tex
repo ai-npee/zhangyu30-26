@@ -1,0 +1,34 @@
+% Printed 160, physical 168. End 5.16; Example 5.17's parameter and power decomposition, result continues in 161.
+\LinCanvasBegin{226}
+\LTMath{56.97}{10.43}{=\BS P\BSixteenDiagThree{-2}{-2}{-2}\BS P^{-1}=-2\BFourteenEW\text{．}}
+\LTLine{6.65}{29.01}{\BFQuestion{b16-ex517}已知 \(\displaystyle\BS A=\LinMat{2&a&1\\0&3&0\\3&-6&0}\) 能相似于对角矩阵．}
+\LTLine{6.65}{42.06}{\BElevenPartMark{q}{b16-ex517}{1}求 \(a\) 的值；}
+\LTLine{6.65}{49.07}{\BElevenPartMark{q}{b16-ex517}{2}求 \(\BS A^{100}\)．}
+\LTLine{6.65}{62.32}{\BFAnswer{b16-ex517}\BElevenPartMark{a}{b16-ex517}{1}因
+ \(\displaystyle\BS A=\LinMat{2&a&1\\0&3&0\\3&-6&0}\) 的特征方程为}
+\LTMathFit{74.47}{81.19}{139.45}{|\lambda\BFourteenEW-\BS A|=
+ \LinDet{\lambda-2&-a&-1\\0&\lambda-3&0\\-3&6&\lambda}
+ =(\lambda-3)(\lambda^2-2\lambda-3)=(\lambda-3)^2(\lambda+1)=0\text{，}}
+\LTLine{0}{94.66}{故有特征值 \(\lambda_1=\lambda_2=3,\ \lambda_3=-1\)．}
+\BFRichline{6.65}{102.54}{145.35}{已知 \(\BS A\) 能相似于对角矩阵，故当 \(\lambda=3\)（二重根）时，
+ 应有 \(r(3\BFourteenEW-\BS A)=1\)．又}
+\LTMath{74.76}{115.54}{3\BFourteenEW-\BS A=\LinMat{1&-a&-1\\0&0&0\\-3&6&3}
+ \hspace{7.96mm}\longrightarrow\LinMat{1&-a&-1\\0&0&0\\0&6-3a&0}\text{，}}
+\LTPen{75.35}{112.69}{3倍\\[.45mm]加至}
+\LinBlueArrow(72.36,110.84)..controls(73.70,112.60)and(73.85,118.64)..(72.29,121.07);
+\LTLine{0}{128.70}{所以 \(6-3a=0\)，即 \(a=2\)．}
+\BFRichline{6.65}{136.40}{145.35}{\BElevenPartMark{a}{b16-ex517}{2}当
+ \(\lambda_1=\lambda_2=3\) 时，\((3\BFourteenEW-\BS A)\BS x=\BNZeroVec\) 的同解方程为
+ \(x_1-2x_2-x_3=0\)，解得线性无关的特征向量}
+\LTMath{74.37}{145.52}{\BElevenXi1=[1,0,1]^{\mathrm T},\quad\BElevenXi2=[2,1,0]^{\mathrm T}\text{；}}
+\LTLine{6.65}{158.66}{当 \(\lambda_3=-1\) 时，}
+\LTMath{75.18}{158.71}{(-\BFourteenEW-\BS A)\BS x=
+ \LinMat{-3&-2&-1\\0&-4&0\\-3&6&-1}\LinMat{x_1\\x_2\\x_3}=\BNZeroVec\text{，}}
+\LTLine{0}{172.22}{解得线性无关的特征向量 \(\BElevenXi3=[1,0,-3]^{\mathrm T}\)．}
+\BFRichline{6.65}{185.66}{145.35}{于是有可逆矩阵 \(\BS P=[\BElevenXi1,\BElevenXi2,\BElevenXi3]\)，
+ 使得 \(\displaystyle\BS P^{-1}\BS A\BS P=\BSixteenLambda=\BSixteenDiagThree{3}{3}{-1}\)，
+ 则 \(\BS A=\BS P\BSixteenLambda\BS P^{-1}\)，故}
+\LTMathFit{77.41}{205.37}{132.09}{\BS A^{100}=\BS P\BSixteenLambda^{100}\BS P^{-1}
+ =\LinMat{1&2&1\\0&1&0\\1&0&-3}\BSixteenDiagThree{3^{100}}{3^{100}}{(-1)^{100}}\frac14
+ \LinMat{3&-6&1\\0&4&0\\1&-2&-1}}
+\LinCanvasEnd

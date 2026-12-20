@@ -1,0 +1,61 @@
+% Original variance and standard deviation concept, handwritten derivations, and the proof panel.
+\bookbody{9.55}{21.55}
+\bookconcept{l4var}{随机变量的方差、标准差}
+\probAside{\probAt{85.3mm}{20.95mm}{\shortstack[l]{现有$A,B$两名射击运动员，打靶环数平均水平都为$9.6$，\\
+ 那要选择哪名运动员参加比赛呢？由此，需要引入一个\\
+ 衡量数据波动情况的特征量——方差}}
+ \tikz[remember picture,overlay]{\draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}]
+ ([xshift=68.05mm,yshift=-28.5mm]current page.north west)
+ to[out=-28,in=194]([xshift=84.0mm,yshift=-28.4mm]current page.north west);}}
+\vspace{.45mm}\probresetsteps
+\par\probBTenMapStep{l4varc}{概念}．
+\par 设$X$是随机变量，如果$E[(X-EX)^2]$存在，则称$E[(X-EX)^2]$为$X$的\bookterm{方差}，记为$DX$，即
+\vspace{.9mm}
+\probDisplay{\hspace{-21.6mm}\text{\probheadstars{1}}\probboxed{l4vardefeq}{DX=E[(X-EX)^2]=E(X^2)-(EX)^2},}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=.12mm,align=left]at([xshift=2.65mm,yshift=-3.8mm]l4vardefeq.north east)
+ {\bookannotation{\shortstack[l]{$DX=E[(X-EX)^2]=E[X^2-2X\cdot EX+(EX)^2]$\\[.85mm]
+  $\quad=E(X^2)-2EX\cdot EX+(EX)^2$\\[.85mm]$\quad=E(X^2)-(EX)^2$}}};}}
+\vspace{6.4mm}
+\par\noindent 称$\sqrt{DX}$为$X$的标准差或均方差，记为$\sigma(X)$，称随机变量
+ \bookwordmark{variancecenterx}{$\displaystyle X^*=\frac{X-EX}{\sqrt{DX}}$为$X$的标准化随机变量}，此时
+\par\noindent $EX^*=0,\ DX^*=1$．
+\probAside{\probAt{106.85mm}{75.95mm}{\shortstack[l]{\hspace{15.5mm}去中心化，以二维为例\\[1.05mm]
+  $\displaystyle DX^*=D\left(\frac{X-EX}{\sqrt{DX}}\right)=\frac1{DX}D(X-EX)$\\[1.15mm]
+  $\qquad\displaystyle=\frac{DX-0}{DX}=1$}}
+ \tikz[remember picture,overlay]{\draw[annotblue,line width=.44pt,-{Straight Barb[length=.87mm]}]
+  ([xshift=1.0mm]variancecenterx.south)--++(0,-1.42mm);}}
+\probBlueArt{66.2mm}{74.25mm}{pages/figures/p103-center-diagram}
+\vspace{14.75mm}
+\par 最早研究波动情况时，采用的是$|X-EX|$，但由于绝对值不方便计算，因此选择平方这种计算方法．
+\vspace{1.35mm}
+\par\probBTenMapStep{l4varp}{性质}．\probresetcues
+\par\probcue[l4varnonneg]$DX\geqslant0$，$\bookwordanchor{vardoesnonneg}{$E(X^2)=DX+(EX)^2\geqslant(EX)^2$}$．
+\probAside{\booklinkaside{vardoesnonneg.north east}{12.1mm}{1.65mm}{18}
+ {\shortstack[l]{$DX=E[(X-EX)^2]$\\[1.0mm]$\qquad=E(X^2)-(EX)^2\geqslant0$}}}
+\vspace{1.65mm}
+\par\probcue[l4varconst]$Dc=0$（$c$为常数）．
+\par $DX=0\Leftrightarrow X$几乎处处为某个常数$a$，即$P\{X=a\}=1$．
+\par\probcue[l4varscale]$D(aX+b)=\bookwordmark{vardscaling}{$a^2DX$}$．
+\probAside{\booklinkaside{vardscaling.south}{11.4mm}{-.35mm}{-25}{注意这里是$a^2$}}
+\vspace{.65mm}
+\par\probcue[l4varcov]$D(X\pm Y)=DX+DY\pm2\operatorname{Cov}(X,Y)$，
+ $\displaystyle D\left(\sum_{i=1}^n a_iX_i\right)=\sum_{i=1}^n a_i^2DX_i+
+ 2\sum_{1\leqslant i<j\leqslant n} a_i a_j\bookwordmark{varpairwise}{$\operatorname{Cov}(X_i,X_j)$}$．
+\probAside{\booklinkaside{varpairwise.south}{1.7mm}{-5.05mm}{-12}{\shortstack[l]{\probStars 每两个随机变量之间\\都要求协方差}}}
+\vspace{3.15mm}
+\par\probcue[l4varindep]如果$X$与$Y$相互独立，则
+\probDisplay{D(aX+bY)=a^2DX+b^2DY,}
+\probDisplay{D(XY)=DXDY+DX(EY)^2+DY(EX)^2\geqslant DXDY\text{．}}
+\begin{booknote}[before skip=5.4mm,after skip=0pt,top=2.8mm,bottom=3.03mm]
+ \bookbody{9.53}{20.55}\bookterm{证}\enspace 因为$X,\ Y$相互独立，故$X^2,\ Y^2$也相互独立，即有
+ \probDisplay{E(XY)=EXEY,}
+ \probDisplay{E(X^2Y^2)=E(X^2)E(Y^2),}
+ \probDisplay{\begin{aligned}[t]
+ D(XY)&=E(X^2Y^2)-[E(XY)]^2=E(X^2)E(Y^2)-(EX)^2(EY)^2\\[2.9mm]
+ &=[DX+(EX)^2][DY+(EY)^2]-(EX)^2(EY)^2\\[2.9mm]
+ &=DXDY+(EX)^2DY+(EY)^2DX\text{．}
+ \end{aligned}}
+ \vspace{1.15mm}
+ \par 又$(EX)^2DY+(EY)^2DX\geqslant0$，所以$D(XY)\geqslant DXDY$．
+\end{booknote}

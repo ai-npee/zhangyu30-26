@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=-1.0mm]
+ \path[use as bounding box](-1,-4)rectangle(49,9.9);
+ \foreach \a/\len/\name in {0/8.35/2,33/4.7/1}{
+  \begin{scope}[shift={(\a,0)}]
+  \coordinate (x)at(0,0);\coordinate (y)at(60:\len);\coordinate (v)at(34:\len);
+  \draw[zzdraw](x)--(y)--(v)--cycle;
+  \draw[zzdraw]([shift={(-30:1.04)}]y)--++(150:.71)--++(240:.79);
+  \node[zzlabel,anchor=west](a)at(\len,7.7){$r_\name(\theta)\cdot\mathrm d\theta$};
+  \node[zzlabel,anchor=west](b)at(\len,-1.35){$r_\name(\theta)$};
+  \draw[zzaxis](y)to[out=28,in=158](a.west);
+  \draw[zzaxis]($(x)!.48!(v)$)to[out=-62,in=174](b.west);
+  \end{scope}
+ }
+\end{tikzpicture}

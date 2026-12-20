@@ -1,0 +1,48 @@
+% Original printed 257; inverse-function regions and damped-sine vector figures.
+\BookUTop{257}{19.35}{-1.15}
+\begin{bookexample}{ex-l08-004}
+设可导函数 \(y=f(x)\) 在 \([0,+\infty)\) 上的值域是 \([0,+\infty)\)，\(f(0)=0,\ f'(x)>0,\)
+ \BookNRect{u257Inverse}{\(x=\varphi(y)\)} 是 \(y=f(x)\) 的反函数．记 \(I=\BookUI 0a{f(x)}x+\BookUI 0b{\varphi(y)}y\)，
+ 常数 \(a,b>0\)，当 \(a<\varphi(b)\) 时，则 \BookUBlank ．%
+ \BookUCallout{u257Inverse.south}{-.32}{-11.1}{north east}{north east}{270}{90}{%
+ \begin{tabular}{@{}l@{}}\(y=f(x)\) 和 \(x=\varphi(y)\) 是同一条曲\\线，与 \(y=f^{-1}(x)\) 关于 \(y=x\) 对称\end{tabular}}\par
+\BookUChoiceGrid{ex-l08-004}{\(I>ab\)}{\(I<ab\)}{\(I=ab\)}{\(I\) 与 \(ab\) 的大小关系不确定}
+\begin{booksolution}
+应选\BookUSelect{ex-l08-004}{A}．\par
+由题设易知，\(f(x)\) 是过原点且在 \([0,+\infty)\) 上单调递增的函数．已知 \(x=\varphi(y)\) 是 \(y=f(x)\) 的反函数，则 \(x=\varphi(y)\) 与 \(y=f(x)\) 在同一坐标系下共线，如\BookUFigureMention{fig-l08-003}{8-3}所示．\par
+\vspace{1.10mm}
+\BookUFigure{fig-l08-003}{\input{art/fig-l08-003}}
+\vspace{1.15mm}
+\BookUPrompt{\hspace{2em}由\BookUFigureReturn{fig-l08-003}{8-3}可知，}{I=\BookUI 0a{f(x)}x+\BookUI 0b{\varphi(y)}y}
+\BookUMath{\phantom{I{}}=S_1+S_2+S_3>S_1+S_2=ab,}
+\noindent 故 \(I>ab\)．因此选\BookUSelect{ex-l08-004}{A}．\par
+\end{booksolution}
+\end{bookexample}
+
+\BookUPace{18.8}
+\begin{bookexample}{ex-l08-005}
+\(y=\mathrm e^{-x}\sin x\) 在 \([0,+\infty)\) 上与 \(x\) 轴所围平面区域的面积写成如下表达式：\par
+\BookUItems
+\BookUMath{\text{\BookUItem{ex-l08-005-form-1}}\BookUI0{+\infty}{\mathrm e^{-x}|\sin x|}x\ ;
+\quad\text{\BookUItem{ex-l08-005-form-2}}\left|\BookUI0{+\infty}{\mathrm e^{-x}\sin x}x\right|\ ;
+\quad\text{\BookUItem{ex-l08-005-form-3}}\lim_{n\to\infty}\sum_{k=0}^n
+ \left|\BookUI{k\pi}{(k+1)\pi}{\mathrm e^{-x}\sin x}x\right|\text{．}}
+其中正确表达式的个数是 \BookUBlank ．
+\BookUChoiceFour{ex-l08-005}{0}{1}{2}{3}
+\begin{booksolution}
+应选\BookUSelect{ex-l08-005}{C}．\par
+\noindent\BookIAlignedRow[\parindent]{由“\BookURef{section-l08-def}{二}、\BookURef{minor-l08-def-definition}{1.}\BookURef{part-l08-def-geometric}{(2)}”定积分的几何意义，因 \(y=\mathrm e^{-x}\sin x\) 在 \([0,+\infty)\) 上既有正值，也有负值，故 \(\BookUI0{+\infty}{\mathrm e^{-x}\sin x}x\)}\par
+\noindent\begin{minipage}[t]{.750\linewidth}
+\noindent\BookIAlignedRow{表示其在 \(x\) 轴上方所围图形的面积减去其在 \(x\) 轴下方所围图形的面积，如\BookUFigureMention{fig-l08-004}{8-4}}\\
+所示．\(\left|\BookUI0{+\infty}{\mathrm e^{-x}\sin x}x\right|\) 表示面积差的绝对值，不符合题意，排除\BookUItemRef{ex-l08-005-form-2}{2}．\par
+\vspace{1.1mm}
+\noindent\BookIAlignedRow[\parindent]{而 \(\BookUI0{+\infty}{\mathrm e^{-x}|\sin x|}x=\BookUI0{+\infty}{|\mathrm e^{-x}\sin x|}x\)，表示 \(|\mathrm e^{-x}\sin x|\) 在 \([0,+\infty)\) 上与 \(x\) 轴所围图}\\
+形的面积，如\BookUFigureMention{fig-l08-005}{8-5}所示，符合题意，故\BookUItemRef{ex-l08-005-form-1}{1}正确．\par
+\vspace{.8mm}
+\noindent\BookIAlignedRow[\parindent]{对于\BookUItemRef{ex-l08-005-form-3}{3}，\(\left|\BookUI{k\pi}{(k+1)\pi}{\mathrm e^{-x}\sin x}x\right|\) 表示在 \([k\pi,(k+1)\pi]\) 上 \(\mathrm e^{-x}\sin x\) 与 \(x\) 轴所围图形的面}\\
+ \BookIAlignedRow{积，故 \(\displaystyle\lim_{n\to\infty}\sum_{k=0}^n\left|\BookUI{k\pi}{(k+1)\pi}{\mathrm e^{-x}\sin x}x\right|\) 亦符合题意，故\BookUItemRef{ex-l08-005-form-3}{3}正确．所以正确的表达式有 \(2\) 个．}
+\end{minipage}\hfill\BookUMark{u257Side}{}%
+\BookUInsetFigure{u257Side}{.0}{2.0}{north east}{\BookUFixedFig{fig-l08-004}{\BookUDampedPlot{0}}{1.0}}%
+\BookUInsetFigure{u257Side}{.0}{-26.6}{north east}{\BookUFixedFig{fig-l08-005}{\BookUDampedPlot{1}}{1.0}}\par
+\end{booksolution}
+\end{bookexample}

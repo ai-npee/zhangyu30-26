@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style=abinklabel]
+ \path[use as bounding box](0,-8)rectangle(54.75,8.15);
+ \node[anchor=west]at(0,0){复合结构图};
+ \begin{scope}[shift={(26,0)}]
+  \BookAEChainGraph{\(z\)}{\(\mathrm e^x\sin y\)}{\(x^2+y^2\)}{\(x\)}{\(y\)}{abblue}
+  \node at(8.4,7.1){\(1\)};\node at(8.4,-7.0){\(2\)};
+ \end{scope}
+\end{tikzpicture}
+

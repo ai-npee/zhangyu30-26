@@ -1,0 +1,64 @@
+% 核心计算原印 28，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{28}{17.3}{3.10}
+ \BookBJSet{故}{\BookBJDen{x\BookBJrootax}
+ =\BookBJVar{\frac1{\frac{t^2-b}{a}\cdot t}\cdot\frac{2t}a}t=\BookBJVar{\frac2{t^2-b}}t\text{．}}
+ \BookBJGap{4.82}
+ \indent\BookBGK{case-opt-integral-g02-003-1}\BookCirc{1}当 \(b>0\) 时，
+ \BookBJM{\BookBJVar{\frac2{t^2-b}}t=2\BookBJVar{\frac1{t^2-(\sqrt b)^2}}t
+ =\frac1{\sqrt b}\ln\BookBJAbs{\frac{t-\sqrt b}{t+\sqrt b}}+C}．\par
+ \BookBJGap{3.62}
+ \indent 将 \(t=\BookBJrootax\) 代入上式，得
+ \BookBJM{\BookBJDen{x\BookBJrootax}=\frac1{\sqrt b}\ln\BookBJAbs{\frac{\BookBJrootax-\sqrt b}{\BookBJrootax+\sqrt b}}+C}．\par
+ \BookBJGap{4.27}
+ \indent\BookBGK{case-opt-integral-g02-003-2}\BookCirc{2}当 \(b<0\) 时，
+ \BookBJM{\BookBJVar{\frac2{t^2-b}}t=2\BookBJVar{\frac1{t^2+(\sqrt{-b})^2}}t
+ =\frac2{\sqrt{-b}}\arctan\frac{t}{\sqrt{-b}}+C}．\par
+ \BookBJGap{3.62}
+ \indent 将 \(t=\BookBJrootax\) 代入上式，得
+ \BookBJM{\BookBJDen{x\BookBJrootax}=\frac2{\sqrt{-b}}\arctan\sqrt{\frac{ax+b}{-b}}+C}．\par
+ \BookBJGap{3.32}
+ \indent 综上，得\par
+ \BookBJGap{2.32}
+ \BookBJD{\BookNMark{bj671-cases}{\(\displaystyle\BookBJDen{x\BookBJrootax}=\left\{\begin{aligned}
+ &\frac1{\sqrt b}\ln\BookBJAbs{\frac{\BookBJrootax-\sqrt b}{\BookBJrootax+\sqrt b}}+C,&&b>0,\\[5.7pt]
+ &\frac2{\sqrt{-b}}\arctan\sqrt{\frac{ax+b}{-b}}+C,&&b<0\text{．}
+ \end{aligned}\right.\)}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.62}
+\begin{bookBJIntegralAnswer}{004}
+ \BookBJLead{\BookBJInt{\frac{\BookBJrootax}{x^2}}
+ =-\BookBJVar{\BookBJrootax}{\left(\frac1x\right)}
+ =-\frac{\BookBJrootax}{x}+\BookBJVar{\frac1x}{(\BookBJrootax)}}
+ \BookBJGap{2.81}
+ \BookBJCarry[36.8mm]{=-\frac{\BookBJrootax}{x}
+ +\BookBJInt{\frac1x\cdot(ax+b)^{-\frac12}\cdot\frac a2}
+ =-\frac{\BookBJrootax}{x}+\frac a2
+ \BookNMark{bj671-int}{\BookBGJ{integral-opt-solve-g02-003}{\(\displaystyle
+ \textcolor{bookline}{\underline{\textcolor{black}{\BookBJDen{x\BookBJrootax}}}}\)}}\text{．}}
+ \BookBJArc{bj671-int}{bj671-cases}
+\end{bookBJIntegralAnswer}
+\BookBJGap{3.67}
+\begin{bookBJIntegralAnswer}{005}
+ \BookBJLead{\BookBJInt{\frac{x}{\BookBJrootm}}=\frac12\BookBJFVar{(x^2-a^2)}{\BookBJrootm}
+ =\frac12\cdot2(x^2-a^2)^{\frac12}+C=\BookBJrootm+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{3.42}
+\begin{bookBJIntegralAnswer}{006}
+ \BookBJLead{\BookBJInt{\frac{x}{\sqrt{(x^2-a^2)^3}}}
+ =\frac12\BookBJFVar{(x^2-a^2)}{\sqrt{(x^2-a^2)^3}}
+ =\frac12\cdot(-2)\cdot(x^2-a^2)^{-\frac12}+C=-\frac1{\BookBJrootm}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{3.42}
+\begin{bookBJIntegralAnswer}{007}
+ \BookBJLead{\BookBJInt{\frac{x^2}{\BookBJrootm}}
+ =\BookBJInt{\frac{x^2-a^2+a^2}{\BookBJrootm}}=\BookBJInt{\BookBJrootm}+a^2\BookBJDen{\BookBJrootm}\text{，}}
+ \BookBJGap{3.52}
+ \BookBJEqn{g02-007}{1}{43mm}{\BookBJInt{\BookBJrootm}
+ =\frac x2\cdot\BookBJrootm-\frac{a^2}{2}\ln\BookBJAbs{x+\BookBJrootm}+C_1\text{，}}
+ \BookBJGap{3.22}
+ \BookBJEqn{g02-007}{2}{46mm}{a^2\BookBJDen{\BookBJrootm}=a^2\ln\BookBJAbs{x+\BookBJrootm}+C_2\text{，}}
+ \BookBJGap{3.07}
+ \noindent 由\BookBJEqnRef{g02-007}{1}+\BookBJEqnRef{g02-007}{2}得\par
+\BookBJCenter{\BookBJInt{\frac{x^2}{\BookBJrootm}}
+ =\frac{x}{2}\BookBJrootm+\frac{a^2}{2}\ln\BookBJAbs{x+\BookBJrootm}+C\text{．}}
+\end{bookBJIntegralAnswer}

@@ -1,0 +1,52 @@
+% Printed 76, physical 84. 2.5 proof continues. Answers 2.6--2.8.
+\LinCanvasBegin{226}
+\LTLine{33.50}{20.62}{\(\BS A=\)}
+\LTMathFit{83.10}{20.25}{130.0}{ \BFTightMat{be-twofiveA}{4.90}{a\&b\&b\\b\&a\&b\\b\&b\&a\\}{}
+ \to \BFTightMat{be-twofiveB}{4.90}{a\&b\&b\\b-a\&a-b\&0\\b-a\&0\&a-b\\}{}
+ \to \LinMat{a+2b&b&b\\0&a-b&0\\0&0&a-b}\text{．}}
+\LTPen{21.30}{15.85}{\((-1)\)倍加至}
+\LinBlueArrow(39.48,14.24)..controls(29.85,11.35)and(20.31,12.29)..(20.01,14.86)
+ ..controls(19.17,18.31)and(26.88,19.53)..(31.13,20.66)
+ ..controls(35.00,22.33)and(38.80,22.67)..(40.36,20.19);
+\LTPen{19.12}{21.66}{\((-1)\)倍加至}
+\LinBlueArrow(39.45,13.34)..controls(26.10,9.09)and(16.76,9.20)..(16.13,15.70)
+ ..controls(15.22,27.81)and(23.48,27.90)..(40.36,25.58);
+\LTPen{65.26}{4.31}{1倍加至}
+\LinBlueArrow(83.05,12.71)..controls(82.71,4.96)and(64.39,5.32)..(63.58,12.55);
+\LTPen{63.00}{9.05}{1倍加至}
+\LinBlueArrow(74.46,14.62)..controls(73.91,10.84)and(66.48,10.85)..(64.33,13.41);
+\LTLine{6.65}{33.54}{\(r(\BS A)=2\Leftrightarrow a\ne b\) 且 \(a=-2b\)，因 \(b\ne0\)，故 \(a=-2b(a\ne0)\)．}
+
+\LTLine{6.65}{41.26}{\BEAnswer{6}{(A)}由 \(\BS A\BS B=\BSZero\)，得 \(r(\BS A)+r(\BS B)\le3\)，\(\BS B\) 是非零矩阵，故 \(r(\BS B)\ge1\)．}
+\LTMathFit{82.60}{59.88}{130}{\BS A=
+ \BFTightMat{be-twosixA}{4.92}{1\&2\&t\\3\&t\&18\\2\&4\&2t\\1\&8-t\&4t-18\\}{}
+ \to\BFTightMat{be-twosixB}{4.92}{1\&2\&t\\0\&t-6\&18-3t\\0\&0\&0\\0\&6-t\&3t-18\\}{}
+ \to\LinMat{1&2&t\\0&t-6&18-3t\\0&0&0\\0&0&0}\text{．}}
+\LTPen{28.90}{50.27}{\((-3)\)倍\\[.35mm]加至}
+\LinBlueArrow(42.90,50.60)..controls(39.29,50.00)and(38.68,55.83)..(42.35,57.15);
+\LTPen{22.55}{62.33}{\((-2)\)倍\\[.35mm]加至}
+\LinBlueArrow(42.68,50.54)..controls(27.80,46.10)and(22.20,56.27)..(26.43,59.61)
+ ..controls(29.61,61.58)and(36.71,61.41)..(42.89,62.32);
+\LTPen{6.65}{53.51}{\((-1)\)倍\\[.35mm]加至}
+\LinBlueArrow(42.53,50.00)..controls(10.48,35.90)and(11.01,79.27)..(42.34,68.61);
+\LTPen{94.44}{70.37}{1倍加至}
+\LinBlueArrow(98.88,57.12)..controls(102.21,62.44)and(102.53,66.73)..(98.94,68.16);
+\LTLine{6.65}{75.27}{当 \(t\ne6\) 时，\(r(\BS A)=2\)，则 \(r(\BS B)=1\)，故 (A) 成立，(C) 不成立；}
+\LTLine{6.65}{82.61}{当 \(t=6\) 时，\(r(\BS A)=1\)，则 \(r(\BS B)=1\) 或 \(r(\BS B)=2\)，故 (B)，(D) 不成立．}
+
+\LTLine{6.65}{95.71}{\BEAnswer{7}{\(\displaystyle(-6)^{n-1}\BEAseven\)}}
+\LTMath{73.24}{114.67}{\BS A=\BEAseven=\LinMat{1\\-2\\3}[1,2,-1]\BookTransformEquals<6.35mm>{记}\BS\alpha\BSTr{\BS\beta}\text{，}}
+\LTLine{0}{127.83}{则}
+\LTMathFit{73.17}{127.50}{144.8}{\BS A^n=(\BS\alpha\BSTr{\BS\beta})^n
+ =(\BS\alpha\BSTr{\BS\beta})(\BS\alpha\BSTr{\BS\beta})\cdots(\BS\alpha\BSTr{\BS\beta})
+ =\BS\alpha(\BSTr{\BS\beta}\BS\alpha)\cdots(\BSTr{\BS\beta}\BS\alpha)\BSTr{\BS\beta}
+ =(\BSTr{\BS\beta}\BS\alpha)^{n-1}\BS\alpha\BSTr{\BS\beta}\text{，}}
+\LTLine{0}{140.78}{其中 \(\displaystyle\BSTr{\BS\beta}\BS\alpha=[1,2,-1]\LinMat{1\\-2\\3}=-6\)，
+ 故 \(\displaystyle\BS A^n=(-6)^{n-1}\BEAseven\)．}
+
+\LTLine{6.65}{170.21}{\BEAnswer{8}{\(\displaystyle\BEEightPower{\BECaseSquare{be-case-a}{1\&0\&-1\\0\&2\&0\\-1\&0\&1\\}}{\BECaseSquare{be-case-b}{0\&1\&0\\1\&0\&-1\\0\&-1\&0\\}}\)}因为}
+\LTMath{73.60}{195.01}{\BS A^2=\BS A\BS A=\BEAeight\BEAeight=\BEDEight\text{，}}
+\LTMath{73.60}{213.50}{\BS A^3=\BS A^2\BS A=\BEDEight\BEAeight
+ =\LinMat{0&2&0\\2&0&-2\\0&-2&0}=2\BS A\text{，}}
+\LTMath{73.58}{227.91}{\BS A^4=\BS A^3\BS A=2\BS A\BS A=2\BS A^2\text{，}}
+\LinCanvasEnd

@@ -1,0 +1,53 @@
+% Complete Example 2.17, retaining the two visible blocks "analysis" and "solution".
+\bookbody{9.61}{21.7}
+\begin{booksolution}$Y$的分布函数为$F_Y(y)=P\{Y\leqslant y\}=P\{X^2\leqslant y\}$．
+\probBlueArt{131.8mm}{24.2mm}{pages/figures/p051-square-cases}
+\probresetcues
+\par\probPairedCue{sqrtcase1}{sqrtgraph1}当$y<0$时，$F_Y(y)=0$；
+\par\probPairedCue{sqrtcase2}{sqrtgraph2}当$0\leqslant y<1$时，
+\par\noindent\hspace*{17.8mm}$\displaystyle
+ F_Y(y)=P\{-\sqrt y\leqslant X\leqslant\sqrt y\}=\bookwordanchor{firstdensi}{$P\{-\sqrt y\leqslant X<0\}$}+P\{0\leqslant X\leqslant\sqrt y\}$
+\par\noindent\hspace*{25.3mm}$\displaystyle
+ =\frac12\sqrt y+\frac14\sqrt y=\frac34\sqrt y$；
+\probAside{\tikz[remember picture,overlay,baseline]{
+ \node[anchor=west,inner sep=0pt](firstdensiexpansion)
+  at([xshift=-10.5mm,yshift=-10.9mm]firstdensi.south)
+  {\bookannotation{$\displaystyle\int_{-\sqrt y}^0\frac12\,\mathrm dx+\int_0^{\sqrt y}\frac14\,\mathrm dx$}};
+ \draw[annotblue,line width=.45pt,-{Straight Barb[length=.95mm]}]
+  ([xshift=1.15mm,yshift=-.35mm]firstdensi.south)
+  to[bend right=11]([xshift=8.75mm,yshift=.28mm]firstdensiexpansion.north west);
+ }}
+\vspace{4.1mm}
+\par\probPairedCue{sqrtcase3}{sqrtgraph3}当$1\leqslant y<4$时，
+\par\noindent\hspace*{12.5mm}$\displaystyle
+ F_Y(y)=\bookwordanchor{seconddensi}{$P\{-1\leqslant X<0\}$}+P\{0\leqslant X\leqslant\sqrt y\}=\frac12+\frac14\sqrt y\text{；}$
+\probAside{\booklinkaside{seconddensi.south}{10mm}{-6.6mm}{-20}
+ {$\displaystyle\int_{-1}^{0}\frac12\,\mathrm dx+\int_0^{\sqrt y}\frac14\,\mathrm dx$}}
+\vspace{4.2mm}
+\par\probPairedCue{sqrtcase4}{sqrtgraph4}当$y\geqslant4$时，$F_Y(y)=1$．
+\vspace{4.0mm}
+\probEqPrefix{\hspace{2em}所以$Y$的分布函数为}{\hspace{-6.5mm}F_Y(y)=\begin{probcompactcases}
+ 0,&y<0,\\[.9mm]\dfrac34\sqrt y,&0\leqslant y<1,\\[1.05mm]\dfrac12+\dfrac{\sqrt y}{4},&1\leqslant y<4,\\[1.0mm]
+ 1,&y\geqslant4.\end{probcompactcases}}
+\vspace{2.55mm}
+\par 故$Y$的概率密度为
+\vspace{3.3mm}
+\probDisplay{f_Y(y)=\begin{probcompactcases}
+ \dfrac3{8\sqrt y},&0<y<1,\\[1.0mm]\dfrac1{8\sqrt y},&1<y<4,\\[.85mm]0,&\text{其他}.\end{probcompactcases}}
+\end{booksolution}
+\end{bookexample}
+\vspace{12.4mm}
+\phantomsection\label{practice-two}\pdfbookmark[1]{基础习题精练}{prob-practice-2}
+\probRuleBand{\probpracticeicon}{10.8}{基础习题精练}
+\vspace{7.7mm}
+\probPracticeTab{problems-two}{2}{习题}
+\vspace{6.4mm}
+\begin{probexercise}
+已知$F(x)$是分布函数，下列函数中：\probresetcues
+\par\probPairedCue{q21one}{a21one}$aF(x)(a>0,\ a\ne1)$；\enspace
+ \probPairedCue{q21two}{a21two}$F(x)+F(-x)$；\enspace
+ \probPairedCue{q21three}{a21three}$F(x)-F(-x)$；\enspace
+ \probPairedCue{q21four}{a21four}$F(x)\cdot F(-x)$．
+\par 不能作为分布函数的个数是\probblankchoice．
+\bookchoices[mode=four]{$1$}{$2$}{$3$}{$4$}
+\end{probexercise}

@@ -1,0 +1,59 @@
+% Source page: pages-283.
+\BookXTop{283}{17.1}{-.35}{16.95}
+\BookHGap{16.35}
+\begin{booksolution}
+设 \BookNMark{x283sin}{\(x=a\sin t\)}，则 \(\BookXD x=a\cos t\BookXD t\)，
+ \BookNMark{x283asin}{\(t=\arcsin\dfrac xa\)}，所以%
+\BookNOverlay{%
+ \node[anchor=south west,inner sep=0pt](x283Triangle)at([xshift=7.3mm,yshift=3.35mm]x283sin.north){\BookXGraphic{triangle}};
+ \draw[xvector](x283sin.north east)to[out=57,in=200](x283Triangle.west);}
+\BookXPointer{x283asin}{north}{12.15}{3.75}{west}{52}{176}{\(-a\leqslant x\leqslant a,\ -\dfrac\pi2\leqslant t\leqslant\dfrac\pi2\)}\par
+\BookHGap{3.95}
+\BookXEq{\BookXI{\sqrt{a^2-x^2}}x
+ =\int\sqrt{a^2-a^2\sin^2t}\cdot a\cos t\BookXD t
+ =a^2\BookXI{\cos^2t}t=\frac{a^2}2\BookXI{(1+\cos2t)}t}
+\BookHGap{3.5}
+\BookXLeftEq{40.8}{=\frac{a^2}2t+\frac{a^2}4\sin2t+C
+ =\frac{a^2}2t+\frac{a^2}2\BookXCalcMark{x283old}{\sin t\cos t}+C}
+\BookHGap{3.85}
+\BookXLeftEq{40.8}{=\frac{a^2}2\arcsin\frac xa+\frac x2\BookXCalcMark{x283new}{\sqrt{a^2-x^2}}+C\text{．}}
+\BookNOverlay{\draw[xvector]([yshift=-.40mm]x283old.south west)
+ to[out=-143,in=28]([yshift=.40mm]x283new.north east);
+ \node[xsketch,anchor=west]at([xshift=.75mm,yshift=3mm]x283new.north east){回代};}
+\end{booksolution}
+\end{bookexample}
+\BookHGap{2.95}
+\BookQMinor{分部积分法}{minor-l09-parts}{map-l09-parts}
+\BookHGap{3.50}
+\BookIPartStart
+\indent\BookXParenLabel{part-l09-parts-formula}%
+ \(\BookXCalcMark{x283hard}{\int u\BookXD v}
+ =uv-\BookXCalcMark{x283easy}{\int v\BookXD u}\text{．}\)%
+ \BookXPointer{x283hard}{south}{0}{-4.0}{north}{270}{90}{难算}%
+ \BookXPointer{x283easy}{south}{0}{-4.0}{north}{270}{90}{易算}\par
+\BookHGap{7.3}
+\begin{bookxindexednote}[before skip=1.05mm,after skip=2.25mm,top=2.9mm,bottom=2.8mm]
+这个方法主要适用于求 \(\int u\BookXD v\) 比较困难，而 \(\int v\BookXD u\) 比较容易的情形．
+\end{bookxindexednote}
+\BookHGap{2.2}
+\begin{bookxindexednote}[before skip=2.05mm,after skip=0pt,top=2.6mm,bottom=5.95mm]
+\BookXNotePace{16.0}
+积分后会“简单”些的函数宜取作 \(v\)；微分后会“简单”些的函数宜取作 \(u\)．故 \(u,v\) 的选取原则为\par
+\BookNLeft{5.4}{\BookXGraphic{choice}}
+相对位置在左边的宜选作 \(u\)，用来求导；相对位置在右边的宜选作 \(v\)，用来积分，即\par
+\BookNNotePartStart
+\indent\BookXNoteAnchor{note-l09-parts-poly}被积函数为 \(P_n(x)\mathrm e^{kx}\)，\(P_n(x)\sin ax\)，
+ \(P_n(x)\cos ax\) 等形式时，一般来说选取 \BookNMark{x283poly}{\(u=P_n(x)\)}；\par
+\indent\BookXNoteAnchor{note-l09-parts-exp}被积函数为 \(\mathrm e^{ax}\sin bx\)，\(\mathrm e^{ax}\cos bx\) 等形式时，
+ \(u\) 可以取两因子中的任意一个；\par
+\indent\BookXNoteAnchor{note-l09-parts-log}被积函数为 \BookNMark{x283low}{\(P_n(x)\ln x\)}，\(P_n(x)\arcsin x\)，
+ \(P_n(x)\arctan x\) 等形式时，一般分别选取\par
+\BookXEq{u=\ln x,\ u=\arcsin x,\ u=\arctan x\text{．}}
+\BookHGap{4.65}
+\noindent\hspace*{17.2mm}\BookXGraphicMark{x283practice}{partswork}\par
+\BookNOverlay{%
+ \draw[xvector]([xshift=-.6mm]x283poly.south)
+   to[out=-90,in=88]([xshift=-29.5mm,yshift=-1.35mm]x283practice.north east);
+ \draw[xvector](x283low.south)to[out=-92,in=90]([xshift=18.75mm,yshift=-.95mm]x283practice.north west);}
+\end{bookxindexednote}
+

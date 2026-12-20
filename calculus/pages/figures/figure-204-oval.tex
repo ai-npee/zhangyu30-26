@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=11.25mm,y=9.55mm,line cap=round,font=\fontsize{10bp}{11bp}\selectfont]
+ \draw[-{Stealth[length=1.56mm]},line width=.19mm](-1.59,0)--(1.61,0)node[below left,inner sep=.45mm]{$x$};
+ \draw[-{Stealth[length=1.56mm]},line width=.19mm](0,-1.63)--(0,1.72)node[left,inner sep=.67mm]{$y$};
+ \draw[line width=.20mm,domain=-1:1,variable=\r,samples=105,smooth]
+     plot({\r},{pow(max(0,1-\r*\r),1.5)});
+ \draw[line width=.20mm,domain=-1:1,variable=\r,samples=105,smooth]
+     plot({\r},{-pow(max(0,1-\r*\r),1.5)});
+ \node[below,inner sep=.30mm]at(-1,0){$-1$}; \node[below,inner sep=.30mm]at(1,0){$1$};
+ \node[left,inner sep=.25mm]at(0,.99){$1$}; \node[below left,inner sep=.25mm]at(0,-1){$-1$};
+ \node[below right,inner sep=.27mm]at(.0,0){$O$};
+\end{tikzpicture}

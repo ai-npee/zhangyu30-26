@@ -1,0 +1,65 @@
+% 核心计算原印 35，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{35}{17.3}{3.10}
+\gdef\CoreGapRatio{1.2}
+\begin{bookBJIntegralAnswer}{031}
+ \BookBJLead{\BookBJInt{\sqrt{\frac{1+x}{1-x}}}
+ =\BookBJInt{\sqrt{\frac{(1+x)^2}{(1-x)(1+x)}}}
+ =\BookBJInt{\sqrt{\frac{(1+x)^2}{1-x^2}}}\text{．}}
+ \BookBJGap{4.012}
+ \indent 令 \BookBJM{x=\sin t\left(-\frac{\pi}2<t<\frac{\pi}2\right)}，\BookBJM{\BookBJd x=\cos t\,\BookBJd t}，
+ \(t=\arcsin x\)，\(\cos t=\sqrt{1-x^2}\)，则\par
+ \BookBJGap{3.998}
+ \BookBJCenter{\BookBJInt{\sqrt{\frac{(1+x)^2}{1-x^2}}}
+ =\BookBJVar{\sqrt{\frac{(1+\sin t)^2}{\cos^2t}}\cdot\cos t}t
+ =\BookBJVar{(1+\sin t)}t=t-\cos t+C=\arcsin x-\sqrt{1-x^2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\begin{bookBJIntegralAnswer}{032}
+ 令 \BookBJM{x=a\tan t\left(-\frac{\pi}2<t<\frac{\pi}2\right)}，\BookBJM{\BookBJd x=a\sec^2t\,\BookBJd t}，
+ \BookBJM{\sec t=\frac{\sqrt{x^2+a^2}}a}．\par
+ \BookBJGap{3.650}
+ \BookBJCenter{\begin{aligned}
+ \BookBJDen{\sqrt{x^2+a^2}}
+ &=\BookBJVar{\frac{a\sec^2t}{\sqrt{a^2(1+\tan^2t)}}}t
+ =\BookBJVar{\sec t}t=\ln\BookBJAbs{\sec t+\tan t}+C_1\\[3.68pt]
+ &=\ln\BookBJAbs{\frac{\sqrt{x^2+a^2}}a+\frac xa}+C_1
+ =\ln(x+\sqrt{x^2+a^2})+C\text{．}
+ \end{aligned}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.268}
+\begin{bookBJIntegralAnswer}{033}
+ 令 \BookBJM{x=a\tan t\left(-\frac{\pi}2<t<\frac{\pi}2\right)}，\BookBJM{\BookBJd x=a\sec^2t\,\BookBJd t}．\par
+ \BookBJGap{3.673}
+ \BookBJCarry[6.3mm]{\BookBJDen{\sqrt{(x^2+a^2)^3}}
+ =\BookBJVar{\frac1{a^3\sec^3t}\cdot a\sec^2t}t
+ =\frac1{a^2}\BookBJVar{\frac1{\sec t}}t=\frac1{a^2}\BookBJVar{\cos t}t
+ =\frac1{a^2}\sin t+C=\frac{x}{a^2\sqrt{x^2+a^2}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.175}
+\begin{bookBJIntegralAnswer}{034}
+ \BookBJLead{\BookBHInt{\frac{x}{\sqrt{x^2+a^2}}}
+ =\frac12\BookBJVar{\frac1{\sqrt{x^2+a^2}}}{(x^2+a^2)}
+ =\frac12\times2(x^2+a^2)^{\frac12}+C=\sqrt{x^2+a^2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.104}
+\begin{bookBJIntegralAnswer}{035}
+ \BookBJLead{\BookBHInt{\frac{x}{\sqrt{(x^2+a^2)^3}}}
+ =\frac12\BookBJVar{\frac1{\sqrt{(x^2+a^2)^3}}}{(x^2+a^2)}
+ =\frac12\cdot(-2)\cdot(x^2+a^2)^{-\frac12}+C=-\frac{1}{\sqrt{x^2+a^2}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.256}
+\begin{bookBJIntegralAnswer}{036}
+ \BookBJLead{\BookBHInt{\frac{x^2}{\sqrt{x^2+a^2}}}=\BookBHInt{\frac{x^2+a^2-a^2}{\sqrt{x^2+a^2}}}
+ =\BookBHInt{\sqrt{x^2+a^2}}-a^2\BookBHInt{\frac1{\sqrt{x^2+a^2}}}\text{，}}
+ \BookBJGap{4.081}
+ \BookBKLeft{其中}{\BookBHInt{\sqrt{x^2+a^2}}=\frac x2\sqrt{x^2+a^2}+\frac{a^2}{2}\ln(x+\sqrt{x^2+a^2})+C_1\text{，}}
+ \BookBJGap{3.615}
+ \BookBJCenter{\BookBHInt{\frac1{\sqrt{x^2+a^2}}}=\ln(x+\sqrt{x^2+a^2})+C_2\text{，}}
+ \BookBJGap{3.824}
+ \BookBKLeft{所以}{\BookBHInt{\frac{x^2}{\sqrt{x^2+a^2}}}=\frac x2\sqrt{x^2+a^2}+\frac{a^2}{2}\ln(x+\sqrt{x^2+a^2})
+ -a^2\ln(x+\sqrt{x^2+a^2})+C}
+ \BookBJGap{3.324}
+ \BookBJCarry[42.6mm]{=\frac x2\sqrt{x^2+a^2}-\frac{a^2}{2}\ln(x+\sqrt{x^2+a^2})+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.256}
+\begin{bookBJIntegralAnswer}{037}
+ \BookBJLead{\BookBJDen{x^2\sqrt{x^2+a^2}}=-\BookBJVar{\frac1{\sqrt{x^2+a^2}}}{\left(\frac1x\right)}\text{．}}

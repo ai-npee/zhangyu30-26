@@ -1,0 +1,64 @@
+% 原印581：斯托克斯公式两个形式、图18-26及原蓝注；本页开始例18.30方法一，并真跨582。
+\BookBAPage{581}{16.45}{.29}
+\noindent\BookBAK{formula-l18-stokes}
+\BookBAD{\begin{aligned}
+ \BookBAO\Gamma{P\BookBAx+Q\BookBAy+R\BookBAz}
+ &=\BookBAII\Sigma{\begin{vmatrix}
+ \BookBAyz&\BookBAzx&\BookBAxy\\[.28mm]
+ \BookAVDelta\\[.35mm]
+ P&Q&R
+ \end{vmatrix}}\text{（此为第二型曲面积分形式）}\\[3.12mm]
+ &=\BookBAII\Sigma{\begin{vmatrix}
+ \cos\alpha&\cos\beta&\cos\gamma\\[.28mm]
+ \BookAVDelta\\[.35mm]
+ P&Q&R
+ \end{vmatrix}\BookBads}\text{（此为第一型曲面积分形式），}
+ \end{aligned}}
+\BookBAG{2.12}
+\noindent 其中 \(\BookBAN^\circ=(\cos\alpha,\cos\beta,\cos\gamma)\) 为 \(\Sigma\) 的单位外法向量．\par
+\BookBAG{2.86}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.65mm,bottom=2.10mm]
+\BookBANoteStyle{17.7}\BookBAK{note-l18-stokes-surface}
+可以证明（这里不证），公式的成立与绷在 \(\Gamma\) 上的曲面大小、形状无关，如\BookBAFigRef{026}所示，\par
+\noindent 有 \BookBAM{\BookBAO\Gamma{}=\BookBAII{\Sigma_1}{}=\BookBAII{\Sigma_2}{}}．\par
+\BookBAG{.45}
+\noindent\hspace*{5.55mm}\BookBACompact{109.0}{举个容易理解的例子．小孩玩的泡泡棒\BookBAArt{bubble-icon}（泡泡机），蘸了肥皂水吹一下泡泡就出来了，\(\Gamma\) 就是蘸肥皂水的塑料圈，上面绷着的就是泡泡．在这些泡泡中无论是哪个，不管大小和形状，都可以作为计算公式中的 \(\Sigma\)．\\[.45mm]
+ 再问大家，绷在 \(\Gamma\) 上的什么曲面最简单？答得好：平面！在泡泡还没有脱离圆圈之前可以有各种形状，但最简单的形状是平面，是吹之前的最原始的形状！}\par
+\BookBAFixed{138.1}{85.8}{\begin{minipage}[t]{31mm}\BookBAFig{026}{fig-026}\end{minipage}}
+\end{booknote}
+\BookBAPace{16.45}
+\BookBAG{3.45}
+\BookBAExample{030}
+\begin{bookexample}{ex-l18-030}
+\BookBAShortStem{118.4}{已知曲线 \(L\) 的方程为
+ \(\begin{cases}z=\sqrt{2-x^2-y^2},\\z=x,\end{cases}\)
+ 起点为 \(A(0,\sqrt2,0)\)，终点为 \(B(0,-\sqrt2,0)\)，}\par
+\BookBAG{1.50}
+\noindent 计算曲线积分
+ \BookBAM{I=\BookBAI L{(y+z)\BookBAx+(z^2-x^2+y)\BookBAy+x^2y^2\BookBAz}}．\par
+\BookBAG{5.55}
+\BookAnalysis{\BookBAK{analysis-l18-ex30-first}方法一利用\BookBAJ{part-l18-curve-second-space-parametric}{基本方法}%
+ \BookBAMark{ba581-m1}{（参数法）．}%
+ \BookNOverlay{\node[anchor=west,inner sep=0pt]
+  at([xshift=2.5mm,yshift=-.55mm]ba581-m1.east){\BookBAArt{p581-axis-arc}};}}
+\BookBAG{7.62}
+\par\indent{\bookkai\BookBAK{analysis-l18-ex30-second}方法二利用\BookBAMark{ba581-m2}{\BookBAJ{formula-l18-stokes}{斯托克斯公式}．}%
+ \BookNOverlay{\node[anchor=west,inner sep=0pt]
+  at([xshift=2.30mm,yshift=.70mm]ba581-m2.east){\BookBAArt{p581-disc}};}}\par
+\BookBAG{5.90}
+\par\indent{\bookkai\BookBAK{analysis-l18-ex30-third}方法三利用做功取微元分析．}\par
+\BookBAG{1.15}
+\par\indent{\bookkai 对于 \(\symbfit i\) 方向做功微元：\((-y+z)(-\BookBAx)+(y+z)\BookBAx=2y\BookBAx\)；}\par
+\BookBAG{1.15}
+\par\indent{\bookkai 对于 \(\symbfit j\) 方向做功微元：\((-y)\BookBAy+y\BookBAy=0\)；}\par
+\BookBAG{1.15}
+\par\indent{\bookkai 对于 \(\symbfit k\) 方向做功微元：\(x^2y^2(-\BookBAz)+x^2y^2\BookBAz=0\)．}\par
+\BookBASolution{030}
+\begin{booksolution}
+\BookBAK{method-l18-ex30-first}\textbf{方法一}\quad
+ 由 \(\begin{cases}z=\sqrt{2-x^2-y^2},\\z=x\end{cases}\) ，得 \(\sqrt{2-x^2-y^2}=x\)，
+ 即 \(2x^2+y^2=2\)，亦即 \BookBAM{x^2+\frac{y^2}{2}=1}．\par
+\BookBAG{2.95}
+\indent 于是曲线 \(L\) 的参数方程为 \(\begin{cases}x=\cos t,\\y=\sqrt 2\sin t,\\z=\cos t,\end{cases}\)
+ \(t\) 从 \BookBAM{\frac{\pi}{2}}（起点 \(A\)）到 \BookBAM{-\frac{\pi}{2}}（终点 \(B\)）．\par
+% 582真续此例方法一I积分，后方法二、三；无单独方法环境，必须保留例与解两个owner。

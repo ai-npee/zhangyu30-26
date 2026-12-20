@@ -1,0 +1,30 @@
+% Original folio 7, PDF page 15. Start with the continuation of the shear-b diagram.
+\LinGap{3.3mm}
+\LinCanvasBegin{123.5}
+\LinTransformArt{-8.2}{1&0\\-1&1}{0&1&1&0\\1&0&-1&0}{1/0/-1/1}{paired}{sv}
+\LinTransformBrace{137}{.5}{47.3}{剪切变换}
+\node[anchor=base west]at(6.65,53.1){\LinScenario{lin-rotation}{旋转变换．}};
+\node[anchor=west]at(6.65,67.5){$\LinMat{\dfrac{\sqrt2}{2}&-\dfrac{\sqrt2}{2}\\[.75mm]\dfrac{\sqrt2}{2}&\dfrac{\sqrt2}{2}}$．};
+\LinTransformArt{72.1}{\dfrac{\sqrt2}{2}&-\dfrac{\sqrt2}{2}\\[.6mm]\dfrac{\sqrt2}{2}&\dfrac{\sqrt2}{2}}
+ {-\dfrac{\sqrt2}{2}&0&\dfrac{\sqrt2}{2}&0\\[.6mm]\dfrac{\sqrt2}{2}&\sqrt2&\dfrac{\sqrt2}{2}&0}
+ {.7071068/-.7071068/.7071068/.7071068}{paired}{rot}
+\LinTransformBrace{137}{81.0}{123.0}{旋转变换}
+\LinCanvasEnd
+\LinGap{.5mm}
+线性代数主要是运用了线性变换这样一个对应法则来作运算．事实上，线性变换相当于高等数学中的对应法则，即函数\(f\)，对应到线性代数里就是矩阵\(\LinV A\)．\par
+例如，对于一个方程组\(\begin{cases}x_1+2x_2=3,\\4x_1+7x_2=10,\end{cases}\)中学阶段的解法为高斯消元法，大学阶段的解法为线性变换法．\par
+线性变换法中，把\(x_1+2x_2\)、\(4x_1+7x_2\)写为向量点积形式\(1\mathbin{\cdot}x_1+2\mathbin{\cdot}x_2\)、\(4\mathbin{\cdot}x_1+7\mathbin{\cdot}x_2\)，则方程改写为：\par
+\LinLead{}{\begin{array}{@{}c@{}c@{\,}c@{\,}c@{}}
+ \LinMat{1&2\\4&7}&\LinMat{x_1\\x_2}&=&\LinMat{3\\10}\text{，}\\[1mm]
+ \LinV A&\LinV\alpha&=&\LinV\beta
+\end{array}}
+\noindent 即已知一个矩阵\(\LinV A\)，作用在某个向量\(\LinV\alpha\)上，得到一个向量\(\LinV\beta\)，那么如何反求出\(\LinV\alpha\)呢？\par
+\noindent\hspace*{\parindent}\bookfittedline{\dimexpr\linewidth-\parindent\relax}{类比中学阶段求\(2x=3\)的解的方法，两边乘以\(2^{-1}\)，得\(2^{-1}\mathbin{\cdot}2x=2^{-1}\mathbin{\cdot}3\)，即\(x=\dfrac32\)，故大学阶段求}\par
+\LinGap{.95mm}
+\noindent \bookmarkterm{lz-reverse-eqn}{\(\LinV A\LinV x=\LinV\beta\)}的解，等式两端同时左边乘\(\LinV A^{-1}\)，得\(\LinV A^{-1}\LinV A\LinV x=\LinV A^{-1}\LinV\beta\)，即\(\LinV x=\LinV A^{-1}\LinV\beta\)，如\(f(x)=y\)，在\(f^{-1}\)存在时，两边复合\(f^{-1}\)，得\(f^{-1}[f(x)]=f^{-1}(y)\)，即\(x=f^{-1}(y)\)．\par
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=west,inner sep=0pt] (lz-invertible)at([xshift=7.5mm,yshift=2.8mm]lz-reverse-eqn.north west){\LinBlueText{前提是\(\LinV A\)可逆}};
+ \LinBlueArrow ([xshift=2.0mm]lz-reverse-eqn.north west)to[bend left=21]([xshift=-.8mm]lz-invertible.west);
+\end{tikzpicture}\par
+% End of the entire original printed Lecture 0 (folios 1--7).
+

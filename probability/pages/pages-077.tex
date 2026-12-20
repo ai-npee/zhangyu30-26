@@ -1,0 +1,58 @@
+% Finish Example 3.5 and prove the actual nonindependence in Example 3.6.
+\bookbody{9.58}{22.1}
+\begin{booksolution}应填$\displaystyle\frac1{2\pi}\mathrm e^{-\frac{2x^2+y^2-2xy}{2}}$．
+\vspace{4.35mm}
+\probEqPrefix{\hspace{2em}由题意知}{f_X(x)=\frac1{\sqrt{2\pi}}\mathrm e^{-\frac{x^2}2},
+ \quad f_{Y|X}(y|x)=\frac1{\sqrt{2\pi}}\mathrm e^{-\frac{(y-x)^2}2},}
+\vspace{6.55mm}
+\probEqPrefix{故}{f(x,\ y)=f_X(x)\cdot f_{Y|X}(y|x)=\frac1{2\pi}\mathrm e^{-\frac{2x^2+y^2-2xy}{2}}\text{．}}
+\end{booksolution}
+\begin{booknote}[before skip=7.55mm,after skip=9.1mm,top=2.35mm,bottom=2.67mm]
+ \bookbody{9.54}{20.4}考题中不会单独考查这一点，会结合其他知识点一起命题．
+\end{booknote}
+\end{bookexample}
+\begin{probstarexample}{3}\probnewex{absdependnot}
+\bookwordanchor{absdensityquestion}{设随机变量$X$的概率密度为}
+\probAside{\booklinkaside{absdensityquestion.north west}{-17.8mm}{6.15mm}{15}
+ {很重要，但真正考试不会单独作为一个大题。一般会作为选择题}}
+\vspace{2.95mm}\probDisplay{f(x)=\frac12\mathrm e^{-|x|},\quad x\in(-\infty,\ +\infty),}
+\vspace{2.0mm}\par\noindent 证明：$X$与$|X|$不独立．
+\begin{bookanalysis}\fontsize{9.25bp}{20.75bp}\selectfont 
+首先需要想到什么是独立、什么是不独立，再看题目已给出$X$的概率密度，需要找$|X|$的概率密度，
+可以根据前边学习的知识，求$|X|$的分布函数，也可以求联合概率密度．具体选什么方法，需要结合具体问题确定，
+本题最优解法是根据定义找$x_0$，使$P\{X\leqslant x_0,|X|\leqslant x_0\}\ne P\{X\leqslant x_0\}\cdot P\{|X|\leqslant x_0\}$．
+\end{bookanalysis}
+\vspace{2.0mm}\begin{probbookproof}
+取$x_0=1$，则
+\probDisplay{\hspace{-5.75mm}P\{X\leqslant1\}=\frac12\int_{-\infty}^1\mathrm e^{-|x|}\,\mathrm dx
+ =\frac12\int_{-\infty}^{0}\mathrm e^x\,\mathrm dx+\frac12\int_0^1\mathrm e^{-x}\,\mathrm dx
+ =\probboxed{laplacepOne}{1-\frac12\mathrm e^{-1}},}
+\vspace{3.2mm}\probDisplay{\hspace{-5.75mm}P\{|X|\leqslant1\}=\frac12\int_{-1}^{1}\bookwordmark{laplaceeven}{$\mathrm e^{-|x|}$}\,\mathrm dx
+ =\int_0^1\mathrm e^{-x}\,\mathrm dx=\probboxed{laplacepAbs}{1-\mathrm e^{-1}}\text{．}}
+\probAside{\booklinkaside{laplaceeven.north}{4.3mm}{3.4mm}{18}{偶函数}}
+\vspace{1.3mm}\par 又事件$\{|X|\leqslant1\}\subset\{X\leqslant1\}$，即$\{|X|\leqslant1\}\cap\{X\leqslant1\}=\{|X|\leqslant1\}$，故有
+\probDisplay{\hspace{-5.75mm}\probboxed{laplaceequalA}{P\{X\leqslant1,\ |X|\leqslant1\}}=P\{|X|\leqslant1\}=\probboxed{laplacejoint}{1-\mathrm e^{-1}},}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=east,inner sep=.12mm](laplacesubsetrule)at([xshift=-7.8mm]laplaceequalA.west){\bookannotation{$P(A\cap B)=P(A)$}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.9mm]}](laplacesubsetrule.east)--(laplaceequalA.west);
+ \draw[annotblue,line width=.43pt]([yshift=-.9mm]laplaceequalA.south west)--++(37.8mm,0);
+ \node[anchor=north west,inner sep=0pt]at([yshift=-1.5mm]laplaceequalA.south west){\bookannotation{$A=\{|X|\leqslant1\}\subset\{X\leqslant1\}=B$}};}}
+\vspace{4.7mm}
+\par\noindent 从而有
+\probDisplay{P\{X\leqslant1,\ |X|\leqslant1\}\ne P\{X\leqslant1\}\cdot\bookwordanchor{laplaceineqend}{$P\{|X|\leqslant1\}$},}
+\probAside{\tikz[remember picture,overlay]{
+ \coordinate(laplacejointedge)at([xshift=2.2mm]laplaceineqend.east);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.9mm]}](laplacejoint.south)--
+  ([yshift=1.75mm]laplacejoint.south|-laplaceineqend.north);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.9mm]}](laplacepAbs.east)--++(10.4mm,0)
+  |-(laplacejointedge);
+ \coordinate (laplaceoneouter) at([xshift=10.0mm]laplacepOne.east);
+ \coordinate (laplaceonefoot) at(laplaceoneouter|-laplacejointedge);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.9mm]}](laplacepOne.east)--(laplaceoneouter)
+  |-([xshift=11.3mm]laplacejointedge);
+ \node[anchor=west,inner sep=0pt]at([xshift=1.20mm,yshift=2.25mm]laplaceonefoot){\bookannotation{代入，显然不等}};}}
+\vspace{3.8mm}
+\probwide{\input{pages/figures/p077-laplace-profile}}
+\vspace{2.7mm}\par\noindent 因此，$X$与$|X|$不独立．
+\end{probbookproof}
+% The explanatory note on this same example appears at the very top of printed 78.

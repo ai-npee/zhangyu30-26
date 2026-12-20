@@ -1,0 +1,36 @@
+% Original folio 189. Example 6.9, then the true Section IV heading and positive definition.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BFRichline{6.65}{8.90}{145.35}{\BFQuestion{b19-ex69}设 \(\BS A\) 为3阶实对称矩阵，互换 \(\BS A\) 的1，2行得到矩阵 \(\BS B\)，
+ 再互换 \(\BS B\) 的1，2列得到矩}
+\LTLine{0}{16.60}{阵 \(\BS C\)，则矩阵 \(\BS A\) 与矩阵 \(\BS C\)（\hspace{7mm}）．}
+\LTLine{6.65}{23.63}{\BNineteenOption1 合同但不相似}
+\LTLine{78.76}{23.63}{\BNineteenOption2 相似但不合同}
+\LTLine{6.65}{30.29}{\LinAt{b19-ex69-choice}\LinGo{b19-ex69-chosen}{\BNineteenOption3} 合同且相似}
+\LTLine{78.76}{30.29}{\BNineteenOption4 不合同也不相似}
+\LTPen{40.35}{35.39}{\(\BS B=\BS E_{12}\BS A\)\\[.41mm]
+ \(\BS C=\BS B\BS E_{12}=\BS E_{12}\BS A\BS E_{12}\)\\[.41mm]
+ \(\phantom{\BS C=\BS B\BS E_{12}}=\BS E_{12}^{-1}\BS A\BS E_{12}\)\\[.41mm]
+ \(\phantom{\BS C=\BS B\BS E_{12}}=\BS E_{12}^{\mathrm T}\BS A\BS E_{12}\)}
+\BEighteenDashed{55.42}{39.03}{60.95}{50.62}
+\LTPen{69.89}{43.84}{（互换初等矩阵的逆是其自身；\\[.45mm] 互换初等矩阵的转置是其自身）}
+\LTLine{6.65}{56.90}{\BFAnswer{b19-ex69}应选 \LinAt{b19-ex69-chosen}\LinGo{b19-ex69-choice}{\BNineteenOption3}．}
+\BFRichline{6.65}{70.41}{145.35}{由题设互换 \(\BS A\) 的1，2行得到矩阵 \(\BS B\)，则有 \(\BS P\BS A=\BS B\)，其中
+ \(\displaystyle\BS P=\LinMat{0&1&0\\1&0&0\\0&0&1}\)．再互换 \(\BS B\) 的1，2列得}
+\BFRichline{0}{89.96}{152}{到矩阵 \(\BS C\)，则有 \(\BS B\BS P=\BS C\)，从而 \(\BS P\BS A\BS P=\BS C\)．由于初等矩阵
+ \(\displaystyle\BS P=\LinMat{0&1&0\\1&0&0\\0&0&1}\) 满足 \(\BS P^{\mathrm T}=\BS P,\,\BS P^{-1}=\BS P\)，因此}
+\BFRichline{0}{103.50}{152}{\(\BS P^{-1}\BS A\BS P=\BS C,\,\BS P^{\mathrm T}\BS A\BS P=\BS C\)，即矩阵 \(\BS A\) 与矩阵 \(\BS C\) 合同且相似，
+ 故正确选项为 \LinGo{b19-ex69-choice}{\BNineteenOption3}．}
+\BNineteenMainPos{0}{116.78}{正定二次型及其判别}
+\LTOriginalQRMark{133.49}{115.26}
+\BNineteenPosSub{6.65}{134.24}{pos-definition}{定义}
+\BFRichline{6.65}{145.64}{145.35}{\(n\)元二次型 \(\BEighteenF=\BS x^{\mathrm T}\BS A\BS x\)．若对任意的
+ \(\BS x=[x_1,x_2,\ldots,x_n]^{\mathrm T}\ne\BS 0\)，均有 \(\BS x^{\mathrm T}\BS A\BS x>0\)，则称 \(f\)}
+\LTLine{0}{153.16}{为\BNTerm{正定二次型}，称二次型的对应矩阵 \(\BS A\) 为\BNTerm{正定矩阵}．}
+\LTPen{17.92}{156.99}{在二元情况下，\(z=f(x_1,x_2)\)，形成了一个空间坐标系，若 \(f\) 为正定二次型，\\[.52mm]
+  并且 \(f=1\)（不一定非得是 \(1\)，可以是任何大于 \(0\) 的常数），则图形是封闭的}
+\input{assets/b19-positive-solids}
+\BThirteenNoteBox{0}{207.54}{152}{215.87}
+\BFNoteLimit{8.70}{213.63}{141.50}{\booknoteicon\bookwordspace 正定的 \(f\) 有一个特性：令 \(f\) 是一正的常数，其反映出来的几何图形是封闭的．}
+\end{scope}
+\LinCanvasEnd

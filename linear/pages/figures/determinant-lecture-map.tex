@@ -1,0 +1,59 @@
+\LinCanvasBegin{133.0}
+\tikzset{linmap/.style={anchor=west,inner xsep=1.62mm,inner ysep=1.16mm,outer sep=0pt,
+ draw=LinR3BandHair,fill=LinR3BandPaper!73!white,line width=.15mm,dash pattern=on .75mm off .38mm},
+ linline/.style={draw=LinR3BandInk,line width=.185mm},
+ linmargin/.style={anchor=west,align=left,text=LinR3Pen,font=\booknotefont,inner sep=0pt}}
+\node[linmap](detroot)at(17.55,18.25){行列式的定义与性质};
+\node[linmap](detess)at(60,3.2){\LinAt{map-linear-det1}\LinGo{lin-det1}{本质定义（第一种定义）}};
+\node[linmap](detprop)at(60,10.75){性质};
+\node[linmap](detinv)at(60,18.65){逆序数法定义（第二种定义）};
+\node[linmap](detexp)at(60,26.50){展开定理（第三种定义）};
+\node[linmap](detkey)at(60,49.65){几个重要的行列式};
+\node[linmap](dmain)at(97.85,37.75){主对角线行列式};
+\node[linmap](danti)at(97.85,45.70){副对角线行列式};
+\node[linmap](dlap)at(97.85,53.55){拉普拉斯展开式};
+\node[linmap](dvan)at(97.85,61.43){范德蒙德行列式};
+\draw[linline](14.55,18.25)--(detroot.west);
+\draw[linline](detroot.east)--(56.9,18.25)--(56.9,3.2)--(detess.west);
+\draw[linline](56.9,18.25)--(56.9,49.65)--(detkey.west);
+\foreach \yy/\Node in {10.75/detprop,18.65/detinv,26.5/detexp}{\draw[linline](56.9,\yy)--(\Node.west);}
+\draw[linline](detkey.east)--(94.85,49.65)--(94.85,37.75)--(dmain.west);
+\draw[linline](94.85,49.65)--(94.85,61.43)--(dvan.west);
+\foreach\yy/\Node in {45.70/danti,53.55/dlap}{\draw[linline](94.85,\yy)--(\Node.west);}
+\node[linmargin](cauchy)at(109.4,3.15){柯西提出};
+\LinBlueArrow(detess.east)--([xshift=-.8mm]cauchy.west);
+\node[linmargin](algb)at(116.6,18.65){代数学知识};
+\LinBlueArrow(detinv.east)--([xshift=-.7mm]algb.west);
+\draw[LinR3Pen,line width=.13mm,rounded corners=.40mm](126.25,36.9)--(127.0,36.9)--(127.0,48.95)--(127.45,49.6)
+  --(127.0,50.23)--(127.0,62.15)--(126.25,62.15);
+\node[linmargin]at(128.2,49.62){“12+1”};
+\node[linmap](calcroot)at(17.55,91.25){\bookstar\,行列式的计算};
+\node[linmap](concrete)at(51.4,81.0){具体型};
+\node[linmap](abstract)at(51.4,101.2){抽象型};
+\node[linmap](basic)at(70.55,72.80){化为基本形};
+\node[linmap](recurrence)at(70.55,81.15){递推法};
+\node[linmap](detfunction)at(70.55,89.50){行列式表示的函数和方程};
+\node[linmap](detuse)at(70.55,97.85){用性质};
+\node[linmap](detmult)at(70.55,106.2){用公式\(|\LinV A\LinV B|=|\LinV A||\LinV B|\)};
+\draw[linline](14.55,91.25)--(calcroot.west);
+\draw[linline](calcroot.east)--(48.5,91.25)--(48.5,81.0)--(concrete.west);
+\draw[linline](48.5,91.25)--(48.5,101.2)--(abstract.west);
+\draw[linline](concrete.east)--(67.65,81.0)--(67.65,72.80)--(basic.west);
+\draw[linline](67.65,81.0)--(67.65,89.50)--(detfunction.west);
+\draw[linline](67.65,81.15)--(recurrence.west);
+\draw[linline](abstract.east)--(67.65,101.2)--(67.65,97.85)--(detuse.west);
+\draw[linline](67.65,101.2)--(67.65,106.2)--(detmult.west);
+\node[linmargin](twelve)at(100.1,72.80){“12+1”};
+\LinBlueArrow(basic.east)--([xshift=-.8mm]twelve.west);
+\node[linmargin](rare)at(92.6,81.15){有区分度的题};
+\LinBlueArrow(recurrence.east)--([xshift=-.8mm]rare.west);
+\node[linmargin](citeeq)at(121.90,89.5){如\(\LinDet{1&2\\2&x}=x-4\)};
+\LinBlueArrow(detfunction.east)--([xshift=-.7mm]citeeq.west);
+\node[linmap](cofact)at(17.55,115.75){\bookstar\,余子式和代数余子式的线性组合的计算};
+\node[linmap](cramer)at(17.55,125.40){克拉默法则};
+\draw[linline](14.55,18.25)--(14.55,125.40)--(cramer.west);
+\draw[linline](14.55,115.75)--(cofact.west);
+\node[linmargin](dvalue)at(47.70,125.45){\(\displaystyle x_i=\frac{D_i}{D}\)};
+\LinBlueArrow(cramer.east)--([xshift=-.8mm]dvalue.west);
+\LinCanvasEnd
+

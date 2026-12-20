@@ -1,0 +1,56 @@
+\BookAJGraph{param}{3}{\BookAJP{14.3}{14.3}{-.39}{1.59}{-.28}{1.54}{%
+ \path[ajarea](0,0)--(1,1)--(1,0)--cycle;
+ \draw[ajguide](0,1)--(1,1);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}t
+ \BookAJLabel{north}{(1,0)}t\BookAJLabel{south west}{(.96,1.06)}{y=x}%
+}}
+\BookAJGraph{param}{4}{\BookAJPlot{15.4}{14.8}{-.36}{1.53}{-.26}{1.52}{u}{v}{%
+ \path[ajarea](0,0)--(0,1)--(1,1)--plot[samples=58,domain=1:0,variable=\t]({\t*\t*\t*\t},{\t})--cycle;
+ \draw[ajedge]plot[samples=58,domain=0:1.13,variable=\t]({\t*\t*\t*\t},{\t});
+ \draw[ajguide](1,0)--(1,1);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}x\BookAJLabel{north}{(1,0)}{x^4}
+ \BookAJLabel{south}{(1.29,1.19)}{v=\sqrt[4]u}%
+}}
+\BookAJGraph{param}{5}{%
+ \BookAJP{5.10}{5.10}{-1.79}{2.60}{-2.34}{3.08}{%
+  \begin{scope}\clip (0,1)circle(1);\path[fill=ajwater](0,0)ellipse(.89 and 1.54);\end{scope}
+  \draw[ajedge](0,1)circle(1)(0,0)ellipse(.89 and 1.54);
+  \BookAJLabel{north east}{(0,0)}O
+  \BookAJLabel{west}{(1.17,1.10)}{(0<a<2\sqrt2/3)}
+  \BookAJLabel{north}{(0,-2.6)}{\text{(a)}}%
+ }%
+ \hspace{2.15mm}\BookAJP{5.10}{5.10}{-1.79}{2.66}{-2.34}{3.08}{%
+  \path[ajarea](0,1)circle(1);
+  \draw[ajedge](0,0)ellipse(1.43 and 2.51);
+  \BookAJLabel{north east}{(0,0)}O
+  \BookAJLabel{west}{(1.35,1.10)}{(a>2\sqrt2/3)}
+  \BookAJLabel{north}{(0,-2.6)}{\text{(b)}}%
+ }%
+}
+\BookAJGraph{param}{6}{\BookAJP{10.5}{10.5}{-.27}{2.59}{-.22}{1.69}{%
+ \path[ajarea](0,0)--(1,1)arc(90:0:1)--cycle;
+ \draw[ajedge](2,0)arc(0:180:1)(0,0)--(1.30,1.30);
+ \draw[ajguide](1,0)--(1,1);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{north}{(1,0)}a\BookAJLabel{north}{(2,0)}{2a}
+ \draw[ajedge](1.29,1.29)--(.83,1.29)node[ajlabel,left]{\(y=x\)};
+ \draw[ajedge](1.79,.613)--(2.04,1.45)node[ajlabel,above]{\(y=\sqrt{2ax-x^2}\)};%
+}}
+\BookAJGraph{param}{7}{\BookAJP{10.75}{10.75}{-.37}{2.54}{-.25}{1.56}{%
+ \path[ajarea](0,0)rectangle(2,1);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}t\BookAJLabel{north}{(2,0)}{2t}%
+}}
+\BookAJGraph{param}{8}{\BookAJP{10.4}{10.4}{-1.07}{1.92}{-1.40}{.67}{%
+ \path[ajarea](0,0)--(1,-1)arc(0:90:1)--cycle;
+ \draw[ajedge](1,-1)arc(0:180:1)(0,0)--(1.33,-1.33);
+ \draw[ajguide](-1,-1)--(1,-1)--(1,0);
+ \BookAJLabel{south east}{(0,0)}O\BookAJLabel{north east}{(0,-1)}{-a}
+ \BookAJLabel{south}{(1,0)}a\BookAJLabel{north west}{(1.17,-1.21)}{y=-x}
+ \BookAJLabel{north west}{(.77,-.11)}{y=-a+\sqrt{a^2-x^2}}%
+}}
+\BookAJGraph{param}{9}{\BookAJP{11.75}{11.75}{-.35}{2.45}{-.2}{2.17}{%
+ \path[ajarea](.46,.46)--(1.58,1.58)--(1.58,.46)--cycle;
+ \draw[ajguide](0,.46)--(.46,.46)--(.46,0)(0,1.58)--(1.58,1.58)(1.58,.46)--(1.58,0);
+ \draw[ajedge](0,0)--(1.98,1.98);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,.46)}1\BookAJLabel{north}{(.46,0)}1
+ \BookAJLabel{east}{(0,1.58)}t\BookAJLabel{north}{(1.58,0)}t\BookAJLabel{west}{(1.89,1.93)}{y=x}%
+}}

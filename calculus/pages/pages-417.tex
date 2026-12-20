@@ -1,0 +1,61 @@
+% 原印417：解答14.5–14.8，真图14-13、14-14。14.8「所以」下页续。
+\BookAKPage{417}{18.10}{.51}
+\begin{bookAKanswer}{005}[\(a^2\)]
+\(\displaystyle g(y-x)=\begin{cases}a,&0\leqslant y-x\leqslant1,\\0,&\text{其他}\end{cases}
+ \Rightarrow g(y-x)=\begin{cases}a,&x\leqslant y\leqslant1+x,\\0,&\text{其他．}\end{cases}\)\par
+\BookAKG{1.70}
+\indent 设 \(D_1=\{(x,y)\mid0\leqslant x\leqslant1,x\leqslant y\leqslant1+x\}\)，如\BookAKFigRef{013}{13}所示，
+ 令 \(D_2=D-D_1\)，故\par
+\BookAHSide{.73}{%
+ \BookAKG{.80}
+ \BookAKE{f(x)g(y-x)=\begin{cases}a^2,&(x,y)\in D_1,\\0,&(x,y)\in D_2,\end{cases}}
+ \BookAKG{1.45}
+ \noindent 所以\par
+ \BookAKG{1.85}
+ \BookAKE{I=\BookAKXY D{f(x)g(y-x)}=\BookAKXY {D_1}{a^2}+\BookAKXY{D_2}0}
+ \BookAKG{1.65}
+ \BookAKEL{27.7}{=\BookAKTwoInt01xx{1+x}{a^2}y
+  =a^2\BookAKInt01{\left.y\right|_x^{1+x}}x}
+ \BookAKG{1.7}
+ \BookAKEL{27.7}{=a^2\BookAKInt01{(1+x-x)}x=a^2\text{．}}
+}{\BookAKFigure{013}}
+\end{bookAKanswer}
+\BookAKG{2.2}
+\begin{bookAKanswer}{006}[\((t-1)f(t)\)]
+所给积分为二次变限积分，它是变量 \(t\) 的函数，故求 \(F'(t)\) 需先将二次变限积分化为变限的单积分．
+ 为此考虑所给二次积分的特点，由于依给定的积分次序，不能化为变限单积分，因此先交换积分次序，可得\par
+\BookAKG{2.10}
+\BookAKE{F(t)=\BookAKTwoInt1tyyt{f(x)}x
+ =\BookAKTwoInt1tx1x{f(x)}y=\BookAKInt1t{(x-1)f(x)}x,}
+\BookAKG{1.30}
+\noindent 于是 \(F'(t)=(t-1)f(t)\)．
+\end{bookAKanswer}
+\BookAKG{1.15}
+\begin{bookAKanswer}{007}[\(-\pi\)]
+所给积分区域如\BookAKFigRef{014}{14}所示．\par
+\BookAHSide{.724}{%
+ {\fontsize{9.66bp}{18.10bp}\selectfont\indent 记 \(A\left(-\dfrac\pi2,-1\right)\)，\(B\left(-\dfrac\pi2,1\right)\)，\(C\left(\dfrac\pi2,1\right)\)．
+ 作辅助线 \(y=-\sin x\)，则曲线 \(BO\) 将区域 \(D\) 划分为 \(D_1,D_2\) 两个子区域，区域 \(D_1\)
+ 关于 \(x\) 轴对称，区域 \(D_2\) 关于 \(y\) 轴对称．而 \(xy^5\) 既为 \(x\) 的奇函数，也为 \(y\) 的奇函数，\mbox{从而}\par}
+ \BookAKG{.85}
+ \BookAKEL{.2}{\BookAKXY{D_1}{xy^5}=0,\ \BookAKXY{D_2}{xy^5}=0\text{，因此}}
+}{\BookAKFigure{014}}
+\BookAKG{1.55}
+\BookAKE{\text{原式}=-\BookAKXY D{}=-\BookAKTwoInt{-\frac\pi2}{\frac\pi2}x{\sin x}1{}y}
+\BookAKG{1.55}
+\BookAKEL{59.0}{=-\BookAKInt{-\frac\pi2}{\frac\pi2}{(1-\sin x)}x
+ =-2\BookAKInt0{\frac\pi2}{}x=-\pi\text{．}}
+\end{bookAKanswer}
+\BookAKG{2.30}
+\begin{bookAKanswer}{008}
+因为 \(I_1=\BookAKXY D{\dfrac1{1+x^2+y^2}}
+ =\BookAKTwoInt{-\frac\pi2}{\frac\pi2}\theta01{\dfrac{r}{1+r^2}}r
+ =\dfrac\pi2\ln(1+r^2)\Big|_0^1=\dfrac\pi2\ln2\)，\par
+\BookAKG{1.9}
+\BookAKE{I_2=\BookAKXY D{\dfrac{xy}{1+x^2+y^2}}
+ =\BookAKTwoInt{-\frac\pi2}{\frac\pi2}\theta01{\dfrac{r^3\cos\theta\sin\theta}{1+r^2}}r
+ =\BookAKInt{-\frac\pi2}{\frac\pi2}{\cos\theta\sin\theta}\theta
+ \BookAKInt01{\dfrac{r^3}{1+r^2}}r=0,}
+\BookAKG{1.5}
+\noindent 所以\par
+% 同一解答14.8自然而然续418。

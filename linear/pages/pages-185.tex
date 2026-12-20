@@ -1,0 +1,39 @@
+% Original folio 185. Continues Example 6.4; its note carries into folio 186.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BFRichline{6.65}{8.90}{96.28}{当 \(\lambda_1=\lambda_2=1\) 时，基础解系为
+ \LinUnderline{\(\LinV{\xi}_1=\BSeventeenTri{-2}{1}{0},\ \LinV{\xi}_2=\BSeventeenTri{2}{0}{1}\)}．}
+\LTPen{102.31}{5.24}{\(\LinV{\xi}_1\) 与 \(\LinV{\xi}_2\) 不正交，故作施密特正交化使\\[.35mm]二者正交}
+\LTLine{6.65}{17.29}{当 \(\lambda_3=10\) 时，基础解系为 \(\LinV{\xi}_3=\BSeventeenTri{1}{2}{-2}\)．}
+\LTLine{6.65}{25.69}{将 \(\lambda_1=\lambda_2=1\) 对应的特征向量 \(\LinV{\xi}_1,\LinV{\xi}_2\) 标准正交化．}
+\LTLine{6.65}{34.15}{取}
+\LTMath{74.56}{33.93}{\LinV{\eta}_1=\LinV{\xi}_1=\BSeventeenTri{-2}{1}{0}\text{，}}
+\LTPen{16.02}{37.35}{\bookpoint3正交化、单位化}
+\LTMathFit{75.37}{46.37}{120}{\LinV{\eta}_2=\LinV{\xi}_2-\frac{(\LinV{\eta}_1,\LinV{\xi}_2)}{(\LinV{\eta}_1,\LinV{\eta}_1)}\LinV{\eta}_1
+ =\BSeventeenTri{2}{0}{1}-\frac{-4}{5}\BSeventeenTri{-2}{1}{0}
+ =\BSeventeenTri{\frac25}{\frac45}{1}\text{，}}
+\LTLine{0}{56.77}{不妨取 \(\LinV{\eta}_2=\BSeventeenTri{2}{4}{5}\)．}
+\LTLine{6.65}{65.25}{再将 \(\LinV{\eta}_1,\LinV{\eta}_2,\LinV{\xi}_3\) 单位化，}
+\LTMath{73.75}{85.98}{\LinV{\eta}_1^\circ=\LinMat{-\dfrac{2}{\sqrt5}\\[1.65mm]\dfrac1{\sqrt5}\\[1.65mm]0}\text{，}\ \
+ \LinV{\eta}_2^\circ=\LinMat{\dfrac{2}{3\sqrt5}\\[1.65mm]\dfrac{4}{3\sqrt5}\\[1.65mm]\dfrac5{3\sqrt5}}\text{，}\ \
+ \LinV{\eta}_3^\circ=\LinMat{\dfrac13\\[1.65mm]\dfrac23\\[1.65mm]-\dfrac23}\text{，}}
+\LTPen{16.47}{100.08}{\bookpoint4加尾}
+\LTLine{0}{106.77}{得正交矩阵 \LinUnderline{\(\BS Q=[\LinV{\eta}_1^\circ,\LinV{\eta}_2^\circ,\LinV{\eta}_3^\circ]\)}，
+ 令 \(\BS x=\BS Q\BS y\)，则原二次型化为标准形}
+\LTMathFit{74.26}{114.59}{137}{\BEighteenThree=\BS x^{\mathrm T}\BS A\BS x
+ \BookTransformEquals<9.35mm>{\(\BS x=\BS Q\BS y\)}
+ \BS y^{\mathrm T}\BS Q^{\mathrm T}\BS A\BS Q\BS y=y_1^2+y_2^2+10y_3^2\text{，}}
+\LTLine{0}{122.54}{其中正交变换为}
+\LTMath{72.85}{142.42}{\BS x=\BS Q\BS y=
+ \BNineteenQThird\LinMat{y_1\\y_2\\y_3}\text{．}}
+\BThirteenNoteBox{0}{161.05}{152}{225.80}
+\BFNoteLimit{8.70}{167.75}{141.50}{\booknoteicon\bookwordspace \BNineteenP1 正交变换只能化二次型为标准形，不能化为规范形（除非特征值都属于 \(\{1,-1,0\}\)）．}
+\BFNoteLimit{8.70}{175.36}{141.50}{\BNineteenP2 正交变换不唯一，但经正交变换所得标准形是唯一的（不考虑 \(\lambda_i\) 的顺序），求得特征值后即}
+\BFNoteLine{2.43}{182.53}{可得标准形为}
+\LTMath{73.86}{190.73}{\lambda_1 y_1^2+\lambda_2 y_2^2+\cdots+\lambda_n y_n^2\text{．}}
+\BFNoteLimit{8.70}{203.66}{141.5}{\BNineteenP3 \(\lambda_1=\lambda_2=1\) 是二重根，方程组
+ \(\displaystyle(\BS E-\BS A)\BS x=\LinMat{-1&-2&2\\-2&-4&4\\2&4&-4}\BSeventeenXcol=\BS 0\) 有两个线性无关解，为避免后}
+\BFNoteLimit{2.43}{216.52}{147.47}{面的正交化计算，可在解此方程组时，同时考虑正交化．\(\lambda_1=\lambda_2=1\)，对应特征向量应满足}
+\LTMath{73.85}{222.34}{-x_1-2x_2+2x_3=0\text{．}}
+\end{scope}
+\LinCanvasEnd

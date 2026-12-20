@@ -1,0 +1,56 @@
+% 原印138，物理147。承例2.12末公式，例2.14证延139。
+\BookILeaf{138}\vspace*{-.85mm}
+\BookHDisplay{\BookILim x_n=\dfrac32\text{．}}
+\end{bookiproof}
+\end{bookexample}
+\BookHGap{1.2}
+\begin{bookexample}{ex-l02-013}
+设 $x_{n+1}=f(x_n)$，则以下命题正确的是（\hspace{5.25mm}）．\BookIMark{p138seqStart}
+\BookICircStart
+\par\vspace{1.10mm}\indent\BookICirc[seq-l02-ex13-i] 若 $f(x)$ 单调增加，且 $x_1<x_2$，则数列 $\{x_n\}$ 单调增加\BookIMark{p138up}
+\par\vspace{1.25mm}\indent\BookICirc[seq-l02-ex13-ii] 若 $f(x)$ 单调增加，且 $x_1>x_2$，则数列 $\{x_n\}$ 单调减少\BookIMark{p138down}
+\par\vspace{1.30mm}\indent\BookICirc[seq-l02-ex13-iii] 若 $f(x)$ 单调减少，且 $x_1<x_2$，则数列 $\{x_n\}$ 单调增加\BookIMark{p138leftsw}
+\par\vspace{4.0mm}\indent\BookICirc[seq-l02-ex13-iv] 若 $f(x)$ 单调减少，且 $x_1>x_2$，则数列 $\{x_n\}$ 单调减少\BookIMark{p138rightsw}
+\BookIChoiceStart{ex-l02-013}
+\BookHChoiceGrid{\BookHRef{seq-l02-ex13-i}{\BookCirc{1}}\BookHRef{seq-l02-ex13-ii}{\BookCirc{2}}}
+{\BookHRef{seq-l02-ex13-i}{\BookCirc{1}}\BookHRef{seq-l02-ex13-iii}{\BookCirc{3}}}
+{\BookHRef{seq-l02-ex13-ii}{\BookCirc{2}}\BookHRef{seq-l02-ex13-iii}{\BookCirc{3}}}
+{\BookHRef{seq-l02-ex13-ii}{\BookCirc{2}}\BookHRef{seq-l02-ex13-iv}{\BookCirc{4}}}
+\begin{booksolution}
+应选\BookHChoiceRef{A}.
+\par 对上述命题逐个分析，如下．\par
+{\fontsize{9.68bp}{16.7bp}\selectfont\xeCJKsetup{CJKecglue=\hskip .05em plus .019em}
+\vspace{3.1mm}\noindent \BookIAlignedRow[\parindent]{对于\BookHRef{seq-l02-ex13-i}{\BookCirc{1}}，若 $f(x)$ 单调增加，且 $x_1<x_2$，$x_2=f(x_1)$，$x_3=f(x_2)$，则 $f(x_1)<f(x_2)$，即 $x_2<x_3$，又 $x_3=$}\\
+\BookIAlignedRow{$f(x_2)$，$x_4=f(x_3)$，此时 $f(x_2)<f(x_3)$，即 $x_3<x_4$，$\ldots$，依次类推，便知数列 $\{x_n\}$ 越来越大，即单调增加．}
+\par\vspace{3.9mm}\noindent \BookIAlignedRow[\parindent]{对于\BookHRef{seq-l02-ex13-ii}{\BookCirc{2}}，若 $f(x)$ 单调增加，且 $x_1>x_2$，$x_2=f(x_1)$，$x_3=f(x_2)$，则 $f(x_1)>f(x_2)$，即 $x_2>x_3$，又 $x_3=$}\\
+\BookIAlignedRow{$f(x_2)$，$x_4=f(x_3)$，此时 $f(x_2)>f(x_3)$，即 $x_3>x_4$，$\ldots$，依次类推，便知数列 $\{x_n\}$ 越来越小，即单调减少．}
+\par\vspace{7.55mm}\noindent\BookIMark{p138compareFrom}\BookIAlignedRow[\parindent]{对于\BookHRef{seq-l02-ex13-iii}{\BookCirc{3}}，若 $f(x)$ 单调减少，且 $x_1<x_2$，$x_2=f(x_1)$，$x_3=f(x_2)$，则 $f(x_1)>f(x_2)$，即 $x_2>x_3$，又 $x_3=$}\\
+\BookIAlignedRow{$f(x_2)$，$x_4=f(x_3)$，此时 $f(x_2)<f(x_3)$，即 $x_3<x_4$，$\ldots$，依次类推，便知数列 $\{x_n\}$ 是摆动的，不单调．}
+\par\vspace{4.0mm}\noindent \BookIAlignedRow[\parindent]{对于\BookHRef{seq-l02-ex13-iv}{\BookCirc{4}}，若 $f(x)$ 单调减少，且 $x_1>x_2$，$x_2=f(x_1)$，$x_3=f(x_2)$，则 $f(x_1)<f(x_2)$，即 $x_2<x_3$，又 $x_3=$}\\
+\BookIAlignedRow{$f(x_2)$，$x_4=f(x_3)$，此时 $f(x_2)>f(x_3)$，即 $x_3>x_4$，$\ldots$，依次类推，便知数列 $\{x_n\}$ 是摆动的，不单调．}\BookIMark{p138compareTo}
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=west,inner sep=0pt](p138upfig)at([xshift=9.3mm,yshift=1.6mm]p138up){\def\BookICobUses{1}\input{assets/sequences-132-141/p138-cobweb}};
+ \node[anchor=west,inner sep=0pt](p138downfig)at([xshift=8.6mm,yshift=-17.6mm]p138down){\def\BookICobUses{2}\input{assets/sequences-132-141/p138-cobweb}};
+ \draw[harr](p138up)to[bend left=8]([yshift=2.45mm]p138upfig.west);
+ \draw[harr](p138down)to[bend right=12]([yshift=4.35mm]p138downfig.west);
+ \node[anchor=west,inner sep=0pt](p138noteRef)at([xshift=-19mm,yshift=-3.3mm]p138leftsw){\BookIBlue{理解见\BookIRefEx{ex-l02-015}{2.15}的注．}};
+ \draw[harr]([xshift=-6.0mm,yshift=-.65mm]p138leftsw)to[bend left=13]([xshift=2.75mm,yshift=.50mm]p138noteRef.north);
+ \draw[harr]([xshift=-7.8mm,yshift=2.35mm]p138rightsw)to[bend right=18]([xshift=2.35mm,yshift=-.52mm]p138noteRef.south);
+ \draw[hline]([xshift=-8mm]p138compareFrom)--([xshift=-8mm]p138compareFrom|-p138compareTo);
+ \node[anchor=west,inner sep=0pt](p138compareText)at([xshift=5.0mm,yshift=5.85mm]p138compareFrom){\BookIBlue{参考\BookIRefEx{ex-l02-015}{2.15}}};
+ \draw[harr]([xshift=-8mm]p138compareFrom)to[bend left=13](p138compareText.west);
+\end{tikzpicture}\par}
+\end{booksolution}
+\end{bookexample}
+\BookHGap{6.85}
+\begin{bookexample}{ex-l02-014}
+\BookIMark{p138ex014}\BookIPartStart\BookIPart[seq-l02-log-root]证明方程 $x=2\ln(1+x)$ 在 $(0,+\infty)$ 内有唯一实根 $\xi$；
+\par\vspace{2.3mm}{\fontsize{9.69bp}{16.5bp}\selectfont\xeCJKsetup{CJKecglue=\hskip .05em plus .019em}\noindent\BookIAlignedRow[\parindent]{\BookIPart 对于\BookHRef{seq-l02-log-root}{(1)}中的 $\xi$，任取 $x_1>\xi$，定义 $x_{n+1}=2\ln(1+x_n)$，$n=1,2,\ldots$，证明 $\displaystyle\BookILim x_n$ 存在，并求其值．}\par}
+\begin{bookiproof}
+\BookIPartStart\BookIPart 令 $F(x)=x-2\ln(1+x)$，$x>0$，则
+\BookHGap{2.9}
+\BookHDisplay{F'(x)=1-\dfrac2{1+x}=\dfrac{x-1}{1+x}\BookFReason{令}0\text{，}}
+\par\vspace{2.55mm}\noindent 得 $x=1$ 是 $(0,+\infty)$ 内的唯一驻点，且当 $0<x<1$ 时，$F'(x)<0$，$F(x)$ 单调递减；当 $x>1$ 时，$F'(x)>0$，$F(x)$ 单调递增．
+\tikz[remember picture,overlay]{
+ \node[anchor=south west,inner sep=0pt](p138memor)at([xshift=3mm,yshift=3.3mm]p138ex014){\BookIBlue{“背”}};
+ \draw[harr]([xshift=-11mm,yshift=1.25mm]p138ex014)to[bend left=10](p138memor.west);}\par

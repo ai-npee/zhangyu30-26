@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=5.88mm,y=5.28mm,zpt math]
+ \path[use as bounding box](-4.45,-1.33)rectangle(9.78,1.74);
+ \draw[zpt axis](-4.43,0)--(9.67,0)node[below]{\(x\)};
+ \draw[zpt axis](0,-1.42)--(0,1.73)node[left]{\(y\)};
+ \draw[zpt curve,domain=-3.9269908:8.6393798,samples=200,smooth]
+     plot(\x,{sin(deg(\x+pi/4))});
+ \draw[zpt curve](-.7854,-.065)--(-.7854,.12) (5.4978,-.065)--(5.4978,.12);
+ \node[anchor=north,inner sep=0pt]at(-.58,-.34){\(\displaystyle-\frac\pi4\)};
+ \node[anchor=south east,inner sep=0pt]at(5.51,.155){\(\displaystyle2\pi-\frac\pi4\)};
+ \node[anchor=north west,inner sep=0pt]at(.16,-.095){\(O\)};
+\end{tikzpicture}

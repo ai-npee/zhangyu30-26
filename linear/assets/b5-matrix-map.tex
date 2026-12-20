@@ -1,0 +1,91 @@
+% Vector from the matrix-lecture opening (original print 42). No placeholder destinations.
+\tikzset{bm/.style={anchor=west,inner xsep=1.55mm,inner ysep=1.15mm,outer sep=0,
+ font=\fontsize{9.90bp}{10.55bp}\selectfont,draw=LinR3BandHair,fill=LinR3BandPaper!73!white,
+ line width=.15mm,dash pattern=on .68mm off .39mm},
+ bmline/.style={draw=LinR3BandInk,line width=.175mm}}
+\node[bm](br1) at(22.65,67.75){\BFMap{essence}{矩阵的本质}};
+\node[bm](bb1) at(52.2,62.65){\BFMap{basis}{\(n\)维向量空间中的一个基可表达所有的信息}};
+\node[bm](bb2) at(52.2,72.38){\BFMap{relation}{矩阵信息表达中的关系}};
+\draw[bmline](br1.east)--(49.35,67.75)--(49.35,62.65)--(bb1.west);
+\draw[bmline](49.35,67.75)--(49.35,72.38)--(bb2.west);
+\node[bm](br2) at(22.65,85.73){\BFMap{definition}{矩阵的定义及其基本运算}};
+\node[bm](bd1) at(74.4,81.2){\BFMap{define}{定义}};
+\node[bm](bd2) at(74.4,90.45){\BFMap{operations}{基本运算}};
+\draw[bmline](br2.east)--(71.65,85.73)--(71.65,81.2)--(bd1.west);
+\draw[bmline](71.65,85.73)--(71.65,90.45)--(bd2.west);
+\foreach \code/\yy/\lbl in {equal/74.48/相等,add/82.40/加法,scalar/90.45/数乘矩阵,
+ multiply/98.47/矩阵的乘法,trans/106.53/转置矩阵,power/114.53/方阵的幂,det/122.60/方阵的行列式,
+ types/130.60/几种重要矩阵,block/138.58/{\bookstar\,\LinUnderline{分块矩阵}}}{%
+ \node[bm](bo-\code) at(108.5,\yy){\expandafter\BFMap\expandafter{\code}{\lbl}};
+ \draw[bmline](105.43,\yy)--(bo-\code.west);
+}
+\draw[bmline](bd2.east)--(105.43,90.45);
+\draw[bmline](105.43,74.48)--(105.43,138.58);
+\LTPen{121.65}{68.75}{中学：加、减、乘、除\\大学：加、减、乘、求逆}
+\LinBlueArrow(bd2.north east)..controls(91.1,78.3) and(103.5,65.2)..(120.90,69.4);
+\LTPen{130.4}{109.70}{矩阵的开方，\\如 \(A^{\frac14},\, A^{\frac13}\)}
+\LinBlueArrow(bo-power.east)--(129.6,114.53);
+\LTPen{136.9}{134.05}{将分好的块\\当作元素进\\行运算}
+\LinBlueArrow(bo-block.east)--(136.3,138.58);
+\LTPen{114.9}{143.1}{运算方法}
+\LinBlueArrow(bo-block.south)--(120.3,143.0);
+
+\node[bm](br3) at(22.65,104.35){\BSMap{inv}{矩阵的逆}};
+\node[bm](bi1) at(46.05,94.96){\BSMap{inv-definition}{定义}};
+\node[bm](bi2) at(46.05,103.61){\BSMap{inv-properties}{性质与公式}};
+\node[bm](bi3) at(46.05,111.52){\BSMap{inv-method}{\bookpoint{1}用\LinUnderline{定义法}求可逆矩阵的逆矩阵}};
+\draw[bmline](br3.east)--(43.27,104.35);
+\draw[bmline](43.27,94.96)--(43.27,111.52);
+\foreach \n/\y in {bi1/94.96,bi2/103.61,bi3/111.52}{\draw[bmline](43.27,\y)--(\n.west);}
+\node[bm](br4) at(22.65,131.01){\BSMap{adj}{伴随矩阵}};
+\node[bm](ba1) at(46.05,119.92){\BSMap{adj-def}{定义}};
+\node[bm](ba2) at(46.05,127.83){\BSMap{adj-prop}{性质与公式}};
+\node[bm](ba3) at(46.05,135.43){\BSMap{adj-inverse}{\bookpoint{2}用\LinUnderline{伴随矩阵}求可逆矩阵的逆矩阵}};
+\node[bm](ba4) at(46.05,143.34){\BSMap{adj-method}{求伴随矩阵的方法}};
+\draw[bmline](br4.east)--(43.27,131.01);
+\draw[bmline](43.27,119.92)--(43.27,143.34);
+\foreach \n/\y in {ba1/119.92,ba2/127.83,ba3/135.43,ba4/143.34}{\draw[bmline](43.27,\y)--(\n.west);}
+\LTPen{98.5}{146.5}{\bookstar\,求逆矩阵的三个典型\\方法：\BFPointSmall{1}\,\BFPointSmall{2}\,\BFPointSmall{3}}
+\LinBlueArrow(bi3.east)..controls(102.4,115.0) and(104.6,124.5)..(104.25,145.7);
+\LinBlueArrow([xshift=-8mm]ba3.south east)..controls(95.3,140.8) and(96.7,146)..(98.2,148.2);
+
+\node[bm](br5) at(22.65,168.25){\BSMap{elem}{初等变换与初等矩阵}};
+\node[bm](be1) at(69.65,151.65){\BSMap{elem-trans}{初等变换}};
+\node[bm](be2) at(69.65,160.86){\BSMap{elem-matrix}{初等矩阵}};
+\node[bm](be3) at(69.65,172.73){\BSMap{elem-inv}{\bookpoint{3}用\LinUnderline{初等变换(初等矩阵)}求逆矩阵}};
+\node[bm](be4) at(69.65,180.46){\BSMap{elem-echelon}{行阶梯形矩阵与行最简阶梯形矩阵}};
+\node[bm](be5) at(69.65,188.1){\BSMap{elem-block}{简单分块矩阵的逆}};
+\node[bm](bf1) at(96,156.7){\BSMap{elem-def}{定义}};
+\node[bm](bf2) at(96,165.1){\BSMap{elem-prop}{性质与公式}};
+\draw[bmline](br5.east)--(66.65,168.25);
+\draw[bmline](66.65,151.65)--(66.65,188.1);
+\foreach \n/\y in {be1/151.65,be2/160.86,be3/172.73,be4/180.46,be5/188.10}{\draw[bmline](66.65,\y)--(\n.west);}
+\draw[bmline](be2.east)--(93.2,160.86)--(93.2,156.7)--(bf1.west);
+\draw[bmline](93.2,160.86)--(93.2,165.1)--(bf2.west);
+\LinBlueArrow(be3.east)..controls(147.4,172.23) and(138.15,159.8)..(129.3,150.1);
+
+\node[bm](br6) at(22.65,189.66){\BSMap{matrix-eq}{矩阵方程}};
+\node[bm](bg1) at(46.05,181.60){\BSMap{matrix-ax}{\(\LinV{AX}=\LinV B\)}};
+\node[bm](bg2) at(46.05,189.66){\BSMap{matrix-xa}{\(\LinV{XA}=\LinV B\)}};
+\node[bm](bg3) at(46.05,197.72){\BSMap{matrix-axb}{\(\LinV{AXB}=\LinV C\)}};
+\draw[bmline](br6.east)--(43.19,189.66)--(43.19,181.60)--(bg1.west);
+\draw[bmline](43.19,189.66)--(bg2.west);
+\draw[bmline](43.19,189.66)--(43.19,197.72)--(bg3.west);
+\LTPen{1.45}{174.7}{解方程是用\\含有未知数\\的等式求未\\知数。\\解矩阵方程\\就是利用含\\有未知矩阵\\的等式来求\\未知矩阵}
+\LinBlueArrow([xshift=9.7mm]br6.north west)..controls(31.4,181.3) and(24.9,179.4)..(17.7,180.8);
+
+\node[bm](br7) at(22.65,212.05){\BSMap{equivalence}{等价矩阵与矩阵的秩}};
+\node[bm](bh1) at(64.35,203.23){\BSMap{eq-def}{等价矩阵}};
+\node[bm](bh2) at(64.35,218.45){\BSMap{matrix-rank}{秩}};
+\node[bm](bj1) at(76.6,211.0){\BSMap{rank-def}{定义}};
+\node[bm](bj2) at(76.6,218.9){\BSMap{rank-method}{求法}};
+\node[bm](bj3) at(76.6,226.82){\BSMap{rank-formulas}{几个重要式子}};
+\draw[bmline](br7.east)--(61.25,212.05)--(61.25,203.23)--(bh1.west);
+\draw[bmline](61.25,212.05)--(61.25,218.45)--(bh2.west);
+\draw[bmline](bh2.east)--(73.8,218.45)--(73.8,211.0)--(bj1.west);
+\draw[bmline](73.8,218.45)--(73.8,218.9)--(bj2.west);
+\draw[bmline](73.8,218.45)--(73.8,226.82)--(bj3.west);
+\LTPen{100.7}{196.75}{通过初等变换找到矩阵的\\等价标准形．两个矩阵等\\价是指两个矩阵可以通过\\初等变换互变}
+\LinBlueArrow(bh1.east)--(99.9,203.23);
+\draw[bmline](19.64,67.75)--(19.64,212.05);
+\foreach \n/\y in {br1/67.75,br2/85.73,br3/104.35,br4/131.01,br5/168.25,br6/189.66,br7/212.05}{\draw[bmline](19.64,\y)--(\n.west);}

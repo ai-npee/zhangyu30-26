@@ -1,0 +1,54 @@
+% 原印268：承267青注全部内容与p幂图，续例8.15。
+\BookRVPage{268}{18.85}{.1}
+\begin{booknotetail}[top=2.30mm,bottom=2.10mm,after skip=3.35mm]
+\BookRVNotePace{20.3}
+\indent \BookRVAnchor{l08-p-integral-zero}\BookCirc{1}$\BookRVInt01{\dfrac1{x^p}}\begin{cases}
+ \text{收敛，}&0<p<1,\\ \text{发散，}&p\ge1.
+ \end{cases}$%
+ \BookSNotes{\node[anchor=west,inner sep=0pt](z)at(1.2mm,.8mm){\BookRVBlue{$p=1$是临界值．
+    $\BookRVInt01{\frac1x}=0-\lim\limits_{x\to0^+}\ln x=+\infty$}};
+  \draw[bookbluedir](-5.5mm,-1.7mm)to[out=23,in=177](z.west);
+  \node[anchor=north west,inner sep=0pt](p)at(-38.25mm,-6.32mm){\BookRVBlue{$p$越小越收敛}};
+  \draw[bookbluedir](-40.45mm,-.2mm)to[out=-112,in=176](p.west);
+  }\par
+\vspace{3.35mm}
+\indent \BookRVAnchor{l08-p-integral-infty}\BookCirc{2}$\BookRVInt1{+\infty}{\dfrac1{x^p}}\begin{cases}
+ \text{收敛，}&p>1,\\ \text{发散，}&p\le1.
+ \end{cases}$%
+ \BookSNotes{\node[anchor=west,inner sep=0pt](z)at(1.15mm,1.40mm){\BookRVBlue{$\BookRVInt1{+\infty}{\frac1x}=
+     \lim\limits_{x\to+\infty}\ln x-\ln1=+\infty$}};
+  \draw[bookbluedir](-6.2mm,-1.20mm)to[out=28,in=178](z.west);
+  \node[anchor=north west,inner sep=0pt](p)at(-38.25mm,-6.35mm){\BookRVBlue{$p$越大越收敛}};
+  \draw[bookbluedir](-40.45mm,-.20mm)to[out=-112,in=176](p.west);
+  \node[anchor=west,inner sep=0pt](pplot)at(34.3mm,.15mm){\resizebox{51mm}{!}{\input{pages/figures/figure-268-p-powers}}};
+ }\par
+\vspace{12.40mm}
+\indent 对于\BookJRef{l08-p-integral-zero}{\BookCirc{1}}，盯着$x\to0^+$看，$x^p$的次数$p$：当$p\ge1$时，$x^p$趋于0的“速度”够快，其倒数$\dfrac1{x^p}$趋于$+\infty$的“速度”亦够快，积分发散；当$0<p<1$时，$x^p$趋于0的“速度”不够快，其倒数$\dfrac1{x^p}$趋于$+\infty$的“速度”亦不够快，积分收敛．\par
+\indent 懂得了以上道理后，便可有所发挥，如当$x\to0^+$时，\BookRVBox{equiv268}{\sin x\sim x}，这意味着$\sin x$与$x$趋于0的“速度”一样．故$\BookRVInt01{\dfrac1{\sin^p x}}$（有时命制成$\BookRVInt0{\frac\pi2}{\dfrac1{\sin^p x}}$）依然满足%
+ \BookSNotes{\node[anchor=north west,inner sep=0pt](limit)at([xshift=7.7mm,yshift=-6.1mm]equiv268.south)
+ {\BookRVBlue{$\lim\limits_{x\to0^+}\dfrac{\sin x}{x}=1$，故$\lim\limits_{x\to0^+}\dfrac{\sin^p x}{x^p}=1$．}};
+ \draw[bookbluedir]([yshift=-.75mm]equiv268.south)to[out=-49,in=147](limit.west);}\par
+\vspace{1.25mm}
+\BookPDisplay{\begin{cases}\text{收敛，}&0<p<1,\\[.6mm]\text{发散，}&p\ge1.\end{cases}}
+\vspace{1.0mm}
+\indent 事实上，凡是与$x$趋于0的“速度”一样的函数$f(x)$均可如上讨论．\par
+\vspace{1.5mm}
+\indent 对于\BookJRef{l08-p-integral-infty}{\BookCirc{2}}，盯着$x\to+\infty$看，$x^p$的次数$p$：当$p>1$时，$x^p$趋于$+\infty$的“速度”够快，其倒数$\dfrac1{x^p}$趋于0的“速度”亦够快，积分收敛；当$p\le1$时，$x^p$趋于$+\infty$的“速度”不够快，其倒数$\dfrac1{x^p}$趋于0的“速度”亦不够快，积分发散．\par
+\indent 这里的发挥简单些，如当$x\to+\infty$且$a>0$时，\BookSBox{linear268}{$ax+b$亦趋于$+\infty$，与$x$趋于$+\infty$的“速度”一样}．\par
+\vspace{1.4mm}
+\indent 当$ax+b\ge k>0$时，$\BookRVInt1{+\infty}{\dfrac1{(ax+b)^p}}$依然满足$\begin{cases}\text{收敛，}&p>1,\\ \text{发散，}&p\le1.\end{cases}$%
+ \BookSNotes{\node[anchor=west,inner sep=0pt](r)at([xshift=7.6mm,yshift=-9.7mm]linear268.south)
+  {\BookRVBlue{$\lim\limits_{x\to+\infty}\dfrac{(ax+b)^p}{(ax)^p}=1$}};
+ \draw[bookbluedir]([yshift=-.7mm]linear268.south)to[out=-55,in=171](r.west);}
+\end{booknotetail}
+\end{bookUcontinuednote}
+\begin{bookexample}{ex-l08-015}
+设$a>b>0$，反常积分$\BookRVInt0{+\infty}{\dfrac1{x^a+x^b}}$收敛，则$\BookJHalfOpen$．
+\BookRVFourCol{ex-l08-015}{$a>1$且$b>1$}{$a>1$且$b<1$}{$a<1$且$a+b>1$}{$a<1$且$b<1$}
+\begin{booksolution}
+应选\BookRVChoiceGo{ex-l08-015}{B}．\par
+\noindent 理论依据在“\BookJRef{note-l08-improper-p-tests}{四、2}”的注中讲过了，来看此题：\par
+\vspace{1.55mm}
+\BookPDisplay{I=\BookRVInt01{\dfrac1{x^a+x^b}}+\BookRVInt1{+\infty}{\dfrac1{x^a+x^b}}=I_1+I_2\text{．}}
+\vspace{1.60mm}
+\indent 对于$I_1$，盯着$x\to0^+$看，由于$a>b>0$，因此$x^b$趋于0的“速度”慢于$x^a$趋于0的“速度”，\par

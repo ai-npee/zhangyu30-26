@@ -1,0 +1,65 @@
+% Editable coordinate charts, drawn from printed folio 405.
+\BookAJGraph{curve}{3}{%
+\BookAJP{19.5}{18.6}{-0.055}{1.24}{-0.2}{1.37}{%
+\path[ajarea](0,1)--(1,1)--(1,0) arc[start angle=270,end angle=180,radius=1]--cycle;
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}1\BookAJLabel{north}{(1,0)}1
+ \draw[ajedge](-.064,.42)--(.207,.390);
+ \BookAJLabel{east}{(-.065,.42)}{(x-1)^2+(y-1)^2=1}}}
+
+\BookAJGraph{curve}{4}{%
+\BookAJP{15.9}{16}{-0.46}{1.45}{-0.51}{1.08}{%
+\path[ajarea](0,0)--(1,0) arc[start angle=0,end angle=45,radius=1]--cycle;
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{north}{(1,0)}1
+ \BookAJLabel{south east}{(.48,.47)}{y=x}\BookAJLabel{west}{(.94,.51)}{x^2+y^2=1}}}
+
+\BookAJGraph{curve}{5}{%
+\BookAJP{6.95}{6.65}{-0.53}{3.79}{-0.4}{3.45}{%
+\path[ajarea](1,0)--(2.718282,0) arc[start angle=0,end angle=90,radius=2.718282]--
+ (0,1) arc[start angle=90,end angle=0,radius=1]--cycle;
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}1\BookAJLabel{east}{(0,2.718282)}{\mathrm e}
+ \BookAJLabel{north}{(1,0)}1\BookAJLabel{north}{(2.718282,0)}{\mathrm e}}}
+
+\BookAJGraph{curve}{6}{%
+\BookAJP{8.2}{8}{-0.19}{2.56}{-0.83}{2.76}{%
+\path[ajarea](0,0)--(135:2) arc[start angle=135,end angle=0,radius=2]
+  arc[start angle=0,end angle=180,radius=1]--cycle;
+ \draw[ajedge](-1.73,1.73)--(.66,-.66) (1,-.02)--(1,.08);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{west}{(0,2.23)}2
+ \BookAJLabel{north}{(1,0)}1\BookAJLabel{north}{(2,0)}2
+ \BookAJLabel{south west}{(.91,1.80)}{y=\sqrt{4-x^2}}
+ \draw[ajedge](1.28,.95)--(1.93,1.07);
+ \BookAJLabel{west}{(1.97,1.06)}{y=\sqrt{2x-x^2}}
+ \BookAJLabel{north west}{(.38,-.74)}{y=-x}}}
+
+\BookAJGraph{curve}{7}{%
+\BookAJP{4.95}{4.98}{-0.59}{4.76}{-1.51}{5.05}{%
+\path[ajarea](1,1)circle[radius=1.414214];
+ \draw[ajedge](-1.31,1.31)--(1.22,-1.22) (0,4)--(4,0);
+ \draw[ajguide](0,1)--(1,1)--(1,0) (0,0)--(2,2);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,4)}4
+ \BookAJLabel{east}{(-.39,1.15)}1\BookAJLabel{north}{(1.07,0)}1
+ \BookAJLabel{north}{(4,0)}4\BookAJLabel{west}{(2.88,1.39)}{x+y=4}
+ \BookAJLabel{north west}{(1.29,-.84)}{x+y=0}}}
+
+\BookAJGraph{curve}{8}{%
+\BookAJP{15.4}{15.2}{-0.25}{1.58}{-0.42}{1.42}{%
+\path[ajarea](.5,0)--(1,0)
+ -- plot[samples=71,domain=0:90,variable=\t]
+ ({cos(\t)/sqrt(pow(cos(\t),4)+pow(sin(\t),4))},{sin(\t)/sqrt(pow(cos(\t),4)+pow(sin(\t),4))})
+ --(0,.5) arc[start angle=90,end angle=0,radius=.5]--cycle;
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}1
+ \BookAJLabel{east}{(0,.5)}{\dfrac12}\BookAJLabel{north}{(.5,-.02)}{\dfrac12}\BookAJLabel{north}{(1,0)}1}}
+
+\BookAJGraph{curve}{9}{%
+\BookAJP{11}{9.1}{-0.6}{1.75}{-0.62}{2.91}{%
+\path[ajarea](0,1)--(0,2)--(.693147,2)
+  -- plot[samples=50,domain=.693147:0,variable=\t]({\t},{exp(\t)})--cycle;
+ \draw[ajguide](.693147,2)--(.693147,0);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}1\BookAJLabel{east}{(0,2)}2
+ \BookAJLabel{north}{(.693147,0)}{\ln2}\BookAJLabel{south west}{(.71,2.10)}{y=\mathrm e^x}}}
+
+\BookAJGraph{curve}{10}{%
+\BookAJP{12}{10.7}{-0.28}{1.67}{-0.4}{1.95}{%
+\path[ajarea](0,0)--(1,0) arc[start angle=270,end angle=180,radius=1]--cycle;
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}1\BookAJLabel{north}{(1,0)}1}}
+

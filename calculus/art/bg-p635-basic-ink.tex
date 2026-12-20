@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=1mm,y=-1mm]
+ \path[use as bounding box](0,0)rectangle(148.5,32.5);
+ \node[anchor=north west,bg eq]at(6.5,.3)
+ {\fontsize{10.2bp}{12.0bp}\selectfont 若数列通项中出现\(\displaystyle\frac in\)或下面三种形式：};
+ \node[anchor=west,bg eq](a)at(6.5,12.15){\BookCirc{1}\,\(n+i(an+bi,\ ab\ne0)\)；};
+ \node[anchor=west,bg eq](b)at(6.5,20.8){\BookCirc{2}\,\(n^2+i^2\)；};
+ \node[anchor=west,bg eq](c)at(6.5,28.65){\BookCirc{3}\,\(n^2+ni\)．};
+ \begin{scope}[overlay]
+ \node[bg small,anchor=south west](top)at(71.3,8.9){\shortstack[l]{
+ 如\(\displaystyle\BookBGL{\left(\frac1{2n+3}+\frac1{2n+6}+\cdots+\frac1{2n+3n}\right)}\)\\[2.05mm]
+ \(\displaystyle=\BookBGL{\sum_{i=1}^n\frac1{2n+3i}}=\BookBGL{\sum_{i=1}^n\frac1{2+3\frac in}}\cdot\frac1n\)\\[-.45mm]
+ \(\displaystyle=\BookBGI{0}{1}{\frac1{2+3x}}=\frac13(\ln5-\ln2)\text{．}\)}};
+ \draw[be arrow](a.east)to[out=-8,in=220]([xshift=-.8mm]top.south west);
+ \node[bg small,anchor=north west](bot)at(57.0,18.25){\shortstack[l]{
+ 如\(\displaystyle\BookBGL{\sum_{i=1}^n\frac{n}{n^2+i^2}}=
+ \BookBGL{\sum_{i=1}^n\frac1{1+(\frac in)^2}}\cdot\frac1n\)\\[1.35mm]
+ \(\displaystyle=\BookBGI{0}{1}{\frac1{1+x^2}}
+   =\left.\arctan x\right|_0^1=\frac\pi4\text{．}\)}};
+ \draw[be arrow](b.east)to[out=-12,in=168]([xshift=-1.4mm]bot.west);
+ \end{scope}
+\end{tikzpicture}

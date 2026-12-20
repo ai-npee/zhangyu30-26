@@ -1,0 +1,12 @@
+% Actual cycloid r(t)=a(t-sin t,1-cos t); a is factored out for display.
+\begin{tikzpicture}[x=5.8mm,y=5.9mm,baseline=(current bounding box.center)]
+\fill[aashade] (0,0)
+ plot[variable=\u,domain=0:360,samples=101]({\u*pi/180-sin(\u)},{1-cos(\u)})--cycle;
+\draw[aablack]plot[variable=\u,domain=0:360,samples=101]({\u*pi/180-sin(\u)},{1-cos(\u)});
+\draw[vaxis](-.9,0)--(7.41,0)node[vlabel,below left]{$x$};
+\draw[vaxis](0,-.82)--(0,3.78)node[vlabel,left]{$y$};
+\draw[vink,{Stealth[length=1.46mm]}-{Stealth[length=1.46mm]}](pi,0)--(pi,2)
+ node[midway,vlabel,fill=black!11!white,inner sep=.3mm]{$2a$};
+\node[vlabel,below left] at(0,0){$O$};\node[vlabel,below]at(2*pi,0){$2\pi a$};
+\node[vlabel,anchor=west] at(3.32,2.94){$\begin{cases}x=a(t-\sin t),\\y=a(1-\cos t)\end{cases}\,(a>0)$};
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+% The last answer page of Lecture 4. Its large blank lower half is original, not missing material.
+\bookbody{9.54}{22.0}
+\probEqPrefix{从而}{Z\sim\begin{pmatrix}0&1&2\\\dfrac23&\dfrac14&\dfrac1{12}\end{pmatrix}\text{．}}
+\end{probanswer}
+\vspace{4.65mm}
+\probresetsteps
+\begin{probanswer}
+\probPairedStep{a414one}{q414one}已知$X$的概率密度为
+$\displaystyle f(x)=\frac1{\sqrt{2\pi}\sigma}\mathrm e^{-\frac12(\frac x\sigma)^2}$，
+$-\infty<x<+\infty$，$f(x)$为$x$的偶函数，故
+\vspace{4.3mm}
+\probDisplay{EY=E(X^3)=\int_{-\infty}^{+\infty}x^3f(x)\,\mathrm dx=0\text{．}}
+\vspace{5.15mm}
+\probEqPrefix{\hspace{1.95em}\probPairedStep{a414two}{q414two}}{\begin{aligned}[t]
+ E(XY)&=E(X^4)=\int_{-\infty}^{+\infty}x^4\cdot\frac1{\sqrt{2\pi}\sigma}\mathrm e^{-\frac12(\frac x\sigma)^2}\,\mathrm dx\\[4.35mm]
+ &=\frac2{\sqrt{2\pi}\sigma}\int_0^{+\infty}x^4\mathrm e^{-\frac12(\frac x\sigma)^2}\,\mathrm dx\ne0,
+ \end{aligned}}
+\vspace{4.9mm}
+\par\noindent 故$EX\cdot EY\ne E(XY)$，因此$X$与$Y$相关，从而可知$X$与$Y$不独立．
+\end{probanswer}

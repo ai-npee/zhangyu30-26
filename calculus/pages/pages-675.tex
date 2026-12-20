@@ -1,0 +1,64 @@
+% 原印675：继续第二组解22，保留①②原两处并双向；23–24、25首式。
+\BookBJPage{675}{17.0}{.40}
+ \BookBJCenter{\begin{aligned}
+ \BookBJInt{x^2\BookBKrootp}
+ &=\BookBJVar{a^2\sin^2t\cdot a\cos t\cdot a\cos t}t
+ =\BookBJVar{a^4\sin^2t\cos^2t}t\\[2.55pt]
+ &=\BookBJVar{a^4\sin^2t(1-\sin^2t)}t
+ =\BookBKUnderAns{g02-022}{1}{a^4\BookBJVar{\sin^2t}t}
+ -\BookBKUnderAns{g02-022}{2}{a^4\BookBJVar{\sin^4t}t}\text{．}
+ \end{aligned}}
+ \BookBJGap{4.878}
+ \BookBJCarry[0pt]{\BookBKPartLabel{g02-022}{1}=a^4\BookBJVar{\frac{1-\cos2t}{2}}t
+ =\frac{a^4}{2}t-\frac{a^4}{4}\sin2t+C_1\text{，}}
+ \BookBJGap{4.200}
+ \BookBJCarry[0pt]{\BookBKPartLabel{g02-022}{2}=a^4\BookBJVar{\left(\frac{1-\cos2t}{2}\right)^2}t
+ =a^4\BookBJVar{\frac{1+\cos^22t-2\cos2t}{4}}t
+ =a^4\BookBJVar{\left(\frac14-\frac12\cos2t+\frac{\cos^22t}{4}\right)}t}
+ \BookBJGap{3.265}
+ \BookBJCarry[4.10mm]{=a^4\BookBJVar{\left(\frac14-\frac12\cos2t+\frac{1+\cos4t}{8}\right)}t
+ =a^4\BookBJVar{\left(\frac38-\frac12\cos2t+\frac18\cos4t\right)}t
+ =\frac38a^4t-\frac{a^4}{4}\sin2t+\frac{a^4}{32}\sin4t+C_2\text{．}}
+ \BookBJGap{4.133}
+ \BookBJCarry[0pt]{\BookBKPartRef{g02-022}{1}-\BookBKPartRef{g02-022}{2}\text{得，原式}
+ =\frac18a^4t-\frac{a^4}{32}\sin4t+C
+ =-\frac{x}{4}\sqrt{(a^2-x^2)^3}+\frac{a^2}{8}\left(x\BookBKrootp+a^2\arcsin\frac xa\right)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.227}
+\begin{bookBJIntegralAnswer}{023}
+ \BookBJLead{\BookBJInt{\sqrt{2ax-x^2}}=\BookBJInt{\sqrt{-(x^2-2ax)}}=\BookBJInt{\sqrt{a^2-(x-a)^2}}\text{．}}
+ \BookBJGap{4.647}
+ \indent 令 \(x-a=a\sin t\)\BookBJM{\BookBKlim}，\BookBJM{\BookBJd x=a\cos t\,\BookBJd t}，则\par
+ \BookBJGap{4.675}
+ \BookBJCenter{\text{原式}=\BookBJVar{a\cos t\cdot a\cos t}t=a^2\BookBJVar{\cos^2t}t
+ =a^2\BookBJVar{\frac{1+\cos2t}{2}}t=\frac{a^2}{2}t+\frac{a^2}{4}\sin2t+C\text{，}}
+ \BookBJGap{4.607}
+ \noindent 由 \BookBJM{t=\arcsin\frac{x-a}{a}}，\BookBJM{\sin t=\frac{x-a}{a}}，
+ \BookBKTrigCall{023}{\BookBJM{\cos t=\frac{\sqrt{a^2-(x-a)^2}}{a}}，有}\par
+ \BookBKTri{023}{1}{132.0}{4.25}{x-a}{\sqrt{a^2-(x-a)^2}}{a}{t}
+ \BookBJGap{3.834}
+ \BookBJCenter{\begin{aligned}
+ \text{原式}&=\frac{a^2}{2}\arcsin\frac{x-a}{a}
+ +\frac{a^2}{4}\cdot2\cdot\frac{x-a}{a}\cdot\frac{\sqrt{a^2-(x-a)^2}}{a}+C\\[2.05pt]
+ &=\frac{a^2}{2}\arcsin\frac{x-a}{a}+\frac{x-a}{2}\sqrt{a^2-(x-a)^2}+C\text{．}
+ \end{aligned}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.946}
+\begin{bookBJIntegralAnswer}{024}
+ \BookBJLead{\BookBHInt{\frac1{\sqrt{2ax-x^2}}}=\BookBHInt{\frac1{\sqrt{a^2-(x-a)^2}}}\text{．}}
+ \BookBJGap{4.647}
+ \indent 令 \(x-a=a\cos t\)，\BookBJM{\BookBJd x=-a\sin t\,\BookBJd t}，
+ \(\sqrt{a^2-(x-a)^2}=a\sin t\)，\par
+ \BookBJGap{4.634}
+ \BookBJCenter{\text{原式}=\BookBJVar{\frac{1}{a\sin t}\cdot(-a\sin t)}t
+ =-\BookBJVar{1}t=-t+C=-\arccos\frac{x-a}{a}+C\text{．}}
+ \BookBJGap{4.539}
+ \indent 同理，令 \(x-a=a\sin t\)，\BookBJM{\BookBJd x=a\cos t\,\BookBJd t}，
+ \(\sqrt{a^2-(x-a)^2}=a\cos t\)，\par
+ \BookBJGap{4.471}
+ \BookBJCenter{\text{原式}=\BookBJVar{\frac{1}{a\cos t}\cdot a\cos t}t
+ =\BookBJVar{1}t=t+C=\arcsin\frac{x-a}{a}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.336}
+\begin{bookBJIntegralAnswer}{025}
+ \BookBJLead{\BookBHInt{\frac1{\sqrt{2ax+x^2}}}=\BookBHInt{\frac1{\sqrt{(x+a)^2-a^2}}}\text{．}}

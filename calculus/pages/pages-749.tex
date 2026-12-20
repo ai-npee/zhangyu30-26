@@ -1,0 +1,59 @@
+% (2)的起式已在748。此页真开积分正负、例3和例4；例4最后一式续750。
+\BookBSPage{749}{16.85}{0}
+\BookBSR[19.25mm]{\BookBSeq{令\(x-1=t\)}\BookBSI{-1}{1}{(2t+3)\sqrt{1-t^2}}t
+ =2\BookBSI{-1}{1}{t\cdot\sqrt{1-t^2}}t+3\BookBSI{-1}{1}{\sqrt{1-t^2}}t}
+\BookBSg{4.55}
+\BookBSR[19.25mm]{=0+3\cdot\frac{\pi\cdot1^2}{2}=\frac32\pi\text{．}}
+\end{bookBSSolution}
+\BookBSg{5.40}
+\begin{booknote}[height=9.45mm,before skip=.95mm,after skip=0pt,top=1.55mm,bottom=.90mm]
+ \BookBSnfont{15.3}这一小节中讲清了一元函数积分学中平移变换使得对称性标准化的手法，考生需重视．
+\end{booknote}
+\BookBSg{10.80}
+\BookBST[6.7mm]{\BookBScall{optional-intcomp-sign}{bs-map-sign}{(2) 用于判别定积分的正负}．}
+\BookBSg{3.20}
+\begin{bookBSExample}{003}
+ 设函数\(F(x)=\displaystyle\BookBSI x{x+2\pi}{f(t)}t\)，其中\(f(t)=\BookBSe^{\sin^2t}(1+\sin^2t)\cos2t\)，
+ 则\(F(x)\)\BookBSopenblank．
+ \BookBSChoices{003}{为正常数}{为负常数}{恒为零}{不是常数}
+\end{bookBSExample}
+\BookBSg{.95}
+\begin{bookBSSolution}{003}
+应选 \BookBSSelected{003}{B}．\par
+\BookBSintro{由于被积函数连续且以\(\pi\)为周期（\(2\pi\)也是周期），故
+ \(F(x)=F(0)=\displaystyle\BookBSI0{2\pi}{f(t)}t=2\BookBSI0\pi{f(t)}t\)，即\(F(x)\)为常数．
+ 由于被积函数是变号的，为确定积分值的符号，可通过分部积分法转化为被积函数定号的情形，即}
+\BookBSg{4.7}
+\BookBSR[43.0mm]{F(x)=2\BookBSI0\pi{f(t)}t
+ =\int_0^\pi \BookBSe^{\sin^2t}(1+\sin^2t)\mathrm d(\sin2t)}
+\BookBSg{5.8}
+\BookBSR[49.8mm]{=\BookBSe^{\sin^2t}(1+\sin^2t)\sin2t\bigg|_0^\pi
+ -\int_0^\pi\sin2t\,\mathrm d\bigl[\BookBSe^{\sin^2t}(1+\sin^2t)\bigr]}
+\BookBSg{5.4}
+\BookBSR[49.8mm]{=-\BookBSI0\pi{\sin^22t\cdot\BookBSe^{\sin^2t}(2+\sin^2t)}t<0\text{，}}
+\BookBSg{5.4}
+\BookBST{故\(F(x)\)为负常数．}
+\end{bookBSSolution}
+\BookBSg{4.9}
+\begin{bookBSExample}{004}
+已知\(f(x)=\displaystyle\BookBSI0{2\pi}{\frac{\sin x}{x}}x\)，则\(f(x)\)\BookBSopenblank．
+\BookBSChoices{004}{大于零}{小于零}{恒为零}{非常数}
+\end{bookBSExample}
+\BookBSg{1.05}
+\begin{bookBSSolution}{004}
+应选 \BookBSSelected{004}{A}．\par
+\BookBSg{2.5}
+\BookBSR[33.35mm]{\BookBSI0{2\pi}{\frac{\sin x}{x}}x
+ =\BookBSI0\pi{\frac{\sin x}{x}}x+\BookBSI\pi{2\pi}{\frac{\sin x}{x}}x}
+\BookBSg{4.6}
+\BookBSR[49.9mm]{\BookBSeq{令\(x-\pi=t\)}
+ \BookBSI0\pi{\frac{\sin x}{\BookBSmark{proper}{x}}}x+
+ \int_0^\pi\frac{\sin(t+\pi)}{t+\pi}\mathrm d(t+\pi)}
+\BookBSg{5.4}
+\BookBSR[49.9mm]{\mbox{\BookBScall{intcomp-ex4-tail}{intcomp-ex4-resume}{\(=\)}}
+ \BookBSI0\pi{\frac{\sin x}{x}}x-\BookBSI0\pi{\frac{\sin x}{x+\pi}}x}
+\BookNOverlay{
+ \node[bs ink,anchor=east,align=left] (bs-proper-small)at([xshift=-23.45mm,yshift=-2.2mm]bs-proper.south west)
+   {并不是反常积分，因 \(\displaystyle\lim_{x\to0}\frac{\sin x}{x}=1\)，所\\[-.03mm]以是正常积分};
+ \draw[bs blue arrow]([yshift=-.77mm]bs-proper.south)to[out=-167,in=4](bs-proper-small.east);
+}

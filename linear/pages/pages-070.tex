@@ -1,0 +1,56 @@
+% Printed 70, physical 78. Note continuation and section eight: matrix rank.
+\LinCanvasBegin{226}
+\BFNoteBG{0}{5.59}{152.00}{61.11}
+\BFNoteLine{2.12}{11.36}{则有}
+\LTMath{73.62}{23.41}{\BSTr{\BS P}=\LinMat{2k_1+1&2k_2+1&2k_3\\
+ 2k_1&2k_2+1&2k_3\\k_1&k_2&k_3}\text{，}}
+\BFNoteLine{2.12}{36.26}{此时，}
+\LTMath{73.62}{47.47}{\BS P=\LinMat{2k_1+1&2k_1&k_1\\
+ 2k_2+1&2k_2+1&k_2\\2k_3&2k_3&k_3}\text{，}}
+\BFNoteLimit{2.12}{62.03}{147.9}{其中，因为 \(\BS P\) 可逆，则 \(k_3\ne0\)，即 \(k_1,k_2\) 为任意常数，\(k_3\) 为任意非零常数．}
+
+\BSMain{0}{77.52}{matrix-rank}{矩阵的秩}
+\LTOriginalQRMark{134.25}{73.25}
+\BSMinor{6.65}{94.55}{rank-def}{定义}
+\LTPen{25.00}{95.93}{只要有一个就行}
+\LTPen{52.96}{95.93}{任取 \(k\) 行、\(k\) 列构成的 \(k\) 阶行列式}
+\BFRichline{6.65}{106.86}{145.32}{设 \(\BS A\) 是 \(m\times n\) 矩阵，若存在 \LinUnderline{\(k\) 阶子式}不为零，而任意
+ \(k+1\) 阶子式（如果有的话）\LinUnderline{全为零}，则 \(r(\BS A)=k\)，}
+\LTLine{0}{113.73}{且若 \(\BS A\) 为 \(n\times n\) 矩阵，则}
+\LTMath{73.72}{120.42}{r(\BS A_{n\times n})=n\iff|\BS A|\ne0\iff\BS A\text{可逆．}}
+\BTDashed{(42.21,105.62)ellipse(3.11mm and 3.37mm)}
+\LTArrow{42.21,102.25}{42.21,99.23}
+\LinBlueArrow(49.2,103.96)..controls(48.10,101.56)and(48.85,99.41)..(51.4,97.21);
+\LTPen{101.07}{109.98}{换言之，若矩阵 \(\BS A\) 存在 \(k\) 个线性无关的\\[.45mm]
+ 行（列）向量，任意 \(k+1\) 个向量线性相\\[.45mm]
+ 关，则 \(r(\BS A)=k\)．如}
+\LTPen{116.84}{123.47}{\(\displaystyle\BS A=\LinMat{1&2&3\\4&5&6}\)，}
+\LTPen{101.07}{132.53}{则 \(k=2\)，2阶子式表示从矩阵中任取2\\[.45mm]
+ 行，2列组成的行列式，\(\BS A\) 的2阶子式为}
+\LTPen{111.70}{141.23}{\(\displaystyle \LinDet{1&2\\4&5}\text{，}\enspace\LinDet{1&3\\4&6}\text{，}\enspace\LinDet{2&3\\5&6}\)}
+\BSMinor{6.65}{127.79}{rank-method}{求法}
+\LTLine{6.65}{139.81}{将 \(\BS A\) 用初等行变换化为行阶梯形矩阵，其非零行数便为 \(\BS A\) 的秩．}
+\LTPen{70.86}{130.07}{阶梯数}
+\BTDashed{(74.36,138.52)ellipse(6.57mm and 3.82mm)}
+\BSMinor{6.65}{145.14}{rank-formulas}{有关秩的几个重要式子}
+\LTLine{6.65}{156.97}{设 \(\BS A\) 是 \(m\times n\) 矩阵，\(\BS B\) 是满足有关矩阵运算要求的矩阵，则}
+\LTLine{6.65}{164.02}{\bookpoint{1}\(0\le r(\BS A)\le\min\{m,n\}\)（由定义）；}
+\LTPen{63.89}{161.59}{\(r(\BS A)=0\Leftrightarrow\BS A=\BSZero\)}
+\LTLine{6.65}{171.47}{\bookpoint{2}\(r(k\BS A)=r(\BS A)(k\ne0)\)（由定义）；}
+\LTLine{6.65}{178.87}{\bookstar\bookpoint{3}\LinUnderline{\(r(\BS A\BS B)\le\min\{r(\BS A),r(\BS B)\}\)}（见\LinGo{bten-ex-3-9-q}{例3.9}）；}
+\LTLine{6.65}{185.91}{\bookstar\bookpoint{4}\LinUnderline{\(r(\BS A+\BS B)\le r(\BS A)+r(\BS B)\)}（见\LinGo{bten-ex-3-10-q}{例3.10}）；}
+\LTLine{6.65}{198.58}{\bookstar\bookpoint{5}\(\displaystyle r(\BSAdj{\BS A})=
+ \begin{cases} n,&r(\BS A)=n,\\
+ 1,&r(\BS A)=n-1,\\
+ 0,&r(\BS A)<n-1,\end{cases}\)其中 \(\BS A\) 为 \(n(n\ge2)\) 阶方阵（见\LinGo{bten-ex-3-11-q}{例3.11}）；}
+\LTPencil{13.55,208.76}{51.84,208.76}
+\LTPen{54.96}{204.14}{\(\displaystyle \BS A\BSAdj{\BS A}=|\BS A|\BSId,\ \frac1{|\BS A|}\BS A\BSAdj{\BS A}=\BSId\)，若 \(\BS A\) 可逆，则 \(\BSAdj{\BS A}\) 可逆}
+\LinBlueArrow(30.70,208.76)..controls(37.8,213.3)and(47.09,215.4)..(54.43,209.30);
+\LTLine{6.65}{218.85}{\bookpoint{6}设 \(\BS A\) 是 \(m\times n\) 矩阵，\(\BS P,\BS Q\) 分别是 \(m\) 阶、\(n\) 阶可逆矩阵，则}
+\LTMath{73.81}{229.02}{r(\BS A)=r(\BS P\BS A)=r(\BS A\BS Q)=r(\BS P\BS A\BS Q)\text{；}}
+\LTPen{82.49}{222.20}{对 \(\BS A\) 进行列变换}
+\LinBlueArrow(81.79,222.99)..controls(79.21,223.15)and(77.43,225.3)..(76.03,226.81);
+\LTPen{35.66}{232.78}{对 \(\BS A\) 进行行变换}
+\LinBlueArrow(57.97,234.26)..controls(61.24,234.24)and(62.15,233.06)..(63.44,231.53);
+\LinCanvasEnd
+

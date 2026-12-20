@@ -1,0 +1,83 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0172-0181}[2026/12/19 Editable original folios 172--181]
+\RequirePackage{foundationcalculus-body-0162-0171}
+\makeatletter
+% Standalone shell only: keep the same TeX owner as the real, still-open preceding page.
+\newcommand\BookNEnterInheritedExample{\begingroup\def\@currenvir{bookexample}}
+\newcounter{booknsolutionmethod}[bookexample]
+\newcommand\BookNSolutionMethod[1]{\par\indent\stepcounter{booknsolutionmethod}%
+ \textbf{方法\chinese{booknsolutionmethod}}\quad#1\par}
+\newcommand\BookNMinor[4]{\par\refstepcounter{bookminor}\label{#2}%
+ \indent\BookLMapReturn{#3}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}%
+ #4\par\bookmark[level=2,dest=\@currentHref]{#1}}
+\newcommand\BookNHigherHeading{%
+ \par\refstepcounter{bookminor}\label{minor-l04-higher}\indent%
+ \BookLMapReturn{higher}{\BookStar\BookStar\BookStar\BookNMark{p176-higher}{\ZYThreeNumberHeading{\arabic{bookminor}}{高阶导数}}}\par
+ \bookmark[level=2,dest=\@currentHref]{高阶导数}}
+\newcommand\BookNHigherMethod[3]{\par\indent
+ \BookIPart[#2]\BookLMapReturn{#1}{#3}．%
+ \bookmark[level=3,dest=\@currentHref]{#3}\par}
+\newcommand\BookNStarFormula[2]{\par\refstepcounter{bookeq}\label{#1}%
+ \noindent\makebox[0pt][l]{\makebox[\linewidth][r]{(*)}}#2\par}
+\newcommand\BookNRef[2]{\BookFLink{#1}{#2}}
+\makeatother
+\newcommand\BookNPace[1]{\BookLPace{#1}\setlength\smallskipamount{3.9pt}}
+\newcommand\BookNTop[3]{\BookNPace{#2}\BookLPage{#1}\vspace*{#3mm}}
+\newcommand\BookND{\mathrm d}
+\newcommand\BookNE{\mathrm e}
+\newcommand\BookNFrac[2]{\dfrac{\BookND #1}{\BookND #2}}
+\newcommand\BookNSecond[2]{\dfrac{\BookND^2 #1}{\BookND #2^2}}
+\newcommand\BookNCombo[2]{\mathrm C_{#1}^{#2}}
+\newcommand\BookNMark[2]{\tikz[remember picture,baseline=(#1.base)]{\node[inner sep=0pt,outer sep=0pt](#1){#2};}}
+\newcommand\BookNBlueParen[1]{\hspace{.75mm}\BookHCyan{（#1）}}
+\newcommand\BookNUnder[2]{\BookILine{#1}{#2}}
+\newcommand\BookNRect[2]{\tikz[remember picture,baseline=(#1.base)]{%
+ \node[inner xsep=.28mm,inner ysep=.19mm,outer sep=0pt,draw=bookline,line width=.18mm](#1){#2};}}
+\newcommand\BookNEllipse[2]{\tikz[remember picture,baseline=(#1.base)]{%
+ \node[inner sep=0pt,outer sep=0pt](#1){#2};%
+ \draw[hline] (#1.center) ellipse [x radius=6.10mm,y radius=2.76mm];}}
+% Anchor blue notes to logical text boxes. In vertical mode their vector overlay
+% must not create an otherwise empty baseline or influence paragraph spacing.
+\newcommand\BookNOverlay[1]{%
+ \ifvmode
+   \begingroup\dimen0=\prevdepth\nointerlineskip
+   \hbox to 0pt{\tikz[remember picture,overlay]{#1}\hss}\prevdepth=\dimen0\endgroup
+ \else
+   \tikz[remember picture,overlay]{#1}%
+ \fi}
+\tikzset{n-blue-note/.style={inner sep=0pt,align=left,font=\fontsize{7.75bp}{9.65bp}\selectfont}}
+\newcommand\BookNAttachedText[7]{\BookNOverlay{%
+ \node[n-blue-note,anchor=#6](#2)at([xshift=#4mm,yshift=#5mm]#1.#3){#7};}}
+\newcommand\BookNNoteText[5]{\BookNAttachedText{#1}{#1-text}{center}{#2}{#3}{#4}{#5}}
+\newcommand\BookNArrow[3]{\BookNOverlay{\draw[harr] (#1) to[bend right=#3] (#2);}}
+\newcommand\BookNArrowNote[6]{\BookNNoteText{#1}{#2}{#3}{#4}{#6}\BookNArrow{#1.#5}{#1-text.#4}{13}}
+\newcommand\BookNLeft[2]{\par\noindent\BookIAlignedRow[#1mm]{#2}\par}
+\newcommand\BookNMathLeft[2]{\BookNLeft{#1}{\BookHM{#2}}}
+\newcommand\BookNCentre[1]{\par\noindent\makebox[\linewidth][c]{\BookIAlignedRow{#1}}\par}
+\newcommand\BookNMathCentre[1]{\BookNCentre{\BookHM{#1}}}
+\newcommand\BookNPromptMath[2]{\par\noindent\makebox[0pt][l]{#1}\makebox[\linewidth][c]{\BookHM{#2}}\par}
+\newsavebox{\BookNMeasureBadge}
+\newcommand\BookNFromBadge[4]{%
+ \begingroup\sbox{\BookNMeasureBadge}{#1}%
+ \makebox[0pt][l]{\hspace*{\dimexpr .5\linewidth-\parindent-\wd\BookNMeasureBadge-#2+#3\relax}%
+ \makebox[0pt][c]{#4}}\endgroup\strut\par}
+\newcommand\BookNCentreFromBadge[1]{\BookNFromBadge{\BookSolutionBadge}{.38em}{3mm}{\BookHM{#1}}}
+\newcommand\BookNCentreFromNote[1]{\BookNFromBadge{\BookNoteBadge}{.28em}{0mm}{\BookHM{#1}}}
+\newcommand\BookNAlignedFromBadge[1]{\BookNFromBadge{\BookSolutionBadge}{.38em}{12mm}{\BookHM{\begin{aligned}[t]#1\end{aligned}}}}
+\newcommand\BookNFitAfterBadge[2]{%
+ {\advance\linewidth by-\parindent\advance\linewidth by-#1\BookIAlignedRow{#2}}}
+\newcommand\BookNExampleLine[1]{\BookNFitAfterBadge{22.2mm}{#1}}
+\newcommand\BookNAnalysisLine[1]{\BookNFitAfterBadge{14.3mm}{#1}}
+\newcommand\BookNMethodLine[1]{\BookMethod{\BookNFitAfterBadge{20.4mm}{#1}}}
+\newcommand\BookNNoteLine[1]{\BookNFitAfterBadge{8.5mm}{#1}}
+\newcommand\BookNAnalysisStart{\par\smallskip\indent\BookRoleBadge{1}{分析}\nobreak\hspace{.4em}\bookkai\ignorespaces}
+\newenvironment{booknanalysis}{\BookNAnalysisStart}{\par}
+\newcommand\BookNChoiceRef[2]{\BookNRef{#1-ch-#2}{(#2)}}
+\newcommand\BookNFour[5]{\BookIChoiceStart{#1}\BookIFour{#2}{#3}{#4}{#5}}
+\newcommand\BookNOpenAnswer{\hbox to 10mm{\hss\strut\hss}}
+\newcounter{booknnotepartowner}
+\newcounter{booknnotepart}[booknnotepartowner]
+\renewcommand\theHbooknnotepart{\arabic{booknnotepartowner}.\arabic{booknnotepart}}
+\newcommand\BookNNotePartStart{\stepcounter{booknnotepartowner}}
+\newcommand\BookNNotePart{\stepcounter{booknnotepart}(\arabic{booknnotepart})\hspace{.22em}\ignorespaces}
+\endinput

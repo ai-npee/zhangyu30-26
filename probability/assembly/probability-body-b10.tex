@@ -1,0 +1,13 @@
+% Probability's source tables and actual diagram subcaptions, independent of content.
+\NewDocumentCommand{\probBTenTable}{O{1mm} m m m m m}{%
+ \begin{tikzpicture}[x=1mm,y=-#1,line cap=round,line width=.48pt,
+  every node/.style={inner sep=.13mm,outer sep=0pt,font=\fontsize{9.5bp}{10.7bp}\selectfont}]
+  \useasboundingbox(0,-.25)rectangle(152.1,#2);
+  \foreach \G in {#3}{\draw(0,\G)--(152.0,\G);}
+  \foreach \G in {#4}{\draw(\G,0)--(\G,#2);}
+  \foreach \X/\Y/\E in {#5}{\node at(\X,\Y){\E};}
+  #6
+ \end{tikzpicture}}
+\newcommand{\probBTenFormula}[1]{\ensuremath{\displaystyle #1}}
+\newcommand{\probBTenMapStep}[2]{\probstep[#1]\probback{map#1}{#2}}
+\endinput

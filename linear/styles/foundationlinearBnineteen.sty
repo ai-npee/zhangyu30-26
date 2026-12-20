@@ -1,0 +1,42 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBnineteen}[2026/12/19 Original folios 182--191]
+\RequirePackage{foundationlinearBeighteen}
+\newif\ifBNineteenPreviousMap
+\newif\ifBNineteenEarlierEx
+\newcommand\BNineteenEnablePriorMap{\BNineteenPreviousMaptrue}
+\newcommand\BNineteenEnableEarlierEx{\BNineteenEarlierExtrue}
+\newcommand\BNineteenP[1]{\textup{(\number#1\relax)}}
+\newcommand\BNineteenTermMark[1]{\text{\BEighteenDashMath{#1}}}
+\newcommand\BNineteenMarkName[2]{\LinAt{b18-sec-#1}\ifBNineteenPreviousMap\LinGo{b18-map-#1}{#2}\else#2\fi}
+\newcommand\BNineteenXChange{\BElevenSystem{x_1=y_1+y_2,\\x_2=y_1-y_2,\\x_3=y_3,}}
+\newcommand\BNineteenYChange{\BElevenSystem{y_1=z_1,\\y_2=z_2+z_3,\\y_3=z_3,}}
+\newcommand\BNineteenPOriginal{\LinMat{1&1&1\\1&-1&-1\\1&-1&-1}}
+\newcommand\BNineteenASecond{\LinMat{2&2&-2\\2&5&-4\\-2&-4&5}}
+\newcommand\BNineteenCFirst{\LinMat{1&-1&0\\0&1&-1\\0&0&1}}
+\newcommand\BNineteenQThird{\LinMat{-\dfrac{2}{\sqrt5}&\dfrac{2}{3\sqrt5}&\dfrac13\\[1.65mm]\dfrac1{\sqrt5}&\dfrac4{3\sqrt5}&\dfrac23\\[1.65mm]0&\dfrac5{3\sqrt5}&-\dfrac23}}
+\newcommand\BNineteenSamePageEx[2]{\LinGo{b19-ex#1-q}{例6.#2}}
+\newcommand\BNineteenBlueMatrix[4]{\BSeventeenBlueTight{#1}{#2}{#3}{#4}}
+\newcommand\BNineteenFirstNoteStart[1]{\LinAt{b19-ex62-note-start}\LinGo{b19-ex62-note-next}{#1}}
+\newcommand\BNineteenFirstNoteNext[1]{\LinAt{b19-ex62-note-next}\LinGo{b19-ex62-note-start}{#1}}
+\newcommand\BNineteenOption[1]{\textup{(\@Alph{#1})}}
+\renewcommand\BNineteenEnablePriorMap{\BNineteenPreviousMaptrue
+ \forcsvlist{\BEighteenEnableMap}{positive,pos-definition,pos-iff,pos-necessary,pos-test}}
+\newcommand\BNineteenMainPos[3]{%
+ \node[anchor=north west,inner sep=0pt]at(#1,#2){%
+ \ifBNineteenPreviousMap\LinMain[b18-map-positive]{b18-sec-positive}{#3}%
+ \else\LinMain{b18-sec-positive}{#3}\fi};}
+\newcommand\BNineteenPosSub[4]{%
+ \node[anchor=north west,inner sep=0pt]at(#1,#2){%
+ \refstepcounter{booksubsection}\LinAt{b18-sec-#3}%
+ \ifBNineteenPreviousMap\ZYThreeNumberHeading{\arabic{booksubsection}}{\LinGoInk{white}{b18-map-#3}{#4}}%
+ \else\ZYThreeNumberHeading{\arabic{booksubsection}}{#4}\fi
+ \bookmark[level=2,dest=\@currentHref]{\arabic{booksubsection} #4}};}
+\newcommand\BNineteenMethod[1]{\BNTerm{方法\ifcase#1\relax\or 一\or 二\or 三\or 四\or 五\fi}}
+\newcommand\BNineteenPositiveForm{2x_1^2+2x_2^2+2x_3^2+2x_1x_2+2x_1x_3+2x_2x_3}
+\newcommand\BNineteenAPositive{\LinMat{2&1&1\\1&2&1\\1&1&2}}
+\newsavebox{\BNineteenReferenceInk}
+\newcommand\BNineteenEarlierFiveOne{\leavevmode\hbox{%
+ \sbox{\BNineteenReferenceInk}{例5.1}%
+ \ifBNineteenEarlierEx\LinGo{b14-ex51-q}{\usebox{\BNineteenReferenceInk}}%
+ \else\usebox{\BNineteenReferenceInk}\fi}}
+\endinput

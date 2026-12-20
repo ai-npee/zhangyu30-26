@@ -1,0 +1,58 @@
+% Continue 6.5; finish 6.6–6.8; 6.9 part (2) continues on print 159.
+\bookbody{9.54}{21.0}
+\par\noindent 对数似然函数为
+\vspace{1.15mm}
+\probDisplay{\ln L(\theta)=-13\ln2+3\ln(1-\theta)+5\ln(1+\theta),}
+\vspace{1.65mm}
+\probEqPrefix{令}{\frac{\mathrm d[\ln L(\theta)]}{\mathrm d\theta}=-\frac3{1-\theta}+\frac5{1+\theta}=0,}
+\vspace{2.65mm}
+\par\noindent 解得$\displaystyle\theta=\frac14$，从而$\theta$的最大似然估计值为$\displaystyle\widehat\theta=\frac14$，故选(A)．
+\end{probanswer}
+\vspace{4.0mm}
+\begin{probanswer}[(C)]
+$\sigma^2$未知，均值$\mu$的置信水平为$1-\alpha$的置信区间为
+\vspace{3.45mm}
+\probDisplay{\hyperref[p615unknown]{\probBFifteenIntT},}
+\vspace{3.8mm}
+\par\noindent 其中，在给定条件下，$\overline x=20$，$s=1$，$t_{\frac\alpha2}(n-1)=t_{0.05}(15)$，则所求参数$\mu$的置信水平为$0.90$的置信区间为
+\vspace{3.1mm}
+\probDisplay{\left(20-\frac14t_{0.05}(15),\ 20+\frac14t_{0.05}(15)\right),}
+\vspace{3.45mm}
+\par\noindent 故选择(C)．
+\end{probanswer}
+\vspace{3.5mm}
+\begin{probanswer}[(A)]
+显著性水平$\alpha$是确定小概率事件的一个界限，由检验法则知，
+$\alpha=P\{\text{拒绝 }H_0\mid H_0\text{为真}\}$，所以正确选项是(A)．
+选项(B)是$P\{\text{接受 }H_0\mid H_0\text{为真}\}=1-\alpha$；选项(D)是
+$P\{\text{接受 }H_0\mid H_0\text{不成立}\}=P\{\text{犯第二类错误}\}=\beta$；
+选项(C)是$P\{\text{拒绝 }H_0\mid H_0\text{不成立}\}=1-\beta$．
+\end{probanswer}
+\vspace{3.45mm}
+\begin{probanswer}[2]
+因为样本方差的数学期望等于总体的方差，即$E(S^2)=DX$，而
+\vspace{1.7mm}
+\probDisplay{EX=\int_{-\infty}^{+\infty}xf(x)\,\mathrm dx
+ =\int_{-\infty}^{+\infty}x\cdot\frac12\mathrm e^{-|x|}\,\mathrm dx=0,}
+\vspace{3.15mm}
+\probDisplay{E(X^2)=\int_{-\infty}^{+\infty}x^2f(x)\,\mathrm dx
+ =\int_0^{+\infty}x^2\mathrm e^{-x}\,\mathrm dx=2,}
+\vspace{2.5mm}
+\probEqPrefix{故}{E(S^2)=DX=E(X^2)-(EX)^2=2-0=2\text{．}}
+\end{probanswer}
+\vspace{1.75mm}
+\probresetsteps
+\begin{probanswer}
+\probPairedStep{pex69mom-a}{pex69mom-q}
+$\displaystyle EX=\int_{-\infty}^{+\infty}xf(x)\,\mathrm dx
+=\int_0^\theta\frac{6x^2}{\theta^3}(\theta-x)\,\mathrm dx=\frac\theta2$．
+\vspace{2.65mm}
+\par 记$\displaystyle\overline X=\frac1n\sum_{i=1}^nX_i$，由$\displaystyle\frac\theta2=\overline X$，得$\theta$的矩估计量为$\widehat\theta=2\overline X$．
+\vspace{2.75mm}
+\par\probPairedStep{pex69var-a}{pex69var-q} 由于\hfill
+$\displaystyle\begin{aligned}[t]
+ E(X^2)&=\int_{-\infty}^{+\infty}x^2f(x)\,\mathrm dx\\[4.3mm]
+ &=\int_0^\theta\frac{6x^3}{\theta^3}(\theta-x)\,\mathrm dx=\frac{3\theta^2}{10},\\[4.3mm]
+ DX&=E(X^2)-(EX)^2\\[4.3mm]
+ &=\frac{3\theta^2}{10}-\left(\frac\theta2\right)^2=\frac{\theta^2}{20},
+ \end{aligned}$\hfill\null

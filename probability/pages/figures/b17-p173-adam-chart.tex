@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=1mm,y=-1mm,>=Straight Barb,line cap=round,line join=round,line width=.46pt,baseline=(fx.base)]
+ \node[text=annotblue,anchor=east,inner sep=.8mm]at(35,2){\bookannotation{全期望}};
+ \node[anchor=west,inner sep=0pt](fx)at(35,2){\(EX=E[E(X\mid Y)]\)};
+ \node[anchor=east,inner sep=.8mm]at(3.3,12.0){\bookannotation{全方差}};
+ \node[anchor=west,inner sep=0pt](fd)at(3.3,12.0){\(DX\ =\ E[D(X\mid Y)]\quad+\quad D[E(X\mid Y)]\)};
+ \node[anchor=west,inner sep=.45mm]at(84.5,2.1){称“亚当公式”};
+ \node[anchor=west,inner sep=.45mm]at(70.05,25.7){称“夏娃公式”};
+ \draw[dashed,->](fx.east)--(84.5,2.1);
+ \draw[dashed,->](fx.east)-|(80.9,23.5);
+ \draw[->](39.1,3.9)--(20.3,8.8);
+ \draw[->](48,4.2)--(48,9.05);
+ \node[align=left,anchor=west,inner sep=0pt]at(76.2,13.8){肋\quad 形\\骨\quad 成};
+ \node[anchor=west,inner sep=.1mm]at(28.2,18.77){\(D=\operatorname{Var}\)};
+ \foreach \i/\j/\s in {16.0/18.1/e,20.3/27.0/v,44.0/36.8/v,47.7/46.4/e}{
+  \draw[->](\i,13.5)--(\j,23.6);
+  \node[anchor=north,inner sep=.3mm]at(\j,24.1){\s};
+ }
+ \draw[->](49.0,26.0)--(67.7,26.0);
+\end{tikzpicture}

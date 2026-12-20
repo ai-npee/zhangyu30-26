@@ -1,0 +1,77 @@
+% 原印333：11.4尾青证明，例11.5与图11-1；③用积分法、11.6证明开端。
+\BookACPage{333}{17.90}{.15}
+\noindent\hspace*{1.75em}\textbf{证}\quad 由$f(x)$在$[0,1]$上连续，则$f(x)$在$[0,1]$上有最大值$M$和最小值$m$，
+即$m\leqslant f(x)\leqslant M$，于是$mx^n\leqslant x^nf(x)\leqslant Mx^n$．根据积分的保号性，有
+ \BookACM{\BookACX01{mx^n}\leqslant\BookACX01{x^nf(x)}\leqslant\BookACX01{Mx^n}}，即
+ \BookACM{\dfrac m{n+1}\leqslant\BookACX01{x^nf(x)}\leqslant\dfrac M{n+1}}．
+ 根据夹逼准则，有\BookACM{\lim_{n\to\infty}\BookACX01{x^nf(x)}=0}．\par
+\BookACG{4.2}
+\indent 如\BookNRef{ex-l11-004}{例11.4}中所取的$f(x)=
+ \begin{cases}x|\ln x|,&0<x\leqslant1,\\0,&x=0,\end{cases}$则有
+ \BookACM{\lim_{n\to\infty}\BookACX01{x^{n-1}x|\ln x|}
+ =\lim_{n\to\infty}\BookACX01{x^n|\ln x|}=0}．
+\BookACG{1.75}
+\end{bookhcontinuednote}
+\end{bookexample}
+\BookACG{2.4}
+\begin{bookexample}{ex-l11-005}
+\BookZZWidth{\dimexpr\linewidth-2em-24.0mm\relax}{设函数$f(x)=x-[x]$，其中$[x]$表示不超过$x$的最大整数，则
+ \BookACM{\lim_{x\to+\infty}\dfrac1x\BookACI0x{f(t)}t=\BookZZBlank}．}\par
+\BookACG{1.95}
+\BookAnalysis{\BookACM{\lim_{x\to+\infty}\dfrac{\BookACI0x{f(t)}t}{x}\left(\dfrac\infty\infty\right)}
+不能用洛必达法则，因为包含跳跃间断点的函数$f(x)$无原函数．}
+\BookACG{1.25}
+\begin{booksolution}
+应填\BookACM{\dfrac12}．\par
+\BookACG{1.95}
+\noindent 由\BookNRef{ex-l01-013}{例1.13}可知$f(x)$是周期为1的周期函数，其图像如
+ \BookACLinkFig{fig-l11-001}{fig-l11-001-callout}{11-1}所示．\par
+\BookACG{.9}
+\noindent\begin{minipage}[c]{.352\linewidth}
+ \raggedright\BookNMark{ac333-saw-count}{\parbox[t]{\linewidth}{\raggedright
+ \BookACBlue{\(\BookACI0n{f(t)}t=n\BookACI01{f(t)}t\)，表示$n$个三角形的面积．每个三角形的面积为$\tfrac12$，故为$\tfrac n2$．}}}
+\end{minipage}\hfill%
+\begin{minipage}[c]{.631\linewidth}
+ \BookACPlot{fig-l11-001}{fig-l11-001-callout}{\BookACArt{p333-sawtooth}}
+\end{minipage}\par
+\BookACG{4.9}
+\BookZZFit{当\BookACUnderline{ac333-down}{n\leqslant x<n+1}，即
+ \BookACM{\dfrac1{n+1}<\dfrac1x\leqslant\dfrac1n}时，
+ \BookACM{\dfrac n2=\BookACMark{ac333-area}{\BookACI0n{f(t)}t}
+ \leqslant\BookACI0x{f(t)}t<\BookACI0{n+1}{f(t)}t=\BookACUnderline{ac333-top}{\dfrac{n+1}2}}，于是}
+\BookACArrow{ac333-down.south}{0}{-4.8}{north}{-90}{92}{分母的取值范围}
+\BookACArrow{ac333-top.north}{5.0}{5.6}{east}{56}{7}{分子的取值范围}
+\BookNOverlay{\draw[harr](ac333-area.north)to[out=139,in=-42]([yshift=-.6mm]ac333-saw-count.south east);}
+\BookACG{3.0}
+\BookACD{\dfrac n{2(n+1)}=\BookACBox{ac333-combined}{
+ \dfrac1{n+1}\BookACI0n{f(t)}t<\dfrac1x\BookACI0x{f(t)}t
+ <\dfrac1n\BookACI0{n+1}{f(t)}t}=\dfrac{n+1}{2n}\text{．}}
+\BookACArrow{ac333-combined.south east}{8.20}{-5.1}{west}{-68}{172}{\shortstack[l]{当$0<a<y<b$，$0<c<x<d$时，\\有$\dfrac ad<\dfrac yx<\dfrac bc$．}}
+\BookACG{2.25}
+\indent 当$x\to+\infty$时，$n\to\infty$，由夹逼准则，有
+ \BookACM{\lim_{x\to+\infty}\dfrac1x\BookACI0x{f(t)}t=\dfrac12}．
+\end{booksolution}
+\end{bookexample}
+\BookACG{3.65}
+\BookQMinor{\texorpdfstring{\BookNMark{ac333-integral-method}{用积分法}}{用积分法}}{minor-l11-equality-integration}{map-l11-eq-integration}
+\BookACArrow{ac333-integral-method.east}{5.9}{.1}{west}{0}{180}{恒等变形、换元法、分部积分法}
+\BookACG{3.0}
+\begin{bookexample}{ex-l11-006}
+设$f(x)$的二阶导数$f''(x)$在$[0,1]$上连续，且$f(0)=f(1)=0$，证明：\par
+\BookACG{1.65}
+\indent\phantomsection\label{ex-l11-006-part-1}(1)
+ \BookACM{\BookACX01{f(x)}=\dfrac12\BookACX01{x(x-1)f''(x)}}；\par
+\BookACG{2.2}
+\indent\phantomsection\label{ex-l11-006-part-2}(2)
+ \BookACM{\BookACAbs{\BookACX01{f(x)}}\leqslant\dfrac1{12}\max_{0\leqslant x\leqslant1}\{|f''(x)|\}}．\par
+\BookACG{1.6}
+\BookAnalysis{第\BookNRef{ex-l11-006-part-1}{(1)}问出现函数和函数的二阶导数，用两次分部积分法．}
+\BookACG{3.55}
+\begin{bookACproof}
+(1) \BookACM{\dfrac12\BookACX01{x(x-1)f''(x)}
+ =\dfrac12\int_0^1\BookACUnderline{ac333-upart}{x(x-1)}\mathrm d[\BookACUnderline{ac333-vpart}{f'(x)}]}%
+\BookACArrow{ac333-upart.south}{0}{-4.2}{north}{-89}{90}{$u$}
+\BookACArrow{ac333-vpart.south}{0}{-4.1}{north}{-90}{89}{$v$}
+\BookACArrow{ac333-upart.north west}{-23.5}{4.8}{south}{146}{-70}{凑微分法}
+\BookACArrow{ac333-vpart.north}{7.0}{.2}{west}{65}{165}{分部积分法：
+ \(\int u\mathrm dv=uv-\int v\mathrm du\)}\par

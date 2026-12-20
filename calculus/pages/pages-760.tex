@@ -1,0 +1,56 @@
+% 原印760真接例2证，青注；例3(*)有真实往返，底部原蓝字补题。
+\BookBTPage{760}{18.95}{1.15}
+\BookBTD{F(t)=\frac{f(xt,yt)}{t^k}\text{，}}
+\BookBTGap{1.9}
+\BookBST{对任意固定的\(x,\ y\)，有}
+\BookBTGap{2.05}
+\BookBTD{F'(t)=\frac{xf'_1+yf'_2}{t^k}-\frac{kf(xt,yt)}{t^{k+1}}
+ =\frac{xtf'_1+ytf'_2-kf(xt,yt)}{t^{k+1}}=0\text{．}}
+\BookBTGap{2.22}
+\BookBSintro{故\(F(t)\)不依赖于\(t\)，仅依赖于\(x,\ y\)，而\(F(1)=f(x,y)\)，则}
+\BookBTGap{1.75}
+\BookBTD{f(xt,yt)=t^k f(x,y)\text{．}}
+\end{bookBTHomSolution}
+\BookBTPace{18.95}
+\BookBTGap{2.1}
+\begin{booknote}[before skip=.94mm,after skip=0pt,top=2.55mm,bottom=3.45mm]
+\BookBSnfont{19.10}(1) 当\(k=0\)时，令\(t=\dfrac1x\)，有
+\BookBTGap{3.81}
+\BookBTD{f\left(1,\frac yx\right)=f(x,y)=\varphi\left(\frac yx\right)\text{，}}
+\BookBTGap{3.35}
+\BookBST{这就可看作微分方程中的一阶齐次微分方程：\(\dfrac{\BookBTd y}{\BookBTd x}=\varphi\left(\dfrac yx\right)\)．}
+\BookBTGap{3.46}
+\BookBSintro{(2) 在多元函数微分学计算中，如果研究对象是\(k\)次齐次函数，则可考虑用欧拉碎碎念}
+\BookBTGap{2.48}
+\BookBTD{xf'_x+yf'_y=kf\text{．}}
+\end{booknote}
+\end{bookBTHomExample}
+\BookBTGap{3.95}
+\begin{bookBTHomExample}{003}
+设在上半平面\(D=\{(x,y)\mid y>0\}\)内，函数\(f(x,y)\)具有连续偏导数，且对任意的\(\mbox{\(t>0\)}\)，
+都有\(f(tx,ty)=t^{-2}f(x,y)\)．证明：\(yf(x,y)\BookBTd x-xf(x,y)\BookBTd y=0\)是全微分方程．
+\BookBTGap{2.52}
+\begin{bookBTHomSolution}{003}[proof]
+由题设，\(f(x,y)\)为\(-2\)次齐次函数，故
+\BookBTGap{3.31}
+\BookBTStar{xf'_1(x,y)+yf'_2(x,y)=-2f(x,y)\text{．}}
+\BookBTGap{2.57}
+\BookBSintro{设\(P(x,y)=yf(x,y),\ Q(x,y)=-xf(x,y)\)，则}
+\BookBTGap{2.55}
+\BookBTD{\frac{\partial Q}{\partial x}=-f(x,y)-xf'_1(x,y)\text{，}}
+\BookBTGap{3.75}
+\BookBTD{\frac{\partial P}{\partial y}=f(x,y)+yf'_2(x,y)\text{．}}
+\BookBTGap{2.65}
+\BookBSintro{则由\BookBTStarRef 式可得}
+\BookBTGap{2.31}
+\BookBTD{\frac{\partial Q}{\partial x}=\frac{\partial P}{\partial y}\text{，}}
+\BookBTGap{2.64}
+\BookBST{故\(yf(x,y)\BookBTd x-xf(x,y)\BookBTd y=0\)是全微分方程．}
+\end{bookBTHomSolution}
+\end{bookBTHomExample}
+\BookBTGap{3.45}
+\BookBTBlueLine{设\(z(x,y)=\sqrt{\dfrac{x^2+y^2}{xy}}\)，\(xy>0\)，则
+ \(x\dfrac{\partial z}{\partial x}+y\dfrac{\partial z}{\partial y}=\)\rule[-.44mm]{10.7mm}{.13mm}．}
+\BookBTGap{0.18}
+\BookBTBlueLine{由于\(z\)是\(0\)次齐次函数，故
+ \(x\dfrac{\partial z}{\partial x}+y\dfrac{\partial z}{\partial y}=0\cdot z=0\)．}

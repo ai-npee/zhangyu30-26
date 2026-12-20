@@ -1,0 +1,20 @@
+% True printed Figure 1: the graph of tan x. The asymptotes and tick labels
+% are separate editable objects; no line for y=x exists in the original.
+\begin{tikzpicture}[x=4.9mm,y=2.9mm,baseline=(current bounding box.center),
+ font=\fontsize{8.4bp}{9.4bp}\selectfont,>=Stealth]
+ \path[use as bounding box](-2.00,-5.10)rectangle(7.42,6.0);
+ \draw[line width=.60pt,->](-2.00,0)--(7.30,0)node[below right=-.41mm and -.9mm]{$x$};
+ \draw[line width=.60pt,->](0,-4.2)--(0,5.9)node[left=.16mm]{$y$};
+ \foreach \xc in {1,3,5}{
+  \draw[loosely dashed,line width=.47pt](\xc,-4.20)--(\xc,4.55);}
+ % Each label stays at its asymptote, off both the dashed line and the curve.
+ \node[anchor=north east,xshift=-.65mm,yshift=-2.86mm,inner sep=.20mm]at(1,0){$\frac\pi2$};
+ \node[anchor=north east,xshift=-.65mm,yshift=-2.86mm,inner sep=.20mm]at(3,0){$\frac{3\pi}2$};
+ \node[anchor=north west,xshift=.55mm,yshift=-2.86mm,inner sep=.20mm]at(5,0){$\frac{5\pi}2$};
+ \node[below right=0mm and .13mm,inner sep=.3mm]at(0,0){$O$};
+ \node[below right=-.21mm and .12mm,inner sep=.3mm]at(2.04,0){$\pi$};
+ \node[below right=-.21mm and .12mm,inner sep=.3mm]at(4.04,0){$2\pi$};
+ \draw[line width=.62pt]plot[smooth,domain=-78:78,samples=81,variable=\u]({\u/90},{.66*tan(\u)});
+ \foreach \j in {2,4}{
+  \draw[line width=.62pt]plot[smooth,domain=-81:81,samples=85,variable=\u]({\j+\u/90},{.66*tan(\u)});}
+\end{tikzpicture}

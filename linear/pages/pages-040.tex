@@ -1,0 +1,76 @@
+% 原印40 = PDF物理48。解1.5续；解1.6–1.8及1.9发端。
+\LinCanvasBegin{226}
+\LTMath{51.7}{20.65}{=-10\LinDet{1&1&2&3\\0&1&1&1\\0&2&2&-2\\0&3&-1&-1}}
+\LTMath{81.0}{20.65}{=10\LinDet{1&1&2&3\\0&1&1&1\\0&3&-1&-1\\0&2&2&-2}}
+\LTMath{128.55}{20.65}{=10\LinDet{1&1&2&3\\0&1&1&1\\0&0&-4&-4\\0&0&0&-4}=160\text{．}}
+\LTPen{66.5}{24.1}{互换}
+\LTPen{95.4}{13.25}{\((-2)\)倍加至}
+\LTPen{96.1}{22.45}{\((-3)\)倍\\加至}
+\LinBlueArrow(94.0,18.0)to[bend left=18](94.05,24.8);
+\LinBlueArrow(94.0,17.65)..controls(108.25,15.75)and(107.8,29.9)..(94.05,29.3);
+\LTLine{6.65}{45.2}{\LVA{6}{24}}
+\LTMath{69.5}{45.1}{D_4=\LinDet{1&a&0&0\\-1&2-a&b&0\\0&-2&3-b&c\\0&0&-3&4-c}}
+\LTMath{115.5}{45.1}{=\LinDet{1&a&0&0\\0&2&b&0\\0&-2&3-b&c\\0&0&-3&4-c}}
+\LTPen{89.9}{37.55}{1倍\\加至}
+\LinBlueArrow(86.55,38.65)to[bend left=20](86.45,43.5);
+\LTPen{92.7}{48.2}{1倍\\加至}
+\LinBlueArrow(100.75,43.4)to[bend right=21](100.75,48.4);
+\LTMath{65.8}{68.2}{=\LinDet{1&a&0&0\\0&2&b&0\\0&0&3&c\\0&0&-3&4-c}}
+\LTMath{102.25}{68.2}{=\LinDet{1&a&0&0\\0&2&b&0\\0&0&3&c\\0&0&0&4}=24\text{．}}
+\LTPen{82.65}{71.25}{1倍\\加至}
+\LinBlueArrow(80.75,71.45)to[bend left=18](80.65,76.35);
+\LTLine{6.65}{91.65}{\LVA{7}{0或4}}
+\LTMath{84.55}{91.05}{%
+ \LinDet{\lambda&2&2\\-2&\lambda-2&2\\2&2&\lambda-2}
+ =\LTDetGrid{prac-lam}{4.55}{\lambda\&2\&2\\0\&\lambda\&\lambda\\2\&2\&\lambda-2\\}{
+  \LTFrame{prac-lam-2-1}{prac-lam-2-3}}
+ =\lambda\LinDet{\lambda&2&2\\0&1&1\\2&2&\lambda-2}}
+\LTPen{39.65}{90.45}{1倍\\加至}
+\LinBlueArrow(46.8,96.4)to[bend right=19](46.7,91.7);
+\LTPen{88.45}{81.05}{提出\\\(\lambda\)}
+\LinBlueArrow(85.8,88.0)to[bend left=19](94.5,88.25);
+\LTPen{122.45}{85.45}{\((-2)\)倍\\加至}
+\LinBlueArrow(121.75,89.45)to[bend left=17](121.75,85.8);
+\LTMath{96.95}{109.2}{%
+ =\lambda\LTDetGrid{prac-lam-last}{4.6}{\lambda\&0\&0\\0\&1\&1\\2\&2\&\lambda-2\\}{
+  \LTFrame{prac-lam-last-1-1}{prac-lam-last-1-3}}=\lambda^2(\lambda-4)=0\text{，}}
+\LTPen{59.5}{101.8}{按此行展开}
+\LinBlueArrow(79.25,103.3)to[bend left=12](72.75,103.0);
+\LTLine{0}{123.0}{故\(\lambda=0\)或4．}
+\LTLine{6.65}{130.5}{\LVA{8}{\(3(m+n)\)}因为}
+\node[anchor=west,inner sep=0pt] at (44.0,153.85){\(\displaystyle
+ \begin{aligned}
+ m&=\LUDetCols{\LUalpha1,\LinV{\beta}+\LinV{\gamma},\LUalpha2,\LUalpha3}
+ =\LUDetCols{\LUalpha1,\LinV{\beta},\LUalpha2,\LUalpha3}
+   +\LUDetCols{\LUalpha1,\LinV{\gamma},\LUalpha2,\LUalpha3}\\[3.1mm]
+ &=-\LUDetCols{\LUalpha1,\LUalpha2,\LinV{\beta},\LUalpha3}
+   -\LUDetCols{\LinV{\gamma},\LUalpha1,\LUalpha2,\LUalpha3}\\[3.1mm]
+ &=\LUDetCols{\LUalpha1,\LUalpha2,\LUalpha3,\LinV{\beta}}
+   -\LUDetCols{\LinV{\gamma},\LUalpha1,\LUalpha2,\LUalpha3}\\[3.1mm]
+ &=\LUDetCols{\LUalpha1,\LUalpha2,\LUalpha3,\LinV{\beta}}-n\text{，}
+ \end{aligned}\)};
+\LTPen{85.85}{133.0}{互换}
+\LTPen{101.6}{133.0}{互换}
+\LTPen{67.5}{141.35}{互换}
+\LVMarkSwap{85.1}{89.0}{136.7}{20}
+\LVMarkSwap{101.05}{105.15}{136.7}{20}
+\LVMarkSwap{66.9}{72.05}{145.45}{18}
+\LTLine{0}{174.55}{所以}
+\LTMath{76.9}{174.0}{\LUDetCols{\LUalpha1,\LUalpha2,\LUalpha3,\LinV{\beta}}=m+n\text{，}}
+\LTLine{0}{184.75}{故}
+\LTMath{76.0}{185.0}{%
+ \LUDetCols{\LUalpha1,\LUalpha2,\LUalpha3,\bookmarkedcell{prac-3b}{3\LinV{\beta}}}
+ =3\LUDetCols{\LUalpha1,\LUalpha2,\LUalpha3,\LinV{\beta}}=3(m+n)\text{．}}
+\LTPen{61.8}{179.1}{提出3}
+\LinBlueArrow(60.7,183.25)to[bend left=18](67.1,183.1);
+\LTNote{0}{191.65}{151.95}{9.6}{}{1.6}{利用行列式的性质将未知行列式化成已知行列式是解决此类问题的关键．}
+\LTLine{6.65}{207.4}{\LVA{9}{\(-2\)}
+ \(\LinV A\LVCols{\LUalpha1,\LUalpha2,\LUalpha3}=
+ \LVCols{\LinV A\LUalpha1,\LinV A\LUalpha2,\LinV A\LUalpha3}=
+ \LVCols{\LUalpha2-2\LUalpha3,\LUalpha1-\LUalpha2+2\LUalpha3,2\LUalpha1+\LUalpha2}\)，}
+\LTLine{0}{214.2}{等式两边取行列式，有}
+\LTMath{81.2}{221.25}{|\LinV A|\LUDetCols{\LUalpha1,\LUalpha2,\LUalpha3}=
+ \LUDetCols{\LUalpha2-2\LUalpha3,\LUalpha1-\LUalpha2+2\LUalpha3,2\LUalpha1+\LUalpha2}}
+\LinCanvasEnd
+% 1.9的等号第二行续原印41。
+

@@ -1,0 +1,10 @@
+% Answers in this batch add real reciprocal anchors without altering printed markers.
+\newcommand{\probQuestionStep}[2]{%
+ \stepcounter{probstep}\probmarklabel{#1}{probstep}%
+ \hyperref[#2]{(\arabic{probstep})}\nobreak\hspace{.26em}}
+\let\probAnswerStep\probQuestionStep
+\newenvironment{probproofanswer}{%
+ \par\indent\refstepcounter{probanswer}\label{probans:\theprobanswer}%
+ \makebox[7.2mm][l]{\hyperref[probex:\theprobanswer]{\bfseries\theprobanswer}}%
+ \bookterm{证明}\enspace\ignorespaces}{\par}
+\endinput

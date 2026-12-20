@@ -1,0 +1,32 @@
+% 原印737：图16及笛卡儿叶形线真解，结束选学七。后半才真开八并印导图。
+\BookBRPage{737}{16.05}{2.25}{1.770}
+ \BookBRGeoDraw[2.7]{016}{folium}{13.40}{9.0}
+ \BookBRGap{1.1}
+ \begin{bookBPsolution}{010}
+ \BookBPStep{010}{1}令 \(x=r\cos\theta,\ y=r\sin\theta\)，则
+ \(\displaystyle r=\frac{3a\sin\theta\cos\theta}{\sin^3\theta+\cos^3\theta},\
+ \theta\in\BookBRBracket{0,\frac\pi2}\)，则所求面积为\par
+ \BookBRGap{1.65}
+ \BookBRMath{S=\BookBRD{0}{\frac\pi2}{\frac12r^2}{\theta}
+ =\frac92 a^2\BookBRD{0}{\frac\pi2}{\frac{\sin^2\theta\cdot\cos^2\theta}{(\sin^3\theta+\cos^3\theta)^2}}{\theta}
+ =\frac92 a^2\BookBRD{0}{\frac\pi2}{\frac{\tan^2\theta}{(1+\tan^3\theta)^2}}{(\tan\theta)}
+ =\frac32 a^2\text{．}}
+ \BookBRGap{2.8}
+ \BookBRText{\BookBRTextMark{fol2}{\BookBPStep{010}{2}}由于
+ \(\displaystyle x=\frac{3at}{1+t^3},\ y=\frac{3at^2}{1+t^3}\)，则
+ \(\displaystyle k=\lim_{x\to\infty}\frac yx=\lim_{t\to-1}
+ \frac{\dfrac{3at^2}{1+t^3}}{\dfrac{3at}{1+t^3}}=-1\)，且}
+ \BookBRTip{fol2}{5.4}{7.0}{south}{此过程要熟练掌握}
+ \BookBRGap{2.85}
+ \BookBRAt{26.7}{b=\lim_{x\to\infty}(y+x)=\lim_{t\to-1}\frac{3at+3at^2}{1+t^3}
+  =\lim_{t\to-1}\frac{3at(1+t)}{(1+t)(t^2-t+1)}
+  =\lim_{t\to-1}\frac{3at}{t^2-t+1}=-a\text{，}}
+ \BookBRGap{2.1}
+ \BookBRRaw{故渐近线方程为 \(y=-x-a\)，即 \(x+y+a=0\)．}
+ \end{bookBPsolution}
+\end{bookBPexample}
+\BookBRGap{2.95}
+\BookBRPappusHeading
+\BookBRGap{3.02}
+\noindent\makebox[\linewidth][c]{\BookBRArt{map-pappus}}\par
+

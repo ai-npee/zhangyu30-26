@@ -1,0 +1,69 @@
+% Original 433. The lower numbered note 2 continues without a second badge.
+\BookAMPage{433}{17.7}{-.20}{17.0}
+{\renewcommand\arraystretch{.87}\BookAMLead{其中}{\begin{cases}
+ \BookAME^{\alpha x}\text{照抄，}\\[1.05mm]
+ l=\max\{m,n\}\text{，}Q_l^{(1)}(x)\text{，}Q_l^{(2)}(x)\text{分别为 \(x\) 的两个不同的 \(l\) 次多项式，}\\[.95mm]
+ k=\begin{cases}0,&\alpha\pm\beta\mathrm i\text{不是特征根，}\\1,&\alpha\pm\beta\mathrm i\text{是特征根．}\end{cases}
+ \end{cases}}}
+\BookAMG{-1.05}
+\begin{BookHNotePanel}
+\BookALTarget{note-l15-trig-particular}
+\BookAMNCols{.608}{.346}{%
+ \BookAMN{16.4}
+ \noindent\BookAMMark{am433-left}{\BookAMNumberBadge1}\ \BookAMx{y''+py'+qy=\BookAME^{\alpha x}[P_m(x)\cos\beta x+P_n(x)\sin\beta x]\text{．}}\par
+ \BookAMG{1.0}
+ \BookAMFit{.0}{设 \BookAMx{y^*=\BookAME^{\alpha x}[Q_l^{(1)}(x)\cos\beta x+Q_l^{(2)}(x)\sin\beta x]x^k}，其中}
+ \BookAMG{-1.05}
+ \BookAMFit{2.3}{\BookAMx{\begin{cases}
+ \BookAME^{\alpha x}\text{照抄（若没有 \(\BookAME^{\alpha x}\)，表明 \(\alpha=0\)），}\\[1mm]
+ l=\max\{m,n\}\text{，}Q_l^{(1)}(x)\text{，}\BookAMMM{am433-hdeg}{Q_l^{(2)}(x)}\text{分别为 \(x\) 的两个不}\\[.95mm]
+ \text{同的 \(l\) 次多项式，}\\[.85mm]
+ k=\begin{cases}0,&\alpha\pm\beta\mathrm i\ne r_{1,2},\\1,&\BookAMMM{am433-rel}{\alpha\pm\beta\mathrm i=r_{1,2}}\text{．}\end{cases}
+ \end{cases}}}
+ \BookAMG{1.2}
+ \noindent\hspace*{3mm}总结：\BookAMOval{am433-first}{一看}，\BookAMOval{am433-second}{二算}，\BookAMOval{am433-third}{三比较}．\par
+ \BookAMG{6.15}
+}{%
+ \BookAMN{16.1}
+ \BookAMFit{0}{如：\BookAMMM{am433-eq}{y''-2y'+5y=-\BookAME^x\cos2x}．}
+ \BookAMG{1.75}
+ \noindent\BookAMMark{am433-eqtwo}{\BookAMBlueMath{=\BookAME^{1\cdot x}[(-1)\cos2x+0\sin2x]}}\par
+ \BookAMG{3.25}
+ \BookAMFit{0}{设 \BookAMMM{am433-sol}{y^*=\BookAME^x(A\cos2x+B\sin2x)x^1}．}
+ \BookAMG{2.0}
+ \noindent\hspace*{8mm}\BookAMMark{am433-alpha-note}{\BookAMSmallBlue{一看：\(\alpha\pm\beta\mathrm i=1\pm2\mathrm i\)}}\par
+ \noindent\hspace*{8mm}\BookAMSmallBlue{二算：\(r_{1,2}=1\pm2\mathrm i\)}\par
+ \BookNOverlay{\draw[harr](am433-eq.south)to[out=-129,in=38](am433-eqtwo.north);
+ \draw[harr]([xshift=4mm]am433-eqtwo.south west)to[out=-37,in=118]([xshift=8mm]am433-sol.north west);
+ \draw[harr]([xshift=11mm]am433-eqtwo.south west)to[out=-38,in=120]([xshift=14mm]am433-sol.north west);
+ \draw[harr]([xshift=26mm]am433-eqtwo.south west)to[out=-38,in=112]([xshift=31mm]am433-sol.north west);
+ \draw[harr](am433-sol.south east)to[out=-29,in=11](am433-alpha-note.east);}
+}
+\BookAMSeparator{am433-left}{94.2}{53.2}
+\BookAMA{am433-first.south west}{-2.20}{-4.45}{north}{-111}{72}{自由项中的 \(\alpha,\beta\)}
+\BookAMA{am433-second.south}{-.48}{-4.70}{north}{267}{95}{\(r_{1,2}\)}
+\BookAMA{am433-hdeg.south east}{12.0}{-9.5}{north west}{-64}{132}{\shortstack[l]{按最高次\\写一般式}}
+\BookNOverlay{\draw[harr](am433-third.north east)to[out=134,in=-20](am433-rel.south east);}
+\end{BookHNotePanel}
+\BookNPace{17.7}
+\BookAMG{2.3}
+\par\noindent\begin{minipage}{\linewidth}\BookAMSmallBlue{%
+由英国物理学家海威赛德在19世纪末提出，“D”由他引入，使微分方程变为形式上的代数方程．许多数学家批评此方法不全面、不严谨．这让我又想起另一位物理学家，诺贝尔物理学奖得主费曼．他经常在积分号中求导，也被数学家批评不严谨甚至错误，但很多棘手的积分（甚至著名的积分，如 \(\Gamma\) 函数）在他“荒唐”的方法下，却可轻易得到正确结果，这在\BookAMR{calculus-lecture-09}{第9讲}中已经讲过了．}
+\end{minipage}\par
+\BookAMG{1.35}
+\BookAMNumberedStart{note-l15-operator}{2}
+\BookAMN{19.65}
+\BookAMMark{am433-operator-note}{特解还可用微分算子法来求解}．\par
+\BookNOverlay{\draw[harr]([xshift=-5mm]am433-operator-note.north)to[out=86,in=272]++(0,5.0mm);}
+\BookAMG{2.87}
+约定：\BookAMx{\BookAMop=\BookAMD{}{x},\ \BookAMop y=\BookAMD yx,\ \BookAMop^2=\BookAMDD{}{x},\ \BookAMop^2y=\BookAMDD yx}，于是微分方程 \(y''+py'+qy=f(x)\) 即可写成 \((\BookAMop^2+p\BookAMop+q)y=f(x)\)，进一步记 \(\BookAMop^2+p\BookAMop+q=F(\BookAMop)\)，称为算子多项式，它满足普通多项式的运算规则，如因式分解等，则上述微分方程即可写为 \(F(\BookAMop)y=f(x)\)，此时它的一个特解为\par
+\BookAMG{2.92}
+\BookAMM{y^*=\dfrac1{F(\BookAMop)}f(x)\text{．}}
+\BookAMG{4.12}
+在约定“\(\BookAMop\)”表示求导的条件下，约定“\(\dfrac1{\BookAMop}\)”表示积分，如 \(\BookAMop\sin x=\cos x,\ \dfrac1{\BookAMop}\sin x=-\cos x\)（取 \(C=0\)）．\par
+\BookAMG{4.17}
+\indent\BookCirc{1}\BookAMx{\dfrac1{F(\BookAMop)}\BookAME^{\alpha x}} 型．\par
+\BookAMG{4.82}
+若 \(\BookAMAt{F(\BookAMop)}{\BookAMop=\alpha}\ne0\)，有
+ \BookAMMM{am433-rule1}{y^*=\dfrac1{\BookAMAt{F(\BookAMop)}{\BookAMop=\alpha}}\BookAME^{\alpha x}}．\par
+\BookAMA{am433-rule1.east}{8.1}{1.55}{west}{12}{182}{\BookAMCaseLink1}

@@ -1,0 +1,41 @@
+% 第6讲接真原印211，另起独立导图，该页的原视频二维码不复写。
+\BookQTop{212}{16.65}{-1.0}
+\BookNLeft{6.1}{\BookQAsset{p212-equations-inequalities-map}}
+\BookHGap{12.0}
+\BookQExplanation
+\BookHGap{15.0}
+\BookQMajor{中值定理}{section-l06-meanvalue}{l06-map-thm-main}
+\BookHGap{10.45}
+\BookQMinor{涉及函数的中值定理}{minor-l06-meanvalue-function}{l06-map-thm-function}
+\BookHGap{2.55}
+设 \BookNMark{p212-conditions}{$f(x)$ 在 $[a,b]$ 上连续，则}\par
+\BookQDiagram{p212-conditions}{63.4}{5.3}{p212-bounded-plot}
+\BookHGap{.70}
+\BookQTheorem{有界与最值定理}{001}\BookNFitAfterBadge{41.6mm}{%
+ \BookNMark{p212-extrema}{$m\le f(x)\le M$}，其中 $m$，$M$ 分别为 $f(x)$ 在 $[a,b]$ 上的最小值与最大值．}\par
+\BookNArrow{p212-extrema.north}{p212-conditions-diagram.west}{22}
+\BookHGap{1.05}
+\BookQTheorem{介值定理}{002}当 \BookNMark{p212-intermediaterange}{$m\le\mu\le M$} 时，存在 $\xi\in[a,b]$，使得 $f(\xi)=\mu$．\par
+\BookQDiagram{p212-intermediaterange}{84.8}{-2.8}{p212-intermediate-plot}
+\BookNOverlay{\draw[harr](p212-intermediaterange.south east)to[out=-1,in=177]([yshift=-1.15mm]p212-intermediaterange-diagram.west);}
+\BookHGap{2.00}
+{\advance\linewidth by-21mm
+\noindent\BookIAlignedRow[\parindent]{如，$f(x)$ 在 $[0,2]$ 上连续，$f(0)=0$，$f(1)=1$，则存在 $\xi$，使 $f(\xi)=\dfrac12$，$\xi\in(0,1)$．}\par}
+\BookHGap{2.35}
+\BookQShadowNote{38.2}{（离散的）平均值定理：$\displaystyle f(\xi)=\dfrac1n\sum_{i=1}^n f(x_i)$．}
+\BookHGap{1.20}
+\BookQShadowNote{38.2}{\BookNMark{p212-avg-limit}{（连续的）平均值定理：$\displaystyle f(\xi)=\dfrac1{b-a}\BookQIntegral ab{f(x)}$．}}
+\BookQDiagram{p212-avg-limit}{68.9}{-2.1}{p212-mean-line}
+\BookHGap{2.65}
+\BookQTheorem{平均值定理}{003}\BookNMark{p212-roots}{当 $a<x_1<x_2<\cdots<x_n<b$ 时，}在 $[x_1,x_n]$ 内至少存在一点 $\xi$，使得
+\BookNOverlay{\draw[harr](p212-roots.north west)to[bend left=16](p212-avg-limit.west);
+ \draw[harr](p212-roots.north east)to[bend left=8](p212-avg-limit-diagram.west);}
+\BookHGap{2.35}
+\BookNMathCentre{f(\xi)=\dfrac{f(x_1)+f(x_2)+\cdots+f(x_n)}n\text{．}}
+\BookHGap{4.75}
+\begin{bookhcontinuednote}{note-l06-average}
+\BookINoteCue{证}由闭区间连续函数的最值定理，得
+\BookNMathCentre{m\le f(x_1)\le M\text{，}}
+\BookHGap{.85}
+\BookNMathCentre{m\le f(x_2)\le M\text{，}}
+% 同一青注续213；不另开证符。

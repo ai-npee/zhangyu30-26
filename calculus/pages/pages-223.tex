@@ -1,0 +1,42 @@
+% Original printed 223. The paired sketches are re-drawn in TikZ.
+\BookRTop{223}{20.7}{5.95}
+\BookQMinor{零点定理（证明根的存在性）}{minor-l06-roots-existence}{map-l06-eq-existence}
+\vspace{1.15mm}
+若 \(f(x)\) 在 \([a,b]\) 上连续，且 \BookRMark{r223Zero}{\(f(a)f(b)<0\)}，则 \(f(x)=0\) 在 \((a,b)\) 内至少有一个根．%
+\BookRGraphCallout{r223Zero.north east}{6.5}{8.1}{west}{west}{42}{183}{\BookRZeroSketch}\par
+\vspace{.9mm}
+\BookQMinor{单调性（证明根的唯一性）}{minor-l06-roots-uniqueness}{map-l06-eq-uniqueness}
+\vspace{1.3mm}
+若 \(f(x)\) 在 \((a,b)\) 内单调，则 \(f(x)=0\) 在 \((a,b)\) 内\BookRMark{r223Uniq}{至多有一个根}，这里区间 \((a,b)\) 可以是有限区间也可以是无穷区间．%
+\BookRGraphCallout{r223Uniq.north west}{47.0}{7.45}{west}{west}{15}{184}{\BookRMonoSketch}\par
+\vspace{.95mm}
+\BookQMinor{罗尔定理及其推论}{minor-l06-rolle-words}{map-l06-eq-rolle}
+\vspace{1.0mm}
+当不易使用\BookRZeroth 时，可考虑\BookRRolle 及其推论．（罗尔定理见 “一、2. \BookQMeanLink{006}{定理6}” ）\par
+\begin{booknote}[before skip=2.45mm,after skip=4.4mm,top=2.7mm,bottom=2.8mm]
+\BookRNotePace{21.05}
+若 \(f(x)\) 在区间 \(I\) 上 \(n\) 阶可导，且 \(f^{(n)}(x)\ne0\)，即 \(f^{(n)}(x)=0\) 无实根（至多有 \(0\) 个根），于是 \(f(x)=0\) 至多有 \(n\) 个根．如 \(f'''(x)\ne0\)，则 \(f(x)=0\) 至多 \(3\) 个根（以阶数换个数）．\par
+\textbf{证}\quad（反证法）假设 \(f(x)=0\) 在 \(I\) 上至少有 \(n+1\) 个实根，此处只证明 \(n+1\) 个根时推出矛盾，其余同理，则 \(f(x_1)=f(x_2)=\cdots=f(x_{n+1})=0\)．\par
+不妨设 \(x_1<x_2<\cdots<x_{n+1}\)，由\BookRRolle，则 \BookRUnder{r223Order}{\(f'(x)=0\)} 至少有 \BookRUnder{r223Number}{\(n\) 个实根}（每一个小区间用罗尔定理）．依次逐阶递推，则 \(f''(x)=0\) 至少有 \(n-1\) 个实根，\(\cdots\)，\(f^{(n)}(x)=0\) 必至少有一个实根，设为 \(\xi\)，即 \(f^{(n)}(\xi)=0\)，与题干矛盾，故假设不成立，原命题得证．%
+\BookRLabelAt{r223Order.north}{.4}{1.15}{south}{阶数上升}%
+\BookRLabelAt{r223Number.north}{.5}{1.15}{south}{根个数减少}\par
+\noindent\BookIAlignedRow[2em]{事实上有更一般的结论，即\BookNRef{minor-l06-rolle-words}{罗尔原话}（罗尔定理的推论）：若 \(f^{(n)}(x)=0\) 至多有 \(k\) 个根，则
+ \BookRUnder{r223Infer}{\(f(x)=0\)}}\par
+\noindent 至多有 \(k+n\) 个根．如 \(f'''(x)=0\) 至多一个根，则 \(f'(x)=0\) 至多 \(3\) 个根．%
+\BookRLabelAt{r223Infer.south east}{-12.0}{-1.65}{north east}{阶数降几个，根个数加几个}\par
+\end{booknote}
+\vspace{.9mm}
+\BookQMinor{实系数奇次方程至少有一个实根}{minor-l06-odd-real-root}{map-l06-eq-odd}
+\vspace{1.1mm}
+\begin{booknote}[before skip=2.3mm,after skip=3.1mm,top=2.72mm,bottom=2.7mm]
+\BookRNotePace{20.1}
+证明任何实系数奇次方程
+\BookRMath{x^{2n+1}+a_1x^{2n}+\cdots+a_{2n}x+a_{2n+1}=0}
+\noindent 至少有一个实根．\par
+\textbf{证}\quad 设
+\BookRMath{f(x)=x^{2n+1}+a_1x^{2n}+\cdots+a_{2n}x+a_{2n+1},}
+\noindent 则 \(\displaystyle\lim_{x\to+\infty}f(x)=+\infty,\quad\lim_{x\to-\infty}f(x)=-\infty\)，由 \(f(x)\) 的连续性及推广的\BookRZeroth，知存在 \(\xi\in(-\infty,+\infty)\)，使 \(f(\xi)=0\)，即 \(f(x)=0\) 至少有一个实根．
+\end{booknote}
+\begin{bookexample}{ex-l06-014}
+在区间 \((-\infty,+\infty)\) 内，方程 \(|x|^{\frac14}+|x|^{\frac12}-\cos x=0\ \) （\BookNOpenAnswer） ．\par
+% The answer choices begin on 224; the example remains open.

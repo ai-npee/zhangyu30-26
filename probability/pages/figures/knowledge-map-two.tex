@@ -1,0 +1,28 @@
+\begin{mapcanvas}
+\maproot{laws}{250}{326}{\mapsource{maplaws}{laws}{概率的性质与\underline{公式}}}\mapcue{452}{277}
+\mapleaf{prop}{536}{227}{\mapsource{mapconceptproperty}{conceptproperty}{性质}}
+\mapleaf{bounded}{654}{193}{\mapsource{mapbounded}{bounded}{有界性}}\mapleaf{mono}{654}{264}{\mapsource{mapmono}{monotone}{单调性}}
+\draw[zy30 map annotation={.46pt}{Straight Barb[length=1.25mm]}] (mono.east)--++(57,0)
+ node[anchor=west,inner xsep=.6mm,font=\fontsize{9.0bp}{9.5bp}\selectfont]{$A\subset B\Rightarrow P(A)\leqslant P(B)$};
+\mapleaf{form}{536}{431}{\mapsource{mapconceptformula}{conceptformula}{公式}}
+\mapleaf{complex}{654}{332}{\mapsource{mappcomp}{pcomplaw}{逆事件概率公式}}\mapleaf{addition}{654}{400}{\mapsource{mappadd}{paddlaw}{加法公式}}
+\mapleaf{minus}{654}{466}{\mapsource{mappsub}{psublaw}{减法公式}}\mapleaf{conditional}{654}{533}{\mapsource{mappcond}{pcondlaw}{条件概率公式}}
+\mapleaf{mult}{654}{603}{\mapsource{mappmul}{pmullaw}{乘法公式}}\mapleaf{full}{654}{673}{\mapsource{mappfull}{pfulllaw}{全概率公式}}
+\mapleaf{bayes}{654}{742}{\mapsource{mappbayes}{bayeslaw}{贝叶斯公式（逆概率公式）}}
+\maproot{inden}{250}{881}{\mapsource{mapinden}{independentsection}{事件的\underline{独立性}和独立重复试验}}\mapcue{347}{832}
+\mapleaf{inde}{673}{814}{\mapsource{mapconceptindependent}{conceptindependent}{事件的独立性}}\mapleaf{decide}{673}{881}{\mapsource{mapconceptdecision}{conceptdecision}{独立性的判定}}
+\mapleaf{bernoulli}{673}{948}{\mapsource{mapconceptbernoulli}{conceptbernoulli}{独立试验序列模型与$n$\kern-.07em重伯努利模型}}
+\node[anchor=west,text=annotblue,inner xsep=0pt,font=\bookbrush\fontsize{8.3bp}{9bp}\selectfont] at(683,1000){（涉及多项分布的背景）比如常考的二项分布};
+\begin{scope}[on background layer]
+ \draw[zy30 map branch=.53pt] (laws.west)--(228,326)--(228,881)--(inden.west)
+       (laws.east)--(514,326) (514,227)--(514,431);
+ \foreach \n in {prop,form}{\draw[zy30 map branch=.53pt] (514,0 |- \n.west)--(\n.west);}
+ \draw[zy30 map branch=.53pt] (prop.east)--(631,227) (631,193)--(631,264);
+ \foreach \n in {bounded,mono}{\draw[zy30 map branch=.53pt] (631,0 |- \n.west)--(\n.west);}
+ \draw[zy30 map branch=.53pt] (form.east)--(631,431) (631,332)--(631,742);
+ \foreach \n in {complex,addition,minus,conditional,mult,full,bayes}{\draw[zy30 map branch=.53pt] (631,0 |- \n.west)--(\n.west);}
+ \draw[zy30 map branch=.53pt] (inden.east)--(650,881) (650,814)--(650,948);
+ \foreach \n in {inde,decide,bernoulli}{\draw[zy30 map branch=.53pt] (650,0 |- \n.west)--(\n.west);}
+\end{scope}
+\ZYThirtyColumnAt{explanation}{108,1178}{151.688mm}
+\end{mapcanvas}

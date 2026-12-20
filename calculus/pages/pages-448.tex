@@ -1,0 +1,51 @@
+% 原印448：续答15.7，答15.8欧拉方程，答15.9上半（三页题解定位）。
+\BookANPage{448}{18.03}{.57}
+\BookVRow{特征根}{r_1=-2,\ r_2=2,}
+\BookANG{1.80}
+\BookVRow{故齐次方程的通解为}{Y=C_1\BookYE^{-2x}+C_2\BookYE^{2x}\text{．}}
+\BookANG{2.65}
+\indent 由于 \(f(x)=\BookYE^{2x},\lambda=2\) 为特征方程的单根，可设原方程特解 \(y^*=Ax\BookYE^{2x}\)，代入原方程可求得\par
+\BookANG{2.45}
+\BookAND{A=\dfrac14,}
+\BookANG{2.55}
+\noindent 因此\par
+\BookANG{2.55}
+\BookAND{y^*=\dfrac14x\BookYE^{2x},}
+\BookANG{2.40}
+\noindent 原方程通解为 \(y=C_1\BookYE^{-2x}+C_2\BookYE^{2x}+\dfrac14x\BookYE^{2x}\)，其中 \(C_1,C_2\) 为任意常数．
+\end{bookANanswer}
+\BookANG{3.00}
+\begin{bookANanswer}{008}[\(y=C_1x^2+\dfrac{C_2}{|x|}+\dfrac13x^2\ln|x|\)，其中 \(C_1,C_2\) 为任意常数]
+此为\BookNRef{minor-l15-euler}{欧拉方程}，按解欧拉方程的办法解之．\par
+\BookANG{2.30}
+\indent 当 \(x>0\) 时，令 \(x=\BookYE^t\)，有 \(t=\ln x\)，经计算化原方程为
+ \(\BookANSecond yt-\BookANPrime yt-2y=\BookYE^{2t}\)，其特征方程为 \(r^2-r-2=0\)，
+ 特征根 \(r_1=2,r_2=-1\)，则其齐次方程的通解为 \(Y=C_1\BookYE^{2t}+C_2\BookYE^{-t}\)．
+ 设特解 \(y^*=At\BookYE^{2t}\)，可得 \(A=\dfrac13\)．从而得通解为\par
+\BookANG{2.45}
+\BookAND{y=C_1\BookYE^{2t}+C_2\BookYE^{-t}+\dfrac13t\BookYE^{2t}
+ =C_1x^2+\dfrac{C_2}x+\dfrac13x^2\ln x\text{．}}
+\BookANG{2.45}
+\indent 当 \(x<0\) 时，令 \(x=-u\)，原方程化为 \(y\) 关于 \(u\) 的方程\par
+\BookANG{2.20}
+\BookAND{u^2\BookANSecond yu-2y=u^2,}
+\BookANG{2.35}
+\noindent 得通解\par
+\BookANG{2.20}
+\BookAND{y=C_3u^2+\dfrac{C_4}u+\dfrac13u^2\ln u=C_3x^2-\dfrac{C_4}x+\dfrac13x^2\ln(-x)\text{．}}
+\BookANG{2.40}
+\indent 合并两种情形得原方程的通解为\par
+\BookANG{2.10}
+\BookAND{y=C_1x^2+\dfrac{C_2}{|x|}+\dfrac13x^2\ln|x|\text{，其中 \(C_1,C_2\) 为任意常数．}}
+\end{bookANanswer}
+\BookANG{2.64}
+\begin{bookANanswer}{009}
+由于 \(y_2=(x+1)\BookYE^x\) 为二阶齐次线性微分方程的特解，由解的结构可知，
+ \(y=\BookYE^x\) 与 \(y=x\BookYE^x\) 都为该齐次方程的解．故 \(r=1\) 为二重特征根，特征方程为\par
+\BookANG{2.20}
+\BookAND{(r-1)^2=r^2-2r+1=0,}
+\BookANG{2.20}
+\noindent 则对应齐次方程为\par
+\BookANG{2.20}
+\BookAND{y''-2y'+y=0\text{．}}
+% 449继续同一答案15.9。

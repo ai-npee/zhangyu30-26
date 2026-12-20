@@ -1,0 +1,49 @@
+% 原印247：注2的(2)(3)及注3。三处原印洛必达说明均置连续双线长等号上方。
+\BookVPage{247}{17.25}{.0}{18.05}
+\BookVNoteSpace{18.05}{.95}
+\BookHGap{15.7}
+\indent\BookNNotePart $x=x_0$ 为\BookNMark{v247-jump}{跳跃间断点}，即 \BookHM{\lim_{x\to x_0^+}F'(x)} 存在且为 $A_+$，\BookHM{\lim_{x\to x_0^-}F'(x)} 存在且为 $A_-$，但 $A_+\ne A_-$，而\par
+\BookVGraphPlaced{v247-jump}{Jump}{east}{77.1}{9.6}
+\BookNOverlay{\draw[harr](v247-jump.north)to[bend left=5](Jump.west);}
+\BookHGap{.35}
+\BookNMathCentre{F'_+(x_0)=\lim_{x\to x_0^+}\dfrac{F(x)-F(x_0)}{x-x_0}
+ \BookTransformEquals{洛必达法则}\lim_{x\to x_0^+}F'(x)=A_+\text{，}}
+\BookHGap{3.25}
+\BookNMathCentre{F'_-(x_0)=\lim_{x\to x_0^-}\dfrac{F(x)-F(x_0)}{x-x_0}
+ \BookTransformEquals{洛必达法则}\lim_{x\to x_0^-}F'(x)=A_-\text{，}}
+\BookHGap{2.45}
+\noindent 又 \BookNMark{v247-diffo}{$F'(x_0)$ 是存在的}，则 $F'_+(x_0)=F'_-(x_0)$，即 $A_+=A_-$，矛盾；\par
+\BookNArrowNote{v247-diffo}{-4.1}{15.2}{south}{north east}{\BookHCyan{$F(x)$ 在 $I$ 上处处可导．}}
+\BookHGap{2.15}
+\BookNNotePart $x=x_0$ 为无穷间断点，即 \BookHM{\lim_{x\to x_0}F'(x)=\infty}，而\par
+\BookHGap{1.50}
+\BookNMathCentre{F'(x_0)=\lim_{x\to x_0}\dfrac{F(x)-F(x_0)}{x-x_0}
+ \BookTransformEquals{洛必达法则}\lim_{x\to x_0}F'(x)=\infty\text{，}}
+\BookHGap{2.35}
+\noindent 又 $F'(x_0)$ 是存在的，矛盾．\par
+综上所述，(1)，(2) 和 (3) 的情形均不存在原函数，即导函数 $F'(x)$ 在 $I$ 内必定没有第一类间断点和无穷间断点，也即含有第一类间断点和无穷间断点的函数 $f(x)$ 在包含该间断点的区间内没有原函数 $F(x)$．
+\end{bookqnumberednote}
+\BookHGap{3.85}
+\begin{bookqnumberednote}{note-l08-primitive-3}
+\BookVNoteSpace{18.05}{.96}
+含有振荡间断点的函数是否有原函数呢？这是不确定的．举例来说，对于\par
+\BookHGap{1.15}
+\BookNMathCentre{f(x)=\begin{cases}
+ 2x\sin\dfrac1x-\cos\dfrac1x\text{，}&x\ne0\text{，}\\[1.05mm]0\text{，}&x=0\text{，}
+ \end{cases}}
+\BookHGap{1.65}
+\noindent \BookHM{\lim_{x\to0}f(x)} 不存在，其在 $(-\infty,+\infty)$ 上不连续，它有一个振荡间断点 $x=0$，但是它在 $(-\infty,+\infty)$ 上存在原函数\par
+\BookHGap{1.30}
+\BookNMathCentre{F(x)=\begin{cases}
+ x^2\sin\dfrac1x\text{，}&x\ne0\text{，}\\[1.05mm]0\text{，}&x=0\text{．}
+ \end{cases}}
+\BookHGap{1.40}
+经验证，当 $x\ne0$ 时，\BookHM{F'(x)=2x\sin\dfrac1x-\cos\dfrac1x}；当 $x=0$ 时，\BookHM{F'(0)=\lim_{x\to0}\dfrac{x^2\cdot\sin\dfrac1x-0}{x-0}=0}，即对于 $(-\infty,+\infty)$ 上任一点都有 $F'(x)=f(x)$ 成立．\par
+当然，对于\par
+\BookHGap{.75}
+\BookNMathCentre{f(x)=\begin{cases}
+ \dfrac1x\sin\dfrac1x\text{，}&x\ne0\text{，}\\[1.05mm]0\text{，}&x=0\text{，}
+ \end{cases}}
+\BookHGap{1.2}
+\noindent 其在 $(-\infty,+\infty)$ 上也有一个振荡间断点 $x=0$，但其在 $(-\infty,+\infty)$ 上没有原函数．
+\end{bookqnumberednote}

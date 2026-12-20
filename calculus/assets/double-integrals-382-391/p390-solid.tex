@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \draw[ahbaxis](4.50,5.4)--(4.50,20.6)node[ahblabel,right]{\(z\)};
+ \draw[ahbaxis](4.50,5.4)--(26.0,9.8)node[ahblabel,right]{\(y(x)\)};
+ \draw[ahbaxis](4.50,5.4)--(-.6,-.2)node[ahblabel,below]{\(x(y)\)};
+ \draw[ahblue](6.7,12.15)..controls(9.1,16.9)and(19.65,19.38)..(21.8,12.86)
+ ..controls(18.7,13.95)and(16.83,13.0)..(15.35,11.65)
+ ..controls(11.34,12.95)and(8.7,12.95)..(6.7,12.15)
+ --(7.44,4.65)..controls(10.6,.94)and(19.20,3.3)..(21.82,5.89)--(21.8,12.86)
+ (15.35,11.65)--(15.80,3.21);
+ \draw[ahbguide](7.44,4.65)..controls(12.36,7.85)and(17.3,8.65)..(21.82,5.89);
+ \node[ahblabel]at(15.27,16.97){\(f(y,x)\)};
+ \node[ahblabel]at(13.16,4.94){\(D\)};
+ \node[ahblabel,align=left,anchor=north west]at(4.3,.45){谁动了我的面包！\\答：没有动\(\Rightarrow\)体积不变};
+\end{tikzpicture}

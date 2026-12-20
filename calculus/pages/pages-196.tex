@@ -1,0 +1,40 @@
+% Continues ex-l05-005's solution and then begins its method summary.
+\BookOStart{196}{18.9}{-1.05}
+\noindent 上式中令 \(x=0\)，得 \(f'''(0)=1>0\)，则点 \((0,f(0))\) 是曲线 \(y=f(x)\) 的拐点，由\BookOUnderline{o196Five}{\BookOImportantRef{1}}知 \BookCChoiceRef{A}，\BookCChoiceRef{B} 错误．故应选\BookCChoiceRef{C}．%
+\BookOCallout{o196Five.south}{5.6}{-3.15}{west}{west}{289}{183}{重要结论．}\par
+\end{booksolution}
+\BookOPace{18.6}
+\BookOInlineMethod{无须借助微分方程求解 \(f(x)\)．仅需借助拐点的第三充分条件得出在 \(x=0\) 处的有效信息即可．}
+\begin{booknote}[before skip=1.97mm,bottom=2.68mm,top=2.55mm,after skip=2.1mm]
+对等式而言，若等号一侧可导，则等号另一侧也必然可导．
+\end{booknote}
+\end{bookexample}
+
+\BookOPace{19.45}
+\vspace{7.2mm}
+\BookOSection{极值点与拐点的重要结论}{l05-extrema-inflection-conclusions}{extrema-inflection-conclusions}{常命制选择题}
+\vspace{6.4mm}
+以下结论均可直接使用，不必证明．\par
+\BookOItemGroup
+\indent\BookOItem{l05-conclusion-1}曲线的可导点\BookOUnderline{o196NoBoth}{不可同时为极值点和拐点}；曲线的不可导点\BookOUnderline{o196Both}{可同时为极值点和拐点}．%
+\BookOCallout{o196NoBoth.south}{0}{-5.2}{north}{north}{270}{90}{参看\BookJRef{ex-l05-005}{例5.5}}%
+\BookOOverlayText{o196Both.south}{-.05}{-2.0}{north}{\((x_0,f(x_0))\) 为拐点，\(x=x_0\) 为极值点}%
+\tikz[overlay,remember picture]{\node[anchor=north,inner sep=0pt] at ([xshift=1.6mm,yshift=-6.4mm]o196Both.south){\scalebox{.94}{\BookOExtremumInk}};}\par
+\vspace{23.2mm}
+\indent\BookOItem{l05-conclusion-2}设多项式函数 \(f(x)=(x-a)^n g(x)\,(n>1)\)，且 \(g(a)\ne0\)，则当 \(n\) 为偶数时，\(x=a\) 是 \(f(x)\) 的极值点；当 \(n\) 为奇数时，点 \((a,0)\) 是曲线 \(f(x)\) 的拐点．\par
+\indent\BookOItem{l05-conclusion-3}设多项式函数 \(f(x)=(x-a_1)^{n_1}(x-a_2)^{n_2}\cdots (x-a_k)^{n_k}\)，其中 \(n_i\) 是正整数，\(a_i\) 是实数且 \(a_i\) 两两不等，\(i=1,2,\cdots,k\)．\par
+记 \(k_1\) 为 \(n_i=1\) 的个数，\(k_2\) 为 \(n_i>1\) 且 \(n_i\) 为偶数的个数，\(k_3\) 为 \(n_i>1\) 且 \(n_i\) 为奇数的个数，则 \(f(x)\) 的极值点个数为 \(k_1+2k_2+k_3-1\)，拐点个数为 \(k_1+2k_2+3k_3-2\)．\par
+例如，\(f(x)=(x-1)(x-2)^2(x-3)^3(x-4)^4(x-5)\)，则 \(k_1=2,k_2=2,k_3=1\)．\par
+从而极值点个数为 \(2+4+1-1=6\)，拐点个数为 \(2+4+3-2=7\)．\par
+
+\begin{bookexample}{ex-l05-006}
+设函数 \(y=|x\mathrm e^{-x}|\)，则 \(\BookJHalfOpen\) ．
+\BookOChoiceBlock{\(x=0\) 是 \(y\) 的极大值点，点 \((0,0)\) 不是曲线 \(y\) 的拐点}
+ {\(x=0\) 是 \(y\) 的极小值点，点 \((0,0)\) 不是曲线 \(y\) 的拐点}
+ {\(x=0\) 是 \(y\) 的极大值点，点 \((0,0)\) 是曲线 \(y\) 的拐点}
+ {\(x=0\) 是 \(y\) 的极小值点，点 \((0,0)\) 是曲线 \(y\) 的拐点}
+\BookAnalysis{判断一点是否为极值点应分析该点左、右邻域内函数值与该点处函数值的大小关系．判断一点是否为拐点应分析该点左、右邻域内二阶导数是否变号．}
+\begin{booksolution}
+应选\BookCChoiceRef{D}．\par
+注意到 \(\left.y\right|_{x=0}=0\)，当 \(x\ne0\) 时，\(y=|x\mathrm e^{-x}|>0\)，由极值的定义可知 \(x=0\) 为 \(y\) 的极小值点．\par
+% Same example and solution continue on 197.

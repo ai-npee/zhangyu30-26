@@ -1,0 +1,34 @@
+% Original folio 3, PDF page 11. The original fourth dot-product case continues.
+\LinGap{0mm}
+\noindent 其中，\(a_{11}=a_1c_1+a_2c_2,\quad a_{12}=a_1d_1+a_2d_2,\quad a_{21}=b_1c_1+b_2c_2,\quad a_{22}=b_1d_1+b_2d_2\)，即\par
+\LinGap{1.8mm}
+\LinLead{}{a_{ij}=\bigl(\bookmarkterm{lz-leftrow}{第\(i\)行},\,\bookmarkterm{lz-rightcol}{第\(j\)列}\bigr)\text{．}}
+\begin{tikzpicture}[remember picture,overlay]
+ \node[inner sep=0pt,anchor=north](rl)at([yshift=-5.4mm]lz-leftrow.south){\LinBlueText{左边多行}};
+ \node[inner sep=0pt,anchor=north](rc)at([yshift=-5.4mm]lz-rightcol.south){\LinBlueText{右边多列}};
+ \LinBlueArrow (lz-leftrow.south)--(rl.north);
+ \LinBlueArrow (lz-rightcol.south)--(rc.north);
+\end{tikzpicture}\par
+\LinGap{10mm}
+\LinMinor[map-linops-transform]{linops-transform}{线性变换}
+\LinGap{2.2mm}
+\LinPart{lin-transform-matrix}{预备知识——矩阵：用于表达\LinUnderline{系统信息}．}
+如矩阵\(\LinMat{1&0\\0&-1}\)．\par
+表达信息~1．\par
+若横着看，结合研究对象中的例子：\par
+\([1,0]\)可代表一个人喜欢运动，对音乐无所谓；\par
+\([0,-1]\)可代表一个人对运动无所谓，且不喜欢音乐．\par
+表达信息~2．\par
+\noindent\hspace*{\parindent}\bookfittedline{\dimexpr\linewidth-\parindent\relax}{假设一个人投篮两次，投中记为1，未投中记为0，卡在篮筐上记为\(-1\)，则矩阵\(\LinMat{1&0\\0&-1}\)也可理解为：}\par
+\([1,0]\)代表一个人投篮，第一次投中，第二次未投中；\par
+\([0,-1]\)代表一个人投篮，第一次未投中，第二次卡在篮筐上．\par
+需要注意的是：矩阵中数的位置不能随便改动，否则会影响信息的表达．\par
+\LinGap{3.3mm}
+如\LinPriceMatrix 可赋予如下信息：\par
+\([40,15]\)可表示商品价格为40，卡路里为15；\par
+\([12,8]\)可表示商品价格为12，卡路里为8．\par
+\LinGap{3.3mm}
+若调整为\LinPriceMatrix，则\par
+\([40,12]\)可表示商品价格为40，卡路里为12；\par
+\([15,8]\)可表示商品价格为15，卡路里为8．\par
+

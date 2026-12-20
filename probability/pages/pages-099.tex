@@ -1,0 +1,58 @@
+% Solutions 3.15 and 3.16; the quotient's final density is printed on 100.
+\bookbody{9.54}{21.95}
+\begin{probanswer}
+由于$Y$是离散型随机变量，$X$与$Y$相互独立，因此计算与$X,\ Y$有关的事件$A$的概率时，
+自然想到将$A$对$Y$的可能值作全集分解，应用\hyperref[pfulllaw]{全概率公式}计算$P(A)$．
+\vspace{1.55mm}
+\par 已知$X\sim f(x)=\begin{probcompactcases}\lambda\mathrm e^{-\lambda x},&x>0,\\0,&x\leqslant0,\end{probcompactcases}$
+ $\displaystyle P\{Y=-1\}=\frac14$，$\displaystyle P\{Y=1\}=\frac34$，$X$与$Y$独立，所以由全概率公式得
+\vspace{.35mm}\begingroup\bookbody{9.54}{18.45}
+\probDisplay{\begin{aligned}[t]
+ P\{X-Y\leqslant1\}&=P\{X-Y\leqslant1,\ Y=1\}+P\{X-Y\leqslant1,\ Y=-1\}\\[.45mm]
+ &=P\{X-1\leqslant1,\ Y=1\}+P\{X+1\leqslant1,\ Y=-1\}\\[.45mm]
+ &=P\{Y=1\}P\{X\leqslant2\}+P\{Y=-1\}P\{X\leqslant0\}\\[.5mm]
+ &=\frac34\int_0^2\lambda\mathrm e^{-\lambda x}\,\mathrm dx=\frac34(1-\mathrm e^{-2\lambda}),
+ \end{aligned}}
+\vspace{1.85mm}
+\probDisplay{\begin{aligned}[t]
+ P\{XY\leqslant2\}&=P\{XY\leqslant2,\ Y=1\}+P\{XY\leqslant2,\ Y=-1\}\\[.4mm]
+ &=P\{X\leqslant2,\ Y=1\}+P\{-X\leqslant2,\ Y=-1\}\\[.45mm]
+ &=P\{Y=1\}P\{X\leqslant2\}+P\{Y=-1\}P\{X\geqslant-2\}\\[.55mm]
+ &=\frac34\int_0^2\lambda\mathrm e^{-\lambda x}\,\mathrm dx
+ +\frac14\int_0^{+\infty}\lambda\mathrm e^{-\lambda x}\,\mathrm dx
+ =1-\frac34\mathrm e^{-2\lambda}\text{．}
+ \end{aligned}}
+\endgroup\end{probanswer}
+\vspace{7.2mm}
+\begin{probanswer}
+由于$X,\ Y$相互独立，$(X,\ Y)$的概率密度为
+\vspace{1.55mm}
+\par\indent$f(x,y)=f_X(x)f_Y(y)=\begin{probcompactcases}\lambda^2\mathrm e^{-\lambda(x+y)},&
+ \bookwordanchor{ratioexpdom}{$x\geqslant0,\ y\geqslant0$},\\0,&\text{其他}.\end{probcompactcases}$
+\probAside{\probAt{119.8mm}{127.65mm}{\shortstack[l]{用卷积公式“三部曲”：\\\bookcircled{1}换字母。$yz\geqslant0,\ y\geqslant0\Rightarrow y\geqslant0,\ z\geqslant0$。\\\bookcircled{2}换区域。}}
+ \probArrow{ratioexpdom.north west}{118.35mm}{129.5mm}{26}{180}
+ \probArrow{ratioexpdom.south east}{118.9mm}{138.75mm}{-17}{196}}
+\probBlueArt{118.8mm}{140.45mm}{pages/figures/p099-ratio-quadrants}
+\vspace{1.95mm}
+\par 用\hyperref[l3convquot]{卷积公式}
+\vspace{.9mm}
+\probDisplay{\hspace{-19mm} f_Z(z)=\int_{-\infty}^{+\infty}|y|f(yz,y)\,\mathrm dy,\quad y\geqslant0,\ z\geqslant0\text{．}}
+\vspace{.75mm}
+\par 当$z\leqslant0$时，$f_Z(z)=0$；
+\par 当$z>0$时，
+\vspace{1.50mm}
+\probDisplay{\hspace*{-1.6mm}\begin{aligned}[t]
+ f_Z(z)&=\int_0^{+\infty} y\cdot\lambda^2\mathrm e^{-\lambda(yz+y)}\,\mathrm dy\\[1.85mm]
+ &=\frac1{(1+z)^2}\int_0^{+\infty}\lambda(1+z)y\mathrm e^{-\lambda(1+z)y}
+  \,\mathrm d[\lambda(1+z)y]\\[1.85mm]
+ &\BookTransformEquals{\(t=\lambda(1+z)y\)}
+   \frac1{(1+z)^2}\int_0^{+\infty}t\mathrm e^{-t}\,\mathrm dt\\[1.85mm]
+ &=\frac1{(1+z)^2}\text{．}
+ \end{aligned}}
+\probAside{\tikz[remember picture,overlay]{
+ \draw[annotblue,line width=.44pt]([xshift=134.15mm,yshift=-165.2mm]current page.north west)
+ --++(1.2mm,-1.35mm)--++(0,-54.7mm)--++(-1.2mm,-1.35mm);}
+ \probAt{137.15mm}{185.3mm}{\shortstack[l]{\bookcircled{3}背口诀。\\求$z$不积$z$，\\不积先定限，\\限内画条线，\\先变写下限，\\后变写上限}}}
+\vspace{1.95mm}
+\par 因此$Z=\dfrac XY$的概率密度为
+% Printed 100 begins with the actual density.

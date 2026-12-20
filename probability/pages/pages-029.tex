@@ -1,0 +1,40 @@
+\bookbody{9.62}{22.55}
+\probDisplay{P(A\cup\overline B)=P(A)+P(\overline B)-P(A\overline B)=0.7+0.6-0.5=0.8\text{．}}
+\vspace{2.05mm}\par 又由$P(A\overline B)=P(A)-P(AB)$，可得
+\probDisplay{P(AB)=P(A)-P(A\overline B)=0.7-0.5=0.2\text{．}}
+\vspace{1.3mm}\probEqPrefix{\hspace{2em}代回原式，可得}{P(B\mid A\cup\overline B)=\frac{P(AB)}{P(A\cup\overline B)}=\frac{0.2}{0.8}=0.25\text{．}}
+\end{probanswer}
+\vspace{3.8mm}
+\begin{probanswer}[$0.3$；$0.5$；$0.7$]
+由\hyperref[paddlaw]{加法公式}，有$P(A\cup B)=P(A)+P(B)-P(AB)$，于是：
+\par 若$A,\ B$互不相容，则$P(AB)=0,\ P(B)=P(A\cup B)-P(A)=0.3$；
+\par 若$A,\ B$相互独立，则$P(AB)=P(A)P(B),\ P(A\cup B)=P(A)+P(B)-P(A)P(B)$，解得
+\probDisplay{P(B)=\frac{P(A\cup B)-P(A)}{1-P(A)}=0.5\text{；}}
+\par 若$A$发生$B$必发生，则$P(B)=P(A\cup B)=0.7$．
+\end{probanswer}
+\vspace{2.65mm}
+\begin{probanswer}[$\dfrac35$]
+记事件$A_i$为“第$i$个人译出密码”，$i=1,\ 2,\ 3$，事件$B$为“密码被译出”．则
+\probDisplay{\begin{aligned}
+ P(B)&=P(A_1\cup A_2\cup A_3)=1-P(\overline A_1\overline A_2\overline A_3)\\[1.8mm]
+ &=1-\frac45\times\frac23\times\frac34=\frac35\text{．}
+\end{aligned}}
+\begin{booknote}[before skip=5.45mm,after skip=3.9mm,top=2.4mm,bottom=2.25mm]
+互不相容可简化并事件的概率计算，相互独立可简化交事件的概率计算．这里为了利用相互独立性，把事件的并在对偶律下转化为事件的交，这一方法会经常用到．
+\end{booknote}
+\end{probanswer}
+\begin{probanswer}[$0.682$]
+记事件$A$为“目标被击中”，事件$B_1$为“甲射中目标”，事件$B_2$为“乙射中目标”，因为$A=B_1\cup B_2$，所以
+\probDisplay{\begin{aligned}
+ P(A)&=P(B_1\cup B_2)=P(B_1)+P(B_2)-P(B_1B_2)\\[.9mm]
+ &=0.6+0.7-0.6\times0.7=0.88\text{．}
+\end{aligned}}
+\par 考虑到$B_1\subset A$，故有
+\probDisplay{P(B_1\mid A)=\frac{P(AB_1)}{P(A)}=\frac{P(B_1)}{P(A)}=\frac{0.6}{0.88}\approx0.682\text{．}}
+\end{probanswer}
+\begin{probanswer}
+\probresetcues\probPairedCue{a114a}{q114a}$\{A,\ B,\ C\text{ 都不发生}\}=\{A\text{ 不发生，且 }B\text{ 不发生，且 }C\text{ 不发生}\}$
+\probDisplay{=\overline A\overline B\overline C=\overline{A\cup B\cup C}\text{．}}
+\par\probPairedCue{a114b}{q114b}$\{A,\ B,\ C\text{ 不都发生}\}=\{A,\ B,\ C\text{ 至少有一个不发生}\}$
+\probDisplay{=\{A,\ B,\ C\text{ 都发生}\}\text{ 的逆事件}}
+\probDisplay{=\overline A\cup\overline B\cup\overline C=\overline{ABC}\text{．}}

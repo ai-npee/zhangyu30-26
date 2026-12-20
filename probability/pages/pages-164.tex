@@ -1,0 +1,74 @@
+% Elective Example 4; the multinational distribution supplement starts here and continues on 165.
+\bookbody{9.54}{18.6}
+\begin{bookexample}\probnewex{elective-example-four}
+对于下列命题：
+\probresetcues
+\par\probPairedCue{electex4one-q}{electex4one-a}若事件$A$、$B$相互独立，且$B$、$C$相互独立，则$A$、$C$相互独立；
+\par\probPairedCue{electex4two-q}{electex4two-a}若事件$A$、$B$相互独立，且$C\subset A$，$D\subset B$，则$C$、$D$相互独立．
+\par 说法正确的是\probBNineTextLink{electex4-question}{electex4-answer}{\probblankchoice}．
+\probAside{\probAt{66.55mm}{52.85mm}{独立性没有传递性}
+ \probBFifteenAr{56.8}{48.85}{65.95}{53.2}{-37}{149}{.95}}
+\par (A) \hyperref[electex4one-q]{\bookcircled{1}}正确，\hyperref[electex4two-q]{\bookcircled{2}}不正确
+ \hfill(B) \hyperref[electex4two-q]{\bookcircled{2}}正确，\hyperref[electex4one-q]{\bookcircled{1}}不正确\hspace{.29\linewidth}\null
+\par (C) \hyperref[electex4one-q]{\bookcircled{1}}\hyperref[electex4two-q]{\bookcircled{2}}都正确
+ \hfill(D) \hyperref[electex4one-q]{\bookcircled{1}}\hyperref[electex4two-q]{\bookcircled{2}}都不正确\hspace{.29\linewidth}\null
+\vspace{.9mm}
+\probresetcues
+\begin{booksolution}\probBNineTextLink{electex4-answer}{electex4-question}{应选(D)}．
+\par\probPairedCue{electex4one-a}{electex4one-q}不正确．例如，袋中有$2$个球，$1$个白球，$1$个黑球，先后有放回地取两次．
+\par 记$A=\{\text{第一次取到白球}\}$，$B=\{\text{两次取到不同颜色的球}\}$，
+$C=\{\text{第一次取到黑球}\}$，则样本空间为$\{\text{白，白}\}$，$\{\text{白，黑}\}$，
+$\{\text{黑，白}\}$，$\{\text{黑，黑}\}$．故$\displaystyle P(A)=\frac12$，$\displaystyle P(B)=\frac12$，$\displaystyle P(C)=\frac12$，
+\vspace{1.0mm}
+\probDisplay{P(AB)=\frac14,\ P(AC)=0,\ P(BC)=\frac14,}
+\vspace{1.0mm}
+\probDisplay{P(A)P(B)=P(AB),\ P(B)P(C)=P(BC),}
+\vspace{.75mm}
+\par\noindent 但$P(A)P(C)\ne P(AC)$，故$A$、$C$不独立．
+\vspace{1.55mm}
+\par\probPairedCue{electex4two-a}{electex4two-q}不正确．承接\hyperref[electex4one-a]{\bookcircled{1}}，题设不变，$A$、$B$不变，
+令$C=\{$第一次取到白球，第二次取到黑球$\}$，$D=\{$第一次取到黑球，第二次取到白球$\}$，
+则$C\subset A$，$D\subset B$，且$\displaystyle P(C)=\frac14$，$\displaystyle P(D)=\frac14$，$P(CD)=0$，
+$P(C)P(D)\ne P(CD)$，\\
+故$C$、$D$不独立．
+\end{booksolution}
+\end{bookexample}
+\vspace{8.7mm}
+\probBSixteenElectiveSection{elective-distributions}{几个重要的概率分布补充}
+\vspace{7.1mm}
+\probresetsteps
+\par\leavevmode\llap{\probBSixteenHollowStar\kern.17em}\probstep[electivemulti] 多项式分布．
+\vspace{3.05mm}
+\par\bookterm{引例}\quad 随机试验$E$有三种两两不相容的结果$A_1,A_2,A_3$，且每次试验三种结果发生的概率分别为
+\bookwordanchor{ep164probfirst}{$\displaystyle\frac12,\ \frac13$}，
+\bookwordanchor{ep164problast}{$\displaystyle\frac16$}．将试验$E$独立重复做$2$次，
+$X$表示$2$次试验中结果$A_1$发生的次数，$Y$表示$2$次试验中结果$A_2$发生的次数，
+则\bookwordanchor{ep164cor}{$X$与$Y$的相关系数为}\probblankchoice．
+\probAside{\probBSixteenWave{ep164probfirst}\probBSixteenWave{ep164problast}\probBSixteenWave{ep164cor}
+ \probAt{140.4mm}{158.05mm}{考试中大可能等概率}
+ \booklinkaside{ep164cor.south}{.45mm}{-5.25mm}{-14}{不用写$Z$}
+ \probAt{79.9mm}{178.2mm}{涉及多项式分布}}
+\vspace{1.1mm}
+\bookchoices[mode=four]{$-\dfrac12$}{$-\dfrac{\sqrt2}2$}{$\dfrac12$}{$\dfrac{\sqrt2}2$}
+\vspace{3.35mm}
+\par 以上试题要求考生深刻掌握伯努利试验的含义．现设试验结果为三个：$A$、$B$、$C$
+（正如这个世界并不是非白即黑一样，还存在非白非黑），
+其中$P(A)=p_1$，$P(B)=p_2$，$P(C)=p_3$，$p_1+p_2+p_3=1$，
+且记$X_1$、$X_2$、$X_3$分别为$n$次独立重复试验中$A$、$B$、$C$出现的次数．请问$X_1$的概率规律是什么？
+\probresetcues
+\par\probcue[electMultiMarginal]边缘分布律．
+\par 此题希望考生能够想到：\bookwordanchor{ep164collapse}{将三个事件$A$、$B$、$C$依然看作两个事件——$A$与$\overline A=B\cup C$}．
+于是由二项分布，\\[3.6mm]
+有（\bookwordanchor{ep164count}{$X_1$}、$X_2$、$X_3$）的边缘分布律
+\bookwordanchor{ep164binom}{$P\{X_1=k\}=\probC n k p_1^k(1-p_1)^{n-k},k=0,1,2,\cdots,n$}，
+故$X_1\sim B(n,p_1)$，$(n-X_1)\sim B(n,1-p_1)$，也即$X_2+X_3\sim B(n,p_2+p_3)$，
+同理，或者说由字母的轮换对称性，有$X_i\sim B(n,p_i)$，
+\probAside{\probBSixteenWave{ep164collapse}\probBSixteenWave{ep164count}\probBSixteenWave{ep164binom}
+ \tikz[remember picture,overlay]{
+ \node[anchor=south west,inner sep=0pt]at([xshift=-2.10mm,yshift=1.38mm]ep164count.north west)
+  {\bookannotation{$A$事件出现的次数}};
+ \node[anchor=south west,inner sep=0pt](ep164binlabel)at([xshift=37.9mm,yshift=1.32mm]ep164binom.north west)
+  {\bookannotation{二项分布表达式}};
+ \draw[probsixarrow]([xshift=23.6mm,yshift=.62mm]ep164binom.north west)to[out=55,in=185]([xshift=-.5mm,yshift=-.6mm]ep164binlabel.west);}
+ \tikz[remember picture,overlay]{\node[anchor=south,inner sep=0pt]at([xshift=2.3mm,yshift=1.7mm]ep164collapse.north west){\probBSixteenHollowStar};}}
+% On 165 the same paragraph continues with X_i + X_j, i≠j.

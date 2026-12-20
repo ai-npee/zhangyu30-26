@@ -1,0 +1,78 @@
+% 原印495续494的总结青框；开启第六节傅里叶级数及狄利克雷定理。去推广码。
+\BookASPage{495}{17.45}{.35}{17.8}
+\BookASG{.5}
+\noindent\makebox[\linewidth][c]{\BookASM{\BookASS[0]{(-1)^n\cdot}}\BookAQMathMark{as495-factor}{\dfrac{2n+2}{(2n+1)!}}%
+ \BookASM{{}=\BookASS[0]{(-1)^n\dfrac{2n+1}{(2n+1)!}}+\BookASS[0]{(-1)^n\dfrac1{(2n+1)!}}}}\par
+\BookASArrow{as495-factor.south}{.0}{-4.0}{north}{-90}{90}{}
+\BookASG{2.58}
+\noindent\hspace*{37.0mm}\BookASB{因为分母是 \((2n+1)!\)，所以分子拆为 \(2n+1+1\)}\par
+\BookASG{3.2}
+\BookASD{{}=\BookASS[0]{(-1)^n\dfrac1{(2n)!}}+\BookASS[0]{(-1)^n\dfrac1{(2n+1)!}}}
+\BookASG{2.55}
+\BookASD{{}=\cos1+\sin1\text{．}}
+\end{bookhcontinuednote}
+\end{bookexample}
+\BookAPPace{17.45}
+\BookASG{8.70}
+\BookARMajor{傅里叶级数（仅数学一）}{fourier}
+\BookNOverlay{\node[anchor=west,inner sep=0pt]at([xshift=15.70mm,yshift=-5.05mm]ar-h-fourier.east)
+ {\BookASBlueBox{65}{幂级数展开，一般是 \(n\) 阶可导．\\傅里叶级数，不需要 \(n\) 阶可导．\\一般情况下函数具有周期性．}};}
+\BookASG{8.50}
+\BookARMinor{周期为\texorpdfstring{\(2l\)}{2l}的傅里叶级数}{fourier-period}
+\BookNOverlay{\node[aq text,anchor=west]at([xshift=4mm]ar-m-fourier-period.east){识记水平的考查};}
+\BookASG{2.90}
+\indent\BookASKey{def-l16-fourier-coefficients}\textbf{定义4}\quad 设函数 \(f(x)\) 是周期为 \(2l\) 的周期函数，且在 \([-l,l]\) 上可积，则称\par
+\BookASG{2.30}
+\noindent\makebox[\linewidth][c]{\BookAQMathMark{as495-an}{a_n=\dfrac1l
+ \BookASIntegral{-l}{l}{f(x)\cos\dfrac{n\pi}{l}x}(n=0,1,2,\cdots)\text{，}}}\par
+\BookASArrow{as495-an.west}{-1.9}{-.08}{east}{180}{0}{\(n=0\) 时，\(\displaystyle a_0=\dfrac1l\int_{-l}^l f(x)\,\mathrm dx\)}
+\BookASG{2.15}
+\noindent\makebox[\linewidth][c]{\BookAQMathMark{as495-bn}{b_n=\dfrac1l
+ \BookASIntegral{-l}{l}{f(x)\sin\dfrac{n\pi}{l}x}(n=1,2,3,\cdots)}}\par
+\BookNOverlay{%
+ \node[aq text,anchor=west](as495-remember)at($(as495-an.east)!.5!(as495-bn.east)+(9.1mm,0)$){需要记住};
+ \draw[aq blue](as495-an.east)--(as495-remember.west)--(as495-bn.east);}
+\BookASG{1.5}
+\noindent 为 \(f(x)\) 的以 \(2l\) 为周期的\textbf{傅里叶系数}．称级数\par
+\BookASG{1.38}
+\BookASD{\BookASFourierPoly}
+\BookASG{1.85}
+\noindent 为 \(f(x)\) 的以 \(2l\) 为周期的\textbf{傅里叶级数}，记作\par
+\BookASG{2.25}
+\noindent\makebox[\linewidth][c]{\BookASM{f(x)}\BookAQMathMark{as495-wave}{\sim}%
+ \BookASM{\BookASFourierPoly=S(x)\text{．}}}\par
+\BookASArrow{as495-wave.south}{-8.65}{-2.6}{east}{-170}{10}{\BookASBlueBox{22}{这个符号意思为“展开为”}}
+\BookASG{1.85}
+\BookARMinor{狄利克雷收敛定理}{fourier-dirichlet}
+\BookASG{1.9}
+\indent 设 \(f(x)\) 是以 \(2l\) 为周期的可积函数，如果在 \([-l,l]\) 上 \(f(x)\) 满足：\par
+\BookASG{.75}
+\indent\BookASCircle{hyp-l16-fourier-dirichlet-001}{1}\BookAQMark{as495-cond1}{连续或只有有限个第一类间断点；}\par
+\indent\BookASCircle{hyp-l16-fourier-dirichlet-002}{2}\BookAQMark{as495-cond2}{至多只有有限个极值点．}\par
+\BookNOverlay{%
+ \coordinate(as495-c)at([xshift=1.9mm]as495-cond1.east);
+ \coordinate(as495-cn)at(as495-c |- as495-cond1.north);
+ \coordinate(as495-cs)at(as495-c |- as495-cond2.south);
+ \draw[aq blue]([xshift=-.64mm]as495-cn)--(as495-cn)--(as495-cs)--([xshift=-.64mm]as495-cs);
+ \node[aq text,anchor=west]at($(as495-cn)!.5!(as495-cs)+(1.35mm,0)$){条件（一般会给出，了解即可）};}
+\BookASG{1.0}
+\indent 则 \(f(x)\) 的傅里叶级数在 \([-l,l]\) 上处处收敛．记其和函数为 \(S(x)\)，则\par
+\BookASG{5.07}
+\noindent\makebox[\linewidth][c]{\BookAQMathMark{as495-s}{S(x)=}%
+ \BookASM{\begin{cases}
+   \BookAQMathMark{as495-contin}{f(x)},&x\text{为连续点，}\\[.65mm]
+   \dfrac{f(x-0)+f(x+0)}2,&x\text{为间断点，}\\[.55mm]
+   \dfrac{f(-l+0)+f(l-0)}2,&\BookAQMathMark{as495-edge}{x=\pm l}\text{．}
+  \end{cases}}}\par
+\BookASArrow{as495-s.west}{-.85}{-.43}{east}{183}{0}{\BookASBlueBox{37}{%
+ \(S(x)\) 与 \(f(x)\) 不一定相等，连续情况下 \(S(x)=f(x)\)}}
+\BookASArrow{as495-contin.north east}{5.1}{4.95}{west}{25}{179}{连续时 \(\displaystyle f(x)=\dfrac{f(x-0)+f(x+0)}2\)}
+\BookNOverlay{%
+ \node[anchor=west,inner sep=0pt](as495-right)at([xshift=2.25mm,yshift=-.4mm]as495-edge.east)
+ {\parbox[t]{44mm}{\hspace*{11mm}\begin{tikzpicture}[x=1mm,y=1mm,baseline=-.4mm]
+  \draw[aq blue](0,1.15)--(0,0)--(11.8,0)--(11.8,1.15);
+  \node[aq text,below=.30mm]at(0,0){\(-l\)};\node[aq text,below=.30mm]at(11.8,0){\(l\)};
+ \end{tikzpicture}\par
+ \BookASBlueBox{44}{因为 \(f(x)\) 是周期函数，所以 \(-l\) 处的右极限就是 \(l\) 处的右极限．所以
+ \(\displaystyle\dfrac{f(-l+0)+f(l-0)}{2}=\dfrac{f(l-0)+f(l+0)}{2}\)}}};
+ \draw[aq arrow](as495-edge.north east)to[out=17,in=180]([yshift=-5.0mm]as495-right.west);}

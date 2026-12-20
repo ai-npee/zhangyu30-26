@@ -1,0 +1,58 @@
+% 原印422：新例15.2；大节二及可分离变量(1)，例15.3真续423。
+% 原印大节二右侧未注明用途的二维码未收录，正文与真链接照录。
+\BookALPage{422}{17.65}{-2.02}
+\BookALG{6.2}
+\begin{bookALmarked}{ex-l15-002}{al422-e152}
+设$y=y(x)$是二阶常系数线性微分方程$y''+py'+qy=\mathrm e^{3x}$
+ 满足初始条件$y(0)=y'(0)=0$的特解，则\BookALM{\lim_{x\to0}\dfrac{\ln(1+x^2)}{y(x)}={}}\BookBlank．\par
+\BookNOverlay{%
+ \node[inner sep=0mm,anchor=west]at([xshift=-4.65mm,yshift=4.65mm]al422-e152.north){\BookALBlue{本题涉及微分方程的概念，难度不大．}};
+ \draw[harr](al422-e152.north)--++(0,3.28mm);}
+\BookALG{1.75}
+\BookAnalysis{由$y(0),y'(0)$，分析出$y''(0)$，然后借助洛必达法则求解．}
+\begin{booksolution}
+应填$2$．\par
+\BookALG{.8}
+\indent 不用求解微分方程，而是利用方程所反映出来的函数与各阶导数之间的关系来解题．\par
+\BookALG{1.65}
+\indent 由$y''+py'+qy=\mathrm e^{3x}$得$y''(x)$连续，且$y''(0)=-py'(0)-qy(0)+\mathrm e^0=1$，故\par
+\BookALG{2.0}
+\BookALD{\lim_{x\to0}\dfrac{\ln(1+x^2)}{y(x)}
+ =\lim_{x\to0}\dfrac{x^2}{y(x)}
+ =\lim_{x\to0}\dfrac{2x}{y'(x)}
+ =\lim_{x\to0}\dfrac{2}{y''(x)}
+ =\dfrac{2}{y''(0)}=2\text{．}}
+\end{booksolution}
+\end{bookALmarked}
+\BookALG{8.4}
+\BookALMain{一阶微分方程的求解}{first-order}
+\BookALG{9.85}
+\BookALMinor{可分离变量型微分方程}{separable}
+\BookALG{3.1}
+\BookALMapPart{separable-direct}{1}{直接可分离．}
+\BookALG{2.2}
+\indent 能写成$y'=f(x)g(y)$形式的方程称为\textbf{可分离变量型微分方程}，其解法为\par
+\BookALG{2.55}
+\noindent\makebox[\linewidth][c]{\BookALM{\BookALDiff yx=f(x)g(y)\Rightarrow
+ \int\dfrac{\mathrm dy}{g(y)}=\int f(x)\,\mathrm dx}．%
+ \rlap{\hspace{5.1mm}\BookALBlue{“物以类聚，人以群分”}}}\par
+\BookALG{3.07}
+\begin{bookexample}{ex-l15-003}
+已知曲线$y=f(x)$过点\BookALM{\left(0,-\dfrac12\right)}，且其上任一点$(x,y)$处的切线斜率为$x\ln(1+x^2)$，
+ 则$f(x)={}$\BookBlank．\par
+\BookALG{2.35}
+\BookAnalysis{本题考查根据实际问题建立微分方程的能力，关键是要知道导数的几何意义即为曲线在这一点处的切线的斜率．
+ 本讲中将经常出现由几何、物理问题建立微分方程并求解的题目．}
+\begin{booksolution}
+应填\BookALM{\dfrac12(1+x^2)[\ln(1+x^2)-1]}．\par
+\BookALG{1.4}
+\indent 由实际问题建立微分方程为\par
+\BookALG{1.3}
+\noindent\makebox[\linewidth][c]{\BookALMark{al422-geometry}{\begin{cases}
+ \BookALDiff yx=x\ln(1+x^2),\\[.85mm]\left.y\right|_{x=0}=-\dfrac12,
+ \end{cases}}}\par
+\BookALArrow{al422-geometry.west}{-9.1}{-2.1}{east}{192}{26}{学会将几何表达翻译成数学表达式．}
+\BookALG{2.2}
+\noindent 这是一个可分离变量型微分方程求特解的问题，用分离变量法求解．由\par
+\BookALG{1.3}
+\BookALD{\int\mathrm dy=\int x\ln(1+x^2)\,\mathrm dx\text{，}}

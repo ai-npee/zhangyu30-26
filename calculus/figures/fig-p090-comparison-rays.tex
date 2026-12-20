@@ -1,0 +1,15 @@
+
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \draw[bookDaxis](-23,0)--(27.2,0)node[bookDlabel,below]{$x$};
+ \draw[bookDline](0,0)--(0,1.0);
+ \node[bookDlabel,below]at(0,0){$0$};
+ \foreach \r in {3.8,6.0,8.3,10.6,12.8}{
+  \foreach \a in {45,90,135,225,270,315}{
+   \draw[bookDline]({\a-8}:\r)arc[start angle=\a-8,end angle=\a+8,radius=\r mm];}}
+ \draw[bookDarrow](-11.4,-3.9)--(-3.15,-1.1);
+ \draw[bookDarrow](11.7,-3.9)--(3.15,-1.1);
+ \node[bookDlabel,left]at(-11.35,-3.9){$\alpha$};
+ \node[bookDlabel,right]at(11.7,-3.9){$\beta$};
+ \node[bookDlabel]at(-3.8,10.7){$\alpha$};
+ \node[bookDlabel]at(7.8,10.2){$\beta$};
+\end{tikzpicture}

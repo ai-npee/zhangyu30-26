@@ -1,0 +1,77 @@
+% 原印520：续曲线切线公式，空间曲面切平面及法线，例17.6/17.7。
+\BookAUPage{520}{16.10}{.38}{18.0}
+\indent\BookAUKey{formula-l17-curve-system-tangent}切线方程：
+ \BookAUM{\dfrac{x-x_0}{A}=\dfrac{y-y_0}{B}=\dfrac{z-z_0}{C}}．\par
+\BookAUG{2.30}
+\indent\BookAUKey{formula-l17-curve-system-normal}法平面方程：
+ \(A(x-x_0)+B(y-y_0)+C(z-z_0)=0\)．\par
+\BookAUG{2.55}
+\BookATMinor{空间曲面的切平面与法线}{surface-tangent-normal}
+\BookAUStartParts
+\BookAUG{2.85}
+\BookAUPart{surface-tangent-implicit}{\textbf{用隐式方程给出曲面：}\quad
+ \(F(x,y,z)=0\)，\textbf{其中 \(F\) 的一阶偏导数连续．}}
+\BookAUG{2.02}
+\indent 其在 \(P_0(x_0,y_0,z_0)\) 处的法向量
+ \(\BookAUV n=\)\BookAQUnder{au520-grad}{\(\big(F'_x\big|_{P_0},\ F'_y\big|_{P_0},\ F'_z\big|_{P_0}\big)\)}．\par
+\BookAUFixed{au520-plane}{126.9}{58.10}{\BookAUKey{diagram-l17-tangent-plane}%
+ \BookAURef{part-l17-surface-tangent-implicit}{\BookAUArt{tangent-plane-sketch}}}
+\BookAUArrow{au520-grad.south east}{29.75}{5.65}{west}{-11}{218}{\(F\) 在 \(P_0\) 的梯度向量}
+\BookAUG{2.05}
+\indent\BookAUKey{formula-l17-surface-implicit-tangent}切平面方程：
+ \(F'_x\big|_{P_0}\cdot(x-x_0)+F'_y\big|_{P_0}\cdot(y-y_0)+F'_z\big|_{P_0}\cdot(z-z_0)=0\)．\par
+\BookAUG{2.25}
+\indent\BookAUKey{formula-l17-surface-implicit-normal}法线方程：
+ \BookAUM{\dfrac{x-x_0}{F'_x\big|_{P_0}}=\dfrac{y-y_0}{F'_y\big|_{P_0}}=\dfrac{z-z_0}{F'_z\big|_{P_0}}}．\par
+\BookAUG{13.80}
+\BookAUPart{surface-tangent-explicit}{\textbf{用显式函数给出曲面：}\quad
+ \(z=f(x,y)\Rightarrow\)\BookAQMark{au520-explicit}{\(f(x,y)-z=0\)}，\textbf{其中 \(f\) 的一阶偏导数连续．}}
+\BookAUArrow{au520-explicit.north}{-14.70}{4.93}{west}{95}{205}
+ {或 \(z-f(x,y)=0\)，则曲面在 \(P_0\) 处的法向量为 \(\big(-f'_x(x_0,y_0),-f'_y(x_0,y_0),1\big)\)}
+\BookAUG{2.10}
+\indent 其在 \(P_0(x_0,y_0,z_0)\) 处的法向量
+ \(\BookAUV n=(f'_x(x_0,y_0),\,f'_y(x_0,y_0),\,\)\BookAQUnder{au520-negative}{\(-1\)}\()\)．
+ 此法向量方向向下．\par
+\BookAUArrow{au520-negative.south}{11.45}{-2.6}{north west}{-38}{190}
+ {\BookAUBLBox{43.1}{若为正值，与 \(z\) 轴正方向夹角为锐角，即法向量向上；若为负值，
+ 与 \(z\) 轴正方向夹角为钝角，即法向量向下}}
+\BookAUG{2.4}
+\indent\BookAUKey{formula-l17-surface-explicit-tangent}切平面方程：
+ \(f'_x(x_0,y_0)(x-x_0)+f'_y(x_0,y_0)(y-y_0)-(z-z_0)=0\)．\par
+\BookAUG{2.28}
+\indent\BookAUKey{formula-l17-surface-explicit-normal}法线方程：
+ \BookAUM{\dfrac{x-x_0}{f'_x(x_0,y_0)}=\dfrac{y-y_0}{f'_y(x_0,y_0)}=\dfrac{z-z_0}{-1}}．\par
+\BookAUG{2.60}
+\begin{bookexample}{ex-l17-006}
+空间曲线 \(\Gamma:\)
+ \BookAUM{\begin{cases}
+  x=\int_0^t\mathrm e^u\cos u\,\mathrm du,\\[.55mm]
+  y=2\sin t+\cos t,\\[.35mm]z=1+\mathrm e^{3t}
+  \end{cases}}\!
+ 在 \(t=0\) 处的切线方程为\BookBlank．\par
+\BookAUG{2.15}
+\BookAnalysis{\(x,y,z\) 分别对 \(t\) 求导，然后代入 \(t=0\)．}
+\BookAUG{1.50}
+\begin{booksolution}
+应填 \BookAUM{\dfrac{x-0}{1}=\dfrac{y-1}{2}=\dfrac{z-2}{3}}．\par
+\BookAUG{2.40}
+\indent 当 \(t=0\) 时，\(x=0,y=1,z=2\)；由
+ \(x'=\mathrm e^t\cos t,\ y'=2\cos t-\sin t,\ z'=3\mathrm e^{3t}\)，得 \(x'(0)=1,\ y'(0)=2,\ z'(0)=3\)．
+ 于是，切线方程为 \BookAUM{\dfrac{x-0}{1}=\dfrac{y-1}{2}=\dfrac{z-2}{3}}．\par
+\end{booksolution}
+\end{bookexample}
+\BookAUG{2.85}
+\begin{bookexample}{ex-l17-007}
+设函数 \(z=f(x,y)\) 在点 \((0,0)\) 附近有定义，且 \(f'_x(0,0)=3\)，则曲线
+ \(\begin{cases}z=f(x,y),\\ y=0\end{cases}\)
+ 在点 \((0,0,f(0,0))\) 处的法平面方程为\BookBlank．\par
+\BookAUG{2.05}
+\begin{booksolution}
+应填 \(x+3z-3f(0,0)=0\)．\par
+\BookAUG{2.38}
+\indent 曲线 \(\begin{cases}z=f(x,y),\\y=0\end{cases}\) 可写成参数式：
+ \(\begin{cases}x=t,\\y=0,\\z=f(t,0),\end{cases}\quad\) 则\par
+\BookAUG{2.25}
+\BookAUD{\BookAUV\tau=\left.(x'_t,y'_t,z'_t)\right|_{t=0}
+ =(1,0,f'_x(0,0))=(1,0,3)\text{．}}
+% 521首句同题推得法平面，先关闭解、例，再开17.8。

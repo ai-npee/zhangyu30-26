@@ -1,0 +1,54 @@
+% 同例16.19解收，例16.20收；唯一跨至472的青注开到(1)。
+\BookAPPage{471}{18.1}{.8}
+\noindent 对于任意的正整数 \(n\)，有 \(\left|\dfrac{v_n}{n}\right|\leqslant M\)．\par
+\BookAPGap{2.2}
+\indent 因为\par
+\BookAPGap{1.9}
+\BookAPD{\lvert u_nv_n\rvert=\left|nu_n\cdot\frac{v_n}{n}\right|\leqslant M\lvert nu_n\rvert\text{，}}
+\BookAPGap{2.1}
+\noindent 且 \(\BookAPM{\BookAPS{\lvert nu_n\rvert}}\) 收敛，所以根据比较判别法可得 \(\BookAPM{\BookAPS{\lvert u_nv_n\rvert}}\) 收敛，即
+ \(\BookAPM{\BookAPS{u_nv_n}}\) 绝对收敛，故排除 \BookNChoiceRef{ex-l16-019}{A}，应选 \BookNChoiceRef{ex-l16-019}{B}．\par
+\BookAPGap{2.1}
+\indent 若取 \(u_n=\dfrac{(-1)^n}{n^3},v_n=\dfrac{(-1)^n}{\ln(n+1)}\)，则 \(\BookAPM{\BookAPS{(u_n+v_n)}}\) 收敛；
+ 若取 \(u_n=\dfrac{(-1)^n}{n^3},v_n=(-1)^n\)，则 \(\BookAPM{\BookAPS{(u_n+v_n)}}\) 发散．故排除选项
+ \BookNChoiceRef{ex-l16-019}{C}、\BookNChoiceRef{ex-l16-019}{D}．
+\end{booksolution}
+\end{bookexample}
+\BookAPPace{18.1}
+\BookAPGap{1.5}
+\begin{bookexample}{ex-l16-020}
+如果\BookHUnderline{\BookNMark{ap471-term}{数项级数}} \(\BookAPM{\BookAPS{u_n}}\) 收敛，则以下级数中必收敛的是（\BookNOpenAnswer）．
+\BookAPPoint{ap471-term}{-9}{-6.9}{north west}{south}{43}{可以有正有负}
+\BookAPGap{3.35}
+\BookAKHTwo{ex-l16-020}{\(\BookAPM{\BookAPS{(-1)^n\frac{u_n}{n}}}\)}
+ {\(\BookAPM{\BookAPS{u_n^2}}\)}
+ {\(\BookAPM{\BookAPS{(u_{2n-1}-u_{2n})}}\)}
+ {\(\BookAPM{\BookAPS{(u_n+u_{n+1})}}\)}
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l16-020}{D}．\par
+\indent 解析详见下面“\BookAPJ{note-l16-abstract-convergence}{注}”中的
+ “\BookAPNoteRef{note-l16-abstract-convergence}{005}{(5)}”
+ “\BookAPNoteRef{note-l16-abstract-convergence}{007}{(7)}”
+ “\BookAPNoteRef{note-l16-abstract-convergence}{010}{(10)}”
+ “\BookAPNoteRef{note-l16-abstract-convergence}{011}{(11)}”．
+\end{booksolution}
+\end{bookexample}
+\BookAPPace{18.1}
+\BookAPGap{1.2}
+\begin{bookhcontinuednote}{note-l16-abstract-convergence}
+很多同学在复习数项级数的判敛问题时感觉摸不着头脑，尤其对于这种抽象的问题，更是害怕．我想做题时的“总结不足”可能是一个重要的原因——
+有些同学说，我已经做了很多题，可是为什么做新的练习题时还是不会呢？答：很可能是做题的质量不高，为了做题而做题，做完一题扔一题，
+只追求数量，这肯定不行．做完一题，就要停下来总结一下这道题能学到什么技巧，容易错在哪里，有什么值得借鉴的；
+做完同一知识点下的几道题，就要停下来好好琢磨这几道题之间有没有什么联系，考虑能从哪些角度去解决这类问题．
+这种总结做多了，做题质量和效率就会越来越高．\par
+\BookAPGap{1.7}
+\indent 下面给大家做一个示范，做了很多题目以后，对于抽象的数项级数的判敛问题，有如下总结．\par
+\BookAPGap{1.8}
+\indent 设 \(\BookAPM{\BookAPS{u_n}},\BookAPM{\BookAPS{v_n}},\BookAPM{\BookAPS{w_n}}\) 是任意项级数（
+ \(\displaystyle\sum\) 的上标都是 \(\infty\)，而下标并非总是1）．\par
+\BookAPGap{4.0}
+\BookNNotePartStart
+\BookAPNotePart{note-l16-abstract-convergence}{001}{\BookNMark{ap471-hyp}{设} \(a,b,c\) 为\textbf{非零}常数，且 \(au_n+bv_n+cw_n=0\)，
+ 则在 \(\BookAPM{\BookAPS{u_n}},\BookAPM{\BookAPS{v_n}}\) 和 \(\BookAPM{\BookAPS{w_n}}\) 中只要有两个级数是收敛的，另一个必收敛．}
+\BookAPPoint{ap471-hyp}{6.1}{4.7}{south west}{north west}{41}{证明可采用反证法}
+% 472从同一青注(2)继续。本页不关闭。

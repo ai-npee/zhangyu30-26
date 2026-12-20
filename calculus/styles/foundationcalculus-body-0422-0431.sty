@@ -1,0 +1,64 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0422-0431}[2026/12/19 Editable original folios 422--431]
+\RequirePackage{foundationcalculus-body-0392-0401}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{arrows.meta,calc}
+\newcommand\BookALPage[3]{\BookVPage{#1}{#2}{#3}{17.6}}
+\newcommand\BookALM[1]{\BookACM{#1}}
+\newcommand\BookALD[1]{\BookACD{#1}}
+\newcommand\BookALG[1]{\BookACG{#1}}
+\newcommand\BookALLine[2]{\BookVRow{#1}{#2}}
+\newcommand\BookALDiff[2]{\dfrac{\mathrm d#1}{\mathrm d#2}}
+\newcommand\BookALNotePace[1]{\fontsize{9.90bp}{#1bp}\selectfont\setlength\parskip{.95mm}}
+\newcommand\BookALTarget[1]{\phantomsection\label{#1}}
+\newcommand\BookALPart[3]{\par\indent\BookALTarget{#1}(#2)~#3\par}
+\newcommand\BookALMapPart[3]{\par\indent\BookALTarget{part-l15-#1}\BookNRef{map-l15-#1}{(#2)~#3}\par}
+\newcommand\BookALChoiceBlank{（\hspace{6.4mm}）}
+\makeatletter
+\newcommand\BookALMain[2]{%
+ \ifdefined\BookAKMain
+  \BookAKMain{#1}{section-l15-#2}{#2}%
+ \else
+  \BookMainHeading{\BookNRef{map-l15-#2}{#1}}{section-l15-#2}%
+  \bookmark[level=2,dest=\@currentHref]{#1}%
+ \fi}
+\newcommand\BookALMinor[2]{%
+ \ifdefined\BookAKMinor
+  \BookAKMinor{#1}{minor-l15-#2}{#2}%
+ \else
+  \par\refstepcounter{bookminor}\label{minor-l15-#2}%
+  \bookmark[level=3,dest=\@currentHref]{#1}%
+  \indent\BookNRef{map-l15-#2}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}\par
+ \fi}
+\makeatother
+\newcommand\BookALBlue[1]{\BookACBlue{#1}}
+\newcommand\BookALMark[2]{\BookACMark{#1}{#2}}
+\newcommand\BookALUnder[2]{\BookACUnderline{#1}{#2}}
+\newcommand\BookALArrow[7]{\BookACArrow{#1}{#2}{#3}{#4}{#5}{#6}{#7}}
+\newcommand\BookALOverlayNote[5]{\BookNOverlay{\node[anchor=#4,inner sep=.15mm,align=left] at([xshift=#2mm,yshift=#3mm]#1){\BookALBlue{#5}};}}
+\newcommand\BookALArc[4]{\BookNOverlay{\draw[harr](#1)to[out=#3,in=#4](#2);}}
+\newcommand\BookALOval[2]{\BookALMark{#1}{#2}\BookNOverlay{%
+ \coordinate(al mid)at($(#1.north west)!.5!(#1.south east)$);
+ \path[draw=bookteal,line width=.15mm]
+  let \p1=(#1.north east),\p2=(al mid) in
+  (al mid) ellipse[x radius={\x1-\x2+.36mm},y radius={\y1-\y2+.50mm}];}}
+\newcommand\BookALInkRow[2]{\BookZZInkRow{#1}{#2}}
+\newcommand\BookALLinForm{y=\mathrm e^{-\int p(x)\,\mathrm dx}
+  \left[\int\mathrm e^{\int p(x)\,\mathrm dx}\cdot q(x)\,\mathrm dx+C\right]}
+\newcommand\BookALStarFormula[2]{\par\BookALTarget{#1}%
+ \noindent\makebox[0pt][l]{\makebox[\linewidth][r]{\BookNRef{#1-reference}{(*)}}}%
+ \makebox[\linewidth][c]{\BookALM{#2}}\par}
+\newenvironment{bookALfeatured}[2]{%
+ \let\BookALSavedStar\BookStar
+ \renewcommand\BookStar{\BookALSavedStar\,\BookALSavedStar\,\BookALSavedStar}%
+ \let\BookALSavedExampleBadge\BookExampleBadge
+ \renewcommand\BookExampleBadge[1]{\BookNMark{#2}{\BookALSavedExampleBadge{##1}}}%
+ \begin{bookexample}[s]{#1}%
+ \let\BookStar\BookALSavedStar\let\BookExampleBadge\BookALSavedExampleBadge
+ \ignorespaces}{\end{bookexample}}
+\newenvironment{bookALmarked}[2]{%
+ \let\BookALSavedExampleBadge\BookExampleBadge
+ \renewcommand\BookExampleBadge[1]{\BookNMark{#2}{\BookALSavedExampleBadge{##1}}}%
+ \begin{bookexample}{#1}%
+ \let\BookExampleBadge\BookALSavedExampleBadge\ignorespaces}{\end{bookexample}}
+\endinput

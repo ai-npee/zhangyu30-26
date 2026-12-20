@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=5.5mm]
+ \draw[afarrow](0,0)--(15.1,0)node[afblabel,anchor=north]{$y$};
+ \draw[afarrow](0,0)--(-4.35,-5.3)node[afblabel,anchor=east]{$x$};
+ \draw[afarrow](0,15.55)--(0,21.7)node[afblabel,anchor=west]{$z$};
+ \draw[afguide](0,0)--(0,15.55);
+ \draw[afpathblue](0,0)--(-7.75,15.5) (0,0)--(7.75,15.5)(0,15.5)ellipse[x radius=7.75,y radius=3.08];
+ \node[afblabel,anchor=north west]at(.15,-.32){$O$};
+ \draw[afarrow](15.9,6.3)--(25.7,6.3);
+ \draw[afarrow](22.9,2.3)--(43.1,2.3)node[afblabel,anchor=south]{$y$};
+ \draw[afarrow](31.4,1.72)--(31.4,19.6)node[afblabel,anchor=east]{$z$};
+ \draw[afpathblue](25.8,14.4)--(31.4,2.3)--(36.95,14.4);
+ \node[afblabel,anchor=south]at(31.6,20){$z=|y|$};
+ \node[afblabel,anchor=north]at(31.3,2.25){$O$};
+ \node[afblabel,anchor=north west,align=left]at(23,-.45){$(0,0)$点偏导不存在，\\但取极小值};
+\end{tikzpicture}

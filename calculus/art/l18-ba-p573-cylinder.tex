@@ -1,0 +1,14 @@
+% 只有柱面没有底/顶；显示往xOy投影受阻的真图。
+\begin{tikzpicture}[x=.87mm,y=.87mm]
+ \draw[ba arrow](0,0)--(16.7,0)node[ba text,right]{\(y\)};
+ \draw[ba arrow](0,0)--(-8.55,-7.65)node[ba text,below right]{\(x\)};
+ \draw[ba arrow](0,0)--(0,15.5)node[ba text,left]{\(z\)};
+ \node[ba text,below right]at(0,0){\(O\)};
+ \draw[ba ink](2.5,0.45)--(2.5,12.9) (15.2,.45)--(15.2,12.9);
+ \draw[ba ink](8.85,12.9)ellipse(6.35 and 1.98);
+ \draw[ba ink](2.5,.45)arc(180:360:6.35 and 1.98);
+ \draw[ba dash](2.5,.45)arc(180:0:6.35 and 1.98);
+ \draw[ba dash](8.85,.45)--(12.0,11.8);
+ \draw[ba ink](8.7,.45)--(8.7,12.9);
+ \draw[ba arrow](-9.3,6.1)--(-15.2,6.1);
+\end{tikzpicture}

@@ -1,0 +1,46 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBsixteen}[2026/12/19 Original folios 152--161]
+\RequirePackage{foundationlinearBfifteen}
+% Both switches are opt-in: never generate a link to a leaf the current build lacks.
+\newcommand\BSixteenLoadChapterMap{%
+ \forcsvlist{\BFourteenMapActivate}{diag-matrix,diag-definition,diag-criteria,diag-necessary,diag-sufficient,diag-steps,diag-back-a,diag-power,diag-real-symmetric}}
+\newif\ifBSixteenPrevFifteen
+\newcommand\BSixteenLoadPrevFifteen{\BSixteenPrevFifteentrue}
+\newsavebox{\BSixteenFixedLink}
+\newcommand\BSixteenPrev[2]{\leavevmode\hbox{%
+ \sbox{\BSixteenFixedLink}{#2}%
+ \ifBSixteenPrevFifteen\LinGo{#1}{\usebox{\BSixteenFixedLink}}\else\usebox{\BSixteenFixedLink}\fi}}
+\newcommand\BSixteenMapBegin[1]{\LinAt{b14-sec-#1}}
+\newcommand\BSixteenMapBack[2]{\leavevmode\hbox{%
+ \sbox{\BSixteenFixedLink}{#2}%
+ \ifcsdef{B14MapOK@#1}{\LinGo{b14-map-#1}{\usebox{\BSixteenFixedLink}}}{\usebox{\BSixteenFixedLink}}}}
+\newcommand\BSixteenDiagThree[3]{\LinMat{#1&&\\&#2&\\&&#3}}
+\newcommand\BSixteenDiagFour[3]{\LinMat{#1&&&\\&#2&&\\&&\ddots&\\&&&#3}}
+\newcommand\BSixteenLambda{\BS\Lambda}
+\newcommand\BSixteenLdiag{\BSixteenDiagFour{\lambda_1}{\lambda_2}{\lambda_n}}
+\newcommand\BSixteenDiagClaim[1]{\BElevenEqMark{b16-diag-#1}{summary}{\bookpoint{#1}}}
+\newcommand\BSixteenDiagCite[1]{\BElevenRefMark{b16-diag-#1}{summary}{\bookpoint{#1}}}
+\newcommand\BSixteenAlpha[1]{\BS\alpha_{#1}}
+\newcommand\BSixteenBasis{\bigl[\BSixteenAlpha1,\BSixteenAlpha2,\BSixteenAlpha3\bigr]}
+\newcommand\BSixteenXiBasis{\bigl[\BElevenXi1,\BElevenXi2,\ldots,\BElevenXi n\bigr]}
+\newcommand\BSixteenOption[4]{\LTLine{#1}{#2}{\LinAt{b16-opts-#3}#4}}
+\newcommand\BSixteenOptionRef[3]{\LinGo{b16-opts-#1-#2}{#3}}
+\newcommand\BSixteenPower[1]{\BS #1^k}
+\newcommand\BSixteenWave[2]{\draw[LinR3Pen,line width=.135mm,decorate,decoration={snake,amplitude=.19mm,segment length=1.02mm}](#1)--(#2);}
+\usetikzlibrary{decorations.pathmorphing}
+% Confirmed remote anchors: printed p98's last note line and printed p42's lecture start.
+\newif\ifBSixteenOlderNote
+\newif\ifBSixteenOlderChapter
+\newcommand\BSixteenLoadExampleThreeEight{\BSixteenOlderNotetrue}
+\newcommand\BSixteenLoadSecondLecture{\BSixteenOlderChaptertrue}
+\newcommand\BSixteenOlderNote[1]{\leavevmode\hbox{%
+ \sbox{\BSixteenFixedLink}{#1}%
+ \ifBSixteenOlderNote\LinGo{bten-ex8-note-return}{\usebox{\BSixteenFixedLink}}\else\usebox{\BSixteenFixedLink}\fi}}
+\newcommand\BSixteenOlderChapter[1]{\leavevmode\hbox{%
+ \sbox{\BSixteenFixedLink}{#1}%
+ \ifBSixteenOlderChapter\LinGo{bsixteen-symmetric-definition}{\usebox{\BSixteenFixedLink}}\else\usebox{\BSixteenFixedLink}\fi}}
+\newcommand\BSixteenSolidOval[1]{\tikz[baseline=(b16-oval.base)]{%
+ \node[inner sep=0pt,outer sep=0pt](b16-oval){#1};
+ \node[ellipse,fit={(b16-oval)},inner xsep=-.19mm,inner ysep=.17mm,overlay,draw=LinR3Pen,
+  line width=.145mm]{};}}
+\endinput

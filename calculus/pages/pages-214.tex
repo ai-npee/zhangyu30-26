@@ -1,0 +1,59 @@
+% 原印214；费马历史蓝字、费马定理、导数零点定理。
+\BookQTop{214}{16.45}{-1.15}
+\BookQAsset{p214-branch-and-sign}
+\BookNLeft{21.2}{\BookNMark{p214-operator}{\BookQDerivativeFlow}}
+\BookHGap{1.8}
+\BookQMinor{涉及导数（微分）的中值定理}{minor-l06-meanvalue-derivative}{l06-map-thm-derivative}
+\BookNOverlay{\draw[harr]([xshift=-8.2mm,yshift=-6.0mm]p214-operator.south west)to[bend left=21](p214-operator.south west);}
+\BookQPortrait{p214-operator}{115.4}{-.60}{p214-fermat-portrait}{}
+\BookHGap{1.18}
+\BookQShadowNote{7.1}{历史故事：费马，被称为最业余的数学家，比牛顿大42岁，是个律师．}
+\BookQShadowNote{7.1}{1637年他在图书馆看书时，看到了“$x^2+y^2=z^2$ 必存在正整数解”，他违反规定写了一段话：}
+\BookNLeft{7.1}{\BookHCyan{$\left.\begin{array}{@{}l@{}}x^3+y^3=z^3\\[.46mm]x^4+y^4=z^4\\[-.12mm]\qquad\cdots\\[-.1mm]x^n+y^n=z^n\end{array}\right\}$——一律没有正整数解．}}
+\BookQShadowNote{7.1}{费马说：“此处太小写不下，不予证明了”，费马大定理提出了好的问题，实际上，比解决它更好！}
+\BookQShadowNote{7.1}{怀尔斯于1994年证明出了该定理，此时已超40岁}
+\BookHGap{.65}
+\BookICircStart
+\BookQTheorem{费马定理}{005}设 $f(x)$ 在点 $x_0$ 处满足
+$\begin{cases}\BookQCaseCirc \hbox{\BookNMark{p214-differentiable}{可导}，}\\[.73mm]\BookQCaseCirc \text{取极值，}\end{cases}$
+则 \BookNUnder{p214-stationary}{$f'(x_0)=0$}．\par
+\BookNArrowNote{p214-differentiable}{10.8}{3.6}{west}{north east}{\BookHCyan{左右导数存在且相等}}
+\BookQComment{p214-stationary}{极值点}
+\BookHGap{.35}
+\begin{booknote}[top=2.20mm,bottom=2.40mm]
+\BookNNotePartStart\BookNNotePart 证明费马定理．
+\BookHGap{2.2}
+不妨假设 $f(x)$ 在点 $x_0$ 处取得极大值，则存在 $x_0$ 的邻域 $U(x_0)$，对任意的 $x\in U(x_0)$，都有 $\Delta f=f(x)-f(x_0)\le0$，于是根据导数的定义与极限的保号性，有
+\BookHGap{2.30}
+\BookNMathCentre{\BookNMark{p214-leftlimit}{$\displaystyle f'_-(x_0)=\lim_{x\to x_0^-}\frac{f(x)-f(x_0)}{x-x_0}\ge0$}\text{，}}
+\BookNAttachedText{p214-leftlimit}{p214-fermat-mini}{east}{13.3}{-5.4}{west}{\BookQFermatMini}
+\BookHGap{3.03}
+\BookNMathCentre{f'_+(x_0)=\lim_{x\to x_0^+}\dfrac{f(x)-f(x_0)}{x-x_0}\le0\text{．}}
+\BookHGap{2.19}
+又 $f(x)$ 在点 $x_0$ 处可导，于是 $f'_-(x_0)=f'_+(x_0)$，故 $f'(x_0)=0$．
+\BookHGap{.55}
+\indent\BookNNotePart 当一个人跑到最远处时，他的速度为零；当一个人跑得最快时，他的加速度为零．这些都是费马定理在生活中的通俗应用．\par
+\end{booknote}
+\BookHGap{1.75}
+\begin{bookexample}{ex-l06-003}
+\textbf{（导数零点定理）}设 $f(x)$ 在 $[a,b]$ 上\BookNUnder{p214-deriv-exists}{可导}，证明当 $f'_+(a)\cdot f'_-(b)<0$ 时，存在 $\xi\in(a,b)$，使得
+\BookQComment{p214-deriv-exists}{$f'(x)$ 存在}
+\BookNMathCentre{f'(\xi)=0\text{．}}
+\BookHGap{1.70}
+\begin{bookiproof}
+不妨设 $f'_+(a)>0$，$f'_-(b)<0$，于是
+\BookHGap{2.35}
+\noindent\BookIAlignedRow[\parindent]{由 \BookNMark{p214-sign-a}{$\displaystyle f'_+(a)=\lim_{x\to a^+}\dfrac{f(x)-f(a)}{x-a}>0$}，可得存在 $\delta_1>0$，在 $(a,a+\delta_1)$ 内，$f(x)>f(a)$；\BookIMark{p214-line-a}}\par
+\BookHGap{2.55}
+\noindent\BookIAlignedRow[\parindent]{由 \BookNMark{p214-sign-b}{$\displaystyle f'_-(b)=\lim_{x\to b^-}\dfrac{f(x)-f(b)}{x-b}<0$}，可得存在 $\delta_2>0$，在 $(b-\delta_2,b)$ 内，$f(x)>f(b)$．\BookIMark{p214-line-b}}\par
+\BookNAttachedText{p214-sign-a}{p214-hat}{east}{5.9}{-6.7}{west}{\BookHCyan{脱帽法}}
+\BookNArrow{p214-sign-a.south east}{p214-hat.west}{6}
+\BookNArrow{p214-sign-b.north east}{p214-hat.west}{-6}
+\BookNAttachedText{p214-sign-a}{p214-near}{east}{66.8}{13.4}{west}{\BookQNearEndpoints}
+\BookNOverlay{\coordinate (p214-join) at ([xshift=1.0mm]p214-line-a);
+ \draw[hline] (p214-join)--(p214-join |- p214-line-b);
+ \draw[harr] (p214-join |- p214-hat.east)to[out=44,in=216](p214-near.south);}
+\BookHGap{3.01}
+故 $f(a)$ 与 $f(b)$ 均不是 $f(x)$ 在 $[a,b]$ 上的最大值，则 $f(x)$ 在 $(a,b)$ 内取得最大值，根据\BookQMeanLink{005}{费马定理}可知，存在 $\xi\in(a,b)$，使得 $f'(\xi)=0$．
+\end{bookiproof}
+\end{bookexample}

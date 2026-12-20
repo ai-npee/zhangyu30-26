@@ -1,0 +1,13 @@
+% Original pages-290: split integral at a one-sided break.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={xsketch}]
+ \draw[xaxis](0,0)--(19.1,0);
+ \path[fill=bookteal!28!booknotefill](4.0,0)--(4.0,6.23)--(9.27,8.65)--(9.27,0)--cycle;
+ \path[fill=bookteal!28!booknotefill](9.27,0)--(9.27,5.0)--(14.6,3.84)--(14.6,0)--cycle;
+ \foreach \x in {4.0,5.26,6.58,7.9}{\draw[xblue,line width=.146mm](\x,0)--(\x,{6.23+.459*(\x-4)});}
+ \foreach \x in {10.37,11.77,13.13,14.60}{\draw[xblue,line width=.146mm](\x,0)--(\x,{5-.219*(\x-9.27)});}
+ \draw[xblue](4.0,6.23)--(9.27,8.65)(9.27,5.0)--(14.6,3.84);
+ \draw[xguide](9.27,0)--(9.27,8.65);
+ \filldraw[xblue,fill=white](9.27,8.65)circle(.35mm)(9.27,5.0)circle(.35mm);
+ \node[below]at(4,0){$a$};\node[below]at(9.27,0){$c$};\node[below]at(14.6,0){$b$};
+\end{tikzpicture}
+

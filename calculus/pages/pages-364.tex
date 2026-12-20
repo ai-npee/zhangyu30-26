@@ -1,0 +1,59 @@
+% 原印364：③隐函数存在定理（公式法）两条和青证；例13.13继续365。
+\BookAFPage{364}{18.7}{.15}
+\BookAFSubTagged{隐函数存在定理（公式法）}{implicit}{af364-implicit}
+\BookNOverlay{\coordinate(af364-implicit-tail)at([xshift=9.8mm,yshift=1.05mm]af364-implicit.east);}
+\BookAFArrow{af364-implicit-tail}{4.8}{0}{west}{0}{180}{提供了求隐函数导数的公式}
+\BookAFG{3.35}
+\indent\BookAFThm{thm-l13-implicit-one}{隐函数存在定理 1}对于由方程$F(x,y)=0$确定的隐函数$y=f(x)$，
+当\BookAFBox{af364-condition1}{F'_y(x,y)\ne0}时，则有\par
+\BookAFArrow{af364-condition1.north}{0}{5.7}{south}{90}{-90}{隐函数存在的条件}
+\BookAFG{3.1}
+\BookAFD{\BookAFR y x=-\dfrac{F'_x(x,y)}{F'_y(x,y)}\text{．}}
+\BookAFG{4.05}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.45mm,bottom=2.8mm]
+证明如下：\par
+\BookAFG{2.85}
+\BookZZFit{将$y=f(x)$代入$F(x,y)=0$，得$F[x,f(x)]=0$，在这个等式两边对$x$求导，得$F'_x(x,y)+$}
+\noindent\BookAFM{F'_y(x,y)\cdot\BookAFR y x=0}，因$F'_y(x,y)\ne0$，故
+ \BookAFM{\BookAFR y x=-\dfrac{F'_x(x,y)}{F'_y(x,y)}}．\par
+\end{booknote}
+\BookAFG{4.2}
+\indent\BookAFThm{thm-l13-implicit-two}{隐函数存在定理 2}对于由方程$F(x,y,z)=0$确定的隐函数$z=f(x,y)$，
+当\BookAFBox{af364-condition2}{F'_z(x,y,z)\ne0}时，则有\par
+\BookAFArrow{af364-condition2.south west}{-.5}{-5.7}{north west}{-102}{92}{隐函数存在的条件}
+\BookAFG{4.25}
+\BookAFD{\BookAFP z x=-\dfrac{F'_x(x,y,z)}{F'_z(x,y,z)}\text{，}\
+ \BookAFP z y=-\dfrac{F'_y(x,y,z)}{F'_z(x,y,z)}\text{．}}
+\BookAFG{3.65}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.9mm,bottom=3.45mm]
+证明如下：\par
+\BookAFG{2.8}
+\indent 将$z=f(x,y)$代入$F(x,y,z)=0$，得$F[x,y,f(x,y)]=0$，在这个等式两边分别对$x$和$y$求偏导数，得
+ \BookAFM{F'_x(x,y,z)+F'_z(x,y,z)\cdot\BookAFP z x=0}，
+ \BookAFM{F'_y(x,y,z)+F'_z(x,y,z)\cdot\BookAFP z y=0}，因$F'_z(x,y,z)\ne0$，故\par
+\BookAFG{3.65}
+\BookAFD{\BookAFP z x=-\dfrac{F'_x(x,y,z)}{F'_z(x,y,z)}\text{，}\
+ \BookAFP z y=-\dfrac{F'_y(x,y,z)}{F'_z(x,y,z)}\text{．}}
+\end{booknote}
+\BookAFG{3.2}
+\begin{bookexample}{ex-l13-013}
+\BookAFInkMark{af364-example-start}{设}有三元方程$xy-z\ln y+\mathrm e^{xz}=1$，根据\BookAFInkMark{af364-level}{\BookNRef{minor-l13-implicit}{隐函数存在定理}}，
+存在点$(0,1,1)$的一个邻域，在此邻域内该方程 \ensuremath{\BookJHalfOpen}．\par
+\BookAFArrow{af364-example-start.south west}{31.0}{-4.85}{west}{-12}{174}{基础阶段把本题掌握即可}
+\BookAFG{1.55}
+\indent\BookACChoice{ex-l13-013}{A}{只能确定一个具有连续偏导数的隐函数$z=z(x,y)$}\par
+\indent\BookACChoice{ex-l13-013}{B}{可确定两个具有连续偏导数的隐函数$y=y(x,z)$和$z=z(x,y)$}\par
+\indent\BookACChoice{ex-l13-013}{C}{可确定两个具有连续偏导数的隐函数$x=x(y,z)$和$z=z(x,y)$}\par
+\indent\BookACChoice{ex-l13-013}{D}{可确定两个具有连续偏导数的隐函数$x=x(y,z)$和$y=y(x,z)$}\par
+\BookAFG{.70}
+\begin{booksolution}
+应选\BookACChoiceRef{ex-l13-013}{D}．\par
+\BookAFG{1.8}
+\BookAFLead{\hspace*{2em}令}{F(x,y,z)=xy-z\ln y+\mathrm e^{xz}-1\text{，}}
+\BookAFG{2.15}
+\noindent 则\BookAFM{F'_x(x,y,z)=y+\mathrm e^{xz}z}，
+ \BookAFM{F'_y(x,y,z)=x-\dfrac zy}，
+ \BookAFM{F'_z(x,y,z)=-\ln y+\mathrm e^{xz}x}．于是，\par
+\BookAFG{2.25}
+\BookAFD{F'_x(0,1,1)=2\ne0\text{，}\ 
+ F'_y(0,1,1)=-1\ne0\text{，}\ F'_z(0,1,1)=0\text{．}}

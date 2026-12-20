@@ -1,0 +1,36 @@
+% Figure 13-6: actual logical implications. A crossed arrow means the implication can fail.
+\begin{tikzpicture}[x=1mm,y=.85mm,every node/.style={ablabel},drel/.style={abink,-{Stealth[length=1.57mm,width=1.05mm]}}]
+ \path[use as bounding box](0,-4.25)rectangle(139.7,22.65);
+ \node(dm1)at(6.5,12.0){\BookABRef{part-l13-diff-definition}{可微}};
+ \node(ct1)at(24.5,20.35){\BookABRef{minor-l13-continuity}{连续}};
+ \node(dd1)at(24.5,6.75){可导};
+ \node(lm1)at(44.9,12){\BookABRef{minor-l13-limit}{极限存在}};
+ \node(c2)at(64.5,12){\BookABRef{part-l13-diff-sufficient}{偏导数连续}};
+ \node(dm2)at(89.8,12){\BookABRef{part-l13-diff-definition}{可微}};
+ \node(ct2)at(108.0,20.35){\BookABRef{minor-l13-continuity}{连续}};
+ \node(dd2)at(108.0,6.75){\BookABRef{part-l13-diff-necessary}{偏导数存在}};
+ \node(lm2)at(132.3,12.0){\BookABRef{minor-l13-limit}{极限存在}};
+ \draw[drel](10.6,14.2)--(17.5,18.4);
+ \draw[drel](18.0,16.1)--(11.05,11.95); \draw[abink](15.02,12.55)--(15,14.82);
+ \draw[drel](10.6,10.12)--(17.9,5.72);
+ \draw[drel](17.8,3.88)--(11,8.03);
+ \draw[drel](23.6,10.56)--(23.6,16.95); \draw[drel](25.3,16.74)--(25.3,10.5);
+ \draw[abink](24.25,14.15)--(26.12,13.12);
+ \draw[drel](32.6,20.17)--(39,16.75);
+ \draw[drel](37.77,15.15)--(31.08,18.96); \draw[abink](33.42,16.77)--(34.94,18.02);
+ \draw[drel](32,7.61)--(38.9,11.55);
+ \draw[drel](38.59,9.47)--(31.98,5.59); \draw[abink](35.6,6.86)--(35.5,9.25);
+ \draw[drel](74.7,12.88)--(83.8,12.58); \draw[drel](83.75,10.6)--(74.6,10.9);
+ \draw[abink](79.15,10.12)--(80.38,11.86);
+ \draw[drel](94.4,14.07)--(101.38,18.4);
+ \draw[drel](101.15,16.12)--(94.26,12.02); \draw[abink](98.46,12.52)--(98.54,15.07);
+ \draw[drel](94.4,10.06)--(100.0,5.91);
+ \draw[drel](100.87,3.81)--(94.3,7.85); \draw[abink](97.03,4.49)--(98.65,5.8);
+ \draw[drel](115.15,20.11)--(122.00,16.05);
+ \draw[drel](120.76,14.45)--(113.94,18.49); \draw[abink](116.35,16.08)--(117.94,17.4);
+ \draw[drel](117.77,7.35)--(124.55,11.16); \draw[abink](121.10,8.0)--(121.0,10.48);
+ \draw[drel](124.2,9.08)--(117.5,5.17); \draw[abink](121.24,6.21)--(121.22,8.83);
+ \node at(24.8,-2.0){(a)一元函数};
+ \node at(107.2,-2.0){(b)多元函数};
+\end{tikzpicture}
+

@@ -1,0 +1,38 @@
+\BookBGPage{635}{18.55}{.42}
+\BookBGG{5.80}
+\BookBGDisplayMinor{sequence-sum-basic}{基本型（能凑成\(\displaystyle\frac in\)）}{基本型（能凑成 i/n）}
+\BookBGG{5.30}
+\BookNCentre{\BookBGArt{p635-basic-ink}}\par
+\BookBGG{2.25}
+\indent 则能凑成 \BookBGM{\frac in}，比如\par
+\BookBGG{3.05}
+\indent \BookCirc{1}\,\BookBGM{n+i=n\left(1+\frac in\right)}；\par
+\BookBGG{3.43}
+\indent \BookCirc{2}\,\BookBGM{n^2+i^2=n^2\left[1+\left(\frac in\right)^2\right]}；\par
+\BookBGG{3.38}
+\indent \BookCirc{3}\,\BookBGM{n^2+ni=n^2\left(1+\frac in\right)}．\par
+\BookBGG{3.25}
+\indent 于是可直接用\BookBGJ{part-l08-def-concept}{定积分定义}\par
+\BookBGG{2.15}
+\BookBGD{\BookBGL{\sum_{i=1}^nf\left(0+\frac{1-0}{n}i\right)\frac{1-0}{n}}
+ =\BookBGI{0}{1}{f(x)}}
+\BookBGG{2.38}
+\BookBGIntro{或}{\BookBGL{\sum_{i=0}^{n-1}f\left(0+\frac{1-0}{n}i\right)\frac{1-0}{n}}
+ =\BookBGI{0}{1}{f(x)}\text{．}}
+\BookBGG{2.70}
+\begin{bookBGSum}{001}
+求极限 \BookBGM{\BookBGL{\frac1n}\sqrt[n]{n(n+1)(n+2)\cdots[n+(n-1)]}}．\par
+\BookBDSolution{sum-001}
+\begin{booksolution}
+\BookBGM{\BookBGL{\frac1n}\sqrt[n]{n(n+1)(n+2)\cdots[n+(n-1)]}
+  =\BookBGL{\sqrt[n]{\left(1+\frac1n\right)\left(1+\frac2n\right)\cdots
+        \left(1+\frac{n-1}n\right)}}}\par
+\BookBGG{2.46}
+\BookBGD{=\BookBGL{\BookBGe^{\sum_{k=0}^{n-1}\ln(1+\frac kn)\frac1n}}
+ =\BookBGe^{\int_{0}^{1}\ln(1+x)\,\BookBGd x}=\frac4{\BookBGe}\text{．}}
+\end{booksolution}
+\end{bookBGSum}
+\BookBGG{3.68}
+\BookBGDisplayMinor{sequence-sum-squeeze}{放缩型（凑不成\(\displaystyle\frac in\)）}{放缩型（凑不成 i/n）}
+\BookBGG{2.08}
+\BookNCentre{\BookBGArt{p635-squeeze-ink}}\par

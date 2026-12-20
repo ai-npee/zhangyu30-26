@@ -1,0 +1,229 @@
+% Derived regions and intersections. Formula captions are in the individual gallery leaves.
+\BookAWDeclareShape{U}{% two-sheet hyperboloid with z as main axis
+ \begin{scope}[aw xyz]\BookAWAxes{2.12}{1.83}{2.38}
+ \foreach \sg in {-1,1}{
+  \draw[aw blue]plot[samples=41,domain=0:1,variable=\qq]
+   ({.91*cos(143)*\qq},{1.03*sin(143)*\qq},{\sg*.39*sqrt(1+20.13*\qq*\qq)});
+  \draw[aw blue]plot[samples=41,domain=0:1,variable=\qq]
+   ({.91*cos(-37)*\qq},{1.03*sin(-37)*\qq},{\sg*.39*sqrt(1+20.13*\qq*\qq)});
+ }
+ \BookAWZring{aw blue}{0:360}{.91}{0}{1.03}{1.793}
+ \BookAWZring{aw blue}{0:180}{.91}{0}{1.03}{-1.793}
+ \BookAWZring{aw back}{180:360}{.91}{0}{1.03}{-1.793}
+ \draw[aw back](0,0,-1.79)--(0,0,1.79) (-.89,0,1.79)--(.89,0,1.79)
+ (0,-1.04,-1.79)--(0,1.04,-1.79);
+ \end{scope}}
+\newcommand\BookAWConeZ[2]{% symmetric flag, half-height
+ \begin{scope}[aw xyz]\BookAWAxes{1.97}{1.77}{2.32}
+  \BookAWZring{aw blue}{0:360}{1.00}{0}{1.10}{#2}
+  \draw[aw blue](0,0,0)--({cos(148)},{1.10*sin(148)},#2)
+    (0,0,0)--({cos(-32)},{1.10*sin(-32)},#2);
+  \draw[aw back](0,0,0)--(0,0,#2);
+  \ifnum#1=1\relax
+   \BookAWZring{aw blue}{0:180}{1.00}{0}{1.10}{-#2}
+   \BookAWZring{aw back}{180:360}{1.00}{0}{1.10}{-#2}
+   \draw[aw blue](0,0,0)--({cos(148)},{1.10*sin(148)},-#2)
+    (0,0,0)--({cos(-32)},{1.10*sin(-32)},-#2);
+   \draw[aw back](0,0,0)--(0,0,-#2);
+  \fi
+ \end{scope}}
+\BookAWDeclareShape{V}{\BookAWConeZ{1}{1.62}}
+\BookAWDeclareShape{W}{% cap z=1−x²−2y²
+ \begin{scope}[aw xyz]\BookAWAxes{1.92}{1.65}{2.02}
+  \BookAWZring{aw blue}{0:180}{1.02}{0}{.92}{0}
+  \BookAWZring{aw back}{180:360}{1.02}{0}{.92}{0}
+  \foreach \rr in {0,85,141}{
+   \draw[aw blue]plot[samples=39,domain=0:1,variable=\qq]
+   ({1.02*cos(\rr)*\qq},{.92*sin(\rr)*\qq},{1.23*(1-\qq*\qq)});}
+  \draw[aw back](0,0,0)--(0,0,1.23);
+ \end{scope}}
+\BookAWDeclareShape{X}{% top hemisphere above rim; cone apex at z=−a
+ \begin{scope}[aw xyz]\BookAWAxes{1.68}{1.74}{2.20}\end{scope}
+ \draw[aw blue](-9.6,0)arc(180:0:9.6 and 10.55);
+ \draw[aw blue](-9.6,0)arc(180:360:9.6 and 2.55);
+ \draw[aw back](-9.6,0)arc(180:0:9.6 and 2.55)
+ (0,-12.15)--(0,10.55) (-9.5,0)--(9.55,0);
+ \draw[aw blue](-9.6,0)--(0,-12.15)--(9.6,0);
+ \node[aw btext,anchor=south west]at(.1,10.7){\(R\)};
+ \node[aw btext,below left=.06mm]at(-9.6,0){\(-R\)};
+ \node[aw btext,below right=.06mm]at(9.6,0){\(R\)};
+ \node[aw btext,right=.45mm]at(0,-12.15){\(-a\)};
+}
+\BookAWDeclareShape{Y}{% only the first octant of the hemisphere
+ \begin{scope}[aw xyz]\BookAWAxes{1.94}{1.76}{2.06}
+  \draw[aw blue]plot[samples=33,domain=0:90,variable=\qq]
+   ({1.18*cos(\qq)},{1.18*sin(\qq)},0);
+  \draw[aw blue]plot[samples=33,domain=0:90,variable=\qq]
+   ({1.18*cos(\qq)},0,{1.39*sin(\qq)});
+  \draw[aw blue]plot[samples=33,domain=0:90,variable=\qq]
+   (0,{1.18*cos(\qq)},{1.39*sin(\qq)});
+  \draw[aw back](0,0,0)--(1.18,0,0) (0,0,0)--(0,1.18,0) (0,0,0)--(0,0,1.39);
+  \node[aw btext,anchor=north west]at(1.14,0,0){\(1\)};
+  \node[aw btext,below right]at(0,1.18,0){\(1\)};
+  \node[aw btext,left]at(0,0,1.39){\(1\)};
+ \end{scope}}
+\BookAWDeclareShape{Z}{% y-axis paraboloid truncated at y=0
+ \begin{scope}[aw xyz]\BookAWAxes{1.69}{1.98}{2.10}
+  \BookAWYring{aw blue}{0:360}{.99}{0}{0}{1.01}
+  \foreach \ang in {24,157,223}{
+   \draw[aw blue]plot[samples=37,domain=0:1,variable=\qq]
+   ({.99*cos(\ang)*\qq},{1.45*(1-\qq*\qq)},{1.01*sin(\ang)*\qq});}
+  \draw[aw back](0,0,-1.01)--(0,0,1.01) (0,0,0)--(0,1.45,0);
+  \node[aw btext,below right]at(0,1.45,0){\(4\)};
+ \end{scope}}
+\BookAWDeclareShape{AA}{% sphere containing the upper cone; z=√(x²+y²)
+ \BookAWGlobe{11.70}{11.90}{0}
+ \begin{scope}[aw xyz]\BookAWAxes{2.00}{1.94}{2.27}\end{scope}
+ \draw[aw blue](-6.28,8.4)arc(180:360:6.28 and 2.04);
+ \draw[aw back](-6.28,8.4)arc(180:0:6.28 and 2.04);
+ \draw[aw blue](-6.28,8.4)--(0,0)--(6.28,8.4);
+ \draw[aw back](0,-11.9)--(0,11.9) (-11.7,0)--(11.7,0) (0,0)--(5.15,3.6);
+ \node[aw btext,above left]at(.0,11.9){\(1\)};
+ \node[aw btext,below left]at(0,-11.9){\(-1\)};
+ \node[aw btext,below left]at(-11.7,0){\(-1\)};
+ \node[aw btext,below right]at(11.7,0){\(1\)};
+}
+\BookAWDeclareShape{AB}{% z=2−x end cut on a right cylinder
+ \begin{scope}[aw xyz]\BookAWAxes{1.9}{1.92}{2.31}
+  \BookAWZring{aw blue}{0:180}{.94}{0}{1.03}{0}
+  \BookAWZring{aw back}{180:360}{.94}{0}{1.03}{0}
+  \draw[aw blue]plot[samples=62,domain=0:360,variable=\qq]
+   ({.94*cos(\qq)},{1.03*sin(\qq)},{1.15*(1-cos(\qq))});
+  \draw[aw blue]({.94*cos(144)},{1.03*sin(144)},0)--
+  ({.94*cos(144)},{1.03*sin(144)},{1.15*(1-cos(144))})
+  ({.94*cos(-36)},{1.03*sin(-36)},0)--
+  ({.94*cos(-36)},{1.03*sin(-36)},{1.15*(1-cos(-36))});
+  \draw[aw back](0,0,0)--(0,0,1.15) (-.94,0,0)--(-.94,0,2.30);
+ \end{scope}}
+\BookAWDeclareShape{AC}{% plane section n·p=3a/2, radius=a/2
+ \BookAWGlobe{13.00}{12.24}{0}
+ \begin{scope}[aw xyz]\BookAWAxes{2.05}{2.25}{2.27}
+  \draw[aw blue]plot[samples=51,domain=0:180,variable=\qq]
+   ({.5+.353553*cos(\qq)+.204124*sin(\qq)},{.5-.353553*cos(\qq)+.204124*sin(\qq)},{.5-.408248*sin(\qq)});
+  \draw[aw back]plot[samples=51,domain=180:360,variable=\qq]
+   ({.5+.353553*cos(\qq)+.204124*sin(\qq)},{.5-.353553*cos(\qq)+.204124*sin(\qq)},{.5-.408248*sin(\qq)});
+  \draw[aw back](0,0,0)--(.5,.5,.5)--(.853553,.146447,.5)
+   (0,0,0)--(.853553,.146447,.5);
+  \node[aw btext,anchor=east]at(.40,.06,.49){\(a\)};
+  \node[aw btext,below right]at(.25,.25,.25){\(d\)};
+  \node[aw btext,anchor=south west]at(.64,.28,.50){\(r\)};
+ \end{scope}}
+\BookAWDeclareShape{AD}{% x²+(y−1)²=1 touches origin and cuts the paraboloid
+ \begin{scope}[aw xyz]\BookAWAxes{1.99}{2.06}{2.26}
+  \BookAWZring{aw blue}{0:360}{1.08}{0}{1.08}{1.47}
+  \draw[aw blue]plot[samples=42,domain=0:1,variable=\qq]
+   ({1.08*cos(145)*\qq},{1.08*sin(145)*\qq},{1.47*\qq*\qq});
+  \draw[aw blue]plot[samples=42,domain=0:1,variable=\qq]
+   ({1.08*cos(-35)*\qq},{1.08*sin(-35)*\qq},{1.47*\qq*\qq});
+  \BookAWZring{aw blue}{0:180}{.72}{.72}{.72}{0}
+  \BookAWZring{aw back}{180:360}{.72}{.72}{.72}{0}
+  \draw[aw blue]plot[samples=46,domain=0:180,variable=\qq]
+   ({.72*cos(\qq)},{.72*(1+sin(\qq))},{.37*(2+2*sin(\qq))});
+  \draw[aw back]plot[samples=46,domain=180:360,variable=\qq]
+   ({.72*cos(\qq)},{.72*(1+sin(\qq))},{.37*(2+2*sin(\qq))});
+  \draw[aw blue](0,1.44,0)--(0,1.44,1.48);
+  \draw[aw back](0,0,0)--(0,0,1.47) (0,0,0)--(0,1.44,0);
+  \node[aw btext,below right]at(0,1.44,0){\(2\)};
+ \end{scope}}
+\BookAWDeclareShape{AE}{% real intersection z²=2x on upward cone
+ \begin{scope}[aw yxz]\BookAWAxes{1.97}{1.45}{2.33}
+  \BookAWZring{aw blue}{0:360}{1.26}{0}{1.02}{1.59}
+  \draw[aw blue](0,0,0)--({1.26*cos(29)},{1.02*sin(29)},1.59)
+      (0,0,0)--({1.26*cos(209)},{1.02*sin(209)},1.59);
+  \draw[aw blue]plot[samples=44,domain=0:1,variable=\qq]
+   ({1.23*\qq*\qq},{1.0*\qq*sqrt(max(0,1-\qq*\qq))},{1.59*\qq});
+  \draw[aw back]plot[samples=44,domain=0:1,variable=\qq]
+   ({1.23*\qq*\qq},{-1.0*\qq*sqrt(max(0,1-\qq*\qq))},{1.59*\qq});
+  \draw[aw back](1.23,0,0)--(1.23,0,1.59) (0,0,0)--(0,0,1.59);
+  \node[aw btext,below right]at(1.23,0,0){\(2\)};
+ \end{scope}}
+\BookAWDeclareShape{AF}{\BookAWConeZ{0}{1.52}%
+ \begin{scope}[aw xyz]
+  \BookAWZring{aw blue}{0:180}{.62}{0}{.69}{.94}
+  \BookAWZring{aw back}{180:360}{.62}{0}{.69}{.94}
+  \node[aw btext,anchor=south west]at(0,0,1.62){\(1\)};
+ \end{scope}}
+\BookAWDeclareShape{AG}{% quarter of cylinder; radius R, z=0 and z=1
+ \begin{scope}[aw xyz]\BookAWAxes{1.93}{1.87}{2.20}
+ \foreach \zlev in {0,1.59}{
+ \draw[aw blue]plot[samples=39,domain=0:90,variable=\qq]({1.17*cos(\qq)},{1.17*sin(\qq)},\zlev);}
+ \draw[aw blue](1.17,0,0)--(1.17,0,1.59)--(0,0,1.59)--(0,1.17,1.59)--(0,1.17,0);
+ \draw[aw back](0,0,0)--(0,0,1.59) (0,0,0)--(1.17,0,0) (0,0,0)--(0,1.17,0);
+ \node[aw btext,left]at(0,0,1.66){\(1\)};
+ \node[aw btext,below left]at(1.17,0,0){\(R\)};
+ \node[aw btext,above right]at(0,1.17,0){\(R\)};
+ \end{scope}}
+\BookAWDeclareShape{AH}{% center (z−1,0), radius 1−z
+ \begin{scope}[x={(-6.00mm,-3.1mm)},y={(8.1mm,-4.4mm)},z={(0mm,8.65mm)}]\BookAWAxes{2.36}{1.9}{2.23}
+  \draw[aw blue]plot[samples=43,domain=0:180,variable=\qq]
+   ({-.71+.71*cos(\qq)},{.85*sin(\qq)},0);
+  \draw[aw back]plot[samples=43,domain=180:360,variable=\qq]
+   ({-.71+.71*cos(\qq)},{.85*sin(\qq)},0);
+  \draw[aw blue](0,0,1.64)--(-1.40,0,0) (0,0,1.64)--(0,0,0)
+   (0,0,1.64)--(-.61,.85,0);
+  \node[aw btext,left]at(0,0,1.65){\(1\)};
+ \end{scope}}
+\BookAWDeclareShape{AI}{% sphere and paraboloid, exact two intersection levels z=2/3,−1/2
+ \BookAWGlobe{11.34}{10.70}{0}
+ \begin{scope}[aw xyz]\BookAWAxes{1.89}{1.66}{2.20}
+  \BookAWZring{aw blue}{0:180}{.745}{0}{.82}{.85}
+  \BookAWZring{aw back}{180:360}{.745}{0}{.82}{.85}
+  \BookAWZring{aw blue}{0:180}{.866}{0}{.955}{-.65}
+  \BookAWZring{aw back}{180:360}{.866}{0}{.955}{-.65}
+  \foreach \ang in {144,-36}{
+   \draw[aw blue]plot[samples=40,domain=0:1.19,variable=\qq]
+    ({cos(\ang)*\qq},{1.05*sin(\ang)*\qq},{2.13-2.36*\qq*\qq});}
+  \draw[aw back](0,0,-1.31)--(0,0,1.36);
+  \node[aw btext,anchor=west]at(0,0,1.30){\(1\)};
+  \node[aw btext,anchor=west]at(0,0,-1.30){\(-1\)};
+ \end{scope}}
+\BookAWDeclareShape{AJ}{% paraboloid, sloping plane and cylinder, schematic axes as printed
+ \begin{scope}[x={(-8.1mm,-4.28mm)},y={(5.1mm,-7.3mm)},z={(0mm,7.65mm)}]\BookAWAxes{1.89}{1.68}{2.50}
+  \BookAWZring{aw blue}{0:360}{.81}{0}{.97}{1.89}
+  \foreach \ang in {138,-42}{
+   \draw[aw blue]plot[samples=37,domain=0:1,variable=\qq]
+   ({.81*cos(\ang)*\qq},{.97*sin(\ang)*\qq},{.67+1.22*\qq*\qq});}
+  \begin{scope}[shift={(.77,0,0)}]
+   \BookAWZring{aw blue}{0:180}{.55}{0}{.68}{0}
+   \BookAWZring{aw back}{180:360}{.55}{0}{.68}{0}
+   \draw[aw blue](.55,0,0)--(.55,0,1.6);
+   \draw[aw back](-.55,0,0)--(-.55,0,1.6);
+  \end{scope}
+  \draw[aw blue](.40,-.91,.39)--(1.45,-.91,1.82)--(1.45,.85,1.82)--(.40,.85,.39)--cycle;
+  \draw[aw back](0,0,0)--(0,0,1.89);
+ \end{scope}}
+\BookAWDeclareShape{AK}{% generating line z=√(y−1), about y-axis (truncated)
+ \begin{scope}[aw xyz]\BookAWAxes{1.71}{2.20}{2.40}
+  \BookAWYring{aw blue}{0:360}{.94}{1.57}{0}{1.19}
+  \foreach \ang in {92,272}{
+   \draw[aw blue]plot[samples=40,domain=0:1,variable=\qq]
+   ({.94*cos(\ang)*\qq},{.52+1.05*\qq*\qq},{1.19*sin(\ang)*\qq});
+  }
+  \draw[aw back](0,0,1.19)--(0,1.57,1.19) (0,.52,0)--(0,1.57,0);
+  \node[aw btext,below]at(0,.52,0){\(1\)};
+  \node[aw btext,below]at(0,1.57,0){\(3\)};
+  \node[aw btext,anchor=east]at(0,0,1.19){\(\sqrt2\)};
+ \end{scope}}
+\BookAWDeclareShape{AL}{% radius(z)=√((1−z)²+z²) for rotating straight line
+ \begin{scope}[aw xyz]\BookAWAxes{1.9}{1.78}{2.24}
+  \BookAWZring{aw blue}{0:360}{.94}{0}{1.04}{1.83}
+  \BookAWZring{aw blue}{0:180}{.94}{0}{1.04}{0}
+  \BookAWZring{aw back}{180:360}{.94}{0}{1.04}{0}
+  \BookAWZring{aw blue}{0:180}{.666}{0}{.737}{.915}
+  \BookAWZring{aw back}{180:360}{.666}{0}{.737}{.915}
+  \foreach \ang in {145,-35}{
+   \draw[aw blue]plot[samples=41,domain=0:1,variable=\qq]
+    ({.94*cos(\ang)*sqrt((1-\qq)^2+\qq^2)},{1.04*sin(\ang)*sqrt((1-\qq)^2+\qq^2)},{1.83*\qq});}
+  \draw[aw back](0,0,0)--(0,0,1.83);
+  \draw[aw blue](.94,0,0)--(0,1.04,1.83);
+ \end{scope}}
+\BookAWDeclareShape{AM}{% rotating z=e^y about z; actual exponential generating curve
+ \begin{scope}[aw xyz]\BookAWAxes{1.82}{2.10}{2.43}
+  \BookAWZring{aw blue}{0:360}{1.19}{0}{1.39}{1.64}
+  \BookAWZring{aw blue}{0:180}{.595}{0}{.695}{.33}
+  \BookAWZring{aw back}{180:360}{.595}{0}{.695}{.33}
+  \foreach \ang in {145,-35}{
+   \draw[aw blue]plot[samples=35,domain=1:2,variable=\qq]
+    ({.595*cos(\ang)*\qq},{.695*sin(\ang)*\qq},{.33+1.31*(exp(\qq)-exp(1))/(exp(2)-exp(1))});}
+  \draw[aw back](0,0,.33)--(0,0,1.64);
+ \end{scope}}

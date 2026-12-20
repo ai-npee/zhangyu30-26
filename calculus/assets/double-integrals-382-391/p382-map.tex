@@ -1,0 +1,23 @@
+% 原图节点、顺序与彼此走线；将来正文不可用时只有节点的真实返回锚。
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \node[ahmap](A)at(3,45.8){\BookAHMap{concepts}{section-l14-concepts}{概念、性质与对称性}};
+ \node[ahmap](A1)at(44.5,53.8){\BookAHMap{concept}{minor-l14-concept}{概念}};
+ \node[ahmap](A2)at(44.5,45.8){\BookAHMap{properties}{minor-l14-properties}{性质}};
+ \node[ahmap](A3)at(44.5,37.8){\BookAHMap{symmetry}{minor-l14-symmetry}{\BookStar 对称性}};
+ \node[ahmap](A31)at(64.1,42.1){\BookAHMap{common-symmetry}{part-l14-common-symmetry}{普通对称性}};
+ \node[ahmap](A32)at(64.1,33.05){\BookAHMap{permutation-symmetry}{part-l14-permutation-symmetry}{轮换对称性}};
+ \node[ahmap](B)at(3,17.4){\BookAHMap{computation}{section-l14-computation}{计算}};
+ \node[ahmap](B1)at(18.5,29.45){\BookAHMap{rectangular}{minor-l14-rectangular}{直角坐标系}};
+ \node[ahmap](B2)at(18.5,21.45){\BookAHMap{polar}{minor-l14-polar}{极坐标系}};
+ \node[ahmap](B3)at(18.5,13.45){\BookAHMap{coordinate-change}{minor-l14-coordinate-change}{极坐标系与直角坐标系的互相转化}};
+ \node[ahmap](B4)at(18.5,5.45){\BookAHMap{substitution}{minor-l14-substitution}{换元法}};
+ \node[ahmap](C)at(3,-3.5){\BookAHMap{overview}{section-l14-overview}{平面区域 \(D\) 大观}};
+ \draw[ahmapline](A.west)--(0,45.8)--(0,-3.5)--(C.west) (B.west)--(0,17.4);
+ \draw[ahmapline](A.east)--(41.6,45.8)--(A2.west) (A1.west)--(41.6,53.8)--(41.6,37.8)--(A3.west);
+ \draw[ahmapline](A3.east)--(62.7,37.8) (A31.west)--(62.7,42.1)--(62.7,33.05)--(A32.west);
+ \draw[ahmapline](B.east)--(15.5,17.4) (B1.west)--(15.5,29.45)--(15.5,5.45)--(B4.west);
+ \draw[ahmapline](B2.west)--(15.5,21.45) (B3.west)--(15.5,13.45);
+ \draw[ahbaxis](A3.south)--++(0,-5.7);
+ \node[ahblabel,anchor=north]at(51.3,29.35){重要考点！};
+ \node[ahblabel,align=left,anchor=west]at(86.7,32.63){对称问题尽量用对称\\方法去解决！};
+\end{tikzpicture}

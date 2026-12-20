@@ -1,0 +1,37 @@
+% Printed 89, physical 97. Remaining matrix sketches / Theorems 5 and 6.
+\LinCanvasBegin{226}
+\LTLine{6.65}{6.01}{(2) 方程个数等于未知数个数．}
+\LTLine{6.65}{24.04}{形如}
+\BNRectMatrix{53.69}{10.98}{21.05}{21.20}{5.60}{=}
+\LTLine{0}{41.80}{取系数行列式，行列式为 \(0\)，有非零解；行列式不为 \(0\)，只有零解．}
+\LTLine{6.65}{47.12}{(3) 方程个数大于未知数个数．}
+\LTLine{6.65}{67.60}{形如}
+\BNRectMatrix{57.97}{52.63}{12.75}{25.89}{3.48}{<}
+\LTLine{0}{87.38}{这种形式的方程组是不存在的．}
+
+\LTLine{6.65}{94.31}{\BNThm{5}\BNBack{lin-can}{向量 \(\BS\beta\) 可由向量组 \(\BNAlist s\) 线性表示}}
+\LTLine{15.27}{110.32}{\(\displaystyle\Leftrightarrow\) 非齐次线性方程组
+ \(\displaystyle[\BNAlist s]\BNXcol s=\BNCombo{x}{s}=\BS\beta\) 有解}
+\LTPen{107.41}{96.73}{\(\BS\beta\) 在由 \(\BNAlist s\) 张成的空间中}
+\LTArrow{121.02,107.44}{121.02,100.80}
+\LTLine{15.27}{126.57}{\(\Leftrightarrow r(\)\LinUnderline{\([\BNAlist s]\)}\()=r(\)\LinUnderline{\([\BNAlist s,\BS\beta]\)}\()\)．}
+\LTPen{28.43}{128.46}{系数矩阵}
+\LTPen{60.96}{128.46}{增广矩阵}
+\LTPen{94.42}{124.97}{\(\BS\beta\) 的加入不影响 \(\BNAlist s\) 的秩}
+\LTLine{6.65}{134.33}{反之则有，\BNBack{lin-cannot}{向量 \(\BS\beta\) 不能由向量组 \(\BNAlist s\) 线性表示}}
+\LTLine{6.65}{150.31}{\(\displaystyle\Leftrightarrow[\BNAlist s]\BNXcol s=\BNCombo{x}{s}=\BS\beta\) 无解}
+\LTPen{97.97}{156.71}{\(\BS\beta\) 不在由 \(\BNAlist s\) 张成的空间中}
+\LinBlueArrow(87.12,152.15)..controls(87.42,155.85)and(90.58,157.79)..(96.63,158.38);
+\LTLine{6.65}{166.18}{\(\Leftrightarrow r([\BNAlist s])\ne r([\BNAlist s,\BS\beta])\)．}
+\LTPen{76.22}{164.16}{\(\Rightarrow r([\BNAlist s])+1=r([\BNAlist s,\BS\beta])\)}
+
+\LTLine{6.65}{173.93}{\BNThm{6}如果向量组 \(\BNAlist m\) 中有一部分向量线性相关，则整个向量组也线性相关．}
+\BFNoteBG{0}{181.45}{152.03}{41.70}
+\BFNoteLimit{8.25}{187.21}{141.45}{\ZYThreeNoteBadge\enspace\BNProofLabel
+ 不妨设 \(\BNAlist j(j<m)\) 线性相关，于是有不全为零的数 \(k_1,k_2,\cdots,k_j\)，使}
+\LTMath{73.64}{195.38}{\BNCombo{k}{j}=\BNZeroVec\text{，}}
+\BFNoteLine{2.13}{203.52}{从而有不全为零的数 \(k_1,k_2,\cdots,k_j,0,\cdots,0\)，使}
+\LTMath{73.64}{211.58}{\BNCombo{k}{j}+0\BNAlpha{j+1}+\cdots+0\BNAlpha m=\BNZeroVec\text{，}}
+\BFNoteLine{2.13}{218.66}{故 \(\BNAlist m\) 也线性相关．}
+\LTLine{6.65}{229.53}{其逆否命题：如果 \(\BNAlist m\) 线性无关，则其任一部分向量组都线性无关．}
+\LinCanvasEnd

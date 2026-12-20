@@ -1,0 +1,62 @@
+% 18.5同解接算；⑤应用，体积、重心、形心青注与部分转动惯量。纯公众号水印不重建。
+\BookAXPage{547}{17.60}{.51}
+\BookAXD{\begin{aligned}
+ I&=\BookAXI{x^2+4y^2+z^2\leqslant1}{(1-x^2-4y^2-z^2)\BookAXd x\BookAXd y\BookAXd z}\\[1.9mm]
+ &=\iiint\limits_{\BookNMark{ax547-sphere}{\(\scriptstyle x_1^2+y_1^2+z_1^2\leqslant1\)}}
+ (1-x_1^2-y_1^2-z_1^2)\tfrac12\BookAXd x_1\BookAXd y_1\BookAXd z_1\\[1.9mm]
+ &=\int_0^{2\pi}\BookAXd\theta\int_0^\pi\BookAXd\varphi\int_0^1(1-r^2)\tfrac12r^2\sin\varphi\BookAXd r=\frac{4\pi}{15}\text{．}
+\end{aligned}}
+\BookNOverlay{
+ \node[at text,anchor=west](ax547-sphere-blue)at([xshift=45mm,yshift=-.2mm]ax547-sphere.east)
+ {\(x_1=r\sin\varphi\cos\theta\)，\\\(y_1=r\sin\varphi\sin\theta\)，\\\(z_1=r\cos\varphi\)};
+ \draw[at arrow]([xshift=1.05mm,yshift=-.66mm]ax547-sphere.south east)
+ ..controls + (13mm,-.9mm) and + (-15mm,-3.4mm)..(ax547-sphere-blue.west);}
+\end{booksolution}
+\end{bookexample}
+\BookATPace{17.60}
+\BookAXG{2.2}
+\BookAXMinor{应用}{triple-application}
+\BookAXG{3.05}
+\BookAXPart{triple-volume}{(1) 若 \(\Omega\) 是物体所占的空间区域，则其体积为
+ \(V=\displaystyle\BookAXI{\Omega}{\BookAXdv}\)．}\par
+\BookAXG{1.9}
+\BookAXPart{triple-centroid}{\BookStar(2) 对于空间物体，若体密度为 \(\rho(x,y,z)\)，\(\Omega\) 是物体所占的空间区域，
+ 则计算重心 \((\bar x,\bar y,\bar z)\) 的公式为}\par
+\BookAXG{3.65}
+\BookAXD{
+ \bar x=\frac{\BookNMark{ax547-cx}{\(\displaystyle\BookAXI{\Omega}{x\rho(x,y,z)\BookAXdv}\)}}{\BookAXI{\Omega}{\rho(x,y,z)\BookAXdv}}\text{，}
+ \bar y=\frac{\BookNMark{ax547-cy}{\(\displaystyle\BookAXI{\Omega}{y\rho(x,y,z)\BookAXdv}\)}}{\BookAXI{\Omega}{\rho(x,y,z)\BookAXdv}}\text{，}
+ \bar z=\frac{\BookNMark{ax547-cz}{\(\displaystyle\BookAXI{\Omega}{z\rho(x,y,z)\BookAXdv}\)}}{\BookAXI{\Omega}{\rho(x,y,z)\BookAXdv}}\text{．}}
+\BookNOverlay{
+ \node[at text,anchor=west](ax547-similar)at([xshift=5.5mm,yshift=4.8mm]ax547-cz.north east){因为类似，\\背一个即可！};
+ \foreach \k in {cx,cy,cz}{\draw[at arrow]([yshift=.7mm]ax547-\k.north)to[out=9,in=158](ax547-similar.west);}}
+\begin{booknote}[before skip=3.05mm,after skip=3.30mm,top=2.75mm,bottom=3.55mm]
+\BookAAPin{note-l18-centroid}\BookVNoteSpace{18.4}{.65}
+\BookAAPin{note-l18-centroid-1}(1) 在考研的范畴内，重心就是质心．\par
+\BookAXG{1.0}
+\indent\BookAAPin{note-l18-centroid-2}(2) 当密度 \(\rho(x,y)\) 或者 \(\rho(x,y,z)\) 为常数时，
+ \BookNUnder{ax547-constant}{重心就成了\textbf{形心}}．\par
+\BookNOverlay{\node[at text,anchor=north west]at([xshift=-3.9mm,yshift=-1.65mm]ax547-constant.south west)
+ {因分子、分母、被积函数都\\有这个常数，故可约掉};}
+\BookAXG{1.6}
+\indent\BookAAPin{note-l18-centroid-3}(3) 形心公式的逆用．\par
+\BookAXG{2.0}
+\indent 由 \(\displaystyle\bar x=\frac{\BookAXI{\Omega}{x\BookAXdv}}{\BookNUnder{ax547-volume}{\(\displaystyle\BookAXI{\Omega}{\BookAXdv}\)}}\)，
+ 得 \(\displaystyle\BookAXI{\Omega}{x\BookAXdv}=\bar x\cdot V\)，其中 \(V\) 为 \(\Omega\) 的体积．
+ 若 \(\bar x\) 与 \(V\) 均易于求出，则可快速计算出\par
+\BookAPPoint{ax547-volume}{9.4}{-6.15}{north west}{south}{27}{\(\Omega\)的体积}
+\BookAXG{2.25}
+\noindent \(\displaystyle\BookAXI{\Omega}{x\BookAXdv}\)，以下同理．\par
+\BookAXG{3.25}
+\indent 由 \(\displaystyle\bar y=\frac{\BookAXI{\Omega}{y\BookAXdv}}{\BookAXI{\Omega}{\BookAXdv}}\)，得
+ \(\displaystyle\BookAXI{\Omega}{y\BookAXdv}=\bar y\cdot V\)，其中 \(V\) 为 \(\Omega\) 的体积．\par
+\BookAXG{3.4}
+\indent 由 \(\displaystyle\bar z=\frac{\BookAXI{\Omega}{z\BookAXdv}}{\BookAXI{\Omega}{\BookAXdv}}\)，得
+ \(\displaystyle\BookAXI{\Omega}{z\BookAXdv}=\bar z\cdot V\)，其中 \(V\) 为 \(\Omega\) 的体积．\par
+\end{booknote}
+\BookATPace{17.60}
+\BookAXPart{triple-inertia}{(3) 对于空间物体，若体密度为 \(\rho(x,y,z)\)，\(\Omega\) 是物体所占的空间区域，
+ 则计算该物体对 \(x\) 轴、\(y\) 轴、\(z\) 轴和原点 \(O\) 的转动惯量 \(I_x,I_y,I_z\) 和 \(I_O\) 公式分别为}\par
+\BookAXG{.9}
+\BookAXD{I_x=\BookAXI{\Omega}{(y^2+z^2)\rho(x,y,z)\BookAXdv}\text{，}\quad
+ I_y=\BookAXI{\Omega}{(z^2+x^2)\rho(x,y,z)\BookAXdv}\text{，}}

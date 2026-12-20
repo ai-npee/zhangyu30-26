@@ -1,0 +1,38 @@
+% 2.16小问(2)余下的分布函数等式。
+\bookbody{9.58}{25.15}
+\probDisplay{\begin{aligned}
+ F_Y(y)&=P\{Y\leqslant y\}=P\{1-\sqrt[3]X\leqslant y\}=P\{X\geqslant(1-y)^3\}\\[2.15mm]
+ &=\int_{(1-y)^3}^{+\infty}f_X(x)\,\mathrm dx=\int_{(1-y)^3}^{+\infty}\frac1{\pi(1+x^2)}\,\mathrm dx\\[2.15mm]
+ &=\left.\frac1\pi\arctan x\right|_{(1-y)^3}^{+\infty}
+ =\frac1\pi\left[\frac\pi2-\arctan(1-y)^3\right](y\in\mathbf R),
+ \end{aligned}}
+\par\noindent 由此可得$Y=1-\sqrt[3]X$的概率密度为
+ $\displaystyle f_Y(y)=F_Y'(y)=\frac{3(1-y)^2}{\pi[1+(1-y)^6]}(y\in\mathbf R)$．
+\end{probanswer}
+\bookbody{9.58}{25.15}
+\vspace{1.5mm}
+\begin{probanswer}\probresetsteps
+\probAnswerStep{a217subone}{q217subone}$X$的分布函数为
+\probDisplay{\begin{aligned}
+ F(x)&=\int_{-\infty}^{x}f(t)\,\mathrm dt=\int_{-\infty}^{x}\frac{\mathrm e^t}{(1+\mathrm e^t)^2}\,\mathrm dt
+ =\int_{-\infty}^{x}\frac{\mathrm d(1+\mathrm e^t)}{(1+\mathrm e^t)^2}\\[1.5mm]
+ &=-\left.\frac1{1+\mathrm e^t}\right|_{-\infty}^{x}=1-\frac1{1+\mathrm e^x}(-\infty<x<+\infty)\text{．}
+ \end{aligned}}
+\par\probAnswerStep{a217subtwo}{q217subtwo}函数$y=\mathrm e^x$单调且反函数为$x=\ln y(y>0)$，从而$Y$的概率密度为
+\probDisplay{\begin{aligned}
+ f_Y(y)&=\begin{probcompactcases}\dfrac1y f(\ln y),&y>0,\\0,&\text{其他}\end{probcompactcases}\\[1.35mm]
+ &=\begin{probcompactcases}\dfrac1{(1+y)^2},&y>0,\\0,&\text{其他}.\end{probcompactcases}\end{aligned}}
+\end{probanswer}
+\vspace{1.6mm}
+\begin{probanswer}
+$X$的概率密度为
+\probDisplay{f_X(x)=\begin{probcompactcases}\dfrac13,&-1<x<2,\\0,&\text{其他}.\end{probcompactcases}}
+\par 记$X$的分布函数为$F_X(x)$，先求$Y$的分布函数$F_Y(y)$．
+\par 当$y<0$时，$F_Y(y)=P\{Y\leqslant y\}=0$；
+\par 当$y\geqslant0$时，$F_Y(y)=P\{|X|\leqslant y\}=P\{-y\leqslant X\leqslant y\}=F_X(y)-F_X(-y-0)$．
+\vspace{1.1mm}
+\par 将$F_Y(y)$关于$y$求导可得$Y$的概率密度为
+\probDisplay{f_Y(y)=\begin{probcompactcases} f_X(y)+f_X(-y),&y>0,\\0,&\text{其他}.\end{probcompactcases}}
+\par 当$0\leqslant y<1$时，$-1<-y\leqslant0$，因而$f_X(y)=\dfrac13$，$f_X(-y)=\dfrac13$，此时
+\probDisplay{f_Y(y)=\frac13+\frac13=\frac23\text{；}}
+% 2.18 下一印页接 y 隶属 [1,2) 的情形。

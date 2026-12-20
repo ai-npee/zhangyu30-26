@@ -1,0 +1,11 @@
+% 原印475：同一三维基复用，P为第二小图的额外向量；纯矢量、无图像。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-10.3,-11.3) rectangle (17.1,15.2);
+ \draw[aq arrow](0,0)--(-9.24,-9.35) node[aq text,below right=-1mm]{$i$};
+ \draw[aq arrow](0,0)--(14.1,0) node[aq text,right=.5mm]{$j$};
+ \draw[aq arrow](0,0)--(0,13.2) node[aq text,right=1.3mm,align=left]{$k$};
+ \node[aq text,below right=-.3mm]at(0,0){$O$};
+ \ifnum\BookAQBasisMode=1\relax
+  \draw[aq arrow](0,0)--(-8.85,11.76)node[aq text,above left=-.2mm]{$P$};
+ \fi
+\end{tikzpicture}

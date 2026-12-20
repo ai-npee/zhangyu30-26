@@ -1,0 +1,43 @@
+% Linked subfigures, retaining all original representation labels and two actual loci.
+\ZeroSubFigure{027}{a}{%
+\begin{tikzpicture}[zero tail diagram]
+ \coordinate (o) at(0,0);
+ \draw[zero tail axis](o)--(18.5,0)node[below left=.17mm and -.12mm]{$x$};
+ \coordinate (m)at(127:15.0mm);
+ \coordinate (n)at(60:13.8mm);
+ \coordinate (s)at(218:9.0mm);
+ \coordinate (d)at(270:19.2mm);
+ \draw[zero tail curve](m)--(o)--(n) (s)--(o)--(d);
+ \draw[zero tail axis,line width=.40pt](2.8,0)arc[start angle=0,end angle=127,radius=2.8mm];
+ \foreach \p in {m,n,s,d}{\draw[zero tail curve,fill=white](\p)circle[radius=.92pt];}
+ \node[below right=.25mm and .05mm]at(o){$O$};
+ \node[above=.55mm]at(m){$M(r,\theta)$};
+ \node[above right=.08mm and .20mm]at(n){$\bigl(4,\tfrac\pi3\bigr)$};
+ \node[below left=.23mm and -.43mm]at(s){$\bigl(2,\tfrac54\pi\bigr)$};
+ \node[right=.44mm]at(d){$\bigl(5,\tfrac32\pi\bigr)$};
+ \node at(-3.35,8.15){$r$};
+ \node at(1.05,4.12){$\theta$};
+ \path[use as bounding box](-12.0,-21.3)rectangle(20.4,15.2);
+\end{tikzpicture}%
+}\hspace{1.0mm}%
+\ZeroSubFigure{027}{b}{%
+\begin{tikzpicture}[zero tail diagram]
+ \begin{scope}[shift={(0,-6.2)}]
+ \coordinate(o)at(0,0);
+ \coordinate(c)at(135:11.5mm);
+ \coordinate(m)at(-49:15.65mm);
+ \coordinate(s)at(221:8.0mm);
+ \draw[zero tail axis](o)--(19.6,0)node[below left=.17mm and -.11mm]{$x$};
+ \draw[zero tail curve](c)--(o)--(m) (s)--(o);
+ \draw[zero tail axis,line width=.40pt](2.8,0)arc[start angle=0,end angle=135,radius=2.8mm];
+ \foreach \p in {s,m}{\draw[zero tail curve,fill=white](\p)circle[radius=.92pt];}
+ \node[below=.22mm]at(o){$O$};
+ \node at(2.14,4.4){$\theta$};
+ \node[below left=.15mm and -.42mm,align=center]at(s)
+  {$\bigl(2,\tfrac54\pi\bigr)$\\$\bigl(-2,\tfrac\pi4\bigr)$};
+ \node[below right=.13mm and -1.35mm]at(m){$M(r,\theta)$};
+ \node[right=.28mm]at(9.0,-8.50){$r=-\lvert OM\rvert$};
+ \end{scope}
+ \path[use as bounding box](-9.6,-21.3)rectangle(21.4,15.2);
+\end{tikzpicture}%
+}

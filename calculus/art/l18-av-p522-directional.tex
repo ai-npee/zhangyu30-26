@@ -1,0 +1,23 @@
+% 图17-4：实线坐标、射线、虚线长方体；不使用扫描底图。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](0,-1.8)rectangle(42,39);
+\coordinate (O) at(8.5,9.2);
+\draw[av axis](O)--(41.5,9.2)node[av label,below]{\(y\)};
+\draw[av axis](O)--(8.5,38.6)node[av label,left]{\(z\)};
+\draw[av axis](O)--(.65,.9)node[av label,right]{\(x\)};
+\node[av label,below right]at(O){\(O\)};
+\coordinate (p0)at(17.3,22.5);
+\coordinate (p)at(31,28.6);
+\draw[av line,densely dashed](12.6,17.9)--(31,17.9)--(36.0,22.5)--(36.0,32.2)--(17.3,32.2)--(12.6,27.6)--cycle
+ (12.6,27.6)--(31,27.6)--(36,32.2)
+ (31,17.9)--(31,27.6) (17.3,32.2)--(17.3,22.5)--(36,22.5)
+ (12.6,17.9)--(17.3,22.5);
+\draw[av axis](p0)--(39.3,31.7)node[av label,below]{\(l\)};
+\node[av knot](p0mark)at(p0){};
+\node[av knot]at(p){};
+\node[av label,above left]at(p0){\(P_0\)};
+\node[av label,below right]at(p){\(P\)};
+\node[av label]at(18.4,19.6){\(\Delta x\)};
+\node[av label,below]at(23.0,17.9){\(\Delta y\)};
+\node[av label,left]at(12.85,22.1){\(\Delta z\)};
+\end{tikzpicture}

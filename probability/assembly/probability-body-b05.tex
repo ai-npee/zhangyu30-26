@@ -1,0 +1,25 @@
+% Conditional links expose only material actually reconstructed in a bounded proof.
+\makeatletter
+\newcommand{\probWhenLinked}[2]{\@ifundefined{r@#1}{#2}{\hyperref[#1]{#2}}}
+\makeatother
+\renewenvironment{probexercise}{%
+ \par\indent\refstepcounter{probexercise}\label{probex:\theprobexercise}%
+ \noindent\makebox[7.2mm][l]{\probWhenLinked{probans:\theprobexercise}{\bfseries\theprobexercise}}%
+ \ignorespaces}{\par}
+\newenvironment{probstarexample}[1]{\refstepcounter{bookexample}\par\indent\probheadstars{#1}\bookexamplebadge\enspace\ignorespaces}{\par}
+\newcommand\probProofRibbon{%
+ \tikz[x=1mm,y=1mm,baseline=2.25mm]{%
+ \fill[ZYThirtyBadgeInk] (.02,.25)--(.02,5.05)..controls(.02,5.49)and(.36,5.79)..(.81,5.79)--(4.42,5.79)
+ ..controls(4.86,5.79)and(5.20,5.49)..(5.20,5.05)--(5.20,.25)
+ ..controls(5.20,.06)and(5.03,.02)..(4.89,.10)--(2.60,1.18)--(.31,.10)--cycle;
+ \node[anchor=base,inner sep=0pt,text=white,font=\kaishu\fontsize{9.60bp}{10bp}\selectfont]at(2.58,2.25){证};}}
+\newenvironment{probbookproof}{\par\indent\probProofRibbon\enspace\ignorespaces}{\par}
+\newcommand\probPlainConcept[2]{\par\indent\refstepcounter{bookconcept}\phantomsection\label{#1}%
+ \ZYThreeNumberHeading{\arabic{bookconcept}}{#2}\par\nobreak\vspace{2.05mm}}
+% The compact in-note graphic has its own caption baseline, not the body-note leading.
+\newCJKfontfamily\probBatchFigureSong[AutoFakeBold=1.15]{SimSun}
+\newcommand{\probFloatArtTight}[5]{\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=north west,inner sep=0pt]at([xshift=#1,yshift=-#2]current page.north west)
+ {\begin{minipage}[t]{#3}\centering\normalfont\probBatchFigureSong\fontsize{9.2bp}{11.0bp}\selectfont
+ \setlength{\parskip}{0pt}\noindent\input{#4}\par\vspace{-1.1mm}#5\end{minipage}};}}}
+\endinput

@@ -1,0 +1,41 @@
+% Original printed 126. Closes the p124 note, then begins the definition note to p127.
+\noindent\begin{minipage}[t]{.66\linewidth}\vspace{0pt}\setlength\parindent{2em}
+ \BookHNotePart{7}一个重要数列\BookHM{\left\{\left(1+\frac1n\right)^n\right\}}的结论：
+ \BookHNoteItem{1}单调递增有上界．
+ \BookHNoteItem{2}\BookHM{\BookHLN\left(1+\frac1n\right)^n=\BookHE}．
+\end{minipage}\hfill
+\begin{minipage}[t]{.29\linewidth}\vspace{0pt}\centering
+ \input{figures/fig-p126-extension.tex}
+\end{minipage}\par
+当\BookHM n无限增大时（即\BookHM{n\to\infty}时），对应的\BookHM{x_n=f(n)}是否能无限接近于某个确定的数值，这就是我们接下来要研究的数列极限．
+\end{bookhcontinuednote}
+
+\BookHPace{20.15}\BookHGap{1.45}
+\begin{bookexample}{ex-l02-001}
+设\BookHM{0<x_1<3}，\BookHM{x_{n+1}=\sqrt{x_n(3-x_n)}\ (n=1,2,\cdots)}，证明数列\BookHM{\{x_n\}}有界．
+\BookAnalysis{针对\BookHM{\sqrt{A(B-A)}}形的式子，可以使用基本不等式．}
+\begin{bookbodyproof}
+因为\BookHM{0<x_1<3}，所以\BookHM{x_1,\,3-x_1}均为正数，从而
+\BookHGap{1.75}
+\noindent\hspace{7.6mm}\BookHCyan{\BookHM{\sqrt{ab}\le\frac{a+b}2(a\ge0,b\ge0)}}
+ \tikz[x=1mm,y=1mm,baseline=.18mm]\draw[harr](6.7,0)to[out=-157,in=12](.45,-.15);
+ \hspace{2.4mm}\BookHM{0<x_2=\sqrt{x_1(3-x_1)}\le\frac{x_1+3-x_1}{2}=\frac32}．\par
+\BookHGap{1.4}
+设\BookHM{0<x_k\le\frac32(k>1)}，则\BookHM{0<x_{k+1}=\sqrt{x_k(3-x_k)}\le\frac12(x_k+3-x_k)=\frac32}，
+由数学归纳法知，对任意正整数\BookHM{n>1}，都有\BookHM{0<x_n\le\frac32}，即数列\BookHM{\{x_n\}}有界．
+\end{bookbodyproof}
+\end{bookexample}
+
+\BookHGap{4.50}
+\BookHMinor{数列极限的定义}{seq-l02-definition}{definition}
+\BookHGap{1.4}
+设\BookHM{\{x_n\}}为一数列，若存在常数\BookHM a，对于任意的\BookHM{\varepsilon>0}（不论它多么小），总存在正整数\BookHM N，使得当\BookHM{n>N}时，\BookHM{|x_n-a|<\varepsilon}恒成立，则称常数\BookHM a是数列\BookHM{\{x_n\}}的极限，或者称数列\BookHM{\{x_n\}}收敛于\BookHM a，记为
+\BookHGap{.6}
+\BookHCentered{\BookBodyRightHand{\BookHM{\BookHLN x_n=a}\ 或\ \BookHM{x_n\to a(n\to\infty)}．}
+ {\shortstack[l]{指\BookHM{n\to+\infty}，且是“离散”着\\趋于正无穷的}}}
+\BookHGap{2.25}
+如果不存在这样的常数\BookHM a，就说数列\BookHM{\{x_n\}}是发散的．
+
+\BookHGap{1.8}\begin{bookhcontinuednote}{seq-l02-note-definition}
+(1)\,数列极限的定义是比较难的一个考点，但是卷面上不会考证明的解答题，基本只在选择题和填空题里面考对它的理解．
+\BookHNotePart{2}数列极限与函数极限是极限的两个基本类型，二者虽然有联系，但是也有着很大的区别．比如对于唯一性而言，数列极限与函数极限是相同的，二者的极限都具有唯一性．对于有界性而言，二者是有区别的，函数极限的有界性强调的是局部有界性，也就是在某个邻域上有界，而数列极限的有界性指的是全局有界性，即对数列中的任意一项都有\BookHM{|a_n|\le M}．对于保号性而言，函数极限强调的也是局部保号性，即在某个邻域上是保号的，而数列极限虽然没有强调局部保号性，但是也要强调存在正整数\BookHM N，当\BookHM{n>N}时才有\BookHM{a_n>0}（或\BookHM{<0}）．

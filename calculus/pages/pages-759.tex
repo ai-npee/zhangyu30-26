@@ -1,0 +1,50 @@
+% 原印759：接一般表达式；例1，真实欧拉碎碎念、原小蓝批、例2证开至760。
+\BookBTPage{759}{18.05}{0.3}
+\BookBST{的表达式，比如前面的例子，\(f(x,y)=x\cdot\dfrac{\sqrt{x^4+y^4}}{x-y}\cdot\ln\dfrac xy\)
+ 是一个\(2\)次齐次函数，所以}
+\BookBTGap{3.31}
+\BookBTD{f(x,y)=x^2\varphi\left(\frac yx\right)
+ =x^2\cdot\frac{\sqrt{1+\left(\frac yx\right)^4}}{\frac yx-1}\cdot\ln\frac yx\text{．}}
+\BookBTGap{4.15}
+\begin{bookBTHomExample}{001}
+请判断以下函数分别是几次齐次函数．
+\BookBTGap{2.68}
+\BookBTD{f_1=\sqrt{x+y}\text{，}\quad f_2=\sqrt{x^2+xy+y^2}\text{，}\quad
+ f_3=Ax^2+2Bxy+Cy^2\text{，}\quad f_4=\frac{x^2+y^2}{xy}\text{，}\quad f_5=\frac1{\sqrt{xy}}\text{．}}
+\BookBTGap{4.31}
+\begin{bookBTHomSolution}{001}
+由于\hspace{34.5mm}\(\sqrt{tx+ty}=\sqrt t\cdot\sqrt{x+y}\)，
+\BookBTGap{5.08}
+\BookBTD{\sqrt{(tx)^2+txty+(ty)^2}=t\sqrt{x^2+xy+y^2}\text{，}}
+\BookBTGap{2.61}
+\BookBTD{A(tx)^2+2Btxty+C(ty)^2=t^2(Ax^2+2Bxy+Cy^2)\text{，}}
+\BookBTGap{2.24}
+\BookBTD{\frac{(tx)^2+(ty)^2}{txty}=t^0\frac{x^2+y^2}{xy}\text{，}}
+\BookBTGap{2.53}
+\BookBTD{\frac1{\sqrt{txty}}=\frac1{t\sqrt{xy}}=t^{-1}\cdot\frac1{\sqrt{xy}}\text{，}}
+\BookBTGap{3.32}
+\BookBST{故所给函数分别是\(\dfrac12\)次、\(1\)次、\(2\)次、\(0\)次和\(-1\)次齐次函数．}
+\end{bookBTHomSolution}
+\end{bookBTHomExample}
+\BookBTGap{3.25}
+\BookBSintro{\BookBTHomPart{euler}{(3) 欧拉碎碎念}{欧拉碎碎念}．}
+\BookBTStoryRow[6.7mm]{有一天，学生拉格朗日来拜访老师欧拉，可是欧拉却一改往日的热情好客，自己一个人在院子的}
+\BookBTStoryRow{一角来回踱步，嘴中念念有词，把拉格朗日冷落在一边．拉格朗日凑上前去，听到欧拉好像在反复说什}
+\BookBTStoryRow{么：“\(kf,kf,kf,\cdots\)”．拉格朗日开始了思考：“\(f\)的常数倍\(kf\)是什么？老师如此认真思考的问题是什么？”}
+\BookBTStoryRow{于是，拉格朗日悄悄离开了欧拉的家，开始研究\(f\)的常数倍与什么有关？天才的拉格朗日想到了他正在}
+\BookBTStoryRow{\BookBTAnalyticText{写作的《分析力学》}中的能量积分问题．是的，与\(k\)次齐次函数有关．于是，拉格朗日迅速来到了欧拉}
+\BookBTStoryRow{的家中，拉着老师的手说：\hspace{5.0mm}“谢谢您的碎碎念，我知道该如何处理能量稳定性问题了．”}
+\BookBTAnalyticArrow
+\BookBSintro{于是写出了\BookBGJ{ex-optional-homogeneous-002}{例2}．}
+\BookBTGap{0.75}
+\BookBSintro{欧拉看着拉格朗日苦笑着说：“我孙子不会背化学式氟化钾（\(\mathrm{KF}\)），我正在背诵，等他回来好教他呢！”}
+\BookBTGap{1.3}
+\begin{bookBTHomExample}{002}
+设\(f(x,y)\)具有一阶连续偏导数，证明\(f(x,y)\)为\(k\)次齐次函数的充要条件是满足欧拉碎碎念：
+ \(x\dfrac{\partial f}{\partial x}+y\dfrac{\partial f}{\partial y}=kf(x,y)\)．
+\BookBTGap{1.55}
+\begin{bookBTHomSolution}{002}[proof]
+必要性．固定\(x,\ y\)，等式\(f(xt,yt)=t^k f(x,y)\)两边对\(t\)求导后，令\(t=1\)，即得
+\BookBTGap{2.65}
+\BookBTD{xf'_1+yf'_2=kf(x,y)\text{．}}
+\BookBSintro{充分性．设}

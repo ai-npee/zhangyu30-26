@@ -1,0 +1,64 @@
+% 原印741：(8-6)续真推导，图5和例1、2完整；例3真开解并留给742。
+\BookBRPage{741}{16.20}{1.07}{1.150}
+\BookBREqn{6}{50.2}{\BookBGK{elect-pappus-v-proof-resume}
+ \BookBGJ{elect-pappus-v-proof-lead}{=\frac{2\pi}{\BookBRdc}\BookBRIntD{\lvert ax+by+c\rvert}}\text{．}}
+\BookBRGap{2.38}
+\BookBRText{与公式 \BookBREqRef{5} 比较，得}
+\BookBRGap{2.21}
+\BookBRMath{\BookBRr=\frac{M_{L_0}}M=\frac{2\pi M_{L_0}}{2\pi M}
+ =\frac{V}{2\pi\cdot S}\text{，}}
+\BookBRGap{2.28}
+\BookBRWhere{即}{58.1}{\BookBGK{optional-pappus-second-eq}
+ \BookBGJ{optional-map-pappus-second-eq}{%
+  \BookBRMark{key-seconda}{V}=2\pi\cdot\BookBRMark{key-seconds}{S}\cdot\BookBRMark{key-secondr}{\BookBRr}}
+ \text{．}\BookBRStar}
+\BookBRKeyAnnot{0}{second}{的体积}
+\BookBRGap{10.65}
+\BookBRPappusFig{005}{pappus-5}
+\BookBRGap{1.8}
+\begin{bookBRPappusExample}{001}
+ 曲线 \(y=\sin x(0\leqslant x\leqslant2\pi)\) 与 \(x\) 轴所围区域 \(D\) 绕直线 \(y=-x\) 旋转一周所成的旋转体的体积为\BookBRBlank．
+\end{bookBRPappusExample}
+\BookBRGap{1.4}
+\begin{bookBRPappusSolution}{001}
+ 应填 \(\displaystyle4\sqrt2\pi^2\)．\par
+ \BookBRGap{.70}
+ \BookBRText{\BookBRTextMark{sample-one}{由古鲁金第二定理}，有}
+ \BookBRGap{1.95}
+ \BookBRAt{55.7}{V=2\pi\cdot\BookBRMark{e1-call-s}{S}\cdot\BookBRMark{e1-call-r}{\BookBRr}}
+ \BookBRGap{2.55}
+ \BookBRAt{59.05}{=2\pi\cdot\BookBRMark{e1-val-s}{4}\cdot\BookBRMark{e1-val-r}{\frac\pi{\sqrt2}}
+  =4\sqrt2\pi^2\text{．}}
+ \BookBRTiedValues{e1-call-}{e1-val-}{1}
+ \BookBRMarginalFig{sample-one}{101}{-6.7}
+\end{bookBRPappusSolution}
+\BookBRGap{2.20}
+\begin{bookBRPappusExample}{002}
+ 曲线 \(x^2+y^2=1\) 绕直线 \(x=2\) 旋转一周所成的旋转体的表面积为\BookBRBlank．
+\end{bookBRPappusExample}
+\BookBRGap{1.45}
+\begin{bookBRPappusSolution}{002}
+ 应填 \(8\pi^2\)．\par
+ \BookBRGap{.65}
+ \BookBRText{\BookBRTextMark{sample-two}{由古鲁金第一定理}，有}
+ \BookBRGap{1.86}
+ \BookBRAt{55.7}{A=2\pi\cdot\BookBRMark{e2-call-s}{l}\cdot\BookBRMark{e2-call-r}{\BookBRr}}
+ \BookBRGap{2.75}
+ \BookBRAt{59.05}{=2\pi\cdot\BookBRMark{e2-val-s}{2\pi}\cdot\BookBRMark{e2-val-r}{2}=8\pi^2\text{．}}
+ \BookBRTiedValues{e2-call-}{e2-val-}{2}
+ \BookBRMarginalFig{sample-two}{102}{-7.15}
+\end{bookBRPappusSolution}
+\BookBRGap{2.10}
+\begin{bookBRPappusExample}{003}
+ 设 \(D\) 为 \((x-1)^2+y^2=1\) 与 \((x-2)^2+y^2=2^2\) 及 \(x\) 轴所围区域在第一象限的部分，
+ 则 \(D\) 的形心 \((\bar x,\bar y)=\BookBRBlank\)．
+\end{bookBRPappusExample}
+\BookBRGap{1.52}
+\begin{bookBRPappusSolution}{003}
+ \BookBRTextMark{sample-three}{应填} \(\displaystyle\BookBRParen{\frac73,\frac{28}{9\pi}}\)．\par
+ \BookBRGap{1.16}
+ \BookBRText{\(D\) 绕 \(y\) 轴旋转一周所成的旋转体的%
+  \BookBGK{elect-pappus-ex3-lead}\BookBGJ{elect-pappus-ex3-resume}{体积}}
+ \BookBRMarginalFig{sample-three}{117.3}{.05}
+% 742真续 V=...；保持 bookBRPappusSolution 打开，不把例环境额外嵌套。
+

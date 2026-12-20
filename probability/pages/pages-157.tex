@@ -1,0 +1,59 @@
+% The original answer divider, 6.1 to 6.5 likelihood start.
+\bookbody{9.54}{19.7}
+\probPracticeTab{answers-six}{2}{解答}
+\vspace{8.6mm}
+\begin{probanswer}[(C)]
+由统计量的定义“不含任何未知参数的样本函数”，即知不是统计量的选项应该是(C)，因为选项(C)中含有未知参数$\sigma$，故选择(C)．
+\end{probanswer}
+\vspace{2.55mm}
+\begin{probanswer}[(C)]
+{\raggedright
+要计算概率需要知道$\overline X-\overline Y$的分布．依题意
+$\displaystyle\overline X\sim N\left(\mu,\ \frac{\sigma^2}n\right)$，
+$\displaystyle\overline Y\sim N\left(\mu,\ \frac{\sigma^2}n\right)$且相互\\[5.1mm]
+独立，故$\displaystyle \overline X-\overline Y\sim N\left(0,\ \frac{2\sigma^2}n\right)$，由此可知当$n$固定时，
+$\displaystyle P\{|\overline X-\overline Y|>\sigma\}
+=P\left\{\left|\frac{\overline X-\overline Y}{\sqrt2\sigma/\sqrt n}\right|>\sqrt{\frac n2}\right\}$与$\sigma$无关，\\[2.8mm]
+故所求概率值保持不变，选择(C)．事实上，\par}
+\vspace{3.0mm}
+\probDisplay{\begin{aligned}
+ P\{|\overline X-\overline Y|>\sigma\}
+ &=1-P\left\{\left|\frac{\overline X-\overline Y}{\sqrt2\sigma/\sqrt n}\right|\leqslant\sqrt{\frac n2}\right\}
+ =1-\left[\Phi\left(\sqrt{\frac n2}\right)-\Phi\left(-\sqrt{\frac n2}\right)\right]\\[4.1mm]
+ &=2\left[1-\Phi\left(\sqrt{\frac n2}\right)\right]\text{．}
+ \end{aligned}}
+\end{probanswer}
+\vspace{4.65mm}
+\begin{probanswer}[(C)]
+取$X=X_1-X_2$，则$EX=0$，$DX=DX_1+DX_2=1$，$X\sim N(0,\ 1)$．
+\vspace{1.25mm}
+\par 又$E(\sqrt2X_i)=0$，$D(\sqrt2X_i)=2DX_i=1$，知$\sqrt2X_i\sim N(0,\ 1)$，从而
+\vspace{2.0mm}
+\probDisplay{Y_1=(\sqrt2X_3)^2+(\sqrt2X_4)^2\sim\chi^2(2),}
+\vspace{2.9mm}
+\par\noindent 又$X$与$Y_1$相互独立，因此$\displaystyle Y=\frac{X}{\sqrt{Y_1/2}}\sim t(2)$，
+即$Y$服从自由度为$2$的\hyperref[l6t]{$t$分布}．
+\end{probanswer}
+\vspace{4.0mm}
+\begin{probanswer}[(D)]
+如果$aQ\sim\chi^2(m)$，$bT\sim\chi^2(n)$，$Q$与$T$独立，则
+$\displaystyle\frac{aQ/m}{bT/n}=\frac{naQ}{mbT}\sim F(m,\ n)$．依题意
+\vspace{3.4mm}
+\probDisplay{\frac{7S_X^2}4\sim\chi^2(7),\ \frac{9S_Y^2}5\sim\chi^2(9)\text{．}}
+\vspace{7.55mm}
+\par $S_X^2$与$S_Y^2$相互独立，因此服从\hyperref[l6f]{$F(7,\ 9)$分布}的统计量$\displaystyle A\frac{S_X^2}{S_Y^2}$，
+其系数应是$\displaystyle A=\frac{7/4\,/\,7}{9/5\,/\,9}=\frac54$，选择(D)．
+\begin{booknote}[height=8.8mm,before skip=9.45mm,after skip=3.0mm,top=1.25mm,bottom=.95mm]
+\bookbody{9.54}{17.75}
+通过$F$分布系数与自由度的关系确定选项．
+\end{booknote}
+\end{probanswer}
+\begin{probanswer}[(A)]
+由题意可知，似然函数为
+\vspace{1.65mm}
+\probDisplay{\begin{aligned}
+ L(\theta)&=P\{X_1=1,\ X_2=3,\ X_3=2,\ X_4=2,\ X_5=1,\ X_6=3,\ X_7=1,\ X_8=2\}\\[3.0mm]
+ &=\left(\frac{1-\theta}2\right)^3\left(\frac{1+\theta}4\right)^3\left(\frac{1+\theta}4\right)^2\\[3.0mm]
+ &=\frac1{2^{13}}(1-\theta)^3(1+\theta)^5,
+ \end{aligned}}
+% Original answer 6.5 remains open on 158.

@@ -1,0 +1,48 @@
+% 原印92（源PDF物理101）。接前三节的⑨；无上一页开放环境。
+\BookDPageAnchor{092}%
+\vspace*{-2.2mm}
+\BookMinorHeading{无穷大的定义}{lim-l01-infinite-definition}
+\vspace{1.9mm}
+如果当 $x\to x_0$（或 $x\to\infty$）时，函数 $|f(x)|$ 无限增大，那么称函数 $f(x)$ 为当 $x\to x_0$（或 $x\to\infty$）时的\BookDBlueBox{d92word}{\textbf{无穷大}}，记为
+\par\noindent\begin{minipage}[t]{56mm}\vspace{0pt}\raggedright
+ \hspace*{2mm}\BookDMark{d92shortone}\BookSmallHand{同无穷小，也是一个极限过程}
+ \par\BookDMark{d92shorttwo}\BookSmallHand{一定无界，但无界不一定是无穷大量}
+ \par\BookDMark{d92shortthree}\BookSmallHand{超实数}
+\end{minipage}\hfill
+\begin{minipage}[t]{89mm}\vspace{2mm}
+ $\displaystyle\lim_{x\to x_0}f(x)=\infty$（或 $\displaystyle\lim_{x\to\infty}f(x)=\infty$）．
+\end{minipage}\par
+\BookDArrow{d92word.south}{d92shortone}{48}\BookDArrow{d92word.south west}{d92shorttwo}{20}%
+\BookDArrow{d92word.south west}{d92shortthree}{4}%
+\vspace{2.4mm}
+\BookBodyDiagram{\input{assets/limits-92-101/p092-infinity-axis}}
+\begin{booknote}[top=2.4mm,bottom=2.5mm]
+无穷小与无穷大的关系．
+\par\vspace{2.2mm}\indent 在自变量的同一变化过程中，如果 $f(x)$ 为无穷大，则 $\dfrac1{f(x)}$ 为无穷小；反之，如果 $f(x)$ 为无穷小，且 $f(x)\ne0$，则 $\dfrac1{f(x)}$ 为无穷大．\BookDMark{d92divisionfrom}
+\end{booknote}
+\begin{bookexample}{lim-l01-ex-order-exp}
+\BookDMark{d92expstart}%
+设 $x\to0$ 时，$\mathrm e^{\tan x}-\mathrm e^{\sin x}$ 与 $x^n$ 是同阶无穷小，则
+\newline\strut $n$ 为（\hspace{5.4mm}）．\par
+\bookchoices[mode=two,content=math]{1}{2}{3}{4}
+\BookAnalysis{无穷小的比阶问题．}
+\vspace{-.9mm}
+\noindent\hspace{2em}当 $x\to0$ 时，\BookDMark{d92downexp}%
+$\mathrm e^{\tan x}-\mathrm e^{\sin x}=\mathrm e^{\sin x}(\mathrm e^{\tan x-\sin x}-1)$．\BookDMark{d92outexp}
+\par
+\vspace{9.8mm}
+\begin{booksolution}
+应选(C).
+\par\indent 当 $x\to0$ 时，
+\vspace{5.8mm}
+\BookBodyMath{\mathrm e^{\tan x}-\mathrm e^{\sin x}
+=\mathrm e^{\sin x}(\mathrm e^{\tan x-\sin x}-1)
+\sim\mathord{\hbox{\BookDBlueUnderline{d92diff}{$\displaystyle\tan x-\sin x$}}}
+=\mathord{\hbox{\BookDBlueUnderline{d92morph}{$\displaystyle\tan x(1-\cos x)$}}}
+\sim\dfrac12x^3\text{，}}
+\par\noindent 因此选(C).
+\end{booksolution}
+\BookMethod{$\mathrm e^{\tan x}-\mathrm e^{\sin x}$，通常要提公因式出现 $\mathrm e^{\mdlgwhtsquare}-1$ 的形式．}
+\BookFormula{当 $x\to0$ 时，$\tan x-\sin x=\tan x(1-\cos x)\sim\dfrac12x^3$．}
+\end{bookexample}
+\input{assets/limits-92-101/p092-annotations}

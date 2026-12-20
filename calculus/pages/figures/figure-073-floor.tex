@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=4.7mm,y=4.52mm,line width=.19mm,>=Stealth,font=\fontsize{8.05bp}{9bp}\selectfont]
+ \draw[->](-4.95,0)--(4.9,0)node[below,inner sep=.28mm]{$x$};
+ \draw[->](0,-4.58)--(0,5.15)node[above left,inner sep=.18mm]{$y$};
+ \foreach \j in {-4,-3,-2,-1,0,1,2,3,4}{
+  \draw(\j,0)--(\j,.15);
+  \ifnum\j=0\else \node[below,inner sep=.35mm]at(\j,0){$\j$};\fi
+  \ifnum\j=0\else\draw (0,\j)--(.15,\j);\fi
+  \ifnum\j>0 \node[left,inner sep=.47mm]at(0,\j){$\j$};\fi
+  \ifnum\j<0 \node[right,inner sep=.47mm]at(.15,\j){$\j$};\fi
+  \draw (\j,\j)--({\j+1},\j);
+  \fill(\j,\j)circle[radius=.53mm];\filldraw[draw=black,fill=white]({\j+1},\j)circle[radius=.53mm];
+ }
+ \node[below left,inner sep=.18mm]at(0,0){$O$};
+ \node[left,inner sep=.30mm]at(-1.22,2.34){$y=[x]$};
+\end{tikzpicture}

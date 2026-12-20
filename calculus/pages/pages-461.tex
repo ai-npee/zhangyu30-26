@@ -1,0 +1,76 @@
+% 原印461：同例16.8续解＋注；例16.9；例16.10证(1)，例/证体裁继续开至462。
+\BookAOPage{461}{17.7}{.45}
+\indent 考虑到\BookAOM{\BookAOLim\dfrac{\sin(n^{-\alpha}\ln n)}{n^{-\alpha}\ln n}=1}，故原级数与
+ \BookAOM{\BookAOSum{n=2}{n^{-\alpha}\ln n}}敛散性相同．\par
+\BookAOG{3.3}
+\indent\BookZZWidth{.831\linewidth}{\BookNMark{ao461-top}{\BookCirc{1}}当$0<\alpha\leqslant1$，且$n$充分大时，有
+ \BookAOM{\dfrac{\ln n}{n^\alpha}>\dfrac1{n^\alpha}>0}，而\BookAOM{\BookAOSum{n=2}{\dfrac1{n^\alpha}}}发散，
+ 故\BookAOM{\BookAOSum{n=2}{\dfrac{\ln n}{n^\alpha}}}发散．}\par
+\BookAOG{3.45}
+\indent\BookZZWidth{.835\linewidth}{\BookCirc{2}当$\alpha>1$时，总存在充分小的$\varepsilon>0$，使$\alpha-\varepsilon>1$，此时
+ \BookAOM{\BookAOLim\dfrac{\dfrac{\ln n}{n^\alpha}}{\dfrac1{n^{\alpha-\varepsilon}}}
+ =\BookAOLim\dfrac{\ln n}{n^\varepsilon}=0}．由于}\par
+\BookAOG{3.25}
+\noindent\BookNMark{ao461-bottom}{\BookAOM{\BookAOSum{n=2}{\dfrac1{n^{\alpha-\varepsilon}}}}收敛，故
+ \BookAOM{\BookAOSum{n=2}{\dfrac{\ln n}{n^\alpha}}}收敛．}\par
+\BookNOverlay{%
+ \coordinate (ao461-br-top)at([xshift=-31mm,yshift=.8mm]current page.east |- ao461-top.east);
+ \coordinate (ao461-br-bot)at(ao461-br-top |- ao461-bottom.south);
+ \draw[ao blue,decorate,decoration={brace,amplitude=.63mm}](ao461-br-top)--(ao461-br-bot)
+ node[midway,anchor=west,xshift=1.7mm]{\BookAOBlue{对比\BookNRef{ex-l08-019}{例8.19}}};}
+\BookAOG{3.5}
+\indent 综上所述，当$0<\alpha\leqslant1$时，原级数发散，当$\alpha>1$时，原级数收敛．
+ 选\BookNRef{ex-l16-008-choice-D}{(D)}．
+\end{booksolution}
+\BookAOG{2.95}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.5mm,bottom=2.3mm]
+\BookAOLiteralNote{19.35}懂得了以上道理，形如
+ \BookAOM{\mathrm e^{n^{-\alpha}\ln n}-1\sim\dfrac{\ln n}{n^\alpha}}，
+ \BookAOM{\ln(1+n^{-\alpha}\ln n)\sim\dfrac{\ln n}{n^\alpha}\ (n\to\infty)}
+ 等均可作为上例的变体形式出现在试卷中．
+\end{booknote}
+\end{bookexample}
+\BookAOG{5.1}
+\begin{bookexample}{ex-l16-009}
+设$a_n>0$，$p>1$，且\BookAOM{\BookAOLim\left[n^p(\mathrm e^{\frac1n}-1)a_n\right]=1}，若级数
+ \BookAOM{\BookAOSum{n=1}{a_n}}收敛，则$p$的取值范围是\BookBlank．\par
+\begin{booksolution}
+应填$(2,+\infty)$．\par
+\BookAOG{2.75}
+\indent 因为当$n\to\infty$时，$\mathrm e^{\frac1n}-1$与\BookAOM{\dfrac1n}是等价无穷小，
+ 所以由\BookAOM{\BookAOLim\left[n^p(\mathrm e^{\frac1n}-1)a_n\right]=1}，可知
+ \BookAOM{\BookAOLim\dfrac{a_n}{\dfrac1{n^{p-1}}}=1}．\par
+\BookAOG{2.95}
+\indent 又级数\BookAOM{\BookAOSum{n=1}{a_n}}收敛，故\BookAOM{\BookAOSum{n=1}{\dfrac1{n^{p-1}}}}收敛，因此$p>2$．
+\end{booksolution}
+\end{bookexample}
+\BookAOG{8.6}
+\begin{bookexample}{ex-l16-010}
+\begingroup\fontsize{9.46bp}{17.7bp}\selectfont\medmuskip=1.85mu\thickmuskip=2.2mu
+设数列$\{a_n\}$，$\{b_n\}$满足\BookAOM{0<a_n<\dfrac\pi2,\ 0<b_n<\dfrac\pi2}，
+ $\cos a_n-a_n=\cos b_n$，\BookNUnder{ao461-b}{且级数\BookAOM{\BookAOSum{n=1}{b_n}}收敛}．\par
+\endgroup
+\BookNOverlay{%
+ \node[ao hand,anchor=north] at([yshift=-.4mm]ao461-b.south){\(\Downarrow\)};
+ \node[ao hand,anchor=north] at([yshift=-4.05mm]ao461-b.south)
+  {\(\displaystyle\BookAOLim b_n=0\)};}
+\BookAOG{1.75}
+\indent 证明：\par
+\BookAOG{1.6}
+\indent\BookAOTarget{ex-l16-010-part-1}\BookNMark{ao461-partone-start}{\BookNRef{ex-l16-010-proof-part-1}{(1)} \BookAOM{\BookAOLim a_n=0}；}\par
+\BookNOverlay{%
+ \node[inner sep=.18mm,anchor=west] at([xshift=2.75mm,yshift=-.4mm]ao461-partone-start.east)
+  {\BookAOBlue{常见题型：\(\displaystyle
+    \dfrac{u_n}{v_n}=w_n,\quad u_n\cdot v_n
+    \begin{cases}
+     \leqslant\dfrac{u_n^2+v_n^2}{2},\\
+     =\dfrac{u_n}{n}\cdot n\cdot v_n,\\
+     =\dfrac{u_n}{v_n}\cdot v_n^2,
+    \end{cases}\)
+    题型归纳不是关键，要学会分析题目，回归定义与性质}};}
+\BookAOG{2.25}
+\indent\BookAOTarget{ex-l16-010-part-2}\BookNRef{ex-l16-010-proof-part-2}{(2)} 级数\BookAOM{\BookAOSum{n=1}{\dfrac{a_n}{b_n}}}收敛．\par
+\BookAOG{2.0}
+\begin{bookACproof}
+\BookAOTarget{ex-l16-010-proof-part-1}\BookNRef{ex-l16-010-part-1}{(1)} 由\BookNRef{ex-l02-011}{例2.11}可知\BookAOM{\BookAOLim a_n=0}．\par
+% 此处必须保持同一例、证真实开放：合订 p462 直接续(2)。

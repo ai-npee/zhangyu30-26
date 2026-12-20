@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.18mm,color=bookteal,draw=bookline,>=Stealth,font=\fontsize{7.2bp}{9bp}\selectfont]
+ \draw[->](13.1,11.9)--(46.8,11.9);
+ \draw(15.9,10.56)..controls(15.28,11.26)and(15.28,12.51)..(15.9,13.23);
+ \draw(43.0,10.56)..controls(43.63,11.26)and(43.63,12.51)..(43.0,13.23);
+ \filldraw[fill=booknotefill,draw=bookline](29.94,11.9)circle(.98);
+ \node[below,inner sep=.34mm]at(18.5,11.0){$x_0-\delta$};
+ \node[below,inner sep=.24mm]at(29.94,11.0){$x_0$};
+ \node[below,inner sep=.34mm]at(41.6,11.0){$x_0+\delta$};
+ \draw(3.65,1.40)--(56.60,1.40);
+ \foreach \x in {6.2,7.8,9.4,50.0,51.6,53.2}
+  {\draw(\x-1.05,2.40)..controls(\x-1.85,1.7)and(\x-1.85,1.2)..(\x-1.05,.4);
+   \draw(\x+1.05,2.40)..controls(\x+1.85,1.7)and(\x+1.85,1.2)..(\x+1.05,.4);}
+ \node[above,inner sep=.30mm]at(9.35,2.55){\BookSmallHand{核（自带光环）}};
+ \node[above,inner sep=.30mm]at(50.44,2.55){\BookSmallHand{核（自带光环）}};
+ \node[below,inner sep=.00mm]at(10,.95){$-\infty$};
+ \node[below,inner sep=.00mm]at(51,.95){$+\infty$};
+ \draw[->](63,2.7)--(67.4,.9)node[right,inner sep=.21mm]{\BookSmallHand{不是实数轴上了，是超实数轴}};
+ \path[use as bounding box](0,-2.1)rectangle(108,15.1);
+\end{tikzpicture}

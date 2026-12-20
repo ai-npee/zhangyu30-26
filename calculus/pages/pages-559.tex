@@ -1,0 +1,53 @@
+% 原印559：⑤应用，面积三投影公式与两青注，形心/重心。
+\BookAYPage{559}{17.4}{.49}
+\BookAYMinor{应用}{surface-first-application}
+\BookAPPoint{ax-minor-surface-first-application}{9.75}{1.05}{west}{east}{79}{\(\left\{\begin{array}{l}
+ \text{三重积分：形心最重要，}\\
+ \text{第一型曲面积分：曲面面积最重要}
+\end{array}\right.\)}
+\BookAYG{2.65}
+\BookAYResetItems
+\BookAASpread{.78}{%
+ \indent\BookAYSub{part-l18-surface-first-area}{property-l18-surface-first-area}
+ 对于光滑曲面薄片 \(\Sigma\)，若 \(\Sigma\) 由单值函数 \(z=z(x,y)\) 给出，
+ \(D_{xy}\) 为曲面 \(\Sigma\) 在 \(xOy\) 面上的投影区域，则其面积\par
+ \BookAYG{1.5}
+ \BookAYD{A=\BookAYSurf{D_{xy}}{\sqrt{1+(z'_x)^2+(z'_y)^2}\BookAYd x\BookAYd y}\text{．}}
+}{\BookNCentre{\BookAYArt{p559-area}}}
+\BookAYG{.65}
+\begin{booknote}[before skip=1.45mm,after skip=2.4mm,top=2.5mm,bottom=2.4mm]
+ \BookAYK{note-l18-surface-first-other-projections}\BookAYPanelSpace{17.3}{.61}{2}
+ 同理，在同样保证单值函数的情况下，可向另外两个坐标面投影，得\par
+ \BookAYG{1.65}
+ \BookAYK{formula-l18-surface-first-yz}
+ \BookAYD{A=\BookAYSurf{D_{yz}}{\sqrt{1+(x'_y)^2+(x'_z)^2}\BookAYd y\BookAYd z}\text{，}}
+ \BookAYG{1.45}
+ \noindent 其中 \(\Sigma:x=x(y,z)\)，\(D_{yz}\) 是曲面在 \(yOz\) 面上的投影区域；\par
+ \BookAYG{1.65}
+ \BookAYK{formula-l18-surface-first-zx}
+ \BookAYD{A=\BookAYSurf{D_{zx}}{\sqrt{1+(y'_z)^2+(y'_x)^2}\BookAYd z\BookAYd x}\text{，}}
+ \BookAYG{1.45}
+ \noindent 其中 \(\Sigma:y=y(x,z)\)，\(D_{zx}\) 是曲面在 \(zOx\) 面上的投影区域．\par
+ \BookAYG{1.45}
+ \indent 事实上，曲面面积就是当第一型曲面积分的被积函数是 \(1\) 时，用投影法所得出的积分，请大家注意这个联系．\par
+\end{booknote}
+\BookATPace{17.4}
+\BookAYG{1.4}
+\indent\BookAYSub{part-l18-surface-first-centroid}{note-l18-surface-first-centroid}
+ 对于光滑曲面薄片 \(\Sigma\)，若面密度为 \(\rho(x,y,z)\)，则计算重心 \((\bar x,\bar y,\bar z)\) 的公式为\par
+\BookAYG{1.4}
+\BookAYD{\bar x=\frac{\BookAYSurfMoment x}{\BookAYSurfMoment{}},\
+ \bar y=\frac{\BookAYSurfMoment y}{\BookAYSurfMoment{}},\
+ \bar z=\frac{\BookAYSurfMoment z}{\BookAYSurfMoment{}}\text{．}}
+\begin{booknote}[before skip=2.85mm,after skip=1.1mm,top=2.6mm,bottom=4.05mm]
+ \BookAYK{note-l18-surface-first-centroid}\BookAYPanelSpace{18.45}{.71}{2}\BookNNotePartStart
+ \BookAYNotePair{note-l18-surface-first-centroid-1}{part-l18-surface-first-centroid}在考研的范畴内，重心就是质心．\par
+ \indent\BookAYK{note-l18-surface-first-centroid-2}\BookNNotePart 当密度 \(\rho(x,y)\) 或者 \(\rho(x,y,z)\) 为常数时，重心就成了\textbf{形心}．\par
+ \indent\BookAYK{note-l18-surface-first-centroid-3}\BookNNotePart 形心公式的逆用．\par
+ \BookAYG{2.35}
+ \BookAYNoteCentroid x\BookAYSurf\BookAYdS；\par
+ \BookAYG{3.55}
+ \BookAYNoteCentroid y\BookAYSurf\BookAYdS；\par
+ \BookAYG{3.55}
+ \BookAYNoteCentroid z\BookAYSurf\BookAYdS．\par
+\end{booknote}

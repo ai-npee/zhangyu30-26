@@ -1,0 +1,26 @@
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,line width=.21mm,font=\fontsize{8.30bp}{9.8bp}\selectfont]
+ \draw[->](-6.5,0)--(31.7,0)node[right,inner sep=.20mm]{$x$};
+ \draw[->](0,-10.7)--(0,17.7)node[left,inner sep=.24mm]{$y$};
+ \draw(3.95,14.7)--(24.2,14.7);
+ \draw(4.25,11.77)--(26.9,11.77);
+ \draw(5.35,4.0)--(27.75,4.0);
+ \draw(5.10,1.58)--(28.1,1.58);
+ \draw[dashed](0,7.90)--(33.0,7.90);
+ \node[left,inner sep=.50mm]at(0,7.9){$A$};
+ \node[below left,inner sep=.22mm]at(0,0){$O$};
+ \node[right,inner sep=.35mm]at(28.0,14.7){$A+\varepsilon_1$};
+ \node[right,inner sep=.35mm]at(28.0,11.77){$A+\varepsilon_2$};
+ \node[right,inner sep=.35mm]at(28.0,4.0){$A-\varepsilon_2$};
+ \node[right,inner sep=.35mm]at(28.0,1.58){$A-\varepsilon_1$};
+ \draw(4.08,13.73)..controls(10.6,14.26)and(11.6,12.68)..(16.7,8.17)
+  ..controls(19.34,5.68)and(24.1,5.51)..(27.1,5.31);
+ \draw(12.84,-8.7)--(12.84,11.77) (21.84,-8.7)--(21.84,11.77);
+ \draw[dashed](16.7,0)--(16.7,8.17);
+ \draw(8.58,-1.0)..controls(7.61,-.43)and(7.53,.61)..(8.58,1.27);
+ \draw(24.83,-1.0)..controls(25.72,-.43)and(25.82,.61)..(24.83,1.27);
+ \node[below,inner sep=.2mm]at(8.10,-.9){$x_0-\delta$};
+ \node[below,inner sep=.2mm]at(26.26,-.9){$x_0+\delta$};
+ \node[below,inner sep=.30mm]at(16.7,0){$x_0$};
+ \node[below,inner sep=.27mm]at(11.2,-8.8){$x_0-\delta_2$};
+ \node[below,inner sep=.27mm]at(23.5,-8.8){$x_0+\delta_2$};
+\end{tikzpicture}

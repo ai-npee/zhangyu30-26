@@ -1,0 +1,17 @@
+% Figure 3-1. Axes, intersecting lines, and source area calculation.
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.54pt,>=Latex,
+ every node/.style={font=\fontsize{8.45bp}{9.85bp}\selectfont,inner sep=.20mm}]
+ \useasboundingbox(0,-4.7)rectangle(62,30.3);
+ \path[fill=black!39](0,0)--(13.3,13.3)--(26.6,0)--cycle;
+ \draw[->](-1.8,0)--(33.38,0)node[below]{$x$};
+ \draw[->](0,-4.15)--(0,26.03)node[left]{$y$};
+ \draw(0,0)--(19.7,19.7)node[right,yshift=-2.5mm]{$x-y=0$};
+ \draw(3.70,22.90)--(26.6,0);
+ \node at(13.0,20.55){$x+y=2$};
+ \draw[dashed,line width=.37pt](0,13.3)--(13.3,13.3)--(13.3,0);
+ \node[below left]at(0,0){$O$};\node[below]at(13.30,0){$1$};
+ \node[below]at(26.6,0){$2$};\node[left]at(0,13.3){$1$};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.95mm]}](20.3,6.3)--(28.5,13.68);
+ \node[anchor=west,align=left,inner sep=.15mm,text=annotblue,font=\bookbrush\fontsize{8.15bp}{10.15bp}\selectfont]at(32.55,12.35)
+ {$S_G=1\cdot2\cdot\dfrac12=1$．\\阴影记为$G$};
+\end{tikzpicture}

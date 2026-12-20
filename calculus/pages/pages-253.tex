@@ -1,0 +1,47 @@
+% Original 253, same (3) scope until (4), then actual two results on existence.
+\BookUTop{253}{20.55}{.20}
+\noindent 将 \([a,b]\) \(n\) 等分且取每个小区间的右端点为 \(\xi_i\)（见\BookUFigureMention{fig-l08-002}{8-2}），即\par
+\vspace{1.05mm}
+\BookUMath{\BookUF=\lim_{n\to\infty}\sum_{i=1}^n f\!\left(a+\frac{b-a}{n}i\right)
+ \BookUMark{u253Right}{$\displaystyle\frac{b-a}{n}$}\text{．}%
+ \BookUCallout{u253Right.north east}{8.5}{3.82}{west}{west}{48}{165}{%
+ \begin{tabular}{@{}l@{}}\BookCirc{1}\(n\) 等分并取右端点的函数值作为高；\\
+ \BookCirc{2}近似；\\\BookCirc{3}求和；\\\BookCirc{4}取极限．\end{tabular}}}
+\vspace{1.05mm}
+\BookUFigure{fig-l08-002}{\BookUVectorMark{u253Rects}{art/fig-l08-002}%
+ \BookUCallout{u253Rects.east}{12.2}{-1.65}{west}{west}{28}{172}{%
+ \begin{tabular}{@{}l@{}}取左端点的函数值作为高：\\[1.05mm]
+ \(\displaystyle\lim_{n\to\infty}\sum_{i=0}^{n-1}f\!\left(a+\frac{b-a}{n}i\right)
+ \frac{b-a}{n}=\BookUF\)\end{tabular}}}
+\vspace{1.55mm}
+若将式子中的 \(a,b\) 特殊化为 \(0,1\) 这两个数，得出的形式更为简单：\par
+\vspace{.95mm}
+\noindent\makebox[\linewidth][c]{\phantomsection\label{eq-l08-riemann-01}%
+ \BookNRect{u253Unit}{$\displaystyle\BookUI 01{f(x)}x=\lim_{n\to\infty}\sum_{i=1}^n f\!\left(\frac in\right)\frac1n\text{．}$}%
+ \hspace{1mm}\BookStar\BookStar\BookStar}\par
+\indent\BookIPart[part-l08-def-dummy]定积分的值与字母无关．\par
+当定积分存在时，有
+\BookUMath{\BookUF=\BookUI ab{f(t)}t=\BookUMark{u253Dummy}{$\displaystyle\BookUI ab{f(u)}u$},%
+ \BookUTip{u253Dummy.east}{6.65}{.0}{west}{\begin{tabular}{@{}l@{}}注：积分与字母无关，无论\\\(x,t,u\)，都只是一个符号\end{tabular}}}
+\noindent 这就是说，\BookUUnder{u253Val}{定积分的值}只与被积函数及积分区间有关，而与积分变量的记法无关．%
+ \BookUCallout{u253Val.south}{-.18}{-4.0}{north}{north}{270}{90}{是个客观存在的数量值}\par
+\vspace{5.2mm}
+\BookQMinor{存在定理}{minor-l08-def-existence}{map-l08-def-existence}
+\vspace{1.80mm}
+定积分的存在性，也称\textbf{一元函数的（常义）可积性}．这里的“常义”是指“\BookUMark{u253Bounded}{区间有限，函数有界}”，也有人称为“黎曼”可积性，与后面要谈到的“区间无穷，函数无界”的“反常”积分有所区别．在本讲中所谈到的可积性都是指常义可积性．%
+ \BookUGraphTo{u253Bounded.south}{.75}{-12.85}{north}{north}{-90}{90}{\BookUBoundedSketch}\par
+\vspace{27.8mm}
+按照《全国硕士研究生招生考试数学考试大纲》，定积分存在定理包括下面两个方面．\par
+\BookIPartStart\indent\BookIPart[part-l08-exist-sufficient]定积分存在的充分条件．\par
+\BookUItems
+\indent\BookUItem{part-l08-exist-continuous}若 \(f(x)\) 在 \([a,b]\) 上\BookUUnder{u253Continuous}{连续}，则 \(\BookUF\) 存在．%
+\BookUCallout{u253Continuous.north east}{37.0}{4.35}{west}{west}{15}{174}{%
+ \(\left\{\begin{aligned}
+ &\text{闭区间上连续函数一定有界；}\\
+ &\text{连续函数一定存在不定积分；}\\
+ &\text{连续函数一定存在定积分．}
+ \end{aligned}\right.\)}\par
+\vspace{2.35mm}
+\indent\BookUItem{part-l08-exist-monotonic}若 \BookUUnder{u253Mono}{\(f(x)\) 在 \([a,b]\) 上单调}，则 \(\BookUF\) 存在．%
+\BookUCallout{u253Mono.south west}{.9}{-4.12}{north west}{north west}{288}{85}{由于函数单调，故 \(f(a)\)，\(f(b)\) 即为函数的界，对任意 \(x\in(a,b)\)，\(f(x)\) 一定介于 \(f(a)\)，\(f(b)\) 之间}\par
+% The same sufficient-condition list continues as ③ and ④ on 254.

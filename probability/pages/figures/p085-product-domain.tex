@@ -1,0 +1,23 @@
+% The observed x,y rectangle, the x,z triangle and the horizontal integration slice.
+\begin{tikzpicture}[x=1mm,y=1mm,draw=annotblue,text=annotblue,>=Latex,line width=.44pt,
+ every node/.style={inner sep=.16mm,font=\bookbrush\fontsize{7.93bp}{9.25bp}\selectfont}]
+ \useasboundingbox(-3.3,-4.05)rectangle(64.0,42.85);
+ \begin{scope}[shift={(2.4,25.95)}]
+  \fill[wash!84](0,0)rectangle(13.4,6.2);\draw (0,6.2)--(13.4,6.2)--(13.4,0);
+  \draw[->](-1.6,0)--(20.6,0)node[below]{$x$};\draw[->](0,-2.1)--(0,15.8)node[above]{$y$};
+  \node[left]at(0,6.2){$1$};\node[below]at(13.4,0){$2$};\node[below left]at(0,0){$O$};
+ \end{scope}
+ \draw[->,line width=.66pt](24,31.2)--(28.4,31.2);
+ \foreach \xx/\yy/\ww in {34.2/25.95/0,19.7/1.75/1}{
+  \begin{scope}[shift={(\xx,\yy)}]
+   \fill[wash!84](0,0)--(13.3,12.35)--(13.3,0)--cycle;
+   \draw(0,0)--(13.3,12.35)--(13.3,0);\draw[densely dashed](0,12.35)--(13.3,12.35);
+   \draw[->](-1.7,0)--(25.1,0)node[below]{$x$};\draw[->](0,-2.1)--(0,17.0)node[right]{$z$};
+   \node[left]at(0,12.35){$2$};\node[below]at(13.3,0){$2$};\node[below left]at(0,0){$O$};
+   \node[right]at(12.05,9.25){$x=2$};
+   \node[above]at(11.55,12.9){$x=z$};
+   \draw[->] (8.0,14.9)to[bend right=32](9.7,9.35);
+   \ifnum\ww=1\draw[->](-3.0,6.2)--(18.3,6.2);\fi
+  \end{scope}
+ }
+\end{tikzpicture}

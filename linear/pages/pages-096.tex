@@ -1,0 +1,82 @@
+% Printed 96, physical 104. Rank examples 1 and 2; Example 3.7 with entire native six-step elimination.
+\LinCanvasBegin{226}
+\setcounter{ltdemonstration}{0}
+\LTLine{6.65}{11.56}{\LTDemoNumber
+ \(\displaystyle\LinMat{\BSTr{\BNAlpha1}\\\BSTr{\BNAlpha2}}\xrightarrow{\text{行}}\LinMat{\BSTr{\BNBeta1}\\\BSTr{\BNBeta2}}\)}
+\LTLine{24.95}{23.57}{\(\Rightarrow r([\BNAlpha1,\BNAlpha2])=r([\BNBeta1,\BNBeta2])=r([\BNAlpha1,\BNAlpha2,\BNBeta1,\BNBeta2])\)．}
+\BFRichline{6.65}{31.97}{145.35}{\(\BSTr{\BNBeta1}\) 和 \(\BSTr{\BNBeta2}\) 都是 \(\BSTr{\BNAlpha1}\) 和
+ \(\BSTr{\BNAlpha2}\) 经互换、倍乘、一行的 \(k\) 倍加到另一行而来的，而 \(\BSTr{\BNBeta1}\) 和 \(\BSTr{\BNBeta2}\) 又可以变回去，即}
+\LTLine{0}{38.85}{可相互表示．}
+\LTLine{6.65}{49.37}{\LTDemoNumber
+ \([\BS\gamma_1,\BS\gamma_2]\xrightarrow{\text{行}}[\BS\tau_1,\BS\tau_2]\)，}
+\LTLine{24.95}{60.22}{\(\displaystyle[\BS\gamma_1,\BS\gamma_2]\LinMat{x_1\\x_2}=\BNZeroVec,\;
+ [\BS\tau_1,\BS\tau_2]\LinMat{x_1\\x_2}=\BNZeroVec
+ \Rightarrow x_1\BS\gamma_1+x_2\BS\gamma_2=x_1\BS\tau_1+x_2\BS\tau_2\)．}
+\BFRichline{6.65}{73.71}{145.35}{两个方程组的解 \(\displaystyle\LinMat{x_1\\x_2}\) 是相同的，也就是说 \(\BS\gamma_1,\BS\gamma_2\)
+ 与 \(\BS\tau_1,\BS\tau_2\) 前的系数相同，也就意味着它们拥有相同的}
+\LTLine{0}{82.53}{线性相关性．}
+\BFRichline{6.65}{91.26}{145.35}{(3) 设向量组 \(\BNAlist s\) 及 \(\BNBlist t\)．若任一 \(\BNBeta i(i=1,2,\cdots,t)\)
+ 均可由 \(\BNAlist s\) 线性表}
+\LTLine{0}{98.24}{示，则}
+\LTMath{73.53}{105.80}{r(\BNBlist t)\le r(\BNAlist s)\text{．}}
+
+\LTLine{6.65}{113.97}{\BTenQ{7}设向量组}
+\BFRichline{6.65}{121.48}{145.35}{\(\BNAlpha1=[1,-1,2,4]^{\mathrm T},\
+ \BNAlpha2=[0,3,1,2]^{\mathrm T},\ \BNAlpha3=[3,0,7,14]^{\mathrm T},\ \BNAlpha4=[1,-2,2,0]^{\mathrm T},\
+ \BNAlpha5=[2,1,5,10]^{\mathrm T}\)，}
+\LTLine{0}{129.02}{则该向量组的极大线性无关组是 \(\BEOptBlank\)．}
+\LTLine{6.65}{137.25}{(A) \(\BNAlpha1,\BNAlpha2,\BNAlpha3\)}
+\LTLine{43.33}{137.25}{(B) \(\BNAlpha1,\BNAlpha2,\BNAlpha4\)}
+\LTLine{80.07}{137.25}{(C) \(\BNAlpha1,\BNAlpha2,\BNAlpha5\)}
+\LTLine{116.74}{137.25}{(D) \(\BNAlpha2,\BNAlpha3,\BNAlpha5\)}
+\BFNoteLine{6.65}{144.42}{\bookanalysis\bookwordspace 将 \(\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4,\BNAlpha5\)
+ 拼成四行五列的矩阵，化成行阶梯形矩阵．}
+\LTLine{6.65}{151.02}{\BTenA{7}应选 (B)．}
+\BFRichline{6.65}{157.64}{145.35}{将向量组合并成矩阵 \(\BS A\)，并作初等行变换，化成行阶梯形矩阵．（本题化成了行最简阶梯形矩阵）}
+\LTLine{9.95}{173.18}{\(\BS A=[\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4,\BNAlpha5]=\)}
+\LTMath{62.35}{173.03}{\BFTightMat{bt10-a0}{4.38}{1\&0\&3\&1\&2\\-1\&3\&0\&-2\&1\\
+ 2\&1\&7\&2\&5\\4\&2\&14\&0\&10\\}{}}
+\LTMath{97.30}{173.25}{\to}
+\LTMath{112.36}{173.03}{\BFTightMat{bt10-a1}{4.38}{1\&0\&3\&1\&2\\0\&3\&3\&-1\&3\\
+ 0\&1\&1\&0\&1\\0\&2\&2\&-4\&2\\}{\BTenRRow{bt10-a1}{2}\BTenRRow{bt10-a1}{3}}}
+\LTPen{77.71}{163.82}{1倍\\加至}
+\LTPen{87.47}{166.01}{\((-2)\)倍\\加至}
+\LTPen{91.01}{176.18}{\((-4)\)倍\\加至}
+\LinBlueArrow(76.66,164.42)..controls(78.98,164.31)and(79.60,169.62)..(76.29,170.29);
+\LinBlueArrow(76.84,164.21)..controls(88.29,160.76)and(89.07,174.89)..(76.58,174.97);
+\LinBlueArrow(76.81,163.57)..controls(93.93,155.71)and(104.37,178.73)..(76.67,179.70);
+\LTPen{124.97}{171.92}{互换}
+\LinBlueArrow(123.84,171.28)..controls(124.96,172.36)and(124.96,174.11)..(123.84,175.15);
+
+\LTMath{14.70}{195.84}{\to}
+\LTMath{29.67}{195.74}{\BFTightMat{bt10-a2}{4.38}{1\&0\&3\&1\&2\\0\&1\&1\&0\&1\\
+ 0\&3\&3\&-1\&3\\0\&2\&2\&-4\&2\\}{}}
+\LTMath{58.24}{195.84}{\to}
+\LTMath{74.82}{195.74}{\BFTightMat{bt10-a3}{4.38}{1\&0\&3\&1\&2\\0\&1\&1\&0\&1\\
+ 0\&0\&0\&-1\&0\\0\&0\&0\&-4\&0\\}{\BTenStepTwo{bt10-a3}}}
+\LTPen{45.12}{193.70}{\((-3)\)倍\\加至}
+\LTPen{51.60}{199.88}{\((-2)\)倍\\加至}
+\LinBlueArrow(43.97,194.17)..controls(46.08,194.40)and(47.57,197.70)..(43.88,198.03);
+\LinBlueArrow(43.91,193.64)..controls(53.42,191.38)and(57.41,200.95)..(44.18,202.32);
+\LTPen{89.31}{189.96}{1倍\\加至}
+\LTPen{91.56}{198.53}{\((-4)\)倍\\加至}
+\LinBlueArrow(88.54,198.02)..controls(91.42,195.27)and(90.04,190.27)..(88.40,189.44);
+\LinBlueArrow(88.56,198.32)..controls(91.60,199.38)and(89.99,202.46)..(88.25,202.61);
+\LTPen{120.31}{184.03}{\BTenBackPen{independent-method}{求极大线性无关组的}\\[.40mm]
+ 步骤：\\[.40mm]\BFPointSmall{1}将列向量们组成矩阵\\[.40mm]
+ \(\BS A\)，作初等行变换，化\\[.40mm]
+ 为行阶梯形矩阵，并确\\[.40mm]
+ 定 \(r(\BS A)\)；\\[.40mm]
+ \BFPointSmall{2}按列找出一个秩为\\[.40mm]
+ \(r(\BS A)\) 的子矩阵，即为\\[.40mm]
+ 一个极大线性无关组．}
+
+\LTMath{14.70}{217.57}{\to}
+\LTMath{29.67}{217.41}{\BFTightMat{bt10-a4}{4.38}{1\&0\&3\&0\&2\\0\&1\&1\&0\&1\\
+ 0\&0\&0\&-1\&0\\0\&0\&0\&0\&0\\}{\BTenStepThree{bt10-a4}}}
+\LTMath{55.88}{217.57}{\to}
+\LTMath{70.38}{217.41}{\BFTightMat{bt10-a5}{4.38}{1\&0\&3\&0\&2\\0\&1\&1\&0\&1\\
+ 0\&0\&0\&1\&0\\0\&0\&0\&0\&0\\}{\BTenColOval{bt10-a5}{1}\BTenColOval{bt10-a5}{2}\BTenColOval{bt10-a5}{4}}}
+\LTPen{43.76}{219.02}{\(\leftarrow\!\times(-1)\)}
+\LTPen{91.11}{227.14}{只有三个向量有用，也就是极大无关组}
+\LinCanvasEnd

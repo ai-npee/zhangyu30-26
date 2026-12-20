@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \node[hlabel,anchor=west] (n) at(0,7.25){例：\BookHM{\BookHLN(1-\frac1{n+1})^n=\BookHE^{-1}}};
+ \node[hlabel,anchor=west] (x) at(0,-4.3){\BookHM{\lim_{x\to+\infty}(1-\frac1{x+1})^x=}};
+ \node[hlabel,draw=bookline,densely dotted,circle,inner sep=.30mm,anchor=west](e)at(x.east){\BookHM{\BookHE^{-1}}};
+ \draw[harr,double,double distance=.19mm] (5.1,.3)--(5.1,3.1);
+ \draw[harr]([xshift=1.4mm]e.east)to[out=55,in=-88]([xshift=-1.5mm,yshift=-.18mm]n.south east);
+ \draw[harr,overlay] (-11.2,-5.95)to[out=25,in=-136] (n.south west);
+\end{tikzpicture}

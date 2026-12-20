@@ -1,0 +1,42 @@
+% 选学主节三的第二页导图上半，牛顿插值第一情形与例1，证续628。
+\BookBFPage{627}{16.3}{.54}
+\BookNCentre{\BookBFArt{p627-mean-map-continued}}
+\BookBFG{4.40}
+\BookBFMinor{mean-newton}{牛顿插值辅助法}{牛顿插值辅助法}
+\BookBFG{3.05}
+\indent 理论依据：用多项式近似函数．\par
+\BookBFG{1.45}
+\BookBDPart{mean-newton-case-one}{(1) 第一种情形：给出三个点．}{(1) 第一种情形：给出三个点}
+\BookBFG{1.20}
+\indent 步骤：\par
+\BookBFG{.75}
+\BookBFDetail{mean-newton-line-1}{1}{用两点法写直线方程．}
+\BookBFG{2.2}
+\BookAASpread{.735}{%
+ \indent 设两点 \((x_1,y_1)\)，\((x_2,y_2)\)，\(x_1\ne x_2\)，则过此两点的直线方程为
+ \mbox{\BookBFM{\BookBFLine1=\BookBFSecant}}，即用 \(y\) 关于 \(x\) 的一次多项式近似函数 \(f(x)\)，是最粗糙的近似，如\BookBFMeanRef{001}所示．\par
+ \BookBFG{1.40}
+ \BookBFDetail{mean-newton-quadratic-1}{2}{增加 \(x\) 的二次项．}
+ \BookBFG{1.3}
+ \BookBFIntro{\hspace{\parindent}令}{\BookBFLine2=\BookBFSecant+b(x-x_1)(x-x_2)\text{，}}
+}{\BookBFMeanFig{001}{p627-newton1}}
+\BookBFG{1.5}
+\noindent 代入 \((x_3,y_3)\)，求出 \(b\)，即用 \(y\) 关于 \(x\) 的二次多项式近似函数 \(f(x)\)，如\BookBFMeanMention{001}所示．\par
+\BookBFG{2.35}
+\begin{bookBFexample}{001}
+设函数 \(f(x)\) 在 \([0,1]\) 上二阶可导，\(f(0)=f(1)=0\)，
+ \BookBFM{\min_{x\in[0,1]}\{f(x)\}=-1}，证明：存在 \(\xi\in(0,1)\)，使 \(f''(\xi)\geqslant8\)．\par
+\BookBFG{1.95}
+\begin{bookBFproof}{ex-optional-mean-001}
+由题意可知，\(f(0)=0,\ f(1)=0\)，又 \BookBFM{\min_{x\in[0,1]}\{f(x)\}=-1}，故存在 \(x_0\in(0,1)\)，使得 \(f(x_0)=-1\)．\par
+\BookBFG{1.6}
+\indent 由\BookBFJ{optional-mean-newton}{牛顿插值辅助法}，设 \(g(0)=g(1)=0,\ g(x_0)=-1\)，令\par
+\BookBFG{1.6}
+\BookBFD{g(x)=0+\frac{0-0}{1-0}(x-0)+b(x-0)(x-1)\text{，}}
+\BookBFG{1.6}
+\noindent 代入 \(g(x_0)=-1\)，即 \(g(x_0)=bx_0(x_0-1)=-1\)，则
+ \BookBFM{b=\frac1{x_0(1-x_0)}}，故 \BookBFM{g(x)=\frac1{x_0(1-x_0)}x(x-1)}．\par
+\BookBFG{1.85}
+\indent 令 \BookBFM{F(x)=f(x)-g(x)=f(x)-\frac1{x_0(1-x_0)}x(x-1)}，则\par
+\BookBFG{1.45}
+\BookBFD{F(0)=f(0)-0=0,\quad F(1)=f(1)-0=0,\quad F(x_0)=f(x_0)-(-1)=0\text{．}}

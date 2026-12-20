@@ -1,0 +1,112 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0762-0771}[2026/12/20 Series challenge routes and original examples, printed folios 762--771]
+\RequirePackage{foundationcalculus-body-0682-0691}
+\RequirePackage{foundationcalculus-body-0332-0341}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{arrows.meta,calc,positioning}
+% Only real existing targets; the predecessor may provide the same hook.
+\providecommand\BookBTMapLink[3]{\BookBGK{#1}\BookBGJ{#2}{#3}}
+\newcommand\BookBTRPage[3]{\BookBJPage{#1}{#2}{#3}}
+\newcommand\BookBTRPace[1]{\BookBAPace{#1}}
+\newcommand\BookBTMath[1]{\ensuremath{\displaystyle#1}}
+\newcommand\BookBTSeries[2]{\sum_{#1}^{\infty}#2}
+\newcommand\BookBTL{\lim_{n\to\infty}}
+\newcommand\BookBTE{\mathrm e}
+\newcommand\BookBTAbs[1]{\left\lvert#1\right\rvert}
+\newcommand\BookBTInd[1]{\par\indent#1\par}
+\newcommand\BookBTNo[1]{\par\noindent#1\par}
+\newcommand\BookBTLMath[3]{\par\noindent\makebox[0pt][l]{#1}\hspace*{#2}%
+ \BookBFMaxWidth{\dimexpr\linewidth-#2-.65mm\relax}{\(\displaystyle#3\)}\par}
+\newcommand\BookBTSlab[3]{\makebox[0pt][l]{#1}\hspace*{#2}%
+ \BookBFMaxWidth{\dimexpr\linewidth-\parindent-#2-8mm\relax}{\(\displaystyle#3\)}\par}
+\newcommand\BookBTProblemLine[1]{\BookBFMaxWidth{\dimexpr\linewidth-\parindent-21.0mm\relax}{#1}\par}
+\newcommand\BookBTArt[1]{\input{art/bt-#1.tex}}
+\newcommand\BookBTChartFull[1]{\par\nointerlineskip
+ \vbox to 0pt{\hbox to\linewidth{\hss\BookBTArt{#1}\hss}\vss}}
+\tikzset{bt junction/.style={draw=bookline!92!bookblue,line width=.61pt},
+ bt route title/.style={draw=bookline!59,dashed,rounded corners=1.9mm,line width=.62pt,fill=white,
+  font=\fontsize{9.9bp}{14.3bp}\selectfont,align=center,inner sep=1.25mm,inner xsep=2.05mm},
+ bt chart words/.style={inner sep=0pt,outer sep=0pt,anchor=north,align=left,
+  font=\fontsize{9.7bp}{15.0bp}\selectfont},
+ bt blue ink/.style={n-blue-note,text=bookline,font=\bookkai\fontsize{7.75bp}{9.3bp}\selectfont},
+ bt arrow/.style={draw=bookline,line width=.48pt,-{Stealth[length=1.40mm,width=.98mm]}}}
+\newcommand\BookBTSearchArrow[2]{%
+ \draw[bookblue!82!bookline,line width=.88pt,-{Stealth[length=3.18mm,width=2.56mm]}]
+ (6.0,.4)..controls(6.4,#1*.22)and(5.65,#1*.76)..(6.2,#1);
+ \foreach \x/\t in {0/检,1/索,2/思,3/路}
+  \node[font=\bookkai\fontsize{11.2bp}{12.2bp}\selectfont,inner sep=0pt,text=bookblue!82!bookline]
+   at(1.9,{#2+13.7*\x}){\t};}
+\newcommand\BookBTRoute[2]{\BookBTMapLink{bt-series-route-#1}{bt-series-index-#1}{#2}}
+\makeatletter
+\newcommand\BookBTRouteBody[3]{%
+ \BookBGK{bt-series-route-#1}%
+ \@ifundefined{r@bt-series-body-#1}{\BookBGJ{bt-series-index-#1}{#2\enspace#3}}%
+ {\BookBGJ{bt-series-index-#1}{#2}\enspace\BookBGJ{bt-series-body-#1}{#3}}}
+\makeatother
+
+\newcommand\BookBTBodyGo[2]{\BookBGJ{bt-series-body-#1}{#2}}
+\newcounter{bookbtseriesexample}[bookbdoptmajor]
+\newcounter{bookbtseriesfigure}[bookbdoptmajor]
+\newcounter{bookbtserieskind}[bookbdoptminor]
+\providecommand\theHbookbtseriesexample{}
+\renewcommand\theHbookbtseriesexample{\arabic{bookbdoptmajor}.\arabic{bookbtseriesexample}}
+\providecommand\theHbookbtseriesfigure{}
+\renewcommand\theHbookbtseriesfigure{\arabic{bookbdoptmajor}.\arabic{bookbtseriesfigure}}
+\providecommand\theHbookbtserieskind{}
+\renewcommand\theHbookbtserieskind{\arabic{bookbdoptmajor}.\arabic{bookbdoptminor}.\arabic{bookbtserieskind}}
+\makeatletter
+\newcommand\BookBTStage[3]{%
+ \par\refstepcounter{bookbdoptminor}\label{optional-series-#1}%
+ \bookmark[level=2,dest=\@currentHref]{#3}%
+ \indent\begin{tikzpicture}[baseline=(ws.base)]
+ \node[anchor=base west,fill=booknotefill,draw=bookline,line width=.65pt,rounded corners=3.1mm,
+    text=bookblue,font=\bookhei\fontsize{11.5bp}{14.6bp}\selectfont,inner xsep=1.75mm,inner ysep=1.45mm](ws)
+   {\BookBGJ{bt-series-index-#1}{（\chinese{bookbdoptminor}）#2}};
+ \end{tikzpicture}\par}
+\newcommand\BookBTKind[3]{\par\refstepcounter{bookbtserieskind}\label{bt-series-body-#1}%
+ \ifnum\value{bookbtserieskind}=\numexpr#1\relax\else
+  \PackageError{foundationcalculus-body-0762-0771}{Wrong true series class #1}{Use actual source categories in order.}\fi
+ \bookmark[level=3,dest=\@currentHref]{#3}%
+ \indent\ZYThreeNumberHeading{\BookBGJ{bt-series-route-#1}{\arabic{bookbtserieskind}}}{\BookBGJ{bt-series-route-#1}{#2}}\par}
+\newcommand\BookBTSub[3]{\par\BookBGK{bt-series-body-#1-#2}\bookmark[level=4,dest=\@currentHref]{#3}%
+  \indent\BookBGJ{bt-series-route-#1-#2}{(#2)\,#3}．\par}
+\NewDocumentEnvironment{bookBTseries}{m}{%
+ \par\refstepcounter{bookbtseriesexample}%
+ \ifnum\value{bookbtseriesexample}=\numexpr#1\relax\else
+  \PackageError{foundationcalculus-body-0762-0771}{Wrong optional series example #1}{A continued example must not be restarted.}%
+ \fi\label{ex-optional-series-#1}%
+ \bookmark[level=4,dest=\@currentHref]{例 \arabic{bookbtseriesexample}}%
+ \indent\BookBGJ{sol-ex-optional-series-#1}{\BookExampleBadge{\arabic{bookbtseriesexample}}}%
+ \nobreak\hspace{.53em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookBTsolution}{m s}{%
+ \par\BookBGK{sol-ex-optional-series-#1}%
+ \IfBooleanF{#2}{\indent\BookBGJ{ex-optional-series-#1}{\BookSolutionBadge}\hspace{.45em}}%
+ \ignorespaces}{\par}
+\newcommand\BookBTUseProofBadge[1]{\def\BookACProofMark{\BookBGJ{ex-optional-series-#1}{\BookProofBadge}\hspace{.48em}}}
+\newcommand\BookBTProofAnchor[1]{\BookBGK{sol-ex-optional-series-#1}\BookBGK{part-optional-series-proof-#1}}
+\newcommand\BookBTQPart[2]{\BookBGK{ex-optional-series-#1-#2}\BookBGJ{sol-ex-optional-series-#1-#2}{(#2)}}
+\newcommand\BookBTAPart[2]{\BookBGK{sol-ex-optional-series-#1-#2}\BookBGJ{ex-optional-series-#1-#2}{(#2)}}
+\newcommand\BookBTChoice[3]{%
+ \BookBGK{ex-optional-series-#1-choice-#2}%
+ \BookBGJ{sol-ex-optional-series-#1-choice}{(#2)}\enspace #3}
+\newcommand\BookBTChosen[2]{\BookBGK{sol-ex-optional-series-#1-choice}%
+ \BookACChoiceRef{ex-optional-series-#1}{#2}}
+\newcommand\BookBTChoices[5]{\par\indent
+ \makebox[.244\dimexpr\linewidth-\parindent\relax][l]{\BookBTChoice{#1}{A}{#2}}%
+ \makebox[.244\dimexpr\linewidth-\parindent\relax][l]{\BookBTChoice{#1}{B}{#3}}%
+ \makebox[.244\dimexpr\linewidth-\parindent\relax][l]{\BookBTChoice{#1}{C}{#4}}%
+ \makebox[.244\dimexpr\linewidth-\parindent\relax][l]{\BookBTChoice{#1}{D}{#5}}\par}
+\newcommand\BookBTFigureCall[2]{\BookBGK{fig-optional-series-#1-callout}\BookBGJ{fig-optional-series-#1}{#2}}
+\newcommand\BookBTFigure[2]{%
+ \refstepcounter{bookbtseriesfigure}\label{fig-optional-series-#1}%
+ \begin{tabular}{@{}c@{}}\BookBTArt{#2}\\[1.0mm]%
+ {\bookhei\fontsize{9.1bp}{11bp}\selectfont
+ \BookBGJ{fig-optional-series-#1-callout}{图\,\arabic{bookbtseriesfigure}}}\end{tabular}}
+\makeatother
+\newcommand\BookBTInkTo[4]{\BookNOverlay{%
+ \node[bt blue ink,anchor=west](#1-note)at([xshift=#2mm,yshift=#3mm]#1.south)
+  {#4};\draw[bt arrow]([yshift=-.45mm]#1.south)to[out=-28,in=178](#1-note.west);}}
+\newcommand\BookBTInkLeft[4]{\BookNOverlay{%
+ \node[bt blue ink,anchor=east](#1-note)at([xshift=#2mm,yshift=#3mm]#1.south)
+  {#4};\draw[bt arrow]([yshift=-.45mm]#1.south)to[out=-119,in=12](#1-note.east);}}
+\endinput

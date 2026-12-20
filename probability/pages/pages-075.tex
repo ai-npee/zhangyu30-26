@@ -1,0 +1,57 @@
+% True end of the two-vector independence definition from printed 74.
+\bookbody{9.56}{21.65}
+\noindent 则两个多维随机变量$(X_1,\ X_2,\ \cdots,\ X_n)$与$(Y_1,\ Y_2,\ \cdots,\ Y_m)$\bookwordanchor{twovectorsindeps}{相互独立}．
+\probAside{\booklinkaside{twovectorsindeps.south}{10.2mm}{-1.6mm}{-18}{理论上了解，不必验证}}
+\vspace{3.2mm}
+\bookconcept{l3icond}{相互独立的充要条件}\probresetsteps
+\par\probstep[l3indunivariate]$n$个随机变量$X_1,\ X_2,\ \cdots,\ X_n$\bookterm{相互独立}
+\par$\Longleftrightarrow$对任意的$n$个实数\probboxed{anyindxi}{x_i}$(i=1,\ 2,\ \cdots,\ n)$，$n$个事件
+ $\{X_1\leqslant x_1\},\ \{X_2\leqslant x_2\},\ \cdots,\ \{X_n\leqslant x_n\}$相互独立．
+\probAside{\booklinkaside{anyindxi.south}{-1.9mm}{-5.1mm}{-17}{具有任意性，$x_i\in(-\infty,+\infty)$}}
+\vspace{6.2mm}\probresetcues
+\par\probheadstars{3}\probstep[l3inddisc]\probcue[l3inddisctwo]设$(X,\ Y)$为\bookwordanchor{discretebivshort}{二维离散型随机变量}，则
+\probAside{\probLeftAside{discretebivshort.south west}{-10.2mm}{-4.35mm}{-16}{虽然简单，但经常考}}
+\probDisplay{X\text{与}Y\text{相互独立}\Longleftrightarrow\text{联合分布律等于边缘分布相乘},}
+\vspace{3mm}
+\par\noindent 即
+\probDisplay{P\{X=x_i,\ Y=y_j\}=\bookwordanchor{inddiscpairprod}{$P\{X=x_i\}\cdot P\{Y=y_j\}$}(i,\ j=1,\ 2,\ \cdots)\text{．}}
+\probAside{\booklinkaside{inddiscpairprod.north}{8.5mm}{8.6mm}{18}
+ {\shortstack[l]{也可在\hyperref[twomails]{例3.1}中问(3) $X_1,X_2$是否独立？\\由于$p_{00}\ne p_{0\cdot}p_{\cdot0}$，故$X_1$与$X_2$不独立．}}
+ \booklinkaside{inddiscpairprod.north east}{26.7mm}{.75mm}{18}
+ {\shortstack[l]{验证的方法很多，\\找一个就行}}}
+\vspace{3.75mm}
+\par\probcue[l3inddiscn]$n$个\bookwordanchor{indndiscr}{离散型随机变量}$X_1,\ X_2,\ \cdots,\ X_n$相互独立
+\probAside{\booklinkaside{indndiscr.north}{6.85mm}{5.65mm}{21}{实际考题一般只考二维}}
+\par$\Longleftrightarrow$对任意的$x_i\in D_i=\{X_i\text{的一切可能值}\}(i=1,\ 2,\ \cdots,\ n)$，有
+\probDisplay{P\{X_1=x_1,\ \cdots,\ X_n=x_n\}=\prod_{i=1}^n P\{X_i=x_i\}\text{．}}
+\vspace{4.85mm}\probresetcues
+\par\probheadstars{3}\probstep[l3indcont]\probcue[l3indconttwo]设$(X,\ Y)$为二维连续型随机变量，则
+\probDisplay{X\text{与}Y\bookwordanchor{indcontshort}{相互独立}\Longleftrightarrow\text{概率密度等于边缘概率密度相乘},}
+\probAside{\booklinkaside{indcontshort.south}{16.4mm}{-4.8mm}{-18}{几乎必考}}
+\par\noindent 即
+\probDisplay{f(x,\ y)=f_X(x)\cdot f_Y(y)\text{．}}
+\par\probcue[l3indcontn]设$(X_1,\ X_2,\ \cdots,\ X_n)$为$n$维连续型随机变量，则
+\probDisplay{X_1,\ X_2,\ \cdots,\ X_n\text{相互独立}\Longleftrightarrow\text{概率密度等于边缘概率密度相乘},}
+\par\noindent 即
+\probDisplay{f(x_1,\ x_2,\ \cdots,\ x_n)=f_1(x_1)\cdot f_2(x_2)\cdots f_n(x_n),}
+\par\noindent 其中$f_i(x_i)$为$X_i$的边缘概率密度．
+\vspace{3.55mm}
+\bookconcept{l3iproperties}{相互独立的性质}\probresetsteps
+\par\probstep[l3indsubset]设\bookwordmark{indwholegroup}{$X_1,\ X_2,\ \cdots,\ X_n$}相互独立，则其中
+ \bookwordmark{indsubgroup}{任意$k(2\leqslant k\leqslant n)$个随机变量也相互独立}．
+\probAside{\booklinkaside{indsubgroup.north west}{-5.8mm}{6.20mm}{27}
+ {类似线性代数中的向量组，整体向量组线性无关，则部分向量组线性无关}
+ \tikz[remember picture,overlay]{
+  \draw[annotblue,line width=.43pt,-{Straight Barb[length=.9mm]}](indwholegroup.south)to[out=-73,in=170]++(1.1mm,-4.60mm)node[right]{\bookannotation{整体}};
+  \draw[annotblue,line width=.43pt,-{Straight Barb[length=.9mm]}](indsubgroup.south)to[out=-73,in=170]++(1.1mm,-4.60mm)node[right]{\bookannotation{部分}};}}
+\vspace{5.1mm}\probresetcues
+\par\probstep[l3indcollapse]\probcue[l3indcollapsedisc]设$(X,\ Y)$为二维离散型随机变量，$X$与$Y$独立，则条件分布等于边缘分布：
+\probDisplay{\bookwordanchor{indedgemassx}{$P\{X=x_i\mid Y=y_j\}$}=P\{X=x_i\}(\bookwordmark{indedgemasspos}{$P\{Y=y_j\}>0$}),}
+\probAside{\booklinkaside{indedgemasspos.north}{18.9mm}{3.35mm}{19}
+ {\hyperref[pcondlaw]{类似$P(B\mid A)=P(B),\ P(A)>0$}}
+ \booklinkaside{indedgemasspos.south}{8.45mm}{-3.8mm}{-17}{前提}
+ \probLeftAside{indedgemassx.south west}{-6.9mm}{-3.25mm}{16}{$Y$的取值不影响$X$的概率}
+ \probAt{134.5mm}{238.25mm}{\shortstack[l]{\hyperref[pcondlaw]{第1讲事件概率中推导的}\\基本性质}}
+ \tikz[remember picture,overlay]{\draw[annotblue,line width=.43pt,-{Straight Barb[length=.85mm]}]
+ ([xshift=151.0mm,yshift=-237.4mm]current page.north west)to[out=69,in=-94]([xshift=151.8mm,yshift=-234.9mm]current page.north west);}}
+% Printed 76 gives the symmetric Y conditional probability and the continuous version.

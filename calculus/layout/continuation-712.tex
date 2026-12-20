@@ -1,0 +1,14 @@
+\makeatletter
+\let\BOSeamEcSnapshot\CJKecglue
+\edef\BOSeamRestore{%
+ \noexpand\fontsize{\f@size pt}{\the\baselineskip}\noexpand\selectfont
+ \parindent=\the\parindent\relax
+ \parskip=\the\parskip\relax
+ \abovedisplayskip=\the\abovedisplayskip\relax
+ \belowdisplayskip=\the\belowdisplayskip\relax
+ \smallskipamount=\the\smallskipamount\relax
+ \thinmuskip=\the\thinmuskip\relax
+ \medmuskip=\the\medmuskip\relax
+ \thickmuskip=\the\thickmuskip\relax
+ \noexpand\xeCJKsetup{CJKecglue=\noexpand\BOSeamEcSnapshot}}
+\makeatother

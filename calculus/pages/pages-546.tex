@@ -1,0 +1,46 @@
+% 球面Jacobi矩阵后续；例18.5题、分析、三步矢量示意及同解，末“则”。
+\BookAXPage{546}{17.70}{.52}
+\BookAXD{\begin{aligned}
+ &=\BookAXI{\Omega_{r\theta\varphi}}{f(\BookAXSphere)\left|\BookAXMtx r{\theta}{\varphi}\right|
+   \BookAXd r\BookAXd\varphi\BookAXd\theta}\\[1.35mm]
+ &=\BookAXI{\Omega_{r\theta\varphi}}{f(\BookAXSphere)\cdot
+ \left|\begin{vmatrix}
+ \sin\varphi\cos\theta&-r\sin\varphi\sin\theta&r\cos\varphi\cos\theta\\
+ \sin\varphi\sin\theta&r\sin\varphi\cos\theta&r\cos\varphi\sin\theta\\
+ \cos\varphi&0&-r\sin\varphi
+ \end{vmatrix}\right|\BookAXd r\BookAXd\varphi\BookAXd\theta}\\[1.25mm]
+ &=\BookAXI{\Omega_{r\theta\varphi}}{f(\BookAXSphere)r^2\sin\varphi\BookAXd r\BookAXd\varphi\BookAXd\theta}\text{．}
+\end{aligned}}
+\BookAXG{1.45}
+\indent 这就是直角坐标系到球面坐标系的换元过程．\par
+\BookAXG{1.9}
+\begin{bookexample}{ex-l18-005}
+设 \(\Omega=\{(x,y,z)\mid\BookNUnder{ax546-ell}{\(x^2+4y^2+z^2\leqslant1\)}\}\)，则
+ \(\displaystyle I=\BookAXI{\Omega}{(1-x^2-4y^2-z^2)\BookAXd x\BookAXd y\BookAXd z}=\)\BookWBlank．
+\BookNOverlay{\node[at text,anchor=north west]at([xshift=-1.2mm,yshift=-1.5mm]ax546-ell.south west)
+ {\(\displaystyle x^2+\frac{y^2}{\tfrac14}+z^2\leqslant1\)为椭球体};}
+\BookAXG{7.2}
+\begin{booknanalysis}
+令 \(\begin{cases}x=x_1,\\2y=y_1,\\z=z_1,\end{cases}\)则
+ \(\displaystyle\BookAXI{x^2+4y^2+z^2\leqslant1}{(1-x^2-4y^2-z^2)\BookAXd x\BookAXd y\BookAXd z}\)
+ \BookHBreak
+ \(\displaystyle=\BookAXI{x_1^2+y_1^2+z_1^2\leqslant1}{(1-x_1^2-y_1^2-z_1^2)\BookAXd x_1\cdot\tfrac12\BookAXd y_1\BookAXd z_1}\)．\par
+\BookAXG{1.9}
+\BookNCentre{\BookAAPin{diagram-l18-ellipsoid-transformation}\BookAXArt{p546-ellipsoid}}\par
+\end{booknanalysis}
+\begin{booksolution}
+应填 \(\dfrac{4\pi}{15}\)．\par
+\BookAXG{1.25}
+\indent 令\par
+\BookAXD{\begin{cases}
+ x=r\sin\varphi\cos\theta,\\
+ y=\dfrac12r\sin\varphi\sin\theta,\\
+ z=r\cos\varphi,
+ \end{cases}}
+\BookAXG{1.1}
+\noindent 于是\par
+\BookAAPin{formula-l18-ellipsoid-jacobian}
+\BookAXD{J=\BookAXJac{r,\theta,\varphi}=\BookAXMtx r{\theta}{\varphi}
+ =-\frac12r^2\sin\varphi\text{，}}
+\BookAXG{.5}
+\noindent 则

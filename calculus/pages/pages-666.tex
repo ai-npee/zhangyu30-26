@@ -1,0 +1,60 @@
+% 先接上一叶解15；真正起解16–20。
+\BookBJPage{666}{17.4}{2.77}
+ \BookBJCarry[38.6mm]{=-\frac13\ln\BookBJAbs{1-x}+\frac16\BookBJFVar{(x^2+x+1)}{x^2+x+1}
+ -\frac12\BookBJFVar{\left(x+\frac12\right)}{\left(x+\frac12\right)^2+\left(\frac{\sqrt3}{2}\right)^2}}
+ \BookBJGap{4.03}
+ \BookBJCarry[38.6mm]{=\frac16\ln\frac{1+x+x^2}{(1-x)^2}
+ -\frac12\times\frac2{\sqrt3}\arctan\frac{x+\frac12}{\frac{\sqrt3}2}+C}
+ \BookBJGap{4.03}
+ \BookBJCarry[38.6mm]{=\frac16\ln\frac{1+x+x^2}{(1-x)^2}
+ -\frac1{\sqrt3}\arctan\frac{2x+1}{\sqrt3}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.73}
+\begin{bookBJIntegralAnswer}{016}
+ \BookBJLead{\BookBJInt{\frac{x}{1+x^4}}=\frac12\BookBJFVar{(x^2)}{1+(x^2)^2}
+ =\frac12\arctan x^2+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.13}
+\begin{bookBJIntegralAnswer}{017}
+ \BookBJLead{\BookBJInt{\frac{x}{1-x^4}}=\BookBJInt{\frac{x}{(1+x^2)(1-x^2)}}
+ =\frac12\BookBJInt{\frac{x}{1+x^2}}+\frac12\BookBJInt{\frac{x}{1-x^2}}}
+ \BookBJGap{4.13}
+ \BookBJCarry[36.2mm]{=\frac12\times\frac12\BookBJFVar{(1+x^2)}{1+x^2}
+ +\frac12\times\left(-\frac12\right)\BookBJFVar{(1-x^2)}{1-x^2}}
+ \BookBJGap{4.13}
+ \BookBJCarry[36.2mm]{=\frac14\ln(1+x^2)-\frac14\ln\BookBJAbs{1-x^2}+C
+ =\frac14\ln\BookBJAbs{\frac{1+x^2}{1-x^2}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.13}
+\begin{bookBJIntegralAnswer}{018}
+ \BookBJLead{\BookBJDen{\BookBJcPlus}=\frac1c\BookBJFVar{\left(\frac xc\right)}{1+\left(\frac xc\right)^2}
+ =\frac1c\arctan\frac xc+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.13}
+\begin{bookBJIntegralAnswer}{019}
+ \BookBJLead{\BookBJDen{(\BookBJcPlus)^2}
+ =-\frac12\BookBJVar{\frac1x}{\left(\frac1{\BookBJcPlus}\right)}
+ =-\frac1{2x(\BookBJcPlus)}-\frac12\BookBJDen{x^2(\BookBJcPlus)}}
+ \BookBJGap{4.03}
+ \BookBJCarry[38mm]{=-\frac1{2x(\BookBJcPlus)}-\frac1{2c^2}\BookBJInt{\left(\frac1{x^2}-\frac1{\BookBJcPlus}\right)}}
+ \BookBJGap{4.03}
+ \BookBJCarry[38mm]{=-\frac1{2x(\BookBJcPlus)}-\frac1{2c^2}\left(-\frac1x-\frac1c\arctan\frac xc\right)+C}
+ \BookBJGap{4.03}
+ \BookBJCarry[38mm]{=\frac1{2c^3}\left(\frac{cx}{\BookBJcPlus}+\arctan\frac xc\right)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.33}
+\begin{bookBJIntegralAnswer}{020}
+ \BookBJLead{\BookBJDen{(\BookBJcPlus)^3}
+ =-\frac14\BookBJVar{\frac1x}{\left[\frac1{(\BookBJcPlus)^2}\right]}
+ =-\frac1{4x(\BookBJcPlus)^2}-\frac14\BookBJDen{x^2(\BookBJcPlus)^2}}
+ \BookBJGap{3.93}
+ \BookBJCarry[38.2mm]{=-\frac1{4x(\BookBJcPlus)^2}
+ -\frac14\BookBJInt{\left[\frac1{c^4x^2}-\frac1{c^4(\BookBJcPlus)}
+ -\frac1{c^2(\BookBJcPlus)^2}\right]}}
+ \BookBJGap{3.93}
+ \BookBJCarry[38.2mm]{=-\frac1{4x(\BookBJcPlus)^2}+\frac1{4c^4x}
+ +\frac1{4c^5}\arctan\frac xc+\frac1{8c^5}\left(\frac{cx}{\BookBJcPlus}+\arctan\frac xc\right)+C}
+ \BookBJGap{3.93}
+ \BookBJCarry[38.2mm]{=\frac1{8c^5}\left(\frac{cx}{\BookBJcPlus}+3\arctan\frac xc\right)
+ -\frac1{4x(\BookBJcPlus)^2}+\frac1{4c^4x}+C\text{．}}
+\end{bookBJIntegralAnswer}

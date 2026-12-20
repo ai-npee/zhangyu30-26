@@ -1,0 +1,51 @@
+% 原印98。源式「泰勒公式」的第二导数排 x，与97页底式不同，照原书保留。
+\BookDPageAnchor{098}%
+\vspace*{-2.9mm}
+\begingroup\fontsize{10.08bp}{15.2bp}\selectfont\setlength{\parskip}{.45mm}
+我们要泰勒公式，也要洛必达法则，但泰勒公式是远远优于洛必达法则的．不仅是因为泰勒公式用多项式逼近可导函数的方法意义深刻，还因为其计算的简洁性．\par\vspace{2.6mm}
+\begin{booknote}[top=2.1mm,bottom=2.1mm]
+从数学命题的角度对以上公式进行处理，可得到一组“差函数”的等价无穷小代换式，如 \mbox{$x-\sin x=\dfrac16x^3+o(x^3)$}，则 $x-\sin x\sim\dfrac16x^3(x\to0)$，同理有\BookDMark{d98gannotation}
+\par\vspace{11.15mm}
+\BookBodyMath{\arcsin x-x\sim\dfrac16x^3(x\to0)\text{，}\ \tan x-x\sim\dfrac13x^3(x\to0)\text{，}\
+ x-\arctan x\sim\dfrac{x^3}{3}(x\to0)}
+\par\vspace{6.7mm}\noindent 等，并可将这些公式广义化，如第一个公式广义化为：$\BookDDog-\sin\BookDDog\sim\dfrac16(\BookDDog)^3(\BookDDog\to0)$，其余类似．
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=west,inner sep=0pt] (d98gexam) at([xshift=6.4mm,yshift=.9mm]d98gannotation){\BookSmallHand{考研：}};
+ \node[anchor=west,draw=bookline,line width=.19mm,inner sep=.33mm] (d98gbox) at(d98gexam.east){\BookSmallHand{$g(x)$}};
+ \node[anchor=west,inner sep=0pt] at(d98gbox.east){\BookSmallHand{$\to0$，$g(x)-\sin[g(x)]\sim\dfrac16g^3(x)$}};
+ \node[anchor=north,inner sep=.2mm] (d98gmsg) at([yshift=-4.6mm]d98gbox.south) {\BookSmallHand{超实数}};
+ \draw[bookbluedir] (d98gbox.south)--(d98gmsg.north);
+\end{tikzpicture}%
+\end{booknote}
+\BookDMethodItem{lim-l01-infinitesimal-arithmetic}{无穷小的运算．}
+设 $m$，$n$ 为正整数，则
+\BookDCircleStart
+\par\indent\BookDCircle $o(x^m)\pm o(x^n)=o(x^l)$，$l=\min\{m,n\}$（加减法时低阶“吸收”高阶）；
+\par\indent 如：\BookDBlueUnderline{d98runs}{$o(x^2)$}$-o(x^3)=o(x^2)$，对于无穷小来说，次数越小越大．对于无穷大来说，次数越大越大
+\par\vspace{.35mm}\indent\BookDCircle $o(x^m)\cdot o(x^n)=o(x^{m+n})$，$x^m\cdot o(x^n)=o(x^{m+n})$（乘法时阶数“累加”）；
+\par\indent\BookDCircle $o(x^m)=o(kx^m)=$\BookDBlueUnderline{d98opin}{$k\cdot o(x^m)$}，$k\ne0$且为常数（非零常数相乘不影响阶数）．
+\par\vspace{1.4mm}
+\noindent\hspace*{2em}\BookDMark{d98notemark}\BookSmallHand{$o(x^2)=2o(x^2)$记号运算不是符号运算，$o(x^2)-o(x^2)=o(x^2)$}\par
+\noindent\hspace*{2em}\BookSmallHand{这种题在数学三卷子中考过．}\par
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=north west,inner sep=.15mm] at([yshift=-.38mm]d98runs.south west){\BookSmallHand{它说了算}};
+ \draw[bookbluedir] (d98opin.south)--([yshift=1.4mm,xshift=34mm]d98notemark);
+\end{tikzpicture}\par\vspace{3.7mm}
+\begin{booknote}[top=1.45mm,bottom=1.45mm]
+在后面泰勒公式的应用中，会对上述高阶无穷小的运算提出要求，请考生学会正确书写．
+\end{booknote}
+\vspace{3.9mm}
+\BookDMethodItem{lim-l01-taylor-orders}{泰勒公式应用时的展开原则．}
+有了展开原则，就可以有强大的能力解决计算问题了．
+\par\vspace{1.75mm}\indent 泰勒公式：\hfill
+ $\displaystyle f(x)=f(0)+f'(0)x+\dfrac{f''(x)}{2!}x^2+\cdots+
+ \dfrac{f^{(n)}(0)}{n!}x^n+o(x^n)$．\hfill\hfill\mbox{}
+\par\vspace{2.35mm}
+再深刻一点讲，以后会遇到无数个可导函数可以由统一的式子表达时，需要对这个表达式进行研究，它就会成为无穷多个向量，在三维空间中可以由向量 $\symbfit{i},\symbfit{j},\symbfit{k}$ 表示，线性代数中称其为三维空间的一个基，它可以表示三维空间中的任何一个向量，即三维空间中的任何一个点．
+\par\vspace{1.0mm}\begingroup\parshape=2 0pt \dimexpr\linewidth-18mm\relax 0pt \linewidth
+\indent\BookDMark{d98axismark}再如：一维点可以比大小，但平面点（空间点）是不能比大小的，所以后面遇到多元函数会用偏导数退化为一维来研究．
+\tikz[remember picture,overlay]{\node[anchor=west,inner sep=0pt] at([xshift=127.3mm,yshift=3.0mm]d98axismark){\input{assets/limits-92-101/p098-basis}};}\par\endgroup
+\par\vspace{6.05mm}
+\BookBodyMath{\{x^0,\ x^1,\ x^2,\ \ldots,\ x^n,\ \ldots\}\text{，}}
+\noindent 幂函数是所有可导函数的一个基，体现“统一差”．
+\par 有句话是有道理的，微积分学得好坏，将决定未来走得有多远，光看一个公式，很多人看法层次是远远不同的，很多东西需要慢慢去体会．\par\endgroup

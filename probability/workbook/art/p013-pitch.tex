@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1mm,y=1mm,draw=pressblue,text=annotblue,
+ every node/.style={font=\bookbrush\fontsize{8.1bp}{10.4bp}\selectfont,inner sep=.3mm}]
+ \draw[line width=.58pt](0,0)rectangle(26.75,15.35);
+ \foreach \x/\y in {7.7/12.1,9.1/7.1,11.55/3.7,15.4/8.55,17.2/10.1,17.3/7.15}
+  {\fill[annotblue](\x,\y)circle[radius=.25mm];}
+ \draw[line width=.55pt](21.85,10.5)rectangle(23.52,12.8);
+ \draw[line width=.46pt](22.65,11.6)to[out=42,in=184](29.2,14.45)node[anchor=west]{$\mathrm dS$};
+ \node[above right,inner sep=.3mm]at(0,16.3){$9{:}00$};
+\end{tikzpicture}

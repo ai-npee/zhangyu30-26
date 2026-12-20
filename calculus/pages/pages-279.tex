@@ -1,0 +1,77 @@
+% 原印279：继续公式⑦–⑩，开二/①凑微分法。注2当页排①②，余项续280。
+\BookVPage{279}{18.0}{.0}{17.4}
+\BookVTightLine{\BookWFormulaMark{007}\BookHM{\begin{cases}
+ \BookWIn{\dfrac1{\sqrt{x^2+a^2}}}x=\ln(x+\sqrt{x^2+a^2})+C\text{（常见 }a=1\text{）}\text{，}\\[1.05mm]
+ \BookWIn{\dfrac1{\sqrt{x^2-a^2}}}x=\ln\left|x+\sqrt{x^2-a^2}\right|+C\ (|x|>|a|)\text{．}
+ \end{cases}}}
+\BookHGap{3.15}
+\BookVTightLine{\BookWFormulaMark{008}\BookNMark{w279-logs}{\BookHM{
+ \BookWIn{\dfrac1{x^2-a^2}}x=\dfrac1{2a}\ln\left|\dfrac{x-a}{x+a}\right|+C
+ \left(\BookWIn{\dfrac1{a^2-x^2}}x=\dfrac1{2a}\ln\left|\dfrac{x+a}{x-a}\right|+C\right)\text{．}}}}
+\BookNAttachedText{w279-logs}{w279-logs-note}{east}{-12.75}{-2.85}{north west}{%
+ \BookHCyan{\BookHM{\begin{aligned}
+ \BookWIn{\dfrac1{a^2-x^2}}x&=-\BookWIn{\dfrac1{x^2-a^2}}x=-\dfrac1{2a}\ln\left|\dfrac{x-a}{x+a}\right|+C\\[-.35mm]
+ &=\dfrac1{2a}\ln\left|\dfrac{x+a}{x-a}\right|+C\text{．}
+ \end{aligned}}}}
+\BookNOverlay{\draw[harr]([xshift=-16.1mm]w279-logs.south east)to[out=-13,in=176]([yshift=-2.2mm]w279-logs-note.north west);}
+\BookHGap{5.60}
+\BookVTightLine{\BookWFormulaMark{009}\BookHM{\BookWIn{\sqrt{a^2-x^2}}x
+ =\dfrac{a^2}{2}\arcsin\dfrac xa+\dfrac x2\sqrt{a^2-x^2}+C\ (a>|x|\ge0)\text{．}}}
+\BookHGap{3.90}
+\BookVTightLine{\BookWFormulaMark{010}\BookNMark{w279-square}{\BookHM{\BookWIn{\sin^2x}x
+ =\dfrac x2-\dfrac{\sin2x}{4}+C\left(\sin^2x=\dfrac{1-\cos2x}2\right)\text{；}}}}
+\BookNAttachedText{w279-square}{w279-square-note}{east}{6.2}{.15}{west}{\BookHCyan{记住2次方即可，3次方不用再记}}
+\BookNOverlay{\draw[harr](w279-square.east)--(w279-square-note.west);}
+\BookHGap{4.65}
+\BookNMathLeft{10.7}{\BookWIn{\cos^2x}x
+ =\dfrac x2+\dfrac{\sin2x}{4}+C\left(\cos^2x=\dfrac{1+\cos2x}2\right)\text{；}}
+\BookHGap{3.40}
+\BookNMathLeft{10.7}{\BookWIn{\tan^2x}x=\tan x-x+C\left(\tan^2x=\sec^2x-1\right)\text{；}}
+\BookHGap{3.60}
+\BookNMathLeft{10.7}{\BookWIn{\cot^2x}x=-\cot x-x+C\left(\cot^2x=\csc^2x-1\right)\text{．}}
+\BookHGap{8.6}
+\BookQMajor{不定积分的积分法}{section-l09-indef-methods}{map-l09-indef-methods}
+\BookHGap{8.65}
+\BookQMinor{凑微分法}{minor-l09-differential}{map-l09-differential}
+\BookHGap{3.55}
+\BookNLeft{6.8}{\BookNMark{w279-subst}{\BookHM{\BookWIn{f[g(x)]g'(x)}x
+ =\int f[g(x)]\,\BookWD[g(x)]
+ =\BookWIn{f(u)}u\text{．}}}}
+\BookNAttachedText{w279-subst}{w279-choice-u}{north}{12.3}{4.1}{south}{\BookHCyan{令 $g(x)=u$}}
+\BookNAttachedText{w279-subst}{w279-done}{east}{7.9}{0}{west}{\BookHCyan{若可以代入基本积分公式，则结束}}
+\BookNOverlay{\draw[harr]([xshift=-32.5mm]w279-subst.north east)to[bend left=20]([xshift=-8.3mm]w279-subst.north east);
+ \draw[harr]([xshift=.9mm]w279-subst.east)--(w279-done.west);}
+\BookHGap{3.1}
+\BookQResetNotes
+\begin{bookqnumberednote}{note-l09-differential-method}
+\BookVNoteSpace{17.40}{.85}
+当被积函数比较复杂时，拿出一部分放到 \(\BookWD\) 后面去，若能凑成 \BookHM{\BookWIn{f(u)}u} 的形式，则凑微分成功．比如，\par
+\BookHGap{3.55}
+\BookNMathCentre{\BookWIn{\dfrac{\ln^5x}x}x=\BookWIn{\BookVMathMark{w279-lnx}{\ln^5x\cdot\dfrac1x}}x
+ =\BookVMathMark{w279-subs}{\int\ln^5x\,\BookWD(\ln x)}
+ =\dfrac{\ln^6x}6+C\text{．}}
+\BookNAttachedText{w279-subs}{w279-see-five}{east}{17.0}{3.4}{west}{\BookHCyan{即注2的\BookNRef{formula-l09-differential-005}{\BookCirc{5}}}}
+\BookNOverlay{\draw[harr](w279-subs.north)to[bend left=16](w279-see-five.west);}
+\BookHGap{3.20}
+\BookNLeft{48.0}{\BookNMark{w279-dtext}{\BookHCyan{\BookHM{\int\ln^5x\cdot(\ln x)'\,\BookWD x}}}}
+\BookNLeft{48.0}{\BookNMark{w279-f-prime}{\BookHCyan{$f[g(x)]$}}\qquad\BookNMark{w279-f-prime2}{\BookHCyan{$g'(x)$}}}
+\BookNOverlay{\draw[harr](w279-lnx.south)to[out=-86,in=90](w279-dtext.north);
+ \draw[harr]([xshift=-6.1mm]w279-dtext.south)to[out=-83,in=90](w279-f-prime.north);
+ \draw[harr]([xshift=1.2mm]w279-dtext.south)to[out=-83,in=90](w279-f-prime2.north);}
+\BookHGap{2.90}
+\end{bookqnumberednote}
+\BookHGap{2.4}
+\begin{bookqnumberednote}{note-l09-differential-formulas}
+\BookVNoteSpace{17.2}{.74}
+\BookNMark{w279-title-note}{常用的凑微分公式}：\par
+\BookWFNote{w279-title-note}{14.85}{2.65}{west}{north}{放入 \(\BookWD\) 后面要熟练}
+\BookICircStart
+\BookHGap{3.10}
+\BookVTightLine{\BookWFormulasNoteMark{001}由于 \BookHM{x\,\BookWD x=\dfrac12\BookWD(x^2)}，故 \BookHM{\BookWIn{xf(x^2)}x
+ =\dfrac12\int f(x^2)\,\BookWD(x^2)=\dfrac12\BookWIn{f(u)}u\text{．}}}
+\BookHGap{3.55}
+\BookVTightLine{\BookWFormulasNoteMark{002}由于 \BookHM{\sqrt x\,\BookWD x=\dfrac23\BookWD(x^{\frac32})}，故
+ \BookHM{\BookWIn{\sqrt x f(x^{\frac32})}x
+ =\dfrac23\int f(x^{\frac32})\,\BookWD(x^{\frac32})=\dfrac23\BookWIn{f(u)}u\text{．}}}
+\BookHGap{1.00}
+% 注2与圈号不闭，280起③。

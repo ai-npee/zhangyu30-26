@@ -1,0 +1,78 @@
+% Eve proof followed by true Examples 7 and 8; no premature solution to 8.
+\bookbody{9.47}{16.9}\vspace*{-1.5mm}
+\par\noindent\hspace*{2.3mm}\rlap{\probBSevStu}\par
+\vspace*{-5.5mm}
+\probBSevConcept[elect-eve-proof]{elective-eve}{夏娃公式}
+\vspace{.9mm}
+\probDisplay{DX=E[D(X\mid Y)]+D[E(X\mid Y)].}
+\probBFifteenArt{24mm}{31.8mm}{\input{pages/figures/b17-p175-memory.tex}}
+\probAside{\probAt{79mm}{43.1mm}{亚当公式：全期望，\(Y\)取各种情况条件下的期望，然后加权平均得出的\\
+ 全期望\(EX\)．\\
+ 夏娃公式：全方差，\(Y\)取各种情况条件下的方差，把所有的方差做了加权平\\
+ 均，而方差本身是非线性运算，故要加各种情况期望间的波动．}}
+\vspace{16.0mm}
+\begin{booknote}[height=23.7mm,before skip=1.85mm,after skip=2.85mm,top=1.35mm,bottom=1.15mm]
+\bookbody{9.42}{15.25}
+\probBNineTextLink{elect-eve-proof}{elective-eve}{\bookterm{证}}\quad
+ \(\displaystyle E[D(X\mid Y)]
+   =\mbox{\probBSevTxt{bseveproofa}{$E[E(X^2\mid Y)]$}}-E\{[E(X\mid Y)]^2\}
+   =E(X^2)-E\{[E(X\mid Y)]^2\}\)，
+ \hfill\probBNineTextLink{elect-eve-proof-one}{elect-eve-proof-add}{\bookcircled{1}}
+\vspace{1.58mm}
+\probBSevRow{\hspace{24mm}\(\displaystyle D[E(X\mid Y)]=E\{[E(X\mid Y)]^2\}
+ -\mbox{\probBSevTxt{bseveproofb}{$\{E[E(X\mid Y)]\}^2$}}=E\{[E(X\mid Y)]^2\}-(EX)^2\)，
+ \hfill\probBNineTextLink{elect-eve-proof-two}{elect-eve-proof-add}{\bookcircled{2}}}
+\vspace{1.05mm}
+\par\noindent \probBSevAnchor{elect-eve-proof-add}\hyperref[elect-eve-proof-one]{\bookcircled{1}}+
+ \hyperref[elect-eve-proof-two]{\bookcircled{2}}得证．
+\end{booknote}
+\probAside{\probBSevAbsWave{65.9}{88.2}{63.8}\probBSevAbsWave{95.2}{118.2}{70.85}%
+ \probAt{118mm}{74.2mm}{\hyperref[elective-adam]{亚当公式}}%
+ \probBSevIto{114}{70.8}{117.6}{75.0}{-12}%
+ \probAt{95.3mm}{64.65mm}{\hyperref[elective-adam]{亚当公式}}%
+ \probBSevIto{88.1}{63.65}{94.8}{65.85}{-8}%
+ \probBSevIto{106.5}{66.0}{115.25}{63.75}{16}}
+\begin{bookexample}\probnewex{elective-example-seven}
+设随机变量\(X\)在区间\((0,1)\)上服从均匀分布，当\(X\)取到\(x(0<x<1)\)时，随机变量\(Y\)等可能地在\((x,1)\)上取值，则
+ \probBNineTextLink{electex7-q}{electex7-a}{\(E(|X-Y|)=\probblankwide{13.7mm}\)}．
+\vspace{1.3mm}
+\begin{booksolution}
+\probBNineTextLink{electex7-a}{electex7-q}{应填\(\dfrac14\)}．
+\vspace{5.1mm}
+\par 由于\(\displaystyle E(Y\mid X=x)=\frac{x+1}2\)，因此有\(\displaystyle E(Y\mid X)=\frac{X+1}2\)．所以
+\vspace{1.55mm}
+\probDisplay{\mbox{\probBSevTxt{bsevex7adam}{$EY=E[E(Y\mid X)]$}}
+ =E\left(\frac{X+1}2\right)=\frac12EX+\frac12=\frac34,}
+\probAside{\probBSevWave{bsevex7adam}%
+ \booklinkaside{bsevex7adam.south}{-.5mm}{-1.7mm}{12}{\hyperref[elective-adam]{亚当公式}}}
+\vspace{2.7mm}
+\par\noindent 因此
+\vspace{3.95mm}
+\probDisplay{E(|X-Y|)=E(Y-X)=EY-EX=\frac34-\frac12=\frac14.}
+\end{booksolution}
+\begin{booknote}[height=76.1mm,before skip=2.30mm,after skip=3.48mm,top=1.6mm,bottom=1.65mm]
+\bookbody{9.42}{15.4}
+此题的\probBSevTxt{bsevex7usual}{一般方法}为：\(X\sim f_X(x)=\displaystyle\begin{cases}1,&0<x<1,\\0,&\text{其他}.\end{cases}\)
+ 随机变量\(Y\)在\(X=x\)的条件下，在\((x,1)\)上服从均匀分布，所以\(Y\)的条件概率密度为
+\probDisplay{f_{Y\mid X}(y\mid x)=\begin{cases}\dfrac1{1-x},&0<x<y<1,\\[.25mm]0,&\text{其他},\end{cases}}
+\vspace{.5mm}
+\probEqPrefix{故}{f(x,y)=f_X(x)f_{Y\mid X}(y\mid x)=\begin{cases}
+ \dfrac1{1-x},&0<x<y<1,\\[.25mm]0,&\text{其他},\end{cases}}
+\vspace{.35mm}
+\probEqPrefix{因此有}{\begin{aligned}[t]
+ E(|X-Y|)&=\int_{-\infty}^{+\infty}\!\int_{-\infty}^{+\infty}|x-y|f(x,y)\,\mathrm dx\mathrm dy\\[-.18mm]
+ &=\iint_{x<y}(y-x)f(x,y)\,\mathrm dx\mathrm dy\\[-.18mm]
+ &=\int_0^1\mathrm dx\int_x^1\frac{y-x}{1-x}\mathrm dy
+    =\int_0^1\frac{\mathrm dx}{1-x}\int_x^1(y-x)\mathrm dy\\[-.18mm]
+ &=\int_0^1\frac{1-x}2\mathrm dx=\frac14.
+ \end{aligned}}
+\end{booknote}
+\probAside{\probBSevAbsWave{46.8}{62.6}{158.8}%
+ \probAt{47mm}{159.4mm}{常规方法}}
+\end{bookexample}
+\begin{bookexample}\probnewex{elective-example-eight}
+设\(X\sim N(0,1)\)，在\(X=x\)的条件下，\probBSevTxt{bsevex8cond}{\(Y\)服从\(N(x,1)\)}，则
+ \probBNineTextLink{electex8-q}{electex8-a}{\(\rho_{XY}=\probblankwide{16.2mm}\)}．
+\probAside{\probBSevWave{bsevex8cond}%
+ \booklinkaside{bsevex8cond.south}{3.0mm}{-3.6mm}{24}{\(E(Y\mid X=x)=x,\ D(Y\mid X=x)=1\)}}
+\end{bookexample}

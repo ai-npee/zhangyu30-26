@@ -1,0 +1,46 @@
+% Printed 124, physical 132. Example 4.10; the final clause of Example 4.11 continues on 125.
+\LinCanvasBegin{226}
+\BFRichline{6.65}{4.38}{145.35}{\BTwelveQ{10}已知 \(\BS A=[\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4]\)，其中
+ \(\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4\) 是4维列向量，且 \(\BNAlpha1=2\BNAlpha2+\BNAlpha3,r(\BS A)=3\)．}
+\LTLine{0}{12.56}{若 \(\BS\beta=\BNAlpha1+2\BNAlpha2+3\BNAlpha3+4\BNAlpha4\)，则线性方程组
+ \(\BTwelveAx=\BS\beta\) 的通解是\BEBlank．}
+\BFNoteLine{6.65}{20.54}{\bookanalysis\bookwordspace 属于抽象型方程组求解，考查向量间的表示关系和非齐次方程组解的结构．}
+\LTLine{6.65}{28.09}{\BTwelveA{10}应填 \(k\BThirteenRn{1,-2,-1,0}+\BThirteenRn{1,2,3,4}\)，其中 \(k\) 是任意常数．}
+\BFRichline{6.65}{36.55}{145.35}{因 \(\BNAlpha1-2\BNAlpha2-\BNAlpha3=\BNAlpha1-2\BNAlpha2-\BNAlpha3+0\BNAlpha4=\BNZeroVec\)，
+ 故 \(\BThirteenXi=\BThirteenRn{1,-2,-1,0}\) 是对应齐次线性方程组的非零解，又}
+\BFRichline{0}{44.67}{151.99}{\(\BThirteenEta=\BThirteenRn{1,2,3,4}\) 是 \(\BTwelveAx=\BS\beta\) 的特解，
+ \(r(\BS A)=3\)，故线性方程组 \(\BTwelveAx=\BS\beta\) 的通解为 \(k\BThirteenXi+\BThirteenEta\)，其中 \(k\) 是任意常数．}
+\BThirteenNoteBox{0}{51.96}{152.00}{120.17}
+\BFNoteLine{7.97}{57.09}{\booknoteicon\bookwordspace 线性方程组系数矩阵列向量和解的关系．}
+\BFNoteLine{8.14}{64.09}{(1) 齐次线性方程组}
+\LTMath{74.91}{71.33}{\BNAlpha1 x_1+\BNAlpha2 x_2+\cdots+\BNAlpha n x_n=\BNZeroVec}
+\BFNoteLine{2.44}{79.66}{的解是使 \(\BNAlist n\) 的线性组合为零向量时的线性组合的系数．}
+\BFNoteLine{8.14}{86.61}{(2) 非齐次线性方程组}
+\LTMath{74.91}{94.21}{\BNAlpha1 x_1+\BNAlpha2 x_2+\cdots+\BNAlpha n x_n=\BS\beta}
+\BFNoteLine{2.44}{101.88}{的解是 \(\BS\beta\) 由 \(\BNAlist n\) 线性表示时的表示系数．}
+\BFNoteLimit{8.14}{109.37}{141.58}{\BTwelveStarSeq{5}简而言之，“方程组的解就是描述列向量组中各向量之间数量关系的系数．”这个观}
+\BFNoteLine{2.44}{115.47}{点对于解题很有用处．}
+\LTLine{6.65}{127.31}{\BTwelveQ{11}已知线性方程组}
+\LTMath{73.75}{135.76}{\BNAlpha1 x_1+\BNAlpha2 x_2+\BNAlpha3 x_3+\BNAlpha4 x_4=\BNAlpha5}
+\LTLine{0}{143.85}{有通解 \LinUnderline{\(\BThirteenRn{2,0,0,1}+\BTwelveInkBox{\(k\BThirteenRn{1,-1,2,0}\)}\)}，
+ 则下列说法正确的是 \(\BEOptBlank\)．}
+\BThirteenMathInk{92.45}{150.77}{1=s=4-r([\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4])
+ \Rightarrow r([\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4])=3}
+\LinBlueArrow(41.99,147.12)..controls(44.79,149.34)and(50.16,150.67)..(54.04,150.32);
+\BEChoiceRow{158.31}{(A) \(\BNAlpha5\) 可由 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性表示}
+ {(B) \(\BNAlpha4\) 不能由 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性表示}
+\BEChoiceRow{166.45}{(C) \(\BNAlpha5\) 不能由 \(\BNAlpha2,\BNAlpha3,\BNAlpha4\) 线性表示}
+ {(D) \(\BNAlpha4\) 不能由 \(\BNAlpha1,\BNAlpha2,\BNAlpha5\) 线性表示}
+\LTLine{6.65}{174.44}{\BTwelveA{11}应选 (B)．}
+\LTLine{6.65}{180.51}{由题设条件知}
+\LTMath{73.73}{187.86}{\BNAlpha5=(k+2)\BNAlpha1-k\BNAlpha2+2k\BNAlpha3+\BNAlpha4\text{．}}
+\LTLine{6.65}{195.99}{\(\BNAlpha5\) 的表示式中必定有 \(\BNAlpha4\)，故 \(\BNAlpha5\) 不可由
+ \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性表示，排除 (A)；}
+\LTLine{6.65}{203.64}{\(\BNAlpha5\) 可由 \(\BNAlpha2,\BNAlpha3,\BNAlpha4\) 线性表示，取 \(k=-2\)，
+ 即有 \(\BNAlpha5=2\BNAlpha2-4\BNAlpha3+\BNAlpha4\)，排除 (C)；}
+\LTLine{6.65}{211.12}{\(\BNAlpha4\) 可由 \(\BNAlpha1,\BNAlpha2,\BNAlpha5\) 线性表示，取 \(k=0\)，
+ 即有 \(\BNAlpha4=\BNAlpha5-2\BNAlpha1+0\BNAlpha2\)，排除 (D)．}
+\LTLine{6.65}{218.54}{由排除法，应选 (B)．}
+\BFRichline{6.65}{225.87}{145.35}{对于 (B)，由题设条件知 \(r([\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4])=3\)．若
+ \(\BNAlpha4\) 可由 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性表示，因 \(\BNAlpha1-\BNAlpha2+2\BNAlpha3=\BNZeroVec\)，}
+\LinCanvasEnd

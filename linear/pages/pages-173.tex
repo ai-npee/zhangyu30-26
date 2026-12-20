@@ -1,0 +1,40 @@
+% Printed 173, physical 181. 5.13's finished Q, then actual 5.14 and 5.15 answer opening.
+\LinCanvasBegin{226}
+\LTMath{73.77}{16.70}{\BS Q=\BSeventeenEtriple=
+ \LinMat{\dfrac{2\sqrt5}{5}&\dfrac{2\sqrt5}{15}&\dfrac13\\[1.72mm]
+ -\dfrac{\sqrt5}{5}&\dfrac{4\sqrt5}{15}&\dfrac23\\[1.72mm]
+ 0&\dfrac{\sqrt5}{3}&-\dfrac23}\text{，}}
+\LTLine{0}{40.00}{则 \(\displaystyle \BS Q^{-1}\BS A\BS Q=\BSixteenDiagThree{2}{2}{-7}\)．}
+\BFRichline{6.65}{53.54}{145.35}{\BEighteenTailAnswer{14}\BNTerm{分析}\quad 因 \(\BS A\) 是实对称矩阵，故 \(\BS A\) 一定相似于对角矩阵，
+ 且不同的特征值对应的特征向量相互}
+\BFRichline{0}{61.17}{151.99}{正交，故由此可求出 \(\lambda_3=-1\) 对应的特征向量（和\BEighteenExFiveFifteen 不同，
+ 在\BEighteenExFiveFifteen 中，\(\BS A\) 不是实对称矩阵，求 \(\BS A\)}
+\LTLine{0}{68.63}{时，\(\BS A\) 的3个特征向量必须全部给出）．}
+\LTLine{6.65}{76.25}{\BSeventeenAnswerRole 设 \(\lambda_3=-1\) 对应的特征向量为
+ \(\BElevenXi3=\BSeventeenTri{x_1}{x_2}{x_3}\)，则由 \(\BS A\) 是实对称矩阵，有}
+\LTMath{73.77}{87.48}{\BElevenSystem{(\BElevenXi1,\BElevenXi3)=x_1+x_2+x_3=0,\\
+ (\BElevenXi2,\BElevenXi3)=2x_1+2x_2+x_3=0,}}
+\LTLine{0}{98.97}{取 \(\BElevenXi3=\BSeventeenTri{-1}{1}{0}\)，从而得可逆矩阵 \(\BS P=\BSeventeenXtriple\)，使得}
+\LTMath{73.50}{106.62}{\BS P^{-1}\BS A\BS P=\BSixteenLambda\text{，}}
+\LTLine{0}{119.99}{则有}
+\LTMathFit{74.11}{120.08}{128.6}{\BS A=\BS P\BSixteenLambda\BS P^{-1}
+ =\BEighteenP\BSixteenDiagThree{1}{1}{-1}\BEighteenP^{-1}}
+\LTMathFit{80.07}{139.42}{131.41}{=\frac12\BEighteenP\BSixteenDiagThree{1}{1}{-1}\LinMat{-1&-1&4\\1&1&-2\\-1&1&0}
+ =\LinMat{0&1&0\\1&0&0\\0&0&1}\text{．}}
+\BThirteenNoteBox{0}{151.19}{152.00}{167.13}
+\BFNoteLimit{8.54}{156.08}{140.88}{\booknoteicon\bookwordspace 若将 \(\BElevenXi1,\BElevenXi2,\BElevenXi3\) 标准正交化，
+ 还可求得正交矩阵 \(\BS Q\)，使得 \(\BS A=\BS Q\BSixteenLambda\BS Q^{-1}=\BS Q\BSixteenLambda\BS Q^{\mathrm T}\)，用转置来替}
+\BFNoteLine{2.47}{163.55}{代求逆运算，结果当然是一样的．}
+\BFRichline{6.65}{176.60}{145.35}{\BEighteenTailAnswer{15}\BSeventeenAnswerRole \(\BS A\) 是分块对角矩阵，记
+ \(\displaystyle\BS A=\BFifteenBlock{\BS B}{\BS C}\)，其中
+ \(\displaystyle\BS B=\LinMat{1&-2\\-1&0},\ \BS C=\LinMat{2&1\\0&2}\)，则}
+\LTMath{75.26}{189.55}{\BS A^n=\BFifteenBlock{\BS B}{\BS C}^{n}=\BFifteenBlock{\BS B^n}{\BS C^n}\text{．}}
+\BFRichline{6.65}{203.38}{145.35}{对于 \(\displaystyle\BS B=\LinMat{1&-2\\-1&0}\)，由
+ \(\displaystyle|\lambda\BFourteenEW-\BS B|=\LinDet{\lambda-1&2\\1&\lambda}
+ =(\lambda+1)(\lambda-2)=0\)，得对应的特征值为 \(\lambda_1=-1,\lambda_2=2\)．}
+\BFRichline{6.65}{214.39}{145.35}{当 \(\lambda_1=-1\) 时，由 \((\lambda_1\BFourteenEW-\BS B)\BS x=\BNZeroVec\)，得
+ \(\BElevenXi1=[1,1]^{\mathrm T}\)；当 \(\lambda_2=2\) 时，由 \((\lambda_2\BFourteenEW-\BS B)\BS x=\BNZeroVec\)，得
+ \(\BElevenXi2=[-2,1]^{\mathrm T}\)．}
+\LTLine{6.65}{225.05}{于是有 \(\displaystyle\BS P^{-1}\BS B\BS P=\LinMat{-1&0\\0&2}\)，其中
+ \(\displaystyle\BS P=\LinMat{1&-2\\1&1},\ \BS P^{-1}=\frac13\LinMat{1&2\\-1&1}\)，故}
+\LinCanvasEnd

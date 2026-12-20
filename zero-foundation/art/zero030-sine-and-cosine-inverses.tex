@@ -1,0 +1,22 @@
+\begin{tikzpicture}[zeroCplot,x=7mm,y=6.6mm]
+  \begin{scope}
+    \ZeroCAxes{-1.94}{2.24}{-2.17}{2.63}
+    \node[below right=-.44mm] at (0,0) {$O$};
+    \ZeroCTickX{-1}{$-1$}\ZeroCTickX{1}{$1$}
+    \ZeroCTickY{1.571}{$\dfrac\pi2$}\ZeroCTickY{-1.571}{$-\dfrac\pi2$}
+    \draw[zeroCcurve,variable=\z,domain=-1.5708:1.5708,samples=90,smooth] plot({sin(deg(\z))},\z);
+    \node[right=-.15mm] at (.74,.80) {$y=\arcsin x$};
+    \node at (0,-2.45) {\ZeroCSubCaption{011}{a}};
+  \end{scope}
+  \begin{scope}[xshift=34.2mm,yshift=-9.5mm]
+    \ZeroCAxes{-1.86}{2.26}{-.47}{4.11}
+    \node[below left=-.43mm] at (0,0) {$O$};
+    \ZeroCTickX{-1}{$-1$}\ZeroCTickX{1}{$1$}
+    \draw[zeroCtick] ([xshift=-.45mm]0,1.571)--([xshift=.45mm]0,1.571);
+    \node[anchor=north east,inner sep=0pt] at ([xshift=-1mm,yshift=-.60mm]0,1.571) {$\dfrac\pi2$};
+    \ZeroCTickY{3.142}{$\pi$}
+    \draw[zeroCcurve,variable=\z,domain=0:3.1416,samples=90,smooth] plot({cos(deg(\z))},\z);
+    \node[right=-.23mm] at (.68,1.15) {$y=\arccos x$};
+    \node at (0,-1.01) {\ZeroCSubCaption{011}{b}};
+  \end{scope}
+\end{tikzpicture}

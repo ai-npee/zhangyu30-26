@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \draw[harr](-4.35,0)--(32,0)node[hlabel,below left]{$n$};
+ \draw[harr](0,-4.85)--(0,20.0)node[hlabel,left]{$x_n$};
+ \node[hlabel,below left]at(0,0){$O$};
+ \foreach \x/\y in {1/8.5,2/13.85,3/5.15}{
+  \draw[hguide](0,\y)--(\x*8.15,\y)--(\x*8.15,0);
+  \node[hlabel,left]at(0,\y){$x_{\x}$};
+  \node[hlabel,below]at(\x*8.15,0){$\x$};
+  \fill[bookteal](\x*8.15,\y)circle(.57mm);}
+ \node[hlabel,anchor=west]at(25.15,5.15){$\cdots$};
+\end{tikzpicture}

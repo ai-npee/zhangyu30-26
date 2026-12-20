@@ -1,0 +1,78 @@
+% 原印478：同一小节②、两个注例、(2)缺项/函数项级数、同一注1跨479。
+\BookAQPage{478}{17.25}{3.7}{18.30}
+\indent 区间 \((-R,R)\) 为幂级数 \BookAQM{\BookAQS[0]{a_nx^n}} 的收敛区间，单独考查幂级数在 \(x=\pm R\)
+ 处的敛散性就可以确定其收敛域为 \((-R,R)\) 或 \([-R,R)\) 或 \((-R,R]\) 或 \([-R,R]\)．\par
+\BookAQG{2.35}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=3.1mm,bottom=2.45mm]
+\BookAQCyan{18.35}\BookAQKey{note-l16-extreme-radii}\BookAQMark{aq478-ex-title}{\textbf{注例1}}\quad 求幂级数\par
+\BookAQG{3.05}
+\BookAQD{1+x+\dfrac1{2!}x^2+\cdots+\dfrac1{n!}x^n+\cdots}
+\BookAQG{1.65}
+\noindent 的收敛域．\par
+\BookAQG{.9}
+\indent\textbf{解}\quad 因为\par
+\BookAQG{1.85}
+\BookAQD{\rho=\BookAQL\left|\dfrac{a_{n+1}}{a_n}\right|
+ =\BookAQL\dfrac{\dfrac1{(n+1)!}}{\dfrac1{n!}}=\BookAQL\dfrac1{n+1}=0\text{，}}
+\BookAQG{2.7}
+\noindent\BookAQUnder{aq478-everywhere}{所以收敛半径 \(R=+\infty\)，从而收敛域是 \((-\infty,+\infty)\)．}\par
+\BookNOverlay{\node[aq text,anchor=north] at([yshift=-1.05mm]aq478-everywhere.south)
+ {这种很好，处处收敛，非常有用};}
+\BookAQG{5.8}
+\indent\BookAQKey{note-l16-extreme-radii-002}\textbf{注例2}\quad 求幂级数 \BookAQM{\BookAQS[0]{n!x^n}} 的收敛半径（规定 \(0!=1\)）．\par
+\BookAQG{1.65}
+\indent\textbf{解}\quad 因为\par
+\BookAQG{1.65}
+\BookAQD{\rho=\BookAQL\left|\dfrac{a_{n+1}}{a_n}\right|
+  =\BookAQL\dfrac{(n+1)!}{n!}=+\infty\text{，}}
+\BookAQG{2.0}
+\noindent 所以收敛半径 \BookAQMark{aq478-origin}{\(R=0\)}，即级数仅在点 \(x=0\) 处收敛．\par
+\BookAQArrow{aq478-origin.north}{-.05}{6.1}{south}{90}{-90}{这种很少碰到}
+\BookNOverlay{%
+ \coordinate (aq478-group-top) at ([xshift=-60.1mm]current page.east |- aq478-ex-title.north);
+ \coordinate (aq478-group-bot) at (aq478-group-top|-aq478-origin.south);
+ \draw[aq blue]([xshift=-.56mm]aq478-group-top)--(aq478-group-top)--(aq478-group-bot)--([xshift=-.56mm]aq478-group-bot);
+ \node[aq text,anchor=west]at($(aq478-group-top)!.50!(aq478-group-bot)+(1.36mm,0)$){两种极端情况};}
+\end{booknote}
+\BookAQG{3.05}
+\indent\BookAQKey{part-l16-power-domain-general}(2) 对于\BookAQMark{aq478-gap}{缺项幂级数或}%
+ \BookNRect{aq478-general}{一般函数项级数 \BookAQM{\sum u_n(x)}．}\par
+\BookNOverlay{\draw[aq blue]([yshift=-.52mm]aq478-gap.south west |- aq478-general.south)
+ --([yshift=-.52mm]aq478-general.south east);}
+\BookAQArrow{aq478-general.north east}{8.6}{.56}{west}{27}{169}{包含非幂级数}
+\BookAQArrow{aq478-general.south east}{-9.7}{-2.95}{west}{-137}{178}{%
+ \BookAQRef{part-l16-ratio}{达朗贝尔判别法}与\BookAQRef{part-l16-root}{柯西判别法}派上用场}
+\BookAQG{3.35}
+\indent\BookAQKey{part-l16-power-domain-abs}\BookCirc{1}\BookAQUnder{aq478-absolute}{加绝对值，即写成 \BookAQM{\sum\lvert u_n(x)\rvert}．}\par
+\BookAQG{1.38}
+\noindent\hspace*{9.45mm}\BookAQBlueBlock{109}{一定是正项级数．\\
+ 适用正项级数的判别法中，达朗贝尔判别法、柯西判别法最好用\\[-.05mm]
+ \hspace*{30mm}（比值判别法）\hspace{4.0mm}（根值判别法）}\par
+\BookAQG{1.35}
+\indent\BookAQKey{part-l16-power-domain-test}\BookCirc{2}用正项级数的\BookAQRef{part-l16-ratio}{比值}
+ （或\BookAQRef{part-l16-root}{根值}）判别法．\par
+\BookAQG{2.25}
+\indent 令 \BookAQUnder{aq478-method}{\BookAQM{\BookAQL\dfrac{\lvert u_{n+1}(x)\rvert}{\lvert u_n(x)\rvert}
+  \left(\text{或 }\BookAQL\sqrt[n]{\lvert u_n(x)\rvert}\right)<1}}，求出收敛区间 \((a,b)\)．\par
+\BookNOverlay{\node[aq text,anchor=north]at([yshift=-.93mm]aq478-method.south){“釜底抽薪”的方法};}
+\BookAQG{3.6}
+\indent\BookAQKey{part-l16-power-domain-endpoints}\BookCirc{3}单独讨论 \(x=a,\ x=b\) 时
+ \BookAQM{\sum u_n(x)} 的敛散性，从而确定\BookAQMark{aq478-scope}{收敛域}．\par
+\BookAQArrow{aq478-scope.north}{8.25}{4.6}{west}{67}{167}{所有级数都可用这个方法}
+\BookAQG{2.5}
+\begin{bookAOcontinuednote}{note-l16-power-domain-comparison}{1}
+\BookAQCyan{17.55}\BookAQM{\sum a_nx^n\text{，}\BookAQL\left|\dfrac{a_{n+1}x^{n+1}}{a_nx^n}\right|=\lvert x\rvert}
+ \BookAQBox{aq478-rho}{\BookAQL\left|\dfrac{a_{n+1}}{a_n}\right|}
+ \BookAQM{{}<1}，即 \BookAQM{\lvert x\rvert\cdot\rho<1\Rightarrow\lvert x\rvert<{}}
+ \BookAQBox{aq478-ratio}{\dfrac1\rho}\BookAQBlue{\(=R\)}\par
+\BookAQArrow{aq478-rho.north east}{3.10}{1.15}{west}{49}{191}{\(=\rho\)}
+\BookAQG{.9}
+\indent\BookAQMark{aq478-prose}{实际上，有了(2)的方法之后，(1)的方法是可以不}\par
+\noindent 用的．因为(1)的方法包含在(2)的方法里，无论哪种方法，都别忘了讨论两个端点处的敛散性．\par
+\BookNOverlay{\node[inner sep=0pt,anchor=west]at([xshift=1.8mm,yshift=-.35mm]aq478-prose.east){%
+ \begin{tikzpicture}[x=1mm,y=1mm]
+  \path[use as bounding box](0,-4)rectangle(61,2.0);
+  \draw[aq arrow](0,0)--(61.2,0);
+  \foreach \x/\t in {12/{-R},29.0/0,46.0/R}{\draw[aq blue](\x,0)--++(0,1.48); \node[aq text,below=.46mm]at(\x,0){\(\t\)};}
+ \end{tikzpicture}};}
+% 此注1只在原印479才关。

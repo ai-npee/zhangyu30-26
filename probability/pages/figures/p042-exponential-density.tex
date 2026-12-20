@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=1mm,y=.75mm,line width=.54pt,>=Latex,every node/.style={font=\fontsize{8.3bp}{9.3bp}\selectfont,inner sep=.38mm}]
+ \useasboundingbox(0,-3.45)rectangle(47.2,24.6);
+ \draw[->](0,0)--(46.8,0)node[below]{$x$};
+ \draw[->](4.4,-3.5)--(4.4,23.75)node[right]{$f(x)$};
+ \node at(2.69,-1.64){$O$};
+ \node at(2.55,20.22){$\lambda$};
+ \draw plot[domain=0:22.1,samples=42,variable=\s]({4.4+\s},{21.4*exp(-\s/17.5)});
+\end{tikzpicture}

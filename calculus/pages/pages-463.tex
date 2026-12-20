@@ -1,0 +1,48 @@
+% 接例16.11解。根值判别法、例16.12解跨页。
+\BookAPPage{463}{18.0}{.75}
+\BookAPD{\BookAPLim\frac{u_{n+1}}{u_n}=\BookAPLim\frac{a^{n+1}\cdot(n+1)!}{(n+1)^{n+1}}\cdot\frac{n^n}{a^n\cdot n!}
+ =\BookAPLim a\left(\frac{n}{n+1}\right)^n
+ =\BookAPLim\frac{a}{\left(1+\frac1n\right)^n}=\frac{a}{\BookYE}\text{，}}
+\BookAPGap{1.4}
+\noindent 这里 \(\rho=\dfrac a{\BookYE}\)，显然当 \(0<\dfrac a{\BookYE}<1\)，即 \(0<a<\BookYE\) 时，原级数收敛；
+当 \(\dfrac a{\BookYE}>1\)，即 \(a>\BookYE\) 时，原级数发散；当 \(a=\BookYE\) 时，\par
+\BookAPGap{2.25}
+\noindent 由于当 \(n\to\infty\) 时，\(\left(1+\dfrac1n\right)^n\) 单调增加且趋向于 \(\BookYE\)，故存在 \(N>0\)，当 \(n>N\) 时，
+\(\displaystyle\frac{u_{n+1}}{u_n}=\frac{\BookYE}{\left(1+\frac1n\right)^n}>1\Rightarrow u_{n+1}>u_n\)，\par
+\BookAPGap{1.75}
+\noindent \(\{u_n\}\) 单调增加，从而知 \(\BookAPM{\BookAPLim u_n}\ne0\)，由\BookAPJ{property-l16-necessary}{级数收敛的必要条件}，知原级数发散．\par
+\BookAPGap{.85}
+\indent 综上所述，当 \(0<a<\BookYE\) 时，原级数收敛；当 \(a\geqslant\BookYE\) 时，原级数发散．选 \BookNChoiceRef{ex-l16-011}{A}．\par
+\end{booksolution}
+\end{bookexample}
+\BookAPPace{18.0}
+\BookAPGap{5.75}
+\BookAPCase{5}{root}{根值判别法（也叫柯西判别法）．}
+\BookAPPortrait{ap-ch16-root}{130}{4.8}{cauchy}
+\BookAPGap{2.3}
+\indent 给出一正项级数 \(\BookAPM{\BookAPS{u_n}}\)，如果 \(\BookAPM{\BookAPLim\sqrt[n]{u_n}=\rho}\)，那么\par
+\BookAPGap{4.35}
+\indent\BookAAPin{part-l16-root-convergent}\BookCirc{1}若 \(\rho<1\)，则
+ \(\BookAPM{\BookAPS{u_n}}\) \BookNMark{ap463-root-proof}{收敛；}\par
+\BookAPPoint{ap463-root-proof}{9.2}{4.1}{north west}{north west}{65}{证明：存在 \(N>0\)，当 \(n>N\) 时，\(\sqrt[n]{u_n}<\dfrac{\rho+1}2=k\)．
+ \(0<k<1\Rightarrow0<u_n<k^n\to0(n\to\infty\text{时})\)，故 \(\rho<1\) 时，\(\BookAPM{\BookAPS{u_n}}\) 收敛．}
+\BookAPGap{4.7}
+\indent\BookAAPin{part-l16-root-divergent}\BookCirc{2}若 \(\rho>1\)，则 \(\BookAPM{\BookAPS{u_n}}\) 发散．\par
+\begin{booknote}[before skip=4.4mm,after skip=4.4mm,top=2.8mm,bottom=3.1mm]
+\BookAAPin{note-l16-root-fail}\BookVNoteSpace{20.3}{0.8}
+(1) 同样要指出，若 \(\rho=1\)，根值判别法也会失效．如 \(\BookAPM{\BookAPS{\tfrac1n}}\) 发散，有
+\(\BookAPM{\BookAPLim\sqrt[n]{\dfrac1n}=\rho=1}\)；\(\BookAPM{\BookAPS{\tfrac1{n^2}}}\) 收敛，也有
+\(\BookAPM{\BookAPLim\sqrt[n]{\dfrac1{n^2}}=\rho=1}\)．\par
+\BookAPGap{1.7}
+\indent (2) \(\sqrt[n]{u_n}\geqslant1(n=1,2,\ldots)\)，则 \(\lim u_n\) 不等于0，不必取极限，就可推知 \(\BookAPM{\BookAPS{u_n}}\) 发散．
+\end{booknote}
+\begin{bookexample}{ex-l16-012}
+级数 \(\displaystyle\BookAPS{\left[\BookYE^{\frac{\sin^2\alpha n}{n^2}}+\left(\cos\frac1{\sqrt n}\right)^{n^2}-1\right]}\)（\BookNOpenAnswer）．
+\BookNFour{ex-l16-012}{收敛}{发散}{敛散性与 \(\alpha\) 有关}{无法判断}
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l16-012}{A}．\par
+\BookAPGap{.6}
+\indent 对级数 \(I_1=\BookAPM{\BookAPS{\left(\BookYE^{\frac{\sin^2\alpha n}{n^2}}-1\right)}}\)，当 \(n\to\infty\) 时，
+\(\dfrac{\sin^2\alpha n}{n^2}\to0^+\)，可判断其为正项级数．当 \(n\to\infty\) 时，\par
+\noindent \(\BookYE^{\frac{\sin^2\alpha n}{n^2}}-1\) 等价于 \(\dfrac{\sin^2\alpha n}{n^2}\)，而 \(\dfrac{\sin^2\alpha n}{n^2}\)
+ 满足 \(0<\dfrac{\sin^2\alpha n}{n^2}<\dfrac1{n^2}\)，且 \(\BookAPM{\BookAPS{\dfrac1{n^2}}}\) 收敛，从而 \(I_1\) 收敛．\par

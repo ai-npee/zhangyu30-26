@@ -1,0 +1,37 @@
+% Source page: pages-012.
+\ZeroPage{12}{25.3}{-3.8}
+\ZeroInd{\ZeroPart{3}重要结论与方法．}
+\ZeroInd{\ZeroCirc{1}\(\sqrt{a^2}=|a|\)．}
+\ZeroGap{.95}
+\ZeroBLeadDisplay{如}{\sqrt{(x-1)^2}-x=|x-1|-x=\begin{cases}-1,&x>1,\\1-2x,&x\le1;\end{cases}}
+\ZeroBLeadDisplay{再如}{\sqrt[8]{x^{12}}=\sqrt[8]{|x|^{12}}=\sqrt{|x|^3}=
+ \begin{cases}x\sqrt{x},&x>0,\\-x\cdot\sqrt{-x},&x\le0.\end{cases}}
+\ZeroInd{\ZeroMark{zeroRationalization}\ZeroCirc{2}有理化．}
+\ZeroInd{由于\((\sqrt a+\sqrt b)(\sqrt a-\sqrt b)=a-b\)，故若\(a\ne b\)，则有}
+\ZeroInd{\(\displaystyle\frac{f(x)}{\sqrt a+\sqrt b}=\frac{f(x)(\sqrt a-\sqrt b)}{a-b}\)，称为分母有理化；}
+\ZeroInd{\(\displaystyle\frac{\sqrt a+\sqrt b}{f(x)}=\frac{a-b}{f(x)(\sqrt a-\sqrt b)}\)，称为分子有理化．}
+\ZeroInd{同理，由于\(\bigl(\sqrt[3]a\pm\sqrt[3]b\bigr)\bigl(\sqrt[3]{a^2}\mp\sqrt[3]{ab}+\sqrt[3]{b^2}\bigr)=a\pm b\)，亦可作有理化．}
+\ZeroGap{3.3}
+\begin{zeroexample}{011}
+设\(\displaystyle\sqrt{\frac{x}{y}}+\sqrt{\frac{y}{x}}=a\)，且\(x>y>0\)，则
+\(\displaystyle\frac{y\sqrt{a^2-4}}{a-\sqrt{a^2-4}}=\)\ZeroBChoiceBlank．
+\ZeroChoices[twoby]{\(\dfrac12(x+y)\)}{\(\dfrac12(x-y)\)}{\(a\)}{\(2a\)}
+\begin{zerosolution}{011}
+应选\ZeroAnswerChoice{B}.
+\ZeroDisplay{\frac{y\sqrt{a^2-4}}{a-\sqrt{a^2-4}}
+=\frac{y\sqrt{a^2-4}\bigl(a+\sqrt{a^2-4}\bigr)}{a^2-(a^2-4)}
+=\frac14y\sqrt{a^2-4}\bigl(a+\sqrt{a^2-4}\bigr)\text{．}}
+\ZeroBLeadDisplay{又}{a^2-4=\left(\sqrt{\frac{x}{y}}+\sqrt{\frac{y}{x}}\right)^2-4
+ =\frac{x}{y}+\frac{y}{x}-2
+ =\left(\sqrt{\frac{x}{y}}-\sqrt{\frac{y}{x}}\right)^2\text{，}}
+\ZeroBLeadDisplay{于是}{\begin{aligned}
+ \text{原式}&=\frac14y\cdot\left(\sqrt{\frac{x}{y}}-\sqrt{\frac{y}{x}}\right)
+ \left(\sqrt{\frac{x}{y}}+\sqrt{\frac{y}{x}}+\sqrt{\frac{x}{y}}-\sqrt{\frac{y}{x}}\right)\\
+ &=\frac12y\left(\frac{x}{y}-1\right)\\
+ &=\frac12(x-y)\text{．}
+\end{aligned}}
+\end{zerosolution}
+\end{zeroexample}
+\ZeroGap{3.6}
+\begin{zeroexample}{012}
+设\(f(x)=\sqrt{x}+\sqrt{x+1}\)，则\(\displaystyle\frac1{f(1)}+\frac1{f(2)}+\dotsb+\frac1{f(n)}=\)\ZeroBChoiceBlank．

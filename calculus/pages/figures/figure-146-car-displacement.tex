@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.20mm,>=Stealth,font=\fontsize{8.25bp}{9.5bp}\selectfont]
+ \draw[->](0,-.4)--(0,12.8)node[right,inner sep=.21mm]{$s$};
+ \draw[->](0,0)--(30.5,0)node[right,inner sep=.22mm]{$t$};
+ \draw(0,0)..controls(6.4,1.3)and(9.8,6.6)..(11.85,11.8)--(16.75,11.8)--(23.1,0);
+ \foreach \x/\k in {11.85/t_1,16.75/t_2,23.1/t_3}{\draw(\x,0)--(\x,.86)node[below,yshift=-.85mm,inner sep=.75mm]{$\k$};}
+ \foreach \x/\k in {5.35/I_1,14.4/I_2,20/I_3}{\node[below,inner sep=.39mm]at(\x,0){$\k$};}
+ \node[below left,inner sep=.13mm]at(0,0){$O$};
+\end{tikzpicture}
+

@@ -1,0 +1,71 @@
+% 上青注仍属十二之一；真实②在这里开，(12-2)…(12-6)皆落在本叶。
+\BookBVPage{790}{16.35}{-.9}
+\begin{booknote}[height=44.35mm,before skip=1.7mm,after skip=1.3mm,top=1.6mm,bottom=1.3mm]
+ \BookBVnfont{17.5}当然，有些简单的结论可记住：
+ \BookBVg{2.95}
+ \BookBVR[6.6mm]{\mbox{\BookCirc1}\,\BookBVS{n=1}{n^2x^n}=\frac{x(1+x)}{(1-x)^3}\text{，}\quad
+    \mbox{\BookCirc2}\,\BookBVS{n=1}{n(n+1)x^n}=\frac{2x}{(1-x)^3}\text{，}\quad
+    \mbox{\BookCirc3}\,\BookBVS{n=1}{n(n+2)x^n}=\frac{x(3-x)}{(1-x)^3}\text{，等等．}}
+ \BookBVg{8.2}
+ \BookBVT{这样一些简单问题的答案可脱口而出，如
+ \BookBVmath{\BookBVS{n=1}{\frac{n(n+1)}{2^n}}
+   =\frac{2\cdot\frac12}{(1-\frac12)^3}=8}．}
+\end{booknote}
+\BookBVg{4.0}
+\BookBVSumMinor{rational}{\BookBVmath{\BookBVS{n=0}{\frac1{an^2+bn+c}x^n}}的和函数}{二次式分母的和函数}
+\BookBVg{3.75}
+\BookBVT{因为以下简单事实：已知}
+\BookBVg{3.15}
+\BookBVLR[49.30mm]{\hspace*{6.7mm}\BookBVSumNumber{2}{1}}{\BookBVS{n=1}{\frac1n x^n}
+ =-\ln(1-x)\,(-1\leq x<1)\text{，}}
+\BookBVg{2.7}
+\BookBVN{有}
+\BookBVg{2.54}
+\BookBVLR[29.8mm]{\hspace*{6.7mm}\BookBVSumNumber{2}{2}}{\BookBVS{n=1}{\frac1{n+1}x^n}
+ =x^{-1}\BookBVS{n=1}{\frac1{n+1}x^{n+1}}
+ =x^{-1}\left(\BookBVS{n=2}{\frac1n x^n}\right)
+ =x^{-1}\left(\BookBVS{n=1}{\frac1n x^n}-x\right)}
+\BookBVg{3.0}
+\BookBVTagged[45.2mm]{2}{=\begin{cases}
+ \frac1x[-\ln(1-x)-x]=-\frac1x\ln(1-x)-1,&-1\leq x<0\ \text{或 }0<x<1,\\
+ 0,&x=0,
+ \end{cases}}
+\BookBVg{3.9}
+\BookBVTaggedCirc[11.95mm]{\BookBVSumNumber{2}{3}}{3}{\BookBVS{n=1}{\frac1{n+2}x^n}
+ =\frac1{x^2}\BookBVS{n=1}{\frac1{n+2}x^{n+2}}
+ =\frac1{x^2}\BookBVS{n=3}{\frac{x^n}{n}}
+ =\begin{cases}
+ -\frac1{x^2}\ln(1-x)-\frac1x-\frac12,&-1\leq x<0\ \text{或 }0<x<1,\\
+ 0,&x=0,
+ \end{cases}}
+\BookBVg{3.85}
+\BookBVTaggedCirc[23.20mm]{\BookBVSumNumber{2}{4}}{4}{\BookBVS{n=2}{\frac1{n-1}x^n}
+ =x\cdot\left(\BookBVS{n=2}{\frac1{n-1}x^{n-1}}\right)
+ =x\cdot\left(\BookBVS{n=1}{\frac1n x^n}\right)
+ =-x\ln(1-x),\,-1\leq x<1\text{，}}
+\BookBVg{3.40}
+\BookBVTaggedCirc[30.20mm]{\BookBVSumNumber{2}{5}}{5}{\BookBVS{n=1}{\frac1{2n-1}x^{2n-1}}
+ =\frac12\ln\frac{1+x}{1-x}
+ =\BookBVS{n=0}{\frac1{2n+1}x^{2n+1}},\,-1<x<1\text{，}}
+\BookBVg{3.35}
+\BookBVTaggedCirc[44.65mm]{\BookBVSumNumber{2}{6}}{6}{\BookBVS{n=0}{\frac{(-1)^n}{2n+1}x^{2n+1}}=\arctan x,\,-1\leq x\leq1\text{．}}
+\BookBVg{3.05}
+\BookBVN{又结合下面积分式：}
+\BookBVg{8.85}
+\BookBVR[27.35mm]{\BookBVI0x{\BookBVmark{cube-one}{\frac1{1+t^3}}}t
+ =\frac13\ln|1+x|-\frac16\ln(1-x+x^2)
+ +\frac1{\sqrt3}\left(\arctan\frac{2x-1}{\sqrt3}+\frac\pi6\right)\text{，}}
+\BookBVg{5.35}
+\BookBVR[32.85mm]{\BookBVI0x{\BookBVmark{cube-two}{\frac{t}{1+t^3}}}t
+ =-\frac13\ln|1+x|+\frac16\ln(1-x+x^2)
+ +\frac1{\sqrt3}\left(\arctan\frac{2x-1}{\sqrt3}+\frac\pi6\right)\text{，}}
+\BookNOverlay{
+ \node[ellipse,fit=(bv-cube-one),draw=bookline,line width=.48pt,inner xsep=.36mm,inner ysep=.60mm](bv-cube-ring-a){};
+ \node[ellipse,fit=(bv-cube-two),draw=bookline,line width=.48pt,inner xsep=.36mm,inner ysep=.60mm](bv-cube-ring-b){};
+ \node[bv note ink,anchor=west](bv-cube-ink-a)at([xshift=26.5mm,yshift=2.65mm]bv-cube-ring-a.north east)
+   {\(\displaystyle=\frac13\left(\frac1{1+t}-\frac{t-2}{1-t+t^2}\right)\)};
+ \node[bv note ink,anchor=east](bv-cube-ink-b)at([xshift=-5.35mm,yshift=-.20mm]bv-cube-ring-b.west)
+   {\(\displaystyle=-\frac13\left(\frac1{1+t}-\frac{t+1}{1-t+t^2}\right)\)};
+ \draw[bv note arrow](bv-cube-ring-a.north east)to[out=19,in=183](bv-cube-ink-a.west);
+ \draw[bv note arrow](bv-cube-ring-b.south)to[out=-155,in=-39](bv-cube-ink-b.south east);
+}

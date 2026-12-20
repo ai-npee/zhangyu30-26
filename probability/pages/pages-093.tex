@@ -1,0 +1,51 @@
+% Solution 3.4 closes, then 3.5–3.7 and the opening line of solution 3.8.
+\bookbody{9.54}{22.0}
+\par\noindent 故选择(A)．
+\end{probanswer}
+\vspace{1.8mm}
+\begin{probanswer}[{\(\displaystyle F_X(x)=\begin{probcompactcases}1-\mathrm e^{-\lambda_1 x},&x>0,\\0,&\text{其他；}\end{probcompactcases}
+ \quad F_Y(y)=\begin{probcompactcases}1-\mathrm e^{-\lambda_2y},&y>0,\\0,&\text{其他}\end{probcompactcases}\)}]
+因为
+\vspace{1.05mm}
+\probDisplay{\lim_{y\to+\infty}\bigl(1-\mathrm e^{-\lambda_1x}-\mathrm e^{-\lambda_2y}
+ +\mathrm e^{-\lambda_1x-\lambda_2y-\lambda_{12}\max\{x,y\}}\bigr)=1-\mathrm e^{-\lambda_1 x},}
+\vspace{1.40mm}
+\probDisplay{\lim_{x\to+\infty}\bigl(1-\mathrm e^{-\lambda_1x}-\mathrm e^{-\lambda_2y}
+ +\mathrm e^{-\lambda_1x-\lambda_2y-\lambda_{12}\max\{x,y\}}\bigr)=1-\mathrm e^{-\lambda_2 y},}
+\vspace{.8mm}
+\par\noindent 所以$X$和$Y$的边缘分布函数分别为
+\probDisplay{F_X(x)=F(x,+\infty)=\lim_{y\to+\infty}F(x,y)=\begin{probcompactcases}1-\mathrm e^{-\lambda_1x},&x>0,\\0,&\text{其他},\end{probcompactcases}}
+\vspace{1.7mm}
+\probDisplay{F_Y(y)=F(+\infty,y)=\lim_{x\to+\infty}F(x,y)=\begin{probcompactcases}1-\mathrm e^{-\lambda_2y},&y>0,\\0,&\text{其他}.\end{probcompactcases}}
+\end{probanswer}
+\vspace{2.25mm}
+\begin{probanswer}[{\(\displaystyle f_X(x)=\frac1{\sqrt{2\pi}}\mathrm e^{-\frac{x^2}{2}}\text{；}\ 
+ f_Y(y)=\frac1{\sqrt{2\pi}}\mathrm e^{-\frac{y^2}{2}}\)}]
+由边缘概率密度的公式，有
+\vspace{1.35mm}
+\probDisplay{f_X(x)=\int_{-\infty}^{+\infty}f(x,y)\,\mathrm dy
+ =\frac1{2\pi}\mathrm e^{-\frac{x^2}2}\int_{-\infty}^{+\infty}\mathrm e^{-\frac{y^2}2}\,\mathrm dy
+ +\frac{\sin x}{2\pi}\mathrm e^{-\frac{x^2}2}\int_{-\infty}^{+\infty}\sin y\cdot\mathrm e^{-\frac{y^2}2}\,\mathrm dy
+ =\frac1{\sqrt{2\pi}}\mathrm e^{-\frac{x^2}2},}
+\vspace{1.6mm}
+\par\noindent 即$f_X(x)$是标准正态概率密度．由对称性知$f_Y(y)$也是标准正态概率密度，所以
+ $\displaystyle f_Y(y)=\frac1{\sqrt{2\pi}}\mathrm e^{-\frac{y^2}2}$．
+\end{probanswer}
+\vspace{2.4mm}
+\begin{probanswer}[{\(\displaystyle X\sim\begin{pmatrix}-1&0&1\\0.134\,4&0.731\,2&0.134\,4\end{pmatrix}\)}]
+因为$X=X_1X_4-X_2X_3$，所以$X$的可能取值为$-1,\ 0,\ 1$．
+\par 易知$Z_1=X_1X_4$与$Z_2=X_2X_3$独立同分布，且
+\probDisplay{P\{Z_1=1\}=P\{X_1=1,\ X_4=1\}=0.4^2=0.16,}
+\probDisplay{P\{Z_1=0\}=1-P\{Z_1=1\}=0.84,}
+\par\noindent 同理，得$P\{Z_2=1\}=0.16$，$P\{Z_2=0\}=0.84$．由此得
+\probDisplay{P\{X=-1\}=P\{Z_1=0,\ Z_2=1\}=P\{Z_1=0\}P\{Z_2=1\}=0.84\times0.16=0.134\,4,}
+\probDisplay{P\{X=1\}=P\{Z_1=1,\ Z_2=0\}=P\{Z_1=1\}P\{Z_2=0\}=0.16\times0.84=0.134\,4,}
+\probDisplay{P\{X=0\}=1-P\{X=-1\}-P\{X=1\}=1-2\times0.134\,4=0.731\,2\text{．}}
+\par 所以$X$的概率分布为
+\probDisplay{X\sim\begin{pmatrix}-1&0&1\\0.134\,4&0.731\,2&0.134\,4\end{pmatrix}\text{．}}
+\end{probanswer}
+\vspace{2.6mm}
+\begin{probanswer}[{\(\displaystyle\begin{probcompactcases}z(2-z),&0<z<1,\\
+ (2-z)^2,&1\leqslant z<2,\\0,&\text{其他}\end{probcompactcases}\)}]
+$\displaystyle f_Z(z)=\int_{-\infty}^{+\infty}f(x,z-x)\,\mathrm dx$，其中
+% The next printed leaf begins the displayed piecewise integrand itself.

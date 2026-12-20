@@ -1,0 +1,56 @@
+% 21真实开解；22选择题真实回跳；23开证留到772，不能人为关壳。
+\BookBTRPage{771}{17.60}{.55}
+\begin{bookBTsolution}{021}\BookBTSlab{当 \(n\to\infty\) 时，}{29.0mm}{\frac1{n^p}-\frac1{(n+1)^p}=
+ \frac{(n+1)^p-n^p}{n^p(n+1)^p}\sim\frac{pn^{p-1}}{n^{2p}}=\frac p{n^{p+1}}\text{，}}
+\BookBJGap{4.39}
+\BookBTNo{因此当 \(p+1\ge1\)，即 \(p\ge0\) 时，级数
+ \BookBTMath{\BookBTSeries{n=1}{\left[\frac1{n^p}-\frac1{(n+1)^p}\right]}} 收敛；
+ 当 \(p+1<1\)，即 \(p<0\) 时，级数
+ \BookBTMath{\BookBTSeries{n=1}{\left[\frac1{n^p}-\frac1{(n+1)^p}\right]}} 发散．}
+\end{bookBTsolution}
+\end{bookBTseries}
+\BookBTRPace{17.60}
+\BookBJGap{4.99}
+\begin{bookBTseries}{022}
+ 设 \(a\) 为正数，若级数 \BookBTMath{\BookBTSeries{n=1}{\frac{a^nn!}{n^n}}} 收敛，而
+ \BookBTMath{\BookBTSeries{n=2}{\frac{\sqrt{n+2}-\sqrt{n-2}}{n^a}}} 发散，则（\hspace{7.5mm}）．\par
+ \BookBJGap{4.84}
+ \BookBTChoices{022}{\BookBTMath{0<a\le\frac12}}{\BookBTMath{\frac12<a<\BookBTE}}{\BookBTMath{a>\BookBTE}}{\BookBTMath{a=\BookBTE}}
+ \BookBJGap{4.79}
+ \begin{bookBTsolution}{022}
+ 应选 \BookBTChosen{022}{A}．\par
+ \BookBJGap{4.59}
+ \BookBTInd{记 \BookBTMath{b_n=\frac{a^nn!}{n^n}}，由于
+ \BookBTMath{\BookBTL\frac{b_{n+1}}{b_n}=\BookBTL\frac a{\left(1+\frac1n\right)^n}=\frac a\BookBTE}，
+ 故当 \(0<a<\BookBTE\) 时，级数收敛，当 \(a>\BookBTE\) 时，级数发散．}
+ \BookBJGap{4.59}
+ \BookBTInd{当 \(a=\BookBTE\) 时，比值判别法失效，但是，因为
+ \BookBTMath{\frac{b_{n+1}}{b_n}=\frac{\BookBTE}{\left(1+\frac1n\right)^n}>1}，
+ 即数列 \(\{b_n\}\) 严格单调递增，而 \(b_1=\BookBTE>0\)，
+ 所以当 \(n\to\infty\) 时，级数 \BookBTMath{\BookBTSeries{n=1}{b_n}} 的一般项 \(b_n\) 不趋于零，故 \(a=\BookBTE\) 时级数发散．}
+ \BookBJGap{4.59}
+ \BookBTInd{综上，当 \(0<a<\BookBTE\) 时，级数 \BookBTMath{\BookBTSeries{n=1}{\frac{a^nn!}{n^n}}} 收敛，
+ 当 \(a\ge\BookBTE\) 时，级数 \BookBTMath{\BookBTSeries{n=1}{\frac{a^nn!}{n^n}}} 发散．}
+ \BookBJGap{4.59}
+ \BookBTLMath{\hspace*{\parindent}又当 \(n\to\infty\) 时，}{42.5mm}{\frac{\sqrt{n+2}-\sqrt{n-2}}{n^a}
+ =\frac4{n^a(\sqrt{n+2}+\sqrt{n-2})}\sim\frac2{n^{a+\frac12}}\text{，}}
+ \BookBJGap{4.54}
+ \BookBTNo{且 \BookBTMath{\BookBTSeries{n=2}{\frac{\sqrt{n+2}-\sqrt{n-2}}{n^a}}} 发散，因此有 \BookBTMath{a+\frac12\le1}，
+ 即 \BookBTMath{a\le\frac12}．所以 \BookBTMath{0<a\le\frac12}，应选 \BookACChoiceRef{ex-optional-series-022}{A}．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBJGap{4.79}
+\begin{bookBTseries}{023}
+ 设函数 \(f(x)\) 是区间 \((-\infty,+\infty)\) 上的可导函数，\(\BookBTAbs{f'(x)}<kf(x)\)，
+ 其中 \(0<k<1\)．任取实数 \(a_0\)，定义 \(a_n=\ln f(a_{n-1}),\ n=1,2,\ldots\)，
+ 证明：\BookBTMath{\BookBTSeries{n=1}{(a_n-a_{n-1})}} 绝对收敛．\par
+ \BookBJGap{4.49}
+ \BookBTUseProofBadge{023}
+ \begin{bookACproof}\BookBTProofAnchor{023}
+ 令 \(F(x)=\ln f(x)\)，在以 \(a_{n-1},a_{n-2}\) 为端点的闭区间上用拉格朗日中值定理，
+ 有 \(F(a_{n-1})-F(a_{n-2})=F'(\xi)(a_{n-1}-a_{n-2})\)，
+ \(\xi\) 介于 \(a_{n-1}\) 与 \(a_{n-2}\) 之间，即\par
+ \BookBJGap{3.74}
+ \BookBJD{\ln f(a_{n-1})-\ln f(a_{n-2})=\frac{f'(\xi)}{f(\xi)}(a_{n-1}-a_{n-2})\text{，}}
+ \BookBJGap{4.09}
+ \BookBTNo{也即 \BookBTMath{a_n-a_{n-1}=\frac{f'(\xi)}{f(\xi)}(a_{n-1}-a_{n-2})}，\BookBGK{elect-series-proof23-lead}\BookBGJ{elect-series-proof23-resume}{于是有}}

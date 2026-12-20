@@ -1,0 +1,23 @@
+% 原印249：同一注5，首字「个」续上页。图为原页示意，不把有限笔画冒充 0 点真实波形。
+\BookVPage{249}{17.4}{.0}{17.8}
+\BookVNoteSpace{17.8}{1.15}
+\noindent 个变化而已（也许以后你们还会接触到分数阶导数甚至更为精细的刻画变化率的工具）．\par
+\BookNNotePart 若 $f(x)$ 可导，则 $f'(x)$ 可能连续，也可能含有振荡间断点．\par
+连续不难理解，那么振荡间断点是什么样子？它是真的断了吗？在现代数学提出了超实数理论后，我们已经知道了，事实上，没有什么线是连着的，只是点与点近不近，有多近的问题罢了．\par
+\BookHGap{1.6}
+\BookICircStart
+\BookICirc[note-l08-oscillation-sine]设 $f_1(x)=\sin x$，\BookHM{\lim_{x\to+\infty}\sin x} 振荡不存在，其大致图形为 \BookVInline{SineDottedLevels}．\par
+\BookHGap{2.45}
+\BookVRow{\hspace{2em}\BookICirc[note-l08-oscillation-reciprocal]设}{f_2(x)=\BookVSineCase}
+\BookHGap{4.2}
+\BookVZeroLine{可以看出，\BookHM{\sin\dfrac1x} 由 $\sin u$ 和 \BookHM{u=\dfrac1x} 复合而成．当 $x\to0^+$ 时，$u\to+\infty$，故 \BookHM{\lim_{x\to0^+}\sin\dfrac1x} 依然是振荡不存在．}
+但这里有一个关键问题：这里的振荡是在 $x\to0^+$ 时发生的，也就是 $x$ 与 $0$ 充分靠近、无限靠近时发生的，于是可以看作将\BookNRef{note-l08-oscillation-sine}{\BookCirc{1}}中的 \raisebox{-4.12mm}{\BookVInline{SineForward}}“无限压缩”成 \BookVInline{SineRightCompress}．\par
+\BookHGap{2.35}
+将 $x\to0^-$ 也画出来，则大致图形为 \BookVInline{SineBothLabel}．\par
+\BookHGap{1.2}
+\BookQLetters
+\BookQLetter 所谓“无限压缩”，可以认为在 $x=0$ 的任意邻域内，都有无数次 $-1$ 到 $1$ 的振荡．\par
+\BookQLetter 若将横坐标 $x$ 的比例放大无穷倍，就会看到形如 \BookVInline{SineExpanded} 的样子了．我们能够放大无穷倍吗？显然不能，故我们是看不到实际图形的，好在人类有思考能力可以想象到．\par
+\BookQLetter 振荡间断点露出了本来的面目，放大无穷倍后，即 \BookVInline{SineLocalDotted}，还原成原来的样子，它是这样的：\BookVInline{SineBothFinal}．\par
+至此，我们明白了：\par
+% 250仍为注5。

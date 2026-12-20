@@ -1,0 +1,41 @@
+% 第七组14–21收束，新题解真正开始（不是第二个目录）。
+\BookBJPage{663}{15.2}{.64}
+\BookBHSetFormulaStep{12.13mm}
+\BookBHFormula{014}{\BookBJInt{\ln(x^2-a^2)}=x\ln(x^2-a^2)-2x+a\ln\BookBJAbs{\frac{x+a}{x-a}}+C\text{．}}
+\BookBHFormula{015}{\BookBJInt{\ln\BookBJAbs{x^2-a^2}}=x\ln\BookBJAbs{x^2-a^2}-2x+a\ln\BookBJAbs{\frac{x+a}{x-a}}+C\text{．}}
+\BookBHFormula{016}{\BookBJInt{x\ln\BookBJAbs{x^2-a^2}}=\frac12\left[(x^2-a^2)\ln\BookBJAbs{x^2-a^2}-x^2\right]+C\text{．}}
+\BookBHFormula{017}{\BookBJInt{x^2\ln\BookBJAbs{x^2-a^2}}=\frac13\left(x^3\ln\BookBJAbs{x^2-a^2}-\frac23x^3-2a^2x+a^3\ln\BookBJAbs{\frac{x+a}{x-a}}\right)+C\text{．}}
+\BookBHFormula{018}{\BookBJInt{\sin(\ln x)}=\frac x2[\sin(\ln x)-\cos(\ln x)]+C\text{．}}
+\BookBHFormula{019}{\BookBJInt{\cos(\ln x)}=\frac x2[\cos(\ln x)+\sin(\ln x)]+C\text{．}}
+\BookBHFormula{020}{\BookBJInt{x^p\cos(b\ln x)}=\frac{x^{p+1}}{(p+1)^2+b^2}[(p+1)\cos(b\ln x)+b\sin(b\ln x)]+C\text{．}}
+\BookBHFormula{021}{\BookBJInt{x^p\sin(b\ln x)}=\frac{x^{p+1}}{(p+1)^2+b^2}[(p+1)\sin(b\ln x)-b\cos(b\ln x)]+C\text{．}}
+\BookBJGap{9.75}
+\BookBJSolveTitle
+\BookBJGap{13.22}
+\BookBJAnswerGroup{one}{第一组}
+\BookBJGap{4.8}
+\begin{bookBJIntegralAnswer}{001}
+ \BookBJLead{\BookBJDen{ax+b}=\frac1a\BookBJFVar{(ax+b)}{ax+b}=\frac1a\ln\BookBJAbs{ax+b}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.55}
+\begin{bookBJIntegralAnswer}{002}
+ \BookBJLead{\BookBJInt{(ax+b)^\mu}=\frac1a\BookBJVar{(ax+b)^\mu}{(ax+b)}
+ =\frac1{a(\mu+1)}(ax+b)^{\mu+1}+C,\quad\mu\ne-1\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.55}
+\begin{bookBJIntegralAnswer}{003}
+ \BookBJLead{\BookBJInt{\frac{x}{ax+b}}=\frac1a\BookBJInt{\frac{ax+b-b}{ax+b}}
+ =\frac1a\BookBJInt{\left(1-\frac b{ax+b}\right)}=\frac1a\BookBJInt{}-\frac ba\BookBJDen{ax+b}}
+ \BookBJGap{3.04}
+ \BookBJCarry[35mm]{=\frac xa-\frac ba\cdot\frac1a\BookBJFVar{(ax+b)}{ax+b}}
+ \BookBJGap{3.04}
+ \BookBJCarry[35mm]{=\frac xa-\frac b{a^2}\ln\BookBJAbs{ax+b}+C}
+ \BookBJGap{3.04}
+ \BookBJCarry[35mm]{=\frac1{a^2}\bigl(ax-b\ln\BookBJAbs{ax+b}\bigr)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.38}
+\begin{bookBJIntegralAnswer}{004}
+ \BookBJLead{\BookBJDen{x(ax+b)}=\frac1b\BookBJInt{\left(\frac1x-\frac{a}{ax+b}\right)}
+ =\frac1b\bigl(\ln\BookBJAbs{x}-\ln\BookBJAbs{ax+b}\bigr)+C
+ =\frac1b\ln\BookBJAbs{\frac{x}{ax+b}}+C=-\frac1b\ln\BookBJAbs{\frac{ax+b}{x}}+C\text{．}}
+\end{bookBJIntegralAnswer}

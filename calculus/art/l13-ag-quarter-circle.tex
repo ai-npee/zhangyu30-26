@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={abinklabel}]
+ \path[use as bounding box](-25,-7.55)rectangle(13,15.45);
+ \draw[abarrow](-20.75,0)--(12.9,0)node[right]{\(x\)};
+ \draw[abarrow](0,-7.3)--(0,14.8)node[right]{\(y\)};
+ \draw[abblue](-11.4,0)arc[start angle=180,end angle=90,radius=11.4mm];
+ \foreach \x/\y in {-11.4/0,-8.06/8.06,0/11.4,0/0}{\fill[bookteal](\x,\y)circle(.53mm);}
+ \node[below left]at(0,0){\(O\)};
+ \node[anchor=east]at(-8.6,9.54){\(\displaystyle\left(-\frac{\sqrt2}2,\frac{\sqrt2}2\right)\)};
+\end{tikzpicture}
+

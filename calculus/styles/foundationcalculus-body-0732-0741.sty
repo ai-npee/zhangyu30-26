@@ -1,0 +1,145 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0732-0741}[2026/12/20 Optional geometry and Pappus, true printed folios 732--741]
+\RequirePackage{foundationcalculus-body-0722-0731}
+\usetikzlibrary{arrows.meta,calc,positioning,decorations.markings}
+\newcommand\BookBRRatio{1}
+\newcommand\BookBRPage[4]{\BookBPPage{#1}{#2}{#3}\gdef\BookBRRatio{#4}}
+\newcommand\BookBRGap[1]{\BookBJGap{\fpeval{round((#1)*\BookBRRatio,4)}}}
+\newcommand\BookBRLitGap[1]{\BookBJGap{#1}}
+\newcommand\BookBRText[1]{\par\indent#1\par}
+\newcommand\BookBRRaw[1]{\par\noindent#1\par}
+\newcommand\BookBRAt[2]{\BookBJCarry[#1mm]{#2}}
+\newcommand\BookBRMath[1]{\par\noindent\makebox[\linewidth][c]{%
+ \BookBFMaxWidth{\dimexpr\linewidth-.65mm\relax}{\(\displaystyle#1\)}}\par}
+\newcommand\BookBRD[4]{\int_{#1}^{#2}#3\,\mathrm d#4}
+\newcommand\BookBRd{\mathrm d}
+\newcommand\BookBRI[2]{\int#1\,\mathrm d#2}
+\newcommand\BookBRAbs[1]{\left\lvert#1\right\rvert}
+\newcommand\BookBREval[3]{\left.#1\right\rvert_{#2}^{#3}}
+\newcommand\BookBRParen[1]{\left(#1\right)}
+\newcommand\BookBRBracket[1]{\left[#1\right]}
+\newcommand\BookBRu{\frac{\sqrt2}{2}}
+\newcommand\BookBRv{\frac{\sqrt3}{2}}
+\newcommand\BookBRdc{\sqrt{a^2+b^2}}
+\newcommand\BookBRr{r(\bar x,\bar y)}
+\newcommand\BookBRR{\frac{\lvert ax+by+c\rvert}{\BookBRdc}}
+\newcommand\BookBRRi{\frac{\lvert a\xi_i+b\eta_i+c\rvert}{\BookBRdc}}
+\newcommand\BookBRs{\sqrt{1+[f'(x)]^2}}
+\newcommand\BookBRIntD[1]{\iint_D #1\,\mathrm d\sigma}
+\newcommand\BookBRMinor[3]{\BookBDMinor{pappus-#1}{#2}{#3}}
+\newcommand\BookBRPin[2]{\BookBGK{optional-pappus-#1}\BookBGJ{optional-map-pappus-#1}{#2}}
+\newcommand\BookBRMap[2]{\BookBGK{optional-map-pappus-#1}\BookBGJ{optional-pappus-#1}{#2}}
+\newcommand\BookBRCall[2]{%
+ \BookBGK{fig-optional-pappus-#1-callout}\BookBGJ{fig-optional-pappus-#1}{#2}}
+\newcommand\BookBRSubCall[3]{%
+ \BookBGK{fig-optional-pappus-#1-#2-callout}\BookBGJ{fig-optional-pappus-#1-#2}{#3}}
+\newcommand\BookBRSubLabel[3]{%
+ \BookBGK{fig-optional-pappus-#1-#2}\BookBGJ{fig-optional-pappus-#1-#2-callout}{#3}}
+\newcommand\BookBREqRef[1]{%
+ \BookBGK{eq-optional-pappus-08-#1-callout}\BookBGJ{eq-optional-pappus-08-#1}{(8-#1)}}
+\newcommand\BookBREqn[3]{%
+ \par\noindent\makebox[0pt][l]{\makebox[\linewidth][r]{\BookBGK{eq-optional-pappus-08-#1}%
+   \BookBGJ{eq-optional-pappus-08-#1-callout}{(8-#1)}}}%
+ \hspace*{#2mm}\BookBFMaxWidth{\dimexpr\linewidth-#2mm-14mm\relax}{\(\displaystyle#3\)}\par}
+\newcommand\BookBRWhere[3]{\par\noindent\makebox[0pt][l]{#1}%
+ \hspace*{#2mm}\BookBFMaxWidth{\dimexpr\linewidth-#2mm-.5mm\relax}{\(\displaystyle#3\)}\par}
+\newcommand\BookBRMark[2]{\mathord{\BookNMark{br-#1}{\(\displaystyle#2\)}}}
+\newcommand\BookBRTextMark[2]{\BookNMark{br-#1}{#2}}
+\newcommand\BookBRStar{\text{\BookStar}}
+\newcounter{bookbrpappusexample}[bookbdoptmajor]
+\newcounter{bookbrpappusfigure}[bookbdoptmajor]
+\providecommand\theHbookbrpappusexample{}
+\renewcommand\theHbookbrpappusexample{\arabic{bookbdoptmajor}.\arabic{bookbrpappusexample}}
+\providecommand\theHbookbrpappusfigure{}
+\renewcommand\theHbookbrpappusfigure{\arabic{bookbdoptmajor}.\arabic{bookbrpappusfigure}}
+\makeatletter
+\NewDocumentEnvironment{bookBRPappusExample}{m}{%
+ \par\refstepcounter{bookbrpappusexample}%
+ \ifnum\value{bookbrpappusexample}=\numexpr#1\relax\else
+ \PackageError{foundationcalculus-body-0732-0741}{Nonsequential Pappus example #1}{Follow the actual scanned owners.}%
+ \fi
+ \label{ex-optional-pappus-#1}%
+ \bookmark[level=2,dest=\@currentHref]{例 \arabic{bookbrpappusexample}}%
+ \indent\BookBGJ{sol-ex-optional-pappus-#1}{\BookExampleBadge{\arabic{bookbrpappusexample}}}\nobreak\hspace{.56em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookBRPappusSolution}{m}{%
+ \par\indent\BookBGK{sol-ex-optional-pappus-#1}%
+ \BookBGJ{ex-optional-pappus-#1}{\BookSolutionBadge}\nobreak\hspace{.39em}\ignorespaces}{\par}
+\newcommand\BookBRPappusHeading{\BookBDMajor{pappus}{古鲁金定理及其应用（仅数学一、数学二）}}
+\newcommand\BookBRPappusFig[2]{%
+ \par\noindent\makebox[\linewidth][c]{\refstepcounter{bookbrpappusfigure}%
+ \ifnum\value{bookbrpappusfigure}=\numexpr#1\relax\else
+ \PackageError{foundationcalculus-body-0732-0741}{Nonsequential Pappus figure #1}{The two actual plates use local sequences.}%
+ \fi
+ \label{fig-optional-pappus-#1}\BookBRArt{#2}}\par
+ \noindent\makebox[\linewidth][c]{{\bookhei\fontsize{9.4bp}{11bp}\selectfont
+  \BookBGJ{fig-optional-pappus-#1-callout}{图\,\arabic{bookbrpappusfigure}}}}\par}
+\@namedef{BookBP@plot@br-rose-c-three}{\csname BookBP@plot@rose-c-three\endcsname%
+ \foreach \k/\a/\b in {120/-.208/.56,240/-.208/-.56}{%
+ \draw[line width=.44pt](0,0)--({cos(\k)},{sin(\k)});
+ \node[scale=.85]at(\a,\b){$a$};}\node at(.57,.08){$a$};}
+\@namedef{BookBP@plot@br-astroid}{%
+ \draw[dashed,dash pattern=on 1.3pt off 1.1pt,line width=.44pt](0,0)circle[radius=1];
+ \draw[dashed,dash pattern=on 1.3pt off 1.1pt,line width=.44pt](.73,0)circle[radius=.27];
+ \BookBP@plot@astroid}
+\@namedef{BookBP@plot@br-cycloid}{%
+ \BookBP@plot@cycloid
+ \pgfmathsetmacro\brangle{73}
+ \pgfmathsetmacro\brroll{\brangle*pi/360}
+ \pgfmathsetmacro\brpenx{\brroll-.5*sin(\brangle)}
+ \pgfmathsetmacro\brpeny{.5*(1-cos(\brangle))}
+ \draw[dashed,dash pattern=on 1.45pt off 1.45pt,line width=.43pt](\brroll,.5)circle[radius=.5];
+ \draw[dashed,line width=.40pt](\brpenx,0)--(\brpenx,\brpeny)
+  (\brroll,0)--(\brroll,.5);
+ \draw[line width=.54pt](\brroll,.5)--(\brpenx,\brpeny)node[pos=.35,above=.08mm]{$a$};
+ \draw[bp axis](\brroll,.34)arc[start angle=-90,end angle=-163,radius=.16];
+ \node at(\brroll-.17,.20){$t$};
+ \node[below=.08mm]at(\brroll,0){$Q$};
+ \fill(\brpenx,\brpeny)circle[radius=.58pt];
+ \node[left=-.06mm]at(\brpenx,\brpeny){$A$};}
+\makeatother
+\newcommand\BookBRArt[1]{\input{art/br-#1.tex}}
+\NewDocumentCommand\BookBRGeoDraw{O{1.45} m m m m}{%
+ \par\noindent\makebox[\linewidth][c]{\BookBPFigLabel{#2}\BookBPShape{#3}{#4}{#5}}\par
+ \BookBRLitGap{#1}\noindent\makebox[\linewidth][c]{\BookBPFigCaption{#2}}\par}
+\newcommand\BookBRLead[2]{%
+ \BookBFMaxWidth{\dimexpr\linewidth-\parindent-21.5mm\relax}{#1}\par
+ \BookBRRaw{#2}}
+
+\newcommand\BookBRNoteGeo[6]{%
+ \begin{bookhcontinuednote}{note-optional-geometry-#1}
+ #3\par\BookBRGap{3.4}
+ \noindent\makebox[\linewidth][c]{\BookBPNoteFigure{#2}{#4}{#5}{8.88}{#6}}\par
+ \end{bookhcontinuednote}}
+\tikzset{br ink/.style={draw=bookline,line width=.48pt,line cap=round,line join=round},
+ br note/.style={font=\bookkai\fontsize{7.8bp}{9.8bp}\selectfont,text=bookline,inner sep=.13mm,align=left},
+ br arrow/.style={br ink,-{Stealth[length=1.28mm,width=.94mm]}},
+ br thin/.style={draw=black!93,line width=.46pt,line cap=round,line join=round},
+ br openaxis/.style={br thin,-{Stealth[length=1.53mm,width=1.05mm]}},
+ br coord/.style={br thin,dashed,dash pattern=on 1.4pt off 1.2pt},
+ br bluegeom/.style={br thin,draw=bookteal},
+ br blueaxis/.style={br bluegeom,-{Stealth[length=1.42mm,width=.99mm]}}}
+\newcommand\BookBRTip[5]{\BookNOverlay{%
+ \node[br note,anchor=north](br-tip-#1)at([xshift=#2mm,yshift=-#3mm]br-#1.south){#5};%
+ \draw[br arrow]([yshift=-.65mm]br-#1.#4)to[out=-37,in=81](br-tip-#1.north);}}
+\newcommand\BookBRKeyNote[4]{%
+ \node[br note,anchor=north](br-call-#1)at([xshift=#2mm,yshift=-#3mm]br-#1.south){#4};%
+ \draw[br ink]([yshift=-.55mm]br-#1.south west)--([yshift=-.55mm]br-#1.south east);%
+ \draw[br arrow]([yshift=-.64mm]br-#1.south)to[out=-80,in=91](br-call-#1.north);}
+\newcommand\BookBRKeyAnnot[3]{\BookNOverlay{%
+ \ifnum#1=1\draw[br ink]([xshift=-.85mm,yshift=-1.13mm]br-key-#2a.south west)
+ rectangle ([xshift=.90mm,yshift=.91mm]br-key-#2r.north east);\fi
+ \ifnum#1=1\BookBRKeyNote{key-#2a}{-1.4}{5.5}{旋转\\#3}\else
+ \BookBRKeyNote{key-#2a}{-1.4}{5.5}{旋转体\\#3}\fi%
+ \ifnum#1=1\BookBRKeyNote{key-#2s}{-.10}{5.4}{曲线段 \(L\)\\的长度}\else
+ \BookBRKeyNote{key-#2s}{1.10}{5.4}{平面区域\\\(D\)的面积}\fi
+ \BookBRKeyNote{key-#2r}{11.8}{5.8}{形心\((\bar x,\bar y)\)到\\旋转轴的距离}}}
+\newcommand\BookBRTiedValues[3]{\BookNOverlay{%
+ \foreach \x in {s,r}{%
+ \draw[br ink]([yshift=-.63mm]br-#1\x.south west)--([yshift=-.63mm]br-#1\x.south east);
+ \draw[br ink]([xshift=-.36mm,yshift=-.64mm]br-#1\x.south)--([xshift=-.36mm,yshift=.34mm]br-#2\x.north);
+ \draw[br ink]([xshift=.36mm,yshift=-.64mm]br-#1\x.south)--([xshift=.36mm,yshift=.34mm]br-#2\x.north);}}}
+\newcommand\BookBRMarginalFig[3]{\BookNOverlay{%
+ \node[anchor=center,inner sep=0pt]at([xshift=#2mm,yshift=#3mm]br-#1.east){\BookBRArt{#1}};}}
+\newcommand\BookBRWideGap[2]{\par\noindent\makebox[\linewidth][l]{\hspace*{#1mm}\strut#2}\par}
+\newcommand\BookBRBlank{\BookBGBlank[11.7mm]}
+\endinput

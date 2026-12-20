@@ -1,0 +1,70 @@
+% 按761原图：奇数上排、偶数下排，检索思路竖蓝线贯通。
+\begin{tikzpicture}[x=1mm,y=1mm,outer sep=0pt,
+ bt route/.style={draw=bookline,line width=.62pt,line cap=round,line join=round},
+ bt header/.style={draw=bookblue,fill=booknotefill,line width=1.06pt,rounded corners=1.85mm,inner sep=1.25mm,text=bookblue,
+   align=center,font=\bookhei\fontsize{14.4bp}{15.5bp}\selectfont},
+ bt small branch/.style={text=black,draw=bookline!68!booknotefill,line width=.46pt,fill=booknotefill,rounded corners=1.65mm,
+   minimum width=8.8mm,minimum height=7.55mm,inner sep=.95mm,align=center,font=\fontsize{10.15bp}{12bp}\selectfont},
+ bt plain note/.style={bt small branch,fill=white,minimum width=12mm,minimum height=8.25mm},
+ bt choice/.style={text=black,draw=bookline!72!booknotefill,line width=.45pt,dash pattern=on 1.14mm off .89mm,
+   fill=white,rounded corners=1.72mm,inner sep=1.0mm,align=center,font=\fontsize{9.9bp}{13.6bp}\selectfont},
+ bt map ink/.style={text=bookblue!86!bookline,font=\bookkai\fontsize{10.2bp}{12.75bp}\selectfont,inner sep=0pt}
+ ]
+ \path[use as bounding box](0,-.4)rectangle(150.6,149.5);
+ \draw[draw=bookblue,line width=1.12pt,line cap=round,-{Stealth[length=3.55mm,width=2.75mm]}]
+    (9.7,148.35)..controls(9.95,122.3)and(9.96,103.6)..(10.11,89.5)
+    ..controls(10.52,54)and(10.38,18.7)..(10.46,0);
+ \node[bt map ink,align=center,font=\bookkai\fontsize{12.3bp}{30.5bp}\selectfont]
+  at(5.52,76.0){检\\索\\思\\路};
+ \node[bt header,minimum width=47.9mm,minimum height=15.4mm](bt-main) at(84.85,136.4)
+  {判别\(\displaystyle\sum_{n=1}^{\infty}u_n\)的敛散性};
+ \node[bt header,minimum width=30.75mm,minimum height=10.75mm,font=\bookhei\fontsize{12.4bp}{14.1bp}\selectfont]
+  (bt-calc)at(84.85,119.45)
+  {\BookBTMapLink{bt-series-index-limit}{optional-series-limit}{计算\(\displaystyle\lim_{n\to\infty}u_n\overset{?}{=}0\)}};
+ \node[bt small branch](bt-zero)at(60.5,101.8){\(=0\)};
+ \node[bt small branch](bt-nonzero)at(110.5,101.8){\(\ne 0\)};
+ \node[bt plain note,minimum width=13.45mm,minimum height=9.3mm](bt-study)at(60.5,89.1)
+  {\BookBTMapLink{bt-series-index-study}{optional-series-study}{研究\(u_n\)}};
+ \node[bt plain note](bt-diverge)at(110.5,90.1){发散};
+ \draw[bt route](bt-main.south)--(bt-calc.north);
+ \draw[bt route](bt-calc.south)--(84.85,110) (60.5,105.6)--(60.5,110)--(110.5,110)--(110.5,105.6);
+ \draw[bt route](bt-zero.south)--(bt-study.north) (bt-nonzero.south)--(bt-diverge.north);
+ \draw[bookline,line width=.70pt,-{Stealth[length=2.45mm,width=1.9mm]}](40.4,135.8)--(59.0,135.8);
+ \node[bt map ink]at(49.9,139.55){盯住目标};
+ \draw[bookline,line width=.67pt,-{Stealth[length=2.26mm,width=1.65mm]}](84.4,88.25)--(68.05,88.25);
+ \node[bt map ink]at(76.0,91.75){细节处理};
+ \node[bt choice,minimum width=21.05mm,minimum height=10.45mm](bt-item-01)at(24,71.1)
+  {\BookBTMapLink{bt-series-index-01}{bt-series-route-01}{1. 见到\(f(n)\)}};
+ \node[bt choice,minimum width=22.55mm,minimum height=14.65mm](bt-item-02)at(36.35,50.0)
+  {\BookBGK{bt-series-index-02}\BookBGJ{bt-series-route-02}{2. 见到}\\\BookBGJ{bt-series-route-02}{\(f(n)\)与\(f'(n)\)}};
+ \node[bt choice,minimum width=24.1mm,minimum height=14.65mm](bt-item-03)at(51,69.0)
+  {\BookBGK{bt-series-index-03}\BookBGJ{bt-series-route-03}{3. 见到}\\\BookBGJ{bt-series-route-03}{\(f(n)-f(n-1)\)}};
+ \node[bt choice,minimum width=16.0mm,minimum height=14.65mm](bt-item-04)at(65.1,50.0)
+  {\BookBGK{bt-series-index-04}\BookBGJ{bt-series-route-04}{4. 见到}\\\BookBGJ{bt-series-route-04}{\(f(a_n)\)}};
+ \node[bt choice,minimum width=18.65mm,minimum height=14.65mm](bt-item-05)at(76.45,69.0)
+  {\BookBGK{bt-series-index-05}\BookBGJ{bt-series-route-05}{5. 见到}\\\BookBGJ{bt-series-route-05}{\(f(a_n,a_{n+1})\)}};
+ \node[bt choice,minimum width=16.4mm,minimum height=14.65mm](bt-item-06)at(87.35,50.0)
+  {\BookBGK{bt-series-index-06}\BookBGJ{bt-series-route-06}{6. 见到}\\\BookBGJ{bt-series-route-06}{\(f(a_n,b_n)\)}};
+ \node[bt choice,minimum width=18.50mm,minimum height=14.65mm](bt-item-07)at(98.15,69.0)
+  {\BookBGK{bt-series-index-07}\BookBGJ{bt-series-route-07}{7. 见到}\\\BookBGJ{bt-series-route-07}{\(f(a_n,n^p)\)}};
+ \node[bt choice,minimum width=16.5mm,minimum height=14.65mm](bt-item-08)at(109.0,50.0)
+  {\BookBGK{bt-series-index-08}\BookBGJ{bt-series-route-08}{8. 见到}\\\BookBGJ{bt-series-route-08}{\(f(a_n,S_n)\)}};
+ \node[bt choice,minimum width=23.35mm,minimum height=14.65mm](bt-item-09)at(122.45,69.0)
+  {\BookBGK{bt-series-index-09}\BookBGJ{bt-series-route-09}{9. 见到\(f(n)\)}，\\\BookBGJ{bt-series-route-09}{含\((-1)^{n-1}\)}};
+ \node[bt choice,minimum width=20.75mm,minimum height=14.65mm](bt-item-10)at(138.25,50.0)
+  {\BookBGK{bt-series-index-10}\BookBGJ{bt-series-route-10}{10. 见到}\\\BookBGJ{bt-series-route-10}{\(f(n^p,\ln^q n)\)}};
+ \draw[bt route](bt-study.south)--(60.5,81.12) (24,81.12)--(140.35,81.12);
+ \foreach \nn/\xx in {01/24,02/36.35,03/51,04/65.1,05/71.10,06/87.35,07/98.15,08/109,09/122.45,10/140.35}{
+  \draw[bt route](\xx,81.12)--(\xx,81.12 |- bt-item-\nn.north);
+ }
+ \node[bt choice,minimum width=21.8mm,minimum height=9.90mm](bt-fn)at(80.05,26.5)
+  {\BookBTMapLink{bt-series-route-01}{bt-series-index-01}{1. 见到\(f(n)\)}};
+ \draw[bt route](bt-fn.south)--(80.05,17.0) (45.75,12.22)--(45.75,17.0)--(114.5,17.0)--(114.5,12.22)
+ (84.20,17.0)--(84.20,12.22);
+ \node[text=black,font=\fontsize{10.15bp}{12.0bp}\selectfont,inner sep=0pt,anchor=north]at(45.75,11.46)
+  {\BookBTMapLink{bt-series-index-01-1}{bt-series-route-01-1}{1.1 恒等变形与不等放缩}};
+ \node[text=black,font=\fontsize{10.15bp}{12.0bp}\selectfont,inner sep=0pt,anchor=north]at(84.20,11.46)
+  {\BookBTMapLink{bt-series-index-01-2}{bt-series-route-01-2}{1.2 泰勒展开}};
+ \node[text=black,font=\fontsize{10.15bp}{12.0bp}\selectfont,inner sep=0pt,anchor=north]at(114.50,11.46)
+  {\BookBTMapLink{bt-series-index-01-3}{bt-series-route-01-3}{1.3 处理\((-1)^n\)}};
+\end{tikzpicture}

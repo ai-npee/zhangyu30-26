@@ -1,0 +1,55 @@
+\BookBEPage{615}{17.95}{.38}
+\noindent 故数列 \(\{a_n\}\) 单调减少且有下界，所以数列 \(\{a_n\}\) 收敛．
+\end{bookBEAnswer}
+\end{bookBDexample}
+\BookBEG{1.95}
+\begin{bookhcontinuednote}{note-opt-ex011-integral-comparison}
+\BookBBPanel{24.2}
+更一般地，设 \(f(x)\) 为 \((0,+\infty)\) 上连续且单调减少的正值函数，
+ \BookBEM{a_n=\sum_{k=1}^n f(k)-\int_1^n f(x)\,\BookBEd x}，则数列 \(\{a_n\}\) 收敛．\par
+\BookBEG{5.45}
+\indent\textbf{证}\quad \BookBEM{a_n=\sum_{k=1}^n f(k)-\BookBENoteBound
+ \geqslant\sum_{k=1}^n f(k)-\sum_{k=1}^{n-1} f(k)(k+1-k)=f(n)>0}．\par
+\BookBEG{3.36}
+\indent 又 \BookBEM{a_{n+1}-a_n=f(n+1)-\int_n^{n+1} f(x)\,\BookBEd x
+ \leqslant f(n+1)-\int_n^{n+1} f(n+1)\,\BookBEd x=0}．由单调有界准则知数列 \(\{a_n\}\) 收敛，证毕．\par
+\BookBEG{3.33}
+\indent 由此可知 \BookBEM{a_n=\frac1{2\ln2}+\frac1{3\ln3}+\cdots+
+ \frac1{n\ln n}-\ln(\ln n)} 和 \BookBEM{a_n=1+\frac1{\sqrt2}+
+ \frac1{\sqrt3}+\cdots+\frac1{\sqrt n}-2\sqrt n} 都是收敛的数列．
+\end{bookhcontinuednote}
+\BookBEslow{20.1}
+\BookBEG{7.60}
+\BookBDPart{sequence-recursive}{{\mdseries\BookCirc{5}}建立递推关系后再判敛散性．}{建立递推关系后再判敛散性}
+\BookBEG{3.54}
+\begin{bookBDexample}{012}
+设 \(f_0(x)\) 是 \([0,+\infty)\) 上连续的严格单调增加函数，函数
+ \BookBEM{f_1(x)=\frac{\BookBEI{f_0(t)}}x}．\par
+\BookBEG{5.10}
+\indent\BookBEQuestion{ex-optional-012}{1}补充定义 \(f_1(x)\) 在 \(x=0\) 处的值，
+ 使得补充定义后的函数（仍记为 \(f_1(x)\)）在 \([0,+\infty)\) 上连续；\par
+\BookBEG{4.60}
+\indent\BookBBLeadFit{.50}{\BookBEQuestion{ex-optional-012}{2}在\BookBESeeQuestion{ex-optional-012}{1}的条件下，
+ 证明：\(f_1(x)<f_0(x)(x>0)\)，且 \(f_1(x)\) 也是 \([0,+\infty)\) 上连续的严格单调增加函数；}\par
+\BookBEG{4.15}
+\indent\BookBEQuestion{ex-optional-012}{3}令
+ \BookBEM{f_n(x)=\frac{\BookBEI{f_{n-1}(t)}}x}\ \((n=1,\,2,\,3,\,\cdots)\)，
+ 证明：对任意的 \(x>0\)，\BookBEM{\BookBEL{f_n(x)}} 极限存在．\par
+\BookBEG{4.66}
+\begin{bookBEAnswer}*{ex-optional-012}{1}{solution}
+{\rightskip=-2.05mm\relax 因为 \BookBEM{\lim_{x\to0^+}f_1(x)=\lim_{x\to0^+}\frac{\BookBEI{f_0(t)}}x
+ \BookTransformEquals{洛必达法则}\lim_{x\to0^+}f_0(x)=f_0(0)}，
+ 故补充定义 \(f_1(0)=f_0(0)\)，使得 \(f_1(x)\) 在 \([0,+\infty)\) 上连续．\par}
+\end{bookBEAnswer}
+\BookBEG{5.13}
+\begin{bookBEAnswer}{ex-optional-012}{2}{proof}
+当 \(x>0\) 时，由推广的积分中值定理，得
+ \BookBEM{f_1(x)=\frac{\BookBEI{f_0(t)}}x=f_0(\xi),\quad0<\xi<x}．\par
+\BookBEG{6.01}
+\indent 因为 \(f_0(x)\) 严格单调增加，故 \(f_0(\xi)<f_0(x)\)，即 \(f_1(x)<f_0(x)(x>0)\)．\par
+\BookBEG{4.74}
+\indent 由\BookBESeeAnswer{ex-optional-012}{1}知，\(f_1(x)\) 在 \([0,+\infty)\) 上连续，又当 \(x>0\) 时，\par
+\BookBEG{3.97}
+\BookBED{f_1'(x)=\frac{xf_0(x)-\BookBEI{f_0(t)}}{x^2}
+ =\frac{f_0(x)-f_0(\xi)}x>0\text{，}}
+% 616首句续(2)证明且仅闭本片段，例12还要新证(3)。

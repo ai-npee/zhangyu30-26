@@ -1,0 +1,46 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0102-0111}[2026/12/19 Calculus folios 102--111]
+% Additive, compiled after note/figure helpers and the preceding limit-method style.
+\newcounter{bookfmethod}[bookexample]
+\renewcommand\theHbookfmethod{\theHbookexample.\arabic{bookfmethod}}
+\newcounter{bookfpart}
+\newcounter{bookfpartowner}
+\renewcommand\theHbookfpart{\arabic{bookfpartowner}.\arabic{bookfpart}}
+\NewDocumentCommand\BookFMethod{o}{\par\refstepcounter{bookfmethod}%
+ \IfValueT{#1}{\label{#1}}\indent\textbf{方法\chinese{bookfmethod}}\quad\ignorespaces}
+\newcommand\BookFMethodRef[2]{\hyperref[#1]{方法#2}}
+\newcommand\BookFPartStart{\stepcounter{bookfpartowner}\setcounter{bookfpart}{0}}
+\newcommand\BookFPart[1]{\par\refstepcounter{bookfpart}\label{#1}\indent(\arabic{bookfpart})\,\ignorespaces}
+\newcommand\BookFPacing[1]{\fontsize{10.02bp}{#1bp}\selectfont\setlength\parskip{.55mm}%
+ \setlength\smallskipamount{4pt}\xeCJKsetup{CJKecglue={\hskip0pt plus .02em}}%
+ \renewcommand\BookNoteFont{\booknotefang\fontsize{9.75bp}{19.8bp}\selectfont
+ \xeCJKsetup{CJKecglue={\hskip0pt plus .018em}}}}
+\newcommand\BookFDisplay[1]{\par\noindent\makebox[\linewidth][c]{%
+ \BookCBoundedLine{\linewidth}{$\displaystyle#1$}}\par}
+\newcommand\BookFWithLabel[2]{\par\noindent\makebox[0pt][l]{#1}%
+ \makebox[\linewidth][c]{\BookCBoundedLine{.90\linewidth}{$\displaystyle#2$}}\par}
+\newcommand\BookFBlue[1]{\par\noindent\hspace{2em}\BookSmallHand{#1}\par}
+\newcommand\BookFMark[3][below]{\BookBodyHandMark[#1]{#2}{#3}}
+\newcommand\BookFInsetRight[2]{\par\noindent\makebox[0pt][l]{\makebox[\linewidth][r]%
+ {\raisebox{-#1}[0pt][0pt]{#2}}}\par\nointerlineskip}
+\newcommand\BookFOpenChoice[1]{\phantomsection\label{#1}\rule[-.24ex]{10mm}{.42pt}}
+\newcommand\BookFJoin[4]{\begin{tikzpicture}[overlay,remember picture]
+ \draw[bookbluedir](#1)to[out=#3,in=#4](#2);
+\end{tikzpicture}}
+\newcommand\BookFCase[1]{\begingroup\fontsize{9.8bp}{12.95bp}\selectfont$\displaystyle#1$\endgroup}
+\newcommand\BookFProofSpan{\par\vspace{1mm}}
+\newcommand\BookFPiecewiseRational{\lim_{x\to\infty}\dfrac{a_nx^n+a_{n-1}x^{n-1}+\cdots+a_1x+a_0}{b_mx^m+b_{m-1}x^{m-1}+\cdots+b_1x+b_0}}
+\newcommand\BookFPiecewiseChoice{\begin{cases}\dfrac{a_n}{b_m},&n=m,\\
+  \infty,&n>m,\\0,&n<m.\end{cases}}
+\newcommand\BookFChoiceGrid[5][3mm]{%
+ \par\noindent\hspace{2em}\makebox[.48\linewidth][l]{\BookCChoice{#2}}\BookCChoice{#3}\par
+ \vspace{#1}%
+ \noindent\hspace{2em}\makebox[.48\linewidth][l]{\BookCChoice{#4}}\BookCChoice{#5}\par}
+\newcommand\BookFBlueEqual[1]{\mathrel{\tikz[baseline=-.62ex,color=bookteal]{%
+ \node[anchor=south,inner xsep=.65mm,inner ysep=.18mm,align=center,
+ font=\bookkai\fontsize{7.15bp}{8.1bp}\selectfont](s){#1};
+ \draw[line width=.32pt] (s.south west)--(s.south east);
+ \draw[line width=.32pt] ([yshift=-.53mm]s.south west)--([yshift=-.53mm]s.south east);}}}
+\newcommand\BookFEmptySquare{\mathord{\tikz[baseline=-.15mm,x=1mm,y=1mm]{\draw[line width=.15mm] (0,0) rectangle(1.20,1.20);}}}
+\endinput
+

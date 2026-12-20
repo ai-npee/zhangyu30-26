@@ -1,0 +1,21 @@
+% The blue strip before and after z=x+y, retaining the indicated sections.
+\begin{tikzpicture}[x=1mm,y=1mm,text=annotblue,draw=annotblue,>=Latex,line width=.45pt,
+ every node/.style={font=\bookbrush\fontsize{7.9bp}{9.3bp}\selectfont,inner sep=.15mm}]
+ \useasboundingbox(-2,-.3)rectangle(23.5,47.55);
+ \begin{scope}[shift={(2.15,31.2)}]
+  \path[fill=wash!85](0,0)--(13.4,0)--(15.55,6.35)--(0,6.35)--cycle;
+  \draw(0,6.35)--(16.2,6.35);
+  \draw[->](-1.8,0)--(17.0,0)node[below]{$x$};\draw[->](0,-1.8)--(0,15.9)node[left]{$y$};
+  \node[below left]at(0,0){$O$};\node[left]at(0,6.35){$1$};
+ \end{scope}
+ \draw[->](9.7,28.4)--(9.7,24.85);
+ \begin{scope}[shift={(2.15,4.2)}]
+  \path[fill=wash!85](0,0)--(16.5,16.5)--(12.5,18.85)--(0,6.35)--cycle;
+  \draw(0,0)--(16.5,16.5) (0,6.35)--(12.5,18.85);
+  \node[right]at(10.1,7.85){$z=x$};\node[right]at(0,19.7){$z=x+1$};
+  \draw[->](-1.82,0)--(17.9,0)node[below]{$x$};\draw[->](0,-1.7)--(0,20.55)node[left]{$z$};
+  \draw[->](-1.2,6.35)--(17.4,6.35); \draw[->](-1.2,12.5)--(18.65,12.5);
+  \foreach \x/\y in {0/6.35,6.35/6.35,6.15/12.5,12.5/12.5}{\fill[annotblue](\x,\y)circle[radius=.39mm];}
+  \node[below left]at(0,0){$O$};\node[left]at(0,7.1){$1$};
+ \end{scope}
+\end{tikzpicture}

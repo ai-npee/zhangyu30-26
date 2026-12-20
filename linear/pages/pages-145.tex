@@ -1,0 +1,54 @@
+% Printed 145, physical 153. Property 5, authentic 8-column spectrum table, and notes (1)–(2).
+\LinCanvasBegin{226}
+\LTPen{22.40}{.68}{给一个 \(\lambda_1\to\) 作用于 \(\BElevenXi1\)；另给一个不同的
+ \(\lambda_2\to\) 作用于另一个空间向量 \(\BElevenXi2\)}
+\LinBlueArrow(15.49,3.74)..controls(17.39,.93)and(19.97,.53)..(21.37,2.33);
+\BFRichline{6.65}{6.35}{145.35}{\bookpoint{5}设 \(\lambda_1,\lambda_2\) 是 \(\BS A\) 的两个不同的特征值，
+ \(\BFifteenXi\) 是对应于 \(\lambda_1\) 的特征向量，则 \(\BFifteenXi\) 不是对应于 \(\lambda_2\) 的特征向量（即}
+\LTLine{0}{14.16}{一个特征向量不能属于两个不同的特征值）．}
+\LTPen{96.27}{12.53}{特征值和特征向量是专属配对的，\\[.46mm]
+ 不同特征值对应的特征向量是线性无关的．}
+\LinBlueArrow(90.10,8.17)..controls(89.63,11.46)and(90.94,13.71)..(95.55,14.15);
+\BThirteenNoteBox{0}{20.57}{152.00}{45.16}
+\BFNoteLimit{8.54}{25.22}{140.66}{\booknoteicon\bookwordspace \BNTerm{证}\quad 用反证法．由题设知
+ \(\BS A\BFifteenXi=\lambda_1\BFifteenXi\)．若 \(\BFifteenXi\) 也是 \(\BS A\) 的对应于
+ \(\lambda_2\) 的特征向量，则有 \(\BS A\BFifteenXi=\lambda_2\BFifteenXi\)，即}
+\BFNoteLimit{2.45}{33.65}{147.07}{得 \(\lambda_1\BFifteenXi=\lambda_2\BFifteenXi\)，即
+ \((\lambda_1-\lambda_2)\BFifteenXi=\BNZeroVec\)．由于 \(\BFifteenXi\ne\BNZeroVec\)，故
+ \(\lambda_1=\lambda_2\)，这与已知 \(\lambda_1\ne\lambda_2\) 矛盾，故一个特征向量不能}
+\BFNoteLine{2.45}{41.54}{属于两个不同的特征值．}
+\LTSubTitle{6.65}{50.03}{b15-common-spectra}{常用矩阵的特征值与特征向量}
+\LTLine{6.65}{61.61}{\(\BS A\) 以及与 \(\BS A\) 有关的常用矩阵的特征值和特征向量总结如下：}
+\LTPen{99.06}{56.10}{多项式函数 \(f(a)\)，比如 \(f(a)=a^3-2a+5\)，\\[.61mm]
+ 则矩阵多项式 \(f(\BS A)=\BS A^3-2\BS A+5\BFourteenEW\)}
+\LinBlueArrow(94.18,66.57)..controls(93.40,62.71)and(95.29,59.26)..(98.24,58.11);
+\BFifteenEigTable
+\BThirteenNoteBox{0}{98.11}{152.00}{222.61}
+\BFNoteLine{8.58}{103.18}{\booknoteicon\bookwordspace (1) 表中若 \(\lambda\) 在分母上，设 \(\lambda\ne0\)．}
+\BFNoteLimit{8.58}{111.36}{140.81}{(2) 第3，4，5列的证明．设 \(n\) 阶矩阵 \(\BS A\) 有特征值 \(\lambda\)，
+ 对应的特征向量为 \(\BFifteenXi\)．求 \(k\BS A,\BS A^k,f(\BS A)\) 的}
+\BFNoteLine{2.48}{119.81}{特征值和特征向量，其中 \(f(x)=a_0+a_1x+\cdots+a_nx^n\)．}
+\BFNoteLine{8.58}{127.60}{\BNTerm{解}\quad 利用定义，由题设条件，有 \(\BFifteenXi\ne\BNZeroVec\)，且}
+\LTMath{73.78}{135.36}{\BS A\BFifteenXi=\lambda\BFifteenXi\text{．}}
+\LTLine{147.93}{135.36}{\BElevenEqMark{b15-table1}{times-k}{\bookpoint{1}}}
+\BFNoteLine{8.58}{142.70}{式\BElevenRefMark{b15-table1}{times-k}{\bookpoint{1}}两端乘 \(k\)，得}
+\LTMath{73.78}{150.42}{k\BS A\BFifteenXi=k\lambda\BFifteenXi\text{，}\ (k\BS A)\BFifteenXi=(k\lambda)\BFifteenXi\text{，}}
+\LTLine{147.93}{150.42}{\BElevenEqMark{b15-table2}{result}{\bookpoint{2}}}
+\BFNoteLine{2.48}{157.60}{故由式\BElevenRefMark{b15-table2}{result}{\bookpoint{2}}知，
+ \(k\BS A\) 有特征值 \(k\lambda\)，对应的特征向量仍是 \(\BFifteenXi\)．}
+\BFNoteLine{8.58}{165.29}{式\LinGo{bel-eqn-b15-table1}{\bookpoint{1}}两端左边连着乘 \(k-1\) 个 \(\BS A\)，并逐个代入式
+ \LinGo{bel-eqn-b15-table1}{\bookpoint{1}}，得}
+\LTMath{73.78}{173.05}{\BS A^k\BFifteenXi=\lambda\BS A^{k-1}\BFifteenXi=\lambda^2\BS A^{k-2}\BFifteenXi
+ =\cdots=\lambda^k\BFifteenXi\text{，}}
+\LTLine{147.93}{173.05}{\BElevenEqMark{b15-table3}{result}{\bookpoint{3}}}
+\BFNoteLine{2.48}{180.72}{由式\BElevenRefMark{b15-table3}{result}{\bookpoint{3}}知，
+ \(\BS A^k\) 有特征值 \(\lambda^k\)，对应的特征向量仍是 \(\BFifteenXi\)．}
+\BFNoteLine{8.58}{188.12}{由式\LinGo{bel-eqn-b15-table1}{\bookpoint{1}}，
+ \LinGo{bel-eqn-b15-table2}{\bookpoint{2}}，\LinGo{bel-eqn-b15-table3}{\bookpoint{3}}得}
+\LTLine{46.72}{195.76}{\(f(\BS A)\BFifteenXi=(a_0\BFourteenEW+a_1\BS A+a_2\BS A^2+\cdots+a_n\BS A^n)\BFifteenXi\)}
+\LTLine{56.68}{204.12}{\(=a_0\BFifteenXi+a_1\BS A\BFifteenXi+a_2\BS A^2\BFifteenXi+\cdots+a_n\BS A^n\BFifteenXi\)}
+\LTLine{56.68}{212.53}{\(=a_0\BFifteenXi+a_1\lambda\BFifteenXi+a_2\lambda^2\BFifteenXi+\cdots+a_n\lambda^n\BFifteenXi=f(\lambda)\BFifteenXi\)，}
+\LTLine{147.93}{212.53}{\BElevenEqMark{b15-table4}{result}{\bookpoint{4}}}
+\BFNoteLine{2.48}{219.37}{由式\BElevenRefMark{b15-table4}{result}{\bookpoint{4}}知，
+ \(f(\BS A)\) 有特征值 \(f(\lambda)\)，对应的特征向量仍是 \(\BFifteenXi\)．}
+\LinCanvasEnd

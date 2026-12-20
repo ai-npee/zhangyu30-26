@@ -1,0 +1,89 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0782-0791}[2026/12/20 Optional series and sum functions, original folios 782--791]
+\RequirePackage{foundationcalculus-body-0762-0771}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{fit,calc,arrows.meta}
+\newcommand\BookBVPage[3]{\BookBTRPage{#1}{#2}{#3}}
+\newcommand\BookBVPace[1]{\BookBTRPace{#1}}
+\newcommand\BookBVg[1]{\BookBJGap{#1}}
+\newcommand\BookBVgscale{1}
+\newcommand\BookBVmath[1]{\ensuremath{\displaystyle#1}}
+\newcommand\BookBVS[2]{\sum_{#1}^{\infty}#2}
+\newcommand\BookBVF[2]{\sum_{#1}^{#2}}
+\newcommand\BookBVL{\lim_{n\to\infty}}
+\newcommand\BookBVI[4]{\int_{#1}^{#2}#3\,\mathrm d#4}
+\newcommand\BookBVQ[2]{\left|\frac{#1}{#2}\right|}
+\newcommand\BookBVAbs[1]{\left|#1\right|}
+\newcommand\BookBVC[1]{\BookBJD{#1}}
+\NewDocumentCommand\BookBVR{O{32mm} m}{\BookBTLMath{}{#1}{#2}}
+\NewDocumentCommand\BookBVLR{O{34mm} m m}{\BookBTLMath{#2}{#1}{#3}}
+\newcommand\BookBVN[1]{\BookBTNo{#1}}
+\newcommand\BookBVT[1]{\BookBTInd{#1}}
+\newcommand\BookBVfit[2]{\BookBFMaxWidth{#1}{#2}}
+\NewDocumentCommand\BookBVEq{O{} m}{\BookTransformEquals[#1]{#2}}
+\newcommand\BookBVBlank{\BookBGBlank[13.35mm]}
+\newcommand\BookBVnfont[1]{\BookNoteFont\fontsize{9.6bp}{#1bp}\selectfont%
+ \setlength{\parskip}{.42mm}\setlength{\parindent}{2em}}
+\newcommand\BookBVart[1]{\input{art/bv-#1.tex}}
+\newcommand\BookBVcall[3]{\BookBGK{#1}\BookBGJ{#2}{#3}}
+\newcommand\BookBVmark[2]{\mathord{\mbox{\BookNMark{bv-#1}{\(\displaystyle#2\)}}}}
+\newcommand\BookBVcont[3]{\mbox{\BookBVcall{#1}{#2}{#3}}}
+\newcommand\BookBVblueCase[3]{{\color{bookline}\bookkai\fontsize{7.75bp}{9.7bp}\selectfont%
+ \BookBVcall{bv-logcase-#1-#2}{#3}{\BookCirc{#1}{-}#2}}}
+\NewDocumentEnvironment{bookBVLogCases}{O{.87}}{\left\{\renewcommand\arraystretch{#1}\begin{array}{@{}l@{\hspace{.47em}}l@{\hspace{.68em}}l@{}}}{\end{array}\right.}
+\newcommand\BookBVblueRef[1]{\BookBVcall{bv-logcase-use-2-#1}{bv-logcase-2-#1}{\BookCirc2{-#1}}}
+\newcommand\BookBVSumNumber[2]{%
+ \BookBVcall{bv-sumformula-circ-#1-#2}{bv-sumformula-call-#1-#2}{\BookCirc{#2}}}
+\newcommand\BookBVSumNumberRef[2]{%
+ \BookBVcall{bv-sumformula-call-#1-#2}{bv-sumformula-circ-#1-#2}{\BookCirc{#2}}}
+\newcommand\BookBVEqRef[2]{\BookBVcall{eq-opt-sum-cite-#1-#2}{eq-optional-sum-12-#1}{(12-#1)}}
+\NewDocumentCommand\BookBVTagged{O{36mm} m m}{%
+ \par\noindent\makebox[0pt][l]{\makebox[\linewidth][r]{%
+ \BookBVcall{eq-optional-sum-12-#2}{eq-opt-sum-cite-#2-1}{(12-#2)}}}%
+ \hspace*{#1}\BookBFMaxWidth{\dimexpr\linewidth-#1-13.7mm\relax}{\(\displaystyle#3\)}\par}
+\NewDocumentCommand\BookBVTaggedCirc{O{36mm} m m m}{%
+ \par\noindent\makebox[0pt][l]{\hspace*{6.7mm}#2}%
+ \makebox[0pt][l]{\makebox[\linewidth][r]{%
+ \BookBVcall{eq-optional-sum-12-#3}{eq-opt-sum-cite-#3-1}{(12-#3)}}}%
+ \hspace*{#1}\BookBFMaxWidth{\dimexpr\linewidth-#1-13.7mm\relax}{\(\displaystyle#4\)}\par}
+\newcommand\BookBVDotted[1]{%
+ \tikz[baseline=(tt.base)]{\node[inner sep=0pt,outer sep=0pt](tt){#1};}}
+\makeatletter
+\newcommand\BookBVCloseIncoming{\ifdefstring{\@currenvir}{bookBTseries}{\end{bookBTseries}}{}}
+\NewDocumentEnvironment{bookBVproof}{m}{%
+ \renewcommand\BookACProofMark{\BookBTProofAnchor{#1}%
+ \BookBGJ{ex-optional-series-#1}{\BookProofBadge}\hspace{.45em}}%
+ \begin{bookACproof}\ignorespaces}{\end{bookACproof}}
+\newcommand\BookBVKind[3]{\BookBTKind{#1}{#2}{#3}}
+\newcommand\BookBVSub[4]{\par\BookBGK{bt-series-body-#1-#2}\bookmark[level=4,dest=\@currentHref]{#4}%
+ \indent\BookBFMaxWidth{\dimexpr\linewidth-\parindent-.15mm\relax}{\textbf{\BookBGJ{bt-series-route-#1-#2}{(#2)\,#3}}}\par}
+\newcounter{bookbvsumexample}[bookbdoptmajor]
+\providecommand\theHbookbvsumexample{}
+\renewcommand\theHbookbvsumexample{\arabic{bookbdoptmajor}.\arabic{bookbvsumexample}}
+\newsavebox\BookBVSumTitle
+\newcommand\BookBVSumMinor[3]{%
+ \par\refstepcounter{bookbdoptminor}\label{optional-sumformula-#1}\bookmark[level=2,dest=\@currentHref]{#3}%
+ \sbox\BookBVSumTitle{{\color{white}\bookhei\fontsize{10.7bp}{13.9bp}\selectfont
+ \BookBGJ{optional-map-sumformula-#1}{#2}}}%
+ \indent\begin{tikzpicture}[x=1mm,y=1mm,baseline=(s12name.base)]
+  \pgfmathsetmacro{\bvw}{\wd\BookBVSumTitle/1mm+13.3}%
+  \path[fill=bookblue,rounded corners=4.90mm](5.5,-.2)rectangle(\bvw,12.05);
+  \path[fill=booknotefill,draw=bookline,line width=.50pt,rounded corners=1.14mm]
+    (5.80,-.28)--(11.6,5.90)--(5.8,12.12)--(-.07,5.90)--cycle;
+  \node[anchor=center,inner sep=0pt,font=\sffamily\bfseries\fontsize{10.05bp}{12bp}\selectfont,
+   text=bookblue]at(5.45,5.94){\BookBGJ{optional-map-sumformula-#1}{\arabic{bookbdoptminor}}};
+  \node[anchor=base west,inner sep=0pt](s12name)at(12.35,4.61){\usebox\BookBVSumTitle};
+ \end{tikzpicture}\par}
+\NewDocumentEnvironment{bookBVsumExample}{m}{%
+ \par\refstepcounter{bookbvsumexample}\label{ex-optional-sumformula-#1}%
+ \bookmark[level=3,dest=\@currentHref]{例 \arabic{bookbvsumexample}}%
+ \indent\BookBGJ{sol-ex-optional-sumformula-#1}{\BookExampleBadge{\arabic{bookbvsumexample}}}%
+ \nobreak\hspace{.52em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookBVsumSolution}{m}{%
+ \par\indent\BookBVcall{sol-ex-optional-sumformula-#1}{ex-optional-sumformula-#1}{\BookSolutionBadge}%
+ \nobreak\hspace{.48em}\ignorespaces}{\par}
+\makeatother
+\tikzset{bv note ink/.style={text=bookline,font=\bookkai\fontsize{7.9bp}{9.4bp}\selectfont,inner sep=.13mm,align=left},
+ bv note arrow/.style={draw=bookline,line width=.47pt,-{Stealth[length=1.45mm,width=1.1mm]}},
+ bv circled/.style={draw=bookline,line width=.42pt,rounded corners=2.6mm,inner xsep=.65mm,inner ysep=.38mm}}
+\endinput

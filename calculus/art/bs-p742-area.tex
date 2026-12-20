@@ -1,0 +1,11 @@
+% The original practice graph, with the centre of area and two mathematically exact curves.
+\begin{tikzpicture}[x=16.2mm,y=15.35mm,draw=bookline!68!bookblue,text=bookline!68!bookblue,line cap=round]
+ \draw[bs axis](-.12,0)--(1.35,0)node[right,bs label]{\(x\)};
+ \draw[bs axis](0,-.19)--(0,1.24)node[right,bs label]{\(y\)};
+ \draw[line width=.49pt](0,0)--(1,1)node[right,bs label]{\(y=x\)};
+ \draw[line width=.49pt,domain=0:1,samples=61,smooth]plot(\x,{(\x)^2});
+ \node[bs label,anchor=north west]at(.89,.43){\(y=x^2\)};
+ \fill[bookline!25!bookblue](.50,.40)circle[radius=.61mm];
+ \node[bs label,anchor=north east]at(.02,-.02){\(O\)};
+ \node[bs label,anchor=north]at(.98,-.037){\(1\)};
+\end{tikzpicture}

@@ -1,0 +1,36 @@
+% Printed 78, physical 86. Answer 2.13 note / 2.14 / 2.15; closes Chapter 2 practice.
+\LinCanvasBegin{226}
+\BFNoteBG{0}{4.95}{152.00}{11.38}
+\BFNoteLimit{8.25}{12.51}{141.3}{\ZYThreeNoteBadge\enspace 由这个例子知，
+ \(\BSTr{\BS A}=\BS A,\ \BS A^2=\BSId\)，得 \(\BS A\BSTr{\BS A}=\BSId\)，这便是第3讲中要介绍的\LinAt{bn-ch2-ortho-origin}\LinGo{be-sec-ortho-mat}{正交矩阵}．}
+\LTLine{6.65}{23.93}{\BEAnswer{14}{}显然 \(\BS A\) 可逆，在方程两端右边乘 \(\BSInv{\BS A}\)，得}
+\LTMath{73.54}{31.46}{\BSInv{\BS A}\BS B=6\BSId+\BS B\text{，}}
+\LTLine{0}{39.47}{即}
+\LTMath{73.55}{39.43}{(\BSInv{\BS A}-\BSId)\BS B=6\BSId\text{，}\,\BS B=6(\BSInv{\BS A}-\BSId)^{-1}\text{．}}
+\LTLine{6.65}{58.66}{又}
+\LTMathFit{73.86}{59.48}{142.50}{\BSInv{\BS A}=\LinMat{3&0&0\\0&4&0\\0&0&5}\text{，}\,
+ \BSInv{\BS A}-\BSId=\LinMat{2&0&0\\0&3&0\\0&0&4}\text{，}\,
+ (\BSInv{\BS A}-\BSId)^{-1}=\LinMat{\dfrac12&0&0\\[.39mm]0&\dfrac13&0\\[.39mm]0&0&\dfrac14}\text{，}}
+\LTLine{0}{86.62}{故}
+\LTMath{73.55}{86.25}{\BS B=6(\BSInv{\BS A}-\BSId)^{-1}=\LinMat{3&0&0\\0&2&0\\[.48mm]0&0&\dfrac32}\text{．}}
+
+\LTLine{6.65}{101.80}{\BEAnswer{15}{}因 \((\BSId-\BSInv{\BS C}\BS B)^{\mathrm T}\BSTr{\BS C}
+ =\bigl[\BS C(\BSId-\BSInv{\BS C}\BS B)\bigr]^{\mathrm T}=(\BS C-\BS B)^{\mathrm T}\)，故}
+\LTMath{73.55}{110.43}{\BS A(\BSId-\BSInv{\BS C}\BS B)^{\mathrm T}\BSTr{\BS C}
+ =\BS A(\BS C-\BS B)^{\mathrm T}\text{，}}
+\LTLine{0}{118.58}{从而}
+\LTMath{73.54}{118.27}{\BS A(\BS C-\BS B)^{\mathrm T}-\BS A=\BSId\text{，}}
+\LTLine{0}{126.52}{则}
+\LTMath{73.54}{126.37}{\BS A[(\BS C-\BS B)^{\mathrm T}-\BSId]=\BS A(\BS C-\BS B-\BSId)^{\mathrm T}=\BSId\text{．}}
+\LTLine{6.65}{134.00}{故}
+\LTMath{73.54}{141.51}{\BS A=[(\BS C-\BS B-\BSId)^{\mathrm T}]^{-1}\text{，}}
+\LTLine{0}{149.44}{将 \(\BS C,\BS B,\BSId\) 代入上式，得}
+\LTMathFit{77.52}{165.85}{146.0}{\BS A=\left[\left(\BEFifteenC-\BEFifteenB-\BEEyeIV\right)^{\mathrm T}\right]^{-1}}
+\LTMathFit{77.53}{190.70}{146.0}{=\left(\LinMat{1&2&3&4\\0&1&2&3\\0&0&1&2\\0&0&0&1}^{\mathrm T}\right)^{-1}
+ =\LinMat{1&0&0&0\\2&1&0&0\\3&2&1&0\\4&3&2&1}^{-1}
+ =\LinMat{1&0&0&0\\-2&1&0&0\\1&-2&1&0\\0&1&-2&1}\text{．}}
+\BFNoteBG{0}{205.97}{152.05}{20.30}
+\BFNoteLimit{8.25}{212.27}{141.50}{\ZYThreeNoteBadge\enspace 再次提醒考生：解这类矩阵方程，应先将方程变形，再化简，最后代入具体数值矩阵进行}
+\BFNoteLimit{2.13}{218.78}{147.84}{运算．因为通过化简可使步骤清晰，并减少计算量．评分标准也是化简有化简的分数，计算有计算的}
+\BFNoteLine{2.13}{224.58}{分数，按步骤给分．}
+\LinCanvasEnd

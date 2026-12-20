@@ -1,0 +1,56 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0262-0271}[2026/12/19 Native editable folios 262--271]
+\RequirePackage{zy30-transform-equals}
+\RequirePackage{book-body-r3-calculus}
+\RequirePackage{foundationcalculus-body-0072-0081}
+\usetikzlibrary{decorations.pathreplacing,patterns.meta}
+\newcommand\BookRVPage[3]{\BookNPace{#2}\BookJPage{#1}\vspace*{#3mm}}
+\newcommand\BookRVNotePace[1]{\BookNoteFont\fontsize{9.92bp}{#1bp}\selectfont\setlength\parindent{2em}}
+\newcommand\BookRVSub[3]{\par\refstepcounter{bookminor}\label{#2}%
+ \bookmark[level=3,dest=\@currentHref]{#1}\indent
+ \BookJRef{map-l08-#3}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}\par}
+\newcommand\BookRVMain[3]{\par\refstepcounter{booksubheading}\label{#2}%
+ \bookmark[level=2,dest=\@currentHref]{#1}\noindent
+ \BookJRef{map-l08-#3}{\ZYThreeMainHeading{\chinese{booksubheading}}{#1}}\par}
+\newcommand\BookRVDev[1]{\hspace{.6mm}\hypersetup{hidelinks}#1}
+\newcommand\BookRVAnchor[1]{\BookPAnchor{#1}}
+\newcommand\BookRVProof{\textbf{证}\hspace{.85em}}
+\newcommand\BookRVBlue[1]{\BookSBlue{#1}}
+\newcommand\BookRVInt[3]{\int_{#1}^{#2}\! #3\,\mathrm dx}
+\newcommand\BookRVdt[3]{\int_{#1}^{#2}\! #3\,\mathrm dt}
+\newcommand\BookRVArg[2]{\BookSMark{#1}{$\displaystyle#2$}}
+\newcommand\BookRVBox[2]{\BookSBox{#1}{$\displaystyle#2$}}
+\newcommand\BookRVBoxDown[2]{\tikz[baseline=(t.base)]{%
+ \node[anchor=base,inner sep=0pt,outer sep=0pt](t){$\displaystyle#1$};%
+ \begin{scope}[overlay]
+ \draw[bookbluecurve]([xshift=-.50mm,yshift=-.55mm]t.south west)rectangle([xshift=.50mm,yshift=.60mm]t.north east);
+ \draw[bookbluedir]([yshift=-.68mm]t.south)--++(0,-3.63mm) node[below,inner sep=.15mm]{\BookRVBlue{#2}};
+ \end{scope}}}
+\newcommand\BookRVLine[2]{\BookSLine{#1}{$\displaystyle#2$}}
+\newcommand\BookRVChoice[3]{\BookRVAnchor{#1-choice-#2}\textup{(#2)}\,#3}
+\newcommand\BookRVChoiceGo[2]{\BookJRef{#1-choice-#2}{(#2)}}
+\NewDocumentCommand\BookRVTwoCol{O{2.25}mmmmm}{\par\noindent\hspace*{2em}%
+ \begin{tabular}{@{}*{2}{p{.497\dimexpr\linewidth-2em\relax}@{}}}
+ \BookRVChoice{#2}{A}{#3}&\BookRVChoice{#2}{B}{#4}\\[#1mm]
+ \BookRVChoice{#2}{C}{#5}&\BookRVChoice{#2}{D}{#6}
+ \end{tabular}\par}
+\newcommand\BookRVFourCol[5]{\par\noindent\hspace*{2em}%
+ \begin{tabular}{@{}*{4}{p{.249\dimexpr\linewidth-2em\relax}@{}}}
+ \BookRVChoice{#1}{A}{#2}&\BookRVChoice{#1}{B}{#3}&
+ \BookRVChoice{#1}{C}{#4}&\BookRVChoice{#1}{D}{#5}
+ \end{tabular}\par}
+\newcommand\BookRVStageNote[2]{\BookRVAnchor{#1}\BookJRef{#2}{(\value{bookrvproofpart})}\,}
+\newcounter{bookrvproofpart}
+\newcommand\BookRVProofPart[2]{\par\refstepcounter{bookrvproofpart}\label{#1}%
+ \indent\BookJRef{#2}{(\arabic{bookrvproofpart})}\,}
+\newcommand\BookRVBlueNoteOn[5]{\BookSNotes{%
+ \node[anchor=west,inner sep=0pt,align=left](n)at([xshift=#2mm,yshift=#3mm]#1){\BookRVBlue{#5}};
+ \draw[bookbluedir](#1)to[out=#4,in=178](n.west);}}
+\newcommand\BookRVFrame[3]{\BookRVChoice{#1}{#2}{}\hspace{1.15mm}#3}
+\tikzset{rva/.style={draw=bookteal,line width=.21mm,-{Stealth[length=1.34mm,width=1mm]}},
+ rvc/.style={draw=bookteal,line width=.23mm,line cap=round},
+ rvg/.style={draw=bookteal,densely dashed,line width=.17mm},
+ rvs/.style={draw=bookteal!74!bookline,fill=bookteal!35!booknotefill,line width=.18mm},
+ rvtext/.style={text=bookteal,font=\fontsize{8.15bp}{9.5bp}\selectfont,inner sep=.32mm}}
+\input{pages/figures/figure-263-options.tex}
+\endinput

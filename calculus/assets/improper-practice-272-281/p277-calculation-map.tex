@@ -1,0 +1,77 @@
+% 从左主干出发的五枝、六叶；依原图次序。注明源中出现的例式和蓝字，共用样式控制文字颜色。
+\begin{tikzpicture}[x=1mm,y=-1mm]
+ \tikzset{wbox/.style={anchor=west,draw=bookline,densely dotted,line width=.20mm,fill=bookfaint,
+  inner ysep=.6mm,inner xsep=1.15mm,minimum height=5.45mm,font=\bookkai\fontsize{10.0bp}{12bp}\selectfont},
+  wnote/.style={hlabel,font=\bookkai\fontsize{7.13bp}{9.0bp}\selectfont,anchor=west,align=left}}
+ \node[wbox](base)at(16,34.4){\BookWMapNode{formulas}{section-l09-formulas}{基本积分公式}};
+ \node[wbox](indef)at(16,50.65){\BookWMapNode{indef-methods}{section-l09-indef-methods}{不定积分的积分法}};
+ \node[wbox](def)at(16,66.35){\BookWMapNode{def-computation}{section-l09-def-computation}{定积分的计算}};
+ \node[wbox](variable)at(16,80.4){\BookWMapNode{variable}{section-l09-variable}{变限积分的计算}};
+ \node[wbox](improp)at(16,95.6){\BookWMapNode{improper}{section-l09-improper}{反常积分的计算}};
+ \node[wbox](differ)at(54.6,40.15){\BookWMapNode{differential}{minor-l09-differential}{凑微分法}};
+ \node[wbox](substitution)at(54.6,47.55){\BookWMapNode{substitution}{minor-l09-substitution}{换元法}};
+ \node[wbox](parts)at(54.6,54.95){\BookWMapNode{parts}{minor-l09-parts}{分部积分法}};
+ \node[wbox](rational)at(54.6,62.6){\BookWMapNode{rational}{minor-l09-rational}{有理函数的积分}};
+ \node[wbox](var1)at(50.9,75.7){\BookWMapNode{variable-formula}{minor-l09-variable-formula}{求导公式}};
+ \node[wbox](var2)at(50.9,84.4){\BookWMapNode{variable-results}{minor-l09-variable-results}{重要结论}};
+ \draw[hline](base.west)--(13.25,34.4)--(13.25,95.6)--(improp.west)
+  (13.25,50.65)--(indef.west)(13.25,66.35)--(def.west)(13.25,80.4)--(variable.west)
+  (indef.east)--(51.45,50.65)--(51.45,40.15)--(differ.west)
+  (51.45,47.55)--(substitution.west)
+  (51.45,50.65)--(51.45,62.6)--(rational.west)(51.45,54.95)--(parts.west)
+  (variable.east)--(47.85,80.4)--(47.85,75.7)--(var1.west)
+  (47.85,80.4)--(47.85,84.4)--(var2.west);
+%
+ \node[wnote](start)at(.8,3.65){基本积分公式的由来： $[F(x)]'=f(x)\Rightarrow\BookWIn{f(x)}x=F(x)+C$．
+ \quad $\left(\dfrac1{k+1}x^{k+1}\right)'=x^k\Rightarrow\BookWIn{x^k}x=\dfrac1{k+1}x^{k+1}+C$．};
+ \foreach \x/\s in {76.5/{F'(x)},85.9/{f(x)},97.3/{\int f(x)\,\BookWD x},111.0/{F(x)}}{
+  \node[wnote,anchor=north](ms\x)at(\x,9.9){$\s$};
+  \draw[harr](\x,6.65)--(\x,9.75);
+ }
+ \node[wnote](four)at(38.9,9.6){不定积分中四大积分方法};
+ \node[wnote](remember)at(.8,15.0){需要牢记，是所有积分计算的基础！！！所有的积分计算通过\BookHUnderline{各种方法}最后都化为基本积分公式．};
+ \node[wnote](hard)at(.8,19.75){两个难点：\BookCirc{1}\BookHUnderline{$F'(x)=f(x)$}．使用基本的积分方法找不到 $F(x)$；};
+ \node[wnote](inverse)at(21.5,23.2){逆};
+ \draw[harr](28.7,20.5)to[bend left=20](18.9,21.0);
+ \node[wnote](nonell)at(.8,26.1){\BookCirc{2}有的原函数无法用基本初等函数进行表示．};
+ \draw[harr](base.north)to[out=90,in=-90]([xshift=.3mm]nonell.south);
+ \draw[harr](74.2,14.6)to[out=151,in=-20](four.east);
+%
+ \node[wnote](dlink)at(74.2,24.9){\BookHM{\BookWIn{h(x)}x=\BookWIn{f[g(x)]g'(x)}x
+                    \BookTransformEquals{\(u=g(x)\)}\BookWIn{f(u)}u}\,$\to$ 代入基本积分公式．};
+ \node[wnote](inner)at(115.0,19.7){引入中间变量};
+ \draw[harr](111.0,23.2)to[out=64,in=173](inner.west);
+ \node[wnote](lnex)at(74.2,32.0){如 \BookHM{\BookWIn{\dfrac{\ln^5x}{x}}x
+    =\int\ln^5x(\ln x)'\,\BookWD x\BookTransformEquals{\(u=\ln x\)}
+    \BookWIn{u^5}u=\dfrac16u^6+C=\dfrac16\ln^6x+C\text{．}}};
+ \draw[harr](differ.north east)to[out=63,in=207](dlink.west);
+%
+ \node[wnote](chain)at(80.1,40.9){复合函数链式求导逆用．};
+ \draw[harr](substitution.east)to[out=45,in=187](chain.west);
+ \node[wnote](change)at(78.3,49.1){\BookHM{\BookWIn{f(x)}x
+    \BookTransformEquals{\(x=g(t)\)}\BookWIn{f[g(t)]g'(t)}t
+     =\BookWIn{h(u)}u}\,$\to$ 代入基本积分公式．};
+ \node[wnote](newvar)at(97.6,44.1){引入新的自变量};
+ \draw[harr](90.1,46.6)to[out=48,in=189](newvar.west);
+%
+ \node[wnote](uvone)at(99.1,58.3){\BookHM{(uv)'=u'v+uv'\Rightarrow\BookWIn{(uv)'}x
+    =\BookWIn{u'v}x+\BookWIn{uv'}x}};
+ \node[wnote](uvtwo)at(116.25,63.5){\BookHM{\Rightarrow uv=\BookWIn v u+\BookWIn u v}};
+ \node[wnote](uvthree)at(116.25,69.0){\BookHM{\Rightarrow\BookWIn u v=uv-\BookWIn v u}\,．};
+ \draw[harr](parts.east)to[out=-4,in=163](uvone.west);
+ \node[wnote,anchor=north](hardcalc)at(123.1,75.6){难算};
+ \node[wnote,anchor=north](easycalc)at(135.0,75.6){易算};
+ \draw[harr](123.1,71)--(hardcalc.north)(135.0,71)--(easycalc.north);
+%
+ \node[wnote](special)at(80.0,70.9){特殊函数的积分，如};
+ \draw[harr](rational.south east)to[out=-34,in=176](special.west);
+ \node[wnote](kinds)at(80.4,80.25){\BookHM{\left\{\begin{array}{l}
+  \text{有理函数 }\dfrac{Q_m(x)}{P_n(x)}\text{，}\\[1.30mm]
+  \text{三角函数有理式 }R(\sin x,\cos x)\text{，}\\
+  \text{某些简单无理函数．}
+ \end{array}\right.}};
+ \node[wnote](key)at(73.4,93.55){讨论 \BookHM{\BookWInAB a x{f(t)}t} 的性质};
+ \draw[harr](var2.east)to[out=-53,in=166](key.west);
+ \node[wnote](cond)at(49.5,95.6){在收敛的条件下};
+ \draw[harr](improp.east)--(cond.west);
+\end{tikzpicture}

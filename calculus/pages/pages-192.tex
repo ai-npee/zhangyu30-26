@@ -1,0 +1,40 @@
+% Original printed 192, PDF physical 201. First paragraph is still ex-l05-004's solution.
+\BookOStart{192}{20.5}{.4}
+令 \(f^{(n+1)}(x)=(n+1+x)\mathrm e^x=0\)，得函数 \(f^{(n)}(x)=(n+x)\mathrm e^x\) 的驻点 \(x=-(n+1)\)．又
+\BookOMath{f^{(n+2)}[-(n+1)]=\mathrm e^{-n-1}>0,}
+所以 \(x=-(n+1)\) 是函数 \(f^{(n)}(x)=(n+x)\mathrm e^x\) 的极小值点，极小值为
+\BookOMath{f^{(n)}[-(n+1)]=-\mathrm e^{-(n+1)}\text{．}}
+\end{booksolution}
+\BookOPace{20.5}
+\BookMethod{先求出表达式\BookOMeasure{o192Fx}{\(f^{(n)}(x)\)}，再求出此函数的驻点，然后代入 \(f^{(n+2)}(x)\) 验证即可．求极小值时将驻点代入 \(f^{(n)}(x)\) 而非 \(f(x)\)．\BookOCallout{o192Fx.north west}{-8.0}{5.0}{east}{east}{137}{350}{可记为 \(F(x)\)}}
+\end{bookexample}
+\BookOPace{20.2}
+\vspace{5.7mm}
+\BookGeoSection{凹凸性与拐点的概念}{l05-concavity}{concavity}
+\vspace{7.1mm}
+\BookGeoMinor{凹凸性的定义}{minor-l05-concavity-definition}{concavity-definition}{}
+《全国硕士研究生招生考试数学考试大纲》规定如下：\par
+\textbf{定义\,1}\quad 设函数 \(f(x)\) 在区间 \(I\) 上连续．如果对 \(I\) 上任意不同两点 \(x_1,x_2\)，恒有
+\vspace{.45mm}
+\BookOMath{\BookOMeasure{o192DefL}{$\displaystyle f\!\left(\frac{x_1+x_2}{2}\right)$}<
+ \BookOMeasure{o192DefR}{$\displaystyle\frac{f(x_1)+f(x_2)}2$},%
+ \BookOCallout{o192DefL.north west}{-10.0}{-2.3}{east}{east}{180}{12}{横坐标中点的函数值在曲线上}%
+ \BookOCallout{o192DefR.east}{13.2}{0}{west}{west}{0}{180}{函数值的中点在弦上}}
+\vspace{1.1mm}
+\noindent 则称 \(y=f(x)\) 在 \(I\) 上的\textbf{图形是凹的（或凹弧）}，如\BookOPanelFirst{fig-l05-002}{5-2}{a}所示；如果恒有
+\vspace{.9mm}
+\BookOMath{f\!\left(\frac{x_1+x_2}{2}\right)>\frac{f(x_1)+f(x_2)}2,}
+\vspace{1.0mm}
+\noindent 则称 \(y=f(x)\) 在 \(I\) 上的\textbf{图形是凸的（或凸弧）}，如\BookOPanelOther{fig-l05-002}{5-2}{b}所示．\par
+\vspace{1.0mm}
+\BookKFig{fig-l05-002}{\input{art/fig-l05-002}}
+\begin{bookOcontinuednote}{note-l05-general-concavity}
+\begin{booknote}[before skip=1.72mm,after skip=0pt,top=4.0mm,bottom=5.6mm]
+\BookONotePace{19.25}
+事实上，当图形为\BookODefStack{凹}{凸}时，可以将
+\(f\bigl(\frac12x_1+\frac12x_2\bigr)\BookOStack{<}{>}\frac12f(x_1)+\frac12f(x_2)\) 更一般地写为
+\vspace{4.6mm}
+\BookOMath{\BookOUnderline{o192General}{$\displaystyle f(\lambda_1 x_1+\lambda_2 x_2)\BookOStack{<}{>}\lambda_1 f(x_1)+\lambda_2 f(x_2),$}}
+\noindent\makebox[\linewidth][c]{\BookGeoBlue{广义化的凹凸性定义}}\par
+\end{booknote}
+% The same note owner stays open; printed 193 continues the weight constraints.

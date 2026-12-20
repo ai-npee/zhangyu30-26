@@ -1,0 +1,41 @@
+% 原印117，物理126。题尾与解答同页；解1.3在叶末继续至118。
+\BookFPage{117}\vspace*{.20mm}
+\begin{bookpractice}{012}求极限 $\displaystyle\lim_{x\to0}\left(\dfrac{\mathrm e^x+x\mathrm e^x}{\mathrm e^x-1}-\dfrac1x\right)$．\end{bookpractice}
+\vspace{4.85mm}
+\begin{bookpractice}{013}求极限 $\displaystyle\lim_{x\to0}\BookFPowerMean^{\frac n x}$，其中 $a_i>0$，$i=1,2,\ldots,n$．\end{bookpractice}
+\vspace{4.85mm}
+\begin{bookpractice}{014}已知 $\displaystyle\lim_{x\to0}\BookFAbsoluteLimit{(1+|x|)^{\frac1x}}$ 存在，求 $a$ 的值．\end{bookpractice}
+\vspace{5.2mm}
+\begin{bookpractice}{015}设 $\displaystyle\lim_{x\to0}\dfrac{\ln(1+x)-(ax+bx^2)}{x^2}=2$，求常数 $a$，$b$．\end{bookpractice}
+\vspace{4.15mm}
+\begin{bookpractice}{016}{\fontsize{9.70bp}{16.60bp}\selectfont 求常数 $a$ 和 $b$ 的值，使得函数 $f(x)=x-(a+b\cos x)\sin x$ 在 $x\to0$ 时是 $x$ 的5阶无穷小．\par}\end{bookpractice}
+\vspace{8.4mm}
+\BookFPracticeHeading{l01-answers}{解答}{l01-questions}
+\vspace{7.2mm}
+\begin{bookpracticeanswer}{001}[(C)]
+\BookFAnswerCue{解}\BookFMethodReset\BookFPracticeMethod{}{\fontsize{9.40bp}{16.40bp}\selectfont
+$\displaystyle\lim_{x\to0}\dfrac{\sin x+xf(x)}{x^3}
+=\lim_{x\to0}\dfrac{\sin x-x+x+xf(x)}{x^3}
+=\lim_{x\to0}\dfrac{\sin x-x}{x^3}+\lim_{x\to0}\dfrac{x+xf(x)}{x^3}$\par}
+\vspace{4.25mm}
+\BookBodyMath{=-\dfrac16+\lim_{x\to0}\dfrac{1+f(x)}{x^2}=0\text{，}}
+\par\vspace{2.85mm}\noindent 则 $\displaystyle\lim_{x\to0}\dfrac{1+f(x)}{x^2}=\dfrac16$．故选(C).
+\par\vspace{4.05mm}\indent\BookFPracticeMethod{对 $\sin x$ 使用泰勒展开，}
+\vspace{1.3mm}
+\BookBodyMath{\lim_{x\to0}\dfrac{\sin x+xf(x)}{x^3}
+=\lim_{x\to0}\dfrac{x-\dfrac16x^3+o(x^3)+xf(x)}{x^3}
+=\lim_{x\to0}\dfrac{1+f(x)}{x^2}-\dfrac16=0\text{，}}
+\par\vspace{4.55mm}\noindent 故 $\displaystyle\lim_{x\to0}\dfrac{1+f(x)}{x^2}=\dfrac16$．故选(C).
+\par\vspace{6.25mm}\indent\BookFPracticeMethod{由 $\displaystyle\lim_{x\to0}\dfrac{\sin x+xf(x)}{x^3}=0$，得 $\displaystyle\dfrac{\sin x+xf(x)}{x^3}=0+\alpha$，其中 $\displaystyle\lim_{x\to0}\alpha=0$，于是得}
+\vspace{.8mm}
+\BookBodyMath{xf(x)=-\sin x+o(x^3)\text{．}}
+\par\vspace{1.55mm}\indent 故 $\displaystyle\lim_{x\to0}\dfrac{1+f(x)}{x^2}
+=\lim_{x\to0}\dfrac{x-\sin x+o(x^3)}{x^3}=\dfrac16$．故选(C).
+\end{bookpracticeanswer}
+\vspace{4.0mm}
+\begin{bookpracticeanswer}{002}[(D)]
+\BookFAnswerCue{解}因为 $\displaystyle\lim_{x\to0}g(x)=\lim_{x\to0}f\left(\dfrac1x\right)=\lim_{x\to\infty}f(x)=a$，而 $g(0)=0$，所以当 $a=0$ 时，函数 $g(x)$ 在点 $x=0$ 处连续；当 $a\ne0$ 时，函数 $g(x)$ 在点 $x=0$ 处不连续，故选(D).
+\end{bookpracticeanswer}
+\vspace{6.9mm}
+\begin{bookpracticeanswer}{003}[(D)]
+\BookFAnswerCue{解}$f(x)$ 非分段函数，只需讨论函数的无定义点 $x=0,1$．因为

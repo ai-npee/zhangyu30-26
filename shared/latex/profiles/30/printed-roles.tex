@@ -1,0 +1,104 @@
+% 2026 30-lecture source-calibrated roles. No counter, destination, or font outside the role.
+\RequirePackage{fontspec,xeCJK}
+\IfFontExistsTF{KaiTi}{\newCJKfontfamily\ZYThirtyKaiti[AutoFakeBold=1.15]{KaiTi}}{\IfFontExistsTF{FandolKai-Regular.otf}{\newCJKfontfamily\ZYThirtyKaiti[AutoFakeBold=1.15]{FandolKai-Regular.otf}}{\newCJKfontfamily\ZYThirtyKaiti{Noto Serif CJK SC}}}
+\IfFontExistsTF{FangSong}{\newCJKfontfamily\ZYThirtyFangsong{FangSong}}{\IfFontExistsTF{FandolFang-Regular.otf}{\newCJKfontfamily\ZYThirtyFangsong{FandolFang-Regular.otf}}{\newCJKfontfamily\ZYThirtyFangsong{Noto Serif CJK SC}}}
+\IfFontExistsTF{SimSun}{\newCJKfontfamily\ZYThirtySong{SimSun}}{\IfFontExistsTF{FandolSong-Regular.otf}{\newCJKfontfamily\ZYThirtySong{FandolSong-Regular.otf}}{\newCJKfontfamily\ZYThirtySong{Noto Serif CJK SC}}}
+\IfFontExistsTF{SimHei}{\newCJKfontfamily\ZYThirtyHei[FakeBold=.85]{SimHei}}{\IfFontExistsTF{FandolHei-Regular.otf}{\newCJKfontfamily\ZYThirtyHei{FandolHei-Regular.otf}}{\newCJKfontfamily\ZYThirtyHei{Noto Sans CJK SC}}}
+\IfFontExistsTF{Arial Italic}{\newfontfamily\ZYThirtySlantedDigits{Arial Italic}}{\IfFontExistsTF{TeX Gyre Heros Italic}{\newfontfamily\ZYThirtySlantedDigits{TeX Gyre Heros Italic}}{\newfontfamily\ZYThirtySlantedDigits{Liberation Sans Italic}}}
+\IfFontExistsTF{Arial}{\newfontfamily\ZYThirtyFolioDigits{Arial}}{\IfFontExistsTF{TeX Gyre Heros}{\newfontfamily\ZYThirtyFolioDigits{TeX Gyre Heros}}{\newfontfamily\ZYThirtyFolioDigits{Liberation Sans}}}
+\IfFontExistsTF{Times New Roman}{\newfontfamily\ZYThirtyExampleDigits{Times New Roman}}{\IfFontExistsTF{TeX Gyre Termes}{\newfontfamily\ZYThirtyExampleDigits{TeX Gyre Termes}}{\newfontfamily\ZYThirtyExampleDigits{Liberation Serif}}}
+\newcommand\ZYThirtyTrimCJK{\xeCJKsetup{CJKecglue={}}}
+% #1 full width, #2 height (mm); tiny left corners/full right cap.
+\newcommand\ZYThirtyRightCapsule[3]{%
+ \pgfmathsetmacro\zyrc{#2*.5}\pgfmathsetmacro\zyrx{#1-\zyrc}%
+ \path[fill=#3] (0,.64)..controls(0,.28)and(.26,0)..(.64,0)
+ --(\zyrx,0)arc[start angle=-90,end angle=90,radius=\zyrc mm]--(.64,#2)
+ ..controls(.26,#2)and(0,{#2-.28})..(0,{#2-.64})--cycle;}
+\newcommand\ZYThirtyOpenBookBadge{%
+ \fill[white,rounded corners=.86mm] (.72,.49)rectangle(5.24,5.00);
+ \fill[ZYThirtyBadgeInk!68!black,rounded corners=.15mm] (1.42,1.54)rectangle(4.53,3.84);
+ \fill[ZYThirtyBadgeInk!58!cyan] (1.74,1.96)--(1.74,4.03)
+   ..controls(2.22,4.09)and(2.52,3.94)..(2.94,3.77)--(2.94,1.79)
+   ..controls(2.57,1.92)and(2.20,2.01)..(1.74,1.96)--cycle;
+ \fill[ZYThirtyBadgeInk] (3.03,1.79)--(3.03,3.77)
+   ..controls(3.42,3.97)and(3.74,4.00)..(4.22,4.03)--(4.22,1.98)
+   ..controls(3.79,2.00)and(3.39,1.94)..(3.03,1.79)--cycle;
+ \draw[white,line width=.116mm,line join=round](1.72,4.02)--(1.72,1.99)
+   ..controls(2.19,2.03)and(2.62,1.91)..(2.99,1.75)
+   ..controls(3.40,1.93)and(3.76,2.04)..(4.24,2.01)--(4.24,4.02)
+   (2.99,3.78)--(2.99,1.75);}
+\newsavebox\ZYThirtyBadgeText
+\newlength\ZYThirtyCapsuleWidth
+\newcommand\ZYThirtyWidenBadge[1]{\ifdim\ZYThirtyCapsuleWidth<#1mm\relax\setlength\ZYThirtyCapsuleWidth{#1mm}\fi}
+\providecommand\ZYThirtyExampleFace{\ZYThirtyKaiti}
+\providecommand\ZYThirtyExampleNumberWeight{\bfseries}
+\newcommand\ZYThirtyExample[1]{%
+ \begingroup\sbox\ZYThirtyBadgeText{\normalfont\ZYThirtyTrimCJK\ZYThirtyExampleFace\fontsize{10.9bp}{12bp}\selectfont\color{white}例%
+     \kern.72mm{\ZYThirtyExampleDigits\ZYThirtyExampleNumberWeight\fontsize{10.5bp}{12bp}\selectfont #1}}%
+ \setlength\ZYThirtyCapsuleWidth{\dimexpr\wd\ZYThirtyBadgeText+9.9mm\relax}\ZYThirtyWidenBadge{\ZYThirtyExampleMin}%
+ \tikz[x=1mm,y=1mm,baseline=1.45mm]{%
+  \pgfmathsetmacro\zybw{\the\ZYThirtyCapsuleWidth/1mm}
+  \ZYThirtyRightCapsule{\zybw}{5.55}{ZYThirtyBadgeInk}\ZYThirtyOpenBookBadge
+  \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=white] at(6.12,1.45){\usebox\ZYThirtyBadgeText};}\endgroup}
+\newcommand\ZYThirtyDemo[1]{%
+ \begingroup\sbox\ZYThirtyBadgeText{\normalfont\ZYThirtyTrimCJK\ZYThirtySong\fontsize{10.1bp}{12bp}\selectfont\color{white}
+   示例\if\relax\detokenize{#1}\relax\else\kern.46mm{\ZYThirtyExampleDigits\bfseries #1}\fi}%
+ \setlength\ZYThirtyCapsuleWidth{\dimexpr\wd\ZYThirtyBadgeText+4mm\relax}\ZYThirtyWidenBadge{13.9}%
+ \tikz[x=1mm,y=1mm,baseline=1.45mm]{%
+  \pgfmathsetmacro\zybw{\the\ZYThirtyCapsuleWidth/1mm}
+  \ZYThirtyRightCapsule{\zybw}{5.55}{ZYThirtyBadgeInk}
+  \node[anchor=base,inner sep=0pt,outer sep=0pt,text=white]at({.5*\zybw-.08},1.45){\usebox\ZYThirtyBadgeText};}\endgroup}
+\newcommand\ZYThirtyExampleStar{\tikz[x=1mm,y=1mm,baseline=.81mm]{%
+ \fill[ZYThirtyBadgeInk] (1.24,2.38)--(1.57,1.53)--(2.48,1.49)--(1.76,.92)--(2.02,.06)
+ --(1.24,.58)--(.46,.06)--(.72,.92)--(0,1.49)--(.91,1.53)--cycle;}}
+\newcommand\ZYThirtyStarredExampleLead[2]{\ZYThirtyExampleStar\nobreak\hspace{.75mm}\ZYExampleLead{#1}{#2}}
+\newcommand\ZYThirtyIconAnalysis{%
+ \draw[ZYThirtyLine,line width=.31mm,line cap=round](2.46,2.42)circle[radius=.70mm];
+ \draw[ZYThirtyLine,line width=.40mm,line cap=round](1.95,1.91)--(1.40,1.34);}
+\newcommand\ZYThirtyIconMethod{%
+ \draw[ZYThirtyLine,line width=.25mm,line join=round](1.61,2.99)--(2.42,3.25)--(3.02,2.60)
+ --(3.10,1.38)--(2.12,1.58)--(1.58,2.38)--cycle;
+ \draw[ZYThirtyLine,line width=.21mm,line cap=round](2.22,2.59)--(2.56,2.73)(2.35,2.20)--(2.67,2.33);}
+\newcommand\ZYThirtyIconFormula{\begin{scope}[shift={(2.35,2.11)},rotate=41]
+ \draw[ZYThirtyLine,line width=.27mm] (-.37,0)ellipse[x radius=.65mm,y radius=.35mm];
+ \draw[ZYThirtyLine,line width=.27mm] (.43,0)ellipse[x radius=.65mm,y radius=.35mm];\end{scope}}
+\newcommand\ZYThirtyOutlineRole[3]{%
+ \begingroup\sbox\ZYThirtyBadgeText{\normalfont\ZYThirtyHei\fontsize{10.05bp}{11bp}\selectfont\color{ZYThirtyRoleInk}#2}%
+ \setlength\ZYThirtyCapsuleWidth{\dimexpr\wd\ZYThirtyBadgeText+5.65mm\relax}\ZYThirtyWidenBadge{#3}%
+ \tikz[x=1mm,y=1mm,baseline=1.02mm]{%
+  \pgfmathsetmacro\zybw{\the\ZYThirtyCapsuleWidth/1mm}
+  \draw[draw=ZYThirtyLine,line width=.20mm,fill=white,rounded corners=1.56mm]
+    (.1,.1)rectangle({\zybw-.10},4.0);
+  #1\node[anchor=base west,inner sep=0pt,outer sep=0pt,text=ZYThirtyRoleInk]at(4.27,1.02){\usebox\ZYThirtyBadgeText};}\endgroup}
+\newcommand\ZYThirtyAnalysis{\ZYThirtyOutlineRole{\ZYThirtyIconAnalysis}{分析}{\ZYThirtyAnalysisWidth}}
+\newcommand\ZYThirtyMethod{\ZYThirtyOutlineRole{\ZYThirtyIconMethod}{方法总结}{18.8}}
+\newcommand\ZYThirtyFormula{\ZYThirtyOutlineRole{\ZYThirtyIconFormula}{公式}{12.45}}
+\newcommand\ZYThirtyDeterminant{\ZYThirtyOutlineRole{\ZYThirtyIconFormula}{必背行列式}{21.9}}
+\newcommand\ZYThirtySolution{%
+ \tikz[x=1mm,y=1mm,baseline=2.25mm]{%
+ \fill[ZYThirtyBadgeInk] (.02,.25)--(.02,5.05)
+ ..controls(.02,5.49)and(.36,5.79)..(.81,5.79)--(4.42,5.79)
+ ..controls(4.86,5.79)and(5.20,5.49)..(5.20,5.05)--(5.20,.25)
+ ..controls(5.20,.06)and(5.03,.02)..(4.89,.10)--(2.60,1.18)--(.31,.10)
+ ..controls(.17,.02)and(.02,.06)..(.02,.25)--cycle;
+ \node[anchor=base,inner sep=0pt,outer sep=0pt,text=white,font=\normalfont\ZYThirtyKaiti\fontsize{10.55bp}{11bp}\selectfont]at(2.61,2.25){解};}}
+% Numbered note is opt-in (e.g. linear algebra p27). Nothing increments here.
+\NewDocumentCommand\ZYThirtyNote{O{}}{%
+ \begingroup\sbox\ZYThirtyBadgeText{\normalfont\ZYThirtySong\fontsize{9.9bp}{11bp}\selectfont\color{white}注%
+ \if\relax\detokenize{#1}\relax\else\kern-.25mm{\ZYThirtyExampleDigits\fontsize{8.2bp}{9bp}\selectfont #1}\fi}%
+ \tikz[x=1mm,y=1mm,baseline=1.32mm]{%
+ \path[fill=ZYThirtyNoteRim,rounded corners=.34mm](0,.45)rectangle(6.16,4.4);
+ \path[fill=ZYThirtyBadgeInk](.48,.83)--(.48,4.67)--(2.65,4.67)
+  ..controls(2.90,4.67)and(3.00,4.56)..(3.08,4.36)
+  ..controls(3.14,4.56)and(3.28,4.67)..(3.51,4.67)--(5.67,4.67)--(5.67,.83)--(4.05,.83)
+  ..controls(3.59,.83)and(3.31,.68)..(3.08,.34)
+  ..controls(2.84,.68)and(2.61,.83)..(2.13,.83)--cycle;
+ \draw[white!87!ZYThirtyNoteRim,line width=.13mm,line cap=round,line join=round]
+ (.43,3.93)--(.43,.85)--(2.19,.85)..controls(2.62,.85)and(2.87,.66)..(3.08,.45)
+ ..controls(3.29,.66)and(3.53,.85)..(3.94,.85)--(5.73,.85)--(5.73,3.93);
+ \node[anchor=base,inner sep=0pt,outer sep=0pt,text=white]at(3.08,1.32){\usebox\ZYThirtyBadgeText};}\endgroup}
+\newcommand\ZYThirtyNoteLead[1][]{\ZYThirtyNote[#1]\nobreak\hspace{.43em}\ignorespaces}
+\ZYRegisterBadge{example}{\ZYThirtyExample}
+\ZYRegisterBadge{analysis}{\ZYThirtyAnalysis}
+\ZYRegisterBadge{solution}{\ZYThirtySolution}
+\ZYRegisterBadge{note}{\ZYThirtyNote}

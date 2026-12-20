@@ -1,0 +1,12 @@
+% Equal-axis hyperbola xy=1 and its 45 degree rotation.
+\begin{tikzpicture}[zero tail diagram]
+ \draw[zero tail axis](-16.9,0)--(19,0)node[below left=.11mm and -.18mm]{$x$};
+ \draw[zero tail axis](0,-16.7)--(0,20.7)node[below right=-.27mm and -.06mm]{$y$};
+ \draw[zero tail axis](-10.5,-10.5)--(10.7,10.7)node[above right=-.42mm and -.17mm]{$X$};
+ \draw[zero tail axis](10.5,-10.5)--(-10.4,10.4)node[above right=-.28mm and -.1mm]{$Y$};
+ \draw[zero tail curve]plot[domain=1.00:15.5,variable=\s,samples=97,smooth]({\s},{15.9/\s});
+ \draw[zero tail curve]plot[domain=-15.5:-1.00,variable=\s,samples=97,smooth]({\s},{15.9/\s});
+ \draw[zero tail axis,line width=.43pt](3.60,0)arc[start angle=0,end angle=45,radius=3.60mm];
+ \node[anchor=west,inner sep=.11mm]at(4.65,2.6){$\tfrac{\pi}{4}$};
+ \node[below left=.43mm and .24mm]at(0,0){$O$};
+\end{tikzpicture}

@@ -1,0 +1,55 @@
+% 原印423：续例15.3解；例15.4及同章第1节的通解常数注；换元可分离；例15.5。
+\BookALPage{423}{17.15}{.55}
+\noindent\makebox[0pt][l]{得}\makebox[\linewidth][c]{\BookALM{y=\dfrac12\int\ln(1+x^2)\,\mathrm d(1+x^2)
+ =\dfrac12\left[(1+x^2)\ln(1+x^2)-\int\dfrac{1+x^2}{1+x^2}\,\mathrm d(1+x^2)\right]}}\par
+\BookALG{4.40}
+\noindent\hspace*{29.0mm}\BookALMark{al423-curves}{{}=\dfrac12(1+x^2)[\ln(1+x^2)-1]+C}．\par
+\BookALArrow{al423-curves.east}{10.4}{1.15}{west}{37}{137}{积分曲线（族）}
+\BookALG{4.00}
+\indent 代入初始条件\BookALM{\left.y\right|_{x=0}=-\dfrac12}得$C=0$，故方程的特解为
+ \BookALM{y=\dfrac12(1+x^2)[\ln(1+x^2)-1]}．\par
+\end{booksolution}
+\end{bookexample}
+\BookALG{2.90}
+\begin{bookexample}{ex-l15-004}
+微分方程\BookALM{\dfrac{y\,\mathrm dy}{1+y^2}=\dfrac{\mathrm dx}{x(1+x^2)}}的解为\BookBlank．\par
+\BookALG{1.85}
+\BookAnalysis{已写成变量分离形式，也可写成$x(1+x^2)y\,\mathrm dy=(1+y^2)\,\mathrm dx$的形式考查．}
+\begin{booksolution}
+应填$(1+x^2)(1+y^2)=Cx^2$，其中$C$为大于零的任意常数．\par
+\BookALG{2.35}
+\indent 两边积分，得\BookALM{\int\dfrac{y\,\mathrm dy}{1+y^2}=\int\left(\dfrac1x-\dfrac{x}{1+x^2}\right)\mathrm dx}，则\par
+\BookALG{2.05}
+\BookALD{\dfrac12\ln(1+y^2)=\ln|x|-\dfrac12\ln(1+x^2)+\ln C_1\text{，}}
+\BookALG{2.35}
+\noindent 即$\ln[(1+x^2)(1+y^2)]=\ln Cx^2$，故$(1+x^2)(1+y^2)=Cx^2$，其中$C$为大于零的任意常数．
+\end{booksolution}
+\BookALG{4.55}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.2mm,bottom=2.2mm]
+\BookALNotePace{17.15}(1) 为方便合并，不定积分后常加$\ln C$而非$C$．\par
+\indent(2) 由本题的通解表达式可知，\BookNRef{note-l15-constant-range}{通解中的常数}是指在一定范围内任意取值的常数，而未必是在实数范围内任意取值的常数．
+\end{booknote}
+\end{bookexample}
+\BookALG{4.80}
+\BookALMapPart{separable-substitution}{2}{换元后可分离．}
+\BookALG{2.45}
+\indent 形如\BookALM{\BookALDiff yx=f(ax+by+c)}的方程，其中常数$a,b$全都不为零．其解法为：令$u=ax+by+c$，则\par
+\noindent\BookALM{\BookALDiff ux=a+b\BookALDiff yx}，代入原方程得\BookALM{\BookALDiff ux=a+bf(u)}．\par
+\BookALG{4.05}
+\begin{bookexample}{ex-l15-005}
+求微分方程$\mathrm dy=\sin(x+y+100)\,\mathrm dx$的通解．\par
+\BookALG{1.90}
+\BookAnalysis{无法分离变量，且含有$x$与$y$的线性组合，则作换元，即令$u=x+y+100$．}
+\begin{booksolution}
+\BookALTarget{ex-l15-005-step-1}\BookCirc{1}方程可写成\BookALM{\BookALDiff yx=\sin(x+y+100)}，
+ 令$u=x+y+100$，则\BookALM{\BookALDiff ux=1+\BookALDiff yx}，
+ 于是原方程化为\BookALM{\BookALDiff ux=1+\sin u}，就得到了可分离变量型微分方程．\par
+\BookALG{3.20}
+\indent\BookALTarget{ex-l15-005-step-2}\BookCirc{2}分离变量，得\BookALM{\dfrac{\mathrm du}{1+\sin u}=\mathrm dx}，恒等变形，
+ 有\BookALM{\dfrac{(1-\sin u)\,\mathrm du}{1-\sin^2 u}=\mathrm dx}，即
+ $(\sec^2 u-\tan u\sec u)\,\mathrm du=\mathrm dx$．两边积分，得$\tan u-\sec u=x+C$．
+ 将$u=x+y+100$代入，得原方程的通解为\par
+\BookALG{3.20}
+\BookALD{\tan(x+y+100)-\sec(x+y+100)=x+C\text{，}}
+\noindent 其中$C$为任意常数．
+\end{booksolution}

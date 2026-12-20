@@ -1,0 +1,57 @@
+% Original folio 187. Whole Example 6.6, including the blue triangular transformation diagram.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BFRichline{6.65}{12.24}{145.35}{\BFQuestion{b19-ex66}设二次型 \(f(x_1,x_2)=\LinUnderline{\(x_1^2-4x_1x_2+ax_2^2\)}\)
+ 经过\BEighteenDashedText{正交变换}\(\displaystyle\LinMat{x_1\\x_2}=\BS Q\LinMat{y_1\\y_2}\) 化为二次型}
+\BThirteenMathInk{69.35}{6.34}{\BS A}
+\LTMath{74.65}{28.40}{g(y_1,y_2)=\LinUnderline{\(4y_1^2+4y_1y_2+by_2^2\)}\text{．}}
+\BThirteenMathInk{81.50}{33.49}{\BS B}
+\LTPen{85.31}{17.52}{因为是正交变换，所以\\[.46mm]\(\BS A,\BS B\) 既合同也相似}
+\LTLine{6.65}{36.83}{\LinAt{b19-ex66-qone}\LinGo{b19-ex66-aone}{\BNineteenP1} 求 \(a,b\) 的值；}
+\LTLine{6.65}{44.62}{\LinAt{b19-ex66-qtwo}\LinGo{b19-ex66-atwo}{\BNineteenP2} 求正交矩阵 \(\BS Q\)．}
+\LTLine{6.65}{52.42}{\BFAnswer{b19-ex66}\LinAt{b19-ex66-aone}\LinGo{b19-ex66-qone}{\BNineteenP1}
+ 由题意，二次型 \(f(x_1,x_2)\) 与 \(g(y_1,y_2)\) 的矩阵分别为}
+\LTMath{73.87}{62.15}{\BS A=\LinMat{1&-2\\-2&a}\text{，}\ \BS B=\LinMat{4&2\\2&b}\text{，}}
+\BFRichline{0}{73.36}{152}{且 \(\BS Q^{\mathrm T}\BS A\BS Q=\BS B\)．由于 \(\BS Q\) 为正交矩阵，于是
+  \(\BS Q^{-1}\BS A\BS Q=\BS B\)，因此 \(\operatorname{tr}(\BS A)=\operatorname{tr}(\BS B),\,|\BS A|=|\BS B|\)，即}
+\LTMath{73.83}{84.27}{\BElevenSystem{1+a=4+b,\\a-4=4b-4,}}
+\LTLine{0}{94.58}{解得 \(a=4,b=1\)．}
+\BFRichline{6.65}{102.52}{145.35}{\LinAt{b19-ex66-atwo}\LinGo{b19-ex66-qtwo}{\BNineteenP2}
+ 由于\LinUnderline{\(\lvert\lambda\BS E-\BS A\rvert=\lvert\lambda\BS E-\BS B\rvert=\lambda(\lambda-5)\)}，
+ 因此矩阵 \(\BS A,\BS B\) 的特征值均为 \(\lambda_1=0,\,\lambda_2=5\)．}
+\LTPen{17.82}{105.15}{因为 \(\BS A,\BS B\) 相似，故特征值相同}
+\LTLine{6.65}{113.21}{矩阵 \(\BS A\) 的属于特征值 \(\lambda_1=0\) 的单位特征向量
+ \(\displaystyle\LinV{\alpha}_1=\frac1{\sqrt5}\LinMat{2\\1}\)；}
+\LTLine{6.65}{126.42}{矩阵 \(\BS A\) 的属于特征值 \(\lambda_2=5\) 的单位特征向量
+ \(\displaystyle\LinV{\alpha}_2=\frac1{\sqrt5}\LinMat{1\\-2}\)．}
+\BFRichline{6.65}{139.43}{145.35}{令 \(\displaystyle\BS Q_1=[\LinV{\alpha}_1,\LinV{\alpha}_2]
+ =\frac1{\sqrt5}\LinMat{2&1\\1&-2}\)，则 \(\BS Q_1\) 为正交矩阵，且
+ \(\displaystyle\BS Q_1^{\mathrm T}\BS A\BS Q_1=\LinMat{0&0\\0&5}\)．}
+\LTLine{6.65}{152.62}{由 \LinGo{b19-ex66-aone}{\BNineteenP1} 知，}
+\LTMath{73.81}{151.77}{\BS B=\LinMat{4&2\\2&1}\text{．}}
+\LTLine{6.65}{165.82}{矩阵 \(\BS B\) 的属于特征值 \(\lambda_1=0\) 的单位特征向量
+ \(\displaystyle\LinV{\beta}_1=\frac1{\sqrt5}\LinMat{1\\-2}\)；}
+\LTPen{101.46}{150.01}{考纲中要求的（\(\BS A\) 直接化成标准形）}
+\begin{scope}[shift={(124.89,160.43)}]
+\BThirteenMathInk{-9.02}{-1.27}{\BS A}
+\BThirteenMathInk{7.03}{-1.23}{\BSixteenLambda}
+\BThirteenMathInk{-1.58}{8.02}{\BS B}
+\BThirteenMathInk{-1.37}{-3.67}{\BS Q_1}
+\BThirteenMathInk{-8.08}{3.89}{\BS Q}
+\BThirteenMathInk{4.32}{4.52}{\BS Q_2}
+\draw[LinR3Pen,line width=.188mm,-{Stealth[length=1.55mm]}](-7.06,-1.21)--(5.61,-1.21);
+\draw[LinR3Pen,line width=.188mm,-{Stealth[length=1.55mm]}](-7.05,.45)--(-2.39,6.35);
+\draw[LinR3Pen,line width=.188mm,-{Stealth[length=1.55mm]}](.11,6.25)--(5.79,.37);
+\BEighteenDashed{-10.03}{.08}{7.26}{9.67}
+\LTPen{-8.58}{10.48}{中间经历的}
+\end{scope}
+\LTLine{6.65}{179.46}{矩阵 \(\BS B\) 的属于特征值 \(\lambda_2=5\) 的单位特征向量
+ \(\displaystyle\LinV{\beta}_2=\frac1{\sqrt5}\LinMat{2\\1}\)．}
+\BFRichline{6.65}{193.03}{145.35}{令 \(\displaystyle\BS Q_2=[\LinV{\beta}_1,\LinV{\beta}_2]
+ =\frac1{\sqrt5}\LinMat{1&2\\-2&1}\)，则 \(\BS Q_2\) 为正交矩阵，且
+ \(\displaystyle\BS Q_2^{\mathrm T}\BS B\BS Q_2=\LinMat{0&0\\0&5}\)．}
+\BFRichline{6.65}{205.98}{145.35}{由于 \(\displaystyle\BS Q_1^{\mathrm T}\BS A\BS Q_1=\BS Q_2^{\mathrm T}\BS B\BS Q_2=\LinMat{0&0\\0&5}\)，
+ 因此 \((\BS Q_1\BS Q_2^{\mathrm T})^{\mathrm T}\BS A(\BS Q_1\BS Q_2^{\mathrm T})=\BS B\)，故
+ \(\displaystyle\BS Q=\BS Q_1\BS Q_2^{\mathrm T}=\frac15\LinMat{4&-3\\-3&-4}\) 为所求矩阵．}
+\end{scope}
+\LinCanvasEnd

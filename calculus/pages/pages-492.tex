@@ -1,0 +1,83 @@
+% 真491的泰勒式后只续定义句；多处原书蓝批；例16.36的解在493新开。
+\BookASPage{492}{16.8}{.30}{17.9}
+\noindent 为函数 \(f(x)\) 在 \(x_0\) 处的\textbf{\BookASRef{formula-l16-taylor-initial}{泰勒级数}}，若收敛，则
+ \BookASM{f(x)=\BookASS[0]{}}\BookAQBox{as492-taylor}{\dfrac{f^{(n)}(x_0)}{n!}}\((x-x_0)^n\)．\par
+\BookASArrow{as492-taylor.south}{5.0}{-4.0}{west}{-57}{171}{\(=a_n\)}
+\BookASG{1.5}
+\indent 特别地，当 \(x_0=0\) 时，称\par
+\BookASG{1.4}
+\noindent\makebox[\linewidth][c]{\BookASM{f(0)+f'(0)x+\dfrac{f''(0)}{2!}x^2+\cdots+}
+ \BookAQBox{as492-mac}{\dfrac{f^{(n)}(0)}{n!}}\BookASM{x^n+\cdots}}\par
+\BookASArrow{as492-mac.south}{5.1}{-4.25}{west}{-52}{175}{\(=a_n\)}
+\BookASG{1.35}
+\noindent 为函数 \(f(x)\) 的\textbf{麦克劳林级数}，若收敛，则
+ \BookASM{f(x)=\BookASS[0]{\dfrac{f^{(n)}(0)}{n!}x^n}}．\par
+\BookASG{1.2}
+\indent 它们都被称为函数展开成幂级数．\par
+\BookASG{2.4}
+\BookARMinor{求法}{expansion-method}
+\BookASG{2.65}
+\indent\BookASKey{part-l16-expansion-direct}\BookAQMark{as492-direct}{\textbf{\BookASRef{map-l16-expansion-direct}{方法一（直接法）}}}\quad
+ 逐个计算 \BookASM{a_n=\dfrac{f^{(n)}(x_0)}{n!}} \((n=0,1,\cdots)\)，并代入\par
+\BookNOverlay{%
+ \node[anchor=south west,inner sep=0pt](as492-direct-note)at([xshift=2.5mm,yshift=5.5mm]as492-direct.north east)
+ {\BookASBlueBox{81}{缺点：计算量大，比较麻烦，一般不用这种方法．\\
+ 优点：让我们直观感受具体展开式怎么来的．}};
+ \draw[aq arrow](as492-direct.north east)to[out=51,in=196]([xshift=-.3mm,yshift=-1.7mm]as492-direct-note.north west);}
+\BookASG{1.5}
+\noindent\makebox[\linewidth][c]{\BookASM{f(x_0)+f'(x_0)(x-x_0)+\dfrac{f''(x_0)}{2!}(x-x_0)^2+\cdots+}
+ \BookAQBox{as492-rep}{\dfrac{f^{(n)}(x_0)}{n!}}\BookASM{(x-x_0)^n+\cdots\text{．}}}\par
+\BookASArrow{as492-rep.north east}{3.8}{3.65}{west}{30}{180}{\(=a_n\)}
+\BookASG{1.7}
+\indent 但是直接法太麻烦了，我们一般都不用．\par
+\BookASG{.8}
+\indent\BookASKey{part-l16-expansion-indirect}\textbf{\BookASRef{map-l16-expansion-indirect}{方法二（间接法）}}\quad 利用
+ \BookAQUnder{as492-known}{已知的幂级数展开式}，通过\BookAQMark{as492-sub}{变量代换}、
+ \BookAQMark{as492-op}{四则运算}、\BookAQMark{as492-dif}{逐项求导}、逐项积分和待定系数法等方法得到函数的展开式．\par
+\BookASArrow{as492-known.north east}{6.8}{5.8}{west}{20}{174}{常用：
+ \(\displaystyle \mathrm e^x,\ \dfrac1{1+x},\ \dfrac1{1-x},\ \ln(1+x),\ \sin x,\ \cos x\)}
+\BookASArrow{as492-sub.south}{4.75}{-3.85}{north}{-45}{125}{\BookASRef{ex-l16-035}{例16.35}}
+\BookASArrow{as492-op.south}{4.75}{-3.85}{north}{-45}{125}{\BookASRef{ex-l16-036}{例16.36}}
+\BookASArrow{as492-dif.south}{4.65}{-3.85}{north}{-45}{125}{\BookASRef{ex-l16-037}{例16.37}}
+\BookASG{4.05}
+\begin{bookexample}{ex-l16-035}
+设 \BookASM{f(x)=\int_0^{\sin x}}\BookAQMathMark{as492-odd}{\sin(t^2)}\BookASM{\,\mathrm dt}，
+ \BookASM{g(x)=\BookASS{\dfrac{x^{2n+1}}{n^2+2}}}，当 \(x\to0\) 时，\(f(x)\) 是 \(g(x)\) 的\BookALChoiceBlank．\par
+\BookASG{2.20}
+\BookACTwoCol{ex-l16-035}{高阶无穷小}{低阶无穷小}{等价无穷小}{同阶非等价无穷小}
+\BookNOverlay{%
+ \node[anchor=north west,inner sep=0pt](as492-odd-note)at([xshift=-16mm,yshift=-4.25mm]as492-odd.south)
+ {\BookASBlueBox{39}{\(\sin(t^2)\) 为偶函数，又 \(f(x)\) 是以0为下限的积分，上限是奇函数，
+ 根据内偶则偶，内奇同外，所以 \(f(x)\) 是奇函数．}};
+ \draw[aq arrow](as492-odd.south)--([xshift=16mm,yshift=.4mm]as492-odd-note.north west);}
+\begin{booksolution}
+应选\BookASRef{ex-l16-035-choice-C}{(C)}．\par
+\BookASG{1.85}
+\indent \BookASM{g(x)=\BookASS{\dfrac{x^{2n+1}}{n^2+2}}=\dfrac{x^3}{3}+\dfrac{x^5}{6}+\cdots
+ \sim\dfrac{x^3}{3}(x\to0)}，于是\par
+\BookASG{12.35}
+\noindent\makebox[\linewidth][c]{\BookASM{\lim_{x\to0}\dfrac{f(x)}{g(x)}
+ =\lim_{x\to0}\dfrac{\BookAQMathMark{as492-fg-top}{\int_0^{\sin x}\sin(t^2)\,\mathrm dt}}
+ {\BookAQMathMark{as492-fg-den}{\dfrac{x^3}{3}}}
+ =\lim_{x\to0}\dfrac{\sin(\sin^2x)\cdot\cos x}{x^2}
+ =\lim_{x\to0}\dfrac{\sin^2x}{x^2}=1\text{．}}}\par
+\BookNOverlay{%
+ \node[anchor=south west,inner sep=0pt](as492-degree-note)at([xshift=-6.2mm,yshift=4.1mm]as492-fg-top.north west)
+ {\BookASBlueBox{108}{因为 \(x\) 趋于0，\(t\) 介于0与 \(\sin x\) 之间，所以 \(t\) 趋于零，
+ \(\sin(t^2)\sim t^2\)，求积分就是关于 \(x\) 的3次方，根据上下同阶原则，分母也要有 \(x^3\)}};
+ \draw[aq arrow](as492-fg-top.north east)to[out=81,in=-92]([xshift=20mm]as492-degree-note.south west);
+ \node[aq text,anchor=west]at([xshift=.53mm,yshift=-.21mm]as492-fg-den.east){\(+o(x^3)\)};}
+\BookASArrow{as492-fg-den.south}{6.8}{-1.47}{west}{-24}{180}{只需写 \(g(x)\) 的第1项即可}
+\end{booksolution}
+\BookASG{3.45}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.35mm,bottom=2.25mm]
+\BookAQCyan{17.6}当 \(x\to0\) 时，用 \(\sin(\sin^2x)\sim\sin^2x\sim x^2\) 较简单，也可将
+ \(\sin(\sin^2x)\) 直接展开，较麻烦，但第一项仍为 \(x^2\)，虽然后面的展开项不同了，但最终结果不变．
+\end{booknote}
+\end{bookexample}
+\BookASG{2.45}
+\begin{bookexample}{ex-l16-036}
+函数 \(f(x)=\ln(1-x+x^2)\) 关于 \(x\) 的幂级数展开式为\BookBlank．\par
+\BookASG{1.35}
+\BookAnalysis{见到 \(\ln(1-x+x^2)\) 我们就想到 \(\ln(1+x)\)，因为这是我们需要记住的常见展开式，需用到对数运算．}
+% 493先续原分析的因式等式，随后才新印解。

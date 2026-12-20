@@ -1,0 +1,66 @@
+
+% Source: pages-085. Closes the true solution of 1.15; new example 1.16; opens the locally bounded note.
+\BookDPace{19.45}\setlength\parskip{.63mm}\vspace*{2.2mm}
+\BookBodyDisplay{\lim_{x\to1^-}\frac{\mathrm e^{\frac1{x-1}}\ln|1+x|}
+ {(\mathrm e^x-1)(x-2)}=0,}
+\BookDGap{4.2}
+\BookBodyDisplay{\lim_{x\to1^+}\frac{\mathrm e^{\frac1{x-1}}\ln|1+x|}
+ {(\mathrm e^x-1)(x-2)}=\infty,}
+\BookDGap{3.3}
+\noindent 可知当\BookDM{x\to1}时，函数
+\BookDM{\frac{\mathrm e^{\frac1{x-1}}\ln|1+x|}{(\mathrm e^x-1)(x-2)}}
+的极限不存在且不为\BookDM{\infty}，故选\BookDChoiceRef{D}．
+\end{booksolution}
+\BookMethod{遇到\BookDM{\mathrm e^\infty}，需讨论\BookDM{\mathrm e^{+\infty}}和\BookDM{\mathrm e^{-\infty}}．}
+\BookFormula{\BookDM{\lim_{u\to+\infty}\mathrm e^u=+\infty,\quad\lim_{u\to-\infty}\mathrm e^u=0}．}
+\begin{bookdcontinuednote}{lim-l01-note-one-sided-exp}
+对于上述\BookDM{\lim_{x\to1}\mathrm e^{\frac1{x-1}}}的情形，由于
+\BookDM{\lim_{x\to1^+}\frac1{x-1}}与\BookDM{\lim_{x\to1^-}\frac1{x-1}}不相等，
+因此不能忽视左极限与右极限，否则会导致错误，这是这类问题经常出现错误的原因．
+\end{bookdcontinuednote}
+\end{bookexample}
+
+\BookDGap{1.4}
+\begin{bookexample}{ex-l01-016}
+设\BookDM{g(x)=\begin{cases}2-x,&x\le0,\\2+x,&x>0,\end{cases}}%
+\enspace\BookDM{f(x)=\begin{cases}x^2,&x<0,\\-x-1,&x\ge0,\end{cases}}%
+ 则\BookDM{\lim_{x\to0}g[f(x)]}\BookDSourceBlank．
+\bookchoices[mode=four,content=text]{为\BookDM 3}{为\BookDM 2}{为\BookDM 1}{不存在}
+\BookDInLine{这个题已见过，\BookDPrintRef{ex-l01-005}{例\,1.5}，分段函数的复合方法，有前世今生，越往后学越轻松，这个题还有连续剧，后面再说}
+\begin{booksolution}
+应选\BookDChoiceRef{D}．
+
+\noindent\hspace*{2em}由\BookDPrintRef{ex-l01-005}{例\,1.5}可知，%
+\hspace{22mm}\BookDM{g[f(x)]=\begin{cases}3+x,&x\ge0,\\2+x^2,&x<0.\end{cases}}
+\BookDGap{1.2}
+又\BookDM{\lim_{x\to0^+}g[f(x)]
+ =\lim_{x\to0^+}\BookDMathBox[below]{(3+x)}{这是超实数}
+ =3\ne\lim_{x\to0^-}g[f(x)]=\lim_{x\to0^-}
+ \BookDMathBox[below]{(2+x^2)}{这个超实数的极限结果是\BookDM 2}=2}，
+故\BookDM{\lim_{x\to0}g[f(x)]}不存在．
+\BookDGap{3.1}
+\end{booksolution}
+\BookMethod{分段函数在分段点处的极限要考虑左、右极限．}
+\BookFormula{若\BookDM{\lim_{x\to x_0^+}f(x)\ne\lim_{x\to x_0^-}f(x)}，
+则\BookDM{\lim_{x\to x_0}f(x)}不存在．}
+\end{bookexample}
+\BookDGap{5.0}
+\BookPropertyHeading[\hfill\BookDInk{\parbox[c]{51mm}{两件事：\BookCirc{1}抽象证明，方法（技巧）重要．\\
+ \BookCirc{2}具体例子理解．}}]{局部有界性}{lim-l01-locally-bounded}
+如果\BookDM{\lim_{x\to x_0}f(x)=A}，则存在正常数\BookDM{M}和\BookDM{\delta}，
+使得当\BookDM{0<|x-x_0|<\delta}时，有\BookDM{|f(x)|\le M}．
+
+\begin{bookdcontinuednote}{lim-l01-note-boundedness}
+\BookDNotePartsReset
+\BookDNotePart \textbf{证}\quad
+\BookDM{\lim_{x\to x_0}f(x)=A\Longleftrightarrow
+ \forall\varepsilon>0,\ \exists\delta>0,\ \BookDText{当}\,0<|x-x_0|<\delta\,\BookDText{时},\
+ |f(x)-A|<\varepsilon}．
+
+则\BookDM{|f(x)|=|f(x)-A+A|\le |f(x)-A|+|A|}．
+取\BookDM{\varepsilon=1}，\BookDM{|f(x)|\le1+|A|=M}．
+
+\BookDNotePart 这个\BookDM M必须是个确定的数，比如2023年考研试题中出现
+\BookDM{|b_n|=|b_n-a_n+a_n|\le|b_n-a_n|+|a_n|}（是整个过程中的最关键环节），
+下面\BookDM 4条都有可能在考场出现．
+% bookdcontinuednote remains open into pages-086.

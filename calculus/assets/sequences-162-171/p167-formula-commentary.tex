@@ -1,0 +1,27 @@
+\begingroup
+\setlength{\parindent}{2em}
+{\fontsize{9.55bp}{16.9bp}\selectfont\indent \BookILine{p167-power}{$(x^\alpha)'=\alpha x^{\alpha-1}$}（$\alpha$ 为常数），%
+ \BookILine{p167-exp}{$(a^x)'=a^x\ln a(a>0,a\ne1)$}，$(\mathrm e^x)'=\mathrm e^x$，
+ $\displaystyle(\log_a x)'=\dfrac1{x\ln a}(a>0,a\ne1)$，
+\begin{tikzpicture}[remember picture,overlay]
+ \draw[hline]([xshift=2.16mm,yshift=2.2mm]p167-power.south west)circle(.88mm);
+ \draw[harr]([xshift=4.55mm,yshift=-.15mm]p167-power.south west)to[bend right=29]([xshift=-3.15mm,yshift=1.25mm]p167-power.south east);
+ \node[anchor=north west,inner sep=0pt]at([xshift=1.05mm,yshift=-2.7mm]p167-power.south west){\BookHCyan{$\alpha$ 拿下来}};
+ \node[anchor=north west,align=left,inner sep=0pt](p167-exp-text)at([xshift=1.85mm,yshift=-3.85mm]p167-exp.south west){%
+  \BookHCyan{$(a^x)''=(a^x\ln a)'=a^x(\ln a)^2$．}\\[.48mm]
+  \BookHCyan{根据规律得：$(a^x)^{(n)}=a^x(\ln a)^n$，$(\mathrm e^x)^{(n)}=\mathrm e^x$}\\[.47mm]
+  \BookHCyan{（类似地，后面的高阶导数也可以用归纳法去推导）}};
+ \draw[harr]([xshift=2.5mm]p167-exp.south west)--([xshift=1.95mm]p167-exp-text.north west);
+\end{tikzpicture}\par}
+\BookHGap{15.45}
+\noindent\BookIAlignedRow[4.8mm]{\BookHCyan{$\displaystyle
+ (\ln|x|)'=\left\{\begin{array}{@{}ll}
+ (\ln x)',&x>0,\\[.87mm]
+ [\ln(-x)]'=-\dfrac1x\cdot(-1),&x<0\end{array}\right. =\dfrac1x(x\ne0)$，视绝对值符号而不见！}\BookIMark{p167-ln-end}
+ \hspace{.65mm}\BookHCyan{$\displaystyle[\ln|u(x)|]'=\left\{\begin{array}{@{}l}
+ [\ln u(x)]'=\dfrac1{u(x)}\cdot u'(x),\\[1.2mm]
+ [\ln[-u(x)]]'=-\dfrac1{u(x)}[-u'(x)]=\dfrac{u'(x)}{u(x)}
+ \end{array}\right.$}}\par
+ \par\vspace{.85mm}\noindent\hspace*{7.7mm}\BookHCyan{复合函数}\BookIMark{p167-comp-end}
+ \tikz[remember picture,overlay]{\draw[harr]([xshift=-76mm,yshift=-2.2mm]p167-ln-end)to[bend left=12]([yshift=2.2mm]p167-comp-end);}\par
+\endgroup

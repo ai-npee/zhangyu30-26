@@ -1,0 +1,34 @@
+\bookbody{9.65}{18.8}
+\begin{bookblueaside}
+\bookbody{8.3}{13.8}\hspace*{.86em}比如说投掷硬币正面朝上的频率是 $\dfrac{527}{1\,000}=0.527$，但它是硬币正面朝上的概率吗？
+\par\noindent\hspace*{.86em}对于均匀的硬币，正面朝上的概率应该是 $\dfrac12$．这是客观规律．
+\par\noindent\hspace*{.86em}理想情况下，均匀硬币是真正的均匀，此时就说它的概率是客观上的 $\dfrac12$．频率只能是逐渐地靠近 $\dfrac12$．
+\par\noindent\hspace*{.86em}但在硬币不均匀的情况下，不清楚抛出硬币正面朝上的概率，不能直接讲是 $\dfrac12$
+\end{bookblueaside}
+\begin{booknote}[before skip=6.65mm,after skip=4.15mm,top=2.6mm,bottom=4.7mm]
+\bookbody{9.55}{19.1}\probresetsteps\probresetcues
+后面会提到一个概念，就是频率依概率收敛到概率．这实际上涉及大数定律的问题了．
+\par\probstep[statestimate] 概率的统计性定义实质上是说，用频率$\dfrac kn$作为事件$A$的概率$P(A)$的\bookwordmark{estword}{估计}．其直观理解为某事件出现的可能性大小，可由其在多次重复试验中出现的频率去刻画．
+\probAside{\probArrow{estword.north east}{159mm}{42.6mm}{7}{-50}}
+\par\probstep 从上述\probciteref{statestimate}可以看出，频率只是概率的估计，而非概率本身．也就是说，概率的统计性定义是无法准确给出某事件的概率的，其重要性主要基于以下两点．
+\par\probcue 它提供了估计概率的方法．比如在一批产品中抽取样品，来估计该批产品的合格率（合格率是客观的数据，抽取样品计算出来的合格率只是一种估计）．
+\par\probcue 它提供了一种检验某结论是否正确的准则．比如，你说某批产品的合格率是$95\%$，我们做试验，抽取样品进行计算，得出的结果是合格率为$20\%$，远远低于你所说的$95\%$，于是毫不犹豫地拒绝你的结论．
+\par 统计性定义，它没有理论上的价值，不能精确定义概率．但是从实践上来讲，它有时候是很有用的．
+\end{booknote}
+\par\probstep\phantomsection\label{axiom}\probback{mapaxiom}{公理化定义}．
+\par 设随机试验的样本空间为$\Omega$，如果对每一个事件$A$都有一个确定的实数$P(A)$，且事件函数$P(\cdot)$\linebreak[4]满足：
+\begin{bookpoints}
+ \item 非负性：$P(A)\geqslant 0$；
+ \item 规范性：\bookwordmark{normalaxiom}{$P(\Omega)=1$}；
+ \probAside{\booklinkaside{normalaxiom.south east}{12.5mm}{-.3mm}{-14}{“归一性”}}
+ \item 可列可加性：对任意可列个两两互不相容事件$A_1,\ A_2,\ \cdots,\ A_n,\ \cdots$（即$A_iA_j=\varnothing,\ i\ne j$；$i,\ j=1,\ 2,\ \cdots$），有
+ \probDisplay{\bookwordmark{addaxiom}{$\displaystyle P\left(\bigcup_{i=1}^\infty A_i\right)=\sum_{i=1}^\infty P(A_i),$}}
+ \probAside{\booklinkaside{addaxiom.south east}{8.7mm}{1.0mm}{-42}{事件和的概率等于概率的和}}
+\end{bookpoints}
+\noindent 则称$P(\cdot)$为\bookterm{概率}，$P(A)$为事件$A$的\bookterm{概率}．
+\begin{booknote}[before skip=7.15mm,top=2.3mm,bottom=2.1mm]
+\bookbody{9.53}{18.1}\probresetsteps
+\probstep 数学上所说的“公理”，就是一些不加证明而承认的前提，上述公理化定义只是界定了概率这个概念所必须满足的一些一般性质，它不解决具体场合下的概率计算．
+\par\probstep 概率$P(\cdot)$是事件的函数．
+\par\probstep 虽然公理化定义不解决具体场合下的概率计算，但是我们却常常用它来判断某事件函数$P(\cdot)$是不是概率，这种题型在考研试题中也是经常遇到的．
+\end{booknote}

@@ -1,0 +1,73 @@
+% 原“转、开、穿”：同一可编辑小像底件，三个独立的轴骨架、姿势和文字。
+\begin{tikzpicture}[x=1mm,y=.900mm,line cap=round,line join=round]
+\path[use as bounding box](-16,-12)rectangle(59,24.2);
+\draw[at arrow](0,0)--(-12,-10.8)node[at text,left]{\(x\)};
+\draw[at arrow](0,0)--(16.5,0)node[at text,below]{\(y\)};
+\draw[at arrow](0,0)--(0,23.0)node[at text,right]{\(z\)};
+\node[at text,below right]at(0,0){\(O\)};
+\ifcase\BookAXPose\relax
+\or
+ \draw[at blue](0,-6.4)--(-6.8,-12.0)--(-6.8,7.2)--(0,13.6);
+ \draw[at blue,densely dashed](-6.8,-6.1)--(0,0);
+ \draw[at arrow](-2.1,19.1)..controls(-4.0,16.0)and(6.2,15.7)..(2.15,19.70);
+\or
+ \draw[at blue](0,0)--(-6.0,12.4) (0,0)--(6.05,12.4);
+ \draw[at blue](0,12.4)ellipse(6.05 and 2.34);
+ \draw[at blue,densely dashed](0,0)--(0,12.4);
+ \draw[at arrow](0,0)--(-9.4,8.2)..controls(-13.5,11.1)and(-12.75,13.55)..(-10.15,14.3);
+ \draw[at arrow](0,0)--(9.4,8.2)..controls(13.5,11.1)and(12.75,13.55)..(10.15,14.3);
+\or
+ \draw[at arrow](0,0)--(13.5,11.35);
+\fi
+\begin{scope}[shift={(41,4.05)},black!92]
+\tikzset{ax human/.style={draw=black!92,line width=.56pt},ax hair/.style={fill=black!95},
+ ax clothing/.style={draw=black!92,fill=black!78,line width=.56pt},
+ ax skin/.style={draw=black!90,fill=black!9,line width=.51pt}}
+\ifcase\BookAXPose\relax
+\or
+ \filldraw[ax clothing](-6.4,-4.4)..controls(-12.3,-4.72)and(-14.62,-2.91)..(-15.1,-.44)
+ --(-12.50,1.75)..controls(-9.36,-.63)and(-5.58,.63)..(-2.7,-.5)--
+ (2.7,-.4)..controls(5.92,-1.78)and(6.9,-6.98)..(6.22,-10.2)--(-5,-10.2)--cycle;
+ \filldraw[ax skin](-15.12,-.48)..controls(-17.4,.44)and(-16.7,2.78)..(-15.49,2.59)
+ ..controls(-14.54,3.2)and(-13.42,2.62)..(-12.5,1.74);
+ \draw[ax human,line width=.60pt](-7.9,-10.38)--(10.9,-10.38);
+ \node[anchor=east,inner sep=0pt,font=\bookkai\fontsize{9.6bp}{12bp}\selectfont] at(-15.2,7.8)
+ {\shortstack{拉\\着\\一\\扇\\门\\往\\后\\转}};
+\or
+ \filldraw[ax clothing](-5.4,-10.85)--(-6.3,-5.0)
+ ..controls(-10.2,-2.6)and(-12.8,2.4)..(-14.2,7.61)--(-11.7,8.1)
+ ..controls(-8.35,2.38)and(-6.35,1.9)..(-2.2,1.2)--(2.2,1.17)
+ ..controls(6.44,2.17)and(8.5,3.75)..(11.8,8.15)--(14.2,7.52)
+ ..controls(12.2,1.2)and(9.4,-3.30)..(6.25,-5.5)--(5.4,-10.85)--cycle;
+ \filldraw[ax skin](-14.2,7.62)--(-17.0,9.27)..controls(-15.44,10.25)and(-13.34,9.8)..(-11.72,8.13)--cycle;
+ \filldraw[ax skin](11.8,8.15)..controls(13.48,9.9)and(15.1,10.1)..(17.2,9.25)--(14.2,7.52)--cycle;
+ \node[font=\bookkai\fontsize{9.5bp}{12bp}\selectfont,above]at(0,16.29){喇叭花开花};
+ \draw[ax human](-16.8,10.3)--(-15.27,14.4) (16.8,10.3)--(15.47,14.25);
+\or
+ \filldraw[ax clothing](-6.75,-10.5)..controls(-10.44,-8.43)and(-11.05,-5.58)..(-9.22,-3.3)
+ --(-5.8,-.5)--(-2.8,.0)--(2.8,.31)..controls(6.4,2.02)and(8.75,6.3)..(12.8,9.49)
+ --(15.1,7.0)..controls(11.89,2.6)and(9.12,-.52)..(6.63,-2.6)--(5.20,-10.5)--cycle;
+ \filldraw[ax skin](12.8,9.49)..controls(13.1,12.82)and(16.75,12.23)..(17.10,10.42)
+ ..controls(18.58,9.07)and(16.9,7.61)..(15.1,7.0)--cycle;
+ \draw[ax human](13.22,10.03)--(14.7,9.11)--(16.2,9.62) (14.79,11.77)--(15.22,10.26)
+ (-5.4,-6.8)..controls(-8.28,-4.9)and(-7.71,-4.53)..(-5.71,-4.46);
+ \node[font=\bookkai\fontsize{9.5bp}{12bp}\selectfont,above]at(-1.65,16.0){一条线穿出去};
+\fi
+\filldraw[ax skin](-5.70,9.13)..controls(-5.47,12.15)and(3.8,12.86)..(5.64,9.35)
+ --(5.45,6.66)..controls(7.23,7.57)and(7.50,3.15)..(5.55,3.12)
+ ..controls(4.48,1.15)and(2.0,-.76)..(0,-.94)..controls(-3.17,-.86)and(-5.48,1.42)..(-6.01,5.47)--cycle;
+\fill[ax hair](-6.18,5.30)..controls(-6.8,7.16)and(-8.02,11.91)..(-5.58,14.5)
+ ..controls(-3.86,16.41)and(2.94,17.69)..(5.6,14.34)
+ --(6.15,10.34)--(5.55,5.91)..controls(4.16,6.69)and(3.60,8.8)..(3.29,10.50)
+ ..controls(-.95,10.32)and(-2.23,10.02)..(-5.61,8.38)--cycle;
+\draw[ax human](-4.4,7.01)..controls(-3.77,7.63)and(-3.01,7.53)..(-1.91,7.0)
+ (.9,7.32)..controls(1.8,8.07)and(2.80,8.01)..(3.62,7.65)
+ (-4.3,5.48)..controls(-3.58,5.11)and(-2.71,5.0)..(-1.98,5.3)
+ (.9,5.55)..controls(1.81,5.13)and(2.93,5.47)..(3.48,5.78)
+ (-.38,5.43)--(-.53,3.9)..controls(.03,3.53)and(.42,3.56)..(.77,3.87);
+\fill[black!84](-.86,2.4)..controls(-.41,3.0)and(.48,3.0)..(.93,2.58)
+ ..controls(.57,.84)and(-.63,.88)..(-.86,2.4);
+\draw[ax human](-2.7,-1.28)--(-.2,-4.0)--(2.75,-1.3) (-.2,-4.0)--(.05,-9.76);
+\fill[black!96](.43,-6.15)circle(.26)(.43,-7.53)circle(.26)(.43,-8.8)circle(.26);
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,54 @@
+% 核心计算原印 37，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{37}{17.3}{3.10}
+ \indent 当 \(b^2-4ac=0\) 时，\par
+ \BookBJGap{4.104}
+ \BookBJCenter{\BookBJDen{\sqrt{ax^2+bx+c}}
+ =\BookBJDen{\sqrt a\left(x+\dfrac b{2a}\right)}
+ =\frac1{\sqrt a}\ln\BookBJAbs{x+\frac b{2a}}+C\text{；}}
+ \BookBJGap{3.831}
+ \indent 当 \(b^2-4ac<0\) 时，\par
+ \BookBJGap{4.042}
+ \BookBJCarry[16.5mm]{\BookBJDen{\sqrt{ax^2+bx+c}}
+ =2\sqrt a\BookBJDen{\sqrt{(2ax+b)^2+(\sqrt{4ac-b^2})^2}}
+ =\frac{2\sqrt a}{2a}\BookBJFVar{(2ax+b)}{\sqrt{(2ax+b)^2+(\sqrt{4ac-b^2})^2}}}
+ \BookBJGap{3.470}
+ \BookBJCarry[38.0mm]{=\frac1{\sqrt a}\ln\BookBJAbs{2ax+b+2\sqrt a\sqrt{ax^2+bx+c}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\begin{bookBJIntegralAnswer}{042}
+ \BookBJLead{\BookBJDen{\sqrt{c+bx-ax^2}}
+ =2\sqrt a\BookBHInt{\frac1{\sqrt{b^2+4ac-(2ax-b)^2}}}
+ =\frac{2\sqrt a}{2a}\BookBJFVar{(2ax-b)}{\sqrt{(\sqrt{b^2+4ac})^2-(2ax-b)^2}}}
+ \BookBJGap{4.900}
+ \BookBJCarry[42.9mm]{=\frac1{\sqrt a}\arcsin\frac{2ax-b}{\sqrt{b^2+4ac}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{6.225}
+\begin{bookBJIntegralAnswer}{043}
+ 令 \BookBJM{t=\sqrt{\frac{x-a}{x-b}}}，则 \BookBJM{x=\frac{a-bt^2}{1-t^2}}，
+ \BookBJM{\BookBJd x=\frac{2t(a-b)}{(1-t^2)^2}\BookBJd t}，故\par
+ \BookBJGap{5.132}
+ \BookBJCarry[10.4mm]{\BookBJInt{\sqrt{\frac{x-a}{x-b}}}
+ =\BookBJVar{t\cdot\frac{2t(a-b)}{(1-t^2)^2}}t
+ =2(a-b)\BookBJVar{\frac{t^2}{(1-t^2)^2}}t
+ =2(b-a)\BookBJVar{\frac{1-t^2-1}{(1-t^2)^2}}t}
+ \BookBJGap{4.801}
+ \BookBJCarry[27.0mm]{=2(b-a)\BookBJVar{\left[\frac1{1-t^2}-\frac1{(1-t^2)^2}\right]}t
+ =2(a-b)\BookBJVar{\frac1{t^2-1}}t+2(a-b)\BookBJVar{\frac1{(1-t^2)^2}}t}
+ \BookBJGap{4.801}
+ \BookBJCarry[27.0mm]{=2(a-b)\cdot\frac12\ln\BookBJAbs{\frac{t-1}{t+1}}+2(a-b)\BookBJVar{\frac1{(1-t^2)^2}}t
+ =(a-b)\ln\BookBJAbs{\frac{t-1}{t+1}}+2(a-b)\BookBJVar{\frac1{(1-t^2)^2}}t\text{，}}
+ \BookBJGap{4.950}
+ \noindent 其中，\BookBJM{\BookBJFVar{t}{(1-t^2)^2}}%
+ \BookNMark{bk680-ref-start}{\BookBJM{=\frac{t}{2(1-t^2)}}}%
+ \BookBJM{+\frac14\ln\BookBJAbs{\frac{1+t}{1-t}}+C_1}，则
+ \hspace{5.9mm}\BookNMark{bk680-ref-tip}{\BookSmallHand{\BookBGJ{integral-opt-g01-032}{由第一组32式}}}\par
+ \BookNOverlay{\draw[draw=bookblue!60!bookline,line width=.19mm,-{Stealth[length=1.52mm,width=1.18mm]}]
+ ([yshift=.71mm]bk680-ref-start.north)to[out=17,in=154]([yshift=.56mm]bk680-ref-tip.north);}
+ \BookBJGap{5.298}
+ \BookBJCenter{\begin{aligned}
+ \BookBJInt{\sqrt{\frac{x-a}{x-b}}}&=(a-b)\ln\BookBJAbs{\frac{t-1}{t+1}}
+ +2(a-b)\left[\frac{t}{2(1-t^2)}+\frac14\ln\BookBJAbs{\frac{1+t}{1-t}}\right]+C_2\\[3.10pt]
+ &=(a-b)\ln\BookBJAbs{\frac{t-1}{t+1}}+\frac{(a-b)t}{1-t^2}+\frac{a-b}{2}\ln\BookBJAbs{\frac{1+t}{1-t}}+C_2\\[3.10pt]
+ &=\frac{(a-b)t}{1-t^2}+\frac{b-a}{2}\ln\BookBJAbs{\frac{1+t}{1-t}}+C_2\text{．}
+ \end{aligned}}
+ \BookBJGap{5.430}
+ \indent 将 \BookBJM{t=\sqrt{\frac{x-a}{x-b}}} 代入上式得\par

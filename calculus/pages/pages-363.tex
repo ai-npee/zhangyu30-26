@@ -1,0 +1,81 @@
+% 原印363：例13.11的解；②全微分形式不变性；例13.12，原页完解。
+\BookAFPage{363}{18.40}{.18}
+\begin{booksolution}
+\BookAFM{g(u,v)=f\left(uv,\dfrac{u^2-v^2}{2}\right)}，于是\par
+\BookAFG{4.5}
+\BookAFD{\BookAFP g u=\BookAFBox{af363-px-a}{\BookAFP f x}v+\BookAFBox{af363-py-a}{\BookAFP f y}u\text{，}\
+ \BookAFP g v=\BookAFBox{af363-px-b}{\BookAFP f x}u-\BookAFBox{af363-py-b}{\BookAFP f y}v\text{，}}
+\BookNOverlay{%
+ \node[afblabel,anchor=south](af363-t1)at([xshift=11.5mm,yshift=3.8mm]af363-px-a.north){即$f'_1$};
+ \node[afblabel,anchor=north](af363-t2)at([xshift=10.3mm,yshift=-4.05mm]af363-py-a.south){即$f'_2$};
+ \draw[harr](af363-px-a.north)to[out=36,in=191](af363-t1.west);
+ \draw[harr](af363-px-b.north)to[out=140,in=-13](af363-t1.east);
+ \draw[harr](af363-py-a.south)to[out=-60,in=168](af363-t2.west);
+ \draw[harr](af363-py-b.south)to[out=-156,in=17](af363-t2.east);}
+\BookAFG{3.85}
+\noindent 代入到\BookAFM{a\left(\BookAFP g u\right)^2-b\left(\BookAFP g v\right)^2=u^2+v^2}中，整理得\par
+\BookAFG{3.15}
+\BookAFD{(av^2-bu^2)\left(\BookAFP f x\right)^2+2(a+b)uv\BookAFP f x\cdot\BookAFP f y
+ +(au^2-bv^2)\left(\BookAFP f y\right)^2=u^2+v^2\text{，}}
+\BookAFG{3.2}
+\noindent 将\BookAFM{\left(\BookAFP f y\right)^2=4-\left(\BookAFP f x\right)^2}代入上式，并整理得\par
+\BookAFG{2.65}
+\BookAFD{(a+b)(v^2-u^2)\left(\BookAFP f x\right)^2
+  +2(a+b)uv\BookAFP f x\BookAFP f y+4(au^2-bv^2)=u^2+v^2\text{，}}
+\BookAFG{3.0}
+\noindent 所以有$a+b=0$，且$4a=1$，$-4b=1$，于是\BookAFM{a=\dfrac14\text{，} b=-\dfrac14}．
+\end{booksolution}
+\end{bookexample}
+\BookAFG{3.8}
+\BookAFSubTagged{全微分形式不变性}{invariance}{af363-invariance}
+\BookAFArrow{af363-invariance.east}{58.1}{6.6}{west}{-3}{-154}{%
+  \shortstack[l]{类比一元函数：\(\BookAFR{[f(u)]}{x}=\BookAFR{[f(u)]}{u}\cdot\BookAFR u x\)．\\[.45mm]
+   由\(\BookAFR{[f(u)]}{u}=f'(u)\)，得\(\mathrm d[f(u)]=f'(u)\mathrm du\)\\[.45mm]
+   \hspace{6.5mm}不管$u$是自变量还是中间变量，形式都成立}}
+\BookAFG{2.55}
+\indent 设$z=f(u,v)$，$u=u(x,y)$，$v=v(x,y)$，如果$f(u,v)$，$u(x,y)$，$v(x,y)$分别有连续偏导数，
+则复合函数$z=f(u,v)$在$(x,y)$处的全微分仍可表示为\par
+\BookAFG{2.55}
+\BookAFD{\mathrm dz=\BookAFP z u\mathrm du+\BookAFP z v\mathrm dv\text{，}}
+\BookAFG{1.85}
+\noindent 即无论$u$，$v$是自变量还是中间变量，上式总成立．\par
+\BookAFG{1.95}
+\begin{bookexample}{ex-l13-012}
+若函数$z=z(x,y)$由方程$\mathrm e^{x+2y+3z}+xyz=1$确定，则
+ \BookAFM{\BookAFV{\mathrm dz}{(0,0)}=\BookZZBlank}．\par
+\BookAFG{2.1}
+\BookAnalysis{令$x+2y+3z=u$，$xyz=v\Rightarrow\mathrm e^u+v=1
+ \Rightarrow\BookAFBox{af363-change}{\mathrm d(\mathrm e^u+v)}=0$．}
+\BookAFG{3.40}
+\BookAFInkRow{49}{%
+ \BookAFInkMark{af363-dU}{\(\mathrm du=\BookAFP u x\mathrm dx+\BookAFP u y\mathrm dy+\BookAFP u z\mathrm dz\)}\hspace{3.7mm}%
+ \BookAFInkMark{af363-dV}{\(\mathrm dv=\BookAFP v x\mathrm dx+\BookAFP v y\mathrm dy+\BookAFP v z\mathrm dz\)}}
+\BookNOverlay{%
+ \coordinate(af363-right-edge) at ([xshift=-18.5mm]current page.east);
+ \coordinate(af363-equation-level) at ([yshift=4.30mm]af363-change.north east);
+ \node[afblabel,anchor=north east,align=left](af363-dF-note) at(af363-right-edge |- af363-equation-level)
+  {\BookAFBlue{\shortstack[l]{令其为$F(u,v)$，则\\[-.15mm]%
+   \(\displaystyle\mathrm dF=\BookAFP F u\mathrm du+\BookAFP F v\mathrm dv\)}}};
+ \draw[harr](af363-change.north east)to[out=32,in=201](af363-dF-note.west);
+ \draw[harr,rounded corners=.7mm]([xshift=-7.4mm]af363-dF-note.south)--++(0,-1.25mm)
+  -|([yshift=.35mm]af363-dU.north east);
+ \draw[harr,rounded corners=.65mm]([xshift=-.9mm]af363-dF-note.south)--++(0,-2.25mm)
+  -|([yshift=.35mm]af363-dV.north east);}
+
+\BookAFG{1.15}
+\begin{booksolution}
+应填\BookAFM{-\dfrac13\mathrm dx-\dfrac23\mathrm dy}．\par
+\BookAFG{2.2}
+\indent 先求$z(0,0)$．在原方程中令$x=0$，$y=0$得$\mathrm e^{3z(0,0)}=1$，故$z(0,0)=0$．\par
+\BookAFG{.95}
+\indent 利用全微分形式不变性，将原方程两端求全微分得\par
+\BookAFG{1.25}
+\BookAFD{\mathrm e^{x+2y+3z}\mathrm d(x+2y+3z)+\mathrm d(xyz)=0\text{，}}
+\BookAFG{1.45}
+\BookAFLead{即}{\mathrm e^{x+2y+3z}(\mathrm dx+2\mathrm dy+3\mathrm dz)+yz\mathrm dx+xz\mathrm dy+xy\mathrm dz=0\text{，}}
+\BookAFG{1.85}
+\noindent 令$x=0$，$y=0$，$z=0$可得\BookAFM{\mathrm dx+2\mathrm dy+3\BookAFV{\mathrm dz}{(0,0)}=0}，则\par
+\BookAFG{2.30}
+\BookAFD{\BookAFV{\mathrm dz}{(0,0)}=-\dfrac13\mathrm dx-\dfrac23\mathrm dy\text{．}}
+\end{booksolution}
+\end{bookexample}

@@ -1,0 +1,54 @@
+% 三条真实求导细节轨；正文①–⑨链接只在对应正文出现时生成。
+\begin{tikzpicture}[x=1mm,y=-1mm]
+ \path[use as bounding box](0,0)rectangle(149.5,172.0);
+ \draw[be longarrow](4.7,1.0)--(4.7,191.9);
+ \foreach \s/\yy in {检/80.2,索/93.7,思/107.2,路/120.7}{\node[be rail text]at(.0,\yy){\s};}
+ \node[be heading,anchor=north west](a)at(10.6,2.3)
+ {\BookBEMapDetail{antiderivative-product-first}{1.一阶乘积求导公式的逆用}};
+ \BookBEDetailArrow{a}
+ \node[be detail](af)at(42.6,20.2){\(\displaystyle(uv)'=u'v+uv'\)};
+ \draw[be wire](a.south)--(a.south|-af.north)--(af.north);
+ \node[be panel,anchor=north west](al)at(7.9,31.8){\begin{minipage}{73mm}
+ \setlength\parindent{0pt}\setlength\parskip{0pt}
+ \foreach \n in {1,2,3,4,5,6,7,8,9}{%
+ \noindent\BookBEMapProductMarker{\n}%
+ \ifnum\n=5\relax
+  \resizebox{64.4mm}{!}{\(\displaystyle\BookBEProductLine{5}\)}．%
+ \else
+  \(\displaystyle\BookBEProductLine{\n}\)\ifnum\n=9\else．\fi%
+ \fi\par\vspace{4.64mm}}%
+ \vspace{-1.24mm}\hspace*{17.2mm}\(=\displaystyle\BookBEProductFinal\)．\par
+ \vspace{2.15mm}【注】\BookBEJ{optional-antiderivative-prod-4}{\BookCirc{4}}
+ 本质上是一阶齐次线性微分方程的求解方法
+ \end{minipage}};
+ \draw[be wire](af.south)--(af.south|-al.north);
+ \node[be heading,anchor=north](b)at(115.1,2.3)
+ {\BookBEMapDetail{antiderivative-product-second}{\shortstack{2.二阶乘积求\\导公式的逆用}}};
+ \BookBEDetailArrow{b}
+ \node[be detail,minimum width=36.0mm](bf)at(115.1,26.8)
+ {\(\displaystyle(uv)''=u''v+2u'v'+uv''\)};
+ \node[be panel,align=center](bl)at(115.1,41.5)
+ {\(\displaystyle[f(x)\cdot\mathrm e^x]''=\mathrm e^x[f''(x)+2f'(x)+f(x)]\)};
+ \draw[be wire](b.south)--(bf.north) (bf.south)--(bl.north);
+ \node[be heading](c)at(119.3,63.1)
+ {\BookBEMapDetail{antiderivative-quotient}{\shortstack{3.一阶商求导\\公式的逆用}}};
+ \BookBEDetailArrow{c}
+ \node[be detail,minimum width=25.3mm](cf)at(119.3,82.5)
+ {\(\displaystyle\left(\frac uv\right)'=\frac{u'v-uv'}{v^2}\)};
+ \node[be panel,anchor=north west](cl)at(87.7,96.2){\begin{minipage}{59.2mm}\raggedright
+ \setlength\parindent{0pt}\setlength\parskip{0pt}
+ \BookCirc{1}\(\displaystyle\left[\frac{f(x)}x\right]'=\frac{f'(x)x-f(x)}{x^2}\)．
+ \par\vspace{4.1mm}
+ \BookIAlignedRow{见到 \(f'(x)x-f(x),x\ne0\)，令 \(\displaystyle F(x)=\frac{f(x)}x\)．}\par\vspace{5.6mm}
+ \BookCirc{2}\(\displaystyle\left[\frac{f'(x)}{f(x)}\right]'=
+  \frac{f''(x)f(x)-[f'(x)]^2}{f^2(x)}\)．\par\vspace{4.1mm}
+ \BookIAlignedRow{见到 \(f''(x)f(x)-[f'(x)]^2,f(x)\ne0\)，令}\par
+ \vspace{2.60mm}\centerline{\(\displaystyle F(x)=\frac{f'(x)}{f(x)}\)．}\par\vspace{4.1mm}
+ \BookCirc{3}\(\displaystyle[\ln f(x)]'=\frac{f'(x)}{f(x)}\)，故\par\vspace{2.60mm}
+ \centerline{\(\displaystyle[\ln f(x)]''=\left[\frac{f'(x)}{f(x)}\right]'\)}\par
+ \vspace{2.70mm}
+ \centerline{\(\displaystyle\quad=\frac{f''(x)f(x)-[f'(x)]^2}{f^2(x)}\)．}\par\vspace{4.0mm}
+ 见到 \(f''(x)f(x)-[f'(x)]^2,f(x)>0\)，亦可考虑令 \(F(x)=\ln f(x)\)．
+ \end{minipage}};
+ \draw[be wire](c.south)--(cf.north) (cf.south)--(cf.south|-cl.north);
+\end{tikzpicture}

@@ -1,0 +1,51 @@
+% Original folio 213. Block determinant properties 7(2)--(5), three distinct proofs.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BFRichline{6.65}{13.45}{145.5}{(2) 设 \(\BTwentyTwoSq{A}\) 可逆，\(\BS B,\BS C,\BS D\) 与 \(\BS A\) 同阶，
+ \(\BNineteenTermMark{\BS A\BS C=\BS C\BS A}\)，则 \(\displaystyle
+ \LinDet{\BS A&\BS B\\\BS C&\BS D}=|\BS A\BS D-\BS C\BS B|\)．}
+\LTPen{67.58}{7.94}{\BTwentyOneStar}
+\LTPen{98.41}{7.12}{不是所有矩阵都适用}
+\LinBlueArrow(92.05,11.52)..controls(92.63,9.52)and(95.17,8.08)..(97.93,8.26);
+\BThirteenNoteBox{0}{23.13}{152}{70.72}
+\BFNoteLimit{8.69}{30.81}{22.40}{\booknoteicon\bookwordspace\BNTerm{证}}
+\LTMathFit{80.08}{31.06}{126.72}{\LinMat{\BS E&\BS O\\-\BS C\BS A^{-1}&\BS E}\BTwentyTwoABCD
+ =\LinMat{\BS A&\BS B\\\BS O&\BS D-\BS C\BS A^{-1}\BS B}\text{，}}
+\BFNoteLimit{2.41}{44.78}{21.44}{则}
+\BTwentyOneMathWest{59.39}{44.85}{88.90}{\LinDet{\BS A&\BS B\\\BS C&\BS D}
+ =|\BS A||\BS D-\BS C\BS A^{-1}\BS B|}
+\BTwentyOneMathWest{69.21}{56.42}{79.05}{=|\BS A\BS D-\BS A\BS C\BS A^{-1}\BS B|}
+\BTwentyOneMathWest{69.21}{65.63}{78.96}{=|\BS A\BS D-\BS C\BS B|\text{．}}
+\LTPen{98.78}{52.85}{\(\BS A\BS C\BS A^{-1}\BS B=\BS C\BS A\BS A^{-1}\BS B=\BS C\BS B\)}
+\LinBlueArrow(85.52,54.71)..controls(89.59,52.81)and(94.40,52.72)..(98.17,54.16);
+\LTLine{6.65}{79.90}{(3) 设 \(\BTwentyTwoSq{A},\,\BTwentyTwoSq{B}\) 均可逆，\(\BS A\BS B=\BS B\BS A\)，则
+ \(\displaystyle\LinDet{\BS A&-\BS B\\\BS B&\BS A}=|\BS A^2+\BS B^2|\)．}
+\BThirteenNoteBox{0}{89.78}{152}{147.63}
+\BFNoteLimit{8.67}{97.88}{22.25}{\booknoteicon\bookwordspace\BNTerm{证}}
+\LTMathFit{81.31}{97.89}{121.41}{\LinMat{\BS A&\BS O\\\BS O&\BS E}\LinMat{\BS A&-\BS B\\\BS B&\BS A}
+ =\LinMat{\BS A^2&-\BS A\BS B\\\BS B&\BS A}\text{，}}
+\LTMathFit{80.01}{112.21}{122.58}{\LinMat{\BS E&\BS O\\\BS O&\BS B}\LinMat{\BS A^2&-\BS A\BS B\\\BS B&\BS A}
+ =\LinMat{\BS A^2&-\BS A\BS B\\\BS B^2&\BS B\BS A}\text{，}}
+\LTMathFit{80.00}{126.24}{122.46}{\LinMat{\BS E&\BS E\\\BS O&\BS E}\LinMat{\BS A^2&-\BS A\BS B\\\BS B^2&\BS A\BS B}
+ =\LinMat{\BS A^2+\BS B^2&\BS O\\\BS B^2&\BS A\BS B}\text{，}}
+\BFNoteLimit{2.45}{140.64}{147.2}{则 \(\displaystyle
+ |\BS A|\cdot|\BS B|\LinDet{\BS A&-\BS B\\\BS B&\BS A}=|\BS A^2+\BS B^2||\BS A\BS B|\)，
+ 故 \(\displaystyle\LinDet{\BS A&-\BS B\\\BS B&\BS A}=|\BS A^2+\BS B^2|\)．}
+\LTLine{6.65}{157.37}{(4) 设 \(\BTwentyTwoSq{A},\,\BTwentyTwoSq{B}\)，则
+ \(\displaystyle\LinDet{\BS A+\BS B&\BS A-\BS B\\\BS A-\BS B&\BS A+\BS B}=4^n|\BS A||\BS B|\)．}
+\BThirteenNoteBox{0}{166.78}{152}{195.51}
+\BFNoteLimit{8.68}{174.36}{22.19}{\booknoteicon\bookwordspace\BNTerm{证}}
+\LTMathFit{82.36}{174.50}{127.50}{\LinMat{\BS E&\BS O\\\BS E&\BS E}
+ \LinMat{\BS A+\BS B&\BS A-\BS B\\\BS A-\BS B&\BS A+\BS B}
+ \LinMat{\BS E&\BS O\\-\BS E&\BS E}
+ =\LinMat{2\BS B&\BS A-\BS B\\\BS O&2\BS A}\text{，}}
+\BFNoteLimit{2.40}{187.98}{31.49}{则}
+\LTMathFit{75.36}{188.15}{110.51}{\LinDet{\BS A+\BS B&\BS A-\BS B\\\BS A-\BS B&\BS A+\BS B}
+ =4^n|\BS A||\BS B|\text{．}}
+\BFRichline{6.65}{205.36}{145.32}{(5) 设 \(\BTwentyTwoSq{A},\,\BTwentyTwoSq{B}\)，则 \(\displaystyle
+ \LinDet{\BS A&\BS B\\\BS B&\BS A}
+ =\LinDet{\BS A+\BS B&\BS A+\BS B\\\BS B&\BS A}
+ =\LinDet{\BS A+\BS B&\BS O\\\BS B&\BS A-\BS B}
+ =|\BS A+\BS B||\BS A-\BS B|\)．}
+\end{scope}
+\LinCanvasEnd

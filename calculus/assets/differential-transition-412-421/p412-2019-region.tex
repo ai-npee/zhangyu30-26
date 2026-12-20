@@ -1,0 +1,9 @@
+\BookAJP{10.15}{10.15}{-1.36}{1.57}{-1.48}{1.61}{%
+ % r=sin^2(theta) is the visible sextic; the filled overlap is |x|<=y.
+ \path[fill=ajdense] (0,0)-- plot[variable=\t,domain=45:135,samples=77]
+ ({cos(\t)*sin(\t)*sin(\t)},{sin(\t)*sin(\t)*sin(\t)})--cycle;
+ \draw[ajedge] plot[variable=\t,domain=0:360,samples=201]
+ ({cos(\t)*sin(\t)*sin(\t)},{sin(\t)*sin(\t)*sin(\t)});
+ \draw[ajedge](-1.12,1.12)--(0,0)--(1.12,1.12);
+ \BookAJLabel{east}{(-1.00,.85)}g\BookAJLabel{east}{(-.28,-1.11)}f\BookAJLabel{north east}{(0,0)}O%
+}

@@ -1,0 +1,50 @@
+% Original printed 226. Preserve all printed stars and associated blue remarks.
+\BookRTop{226}{20.35}{7.2}
+\BookQMajor{微分不等式}{section-l06-differential-inequality}{map-l06-ineq-root}
+\vspace{8.0mm}
+\BookQMinor{用函数性态（包括单调性、凹凸性和最值等）证明不等式}{minor-l06-inequality-properties}{map-l06-ineq-properties}
+\vspace{.9mm}
+一般地，使用如下依据．\par
+\BookRCases
+\BookRCase{l06-ineq-property-1}若有 \(f'(x)\geqslant0,\ a<x<b\)，则有 \(f(a)\leqslant f(x)\leqslant f(b)\)．\par
+\BookStar\,\BookRCase{l06-ineq-property-2}若有 \(f''(x)\geqslant0,\ a<x<b\)，则有 \(f'(a)\leqslant f'(x)\leqslant f'(b)\)．\par
+\BookRItems
+\BookRItem{l06-ineq-property-2-increase}当 \(f'(a)>0\) 时，\(f'(x)>0\)，则 \(f(x)\) 单调增加；\par
+\BookRItem{l06-ineq-property-2-decrease}当 \(f'(b)<0\) 时，\(f'(x)<0\)，则 \(f(x)\) 单调减少．\par
+\vspace{1.55mm}
+\noindent\BookIAlignedRow[2em]{%
+ \BookStar\,\BookRCase{l06-ineq-property-3}设 \(f(x)\) 在 \(I\) 内连续，且有唯一的极值点 \(x_0\)，则
+ \(\left\{\begin{aligned}
+ &\text{当 \(x_0\) 为极大值点时，即为 \(I\) 内的\BookRInlineBlueBelow{\BookRUnder{r226Maximum}{最大值点}}{\(f(x)\leqslant M\)}，有}\\[.9mm]
+ &\quad f(x_0)\geqslant f(x),\\[1.25mm]
+ &\text{当 \(x_0\) 为极小值点时，即为 \(I\) 内的\BookRInlineBlueBelow{\BookRUnder{r226Minimum}{最小值点}}{\(f(x)\geqslant m\)}，有}\\[.9mm]
+ &\quad f(x_0)\leqslant f(x),
+ \end{aligned}\right.\)}%
+\par
+\vspace{.6mm}
+\noindent 其中 \(x\in I\)．\par
+\BookStar\,\BookRCase{l06-ineq-property-4}若有 \BookRMark{r226Curve}{\(f''(x)>0\)}，\(a<x<b\)，\(f(a)=f(b)=0\)，则有 \BookRMark{r226Sign}{\(f(x)<0\)}．%
+\BookRCallout{r226Curve.north}{10.6}{3.8}{west}{west}{52}{184}{凹凸性}%
+\BookRGraphCallout{r226Sign.south}{17.2}{.95}{west}{west}{-23}{206}{\BookRBelowSketch}\par
+
+\begin{bookexample}{ex-l06-019}
+证明当 \BookRUnder{r226Ex}{\(0<x<\dfrac\pi2\)} 时，有 \(\sin x>\dfrac{2x}{\pi}\)．%
+\BookRCallout{r226Ex.south east}{32.7}{-1.2}{west}{west}{-15}{179}{\(\dfrac{2x}{\pi}<\sin x<x\)}\par
+\begin{bookiproof}
+\BookRFirstMethod{ex-l06-019-monotonicity}{\BookRMark{r226MethodOne}{}}若证 \(\sin x>\dfrac{2x}{\pi}\)，即需证 \(\dfrac{\sin x}{x}>\dfrac2\pi\)，令 \(f(x)=\dfrac{\sin x}{x}\)，\(x\in\left(0,\dfrac\pi2\right)\)，则
+\BookRCallout{r226MethodOne.south}{-9.2}{-8.5}{north}{north}{255}{104}{主流方法：单调性}\par
+\vspace{1.7mm}
+\BookRMath{f'(x)=\frac{\BookNRect{r226Numerator}{$x\cos x-\sin x$}}{x^2}\text{．}%
+ \BookRCallout{r226Numerator.north east}{8.6}{-1.65}{west}{west}{356}{169}{定不出正负，继续求导}}
+\vspace{4.80mm}
+令 \BookRUnder{r226JustNumerator}{\(g(x)=x\cos x-\sin x\)}，\(x\in\left(0,\dfrac\pi2\right)\)，得 \(g'(x)=-x\sin x<0\)，则 \(g(x)\) 单调递减，\(g(x)<g(0)=0\)，所以在 \(\left(0,\dfrac\pi2\right)\) 上 \(f'(x)<0\)，\(f(x)\) 单调递减，\(f(x)>f\left(\dfrac\pi2\right)=\dfrac2\pi\)，即%
+\BookRCallout{r226JustNumerator.north}{9.1}{4.15}{south}{south}{82}{267}{分母大于 \(0\)，只需研究分子}\par
+\vspace{.95mm}
+\BookRMath{\sin x>\frac{2x}{\pi},\quad x\in\left(0,\frac\pi2\right)\text{．}}
+\vspace{2.05mm}
+\BookRMethod{ex-l06-019-concavity}{\BookRMark{r226MethodTwo}{}}
+设 \(f(x)=\sin x-\dfrac{2x}{\pi}\)，\(x\in\left(0,\dfrac\pi2\right)\)，则%
+\BookRCallout{r226MethodTwo.south}{-9.2}{-7.2}{north}{north}{255}{104}{凹凸性}\par
+\vspace{.9mm}
+\BookRMath{f'(x)=\cos x-\frac2\pi,\quad f''(x)=-\sin x<0,}
+% Example 6.19, proof and method 2 continue on 227.

@@ -1,0 +1,7 @@
+\begin{tikzpicture}[x=1mm,y=1mm,draw=annotblue,text=annotblue,line width=.47pt,
+ every node/.style={font=\fontsize{8.0bp}{9.15bp}\selectfont,inner sep=.35mm}]
+ \useasboundingbox(-.35,-3.3)rectangle(21.4,1.38);
+ \draw(0,0)--(21,0);
+ \foreach \x/\name in {0/0,6/x,13/{2-x},21/2}{
+  \draw(\x,-.68)--(\x,.68)node[below=.89mm]{$\name$};}
+\end{tikzpicture}

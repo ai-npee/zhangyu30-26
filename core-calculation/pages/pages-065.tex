@@ -1,0 +1,55 @@
+% 核心计算原印 65，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{65}{17.3}{3.10}
+\def\BookBNGapRatio{1.12}
+ \BookBNAt{28.1}{=\pm\frac{\sqrt2}{a}\BookBNJ{\csc\BookBNp{\BookBNpsi}}{\BookBNp{\BookBNpsi}}
+   =\pm\frac{\sqrt2}{a}\ln\BookBNAb{\tan\frac{\BookBNpsi}{2}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBNG{9.50}
+\BookBJAnswerGroup{five}{第五组}
+\BookBNG{5.60}
+\begin{bookBJIntegralAnswer}{001}
+ \BookBJLead{\BookBNI{\arcsin\BookBNxa}=x\arcsin\BookBNxa-\BookBNI{\BookBNp{\arcsin\BookBNxa}'x}
+ =x\arcsin\BookBNxa-\frac1a\BookBNI{\frac{x}{\sqrt{1-\frac{x^2}{a^2}}}}}
+ \BookBNG{3.8}
+ \BookBNAt{36.85}{=x\arcsin\BookBNxa+\frac12\BookBNF{(-x^2)}{\sqrt{a^2-x^2}}
+   =x\arcsin\BookBNxa+\sqrt{a^2-x^2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBNG{5.40}
+\begin{bookBJIntegralAnswer}{002}
+ \BookBNExit{g05-002}{令 \(\displaystyle\arcsin\BookBNxa=t\)，则 \(x=a\sin t\)，}\par
+\def\BookBNGapRatio{1.410}
+ \BookBNAt{13.7}{\BookBNEnter{g05-002}{\BookBNorig=\frac{a^2}{2}\BookBNJ{t\sin2t}{t}}
+  =-\frac{a^2}{4}\BookBNJ{t}{(\cos2t)}
+  =-\frac{a^2}{4}\BookBNp{t\cos2t-\BookBNJ{\cos2t}{t}}
+  =-\frac{a^2}{4}t\cos2t+\frac{a^2}{8}\sin2t+C\text{．}}
+ \BookBNG{4.95}
+ \BookBNT{回代 \(t=\displaystyle\arcsin\BookBNxa,\ \sin t=\BookBNxa\)，可得}
+ \BookBNG{4.35}
+ \BookBNWide{\BookBNorig=\BookBNp{\frac{x^2}{2}-\frac{a^2}{4}}\arcsin\BookBNxa
+  +\frac{x}{4}\sqrt{a^2-x^2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBNG{5.8}
+\begin{bookBJIntegralAnswer}{003}
+ 令 \(\displaystyle\arccos\BookBNxa=t\)，则 \(x=a\cos t\)，\par
+ \BookBNG{4.60}
+ \BookBNAt{36.0}{\BookBNorig=a\BookBNJ{t}{(\cos t)}
+ =a\BookBNp{t\cos t-\BookBNJ{\cos t}{t}}=at\cos t-a\sin t+C\text{．}}
+ \BookBNG{4.60}
+ \BookBNT{回代 \(t=\displaystyle\arccos\BookBNxa,\ \cos t=\BookBNxa\)，可得}
+ \BookBNG{4.30}
+ \BookBNWide{\BookBNorig=x\arccos\BookBNxa-\sqrt{a^2-x^2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.5}
+\begin{bookBJIntegralAnswer}{004}
+ 令 \(\displaystyle\arccos\BookBNxa=t\)，则 \(x=a\cos t\)，\par
+ \BookBNG{4.4}
+ \BookBNAt{13.8}{\BookBNorig=a^2\BookBNJ{t\cos t}{(\cos t)}
+ =\frac{a^2}{4}\BookBNJ{t}{(\cos2t)}
+ =\frac{a^2}{4}\BookBNp{t\cos2t-\BookBNJ{\cos2t}{t}}
+ =\frac{a^2}{4}t\cos2t-\frac{a^2}{8}\sin2t+C\text{．}}
+ \BookBNG{4.45}
+ \BookBNT{回代 \(t=\displaystyle\arccos\BookBNxa,\ \cos t=\BookBNxa\)，可得}
+ \BookBNG{4.10}
+ \BookBNWide{\BookBNorig=\BookBNp{\frac{x^2}{2}-\frac{a^2}{4}}\arccos\BookBNxa
+  -\frac{x}{4}\sqrt{a^2-x^2}+C\text{．}}
+\end{bookBJIntegralAnswer}

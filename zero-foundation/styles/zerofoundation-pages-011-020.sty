@@ -1,0 +1,100 @@
+% Local editable tables and unnumbered graphs in the true p011-p020 unit.
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{zerofoundation-pages-011-020}[2026/12/20 Mathematical tables and plots]
+\RequirePackage{array,multirow,tikz}
+\newcommand\ZeroBChoiceBlank{\textnormal{(\hspace{2.15em})}}
+\newcommand\ZeroBAnswerBlank{\ZeroBlank[3.15em]}
+\newcommand\ZeroBNoteSize[2]{\fontsize{#1bp}{#2bp}\selectfont}
+\newcommand\ZeroBCellPad[2]{\vbox{\kern#1\hbox{#2}\kern#1}}
+\newcommand\ZeroBUnnumbered[1]{\par\noindent\makebox[\linewidth][c]{\input{art/#1.tex}}\par}
+\newsavebox{\ZeroBLeadTextBox}
+\newsavebox{\ZeroBLeadEquationBox}
+\newcommand\ZeroBLeadDisplay[2]{%
+ \par\begingroup
+ \sbox\ZeroBLeadTextBox{\hspace*{1.6em}#1}%
+ \sbox\ZeroBLeadEquationBox{\ZeroMath{#2}}%
+ \noindent\usebox\ZeroBLeadTextBox
+ \ifdim\dimexpr(\linewidth-\wd\ZeroBLeadEquationBox)/2\relax<\wd\ZeroBLeadTextBox
+  \hspace{.5em}\usebox\ZeroBLeadEquationBox
+ \else
+  \kern\dimexpr(\linewidth-\wd\ZeroBLeadEquationBox)/2-\wd\ZeroBLeadTextBox\relax
+  \usebox\ZeroBLeadEquationBox
+ \fi\par
+ \endgroup}
+\newcommand\ZeroBSignPlot[1]{%
+ \begin{tikzpicture}[x=9.25mm,y=8.2mm,baseline=(current bounding box.center),
+   every node/.style={inner sep=.55pt,font=\fontsize{7.55bp}{8bp}\selectfont},line width=.52pt]
+ \path[use as bounding box] (-1.12,-1.53) rectangle (1.58,1.65);
+ \draw[->] (-1.08,0)--(1.45,0) node[right]{$x$};
+ \draw[->] (0,-1.34)--(0,1.42) node[right]{$y$};
+ \node[below right]at(0,0){$O$};
+ \ifcase#1\relax
+ \or
+   \draw[smooth,domain=-.81:1.17,samples=48] plot(\x,{1.01*(\x-.20)^2-.55});
+   \node[below left] at(-.536,0){\(x_1\)}; \node[below right]at(.938,0){\(x_2\)};
+ \or
+   \draw[smooth,domain=-.51:1.22,samples=48] plot(\x,{1.28*(\x-.36)^2});
+ \or
+   \draw[smooth,domain=-.45:1.18,samples=48] plot(\x,{1.26*(\x-.37)^2+.32});
+ \fi
+ \end{tikzpicture}}
+\newcommand\ZeroBRootAxes[2]{%
+ \draw[->] (-1.26,0)--(1.33,0) node[right]{$x$};
+ \draw[->] (#1,-1.11)--(#1,1.22) node[above right]{$y$};
+ \node[#2]at(#1,0){$O$};}
+\newcommand\ZeroBRootPlot[1]{%
+ \begin{tikzpicture}[x=6.75mm,y=8.05mm,baseline=(current bounding box.center),
+  every node/.style={inner sep=.22pt,font=\fontsize{7.10bp}{7.65bp}\selectfont},line width=.43pt]
+ \path[use as bounding box](-1.42,-1.96)rectangle(1.52,1.64);
+ \ifcase#1\relax
+ \or
+   \ZeroBRootAxes{-.29}{below right}
+   \draw[smooth,domain=-.90:1.08,samples=52]plot(\x,{1.25*(\x-.09)^2-.61});
+   \draw[dashed,line width=.35pt](.09,1.03)--(.09,-1.18);
+   \node[below left]at(-.61,0){\(x_1\)};
+   \node[above left]at(.79,0){\(x_2\)};
+   \node[below]at(1.07,0){\(k\)};
+   \node[above]at(1.04,.74){\(f(k)\)};
+   \node[below]at(.09,-1.18){\(\displaystyle x=-\frac b{2a}\)};
+ \or
+   \ZeroBRootAxes{-.93}{below left}
+   \draw[smooth,domain=-.64:1.10,samples=52]plot(\x,{1.36*(\x-.24)^2-.62});
+   \draw[dashed,line width=.35pt](.24,1.02)--(.24,-1.19);
+   \node[below]at(-.68,0){\(k\)};
+   \node[above]at(-.41,0){\(x_1\)};
+   \node[above]at(.91,0){\(x_2\)};
+   \node[above right]at(-.79,.81){\(f(k)\)};
+   \node[below]at(.24,-1.19){\(\displaystyle x=-\frac b{2a}\)};
+ \or
+   \ZeroBRootAxes{-.90}{below left}
+   \draw[smooth,domain=-.95:1.07,samples=52]plot(\x,{1.23*(\x-.08)^2-.73});
+   \draw[dashed,line width=.35pt](.08,1.06)--(.08,-1.15);
+   \node[above right]at(-.87,0){\(x_1\)};
+   \node[above left]at(.89,0){\(x_2\)};
+   \node[below right]at(.08,0){\(k\)};
+   \node[below right]at(.08,-.88){\(f(k)\)};
+ \or
+   \ZeroBRootAxes{-.24}{below right}
+   \draw[smooth,domain=-.90:1.08,samples=52]plot(\x,{1.36*(\x-.05)^2-.75});
+   \draw[dashed,line width=.35pt](-.97,.50)--(-.97,-.37);
+   \draw[dashed,line width=.35pt](1.00,.56)--(1.00,-.42);
+   \draw[dashed,line width=.33pt](.05,1.01)--(.05,-1.16);
+   \node[above]at(-.91,.46){\(f(k_1)\)};
+   \node[above]at(1.03,.45){\(f(k_2)\)};
+   \node[below left]at(-.92,0){\(k_1\)};
+   \node[above right]at(-.68,0){\(x_1\)};
+   \node[above left]at(.79,0){\(x_2\)};
+   \node[below right]at(.93,0){\(k_2\)};
+ \or
+   \ZeroBRootAxes{0}{below left}
+   \draw[smooth,domain=-.96:.36,samples=46]plot(\x,{1.86*(\x+.40)^2-.61});
+   \draw[smooth,domain=-.19:1.09,samples=46]plot(\x,{1.77*(\x-.47)^2-.51});
+   \draw[dashed,line width=.35pt](-.41,.83)--(-.41,-1.08);
+   \draw[dashed,line width=.35pt](.50,.84)--(.50,-1.08);
+   \node[above left]at(-.54,0){\(k_1\)};
+   \node[above right]at(.49,0){\(k_2\)};
+   \node[above left]at(-.43,.37){\(f(k_1)\)};
+   \node[above right]at(.48,.48){\(f(k_2)\)};
+ \fi
+ \end{tikzpicture}}
+\endinput

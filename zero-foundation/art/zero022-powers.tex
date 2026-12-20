@@ -1,0 +1,30 @@
+\begin{tikzpicture}[zeroCplot,x=5.10mm,y=5.32mm]
+  \begin{scope}
+    \ZeroCAxes{-1.31}{2.61}{-1.34}{2.22}
+    \ZeroCOrigin
+    \draw[zeroCcurve] (-.90,-.90)--(2.07,2.07);
+    \draw[zeroCcurve,domain=-1.26:1.40,samples=75,smooth] plot(\x,{\x*\x});
+    \draw[zeroCcurve,domain=0:2.10,samples=62,smooth,variable=\z] plot({\z*\z/2.10},{\z/sqrt(2.10)});
+    \node[anchor=south west] at (.92,2.07) {$y=x^2$};
+    \node[anchor=west] at (2.06,1.94) {$y=x$};
+    \node[anchor=west] at (2.11,1.35) {$y=\sqrt x$};
+    \node at (0,-1.80) {\ZeroCSubCaption{001}{a}};
+  \end{scope}
+  \begin{scope}[xshift=29.6mm]
+    \ZeroCAxes{-1.87}{1.89}{-1.34}{2.22}
+    \ZeroCOrigin
+    \draw[zeroCcurve,domain=-1.09:1.29,samples=65,smooth] plot(\x,{\x*\x*\x});
+    \draw[zeroCcurve,domain=-1.25:1.23,samples=70,smooth,variable=\z] plot({\z*\z*\z},\z);
+    \node[anchor=south west] at (.92,1.92) {$y=x^3$};
+    \node[anchor=west] at (1.33,1.05) {$y=\sqrt[3]{x}$};
+    \node at (0,-1.80) {\ZeroCSubCaption{001}{b}};
+  \end{scope}
+  \begin{scope}[xshift=58.1mm]
+    \ZeroCAxes{-2.03}{1.91}{-1.54}{2.22}
+    \ZeroCOrigin
+    \draw[zeroCcurve,domain=-1.92:-.65,samples=65,smooth] plot(\x,{1/\x});
+    \draw[zeroCcurve,domain=.48:1.78,samples=65,smooth] plot(\x,{1/\x});
+    \node[anchor=west] at (.87,1.56) {$y=\dfrac1x$};
+    \node at (0,-1.80) {\ZeroCSubCaption{001}{c}};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,46 @@
+% 原印237：经济函数第(5)续，边际定义/示意，两小节真实导图往返。
+\BookSPage{237}{19.65}{-1.35}
+\BookPDisplay{L=L(Q)=R(Q)-C(Q)\text{，}}
+\vspace{1.8mm}
+\noindent 其中$Q$为销售量．\par
+\begin{booknote}[before skip=3.25mm,after skip=4.65mm,top=2.1mm,bottom=2.1mm]
+如无特殊情况说明，需求与供给函数以价格$p$为自变量，成本、收益与利润函数以产量$Q$为自变量．
+\end{booknote}
+\BookSMinor{边际函数与边际分析}{minor-l07-marginal}{marginal}{}
+\vspace{2.35mm}
+\indent 在经济学中，若函数$f(x)$可导，则称$f'(x)$为$f(x)$的\textbf{边际函数}．$f'(x_0)$称为$f(x)$在$x_0$点的\textbf{边际值}．用边际函数来分析经济量的变化叫\textbf{边际分析}．\par
+\indent 由\BookSLine{tangent237}{$\Delta y\approx\BookSd y$}，即$f(x_0+\Delta x)-f(x_0)\approx f'(x_0)\Delta x$，取$\Delta x=1$，得$f(x_0+1)-f(x_0)\approx f'(x_0)$．\par
+\indent 于是，边际值$f'(x_0)$被解释为：在$x_0$点，当$x$改变一个单位时，函数$f(x)$近似（在实际问题中，经常略去“近似”二字）改变$|f'(x_0)|$个单位．$f'(x_0)$的符号反映\BookSLine{direction237}{自变量的改变与因变量的改变}\allowbreak\BookSLine{contin237}{是同向还是}\linebreak\BookSLine{reverse237}{反向}．%
+ \BookSNotes{\node[anchor=north east,inner sep=0pt](sense)at([xshift=-.75mm,yshift=-5.00mm]contin237.south east){%
+  \BookSBlue{$\left\{\begin{array}{l}
+   f'(x_0)>0\Rightarrow\text{同向改变．}\\
+   f'(x_0)<0\Rightarrow\text{反向改变}
+   \end{array}\right.$}};
+ \draw[bookbluedir]([xshift=-3.5mm]contin237.south east)to[out=-88,in=55](sense.north);
+ }\par
+\vspace{-2.5mm}
+\noindent\hspace{12.1mm}\BookSMark{localplot237}{\strut}\input{pages/figures/figure-237-differential}%
+ \BookSNotes{%
+ \coordinate (marginalLeft237) at ([xshift=-15mm,yshift=-2.45mm]tangent237.south west);
+ \coordinate (marginalGraph237) at ([xshift=1.6mm,yshift=7.5mm]localplot237.north west);
+ \draw[bookbluedir,rounded corners=.8mm](tangent237.south west)to[out=-165,in=23](marginalLeft237)
+ --(marginalLeft237 |- marginalGraph237)--(marginalGraph237);}\par
+\indent (1) 边际成本．\par
+\indent 设总成本函数为$C=C(Q)$（$Q$为产量），则\textbf{边际成本函数}（记为$MC$）为$MC=C'(Q)$．\par
+\indent (2) 边际收益．\par
+\indent 设总收益函数为$R=R(Q)$（$Q$为销售量），则\textbf{边际收益函数}（记为$MR$）为$MR=R'(Q)$．\par
+\indent (3) 边际利润．\par
+\indent 设利润函数为$L=L(Q)$（$Q$为销售量），则\textbf{边际利润函数}（记为$ML$）为$ML=L'(Q)$．\par
+\vspace{2.15mm}
+\BookSMinor{弹性函数与弹性分析}{minor-l07-elasticity}{elasticity}{}
+\vspace{2.2mm}
+\indent 在经济学中，把因变量对自变量变化的反应的灵敏度，称为弹性或弹性系数．设函数$y=f(x)$可导，称\par
+\vspace{2.15mm}
+\BookPDisplay{\eta=\lim_{\Delta x\to0}\dfrac{\Delta y}{y}\Big/\dfrac{\Delta x}{x}
+ =\dfrac xy y'=\dfrac{x}{f(x)}f'(x)=\dfrac{Ey}{Ex}}
+\vspace{2.4mm}
+\noindent 为函数$y=f(x)$的\textbf{弹性函数}，称\par
+\vspace{2.05mm}
+\BookPDisplay{\left.\eta\right|_{x=x_0}=\dfrac{x_0}{f(x_0)}f'(x_0)}
+\vspace{2.1mm}
+\noindent 为函数$f(x)$在$x_0$处的\textbf{（点）弹性}．\par

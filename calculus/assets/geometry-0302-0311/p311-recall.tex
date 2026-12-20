@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=-0.8mm]
+ \path[use as bounding box](-3.1,-7.7)rectangle(135,13.1);
+ \draw[zzaxis](-3.0,0)--(29.9,0)node[zzlabel,right]{时间};
+ \draw[zzaxis](0,-7.6)--(0,12.9)node[zzlabel,left]{内容};
+ \draw[zzdraw](1.55,10.8)..controls(3.92,5.35)and(7.51,3.56)..(10.13,3.00)
+   (10.15,10.85)..controls(12.04,8.37)and(15.11,7.94)..(17.09,7.58)
+   (17.16,11.69)..controls(19.04,10.09)and(21.24,9.24)..(24.13,8.59);
+ \draw[zzguide](10.15,0)--(10.15,10.85)(17.16,0)--(17.16,11.69);
+ \fill[bookteal](1.55,10.8)circle(.42mm)(10.15,10.85)circle(.42mm)(17.16,11.69)circle(.42mm);
+ \node[zzlabel,below left]at(0,0){$O$};\node[zzlabel,below]at(10.15,0){$t_1$};\node[zzlabel,below]at(17.16,0){$t_2$};
+ \node[zzlabel,anchor=west]at(41.25,1.7){记忆小曲线$\Rightarrow$复习2–3次，遗忘内容大幅度减少};
+ \node[zzlabel,align=left,anchor=west](jump)at(76.1,9.7){及时复习的话，遗忘曲线就会出现\\许多跳跃间断点};
+ \draw[zzaxis](66.0,16.5)..controls(68.3,12.5)and(70.0,11.43)..(jump.west);
+\end{tikzpicture}

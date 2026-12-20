@@ -1,0 +1,43 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0492-0501}[2026/12/20 Original folios 492--501]
+\RequirePackage{foundationcalculus-body-0482-0491}
+\RequirePackage{foundationcalculus-body-0472-0481}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{arrows.meta,calc,decorations.pathreplacing}
+\newcommand\BookASPage[4]{\BookAQPage{#1}{#2}{#3}{#4}}
+\newcommand\BookASG[1]{\BookAQG{#1}}
+\newcommand\BookASM[1]{\BookAPM{#1}}
+\newcommand\BookASD[1]{\BookAPD{#1}}
+\newcommand\BookASS[2][1]{\sum_{n=#1}^{\infty}#2}
+\newcommand\BookASL[1][n]{\lim_{#1\to\infty}}
+\newcommand\BookASRef[2]{\BookNRef{#1}{#2}}
+\newcommand\BookASKey[1]{\BookAAPin{#1}}
+\newcommand\BookASB[1]{\BookAPBlue{#1}}
+\newcommand\BookASBlueBox[2]{\BookAQBlueBlock{#1}{#2}}
+\newcommand\BookASArt[1]{\input{art/l16-as-#1.tex}}
+\newcommand\BookASIntegral[3]{\int_{#1}^{#2}#3\,\mathrm dx}
+\newcommand\BookASDT[3]{\int_{#1}^{#2}#3\,\mathrm dt}
+\newcommand\BookASArrow[7]{\BookAQArrow{#1}{#2}{#3}{#4}{#5}{#6}{#7}}
+\newcommand\BookASCircle[2]{\BookASKey{#1}\BookCirc{#2}}
+\newcommand\BookASChoose[2]{\BookASRef{#1-ch-#2}{(#2)}}
+\newcommand\BookASPracticeHead{\begingroup\addtolength\linewidth{-.24mm}\BookJPracticeUnit{l16-practice-unit}\endgroup}
+\newcommand\BookASQuestions{\BookFPracticeHeading{l16-questions}{习题}{l16-answers}}
+\newcommand\BookASAnswers{\BookFPracticeHeading{l16-answers}{解答}{l16-questions}}
+\makeatletter
+\NewDocumentEnvironment{bookASproblem}{m}{%
+ \par\refstepcounter{bookpractproblem}\label{exr-l16-#1}%
+ \bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}%
+ \indent\textbf{\BookASRef{ans-l16-#1}{\thebookpractproblem}}\hspace{.86em}\ignorespaces
+}{\par}
+\NewDocumentEnvironment{bookASanswer}{m}{%
+ \par\refstepcounter{bookpractanswer}\label{ans-l16-#1}%
+ \bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}%
+ \indent\textbf{\BookASRef{exr-l16-#1}{\thebookpractanswer}}\hspace{.86em}\ignorespaces
+}{\par}
+\makeatother
+\newcommand\BookASBlackRole[1]{\textbf{#1}\hspace{.80em}\ignorespaces}
+\newcommand\BookASAnswerCue[1]{#1\hspace{.84em}\ignorespaces}
+\newcommand\BookASNoteFormula[3]{%
+ \par\indent\BookASCircle{formula-l16-expansion-#1}{#2}\BookAQMathMark{as494-#1}{#3}\par}
+\newcommand\BookASFourierPoly{\dfrac{a_0}{2}+\BookASS{\left(a_n\cos\dfrac{n\pi}{l}x+b_n\sin\dfrac{n\pi}{l}x\right)}}
+\endinput

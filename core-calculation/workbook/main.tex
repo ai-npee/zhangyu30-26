@@ -1,0 +1,37 @@
+\documentclass{corecalculation}
+\usepackage{zhangyu30-workbook}
+\usepackage{core-workbook-math}
+% In a colocated five-volume bundle this may be overridden by the build script;
+% no full-book answer .tex is inputs into the workbook.
+\providecommand\CorePublicationRoot{..}
+\providecommand\CoreJacketRoot{../../shared/cover}
+\def\ZYThirtyIntegralFitPath{../../shared/fonts/}
+\usepackage[gridfit]{zy30-integral-glyph}
+\usepackage{zy30-limit-placement}
+\usepackage{core-publication}
+\renewcommand\CoreCoverJump[1]{\WBRef{core-drill}{#1}}
+\hypersetup{pdftitle={[做题本] 张宇基础30讲 核心计算通关讲义分册},pdfdisplaydoctitle=true}
+\renewcommand\WBChapterTitle[3]{\CoreScroll{\CoreRunningTitle}\vspace{4.5mm}}
+\renewcommand\WBGroupTitle[2]{%
+ \par\noindent{\bookhei\fontsize{18.7bp}{22bp}\selectfont\color{bookblue}#2}\par
+ \def\CoreGroupID{#1}\def\CoreSecond{core-group-02}\def\CoreFifth{core-group-05}%
+ \ifx\CoreGroupID\CoreSecond
+  \noindent 在以下含有 \(\sqrt{a^2\pm x^2}\)，\(\sqrt{x^2\pm a^2}\) 类似的式子中，均默认 \(a>0\)．\par
+ \fi
+ \ifx\CoreGroupID\CoreFifth
+  \noindent “含有反三角函数的积分（\(a>0\)）”．\par
+ \fi
+ \vspace{3.4mm}}
+\renewcommand\WBQuestionMark[2]{\makebox[3em][l]{#2.}}
+\renewcommand\WBQuestionOutlineTitle[2]{#2}
+\pdfstringdefDisableCommands{%
+ \def\WBChapterOutlineTitle#1#2#3{#3}%
+ \def\WBQuestionOutlineTitle#1#2{#2}}
+\begin{document}
+\CorePublicationFront\WBFrontmatter
+\global\CorePrintedtrue\CorePace{16.75}
+\WBChapter{core-drill}{}{一元积分公式大观}
+\input{workbook-entries}
+\CorePublicationBack
+\typeout{CORE WORKBOOK QUESTION BANK: \WBQuestionCount}
+\end{document}

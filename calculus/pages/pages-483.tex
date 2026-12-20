@@ -1,0 +1,52 @@
+% 运算法则及原蓝字柯西划线法，不增印图号。
+\BookARPage{483}{18.25}{.7}
+\BookARMinor{运算法则}{sum-rules}
+\BookAPGap{4.0}
+\indent 若幂级数 \(\BookARZ{a_nx^n}\) 与 \(\BookARZ{b_nx^n}\) 的收敛半径分别为 \(R_a\) 和 \(R_b(R_a\ne R_b)\)，则有\par
+\BookAPGap{3.6}
+\indent\BookAAPin{rule-l16-sum-scale}\BookCirc{1}\(k\BookARZ{a_nx^n}=\BookARZ{ka_nx^n},\ \lvert x\rvert<R_a,\ k\) 为常数；\par
+\BookAPGap{4.2}
+\indent\BookAAPin{rule-l16-sum-add}\BookCirc{2}
+ \BookNMark{ar483-lhs}{\(\displaystyle\BookARS{a_nx^n}\pm\BookARS{b_nx^n}\)}
+ \(=\)\BookNMark{ar483-rhs}{\(\BookARZ{(a_n\pm b_n)x^n}\)}，
+ \(\lvert x\rvert<R=\min\{R_a,R_b\}\)；\par
+\BookNOverlay{%
+ \draw[harr](ar483-rhs.north)to[bend right=17]node[above,font=\bookkai\fontsize{7.5bp}{9bp}\selectfont,text=bookteal]{拆开}(ar483-lhs.north east);
+ \draw[harr](ar483-lhs.south east)to[bend right=17]node[below,font=\bookkai\fontsize{7.5bp}{9bp}\selectfont,text=bookteal]{合并}(ar483-rhs.south);}
+\begin{booknote}[before skip=5.8mm,after skip=3.75mm,top=3.7mm,bottom=3.8mm]
+\BookAAPin{note-l16-sum-radius}\BookVNoteSpace{18.8}{.64}
+当 \(R_a=R_b\) 时，\(\BookARZ{a_nx^n}\pm\BookARZ{b_nx^n}\) 的收敛半径
+ \BookHUnderline{\BookNMark{ar483-radius}{\(R\geqslant\min\{R_a,R_b\}\)}}．\par
+\BookAPPoint{ar483-radius}{-7.2}{-4.1}{west}{east}{40}{即当 \(R_a=R_b\) 时，\(R\) 可能会变大}
+\BookAPGap{2.9}
+\indent 例如，对于 \(\BookARZ{(1+2^n)x^n},\BookARZ{(1-2^n)x^n}\)，可求得\par
+\BookAPGap{2.3}
+\BookARD{R_a=\BookAPLim\frac{1+2^n}{1+2^{n+1}}=\frac12,\quad
+ R_b=\BookAPLim\left|\frac{1-2^n}{1-2^{n+1}}\right|=\frac12\text{，}}
+\BookAPGap{2.8}
+\noindent 而 \BookHUnderline{\BookNMark{ar483-ex}{\(\BookARZ{[(1+2^n)x^n+(1-2^n)x^n]}=2\BookARZ{x^n}\)}} 的收敛半径 \(R=1\)，即\par
+\BookAPGap{.55}
+\noindent\begin{minipage}[t]{.34\linewidth}\BookNMark{ar483-note-left}{\parbox{.98\linewidth}{%
+ \BookAPBlue{其中 \(2^nx^n\) 使得收敛半径相对于 \(x^n\) 变小，去掉 \(2^nx^n\)，则收敛半径变大\par}}}\end{minipage}\hfill
+\begin{minipage}[t]{.23\linewidth}\centering\(\displaystyle R>\min\left\{\frac12,\frac12\right\}\)．\end{minipage}\hfill
+\begin{minipage}[t]{.38\linewidth}\BookAPBlue{由此可见，发散级数＋发散级数是有可能收敛的\par}\end{minipage}\par
+\BookNOverlay{\draw[harr](ar483-ex.south)to[out=-100,in=82](ar483-note-left.north);}
+\end{booknote}
+\BookAPPace{18.25}
+\BookAPGap{1.45}
+\indent\BookAAPin{formula-l16-cauchy-product}\BookARJ{diagram-l16-cauchy-product}{\BookCirc{3}}
+ \(\BookARZ{a_nx^n}\cdot\BookARZ{b_nx^n}
+ =\BookARZ{\left(\sum_{i=0}^n a_ib_{n-i}\right)x^n}\)．\par
+\BookAPGap{.4}
+\BookAAPin{diagram-l16-cauchy-product}\BookNCentre{\BookARArt{cauchy-grid}}\par
+\BookAPGap{1.3}
+\indent 如何理解并记住此公式呢？由\par
+\noindent\hbox to\linewidth{\hfil\scalebox{.840}{\(
+ (a_0+a_1x+a_2x^2)(b_0+b_1x+b_2x^2)=a_0b_0+(a_0b_1+a_1b_0)x+(a_0b_2+a_1b_1+a_2b_0)x^2
+ +(a_1b_2+a_2b_1)x^3+a_2b_2x^4\text{，}\)}\hfil}\par
+\indent 根据归纳法，可知\par
+\BookARD{\BookARS{a_nx^n}\cdot\BookARS{b_nx^n}
+ =\BookARS{\BookHUnderline{\BookNMark{ar483-coeff}{\(\displaystyle\left(\sum_{i=0}^n a_ib_{n-i}\right)\)}}x^n}\text{．}}
+\BookAPPoint{ar483-coeff}{11.2}{-5.6}{north west}{south}{63}{即 \((a_0b_n+a_1b_{n-1}+\cdots+a_nb_0)x^n\)}
+\BookAPGap{1.75}
+\indent 收敛半径 \(R=\min\{R_a,R_b\}\)．\par

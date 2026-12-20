@@ -1,0 +1,18 @@
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+ \node[anchor=north west,inner sep=0pt,text width=49mm,align=left] (d92div) at([xshift=77.7mm,yshift=4.0mm]d92expstart)
+ {\BookSmallHand{用除法的新颖观点来理解“无穷”．\par
+  $\dfrac1{1/2}=2$（次）：$1-\dfrac12-\dfrac12=0$．\par
+  $\dfrac1{1/4}=4$（次）：$1-\dfrac14-\dfrac14-\dfrac14-\dfrac14=0$．\par
+  $\dfrac10=$不存在，$1-0-0-\cdots\ne0$．\par
+  （0不能当分母）\par
+  $\displaystyle\lim_{x\to0^+}\dfrac1x=+\infty$（次）：$1-x-x-\cdots=0$}};
+ \draw[bookbluedir](d92divisionfrom)to[bend left=11] ([xshift=-.5mm,yshift=-1mm]d92div.north west);
+ \node[anchor=north west,inner sep=0pt,text width=37mm,align=left] (d92split) at([xshift=.3mm,yshift=2.4mm]d92outexp)
+ {\BookSmallHand{是以1作为标准实数部分，\par 这种题往往需要提出公因式．\par （数学中的恒等变形）\par $\mathrm e^{\BookDDog}-1\sim\BookDDog(\BookDDog\to0)$}};
+ \draw[bookbluedir]([xshift=3mm,yshift=1.85mm]d92downexp)to[bend left=13]([xshift=.2mm]d92split.north west);
+ \draw[bookbluedir]([xshift=13mm,yshift=1.3mm]d92downexp)to[bend left=11]([xshift=.15mm,yshift=-1.15mm]d92split.north west);
+ \node[anchor=east,align=left,inner sep=.18mm] (d92Taylor) at([yshift=7.7mm,xshift=7.3mm]d92diff.north west){\BookSmallHand{现在没有讲到泰勒公}\\\BookSmallHand{式，暂时不用}};
+ \draw[bookbluedir](d92diff.north)to[bend right=13](d92Taylor.south east);
+ \node[bookbluegraph] (d92MorphText) at([yshift=5.4mm]d92morph.north){\BookSmallHand{恒等变形}};
+ \draw[bookbluedir](d92morph.north)--(d92MorphText.south);
+\end{tikzpicture}

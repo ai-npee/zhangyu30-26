@@ -1,0 +1,56 @@
+% The conclusion of the discrete conditional-distribution definition.
+\bookbody{9.59}{22.35}
+\probDisplay{P\{X=x_i\probboxed{conddiscbar}{\mid}\bookwordmark{conddiscgiven}{$Y=y_j$}\}
+ =\frac{P\{X=x_i,\ Y=y_j\}}{P\{Y=y_j\}}=\frac{p_{ij}}{p_{\cdot j}}(i=1,\ 2,\ \cdots)}
+\probAside{\booklinkaside{conddiscgiven.south}{4.40mm}{-5.2mm}{-23}{看谁在帘子后边，分母就是谁}}
+\par\noindent 为$X$在“$Y=y_j$”条件下的\bookterm{条件分布}．
+\vspace{.8mm}
+\par 同理，对固定的$i$，如果$p_{i\cdot}>0$，可定义$Y$在“$X=x_i$”条件下的条件分布
+\probDisplay{\bookwordmark{condseconddisc}{$\displaystyle P\{Y=y_j\mid X=x_i\}=\frac{p_{ij}}{p_{i\cdot}}(j=1,\ 2,\ \cdots)$}\text{．}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=north east,inner sep=0pt,align=left](discratios)at([xshift=20.2mm,yshift=-3.8mm]condseconddisc.south west)
+ {\bookannotation{\shortstack[l]{条件分布$=\dfrac{\text{联合分布}}{\text{边缘分布}}$；\\[1.1mm]联合分布$=$边缘分布$\cdot$条件分布；\\“三知二求一”易考}}};
+ \node[anchor=north west,inner sep=0pt,align=left](condfromfirst)at([xshift=2.5mm,yshift=.3mm]condseconddisc.south east)
+ {\bookannotation{\shortstack[l]{\hyperref[pcondlaw]{第1讲中条件概率的写法}\\[1.6mm]
+ $\displaystyle P(A)>0,P(B\mid A)=\frac{P(AB)}{P(A)}$\\[1.0mm]
+ $\displaystyle P(AB)=P(A)\cdot P(B\mid A)$}}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}]([xshift=-1.30mm,yshift=-.34mm]condseconddisc.west)to[out=171,in=95]([xshift=-8.2mm]discratios.north east);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](condseconddisc.south west)--([xshift=-.6mm,yshift=-1.9mm]condfromfirst.north west);}}
+\vspace{27.23mm}
+\begin{booknote}[before skip=3.4mm,after skip=5.0mm,top=2.8mm,bottom=4.15mm]
+ \bookbody{9.55}{21.4}二维离散型随机变量$\sim\probboxed{discinnerp}{p_{ij}}\longrightarrow$\bookterm{联合分布律}．
+ \probAside{\booklinkaside{discinnerp.north}{3.3mm}{7.1mm}{-19}{\hyperref[l3mass-table]{在二维表格中}}}
+ \vspace{1.1mm}
+\par\indent 边缘分布$\left\{\begin{aligned}
+ X&\sim p_{i\cdot}\ (\text{把}j\text{的所有情况相加}),\\[2.6mm]
+ Y&\sim p_{\cdot j}\ (\text{把}i\text{的所有情况相加})\text{．}\end{aligned}\right.$
+ \vspace{1.1mm}
+\par\indent 条件分布$\left\{\begin{aligned}
+ P\{Y=y_j\mid X=x_i\}&=\frac{p_{ij}}{p_{i\cdot}},\\[3.30mm]
+ P\{X=x_i\mid Y=y_j\}&=\frac{p_{ij}}{p_{\cdot j}}\text{．}
+ \end{aligned}\right.$
+\end{booknote}
+\bookconcept{l3continuous}{二维连续型随机变量的概率密度、边缘概率密度和条件概率密度}
+\probresetsteps\probresetcues
+\par\probstep[l3contdensitysection]概率密度．
+\par\probcue[l3contdensitydefinition]概念．
+\par 如果二维随机变量$(X,\ Y)$的分布函数$F(x,\ y)$可以表示为
+\vspace{4.05mm}
+\probDisplay{\hspace{-15mm}F(x,\ y)=\bookwordanchor{contcdfunderint}{$\displaystyle\int_{-\infty}^{y}\mathrm dv\int_{-\infty}^{x}$}\probboxed{jointdensityuv}{f(u,\ v)}\bookwordanchor{contcdfdu}{$\,\mathrm du$},\ (x,\ y)\in\mathbf R^2,}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=east,inner sep=0pt](denssurf)at([xshift=-3.75mm,yshift=6.3mm]jointdensityuv.north west){\bookannotation{三维曲面}};
+ \node[anchor=west,inner sep=0pt](jointuvlabel)at([xshift=7.0mm,yshift=6.3mm]jointdensityuv.north east){\bookannotation{联合概率密度}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](jointdensityuv.north west)to[out=115,in=13](denssurf.east);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](jointdensityuv.north east)to[out=69,in=168](jointuvlabel.west);
+ \draw[annotblue,line width=.40pt]([yshift=-.36mm]contcdfunderint.south west)--([yshift=-.36mm]contcdfdu.south east);
+ \node[anchor=west,inner sep=0pt](singlecdfcurve)at([xshift=30.9mm,yshift=-5.1mm]contcdfdu.east)
+  {\bookannotation{$\displaystyle F(x)=\int_{-\infty}^{x} f(t)\,\mathrm dt$}};
+ \node[anchor=west,inner sep=0pt](singlecurveword)at([xshift=4.1mm,yshift=6.2mm]singlecdfcurve.north west){\bookannotation{二维曲线}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](singlecdfcurve.north)to[out=79,in=-32](singlecurveword.east);
+ \node[anchor=west,inner sep=0pt] at([xshift=-4.2mm,yshift=-3.35mm]contcdfdu.south east)
+  {\bookannotation{$=P\{X\leqslant x,Y\leqslant y\}$}};}}
+\vspace{4.0mm}
+\par\noindent 其中$f(x,\ y)$是非负可积函数，则称$(X,\ Y)$为\bookterm{二维连续型随机变量}，称$f(x,\ y)$为$(X,\ Y)$的\bookterm{概率密度}，记为$(X,\ Y)\sim f(x,\ y)$．
+\begin{booknote}[before skip=3.95mm,after skip=0pt,top=2.45mm,bottom=1.75mm]
+ \bookbody{9.55}{20.4}连续，即点与点之间的距离是无穷小量．
+\end{booknote}

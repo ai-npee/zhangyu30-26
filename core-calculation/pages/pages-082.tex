@@ -1,0 +1,44 @@
+% 核心计算原印 82，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{82}{17.3}{3.10}
+ \BookBJCarry[53mm]{=\frac13x^3\ln(x^2-a^2)-\frac23\BookBJInt{\left(\frac{x^4-a^4}{x^2-a^2}+\frac{a^4}{x^2-a^2}\right)}}
+ \BookBJGap{4.00}
+ \BookBJCarry[53mm]{=\frac13x^3\ln(x^2-a^2)-\frac23\BookBJInt{(x^2+a^2)}-\frac23\BookBJInt{\frac{a^4}{x^2-a^2}}}
+ \BookBJGap{4.00}
+ \BookBJCarry[53mm]{=\frac13x^3\ln(x^2-a^2)-\frac29x^3-\frac{2a^2}3x
+  +\frac{a^3}3\ln\BookBJAbs{\frac{x+a}{x-a}}+C\text{；}}
+ \BookBJGap{4.30}
+ \indent 当 \(\BookBJAbs{x}<a\) 时，\par
+ \BookBJGap{4.00}
+ \BookBJCarry[29mm]{\BookBJInt{x^2\ln(a^2-x^2)}=\frac13\BookBJVar{\ln(a^2-x^2)}{(x^3)}
+  =\frac13x^3\ln(a^2-x^2)+\frac23\BookBJInt{\frac{x^3\cdot x}{a^2-x^2}}}
+ \BookBJGap{4.00}
+ \BookBJCarry[53mm]{=\frac13x^3\ln(a^2-x^2)-\frac23\BookBJInt{\left(\frac{a^4-x^4}{a^2-x^2}-\frac{a^4}{a^2-x^2}\right)}}
+ \BookBJGap{4.00}
+ \BookBJCarry[53mm]{=\frac13x^3\ln(a^2-x^2)-\frac23\BookBJInt{(a^2+x^2)}+\frac23a^4\BookBJInt{\frac1{a^2-x^2}}}
+ \BookBJGap{4.00}
+ \BookBJCarry[53mm]{=\frac13x^3\ln(a^2-x^2)-\frac23a^2x-\frac29x^3+\frac{a^3}3\ln\BookBJAbs{\frac{x+a}{x-a}}+C\text{．}}
+ \BookBJGap{4.30}
+ \BookBJSet{故}{\BookBJInt{x^2\ln\BookBJAbs{x^2-a^2}}=\frac13\left(x^3\ln\BookBJAbs{x^2-a^2}-\frac23x^3-2a^2x
+  +a^3\ln\BookBJAbs{\frac{x+a}{x-a}}\right)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.65}
+\begin{bookBJIntegralAnswer}{018}
+ 令 \(\ln x=t,\ x=\BookBPE^t\)，于是\par
+ \BookBJGap{4.00}
+ \BookBJCarry[46mm]{\text{原式}=\BookBJVar{\sin t}{(\BookBPE^t)}=\BookBJVar{\sin t\cdot\BookBPE^t}t}
+\BookBJCarry[58mm]{=\frac{\BookBPDet{\BookBPE^t}{\sin t}}{1^2+1^2}+C
+  =\frac{\BookBPE^t\sin t-\BookBPE^t\cos t}2+C}
+\BookBJGap{5.04}
+\BookBJCarry[58mm]{=\frac x2[\sin(\ln x)-\cos(\ln x)]+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.54}
+\begin{bookBJIntegralAnswer}{019}
+ 令 \(\ln x=t,\ x=\BookBPE^t\)，于是\par
+ \BookBJGap{4.39}
+ \BookBJCarry[51mm]{\text{原式}=\BookBJVar{\cos t}{(\BookBPE^t)}=\BookBJVar{\cos t\cdot\BookBPE^t}t}
+ \BookBJGap{4.39}
+ \BookBJCarry[58mm]{=\frac{\BookBPDet{\BookBPE^t}{\cos t}}{1^2+1^2}+C
+  =\frac{\BookBPE^t\cos t+\BookBPE^t\sin t}2+C}
+ \BookBJGap{4.89}
+ \BookBJCarry[58mm]{=\frac x2[\cos(\ln x)+\sin(\ln x)]+C\text{．}}
+\end{bookBJIntegralAnswer}

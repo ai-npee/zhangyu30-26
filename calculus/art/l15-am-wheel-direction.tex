@@ -1,0 +1,26 @@
+% True labels and tangent comparisons from Fig. 15-3.
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[am-path](-.3,.1)..controls(3.0,1.2)and(6.0,6.4)..(9.3,10.2)
+   ..controls(15.4,17.1)and(19.5,17.4)..(22.5,15.8)
+   ..controls(24.2,14.8)and(24.9,13.5)..(25.8,12.3);
+ \draw[am-path](2.5,.2)..controls(5.5,6.6)and(6.15,14.7)..(12.1,20.5)
+   ..controls(19.3,27.0)and(24.5,27.5)..(24.2,23.0)
+   ..controls(23.9,20.7)and(22.8,17.9)..(21.8,12.6);
+ \draw[am-path,{Stealth[length=1.6mm]}-{Stealth[length=1.6mm]}](14.15,26.35)--(26.54,26.35);
+ \draw[am-axis](12.15,12.55)--(23.73,23.78);
+ \draw[am-axis](16.95,16.57)--(22.92,18.50);
+ \draw[am-axis](17.42,17.3)--(8.35,16.1);
+ \draw[am-axis](12.03,12.31)--(5.07,9.08);
+ \draw[am-axis](20.7,3.2)--(14.25,3.2);
+ \node[am-lab,above] at(20.8,26.8){\(A\)};
+ \node[am-lab,anchor=west] at(24.3,23.8){\(D_1\)};
+ \node[am-lab,anchor=east] at(7.6,15.5){\(D_2\)};
+ \node[am-lab,anchor=west] at(23.64,18.60){\(C_2\)};
+ \node[am-lab,anchor=east] at(4.1,9.2){\(C_1\)};
+ \node[am-lab,anchor=north] at(12.8,13.52){\(B_1\)};
+ \node[am-lab,anchor=north] at(17.9,16.4){\(B_2\)};
+ \node[am-lab,anchor=west] at(25.6,12.58){\(L_1\)};
+ \node[am-lab,anchor=north] at(22,12.31){\(L_2\)};
+ \node[am-lab,anchor=east] at(13.35,3.19){左};
+ \node[am-lab,anchor=west] at(20.8,3.2){右};
+\end{tikzpicture}

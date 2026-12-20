@@ -1,0 +1,37 @@
+% Printed p123, physical 131. Example 4.9, row-vector form and its alternate solution.
+\LinCanvasBegin{226}
+\LTLine{6.65}{4.24}{\BTwelveQ{9}设 \(r(\BS A_{4\times4})=2\)，
+ \(\BElevenEta1,\BElevenEta2,\BElevenEta3\) 是 \(\BTwelveAx=\BS b\) 的3个解向量，其中}
+\LTMath{74.66}{18.75}{\BElevenSystem{%
+ \BElevenEta1-\BElevenEta2=\BThirteenRn{-1,0,3,-4},\\
+ \BElevenEta1+\BElevenEta2=\BThirteenRn{3,2,1,-2},\\
+ \BElevenEta3+2\BElevenEta2=\BThirteenRn{5,1,0,3},}}
+\LTPen{102.80}{11.24}{为齐次方程组 \(\BTwelveAx=\BNZeroVec\) 的解}
+\LTArrow{95.29,13.32}{101.98,13.32}
+\LTLine{0}{32.22}{则 \(\BTwelveAx=\BS b\) 的通解是\BEBlank．}
+\BFRichline{6.65}{42.48}{145.35}{\BTwelveA{9}应填 \(\displaystyle\BThirteenExNineAns\)，其中 \(k_1,k_2\) 是任意常数．}
+\LTLine{6.65}{53.21}{由题设 \(\BTwelveAx=\BS b,r(\BS A)=2,n=4\)，知 \(\BTwelveAx=\BS b\) 的通解结构为}
+\LTMath{73.64}{61.64}{k_1\BElevenXi1+k_2\BElevenXi2+\BThirteenEta\text{，}}
+\LTLine{0}{69.52}{其中 \(\BElevenXi1,\BElevenXi2\) 是 \(\BTwelveAx=\BNZeroVec\) 的基础解系，\(\BThirteenEta\) 是 \(\BTwelveAx=\BS b\) 的一个特解．}
+\BFRichline{6.65}{78.12}{145.35}{因 \(\BS A(\BElevenEta1-\BElevenEta2)=\BS b-\BS b=\BNZeroVec\)，
+ \(\BS A[3(\BElevenEta1+\BElevenEta2)-2(\BElevenEta3+2\BElevenEta2)]=6\BS b-6\BS b=\BNZeroVec\)，
+ 故 \(\BElevenEta1-\BElevenEta2,3(\BElevenEta1+\BElevenEta2)-2(\BElevenEta3+2\BElevenEta2)\) 为}
+\LTLine{0}{86.32}{\(\BTwelveAx=\BNZeroVec\) 的解向量，因此可取}
+\LTMath{73.63}{94.22}{\BElevenXi1=\BElevenEta1-\BElevenEta2=\BThirteenRn{-1,0,3,-4}\text{，}}
+\LTMathFit{74.00}{102.76}{141.24}{\BElevenXi2=3(\BElevenEta1+\BElevenEta2)-2(\BElevenEta3+2\BElevenEta2)
+ =\BThirteenRn{9,6,3,-6}-\BThirteenRn{10,2,0,6}=\BThirteenRn{-1,4,3,-12}\text{，}}
+\LTLine{0}{111.55}{显然 \(\BElevenXi1,\BElevenXi2\) 线性无关．}
+\BFRichline{6.65}{122.65}{145.35}{又因 \(\displaystyle\BS A\left[\frac12(\BElevenEta1+\BElevenEta2)\right]=
+ \frac12(\BS b+\BS b)=\BS b\)，故 \(\displaystyle\frac12(\BElevenEta1+\BElevenEta2)\) 为 \(\BTwelveAx=\BS b\) 的一个特解，因此可取}
+\LTMath{73.45}{135.99}{\BThirteenEta=\frac12(\BElevenEta1+\BElevenEta2)
+ =\left[\frac32,1,\frac12,-1\right]^{\mathrm T}\text{，}}
+\LTLine{0}{146.25}{故 \(\BTwelveAx=\BS b\) 的通解为}
+\LTMathFit{73.94}{157.00}{145.50}{k_1\BElevenXi1+k_2\BElevenXi2+\BThirteenEta=\BThirteenExNineAns\text{，}}
+\LTLine{0}{167.64}{其中 \(k_1,k_2\) 是任意常数．}
+\BThirteenNoteBox{0}{170.92}{152.00}{225.73}
+\BFNoteLine{7.89}{176.28}{\booknoteicon\bookwordspace 还可以尝试使用如下方法解答：}
+\BFNoteLine{8.18}{188.72}{因 \(\displaystyle\BThirteenExNineCombine=\BThirteenExNineCols\BThirteenExNineChange\)，故}
+\LTMath{73.63}{206.90}{\BThirteenExNineCols=\BThirteenExNineCombine\BThirteenExNineChange^{-1}\text{，}}
+\BFNoteLimit{2.54}{220.90}{145.68}{由此可以直接求出 \(\BElevenEta1,\BElevenEta2,\BElevenEta3\)，从而得到通解为
+ \(k_1(\BElevenEta1-\BElevenEta2)+k_2(\BElevenEta2-\BElevenEta3)+\BElevenEta3\)，其中 \(k_1,k_2\) 是任意常数．}
+\LinCanvasEnd

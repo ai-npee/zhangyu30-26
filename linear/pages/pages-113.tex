@@ -1,0 +1,47 @@
+% Printed p113, physical p121. The summary ends Section I, homogeneous solutions start.
+\LinCanvasBegin{226}
+\LTLine{6.65}{13.86}{\BTwelveRoleSummary\hspace{1.65mm} \([x_1,x_2,\cdots,x_n]^{\mathrm T}\) 表示}
+\LTMathFit{91.82}{14.08}{123.32}{\BElevenSystem{
+ \text{\bookpoint{1}自由项 }\BS\beta\text{ 被 }\BNAlist n\text{ 线性表示的组合系数；}\\
+ \text{\bookpoint{2}（仅数学一）}\BNAlist n\text{ 在基下的坐标；}\\
+ \text{\bookpoint{3}方程组的解．}}}
+\LTPen{22.74}{24.26}{不同场合下，\\[.53mm]有不同的名字}
+\LTArrow{31.05,15.34}{31.05,23.46}
+\BTwelveMain{0}{38.88}{homogeneous}{齐次线性方程组}
+\LTOriginalQRMark{133.66}{38.19}
+\LTLine{6.65}{56.42}{方程组}
+\LTMath{74.23}{71.35}{{\renewcommand\arraystretch{.88}\left\{\begin{array}{@{}r@{\;}l@{}}
+ a_{11}x_1+a_{12}x_2+\cdots+a_{1n}x_n&=0,\\
+ a_{21}x_1+a_{22}x_2+\cdots+a_{2n}x_n&=0,\\
+ \multicolumn{2}{c}{\cdots\cdots}\\
+ a_{m1}x_1+a_{m2}x_2+\cdots+a_{mn}x_n&=0
+ \end{array}\right.}}
+\LTLine{146.44}{71.25}{\BTwelveEq{hom}{unique}{（I）}}
+\LTLine{0}{86.69}{称为 \(m\) 个方程，\(n\) 个未知量的齐次线性方程组．}
+\LTLine{6.65}{93.34}{其向量形式为}
+\LTMath{74.31}{100.69}{\BTwelveLinear=\BNZeroVec\text{，}}
+\LTArrow{92.55,100.67}{108.52,100.67}
+\LTPen{109.35}{98.13}{向量组的线性组合为零向量．\\[.59mm]
+ 若只有 \(x_1,x_2,\cdots,x_n\) 全为0\\[.59mm]
+ 时才为零向量，则称向量组\\[.59mm]
+ \(\BNAlist n\) 线性无关．反之，\\[.59mm]
+ 如果 \(x_1,x_2,\cdots,x_n\) 存在一组不\\[.59mm]
+ 全为0的数，使等式成立，则称\\[.59mm]
+ \(\BNAlist n\) 线性相关}
+\LTLine{0}{107.57}{其中}
+\LTMath{74.18}{122.78}{\BNAlpha j=\BTwelveAj\text{，} j=1,2,\cdots,n\text{．}}
+\LTLine{6.65}{137.63}{其矩阵形式为}
+\LTMath{73.95}{145.36}{\BS A_{m\times n}\BS x=\BNZeroVec\text{，}}
+\LTLine{0}{152.41}{其中}
+\LTMath{74.03}{167.87}{\BS A_{m\times n}=\BTwelveAc\text{，}\BS x=\BTwelveXn\text{．}}
+\LTPen{63.89}{179.97}{系数矩阵}
+\LTPen{91.28}{179.96}{解向量}
+\BTwelveMinor{6.65}{188.67}{h-condition}{有解的条件}
+\BFRichline{6.65}{200.84}{145.35}{\bookpoint{1}当 \(r(\BS A)=n\)（\(\BNAlist n\) 线性无关）时，方程组
+ \BTwelveRef{hom}{unique}{（I）}\LinUnderline{有唯一零解}；}
+\BFRichline{6.65}{208.88}{145.35}{理解：\(\BS A_{m\times n}\)（\(m\) 行 \(n\) 列），当 \(r(\BS A)=n\) 时，\(\BS A\) 的列向量组满秩，所以
+ \(\BTwelveAx=\BNZeroVec\) 只有唯一解，又因为齐次}
+\BFRichline{0}{216.71}{151.99}{方程组必有零解，故方程组 \(\BTwelveAx=\BNZeroVec\) 只有零解．此外，从向量组的线性表示的角度看，
+ \(\BNAlist n\) 是}
+\BFRichline{0}{224.49}{151.99}{线性无关的，故只有组合系数 \(x_1,x_2,\cdots,x_n\) 全为0时，才能表示零向量．}
+\LinCanvasEnd

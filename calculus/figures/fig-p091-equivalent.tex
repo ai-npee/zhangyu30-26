@@ -1,0 +1,26 @@
+
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-40,-16.7)rectangle(71,24.0);
+ \draw[bookDblackarrow](-27.8,0)--(34.3,0)node[bookDblacklabel,below]{$x$};
+ \draw[black,line width=.18mm](0,0)--(0,1.55);
+ \node[bookDblacklabel,below]at(0,0){$0$};
+ \foreach \r in {6.2,8.9,11.6,14.3}{
+  \foreach \a in {45,135,225,315}{%
+   \draw[black,line width=.17mm,line cap=round]({\a-9}:\r)
+    arc[start angle=\a-9,end angle=\a+9,radius=\r mm];}}
+ \draw[bookDblackarrow](-24.9,18)--(-9.5,6.1);
+ \node[bookDblacklabel,above]at(-27.1,18.7){$x-\sin x$};
+ \draw[bookDblackarrow](-30.4,9.7)--(-9.0,3.9);
+ \node[bookDblacklabel,left]at(-30.4,9.7){$\displaystyle\frac16 x^3$};
+ \draw[bookDblackarrow](1.4,17.3)--(.58,5.4);
+ \node[bookDblacklabel,above]at(-2.6,18.0){$\displaystyle1-\cos x,\ \frac12 x^2$};
+ \draw[bookDblackarrow](12.0,17.8)--(5.5,6.6);
+ \node[bookDblacklabel,right]at(13.9,16.2){$\displaystyle\lim_{x\to0}\frac{x^2}{x}=0$};
+ \draw[bookDblackarrow](-27.2,-11.2)--(-9.3,-2.6);
+ \node[bookDblacklabel,left]at(-27.2,-11.2){$x$};
+ \draw[bookDblackarrow](0,-10.15)--(0,-3.4);
+ \node[bookDblacklabel,below]at(0,-10.45){$\sin x$};
+ \node[bookDlabel,anchor=west,align=left]at(36.8,6.1)
+ {$\sin x\sim\tan x\sim\arcsin x\sim\arctan x\sim$\\[1.55mm]
+  $\displaystyle\ln(1+x)\sim\mathrm e^x-1\sim\frac{a^x-1}{\ln a}\sim\frac{(1+x)^a-1}{a}$};
+\end{tikzpicture}

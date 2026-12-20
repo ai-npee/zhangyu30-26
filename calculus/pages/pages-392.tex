@@ -1,0 +1,71 @@
+% 原印392：图14-6(a)(b)承391 callout；直角X/Y型及注；例14.5分析，解续393。
+\BookAIPage{392}{17.0}{.18}
+\BookAIBeginGroup{006}
+\noindent\begin{minipage}[c]{.233\linewidth}\raggedleft
+ \BookNMark{ai392-priority}{\BookAIBlue{\shortstack[l]{后积先定限，\\限内画条线，\\先交写下限，\\后交写上限．}}}
+\end{minipage}\hfill%
+\begin{minipage}[c]{.288\linewidth}\centering
+ \BookAISubGraph{006}{a}{p392-x-type}
+\end{minipage}\hfill%
+\begin{minipage}[c]{.405\linewidth}\centering
+ \BookAISubGraph{006}{b}{p392-y-type}
+\end{minipage}\par
+\BookAIGroupCaption{006}
+\BookNOverlay{\draw[harr](ai-fig-006-a.west)to[out=169,in=25](ai392-priority.east);}
+\BookAIG{8.05}
+\BookZZFit{(1)\ \(\displaystyle\BookAIDS D{f(x,y)}=
+ \BookAIBox{ai392-x-limits}{\int_a^b}\BookAIMark{ai392-x-out}{\mathrm dx}
+ \int_{\BookAIBox{ai392-y-low}{\varphi_1(x)}}^{\BookAIBox{ai392-y-high}{\varphi_2(x)}}\!f(x,y)\,\mathrm dy\)，
+ 其中$D$为\BookNUnder{ai392-x-class}{$X$型区域}：
+ $\varphi_1(x)\leqslant y\leqslant\varphi_2(x)$，$a\leqslant x\leqslant b$，如\BookAISubFigRef{006}{a}}
+\BookAIArrow{ai392-x-limits.north west}{-5.70}{5.60}{east}{134}{-5}{\shortstack[l]{先定$x$的\\上下限}}
+\BookAIArrow{ai392-x-out.north}{.25}{5.75}{south}{92}{-90}{后积$x$}
+\BookAIArrow{ai392-y-high.north}{1.2}{6.8}{west}{62}{179}{\shortstack[l]{再定$y$的上下限\\注意，这里上限$\geqslant$下限}}
+\BookAIArrow{ai392-x-class.north}{2.30}{6.25}{west}{65}{174}{\shortstack[l]{$X$型区域的特点是：穿过$D$内部且平行于$y$\\轴的直线与$D$的边界相交不多于两点}}
+\noindent 所示．积分区域是$X$型区域的后积$x$，类似还有其他几种（见批注图）．\par
+\BookAIG{1.7}
+\noindent\makebox[\linewidth][c]{\BookAIArt{p392-x-variations}\hspace{6.5mm}\BookAIArt{p392-x-crossover}}\par
+\BookAIG{.6}
+\BookAIInkRow{27}{\(\displaystyle\BookAIDS D{f(x,y)}=\BookAIIter a c{\varphi_1(x)}{\varphi_2(x)}x{f(x,y)}y+
+ \BookAIIter c b{\varphi_2(x)}{\varphi_1(x)}x{f(x,y)}y\)}
+\BookAIG{9.25}
+\BookZZFit{(2)\ \(\displaystyle\BookAIDS D{f(x,y)}=
+ \BookAIBox{ai392-y-limits}{\int_c^d}\BookAIMark{ai392-y-out}{\mathrm dy}
+ \int_{\BookAIBox{ai392-x-low}{\psi_1(y)}}^{\BookAIBox{ai392-x-high}{\psi_2(y)}}\!f(x,y)\,\mathrm dx\)，
+ 其中$D$为\BookNUnder{ai392-y-class}{$Y$型区域}：
+ $\psi_1(y)\leqslant x\leqslant\psi_2(y)$，$c\leqslant y\leqslant d$，如\BookAISubFigRef{006}{b}}
+\BookAIArrow{ai392-y-limits.north west}{-5.70}{5.70}{east}{134}{-5}{\shortstack[l]{先定$y$的\\上下限}}
+\BookAIArrow{ai392-y-out.north}{.25}{5.75}{south}{92}{-90}{后积$y$}
+\BookAIArrow{ai392-x-high.north}{1.3}{6.65}{west}{62}{179}{\shortstack[l]{再定$x$的上下限\\注意，这里上限$\geqslant$下限}}
+\BookAIArrow{ai392-y-class.north}{2.30}{6.25}{west}{65}{174}{\shortstack[l]{$Y$型区域的特点是：穿过$D$内部且平行于$x$\\轴的直线与$D$的边界相交不多于两点}}
+\noindent 所示．积分区域是$Y$型区域的后积$y$．\par
+\BookAIG{2.25}
+\BookAIInkRow{34}{例如：\(\displaystyle
+ \BookAIIter a b{\varphi_1(x)}{\varphi_2(x)}x{f(x,y)}y
+ =\BookAIBox{ai392-negation}{-\BookAIIter a b{\varphi_2(x)}{\varphi_1(x)}x{f(x,y)}y}
+ \,(a<b,\,\varphi_1(x)>\varphi_2(x))\)}
+\BookAIArrow{ai392-negation.north east}{6.8}{3.90}{west}{31}{172}{二重积分交换上下限添负号}
+\BookAIG{.5}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.2mm,bottom=2.05mm]
+(1) 有一点需要指出，\BookNUnder{ai392-limits-positive}{这里的下限都必须小于等于上限}．\par
+\BookAIArrow{ai392-limits-positive.south east}{7.0}{2.15}{west}{-22}{185}{$\mathrm dx>0$，$\mathrm dy>0$，$\mathrm d\sigma>0$}
+\BookAIG{.85}
+\indent (2) 若被积函数$f(x,y)$易于对$y$积分或积分区域$D$是$X$型区域，则选择先$y$后$x$的积分次序；
+若被积函数$f(x,y)$易于对$x$积分或积分区域$D$是$Y$型区域，则选择先$x$后$y$的积分次序．\par
+\BookAIG{.92}
+\indent (3) 计算二重积分的关键是确定积分限，为此，要画好积分区域$D$的边界图形，当$D$的边界图形不易画出时，
+ 要\BookNUnder{ai392-d-expression}{写出$D$的不等式表达式，从而确定上下限}．\par
+\BookAIArrow{ai392-d-expression.south east}{10.0}{-.15}{west}{-16}{185}{$D$不易画时，采用分析法}
+\end{booknote}
+\BookAIG{2.65}
+\begin{bookexample}{ex-l14-005}
+设函数$f(x,y)$连续，则二次积分
+ \BookAIM{\BookAIIter{\frac\pi2}{\pi}{\sin x}{1}x{f(x,y)}y=\BookJHalfOpen}．\par
+\BookAIChoices{ex-l14-005}{\BookAIM{\BookAIIter01{\pi+\arcsin y}\pi y{f(x,y)}x}}
+ {\BookAIM{\BookAIIter01{\pi-\arcsin y}\pi y{f(x,y)}x}}
+ {\BookAIM{\BookAIIter01{\frac\pi2}{\pi+\arcsin y}y{f(x,y)}x}}
+ {\BookAIM{\BookAIIter01{\frac\pi2}{\pi-\arcsin y}y{f(x,y)}x}}
+\BookAIG{1.0}
+\BookAnalysis{题干是后积$x$，选项是后积$y$，可知本题考虑的是交换积分顺序，应先确定积分区域，然后先积$x$，
+后积$y$，写成累次积分的形式．后积$y$，先定限，下限为0，上限为1，再定$x$的限，限内画平行于$x$轴的直线，
+当\BookAIM{\dfrac\pi2<x\leqslant\pi}时，$x=\pi-\arcsin y$，所以下限为$x=\pi-\arcsin y$，上限为$x=\pi$．}

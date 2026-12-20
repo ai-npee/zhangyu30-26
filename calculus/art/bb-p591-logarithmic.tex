@@ -1,0 +1,10 @@
+% 对数螺线 r=e^(aθ)，弧按指数极坐标生成。箭头与原图按增θ方向。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-12,-13.4)rectangle(16,15.4);
+\draw[bb axis](-8.4,0)--(15,0)node[bb small,below left]{\(x\)};
+\draw[bb axis](0,-10.15)--(0,13.2)node[bb small,left]{\(y\)};
+\draw[bb curve,domain=-710:39,variable=\p,samples=159]plot({11.5*exp(.00396*\p)*cos(\p)},{11.5*exp(.00396*\p)*sin(\p)});
+\foreach \aa/\bb in {-213/-201,6/17}{\draw[bb dir,domain=\aa:\bb,variable=\p,samples=14]plot({11.5*exp(.00396*\p)*cos(\p)},{11.5*exp(.00396*\p)*sin(\p)});}
+\node[bb small,below right]at(1.0,-.08){\(O\)};
+\node[bb small,below]at(4.25,-10.2){\(r=\mathrm e^{a\theta}\;(a>0)\)};
+\end{tikzpicture}

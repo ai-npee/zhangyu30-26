@@ -1,0 +1,40 @@
+% Original folio 197. Answers 6.5--6.7. 6.7 conclusion is on original 198.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BFRichline{6.65}{14.32}{145.35}{\BTwentyAValue5{2}二次型 \(f\) 的矩阵为
+ \(\displaystyle\BS A=\LinMat{2&1&1\\1&2&-1\\1&-1&2}\)．对 \(\BS A\) 作初等变换得
+ \(\displaystyle\BS A\to\BTwentyFilled{1}{1}{0}\)，从而 \(r(\BS A)=2\)，}
+\LTLine{0}{27.68}{即二次型的秩为 \(2\)．}
+\BThirteenNoteBox{0}{33.89}{152}{63.36}
+\BFNoteLimit{8.69}{39.96}{141.42}{\booknoteicon\bookwordspace 有些考生认为二次型的标准形是 \(f=y_1^2+y_2^2+y_3^2\)，
+ 从而得到秩是 \(3\)，这是错误的，因为}
+\BFNoteLimit{2.35}{54.56}{148.88}{\(\displaystyle\BElevenSystem{y_1=x_1+x_2,\\y_2=x_2-x_3,\\y_3=x_1+x_3}\)
+ 这个变换并不是正交变换，因为 \(\displaystyle\BS C=\LinMat{1&1&0\\0&1&-1\\1&0&1}\) 不可逆．}
+\LTLine{6.65}{69.90}{\BTwentyAValue6{2}\BNineteenMethod1\quad 求二次型矩阵 \(\BS A\) 的特征值．}
+\LTLine{6.65}{82.08}{因为}
+\LTMath{73.80}{82.11}{\BS A=\LinMat{1&1&1\\1&3&1\\1&1&1}\text{，}}
+\LTLine{0}{101.08}{所以}
+\LTMath{73.55}{101.11}{|\lambda\BS E-\BS A|=\LinDet{\lambda-1&-1&-1\\-1&\lambda-3&-1\\-1&-1&\lambda-1}}
+\LTMath{72.83}{114.43}{=\lambda(\lambda-1)(\lambda-4)\text{，}}
+\BFRichline{0}{122.16}{152}{即 \(\BS A\) 的特征值为 \(\lambda_1=0,\,\lambda_2=1,\,\lambda_3=4\)，原二次型的标准形为
+ \(f=y_2^2+4y_3^2\)，其正惯性指数 \(p=2\)．}
+\LTLine{6.65}{130.06}{\BNineteenMethod2\quad 配方法．}
+\LTMath{73.47}{137.36}{f=x_1^2+2x_1(x_2+x_3)+(x_2+x_3)^2+2x_2^2}
+\LTMath{72.98}{145.43}{=(x_1+x_2+x_3)^2+2x_2^2\text{，}}
+\LTLine{0}{153.34}{因此原二次型的正惯性指数 \(p=2\)．}
+\LTLine{6.65}{163.13}{\BTwentyAValue7{\(-\dfrac45<t<0\)}二次型的对应矩阵为}
+\LTMath{73.87}{178.44}{\BS A=\LinMat{1&t&-1\\t&1&2\\-1&2&5}\text{．}}
+\LTLine{6.65}{191.08}{\(\BS A\) 的各阶顺序主子式为}
+\LTLine{31.26}{198.61}{\(\Delta_1=1\)，}
+\LTLine{31.26}{207.96}{\(\displaystyle\Delta_2=\LinDet{1&t\\t&1}=1-t^2\)，}
+\LTMathFit{78.31}{226.36}{128.47}{\Delta_3=
+ \BFourteenDet{b20-a7-start}{1\&t\&-1\\t\&1\&2\\-1\&2\&5\\}{%
+  \BTwentyAboveColumns{b20-a7-start-1-1.north}{b20-a7-start-1-2.north}{\((-t)\)倍加至}%
+  \BTwentyBelowColumns{b20-a7-start-3-1.south}{b20-a7-start-3-3.south}{1倍加至}}
+ =\BFourteenDet{b20-a7-col}{1\&0\&0\\t\&1-t^2\&2+t\\-1\&2+t\&4\\}{%
+  \node[overlay,fit=(b20-a7-col-1-1)(b20-a7-col-1-3),rounded corners=.58mm,draw=LinR3Pen,
+   inner xsep=.39mm,inner ysep=.26mm,line width=.124mm,dash pattern=on .41mm off .31mm](b20-a7-band){};
+  \BTwentyRowArrow{b20-a7-band}{6.8mm}{1.9mm}}
+ =4(1-t^2)-(2+t)^2=-5t^2-4t\text{．}}
+\end{scope}
+\LinCanvasEnd

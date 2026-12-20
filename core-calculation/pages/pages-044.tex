@@ -1,0 +1,58 @@
+% 核心计算原印 44，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{44}{17.3}{3.10}
+\gdef\CoreGapRatio{1.12}
+\begin{bookBJIntegralAnswer}{030}
+ \BookBJLead{\BookBJInt{\frac1{\sin ax\cos ax}}=\BookBJInt{\frac1{\frac12\sin2ax}}
+ =\BookBJInt{2\csc2ax}=2\cdot\frac1{2a}\ln\BookBJAbs{\csc2ax-\cot2ax}+C}
+ \BookBJGap{4.02}
+ \BookBJCarry[47mm]{=\frac1a\ln\BookBJAbs{\frac{1-\cos2ax}{\sin2ax}}+C
+ =\frac1a\ln\BookBJAbs{\tan ax}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.57}
+\begin{bookBJIntegralAnswer}{031}
+ \BookBJLead{\BookBJInt{\frac1{\sin ax\cos^2 ax}}=\BookBJInt{\frac{\sin^2 ax+\cos^2 ax}{\sin ax\cos^2 ax}}
+ =\BookBJInt{\frac{\sin ax}{\cos^2 ax}}+\BookBJInt{\frac1{\sin ax}}}
+ \BookBJGap{4.02}
+ \BookBJCarry[47mm]{=-\frac1a\BookBJVar{\frac1{\cos^2 ax}}{(\cos ax)}+\BookBJInt{\csc ax}}
+ \BookBJGap{4.02}
+ \BookBJCarry[47mm]{=-\frac1a\left(-\frac1{\cos ax}\right)+\frac1a\ln\BookBJAbs{\csc ax-\cot ax}+C}
+\BookBJCarry[46mm]{=\frac1{a\cos ax}+\frac1a\ln\BookBJAbs{\frac{1-\cos ax}{\sin ax}}+C
+ =\frac1{a\cos ax}+\frac1a\ln\BookBJAbs{\tan\frac a2x}+C}
+\BookBJGap{5.01}
+\BookBJCarry[46mm]{=\frac1a\left(\sec ax+\ln\BookBJAbs{\tan\frac{ax}2}\right)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{6.51}
+\begin{bookBJIntegralAnswer}{032}
+ \BookBJLead{\BookBJInt{\frac1{\sin^2 ax\cos ax}}=\BookBJInt{\frac{\sin^2 ax+\cos^2 ax}{\sin^2 ax\cos ax}}
+ =\BookBJInt{\sec ax}+\BookBJInt{\frac{\cos ax}{\sin^2 ax}}}
+ \BookBJGap{4.81}
+ \BookBJCarry[46mm]{=\frac1a\ln\BookBJAbs{\sec ax+\tan ax}+\frac1a\BookBJVar{\frac1{\sin^2 ax}}{(\sin ax)}
+  =\frac1a\ln\BookBJAbs{\frac{1+\sin ax}{\cos ax}}-\frac1a\frac1{\sin ax}+C}
+ \BookBJGap{4.86}
+ \BookBJCarry[46mm]{=\frac1a\ln\BookBJAbs{\frac{1-\cos\left(\frac\pi2+ax\right)}{\sin\left(\frac\pi2+ax\right)}}
+ -\frac1a\csc ax+C=\frac1a\ln\BookBJAbs{\tan\left(\frac\pi4+\frac{ax}2\right)}-\frac1a\csc ax+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{6.51}
+\begin{bookBJIntegralAnswer}{033}
+ \BookBJLead{\BookBJInt{\frac1{\sin^2 ax\cos^2 ax}}=\BookBJInt{\frac1{\frac14\sin^2 2ax}}=4\BookBJInt{\csc^2 2ax}
+ =4\cot2ax\cdot\left(-\frac1{2a}\right)+C=-\frac2a\cot2ax+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.31}
+\begin{bookBJIntegralAnswer}{034}
+ \BookBJLead{\BookBJDen{\sin^2 ax\cos^3 ax}=\BookBJInt{\frac{\sin^2 ax+\cos^2 ax}{\sin^2 ax\cdot\cos^3 ax}}
+ =\BookBJInt{\sec^3 ax}+\BookBJInt{\frac1{\sin^2 ax\cdot\cos ax}}}
+ \BookBJGap{5.06}
+ \BookBJCarry[44mm]{=\BookBLWaveMark{bl687-34-left}{\frac{\sin ax}{2a\cdot\cos^2 ax}
+       +\frac1{2a}\ln\BookBJAbs{\tan\left(\frac\pi4+\frac{ax}2\right)}}
+      +\BookBLWaveMark{bl687-34-right}{\frac1a\ln\BookBJAbs{\tan\left(\frac\pi4+\frac{ax}2\right)}
+       -\frac1a\cdot\csc ax}+C}
+ \BookBLArc{bl687-34-left}{007}{7}{north west}{-10}{.4}{150}{13}{east}
+ \BookBLArc{bl687-34-right}{032}{32}{north}{15}{.35}{37}{118}{north west}
+ \BookBJGap{5.16}
+ \BookBJCarry[44mm]{=\frac1{2a\sin ax}\left(\frac1{\cos^2 ax}-3\right)
+ +\frac3{2a}\ln\BookBJAbs{\tan\left(\frac\pi4+\frac{ax}2\right)}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{6.16}
+\begin{bookBJIntegralAnswer}{035}
+ \BookBJLead{\BookBJDen{\sin^2 ax\cos^4 ax}=\BookBJInt{\frac{\sin^2 ax+\cos^2 ax}{\sin^2 ax\cdot\cos^4 ax}}
+ =\BookBJInt{\sec^4 ax}+\BookBJInt{\frac1{\sin^2 ax\cdot\cos^2 ax}}}

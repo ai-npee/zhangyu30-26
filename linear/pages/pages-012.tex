@@ -1,0 +1,43 @@
+% Source: printed 12 = PDF 20. Exact continuation of printed 11 second 拓展.
+\LinCanvasBegin{226}
+\LTLine{6.65}{7.7}{首先，明确矩阵\(\LinV A\)与行列式\(|\LinV A|\)之间的区别与联系．}
+\LTLine{6.65}{13.9}{\bookpoint{1}矩阵\(\LinV A\)不表示数值，它只是在表达信息，只有作用在一个向量\(\LinV\alpha\)时，它才会产生对这个向量的作用．}
+\LTLine{6.65}{20.0}{\bookpoint{2}行列式\(|\LinV A|\)是将矩阵\(\LinV A\)放进两竖线后，计算矩阵\(\LinV A\)的某个性质或某个特点．}
+\LTLine{6.65}{29.1}{如 \(\LinV A=\LinMat{1&0\\0&-1}\)，\(|\LinV A|=\LinDet{1&0\\0&-1}=1\times(-1)-0\times0=-1\)．}
+\LTLine{6.65}{41.2}{对于线性变换\(\LinV A=\LinMat{1&0\\0&-1}\)，将其作用在矩阵\(\LinMat{0&1&1&0\\1&1&0&0}\)上，有}
+\LTMath{72.5}{53.4}{\LinMat{1&0\\0&-1}\LinMat{0&1&1&0\\1&1&0&0}=\LinMat{0&1&1&0\\-1&-1&0&0}\text{，}}
+\LTLine{0}{62.0}{\bookfittedline{107.4mm}{此线性变换\(\LinV A\)是关于\(x\)轴对称的变换，如\LinFigRef{lin-b2-reflect-x}所示．原来图像的面积是1，以}}
+\LTLine{0}{67.9}{常识来说，翻下去的图像面积是多少？是1还是\(-1\)呢？}
+\LTLine{6.65}{73.75}{\bookfittedline{101.0mm}{联系高等数学中的内容，定积分与所围图像的面积是有区别的（见\LinFigRef{lin-b2-sin}）．}}
+\LTLine{0}{79.6}{\bookfittedline{107.4mm}{类比可知，原来图形的面积为1，翻转后的图形面积应为\(-1\)．从这个角度来看，}}
+\LTLine{0}{85.5}{行列式的值实际上是对变换的面积改变的一个度量．}
+\LTRefGraph{113.7}{71.7}{x}
+\LTCap{130.8}{91.0}{lin-b2-reflect-x}
+\LTSin{38.1}{103.7}
+\LTPen{103.8}{105.3}{上面图形翻过来的，\\可以理解为“背面”}
+\LinBlueArrow(95.0,111.4)to[bend left=13](102.6,106.9);
+\LTCap{51.8}{124.3}{lin-b2-sin}
+\LTLine{6.65}{133.9}{\LTDemoPlain\bookwordspace 线性变换\(\LinMat{-1&0\\0&-1}\)作用在\(\LinMat{0&1&1&0\\1&1&0&0}\)上，有}
+\LTMath{72.2}{144.3}{\LinMat{-1&0\\0&-1}\LinMat{0&1&1&0\\1&1&0&0}
+ =\LinMat{0&-1&-1&0\\-1&-1&0&0}\text{，}}
+\LTLine{0}{153.5}{\bookfittedline{105.4mm}{如\LinFigRef{lin-b2-reflect-origo}所示．原来图像的面积为1，向下翻转面积变为\(-1\)，再向左翻转得到}}
+\LTLine{0}{160.4}{\bookfittedline{106.0mm}{最终图像，面积变为1．故变换后原图像的面积未改变，不难发现\(\LinDet{-1&0\\0&-1}=1\)．}}
+\LTRefGraph{119.4}{148.5}{o}
+\LTCap{129.6}{168.6}{lin-b2-reflect-origo}
+% 区域审计 LR12QR：右侧原有未加图说的扫码标记；扫描内容及去向未读取。
+\LTOriginalQRMark{133.9}{170.70}
+\LTSection{0}{174.4}{lin-b2-prop}{行列式的性质}
+\LTPen{.25}{190.0}{行列式的柯西定义法，主要结论：对\(n\)阶矩阵\(\LinV A\)的行列式\(|\LinV A|\)，从测度的角度来看，表示的是\(n\)维体积．\\
+问：测度是什么？\\
+答：曲边梯形的面积，旋转体的体积，曲线的弧长，旋转曲面的表面积，等等．一般用积分学研究．\\
+问：性态是什么？\\
+答：单调性，凹凸性，等等．一般用微分学研究．\\
+著名的公式：若\(\LinV A,\LinV B\)为\(n\)阶矩阵，则\(|\LinV A\LinV B|=|\LinV A||\LinV B|=|\LinV B||\LinV A|=|\LinV B\LinV A|\)．}
+\LTPen{60.2}{213.5}{几何测度相同}
+\LinBlueArrow(54.9,210.5)--(54.9,214.6)--(59.5,214.6);
+\LinBlueArrow(86.5,210.5)--(86.5,214.6)--(78.6,214.6);
+\LTLine{6.65}{221.5}{\LTProp{lin-det-prop-1}{行列互换，其值不变，即\(|\LinV A|=|\LinV A^{\rm T}|\)．}}
+\LTPen{75.0}{217.0}{\(\Rightarrow\) 行列地位等价（行上成立的性质，列上\\也成立），因此下列性质只需证一组}
+\LinCanvasEnd
+% Property 1 demonstration and note continue on 13.
+

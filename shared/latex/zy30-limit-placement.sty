@@ -1,0 +1,29 @@
+\NeedsTeXFormat{LaTeX2e}[2022-06-01]
+\ProvidesPackage{zy30-limit-placement}[2026/12/20 v0.1 Center native limit annotations only]
+% No \displaystyle, math font, operator redefinition by hand, or other scripts.
+% Explicit \lim\nolimits / \lim\displaylimits still have the last word.
+\newcommand\ZYThirtyUseNativeLimitPlacement{%
+  \let\lim\ZYThirtyNativeLim
+  \let\liminf\ZYThirtyNativeLimInf
+  \let\limsup\ZYThirtyNativeLimSup
+  \ifdefined\ZYThirtyNativeVarLimInf\let\varliminf\ZYThirtyNativeVarLimInf\fi
+  \ifdefined\ZYThirtyNativeVarLimSup\let\varlimsup\ZYThirtyNativeVarLimSup\fi
+}
+\newenvironment{ZYThirtyCompactLimits}{\ZYThirtyUseNativeLimitPlacement}{}
+\AddToHook{begindocument/end}[zy30-limit-placement]{%
+  \NewCommandCopy\ZYThirtyNativeLim\lim
+  \NewCommandCopy\ZYThirtyNativeLimInf\liminf
+  \NewCommandCopy\ZYThirtyNativeLimSup\limsup
+  \RenewDocumentCommand\lim{}{\ZYThirtyNativeLim\limits}%
+  \RenewDocumentCommand\liminf{}{\ZYThirtyNativeLimInf\limits}%
+  \RenewDocumentCommand\limsup{}{\ZYThirtyNativeLimSup\limits}%
+  \ifdefined\varliminf
+    \NewCommandCopy\ZYThirtyNativeVarLimInf\varliminf
+    \RenewDocumentCommand\varliminf{}{\ZYThirtyNativeVarLimInf\limits}%
+  \fi
+  \ifdefined\varlimsup
+    \NewCommandCopy\ZYThirtyNativeVarLimSup\varlimsup
+    \RenewDocumentCommand\varlimsup{}{\ZYThirtyNativeVarLimSup\limits}%
+  \fi
+}
+\endinput

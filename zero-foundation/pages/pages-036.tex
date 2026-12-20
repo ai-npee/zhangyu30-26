@@ -1,0 +1,57 @@
+% 真实例59、60；保留原题在端点处也使用开区间的写法。
+\ZeroPage{36}{17.75}{1.25}
+\begin{zeroexample}{059}
+\ZeroPThirtyFit{\dimexpr\linewidth-\parindent-22mm\relax}{记
+ \(M=\cos\left(2\arcsin\frac12\right),\ N=\sin\left(\arccos\frac{\sqrt2}2\right),\
+ K=\sin\left[\frac12\arctan(-2\sqrt2)\right]\)，则\ZeroPThirtyBlank．}\par
+\ZeroGap{2.90}
+\ZeroChoices{\(M>N>K\)}{\(N>M>K\)}{\(M>K>N\)}{\(N>K>M\)}
+\ZeroGap{2.4}
+\begin{zerosolution}{059}
+应选\ZeroAnswerChoice{B}．\par
+\ZeroGap{3.05}
+\ZeroInd{令\(\arcsin\ZeroMath{\frac12}=x\)，\(\sin x=\ZeroMath{\frac12}\)，故}
+\ZeroGap{3.1}
+\ZeroPThirtyD{\cos\!\left(2\arcsin\frac12\right)=\cos2x=1-2\sin^2x
+ =1-2\times\left(\frac12\right)^2=\frac12=M\text{；}}
+\ZeroGap{3.1}
+\ZeroInd{令\(\arccos\ZeroMath{\frac{\sqrt2}2}=x\)，\(\cos x=\ZeroMath{\frac{\sqrt2}2}\)，于是}
+\ZeroGap{3.20}
+\ZeroPThirtyD{\sin\!\left(\arccos\frac{\sqrt2}2\right)=\sin x=\sqrt{1-\cos^2x}
+ =\sqrt{1-\frac12}=\frac{\sqrt2}2=N\text{；}}
+\ZeroGap{2.92}
+\ZeroInd{令\(\arctan(-2\sqrt2)=x\)，\(\tan x=-2\sqrt2\)，于是}
+\ZeroGap{3.10}
+\ZeroPThirtyR[39.5mm]{\sin\!\left[\frac12\arctan(-2\sqrt2)\right]=\sin\frac x2=-\sqrt{\frac12(1-\cos x)}}
+\ZeroGap{2.70}
+\ZeroPThirtyR[69.8mm]{=-\sqrt{\frac12\left(1-\frac1{\sec x}\right)}}
+\ZeroGap{2.92}
+\ZeroPThirtyR[69.8mm]{=-\sqrt{\frac12\times\left(1-\frac13\right)}=-\frac{\sqrt3}3=K\text{．}}
+\ZeroGap{2.90}
+\ZeroInd{即\(N>M>K\)，选\ZeroAnswerChoice{B}．}
+\end{zerosolution}
+\end{zeroexample}
+\ZeroGap{2.60}
+\begin{zeroexample}{060}
+设\(|x|\leq1\)，则\ZeroPThirtyBlank．\par
+\ZeroGap{2.60}
+\ZeroChoices[twoby]{\(\arcsin(-x)=\arcsin x\)}{\(\arccos(-x)=-\arccos x\)}
+ {\(\sin(\arccos x)=\sqrt{1-x^2}\)}{\(\cos(\arcsin x)=\pi-\sqrt{1-x^2}\)}
+\ZeroGap{2.12}
+\begin{zerosolution}{060}
+应选\ZeroAnswerChoice{C}．\par
+\ZeroGap{2.60}
+\ZeroInd{令\(\arcsin x=t\)，由\(|x|\leq1\)，有\(\sin t=x,\ t\in\ZeroMath{\left(-\frac\pi2,\frac\pi2\right)}\)．故
+ \(\sin(-t)=-x,\ -t\in\ZeroMath{\left(-\frac\pi2,\frac\pi2\right)}\)，于是
+ \(\arcsin(-x)=-t=-\arcsin x\)，\ZeroAnswerChoice{A}错误．同理，令
+ \(\arccos x=t,\ \cos t=x,\ t\in(0,\pi)\)，故}
+\ZeroGap{2.70}
+\ZeroPThirtyD{\cos(\pi-t)=-x,\ \pi-t\in(0,\pi)\text{．}}
+\ZeroGap{2.30}
+\ZeroInd{于是}
+\ZeroGap{3.0}
+\ZeroPThirtyD{\arccos(-x)=\pi-t=\pi-\arccos x\text{，}}
+\ZeroGap{2.7}
+\ZeroNo{\ZeroAnswerChoice{B}错误．同理可证\ZeroAnswerChoice{C}正确，\ZeroAnswerChoice{D}错误．选\ZeroAnswerChoice{C}．}
+\end{zerosolution}
+\end{zeroexample}

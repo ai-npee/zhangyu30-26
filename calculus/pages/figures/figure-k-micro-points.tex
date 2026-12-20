@@ -1,0 +1,68 @@
+% \BookKMicroVariant = 1: figure 3-5; 2: 3-6; 3: 3-7; 4: 3-8; 5: 3-9.
+% Points are transcribed as representative vector samples, with the axis and true subfigure links.
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.215mm,>=Stealth,
+ font=\fontsize{8.75bp}{10.4bp}\selectfont]
+ \def\kdrawruns{0,1}
+ \ifnum\BookKMicroVariant<3\relax\def\kdrawruns{0,1,2}\fi
+ \foreach \ki in \kdrawruns{
+  \ifnum\BookKMicroVariant<3\relax
+   \pgfmathsetmacro{\kshift}{41.4*\ki}
+  \else
+   \pgfmathsetmacro{\kshift}{50.3*\ki}
+  \fi
+  \begin{scope}[xshift=\kshift mm]
+   \draw[->](-9.8,0)--(20.1,0)node[below right,inner sep=.06mm]{$x$};
+   \draw[->](0,-10.1)--(0,11.2)node[above left,inner sep=.03mm]{$y$};
+   \node[below left,inner sep=.09mm]at(0,0){$O$};
+   \def\kxanchor{below}\def\kpointslst{}\def\klineheight{0}
+   \ifcase\BookKMicroVariant
+   \or
+    \ifcase\ki
+      \def\kxanchor{above}\def\kpointslst{4.75/-4.85,6.95/-3.50,8.75/-2.70}\def\klineheight{-3.50}
+    \or\def\kpointslst{4.75/3.55,6.95/4.80,8.55/5.75}\def\klineheight{4.80}
+    \or\def\kpointslst{5.25/-1.90,6.95/0,8.65/1.45}\fi
+   \or
+    \ifcase\ki
+      \def\kpointslst{4.75/5.85,6.95/4.75,8.90/3.50}\def\klineheight{4.75}
+    \or\def\kpointslst{4.75/3.45,6.95/4.80,8.55/5.75}\def\klineheight{4.80}
+    \or\def\kpointslst{5.25/1.35,6.95/0,8.65/1.35}\fi
+   \or
+    \ifcase\ki
+     \def\kpointslst{4.75/-7.75,6.95/7.45,8.85/-7.75}
+     \node[above,inner sep=.13mm]at(7.5,8.0){$f(x)$};
+    \or
+     \def\kpointslst{4.75/7.45,6.95/7.45,8.85/7.45}\def\klineheight{7.45}
+     \node[above,inner sep=.13mm]at(7.0,8.0){$|f(x)|$};
+    \fi
+   \or
+    \ifcase\ki
+     \def\kpointslst{2.25/-4.40,6.95/0,12.35/3.45}
+     \node[above,inner sep=.13mm]at(7.3,5.65){$f(x)$};
+    \or
+     \def\kpointslst{3.50/3.25,6.95/0,10.40/3.25}
+     \node[above,inner sep=.13mm]at(8.3,5.65){$|f(x)|$};
+    \fi
+   \or
+    \ifcase\ki\def\kpointslst{4.10/5.0,6.95/7.5,10.0/9.45}
+    \or\def\kpointslst{5.7/-5.6,6.95/-6.95,9.0/-8.45}\fi
+   \fi
+   \ifdim\klineheight pt=0pt
+      \draw(6.95,0)--(6.95,.60);
+   \else
+      \draw[dashed,dash pattern=on 1mm off .65mm](6.95,0)--(6.95,\klineheight);
+   \fi
+   \foreach \x/\y in \kpointslst{\fill(\x,\y)circle(.47);}
+   \node[\kxanchor,inner sep=.3mm]at(6.95,0){$x_0$};
+   \pgfmathtruncatemacro{\kalpha}{\ki+1}
+   \node[below,inner sep=.15mm]at(4.6,-11.65){%
+    \ifcase\kalpha\or\BookKPanelTag{\BookKMicroID}{a}\or\BookKPanelTag{\BookKMicroID}{b}\or\BookKPanelTag{\BookKMicroID}{c}\fi};
+  \end{scope}
+ }
+ \ifnum\BookKMicroVariant<3\relax
+  \node at(25.9,0){或}; \node at(67.3,0){或};
+ \fi
+ \ifnum\BookKMicroVariant=3\relax
+  \node at(28.5,0){$\Longrightarrow$};
+ \fi
+\end{tikzpicture}
+

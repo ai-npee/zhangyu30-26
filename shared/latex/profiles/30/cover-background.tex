@@ -1,0 +1,26 @@
+% 2026 external fronts, registered to the three original prints.
+\input{\ZhangyuStyleRoot/art/series-cover-primitives.tex}
+\newcommand\ZYThirtySetColour[2]{\definecolor{FPPCover#1}{HTML}{#2}}
+\newcommand\ZYThirtySharedBrush[4]{%
+  \begin{scope}[shift={(#1,#2)},xscale=#3,yscale=#4]
+  \pgfmathsetmacro\ZYSCWashLeft{min(0,-#1/#3)}
+  \pgfmathsetmacro\ZYSCWashRight{max(100,(100-#1)/#3)}
+  \ZYCommonDryBrush
+  \end{scope}}
+\newcommand\ZYThirtySharedSkiff[4]{%
+  \begin{scope}[shift={(#1,#2)},xscale=#3,yscale=#4]\ZYCommonSkiff\end{scope}}
+\newcommand\ZYThirtyFrontScene{%
+  \begingroup\input{\ZhangyuStyleRoot/profiles/30/scene-\ZhangyuVolume.tex}%
+  \fill[FPPCoverLake](-.15,-.15)rectangle(100.15,100.15);
+  \begin{scope}\clip (0,0) rectangle (100,100);
+  \shade[top color=FPPCoverSkyA,bottom color=FPPCoverSkyB] (0,0) rectangle (100,19.04);
+  \shade[top color=FPPCoverSkyB,bottom color=FPPCoverDawn] (0,19) rectangle (100,31.04);
+  \shade[top color=FPPCoverDawn,middle color=FPPCoverMid,bottom color=FPPCoverDusk] (0,31) rectangle (100,52.04);
+  \shade[top color=FPPCoverDusk,bottom color=FPPCoverLake] (0,52) rectangle (100,62.04);
+  \shade[top color=FPPCoverLake,bottom color=FPPCoverLakeLow] (0,62) rectangle (100,78.04);
+  \shade[top color=FPPCoverLakeLow,bottom color=FPPCoverNight] (0,78) rectangle (100,100);
+  \ZYThirtyRidges
+  \ZYThirtyBrushPlacement
+  \ZYCommonRippleStrokes{\ZYThirtyWaterOpacity}
+  \ZYThirtySkiffPlacement
+  \end{scope}\endgroup}

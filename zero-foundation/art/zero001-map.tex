@@ -1,0 +1,45 @@
+\begin{tikzpicture}[x=1mm,y=-1mm,
+ zero map card/.style={anchor=west,draw=bookblue!82!bookline,line width=.435pt,dash pattern=on .55mm off .30mm,
+   fill=bookpaper!82!white,inner xsep=1.38mm,inner ysep=.76mm,outer sep=.06mm,
+   font=\fontsize{10.0bp}{11.5bp}\selectfont,text=black},
+ zero map edge/.style={draw=bookblue!72!bookline,line width=.61pt,line join=round}]
+ \path[use as bounding box](0,0)rectangle(149,128);
+ \node[zero map card](l0)at(32.75,8.2){\ZeroMap{Logic}{基本逻辑}};
+ \node[zero map card](l1)at(53.8,2.6){\ZeroMap{LogicPropositions}{常用命题及其形式}};
+ \node[zero map card](l2)at(53.8,13.8){\ZeroMap{LogicMethods}{常用思路}};
+ \node[zero map card](e0)at(32.75,29.3){\ZeroMap{Expressions}{解析式的概念与运算}};
+ \node[zero map card](e1)at(70.8,21.8){\ZeroMap{ExpressionConcept}{解析式的概念}};
+ \node[zero map card](e2)at(70.8,29.3){\ZeroMap{RationalOps}{有理式的运算}};
+ \node[zero map card](e3)at(70.8,36.8){\ZeroMap{IrrationalOps}{无理式的运算}};
+ \node[zero map card](q0)at(32.75,47.9){\ZeroMap{Equations}{方程与不等式}};
+ \node[zero map card](q1)at(61.2,44.0){\ZeroMap{PolynomialEquation}{一元\(n\)次方程}};
+ \node[zero map card](q2)at(61.2,51.8){\ZeroMap{ImportantInequalities}{重要不等式及其应用}};
+ \node[zero map card](f0)at(32.75,66.8){\ZeroMap{Function}{函数}};
+ \node[zero map card](f1)at(47.3,59.5){\ZeroMap{PowersExpLog}{幂函数、指数函数与对数函数}};
+ \node[zero map card](f2)at(47.3,66.8){\ZeroMap{Symmetry}{对称问题}};
+ \node[zero map card](f3)at(47.3,74.3){\ZeroMap{TrigAndInverse}{三角函数与反三角函数}};
+ \node[zero map card](s0)at(32.75,92.9){\ZeroMap{Sequences}{数列及其单调性}};
+ \node[zero map card](s1)at(65.6,81.6){\ZeroMap{SequenceConcept}{数列的概念}};
+ \node[zero map card](s2)at(65.6,89.0){\ZeroMap{ArithmeticSequence}{等差数列}};
+ \node[zero map card](s3)at(65.6,96.6){\ZeroMap{GeometricSequence}{等比数列}};
+ \node[zero map card](s4)at(65.6,104.1){\ZeroMap{MonotoneSequence}{单调数列}};
+ \node[zero map card](c0)at(32.75,116.8){\ZeroMap{Coordinates}{坐标系及其变换}};
+ \node[zero map card](c1)at(65.6,109.4){\ZeroMap{CartesianTransform}{直角坐标系与坐标变换}};
+ \node[zero map card](c2)at(65.6,116.8){\ZeroMap{PolarCoordinates}{极坐标系}};
+ \node[zero map card](c3)at(65.6,124.3){\ZeroMap{CartesianPolar}{直角坐标与极坐标的关系}};
+ \draw[zero map edge](29.85,8.2)--(29.85,116.8)
+   (29.85,8.2)--(l0.west) (29.85,29.3)--(e0.west) (29.85,47.9)--(q0.west)
+   (29.85,66.8)--(f0.west) (29.85,92.9)--(s0.west) (29.85,116.8)--(c0.west);
+ \draw[zero map edge](l0.east)--(50.65,8.2) (50.65,2.6)--(50.65,13.8)
+   (50.65,2.6)--(l1.west) (50.65,13.8)--(l2.west)
+   (e0.east)--(67.65,29.3) (67.65,21.8)--(67.65,36.8)
+   (67.65,21.8)--(e1.west) (67.65,29.3)--(e2.west) (67.65,36.8)--(e3.west)
+   (q0.east)--(58.0,47.9) (58.0,44.0)--(58.0,51.8)
+   (58.0,44.0)--(q1.west) (58.0,51.8)--(q2.west)
+   (f0.east)--(44.20,66.8) (44.20,59.5)--(44.20,74.3)
+   (44.20,59.5)--(f1.west) (44.20,66.8)--(f2.west) (44.20,74.3)--(f3.west)
+   (s0.east)--(62.50,92.9) (62.50,81.6)--(62.50,104.1)
+   (62.50,81.6)--(s1.west) (62.50,89.0)--(s2.west) (62.50,96.6)--(s3.west) (62.50,104.1)--(s4.west)
+   (c0.east)--(62.50,116.8) (62.50,109.4)--(62.50,124.3)
+   (62.50,109.4)--(c1.west) (62.50,116.8)--(c2.west) (62.50,124.3)--(c3.west);
+\end{tikzpicture}

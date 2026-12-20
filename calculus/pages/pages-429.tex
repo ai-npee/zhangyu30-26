@@ -1,0 +1,47 @@
+% 原印429：同一例15.12的分析及解；例15.13分析、解前半。
+\BookALPage{429}{18.0}{-3.35}
+\BookAnalysis{缺$x$与$y$，属于\BookNRef{part-l15-reducible-no-xy}{(3)}中的情形，则令$y'=p$，$y''=p'$．}
+\begin{booksolution}
+令$y'=p$，则$y''=p'$，代入题干微分方程得\par
+\BookALG{2.7}
+\BookALD{p'=p(1+p^2)\text{，}}
+\BookALG{2.55}
+\noindent 分离变量得\par
+\BookALG{1.7}
+\BookALD{\dfrac{\mathrm dp}{p(1+p^2)}=\mathrm dx\text{，}}
+\BookALG{2.5}
+\noindent 两边积分得\par
+\BookALG{1.65}
+\BookALD{\ln\dfrac{p^2}{1+p^2}=2x+\ln C_1\ (C_1>0)\text{．}}
+\BookALG{3.02}
+\indent 由题意有$y'(0)=1$，即当$x=0$时$p=1$，代入上式得\BookALM{C_1=\dfrac12}，于是有\par
+\BookALG{2.7}
+\BookALD{y'=p=\dfrac{\dfrac{\mathrm e^x}{\sqrt 2}}{\sqrt{1-\dfrac12\mathrm e^{2x}}}\text{，}}
+\BookALG{2.25}
+\noindent 两边积分得\par
+\BookALG{1.2}
+\BookALD{y=\int\dfrac{\dfrac{\mathrm e^x}{\sqrt2}}{\sqrt{1-\left(\dfrac{\mathrm e^x}{\sqrt2}\right)^2}}\,
+ \mathrm dx=\arcsin\dfrac{\mathrm e^x}{\sqrt2}+C_2\text{．}}
+\BookALG{2.85}
+\indent 由题意有$y(0)=0$，代入上式得\BookALM{C_2=-\dfrac\pi4}，
+ 所以\BookALM{y=\arcsin\dfrac{\mathrm e^x}{\sqrt2}-\dfrac\pi4}．
+\end{booksolution}
+\end{bookexample}
+\BookALG{3.1}
+\begin{bookexample}{ex-l15-013}
+求微分方程\BookALM{yy''-\dfrac23(y')^2=0}满足$y(0)=0$的解．\par
+\BookALG{3.72}
+\BookAnalysis{缺$x$，属于\BookNRef{part-l15-reducible-no-x}{(2)}中的情形，则令$y'=p$，\BookALM{y''=p\BookALDiff py}．}
+\begin{booksolution}
+令$y'=p$，则\BookALM{y''=\BookALDiff py\cdot p}，于是\BookALM{y\cdot\BookALDiff py\cdot p-\dfrac23p^2=0}，
+ 分离变量，得\BookALM{\dfrac{\mathrm dp}{p}=\dfrac23\dfrac{\mathrm dy}{y}\ (p\ne0)}，两边积分得\par
+\BookALG{2.37}
+\noindent\makebox[\linewidth][c]{\BookALM{\ln|p|=\dfrac23\ln|y|+}\BookALMark{al429-c0}{\ln C_0}，}\par
+\BookALArrow{al429-c0.north east}{5.8}{.85}{west}{25}{155}{其中$C_0>0$}
+\BookALG{3.02}
+\BookALLine{即}{|p|=C_0|y|^{\frac23}\text{，}}
+\BookALG{3.27}
+\noindent\makebox[\linewidth][c]{\BookALM{p=\pm C_0 y^{\frac23}=}\BookALMark{al429-c1}{C_1 y^{\frac23}}，}\par
+\BookALArrow{al429-c1.south east}{5.35}{-1.8}{west}{-26}{157}{其中$C_1\ne0$}
+\BookALG{4.57}
+\noindent 即\BookALM{\dfrac{\mathrm dy}{y^{\frac23}}=C_1\,\mathrm dx}，两边积分，得$3y^{\frac13}=C_1x+C_2$．\par

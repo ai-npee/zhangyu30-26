@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=1mm,text=annotblue,draw=annotblue,>=Latex,line width=.43pt,
+ every node/.style={anchor=west,inner sep=.14mm,font=\bookbrush\fontsize{8.05bp}{9.55bp}\selectfont}]
+ \useasboundingbox(0,-.5)rectangle(88.1,20.1);
+ \node[anchor=east]at(38.15,10.65){若$X\sim p_i\Rightarrow EX=\sum_i x_i p_i$};
+ \node[anchor=east]at(38.15,2.68){$X\sim f(x)\Rightarrow EX=\displaystyle\int_{-\infty}^{+\infty}xf(x)\mathrm dx$};
+ \draw (38.60,12.40)..controls(40,12.6)and(39.05,8.1)..(40.6,7.2)
+ ..controls(39.05,6.2)and(40,1.6)..(38.60,1.4);
+ \node at(40.3,18.0){$Y=g(X)$};\draw[->](45.2,16.1)to[out=-50,in=85](45.15,8.95);
+ \node at(41.15,7.0){$\displaystyle\Rightarrow EY=\begin{probcompactcases}
+  \sum_i g(x_i)p_i,&X\sim p_i,\\[1.1mm]\displaystyle\int_{-\infty}^{+\infty}g(x)f(x)\mathrm dx,&X\sim f(x)\end{probcompactcases}$};
+\end{tikzpicture}

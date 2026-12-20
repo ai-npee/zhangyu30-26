@@ -1,0 +1,49 @@
+% 原印171，物理180；例4.6仅题干与分析，原印172继续同一例的解。
+\BookLPace{16.65}\BookLPage{171}\vspace*{-1.4mm}
+\BookLMinor{分段函数的导数}{minor-l04-piecewise}{piecewise}
+\BookHGap{2.6}
+设 $f(x)=\begin{cases}f_1(x),&x\ge x_0,\\[1.0mm] f_2(x),&x<x_0,\end{cases}$其中 $f_1(x)$，$f_2(x)$ 分别在 $x>x_0$，$x<x_0$ 时可导，则
+\BookHGap{1.15}
+\BookICircStart
+\noindent\BookIAlignedRow[\parindent]{\BookICirc\textbf{在分段点 $x_0$ 处用导数定义求导：}%
+ \BookILine{p171-right}{$\displaystyle f'_+(x_0)=\lim_{x\to x_0^+}\dfrac{f_1(x)-f(x_0)}{x-x_0}$}，%
+ \BookILine{p171-left}{$\displaystyle f'_-(x_0)=\lim_{x\to x_0^-}\dfrac{f_2(x)-f(x_0)}{x-x_0}$}，根据 $f'_+(x_0)$}\\[2.35mm]
+\BookIAlignedRow{是否等于 $f'_-(x_0)$ 来判定 $f'(x_0)$；}
+\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](p171-rword)at([xshift=-15mm,yshift=-6.1mm]p171-right.south east){\BookHCyan{右导数表达式}};
+ \node[anchor=west,inner sep=0pt](p171-lword)at([xshift=-16mm,yshift=-6.1mm]p171-left.south east){\BookHCyan{左导数表达式}};
+ \draw[harr]([xshift=4.8mm]p171-right.south)to[bend right=14](p171-rword.west);
+ \draw[harr]([xshift=5.1mm]p171-left.south)to[bend right=15](p171-lword.west);}\par
+\par\vspace{1.3mm}\indent\BookICirc\textbf{在非分段点用导数公式求导}，即 $x>x_0$ 时，$f'(x)=f'_1(x)$；$x<x_0$ 时，$f'(x)=f'_2(x)$．
+\BookHGap{1.13}
+\begin{bookexample}{ex-l04-005}
+设 $y=\ln|x|$，$x\ne0$，求 $y'$．
+\BookAnalysis{此题需要注意，$x=0$ 是无定义点，无定义自然不连续，不连续一定不可导，所以只需要讨论 $x\ne0$ 时的导数即可．加绝对值的函数无法直接求导，需要先去绝对值将其写成分段函数．}
+\begin{booksolution}
+\noindent\makebox[0pt][l]{}%
+ \hspace*{33mm}$\displaystyle y=\ln|x|=\begin{cases}\ln x,&x>0,\\[1.15mm]\ln(-x),&x<0.\end{cases}$
+\par\vspace{1.55mm}\indent 当 $x>0$ 时，
+\BookHGap{1.9}
+\BookHDisplay{y'=(\ln x)'=\dfrac1x\text{；}}
+\par\vspace{1.85mm}\indent 当 $x<0$ 时，
+\BookHGap{1.75}
+\BookHDisplay{y'=[\ln(-x)]'=\dfrac1{-x}\cdot(-x)'=\dfrac1{-x}\cdot(-1)=\dfrac1x\text{．}}
+\par\vspace{1.85mm}\indent 因此
+\BookHGap{1.88}
+\BookHDisplay{y'=(\ln|x|)'=\dfrac1x(x\ne0)\text{．}}
+\end{booksolution}
+\BookHGap{1.38}
+\BookMethod{对含绝对值的函数求导，先将其写成分段函数，然后在分段点处有定义用导数定义求导，无定义不用求，非分段点用导数公式求导．}
+\BookFormula{$\displaystyle[\ln(-x)]'=\dfrac1x$．}
+\BookHGap{1.35}
+\begin{booknote}[top=2.35mm,bottom=2.65mm]
+$\ln|x|$ 求导时，可视“绝对值符号”而不见．
+\end{booknote}
+\end{bookexample}
+\BookHGap{1.25}
+\begin{bookexample}{ex-l04-006}
+设函数 $y=|x\mathrm e^{-x}|$，求 $y''$．
+\BookAnalysis{带绝对值的题目是考研的热点，需要去绝对值写成分段函数的形式．$\mathrm e^{-x}>0$，所以去绝对值只看 $x$ 的正负．
+\par\noindent\BookIAlignedRow[\parindent]{本题是求二阶导，所以应该先去分析一阶导的情形，即需要分别求出分段点 $x=0$ 处的导数 $y'(0)$ 和非分段点处}\\
+\BookIAlignedRow{的导数 $y'(x)(x\ne0)$．在求 $y'(0)$ 时采用导数的定义，求 $y'(x)(x\ne0)$ 利用导数公式．本题 $y'(0)$ 不存在，即 $x=0$ 是不可}\\
+\BookIAlignedRow{导点，所以二阶导 $y''(x)$ 其实是非分段点处的导数，直接用导数公式求导．}}

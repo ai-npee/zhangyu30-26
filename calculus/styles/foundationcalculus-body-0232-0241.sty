@@ -1,0 +1,48 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0232-0241}[2026/12/19 Native folios 232--241 of foundation calculus]
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{decorations.pathreplacing}
+\newcommand\BookSPage[3]{\BookPPage{#1}{#2}{#3}}
+\newcommand\BookSBlue[1]{\BookPInk{#1}}
+\newcommand\BookSd{\mathrm d}
+\newcommand\BookSe{\mathrm e}
+\newcommand\BookSMark[2]{\tikz[remember picture,baseline=(#1.base)]{
+ \node[anchor=base,inner sep=0pt,outer sep=0pt](#1){#2};}}
+\newcommand\BookSLine[2]{\tikz[remember picture,baseline=(#1.base)]{
+ \node[anchor=base,inner sep=0pt,outer sep=0pt](#1){#2};
+ \draw[bookbluecurve,overlay]([yshift=-.4mm]#1.south west)--([yshift=-.4mm]#1.south east);}}
+\newcommand\BookSBox[2]{\tikz[remember picture,baseline=(#1.base)]{
+ \node[anchor=base,inner sep=0pt,outer sep=0pt](#1){#2};
+ \draw[bookbluecurve,overlay]([xshift=-.55mm,yshift=-.63mm]#1.south west)rectangle
+ ([xshift=.55mm,yshift=.63mm]#1.north east);}}
+\newcommand\BookSNotes[1]{\tikz[overlay,remember picture,baseline=0pt]{#1}}
+\newcounter{bookSphysicalpart}[booklecture]
+\newcommand\BookSPhysics[1]{\refstepcounter{bookSphysicalpart}\label{#1}\BookCirc{\value{bookSphysicalpart}}}
+\newcommand\BookSMap[3]{\BookPAnchor{map-l07-#1}\BookJRef{#2}{#3}}
+\newcommand\BookSMapBack[2]{\BookJRef{map-l07-#1}{#2}}
+\newcommand\BookSMain[3]{\par\refstepcounter{booksubheading}\label{#2}%
+ \bookmark[level=2,dest=\@currentHref]{#1}%
+ \noindent\BookSMapBack{#3}{\ZYThreeMainHeading{\chinese{booksubheading}}{#1}}\par}
+\newcommand\BookSMinor[4]{\par\refstepcounter{bookminor}\label{#2}%
+ \bookmark[level=3,dest=\@currentHref]{#1}%
+ \indent\BookSMapBack{#3}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}#4\par}
+\newcommand\BookSMainExplanation{\par\BookPAnchor{l07-detailed-content}%
+ \bookmark[level=1,dest=\@currentHref]{基础内容精讲}\ZYThirtyColumnBand{explanation}{calculusexplanation}}
+\newcommand\BookSPracticeBand{\par\hypertarget{l07-practice-unit}{}\bookmark[level=1,dest=l07-practice-unit]{基础习题精练}%
+ {\advance\linewidth by -.90pt\BookFExerciseBand{基础习题精练}}}
+\NewDocumentEnvironment{bookSpractice}{m}{%
+ \par\refstepcounter{bookpractproblem}\label{exr-l07-#1}\bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}%
+ \indent\textbf{\BookJRef{ans-l07-#1}{\thebookpractproblem}}\hspace{.89em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookSanswer}{m o}{%
+ \par\refstepcounter{bookpractanswer}\label{ans-l07-#1}\bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}%
+ \indent\textbf{\BookJRef{exr-l07-#1}{\thebookpractanswer}}\hspace{.96em}%
+ \IfValueT{#2}{#2\hspace{1.04em}}\ignorespaces}{\par}
+\newcommand\BookSCompGroup{\left[\left(1+\dfrac rn\right)\cdots\left(1+\dfrac rn\right)\right]}
+\newcommand\BookSCompExp{\overbrace{
+ \underbrace{\BookSCompGroup}_{n\text{个}}\,
+ \underbrace{\BookSCompGroup}_{n\text{个}}\,\cdots\,
+ \underbrace{\BookSCompGroup}_{n\text{个}}
+ }^{t\text{个}}}
+\newcommand\BookSChoice[2]{\par\indent\BookPAnchor{ex-l07-005-choice-#1}(#1)\,#2\par}
+\newcommand\BookSChoiceRef[1]{\BookJRef{ex-l07-005-choice-#1}{(#1)}}
+\endinput

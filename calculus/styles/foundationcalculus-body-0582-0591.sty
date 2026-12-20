@@ -1,0 +1,102 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0582-0591}[2026/12/20 Editable printed folios 582--591 and appendix headers]
+\RequirePackage{foundationcalculus-body-0572-0581}
+\RequirePackage{zy30-transform-equals}
+\RequirePackage{foundationcalculus-body-0112-0121}
+\newcommand\BookBBPage[3]{\BookBAPage{#1}{#2}{#3}}
+\newcommand\BookBBG[1]{\BookBAG{#1}}
+\newcommand\BookBBD[1]{\BookBAD{#1}}
+\newcommand\BookBBM[1]{\BookBAM{#1}}
+\newcommand\BookBBJ[2]{\BookBAJ{#1}{#2}}
+\newcommand\BookBBK[1]{\BookBAK{#1}}
+\newcommand\BookBBArt[1]{\input{art/bb-#1.tex}}
+\newcommand\BookBBPanel[1]{\BookAYPanelSpace{#1}{.42}{2}}
+\newcommand\BookBBF[1]{(y+z)\BookBAx+(z^2-x^2+y)\BookBAy+x^2y^2\BookBAz}
+\newcommand\BookBBGf[1]{(2x+z)\BookBAyz+z\BookBAxy}
+\newcommand\BookBBStokesExercise{\mathopen{}xz\BookBAx+x\BookBAy+\frac{y^2}{2}\BookBAz}
+\newcommand\BookBBDiff[3]{\dfrac{\partial}{\partial x}&\dfrac{\partial}{\partial y}&\dfrac{\partial}{\partial z}\\#1&#2&#3}
+\newcommand\BookBBCue[1]{\BookFAnswerCue{#1}}
+\newcommand\BookBBLeadFit[2]{{\advance\linewidth by-\parindent\advance\linewidth by-#1mm\BookIAlignedRow{#2}}}
+\newcommand\BookBBMethod[2]{\BookBBK{#1}\textbf{#2}\quad\ignorespaces}
+\makeatletter
+\newcommand\BookBBPractice{%
+ \par\BookBBK{l18-practice-unit}\bookmark[level=1,dest=\@currentHref]{基础习题精练}\begingroup\advance\linewidth by-1.2pt\BookFExerciseBand{基础习题精练}\endgroup}
+\newcommand\BookBBPracticeHeading[3]{%
+ \par\BookBBK{#1}\bookmark[level=2,dest=\@currentHref]{#2}%
+ \BookNCentre{\BookBBJ{#3}{\BookFPracticeBadge{#2}}}}
+\NewDocumentEnvironment{bookBBquestion}{m}{%
+ \par\refstepcounter{bookpractproblem}\label{exr-l18-#1}%
+ \bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}%
+ \indent\textbf{\BookBBJ{ans-l18-#1}{\thebookpractproblem}}\hspace{.86em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookBBanswer}{mo}{%
+ \par\refstepcounter{bookpractanswer}\label{ans-l18-#1}%
+ \bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}%
+ \indent\textbf{\BookBBJ{exr-l18-#1}{\thebookpractanswer}}\hspace{.92em}%
+ \IfValueT{#2}{#2\hspace{.90em}}\ignorespaces}{\par}
+\newcommand\BookBBOption[4]{\BookBBK{exr-l18-#1-ch-#2}%
+ \ifnum#3=1\relax\BookBBJ{ans-l18-#1-choice}{(#2)}\else(#2)\fi\enspace#4}
+\newcommand\BookBBChoices[7]{\par\noindent\hspace*{2em}%
+ \makebox[\dimexpr\linewidth-2em\relax][l]{%
+ \makebox[.238\linewidth][l]{\BookBBOption{#1}{A}{#2}{#4}}%
+ \makebox[.238\linewidth][l]{\BookBBOption{#1}{B}{#3}{#5}}%
+ \makebox[.238\linewidth][l]{\BookBBOption{#1}{C}{0}{#6}}%
+ \makebox[.238\linewidth][l]{\BookBBOption{#1}{D}{0}{#7}}}\par}
+\newcommand\BookBBAnswerChoice[2]{\BookBBK{ans-l18-#1-choice}\BookBBJ{exr-l18-#1-ch-#2}{(#2)}}
+\newcounter{bookbbappenditem}
+\newif\ifBookBBAppendOpening
+\newcommand\BookBBAppendNumber{}
+\newcommand\BookBBAppendTitle{}
+\providecommand\theHbookbbappenditem{}
+\renewcommand\theHbookbbappenditem{\BookBBAppendNumber.\arabic{bookbbappenditem}}
+\newcommand\BookBBAppendPage[3]{%
+ \global\BookBBAppendOpeningfalse
+ \BookBBPage{#1}{#2}{#3}%
+ \ifodd#1\relax
+  \global\bookfirsttrue
+  \AddToHookNext{shipout/foreground}{\ifBookBBAppendOpening\else
+   \ifdefined\ZYThirtyOddHeadNode
+    \ZYThirtyOverlay{\ZYThirtyOddHeadNode{}{\BookBBJ{calculus-appendix-\BookBBAppendNumber}{附录\BookBBAppendNumber\quad\BookBBAppendTitle}}}%
+   \else\BookRunHead{1}{附录\BookBBAppendNumber\quad\BookBBAppendTitle}\fi\fi}%
+ \fi}
+\newcommand\BookBBAppendix[2]{%
+ \global\BookBBAppendOpeningtrue\global\bookfirsttrue
+ \gdef\BookBBAppendNumber{#1}\gdef\BookBBAppendTitle{#2}%
+ \setcounter{bookbbappenditem}{0}%
+ \BookBBK{calculus-appendix-#1}\label{\ZYFRBodyKey{a#1}}%
+ \ifnum#1=1\relax\label{app-l01-transform}\label{appendix-l01}\fi
+ \ifnum#1=2\relax\label{appendix-l02}\fi
+ \bookmark[level=0,dest=\@currentHref]{附录#1　#2}%
+ \BookBBG{13.0}\BookNCentre{\BookLocalLecturePortrait{附录\textit{#1}}{\ZYBOneReturn{toc}{#2}}}\BookBBG{9.6}}
+\newcommand\BookBBAppendItem[2]{%
+ \par\refstepcounter{bookbbappenditem}\label{#1}%
+ \bookmark[level=1,dest=\@currentHref]{#2}%
+ \indent(\arabic{bookbbappenditem})\hspace{.22em}#2．\par}
+\makeatother
+\newcommand\BookBBSubRef[2]{\BookBBK{fig-ap01-#1-#2-callout}\BookBBJ{fig-ap01-#1-#2}{图\,#1(#2)}}
+\newcommand\BookBBSubCaption[2]{\BookBBJ{fig-ap01-#1-#2-callout}{(#2)}}
+\newsavebox{\BookBBPairBox}
+\newcommand\BookBBPair[2]{%
+ \par\sbox{\BookBBPairBox}{\BookIAlignedRow{\BookBBArt{#2}}}%
+ \noindent\makebox[0pt][l]{\hspace{.36\linewidth}%
+ \raisebox{\dimexpr\ht\BookBBPairBox-12pt\relax}[0pt][0pt]{\BookBBK{fig-ap01-#1-a}}%
+ \hspace{.28\linewidth}%
+ \raisebox{\dimexpr\ht\BookBBPairBox-12pt\relax}[0pt][0pt]{\BookBBK{fig-ap01-#1-b}}}%
+ \makebox[\linewidth][c]{\usebox{\BookBBPairBox}}\par
+ \centerline{\bookhei\fontsize{9.4bp}{11.6bp}\selectfont\BookBBJ{fig-ap01-#1-a-callout}{图\,#1}}\par}
+\newcommand\BookBBChapFig[2]{%
+ \par\refstepcounter{bookfigure}\label{fig-l18-#1}%
+ \BookNCentre{\BookBBJ{fig-l18-#1-callout}{\BookBBArt{#2}}}\par
+ \centerline{\bookhei\fontsize{9.2bp}{11.7bp}\selectfont\BookBBJ{fig-l18-#1-callout}{图\,\thebookfigure}}\par}
+\tikzset{
+ bb axis/.style={black,line width=.59pt,-{Stealth[length=1.58mm,width=1.07mm]}},
+ bb line/.style={black,line width=.60pt,line cap=round,line join=round},
+ bb hidden/.style={bb line,densely dashed,line width=.45pt},
+ bb small/.style={black,inner sep=.1mm,font=\fontsize{8.25bp}{9.5bp}\selectfont},
+ bb curve/.style={bb line,smooth},
+ bb dir/.style={bb line,-{Stealth[length=1.52mm,width=1.10mm]}},
+ bb bx/.style={draw=bookteal,line width=.59pt,line cap=round,line join=round},
+ bb bd/.style={bb bx,densely dashed,line width=.46pt},
+ bb arrow/.style={bb bx,-{Stealth[length=1.45mm,width=1.02mm]}},
+ bb note/.style={text=bookteal,inner sep=.10mm,font=\bookkai\fontsize{7.65bp}{9.5bp}\selectfont}
+}
+\endinput

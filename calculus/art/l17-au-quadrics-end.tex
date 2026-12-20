@@ -1,0 +1,24 @@
+% 原印517续表：同一表的两种马鞍面。蓝批保留变换关系。
+\begin{tikzpicture}[x=1mm,y=1mm,inner sep=0pt]
+ \path[use as bounding box](0,-69.15)rectangle(149.0,6.75);
+ \node[anchor=south east] at(145.05,3.05){续表};
+ \foreach \h in {0,6.28,37.08,69.15}\draw[au black](0,-\h)--(149.0,-\h);
+ \draw[au black](29.8,0)--(29.8,-69.15) (79.55,0)--(79.55,-69.15);
+ \node[anchor=center] at(14.88,-3.15){曲面名称};\node[anchor=center] at(55.2,-3.15){方程};\node[anchor=center] at(114.73,-3.15){图形};
+ \node[align=center,anchor=center]at(14.88,-21.72){\BookAUKey{quadric-l17-saddle-diagonal}双曲抛物面\\[1.05mm]（马鞍面）};
+ \node[anchor=center] at(54.89,-21.72){\(\displaystyle-\dfrac{x^2}{2p}+\dfrac{y^2}{2q}=z(p,q>0)\)};
+ \node[anchor=center] at(96.88,-22.35){\def\BookAUSaddleRotated{0}\BookAUSaddle{au black}{au axis}{au blacktext}{.87}};
+ \node[au text,anchor=west]at(112.61,-22.23){\BookAUBLBox{35.2}{用 \(z=k(k>0)\) 切得双曲线，\\
+ 用 \(x=k\) 或 \(y=k\) 切得抛物线，其中 \(k\) 为任意常数}};
+ \draw[au arrow](107.80,-19.89)--(112.03,-19.89);
+ \node[align=center,anchor=center]at(14.88,-52.0){\BookAUKey{quadric-l17-saddle-cross}双曲抛物面\\[1.05mm]（马鞍面）};
+ \node[anchor=center](xy) at(54.89,-45.60){\(z=xy\)};
+ \node[au text,anchor=north west](change) at(32.42,-51.18){\BookAUBLBox{46.5}{坐标变换：
+  \(z=y^2-x^2=(y+x)(y-x)\)．\\[.6mm]
+  令 \(\begin{cases}u=y+x,\\v=y-x,\end{cases}\) 则 \(z=uv\)}};
+ \draw[au arrow](xy.south)--([yshift=.37mm,xshift=22.0mm]change.north west);
+ \node[anchor=center](sad-cross) at(105.65,-53.06){\def\BookAUSaddleRotated{1}\BookAUSaddle{au black}{au axis}{au blacktext}{.86}};
+ \node[au text,anchor=west](rot) at(122.15,-51.25){\BookAUBLBox{25.6}{在上图的基础上，令 \(x\) 轴与 \(y\) 轴逆时针旋转 \(\dfrac\pi4\)}};
+ \draw[au arrow]([xshift=-2.72mm,yshift=.7mm]sad-cross.east)to[out=29,in=173](rot.west);
+ \coordinate(au517-saddle-arrow)at(114.6,-62.45);
+\end{tikzpicture}

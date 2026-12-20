@@ -1,0 +1,30 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-10.5,-10.0)rectangle(33.9,51.00);
+ \begin{scope}[overlay]
+ \begin{scope}[shift={(0,47.4)}]
+ \draw[rva](-5,0)--(28,0)node[rvtext,right]{$x$};
+ \draw[rva](0,-3.8)--(0,12.5)node[rvtext,right]{$y$};
+ \draw[rvs](4.5,0)--(4.5,10.5)..controls(10.3,4.65)and(17.6,3.37)..(24.7,2.15)--(24.7,0)--cycle;
+ \node[rvtext]at(16,8.1){$f(x)$};\node[rvtext,below left]at(0,0){$O$};
+ \node[rvtext,below]at(4.5,0){$a$};\node[rvtext,below]at(24.45,0){$+\infty$};
+ \draw[bookbluedir](-25.4,3.45)--(-3,3.45);
+ \end{scope}
+ \begin{scope}[shift={(17.4,29.9)}]
+ \draw[rva](-19,0)--(14,0)node[rvtext,right]{$x$};
+ \draw[rva](0,-6.0)--(0,9.1)node[rvtext,right]{$y$};
+ \draw[rvs](-18.6,0)--(-18.6,1.95)..controls(-12.6,2.6)and(-7.9,4.75)..(-4.05,8.75)--(-4.05,0)--cycle;
+ \node[rvtext]at(-16.1,5.0){$f(x)$};\node[rvtext,below left]at(0,0){$O$};
+ \node[rvtext,below]at(-4.05,0){$b$};\node[rvtext,below]at(-18.33,0){$-\infty$};
+ \draw[bookbluedir](-38.7,3.10)--(-21.5,3.10);
+ \end{scope}
+ \begin{scope}[shift={(0,9.45)}]
+ \draw[rvs](-10.75,0)--(-10.75,1.4)..controls(-4.8,1.52)and(-3.65,6.63)..(0,6.75)
+  ..controls(3.8,6.70)and(4.9,1.58)..(11.9,1.4)--(11.9,0)--cycle;
+ \draw[rva](-15,0)--(18.7,0)node[rvtext,right]{$x$};
+ \draw[rva](0,-3.6)--(0,10.0)node[rvtext,right]{$y$};
+ \node[rvtext]at(8.24,5.72){$f(x)$};\node[rvtext,below left]at(0,0){$O$};
+ \node[rvtext,below]at(-10.75,0){$-\infty$};\node[rvtext,below]at(11.95,0){$+\infty$};
+ \draw[bookbluedir](-26.5,6.3)--(-13.6,4.3);
+ \end{scope}
+ \end{scope}
+\end{tikzpicture}

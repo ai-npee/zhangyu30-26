@@ -1,0 +1,55 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0342-0351}[2026/12/20 Editable original folios 342--351]
+\RequirePackage{foundationcalculus-body-0312-0321}
+\makeatletter
+\newcounter{bookadphysicalpart}[booklecture]
+\newcommand\BookADPart[2]{\par\indent\ifdefined\BookACPhysics\BookACPhysics{#1}{#2}\else
+ \refstepcounter{bookadphysicalpart}\label{#1}
+ \BookNRef{map-l12-#2}{(\arabic{bookadphysicalpart})}\,\fi}
+\newcommand\BookADEconomics{\par\refstepcounter{booksubheading}\label{section-l12-economics}%
+ \bookmark[level=2,dest=\@currentHref]{经济应用（仅数学三）}\indent
+ \BookNRef{map-l12-economics}{\ZYThreeNumberHeading{\arabic{booksubheading}}{经济应用（仅数学三）}}\par}
+\newcommand\BookADBasics{\BookMainHeading{\BookNRef{map-l13-basics}{基本概念}}{section-l13-basics}%
+ \bookmark[level=2,dest=\@currentHref]{基本概念}}
+\newcommand\BookADConcept[3]{\par\refstepcounter{bookminor}\label{#2}%
+ \bookmark[level=3,dest=\@currentHref]{#1}\indent
+ \BookNRef{map-l13-#3}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}\par}
+\newcommand\BookADExplain{\par\phantomsection\label{explain-l13}%
+ \bookmark[level=1,dest=\@currentHref]{基础内容精讲}\ZYThirtyColumnBand{explanation}{calculusexplanation}}
+\newcommand\BookADPracticeBand{\par\phantomsection\label{l12-practice-unit}%
+ \bookmark[level=1,dest=\@currentHref]{基础习题精练}%
+ {\advance\linewidth by-.85pt\BookFExerciseBand{基础习题精练}}}
+\newcommand\BookADQuestions{\BookFPracticeHeading{l12-questions}{习题}{l12-answers}}
+\newcommand\BookADAnswers{\BookFPracticeHeading{l12-answers}{解答}{l12-questions}}
+\newcommand\BookADQuestionLead{\indent\textbf{\BookNRef{ans-l12-\BookADItem}{\thebookpractproblem}}\hspace{.83em}}
+\NewDocumentEnvironment{bookADquestion}{m o}{\par\refstepcounter{bookpractproblem}\label{exr-l12-#1}%
+ \bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}\def\BookADItem{#1}%
+ \IfNoValueT{#2}{\BookADQuestionLead}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookADanswer}{m o}{\par\refstepcounter{bookpractanswer}\label{ans-l12-#1}%
+ \bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}\def\BookADItem{#1}%
+ \indent\textbf{\BookNRef{exr-l12-#1}{\thebookpractanswer}}\hspace{.81em}%
+ \IfValueT{#2}{#2\hspace{.72em}}\ignorespaces}{\par}
+\newcommand\BookADChoice[2]{\par\indent\phantomsection\label{exr-l12-\BookADItem-#1}(#1)\,#2\par}
+\newcommand\BookADChoose[1]{\BookNRef{exr-l12-\BookADItem-#1}{(#1)}}
+\newcommand\BookADSubQ[2]{\par\indent\phantomsection\label{exr-l12-\BookADItem-p#1}%
+ \BookNRef{ans-l12-\BookADItem-p#1}{(#1)}\,#2\par}
+\newcommand\BookADSubA[1]{\phantomsection\label{ans-l12-\BookADItem-p#1}%
+ \BookNRef{exr-l12-\BookADItem-p#1}{(#1)}\,}
+\newcommand\BookADMap[3]{\phantomsection\label{map-l13-#1}\BookNRef{#2}{#3}}
+\makeatother
+\newcommand\BookADArt[1]{\input{assets/mechanical-applications-342-351/#1.tex}}
+\newcommand\BookADFig[2]{\BookAAPin{call-l#1-#2}\BookNRef{fig-l#1-#2}{图\,#1-\number\numexpr#2\relax}}
+\newcommand\BookADGraph[2]{{\par\centering\refstepcounter{bookfigure}\label{fig-l#1-#2}%
+ \BookIAlignedRow{\BookADArt{figure-#1-#2}}\par\vspace{1.12mm}%
+ {\bookhei\fontsize{9bp}{10.3bp}\selectfont\BookNRef{call-l#1-#2}{图\,\thebookfigure}}\par}}
+\newcommand\BookADQ[1]{\ensuremath{\displaystyle #1}}
+\newcommand\BookADL[4]{\lim_{\substack{x\to #1\\y\to #2}}#3#4}
+\newcommand\BookADXY[2]{\lim_{\substack{x\to #1\\y\to #2}}}
+\newcommand\BookADPunct[1]{\mathring U(#1)}
+\newcommand\BookADProof{\BookFAnswerCue{解}}
+\tikzset{adline/.style={vink},adaxis/.style={vaxis},adguide/.style={vguide},adlabel/.style={vlabel},
+ adblue/.style={aablue},adblueaxis/.style={aaaxis},adblueguide/.style={aaguide},adblabel/.style={aalabel},
+ adfill/.style={fill=black!17!bookline!9!white,draw=none}, admap/.style={draw=bookline,densely dotted,line width=.22mm,%
+ fill=bookmapwash,anchor=west,font=\fontsize{10.5bp}{12.2bp}\selectfont,inner xsep=1.95mm,inner ysep=1.07mm},
+ admapline/.style={draw=bookteal,line width=.26mm,line join=round}}
+\endinput

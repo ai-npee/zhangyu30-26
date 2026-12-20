@@ -1,0 +1,61 @@
+% 原印575：法向量的三种坐标投影、例18.23/24、投影定理。
+\BookBAPage{575}{16.65}{.28}
+\BookBAD{\BookBAN=\BookBAPM
+ \BookBAProj{\left(\BookBAP zx\right)^2+\left(\BookBAP zy\right)^2}
+ \left(-\BookBAP zx,-\BookBAP zy,1\right)\text{，}}
+\BookBAG{8.07}
+\noindent 当上侧为正时，取“\(+\)”；下侧为正时，取“\(-\)”．（上正下负）\par
+\BookBAG{7.42}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=3.65mm,bottom=3.48mm]
+\BookBANoteStyle{17.20}\BookBAK{note-l18-surface-normal-other-axes}
+同理，设 \(\Sigma:y=y(x,z)\)，其中 \(y\) 有一阶连续偏导数，则\par
+\BookBAG{2.32}
+\BookBAD{\BookBAN=\BookBAPM
+ \BookBAProj{\left(\BookBAP yx\right)^2+\left(\BookBAP yz\right)^2}
+ \left(-\BookBAP yx,1,-\BookBAP yz\right)\text{，}}
+\BookBAG{4.49}
+\noindent 当右侧为正时，取“\(+\)”；左侧为正时，取“\(-\)”．（右正左负）\par
+\BookBAG{2.00}
+\indent 设 \(\Sigma:x=x(y,z)\)，其中 \(x\) 有一阶连续偏导数，则\par
+\BookBAG{2.94}
+\BookBAD{\BookBAN=\BookBAPM
+ \BookBAProj{\left(\BookBAP xy\right)^2+\left(\BookBAP xz\right)^2}
+ \left(1,-\BookBAP xy,-\BookBAP xz\right)\text{，}}
+\BookBAG{4.64}
+\noindent 当前侧为正时，取“\(+\)”；后侧为正时，取“\(-\)”．（前正后负）\par
+\end{booknote}
+\BookBAPace{16.70}
+\BookBAG{4.86}
+\BookBAExample{023}
+\begin{bookexample}{ex-l18-023}
+已知曲面 \(\Sigma:z=\sqrt{x^2+y^2}\)，下侧为正，求其正向单位法向量．\par
+\BookBASolution{023}
+\begin{booksolution}
+因为 \BookBAM{\BookBAP zx=\frac{x}{\sqrt{x^2+y^2}},\quad\BookBAP zy=\frac{y}{\sqrt{x^2+y^2}}}，且下侧为正，所以其正向单位法向量为\par
+\BookBAG{4.38}
+\BookBAD{\BookBAN=-
+ \BookBAProj{\left(\BookBAP zx\right)^2+\left(\BookBAP zy\right)^2}
+ \left(-\BookBAP zx,-\BookBAP zy,1\right)
+ =\frac{\sqrt2}{2}\left(\frac{x}{\sqrt{x^2+y^2}},\frac{y}{\sqrt{x^2+y^2}},-1\right)\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookBAG{4.34}
+\BookBAExample{024}
+\begin{bookexample}{ex-l18-024}
+若柱面 \(\Sigma:x^2+y^2=1\) 的外侧为正，求其后半柱面正向单位法向量．\par
+\BookBASolution{024}
+\begin{booksolution}
+后半柱面，后侧为正，\(x=-\sqrt{1-y^2}\)，
+ \BookBAM{\BookBAN=-\sqrt{1-y^2}\left(1,-\frac{y}{\sqrt{1-y^2}},0\right)}．\par
+\end{booksolution}
+\end{bookexample}
+\BookBAG{7.65}
+\BookBACirc{thm-l18-projection-convert}{2}转换投影定理．\par
+\BookBAG{2.76}
+\indent 设曲面 \(\Sigma:z=z(x,y)\)，\(z\) 有一阶连续偏导数，且 \(P(x,y,z),Q(x,y,z),R(x,y,z)\) 在 \(\Sigma\) 上连续，则\par
+\BookBAG{2.95}
+\BookBAD{\BookBAII\Sigma{P(x,y,z)\BookBAyz+Q(x,y,z)\BookBAzx+R(x,y,z)\BookBAxy}}
+\BookBAG{3.02}
+\BookBAD{{}=\BookBAPM\BookBAII D{\left(-P\BookBAP zx-Q\BookBAP zy+R\right)\BookBAxy}\text{，}}
+\BookBAG{2.50}
+\noindent 其中 \(P=P[x,y,z(x,y)]\)，\(Q=Q[x,y,z(x,y)]\)，\(R=R[x,y,z(x,y)]\)．\par

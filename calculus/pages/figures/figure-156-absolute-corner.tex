@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,line width=.19mm,
+ font=\fontsize{7.75bp}{9.1bp}\selectfont]
+ \draw[->](-9.75,0)--(12.1,0)node[right,inner sep=.20mm]{$x$};
+ \draw[->](0,-3.8)--(0,14.8)node[right,inner sep=.20mm]{$y$};
+ \draw[domain=-9.1:9.2,samples=39,variable=\x]plot ({\x},{abs(\x)});
+ \node[above left,inner sep=.12mm]at(-7.0,7.4){$y=-x$};
+ \node[above right,inner sep=.12mm]at(8.0,8.6){$y=x$};
+ \node[below right,inner sep=.24mm]at(0,0){$O$};
+ \node[anchor=north,inner sep=.1mm](kcpoint)at(-8.42,-8.05){\BookJBlueInk{尖点（角点）}};
+ \draw[bookbluedir](-.45,-.85)to[out=219,in=58](kcpoint.north);
+\end{tikzpicture}
+

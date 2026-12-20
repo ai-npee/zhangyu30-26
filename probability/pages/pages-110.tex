@@ -1,0 +1,47 @@
+% The authentic questions and the first, second, and beginning of the third solution for Example 4.7.
+\bookbody{9.54}{22.35}\probresetsteps
+\par\probPairedStep{var47joint-q}{var47joint-a}求随机变量$(X,\ Y)$的概率分布；
+\par\probPairedStep{var47product-q}{var47product-a}求$Z=XY$的概率分布；
+\par\probPairedStep{var47corr-q}{var47corr-a}求$X$与$Y$的相关系数$\rho_{XY}$．
+\vspace{1.45mm}
+\probresetsteps
+\begin{booksolution}\probPairedStep{var47joint-a}{var47joint-q}由$P\{X^2=Y^2\}=1$，知$P\{X^2\ne Y^2\}=0$，即
+\vspace{1.65mm}
+\probDisplay{P\{X=0,\ Y=-1\}=P\{X=0,\ Y=1\}=P\{X=1,\ Y=0\}=0,}
+\vspace{.95mm}
+\par\noindent 从而有
+\vspace{1.6mm}
+\probDisplay{P\{X=0,\ Y=0\}=P\{X=0\}=\frac13,}
+\vspace{.95mm}
+\probDisplay{P\{X=1,\ Y=-1\}=P\{Y=-1\}=\frac13,}
+\vspace{1.0mm}
+\probDisplay{P\{X=1,\ Y=1\}=P\{Y=1\}=\frac13,}
+\vspace{1.2mm}
+\par\noindent 因此，$(X,\ Y)$的\probBNineTextLink{var47jointtable-text}{var47jointtable}{概率分布}为
+\vspace{.7mm}
+\probwide{\input{pages/figures/p110-var47-joint}}
+\vspace{-1.25mm}
+\par\probPairedStep{var47product-a}{var47product-q}\bookwordmark{var47productvalues}{$Z=XY$的可能取值为$-1,\ 0,\ 1$}．
+\probAside{\tikz[remember picture,overlay]{
+  \node[anchor=west,inner sep=.15mm,align=left](var47productfig)at([xshift=-5.75mm,yshift=-16.3mm]var47productvalues.south west)
+   {\bookannotation{\shortstack[l]{$X=1,Y=-1\Rightarrow Z=-1$，\\[1.1mm]
+     $\left.\begin{array}{l}X=0,Y=-1,0,1\\X=1,Y=0\end{array}\right\}\Rightarrow Z=0$，\\[1.1mm]
+    $X=1,Y=1\Rightarrow Z=1$}}};
+  \draw[annotblue,line width=.43pt,-{Straight Barb[length=.9mm]}]([xshift=-5.55mm]var47productvalues.south)
+   to[out=-135,in=77]([xshift=-3.1mm]var47productfig.north);}}
+\vspace{1.15mm}
+\probDisplay{P\{Z=-1\}=P\{X=1,\ Y=-1\}=\frac13,}
+\vspace{2.3mm}
+\probDisplay{P\{Z=1\}=P\{X=1,\ Y=1\}=\frac13,}
+\vspace{2.3mm}
+\probDisplay{P\{Z=0\}=1-\frac13-\frac13=\frac13,}
+\vspace{1.25mm}
+\probEqPrefix{所以}{Z\sim\begin{pmatrix}-1&0&1\\\frac13&\frac13&\frac13\end{pmatrix}\text{．}}
+\vspace{3.05mm}
+\par\probPairedStep{var47corr-a}{var47corr-q}由于
+\vspace{1.45mm}
+\probDisplay{EX=0\times\frac13+1\times\frac23=\frac23,\quad
+ E(X^2)=\frac23,\quad DX=\frac23-\left(\frac23\right)^2=\frac29,}
+\vspace{1.6mm}
+\probDisplay{EY=-1\times\frac13+0\times\frac13+1\times\frac13=0,\quad E(Y^2)=\frac23,\quad DY=\frac23,}
+% The product expectation and final coefficient occur at the top of p111.

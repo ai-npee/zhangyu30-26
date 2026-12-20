@@ -1,0 +1,50 @@
+% Source page: pages-284.
+\BookXTop{284}{19.0}{-.35}{16.50}
+\indent\BookXParenLabel{part-l09-parts-extension}分部积分法的推广公式与
+ \(\BookXI{P_n(x)\mathrm e^{kx}}x\)，\(\BookXI{P_n(x)\sin ax}x\)，\(\BookXI{P_n(x)\cos bx}x\)．\par
+设函数 \(u=u(x)\) 与 \(v=v(x)\) 具有直到第 \(n+1\) 阶的连续导数，并根据\BookXRef{part-l09-parts-formula}{分部积分公式}\par
+\BookXEq{\int u\BookXD v=uv-\int v\BookXD u\text{，}}
+\noindent 则有\par
+\BookHGap{.65}
+\BookXEq{\BookXI{uv^{(n+1)}}x
+ =uv^{(n)}-u'v^{(n-1)}+u''v^{(n-2)}-\cdots
+   +(-1)^nu^{(n)}v+(-1)^{n+1}\BookXI{u^{(n+1)}v}x\text{．}}
+\BookHGap{.95}
+\begin{booknote}[before skip=4.72mm,after skip=0pt,top=2.48mm,bottom=3.20mm]
+\BookXNotePace{17.7}
+证明 \(n=3\) 时，如下：\par
+\BookHGap{1.55}
+\BookXEq{\BookXI{uv^{(4)}}x=uv^{(3)}-u'v''+u''v'-u^{(3)}v+\BookXI{u^{(4)}v}x\text{．}}
+\BookHGap{1.85}
+\BookXPrompt{\hspace{2em}\BookINoteCue{证}}{\BookXI{uv^{(4)}}x=\int u\BookXD[v^{(3)}]
+ =uv^{(3)}-\BookXI{u'v^{(3)}}x\text{，}}
+\BookHGap{2.10}
+\BookXEq{\BookXI{u'v^{(3)}}x=\int u'\BookXD(v'')=u'v''-\BookXI{u''v''}x\text{，}}
+\BookHGap{2.10}
+\BookXEq{\BookXI{u''v''}x=\int u''\BookXD(v')=u''v'-\BookXI{u^{(3)}v'}x\text{，}}
+\BookHGap{2.10}
+\BookXEq{\BookXI{u^{(3)}v'}x=\int u^{(3)}\BookXD v=u^{(3)}v-\BookXI{u^{(4)}v}x\text{．}}
+\BookHGap{1.25}
+联立以上式子，得\par
+\BookHGap{1.45}
+\BookXEq{\BookXI{uv^{(4)}}x=uv^{(3)}-u'v''+u''v'-u^{(3)}v+\BookXI{u^{(4)}v}x\text{．}}
+\BookHGap{1.0}
+事实上，可写成如下表格：\par
+\BookHGap{.35}
+\BookNLeft{.1}{\BookXGraphic{partstable}}
+\BookHGap{2.40}
+计算方法：以 \(u\) 作起点左上、右下错位相乘，各项符号“\(+\)”“\(-\)”相间，最后一项为 \(\BookXI{u^{(4)}v}x\)．\par
+\BookHGap{1.25}
+比如，求不定积分 \(\BookXI{(x^3+2x+6)\mathrm e^{2x}}x\)，则\par
+\BookHGap{.5}
+\BookNLeft{.1}{\BookXGraphic{partsvalues}}
+\BookHGap{1.2}
+利用上述表格，可得\par
+\BookHGap{1.55}
+\BookXEq{\text{原式}=(x^3+2x+6)\!\left(\frac12\mathrm e^{2x}\right)
+ -(3x^2+2)\!\left(\frac14\mathrm e^{2x}\right)+6x\!\left(\frac18\mathrm e^{2x}\right)
+ -6\!\left(\frac1{16}\mathrm e^{2x}\right)+\int0\cdot\left(\frac1{16}\mathrm e^{2x}\right)\BookXD x}
+\BookHGap{3.98}
+\BookXLeftEq{18.6}{=\left(\frac12x^3-\frac34x^2+\frac74x+\frac{17}8\right)\mathrm e^{2x}+C\text{．}}
+\end{booknote}
+

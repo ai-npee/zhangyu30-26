@@ -1,0 +1,60 @@
+% 例3仅补原余(C)(D)及解；例6真证继续录入原印6。
+\ZeroPage{5}{16.45}{2.9}
+\ZeroChoiceRow{C}{只有 \(q_2\) 是 \(p\) 的充分条件}{D}{\(q_1,\ q_2\) 都不是 \(p\) 的充分条件}
+\begin{zerosolution}{003}应选 \ZeroAnswerChoice{A}．\par
+ \ZeroInd{由命题 \(q_1\)，\(f(x)\) 严格单调减少，且 \(f(x)>0\)，故存在 \(a>0\)，使得 \(f(x+a)<f(x)<f(x)+f(a)\)，\(q_1\) 是 \(p\) 的充分条件；由命题 \(q_2\)，取 \(a=x_0<0\)，则 \(x+a<x\)，\(f(a)=0\)，由 \(f(x)\) 严格单调增加，有 \(f(x+a)<f(x)=f(x)+f(a)\)，\(q_2\) 也是 \(p\) 的充分条件．}
+\end{zerosolution}
+\end{zeroexample}
+\ZeroGap{1.28}
+\begin{zeroexample}{004}
+ \ZeroLocalFit{\dimexpr\linewidth-\parindent-22.2mm\relax}{设数列 \(\{a_n\}\) 是等比数列，则“\(a_1<a_2<a_3\)”是“\(\{a_n\}\) 是严格单调增加数列”的（\hspace{2.25em}）．}\par
+ \ZeroChoices[twoby]{充分非必要条件}{必要非充分条件}{充分必要条件}{既非充分也非必要条件}
+ \begin{zerosolution}{004}应选 \ZeroAnswerChoice{C}．\par
+ \ZeroInd{\(\{a_n\}\) 严格单调增加，故 \(a_1<a_2<a_3\)，必要性成立．}
+ \ZeroGap{.8}
+ \ZeroInd{又当 \(a_1<a_2<a_3\) 时，因 \(a_n=a_1q^{n-1},\ n=1,2,\cdots\)，有 \(a_1<a_1q<a_1q^2\)．}
+ \ZeroGap{.65}
+ \ZeroInd{\ZeroCirc{1}当 \(a_1>0\) 时，\(q>1,\ a_n=a_1q^{n-1}\) 严格单调增加；}
+ \ZeroGap{.65}
+ \ZeroInd{\ZeroCirc{2}当 \(a_1<0\) 时，\(0<q<1,\ a_n=a_1q^{n-1}\) 严格单调增加．充分性成立．}
+ \end{zerosolution}
+\end{zeroexample}
+\ZeroGap{1.4}
+\begin{zeroexample}{005}
+ 证明：若 \(x>-1\)，对正整数 \(n\)，有\par
+ \ZeroDisplay{(1+x)^n\geqslant1+nx\text{，}}
+ \ZeroNo{当且仅当 \(x=0\) 或 \(n=1\) 时等号成立．}
+ \begin{zeroproof}{005}
+ \ZeroLocalFit{\dimexpr\linewidth-\parindent-8.8mm\relax}{当 \(x=0\) 或 \(n=1\) 时不等式等号成立．当 \(x\in(-1,0)\cup(0,+\infty)\) 且 \(n>1\) 时，用数学归纳法来证．}\par
+ \ZeroGap{.65}
+ \ZeroInd{\ZeroCirc{1}当 \(n=2\) 时，有 \((1+x)^2=1+2x+x^2>1+2x\)，命题成立．}
+ \ZeroGap{.60}
+ \ZeroInd{\ZeroCirc{2}设 \(n=k(k\geqslant2)\) 时命题成立，即 \((1+x)^k>1+kx\)．\ZeroEquationMark{zeroPFiveInductOne}}
+ \ZeroOverlay{\draw[bookline,line width=.41pt,-{Stealth[length=1.4mm]}]([xshift=-3.65mm,yshift=2.70mm]zeroPFiveInductOne)
+ to[out=60,in=180]([xshift=5mm,yshift=4.40mm]zeroPFiveInductOne);
+ \node[anchor=west,inner sep=0pt]at([xshift=5.5mm,yshift=4.40mm]zeroPFiveInductOne){\ZeroInk{推理中增加的一个强有力的条件}};}
+ \ZeroGap{.60}
+ \ZeroInd{\ZeroCirc{3}当 \(n=k+1\) 时，}
+ \ZeroGap{.50}
+ \ZeroDisplay{(1+x)^{k+1}=(1+x)^k(1+x)>(1+kx)(1+x)=1+(k+1)x+kx^2>1+(k+1)x\text{，}}
+ \ZeroGap{.42}
+ \ZeroNo{故 \(n=k+1\) 时命题成立．}
+ \ZeroGap{.55}
+ \ZeroInd{综上，\((1+x)^n\geqslant1+nx\)．}
+ \end{zeroproof}
+\end{zeroexample}
+\ZeroGap{1.4}
+\begin{zeroexample}{006}
+ 设 \(n\) 是大于 \(1\) 的整数，证明：\ZeroMath{n!<\left(\frac{n+1}{2}\right)^n}．\par
+ \ZeroGap{4.3}
+ \begin{zeroproof}{006}
+ \ZeroCirc{1}当 \(n=2\) 时，\ZeroMath{2!=2<\frac94=\left(\frac{2+1}{2}\right)^2}，命题成立．\par
+ \ZeroGap{1.55}
+ \ZeroInd{\ZeroCirc{2}设 \(n=k(k\geqslant2)\) 时命题成立，即}
+ \ZeroGap{.40}
+ \ZeroDisplay{k!<\left(\frac{k+1}{2}\right)^k\text{．}\ZeroEquationMark{zeroPFiveInductTwo}}
+ \ZeroOverlay{\draw[bookline,line width=.41pt,-{Stealth[length=1.4mm]}]([xshift=-2.0mm,yshift=.9mm]zeroPFiveInductTwo)
+ to[out=56,in=180]([xshift=5.75mm,yshift=5.65mm]zeroPFiveInductTwo);
+ \node[anchor=west,inner sep=0pt]at([xshift=6.15mm,yshift=5.65mm]zeroPFiveInductTwo){\ZeroInk{推理中增加的一个强有力的条件}};}
+ \ZeroGap{.75}
+ \ZeroInd{\ZeroCirc{3}当 \(n=k+1\) 时，}

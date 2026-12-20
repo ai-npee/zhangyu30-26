@@ -1,0 +1,64 @@
+% 接38“换”，四道真实题62–65各自闭合。
+\ZeroPage{39}{17.55}{.50}
+\ZeroNo{成\(>(<)\)，则称为单调递增（递减）数列．单调递增数列与单调递减数列统称为单调数列．}
+\ZeroGap{3.15}
+\begin{zeroexample}{062}
+已知数列\(\{a_n\}\)的前\(n\)项和为\(S_n,\ a_1=1,\ S_n=2a_{n+1}\)，则\(S_n=\)\ZeroPThirtyBlank．\par
+\ZeroGap{3.45}
+\ZeroChoices{\(2^{n-1}\)}{\(\left(\frac32\right)^{n-1}\)}{\(\left(\frac23\right)^{n-1}\)}{\ZeroMath{\frac1{2^{n-1}}}}
+\ZeroGap{2.15}
+\begin{zerosolution}{062}
+应选\ZeroAnswerChoice{B}．\par
+\ZeroGap{3.40}
+\ZeroInd{由\(a_{n+1}=S_{n+1}-S_n\)，故\(S_n=2a_{n+1}=2(S_{n+1}-S_n)\)，即
+ \(3S_n=2S_{n+1}\)，\(\ZeroMath{\frac{S_{n+1}}{S_n}=\frac32}\)，所以\(\{S_n\}\)是以\(S_1=a_1=1\)为首项，
+ \(q=\ZeroMath{\frac32}\)为公比的等比数列，即 \(S_n=\ZeroMath{\left(\frac32\right)^{n-1}}\)，选\ZeroAnswerChoice{B}．}
+\end{zerosolution}
+\end{zeroexample}
+\ZeroGap{4.4}
+\begin{zeroexample}{063}
+在数列\(\{a_n\}\)中，\(a_1=2,\ a_{n+1}=a_n+\ln\left(1+\frac1n\right)\)，则\(a_n=\)\ZeroPThirtyBlank．\par
+\ZeroGap{3.55}
+\ZeroChoices{\(2+\ln n\)}{\(2+(n-1)\ln n\)}{\(2+n\ln n\)}{\(1+n+\ln n\)}
+\ZeroGap{2.35}
+\begin{zerosolution}{063}
+应选\ZeroAnswerChoice{A}．\par
+\ZeroGap{3.65}
+\ZeroInd{由题设，\(a_n-a_{n-1}=\ln\ZeroMath{\left(1+\frac1{n-1}\right)}=\ln\ZeroMath{\frac n{n-1}}\)，同理
+ \(a_{n-1}-a_{n-2}=\ln\ZeroMath{\frac{n-1}{n-2}},\cdots,a_2-a_1=\ln2\)，上述式子相加，}
+\ZeroGap{3.55}
+\ZeroNo{得\(\displaystyle a_n-a_1=\ln\frac n{n-1}+\ln\frac{n-1}{n-2}+\cdots+\ln2
+ =\ln\left(\frac n{n-1}\cdot\frac{n-1}{n-2}\cdot\cdots\cdot2\right)=\ln n\)，故\(a_n=2+\ln n\)．故选\ZeroAnswerChoice{A}．}
+\end{zerosolution}
+\end{zeroexample}
+\ZeroGap{4.0}
+\begin{zeroexample}{064}
+设\(S_n\)是数列\(\{a_n\}\)的前\(n\)项和，且\(a_1=-1,\ a_{n+1}=S_nS_{n+1}\)，则\(S_n=\)\ZeroBlank．\par
+\ZeroGap{2.7}
+\begin{zerosolution}{064}
+应填\ZeroMath{-\frac1n}．\par
+\ZeroGap{3.45}
+\ZeroInd{由\(a_{n+1}=S_{n+1}-S_n=S_{n+1}\cdot S_n\)，有\(\displaystyle\frac{S_{n+1}-S_n}{S_{n+1}\cdot S_n}=1\)，即
+ \(\displaystyle\frac1{S_{n+1}}-\frac1{S_n}=-1\)，故数列\(\displaystyle\left\{\frac1{S_n}\right\}\)是以\(-1\)为首项、公差为\(-1\)的等差数列，
+ 即 \(\displaystyle\frac1{S_n}=-1-(n-1)=-n\)，所以\(S_n=\ZeroMath{-\frac1n}\)．}
+\end{zerosolution}
+\end{zeroexample}
+\ZeroGap{4.65}
+\begin{zeroexample}{065}
+已知数列\(\{a_n\}\)中，\(a_1=1\)，前\(n\)项和\(S_n=\ZeroMath{\frac{n+2}{3}}a_n\)，则\(a_n=\)\ZeroPThirtyBlank．\par
+\ZeroGap{3.4}
+\ZeroChoices{\ZeroMath{\frac{n(n-1)}2}}{\ZeroMath{\frac{n^2}2}}{\ZeroMath{\frac{n(n+1)}2}}{\ZeroMath{\frac{(n+1)(n+2)}2}}
+\ZeroGap{2.40}
+\begin{zerosolution}{065}
+应选\ZeroAnswerChoice{C}．\par
+\ZeroGap{2.80}
+\ZeroInd{\(a_{n+1}=S_{n+1}-S_n=\ZeroMath{\frac{n+3}{3}}a_{n+1}-\ZeroMath{\frac{n+2}{3}}a_n\)，
+ 整理得\(\displaystyle\frac{a_{n+1}}{a_n}=\frac{n+2}n\)，于是}
+\ZeroGap{3.25}
+\ZeroPThirtyD{a_n=\frac{a_n}{a_{n-1}}\cdot\frac{a_{n-1}}{a_{n-2}}\cdot\cdots\cdot\frac{a_2}{a_1}\cdot a_1
+ =\frac{n+1}{n-1}\cdot\frac n{n-2}\cdot\cdots\cdot\frac31\cdot1
+ =\frac{(n+1)n\cdots3}{(n-1)(n-2)\cdots1}=\frac{n(n+1)}2\text{，}}
+\ZeroGap{2.8}
+\ZeroInd{选\ZeroAnswerChoice{C}．}
+\end{zerosolution}
+\end{zeroexample}

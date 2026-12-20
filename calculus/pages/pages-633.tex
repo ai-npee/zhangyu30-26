@@ -1,0 +1,64 @@
+\BookBGPage{633}{18.3}{.37}
+\BookBFMinor{mean-rectangle}{矩形近似法}{矩形近似法}
+\BookBGG{1.98}
+\indent 设 \(f(x)\) 在 \([a,b]\) 上具有二阶连续导数，则存在 \(\xi\in(a,b)\)，使\par
+\BookBGG{2.08}
+\BookBGD{\BookBFTagMath{mean-rectangle}{1}{\BookBFMeanInt}
+  =\BookBFTagMath{mean-rectangle}{2}{\BookBFMidMain}
+  +\BookBFTagMath{mean-rectangle}{3}{\BookBFMidErr}\text{，}}
+\BookBGG{1.85}
+\noindent 若 \(f(x)\) 恒正，则\BookBFTagText{mean-rectangle}{1}为曲边梯形面积；\par
+\BookBGG{0.85}
+\indent\BookBFTagText{mean-rectangle}{2}为矩形面积；\par
+\BookBGG{0.85}
+\indent\BookBFTagText{mean-rectangle}{3}为\BookBFTagJump{mean-rectangle}{1}与\BookBFTagJump{mean-rectangle}{2}的误差．\par
+\BookBGG{2.78}
+\begin{bookhcontinuednote}{note-optional-mean-rectangle-proof}
+\BookBGPanel{17.2}
+(1) \textbf{证}\enspace
+ \BookBGM{\BookBGI{a}{\BookBGm}{f(x)}
+ =\int_a^{\BookBGm} f(x)\,\BookBGd(x-a)=\left.f(x)(x-a)\right|_a^{\BookBGm}
+ -\BookBGI{a}{\BookBGm}{(x-a)f'(x)}}\par
+\BookBGG{4.40}
+\BookBGD{=f\left(\BookBGm\right)\cdot\frac{b-a}2
+ -\left.f'(x)\cdot\frac{(x-a)^2}2\right|_a^{\BookBGm}
+ +\BookBGI{a}{\BookBGm}{f''(x)\frac{(x-a)^2}2}}
+\BookBGG{4.17}
+\BookBGStarRow{first}{\(\ast\)}{f\!\left(\BookBGm\right)\cdot\frac{b-a}2
+ -f'\!\left(\BookBGm\right)\cdot\frac{(b-a)^2}{8}
+ +f''(\xi_1)\cdot\frac{(b-a)^3}{48}\text{，}\BookBGNoteTip{.90cm}{.97cm}{使用第一\\积分中值\\定理后积\\分，下同}}
+\BookBGG{4.98}
+\BookBGD{\BookBGI{\BookBGm}{b}{f(x)}=\int_{\BookBGm}^b f(x)\,\BookBGd(x-b)
+ =\left.f(x)(x-b)\right|_{\BookBGm}^b-\BookBGI{\BookBGm}{b}{(x-b)f'(x)}}
+\BookBGG{4.25}
+\BookBGD{=f\left(\BookBGm\right)\cdot\frac{b-a}2
+ -\left.f'(x)\cdot\frac{(x-b)^2}2\right|_{\BookBGm}^b
+ +\BookBGI{\BookBGm}{b}{f''(x)\frac{(x-b)^2}2}}
+\BookBGG{4.28}
+\BookBGStarRow{second}{\(\ast\ast\)}{f\!\left(\BookBGm\right)\cdot\frac{b-a}2
+ +f'\!\left(\BookBGm\right)\cdot\frac{(b-a)^2}{8}
+ +f''(\xi_2)\cdot\frac{(b-a)^3}{48}\text{，}}
+\BookBGG{4.36}
+\noindent 其中 \(\xi_1\) 介于 \(a\) 与 \BookBGM{\BookBGm} 之间，\(\xi_2\) 介于 \BookBGM{\BookBGm} 与 \(b\) 之间．
+ \BookBGStarRef{first}{\(\ast\)}式与\BookBGStarRef{second}{\(\ast\ast\)}式相加，得\par
+\BookBGG{4.05}
+\BookBGD{\BookBFMeanInt=f\left(\BookBGm\right)(b-a)
+ +\frac{f''(\xi_1)+f''(\xi_2)}2\cdot\frac{(b-a)^3}{24}}
+\BookBGG{4.05}
+\BookBGD{\BookTransformEquals[介值性]{导函数的}f\left(\BookBGm\right)(b-a)
+ +f''(\xi)\frac{(b-a)^3}{24}\text{，}}
+\BookBGG{3.60}
+\noindent 其中 \(\xi\in(a,b)\)．\par
+\BookBGG{2.76}
+\indent (2) 此方法有很多可用场合，如\BookBGJ{ex-optional-mean-005}{例5}．
+\end{bookhcontinuednote}
+\BookBGPace{17.5}
+\BookBGG{2.55}
+\begin{bookBFexample}{005}
+设 \(f(x)\) 在 \([-a,a]\) 上具有三阶连续导数，证明：存在 \(\xi\in(-a,a)\)，使\par
+\BookBGG{2.40}
+\BookBGD{\frac{f'''(\xi)}3=\frac{f(a)-f(-a)}{a^3}-\frac{2f'(0)}{a^2}\text{．}}
+\begin{bookBFproof}{ex-optional-mean-005}
+\(f'(x)\) 在 \([-a,a]\) 上具有二阶连续导数，其满足\BookBGJ{optional-mean-rectangle}{矩形近似法}，
+ 即存在 \(\xi\in(-a,a)\)，使\par
+% 原634首续本证明的积分式，再闭，不重出证。

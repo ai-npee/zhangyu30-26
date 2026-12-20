@@ -1,0 +1,59 @@
+% Source page: pages-361. Leave example 13.9 and the same solution open for folio 362.
+\BookAEPage{361}{17.3}{.20}{17.6}
+\BookAEGap{14.7}
+\BookAEHead{\texorpdfstring{\BookABMark{ae361main}{多元函数微分法则}}{多元函数微分法则}}{section-l13-differentiation-rules}{differentiation-rules}
+\BookABInset{ae361main}{east}{113.8}{1.65}{east}{\BookAEArt{one-variable-chain}}
+ {\draw[abarrow]([xshift=63mm,yshift=-39.8mm]current page.north west)to[out=30,in=187]([yshift=3.1mm]ae361main-art.west);}
+\BookAEGap{9.10}
+\BookAEConcept{链式求导规则}{chain-rule}
+\BookAEGap{2.55}
+设 \BookABUnder{ae361tree}{\(z=f(u,v),\ u=\varphi(x,y),\ v=\psi(x,y)\)}，则
+ \(z=f[\varphi(x,y),\psi(x,y)]\)，且\par
+\BookABInset{ae361tree}{north east}{.85}{9.10}{west}{\BookAEArt{chain-rule-2to2}}
+ {\draw[abarrow]([xshift=-11.4mm]ae361tree.north east)to[out=87,in=180]([yshift=7.1mm]ae361tree-art.west);}
+\BookAEGap{1.35}
+\BookAEEq{\BookAEPd zx=\BookAEPd zu\BookAEPd ux+\BookAEPd zv\BookAEPd vx,\quad
+ \BookAEPd zy=\BookAEPd zu\BookAEPd uy+\BookAEPd zv\BookAEPd vy\text{．}}
+\BookAEGap{1.90}
+\BookNNotePartStart
+\begin{bookhcontinuednote}{note-l13-chain-rule}
+\BookAENoteSpace{17.45}{.72}
+\BookNNotePart \BookNFitAfterBadge{26mm}{设 \BookABUnder{ae361notevars}{\(z=f(u,v),\ u=\varphi(t),\ v=\psi(t)\)}，则
+ \(z=f[\varphi(t),\psi(t)]\)，且 \(\displaystyle\BookABMathMark{ae361total}{\frac{\mathrm dz}{\mathrm dt}
+ =\BookAEPd zu\frac{\mathrm du}{\mathrm dt}+\BookAEPd zv\frac{\mathrm dv}{\mathrm dt}}\)．}\par
+\BookNOverlay{\node[abinklabel,anchor=west](ae361total-note)at([xshift=153mm,yshift=-90.6mm]current page.north west){称为全导数};
+ \draw[abarrow]([xshift=-10.5mm]ae361total.north east)to[out=23,in=150](ae361total-note.west);}
+\BookABInset{ae361notevars}{south east}{25.85}{-11.4}{west}{\BookAEArt{chain-rule-2to1}}
+ {\draw[abarrow](ae361notevars.south east)to[out=-33,in=174](ae361notevars-art.west);}
+\BookAEGap{17.55}
+\indent\BookNNotePart 无论 \(z\) 对哪个变量求导，也无论 \(z\) 已经求了几阶导，%
+ \BookABUnder{ae361love}{求导后的新函数仍然具有与原函数完全}\linebreak
+ \BookABUnder{ae361samestruct}{相同的复合结构}．\par
+\BookABArrow{ae361love}{north}{14.4}{5.15}{south}{92}{271}{\(\begin{aligned}
+ &\text{“祖孙三代，爷爷对每个}\\[-.2mm]&\text{孩子的爱是不变的”}
+ \end{aligned}\)}
+\end{bookhcontinuednote}
+\BookABPace{17.3}
+\BookAEGap{5.55}
+\begin{bookexample}{ex-l13-009}
+\BookNExampleLine{设 \(z=\BookABMathMark{ae361exercise}{f(\mathrm e^x\sin y,x^2+y^2)}\)，其中 \(f\) 具有二阶连续偏导数，
+ \(\BookAEBoxMark{ae361one}{f'_1(0,0)=1},\ \BookAEBoxMark{ae361two}{f'_2(0,0)=-1}\)，}\par
+\BookABArrow{ae361one}{north}{-2.90}{4.20}{south}{89}{267}{对第1个位置求导}
+\BookABArrow{ae361two}{north}{2.90}{4.20}{south}{89}{267}{对第2个位置求导}
+\BookAEGap{1.45}
+\noindent 则 \(\displaystyle\left.\frac{\partial^2z}{\partial x\partial y}\right|_{(0,0)}=\BookAEAsk\)．\par
+\BookABInset{ae361exercise}{south east}{6.95}{-11.0}{west}{\BookAEArt{example-chain-blue}}
+ {\draw[abarrow](ae361exercise.south)to[out=-42,in=178](ae361exercise-art.west);}
+\BookAEGap{1.95}
+\BookAEFourChoices{\BookAEChoice{009}{A}{\(0\)}}{\BookAEChoice{009}{B}{\(1\)}}
+ {\BookAEChoice{009}{C}{\(2\)}}{\BookAEChoice{009}{D}{\(-1\)}}
+\BookAEGap{2.70}
+\BookAnalysis{\BookAEArt{example-chain-analysis}}
+\BookABInset{ae361two}{south}{12.45}{-30.80}{north east}{\BookAEArt{example-chain-note}}
+ {\draw[abarrow]([xshift=-5.0mm]ae361two.south)--([xshift=-18.05mm]ae361two-art.north east);}
+\BookAEGap{1.50}
+\begin{booksolution}
+\BookAEChosen{009}{B}\par
+\BookAEGap{1.35}
+\BookAEEq{\BookAEPd zx=\mathrm e^x\sin y\,f'_1+2xf'_2\text{，}}
+

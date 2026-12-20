@@ -1,0 +1,70 @@
+% 原印 65。承对数函数蓝注；例 1.11 的公式和注续印 66。
+\par\indent 再如，\hfill$\displaystyle\BookILine{p065logsource}{$\displaystyle\ln\!\left(\mathrm e+\dfrac1x\right)$}-1=\ln\!\left(\mathrm e+\dfrac1x\right)-\ln\mathrm e$\hfill\hfill\mbox{}\par
+\vspace{4.2mm}
+\BookBodyMath{\phantom{\ln\left(\mathrm e+\dfrac1x\right)-1}\,=\BookILine{p065logtarget}{$\displaystyle\ln\!\left(1+\dfrac1{\mathrm ex}\right)$}\text{．}\quad
+ \text{\BookBodyBlueInline{这个转化是极为有意义的}\rlap{\tikz[remember picture,overlay,baseline]{
+ \draw[harr]([yshift=-.5mm]p065logsource.south)to[out=-82,in=173]([xshift=-2.45mm,yshift=1.3mm]p065logtarget.west);}}}}
+\vspace{2.55mm}
+\par\indent 又如 $\displaystyle\lim_{x\to\infty}x\left[\ln\!\left(\mathrm e+\dfrac1x\right)-1\right]
+=\lim_{x\to\infty}x\cdot\dfrac1{\mathrm ex}=\dfrac1{\mathrm e}$．如果你考虑用洛必达法则，那么就舍近求远了．
+\vspace{3.3mm}
+\par\indent 考研需要区分度，考生要掌握一些解题技巧．从辩证法去看，实现“统一化”．
+
+\vspace{1.8mm}
+\BookBodyNotePoint \begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+\begin{scope}[shift={(107.45,-17.75)},x=4mm,y=4.2mm]
+ \draw[bookbluedir](-2.48,0)--(6.35,0)node[right,bookbluegraph]{$x$};
+ \draw[bookbluedir](0,-2.05)--(0,4.25)node[right,bookbluegraph]{$y$};
+ \node[below right,bookbluegraph]at(0,0){$O$};
+ \draw[bookbluecurve,dashed](-1.7,-1.7)--(4.35,4.35);
+ \draw[bookbluecurve,domain=-2.14:1.42,samples=40]plot(\x,{exp(\x)});
+ \draw[bookbluecurve,domain=.27:5.18,samples=40]plot(\x,{ln(\x)});
+ \draw[bookbluedir](1.11,3.04)--(1.24,3.45);
+ \draw[bookbluedir](3.34,1.19)--(3.87,1.35);
+ \node[bookbluegraph,right]at(1.45,4.1){$y=\mathrm e^x$};
+ \node[bookbluegraph,right]at(4.62,2.33){$y=\ln x$};
+\end{scope}
+\end{tikzpicture}%
+极限：$\displaystyle\lim_{x\to0^+}\ln x=-\infty$，$\displaystyle\lim_{x\to+\infty}\ln x=+\infty$．
+\vspace{2.0mm}
+\par\indent 当 $x\to+\infty$ 时，$\mathrm e^x\to+\infty$ 的速度越来越快，$\ln x\to+\infty$ 的速度越来越慢．
+\vspace{1.55mm}
+\BookBodyNotePoint 常用公式：$x=\mathrm e^{\ln x}(x>0)$，$u^v=\mathrm e^{\ln u^v}=\mathrm e^{v\ln u}(u>0)$．
+\par\indent $x^x=\mathrm e^{\ln x^x}=\mathrm e^{x\ln x}$，从而可看到，$x^x$ 是初等函数．
+\vspace{1.55mm}
+\BookBodyNotePoint 对数运算法则．
+\BookBodyNoteCircleStart
+\BookBodyNoteCircle $\log_a(MN)=\log_a M+\log_a N$（积的对数$=$对数的和）．
+\tikz[overlay,x=1mm,y=1mm]{\draw[bookbluedir](-52,2.34)to[bend left=18]node[pos=1,right,bookbluegraph]{\BookSmallHand{积变和}}(-40,5.15);}
+\vspace{2.9mm}
+\BookBodyNoteCircle $\displaystyle\log_a\dfrac MN=\log_a M-\log_a N$（商的对数$=$对数的差）．
+\tikz[overlay,x=1mm,y=1mm]{\draw[bookbluedir](-55,2.7)to[bend left=16]node[pos=1,right,bookbluegraph]{\BookSmallHand{商变差}}(-40,6.1);}
+\vspace{3.6mm}
+\BookBodyNoteCircle $\displaystyle\log_a M^n=n\log_a M$，$\displaystyle\log_a\sqrt[n]{M}=\dfrac1n\log_a M$（幂的对数$=$对数的倍数）．
+\tikz[overlay,x=1mm,y=1mm]{\draw[bookbluedir](-75,3.3)to[bend left=17]node[pos=1,right,bookbluegraph]{\BookSmallHand{幂次变倍数}}(-60,6.7);}
+\vspace{1.9mm}
+\par\indent 一定要用好对数的运算法则，如：$\mathrm e^{\ln\sqrt{f^2(x)-f(x)+1}}=\sqrt{f^2(x)-f(x)+1}$．
+\vspace{1.95mm}
+\par\indent 常考：当 $x>0$ 时，
+\hfill\BookIMark{p065mvtlabel}\BookBodyBlueInline{中值定理（拉格朗日中值定理）证明}\hspace*{6mm}\par
+\vspace{1.75mm}
+\BookBodyMath{\ln\sqrt{x}=\dfrac12\ln x\text{；}\ \ln\dfrac1x=-\ln x\text{；}\
+ \ln\!\left(1+\dfrac1x\right)=\BookILine{p065unify}{$\displaystyle\ln\dfrac{x+1}x=\ln(x+1)-\ln x$}\text{．}\quad
+ \text{\BookBodyBlueInline{“统一美”}\rlap{\tikz[remember picture,overlay,baseline]{
+ \draw[harr]([xshift=1.52mm,yshift=.32mm]p065unify.north west)to[out=60,in=181]([xshift=-.70mm,yshift=.87mm]p065mvtlabel);
+ \draw[harr]([xshift=-1.50mm,yshift=-.51mm]p065unify.south east)
+ ..controls([xshift=2.8mm,yshift=-1.25mm]p065unify.south east)and([xshift=4.65mm,yshift=-1.00mm]p065unify.south east)
+ ..([xshift=6.22mm,yshift=.77mm]p065unify.south east);}}}}
+\vspace{1.8mm}
+\par\indent 利用\BookBodyExampleRef{ex-l01-expseries}，学习解题技巧．
+\end{bookbodycontinuednote}
+\begin{bookexample}{ex-l01-expseries}
+已知 $\mathrm e^x=\displaystyle\sum_{n=0}^{\infty}\dfrac{x^n}{n!}$，$x\in\mathbf R$，则 $2^x={}$（\hspace{6.8mm}）．
+\bookchoices[mode=four,content=math]{\sum_{n=1}^{\infty}\dfrac{(x\ln2)^n}{n!}}{\sum_{n=0}^{\infty}\dfrac{(x\ln2)^n}{n!}}{\sum_{n=1}^{\infty}\dfrac{(\ln2)x^n}{n!}}{\sum_{n=0}^{\infty}\dfrac{(\ln2)x^n}{n!}}
+\BookAnalysis{$2^x=\mathrm e^{\ln2^x}=\mathrm e^{x\ln2}$．}
+\begin{booksolution}
+应选（B）．
+\par\indent 由于 $2^x=\mathrm e^{x\ln2}$，又 $\mathrm e^x=\displaystyle\sum_{n=0}^{\infty}\dfrac{x^n}{n!}$，$x\in\mathbf R$，因此 $2^x=\displaystyle\sum_{n=0}^{\infty}\dfrac{(x\ln2)^n}{n!}$．
+\end{booksolution}
+\BookMethod{$\mathrm e^x=\displaystyle\sum_{n=0}^{\infty}\dfrac{x^n}{n!}$，广义化：
+ $2^x=\mathrm e^{x\ln2}=\displaystyle\sum_{n=0}^{\infty}\dfrac{(x\ln2)^n}{n!}$．}

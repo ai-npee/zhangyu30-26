@@ -1,0 +1,41 @@
+% 原印81。(3)接80的实数核值四则；下方同一层①的a/b/c完，82接②。
+\BookBodyPacing{20.75}\vspace*{.12mm}
+\BookCItem{$\lim\limits_{x\to x_0}\dfrac{f(x)}{g(x)}=\dfrac AB(B\ne0)$．}{lim-l01-rule-quotient}
+事实上，由于$f(x)$，$g(x)$的趋核运算值均为其实数核值，故如
+\BookCDisplay{\lim_{x\to x_0}[f(x)+g(x)]=\lim_{x\to x_0} f(x)+\lim_{x\to x_0}g(x)=A+B\text{，}}
+\vspace{1.7mm}\noindent 显然成立，比如
+\BookCDisplay{\lim_{x\to0}(x+\sin x)=\lim_{x\to0}x+\lim_{x\to0}\sin x=0+0=0\text{，}}
+\vspace{2.2mm}\BookCDisplay{\lim_{x\to1}\frac{\sin x}{x}=\frac{\lim_{x\to1}\sin x}{\lim_{x\to1}x}=\frac{\sin1}{1}=\sin1\text{．}}
+\vspace{2.6mm}\BookCItemReset
+下面说明两种情况．\par
+\BookCItem{$f(x)$，$g(x)$中恰有一个不存在核值．}{lim-l01-combination-single}
+设$\lim\limits_{x\to x_0}f(x)=A$，$\lim\limits_{x\to x_0}g(x)$\BookCArrowUnder{不存在或为无穷大量}{}，则
+\BookCLetterReset
+\BookCLetter{lim-l01-combination-single-sum}%
+$\BookCMathMark{\lim\limits_{x\to x_0}[f(x)\pm g(x)]}{\shortstack[l]{实数运算为平\\移运算}}
+=\BookCMathMark{A\pm(\text{不存在或}\,\infty)=\text{不存在或}\,\infty}{\shortstack[l]{不存在或$\infty$作有限平移，依然为\\不存在或$\infty$．}}$．\par
+\vspace{8.25mm}
+\noindent\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{如$\lim\limits_{x\to0}\left(\dfrac{\sin x}x+\sin\dfrac1x\right)$，其中$\lim\limits_{x\to0}\dfrac{\sin x}x=1$，
+$\lim\limits_{x\to0}\sin\dfrac1x$不存在（在$-1$到$1$之间振荡），则
+$\lim\limits_{x\to0}\left(\dfrac{\sin x}x+\sin\dfrac1x\right)={}$}\linebreak
+ \BookCLeftMathCaption{1+\text{不存在}}{仅供理解，不要写出来．}$=\text{不存在}$．\par
+\vspace{4.7mm}
+\BookCLetter{lim-l01-combination-single-prod}%
+$\BookCMathMark{\lim\limits_{x\to x_0}f(x)g(x)}{\shortstack[l]{\BookCirc{1}实数运算\\为放缩运算}}
+=\BookCMathMark{A\cdot(\text{不存在或}\,\infty)}{\BookCirc{2}}$\par
+\vspace{5.8mm}
+这里的趋核运算有多种情况．\par
+\BookCRomanReset
+\BookCRoman{lim-l01-single-prod-i}如$\lim\limits_{x\to0}x\sin\dfrac1x$，其中$\lim\limits_{x\to0}x=0$，
+$\lim\limits_{x\to0}\sin\dfrac1x$不存在．\par
+此时$A=0$，可以将“$-1$到$1$之间振荡”的情形压缩成$0$，故
+$\lim\limits_{x\to0}x\sin\dfrac1x=\BookCMathMark{0\cdot\text{有界振荡}=0}{压缩为$0$}$．\par
+\vspace{2.1mm}
+此时极限存在，即趋核运算值为$0$．\par
+\vspace{1.95mm}\BookCRoman{lim-l01-single-prod-ii}如$\lim\limits_{x\to\infty}\sin\dfrac1{x^2}\cdot x$，
+其中$\lim\limits_{x\to\infty}\sin\dfrac1{x^2}=0$，$\lim\limits_{x\to\infty}x=\infty$，理由同\BookCRomanRef{lim-l01-single-prod-i}，
+$\lim\limits_{x\to\infty}\sin\dfrac1{x^2}\cdot x=0$．\par
+\vspace{1.95mm}\BookCRoman{lim-l01-single-prod-iii}如$\lim\limits_{x\to0}\cos x\cdot\sin\dfrac1x$，其中$\lim\limits_{x\to0}\cos x=1$，
+$\lim\limits_{x\to0}\sin\dfrac1x$不存在．此时$A=1$，放缩结果不变，故$\lim\limits_{x\to0}\cos x\sin\dfrac1x$不存在．\par
+\vspace{4.6mm}\BookCLetter{lim-l01-combination-single-div}%
+$\lim\limits_{x\to x_0}\dfrac{f(x)}{g(x)}=\lim\limits_{x\to x_0} f(x)\cdot\dfrac1{g(x)}$，讨论与\BookCLetterRef{lim-l01-combination-single-prod}.\ 类似．\par

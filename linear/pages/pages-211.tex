@@ -1,0 +1,59 @@
+% Original printed 211. Continues optional topic 4, then true topic 5 and Example 4 through its final formula here.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\LTLine{0}{8.77}{或}
+\LTMathFit{73.33}{24.67}{143.25}{\BS A=
+ \LinMat{x_1&1\\x_2&1\\\vdots&\vdots\\x_n&1}\LinMat{1&1&\cdots&1\\x_1&x_2&\cdots&x_n}
+ -\LinMat{2x_1&&&\\&2x_2&&\\&&\ddots&\\&&&2x_n}
+ =\BS B_1\BS B_2+\BS A_1\text{，}}
+\LTPen{79.29}{6.57}{矩阵简单}
+\LinBlueArrow(85.86,13.21)--(85.86,9.47);
+\LTLine{0}{39.54}{于是}
+\LTMathFit{81.02}{55.25}{142.83}{|\BS A|=|\BS A_1|\left|\BS E+\BS B_2\BS A_1^{-1}\BS B_1\right|
+ =(-2)^n\prod_{i=1}^n x_i\left|\LinMat{1&0\\0&1}-\frac12\LinMat{
+  n&\displaystyle\sum_{i=1}^n\frac1{x_i}\\[1.45mm]\displaystyle\sum_{i=1}^n x_i&n}\right|}
+\BTwentyOneMathWest{41.14}{74.61}{110.78}{=(-2)^n\prod_{i=1}^n x_i\left[
+ \left(1-\frac n2\right)^2-\frac14\sum_{i=1}^n\frac1{x_i}\cdot\sum_{i=1}^n x_i\right]\text{．}}
+\BTwentyOneMinor{6.64}{85.49}{5}{}
+ {\LinGoInk{white}{b21-ex4-to-5}{\(\left|\lambda\BS E-\BS A\BS B\right|\)型行列式}}
+ {|λE−AB|型行列式}
+\LTLine{6.63}{99.57}{设 \(\BS A_{n\times m},\ \BS B_{m\times n}\)，则
+ \(\lambda^n|\lambda\BS E_m-\BS B\BS A|=\lambda^m|\lambda\BS E_n-\BS A\BS B|\)．}
+\BThirteenNoteBox{0}{107.39}{152}{162.29}
+\BFNoteLimit{8.69}{114.66}{22.05}{\booknoteicon\bookwordspace\BNTerm{证}}
+\LTMathFit{88.23}{115.44}{110.58}{\LinMat{\BS E_n&\BS O\\-\BS B&\BS E_m}
+ \LinMat{\lambda\BS E_n&\BS A\\\lambda\BS B&\lambda\BS E_m}
+ =\LinMat{\lambda\BS E_n&\BS A\\\BS O&\lambda\BS E_m-\BS B\BS A}\text{，}}
+\LTMathFit{87.85}{129.28}{111.15}{\LinMat{\lambda\BS E_n&\BS A\\\lambda\BS B&\lambda\BS E_m}
+ \LinMat{\BS E_n&\BS O\\-\BS B&\BS E_m}
+ =\LinMat{\lambda\BS E_n-\BS A\BS B&\BS A\\\BS O&\lambda\BS E_m}\text{，}}
+\BFNoteLimit{2.42}{140.38}{23.20}{则}
+\LTMathFit{81.87}{140.41}{109.6}{\lambda^n|\lambda\BS E_m-\BS B\BS A|
+ =\lambda^m|\lambda\BS E_n-\BS A\BS B|\text{．}}
+\BFNoteLimit{8.72}{148.90}{141.3}{\bookpoint{1}令 \(\lambda=1\)，则 \(|\BS E_m-\BS B\BS A|=|\BS E_n-\BS A\BS B|\)．}
+\BFNoteLimit{8.72}{157.21}{141.3}{\bookpoint{2}若 \(n=3,\ m=4\)，则
+ \(|\lambda\BS E_4-\BS B\BS A|=\lambda|\lambda\BS E_3-\BS A\BS B|\)．}
+\BFRichline{6.65}{169.08}{145.65}{\BTwentyOneExampleQ{4}设 \(\BS A\) 为 \(3\times4\) 矩阵，\(\BS B\) 为 \(4\times3\) 矩阵，
+ \LinUnderline{若 \(\operatorname{tr}(\BS A\BS B)\)}\(=6\)，\LinUnderline{\(\BS A\BS B\) 的每行元素之和均为 \(1\)}，
+ \LinUnderline{\(\BS B\BS A-2\BS E\)}}
+\LTLine{0}{178.33}{\LinUnderline{不可逆}，求 \(|\BS B\BS A+2\BS E|\)．}
+\LTPen{52.28}{173.57}{\(\BS A\BS B\) 的迹是 \(6\)，主对角线元素之和是 \(6\)}
+\LinBlueArrow(82.71,171.40)--(82.71,173.20);
+\BTwentyOneInkWest{101.37}{184.63}{26.51}{\BS A\BS B\LinMat{1\\1\\\vdots\\1}=1\cdot\LinMat{1\\1\\\vdots\\1}}
+\LinBlueArrow(112.25,171.32)--(112.25,173.72);
+\LTPen{135.33}{175.05}{\(|\BS B\BS A-2\BS E|=0\)}
+\LinBlueArrow(146.76,171.45)--(146.76,174.62);
+\LTLine{6.65}{187.56}{\BTwentyOneExampleA{4}因为 \(\BS A\BS B\) 的每行元素之和均为 \(1\)，所以 \(\BS A\BS B\) 有特征值 \(1\)．}
+\BFRichline{6.65}{196.13}{145.32}{由选学内容的“\LinAt{b21-ex4-to-5}\LinGo{b21-optional-rule5}{一、5.}”知，
+ \(|2\BS E-\BS B\BS A|=2|2\BS E-\BS A\BS B|\)，又因为 \(\BS B\BS A-2\BS E\) 不可逆，则有 \(|2\BS E-\BS B\BS A|=\)}
+\LTLine{0}{204.96}{\(|\BS B\BS A-2\BS E|=0\)，所以 \(|2\BS E-\BS A\BS B|=0\)，故 \(\BS A\BS B\) 有特征值 \(2\)．}
+\LTPen{104.83}{202.77}{\BTwentyOneStar\(|a\BS E-\BS A|=0\)，\(a\) 是 \(\BS A\) 的特征值；}
+\LTPen{104.83}{208.16}{\(|a\BS E-\BS A\BS B|=0\)，\(a\) 是 \(\BS A\BS B\) 的特征值}
+\LTLine{6.65}{212.91}{由题设知 \(\operatorname{tr}(\BS A\BS B)=6\)，则 \(\BS A\BS B\) 有特征值 \(1,2,3\)．故}
+\LTMathFit{73.49}{223.35}{139.65}{\BTwentyOneExFourContinuation{|\BS B\BS A+2\BS E|}
+ \BookTransformEquals<10.68mm>{令\(\lambda=-2\)}
+ |-(2\BS E+\BS B\BS A)|=(-2)|-2\BS E-\BS A\BS B|}
+\LTPen{89.75}{227.98}{矩阵乘 \(-1\)，求行列式就是 \((-1)^4\)，行列式不变}
+\LinBlueArrow(64.45,224.95)..controls(69.95,227.33)and(79.54,229.17)..(89.24,229.84);
+\end{scope}
+\LinCanvasEnd

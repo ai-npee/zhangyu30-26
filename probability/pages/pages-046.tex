@@ -1,0 +1,52 @@
+% Continuation of Example 2.11.
+\bookbody{9.62}{23.85}
+\noindent $\displaystyle 2\Phi\left(\frac1\sigma\right)-1$，又$\Phi(u)$为单调增加函数，$u=\dfrac1\sigma$为单调减少函数，则随着$\sigma$的增大，$\Phi\left(\dfrac1\sigma\right)$单调减少，从而知，随着$\sigma$的增大，$P\{|X-\mu|<1\}$单调减少，故选择(B)．
+\end{booksolution}
+\end{bookexample}
+\vspace{2.8mm}
+\begin{bookexample}\probnewex{normal-tail-index}
+设随机变量$X$服从正态分布$N(0,\ 1)$，对给定的$\alpha(0<\alpha<1)$，数$u_\alpha$满足$P\{X>u_\alpha\}=\alpha$，若$P\{|X|<x\}=\alpha$，则$x$等于\probblankchoice．
+\vspace{1.7mm}
+\bookchoices[mode=four]{$u_{\frac\alpha2}$}{$u_{1-\frac\alpha2}$}{$u_{\frac{1-\alpha}2}$}{$u_{1-\alpha}$}
+\vspace{3mm}
+\begin{booksolution}应选(C)．
+\par 如\probFigurePoint{tailboth-text}\probFigureText{tailboth}所示，从几何直观看，条件中给出的$u_\alpha$即为\probFigurePoint{tailprosea}\hyperref[tailfiga]{上侧$\alpha$分位数}．类比可得\probFigurePoint{tailproseb}\hyperref[tailfigb]{$P\left\{|X|<u_{\frac{1-\alpha}2}\right\}=\alpha$}，\linebreak[4]故选择(C)．
+\vspace{2mm}
+\probwide{\input{pages/figures/p046-two-tail-plots}}
+\vspace{-1.4mm}
+\probwide{\probfigurelabel{tailboth}{tailboth-text}}
+\end{booksolution}
+\end{bookexample}
+\vspace{.8mm}
+\bookbody{9.58}{22.1}
+\begin{bookexample}\probnewex{mixed-interval}
+设随机变量$X$满足不等式$1\leqslant X\leqslant4$，且\bookwordmark{mixtwomasses}{$\displaystyle P\{X=1\}=\frac14,\ P\{X=4\}=\frac13$}，\bookwordmark{mixwhenword}{当$X$在区间}\linebreak[4]
+\bookwordmark{mixwhenstart}{$(1,\ 4)$时}，$X$服从\bookwordmark{mixuniformword}{均匀分布}．求$X$的分布函数．
+\probAside{\booklinkaside{mixtwomasses.south}{4.5mm}{-4.4mm}{-24}{离散型的}
+ \booklinkaside{mixuniformword.south east}{7.1mm}{-3.65mm}{-24}{连续型的}
+ \booklinkaside{mixwhenstart.south}{-3.5mm}{-10.5mm}{-27}{条件分布}}
+\vspace{3.55mm}
+\begin{bookanalysis}$X$的分布是混合型的，采用定义法求分布函数．\end{bookanalysis}
+\vspace{4.55mm}
+\begin{booksolution}当$x<1$时，$F(x)=P\{X\leqslant x\}=0$；
+\probBlueArt{95.9mm}{157.7mm}{pages/figures/p046-mixture-mass}
+\par 当$x=1$时，$F(x)=P\{X\leqslant x\}=\dfrac14$；
+\par 当$1<x<4$时，
+\probDisplay{F(x)=P\{X\leqslant1\}+P\{1<X\leqslant x\},}
+\probAside{\probAt{87.5mm}{175.8mm}{分布函数$F(x)=P\{X\leqslant x\}$，且$x$需取遍$-\infty$到$+\infty$}
+ \tikz[remember picture,overlay]{\draw[annotblue,line width=.43pt,-{Straight Barb[length=.9mm]}]
+ ([xshift=117.1mm,yshift=-172.6mm]current page.north west)to[out=-66,in=113]([xshift=120.6mm,yshift=-175.0mm]current page.north west);}}
+\probEqPrefix{其中}{\begin{aligned}[t]
+ P\{1<X\leqslant x\}&=P\{1<X\leqslant x,\ \Omega\}=P\{1<X\leqslant x,\ 1<X<4\}
+ +P\{1<X\leqslant x,\ \overline{1<X<4}\}\\[.8mm]
+ &=P\{1<X\leqslant x\mid1<X<4\}\bookwordanchor{mixwithin}{$P\{1<X<4\}$}
+ +P\{1<X\leqslant x\mid\overline{1<X<4}\}P\{\overline{1<X<4}\}\\[2.5mm]
+ &=\frac{x-1}{4-1}\cdot\frac5{12}+0=\frac{5(x-1)}{36},
+\end{aligned}}
+\probAside{\probAt{104.0mm}{206.0mm}{\shortstack[l]{注意到$X$只在$[1,\ 4]$取值，所以$X$在$(1,\ 4)$内的概\\率即为$X$在$[1,\ 4]$的概率减去两个端点。\\[.7mm]
+ $\displaystyle P\{1<X<4\}=1-P\{X=1\}-P\{X=4\}=1-\frac7{12}=\frac5{12}$}}
+ \probArrow{mixwithin.south east}{103mm}{213.1mm}{-93}{180}}
+\vspace{2.9mm}
+\probEqPrefix{故}{F(x)=\frac14+\frac{5(x-1)}{36}=\frac19+\frac5{36}x\text{；}}
+\par 当$x\geqslant4$时，$F(x)=1$．
+\par 从而得$X$的分布函数为

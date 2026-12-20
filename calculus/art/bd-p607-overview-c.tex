@@ -1,0 +1,26 @@
+% 选学总览第三组门类：级数敛散、求级数和。各未转写节点只挂地图位，不冒用正文锚。
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\path[use as bounding box](0,0)rectangle(147.7,131.4);
+\BookBDMapNode{series-convergence}{28.7}{25.9}{级数敛散性的综合判别法\\（仅数学一、数学三）}
+\BookBDMapNode{series-zero-limit}{80.0}{3.9}{计算\(\lim\limits_{n\to\infty}u_n\stackrel{?}{=}0\)}
+\BookBDMapNode{series-term}{80.0}{48.2}{研究\(u_n\)}
+\BookBDMapNode{series-term-n}{101.4}{12.1}{\(f(n)\)}
+\BookBDMapNode{series-term-diff}{101.4}{20.25}{\(f(n),\,f'(n)\)}
+\BookBDMapNode{series-term-delta}{101.4}{28.4}{\(f(n)-f(n-1)\)}
+\BookBDMapNode{series-term-a}{101.4}{36.55}{\(f(a_n)\)}
+\BookBDMapNode{series-term-two-a}{101.4}{44.7}{\(f(a_n,a_{n+1})\)}
+\BookBDMapNode{series-term-ab}{101.4}{52.8}{\(f(a_n,b_n)\)}
+\BookBDMapNode{series-term-anp}{101.4}{60.95}{\(f(a_n,n^p)\)}
+\BookBDMapNode{series-term-ansn}{101.4}{69.1}{\(f(a_n,S_n)\)}
+\BookBDMapNode{series-term-alternating}{101.4}{77.25}{\(f(n)\)，含\((-1)^{n-1}\)}
+\BookBDMapNode{series-term-log}{101.4}{85.4}{\(f(n^p,\ln^q n)\)}
+\BookBDMapNode{series-sum}{28.7}{114.0}{求级数和函数的公式法\\（仅数学一、数学三）}
+\BookBDMapNode[text width=57.3mm]{series-sum-cubic}{76.1}{99.3}{\(\displaystyle\sum_{n=0}^{\infty}(an^3+bn^2+cn+d)x^n\)的和函数}
+\BookBDMapNode[text width=57.3mm]{series-sum-rational}{76.1}{114.0}{\(\displaystyle\sum_{n=0}^{\infty}\frac1{an^2+bn+c}x^n\)的和函数}
+\BookBDMapNode[text width=57.3mm]{series-sum-factorial}{76.1}{128.7}{\(\displaystyle\sum_{n=0}^{\infty}\frac{cn^2+dn+e}{(an+b)!}x^n\)的和函数}
+\draw[bd net](25.8,25.9)--(25.8,114.0)(25.8,25.9)--(bd-series-convergence.west)(25.8,114)--(bd-series-sum.west);
+\foreach \t in {series-zero-limit,series-term}{\BookBDMapBranch{series-convergence}{2.1}{\t}}
+\foreach \t in {series-term-n,series-term-diff,series-term-delta,series-term-a,series-term-two-a,series-term-ab,
+  series-term-anp,series-term-ansn,series-term-alternating,series-term-log}{\BookBDMapBranch{series-term}{2.0}{\t}}
+\foreach \t in {series-sum-cubic,series-sum-rational,series-sum-factorial}{\BookBDMapBranch{series-sum}{2.0}{\t}}
+\end{tikzpicture}

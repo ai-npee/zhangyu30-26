@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.20mm,>=Stealth,font=\fontsize{8.0bp}{9bp}\selectfont]
+ \begin{scope}[shift={(0,0)}]
+ \draw[->](-15.3,0)--(19.2,0)node[below,inner sep=.25mm]{$x$};
+ \draw[->](0,-5.35)--(0,20.2)node[above left,inner sep=.23mm]{$y$};
+ \draw(-15.3,15.3)--(0,0)--(15.3,15.3);
+ \node[below left,inner sep=.16mm]at(0,0){$O$};
+ \node[above right,inner sep=.45mm]at(1.0,8.0){$y=|x|$};
+ \node[below,inner sep=.1mm]at(0,-5.85){\hyperref[func-l01-absolute]{\BookPlotPart{fig-l01-absolute}}};
+ \end{scope}
+ \begin{scope}[shift={(41.1,4.78)}]
+ \draw[->](-15.3,0)--(19.2,0)node[below,inner sep=.25mm]{$x$};
+ \draw[->](0,-10.1)--(0,15.4)node[above left,inner sep=.23mm]{$y$};
+ \draw(-14.9,-4.78)--(0,-4.78) (0,4.78)--(17.9,4.78);
+ \fill(0,0)circle(.62); \filldraw[draw=black,fill=white](0,4.78)circle(.55) (0,-4.78)circle(.55);
+ \node[left,inner sep=.95mm]at(0,4.78){$1$};
+ \node[right,inner sep=.95mm]at(0,-4.78){$-1$};
+ \node[below left,inner sep=.65mm]at(0,0){$O$};
+ \node[above left,inner sep=.6mm]at(-1,6.85){$y=\operatorname{sgn}x$};
+ \node[below,inner sep=.10mm]at(0,-10.63){\hyperref[func-l01-sign]{\BookPlotPart{fig-l01-sign}}};
+ \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,51 @@
+% Printed 97, physical 105. 3.7 pivots, analytic note and Example 3.8.
+\LinCanvasBegin{226}
+\LTLine{13.74}{8.55}{\(=[\BNBeta1,\BNBeta2,\BNBeta3,\BNBeta4,\BNBeta5]=\BS B\)．}
+\BFRichline{6.65}{16.51}{145.35}{故 \(r(\BS A)=3\)，又 \(\BS B\) 的极大线性无关组为
+ \(\BNBeta1,\BNBeta2,\BNBeta4\) 或 \(\BNBeta1,\BNBeta3,\BNBeta4\) 或 \(\BNBeta1,\BNBeta4,\BNBeta5\) 或
+ \(\BNBeta2,\BNBeta3,\BNBeta4\) 或 \(\BNBeta2,\BNBeta4,\BNBeta5\)}
+\BFRichline{0}{24.61}{152.01}{或 \(\BNBeta3,\BNBeta4,\BNBeta5\)，故 \(\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4,\BNAlpha5\) 对应的极大线性无关组为
+ \(\BNAlpha1,\BNAlpha2,\BNAlpha4\) 或 \(\BNAlpha1,\BNAlpha3,\BNAlpha4\) 或 \(\BNAlpha1,\BNAlpha4,\BNAlpha5\) 或}
+\BFRichline{0}{32.38}{152.01}{\(\BNAlpha2,\BNAlpha3,\BNAlpha4\) 或 \(\BNAlpha2,\BNAlpha4,\BNAlpha5\) 或 \(\BNAlpha3,\BNAlpha4,\BNAlpha5\)．对照选项可知，应选 (B)．}
+
+\BFNoteBG{0}{39.71}{152.03}{129.00}
+\BFNoteLimit{8.25}{46.13}{141.45}{\ZYThreeNoteBadge\enspace (1) 列向量组经初等行变换，化成新的列向量组，即}
+\LTMath{73.64}{51.78}{[\BNAlist s]\xrightarrow{\text{初等行变换}}[\BNBlist s]\text{，}}
+\LTPen{107.82}{43.99}{有时 \([\BNAlist s]\) 看起来比\\[.56mm]
+ 较复杂，我们通过初等行变换\\[.56mm]化为较简单的 \([\BNBlist s]\)}
+\BFNoteLimit{2.13}{63.47}{147.80}{因 \([\BNAlist s]\BS x=\BNZeroVec\) 和 \([\BNBlist s]\BS x=\BNZeroVec\) 是同解方程组，
+ 故 \(\BNAlist s\) 和 \(\BNBlist s\) 有相}
+\BFNoteLine{2.13}{70.44}{同的线性相关性．同样，任何对应的部分向量组}
+\LTMath{73.64}{77.90}{[\BTenIndex1,\BTenIndex2,\cdots,\BTenIndex r]\xrightarrow{\text{初等行变换}}
+ [\BTenBetaIndex1,\BTenBetaIndex2,\cdots,\BTenBetaIndex r]\text{，}}
+\BFNoteLimit{2.13}{86.71}{147.80}{因 \([\BTenIndex1,\BTenIndex2,\cdots,\BTenIndex r]\BS x=\BNZeroVec\) 和
+ \([\BTenBetaIndex1,\BTenBetaIndex2,\cdots,\BTenBetaIndex r]\BS x=\BNZeroVec\) 同解，故
+ \(\BTenIndex1,\BTenIndex2,\cdots,\BTenIndex r\) 和 \(\BTenBetaIndex1,\BTenBetaIndex2,\cdots,\BTenBetaIndex r\) 有相同的}
+\BFNoteLine{2.13}{94.11}{线性相关性．}
+\BFNoteLimit{8.25}{100.57}{141.45}{(2) 将向量组处理成行向量并作初等列变换，其效果和将向量组处理成列向量并作初等行变换是}
+\BFNoteLine{2.13}{106.71}{一样的．}
+\BFNoteLimit{8.25}{114.59}{141.45}{(3) 向量组（或矩阵）的秩是唯一的，其极大线性无关组可以是不唯一的．本题中除
+ \(\BNAlpha1,\BNAlpha2,\BNAlpha4\) 之外，}
+\BFNoteLimit{2.13}{122.30}{147.80}{\(\BNAlpha1,\BNAlpha3,\BNAlpha4\) 等均是向量组的极大线性无关组，其余向量由极大线性无关组表示时，表示法唯一．}
+\BFNoteLimit{8.25}{129.65}{141.45}{(4) 求向量组的极大线性无关组时，只能都作初等\LinUnderline{行变换}（或都作初等列变换），
+ \LinUnderline{不能既作初等}}
+\BFNoteLine{2.13}{135.81}{\LinUnderline{行变换又作初等列变换．}}
+\LTPen{78.06}{132.51}{推荐只作行变换}
+\BFNoteLimit{8.25}{150.56}{141.45}{\bookstar\,\bookstar\,\bookstar\ \BTenAquoteFive\ 事实上，本题
+ \(\displaystyle\BS A=\LinMat{1&0&1\\-1&3&-2\\2&1&2\\4&2&0}
+ \LinMat{1&0&3&0&2\\0&1&1&0&1\\0&0&0&1&0}\)．你是否看出来其中的道理了？若未}
+\BFNoteLine{2.13}{164.52}{看出，请看 \BTenExEightRef．}
+\LTPen{34.89}{162.54}{对矩阵作分解，不仅可使矩阵变简单，方便运算，而且能够体现矩阵的关键信息}
+
+\BFRichline{6.65}{183.07}{145.35}{\BTenQ{8}设 \(\displaystyle\BS A=
+ \BFTightMat{bt10-f8A}{4.44}{1\&-2\&-1\&2\\2\&-3\&-2\&3\\2\&-2\&-2\&2\\1\&-1\&-1\&1\\}{%
+ \foreach\c in{1,2,3,4}{\BTenPartUp{bt10-f8A}{\c}{\(\BNAlpha\c\)}}}
+ =\BS B\BS C\)，\(\displaystyle\BS B=
+ \BFTightMat{bt10-f8B}{4.44}{-1\&-2\\-2\&-3\\-2\&-2\\-1\&-1\\}{\BTenPartUp{bt10-f8B}{1}{\(\BNAlpha3\)}
+ \BTenPartUp{bt10-f8B}{2}{\(\BNAlpha2\)}}\)，则 \(\BS C\BS B=\BEOptBlank\)．}
+\LTPen{102.80}{186.42}{若用待定系数法求矩阵 \(\BS C\)，\\[.50mm]
+ 算起来很麻烦，我们只能去\\[.50mm]理解矩阵的含义}
+\LinBlueArrow(97.75,186.36)..controls(97.99,190.05)and(99.89,190.28)..(102.02,190.70);
+\BEChoiceRow{208.28}{(A) \(\displaystyle\LinMat{1&0\\-1&2}\)}{(B) \(\displaystyle\LinMat{1&0\\-1&-2}\)}
+\BEChoiceRow{221.25}{(C) \(\displaystyle\LinMat{-1&0\\-1&2}\)}{(D) \(\displaystyle\BTenCprod\)}
+\LinCanvasEnd

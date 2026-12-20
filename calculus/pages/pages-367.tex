@@ -1,0 +1,55 @@
+% 原印367：例13.16青注仍同一owner及另解；④二元函数的拉格朗日定理，青证续368。
+\BookAFPage{367}{18.60}{.18}
+\BookAFG{2.3}
+\BookAFD{F'_1\left(1+\dfrac1y\BookAFP z x\right)+F'_2\left(\dfrac{x\BookAFP z x-z}{x^2}\right)=0\text{，}}
+\BookAFG{5.55}
+\noindent 解得\BookAFM{\BookAFP z x=\dfrac{-F'_1+\dfrac z{x^2}F'_2}{\dfrac1yF'_1+\dfrac1xF'_2}}．
+同理可得\BookAFM{\BookAFP z y=\dfrac{\dfrac z{y^2}F'_1-F'_2}{\dfrac1yF'_1+\dfrac1xF'_2}}．余下步骤同上．\par
+\BookAFG{4.45}
+\BookZZFit{\phantomsection\label{note-l13-016-alt-invariance}%
+ \textbf{\BookNRef{minor-l13-invariance}{利用全微分形式不变性}}\quad 对方程\BookAFM{F\left(x+\dfrac zy,y+\dfrac zx\right)=0}两边求全微分，
+利用全微分的形式不变性，有}
+\BookAFG{5.4}
+\BookAFD{F'_1\mathrm d\left(x+\dfrac zy\right)+F'_2\mathrm d\left(y+\dfrac zx\right)
+ =F'_1\left(\mathrm dx+\dfrac{y\mathrm dz-z\mathrm dy}{y^2}\right)
+ +F'_2\left(\mathrm dy+\dfrac{x\mathrm dz-z\mathrm dx}{x^2}\right)=0\text{，}}
+\BookAFG{4.25}
+\BookAFLead{解得}{\mathrm dz=\dfrac{-F'_1+\dfrac z{x^2}F'_2}{\dfrac1yF'_1+\dfrac1xF'_2}\mathrm dx
+ +\dfrac{\dfrac z{y^2}F'_1-F'_2}{\dfrac1yF'_1+\dfrac1xF'_2}\mathrm dy\text{，}}
+\BookAFG{4.2}
+\BookAFLead{即有}{\BookAFP z x=\dfrac{-F'_1+\dfrac z{x^2}F'_2}{\dfrac1yF'_1+\dfrac1xF'_2}\text{，}\
+ \BookAFP z y=\dfrac{\dfrac z{y^2}F'_1-F'_2}{\dfrac1yF'_1+\dfrac1xF'_2}\text{．}}
+\BookAFG{2.25}
+\noindent 余下步骤同上．\par
+\BookAFG{1.55}
+\noindent\BookAFBlue{另解：令\(\displaystyle u=x+\frac zy\)，\(\displaystyle v=y+\frac zx\)，则$F(u,v)=0$．
+有$\mathrm dF=0$，即$F'_1\cdot\mathrm du+F'_2\mathrm dv=0$．}\par
+\BookAFG{1.45}
+\noindent\BookZZWidth{\linewidth}{\BookAFBlue{而
+ \(\displaystyle\mathrm du=\frac{\partial u}{\partial x}\cdot\mathrm dx+\frac{\partial u}{\partial y}\cdot\mathrm dy+
+ \frac{\partial u}{\partial z}\cdot\mathrm dz=\mathrm dx+\left(-\frac z{y^2}\right)\mathrm dy+\frac1y\mathrm dz\)，
+ \(\displaystyle\mathrm dv=\frac{\partial v}{\partial x}\cdot\mathrm dx+\frac{\partial v}{\partial y}\cdot\mathrm dy+
+ \frac{\partial v}{\partial z}\cdot\mathrm dz=\left(-\frac z{x^2}\right)\mathrm dx+\mathrm dy+\frac1x\mathrm dz\)
+ 代回即得上式}}\par
+\end{bookhcontinuednote}
+\end{booksolution}
+\end{bookexample}
+\BookAFG{5.3}
+\BookAFSub{二元函数的拉格朗日定理}{mean-value}
+\BookAFG{1.4}
+\indent\phantomsection\label{thm-l13-two-variable-mean-value}(1) 定理．\par
+\BookAFG{1.75}
+\indent 设$f(x,y)$定义在区域$D$上，且\BookAFM{\BookAFP{[f(x,y)]}{x}=0}，
+ \BookAFM{\BookAFP{[f(x,y)]}{y}=0}，$(x,y)\in D$，则$f(x,y)=C$（常数），$(x,y)\in D$．\par
+\BookAFG{3.0}
+\begin{bookhcontinuednote}{note-l13-mean-value-proof}
+\textbf{证}\quad 因区域$D$是连通集，故其内任意两点$X_1(x_1,y_1)$，$X_n(x_n,y_n)$，
+必有连续折线将$X_1$，$X_n$连接．不妨记为$X_2$，$X_3$，$\cdots$，$X_{n-1}$，
+则$\overline{X_1X_2}$，$\overline{X_2X_3}$，$\cdots$，$\overline{X_{n-1}X_n}$均在$D$内．
+故由二元函数的拉格朗日中值定理，也即（0阶）泰勒公式，有\par
+\BookAFG{3.7}
+\BookAFD{\begin{aligned}
+ f(X_2)-f(X_1)&=f(x_2,y_2)-f(x_1,y_1)\\[2.65mm]
+ &=f'_x[x_1+\theta(x_2-x_1),y_1+\theta(y_2-y_1)](x_2-x_1)
+   +f'_y[x_1+\theta(x_2-x_1),y_1+\theta(y_2-y_1)](y_2-y_1)=0\text{，}
+ \end{aligned}}

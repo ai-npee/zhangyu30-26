@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0mm]
+ \fill[bookteal!60!booknotefill](3,0)--plot[smooth,domain=3:16.4,samples=30]
+   (\x,{8.7*pow(\x/3,-.64)})--(16.4,0)--cycle;
+ \draw[ao arrow](-2.45,0)--(18.35,0)node[ao hand,anchor=north]{$x$};
+ \draw[ao arrow](0,-2.65)--(0,14.5)node[ao hand,anchor=west]{$y$};
+ \draw[ao blue]plot[smooth,domain=1.45:16.4,samples=38](\x,{8.7*pow(\x/3,-.64)});
+ \draw[ao blue,densely dashed](3,0)--(3,8.7);
+ \node[ao hand,anchor=north east]at(0,0){$O$};
+ \node[ao hand,anchor=north]at(3,0){$1$};
+ \node[ao hand]at(16.2,7.2){\(\dfrac1{x^p}\)};
+\end{tikzpicture}

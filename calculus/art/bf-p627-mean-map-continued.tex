@@ -1,0 +1,19 @@
+% 原印627导图第二眼，只第三和第四法的原细节，不重复第一叶标题。
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\path[use as bounding box](0,0)rectangle(142.5,54.0);
+\BookBESearchRail{12.1}{0.2}{53.4}
+\node[be heading](bf27-t)at(46.6,4.8){\BookBFMeanMapDetail{mean-trapezoid}{3. 梯形近似法}};
+\node[be heading](bf27-r)at(113.75,4.8){\BookBFMeanMapDetail{mean-rectangle}{4. 矩形近似法}};
+\BookBEDetailArrow{bf27-t}
+\BookBEDetailArrow{bf27-r}
+\node[be detail,align=left,text width=52.0mm,minimum height=38.2mm,anchor=north] (bf27-t-body)at(48.8,14.2)
+ {设 \(f(x)\) 在 \([a,b]\) 上具有二阶连\\续导数，则存在 \(\xi\in(a,b)\)，使
+ \\[.6mm]\BookBFMaxWidth{51.65mm}{\(\displaystyle\BookBFMeanInt=\BookBFTrapMain-\)}\\[.9mm]
+ \(\displaystyle\BookBFTrapErr\)};
+\node[be detail,align=left,text width=52.0mm,minimum height=38.2mm,anchor=north] (bf27-r-body)at(113.75,14.2)
+ {设 \(f(x)\) 在 \([a,b]\) 上具有二阶连\\续导数，则存在 \(\xi\in(a,b)\)，使
+ \\[.6mm]\BookBFMaxWidth{51.65mm}{\(\displaystyle\BookBFMeanInt=\BookBFMidMain+\)}\\[.9mm]
+ \(\displaystyle\BookBFMidErr\)};
+\draw[be wire](bf27-t.south)|-(46.6,11.15)-|(bf27-t-body.north)
+ (bf27-r.south)--(bf27-r-body.north);
+\end{tikzpicture}

@@ -1,0 +1,36 @@
+% 原印77承76首标的例1.14题干，解题后开始超实数小节。
+\BookBodyPacing{17.45}\vspace*{-.22mm}
+\noindent 则$\lim\limits_{x\to0}\dfrac{f(x)}{x^2}=$（\hspace{2em}）．\par
+\vspace{2.8mm}
+\BookCChoicesFour{$-\dfrac13$}{$\dfrac13$}{$\dfrac16$}{$-\dfrac16$}
+\vspace{2.2mm}
+\BookAnalysis{令$\lim\limits_{x\to0}\dfrac{f(x)}{x^2}=A$，建立方程．}
+\BookBodyFloatRight{7.35mm}{\input{pages/figures/figure-077-haloA.tex}}
+\begin{booksolution}
+应选\BookCChoiceRef{D}．\par
+\vspace{.9mm}记$\lim\limits_{x\to0}\dfrac{f(x)}{x^2}=A$，且当$x\to0$时，
+\vspace{2.2mm}
+\BookCDisplay{\frac{f(x)}{x^2}=\frac{x-\sin x}{x^3}+\lim_{x\to0}\frac{f(x)}{1-\cos x}\text{，}}
+\noindent\hspace{79mm}\BookSmallHand{$\parallel$\quad$\lim\limits_{x\to0}\dfrac{f(x)}{x^2}\cdot$%
+\BookBlueBox{$\dfrac{x^2}{1-\cos x}$}$\to2$}\par
+\noindent\hspace{92mm}\BookSmallHand{恒等变形}\par
+\vspace{2.1mm}
+\noindent 则$A=\lim\limits_{x\to0}\dfrac{x-\sin x}{x^3}+2A$，故$A=\dfrac16+2A$，得$A=-\dfrac16$．
+\end{booksolution}
+\end{bookexample}
+\vspace{1.1mm}\BookBodySubHeading{超实数及其在极限中的应用}{minhyperreal}
+\vspace{.8mm}
+下面讲一个极为重要的概念及其应用，帮助考生进一步深刻理解“极限”．\par
+实数系$\mathbf R$中有如下公理：\par
+若对任意大的自然数$n$，均有$|x|<\dfrac1n$，则$x=0$．这使得实数系$\mathbf R$中不存在非零无穷小量及其倒数——无穷大量．\par
+\BookBodyPartReset
+\BookBodyPart 定义．\par
+\BookCItemReset
+\BookCItem{非零无穷小量与无穷大量．}{hyperreal-l01-infinitesimal}
+若对任意大的自然数$n$，均有$|x^*|<\dfrac1n$且$x^*\ne0$，则$x^*$为非零无穷小量，其倒数$\dfrac1{x^*}$为无穷大量．\par
+\BookCItem{超实数．}{hyperreal-l01-number}
+设$x_0$为任一实数，则$x_0+x^*$为有限超实数，$x_0+\dfrac1{x^*}$为无穷超实数（无穷大量）．\par
+\BookCItem{超实数系$\mathbf R^*$．}{hyperreal-l01-system}
+实数系$\mathbf R$，非零无穷小量$x^*$，无穷大量$\dfrac1{x^*}$构成超实数系$\mathbf R^*$．$x_0+x^*$，$x_0+\dfrac1{x^*}$不在实数系$\mathbf R$中．\par
+\BookBodyPart 实数与超实数的关系（见\BookCPlotMention{fig-l01-hyperreal-halo}）．\par
+\BookCPlot{fig-l01-hyperreal-halo}{\input{pages/figures/figure-077-hyperreal.tex}}

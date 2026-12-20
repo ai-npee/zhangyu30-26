@@ -1,0 +1,79 @@
+% 原印172；原171开放例4.6，原172是同例的解，不能再放一个题牌。
+\BookNTop{172}{16.15}{-3.35}
+\begin{booksolution}
+$y$ 的表达式含有绝对值符号，可知其为分段函数，$x=0$ 为其分段点，则
+\BookHGap{1.95}
+\BookNMathCentre{y=|x\BookNE^{-x}|=\begin{cases}-x\BookNE^{-x},&x<0,\\[.55mm]x\BookNE^{-x},&x\ge0,\end{cases}}
+\BookHGap{2.4}
+\BookNPromptMath{所以}{y'=\left\{\begin{array}{@{}l@{\hspace{1.68mm}}l@{}}
+ \BookNMark{p172-done-a}{$\BookNE^{-x}(x-1),$}&x<0,\\[.75mm]
+ \BookNMark{p172-done-b}{$\BookNE^{-x}(1-x),$}&x>0.
+\end{array}\right.}
+\BookNOverlay{%
+ \draw[hline,rounded corners=.26mm] ([xshift=-.40mm,yshift=.36mm]p172-done-a.north west) rectangle ([xshift=.46mm,yshift=-.38mm]p172-done-b.south east);
+ \node[anchor=west,inner sep=0pt](p172-direct-top)at([xshift=10.7mm,yshift=3.8mm]p172-done-a.north east){\BookHCyan{非分段点处用导数公式求导．}};
+ \draw[harr](p172-done-a.north east)to[bend left=11](p172-direct-top.west);}
+\BookHGap{2.25}
+\BookNPromptMath{\hspace*{\parindent}而}{%
+ \BookNUnder{p172-neg}{$y'_-(0)$}=\lim_{x\to0^-}\dfrac{y(x)-y(0)}x=\lim_{x\to0^-}\dfrac{-x\BookNE^{-x}}x=-1\text{，}}
+\BookHGap{3.25}
+\BookNMathCentre{\BookNUnder{p172-pos}{$y'_+(0)$}=\lim_{x\to0^+}\dfrac{y(x)-y(0)}x=\lim_{x\to0^+}\dfrac{x\BookNE^{-x}}x=1\text{，}}
+\BookNOverlay{%
+ \node[anchor=east,inner sep=0pt](p172-fromdef)at([xshift=-3.0mm,yshift=3.4mm]p172-pos.west){\BookHCyan{分段点处用导数定义求导．}};
+ \draw[harr](p172-neg.south west)to[bend left=4](p172-fromdef.north east);
+ \draw[harr](p172-pos.west)to[bend right=4](p172-fromdef.east);}
+\BookHGap{.78}
+\noindent 可知\BookNUnder{p172-noderiv}{$y$ 在 $x=0$ 处不可导}．所以\par
+\BookNArrowNote{p172-noderiv}{0}{-9.0}{north}{south}{\BookHCyan{因为 $y'_-(0)\ne y'_+(0)$}}
+\BookHGap{.2}
+\BookNMathCentre{y''=\left\{\begin{array}{@{}l@{\hspace{1.68mm}}l@{}}
+ \BookNMark{p172-dtwo-a}{$\BookNE^{-x}(2-x),$}&x<0,\\[.75mm]
+ \BookNMark{p172-dtwo-b}{$\BookNE^{-x}(x-2),$}&x>0.
+\end{array}\right.}
+\BookNOverlay{%
+ \draw[hline,rounded corners=.26mm] ([xshift=-.4mm,yshift=.34mm]p172-dtwo-a.north west) rectangle ([xshift=.46mm,yshift=-.39mm]p172-dtwo-b.south east);
+ \node[anchor=west,inner sep=0pt](p172-direct-two)at([xshift=10.8mm,yshift=3.6mm]p172-dtwo-a.north east){\BookHCyan{非分段点处用导数公式求导．}};
+ \draw[harr](p172-dtwo-a.north east)to[bend left=11](p172-direct-two.west);}
+\end{booksolution}
+\end{bookexample}
+
+\BookNPace{16.4}\BookHGap{2.65}
+\BookLMinor{反函数的导数}{minor-l04-inverse}{inverse}
+\BookHGap{3.10}
+\noindent\BookIAlignedRow[\parindent]{设 \BookNMark{p172-func}{$y=f(x)$} 为单调、可导函数，且 $f'(x)\ne0$，则存在反函数 \BookNMark{p172-inverse}{$x=\varphi(y)$}，且
+ $\displaystyle\BookNFrac xy=\dfrac{1}{\BookNFrac yx}$，即 $\displaystyle\varphi'(y)=\dfrac{1}{f'(x)}$．}\par
+\BookNOverlay{%
+ \node[anchor=base,inner sep=0pt](p172-invpairs)at([xshift=40mm,yshift=-7.3mm]p172-func.base){\BookHCyan{$f$ 与 $\varphi$ 互逆}};
+ \draw[harr](p172-func.south)to[bend right=8](p172-invpairs.west);
+ \draw[harr](p172-inverse.south)to[bend left=8](p172-invpairs.east);}
+\BookHGap{3.85}
+\begin{booknote}[top=2.15mm,bottom=2.40mm]
+\BookNNotePartStart\BookNNotePart 设 $y=\arcsin x$，$-1<x<1$．
+\BookHGap{3.0}
+由 $y=\arcsin x$，得反函数 \BookNUnder{p172-arcsin}{$x=\sin y$}，$\displaystyle y\in\left(-\frac\pi2,\frac\pi2\right)$．根据反函数求导公式，得
+\BookNArrowNote{p172-arcsin}{11.1}{8.1}{south west}{north}{\BookHCyan{$x=f^{-1}(y)=\varphi(y)$}}
+\BookHGap{2.7}
+\BookNMathCentre{(\arcsin x)'=\dfrac1{(\sin y)'}=\dfrac1{\cos y}=\dfrac1{\sqrt{1-\sin^2y}}=\dfrac1{\sqrt{1-x^2}}(-1<x<1).}
+\BookHGap{2.80}
+\indent\BookNNotePart \BookNMark{p172-second}{反函数的二阶导数}．\par
+\BookNAttachedText{p172-second}{p172-important}{east}{8.8}{0}{west}{\BookHCyan{重要}}
+\BookNArrow{p172-second.east}{p172-important.west}{-13}
+在 $y=f(x)$ 单调，且二阶可导的情况下，若 $f'(x)\ne0$，则存在反函数 $x=\varphi(y)$，记 $f'(x)=y'_x$，$\varphi'(y)=x'_y$，则有
+\BookHGap{3.80}
+\BookNMathCentre{y'_x=\BookNFrac yx=\dfrac1{\BookNFrac xy}=\dfrac1{x'_y}\text{，}}
+\BookHGap{1.50}
+\BookNMathCentre{y''_{xx}=\BookNSecond yx=
+ \dfrac{\BookND\left(\BookNFrac yx\right)}{\BookND x}=
+ \dfrac{\BookND\left(\BookNRect{p172-about-y}{$\displaystyle\dfrac1{x'_y}$}\right)}{\BookND x}=
+ \dfrac{\BookND\left(\dfrac1{x'_y}\right)}{\BookND y}\cdot
+ \BookNRect{p172-diff-factor}{$\displaystyle\dfrac1{x'_y}$}
+ =-\dfrac1{(x'_y)^2}\cdot(x'_y)'_y\cdot\dfrac1{x'_y}
+ =-\dfrac{x''_{yy}}{(x'_y)^2}\cdot\dfrac1{x'_y}
+ =-\dfrac{x''_{yy}}{(x'_y)^3}\text{．}}
+\BookNArrowNote{p172-about-y}{0}{10.2}{south}{north}{\BookHCyan{关于 $y$ 的函数}}
+\BookNArrowNote{p172-diff-factor}{20.8}{9.0}{west}{north east}{\BookHCyan{$\displaystyle\BookNFrac yx$}}
+\BookHGap{5.00}
+反过来，则有
+\BookHGap{4.30}
+\BookNMathCentre{x'_y=\dfrac1{y'_x},\;x''_{yy}=-\dfrac{y''_{xx}}{(y'_x)^3}\text{．}}
+\end{booknote}

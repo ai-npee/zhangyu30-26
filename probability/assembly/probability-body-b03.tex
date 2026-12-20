@@ -1,0 +1,80 @@
+% Streaming owners and repeatable printed mathematics features for the third batch.
+\providecommand\theHbooksection{\arabic{booksection}}
+\let\probFirstHBookSection\theHbooksection
+\renewcommand\theHbooksection{\ifnum\value{booklecture}=1\probFirstHBookSection
+ \else\arabic{booklecture}.\arabic{booksection}\fi}
+\newcount\probopeningfolio
+\probopeningfolio=1
+\renewcommand\bookprintchrome{%
+ \ifnum\value{page}=\probopeningfolio
+   \ZYThirtyRenderPageChrome{1}{\arabic{booklecture}}{\booklecturetitle}{\thepage}%
+   \ifnum\value{page}=1
+     \ZYLectureHeading{\arabic{booklecture}}{\booklecturetitle}%
+   \else
+     \begingroup\let\ZYThirtyLectureX\probchapterx\let\ZYThirtyLectureY\probchaptery
+       \ZYLectureHeading{\arabic{booklecture}}{\booklecturetitle}\endgroup
+   \fi
+ \else
+   \ZYThirtyRenderPageChrome{0}{\arabic{booklecture}}{\booklecturetitle}{\thepage}%
+ \fi}
+\newcommand\probnewlecture[4]{%
+ \global\probopeningfolio=\value{page}\relax
+ \gdef\probchapterx{#3}\gdef\probchaptery{#4}%
+ \setcounter{booksection}{0}\setcounter{bookconcept}{0}\setcounter{bookdemo}{0}\setcounter{mapcue}{0}%
+ \par\noindent\refstepcounter{booklecture}\renewcommand\booklecturetitle{#2}%
+ \pdfbookmark[0]{第\arabic{booklecture}讲\space#2}{prob-lecture-#1}\label{#1}\par}
+\RenewDocumentEnvironment{probplainexample}{o}{%
+ \refstepcounter{bookexample}\par\indent
+ \IfNoValueTF{#1}{\probplainbadge}{\hyperref[#1]{\probplainbadge}}\enspace\ignorespaces}{\par}
+\newcounter{probexercise}[booklecture]
+\newcounter{probanswer}[booklecture]
+\renewcommand\theprobexercise{\arabic{booklecture}.\arabic{probexercise}}
+\renewcommand\theprobanswer{\arabic{booklecture}.\arabic{probanswer}}
+\newenvironment{probexercise}{%
+ \par\indent\refstepcounter{probexercise}\label{probex:\theprobexercise}%
+ \noindent\makebox[7.2mm][l]{\hyperref[probans:\theprobexercise]{\bfseries\theprobexercise}}%
+ \ignorespaces}{\par}
+\NewDocumentEnvironment{probanswer}{o}{%
+ \par\indent\refstepcounter{probanswer}\label{probans:\theprobanswer}%
+ \makebox[7.2mm][l]{\hyperref[probex:\theprobanswer]{\bfseries\theprobanswer}}%
+ \IfNoValueF{#1}{#1\enspace}\bookterm{解}\enspace\ignorespaces}{\par}
+\newcommand{\probPairedCue}[2]{%
+ \stepcounter{probcue}\probmarklabel{#1}{probcue}%
+ \hyperref[#2]{\bookcircled{\arabic{probcue}}}\nobreak\hspace{.14em}}
+\newcommand{\probPairedStep}[2]{%
+ \stepcounter{probstep}\probmarklabel{#1}{probstep}%
+ \hyperref[#2]{(\arabic{probstep})}\nobreak\hspace{.18em}}
+\newcommand{\probpracticeicon}{\tikz[baseline=-.02em,x=1mm,y=1mm,line cap=round,line join=round]{
+ \fill[wash!45] (.2,1.0)--(1.9,-3.9)to[out=-17,in=202](8.6,-2.5)--(7.2,2.0)
+ to[out=205,in=-13](.2,1.0);
+ \draw[ruleblue,line width=.82pt](.2,1.0)to[out=-62,in=119](1.9,-3.9)to[out=-16,in=204](8.6,-2.5)
+ to[out=125,in=-61](7.2,2.0)to[out=197,in=-17](.2,1.0);
+ \draw[badgeblue,line width=1.08pt](4.66,-1.84)to[out=51,in=228](9.92,5.38);
+ \draw[badgeblue,line width=.79pt](4.66,-1.84)--(4.56,-2.4)--(5.14,-2.04);}}
+\newcommand{\probRuleBand}[3]{%
+ \par\noindent\begin{tikzpicture}[x=1mm,y=1mm,line width=.47pt]
+ \pgfmathsetmacro{\probBandLast}{\linewidth/1mm}
+ \useasboundingbox(0,-1.36)rectangle(\probBandLast,10.3);
+ \draw[ruleblue](-1.3,.5)--(-2.4,.5)--(-2.4,1.6)--(-.75,1.6)--(-.75,0)--(\probBandLast,0)
+ --(\probBandLast,1.7)--({\probBandLast+1.6},1.7)--({\probBandLast+1.6},.95);
+ \draw[ruleblue,line width=.31pt]({.515*\probBandLast},-1.36)--({\probBandLast-3.6},-1.36);
+ \node[anchor=west,inner sep=0pt] at(.0,3.25){#1};
+ \node[anchor=west,inner sep=0pt,text=pressblue,font=\bookbrush\fontsize{15.1bp}{16.5bp}\selectfont] at(#2,4.40){#3};
+ \end{tikzpicture}\par}
+\newcommand{\probPracticeTab}[3]{%
+ \par\noindent\makebox[\linewidth][c]{%
+  \phantomsection\label{#1}\pdfbookmark[#2]{#3}{prob-tab-#1}%
+  \tikz[baseline=(tx.base),x=1mm,y=1mm]{
+   \fill[wash](0,0)rectangle(25.8,6.95);
+   \draw[ruleblue,line width=.52pt](.24,.24)rectangle(25.56,6.71);
+   \draw[pressblue,line width=.44pt](1.80,1.01)--(23.99,1.01)to[out=87,in=180](24.78,1.73)
+   --(24.78,5.14)to[out=180,in=-88](23.99,5.92)--(1.80,5.92)
+   to[out=-85,in=0](1.01,5.14)--(1.01,1.73)to[out=0,in=90](1.80,1.01);
+   \node[inner sep=0pt,text=pressblue,font=\bookbrush\fontsize{11.9bp}{13.1bp}\selectfont]
+   (tx) at(12.9,3.47){\ziju{.35}#3};}}\par}
+% Right-side figure art is linked and kept outside the matching text's paragraph box.
+\newcommand{\probFloatArt}[5]{\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=north west,inner sep=0pt]at([xshift=#1,yshift=-#2]current page.north west)
+ {\begin{minipage}[t]{#3}\centering\input{#4}\par\smallskip#5\end{minipage}};}}}
+\newcommand{\probEqPrefix}[2]{\par\noindent\makebox[0pt][l]{#1}\makebox[\linewidth][c]{$\displaystyle #2$}\par}
+\endinput

@@ -1,0 +1,75 @@
+% 同例17.1解收；二、空间平面与直线。五种平面式及手绘矢量。
+\BookATPage{510}{17.65}{.60}
+\indent 因为 \(\displaystyle\BookATV n=\left.\left(\frac{\partial f}{\partial x},\frac{\partial f}{\partial y},-1\right)\right|_{(0,0)}\)，
+ 所以 \(\displaystyle\BookATV n\cdot(x,y,f(x,y))=
+ \left.\frac{\partial f}{\partial x}\right|_{(0,0)}x+\left.\frac{\partial f}{\partial y}\right|_{(0,0)}y-f(x,y)\)，从而\par
+\BookATGap{2.75}
+\BookATD{\lim_{(x,y)\to(0,0)}\frac{\BookATV n\cdot(x,y,f(x,y))}{\sqrt{x^2+y^2}}=0\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookATPace{15.4}\setlength{\parskip}{.33mm}
+\BookATGap{9.6}
+\BookATMajor{空间平面与直线}{plane-line}
+\BookATGap{7.15}
+\BookATMinor{平面方程}{plane-equation}
+\BookNOverlay{\node[at text,anchor=west]at([xshift=4.0mm,yshift=1.05mm]at-minor-plane-equation.east){（三元一次方程）};}
+\begingroup
+\sbox{\BookATArtBoxTmp}{\begin{minipage}{.48\linewidth}\raggedright
+ \BookATArt{p510-point-normal}\par
+ \BookAPBlue{定平面的两个要素：法向量 \(\BookATV n\)、过一点 \(P_0\)．\\
+ \(\overrightarrow{P_0P}=(x-x_0,y-y_0,z-z_0)\)，由 \(\overrightarrow{P_0P}\perp\BookATV n\Rightarrow(\overrightarrow{P_0P},\BookATV n)=0\)，\\
+ 即 \(A(x-x_0)+B(y-y_0)+C(z-z_0)=0\)．\\
+ 将点法式展开，记 \(D_1=Ax_0+By_0+Cz_0\)，则得到一般式的形式}\par
+\end{minipage}}
+\BookNOverlay{\node[inner sep=0pt,anchor=north west](at510-point-figure)
+ at([xshift=51mm,yshift=5mm]at-minor-plane-equation.east){\usebox{\BookATArtBoxTmp}};}\endgroup
+\BookATGap{1.45}
+\indent 以下假设平面的法向量 \(\BookATV n=(A,B,C)\)．\par
+\BookATGap{1.90}
+\BookATPart{plane-general}{\BookCirc{1}一般式：\(Ax+By+Cz+D=0\)．}\par
+\BookATGap{2.0}
+\BookATPart{plane-point-normal}{\BookCirc{2}点法式：\BookNMark{at510-point-form}{\(\displaystyle A(x-x_0)+B(y-y_0)+C(z-z_0)=0\)}}．\par
+\BookNOverlay{\draw[at arrow]([xshift=-2.5mm]at510-point-form.north east)to[out=66,in=180]
+ ([xshift=4.3mm,yshift=-11mm]at510-point-figure.north west);}
+\BookATGap{2.3}
+\noindent\begin{minipage}[t]{.883\linewidth}\vspace{0pt}
+\BookATPart{plane-three-points}{\BookCirc{3}三点式：\(\displaystyle\begin{vmatrix}
+ x-x_1&y-y_1&z-z_1\\x-x_2&y-y_2&z-z_2\\x-x_3&y-y_3&z-z_3
+ \end{vmatrix}=0\)（平面过\BookNMark{at510-three}{不共线}的三点 \(P_i(x_i,y_i,z_i),i=1,2,3\)）．}\par
+\noindent\hspace*{51mm}\BookAPBlue{（不常用）}\par
+\end{minipage}\par
+\begingroup\sbox{\BookATArtBoxTmp}{\BookATArt{p510-three}}
+\BookNOverlay{\node[inner sep=0pt,anchor=north west](at510-three-fig)
+ at([xshift=64mm,yshift=13.0mm]at510-three.center){\usebox{\BookATArtBoxTmp}};
+ \draw[at arrow]([xshift=36mm,yshift=1.8mm]at510-three.north)to[out=30,in=170]
+ ([xshift=1.0mm,yshift=-9mm]at510-three-fig.north west);}\endgroup
+\BookATGap{1.40}
+\BookATPart{plane-intercepts}{\BookCirc{4}截距式：\(\displaystyle\frac xa+\frac yb+\frac zc=1\)
+ （平面过 \((a,0,0),(0,b,0),(0,0,c)\) 三点）．}\par
+\BookATGap{.20}
+\BookNCentre{\BookATArt{p510-intercepts}}\par
+\BookATGap{.65}
+\BookATPart{plane-pencil}{\BookCirc{5}平面束方程：设 \(\pi_i:A_i x+B_i y+C_i z+D_i=0,i=1,2\)．
+ \(A_1,B_1,C_1\) 与 \(A_2,B_2,C_2\) 不成比例，则}\par
+\BookATGap{.9}
+\noindent 过 \(L:\BookNMark{at510-surfcase}{\(\displaystyle\begin{cases}
+ A_1x+B_1y+C_1z+D_1=0,\\
+ A_2x+B_2y+C_2z+D_2=0
+\end{cases}\)}\) 的平面束方程为\par
+\BookNOverlay{\node[at text,anchor=north west]at([xshift=-28.4mm,yshift=-1.05mm]at510-surfcase.south){（交面式方程）};}
+\BookATGap{.55}
+\BookATD{A_1x+B_1y+C_1z+D_1+\lambda(A_2x+B_2y+C_2z+D_2)=0\text{（不含 }\pi_2\text{），}}
+\noindent 或\par
+\BookATD{\BookNMark{at510-pencil}{\(A_2x+B_2y+C_2z+D_2+\lambda(A_1x+B_1y+C_1z+D_1)=0\)}\text{（不含 }\pi_1\text{）．}}
+\BookATGap{.8}
+\noindent\hspace*{13.2mm}\begin{minipage}[t]{.39\linewidth}\vspace{0pt}\BookATMarkArt{at510-pencil-fig}{p510-pencil}\end{minipage}\hfill
+\begin{minipage}[t]{.50\linewidth}\vspace{11.1mm}
+\raggedright\BookAPBlue{\(\pi_1,\pi_2\) 的法向量分别为 \(\BookATV n_1=(A_1,B_1,C_1),\ \BookATV n_2=(A_2,B_2,C_2)\)．\\
+ \(\lambda\BookATV n_1+\mu\BookATV n_2\) 生成整个平面．\par}
+\end{minipage}\par
+\BookNOverlay{\draw[at arrow](at510-pencil.south)to[out=-75,in=75]([xshift=-11mm,yshift=-1mm]at510-pencil-fig.north east);}
+\BookATGap{.35}
+\BookATPace{12.4}\setlength{\parskip}{.18mm}
+\noindent\hspace*{12.0mm}\BookAPBlue{\(\lambda(A_1x+B_1y+C_1z+D_1)+\mu(A_2x+B_2y+C_2z+D_2)=0\)
+ 表示过这条线的所有平面．}\par
+\noindent\hspace*{12.0mm}\BookAPBlue{令 \(\lambda=1\)，则不包含 \(\pi_2\)．令 \(\mu=1\)，则不包含 \(\pi_1\)．}\par

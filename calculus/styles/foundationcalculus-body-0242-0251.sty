@@ -1,0 +1,44 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0242-0251}[2026/12/19 Editable original folios 242--251]
+\RequirePackage{foundationcalculus-body-0212-0221}
+\usetikzlibrary{decorations.pathreplacing}
+\makeatletter
+\newcommand\BookVExplanation{\par\phantomsection\label{explain-l08}\bookmark[level=1,dest=\@currentHref]{基础内容精讲}\ZYThirtyColumnBand{explanation}{calculusexplanation}}
+\newcommand\BookVMapNode[3]{\phantomsection\label{map-l08-#1}\BookNRef{#2}{#3}}
+\newcommand\BookVIntegralTheorem{\phantomsection\label{thm-l08-integral-mean}\label{thm-l06-010}%
+ \bookmark[level=3,dest=\@currentHref]{积分中值定理}%
+ \BookNRef{l06-map-thm-010}{\textbf{积分中值定理}}}
+\newcommand\BookVTransformStar{\BookTransformEquals{\texorpdfstring{\ensuremath{(*)}}{(*)}}}
+\makeatother
+\newcommand\BookVExamTable[4]{\par\noindent{%
+ \arrayrulecolor{bookline!82!white}\setlength{\dashlinedash}{.36mm}\setlength{\dashlinegap}{.30mm}%
+ \setlength\tabcolsep{1.15mm}\renewcommand\arraystretch{1.10}%
+ \bookexamfont\fontsize{9.20bp}{15.85bp}\selectfont
+ \renewcommand{\tabularxcolumn}[1]{m{##1}}%
+ \begin{tabularx}{\dimexpr\linewidth-2.2pt\relax}{|>{\centering\arraybackslash\columncolor{booknotefill}\color{bookteal}\bookhei}m{12.95mm}:>{\raggedright\arraybackslash}X|}
+ \hline 考题&#1\\\hdashline 题型&#2\\\hdashline 目标&\BookGoalsBegin #3\\\hdashline 重难点&#4\\\hline
+ \end{tabularx}}\par}
+\newcommand\BookVFigure[1]{\input{assets/integration-242-251/#1.tex}}
+\newcommand\BookVAsset[1]{\input{assets/integration-242-251/diagrams.tex}\csname BookVPlot#1\endcsname}
+\newcommand\BookVInline[1]{\BookVAsset{#1}}
+\newcommand\BookVPage[4]{\BookQTop{#1}{#2}{#3}\renewcommand\BookHNoteLead{#4}%
+ \ifBookHNoteOpen\BookHInsideNote\fi}
+\newcommand\BookVNoteSpace[2]{\fontsize{9.7bp}{#1bp}\selectfont\setlength\parskip{#2mm}}
+\newcommand\BookVTightLine[1]{\par\noindent\BookIAlignedRow[\parindent]{#1}\par}
+\newcommand\BookVZeroLine[1]{\par\noindent\BookIAlignedRow{#1}\par}
+\newcommand\BookVDefText{\fontsize{9.40bp}{16.55bp}\selectfont\xeCJKsetup{CJKecglue=\hskip .03em plus .01em minus .01em}}
+\newcommand\BookVRow[2]{\par\noindent\makebox[0pt][l]{#1}\makebox[\linewidth][c]{\BookHM{#2}}\par}
+\newcommand\BookVIndef[1]{\int #1\,\BookND x}
+\newcommand\BookVInt[4]{\int_{#1}^{#2}\!#3\,\BookND #4}
+\newcommand\BookVSineCase{\begin{cases}\sin\dfrac1x,&x\ne0,\\[.8mm]0,&x=0,\end{cases}}
+\newcommand\BookVInkBlock[2]{\par\noindent\hspace*{#1mm}\BookHCyan{#2}\par}
+\newcommand\BookVBoxedMath[2]{\hbox{\BookNRect{#1}{\BookHM{#2}}}}
+\newcommand\BookVMathMark[2]{\hbox{\BookNMark{#1}{\BookHM{#2}}}}
+\newcommand\BookVGraphPlaced[5]{\BookNAttachedText{#1}{#2}{#3}{#4}{#5}{west}{\BookVAsset{#2}}}
+\tikzset{vink/.style={draw=black!90,line width=.22mm,line cap=round,line join=round},
+ vaxis/.style={vink,-{Stealth[length=1.47mm,width=1.06mm]}},
+ vguide/.style={vink,densely dashed,line width=.155mm},
+ vdot/.style={vink,densely dotted,line width=.19mm},
+ vlabel/.style={font=\fontsize{7.7bp}{9.0bp}\selectfont,inner sep=.17mm},
+ vbluefill/.style={fill=bookteal!46!booknotefill,draw=none}}
+\endinput

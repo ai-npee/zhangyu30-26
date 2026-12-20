@@ -1,0 +1,62 @@
+% 原印132，物理141；131的狄利克雷青注仍在同一所有者。
+\BookIEnterIngress
+\indent 以上例子说明\BookHM{f(x)}在一点处连续，并不意味着\BookHM{f(x)}在这点的附近连续．
+\BookIExitIngress
+\BookIPace
+\BookILeaf{132}
+\BookHGap{3.05}
+\begin{bookexample}{ex-l02-008}
+求 $\displaystyle\BookILim\sqrt[n]{\left(\cos\dfrac1{\sqrt n}\right)^{n^2}}$．
+\BookHGap{2.7}
+\BookAnalysis{“$1^\infty$”型极限，使用等价代换 $u^v\sim\mathrm e^{v(u-1)}$．}
+\begin{booksolution}
+$\displaystyle\BookILim\sqrt[n]{\left(\cos\dfrac1{\sqrt n}\right)^{n^2}}
+ =\BookILim\left(\cos\dfrac1{\sqrt n}\right)^n
+ =\mathrm e^{\lim_{n\to\infty}n\ln\left(\cos\frac1{\sqrt n}\right)}$．
+\BookHGap{5.8}
+\BookFLeadMath{\hspace*{2em}因}{\lim_{x\to+\infty}x\ln\left(\cos\dfrac1{\sqrt x}\right)
+=\lim_{x\to+\infty}x\ln\left(1+\cos\dfrac1{\sqrt x}-1\right)}
+\BookHGap{5.3}
+\BookHDisplay{\qquad\qquad=\lim_{x\to+\infty}x\left(\cos\dfrac1{\sqrt x}-1\right)}
+\BookHGap{5.3}
+\BookHDisplay{\qquad\qquad\quad=\lim_{x\to+\infty}x\cdot\left[-\dfrac12\left(\dfrac1{\sqrt x}\right)^2\right]
+=-\dfrac12\text{，}}
+\BookHGap{5.3}
+故由归结原则知，$\displaystyle\BookILim n\ln\left(\cos\dfrac1{\sqrt n}\right)=-\dfrac12$，即原式 $=\mathrm e^{-\frac12}$．
+\end{booksolution}
+\begin{booknote}[top=3.7mm,bottom=5.0mm]
+当 $n\to\infty$ 时，若 $\left(1+\dfrac1n\right)^n-\mathrm e$ 与 $\dfrac a n$ 是等价无穷小，则 $a=-\dfrac{\mathrm e}2$．
+\BookHGap{4.0}
+\indent \BookINoteCue{解}由\BookIRefEx{ex-l01-024}{1.24}知，
+\BookHBoxed{$\displaystyle(1+x)^{\frac1x}-\mathrm e\sim-\dfrac{\mathrm e}2x(x\to0^+)$}．
+\BookIMark{p132exfrom}\par
+\BookHGap{3.7}
+\indent \BookIBox{p132xsub}{$\displaystyle0^+\leftarrow x=\dfrac1n$}．
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=west,inner sep=0pt] (p132exto) at([xshift=6.9mm,yshift=.65mm]p132exfrom){\BookIBlue{$\displaystyle
+ (1+\dfrac1n)^n-\mathrm e\sim-\tikz[baseline=(p132ecoef.base)]{\node[inner sep=0pt,outer sep=0pt](p132ecoef){$\displaystyle\dfrac{\mathrm e}{2}$};\begin{scope}[overlay]\draw[bookline,densely dotted,line width=.15mm](p132ecoef.center)ellipse[x radius=2.05mm,y radius=3.05mm];\end{scope}}\cdot\dfrac1n\ (n\to\infty)$}};
+ \draw[harr]([xshift=-.6mm]p132exfrom)--([xshift=-.48mm]p132exto.west);
+ \node[anchor=west,inner sep=0pt](p132subtext)at([xshift=10.5mm]p132xsub.east){\BookIBlue{这里 $x$ 相当于 $\dfrac1n$．当 $n\to\infty$ 时，$x\to0^+$}};
+ \draw[harr](p132xsub.east)--(p132subtext.west);
+\end{tikzpicture}\par
+\end{booknote}
+\end{bookexample}
+\BookHGap{2.5}
+\BookHMinor{夹逼准则}{seq-l02-squeeze}{squeeze}
+\BookHGap{2.3}
+如果数列 $\{x_n\}$，$\{y_n\}$ 及 $\{z_n\}$ 满足下列条件：
+\BookICircStart
+\par\indent\BookICirc 从某项起，即存在 $n_0\in\mathbf N_+$，当 $n>n_0$ 时，\BookILine{p132relation}{$y_n\le x_n\le z_n$} $(n=1,2,3,\ldots)$；
+\par\vspace{1.85mm}\indent\BookICirc $\displaystyle\BookILim y_n=a$，$\displaystyle\BookILim z_n=a$．
+\par\vspace{1.95mm}\indent 则数列 $\{x_n\}$ 的极限存在，且 $\displaystyle\BookILim x_n=a$．
+\tikz[remember picture,overlay]{%
+ \node[anchor=west,inner sep=0pt](p132orderNote)at([xshift=-1.55mm,yshift=7.50mm]p132relation.north east){\BookIBlue{不需要验证等号}};
+ \draw[harr](p132relation.north west)to[bend left=24](p132orderNote.west);
+ \draw[harr]([xshift=6mm]p132relation.north west)to[bend left=15]([yshift=-1.0mm]p132orderNote.west);
+ \node[anchor=west,inner sep=0pt](p132scheme)at([xshift=-3.25mm,yshift=-14.35mm]p132orderNote.east){\input{assets/sequences-132-141/p132-squeeze}};
+ \draw[harr](p132orderNote.east)to[bend left=14]([xshift=-4.5mm]p132scheme.north);}\par
+\vspace{2.1mm}
+\begin{bookhcontinuednote}{seq-l02-note-squeeze-method}
+放缩的常用方法如下．\,\BookIBlue{$\left\{\begin{array}{@{}l@{}}
+\text{已知方法；}\\\text{未知方法（题设给出）}\end{array}\right.$}
+\BookIPartStart\par\indent\BookIPart 利用简单的放大与缩小．

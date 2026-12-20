@@ -1,0 +1,18 @@
+% Original blue central axis is hidden only between y=1 and 3. Scoped in p539.
+\BookAWDeclareShape{AK}{% generating line z=√(y−1), about y-axis (truncated)
+ \begin{scope}[aw xyz]
+  \draw[aw ar](0,0,0)--(1.71,0,0)node[aw btext,below=.22mm]{\(x\)};
+  \draw[aw blue](0,0,0)--(0,.52,0);
+  \draw[aw ar](0,1.57,0)--(0,2.20,0)node[aw btext,below=.24mm]{\(y\)};
+  \draw[aw ar](0,0,0)--(0,0,2.40)node[aw btext,left=.24mm]{\(z\)};
+  \node[aw btext,anchor=north east]at(0,0,0){\(O\)};
+  \BookAWYring{aw blue}{0:360}{.94}{1.57}{0}{1.19}
+  \foreach \ang in {92,272}{
+   \draw[aw blue]plot[samples=40,domain=0:1,variable=\qq]
+   ({.94*cos(\ang)*\qq},{.52+1.05*\qq*\qq},{1.19*sin(\ang)*\qq});
+  }
+  \draw[aw back](0,0,1.19)--(0,1.57,1.19) (0,.52,0)--(0,1.57,0);
+  \node[aw btext,below=.56mm,xshift=-.37mm]at(0,.52,0){\(1\)};
+  \node[aw btext,below]at(0,1.57,0){\(3\)};
+  \node[aw btext,anchor=east]at(0,0,1.19){\(\sqrt2\)};
+ \end{scope}}

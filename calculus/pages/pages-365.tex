@@ -1,0 +1,73 @@
+% 原印365：同一例13.13的结论与单变量青注；13.14，及例13.15的解开端。
+\BookAFPage{365}{18.4}{.18}
+\BookZZFit{因此，在点$(0,1,1)$的某一个邻域$U_1$内，存在一个连续且具有连续偏导数的隐函数$x=x(y,z)$；在}
+\BookZZFit[0pt]{点$(0,1,1)$的某一个邻域$U_2$内，也存在一个连续且具有连续偏导数的隐函数$y=y(x,z)$．于是，在邻域}
+\BookZZFit[0pt]{$U=U_1\cap U_2$内，就存在两个连续且具有连续偏导数的隐函数$x=x(y,z)$和$y=y(x,z)$，故应选\BookACChoiceRef{ex-l13-013}{D}．}
+\BookAFG{3.0}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.9mm,bottom=2.40mm]
+\phantomsection\label{note-l13-implicit-one-variable}\BookAFInkMark{af365-one-variable}{一元情况．}\par
+\BookAFG{1.2}
+\noindent\begin{minipage}[c]{.696\linewidth}\setlength\parindent{2em}
+ \indent 若要$F(x,y)=0$能确定$y=y(x)$，需要求$F'_y\ne0$，否则，若$F'_y=0$，\par
+ \BookAFG{1.35}
+ \BookZZFit[0pt]{则可能出现：\BookAFM{\BookAFR y x=-\dfrac{F'_x}{F'_y}\to\infty}，即一个$x$对应两个$y$，不符合函数的定义．}
+\end{minipage}\par
+\BookAFG{3.95}
+\BookNOverlay{%
+ \coordinate(af365-plot-right)at([xshift=-20.5mm]current page.east);
+ \coordinate(af365-plot-top)at([yshift=1.70mm]af365-one-variable.north);
+ \node[inner sep=0pt,anchor=north east]at(af365-plot-right |- af365-plot-top){\BookAFArt{p365-fold}};}
+\end{booknote}
+\end{booksolution}
+\end{bookexample}
+\BookAFG{7.95}
+\begin{bookexample}{ex-l13-014}
+\BookZZWidth{\dimexpr\linewidth-2em-22.0mm\relax}{设\BookAFInkMark{af365-full-thm}{$F(x,y)$}在点$(x_0,y_0)$的某邻域内有连续的偏导数，且$F(x_0,y_0)=0$，则}\par
+\BookZZFit[0pt]{$F'_y(x_0,y_0)\ne0$是$F(x,y)=0$在点$(x_0,y_0)$的某邻域内能确定一个连续函数$y=y(x)$，且满足$y_0=y(x_0)$，}
+\noindent 并有连续导数的 \ensuremath{\BookJHalfOpen}．\par
+\BookAFArrow{af365-full-thm.north}{-15.7}{4.7}{south}{150}{-68}{该例题为隐函数存在定理的完整叙述}
+\BookAFG{1.55}
+{\setlength\parskip{0pt}\fontsize{10.2bp}{14bp}\selectfont
+ \renewcommand\arraystretch{.91}\BookACTwoCol{ex-l13-014}{必要非充分条件}{充分非必要条件}{充要条件}{既不充分又不必要条件}}
+\BookAFG{.9}
+\BookAnalysis{充分性显然，必要性可举出反例．}
+\begin{booksolution}
+应选\BookACChoiceRef{ex-l13-014}{B}．\par
+\BookAFG{.95}
+\BookZZFit{由\BookNRef{thm-l13-implicit-one}{隐函数存在定理 1}知，在题设条件下，
+ $F'_y(x_0,y_0)\ne0$是方程$F(x,y)=0$在点$(x_0,y_0)$的某邻域内}
+\BookZZFit[0pt]{能确定一个连续函数$y=y(x)$，且满足$y_0=y(x_0)$，并有连续导数的充分条件，但不是必要条件．如\BookNUnder{af365-example-counter}{反例}}
+\BookZZFit[0pt]{$F(x,y)=x^3-xy$，$F(0,0)=0$，\BookAFM{F'_y(0,0)=\BookAFV{-x}{x=0}=0}，
+ 但$F(x,y)=0$在$(0,0)$的某邻域内可以确定函数}
+\noindent\BookAFUM{af365-qx}{y=x^2}（满足$y(0)=0$）．\par
+\BookNOverlay{%
+ \coordinate(af365-alt-right) at ([xshift=-20.4mm]current page.east);
+ \coordinate(af365-alt-lvl) at ([yshift=-7.55mm]af365-example-counter.south);
+ \node[afblabel,anchor=north east,align=left](af365-alt)at(af365-alt-right |- af365-alt-lvl){%
+   \BookAFBlue{\shortstack[l]{也可举$F(x,y)=(y-x)^2$，\\[.18mm]
+   有$F(0,0)=0$，且$F'_y=2(y-x)$，有$F'_y(0,0)=0$，\\[.18mm]
+   但$F(x,y)=0$可以确定隐函数$y=x$．}}};
+ 
+ \coordinate(af365-counter-tail)at([xshift=-15.20mm]current page.east |- af365-example-counter.east);
+ \coordinate(af365-counter-elbow)at([xshift=-12.95mm]current page.east |- af365-example-counter.east);
+ \draw[harr,rounded corners=.85mm](af365-counter-tail)--(af365-counter-elbow) |- ([xshift=.45mm,yshift=-.42mm]af365-alt.north east);}
+
+\BookAFG{1.25}
+\noindent\BookZZWidth{.567\linewidth}{\BookAFInkMark{af365-left-ink}{\BookAFBlue{补充说明，计算可得\(
+ \lim_{\substack{x\to0\\y=x^2}}\BookAFR y x=\lim_{\substack{x\to0\\y=x^2}}\left(-\dfrac{F'_x}{F'_y}\right)
+ =\lim_{\substack{x\to0\\y=x^2}}\dfrac{-(3x^2-y)}{-x}=\lim_{x\to0}\dfrac{2x^2}{x}=0\)．}}}\par
+\BookNOverlay{\draw[harr](af365-qx.south)to[out=-84,in=95]([xshift=4.6mm]af365-left-ink.north west);}
+\noindent\BookAFBlue{一个$x$对应一个$y$，并不与函数的定义矛盾．}\par
+\end{booksolution}
+\end{bookexample}
+\BookAFG{3.0}
+\begin{bookexample}{ex-l13-015}
+若函数$z=z(x,y)$由方程$\mathrm e^{x+2y+3z}+xyz=1$确定，则
+ \BookAFM{\BookAFV{\mathrm dz}{(0,0)}=\BookZZBlank}．\par
+\BookAFG{1.35}
+\begin{booksolution}
+应填\BookAFM{-\dfrac13\mathrm dx-\dfrac23\mathrm dy}．\par
+\BookAFG{1.75}
+\indent 在\BookNRef{ex-l13-012}{例13.12}中，已利用全微分形式不变性做过本题，在此利用公式法再做一遍．\par
+\BookAFG{1.05}
+\indent 先求$z(0,0)$．在原方程中令$x=0$，$y=0$得$\mathrm e^{3z(0,0)}=1$，故$z(0,0)=0$．\par

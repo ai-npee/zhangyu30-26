@@ -1,0 +1,26 @@
+% 2026 external fronts, registered to the three original prints.
+\input{\ZYUJRoot/art/series-cover-primitives.tex}
+\newcommand\ZYUJThirtySetColour[2]{\definecolor{ZYUJCover#1}{HTML}{#2}}
+\newcommand\ZYUJThirtySharedBrush[4]{%
+  \begin{scope}[shift={(#1,#2)},xscale=#3,yscale=#4]
+  \pgfmathsetmacro\ZYUJSCWashLeft{min(0,-#1/#3)}
+  \pgfmathsetmacro\ZYUJSCWashRight{max(100,(100-#1)/#3)}
+  \ZYUJCommonDryBrush
+  \end{scope}}
+\newcommand\ZYUJThirtySharedSkiff[4]{%
+  \begin{scope}[shift={(#1,#2)},xscale=#3,yscale=#4]\ZYUJCommonSkiff\end{scope}}
+\newcommand\ZYUJThirtyFrontScene{%
+  \begingroup\input{\ZYUJRoot/common/front-scene-2026.tex}%
+  \fill[ZYUJCoverLake](-.15,-.15)rectangle(100.15,100.15);
+  \begin{scope}\clip (0,0) rectangle (100,100);
+  \shade[top color=ZYUJCoverSkyA,bottom color=ZYUJCoverSkyB] (0,0) rectangle (100,19.04);
+  \shade[top color=ZYUJCoverSkyB,bottom color=ZYUJCoverDawn] (0,19) rectangle (100,31.04);
+  \shade[top color=ZYUJCoverDawn,middle color=ZYUJCoverMid,bottom color=ZYUJCoverDusk] (0,31) rectangle (100,52.04);
+  \shade[top color=ZYUJCoverDusk,bottom color=ZYUJCoverLake] (0,52) rectangle (100,62.04);
+  \shade[top color=ZYUJCoverLake,bottom color=ZYUJCoverLakeLow] (0,62) rectangle (100,78.04);
+  \shade[top color=ZYUJCoverLakeLow,bottom color=ZYUJCoverNight] (0,78) rectangle (100,100);
+  \ZYUJThirtyRidges
+  \ZYUJThirtyBrushPlacement
+  \ZYUJCommonRippleStrokes{\ZYUJThirtyWaterOpacity}
+  \ZYUJThirtySkiffPlacement
+  \end{scope}\endgroup}

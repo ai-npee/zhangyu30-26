@@ -1,0 +1,126 @@
+\PassOptionsToPackage{hypertexnames=false}{hyperref}
+\newif\ifZYBOneBody
+\def\BookSharedStyleRoot{../../shared/latex}
+\documentclass{foundationcalculus}
+\usepackage{zhangyu30-workbook}
+\usepackage{zy30-limit-placement}
+\usepackage{zy30-transform-equals}
+\usepackage{foundationcalculus-body-0052-0061}
+\usepackage{book-body-r3-calculus}
+\usepackage{foundationcalculus-body-0072-0081}
+\usepackage{foundationcalculus-body-0082-0091}
+\usepackage{foundationcalculus-body-0092-0101}
+\usepackage{foundationcalculus-body-0102-0111}
+% Independent F helper is unused; G owns its own different \BookFMark semantics.
+\let\BookFMark\relax
+\usepackage{foundationcalculus-body-0112-0121}
+\usepackage{foundationcalculus-body-0122-0131}
+\usepackage{foundationcalculus-body-0132-0141}
+\usepackage{foundationcalculus-body-0142-0151}
+\usepackage{foundationcalculus-body-0152-0161}
+\usepackage{foundationcalculus-body-0162-0171}
+\usepackage{foundationcalculus-body-0172-0181}
+\usepackage{foundationcalculus-body-0182-0191}
+\usepackage{foundationcalculus-body-0192-0201}
+\usepackage{foundationcalculus-body-0202-0211}
+\usepackage{foundationcalculus-body-0212-0221}
+\usepackage{foundationcalculus-body-0222-0231}
+\usepackage{foundationcalculus-body-0232-0241}
+\usepackage{foundationcalculus-body-0242-0251}
+\usepackage{foundationcalculus-body-0252-0261}
+\usepackage{foundationcalculus-body-0262-0271}
+\usepackage{foundationcalculus-body-0272-0281}
+\usepackage{foundationcalculus-body-0282-0291}
+\usepackage{foundationcalculus-body-0292-0301}
+\usepackage{foundationcalculus-body-0302-0311}
+\usepackage{foundationcalculus-body-0312-0321}
+\usepackage{foundationcalculus-body-0322-0331}
+\usepackage{foundationcalculus-body-0332-0341}
+\usepackage{foundationcalculus-body-0342-0351}
+\usepackage{foundationcalculus-body-0352-0361}
+\usepackage{foundationcalculus-body-0362-0371}
+\usepackage{foundationcalculus-body-0372-0381}
+\usepackage{foundationcalculus-body-0382-0391}
+\usepackage{foundationcalculus-body-0392-0401}
+\usepackage{foundationcalculus-body-0402-0411}
+\usepackage{foundationcalculus-body-0412-0421}
+\usepackage{foundationcalculus-body-0422-0431}
+\usepackage{foundationcalculus-body-0432-0441}
+\usepackage{foundationcalculus-body-0442-0451}
+\usepackage{foundationcalculus-body-0452-0461}
+\usepackage{foundationcalculus-body-0462-0471}
+\usepackage{foundationcalculus-body-0472-0481}
+\usepackage{foundationcalculus-body-0482-0491}
+\usepackage{foundationcalculus-body-0492-0501}
+\usepackage{foundationcalculus-body-0502-0511}
+\usepackage{foundationcalculus-body-0512-0521}
+\usepackage{foundationcalculus-body-0522-0531}
+\usepackage{foundationcalculus-body-0532-0541}
+\usepackage{foundationcalculus-body-0542-0551}
+\usepackage{foundationcalculus-body-0552-0561}
+\usepackage{foundationcalculus-body-0562-0571}
+\usepackage{foundationcalculus-body-0572-0581}
+\usepackage{foundationcalculus-body-0582-0591}
+\usepackage{foundationcalculus-body-0592-0601}
+\usepackage{foundationcalculus-body-0602-0611}
+\usepackage{foundationcalculus-body-0612-0621}
+\usepackage{foundationcalculus-body-0622-0631}
+\usepackage{foundationcalculus-body-0632-0641}
+\usepackage{foundationcalculus-body-0642-0651}
+\usepackage{foundationcalculus-body-0652-0661}
+\usepackage{foundationcalculus-body-0662-0671}
+\usepackage{foundationcalculus-body-0672-0681}
+\usepackage{foundationcalculus-body-0682-0691}
+\usepackage{foundationcalculus-body-0692-0701}
+\usepackage{foundationcalculus-body-0702-0711}
+\usepackage{foundationcalculus-body-0712-0721}
+\usepackage{foundationcalculus-body-0722-0731}
+\usepackage{foundationcalculus-body-0732-0741}
+\usepackage{foundationcalculus-body-0742-0751}
+\usepackage{foundationcalculus-body-0752-0761}
+\usepackage{foundationcalculus-body-0762-0771}
+\usepackage{foundationcalculus-body-0772-0781}
+\usepackage{foundationcalculus-body-0782-0791}
+\usepackage{foundationcalculus-body-0792-end}
+\def\ZYThirtyIntegralFitPath{../../shared/fonts/}
+\usepackage[gridfit]{zy30-integral-glyph}
+\hypersetup{pdftitle={[做题本] 张宇基础30讲 高等数学分册}}
+ \providecommand\songti{\CJKfamily{b01frontsong}}
+\providecommand\heiti{\CJKfamily{b01fronthei}}
+\providecommand\kaishu{\CJKfamily{b01frontkai}}
+\providecommand\fangsong{\CJKfamily{b01frontfang}}
+\setCJKfamilyfont{b01frontsong}{SimSun}[BoldFont=SimHei]
+\setCJKfamilyfont{b01fronthei}{SimHei}
+\setCJKfamilyfont{b01frontkai}{KaiTi}
+\setCJKfamilyfont{b01frontfang}{FangSong}
+\def\ZYFRRoot{toc}
+\usepackage{zhangyu30-frontmatter}
+\newcommand\ZYBOneReturn[2]{\begingroup\colorlet{ZYBOneReturnInk}{.}\ZYFRLink{#1}{\textcolor{ZYBOneReturnInk}{#2}}\endgroup}
+\input{\ZhangyuStyleRoot/profiles/30/cover-background.tex}
+\usepackage{zhangyu30-proof-pages}
+ \def\ZYUJRoot{../../shared/cover}
+ \usepackage{zhangyu-unified-jacket}
+\renewcommand\ZYEditionCover[1]{%
+ \ZYCoverCanvas{#1}{\ZYThirtyFrontScene}{%
+  \begin{scope}[x=1mm,y=-1mm]\FrontVolumeMarks\end{scope}}}
+\newcommand\ZYBOneCover{%
+  \pagenumbering{roman}%
+  \ZYUJFrontCover{30-calculus}[{\pdfbookmark[0]{封面}{b01Cover}}]%
+  \ZYUJDedication[{\pdfbookmark[0]{献辞}{b01Dedication}}]%
+  \ZYThirtyBlueTitle[{\pdfbookmark[0]{扉页}{b01BlueTitle}}]%
+  \ZYThirtyCopyright[{\pdfbookmark[0]{版权页}{b01Copyright}}]%
+  \input{\ZYFRRoot/shared/toc.tex}\clearpage%
+  \pagenumbering{arabic}\ZYBOneBodytrue}
+\newcommand\ZYBOneBack{%
+  \par\clearpage\ZYBOneBodyfalse\pagenumbering{Alph}%
+  \ZYUJBackCover{30-calculus}[{\pdfbookmark[0]{封底}{b01BackCover}}]}
+\ZYFRUseVolume{calculus}{ca}
+\newcommand\ZYBOneFrontModules{\input{\ZYFRRoot/calculus/front.tex}}
+
+\input{workbook-adapter.tex}
+\input{deck/worksheet-aliases.tex}
+\begin{document}
+\WBFrontmatter
+\input{deck/worksheet-chapters.tex}
+\ZYBOneBack
+\end{document}

@@ -1,0 +1,29 @@
+% 诱导公式真实四行七列。斜线格、蓝圈范围和上注矢量。
+\begin{tikzpicture}[x=1mm,y=-1mm,inner sep=0pt,
+ every node/.style={font=\fontsize{9.7bp}{12.0bp}\selectfont}]
+ \path[use as bounding box](0,0)rectangle(150.3,37.43);
+ \foreach \yy in {0,12.05,18.4,24.74,31.08,37.43}{\draw[bc grid](0,\yy)--(150.3,\yy);}
+ \foreach \xx in {18.62,37.43,56.24,75.05,93.86,112.67,131.48}{\draw[bc grid](\xx,0)--(\xx,37.43);}
+ \draw[bc grid](0,0)--(18.62,12.05);
+ \node[anchor=east]at(15.47,3.20){角 \(\theta\)};
+ \node[anchor=west]at(1.60,9.26){函数};
+ \BookBCGridRow{28.03}{18.81}{5.95}{
+  \frac{\pi}{2}-\alpha,\frac{\pi}{2}+\alpha,\pi-\alpha,\pi+\alpha,
+  \frac{3\pi}{2}-\alpha,\frac{3\pi}{2}+\alpha,2\pi-\alpha}
+ \BookBCGridRow{9.31}{18.81}{15.23}{\sin\theta,\cos\alpha,\cos\alpha,\sin\alpha,-\sin\alpha,-\cos\alpha,-\cos\alpha,-\sin\alpha}
+ \BookBCGridRow{9.31}{18.81}{21.58}{\cos\theta,\sin\alpha,-\sin\alpha,-\cos\alpha,-\cos\alpha,-\sin\alpha,\sin\alpha,\cos\alpha}
+ \BookBCGridRow{9.31}{18.81}{27.91}{\tan\theta,\cot\alpha,-\cot\alpha,-\tan\alpha,\tan\alpha,\cot\alpha,-\cot\alpha,-\tan\alpha}
+ \BookBCGridRow{9.31}{18.81}{34.24}{\cot\theta,\tan\alpha,-\tan\alpha,-\cot\alpha,\cot\alpha,\tan\alpha,-\tan\alpha,-\cot\alpha}
+ \draw[ba ink,rounded corners=2.12mm](21.40,13.25)rectangle(92.04,24.17);
+ \begin{scope}[overlay]
+  \node[anchor=south west,ba small] (bc597-pick) at(80.0,-6.8)
+   {\BookStar\BookBCJ{table-ap04-trig-induction}{小结：}~
+    \(\left\{\begin{aligned}
+     \sin(\tfrac{\pi}{2}\pm\alpha)&=\cos\alpha,\\[-.22mm]
+     \sin(\pi\pm\alpha)&=\mp\sin\alpha,\\[-.22mm]
+     \cos(\tfrac{\pi}{2}\pm\alpha)&=\mp\sin\alpha,\\[-.22mm]
+     \cos(\pi\pm\alpha)&=-\cos\alpha,
+    \end{aligned}\right.\) \text{这8个公式要熟稔于心}};
+  \draw[ba arrow](54.6,13.22)..controls(57.0,2.5)and(69.2,-9.4)..(bc597-pick.west);
+ \end{scope}
+\end{tikzpicture}

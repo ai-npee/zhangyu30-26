@@ -1,0 +1,38 @@
+% 原印389：例14.3、真实图14-5(a)(b)(c)逐件双向，方法总结。
+\BookAHPage{389}{17.70}{.70}
+\begin{bookexample}{ex-l14-003}
+设 \(J_i=\displaystyle\BookAHXY{D_i}{\sqrt[3]{x-y}}\ (i=1,2,3)\)，其中
+ \(D_1=\{(x,y)\mid0\leqslant x\leqslant1,\ 0\leqslant y\leqslant1\}\)，
+ \(D_2=\{(x,y)\mid0\leqslant x\leqslant1,\ 0\leqslant y\leqslant\sqrt x\}\)，
+ \(D_3=\{(x,y)\mid0\leqslant x\leqslant1,\ x^2\leqslant y\leqslant1\}\)，则 \BookHBlank．\par
+\BookAHG{2.0}
+\BookAHChoicesSide{ex-l14-003}{\(J_1<J_2<J_3\)}{\(J_3<J_1<J_2\)}{\(J_2<J_3<J_1\)}{\(J_2<J_1<J_3\)}
+\begin{booknanalysis}
+本题先画出每部分的积分区域图，然后研究同一函数在不同区域的积分值的大小．\par
+\indent 本题是结合对称性与被积函数正负的问题．\par
+\indent 因 \(D_1\) 关于 \(y=x\) 对称，\(f(y,x)=-f(x,y)\)，故 \(J_1=0\)．\par
+\indent \(D_2\) 不对称，但可以作辅助曲线，创造对称性，对称部分积分为0，另一部分 \(f(x,y)\geqslant0\)，故 \(J_2>0\)．\par
+\indent 同理，\(D_3\) 也可作辅助曲线，对称部分积分为0，另一部分 \(f(x,y)\leqslant0\)，故 \(J_3<0\)．
+\end{booknanalysis}
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l14-003}{B}．\par
+\BookAHG{1.35}
+\indent 如\BookAAPin{fig-l14-005-callout}\BookAHSubFigRef{005}{5}{a}所示，\(D_1\) 被直线 \(y=x\) 分成 \(D_{11}\) 和 \(D_{12}\) 两部分，
+ 故 \scalebox{.922}{\(\displaystyle\BookAHXY{D_1}{\sqrt[3]{x-y}}=\BookAHXY{D_{11}+D_{12}}{\sqrt[3]{x-y}}\)}，\BookHBreak 由于 \(\sqrt[3]{x-y}=-\sqrt[3]{y-x}\)，故由\BookNRef{part-l14-common-symmetry}{普通对称性}，有
+ \(J_1=\displaystyle\BookAHXY{D_1}{\sqrt[3]{x-y}}=0\)．\par
+\BookAHG{1.6}
+\indent 如\BookAHSubFigRef{005}{5}{b}所示，作辅助线 \(y=x^2\)，将 \(D_2\) 分为 \(D_{21}\) 和 \(D_{22}\) 两部分，由普通对称性知，\BookHBreak \(\displaystyle\BookAHXY{D_{21}}{\sqrt[3]{x-y}}=0\)．而在 \(D_{22}\) 上，\(\sqrt[3]{x-y}\geqslant0\)，由\BookNRef{property-l14-5}{保号性}知，\par
+\BookAHG{1.4}
+\BookAHE{J_2=\BookAHXY{D_2}{\sqrt[3]{x-y}}=\BookAHXY{D_{22}}{\sqrt[3]{x-y}}>0\text{．}}
+\BookAHG{1.65}
+\indent 如\BookAHSubFigRef{005}{5}{c}所示，作辅助线 \(y=\sqrt x\)，将 \(D_3\) 分为 \(D_{31}\) 和 \(D_{32}\) 两部分，由普通对称性知，\BookHBreak \(\displaystyle\BookAHXY{D_{32}}{\sqrt[3]{x-y}}=0\)．而在 \(D_{31}\) 上，\(\sqrt[3]{x-y}\leqslant0\)，由\BookNRef{property-l14-5}{保号性}知，\par
+\BookAHG{1.4}
+\BookAHE{J_3=\BookAHXY{D_3}{\sqrt[3]{x-y}}=\BookAHXY{D_{31}}{\sqrt[3]{x-y}}<0\text{．}}
+\BookAHG{1.65}
+\indent 综上，\(J_3<J_1<J_2\)．\par
+\BookAHG{1.2}
+\BookAHGraph{005}
+\end{booksolution}
+\BookAHG{.7}
+\BookMethod{遇到二重积分的题目，首先应考虑对称性，看能否化简．}
+\end{bookexample}

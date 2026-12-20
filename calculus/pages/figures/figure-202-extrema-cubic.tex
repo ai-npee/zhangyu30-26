@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=4.5mm,y=4.75mm,>=Stealth,bookteal,font=\fontsize{8.3bp}{9bp}\selectfont,line cap=round]
+ \draw[-{Stealth[length=1.45mm]},line width=.24mm](-3.30,0)--(3.57,0)node[below left]{$x$};
+ \draw[-{Stealth[length=1.45mm]},line width=.24mm](0,-2.08)--(0,3.04)node[left]{$y$};
+ \node[below left,inner sep=.35mm]at(0,0){$O$};
+ \draw[densely dashed,line width=.20mm](-1,0)--(-1,-2) (1,0)--(1,2);
+ \node[anchor=south,inner sep=.45mm]at(-1,0){$-1$};
+ \node[anchor=north,inner sep=.45mm]at(1,0){$1$};
+ \draw[line width=.22mm,domain=-2.03:2.02,samples=101,smooth,variable=\r] plot ({\r},{3*\r-\r*\r*\r});
+\end{tikzpicture}

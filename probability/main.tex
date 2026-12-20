@@ -1,0 +1,270 @@
+\PassOptionsToPackage{hypertexnames=false}{hyperref}
+\newif\ifZYBOneBody
+\def\ProbabilitySharedSuite{1}
+\documentclass{zyprobability}
+\providecommand\ZhangyuStyleRoot{../shared/latex}
+\usepackage[probability]{zhangyu30}
+\usepackage[probability]{zy30-print-components}
+\input{probability-shared-bridge}
+\input{probability-body-r3}
+\input{probability-r3-badge-bridge}
+\input{probability-body-b02}
+\input{probability-body-b03}
+\input{probability-body-b04}
+\input{probability-body-b05}
+\input{probability-body-b06}
+\input{probability-body-b07}
+\usepackage{zy30-transform-equals}
+\input{probability-body-b08}
+\input{probability-body-b09}
+\input{probability-body-b10}
+\input{probability-body-b12}
+\input{probability-body-b13}
+\input{probability-body-b14}
+\input{probability-body-b15}
+\input{probability-body-b16}
+\input{probability-body-b17}
+\hypersetup{pdftitle={考研数学基础30讲·概率论与数理统计分册（第十七批校样，正文原印1–177）}}
+ \providecommand\songti{\CJKfamily{b01frontsong}}
+\providecommand\heiti{\CJKfamily{b01fronthei}}
+\providecommand\kaishu{\CJKfamily{b01frontkai}}
+\providecommand\fangsong{\CJKfamily{b01frontfang}}
+\setCJKfamilyfont{b01frontsong}{SimSun}[BoldFont=SimHei]
+\setCJKfamilyfont{b01fronthei}{SimHei}
+\setCJKfamilyfont{b01frontkai}{KaiTi}
+\setCJKfamilyfont{b01frontfang}{FangSong}
+\def\ZYFRRoot{../shared/frontmatter}
+\usepackage{zhangyu30-frontmatter}
+\newcommand\ZYBOneReturn[2]{\begingroup\colorlet{ZYBOneReturnInk}{.}\ZYFRLink{#1}{\textcolor{ZYBOneReturnInk}{#2}}\endgroup}
+\input{\ZhangyuStyleRoot/profiles/30/cover-background.tex}
+\usepackage{zhangyu30-proof-pages}
+ \def\ZYUJRoot{../shared/cover}
+ \usepackage{zhangyu-unified-jacket}
+\renewcommand\ZYEditionCover[1]{%
+ \ZYCoverCanvas{#1}{\ZYThirtyFrontScene}{%
+  \begin{scope}[x=1mm,y=-1mm]\FrontVolumeMarks\end{scope}}}
+\newcommand\ZYBOneCover{%
+  \pagenumbering{roman}%
+  \ZYUJFrontCover{30-probability}[{\pdfbookmark[0]{封面}{b01Cover}}]%
+  \ZYUJDedication[{\pdfbookmark[0]{献辞}{b01Dedication}}]%
+  \ZYThirtyCopyright[{\pdfbookmark[0]{版权页}{b01Copyright}}]%
+  \ZYBOneFrontModules\clearpage%
+  \pagenumbering{arabic}\ZYBOneBodytrue}
+\newcommand\ZYBOneBack{%
+  \par\clearpage\ZYBOneBodyfalse\pagenumbering{Alph}%
+  \ZYUJBackCover{30-probability}[{\pdfbookmark[0]{封底}{b01BackCover}}]}
+\ZYFRUseVolume{probability}{pr}
+\newcommand\ZYBOneFrontModules{\input{\ZYFRRoot/probability/front.tex}}
+\let\ZYBOneSavedLectureHeading\ZYLectureHeading
+\renewcommand\ZYLectureHeading[2]{%
+ \ifnum#1=1\relax
+  \ZYBOneSavedLectureHeading{#1}{\ZYBOneReturn{overview}{#2}}%
+ \else
+  \ZYBOneSavedLectureHeading{#1}{\ZYBOneReturn{toc}{#2}}%
+ \fi}
+\let\ZYBOneSavedPrintChrome\bookprintchrome
+\renewcommand\bookprintchrome{\ifZYBOneBody\ZYBOneSavedPrintChrome\fi}
+\begin{document}
+\ZYBOneCover\ZYFRTargetLabel{l1}
+\booknormal
+\bookinput{pages/pages-001}
+\clearpage\bookinput{pages/pages-002}
+             \bookinput{pages/pages-003}
+\clearpage\bookinput{pages/pages-004}
+\clearpage\bookinput{pages/pages-005}
+\clearpage\bookinput{pages/pages-006}
+\clearpage\bookinput{pages/pages-007}
+\clearpage\bookinput{pages/pages-008}
+             \bookinput{pages/pages-009}
+\clearpage\bookinput{pages/pages-010}
+             \bookinput{pages/pages-011}
+\clearpage\bookinput{pages/pages-012}
+\clearpage\bookinput{pages/pages-013}
+\clearpage\bookinput{pages/pages-014}
+\typeout{B02 PROB BANDED JOIN: previous printed folio 14 closes Example 1.4}
+\clearpage
+\ifnum\value{page}=15\relax\else\PackageError{probabilityBtwo}{Prob second batch does not begin at 15}{}\fi
+\bookinput{pages/pages-015}
+\clearpage\bookinput{pages/pages-016}
+\clearpage\bookinput{pages/pages-017}
+\clearpage\bookinput{pages/pages-018}
+\clearpage\bookinput{pages/pages-019}
+\clearpage\bookinput{pages/pages-020}
+\clearpage\bookinput{pages/pages-021}
+\clearpage\bookinput{pages/pages-022}
+             \bookinput{pages/pages-023}
+\clearpage\bookinput{pages/pages-024}
+% Printed 25 opens with the solution of 1.15; that page closes the authentic owner.
+\clearpage\bookinput{pages/pages-025}
+\clearpage\bookinput{pages/pages-026}
+\clearpage\bookinput{pages/pages-027}
+\clearpage\bookinput{pages/pages-028}
+\clearpage\bookinput{pages/pages-029}
+\clearpage\bookinput{pages/pages-030}
+\clearpage\bookinput{pages/pages-031}
+\clearpage\bookinput{pages/pages-032}
+\clearpage\ZYFRTargetLabel{l2}\bookinput{pages/pages-033}
+\clearpage\bookinput{pages/pages-034}
+\par\clearpage
+\ifnum\value{page}=35\relax\else\PackageError{probabilityBThree}{Expected print folio 34 to be last}{}\fi
+\bookinput{pages/pages-035}\clearpage
+\bookinput{pages/pages-036}\clearpage
+\bookinput{pages/pages-037}\clearpage
+\bookinput{pages/pages-038}\clearpage
+\bookinput{pages/pages-039}\clearpage
+\bookinput{pages/pages-040}\clearpage
+\bookinput{pages/pages-041}\clearpage
+\bookinput{pages/pages-042}\clearpage
+\bookinput{pages/pages-043}\clearpage
+\bookinput{pages/pages-044}\clearpage
+\ifnum\value{page}=45\relax\else\PackageError{probabilityBfour}{Expected original folio 44 to remain the last body page}{}\fi
+\bookinput{pages/pages-045}\clearpage
+\bookinput{pages/pages-046}\clearpage
+\bookinput{pages/pages-047}\clearpage
+\bookinput{pages/pages-048}\clearpage
+\bookinput{pages/pages-049}\clearpage
+\bookinput{pages/pages-050}\clearpage
+\bookinput{pages/pages-051}\clearpage
+\bookinput{pages/pages-052}\clearpage
+\bookinput{pages/pages-053}\clearpage
+\bookinput{pages/pages-054}
+\clearpage
+\ifnum\value{page}=55\relax\else\PackageError{probabilityBfive}{Expected original folio 55 at the B05/B06 boundary}{}\fi
+\bookinput{pages/pages-055}\clearpage
+\bookinput{pages/pages-056}\clearpage
+\bookinput{pages/pages-057}\clearpage
+\bookinput{pages/pages-058}\clearpage
+\bookinput{pages/pages-059}\clearpage
+\bookinput{pages/pages-060}\clearpage
+\ZYFRTargetLabel{l3}\bookinput{pages/pages-061}\clearpage
+\bookinput{pages/pages-062}\clearpage
+\bookinput{pages/pages-063}\clearpage
+\bookinput{pages/pages-064}\clearpage
+\ifnum\value{page}=65\relax\else\PackageError{probabilityBsix}{Expected final original folio 64 exactly}{}\fi
+\bookinput{pages/pages-065}\clearpage
+\bookinput{pages/pages-066}\clearpage
+\bookinput{pages/pages-067}\clearpage
+\bookinput{pages/pages-068}\clearpage
+\bookinput{pages/pages-069}\clearpage
+\bookinput{pages/pages-070}\clearpage
+\bookinput{pages/pages-071}\clearpage
+\bookinput{pages/pages-072}\clearpage
+\bookinput{pages/pages-073}\clearpage
+\bookinput{pages/pages-074}\clearpage
+\ifnum\value{page}=75\relax\else\PackageError{foundationbatch}{Unexpected page; expected 75}{}\fi
+\bookinput{pages/pages-075}\clearpage
+\bookinput{pages/pages-076}\clearpage
+\bookinput{pages/pages-077}\clearpage
+\bookinput{pages/pages-078}\clearpage
+\bookinput{pages/pages-079}\clearpage
+\bookinput{pages/pages-080}\clearpage
+\bookinput{pages/pages-081}\clearpage
+\bookinput{pages/pages-082}\clearpage
+\bookinput{pages/pages-083}\clearpage
+\bookinput{pages/pages-084}\clearpage
+\ifnum\value{page}=85\relax\else\PackageError{foundationbatch}{Unexpected page; expected 85}{}\fi
+\bookinput{pages/pages-085}\clearpage
+\bookinput{pages/pages-086}\clearpage
+\bookinput{pages/pages-087}\clearpage
+\bookinput{pages/pages-088}\clearpage
+\bookinput{pages/pages-089}\clearpage
+\bookinput{pages/pages-090}\clearpage
+\bookinput{pages/pages-091}\clearpage
+\bookinput{pages/pages-092}\clearpage
+\bookinput{pages/pages-093}\clearpage
+\bookinput{pages/pages-094}\clearpage
+\ifnum\value{page}=95\relax\else\PackageError{foundationbatch}{Unexpected page; expected 95}{}\fi
+\bookinput{pages/pages-095}\clearpage
+\bookinput{pages/pages-096}\clearpage
+\bookinput{pages/pages-097}\clearpage
+\bookinput{pages/pages-098}\clearpage
+\bookinput{pages/pages-099}\clearpage
+\bookinput{pages/pages-100}\clearpage
+\bookinput{pages/pages-101}\clearpage
+\bookinput{pages/pages-102}\clearpage
+\bookinput{pages/pages-103}\clearpage
+\bookinput{pages/pages-104}\clearpage
+\ifnum\value{page}=105\relax\else\PackageError{foundationbatch}{Unexpected page; expected 105}{}\fi
+\bookinput{pages/pages-105}\clearpage
+\bookinput{pages/pages-106}\clearpage
+\bookinput{pages/pages-107}\clearpage
+\bookinput{pages/pages-108}\clearpage
+\bookinput{pages/pages-109}\clearpage
+\bookinput{pages/pages-110}\clearpage
+\bookinput{pages/pages-111}\clearpage
+\bookinput{pages/pages-112}\clearpage
+\bookinput{pages/pages-113}\clearpage
+\bookinput{pages/pages-114}\clearpage
+\ifnum\value{page}=115\relax\else\PackageError{foundationbatch}{Unexpected page; expected 115}{}\fi
+\bookinput{pages/pages-115}\clearpage
+\bookinput{pages/pages-116}\clearpage
+\bookinput{pages/pages-117}\clearpage
+\bookinput{pages/pages-118}\clearpage
+\bookinput{pages/pages-119}\clearpage
+\bookinput{pages/pages-120}\clearpage
+\bookinput{pages/pages-121}\clearpage
+\bookinput{pages/pages-122}\clearpage
+\bookinput{pages/pages-123}\clearpage
+\bookinput{pages/pages-124}\clearpage
+\ifnum\value{page}=125\relax\else\PackageError{foundationbatch}{Unexpected page; expected 125}{}\fi
+\bookinput{pages/pages-125}\clearpage
+\bookinput{pages/pages-126}\clearpage
+\bookinput{pages/pages-127}\clearpage
+\bookinput{pages/pages-128}\clearpage
+\bookinput{pages/pages-129}\clearpage
+\bookinput{pages/pages-130}\clearpage
+\bookinput{pages/pages-131}\clearpage
+\bookinput{pages/pages-132}\clearpage
+\bookinput{pages/pages-133}\clearpage
+\bookinput{pages/pages-134}\clearpage
+\ifnum\value{page}=135\relax\else\PackageError{foundationbatch}{Unexpected page; expected 135}{}\fi
+\bookinput{pages/pages-135}\clearpage
+\bookinput{pages/pages-136}\clearpage
+\bookinput{pages/pages-137}\clearpage
+\bookinput{pages/pages-138}\clearpage
+\bookinput{pages/pages-139}\clearpage
+\bookinput{pages/pages-140}\clearpage
+\bookinput{pages/pages-141}\clearpage
+\bookinput{pages/pages-142}\clearpage
+\bookinput{pages/pages-143}\clearpage
+\bookinput{pages/pages-144}\clearpage
+\ifnum\value{page}=145\relax\else\PackageError{foundationbatch}{Unexpected page; expected 145}{}\fi
+\bookinput{pages/pages-145}\clearpage
+\bookinput{pages/pages-146}\clearpage
+\bookinput{pages/pages-147}\clearpage
+\bookinput{pages/pages-148}\clearpage
+\bookinput{pages/pages-149}\clearpage
+\bookinput{pages/pages-150}\clearpage
+\bookinput{pages/pages-151}\clearpage
+\bookinput{pages/pages-152}\clearpage
+\bookinput{pages/pages-153}\clearpage
+\bookinput{pages/pages-154}\clearpage
+\ifnum\value{page}=155\relax\else\PackageError{foundationbatch}{Unexpected page; expected 155}{}\fi
+\bookinput{pages/pages-155}\clearpage
+\bookinput{pages/pages-156}\clearpage
+\bookinput{pages/pages-157}\clearpage
+\bookinput{pages/pages-158}\clearpage
+\bookinput{pages/pages-159}\clearpage
+\bookinput{pages/pages-160}\clearpage
+\bookinput{pages/pages-161}\clearpage
+\bookinput{pages/pages-162}\clearpage
+\bookinput{pages/pages-163}\clearpage
+\bookinput{pages/pages-164}\clearpage
+\ifnum\value{page}=165\relax\else\PackageError{foundationbatch}{Unexpected page; expected 165}{}\fi
+\bookinput{pages/pages-165}\clearpage
+\bookinput{pages/pages-166}\clearpage
+\bookinput{pages/pages-167}\clearpage
+\bookinput{pages/pages-168}\clearpage
+\bookinput{pages/pages-169}\clearpage
+\bookinput{pages/pages-170}\clearpage
+\bookinput{pages/pages-171}\clearpage
+\bookinput{pages/pages-172}\clearpage
+\bookinput{pages/pages-173}\clearpage
+\bookinput{pages/pages-174}\clearpage
+\bookinput{pages/pages-175}\clearpage
+\bookinput{pages/pages-176}\clearpage
+\bookinput{pages/pages-177}\clearpage
+\ifnum\value{page}=178\relax\else\PackageError{foundationbatch}{Unexpected page; expected 178}{}\fi
+\ifnum\value{probElectiveSection}=5\relax\else\PackageError{foundationbatch}{Unexpected probElectiveSection; expected 5}{}\fi
+\ZYBOneBack
+\end{document}

@@ -1,0 +1,7 @@
+\begin{tikzpicture}[x=1mm,y=1mm,color=bookteal,bookline,>=Stealth,line width=.19mm,baseline=(o.base),font=\fontsize{7.0bp}{8bp}\selectfont]
+ \draw[->](-5.0,0)--(5.6,0)node[right,inner sep=.12mm]{$x$};
+ \draw[->](0,-4.6)--(0,5.6)node[left,inner sep=.11mm]{$y$};
+ \draw[domain=-1.7:1.7,samples=40]plot({2.75*\x},{1.77*ln(\x+sqrt(1+\x*\x))});
+ \node[below right,inner sep=.2mm](o) at(0,0){$O$};
+ \draw[->](-35.5,1.9)..controls(-24.4,-5.6)and(-13.9,-5.4)..(-6.3,0);
+\end{tikzpicture}

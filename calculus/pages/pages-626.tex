@@ -1,0 +1,36 @@
+% 寻找原函数末应用例7及⑥；原新选学主节三、导图上叶。
+\BookBFPage{626}{16.20}{.57}
+\BookBFDetail{antiderivative-integrals-5}{5}{用分部积分法．}
+\BookBFG{1.55}
+\BookBFD{\int_a^b u\,\BookBFd v=\left.uv\right|_a^b-\int_a^bv\,\BookBFd u\text{．}}
+\BookBFG{6.30}
+\begin{bookBEanti}{007}
+设函数 \(f(x)\) 在 \([0,\pi]\) 上连续，且 \BookBFM{\BookBFI{0}{\pi}{f(x)}=0}，
+ \BookBFM{\BookBFI{0}{\pi}{f(x)\cos x}=0}．证明：在 \((0,\pi)\) 内至少存在两个不同的点 \(\xi_1,\xi_2\)，
+ 使得 \(f(\xi_1)=f(\xi_2)=0\)．\par
+\BookBFG{4.10}
+\begin{bookBFproof}{ex-optional-anti-007}
+令 \BookBFM{F(x)=\BookBFU{f(t)}}，\(0\leqslant x\leqslant\pi\)，则有 \(F(0)=0,\ F(\pi)=0\)．又因为\par
+\BookBFG{4.20}
+\BookBFD{0=\BookBFI{0}{\pi}{f(x)\cos x}
+ =\int_0^\pi\cos x\,\BookBFd[F(x)]
+ =\left.F(x)\cos x\right|_0^\pi+\BookBFI{0}{\pi}{F(x)\sin x}
+ =\BookBFI{0}{\pi}{F(x)\sin x}\text{，}}
+\BookBFG{4.80}
+\noindent 所以存在 \(\xi\in(0,\pi)\)，使得 \(F(\xi)\sin\xi=0\)．又当 \(\xi\in(0,\pi)\) 时，
+ \(\sin\xi\ne0\)，故 \(F(\xi)=0\)．\par
+\BookBFG{3.20}
+\indent 由上证得 \(F(0)=F(\xi)=F(\pi)=0\,(0<\xi<\pi)\)．\par
+\BookBFG{3.10}
+\indent 再对 \(F(x)\) 在区间 \([0,\xi],\ [\xi,\pi]\) 上分别应用罗尔定理，知至少存在两点
+ \(\xi_1\in(0,\xi),\ \xi_2\in(\xi,\pi)\)，使得 \(F'(\xi_1)=F'(\xi_2)=0\)，即 \(f(\xi_1)=f(\xi_2)=0\)．\par
+\end{bookBFproof}
+\end{bookBEanti}
+\BookBFG{5.60}
+\BookBFDetail{antiderivative-integrals-6}{6}{将 \(f(x)\) 泰勒展开，再作积分．}
+\BookBFG{4.00}
+\BookBDMajor{mean-and-calculation}{中值定理压轴题与计算方法}
+\BookBFG{4.90}
+\centerline{\bookhei\addCJKfontfeatures{FakeBold=1.55}\fontsize{17.7bp}{21.2bp}\selectfont\color{bookblue}三向解题法}\par
+\BookBFG{7.50}
+\BookNCentre{\BookBFArt{p626-mean-map}}

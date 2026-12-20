@@ -1,0 +1,76 @@
+% 原印568：路径无关定义接完，闭路等价及条件，单连通青注(1)(2)未收。
+\BookAZPage{568}{16.80}{.43}
+\noindent 恒成立，就说曲线积分 \(\displaystyle\BookAZs L{\BookAZPQ}\) 在 \(G\) 内与路径无关，否则便说与路径有关．\par
+\BookAZG{2.1}
+\indent 在以上叙述中注意到，如果曲线积分与路径无关，那么\par
+\BookAZG{1.45}
+\BookAZD{\BookAZs{L_1}{\BookAZPQ}=\BookAZs{L_2}{\BookAZPQ}\text{．}}
+\BookAZG{2.05}
+\indent 因为\par
+\BookAZG{2.4}
+\BookAZD{\BookAZs{L_2}{\BookAZPQ}=\BookNMark{az568-neg}{\(-\)}
+ \BookNMark{az568-rev}{\(\displaystyle\int_{\BookAZBack{L}_2}\)}\BookAZPQ\text{，}}
+\BookNOverlay{\node[at text,anchor=south](az568-negative-rule)at([xshift=1.05mm,yshift=5.65mm]az568-neg.north){负负得正};
+ \draw[at arrow](az568-negative-rule.south west)--(az568-neg.north);
+ \draw[at arrow](az568-negative-rule.south east)--(az568-rev.north);}
+\BookAZG{1.4}
+\noindent 所以\par
+\BookAZG{.8}
+\BookAASpread{.73}{\BookAZD{\BookAZs{L_1}{\BookAZPQ}
+ +\BookAZs{\BookAZBack{L}_2}{\BookAZPQ}=\BookNMark{az568-two-arcs}{\(0\text{，}\)}}}
+ {\BookNCentre{\BookAZArt{p568-lens}}}
+\BookNOverlay{\draw[at arrow](az568-two-arcs.east)to[out=2,in=179](az568-lens-west.west);}
+\BookAZG{.8}
+\noindent 从而\par
+\BookAZG{.95}
+\BookAASpread{.56}{%
+ \BookAZK{formula-l18-curve-second-null-loop}\BookAZD{\BookAZo{L_1+\BookAZBack{L}_2}{\BookAZPQ}=\BookNMark{az568-null-loop}{\(0\text{．}\)}}
+}{%
+ \noindent\BookNMark{az568-area-null}{\BookAZBlue{\(\displaystyle\BookAZu{\BookNRect{az568-d}{\(D\)}}{\left(\BookAZq-\BookAZp\right)\BookAZvx\BookAZvy}=0\)}}\par
+ \BookAZG{2.3}
+ \noindent\BookNMark{az568-area-free}{\BookAZBlue{具有任意性，则 \(\displaystyle\BookAZq=\BookAZp\)}}\par}
+\BookNOverlay{\draw[at arrow](az568-null-loop.east)--(az568-area-null.west);
+ \draw[at arrow](az568-d.south)--(az568-area-free.north west);}
+\BookAZG{2.0}
+\indent 这里 \(L_1+\BookAZBack{L}_2\) 是一条有向闭曲线．因此，在区域 \(G\) 内由曲线积分与路径无关可推得在
+ \(G\) 内沿闭曲线的曲线积分为零．反过来，如果在区域 \(G\) 内沿任意闭曲线的曲线积分为零，
+ 也可推得在 \(G\) 内曲线积分与路径无关．由此得出结论：曲线积分 \(\displaystyle\BookAZs L{\BookAZPQ}\)
+ 在 \(G\) 内与路径无关相当于沿 \(G\) 内任意闭曲线 \(C\) 的曲线积分\par
+\BookAZG{1.55}
+\BookAZD{\BookAZo C{\BookAZPQ}=0\text{．}}
+\BookAZG{1.45}
+\indent\BookAZCondition{condition-l18-curve-second-path-independent}条件．\par
+\BookAZG{1.75}
+\indent 设 \(P(x,y),Q(x,y)\) 在单连通区域 \(G\) 内具有一阶连续偏导数，则曲线积分 \(\displaystyle\BookAZs L{\BookAZPQ}\)
+ 在 \(G\) 内与路径无关（或沿 \(G\) 内任意闭曲线的曲线积分为零）的充分必要条件是在 \(G\) 内处处有\par
+\BookAZG{1.45}
+\BookAZD{\BookAZp=\BookAZq\text{，}}
+\BookAZG{1.55}
+\noindent （或在 \(G\) 内存在函数 \(u(x,y)\)，使 \BookNUnder{az568-total}{\(\BookAZd u=\BookAZPQ\)}．）\par
+\BookNOverlay{\node[at text,anchor=west](az568-total-proof)at([xshift=14.8mm,yshift=-1.1mm]az568-total.east)
+ {\(\BookAZd u=\BookNRect{az568-ux}{\(\dfrac{\partial u}{\partial x}\)}\BookAZvx+
+ \BookNRect{az568-uy}{\(\dfrac{\partial u}{\partial y}\)}\BookAZvy
+ \overset{P,Q\text{一阶偏导数}}{\underset{\text{连续}}{\Longrightarrow}}\dfrac{\partial^2 u}{\partial x\partial y}
+ =\dfrac{\partial^2 u}{\partial y\partial x}\)};
+ \draw[at arrow](az568-total.south)to[out=-9,in=-146]([yshift=-1.6mm]az568-total-proof.west);
+ \foreach \xx/\tt in {8.9/{\(P\)},20.1/{\(Q\)},42.2/{\(\frac{\partial P}{\partial y}\)},54.6/{\(\frac{\partial Q}{\partial x}\)}}{
+ \node[at text,anchor=north,align=center]at([xshift=\xx mm,yshift=-.85mm]az568-total-proof.south west){\(\downarrow\)\\[-.35mm]\tt};}}
+\BookAZG{8.1}
+\begin{bookhcontinuednote}{note-l18-curve-second-path-equivalence}
+ \BookAYPanelSpace{17.15}{.47}{2}
+ \BookNNotePartStart\BookAZK{note-l18-curve-second-domain}\BookNNotePart
+ 设 \(D\) 为平面区域，若 \(D\) 内任一闭曲线所围的部分都属于 \(D\)，则称 \(D\) 为
+ \BookNUnder{az568-simple}{平面单连通区域}，否则称为\BookNUnder{az568-holed}{复连通区域}．通俗地说，
+ 平面单连通区域就是不含有“洞”（包含点“洞”）的区域，复连通区域是含有“洞”（包含点“洞”）的区域．
+ 例如，平面上的圆形区域 \(\{(x,y)\mid x^2+y^2<1\}\)，上半平面
+ \(\{(x,y)\mid y>0\}\) 都是单连通区域，圆环形区域 \(\{(x,y)\mid1<x^2+y^2<4\}\)，
+ \(\{(x,y)\mid\BookNUnder{az568-dot-hole}{\(0<x^2+y^2<2\)}\}\) 都是复连通区域．\par
+ \BookNOverlay{\node[at text,anchor=north]at([yshift=-1.1mm]az568-dot-hole.south){会出现“点洞”};}
+ \begingroup\sbox{\BookATArtBoxTmp}{\def\BookAZHoleMode{1}\BookAZArt{p568-domain}}\sbox{\BookAZSecondArt}{\def\BookAZHoleMode{2}\BookAZArt{p568-domain}}
+ \BookNOverlay{\node[anchor=south,inner sep=0pt](az568-holed-shape)at([xshift=7.8mm,yshift=9.1mm]az568-holed.north){\usebox{\BookATArtBoxTmp}};
+  \node[anchor=south,inner sep=0pt](az568-simple-shape)at([xshift=17.4mm,yshift=.85mm]az568-simple.north){\usebox{\BookAZSecondArt}};
+  \draw[at arrow](az568-holed.north)--(az568-holed-shape.south);
+  \draw[at arrow](az568-simple.north)to[out=66,in=-128](az568-simple-shape.south west);}
+ \endgroup
+ \BookAZG{1.15}
+ \indent\BookAZK{note-l18-curve-second-equivalent-six}\BookNNotePart 平面曲线积分与路径无关．\par

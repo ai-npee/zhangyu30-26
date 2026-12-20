@@ -1,0 +1,31 @@
+% 原印147。驾驶引例三段蓝小图；基础内容精讲，导数公式(*)与原书小蓝长注。
+\BookJPacing{21.25}\BookJPage{147}\vspace*{-.15mm}
+\noindent\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{\input{pages/figures/figure-147-secants.tex}}\par
+\vspace{.4mm}
+极限是研究函数变化趋势的，导数是研究变化快慢趋势的．\par
+\vspace{8.3mm}
+\BookJExplain{content-l03}
+\vspace{10.60mm}
+\BookJMinorBack{导数}{minor-l03-derivative}{map-l03-derivative}
+\vspace{3.25mm}
+设$y=f(x)$定义在区间$I$上，让自变量在$x=x_0$处加一个增量\BookDMark{jdeltamark}\BookDBlueUnderline{jdeltaunder}{$\Delta x$（可正可负）}，其中$x_0\in I$，$x_0+\Delta x\in I$，则可得函数的增量$\Delta y=f(x_0+\Delta x)-f(x_0)$．若函数增量$\Delta y$与自变量增量$\Delta x$的比值在$\Delta x\to0$时的极限存在，即$\lim\limits_{\Delta x\to0}\dfrac{\Delta y}{\Delta x}$存在，则称函数$y=f(x)$在点$x_0$处\textbf{可导}，并称这个极限为$y=f(x)$在点$x_0$处的\BookCArrowUnder{\textbf{导数}}{变化率}，记作$f'(x_0)$，即\par
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=south,inner sep=.1mm] at([yshift=2.1mm]jdeltaunder.north)
+ {\BookJBlueInk{$\Delta x\to0^+,\quad\Delta x\to0^-$}};
+\end{tikzpicture}\par
+\BookJNoteStar{eq-l03-derivative-inc}{f'(x_0)=\lim_{\Delta x\to0}\dfrac{\Delta y}{\Delta x}
+=\lim_{\Delta x\to0}\dfrac{f(x_0+\Delta x)-f(x_0)}{\Delta x}\text{．}}
+\vspace{2.6mm}
+当然，$\left.\dfrac{\mathrm dy}{\mathrm dx}\right|_{x=x_0}$，$\left.\dfrac{\mathrm d[f(x)]}{\mathrm dx}\right|_{x=x_0}$，$y'(x_0)$或$y'|_{x=x_0}$这些符号记法与$f'(x_0)$等价．顺便交代一下，“导数”这个名词被认为是拉格朗日最先使用的，记号$f'(x_0)$，$y'|_{x=x_0}$多次出现在拉格朗日的文章中，而\BookDBlueUnderline{jleibniz}{莱布尼茨则}喜欢写作\BookDBlueUnderline{jleibnizexpress}{$\displaystyle\left.\frac{\mathrm dy}{\mathrm dx}\right|_{x=x_0}$，$\displaystyle\left.\frac{\mathrm d[f(x)]}{\mathrm dx}\right|_{x=x_0}$}．\par
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=west,inner sep=.15mm](jleibcomment)at([xshift=13mm,yshift=1.6mm]jleibnizexpress.east)
+  {\BookJBlueInk{$\bigl(\dfrac{\text{微分}}{\text{微分}}$的形式，也叫微商$\bigr)$；考研只用拉格朗日和莱布尼茨写法}};
+ \draw[bookbluedir](jleibnizexpress.north)to[out=12,in=165](jleibcomment.west);
+ \draw[bookbluedir]([xshift=-4.1mm,yshift=-.9mm]jleibnizexpress.south east)
+  to[out=-11,in=126]([xshift=8.1mm,yshift=-7.9mm]jleibnizexpress.south east);
+\end{tikzpicture}\par
+\vspace{4.1mm}
+{\bookkai\color{bookteal}\fontsize{7.58bp}{17.35bp}\selectfont\setlength\parskip{.25mm}
+\noindent 莱布尼茨所用的符号$\mathrm d$具有普适意义：如果要求$A$对$B$的变化率，就把$A$、$B$填进$\dfrac{\mathrm d\BookFEmptySquare}{\mathrm d\BookFEmptySquare}$，得$\dfrac{\mathrm dA}{\mathrm dB}$．它可表示几乎所有你想研究的变化率问题，而不仅仅是位移$s$对时间$t$的变化率——$\dfrac{\mathrm ds}{\mathrm dt}$等于速度$v$．\par
+\noindent 比如：$\dfrac{\mathrm d(\text{兴趣})}{\mathrm d(\text{时间})}$，它往往小于零，你同意吗？再比如：$\dfrac{\mathrm d(\text{利润})}{\mathrm d(\text{价格})}$，若$\dfrac{\mathrm d(\text{利润})}{\mathrm d(\text{价格})}>0$，也就是涨价可以增加利润，此时定价低了；若$\dfrac{\mathrm d(\text{利润})}{\mathrm d(\text{价格})}<0$，也就是降价可以增加利润，此时定价高了．综上，当$\dfrac{\mathrm d(\text{利润})}{\mathrm d(\text{价格})}=0$时，利润最大，也就是说导数为零时的价格应是商品标签上的数字．懂得了这些道理后，请问，当$\dfrac{\mathrm d(\text{成绩})}{\mathrm d(\text{努力})}>0$时，说明什么？\par}
+

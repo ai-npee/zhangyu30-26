@@ -1,0 +1,64 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBeleven}[2026/12/19 Original folios 102--111]
+\RequirePackage{foundationlinearBten}
+% Only enable a cross-batch reference when the precise recipient folio is present.
+\newcommand\BElevenPrevPart[1]{\LinAt{bten-a312-#1}\ifLinBTenNext\LinGo{bten-q312-#1}{(#1)}\else(#1)\fi}
+\newif\ifLinBElevenExThirtyFour
+\newcommand\BElevenMethodRef{\LinAt{bel-note-method34}\ifLinBElevenExThirtyFour
+ \LinGo{bel-method34}{例3.4的方法二}\else 例3.4的方法二\fi}
+\newif\ifLinBElevenMapJoined
+\forcsvlist{\BNMapAvailable}{vectors-space,vector-space-concept,vector-space-basis,vector-space-coordinate,vector-space-dimension,vector-space-transforms,vector-space-eqs,vector-space-change-mat}
+\newcommand\BElevenBack[2]{\ifLinBElevenMapJoined\BEBack{#1}{#2}\else\LinAt{be-sec-#1}#2\fi}
+\newcommand\BElevenMain[4]{%
+ \ifLinBElevenMapJoined
+  \node[anchor=north west,inner sep=0pt]at(#1,#2){\LinMain[be-map-#3]{be-sec-#3}{#4}};%
+ \else\LTSection{#1}{#2}{be-sec-#3}{#4}\fi}
+\newcommand\BElevenMinor[4]{%
+ \ifLinBElevenMapJoined
+  \node[anchor=north west,inner sep=0pt]at(#1,#2){\refstepcounter{booksubsection}\LinAt{be-sec-#3}%
+   \ZYThreeNumberHeading{\arabic{booksubsection}}{\LinGoInk{white}{be-map-#3}{#4}}%
+   \bookmark[level=2,dest=\@currentHref]{\arabic{booksubsection} #4}};%
+ \else\LTSubTitle{#1}{#2}{be-sec-#3}{#4}\fi}
+\newcommand\BElevenQ[1]{\BFQuestion{bel-ex-3-#1}}
+\newcommand\BElevenA[1]{\BFAnswer{bel-ex-3-#1}}
+\newcommand\BElevenRefMark[3]{\LinAt{bel-ref-#1-#2}\LinGo{bel-eqn-#1}{#3}}
+\newcommand\BElevenEqMark[3]{\LinAt{bel-eqn-#1}\LinGo{bel-ref-#1-#2}{#3}}
+\newcommand\BElevenPartMark[3]{\LinAt{bel-#1-part-#2-#3}%
+ \ifstrequal{#1}{q}{\LinGo{bel-a-part-#2-#3}{(#3)}}{\LinGo{bel-q-part-#2-#3}{(#3)}}}
+\newcommand\BElevenReal{\symbf{R}}
+\newcommand\BElevenXi[1]{\BS\xi_{#1}}
+\newcommand\BElevenEta[1]{\BS\eta_{#1}}
+\newcommand\BElevenXiList{\BElevenXi1,\BElevenXi2,\cdots,\BElevenXi n}
+\newcommand\BElevenEtaList{\BElevenEta1,\BElevenEta2,\cdots,\BElevenEta n}
+\newcommand\BElevenDot{\mathbin{\cdot}}
+\newcounter{belexercise}
+\newcounter{belanswer}
+\newcommand\BElevenExerciseQ[1]{%
+ \stepcounter{belexercise}%
+ \ifnum\value{belexercise}=#1\relax\else\PackageError{foundationlinearBeleven}{Exercise sequence drift}{Read the printed Chapter 3 sequence.}\fi
+ \LinAt{bel-q-#1}\bookmark[level=2,dest=bel-q-#1]{习题 3.#1}\LinGo{bel-a-#1}{\textbf{3.#1}}\hspace{3.55mm}}
+\newcommand\BElevenExerciseLabel[1]{%
+ \stepcounter{belanswer}%
+ \ifnum\value{belanswer}=#1\relax\else\PackageError{foundationlinearBeleven}{Answer sequence drift}{Read the printed Chapter 3 sequence.}\fi
+ \LinAt{bel-a-#1}\bookmark[level=2,dest=bel-a-#1]{解答 3.#1}\LinGo{bel-q-#1}{\textbf{3.#1}}\hspace{3.55mm}}
+\newcommand\BElevenExerciseA[2]{\BElevenExerciseLabel{#1}#2%
+ \if\relax\detokenize{#2}\relax\else\hspace{3.55mm}\fi \textbf{解}\hspace{3.43mm}}
+\newcommand\BElevenExerciseProof[1]{\BElevenExerciseLabel{#1}\textbf{证明}\hspace{3.43mm}}
+% Use the same approved practice-mark renderer but with lecture 3 destinations.
+\newcommand\BElevenPractice[2]{\let\BELSavedAnchor\LinAt\let\BELSavedBookmark\pdfbookmark
+ \def\LinAt##1{\BELSavedAnchor{bel-ch3-practice}}%
+ \def\pdfbookmark[##1]##2##3{\BELSavedBookmark[##1]{##2}{bel-ch3-practice-bm}}%
+ \BEPracticeBand{#1}{#2}%
+ \let\LinAt\BELSavedAnchor\let\pdfbookmark\BELSavedBookmark}
+\newcommand\BElevenCoorC{\LinMat{0&-1&1\\1&0&-1\\0&1&1}}
+\newcommand\BElevenHandC{\LinMat{0&1&1\\-1&-3&-2\\2&4&4}}
+\newcommand\BElevenExThirtyFourM{\LinMat{-1&0&1\\l&-2&0\\0&m&-3}}
+\newcommand\BElevenSystem[1]{{\renewcommand\arraystretch{.87}\left\{\begin{array}{@{}l@{}}#1\end{array}\right.}}
+\newcommand\BElevenAnsOne{\frac{1}{\sqrt2}\LinMat{1\\0\\1}}
+\newcommand\BElevenAnsTwo{\frac{1}{\sqrt6}\LinMat{-1\\2\\1}}
+\newcommand\BElevenChFourHere[2]{\LinAt{bel-ch4-map-#1}%
+ \ifcsdef{BELfourAvail@#1}{\LinGo{bel-ch4-sec-#1}{#2}}{#2}}
+\newcommand\BElevenChFourActivate[1]{\csdef{BELfourAvail@#1}{1}}
+\input{assets/b11-vector-projection.tex}
+\input{assets/b11-exercise-matrices.tex}
+\endinput

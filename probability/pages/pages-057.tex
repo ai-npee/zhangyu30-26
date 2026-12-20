@@ -1,0 +1,37 @@
+% 2.11 注属于上一印页的同一解。
+\bookbody{9.58}{21.37}
+\begin{booknote}[before skip=0pt,after skip=4.6mm,top=2.75mm,bottom=3.05mm]
+ \bookbody{9.49}{20.35}随机变量$X$与$Y$同分布，并不意味着$X=Y$，但反之成立，即若$X=Y$，则$X$与$Y$同分布．
+\end{booknote}
+\end{probanswer}
+\bookbody{9.58}{23.83}
+\begin{probanswer}[$\displaystyle\begin{probcompactcases}0,&y<1,\\\dfrac23,&1\leqslant y<3,\\1,&y\geqslant3\end{probcompactcases}$]
+由题设知$Y$为离散型随机变量，当$X=-1$时，$Y$取$1$；当$X=0$时，$Y$取$1$；\linebreak[4]当$X=1$时，$Y$取$3$．则$Y$的概率分布为
+\probDisplay{P\{Y=1\}=P\{X=-1\}+P\{X=0\}=\frac23,\quad P\{Y=3\}=P\{X=1\}=\frac13\text{．}}
+\par 故$Y$的分布函数为
+\probDisplay{F_Y(y)=P\{Y\leqslant y\}=\begin{probcompactcases}
+ 0,&y<1,\\\dfrac23,&1\leqslant y<3,\\1,&y\geqslant3.\end{probcompactcases}}
+\end{probanswer}
+\vspace{1.1mm}
+\begin{probanswer}\probresetsteps
+\probAnswerStep{a213subone}{q213subone}设$P\{X=-1\}=a+d$，$P\{X=0\}=a$，$P\{X=2\}=a-d$，其中$0<a+d<1$，$0<a<1$，$0<a-d<1$，由离散型随机变量$X$分布律的性质，有
+\probDisplay{a+d+a+a-d=3a=1,}
+\par\noindent 解得$a=\dfrac13$，且$-\dfrac13<d<\dfrac13$，$d\ne0$，因此
+ $\displaystyle X\sim\begin{pmatrix}-1&0&2\\\frac13+d&\frac13&\frac13-d\end{pmatrix}$，
+ 其中$-\dfrac13<d<\dfrac13$，$d\ne0$．
+\par\probAnswerStep{a213subtwo}{q213subtwo}由\hyperref[a213subone]{(1)}可知，
+\probDisplay{F(x)=\begin{probcompactcases}
+ 0,&x<-1,\\\dfrac13+d,&-1\leqslant x<0,\\\dfrac23+d,&0\leqslant x<2,\\1,&x\geqslant2.\end{probcompactcases}}
+\par\probAnswerStep{a213subthree}{q213subthree}由\hyperref[pcondlaw]{条件概率公式}及\hyperref[a213subone]{(1)}可知，
+ $\displaystyle P\{|X|\leqslant1\mid X\geqslant0\}=\frac{P\{0\leqslant X\leqslant1\}}
+ {P\{X\geqslant0\}}=\frac1{2-3d}$．
+\end{probanswer}
+\vspace{2.2mm}
+\begin{probanswer}
+由题设知，当$x<0$时，$F(x)=0$；
+\par 当$0\leqslant x<1$时，
+\probDisplay{F(x)=\int_{-\infty}^{x}f(t)\,\mathrm dt=\int_0^x t\,\mathrm dt=\left.\frac12t^2\right|_0^x=\frac{x^2}2\text{；}}
+\vspace{1.9mm}
+\par 当$1\leqslant x<2$时，
+\probDisplay{F(x)=\int_{-\infty}^{x}f(t)\,\mathrm dt=\int_1^x(2-t)\,\mathrm dt+\int_0^1t\,\mathrm dt}
+% 同一2.14解续印58首式。

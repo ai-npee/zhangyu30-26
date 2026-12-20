@@ -1,0 +1,24 @@
+% 原第18讲知识导图首叶。父结点、真文字及连续竖线，后页未编前无假链接。
+\begin{tikzpicture}[x=1mm,y=-1mm,at map/.append style={font=\bookhei\fontsize{9.55bp}{12.05bp}\selectfont,inner ysep=.58mm}]
+\path[use as bounding box](0,0)rectangle(136,72);
+\node[at map,anchor=west](tri)at(9,28){\BookAVMap{triple-integral}{section}{三重积分}};
+\node[at text,anchor=north west]at(9,32.7){化为一个二重积\\分＋定积分};
+\node[at map,anchor=west](idea)at(33,12){\BookAAPin{map-l18-triple-concepts}\BookAVJ{minor-l18-triple-concept}{概念、性质与对称性}};
+\node[at map,anchor=west](cal)at(33,49){\BookAVMap{triple-calculation}{minor}{计算}};
+\node[at map,anchor=west](app)at(33,69){\BookAVMap{triple-application}{minor}{应用}};
+\foreach \n/\k/\w/\y in {
+ concept/triple-concept/概念/4,nature/triple-properties/性质/12,symm/triple-symmetry/对称性/20}
+ { \node[at map,anchor=west](\n)at(75,\y){\BookAVMap{\k}{minor}{\w}}; }
+\node[at map,anchor=west](symm1)at(95,17){\BookAVMap{triple-ordinary-symmetry}{part}{普通对称性}};
+\node[at map,anchor=west](symm2)at(95,25){\BookAVMap{triple-cyclic-symmetry}{part}{轮换对称性}};
+\foreach \n/\k/\w/\y in {cart/triple-cartesian/直角坐标系/36,cyl/triple-cylindrical/柱面坐标系/44,
+ sph/triple-spherical/球面坐标系/52,sub/triple-substitution/换元法/60}
+ {\node[at map,anchor=west](\n)at(51,\y){\BookAVMap{\k}{part}{\w}};}
+\node[at map,anchor=west](order1)at(78,32){\BookAVMap{triple-one-then-two}{part}{先一后二法}};
+\node[at map,anchor=west](order2)at(78,41){\BookAVMap{triple-two-then-one}{part}{先二后一法}};
+\BookAVTrunk{tri}{30}{idea}{app}{idea,cal,app}
+\BookAVTrunk{idea}{72}{concept}{symm}{concept,nature,symm}
+\BookAVTrunk{symm}{92}{symm1}{symm2}{symm1,symm2}
+\BookAVTrunk{cal}{48}{cart}{sub}{cart,cyl,sph,sub}
+\BookAVTrunk{cart}{75.5}{order1}{order2}{order1,order2}
+\end{tikzpicture}

@@ -1,0 +1,67 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0592-0601}[2026/12/20 Printed appendix folios 592--601]
+\RequirePackage{foundationcalculus-body-0582-0591}
+\newcommand\BookBCPage[3]{\BookBBAppendPage{#1}{#2}{#3}}
+\newcommand\BookBCGap[1]{\BookBBG{#1}}
+\newcommand\BookBCKey[1]{\BookBBK{#1}}
+\newcommand\BookBCJ[2]{\BookBBJ{#1}{#2}}
+\newcommand\BookBCArt[1]{\input{art/l18-bc-#1.tex}}
+\newcommand\BookBCMath[1]{\BookBAD{#1}}
+\newcommand\BookBCSh{\operatorname{sh}}
+\newcommand\BookBCCh{\operatorname{ch}}
+\newcommand\BookBCTh{\operatorname{th}}
+\newcounter{bookbcappsection}
+\newcounter{bookbcappfigure}
+\providecommand\theHbookbbappenditem{}
+\renewcommand\theHbookbbappenditem{\BookBBAppendNumber.\arabic{bookbbappenditem}}
+\providecommand\theHbookbcappsection{\BookBBAppendNumber.\arabic{bookbcappsection}}
+\providecommand\theHbookbcappfigure{\BookBBAppendNumber.\arabic{bookbcappfigure}}
+\newcommand\BookBCStart[2]{\BookBBAppendix{#1}{#2}\setcounter{bookbcappsection}{0}\setcounter{bookbcappfigure}{0}}
+\makeatletter
+\newcommand\BookBCSection[2]{%
+ \par\refstepcounter{bookbcappsection}\label{section-#1}%
+ \bookmark[level=1,dest=\@currentHref]{#2}%
+ \indent\ZYThreeNumberHeading{\arabic{bookbcappsection}}{#2}\par}
+\newcommand\BookBCGalleryHead[4]{%
+ \node[anchor=west,inner sep=0pt,font=\fontsize{10.1bp}{12.2bp}\selectfont]at(#1,#2)
+ {\refstepcounter{bookbbappenditem}\label{#3}\bookmark[level=1,dest=\@currentHref]{#4}%
+  (\arabic{bookbbappenditem})\ifcsname bcTitle#3\endcsname\hspace{.25em}#4．\fi};}
+\newcommand\BookBCGalleryNamed[4]{\expandafter\def\csname bcTitle#3\endcsname{1}\BookBCGalleryHead{#1}{#2}{#3}{#4}}
+\makeatother
+\newcommand\BookBCSub[2]{\par\indent\BookBCKey{#1}#2\par}
+\newcommand\BookBCInkItem[3]{\BookBCKey{#1}\BookCirc{#2}#3}
+\newcommand\BookBCDoubleLine[2]{\par\noindent\hspace*{\parindent}\makebox[71mm][l]{#1}#2\par}
+\newcommand\BookBCDefinitionLine[2]{\par\noindent\leavevmode
+ \makebox[0pt][l]{\hspace*{\parindent}#1}\makebox[\linewidth][c]{\BookBAM{#2}}\par}
+\newcommand\BookBCFigRef[2]{\BookBCKey{fig-ap#1-#2-callout}\BookBCJ{fig-ap#1-#2}{图\,\number\numexpr#2\relax}}
+\newcommand\BookBCFigure[3]{\par\refstepcounter{bookbcappfigure}\label{fig-ap#1-#2}%
+ \BookNCentre{\BookBCJ{fig-ap#1-#2-callout}{\BookBCArt{#3}}}\par
+ \vspace{1.32mm}\centerline{\bookhei\fontsize{9.4bp}{11.5bp}\selectfont
+ \BookBCJ{fig-ap#1-#2-callout}{图\,\arabic{bookbcappfigure}}}\par}
+\newcommand\BookBCGridRow[4]{%
+  \foreach \val [count=\col from 0] in {#4}{%
+  \node at({#1+\col*#2},#3){\(\displaystyle\val\)};}}
+\NewDocumentEnvironment{bookbcgallery}{m}{%
+ \par\noindent\centering
+ \begin{tikzpicture}[x=1mm,y=-1mm,inner sep=0pt]
+ \path[use as bounding box](0,0)rectangle(148.2,#1);
+}{\end{tikzpicture}\par}
+\newcommand\BookBCDraw[3]{\node[anchor=center,inner sep=0pt]at(#1,#2){#3};}
+\newcommand\BookBCCaption[3]{%
+ \node[anchor=center,font=\fontsize{9.85bp}{12.25bp}\selectfont,inner sep=0pt]at(#1,#2){\(\displaystyle#3\)};}
+\newcommand\BookBCSubCaption[3]{%
+ \node[anchor=center,font=\fontsize{9.6bp}{11.55bp}\selectfont,inner sep=0pt]at(#1,#2){(#3)};}
+\tikzset{
+ bc ink/.style={draw=black!97,line width=.63pt,line cap=round,line join=round},
+ bc grid/.style={draw=black!90,line width=.63pt,line cap=butt},
+ bc dash/.style={bc ink,densely dashed,line width=.49pt},
+ bc hidden/.style={bc dash},
+ bc axis/.style={bc ink,-{Stealth[length=1.57mm,width=1.11mm]}},
+ bc mark/.style={text=black,inner sep=.106mm,font=\fontsize{8.75bp}{10.3bp}\selectfont},
+ bc mark-small/.style={bc mark,font=\fontsize{7.85bp}{9.1bp}\selectfont},
+ bc surface/.style={x={(-7.19mm,-4.15mm)},y={(9.5mm,0mm)},z={(0mm,9.1mm)}},
+ bc front-back/.style={x={(5.63mm,-2.1mm)},y={(5.95mm,2.75mm)},z={(0mm,12.25mm)}}
+}
+\input{art/l18-bc-plane-shapes.tex}
+\input{art/l18-bc-space-shapes.tex}
+\endinput

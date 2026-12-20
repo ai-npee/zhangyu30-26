@@ -1,0 +1,74 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0182-0191}[2026/12/19 Foundation calculus original folios 182--191]
+\RequirePackage{zy30-transform-equals}
+\newcommand\BookGeoOpenStandalone{\begingroup\def\@currenvir{bookexample}}
+\newcommand\BookGeoPage[3]{\BookJPacing{#2}\BookJPage{#1}\vspace*{#3mm}}
+\newcommand\BookGeod{\mathrm d}
+\newcommand\BookGeoe{\mathrm e}
+\newcommand\BookGeoQ[1]{\ensuremath{\displaystyle#1}}
+\newcommand\BookGeoSix[1]{\BookCBoundedLine{\linewidth}{$\displaystyle#1$}}
+\newcommand\BookGeoBlockMath[2]{\par\noindent\hspace*{#1}\BookCBoundedLine{\dimexpr\linewidth-#1\relax}{$\displaystyle#2$}\par}
+\newcommand\BookGeoPracticeBand{\par\hypertarget{l04-practice-unit}{}\bookmark[level=1,dest=l04-practice-unit]{基础习题精练}\BookFExerciseBand{基础习题精练}}
+\newcommand\BookGeoFormulaSeries[2]{\par\smallskip\indent\ZYThreeFormulaBadge\nobreak\hspace{.55em}%
+ {\bookkai\fontsize{9.78bp}{18.5bp}\selectfont #1}\par
+ \vspace{2.2mm}\noindent\hspace{22.2mm}{\bookkai\fontsize{9.78bp}{17.7bp}\selectfont #2}\par}
+\NewDocumentEnvironment{bookgeopractice}{m}{%
+ \par\refstepcounter{bookpractproblem}\label{exr-l04-#1}\bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}%
+ \indent\textbf{\BookJRef{ans-l04-#1}{\thebookpractproblem}}\hspace{.86em}%
+ \def\BookGeoChoiceOwner{exr-l04-#1}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookgeoanswer}{m o}{%
+ \par\refstepcounter{bookpractanswer}\label{ans-l04-#1}\bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}%
+ \indent\textbf{\BookJRef{exr-l04-#1}{\thebookpractanswer}}\hspace{.86em}%
+ \def\BookGeoChoiceOwner{exr-l04-#1}\IfValueT{#2}{#2\hspace{.91em}}\ignorespaces}{\par}
+\newcommand\BookGeoChoice[2]{\phantomsection\label{\BookGeoChoiceOwner-#1}(#1)\,#2}
+\newcommand\BookGeoChoiceRef[1]{\BookJRef{\BookGeoChoiceOwner-#1}{(#1)}}
+\newcommand\BookGeoChoices[4]{\par\noindent\hspace*{2em}%
+ \begin{tabular*}{\dimexpr\linewidth-2em\relax}{@{}l@{\extracolsep{\fill}}lll@{}}
+  \BookGeoChoice{A}{#1}&\BookGeoChoice{B}{#2}&\BookGeoChoice{C}{#3}&\BookGeoChoice{D}{#4}%
+ \end{tabular*}\par}
+\newcommand\BookGeoExamTable[4]{\par\noindent{%
+ \arrayrulecolor{bookline!71!white}\setlength{\dashlinedash}{.36mm}\setlength{\dashlinegap}{.30mm}%
+ \setlength\tabcolsep{1.15mm}\renewcommand\arraystretch{1.11}%
+ \bookexamfont\fontsize{9.0bp}{16.55bp}\selectfont
+ \renewcommand{\tabularxcolumn}[1]{m{##1}}%
+ \begin{tabularx}{\dimexpr\linewidth-2.2pt\relax}{|>{\centering\arraybackslash\columncolor{bookfaint}\color{bookteal}\bookhei}m{12.7mm}:>{\raggedright\arraybackslash}X|}
+ \hline 考题&#1\\\hdashline 题型&#2\\\hdashline 目标&\BookGoalsBegin #3\\\hdashline 重难点&#4\\\hline
+ \end{tabularx}}\par}
+\newcommand\BookGeoMapNode[3]{\phantomsection\label{map-l05-#1}\BookJRef{#2}{#3}}
+\newcommand\BookGeoMapBack[2]{\BookJRef{map-l05-#1}{#2}}
+\newcommand\BookGeoExplain{\par\phantomsection\label{l05-detailed-content}%
+ \bookmark[level=1,dest=\@currentHref]{基础内容精讲}\ZYThirtyColumnBand{explanation}{calculusexplanation}}
+\newcommand\BookGeoSection[3]{\par\refstepcounter{booksubheading}\label{#2}%
+ \bookmark[level=2,dest=\@currentHref]{#1}%
+ \noindent\BookGeoMapBack{#3}{\ZYThreeMainHeading{\chinese{booksubheading}}{#1}}\par}
+\newcommand\BookGeoMinor[4]{\par\refstepcounter{bookminor}\label{#2}%
+ \bookmark[level=3,dest=\@currentHref]{#1}%
+ \indent\BookGeoMapBack{#3}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}#4\par}
+\newcommand\BookGeoMark[1]{\BookDMark{#1}}
+\newcommand\BookGeoBlue[1]{{\bookkai\color{bookteal}\fontsize{7.45bp}{10.10bp}\selectfont#1}}
+\newcommand\BookGeoFixedLine[2]{\noindent\hspace*{#1}\BookCBoundedLine{\dimexpr\linewidth-#1\relax}{#2}\par}
+\newcommand\BookGeoAnchorNote[2]{\phantomsection\label{#1}\BookJNoteIndexBadge{#2}}
+\newcommand\BookGeoRuleHook[2]{\draw[bookbluedir](#1)to[out=23,in=178](#2);}
+\newcommand\BookGeoThinTitleBox[1]{\tikz[baseline=(b.base)]{
+ \node[inner sep=.60mm,draw=bookline,line width=.16mm,anchor=base](b){#1};}}
+\newsavebox\BookGeoHopBox
+\newcommand\BookGeoHopRelation{\BookTransformEquals{\BookJRef{lim-l01-lhopital}{洛必达法则}}}
+\newcommand\BookGeoHopA{\lim_{x\to x_0}\dfrac{f(x)-f(x_0)}{(x-x_0)^{2k}}}
+\newcommand\BookGeoHopB{\lim_{x\to x_0}\dfrac{f'(x)}{2k(x-x_0)^{2k-1}}}
+\newcommand\BookGeoHopC{\lim_{x\to x_0}\dfrac{f^{(2k-1)}(x)}{(2k)!(x-x_0)}}
+\newcommand\BookGeoHopD{\lim_{x\to x_0}\dfrac{f^{(2k-1)}(x)-f^{(2k-1)}(x_0)}{(2k)!(x-x_0)}
+ =\dfrac1{(2k)!}f^{(2k)}(x_0)\ne0\text{．}}
+\newcommand\BookGeoHopitalProof{%
+ \par\begingroup\thickmuskip=2.55mu plus .25mu minus .25mu%
+ \sbox\BookGeoHopBox{$\displaystyle\BookGeoHopA\BookGeoHopRelation\BookGeoHopB
+                    \BookGeoHopRelation\cdots\BookGeoHopRelation\BookGeoHopC$}%
+ \ifdim\wd\BookGeoHopBox>\linewidth
+ \BookFDisplay{\BookGeoHopA\BookGeoHopRelation\BookGeoHopB\BookGeoHopRelation\cdots}
+ \BookFDisplay{\BookGeoHopRelation\BookGeoHopC=\BookGeoHopD}%
+ \else
+ \noindent\makebox[\linewidth][c]{\usebox\BookGeoHopBox}\par
+ \vspace{3.85mm}\BookGeoBlockMath{31.0mm}{=\BookGeoHopD}%
+ \fi
+ \endgroup}
+\endinput
+

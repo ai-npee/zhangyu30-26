@@ -1,0 +1,18 @@
+% Selectable publisher title laid directly over a shared native vector re-trace
+% of the supplied book's mark and Chinese/Latin typography. Not an official
+% downloadable file. It contains no raster or publisher-site imagery.
+\input{\ZYUJRoot/art/publisher-trace-paths.tex}
+% Future official-source replacement point. Supply a vector macro with the
+% original 245x48 unit bounding box; color receives the wanted ink. Keep the
+% selectable real text independent of the appearance.
+\providecommand\ZYUJPublisherArtwork[1]{\ZYUJPublisherTracing{#1}}
+\newcommand\ZYUJPublisher[4]{%
+ \begin{scope}[shift={(#1,#2)},x=1mm,y=-1mm,scale=#4,transform shape]
+  \begin{scope}[shift={(-20.375,-5.80)},x=.16633mm,y=-.16796mm]
+   \ZYUJPublisherArtwork{#3}
+  \end{scope}
+  \node[anchor=base west,inner sep=0pt,text opacity=0,
+   font=\ZYUJKai\bfseries\fontsize{9.45bp}{10.1bp}\selectfont] at(-13.7,0){北京理工大学出版社};
+  \node[anchor=base,inner sep=0pt,text opacity=0,
+   font=\ZYUJEnglish\fontsize{4.80bp}{5.2bp}\selectfont]at(1.95,2.57){BEIJING INSTITUTE OF TECHNOLOGY PRESS};
+ \end{scope}}

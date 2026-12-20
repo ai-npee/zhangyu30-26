@@ -1,0 +1,55 @@
+% 原印24 = PDF物理32。例1.4：(2)(3)承23。新例1.5分析收页，解在25。
+\LinCanvasBegin{226}
+\LTLine{6.65}{16.0}{(2) 当\(a=x\)时，\(\displaystyle\LUCommonDet{x}{b}_{n\times n}
+ = [x+(n-1)b](x-b)^{n-1}\)．}
+\LTLine{6.65}{33.2}{若视\(x\)为变量，\(b\)为常数，则行列式是\(x\)的\(n\)次多项式，其根是
+ \(x_1=x_2=\cdots=x_{n-1}=b,\ x_n=(1-n)b\)．}
+\LTLine{6.65}{50.2}{当\(a\)取\(\lambda-a\)时，\(\displaystyle\LUCommonDet{\lambda-a}{b}_{n\times n}
+ =[\lambda-a+(n-1)b](\lambda-a-b)^{n-1}\)．}
+\LTPen{77.4}{38.7}{后续章节，求特征值．}
+\LinBlueArrow(50.4,38.1)to[out=-17,in=183](76.85,39.75);
+\LTLine{6.65}{68.65}{\bookfittedline{145mm}{若视\(\lambda\)为变量，\(a,b\)为常数，则行列式是\(\lambda\)的\(n\)次多项式，其根是
+ \(\lambda_1=\lambda_2=\cdots=\lambda_{n-1}=a+b,\ \lambda_n=a-(n-1)b\)．}}
+\LTLine{6.65}{75.2}{(3) 当\(a\)在副对角线上时，}
+\LTMath{72.0}{89.4}{%
+ G_n=
+ \LTDetGrid{gend}{4.65}{b\&b\&\cdots\&b\&a\\b\&b\&\cdots\&a\&b\\\vdots\&\vdots\&\&\vdots\&\vdots\\
+  b\&a\&\cdots\&b\&b\\a\&b\&\cdots\&b\&b\\}{
+   \LUDashDiag{gend-1-5}{gend-5-1}
+   \draw[LinR3Pen,densely dashed,rounded corners=.68mm,line width=.136mm]
+   (gend-1-5.north west)--(gend-1-5.east)--(gend-5-1.south east)--(gend-5-1.west)--cycle;}
+ \mathrel{\overset{\text{\LUStarPair{lin-b3-swap-star-origin}{lin-b3-swap-star-proof}}}{=\joinrel=\joinrel=}}
+ (-1)^{\frac{n(n-1)}2}
+ \LTDetGrid{gendr}{4.65}{a\&b\&\cdots\&b\&b\\b\&a\&\cdots\&b\&b\\\vdots\&\vdots\&\&\vdots\&\vdots\\
+ b\&b\&\cdots\&a\&b\\b\&b\&\cdots\&b\&a\\}{
+   \LUDashDiag{gendr-1-1}{gendr-5-5}
+   \draw[LinR3Pen,densely dashed,rounded corners=.68mm,line width=.136mm]
+   (gendr-1-1.north east)--(gendr-1-1.west)--(gendr-5-5.south west)--(gendr-5-5.east)--cycle;}}
+\LTPen{86.0}{102.1}{将副对角线上元素换到主对角线上}
+\LinBlueArrow(79.0,89.1)..controls(79.3,96.5)and(81.4,101.2)..(85.5,103.1);
+\LTMath{58.8}{103.95}{=(-1)^{\frac{n(n-1)}2}[a+(n-1)b](a-b)^{n-1}\text{．}}
+\LTText{0}{109.2}{151.95}{\hspace{6.65mm}\LUStarPair{lin-b3-swap-star-proof}{lin-b3-swap-star-origin}
+ 处是将最后1列和前面相邻列对换，对换\(n-1\)次到第1列，再将最新的行列式的最后1列和相邻列对换，对换\(n-2\)次到第2列，
+ \(\cdots\cdots\)，直到换成\(D_n\)，共交换
+ \((n-1)+(n-2)+\cdots+1=\dfrac{n(n-1)}2\)次，故得}
+\LTMath{72.1}{131.5}{G_n=(-1)^{\frac{n(n-1)}2}[a+(n-1)b](a-b)^{n-1}\text{．}}
+\LTLine{6.65}{141.1}{\bookfittedline{145mm}{注意，上述结果不要当作公式去记忆，而是要学会分析行列式中元素分布的规律性，并掌握相应的计算方法．}}
+\LTPen{9.2}{154.3}{行列式只有2个方面的问题：}
+\draw[LinR3Pen,line width=.145mm,rounded corners=.94mm]
+ (48.6,146.25)--(47.05,146.25)--(47.05,154.6)--(46.0,155.95)--(47.05,157.2)--(47.05,165.0)--(48.6,165.0);
+\LTPen{49.8}{144.65}{\bookpoint{1}有规律的\hspace{6.5mm}考试考\(n\)阶（\(n\)可以很大）}
+\LinBlueArrow(59.2,150.0)--(59.2,152.5)--(69.5,152.5);
+\LTPen{70.45}{151.0}{可总结规律\(\Longrightarrow\)得到公式}
+\LTPen{49.8}{156.4}{\bookstar 所有有规律的行列式，将公式总结出来，记住即可，推理不用掌握．}
+\LTPen{49.8}{164.0}{\bookpoint{2}无规律的\hspace{6.5mm}以3阶为主，最多4阶}
+\LinBlueArrow(59.2,169.3)--(59.2,171.5)--(69.5,171.5);
+\LTPen{70.45}{170.0}{不需要公式\(\Longrightarrow\)化为 “\(12+1\)” 型即可}
+\LTLine{6.65}{179.0}{\LTEx{lin-b3-ex-15}计算行列式}
+\LTMath{76.8}{196.4}{D_4=
+ \LTDetGrid{crossq}{4.76}{a_1\&0\&0\&b_1\\0\&a_2\&b_2\&0\\0\&b_3\&a_3\&0\\b_4\&0\&0\&a_4\\}{
+ \LUDashDiag{crossq-1-1}{crossq-4-4}\LUDashDiag{crossq-1-4}{crossq-4-1}}\text{．}}
+\LTLine{6.65}{213.9}{\bookanalysis\bookwordspace{\bookrolefont
+ \bookfittedline{129.7mm}{此行列式属于“有规律的”，称为“X”型，属于必会题目．不难看出，“0”元素是分散的，想办法}}}
+\LTLine{0}{220.15}{{\bookrolefont\bookfittedline{151.95mm}{集中起来，方法不唯一．行列式的问题不必担心，要么有规律，要么低阶无规律，不会在行列式的计算上为难大家．}}}
+\LinCanvasEnd
+

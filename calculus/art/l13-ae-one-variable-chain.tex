@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style=abinklabel]
+ \path[use as bounding box](0,-3)rectangle(88,22.1);
+ \node[anchor=west]at(0,19.2){类比一元函数：\(y=f[g(x)]\)};
+ \node[anchor=west]at(13.1,12.75){\(\displaystyle\Rightarrow \frac{\mathrm dy}{\mathrm dx}
+ =\frac{\mathrm d[f(g(x))]}{\mathrm dx}
+ =\frac{\mathrm d[f(g(x))]}{\mathrm d[g(x)]}\cdot\frac{\mathrm d[g(x)]}{\mathrm dx}\)};
+ \node[anchor=west]at(15.8,5.05){\(\displaystyle \frac{\mathrm dy}{\mathrm dx}=\frac{\mathrm dy}{\mathrm dg}\cdot\frac{\mathrm dg}{\mathrm dx}\)};
+ \node[anchor=west](ae361mid)at(55.8,21.7){先对中间变量求导};
+ \node[anchor=west](ae361ind)at(62.0,3.85){再乘中间变量对自变量求导};
+ \draw[abarrow](53.2,16.0)to[out=80,in=188](ae361mid.west);
+ \draw[abarrow](61.5,9.06)to[out=-96,in=178](ae361ind.west);
+ \node at(48.50,-.92){\(y\)};\node at(54.25,-.92){\(g\)};\node at(60.35,-.92){\(x\)};
+ \draw[abblue](49.6,-.85)--(53.2,-.85)(55.2,-.85)--(59.3,-.85);
+ \draw[abarrow](48.6,.05)to[out=45,in=144](54.25,.30);
+ \draw[abarrow](54.3,.15)to[out=66,in=124](60.45,.20);
+ \draw[abarrow](39.85,4.65)to[out=-10,in=145](49.65,1.42);
+\end{tikzpicture}
+

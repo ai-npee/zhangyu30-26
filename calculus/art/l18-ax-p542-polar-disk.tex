@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-8.5,-9.1)rectangle(49,8.0);
+\filldraw[at blue,fill=bookteal!35,fill opacity=.77](0,3.05)circle(3.3);
+\draw[at arrow](-8.5,0)--(9,0)node[at text,below]{\(x\)};
+\draw[at arrow](0,-8.5)--(0,9.5)node[at text,right]{\(y\)};
+\node[at text,below left]at(0,0){\(O\)};
+\node[at text,anchor=west](disk-label)at(14.4,3.7){\(x^2+y^2-2y=0\)，\\
+ \(r^2=2r\sin\theta\)，\\ \(r=2\sin\theta\)};
+\draw[at arrow](4.1,4.6)to[out=12,in=176](disk-label.west);
+\end{tikzpicture}

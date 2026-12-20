@@ -1,0 +1,59 @@
+% 解12真续；13、14闭合；15题两问与图1、解(1)开到768。
+\BookBTRPage{767}{17.45}{.57}
+\begin{bookBTsolution}{012}
+ \BookBTSlab{由于}{22.4mm}{\BookBTL\left(n^{\frac{n^2}{1+\frac1{n^2}}}-1\right)
+  =\BookBTL\left(\BookBTE^{\frac{n^2\ln n}{1+\frac1{n^2}}}-1\right)
+  =\BookBTL\left(\BookBTE^{\frac{n^4\ln n}{1+n^2}}-1\right)\ne0\text{，}}
+ \BookBJGap{4.37}
+ \BookBTNo{故级数 \BookBTMath{\BookBTSeries{n=1}{\left(n^{\frac{n^2}{1+\frac1{n^2}}}-1\right)}} 发散．}
+\end{bookBTsolution}
+\end{bookBTseries}
+\BookBTRPace{17.45}
+\BookBJGap{4.82}
+\begin{bookBTseries}{013}
+ 判别级数 \BookBTMath{\BookBTSeries{n=1}{\left(\sqrt[n]a-\sqrt{1+\frac1n}\right)}}\ (\(a>0\)) 的敛散性．\par
+ \BookBJGap{4.22}
+ \begin{bookBTsolution}{013}\BookBTSlab{因为}{20.9mm}{\sqrt[n]a-\sqrt{1+\frac1n}=\BookBTE^{\frac1n\ln a}-\left(1+\frac1n\right)^{\frac12}}
+ \BookBJGap{4.12}
+ \BookBJCarry[51.4mm]{=\left[1+\frac1n\ln a+\frac1{2n^2}\ln^2 a+o\left(\frac1{n^2}\right)\right]
+ -\left[1+\frac1{2n}-\frac1{8n^2}+o\left(\frac1{n^2}\right)\right]}
+ \BookBJGap{4.12}
+ \BookBJCarry[51.4mm]{=\left(\ln a-\frac12\right)\frac1n+
+ \left(\frac{\ln^2 a}2+\frac18\right)\frac1{n^2}+o\left(\frac1{n^2}\right)\ (n\to\infty)\text{，}}
+ \BookBJGap{4.12}
+ \BookBTNo{所以当 \(a=\sqrt{\BookBTE}\) 时，级数 \BookBTMath{\BookBTSeries{n=1}{\left(\sqrt[n]a-\sqrt{1+\frac1n}\right)}} 收敛；
+ 当 \(a\ne\sqrt{\BookBTE}\) 时，级数 \BookBTMath{\BookBTSeries{n=1}{\left(\sqrt[n]a-\sqrt{1+\frac1n}\right)}} 发散．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBJGap{4.82}
+\begin{bookBTseries}{014}
+ 判别级数 \BookBTMath{\BookBTSeries{n=1}{\left[\left(n+\frac12\right)\ln\left(1+\frac1n\right)-1\right]}} 的敛散性．\par
+ \BookBJGap{4.22}
+ \begin{bookBTsolution}{014}\BookBTSlab{由于}{19.3mm}{\left(n+\frac12\right)\ln\left(1+\frac1n\right)-1=
+ \left(n+\frac12\right)\left[\frac1n-\frac1{2n^2}+\frac1{3n^3}+o\left(\frac1{n^3}\right)\right]-1}
+ \BookBJGap{4.12}
+ \BookBJCarry[63.7mm]{=\frac1{12}\cdot\frac1{n^2}+o\left(\frac1{n^2}\right)\ (n\to\infty)\text{，}}
+ \BookBJGap{4.12}
+ \BookBTNo{故级数 \BookBTMath{\BookBTSeries{n=1}{\left[\left(n+\frac12\right)\ln\left(1+\frac1n\right)-1\right]}} 收敛．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBJGap{4.82}
+\begin{bookBTseries}{015}
+ 设 \(x_n\)（\(n=1,2,\ldots\)）是方程 \(\tan x=x\) 的正根，且从小到大排列．\par
+ \BookBJGap{3.07}
+ \BookBTInd{\BookBTQPart{015}{1} 求 \BookBTMath{\BookBTL(x_n-n\pi)}；}
+ \BookBJGap{3.42}
+ \BookBTInd{\BookBTQPart{015}{2} 证明 \BookBTMath{\BookBTSeries{n=1}{\frac1{x_n^2}}} 收敛．}
+ \BookBJGap{3.47}
+ \begin{bookBTsolution}{015}*
+ \noindent\begin{minipage}[t]{.704\linewidth}
+ \vspace*{0pt}\BookBTRPace{17.45}\setlength\parindent{6.7mm}%
+ \indent\BookBTAPart{015}{1}\BookBGJ{ex-optional-series-015}{\BookSolutionBadge}\hspace{.4em}
+ \(y=\tan x\) 的图像如\BookBTFigureCall{001}{图\,1}所示，令 \(f(x)=\tan x-x\)，由\par
+ \BookBJGap{2.72}
+ \BookBJCarry[29.7mm]{\lim_{x\to(n\pi+\frac\pi2)^-}f(x)=+\infty,\quad
+ \lim_{x\to(n\pi-\frac\pi2)^+}f(x)=-\infty\text{，}}
+ \end{minipage}\hfill
+ \begin{minipage}[t]{.286\linewidth}
+ \vspace*{-12.0mm}\centering\BookBFMaxWidth{\linewidth}{\BookBTFigure{001}{tan-767}}\par
+ \end{minipage}\par

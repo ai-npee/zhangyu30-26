@@ -1,0 +1,59 @@
+% Original 212. Example 4 truly continues from 211, no repeated answer badge.
+% The very top scan-sharing watermark is not part of the printed content.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BTwentyOneMathWest{51.06}{9.69}{95.57}{=(-2)\times(-1)^3|2\BS E+\BS A\BS B|}
+\BTwentyOneMathWest{51.06}{17.64}{95.57}{=2\times3\times4\times5}
+\BTwentyOneMathWest{51.06}{24.79}{95.57}{=\BTwentyTwoExFourResult\text{．}}
+\LTPen{87.76}{13.76}{\(\BS A\BS B\) 的特征值是1，2，3；\\[.32mm]
+ \(2\BS E+\BS A\BS B\) 的特征值是3，4，5}
+\LinBlueArrow(77.03,11.44)..controls(79.49,14.35)and(83.71,15.52)..(87.11,15.72);
+\BTwentyOneMinor{6.65}{31.92}{6}{}{\(\left|\BS A\right|=\left|\BS B\BS C\right|\)型行列式}{|A|=|BC|型行列式}
+\LTLine{6.65}{51.41}{(1)}
+\BTwentyOneMathWest{36.48}{51.45}{112.3}{\LinMat{a_1+b_1&a_1+b_2&\cdots&a_1+b_n\\
+ a_2+b_1&a_2+b_2&\cdots&a_2+b_n\\\vdots&\vdots&&\vdots\\
+ a_n+b_1&a_n+b_2&\cdots&a_n+b_n}
+ =\LinMat{a_1&1\\a_2&1\\\vdots&\vdots\\a_n&1}\LinMat{1&1&\cdots&1\\b_1&b_2&\cdots&b_n}\text{，}}
+\LTLine{61.83}{65.72}{\(\BS A\)}
+\LTLine{79.65}{65.72}{\(=\)}
+\LTLine{86.67}{65.72}{\(\BS B\)}
+\LTLine{103.17}{65.72}{\(\BS C\)．}
+\LTLine{6.65}{79.56}{(2)}
+\BTwentyOneMathWest{39.12}{79.60}{110.87}{\LinMat{a_1b_1+1&a_1b_2+2&\cdots&a_1b_n+n\\
+ a_2b_1+1&a_2b_2+2&\cdots&a_2b_n+n\\\vdots&\vdots&&\vdots\\
+ a_nb_1+1&a_nb_2+2&\cdots&a_nb_n+n}
+ =\LinMat{a_1&1\\a_2&1\\\vdots&\vdots\\a_n&1}\LinMat{b_1&b_2&\cdots&b_n\\1&2&\cdots&n}\text{，}}
+\LTLine{64.20}{93.92}{\(\BS A\)}
+\LTLine{84.67}{93.92}{\(=\)}
+\LTLine{91.73}{93.92}{\(\BS B\)}
+\LTLine{109.25}{93.92}{\(\BS C\)．}
+\LTLine{6.65}{108.02}{(3) 设 \(\BS A=\)}
+\BTwentyOneMathWest{20.79}{108.10}{129.0}{\LinMat{a_1^2+1&a_1a_2+1&\cdots&a_1a_n+1\\
+ a_2a_1+1&a_2^2+1&\cdots&a_2a_n+1\\\vdots&\vdots&&\vdots\\
+ a_na_1+1&a_na_2+1&\cdots&a_n^2+1}
+ =\LinMat{a_1&1\\a_2&1\\\vdots&\vdots\\a_n&1}\LinMat{a_1&a_2&\cdots&a_n\\1&1&\cdots&1}
+ =\BS B\BS C\text{，其中}\sum_{i=1}^n a_i=0\text{．}}
+\LTLine{6.65}{124.94}{由 \(|\lambda\BS E_n-\BS A|=|\lambda\BS E_n-\BS B\BS C|
+ =\lambda^{n-2}|\lambda\BS E_2-\BS C\BS B|\)，且}
+\LTPen{83.48}{124.11}{\BTwentyTwoPreviousInk{b21-optional-rule5}{见选学内容“一、5.”}}
+\LinBlueArrow(43.15,126.99)..controls(54.31,130.05)and(77.63,129.93)..(89.01,127.32);
+\LTMathFit{78.14}{142.09}{130.16}{|\lambda\BS E_2-\BS C\BS B|=
+ \LinDet{\lambda-\displaystyle\sum_{i=1}^n a_i^2&-\displaystyle\sum_{i=1}^n a_i\\[1.05mm]
+ -\displaystyle\sum_{i=1}^n a_i&\lambda-n}
+ \BookTransformEquals<6.79mm>{\(\sum_{i=1}^n a_i=0\)}
+ \LinDet{\lambda-\displaystyle\sum_{i=1}^n a_i^2&0\\[1.05mm]0&\lambda-n}\text{，}}
+\LTLine{0}{161.72}{得矩阵 \(\BS A\) 的特征值为
+ \(\displaystyle\BTwentyTwoMultiplicity{0,\ldots,0}{n-2\text{重}},\ \sum_{i=1}^n a_i^2,\ n\)．}
+\BTwentyOneMinor{6.65}{170.68}{7}{}{分块型行列式}{分块型行列式}
+\LTLine{6.65}{186.42}{(1) 设 \(\BTwentyTwoSq{A}\) 可逆，则
+ \(\displaystyle\LinDet{\BS A&\BS B\\\BS C&\BS D}=|\BS A||\BS D-\BS C\BS A^{-1}\BS B|\)．}
+\BThirteenNoteBox{0}{195.54}{152}{224.22}
+\BFNoteLimit{8.66}{202.94}{23.9}{\booknoteicon\bookwordspace\BNTerm{证}}
+\LTMathFit{72.42}{203.45}{104.43}{\LinMat{\BS E&\BS O\\-\BS C\BS A^{-1}&\BS E}\BTwentyTwoABCD
+ =\LinMat{\BS A&\BS B\\\BS O&\BS D-\BS C\BS A^{-1}\BS B}\text{，}}
+\LTPen{109.41}{201.35}{通过行列变换凑出零矩阵，方\\[.37mm]便计算行列式}
+\LinBlueArrow(94.20,197.90)..controls(100.16,196.71)and(106.50,197.94)..(108.98,201.74);
+\BFNoteLimit{2.48}{216.58}{43.2}{两边取行列式，得}
+\LTMath{74.62}{216.48}{\LinDet{\BS A&\BS B\\\BS C&\BS D}=|\BS A||\BS D-\BS C\BS A^{-1}\BS B|\text{．}}
+\end{scope}
+\LinCanvasEnd

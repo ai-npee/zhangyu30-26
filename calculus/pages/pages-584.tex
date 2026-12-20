@@ -1,0 +1,64 @@
+% 原印584：题18.9真接公式，末答18.3方法二仍开。
+\BookBBPage{584}{17.20}{.39}
+\BookBBD{I=\BookBAI L{[\mathrm e^x\cos y+2(x+y)]\BookBAx
+ +\left(-\mathrm e^x\sin y+\frac32x\right)\BookBAy}\text{．}}
+\end{bookBBquestion}
+\BookBBG{4.15}
+\begin{bookBBquestion}{010}
+计算曲面积分 \BookBBM{\BookBAII\Sigma{\BookBBGf{}}}，其中 \(\Sigma\) 为有向曲面 \(z=x^2+y^2\,(0\leqslant z\leqslant1)\)，其法向量与 \(z\) 轴正向夹角为锐角．
+\end{bookBBquestion}
+\BookBBG{2}
+\begin{bookBBquestion}{011}
+设 \(\Sigma\) 为任意封闭曲面，\par
+\BookBBG{1.85}
+\BookBBD{I=\BookBAC{\Sigma_{\text{外侧}}}{\left(x-\frac13x^3\right)\BookBAyz
+ -\frac43y^3\BookBAzx+\left(3y-\frac13z^3\right)\BookBAxy}\text{．}}
+\BookBBG{1.5}
+\indent \BookBBK{exr-l18-011-1}\BookBBJ{ans-l18-011-1}{(1)} 证明 \(\Sigma\) 为椭球面 \(x^2+4y^2+z^2=1\) 时，\(I\) 达到最大值；\par
+\BookBBG{.8}
+\indent \BookBBK{exr-l18-011-2}\BookBBJ{ans-l18-011-2}{(2)} 求 \(I\) 的最大值．\par
+\end{bookBBquestion}
+\BookBBG{9.5}
+\BookBBPracticeHeading{l18-answers}{\texorpdfstring{解\,答}{解答}}{l18-questions}
+\BookBBG{8.55}
+\begin{bookBBanswer}{001}[\BookBBAnswerChoice{001}{B}]
+\BookBBCue{解}由轮换对称性可得\par
+\BookBBG{2.05}
+\BookBBD{\begin{aligned}
+ \BookBAO L{(3x^2-y^2-z^2)\BookBAd s}
+ &=\BookBAO L{x^2\BookBAd s}
+ =\BookBAO L{\frac{x^2+y^2+z^2}{3}\BookBAd s}\\[2.45mm]
+ &=3\BookBAO L{\BookBAd s}=3(2\pi\times3)=18\pi\text{．}
+ \end{aligned}}
+\end{bookBBanswer}
+\BookBBG{3.0}
+\begin{bookBBanswer}{002}[\BookBBAnswerChoice{002}{A}]
+\BookBBLeadFit{18.2}{\textbf{解}\hspace{.8em}\BookBBM{\BookBAC\Sigma{(2x+3y+z)\BookBads}
+ =2\BookBAC\Sigma{x\BookBads}+3\BookBAC\Sigma{y\BookBads}+\BookBAC\Sigma{z\BookBads}}，又有
+ \(\displaystyle\bar x=\frac1S\BookBAC\Sigma{x\BookBads}\)，
+ \(\displaystyle\bar y=\frac1S\BookBAC\Sigma{y\BookBads}\)，}\par
+\noindent \mbox{\(\displaystyle\bar z=\frac1S\BookBAC\Sigma{z\BookBads}\)} 是球面 \((x-1)^2+y^2+(z+1)^2=1\) 的形心坐标公式，而球面的形心在球心 \((1,0,-1)\) 处，故\par
+\BookBBG{1.75}
+\BookBBD{\BookBAC\Sigma{(2x+3y+z)\BookBads}=(2\bar x+3\bar y+\bar z)S=(2+0-1)\cdot4\pi=4\pi\text{．}}
+\end{bookBBanswer}
+\BookBBG{2.3}
+\begin{bookBBanswer}{003}[\(\pi\)]
+\BookBBCue{解}\BookBBMethod{method-l18-ans03-first}{方法一}将 \(L\) 的方程化为参数形式\par
+\BookBBG{1.65}
+\BookBBD{\begin{cases}
+ x=\cos t,\\y=\sin t,\\z=\cos t+\sin t
+ \end{cases}\qquad(0\leqslant t\leqslant2\pi)\text{，}}
+\BookBBG{1.55}
+\noindent 则\par
+\BookBBG{1.85}
+\BookBBD{\begin{aligned}
+ &\BookBAO L{\BookBBStokesExercise}
+ =\int_0^{2\pi}\!\left[\cos t\cdot(\cos t+\sin t)\cdot(-\sin t)+\cos t\cdot\cos t
+ +\frac12\sin^2t\cdot(-\sin t+\cos t)\right]\BookBAd t\\[2.05mm]
+ &=\int_0^{2\pi}\cos^2t\BookBAd t
+ =\int_0^{2\pi}\frac{1+\cos2t}{2}\BookBAd t=\pi\text{．}
+ \end{aligned}}
+\BookBBG{2.9}
+\indent\BookBBMethod{method-l18-ans03-second}{方法二}记 \(S\) 是平面 \(z=x+y\) 上位于柱面 \(x^2+y^2=1\) 内的部分，则 \(S\) 在 \(xOy\) 平面上的投影为
+ \(D=\{(x,y)\mid x^2+y^2\leqslant1\}\)，平面 \(z=x+y\) 向上的单位法向量为
+ \(\displaystyle\left(-\frac1{\sqrt3},-\frac1{\sqrt3},\frac1{\sqrt3}\right)\)．\par

@@ -1,0 +1,39 @@
+% Original printed folio 22. The existing example 29 remains open from folio 21.
+\ZeroPage{22}{23.1}{0.22}
+\begin{zeroproof}{029}
+\ZeroPart{1}设\par
+\ZeroGap{1.15}
+\ZeroDisplay{g(x)=f(x)-x=ax^2+(b-1)x+c=a\left(x-\frac{1-b}{2a}\right)^2+c-\frac{(b-1)^2}{4a}\,,}
+\ZeroGap{2.15}
+\ZeroNo{由题设 $x_1$，$x_2$ 是方程 $ax^2+(b-1)x+c=0$ 的两实根，故}
+\ZeroGap{2.25}
+\ZeroCTag{zeroEx029Star}{zeroEx029StarUse}{\begin{cases}
+x_1+x_2=\dfrac{1-b}{a},\\[5pt]
+x_1\cdot x_2=\dfrac ca,
+\end{cases}}
+\ZeroGap{2.15}
+\ZeroNo{又 $\dfrac{1-b}{2a}=\dfrac{x_1+x_2}{2}>x_1$，$g(x)$ 在区间 $(0,x_1)$ 上单调递减，故 $g(x)>g(x_1)\ (0<x<x_1)$，即}
+\ZeroGap{2.20}
+\ZeroDisplay{f(x)-x>f(x_1)-x_1=0\,,}
+\ZeroGap{1.75}
+\ZeroNo{所以 $f(x)>x$．}
+\ZeroInd{由题设 $0<x_1<x_2<\dfrac1a$ 及\ZeroMark{zeroEx029StarUse}\ZeroRef{zeroEx029Star}{\ZeroCStar}得 $x_1+x_2>x_2-\dfrac ba$，故 $x_1>-\dfrac ba$，所以}
+\ZeroGap{2.0}
+\ZeroDisplay{x_1-\left(-\frac{b}{2a}\right)>-\frac ba+\frac{b}{2a}=-\frac b{2a}-0\,.}
+\ZeroGap{2.20}
+\ZeroInd{因此当 $0<x<x_1$ 时，$f(x)<f(x_1)=x_1$．}
+\ZeroInd{综上，当 $x\in(0,x_1)$ 时，$x<f(x)<x_1$．}
+\ZeroGap{0.55}
+\ZeroInd{\ZeroPart{2}由题设知 $x_0=-\dfrac b{2a}$，又因为 $x_1>-\dfrac ba$，所以 $x_0<\dfrac{x_1}{2}$．}
+\end{zeroproof}
+\end{zeroexample}
+\ZeroPace{22.35}
+\ZeroGap{8.05}
+\ZeroMajor{Function}{函数}
+\ZeroGap{5.50}
+\ZeroMinor{PowersExpLog}{幂函数、指数函数与对数函数}
+\ZeroGap{0.70}
+\ZeroInd{\ZeroPart{1}幂函数．}
+\ZeroInd{\ZeroCirc{1}称 $y=x^\mu$（$\mu$ 是实数）为幂函数．}
+\ZeroInd{\ZeroCirc{2}常用的幂函数有 $y=x,y=x^2,y=\sqrt{x},y=x^3,y=\sqrt[3]{x},y=\dfrac1x$，图像如\ZeroFigRef{001}所示．}
+\ZeroFigure{001}{\input{art/zero022-powers.tex}}

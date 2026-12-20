@@ -1,0 +1,54 @@
+% 原印157：接同一个几何蓝注的注例2，图3-12与3-13；下部例3.8。
+\BookKPage{157}{19.55}\vspace*{-.43mm}
+\begin{booknotetail}[top=3.4mm,bottom=2.2mm,after skip=3.55mm]
+\fontsize{9.77bp}{19.5bp}\selectfont\setlength\parindent{2em}
+\indent\BookFAnswerCue{解}显然，在$x=0$处
+$\dfrac{\Delta y}{\Delta x}=\dfrac{f(0+\Delta x)-f(0)}{\Delta x}
+=\dfrac{(\Delta x)^{\frac13}}{\Delta x}=\dfrac1{(\Delta x)^{\frac23}}$．\par
+\vspace{4.2mm}
+当$\Delta x>0$时，$f'_+(0)=\lim\limits_{\Delta x\to0^+}\dfrac1{\BookDMark{kcube}(\Delta x)^{\frac23}}=+\infty$；\par
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=base west,inner sep=.05mm]at([xshift=8.35mm,yshift=-1.1mm]kcube)
+ {\BookJBlueInk{$=\sqrt[3]{(\Delta x)^2}$（其中$(\Delta x)^2>0$）}};
+\end{tikzpicture}\par
+\vspace{.95mm}
+\noindent\begin{minipage}[t]{.772\linewidth}\vspace{0pt}\setlength\parindent{2em}
+\indent 当$\Delta x<0$时，$f'_-(0)=\lim\limits_{\Delta x\to0^-}\dfrac1{(\Delta x)^{\frac23}}=+\infty$．\par
+\vspace{2mm}
+这样的结果称为\textbf{无穷导数}．又$\pm\infty$被叫作广义的数，所以无穷导数在有些数学场合也可被视为导数存在的特殊情形．不过要强调的是，学习“高等数学”这门课程的考生，还是将无穷导数视为导数不存在为好，因为这是“高等数学”里的“规矩”．\par
+\end{minipage}\hfill
+\begin{minipage}[t]{.224\linewidth}\vspace{1.8mm}
+ \BookKFig{fig-l03-cubic-root-tangent}{\def\BookKCubicRootSign{1}\input{pages/figures/figure-157-cubic-roots}}
+\end{minipage}\par
+\vspace{2.7mm}
+\noindent\begin{minipage}[t]{.773\linewidth}\vspace{0pt}\setlength\parindent{2em}
+\indent 还要指出，如\BookKFigFirst{fig-l03-cubic-root-tangent}{3-12}和\BookKFigFirst{fig-l03-negative-cubic-root-tangent}{3-13}所示，$y=f(x)=x^{\frac13}$与$y=f(x)=-x^{\frac13}$在$x=0$处有垂直于$x$轴的切线$x=0$．我们说，若曲线$y=f(x)$在点$P(x_0,y_0)$处有垂直于$x$轴的切线，则等价于
+\BookFDisplay{f'(x_0)=+\infty\text{或}-\infty\text{（为无穷导数）．}}
+\end{minipage}\hfill
+\begin{minipage}[t]{.22\linewidth}\vspace{.62mm}
+ \BookKFig{fig-l03-negative-cubic-root-tangent}{\def\BookKCubicRootSign{-1}\input{pages/figures/figure-157-cubic-roots}}
+\end{minipage}\par
+\vspace{1.05mm}
+总结：\BookCirc{1}$f'_+(x_0)\ne f'_-(x_0)$，出现角点（尖点），则$f(x)$在$x_0$处不可导，没有切线；\par
+\BookCItemReset\setcounter{bookcitem}{1}
+\BookCItem{$f(x)$在点$x_0$的导数是无穷导数时，在该点有切线但无导数．}{diff-l03-tangent-infinite-summary}
+\end{booknotetail}
+\end{booknoteowner}
+\begin{bookexample}{ex-l03-008}
+\BookCBoundedLine{\dimexpr\linewidth-2em-21.75mm\relax}{设曲线$y=f(x)=x^n$在点$(1,1)$处的切线与$x$轴的交点为$(\xi_n,0)$，则$\lim\limits_{n\to\infty}f(\xi_n)=$\BookJQuestionBlank．}\par
+\BookAnalysis{由$f(x)=x^n$（其中$\{f_n(x)\}$是函数列），知}
+\BookFDisplay{\begin{gathered}
+ f_1(x)=x^1\Rightarrow f_1'(1)=1\text{，}\\[2.1mm]
+ f_2(x)=x^2\Rightarrow f_2'(1)=2\text{，}\\[2.0mm]
+ \cdots\cdots\\[2.0mm]
+ f_n(x)=x^n\Rightarrow f_n'(1)=n\text{．}
+\end{gathered}}
+\begin{booksolution}应填$\dfrac1{\mathrm e}$．\par
+\vspace{2.8mm}
+由于$f_n'(1)=\left.\dfrac{\mathrm dy}{\mathrm dx}\right|_{x=1}
+=\left.nx^{n-1}\right|_{x=1}=n$，$n=1,2,\cdots$，故过点$(1,1)$的切线方程为$y-1=n(x-1)$，令$y=0$得$x=\xi_n=1-\dfrac1n$．于是
+\vspace{2.7mm}
+\BookFDisplay{\lim_{n\to\infty}f(\xi_n)=\lim_{n\to\infty}\left(1-\dfrac1n\right)^n=\dfrac1{\mathrm e}\text{．}}
+\end{booksolution}
+\end{bookexample}
+

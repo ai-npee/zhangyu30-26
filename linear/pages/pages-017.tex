@@ -1,0 +1,67 @@
+% Source: printed 17 = PDF 25. §3(2), then §4(1). Minor expression continues on folio 18.
+\LinCanvasBegin{226}
+\LTSubTitle{6.65}{4.8}{lin-leibniz-def}{\texorpdfstring{\(n\)}{n}阶行列式的定义}
+\LTLine{6.65}{16.65}{\(n(n\geq2)\)阶行列式}
+\LTMath{79.4}{36.2}{%
+ \LinDet{a_{11}&a_{12}&\cdots&a_{1n}\\a_{21}&a_{22}&\cdots&a_{2n}\\\vdots&\vdots&&\vdots\\
+ a_{n1}&a_{n2}&\cdots&a_{nn}}=
+ \sum_{\bookmarkedcell{lin-j-idx}{j_1j_2\cdots j_n}}(-1)^{\tau(j_1j_2\cdots j_n)}
+ a_{1j_1}a_{2j_2}\cdots a_{nj_n}\text{．}}
+\LTPen{71.5}{21.5}{\(1\sim n\)的1个\(n\)级排列，也意味\\着 \(j_1,j_2,\cdots,j_n\)各不相同}
+\LTPen{86.1}{30.0}{第1行　 第2行\(\cdots\)第\(n\)行 取自不同行}
+\LTArrow{74.2,39.8}{74.2,28.9}
+\LinBlueArrow(97.9,36.3)to[bend right=15](93.0,32.2);
+\LinBlueArrow(101.0,36.23)to[bend right=11](100.2,32.50);
+\LinBlueArrow(109.7,36.2)to[bend right=12](108.2,32.5);
+\LTText{0}{52.4}{151.8}{\hspace{6.65mm}这里 \(\displaystyle\sum_{j_1j_2\cdots j_n}\) 表示对所有\(n\)个列下标排列求和，故为
+ \LinUnderline{\(n!\)项之和}．注意到行下标已经顺排，而列下标是任一个\(n\)级排列，故每项由取自不同行、不同列的\(n\)个元素的乘积组成，每项的正、负号取决于
+ \((-1)^{\tau(j_1j_2\cdots j_n)}\)．当列下标为奇排列时，应附加负号；当列下标为偶排列时，应附加正号．}
+\LTPen{86.7}{48.0}{2阶行列式有2项；3阶行列式有\(3!=6\)项}
+\LinBlueArrow(83.5,55.05)to[bend left=17](86.2,50.2);
+\LTLine{6.65}{82.6}{\LTDemoPlain\bookwordspace
+ \(\LinDet{a_{11}&a_{12}\\a_{21}&a_{22}}
+ =+a_{11}a_{22}-a_{12}a_{21}\)．}
+\LTPen{47.7}{77.5}{取\(a_{11}\)之后，\(a_{11}\)所在行和列便不能再取，故只能取\(a_{22}\)}
+\LinBlueArrow(39.8,80.9)to[bend left=15](47.0,79.25);
+\LTArrow{39.3,85.0}{39.3,89.5}
+\LTArrow{50.9,85.0}{50.9,89.5}
+\LTPen{32.1}{90.0}{\(\tau(12)=0\ \ \tau(21)=1\)}
+\LTMathFit{76.3}{103.7}{132.0}{%
+ \LinDet{a_{11}&a_{12}&a_{13}\\a_{21}&a_{22}&a_{23}\\a_{31}&a_{32}&a_{33}}
+ =+a_{11}a_{22}a_{33}+a_{13}a_{21}a_{32}+a_{12}a_{23}a_{31}
+ -a_{13}a_{22}a_{31}-a_{12}a_{21}a_{33}-a_{11}a_{23}a_{32}\text{．}}
+\foreach \xx/\labelX/\num/\cnt in {
+ 48.2/46.4/123/0,62.9/62.9/312/2,77.0/79.7/231/2,105.0/105/213/1,119.9/121.5/132/1}{
+ \LTArrow{\xx,106.0}{\labelX,111.65}
+ \node[anchor=north,inner sep=0pt,font=\booknotefont,text=LinR3Pen]
+   at(\labelX,112.25){\(\tau(\num)=\cnt\)};
+}
+\LTPen{92.0}{95.1}{\(\tau(321)=3\)}
+\LinBlueArrow(91.25,101.9)to[bend left=15](92.8,97.9);
+\LTNote{0}{117.1}{151.95}{42.0}{}{2.0}{(1) 规定1阶行列式\(|a_{11}|=a_{11}\)．如\(|-2|_{1\times1}=-2\)．\par
+ 特别注意，1阶行列式本身为一个数字\(|a|=a\)，故可正可负，这点要与绝对值符号区分开．\par
+ (2) 如：请确定“\(a_{12}a_{31}a_{54}a_{43}a_{25}\)”这一展开项前的正、负号．\par
+ 答：首先将行下标顺排为\(a_{12}a_{25}a_{31}a_{43}a_{54}\)，然后计算\(\tau(25134)=4\)，为偶排列，故该项前为正号．}
+\LTPen{69.9}{151.5}{有1个比2小}
+\LTPen{91.7}{151.5}{有3个比5小}
+\LinBlueArrow(85.25,148.0)to[bend left=16](82.3,151.4);
+\LinBlueArrow(87.95,148.0)to[bend right=16](91.1,151.4);
+% 区域审计 LR17QR：右侧原有未加图说的扫码标记；扫描内容及去向未读取。
+\LTOriginalQRMark{134.0}{164.80}
+\LTSection{0}{168.8}{lin-b2-expansion}{行列式的展开定理（第三种定义）}
+\LTArrow{69.2,171.7}{74.4,171.7}
+\LTPen{75.05}{170.55}{“降阶”思想\bookstar}
+\LTPen{25.4}{177.9}{若有4阶，则降为3阶、2阶计算\\若为\(n\)阶，则\(n\)阶要有规律，本质上用的是逆序数法}
+\LinBlueArrow(17.8,184.5)to[bend left=13](24.75,181.7);
+\LTLine{6.65}{188.0}{\LinUnderline{阶数超过3}的行列式，若还用“一”“三”的方法，就太麻烦了，为此，提出行列式的展开定理．}
+\LTSubTitle{6.65}{194.2}{lin-b2-minor}{余子式}
+\LTPen{29.75}{193.5}{\bookstar\bookstar\bookstar\ “子式\(=\)行列式”，子式是原行列式的一部分\\“子矩阵\(=\)矩阵”，子矩阵是原矩阵的一部分}
+\LTPen{.15}{201.5}{剩余}
+\LinBlueArrow(14.2,198.8)to[bend left=13](6.10,201.60);
+\LinBlueArrow(20.00,198.3)to[bend right=13](29.15,198.0);
+\LTText{0}{204.4}{151.85}{\hspace{6.65mm}在\(n\)阶行列式中，去掉元素\(a_{ij}\)所在的第\(i\)行、第\(j\)列元素，由\LinUnderline{剩下的元素按原来的位置与顺序组成}的\(n-1\)阶行列式称为元素\(a_{ij}\)的余子式，记作\(M_{ij}\)，即}
+\LTPen{118}{213.6}{相对位置，不能动顺序}
+\LinBlueArrow(119.3,210.0)to[bend left=16](124,213.3);
+\LinCanvasEnd
+% 不结束余子式：原印18首行为 M_{ij} 的整矩阵。
+

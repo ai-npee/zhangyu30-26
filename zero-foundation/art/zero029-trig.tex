@@ -1,0 +1,18 @@
+\begin{tikzpicture}[zeroCplot,x=2.67mm,y=3.36mm]
+  \begin{scope}
+    \ZeroCAxes{-6.80}{7.00}{-1.86}{2.22}\ZeroCOrigin
+    \draw[zeroCcurve,domain=-6.2832:6.2832,samples=125,smooth] plot(\x,{sin(deg(\x))});
+    \node at (0,-2.29) {\ZeroCSubCaption{009}{a}};
+  \end{scope}
+  \begin{scope}[xshift=40.0mm,x=3.0mm]
+    \ZeroCAxes{-5.78}{6.60}{-1.85}{2.22}\ZeroCOrigin
+    \draw[zeroCcurve,domain=-4.7124:4.7124,samples=110,smooth] plot(\x,{cos(deg(\x))});
+    \node at (0,-2.29) {\ZeroCSubCaption{009}{b}};
+  \end{scope}
+  \begin{scope}[xshift=78.5mm,x=3.65mm]
+    \ZeroCAxes{-3.43}{3.73}{-1.84}{2.22}\ZeroCOrigin
+    \draw[zeroCguide] (-1.571,-1.72)--(-1.571,2.27) (1.571,-1.72)--(1.571,2.27);
+    \draw[zeroCcurve,domain=-1.05:1.106,samples=85,smooth] plot(\x,{tan(deg(\x))});
+    \node at (0,-2.29) {\ZeroCSubCaption{009}{c}};
+  \end{scope}
+\end{tikzpicture}

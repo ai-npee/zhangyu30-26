@@ -1,0 +1,43 @@
+% Continuation of original 192's open note; this leaf bears no second note badge.
+\BookOStart{193}{20.4}{.65}
+\begin{booknotetail}[top=3.0mm,bottom=2.7mm,after skip=2.6mm]
+\BookONotePace{17.0}
+其中 \BookOUnderline{o193Conditions}{\(0<\lambda_1<1,0<\lambda_2<1\)}，\(\lambda_1+\lambda_2=1\)．\par
+\noindent\hspace{5.1mm}\BookGeoBlue{\(\lambda_1=\lambda_2=\dfrac12\) 仅为特殊情况．}\par
+\end{booknotetail}
+\end{bookOcontinuednote}
+\BookOPace{20.4}
+\BookOIndentLine{\textbf{定义\,2}\quad 设 \(f(x)\) 在 \([a,b]\) 上连续，在 \((a,b)\) 内可导，若对 \((a,b)\) 内的任意 \(x\) 及 \(x_0\,(x\ne x_0)\)，均有}
+\vspace{4.95mm}
+\phantomsection\label{eq-l05-tangent-concavity}
+\BookOEq{(*)}{\BookOTangentWord{o193Tangent}{f(x_0)+f'(x_0)(x-x_0)}{切线方程}
+ \BookOStack{<}{>}\BookOTangentWord{o193Curve}{f(x)}{曲线方程},}
+\vspace{1.8mm}
+\noindent 则称 \(f(x)\) 在 \([a,b]\) 的图形上是\BookODefStack{凹}{凸}的．\par
+
+\begin{booknote}[before skip=1.8mm,after skip=3.0mm,top=2.65mm,bottom=2.8mm]
+\BookONotePace{19.8}
+\textbf{（几何意义）} \(y=f(x_0)+f'(x_0)(x-x_0)\) 是曲线 \(y=f(x)\) 在点 \((x_0,f(x_0))\) 处的切线方程，因此\BookJRef{eq-l05-tangent-concavity}{(*)}式的几何意义如\BookKFigFirst{fig-l05-003}{5-3}所示．若曲线 \(y=f(x)\,(a<x<b)\) 在任意点处的切线（除该点外）总在曲线的下方（上方），则该曲线是凹（凸）的．\par
+\vspace{1.6mm}
+\BookOFig[1.65]{fig-l05-003}{\input{art/fig-l05-003}}
+\end{booknote}
+
+\BookGeoMinor{拐点的定义}{minor-l05-inflection-definition}{inflection-definition}{}
+\vspace{1.0mm}
+连续曲线的凹弧与凸弧的分界点称为该曲线的\BookOMeasure{o193Inflect}{\textbf{拐点}}．%
+\BookOCallout{o193Inflect.north east}{12.0}{4.25}{north west}{north west}{48}{161}{\begin{tabular}{@{}l@{}}\BookCirc{1}拐点处只需连续．\\[-.1mm]\BookCirc{2}判别拐点时凹凸不分先后．\\[-.1mm]\BookCirc{3}拐点在曲线上，写 \((x_0,f(x_0))\)．\end{tabular}}\par
+\BookOItemGroup
+\indent\BookOItem{l05-definition-inflection-1}间断点不可能为拐点；\par
+\vspace{1.0mm}
+\indent\BookOItem{l05-definition-inflection-2}形如 \BookOCuspA\quad 或 \BookOCuspB\quad 也称为有拐点；\par
+\vspace{1.0mm}
+\indent\BookOItem{l05-definition-inflection-3}极值点只写横坐标 \(x=x_0\)，拐点应写 \((x_0,f(x_0))\)．\par
+\vspace{9.0mm}
+\BookOSection{凹凸性与拐点的判别}{l05-concavity-tests}{concavity-tests}{与极值点的判别结合记忆}
+\vspace{6.3mm}
+\BookGeoMinor{判别凹凸性}{minor-l05-concavity-test}{concavity-test}{}
+\vspace{.5mm}
+设函数 \(f(x)\) 在 \(I\) 上二阶可导．\par
+\BookOItemGroup
+\indent\BookOItem{l05-concavity-test-1}若在 \(I\) 上 \(f''(x)>0\)，则 \(f(x)\) 在 \(I\) 上的\textbf{图形是凹的}；\par
+\indent\BookOItem{l05-concavity-test-2}若在 \(I\) 上 \(f''(x)<0\)，则 \(f(x)\) 在 \(I\) 上的\textbf{图形是凸的}．\par

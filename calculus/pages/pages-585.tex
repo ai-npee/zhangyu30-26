@@ -1,0 +1,60 @@
+% 原印585：同习题18.3的第二种解法，不重出答题编号，末18.6续下一原印页。
+\BookBBPage{585}{17.50}{.47}
+\indent 根据\BookBBJ{formula-l18-stokes}{斯托克斯公式}，得\par
+\BookBBG{2.45}
+\BookBBD{\begin{aligned}
+ \BookBAO L{\BookBBStokesExercise}&=\BookBAII S{\begin{vmatrix}
+ -\dfrac1{\sqrt3}&-\dfrac1{\sqrt3}&\dfrac1{\sqrt3}\\[2mm]
+ \BookBBDiff{xz}{x}{\dfrac{y^2}{2}}
+ \end{vmatrix}\BookBads}\\[3.7mm]
+ &=\BookBAII S{\frac1{\sqrt3}(1-x-y)\BookBads}\\[2.55mm]
+ &=\BookBAII D{\frac1{\sqrt3}(1-x-y)\sqrt3\BookBAxy}=\pi\text{．}
+ \end{aligned}}
+\end{bookBBanswer}
+\BookBBG{4.05}
+\begin{bookBBanswer}{004}[\(\displaystyle\frac12\pi a^2\)]
+\BookBBCue{解}先将 \(L\) 的方程 \(x^2+y^2=a^2\) 代入，得\par
+\BookBBG{1.90}
+\BookBBD{\begin{aligned}
+ \text{原式}
+ &=\frac{1}{a^2}\BookBAO L{(\mathrm e^{x^2}-x^2y)\BookBAx+(xy^2-\sin y^2)\BookBAy}\\[2.6mm]
+ &=\frac{1}{a^2}\BookBAII{x^2+y^2\leqslant a^2}{(x^2+y^2)\BookBAxy}
+ =\frac1{a^2}\int_0^{2\pi}\BookBAd\theta\int_0^a r^2\cdot r\BookBAd r
+ =\frac12\pi a^2\text{．}
+ \end{aligned}}
+\end{bookBBanswer}
+\BookBBG{3.0}
+\begin{bookBBanswer}{005}[\(\displaystyle\frac{16\pi}{3}\)]
+\BookBBCue{分析}本题考查关于轮换对称性的判断．\par
+\BookBBG{1.95}
+\indent\BookBBK{ans-l18-005-1}\BookCirc{1}函数 \(xz\) 在 \(\Sigma\) 的8个卦限内，4正4负，且对应点有相同的绝对值，故
+ \(\displaystyle\BookBAC\Sigma{xz\BookBads}=0\)；\par
+\BookBBG{1.8}
+\indent\BookBBK{ans-l18-005-2}\BookCirc{2}根据轮换对称性得到
+ \(\displaystyle \BookBAC\Sigma{x^2\BookBads}=\BookBAC\Sigma{y^2\BookBads}=\BookBAC\Sigma{z^2\BookBads}\)．\par
+\BookBBG{1.75}
+\indent\BookBBCue{解}%
+ \(\displaystyle\BookBAC\Sigma{x(4x-z)\BookBads}=\BookBAC\Sigma{4x^2\BookBads}
+ =\frac43\BookBAC\Sigma{(x^2+y^2+z^2)\BookBads}=\frac43\BookBAC\Sigma{\BookBads}
+ =\frac{16\pi}{3}\)．\par
+\end{bookBBanswer}
+\BookBBG{3.1}
+\begin{bookBBanswer}{006}[\(\displaystyle\frac43\sqrt3\)]
+\BookBBCue{解}曲面 \(\Sigma\) 对称于 \(yOz\) 平面，\(x\) 为关于 \(x\) 的奇函数，所以
+ \(\displaystyle\BookBAC\Sigma{x\BookBads}=0\)．又因 \(\Sigma\) 关于 \(x,y,z\) 轮换对称，所以\par
+\BookBBG{1.9}
+\noindent\makebox[0pt][l]{\hspace{\linewidth}\BookNMark{bb585-oct-row}{\strut}}%
+\makebox[\linewidth][c]{\(\displaystyle\BookBAC\Sigma{\lvert y\rvert\BookBads}=
+ \BookBAC\Sigma{\lvert z\rvert\BookBads}=\BookBAC\Sigma{\lvert x\rvert\BookBads}\text{，}\)}\par
+\BookBBG{2.95}
+\BookBBD{\begin{aligned}
+ \BookBAC\Sigma{\lvert y\rvert\BookBads}&=\frac13\BookBAC\Sigma{(\lvert x\rvert+\lvert y\rvert+\lvert z\rvert)\BookBads}
+ =\frac13\BookBAC\Sigma{\BookBads}\\[2.75mm]
+ &=\frac13\times A_{\Sigma}\text{，}
+ \end{aligned}}
+\BookBBG{1.80}
+\noindent 其中 \(A_{\Sigma}\) 为 \(\Sigma\) 的面积．而 \(\Sigma\) 由8块同样的等边三角形组成，每块等边三角形的边长为 \(\sqrt2\)，所以\par
+\BookBBG{1.45}
+\BookBBD{A_\Sigma=8\times\frac12\times(\sqrt2)^2\times\sin\frac\pi3=4\sqrt3\text{，}}
+\BookNOverlay{\node[anchor=north east,inner sep=0pt]at([xshift=-.75mm,yshift=1.20mm]bb585-oct-row.east)
+ {\BookBBArt{p585-octahedron}};}

@@ -1,0 +1,46 @@
+% Complete source leaf. Example 1.2 is included once; 1.3 continues on page 13.
+\bookbody{9.85}{18.65}
+\begin{bookexample}\label{exampleballs}\pdfbookmark[1]{例 \arabic{booklecture}.\arabic{bookexample}}{balls}
+袋中有$5$个球，$3$个白球，$2$个黑球．
+\begin{bookparts}
+\item\label{ballswith} 先后有放回取$2$个球；
+\item\label{ballswithout} 先后无放回取$2$个球；
+\item\label{ballsany} 任取$2$个球．
+\end{bookparts}
+\par 求取的$2$个球中至少$1$个是白球的概率．
+\begin{bookanalysis}考查简单抽样的$3$种抽取方法．要求必会．\end{bookanalysis}
+\vspace{.65mm}
+\begin{booksolution}用对立事件思想，计算“两球全黑”的种数，再用总数减去它．
+\begin{bookparts}[itemsep=1.65mm,topsep=1.45mm]
+\item $5^2-2^2=21(\text{种})$．
+\item $5\times4-2\times1=18(\text{种})$．
+\item $\mathrm C_5^2-\mathrm C_2^2=9(\text{种})$．
+\end{bookparts}
+\par 下面计算概率．
+\begin{bookparts}[itemsep=5.05mm,topsep=1.8mm]
+\item $\displaystyle p_1=\frac{5^2-2^2}{5^2}=1-\frac{2^2}{5^2}=\frac{21}{25}$．
+\item $\displaystyle p_2=\frac{5\times4-2\times1}{5\times4}=1-\frac{2\times1}{5\times4}=\frac9{10}$．
+\item $\displaystyle p_3=\frac{\mathrm C_5^2-\mathrm C_2^2}{\mathrm C_5^2}=1-\frac{\mathrm C_2^2}{\mathrm C_5^2}=\frac9{10}$．
+\end{bookparts}
+\end{booksolution}
+\begin{booknote}[before skip=5.7mm,bottom=3.45mm]
+本题中的(\ref{ballswithout})与(\ref{ballsany})概率相同，如何理解？
+\par\vspace{2.45mm}\bookbody{9.67}{25.05}$\displaystyle\frac{2\cdot1}{5\cdot4}=\frac{\mathrm C_2^2\cdot\mathrm P_2^2}{\mathrm C_5^2\cdot\mathrm P_2^2}=\frac{\mathrm C_2^2}{\mathrm C_5^2}$，左边上下有序，右边上下无序，相当于把顺序“消掉”了，故“先后无放回取$k$个球”与“任取$k$个球”的概率相同．由于(\ref{ballsany})较方便，因此计算(\ref{ballswithout})时，可按(\ref{ballsany})来计算．
+\end{booknote}
+\end{bookexample}
+
+\bookbody{9.60}{17.45}
+\begin{bookexample}\label{ballslarge}\pdfbookmark[1]{例 \arabic{booklecture}.\arabic{bookexample}}{ballslarge}
+袋中有$100$个球，$40$个白球、$60$个黑球．
+\begin{bookparts}
+ \item\label{largeone} 先后有放回取$20$个球，求取出$15$个白球、$5$个黑球的概率；
+ \item\label{largetwo} 先后无放回取$20$个球，求取出$15$个白球、$5$个黑球的概率；
+ \item\label{largethree} 先后有放回取$20$个球，求第$20$次取到白球的概率；
+ \item\label{largefour} 先后无放回取$20$个球，求第$20$次取到白球的概率．
+\end{bookparts}
+\begin{bookanalysis}\probresetsteps\probresetcues
+\bookbody{9.45}{17.5}\probstep 转化为投篮模型．
+\par\probcue $P\{\text{投中}\}=40/100,\quad P\{\text{投不中}\}=60/100$．
+\par\probcue 这样的投篮试验做$20$次，$15$次投中、$5$次投不中（先后有放回取$20$个球，每次试验之前，球放回去了，它的样本空间没有变化），这属于二项分布．
+\par\probstep 简单随机抽样问题转化为随机占位问题．
+\end{bookanalysis}

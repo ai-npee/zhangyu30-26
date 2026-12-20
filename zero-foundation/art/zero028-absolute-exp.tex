@@ -1,0 +1,9 @@
+\begin{tikzpicture}[zeroCplot,x=4.05mm,y=4.07mm]
+  \ZeroCAxes{-1.55}{4.67}{-3.29}{3.32}
+  \node[below left=-.52mm] at (0,0) {$O$};
+  \node[anchor=west] at (.06,1.31) {$1$};
+  \draw[zeroCguide] (-2.94,1)--(2.98,1);
+  \draw[zeroCcurve,domain=-2.92:0,samples=60,smooth] plot(\x,{1-2^(\x)});
+  \draw[zeroCcurve,domain=0:1.97,samples=75,smooth] plot(\x,{2^\x-1});
+  \node[anchor=west] at (2.10,2.70) {$y=\lvert2^x-1\rvert$};
+\end{tikzpicture}

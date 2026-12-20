@@ -1,0 +1,27 @@
+% Original folio 202. Starts exactly after printed 201: solution of exercise 6.12 (1).
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\LTMath{74.05}{14.93}{\LinAt{b21-continued-a12}\BS Q^{-1}\BS A\BS Q=\BS Q^{\mathrm T}\BS A\BS Q
+ =\BTwentyGhostDiag{1}{1}{0}\text{，}}
+\LTLine{0}{28.60}{且矩阵 \(\BS Q\) 的第3列就是属于特征值0的特征向量．}
+\BFRichline{6.65}{36.96}{145.35}{设 \(\BSeventeenTri{x_1}{x_2}{x_3}\) 为 \(\BS A\) 的属于特征值1的特征向量．由于实对称矩阵属于不同特征值的特征向量是正}
+\LTLine{0}{44.21}{交的，故有}
+\LTMath{75.10}{57.17}{\left[\BTwentyOneRootTwo,0,\BTwentyOneRootTwo\right]\BSeventeenXcol=0\text{，}}
+\BFRichline{0}{74.36}{152}{即 \(x_1+x_3=0\)，解得 \(\displaystyle\LinV{\xi}_2=\BSeventeenTri{\BTwentyOneRootTwo}{0}{-\BTwentyOneRootTwo},\
+ \LinV{\xi}_3=\BSeventeenTri{0}{1}{0}\)，即为属于特征值1的两个正交单位特征向量．以}
+\LTLine{0}{86.08}{\(\LinV{\xi}_2,\LinV{\xi}_3\) 分别为 \(\BS Q\) 的第1，2列（或第2，1列）得到}
+\LTMath{74.45}{104.53}{\BS Q=\LinMat{\BTwentyOneRootTwo&0&\BTwentyOneRootTwo\\[1.47mm]0&1&0\\[1.47mm]-\BTwentyOneRootTwo&0&\BTwentyOneRootTwo}}
+\LTLine{0}{121.08}{或}
+\LTMath{74.30}{138.32}{\BS Q=\LinMat{0&\BTwentyOneRootTwo&\BTwentyOneRootTwo\\[1.47mm]1&0&0\\[1.47mm]0&-\BTwentyOneRootTwo&\BTwentyOneRootTwo}\text{，}}
+\LTLine{0}{155.69}{并有}
+\LTMath{74.14}{169.18}{\BS Q^{\mathrm T}\BS A\BS Q=\BTwentyGhostDiag{1}{1}{0}\text{，}}
+\LTLine{0}{180.95}{从而得}
+\LTMath{74.12}{193.14}{\BS A=\BS Q\BTwentyGhostDiag{1}{1}{0}\BS Q^{\mathrm T}
+ =\frac12\LinMat{1&0&-1\\0&2&0\\-1&0&1}\text{．}}
+\BFRichline{6.65}{206.44}{145.35}{\BTwentyOnePriorPart{12}{2}\,\BNTerm{证明}\quad 因 \(\BS A\) 的特征值为1，1，0，所以矩阵 \(\BS A+\BS E\) 的特征值为2，2，1．又 \(\BS A^{\mathrm T}=\BS A\)，则 \(\BS A+\BS E\) 为}
+\BFRichline{0}{213.78}{152}{实对称矩阵，故 \(\BS A+\BS E\) 是正定矩阵（实对称矩阵正定的一个充要条件是其所有特征值均为正数）．}
+\BThirteenNoteBox{0}{218.53}{152}{231.39}
+\BFNoteLimit{8.65}{225.89}{141.60}{\booknoteicon\bookwordspace 第 \LinGo{b20-a-12-2}{(2)} 问也可计算 \(\BS A+\BS E\) 的顺序主子式
+ \(\displaystyle\Delta_1=\frac32>0,\,\Delta_2=3>0,\,\Delta_3=4>0\)，故 \(\BS A+\BS E\) 正定．}
+\end{scope}
+\LinCanvasEnd

@@ -1,0 +1,73 @@
+% 原印371：例13.19和公式(*)内链；③条件最值与拉格朗日乘数法步①–③，372从④接。
+\BookAFPage{371}{17.20}{3.10}
+\begin{bookexample}{ex-l13-019}
+{\fontsize{9.38bp}{17.20bp}\selectfont
+\BookAFInkMark{af371-common}{已知函数}$z=z(x,y)$由方程$(x^2+y^2)z+\ln z+2(x+y+1)=0$确定，
+求$z(x,y)$的极值．\par}
+\BookAFArrow{af371-common.north west}{-2.2}{5.45}{west}{123}{171}{考研中常见考题}
+\BookAFG{2.3}
+\begin{booksolution}
+在$(x^2+y^2)z+\ln z+2(x+y+1)=0$两端分别对$x$和$y$求偏导数，得\par
+\BookAFG{2.05}
+\BookAFFormulaStar{eq-l13-019-star}{\begin{cases}
+ 2xz+(x^2+y^2)\BookAFP z x+\dfrac1z\BookAFP z x+2=0\text{，}\\[1.1mm]
+ 2yz+(x^2+y^2)\BookAFP z y+\dfrac1z\BookAFP z y+2=0\text{，}
+ \end{cases}}
+\BookAFG{2.65}
+\noindent 令\BookAFM{\BookAFP z x=0}，\BookAFM{\BookAFP z y=0}，得\BookAFM{\begin{cases}
+ x=-\dfrac1z\text{，}\\[.8mm]
+ y=-\dfrac1z\text{．}
+ \end{cases}}\par
+\BookAFG{3.85}
+\BookZZFit{将\BookAFM{\begin{cases}x=-\dfrac1z\text{，}\\y=-\dfrac1z\end{cases}}%
+ 代入方程$(x^2+y^2)z+\ln z+2(x+y+1)=0$，得
+ \BookAFUM{af371-observe}{\ln z-\dfrac2z+2=0}，可知$z=1$，从而
+ \BookAFM{\begin{cases}x=-1\text{，}\\y=-1\text{．}\end{cases}}}
+\BookAFArrow{af371-observe.north east}{4.6}{5.95}{west}{53}{172}{观察法求解}
+\BookAFG{3.60}
+\indent 方程组\BookNRef{eq-l13-019-star}{(*)}中两式的两端分别再对$x$，$y$求偏导数，得\par
+\BookAFG{3.0}
+\BookAFD{\begin{cases}
+  2z+4x\BookAFP z x+(x^2+y^2)\BookAFP{^2 z}{x^2}-\dfrac1{z^2}\left(\BookAFP z x\right)^2
+   +\dfrac1z\BookAFP{^2 z}{x^2}=0\text{，}\\[1.15mm]
+  2x\BookAFP z y+2y\BookAFP z x+(x^2+y^2)\BookAFP{^2 z}{x\partial y}
+    -\dfrac1{z^2}\BookAFP z x\BookAFP z y+\dfrac1z\BookAFP{^2 z}{x\partial y}=0\text{，}\\[1.15mm]
+  2z+4y\BookAFP z y+(x^2+y^2)\BookAFP{^2 z}{y^2}-\dfrac1{z^2}\left(\BookAFP z y\right)^2
+    +\dfrac1z\BookAFP{^2 z}{y^2}=0\text{，}
+ \end{cases}}
+\BookAFG{3.65}
+\noindent 从而得\BookAFM{A=\BookAFV{\BookAFP{^2z}{x^2}}{(-1,-1)}=-\dfrac23}，
+ \BookAFM{B=\BookAFV{\BookAFP{^2z}{x\partial y}}{(-1,-1)}=0}，
+ \BookAFM{C=\BookAFV{\BookAFP{^2z}{y^2}}{(-1,-1)}=-\dfrac23}．\par
+\BookAFG{3.30}
+\indent 由于$AC-B^2>0$，$A<0$，因此$z(-1,-1)=1$是$z(x,y)$的极大值．
+\end{booksolution}
+\end{bookexample}
+\BookAFG{3.8}
+\BookAFSub{条件最值与拉格朗日乘数法}{constrained}
+\BookAFG{2.8}
+\indent 求目标函数$u=f(x,y,z)$在约束条件
+ \BookAFM{\begin{cases}\varphi(x,y,z)=0\text{，}\\\psi(x,y,z)=0\end{cases}}下的最值，则\par
+\BookAFG{2.4}
+\indent\BookAFStep{1}\BookNUnder{af371-helper}{构造辅助函数}%
+ \(F(x,y,z,\lambda,\mu)=f(x,y,z)+
+  \BookAFUM{af371-constraint1}{\lambda\varphi(x,y,z)}+
+  \BookAFUM{af371-constraint2}{\mu\psi(x,y,z)}\)；\par
+\BookAFArrow{af371-helper.south}{.20}{-5.5}{north west}{-91}{65}{自变量个数$=$目标函数自变量个数$+$约束个数}
+\BookNOverlay{%
+ \node[afblabel,anchor=north]at([yshift=-1.25mm]af371-constraint1.south){第1个约束};
+ \node[afblabel,anchor=north]at([yshift=-1.25mm]af371-constraint2.south){第2个约束};}
+\BookAFG{2.10}
+\indent\BookAFStep{2}令\par
+\BookAFG{2.40}
+{\fontsize{10.2bp}{13.65bp}\selectfont\renewcommand\arraystretch{.92}
+\BookAFD{\begin{cases}
+ F'_x=f'_x+\lambda\varphi'_x+\mu\psi'_x=0\text{，}\\
+ F'_y=f'_y+\lambda\varphi'_y+\mu\psi'_y=0\text{，}\\
+ F'_z=f'_z+\lambda\varphi'_z+\mu\psi'_z=0\text{，}\\
+ F'_\lambda=\varphi(x,y,z)=0\text{，}\\
+ F'_\mu=\psi(x,y,z)=0\text{；}
+ \end{cases}}}
+\BookAFG{2.65}
+\BookZZFit{\BookAFStep{3}解上述方程组得备选点$P_i$，$i=1,2,3,\cdots,n$，并求$f(P_i)$，
+取其最大值为$u_{\max}$，最小值为$u_{\min}$；}

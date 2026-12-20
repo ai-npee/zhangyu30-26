@@ -1,0 +1,53 @@
+% 原印755：只续754同一青注，闭注后例13起证，结论在756。
+\BookBTPage{755}{18.3}{0.65}
+\BookBSnfont{19.1}
+\BookBTGap{2.75}
+\BookBTR[48.3mm]{\le M\cdot\sum_{k=1}^n\BookBTI{\frac{k-1}n}{\frac kn}{\left(x-\frac{k-1}n\right)}x
+ \quad\text{（\(M\)为\(\lvert f'(\xi_k)\rvert\)的最大值）}}
+\BookBTGap{4.18}
+\BookBTR[48.3mm]{\BookBSeq{\(x-\dfrac{k-1}n=t\)}
+ M\cdot\sum_{k=1}^n\BookBTBoxVal{\BookBTI0{\frac1n}{t}t}{=\dfrac1{2n^2}}
+ =M\cdot\frac1{2n^2}\cdot n=\frac M{2n}\text{．}}
+\BookBTGap{8.45}
+\BookBSintro{证毕．}
+\BookBTGap{2.62}
+\BookBSintro{事实上，由于\(\BookBTM{\lim_{n\to\infty}M\cdot\dfrac1{2n}}=0\)，故
+ \(\BookBTM{\lim_{n\to\infty}S_n=\BookBTI01{f(x)}x}\)，且指出了收敛速度．}
+\BookBTGap{2.07}
+\BookBSintro{\BookBScall{optional-intcomp-taylor}{bs-map-taylor}{(3) 用泰勒展开式法．}}
+\BookBSintro{设 \(f''(x)<0\)，则}
+\BookBTGap{3.0}
+\BookBTD{f(x)=f(x_0)+f'(x_0)(x-x_0)+\frac{f''(\xi)}2(x-x_0)^2
+ \le f(x_0)+f'(x_0)(x-x_0)\text{．}}
+\BookBTGap{1.4}
+\BookBSintro{两边积分，用积分保号性．}
+\BookBSintro{此外，极限定义\(\lvert f(x)-A\rvert<\varepsilon\)，常用不等式均可作为推理的重要帮手．}
+\BookBSintro{这类数学题的演练，可从实质上达到微积分的核心思想，掌握微积分的核心方法．}
+\BookBSintro{同样地，对于函数族\(f_n(x)\)，亦可构造\(g_n(x)\)，按同样的方法处理．}
+\end{bookhcontinuednote}
+\BookBTPace{18.3}
+\BookBTGap{4.11}
+\begin{bookBSExample}{013}
+设\(f(x)\)可积，且\(\BookBTM{\lim_{x\to+\infty}f(x)}=a\)，证明
+ \(\BookBTM{\lim_{x\to+\infty}\dfrac1x\BookBTI0x{f(t)}t}=a\)．
+\BookBTGap{4.85}
+\begin{bookBSSolution}{013}[proof]
+欲证 \(\BookBTM{\lim_{x\to+\infty}\dfrac1x\BookBTI0x{f(t)}t}=a\)，且
+ \(\BookBTM{\lim_{x\to+\infty}\dfrac1x\BookBTI0x at}=a\)，即证
+\BookBTGap{3.82}
+\BookBTD{\lim_{x\to+\infty}\left(\frac1x\BookBTI0x{f(t)}t-\frac1x\BookBTI0x at\right)
+ =\lim_{x\to+\infty}\frac1x\BookBTI0x{[f(t)-a]}t=0.}
+\BookBTGap{4.42}
+\BookBSintro{因\(\BookBTM{\lim_{x\to+\infty}f(x)}=a\)，则对任意\(\varepsilon>0\)，存在\(X_1>0\)，当\(x>X_1\)时，恒有}
+\BookBTGap{2.7}
+\BookBTD{|f(x)-a|<\varepsilon.}
+\BookBTGap{4.03}
+\BookBSintro{又显然有\(\BookBTM{\lim_{x\to+\infty}\dfrac1x\BookBTI0{X_1}{[f(t)-a]}t}=0\)，则对任意\(\varepsilon>0\)，存在\(X_2>0\)，当\(x>X_2\)时，恒有}
+\BookBTGap{3.99}
+\BookBTD{\frac1x\BookBTI0{X_1}{[f(t)-a]}t<\varepsilon.}
+\BookBTGap{3.43}
+\BookBSintro{于是当\(x>\max\{X_1,\ X_2\}\)时，有}
+\BookBTGap{1.45}
+\BookBTD{\left|\frac1x\BookBTI0x{[f(t)-a]}t\right|
+ \le\frac1x\BookBTI0{X_1}{|f(t)-a|}t+\frac1x\BookBTI{X_1}x{|f(t)-a|}t
+ <\varepsilon+\frac{x-X_1}{x}\cdot\varepsilon<2\varepsilon.}

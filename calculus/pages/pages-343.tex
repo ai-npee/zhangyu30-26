@@ -1,0 +1,41 @@
+% 原印343；例12.2倒锥，静水压力，例12.3真题留至344解。
+\BookVPage{343}{20.20}{.68}{15.35}
+\begin{bookexample}{ex-l12-002}
+有一倒圆锥形容器，高为 \(a\)，上底半径为 \(b\)，装满水．记水的密度为 \(\rho\)，重力加速度为 \(g\)，则将容器中的水全部从容器顶部抽出所做的功为\BookWBlank．
+\begin{booknanalysis}
+\BookCirc{1}建立坐标系（对称、高为正）；\par
+\BookCirc{2}取微元 \(\BookND W=\rho g\hbox{\BookNUnder{ad343-pump-a}{\(A(x)\)}} x\BookND x\)；\par
+\BookAACyanArrow{ad343-pump-a}{0}{-6.3}{north}{south}{\(\displaystyle\pi\cdot\dfrac{(a-x)^2b^2}{a^2}\)}
+\BookHGap{9.85}
+\BookCirc{3}积分 \(\displaystyle W=\BookYI0a{\rho g\pi x\dfrac{(a-x)^2b^2}{a^2}}x\)．
+\end{booknanalysis}
+\begin{booksolution}
+应填 \(\dfrac1{12}\rho ga^2b^2\pi\)．\par
+\indent 如\BookADFig{12}{003}所示，建立坐标系．在 \(x\) 处的水平截面的半径 \(r\) 满足 \(\dfrac rb=\dfrac{a-x}a\)，即
+\BookAASpread{.748}{%
+ \BookNMathCentre{r=\dfrac{b(a-x)}a\text{．}}
+ \BookHGap{1.9}
+ \BookVRow{截面面积}{A(x)=\pi r^2=\pi\cdot\left[\dfrac{b(a-x)}a\right]^2
+ =\dfrac{b^2(a-x)^2\pi}{a^2}\text{．}}
+ \BookHGap{2.2}
+ \noindent 所以将水全部抽出所做的功
+ \BookNMathCentre{W=\rho g\BookYI0a{xA(x)}x
+ =\rho g\BookYI0a{x\dfrac{b^2(a-x)^2\pi}{a^2}}x}
+ \BookHGap{1.8}
+ \BookNMathLeft{40}{=\dfrac1{12}\rho ga^2b^2\pi\text{．}}
+}{\BookADGraph{12}{003}}
+\end{booksolution}\end{bookexample}
+\BookHGap{12.9}\BookAASpread{.642}{%
+ \BookADPart{part-l12-hydrostatic}{hydrostatic}\BookNMark{ad343-static}{静水压力（水压力）}．\par
+ \BookAACyanArrow{ad343-static}{36.5}{3.6}{west}{north east}{默认不流动水给的压力为静水压力}
+ \indent 垂直浸没在水中的平板 \(ABCD\)（见\BookADFig{12}{004}）的一侧受到的水压力为
+ \BookAAEq{formula-l12-hydrostatic}{P=\rho g\BookYI ab{x[f(x)-h(x)]}x,}{}
+ \noindent 其中 \(\rho\) 为水的密度，\(g\) 为重力加速度．\par
+ \indent 压力微元 \(\BookND P=\rho gx[f(x)-h(x)]\BookND x\)，即图中矩形条所受到的压力．
+ \(x\) 表示水深，\(f(x)-h(x)\) 是矩形条的宽度，\(\BookND x\) 是矩形条的高度．
+}{\BookADGraph{12}{004}}
+\begin{booknote}[before skip=3.9mm,after skip=2.4mm,top=2.1mm,bottom=2.1mm]
+水压力问题的特点：压强随水的深度的改变而改变．求解这类问题的关键是确定水深 \(x\) 处的平板的宽度 \(f(x)-h(x)\)．
+\end{booknote}
+\begin{bookexample}{ex-l12-003}
+斜边长为 \(2a\) 的等腰直角三角形平板铅直地沉没在水中，且斜边与水面相齐．记重力加速度为 \(g\)，水的密度为 \(\rho\)，则该平板一侧所受的水压力为\BookWBlank．

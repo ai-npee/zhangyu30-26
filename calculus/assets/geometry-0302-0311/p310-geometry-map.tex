@@ -1,0 +1,31 @@
+% 线端接各节点的真实边界。未知正文尚未进入独编范围时标签仍可选、但没有假链接。
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0pt,
+ zmap/.style={draw=bookline!88!bookteal,densely dotted,fill=booknotefill!88!white,
+  line width=.18mm,inner ysep=1.35mm,inner xsep=1.46mm,anchor=west,
+  font=\normalfont\fontsize{10.2bp}{12.5bp}\selectfont,text=black}]
+ \path[use as bounding box](0,-5)rectangle(147,70.3);
+ \node[zzlabel,anchor=west]at(46.0,66.9){微分学的几何应用：极值、最值点、拐点；单调性、凹凸性；渐近线};
+ \node[zmap](area)at(5,61.7){\BookZZMapNode{plane-area}{section-l10-plane-area}{平面图形的面积}};
+ \node[zmap](vol)at(5,53.55){\BookZZMapNode{rotation-volume}{section-l10-rotation-volume}{旋转体的体积}};
+ \node[zmap](ave)at(5,45.4){\BookZZMapNode{function-average}{section-l10-function-average}{函数的平均值}};
+ \node[zmap](other)at(5,37.25){\BookZZMapNode{other-geometry}{section-l10-other-geometry}{其他几何应用（仅数学一、数学二）}};
+ \draw[zzdraw] (2.15,61.7)--(2.15,37.25) (2.15,61.7)--(area.west)
+  (2.15,53.55)--(vol.west) (2.15,45.4)--(ave.west) (2.15,37.25)--(other.west);
+ \draw[zzdraw,decorate,decoration={brace,amplitude=1.1mm}]
+  (36.4,63.1)--(36.4,42.75)node[midway,right=1.7mm,zzlabel]{公共部分};
+ \node[zmap](cent)at(68.1,49.5){\BookZZMapNode{centroid}{minor-l10-centroid}{形心坐标公式}};
+ \node[zmap](arc)at(68.1,41.35){\BookZZMapNode{arc-length}{minor-l10-arc-length}{平面曲线的弧长}};
+ \node[zmap](surf)at(68.1,33.20){\BookZZMapNode{rotation-surface}{minor-l10-rotation-surface}{旋转曲面的面积（侧面积）}};
+ \node[zmap](parallel)at(68.1,25.05){\BookZZMapNode{parallel-sections}{minor-l10-parallel-sections}{平行截面面积为已知的立体体积}};
+ \draw[zzdraw](other.east)--(65.15,37.25) (65.15,49.5)--(65.15,25.05)
+   (65.15,49.5)--(cent.west)(65.15,41.35)--(arc.west)
+   (65.15,33.20)--(surf.west)(65.15,25.05)--(parallel.west);
+ \node[zzlabel,align=left,anchor=west](general)at(126.8,24.75){旋转体体积的\\一种推广};
+ \draw[zzaxis](parallel.east)--(general.west);
+ \node[zzlabel,anchor=north](part)at(98.8,14.2){特例：旋转体体积};
+ \draw[zzaxis]([xshift=1.8mm]parallel.south)--(part.north);
+ \node[zzlabel,anchor=west]at(5.9,5.7){（对比）};
+ \draw[zzdraw] (14.99,10.6)--(14.10,10.6)--(14.10,1.75)--(14.99,1.75);
+ \node[zzlabel,anchor=west]at(14.8,9.75){微分学几何应用：研究性态，比较复杂（判别最值，找到整个区间所有可疑点）};
+ \node[zzlabel,anchor=west]at(14.8,3.8){积分学几何应用：研究测度，相对简单，套公式，做计算};
+\end{tikzpicture}

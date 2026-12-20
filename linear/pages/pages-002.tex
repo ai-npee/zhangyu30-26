@@ -1,0 +1,51 @@
+% Original folio 2, PDF page 10. Section 二 of Lecture 0.
+\LinGap{.2mm}
+\LinMain{linear-zero-operations}{运算}
+\LinGap{8.4mm}
+\noindent\hspace*{\dimexpr.372\linewidth\relax}%
+\input{pages/figures/zero-operation-tree.tex}\par
+\LinGap{3.3mm}
+\LinMinor[map-linops-linear]{linops-linear}{线性运算}
+\setcounter{bookclause}{0}
+\LinGap{2.0mm}
+\LinClause{linops-add}{加法：\(a+b\)．}
+\LinClause{linops-scale}{数乘：\(ka\)．}
+\LinGap{3.3mm}
+\LinMinor[map-linops-dot]{linops-dot}{点积运算}
+\setcounter{bookclause}{0}
+\LinGap{1.4mm}
+\((\LinV\alpha,\LinV\beta)\)称为向量\(\LinV\alpha\)与向量\(\LinV\beta\)的点积运算，即将\(\LinV\alpha,\LinV\beta\)的所有分量对应相乘再相加．\par
+如\(\LinV\alpha=[-1,1]\)，\(\LinV\beta=[0,-1]\)，则\((\LinV\alpha,\LinV\beta)=-1\times0+1\times(-1)=-1\)．\par
+\LinClause{linops-r1c1}{\LinGo{map-linops-r1c1}{一行乘一列}．}
+\LinGap{2.1mm}
+\LinLead{\hspace{\parindent}如}{[a_1,a_2]\left[\bookmarkedcell{lz-row-b}{\begin{matrix}b_1\\b_2\end{matrix}}\right]
+ =\bookmarkedcell{lz-sum-b}{a_1b_1+a_2b_2}\text{，}}
+\LinGap{2.5mm}
+\LinLead{或}{[a_1,a_2]\left[\bookmarkedcell{lz-row-c}{\begin{matrix}c_1\\c_2\end{matrix}}\right]
+ =\bookmarkedcell{lz-sum-c}{a_1c_1+a_2c_2}\text{．}}
+\LinGap{1.4mm}
+\LinClause{linops-r1cn}{\LinGo{map-linops-r1cn}{一行乘多列}．}
+\LinGap{4.7mm}
+\LinLead{\hspace{\parindent}如}{[a_1,a_2]\LinMat{b_1&c_1\\ b_2&c_2}=
+ [\bookmarkterm{lz-multiply-group}{\(a_1b_1\)}
+ +\bookmarkterm{lz-adderm}{\(a_2b_2\)},\,a_1c_1+a_2c_2]\text{．}}
+\begin{tikzpicture}[remember picture,overlay]
+ \node[inner sep=0pt,anchor=south west] (lz-addword) at ([xshift=-.8mm,yshift=3.8mm]lz-multiply-group.north west){\LinBlueText{加法（本质还是线性运算）}};
+ \node[inner sep=0pt,anchor=north] (lz-prodword) at ([yshift=-3.0mm]lz-multiply-group.south){\LinBlueText{数乘}};
+ \draw[LinR3Pen,{Stealth[length=1.12mm]}-{Stealth[length=1.12mm]},line width=.14mm]
+  ([xshift=.8mm,yshift=.24mm]lz-multiply-group.north) to[bend left=17] ([xshift=.7mm,yshift=.23mm]lz-adderm.north);
+ \draw[LinR3Pen,{Stealth[length=1.02mm]}-{Stealth[length=1.02mm]},line width=.14mm]
+   ([xshift=.65mm]lz-multiply-group.south west) to[bend right=32] ([xshift=-.30mm]lz-multiply-group.south east);
+\end{tikzpicture}\par
+\LinGap{1.3mm}
+\LinClause{linops-rnc1}{\LinGo{map-linops-rnc1}{多行乘一列}．}
+\LinGap{2.3mm}
+\LinLead{\hspace{\parindent}如}{\LinMat{a_1&a_2\\b_1&b_2}\LinMat{c_1\\c_2}
+ =\LinMat{a_1c_1+a_2c_2\\b_1c_1+b_2c_2}\text{．}}
+\LinGap{2.4mm}
+\LinClause{linops-rncn}{\LinGo{map-linops-rncn}{多行乘多列}．}
+\LinGap{2.6mm}
+\LinLead{\hspace{\parindent}如}{\LinMat{a_1&a_2\\b_1&b_2}\LinMat{c_1&d_1\\c_2&d_2}
+ =\LinMat{a_{11}&a_{12}\\ a_{21}&a_{22}}\text{，}}
+% The sentence and unrestarted dot-product subsection continue on printed folio 3.
+

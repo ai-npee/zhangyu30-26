@@ -1,0 +1,65 @@
+% 混合积、方向角、例17.1题及同解；末未闭解。
+\BookATPage{509}{17.9}{.53}
+\noindent\hspace*{1.9em}\begin{minipage}[t]{.51\linewidth}
+\BookAAPin{formula-l17-mixed-volume}\BookCirc{1}\(\displaystyle
+ [\BookATV a\BookATV b\BookATV c]=(\BookATV a\times\BookATV b)\cdot\BookATV c
+ =\begin{vmatrix}a_x&a_y&a_z\\ b_x&b_y&b_z\\c_x&c_y&c_z\end{vmatrix}\)\BookNMark{at509-mixed-1}{．}\par
+\BookATGap{2.0}
+\BookAAPin{formula-l17-mixed-coplanar}\BookCirc{2}\(\displaystyle
+ \begin{vmatrix}a_x&a_y&a_z\\b_x&b_y&b_z\\c_x&c_y&c_z\end{vmatrix}=0\)
+ \(\Leftrightarrow\)\BookNMark{at509-mixed-2}{三向量共面．}
+\end{minipage}\hfill\begin{minipage}[t]{.41\linewidth}
+\BookATArt{p509-mixed}\end{minipage}\par
+\BookNOverlay{
+ \draw[at arrow]([xshift=.55mm]at509-mixed-1.east)to[out=-6,in=182](at509-mixed-cuboid);
+ \draw[at arrow]([xshift=.65mm]at509-mixed-2.east)to[out=3,in=169](at509-mixed-plane);}
+
+\BookATGap{1.9}
+\BookATMinor{向量的方向角和方向余弦}{direction-cosines}
+\BookATGap{1.85}
+\BookATPart{direction-angles}{(1) 非零向量 \(\BookATV a\) 与 \(x\) 轴、\(y\) 轴和 \(z\) 轴正向的夹角
+ \(\alpha,\beta,\gamma\) 称为 \(\BookATV a\) 的\textbf{方向角}．}\par
+\BookATGap{1.25}
+\BookNCentre{\BookATArt{p509-direction}}\par
+\BookATGap{2.1}
+\BookATPart{direction-cosine-definition}{(2) \(\cos\alpha,\cos\beta,\cos\gamma\) 称为 \(\BookATV a\) 的方向余弦，且
+ \(\cos\alpha=\dfrac{a_x}{\lvert\BookATV a\rvert},\ \cos\beta=\dfrac{a_y}{\lvert\BookATV a\rvert},\
+ \cos\gamma=\dfrac{a_z}{\lvert\BookATV a\rvert}\)．}\par
+\BookATGap{2.3}
+\BookATPart{unit-vector}{(3) \(\displaystyle\BookATV a^\circ=\frac{\BookATV a}{\lvert\BookATV a\rvert}=(\cos\alpha,\cos\beta,\cos\gamma)\)
+ 称为向量 \(\BookATV a\) 的\textbf{单位向量}（表示方向的向量）．}\par
+\BookATGap{2.55}
+\BookATPart{vector-direction-cosines}{(4) 任意向量 \(\BookATV r=x\BookATV i+y\BookATV j+z\BookATV k
+ =(r\cos\alpha,r\cos\beta,r\cos\gamma)=r(\cos\alpha,\cos\beta,\cos\gamma)\)，\BookHBreak 其中
+ \(\cos\alpha,\cos\beta,\cos\gamma\) 为 \(\BookATV r\) 的方向余弦，\(r\) 为 \(\BookATV r\) 的模，
+ \(\displaystyle\cos\alpha=\frac{x}{\sqrt{x^2+y^2+z^2}},
+ \BookNMark{at509-ratio}{\(\displaystyle\cos\beta=\frac{y}{\sqrt{x^2+y^2+z^2}}\)}\)，\BookHBreak
+ \(\displaystyle\cos\gamma=\frac{z}{\sqrt{x^2+y^2+z^2}}\)，\quad \(r=\sqrt{x^2+y^2+z^2}\)．}\par
+\BookAPPoint{at509-ratio}{-15.45}{-14.0}{north west}{south}{50}{
+ \(\cos^2\alpha+\cos^2\beta+\cos^2\gamma=1\)．\\[1mm]
+ 例 \(\BookATV a=(1,1,2),\
+ \lvert\BookATV a\rvert=\sqrt{1^2+1^2+2^2}=\sqrt6\)．\\[1mm]
+ 则 \(\displaystyle\BookATV a^\circ=\left(\underbrace{\frac1{\sqrt6}}_{\cos\alpha},
+ \underbrace{\frac1{\sqrt6}}_{\cos\beta},\underbrace{\frac2{\sqrt6}}_{\cos\gamma}\right)\)．}
+\BookATGap{2.8}
+\begin{bookexample}{ex-l17-001}
+设函数 \(f(x,y)\) 在点 \((0,0)\) 处可微，\(f(0,0)=0\)，\par
+\noindent \(\displaystyle\BookATV n=\left.\left(\frac{\partial f}{\partial x},
+ \frac{\partial f}{\partial y},-1\right)\right|_{(0,0)}\)，则
+ \(\displaystyle\lim_{(x,y)\to(0,0)}\frac{\BookATV n\cdot(x,y,f(x,y))}{\sqrt{x^2+y^2}}=\BookLBlank\)．
+\begin{booknanalysis}
+可微：\(\Delta z-\mathrm dz=o(\rho)\)．
+\end{booknanalysis}
+\begin{booksolution}
+应填0．\par
+\BookATGap{1.7}
+\indent 因为 \(f(x,y)\) 在点 \((0,0)\) 处可微，且 \(f(0,0)=0\)，所以\par
+\BookATGap{2.1}
+\BookATD{f(x,y)=f(x,y)-f(0,0)=\left.\frac{\partial f}{\partial x}\right|_{(0,0)}(x-0)
+ +\left.\frac{\partial f}{\partial y}\right|_{(0,0)}(y-0)+o\left(\sqrt{x^2+y^2}\right)\text{，}}
+\BookATGap{2.3}
+\noindent 故 \(\displaystyle\left.\frac{\partial f}{\partial x}\right|_{(0,0)}x
+ +\left.\frac{\partial f}{\partial y}\right|_{(0,0)}y-f(x,y)=o\left(\sqrt{x^2+y^2}\right)\)，即\par
+\BookATGap{1.8}
+\BookATD{\lim_{(x,y)\to(0,0)}
+\frac{\left.\frac{\partial f}{\partial x}\right|_{(0,0)}x+\left.\frac{\partial f}{\partial y}\right|_{(0,0)}y-f(x,y)}{\sqrt{x^2+y^2}}=0\text{．}}

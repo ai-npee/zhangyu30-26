@@ -1,0 +1,57 @@
+% 原印175；开头结束例4.10，再进入对数求导和幂指求导。
+\BookNTop{175}{17.20}{.55}
+\BookNMathCentre{\BookNFrac yx=\dfrac{(y^2-\BookNE^t)(1+t^2)}{2(1-ty)}\text{．}}
+\end{booksolution}
+\BookHGap{.96}
+\BookMethod{本题是一个综合型求导题目，根据它的类型套用相应公式！}
+\BookHGap{.58}
+\BookFormula{$\displaystyle(\arctan t)'=\dfrac1{1+t^2}$．}
+\end{bookexample}
+
+\BookHGap{3.45}
+\BookLMinor{对数求导法}{minor-l04-log}{log}
+\BookHGap{1.15}
+\indent\BookNUnder{p175-log-motive}{对于多项相乘、相除、开方、乘方的式子，一般先取对数再求导．}\par
+\BookNArrowNote{p175-log-motive}{14.5}{6.4}{south west}{north}{%
+ \BookHCyan{称为对数求导法，实际问题中出现多项相乘、相除}\\
+ \BookHCyan{等问题利用对数，将乘除变成加减．}}
+\BookHGap{1.30}
+设 $y=f(x)(f(x)>0)$，则
+\BookICircStart
+\BookHGap{1.45}
+\indent\BookICirc[derive-l04-log-taking]等式两边取对数，得 $\ln y=\ln f(x)$；\par
+\BookHGap{2.20}
+\indent\BookICirc[derive-l04-log-diff]两边对自变量 $x$ 求导（同样注意 $y=f(x)$，即将 $y$ 看作中间变量），得
+$\displaystyle\frac1y\,y'=[\ln f(x)]'$，则\par
+\BookHGap{2.40}
+\BookNMathCentre{\BookNMark{p175-log-out}{$\displaystyle y'=\dfrac{yf'(x)}{f(x)}$}\text{．}}
+\BookNNoteText{p175-log-out}{11.9}{-.7}{west}{\BookHCyan{复杂的表达式转化为简单的表达式运算．}}
+\BookHGap{3.55}
+
+\begin{bookexample}{ex-l04-011}
+\BookNExampleLine{设函数 $y=y(x)$ 由方程 $x\BookNE^{f(y)}=\BookNE^y\ln2$ 确定，其中 $f$ 具有二阶导数，\BookNEllipse{p175-den}{且 $f'\ne1$}，则 $\displaystyle\BookNSecond yx=$}\BookHBreak\BookLBlank．
+\BookNArrowNote{p175-den}{-10.1}{-9.1}{north west}{south west}{\BookHCyan{这部分可能出现在分母中}}
+\BookAnalysis{本题中有“$\BookNE^{f(y)}$”“$\BookNE^y$”这种复杂的形式，可以考虑两边取对数，同时，经分析可知 $\BookNE^y\ln2>0$，所以 $x>0$，满足取对数条件，此时变为简单的隐函数方程，两边直接对 $x$ 求导．因为本题是求二阶导数，所以需要再次求导．}
+\BookHGap{1.90}
+\begin{booksolution}
+应填 $\displaystyle-\dfrac{[1-f'(y)]^2-f''(y)}{x^2[1-f'(y)]^3}$．
+\BookHGap{4.20}
+\noindent\BookIAlignedRow[\parindent]{方程 $x\BookNE^{f(y)}=\BookNE^y\ln2$ 两端取对数，得 $\ln x+f(y)=y+\ln(\ln2)$．两端关于 $x$ 求导，得
+ $\displaystyle\frac1x+f'(y)\cdot y'=y'$，}\par
+\BookHGap{4.80}
+\noindent 两端继续关于 $x$ 求导，得 $\displaystyle-\frac1{x^2}+f''(y)\cdot(y')^2+f'(y)\cdot y''=y''$，由此可得\par
+\BookHGap{2.95}
+\BookNMathCentre{y''=-\dfrac{[1-f'(y)]^2-f''(y)}{x^2[1-f'(y)]^3}\text{．}}
+\end{booksolution}
+\BookHGap{1.65}
+\BookMethod{对于多项式相乘、相除、开方、乘方的式子，先取对数将形式复杂的表达式化为形式简单的表达式，再去求导．}
+\BookFormula{$[f'(y)y']'=f''(y)\cdot y'\cdot y'+f'(y)\cdot y''$．}
+\end{bookexample}
+
+\BookHGap{3.65}
+\BookLMinor{幂指函数求导法}{minor-l04-power-exponent}{power-exponent}
+\BookHGap{1.60}
+对于 $u(x)^{v(x)}(u(x)>0$，且 $u(x)\ne1)$，除了用上面的\BookNRef{minor-l04-log}{对数求导法}外，还可以先化成指数函数
+\BookNMathCentre{u(x)^{v(x)}=\BookNUnder{p175-exponent}{$\BookNE^{v(x)\ln u(x)}$}\text{，}}
+\BookNArrowNote{p175-exponent}{12.65}{2.2}{west}{north}{\BookHCyan{复合函数}}
+\noindent 然后求导，得\par

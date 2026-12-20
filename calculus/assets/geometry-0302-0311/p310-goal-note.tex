@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0pt]
+ \path[use as bounding box](0,-8)rectangle(75,4.6);
+ \node[zzlabel,anchor=west]at(1,.15){总目标：套公式，};
+ \node[zzlabel,draw=bookteal,line width=.13mm,anchor=west,inner sep=.46mm](do)at(24.7,.15){做计算};
+ \node[zzlabel,anchor=west](prev)at(40.5,.15){\BookNRef{calculus-lecture-09}{第9讲的内容．}};
+ \node[zzlabel,anchor=north](core)at(29.6,-4.25){核心};
+ \draw[zzaxis](do.east)--(prev.west);
+ \draw[zzaxis](do.south)--(core.north);
+ \draw[zzaxis] (19,8.3)--(4.4,1.80);
+\end{tikzpicture}

@@ -1,0 +1,48 @@
+% Original answer tab and the true first three full answers; 4.4 continues on printed 117.
+\bookbody{9.54}{20.8}
+\probPracticeTab{answers-four}{2}{解答}
+\vspace{8.55mm}
+\begin{probanswer}[(B)]
+由于$X$与$Y$有相同的概率密度，因此$EX=EY$，于是
+\probDisplay{\begin{aligned}[t]
+ E[a(X+2Y)]&=a(EX+2EY)=3aEX\\[2.1mm]
+ &=3a\int_{-\infty}^{+\infty}xf(x)\,\mathrm dx
+   =3a\int_0^{\frac1\theta}2x^2\theta^2\,\mathrm dx\\[2.15mm]
+ &=3a\cdot\left.\frac23x^3\theta^2\right|_0^{\frac1\theta}
+   =\frac{2a}{\theta}=\frac1\theta,
+ \end{aligned}}
+\vspace{1.55mm}
+\par\noindent 解得$a=\dfrac12$，故选择(B)．
+\end{probanswer}
+\vspace{1.1mm}
+\begin{probanswer}[(B)]
+利用已有的关系计算，不必从$(Z_1,\ Z_2)$的分布去考虑．
+\par 由$\rho_{XY}=0$，知$X$与$Y$不相关且相互独立．于是
+\probDisplay{DZ_1=4DX+DY=5\sigma^2,\quad DZ_2=4DX+DY=5\sigma^2,}
+\probDisplay{\begin{aligned}[t]
+ \operatorname{Cov}(Z_1,\ Z_2)&=E[(2X+Y)(2X-Y)]-E(2X+Y)E(2X-Y)\\[1.4mm]
+ &=4E(X^2)-4(EX)^2-E(Y^2)+(EY)^2\\[1.4mm]
+ &=4DX-DY=3\sigma^2,
+ \end{aligned}}
+\vspace{.95mm}
+\par\noindent 因此，$Z_1,\ Z_2$的相关系数$\rho=\dfrac{\operatorname{Cov}(Z_1,\ Z_2)}{\sqrt{DZ_1}\sqrt{DZ_2}}
+ =\dfrac35$，故选择(B)．
+\end{probanswer}
+\vspace{.85mm}
+\begin{probanswer}[(B)]
+ \hspace{20.5mm}$\displaystyle P\{\max\{X,\ Y\}=2\}=P\{Y=2\}=b+0.1,$\par
+\probDisplay{P\{\min\{X,\ Y\}=1\}=P\{X=1,\ Y=1\}+P\{X=1,\ Y=2\}=0.2,}
+\probDisplay{P\{\max\{X,\ Y\}=2,\ \min\{X,\ Y\}=1\}=P\{X=1,\ Y=2\}=0.1,}
+\par\noindent 由于事件$\{\max\{X,\ Y\}=2\}$与事件$\{\min\{X,\ Y\}=1\}$相互独立，从而有
+\probDisplay{P\{\max\{X,\ Y\}=2,\ \min\{X,\ Y\}=1\}=P\{\max\{X,\ Y\}=2\}P\{\min\{X,\ Y\}=1\},}
+\par\noindent 即$0.1=(b+0.1)\times0.2$，解得$b=0.4$．
+\par 由分布律的性质知$0.1+0.1+b+a+0.1+0.1=1$，解得$a=0.2$．从而有
+\probDisplay{EX=-1\times(0.1+0.1+0.4)+1\times(0.2+0.1+0.1)=-0.2,}
+\probDisplay{EY=0+1\times(0.1+0.1)+2\times(0.4+0.1)=1.2,}
+\probDisplay{E(XY)=-1\times0.1+1\times0.1+(-1)\times2\times0.4+1\times2\times0.1=-0.6,}
+\probEqPrefix{所以}{\operatorname{Cov}(X,\ Y)=E(XY)-EXEY=-0.6-(-0.2)\times1.2=-0.36\text{．}}
+\par 故选(B)．
+\end{probanswer}
+\begin{probanswer}[(D)]
+显然，结论(C)对任意两个随机变量都不正确．又$X$与$Y$之间存在函数关系，因而
+% The original continues the same answer right at the top of printed 117.

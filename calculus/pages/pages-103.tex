@@ -1,0 +1,34 @@
+% 原印103首青框继续102原注；例1.25的注见下一印页。
+\BookFPacing{17.25}\BookDPageAnchor{103}\vspace*{-.26mm}
+\begin{booknotetail}[top=2.9mm,bottom=2.0mm,after skip=5.4mm]
+\BookBodyDiagram{\input{pages/figures/figure-103-halo-zero.tex}}
+\vspace{.1mm}
+\noindent\hspace{2em}考研复习的方法很重要，如基础阶段只做“$1+1=2$”这肯定是不行的．必须在基础阶段，扎扎实实地落实到考研数学的命题当中，掌握他们喜欢考的这些表达式，这个是很重要的．\par
+\end{booknotetail}
+\end{booknoteowner}
+\end{bookexample}
+\begin{bookexample}{ex-l01-025}
+求极限$I=\BookFPiecewiseRational$，其中$a_n(\ne0)$，$b_m(\ne0)$为\newline 常数．\BookSmallHand{纸老虎}\par
+\BookAnalysis{有理函数的极限问题，抓主要矛盾．找“带头大哥”，若“带头大哥”次数一致，结果就是系数比，就能很快速地把问题解决了．}
+\begin{booksolution}若$n=m$，则
+\BookFDisplay{I\BookDEqual{上下都除以$x^n$}\lim_{x\to\infty}
+\dfrac{a_n+\frac{a_{n-1}}x+\cdots+\frac{a_1}{x^{n-1}}+\frac{a_0}{x^n}}
+{b_m+\frac{b_{m-1}}x+\cdots+\frac{b_1}{x^{n-1}}+\frac{b_0}{x^n}}}
+\vspace{3.2mm}
+\BookFDisplay{\phantom I\BookDEqual{四则运算法则}
+\dfrac{\displaystyle\lim_{x\to\infty}\left(a_n+\frac{a_{n-1}}x+\cdots+\frac{a_1}{x^{n-1}}+\frac{a_0}{x^n}\right)}
+{\displaystyle\lim_{x\to\infty}\left(b_m+\frac{b_{m-1}}x+\cdots+\frac{b_1}{x^{n-1}}+\frac{b_0}{x^n}\right)}
+=\dfrac{a_n}{b_m}\text{；}}
+\vspace{1.2mm}
+\noindent\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{\input{pages/figures/figure-103-rational-branches.tex}}\par
+\vspace{2.4mm}\noindent\hspace{2em}综上，\BookFCase{\BookFPiecewiseRational=\BookFPiecewiseChoice}
+\end{booksolution}
+\BookMethod{抓大头．}
+\noindent\hspace{2em}$\displaystyle
+\lim_{x\to\infty}\frac{x^3+x^2-1}{\BookDBlueBox{ff103lead}{$0\cdot x^3$}+2x^2+2}=\infty,\quad
+\lim_{x\to\infty}\frac{0\cdot x^3-x^2+2}{1\cdot x^3-x+1}=0$%
+\qquad \BookDMark{ff103leadnote}\BookSmallHand{\shortstack[l]{补一个“带头大哥”（但不要写卷子上）\\最爱考的}}\par
+\BookFJoin{ff103lead.south east}{ff103leadnote}{-16}{193}
+\vspace{.65mm}
+\BookFormula{\BookFCase{\BookFPiecewiseRational=\BookFPiecewiseChoice}}
+

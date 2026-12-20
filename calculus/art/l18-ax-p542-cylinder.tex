@@ -1,0 +1,22 @@
+% 图18-7：旋转抛物面、圆柱截取与平面z=0的投影。阴影均为向量路径。
+\begin{tikzpicture}[x=1mm,y=.80mm]
+\path[use as bounding box](-17,-7)rectangle(22,24.5);
+\fill[ax wash](0,0)..controls(1.5,2.9)and(7.7,13.9)..(13.0,15.1)
+ ..controls(12.8,7.0)and(7.35,1.38)..(0,0);
+\fill[ax wash](6.5,0)ellipse(6.5 and 3.85);
+\draw[ax soft](0,0)arc[start angle=180,end angle=0,x radius=6.5,y radius=3.85];
+\draw[ax line](13,0)arc[start angle=0,end angle=-180,x radius=6.5,y radius=3.85];
+\draw[ax line](0,0)..controls(-5.2,.6)and(-13.1,7.1)..(-13.1,15.1)
+ ..controls(-13.15,20.64)and(13.05,20.64)..(13,15.1)
+ ..controls(12.7,7.3)and(5.7,1.0)..(0,0)
+ (-13.1,15.1)..controls(-13.2,10.3)and(12.95,10.3)..(13,15.1)
+ (13,15.1)--(13,0);
+\draw[ax soft](0,0)..controls(2.75,7.75)and(7.8,14.6)..(13,15.1);
+\draw[ax soft](0,0)--(0,15.1);
+\draw[ax axis](0,15.1)--(0,24.6)node[ax label,right]{\(z\)};
+\draw[ax axis](13,0)--(22.0,0)node[ax label,right]{\(y\)};
+\draw[ax axis](0,0)--(-17.1,-6.7)node[ax label,left]{\(x\)};
+\node[ax label,below left]at(0,0){\(O\)};\node[ax label,below right]at(13,0){\(2\)};
+\node[at text,anchor=west](ax542-fig-note)at(15.4,18.0){投影法更方便！};
+\draw[at arrow](12.9,15.3)to[out=40,in=178](ax542-fig-note.west);
+\end{tikzpicture}

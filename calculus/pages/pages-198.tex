@@ -1,0 +1,66 @@
+% Original 198 is the rest of Example 5.8's note followed by Section 6.
+\BookOStart{198}{21.1}{.15}
+\begin{booknotetail}[top=2.80mm,bottom=2.70mm,after skip=2.2mm]
+\BookONotePace{20.15}
+\BookOMath{\begin{aligned}
+ f'(x)&=2(x-1)(x-3)^3+3(x-1)^2(x-3)^2\\[2.2mm]
+ &=(x-1)(x-3)^2(5x-9),
+ \end{aligned}}
+\vspace{.6mm}
+\noindent 易知 \(f''(x)\) 中必含一次因式 \(x-3\)．另由 \(f'(1)=f'\!\left(\dfrac95\right)=f'(3)=0\)，知必存在 \(x_1\in\left(1,\dfrac95\right)\)，\(x_2\in\left(\dfrac95,3\right)\)，使得 \(f''(x_1)=f''(x_2)=0\)，故可令
+\vspace{.70mm}
+\BookOMath{f''(x)=k(x-x_1)(x-x_2)(x-3),}
+\vspace{.5mm}
+\noindent\BookCBoundedLine{\linewidth}{其中 \(k\) 是不为 \(0\) 的常数．由于 \(f''(x)\) 在 \(x=x_1,x=x_2,x=3\) 两侧都异号，因此该曲线共有 \(3\) 个拐点．}\par
+\indent\phantomsection\label{note-l05-example-008-question-2}(2)\ 曲线 \(y=(x-1)^2(x-3)^2\) 的极值点个数与拐点个数分别为 \(\BookJHalfOpen\) ．\par
+\noindent\quad\makebox[\dimexpr\linewidth-2em\relax][s]{%
+  \phantomsection\label{note-l05-example-008-A}(A)\ 3，2\hfil(B)\ 2，3\hfil(C)\ 3，4\hfil(D)\ 4，3\hspace{20.0mm}}\par
+\textbf{解}\quad 应选\BookJRef{note-l05-example-008-A}{(A)}．\par
+由\BookOImportantRef{3}可知，\(k_1=0,k_2=2,k_3=0\)，于是极值点个数为 \(0+2\times2+0-1=3\)，拐点个数为 \(0+2\times2+3\times0-2=2\)．可直接得出答案．\par
+\end{booknotetail}
+\end{bookOcontinuednote}
+\end{bookexample}
+
+\BookOPace{21.1}
+\vspace{8.7mm}
+\BookOSection{渐近线}{l05-asymptotes}{asymptotes}{当曲线上的点远离原点时，曲线与某直线充分靠近，则称该直线为曲线的渐近线．}
+\vspace{7.5mm}
+\BookGeoMinor{铅直渐近线}{minor-l05-vertical-asymptote}{vertical-asymptote}{}
+\vspace{1.05mm}
+若 \BookOLim{x\to x_0^+}{f(x)=\infty}（或 \BookOLim{x\to x_0^-}{f(x)=\infty}），则 \(x=x_0\) 为一条铅直渐近线．\par
+\begin{booknote}[before skip=3.15mm,after skip=3.9mm,top=2.8mm,bottom=2.7mm]
+\BookONotePace{18.4}
+此处的 \(x_0\) 或是函数的\BookOUnderline{o198Undefined}{无定义点}，或是函数定义区间的\BookOUnderline{o198Endpoint}{端点}，或是分段函数的\BookOUnderline{o198Piece}{分段点}．%
+\BookOOverlayText{o198Undefined.south}{0}{-1.4}{north}{\phantomsection\label{l05-asymptote-undefined-mark}\BookCirc{1}}%
+\BookOOverlayText{o198Endpoint.south}{0}{-1.4}{north}{\phantomsection\label{l05-asymptote-endpoint-mark}\BookCirc{2}}%
+\BookOOverlayText{o198Piece.south}{0}{-1.4}{north}{\phantomsection\label{l05-asymptote-piece-mark}\BookCirc{3}}%
+\tikz[remember picture,overlay]{%
+ \node[anchor=north,inner sep=0pt](o198ExA)at([xshift=-2.5mm,yshift=-7.05mm]o198Undefined.south){%
+   \BookGeoBlue{例：\(y=\tan x\) 在 \(x=\dfrac\pi2\) 处}};
+ \node[anchor=north,inner sep=0pt](o198ExB)at([xshift=-9.8mm,yshift=-7.02mm]o198Endpoint.south){%
+   \BookGeoBlue{例：\(y=\ln x\,(x>0)\) 在 \(x\to0^+\) 处}};
+ \node[anchor=north,inner sep=0pt](o198ExC)at([xshift=-8.80mm,yshift=-5.20mm]o198Piece.south){%
+   \BookGeoBlue{例：\(y=\begin{cases}1,&x\ge0,\\[.25mm]\dfrac1x,&x<0\end{cases}\) 在 \(x=0\) 处}};
+ \draw[bookbluedir]([xshift=3mm]o198Undefined.south)to[out=-57,in=62]([xshift=2.7mm,yshift=.25mm]o198ExA.north);
+ \draw[bookbluedir]([xshift=1.7mm]o198Endpoint.south)to[out=-62,in=62]([xshift=4.5mm,yshift=.25mm]o198ExB.north);
+ \draw[bookbluedir]([xshift=4mm]o198Piece.south)to[out=-53,in=64]([xshift=7mm,yshift=-2mm]o198ExC.north);
+}\par
+\vspace{12.2mm}
+\end{booknote}
+
+\BookGeoMinor{水平渐近线}{minor-l05-horizontal-asymptote}{horizontal-asymptote}{}
+\vspace{1.05mm}
+\noindent\hspace*{2em}\BookOMark{o198Arc}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{若 \BookOLim{x\to+\infty}{f(x)=y_1}，则 \(y=y_1\) 为一条水平渐近线；若 \BookOLim{x\to-\infty}{f(x)=y_2}，则 \(y=y_2\) 为一条水平渐近线；}%
+\tikz[remember picture,overlay]{%
+ \node[anchor=south east,inner sep=0pt](o198Arctan)at([xshift=137.5mm,yshift=4.65mm]o198Arc){\BookOArctanInk};
+ \draw[bookbluedir]([xshift=138mm]o198Arc)to[out=98,in=-24]([xshift=-1.1mm,yshift=2.5mm]o198Arctan.south east);
+}\par
+\vspace{.50mm}
+若 \BookOLim{x\to+\infty}{f(x)=\lim_{x\to-\infty}f(x)=y_0}，则 \(y=y_0\) 为一条水平渐近线．\BookOMark{o198Mod}%
+\tikz[remember picture,overlay]{%
+ \node[anchor=west,inner sep=0pt](o198Exp)at([xshift=6.4mm]o198Mod){\BookOModExpInk};
+ \draw[bookbluedir]([xshift=.9mm,yshift=.7mm]o198Mod)--([xshift=2.5mm,yshift=.7mm]o198Exp.west);
+}\par
+\begin{booknote}[before skip=6.7mm,after skip=0pt,top=2.75mm,bottom=2.7mm]
+\(x\to+\infty\) 与 \(x\to-\infty\) 时的水平渐近线可能相同，如 \(y_1=\mathrm e^{-|x|}\)；也可能不同，如 \(y_2=\arctan x\)．
+\end{booknote}

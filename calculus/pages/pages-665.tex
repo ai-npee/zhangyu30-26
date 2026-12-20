@@ -1,0 +1,54 @@
+% 第一组解11–15；最后原解15在第一行后跨666。
+\BookBJPage{665}{16.8}{.57}
+\begin{bookBJIntegralAnswer}{011}
+ \BookBJLead{\BookBJDen{1-x^3}=\BookBJDen{(1-x)(1+x+x^2)}
+ =\frac13\BookBJInt{\left(\frac1{1-x}+\frac{x+2}{1+x+x^2}\right)}
+ =\frac13\BookBJDen{1-x}+\frac13\BookBJInt{\frac{x+2}{1+x+x^2}}}
+ \BookBJGap{5.27}
+ \BookBJCarry[25.2mm]{=-\frac13\BookBJFVar{(1-x)}{1-x}
+ +\frac13\BookBJInt{\frac{\tfrac12(2x+1)+\tfrac32}{1+x+x^2}}
+ =-\frac13\ln\BookBJAbs{1-x}+\frac16\BookBJFVar{(1+x+x^2)}{1+x+x^2}+\frac12\BookBJDen{1+x+x^2}}
+ \BookBJGap{5.27}
+ \BookBJCarry[25.2mm]{=-\frac13\ln\BookBJAbs{1-x}+\frac13\ln\sqrt{1+x+x^2}
+ +\frac12\BookBJFVar{\left(x+\frac12\right)}{\left(x+\frac12\right)^2+\left(\frac{\sqrt3}{2}\right)^2}}
+ \BookBJGap{5.27}
+ \BookBJCarry[25.2mm]{=\frac13\ln\frac{\sqrt{1+x+x^2}}{\lvert1-x\rvert}+\frac1{\sqrt3}\arctan\frac{2x+1}{\sqrt3}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{6.84}
+\begin{bookBJIntegralAnswer}{012}
+ \BookBJLead{\BookBJDen{1+x^4}
+ =\frac12\BookBJInt{\left(\frac{x^2+1}{1+x^4}-\frac{x^2-1}{1+x^4}\right)}
+ =\frac12\BookBJInt{\frac{1+\tfrac1{x^2}}{x^2+\tfrac1{x^2}}}
+ -\frac12\BookBJInt{\frac{1-\tfrac1{x^2}}{x^2+\tfrac1{x^2}}}}
+ \BookBJGap{5.37}
+ \BookBJCarry[25.4mm]{=\frac12\BookBJFVar{\left(x-\frac1x\right)}{\left(x-\frac1x\right)^2+2}
+ -\frac12\BookBJFVar{\left(x+\frac1x\right)}{\left(x+\frac1x\right)^2-2}
+ =\frac1{2\sqrt2}\arctan\frac{x-\frac1x}{\sqrt2}
+ -\frac1{4\sqrt2}\ln\BookBJAbs{\frac{x+\frac1x-\sqrt2}{x+\frac1x+\sqrt2}}+C}
+ \BookBJGap{5.37}
+ \BookBJCarry[25.4mm]{=\frac{\sqrt2}{4}\arctan\frac{\sqrt2(x^2-1)}{2x}
+ -\frac{\sqrt2}{8}\ln\frac{x^2-\sqrt2x+1}{x^2+\sqrt2x+1}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{6.82}
+\begin{bookBJIntegralAnswer}{013}
+ \BookBJLead{\BookBJDen{1-x^4}=\BookBJDen{(1-x)(1+x)(1+x^2)}
+ =\frac14\BookBJDen{1-x}+\frac14\BookBJDen{1+x}+\frac12\BookBJDen{1+x^2}}
+ \BookBJGap{5.37}
+ \BookBJCarry[26mm]{=-\frac14\BookBJFVar{(1-x)}{1-x}+\frac14\BookBJFVar{(1+x)}{1+x}
+ +\frac12\BookBJDen{1+x^2}=\frac14\ln\BookBJAbs{\frac{1+x}{1-x}}+\frac12\arctan x+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{6.87}
+\begin{bookBJIntegralAnswer}{014}
+ \BookBJLead{\BookBJInt{\frac{x}{1+x^3}}
+ =\frac13\BookBJInt{\left(-\frac1{1+x}+\frac{x+1}{\BookBJqMinus}\right)}
+ =-\frac13\ln\BookBJAbs{1+x}+\frac13\BookBJInt{\frac{\tfrac12(2x-1)+\tfrac32}{\BookBJqMinus}}}
+ \BookBJGap{5.34}
+ \BookBJCarry[28.4mm]{=-\frac13\ln\BookBJAbs{1+x}+\frac16\ln(\BookBJqMinus)
+ +\frac12\BookBJFVar{\left(x-\frac12\right)}{\left(x-\frac12\right)^2+\left(\frac{\sqrt3}{2}\right)^2}}
+ \BookBJGap{5.34}
+ \BookBJCarry[28.4mm]{=\frac16\ln\frac{\BookBJqMinus}{(1+x)^2}+\frac1{\sqrt3}\arctan\frac{2x-1}{\sqrt3}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{6.77}
+\begin{bookBJIntegralAnswer}{015}
+ \BookBJLead{\BookBJInt{\frac{x}{1-x^3}}=\frac13\BookBJInt{\left(\frac1{1-x}+\frac{x-1}{x^2+x+1}\right)}
+ =-\frac13\BookBJFVar{(1-x)}{1-x}+\frac13\BookBJInt{\frac{\tfrac12(2x+1)-\tfrac32}{x^2+x+1}}}

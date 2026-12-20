@@ -1,0 +1,19 @@
+% Original pages-291: repeating doodles illustrating the same period.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={xsketch}]
+ \path[use as bounding box](-5,-8.9)rectangle(73.0,12.4);
+ \draw[xaxis](-4.6,0)--(36.9,0)node[below right]{$x$};
+ \draw[xaxis](0,-8.55)--(0,10.60)node[left]{$f(x)$};
+ \node[below left]at(0,0){$O$};
+ \foreach \x in {4.0,11.7,19.4}{
+  \draw[xblue](\x,3.88)circle(3.85mm);
+  \begin{scope}[shift={(\x,3.88)}]
+   \draw[xblue](-2.18,.64)to[out=57,in=125](-.63,.65);
+   \draw[xblue](.45,.65)to[out=50,in=127](2.08,.65);
+   \draw[xblue](-.84,-.64)to[out=-42,in=223](.72,-.65);
+  \end{scope}}
+ \draw[xguide](4.0,10.1)--(4.0,0)(11.7,10.1)--(11.7,0);
+ \node[below]at(4.0,-.05){$\dfrac T2$};\node[below]at(7.85,-.38){$T$};
+ \node[below]at(11.7,-.05){$\dfrac{3T}2$};\node[below]at(15.54,-.38){$2T$};
+ \node[anchor=west]at(39.0,1.50){$\displaystyle\BookXDef{\frac T2}{\frac T2+T}{f(x)}x=\BookXDef0T{f(x)}x$};
+\end{tikzpicture}
+

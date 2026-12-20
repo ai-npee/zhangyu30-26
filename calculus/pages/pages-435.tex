@@ -1,0 +1,59 @@
+% Original 435; the number-labelled operator note continues throughout.
+\BookAMPage{435}{17.7}{.3}{17.7}
+\BookAMN{18.3}
+\indent\BookAMx{\dfrac1{F(\BookAMop)}\sin\beta x} 同理．\par
+\BookAMG{3.92}
+\BookAMCase4 已知 \(y''-y=\sin x\)，求 \(y^*\)．\par
+\BookAMG{4.12}
+\BookAMCaseSol \BookAMx{y^*=\dfrac1{\BookAMop^2-1}\sin x}，由 \(\BookAMAt{(\BookAMop^2-1)}{\BookAMop=\mathrm i}\ne0\)，得\par
+\BookAMG{3.77}
+\BookAMM{y^*=\dfrac1{\BookAMAt{(\BookAMop^2-1)}{\BookAMop=\mathrm i}}\sin x=-\dfrac12\sin x\text{．}}
+\BookAMG{4.23}
+\BookAMCase5 已知 \(y''+4y=\sin2x\)，求 \(y^*\)．\par
+\BookAMG{3.88}
+\BookAMCaseSol \BookAMx{y^*=\dfrac1{\BookAMop^2+4}\sin2x}，由 \(\BookAMAt{(\BookAMop^2+4)}{\BookAMop=2\mathrm i}=0\)，得\par
+\BookAMG{4.02}
+\BookAMM{y^*=x\dfrac1{(\BookAMop^2+4)'}\sin2x=x\dfrac1{2\BookAMop}\sin2x
+ =\dfrac12x\cdot\dfrac1{\BookAMop}\sin2x=-\dfrac14x\cos2x\text{．}}
+\BookAMG{4.18}
+\BookAMCase6 已知 \(y''-3y'+2y=-\dfrac12\cos2x\)，求 \(y^*\)．\par
+\BookAMG{3.60}
+\BookAMCaseSol \BookAMx{y^*=\dfrac1{\BookAMop^2-3\BookAMop+2}\left(-\dfrac12\cos2x\right)}，
+ 此为 \BookAMx{\dfrac1{F(\BookAMop)}\cos\beta x} 型，于是\par
+\BookAMG{3.92}
+\BookAMLeft{29.8}{y^*=\dfrac1{\BookAMop^2-3\BookAMop+2}\left(-\dfrac12\cos2x\right)
+ =\dfrac1{-4-3\BookAMop+2}\left(-\dfrac12\cos2x\right)=\dfrac12\cdot\dfrac1{3\BookAMop+2}\cos2x}
+\BookAMG{3.63}
+\BookAMLeft{33.8}{=\dfrac12\cdot\dfrac{3\BookAMop-2}{9\BookAMop^2-4}\cos2x
+ =\dfrac12\cdot\dfrac{3\BookAMop-2}{-40}\cos2x
+ =-\dfrac1{80}(3\BookAMop-2)\cos2x}
+\BookAMG{3.72}
+\BookAMLeft{33.8}{=-\dfrac1{80}(3\BookAMop\cos2x-2\cos2x)
+ =-\dfrac1{80}(-6\sin2x-2\cos2x)}
+\BookAMG{3.65}
+\BookAMLeft{33.8}{=\dfrac1{40}(3\sin2x+\cos2x)\text{．}}
+\BookAMG{4.15}
+\indent\BookCirc{3}\BookAMx{\dfrac1{F(\BookAMop)}(\BookAMMM{am435-degree}{x^k}+a_1x^{k-1}+\cdots+a_{k-1}x+a_k)} 型．\par
+\BookAMG{4.20}
+\BookAMM{\BookAMMM{am435-rule7}{y^*=\dfrac1{F(\BookAMop)}(x^k+a_1x^{k-1}+\cdots+a_{k-1}x+a_k)
+ =Q_k(\BookAMop)(x^k+a_1x^{k-1}+\cdots+a_{k-1}x+a_k)}\text{．}}
+\BookAMA{am435-rule7.east}{6.1}{1.1}{west}{8}{178}{\BookAMCaseLink7}
+\BookAMG{6.87}
+\BookAMFit{6.2}{这里 \(Q_k(\BookAMop)\) 是将 \BookAMx{\dfrac1{F(\BookAMop)}} 展开为\BookAMOval{am435-taylor}{\(k\)}次泰勒多项式，即
+ \(b_0+b_1\BookAMop+b_2\BookAMop^2+\cdots+b_k\BookAMop^k\)，得 \(Q_k(\BookAMop)\)．}
+\BookAMA{am435-taylor.north east}{12.8}{8.5}{west}{74}{194}{常借助 \(\dfrac1{1-x}\) 的 \(k\) 次泰勒多项式 \(1+x+x^2+\cdots+x^k\)}
+\BookNOverlay{%
+ \coordinate(am435-bend)at([xshift=-15.75mm,yshift=-12.8mm]am435-degree.south);
+ \draw[harr](am435-taylor.north west)
+ ..controls([xshift=-17mm,yshift=2.4mm]am435-taylor.north west)
+ and([xshift=.5mm,yshift=-8.5mm]am435-bend)..(am435-bend)
+ ..controls([xshift=.3mm,yshift=9.1mm]am435-bend)
+ and([xshift=-4.4mm,yshift=-8.8mm]am435-degree.south)..([yshift=-.3mm]am435-degree.south);
+ \node[hlabel,anchor=south east]at([xshift=-5mm,yshift=3.5mm]am435-taylor.north west){二者对应．};}
+\BookAMG{4.20}
+\BookAMCase7 已知 \(y''+y'=x^2+1\)，求 \(y^*\)．\par
+\BookAMG{4.10}
+\BookAMLead{\indent\textbf{解}}{y^*=\dfrac1{\BookAMop^2+\BookAMop}(x^2+1)
+ =\dfrac1{\BookAMop}\cdot\dfrac1{1+\BookAMop}(x^2+1)\text{．}}
+\BookAMG{4.07}
+下面将 \(\dfrac1{1+\BookAMop}\) 作 \(\BookAMop\) 的 \(2\) 次展开：\par

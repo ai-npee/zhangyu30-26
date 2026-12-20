@@ -1,0 +1,65 @@
+% 原印299：9.23至9.25，含一题一练；9.25最后“所以当且仅当”续300。
+\BookVPage{299}{18.0}{.0}{18.1}
+\begin{bookexample}{ex-l09-023}
+证明连续的奇函数的一切原函数都是偶函数；连续的偶函数的原函数中仅有一个原函数是奇函数．
+\begin{bookYproof}
+设 $f(x)$ 是连续函数，则其一个原函数可以表示为 \BookHM{F(x)=\BookYI a x{f(t)}t}．\par
+\BookHGap{1.85}
+若 $f(x)$ 是连续的奇函数，即有 $f(x)=-f(-x)$，且 \BookHM{\BookYI{-a}a{f(t)}t=0}，则\par
+\BookHGap{1.0}
+\BookNMathCentre{F(-x)=\BookYI a{-x}{f(t)}t\BookTransformEquals{\(t=-u\)}
+ -\BookYI{-a}x{f(-u)}u=\BookYI{-a}a{f(u)}u+\BookYI a x{f(u)}u=0+F(x)=F(x)\text{，}}
+\BookHGap{1.35}
+\noindent 所以连续的奇函数的一切原函数都是偶函数．\par
+\BookHGap{1.40}
+若 $f(x)$ 是连续的偶函数，即有 $f(-x)=f(x)$，且 \BookHM{\BookYI{-a}a{f(t)}t=2\BookYI0a{f(t)}t}，则\par
+\BookHGap{.8}
+\BookNMathCentre{F(-x)=\BookYI a{-x}{f(t)}t\BookTransformEquals{\(t=-u\)}
+ -\BookYI{-a}x{f(-u)}u=-\BookYI{-a}a{f(u)}u-\BookYI a x{f(u)}u=-2\BookYI0a{f(u)}u-F(x)\text{，}}
+\BookHGap{1.4}
+\noindent 只有当 \BookHM{\BookYI0a{f(u)}u=0} 时，$F(-x)=-F(x)$，即连续的偶函数的原函数中仅有一个原函数为奇函数．
+\end{bookYproof}
+\end{bookexample}
+\BookHGap{1.70}
+\begin{bookYstarred}{ex-l09-024}{3}
+设奇函数 $f(x)$ 在 $(-\infty,+\infty)$ 上具有连续导数，则\BookYEmpty．
+\BookHGap{1.80}
+\BookQChoiceGrid{ex-l09-024}{\BookHM{\BookYI0x{[\cos f(t)+f'(t)]}t} 是奇函数}%
+ {\BookHM{\BookYI0x{[\cos f(t)+f'(t)]}t} 是偶函数}%
+ {\BookHM{\BookYI0x{[\cos f'(t)+f(t)]}t} 是奇函数}%
+ {\BookHM{\BookYI0x{[\cos f'(t)+f(t)]}t} 是偶函数}
+\begin{booknanalysis}
+内偶则偶，内奇同外．\par
+$\cos f(t)\Rightarrow$ 偶，$\cos f'(t)\Rightarrow$ 偶；\par
+$\cos f(t)+f'(t)\Rightarrow$ 偶，$\cos f'(t)+f(t)\Rightarrow$ 非奇非偶．
+\end{booknanalysis}
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l09-024}{A}．\par
+\BookVTightLine{由题设可知 $\cos f(x)$ 和 $f'(x)$ 均为偶函数，则由上述\BookNRef{part-l09-variable-result-even}{重要结论 (2)}知，
+ \BookHM{\BookYI0x{[\cos f(t)+f'(t)]}t} 为奇函数．}
+\end{booksolution}
+\end{bookYstarred}
+\BookHGap{1.10}
+\begin{bookiselfcheck}{self-l09-parity}
+判别函数 \BookHM{f(x)=\BookYI0{\sin x}{\cos t^2}t} 的奇偶性．
+\end{bookiselfcheck}
+\begin{booknanalysis}
+令 \BookHM{h(x)=\BookYI0x{\cos t^2}t}，则 $f(x)=h(\sin x)=h[\BookVMathMark{y299-sin}{g(x)}]$，又有内奇同外，且 $h(x)$ 为奇函数，故 $f(x)$ 为奇函数．
+\end{booknanalysis}
+\BookWFNote{y299-sin}{0}{7.8}{south}{north}{奇}
+\BookHGap{1.25}
+\begin{bookexample}{ex-l09-025}
+设 $f(x)$ 连续且以 $T$ 为周期，\BookHM{F(x)=\BookYI a x{f(t)}t}．\par
+\BookHGap{1.2}
+证明：\BookIPartStart\BookIPart[ex-l09-025-condition]
+ 当且仅当 \BookHM{\BookYI0T{f(x)}x=0} 时，$F(x)$ 以 $T$ 为周期；\par
+\BookHGap{1.20}
+\BookIPart[ex-l09-025-subtract-mean]\BookHM{F(x)-\dfrac{\BookYI0T{f(x)}x}T x} 以 $T$ 为周期．
+\begin{bookYproof}
+\BookIPartStart\BookYPin{proof-l09-025-condition}\BookIPart
+ \BookNFromBadge{\BookProofBadge}{1.1em}{0mm}{\BookHM{
+ F(x+T)=\BookYI a{x+T}{f(t)}t=\BookYI a x{f(t)}t+\BookYI x{x+T}{f(t)}t\text{，}}}
+\BookHGap{1.5}
+\BookVZeroLine{因为 $f(x)$ 以 $T$ 为周期，于是 \BookHM{\BookYI x{x+T}{f(t)}t=\BookYI0T{f(t)}t}，即
+ \BookHM{F(x+T)-F(x)=\BookYI0T{f(t)}t}，所以当且仅当}
+% 300续第(1)项，继(2)而收解。

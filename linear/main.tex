@@ -1,0 +1,181 @@
+\PassOptionsToPackage{hypertexnames=false}{hyperref}
+\newif\ifZYBOneBody
+\documentclass{foundationlinear}
+\usepackage{zy30-transform-equals}
+\usepackage{foundationlinearcont}
+\usepackage{foundationlinearBtwo}
+\usepackage{foundationlinearBthree}
+\usepackage{foundationlinearBfour}
+\LinBfourJoinedtrue
+\usepackage{foundationlinearBfive}
+\usepackage{foundationlinearBsix}
+\usepackage{foundationlinearBseven}
+\usepackage{foundationlinearBeight}
+\usepackage{foundationlinearBnine}
+\LinBNMapJoinedtrue
+\usepackage{foundationlinearBten}
+\LinBNNexttrue
+\LinBTenMapJoinedtrue
+\usepackage{foundationlinearBeleven}
+\LinBTenNexttrue
+\LinBElevenMapJoinedtrue
+\LinBElevenExThirtyFourtrue
+\usepackage{foundationlinearBtwelve}
+\BTwelveLoadChapterMap
+\usepackage{foundationlinearBthirteen}
+\BThirteenLoadChapterMap
+\usepackage{foundationlinearBfourteen}
+\BFourteenLoadPrevQuestions
+\LinBFourteenExNineteentrue
+\usepackage{foundationlinearBfifteen}
+\BFifteenLoadChapterMap
+\usepackage{foundationlinearBsixteen}
+\BSixteenLoadChapterMap\BSixteenLoadPrevFifteen\BSixteenLoadSecondLecture\BSixteenLoadExampleThreeEight
+\usepackage{foundationlinearBseventeen}
+\BSeventeenLoadPrevRealSection
+\usepackage{foundationlinearBeighteen}
+\BEighteenLoadPreviousExercises\BEighteenLoadExampleFiveFifteen
+\usepackage{foundationlinearBnineteen}
+\BNineteenEnablePriorMap\BNineteenEnableEarlierEx
+\usepackage{foundationlinearBtwenty}
+\BTwentyLoadPriorSeam
+\usepackage{foundationlinearBtwentyone}
+\BTwentyOneLoadPriorExercises
+\usepackage{foundationlinearBtwentytwo}
+\BTwentyTwoLoadElectivePrior
+\usepackage{foundationlinearBtwentythree,foundationlinearBtwentyfour}
+\BTwentyThreeLoadPriorFigure
+\BTwentyFourLoadExFourteen
+\LinBsixJoinedtrue
+\hypersetup{pdftitle={考研数学基础30讲·线性代数分册（第二十三批校样，正文原印1–234）}}
+\def\ZhangyuStyleRoot{../shared/latex}
+\usepackage[linear]{zhangyu30}
+ \providecommand\songti{\CJKfamily{b01frontsong}}
+\providecommand\heiti{\CJKfamily{b01fronthei}}
+\providecommand\kaishu{\CJKfamily{b01frontkai}}
+\providecommand\fangsong{\CJKfamily{b01frontfang}}
+\setCJKfamilyfont{b01frontsong}{SimSun}[BoldFont=SimHei]
+\setCJKfamilyfont{b01fronthei}{SimHei}
+\setCJKfamilyfont{b01frontkai}{KaiTi}
+\setCJKfamilyfont{b01frontfang}{FangSong}
+\def\ZYFRRoot{../shared/frontmatter}
+\usepackage{zhangyu30-frontmatter}
+\newcommand\ZYBOneReturn[2]{\begingroup\colorlet{ZYBOneReturnInk}{.}\ZYFRLink{#1}{\textcolor{ZYBOneReturnInk}{#2}}\endgroup}
+\input{\ZhangyuStyleRoot/profiles/30/cover-background.tex}
+\usepackage{zhangyu30-proof-pages}
+ \def\ZYUJRoot{../shared/cover}
+ \usepackage{zhangyu-unified-jacket}
+\renewcommand\ZYEditionCover[1]{%
+ \ZYCoverCanvas{#1}{\ZYThirtyFrontScene}{%
+  \begin{scope}[x=1mm,y=-1mm]\FrontVolumeMarks\end{scope}}}
+\newcommand\ZYBOneCover{%
+  \pagenumbering{roman}%
+  \ZYUJFrontCover{30-linear}[{\pdfbookmark[0]{封面}{b01Cover}}]%
+  \ZYUJDedication[{\pdfbookmark[0]{献辞}{b01Dedication}}]%
+  \ZYThirtyCopyright[{\pdfbookmark[0]{版权页}{b01Copyright}}]%
+  \ZYBOneFrontModules\clearpage%
+  \pagenumbering{arabic}\ZYBOneBodytrue}
+\newcommand\ZYBOneBack{%
+  \par\clearpage\ZYBOneBodyfalse\pagenumbering{Alph}%
+  \ZYUJBackCover{30-linear}[{\pdfbookmark[0]{封底}{b01BackCover}}]}
+\ZYFRUseVolume{linear-algebra}{la}
+\newcommand\ZYBOneFrontModules{\input{\ZYFRRoot/linear-algebra/front.tex}}
+\begin{document}
+\ZYBOneCover
+
+% Continuous folios. The only frozen R2 leaf is original printed page 1.
+\bookproofpage{1}{0}{0}{0}{第0讲　零基础课——线性代数入门}
+\pdfbookmark[0]{第0讲　零基础课——线性代数入门}{linear-lesson-zero}
+\ZYFRTargetLabel{l0}\bookinput{1}{1}
+\LinTurn{2}\bookinput{2}{2}
+\LinTurn{3}\bookinput{3}{3}
+\LinTurn{4}\bookinput{4}{4}
+\LinTurn{5}\bookinput{5}{5}
+\LinTurn{6}\bookinput{6}{6}
+\LinTurn{7}\bookinput{7}{7}
+\LinTurn{8}\LinNewLecture{行列式}\ZYFRTargetLabel{l1}\bookinput{8}{8}
+\LinTurn{9}\bookinput{9}{9}
+\LinTurn{10}\bookinput{10}{10}
+\LinTurn{11}\bookinput{11}{11}
+% Preserve the original uninterrupted continuation, without resetting counters.
+\typeout{B02 LINEAR HANDOFF: L=\arabic{booklecture}, section=\arabic{booksection}, examples=\arabic{bookexample}, figures=\arabic{linfig}}
+\ifnum\value{booklecture}=1\relax\else\PackageError{foundationlinearBtwo}{Unexpected lecture after folio 11}{Verify the B01 side of the join.}\fi
+\ifnum\value{booksection}=1\relax\else\PackageError{foundationlinearBtwo}{Unexpected section after folio 11}{Verify the B01 side of the join.}\fi
+\ifnum\value{bookexample}=0\relax\else\PackageError{foundationlinearBtwo}{Unexpected example after folio 11}{Verify the B01 side of the join.}\fi
+\ifnum\value{linfig}=6\relax\else\PackageError{foundationlinearBtwo}{Unexpected figure after folio 11}{Verify the B01 side of the join.}\fi
+\LinTurn{12}\input{batch-input}
+\typeout{B03 LINEAR HANDOFF: L=\arabic{booklecture}, section=\arabic{booksection}, examples=\arabic{bookexample}, figures=\arabic{linfig}}
+\ifnum\value{booklecture}=1\relax\else\PackageError{foundationlinearBthree}{Expected lecture 1 after folio 21}{}\fi
+\ifnum\value{booksection}=5\relax\else\PackageError{foundationlinearBthree}{Expected section 5 after folio 21}{}\fi
+\ifnum\value{bookexample}=1\relax\else\PackageError{foundationlinearBthree}{Expected example 1.1 after folio 21}{}\fi
+\ifnum\value{linfig}=15\relax\else\PackageError{foundationlinearBthree}{Expected figures through 1-15 after folio 21}{}\fi
+\LinTurn{22}\input{batch-input-B03}
+\par\clearpage
+\typeout{B03 LINEAR FINAL: L=\arabic{booklecture}, section=\arabic{booksection}, examples=\arabic{bookexample}, figures=\arabic{linfig}}
+\ifnum\value{page}=32\relax\else\PackageError{foundationlinearBthree}{Final folio 31 overflow}{The batch must ship exactly thirty-one original leaves.}\fi
+\ifnum\value{booklecture}=1\relax\else\PackageError{foundationlinearBfour}{Wrong booklecture at 31 (expected 1)}{}\fi
+\ifnum\value{booksection}=7\relax\else\PackageError{foundationlinearBfour}{Wrong booksection at 31 (expected 7)}{}\fi
+\ifnum\value{bookexample}=10\relax\else\PackageError{foundationlinearBfour}{Wrong bookexample at 31 (expected 10)}{}\fi
+\ifnum\value{linfig}=17\relax\else\PackageError{foundationlinearBfour}{Wrong linfig at 31 (expected 17)}{}\fi
+\LinTurn{32}\input{batch-input-B04}
+\par\clearpage
+\ifnum\value{page}=42\relax\else\PackageError{foundationlinearBfour}{Wrong page at 41 (expected 42)}{}\fi
+\LinTurn{42}\input{batch-input-B05}
+\par\clearpage
+\ifnum\value{page}=52\relax\else\PackageError{foundationbatch}{Unexpected page at end linear B05}{}\fi
+\ifnum\value{booklecture}=2\relax\else\PackageError{foundationbatch}{Unexpected booklecture at 51 after real matrix title}{}\fi
+\LinTurn{52}\input{batch-input-B06}
+\par\clearpage
+\ifnum\value{page}=62\relax\else\PackageError{foundationbatch}{Expected original sheet 61 exactly at B06 exit}{}\fi
+\ifnum\value{booklecture}=2\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 2}{}\fi
+\ifnum\value{booksection}=5\relax\else\PackageError{foundationbatch}{Unexpected booksection; expected 5}{}\fi
+\ifnum\value{bookexample}=11\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 11}{}\fi
+\LinTurn{62}\input{batch-input-B07}
+\par\clearpage
+\ifnum\value{page}=72\relax\else\PackageError{foundationbatch}{Unexpected page; expected 72}{}\fi
+\ifnum\value{booklecture}=2\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 2}{}\fi
+\ifnum\value{bookexample}=20\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 20}{}\fi
+\LinTurn{72}\input{batch-input-B08}
+\ifnum\value{booklecture}=3\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 3}{}\fi
+\LinTurn{82}\input{batch-input-B09}
+\LinTurn{92}\input{batch-input-B10}
+\LinTurn{102}\input{batch-input-B11}
+\LinTurn{112}\input{batch-input-B12}
+\LinTurn{122}\input{batch-input-B13}
+\LinTurn{132}\input{batch-input-B14}
+\LinTurn{142}\input{batch-input-B15}
+\LinTurn{152}\input{batch-input-B16}
+\LinTurn{162}\input{batch-input-B17}
+\ifnum\value{bseventeenanswer}=13\relax\else\PackageError{foundationbatch}{Unexpected bseventeenanswer; expected 13}{}\fi
+\LinTurn{172}\input{batch-input-B18}
+\par\clearpage
+\ifnum\value{page}=182\relax\else\PackageError{foundationbatch}{Unexpected page; expected 182}{}\fi
+\ifnum\value{booklecture}=6\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 6}{}\fi
+\LinTurn{182}\input{batch-input-B19}
+\par\clearpage
+\ifnum\value{page}=192\relax\else\PackageError{foundationbatch}{Unexpected page; expected 192}{}\fi
+\ifnum\value{booklecture}=6\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 6}{}\fi
+\ifnum\value{bookexample}=10\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 10}{}\fi
+\LinTurn{192}\input{batch-input-B20}
+\par\clearpage
+\ifnum\value{page}=202\relax\else\PackageError{foundationbatch}{Unexpected page; expected 202}{}\fi
+\ifnum\value{booklecture}=6\relax\else\PackageError{foundationbatch}{Unexpected booklecture; expected 6}{}\fi
+\ifnum\value{bookexample}=12\relax\else\PackageError{foundationbatch}{Unexpected bookexample; expected 12}{}\fi
+\LinTurn{202}\input{batch-input-B21}
+\par\clearpage
+\ifnum\value{page}=212\relax\else\PackageError{foundationbatch}{Unexpected page; expected 212}{}\fi
+\ifnum\value{btwentyoneexample}=4\relax\else\PackageError{foundationbatch}{Unexpected btwentyoneexample; expected 4}{}\fi
+\LinTurn{212}\input{batch-input-B22}
+\par\clearpage
+\ifnum\value{page}=222\relax\else\PackageError{foundationbatch}{Unexpected page; expected 222}{}\fi
+\ifnum\value{btwentyoneexample}=6\relax\else\PackageError{foundationbatch}{Unexpected btwentyoneexample; expected 6}{}\fi
+\LinTurn{222}\input{batch-input-B23a}
+\par\clearpage
+\ifnum\value{page}=232\relax\else\PackageError{foundationbatch}{Unexpected page; expected 232}{}\fi
+\ifnum\value{btwentyoneexample}=14\relax\else\PackageError{foundationbatch}{Unexpected btwentyoneexample; expected 14}{}\fi
+\LinTurn{232}\input{batch-input-B23b}
+\par\clearpage
+\ifnum\value{page}=235\relax\else\PackageError{foundationbatch}{Unexpected page; expected 235}{}\fi
+\ifnum\value{btwentyoneexample}=15\relax\else\PackageError{foundationbatch}{Unexpected btwentyoneexample; expected 15}{}\fi
+\ZYBOneBack
+\end{document}

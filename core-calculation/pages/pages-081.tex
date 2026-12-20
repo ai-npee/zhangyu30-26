@@ -1,0 +1,44 @@
+% 核心计算原印 81，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{81}{17.3}{3.10}
+ \indent 当 \( \BookBJAbs{x}<a\) 时，\BookBJM{\BookBJInt{\ln\BookBJAbs{x^2-a^2}}=\BookBJInt{\ln(a^2-x^2)}
+ =x\ln(a^2-x^2)+2\BookBJInt{\frac{x^2}{a^2-x^2}}}\par
+ \BookBJGap{4.21}
+ \BookBJCarry[44.5mm]{=x\ln(a^2-x^2)-2\BookBJInt{\frac{a^2-x^2-a^2}{a^2-x^2}}
+ =x\ln(a^2-x^2)-2x+2a^2\BookBJInt{\frac1{a^2-x^2}}}
+ \BookBJGap{4.21}
+ \BookBJCarry[44.5mm]{=x\ln(a^2-x^2)-2x+a\ln\BookBJAbs{\frac{a+x}{a-x}}+C\text{．}}
+ \BookBJGap{4.96}
+ \indent 故 \BookBJM{\BookBJInt{\ln\BookBJAbs{x^2-a^2}}=x\ln\BookBJAbs{x^2-a^2}-2x+a\ln\BookBJAbs{\frac{x+a}{x-a}}+C}．\par
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.11}
+\begin{bookBJIntegralAnswer}{016}
+ 当 \(\BookBJAbs{x}>a\) 时，\par
+ \BookBJGap{4.16}
+ \BookBJCarry[32mm]{\BookBJInt{x\ln(x^2-a^2)}=\frac12\BookBJVar{\ln(x^2-a^2)}{(x^2)}
+ =\frac12x^2\ln(x^2-a^2)-\BookBJInt{\frac{x^3}{x^2-a^2}}}
+ \BookBJGap{4.16}
+ \BookBJCarry[55mm]{=\frac12x^2\ln(x^2-a^2)-\frac12\BookBJVar{\frac{x^2-a^2+a^2}{x^2-a^2}}{(x^2)}}
+ \BookBJGap{4.16}
+ \BookBJCarry[55mm]{=\frac12x^2\ln(x^2-a^2)-\frac12x^2-\frac{a^2}2\BookBJVar{\frac1{x^2-a^2}}{(x^2)}}
+ \BookBJGap{4.16}
+ \BookBJCarry[55mm]{=\frac12x^2\ln(x^2-a^2)-\frac12x^2-\frac{a^2}2\ln\BookBJAbs{x^2-a^2}+C\text{；}}
+ \BookBJGap{4.46}
+ \indent 当 \(\BookBJAbs{x}<a\) 时，\par
+\BookBJCarry[26.1mm]{\BookBJInt{x\ln(a^2-x^2)}=\frac12\BookBJVar{\ln(a^2-x^2)}{(x^2)}}
+\BookBJGap{4.10}
+\BookBJCarry[49.5mm]{=\frac12x^2\ln(a^2-x^2)+\BookBJInt{\frac{x^2\cdot x}{a^2-x^2}}}
+\BookBJGap{4.10}
+\BookBJCarry[49.5mm]{=\frac12x^2\ln(a^2-x^2)-\frac12\BookBJVar{\frac{a^2-x^2-a^2}{a^2-x^2}}{(x^2)}}
+\BookBJGap{4.10}
+\BookBJCarry[49.5mm]{=\frac12x^2\ln(a^2-x^2)-\frac12x^2-\frac{a^2}2\BookBJVar{\frac1{a^2-x^2}}{(-x^2)}}
+\BookBJGap{4.10}
+\BookBJCarry[49.5mm]{=\frac12x^2\ln(a^2-x^2)-\frac12x^2-\frac{a^2}2\ln\BookBJAbs{x^2-a^2}+C\text{．}}
+\BookBJGap{3.80}
+\BookBJSet{故}{\BookBJInt{x\ln\BookBJAbs{x^2-a^2}}=\frac12\left[(x^2-a^2)\ln\BookBJAbs{x^2-a^2}-x^2\right]+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.65}
+\begin{bookBJIntegralAnswer}{017}
+ 当 \(\BookBJAbs{x}>a\) 时，\par
+ \BookBJGap{3.90}
+ \BookBJCarry[29mm]{\BookBJInt{x^2\ln(x^2-a^2)}=\frac13\BookBJVar{\ln(x^2-a^2)}{(x^3)}
+  =\frac13x^3\ln(x^2-a^2)-\frac23\BookBJInt{\frac{x^4}{x^2-a^2}}}

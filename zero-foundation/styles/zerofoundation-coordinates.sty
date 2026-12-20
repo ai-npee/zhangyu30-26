@@ -1,0 +1,26 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{zerofoundation-coordinates}[2026/12/20 Coordinates figures and local subpart cross-references]
+% True source bindings; each question/solution part can be followed independently.
+\newcommand\ZeroTailQuestion[2]{\ZeroMark{zeroTailQuestion#1p#2}%
+ \ZeroRef{zeroTailAnswer#1p#2}{\ZeroPart{#2}}}
+\newcommand\ZeroTailAnswer[2]{\ZeroMark{zeroTailAnswer#1p#2}%
+ \ZeroRef{zeroTailQuestion#1p#2}{\ZeroPart{#2}}}
+\newcommand\ZeroTailLetter[1]{\ifcase\numexpr#1\relax\or a\or b\or c\fi.}
+\newcommand\ZeroTailBlank{\ZeroBlank[10.8mm]}
+\newcommand\ZeroTailInlineDisplay[1]{\makebox[.83\linewidth][c]{\ZeroMath{#1}}}
+\newcommand\ZeroTailLeft[2]{\par\indent\makebox[0pt][l]{#1}%
+ \makebox[\dimexpr\linewidth-2\parindent\relax][c]{\ZeroMath{#2}}\par}
+\newcommand\ZeroTailStarCondition{\par\noindent
+ \makebox[\linewidth][c]{\ZeroMark{zeroPolarUnique}\ZeroMath{r>0,\ 0\leqslant\theta<2\pi}}%
+ \llap{\ZeroRef{zeroPolarUniqueReverse}{\(\mathrm{(*)}\)}}\par}
+\newcommand\ZeroTailSideFigure[2]{\par\noindent
+ \begin{minipage}[c]{.696\linewidth}\setlength\parindent{2em}\setlength\parskip{.25mm}#1\end{minipage}%
+ \hfill\begin{minipage}[c]{.286\linewidth}#2\end{minipage}\par}
+\tikzset{
+ zero tail diagram/.style={x=1mm,y=1mm,font=\fontsize{8.35bp}{9.25bp}\selectfont,
+  every node/.style={inner sep=.18mm,outer sep=0pt}},
+ zero tail curve/.style={draw=black,line width=.54pt,line cap=round,line join=round},
+ zero tail axis/.style={zero tail curve,-{Stealth[length=1.31mm,width=.90mm]}},
+ zero tail dash/.style={zero tail curve,line width=.44pt,dash pattern=on 1.25pt off 1.14pt},
+ zero tail label/.style={inner sep=.17mm,font=\fontsize{8.05bp}{9.05bp}\selectfont}}
+\endinput

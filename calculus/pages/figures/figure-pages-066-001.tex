@@ -1,0 +1,29 @@
+\BookBodyDiagram{%
+\begin{tikzpicture}[bookgraphtext,x=4.48mm,y=4.15mm]
+\begin{scope}
+ \fill[bookline!53!white] (0,0)plot[domain=0:pi,samples=50](\x,{sin(deg(\x))})--cycle;
+ \foreach \h in {-1,1}{\draw[bookguide](-5.90,\h)--(5.09,\h);}
+ \draw[bookguide](-1.57,0)--(-1.57,-1) (1.57,0)--(1.57,1);
+ \draw[bookax](-5.82,0)--(5.62,0)node[below]{$x$};
+ \draw[bookax](0,-2.03)--(0,2.20)node[left]{$y$};
+ \draw[bookcurve,domain=-5.57:5.22,samples=95]plot(\x,{sin(deg(\x))});
+ \node[below right]at(0,0){$O$};\node[above left]at(0,1){$1$};\node[below left]at(0,-1){$-1$};
+ \node[below]at(-pi,0){$-\pi$};\node[above]at(-1.57,0){$-\pi/2$};
+ \node[below]at(1.57,0){$\pi/2$};\node[below]at(pi,0){$\pi$};\node[above]at(2.25,1){$y=\sin x$};
+ \node at(0,-2.60){\BookBodyPanel};
+\end{scope}
+\begin{scope}[xshift=55.8mm]
+ \fill[bookline!53!white] (-1.571,0)plot[domain=-1.571:1.571,samples=44](\x,{cos(deg(\x))})--cycle;
+ \foreach \h in {-1,1}{\draw[bookguide](-4.74,\h)--(4.75,\h);}
+ \draw[bookguide](-pi,0)--(-pi,-1) (pi,0)--(pi,-1);
+ \draw[bookax](-5.70,0)--(5.58,0)node[below]{$x$};
+ \draw[bookax](0,-2.03)--(0,2.20)node[left]{$y$};
+ \draw[bookcurve,domain=-5.11:5.14,samples=85]plot(\x,{cos(deg(\x))});
+ \node[below right]at(0,0){$O$};\node[above left]at(0,1){$1$};\node[below left]at(0,-1){$-1$};
+ \node[above]at(-pi,0){$-\pi$};\node[below]at(-1.57,0){$-\pi/2$};
+ \node[below]at(1.57,0){$\pi/2$};\node[above]at(pi,0){$\pi$};\node[above]at(2.05,1){$y=\cos x$};
+ \node at(0,-2.60){\BookBodyPanel};
+\end{scope}
+\draw[bookbluecurve](1.30,-1.21)--(6.0,-2.55) (9.35,-1.00)--(6.30,-2.55);
+\node[bookbluegraph,below]at(6.15,-2.48){\BookSmallHand{这两个面积是相等的}};
+\end{tikzpicture}}

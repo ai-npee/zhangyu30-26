@@ -1,0 +1,93 @@
+% Common solid profiles used by true numbered figures 18-2 to 18-5.
+% All tangent edges, back edges, intersection dots and directions are explicit.
+\newcommand\BookAWBowlPair[2]{%
+ \begin{tikzpicture}[x=1mm,y=1mm]
+  \path[use as bounding box](0,-8.85)rectangle(47.10,37.2);
+  \coordinate(o)at(12.10,3.70);
+  \coordinate(c)at(26.5,16.25);
+  \draw[aw kar](o)--(1.10,-4.80)node[aw ktext,below]{\(x\)};
+  \draw[aw kar](o)--(44.1,3.70)node[aw ktext,below left]{\(y\)};
+  \draw[aw kar](o)--(12.10,34.8)node[aw ktext,right=.13mm]{\(z\)};
+  \node[aw ktext,anchor=north west]at(12.20,3.55){\(O\)};
+  \filldraw[fill=white,draw=none](c)ellipse(7.73 and 3.22);
+  \draw[aw black](18.77,16.25)to[out=-77,in=179](26.47,6.95)to[out=0,in=-101](34.23,16.25);
+  \ifnum#1=0
+   \draw[aw black](18.77,16.25)to[out=73,in=179](26.47,22.86)to[out=0,in=105](34.23,16.25);
+   \draw[aw black](18.77,16.25)arc(180:360:7.73 and 3.22);
+   \draw[aw kback](18.77,16.25)arc(180:0:7.73 and 3.22);
+   \draw[aw black](30.87,20.12)to[out=26,in=196](36.87,22.31)
+    node[aw ktext,anchor=west]{\ifnum#2=0 上曲面\fi \(z=z_2(x,y)\)};
+  \else
+   \draw[aw black](18.77,16.25)--(18.77,26.52) (34.23,16.25)--(34.23,26.52);
+   \draw[aw black](18.77,16.25)arc(180:360:7.73 and 3.22);
+   \draw[aw kback](18.77,16.25)arc(180:0:7.73 and 3.22);
+   \draw[aw black](18.77,26.52)arc(180:360:7.73 and 3.22);
+   \draw[aw kback](18.77,26.52)arc(180:0:7.73 and 3.22);
+   \draw[aw black](18.77,26.52)to[out=75,in=180](26.5,32.77)to[out=0,in=107](34.23,26.52);
+   \draw[aw black](30.83,30.27)to[out=26,in=197](36.12,32.9)
+    node[aw ktext,anchor=west]{\ifnum#2=0 上曲面\fi \(z=z_2(x,y)\)};
+  \fi
+  \draw[aw black](30.02,10.52)to[out=-30,in=178](39.47,8.81)
+   node[aw ktext,anchor=west]{\ifnum#2=0 下曲面\fi \(z=z_1(x,y)\)};
+  \ifnum#2=1
+   \draw[aw kback](18.77,16.25)--(18.77,-4.42) (34.23,16.25)--(34.23,-4.42);
+   \draw[aw black,fill=black!20](26.5,-4.42)ellipse(7.73 and 3.17);
+   \draw[aw black](29.78,-5.35)to[out=-64,in=158](33.45,-9.92)
+    node[aw ktext,anchor=west]{\(D_{xy}\)};
+   \draw[aw kback](26.5,10.18)--(26.5,{18.7+#1*10.1});
+   \draw[aw black](26.5,3.70)--(26.5,10.18) (26.5,{18.7+#1*10.1})--(26.5,{28.96+#1*8.1});
+   \fill(26.5,10.18)circle(.48) (26.5,{18.7+#1*10.1})circle(.48);
+   \ifnum#1=0
+    \draw[aw blue](12.85,28.81)ellipse(2.37 and .92);
+    \draw[aw blue](12.85,29.73)--(12.85,32.88) (11.56,27.39)--(10.95,26.57)
+    (12.75,27.60)--(12.75,26.62) (14.02,27.48)--(14.63,26.64);
+   \fi
+  \fi
+ \end{tikzpicture}
+}
+\newcommand\BookAWHourglass[1]{%
+ \begin{tikzpicture}[x=1mm,y=1mm]
+  \path[use as bounding box](0,-.35)rectangle(37.61,27.6);
+  \coordinate(o)at(13.15,6.4);
+  \draw[aw kar](o)--(.35,.60)node[aw ktext,below right=-.2mm]{\(x\)};
+  \draw[aw kar](o)--(30.05,6.4)node[aw ktext,below left]{\(y\)};
+  \draw[aw kar](13.15,22.56)--(13.15,27.15)node[aw ktext,right=.17mm]{\(z\)};
+  \draw[aw black](13.15,22.57)ellipse(6.82 and 1.95);
+  \draw[aw black](4.71,11.40)arc(180:360:8.44 and 1.75);
+  \draw[aw kback](4.71,11.40)arc(180:0:8.44 and 1.75);
+  \draw[aw black](6.33,22.57)to[out=-79,in=39](4.71,11.40)
+   (19.97,22.57)to[out=-102,in=135](21.59,11.40);
+  \draw[aw kback](13.15,11.40)--(13.15,22.56);
+  \draw[aw black](13.15,6.4)--(13.15,11.40);
+  \node[aw ktext,anchor=north west]at(13.2,6.37){\(O\)};
+  \ifnum#1=0
+   \draw[aw black](19.38,17.3)to[out=20,in=181](27.47,18.65)
+    node[aw ktext,right=.14mm]{\(z=z(x,y)\)};
+  \else
+   \draw[aw black,fill=black!20](13.15,16.55)ellipse(6.15 and 1.47);
+   \draw[aw kback](7.00,16.55)arc(180:0:6.15 and 1.47)
+    (13.15,15.22)--(13.15,18.2);
+   \draw[aw black](15.32,23.35)to[out=32,in=185](23.11,25.41)
+     node[aw ktext,anchor=west]{\(z=b\)};
+   \draw[aw black](17.02,12.24)to[out=-28,in=173](24.40,9.22)
+     node[aw ktext,anchor=west]{\(z=a\)};
+   \draw[aw black](15.16,16.95)to[out=30,in=180](23.4,18.33)
+     node[aw ktext,anchor=west]{\(D_z\)};
+   \draw[aw ar](16.28,17.4)to[out=32,in=176](26.5,21.43)
+     node[aw btext,anchor=west]{一刀切入};
+  \fi
+ \end{tikzpicture}}
+
+\newcommand\BookAWTriangle[2]{%
+ \begin{tikzpicture}[x=1mm,y=1mm]
+  \path[use as bounding box](0,-1.15)rectangle(34.5,34.1);
+  \coordinate (o)at(5.5,4.9);
+  \draw[aw kar](.5,4.9)--(33.6,4.9)node[aw ktext,below]{\(x\)};
+  \draw[aw kar](5.5,-.62)--(5.5,33.35)node[aw ktext,anchor=south east]{\(y\)};
+  \draw[aw black](5.5,27.16)--(28.42,4.9);
+  \node[aw ktext,below left=.2mm]at(o){\(O\)};
+  \node[aw ktext,anchor=east]at(5.4,27.2){\(#1\)};
+  \node[aw ktext,anchor=north]at(28.5,4.8){\(#1\)};
+  \node[aw ktext,anchor=south west]at(15.88,19.24){\(x+y=#1\)};
+  \node[aw ktext,anchor=center]at(13.34,11.7){\(#2\)};
+ \end{tikzpicture}}

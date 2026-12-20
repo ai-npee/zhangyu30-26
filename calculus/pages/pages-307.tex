@@ -1,0 +1,69 @@
+% 原印307：9.11尾句、9.12–9.14及9.15解的条件开头。
+\BookZZPage{307}{19.54}{.5}
+\indent 积分过程中，\BookZZMath{\BookZZIX{-\frac\pi4}{\frac\pi4}{\mathrm e^{\frac x2}\sqrt{\cos x}}}被相互抵消，
+这是分部积分法的一种特殊类型，与循环积分类似．
+\end{bookZZdisplayanswer}
+\BookZZRowGap{3.45}
+\begin{bookZZanswer}{012}
+令$x=\pi-t$，则\par
+\BookZZRowGap{2.35}
+\BookZZDisplay{\begin{aligned}
+ I&=\BookZZIX0\pi{\dfrac{x\sin x}{1+\cos^2x}}
+ =\int_\pi^0\dfrac{(\pi-t)\sin(\pi-t)}{1+\cos^2(\pi-t)}(-\BookND t)
+ =\BookZZInt0\pi{\dfrac{(\pi-t)\sin t}{1+\cos^2t}}t\\[3.15mm]
+ &=\pi\BookZZInt0\pi{\dfrac{\sin t}{1+\cos^2t}}t-\BookZZInt0\pi{\dfrac{t\sin t}{1+\cos^2t}}t
+ =\pi\BookZZInt0\pi{\dfrac{\sin t}{1+\cos^2t}}t-I\text{，}
+ \end{aligned}}%
+\BookZZRowGap{3.05}
+\BookZZMathLead{于是}{I=\dfrac\pi2\BookZZInt0\pi{\dfrac{\sin t}{1+\cos^2t}}t
+ =-\dfrac\pi2\int_0^\pi\dfrac1{1+\cos^2t}\BookND(\cos t)
+ =-\dfrac\pi2\cdot\BookZZCut{\arctan(\cos t)}0\pi=\dfrac{\pi^2}4\text{．}}
+\end{bookZZanswer}
+\BookZZRowGap{3.15}
+\begin{bookZZanswer}{013}
+如果作变换$\sqrt[3]{x^2}=t$，则$x=\pm\sqrt{t^3}$．在$x$的区间$[-1,1]$上的积分，
+应分两段$[-1,0]$与$[0,1]$来处理（即相应地，在前一段上取$x=-\sqrt{t^3}$；在后一段上取$x=\sqrt{t^3}$）．
+如果作变换$\sqrt[3]{x}=t$，则$x=t^3$．虽然不必将区间$[-1,1]$分两段处理，但也不是最好的办法．经仔细审题发现\par
+\BookZZRowGap{2.9}
+\BookZZDisplay{\BookZZIX{-1}1{\dfrac{x+1}{1+\sqrt[3]{x^2}}}
+ =\BookZZIX{-1}1{\dfrac{x}{1+\sqrt[3]{x^2}}}
+ +\BookZZIX{-1}1{\dfrac1{1+\sqrt[3]{x^2}}}=0+2\BookZZIX01{\dfrac1{1+\sqrt[3]{x^2}}}\text{，}}
+\BookZZRowGap{2.35}
+\noindent 其中前一项因为被积函数是奇函数，故在对称区间上的积分应为0；后一项是因为被积函数在对称区间上是偶函数．\par
+\BookZZRowGap{1.70}
+\BookZZFit{再作积分变量代换，令$\sqrt[3]{x^2}=t$，有$x=\sqrt{t^3}$，\BookZZMath{\BookND x=\dfrac32\sqrt{t}\BookND t}．
+当$x=0$时，$t=0$；当$x=1$时，$t=1$．于是}\par
+\BookZZRowGap{4.25}
+\BookZZDisplay{\text{原式}=3\BookZZInt01{\dfrac{\sqrt t}{1+t}}t
+ \BookTransformEquals{\ensuremath{\sqrt t=u}}6\BookZZInt01{\dfrac{u^2}{1+u^2}}u
+ =6-6\arctan1=6-\dfrac32\pi\text{．}}
+\BookZZRowGap{2.60}
+\begin{booknote}[before skip=1.45mm,after skip=3.2mm,top=2.1mm,bottom=2.1mm]
+可见仔细审题，利用积分性质，会给解题带来方便．
+\end{booknote}
+\end{bookZZanswer}
+\begin{bookZZdisplayanswer}{014}
+\BookZZMathLead{\BookZZAnswerPrefix{014}}{\BookZZIX{-1}{\frac\pi4}{f(x)}
+ =\BookZZIX{-1}0{f(x)}+\BookZZIX0{\frac\pi4}{f(x)}
+ =\int_{-1}^0\dfrac{\BookND x}{1+\mathrm e^x}+\int_0^{\frac\pi4}\dfrac{\BookND x}{1+\sin x}\text{，}}
+\BookZZRowGap{2.8}
+\BookZZDisplay{\int_{-1}^0\dfrac{\BookND x}{1+\mathrm e^x}
+ \BookTransformEquals{\ensuremath{\mathrm e^x=t}}
+ \BookZZInt{\mathrm e^{-1}}1{\dfrac1{1+t}\cdot\dfrac1t}t
+ =\BookZZInt{\mathrm e^{-1}}1{\left(\dfrac1t-\dfrac1{1+t}\right)}t
+ =\BookZZCut{\ln\dfrac{t}{1+t}}{\mathrm e^{-1}}1
+ =-\ln2+\ln(1+\mathrm e)\text{，}}
+\BookZZRowGap{2.65}
+\BookZZDisplay{\begin{aligned}
+ \int_0^{\frac\pi4}\dfrac{\BookND x}{1+\sin x}
+ &=\BookZZIX0{\frac\pi4}{\dfrac{1-\sin x}{\cos^2x}}
+ =\BookZZIX0{\frac\pi4}{\sec^2x}-\BookZZIX0{\frac\pi4}{\dfrac{\sin x}{\cos^2x}}\\[2.65mm]
+ &=\BookZZCut{\tan x}0{\frac\pi4}-\BookZZCut{\dfrac1{\cos x}}0{\frac\pi4}
+ =1-(\sqrt2-1)=2-\sqrt2\text{，}
+ \end{aligned}}
+\BookZZRowGap{3.25}
+\BookZZMathLead{从而}{\BookZZIX{-1}{\frac\pi4}{f(x)}=-\ln2+\ln(1+\mathrm e)+2-\sqrt2\text{．}}
+\end{bookZZdisplayanswer}
+\BookZZRowGap{3.60}
+\begin{bookZZanswer}{015}
+当$-1\leqslant x<0$时，\par

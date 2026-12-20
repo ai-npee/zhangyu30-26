@@ -1,0 +1,37 @@
+% 原印605六组：主干从首项连续到底，分叉线从实框边缘出发。
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\path[use as bounding box](0,0)rectangle(147.7,149.4);
+\BookBDMapNode{rules}{14.8}{3.7}{三向解题法法则}
+\BookBDMapNode{sequence}{14.8}{18.1}{数列敛散性的综合判别法}
+\BookBDMapNode{seq-equation}{64.9}{13.9}{见到\(f(x_n,x_{n+1})\)，且其是含\(x_n,x_{n+1}\)的等式关系}
+\BookBDMapNode{seq-inequality}{64.9}{22.7}{见到\(f(x_n,x_{n+1})\)，且其是含\(x_n,x_{n+1}\)的不等式关系}
+\BookBDMapNode{antiderivative}{14.8}{50.6}{如何寻找原函数}
+\BookBDMapNode{antiderivative-product-first}{50}{33.5}{一阶乘积求导公式的逆用}
+\BookBDMapNode{antiderivative-product-second}{50}{42.1}{二阶乘积求导公式的逆用}
+\BookBDMapNode{antiderivative-quotient}{50}{50.7}{一阶商求导公式的逆用}
+\BookBDMapNode{antiderivative-three}{50}{59.3}{祖孙三代传承法}
+\BookBDMapNode{antiderivative-tricks}{50}{67.9}{小伎俩们（障眼法）}
+\BookBDMapNode{mean-and-calculation}{14.8}{91.4}{中值定理压轴题与计算方法}
+\BookBDMapNode{mean-newton}{68.5}{78.7}{牛顿插值辅助法}
+\BookBDMapNode{mean-linear}{68.5}{87.15}{直线近似法}
+\BookBDMapNode{mean-trapezoid}{68.5}{95.7}{梯形近似法}
+\BookBDMapNode{mean-rectangle}{68.5}{104.25}{矩形近似法}
+\BookBDMapNode{sequence-sum-product}{14.8}{122.1}{连和式与连乘式的极限}
+\BookBDMapNode{sequence-sum-basic}{62.1}{113.6}{基本型（能凑成\(\frac in\)）}
+\BookBDMapNode{sequence-sum-squeeze}{62.1}{122.2}{放缩型（凑不成\(\frac in\)）}
+\BookBDMapNode{sequence-sum-variable}{62.1}{130.7}{变量型（\(\frac xn i\)）}
+\BookBDMapNode{improper-comprehensive}{14.8}{144.0}{反常积分敛散性的综合判别法}
+\BookBDMapNode{improper-basic}{73.5}{139.7}{基本结论}
+\BookBDMapNode{improper-parametric}{73.5}{148.1}{含参反常积分敛散性结论大观}
+\draw[bd net](12,3.7)--(12,144.0);
+\foreach \t/\y in {rules/3.7,sequence/18.1,antiderivative/50.6,mean-and-calculation/91.4,sequence-sum-product/122.1,improper-comprehensive/144.0}{
+ \draw[bd net](12,\y)--(bd-\t.west);}
+\foreach \p/\c/\xx in {sequence/seq-equation/2.1,sequence/seq-inequality/2.1,antiderivative/antiderivative-product-first/2.4,
+  antiderivative/antiderivative-product-second/2.4,antiderivative/antiderivative-quotient/2.4,
+  antiderivative/antiderivative-three/2.4,antiderivative/antiderivative-tricks/2.4,
+  mean-and-calculation/mean-newton/2.4,mean-and-calculation/mean-linear/2.4,
+  mean-and-calculation/mean-trapezoid/2.4,mean-and-calculation/mean-rectangle/2.4,
+  sequence-sum-product/sequence-sum-basic/2.2,sequence-sum-product/sequence-sum-squeeze/2.2,
+  sequence-sum-product/sequence-sum-variable/2.2,improper-comprehensive/improper-basic/2.1,
+  improper-comprehensive/improper-parametric/2.1}{\BookBDMapBranch{\p}{\xx}{\c}}
+\end{tikzpicture}

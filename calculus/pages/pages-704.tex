@@ -1,0 +1,54 @@
+% 原印704。102的两分支收完，103保持原换元与每行分式。
+\BookBNPage{704}{17.15}{0.40}{2.015}
+ \BookBNAt{31.5}{\BookBNEnter{g03-102}{=\frac1{c(a^2-b^2)}}\BookBNF{(\tan cx)}{\frac{a^2}{a^2-b^2}\tan^2cx+1}
+ =\frac1{c(a^2-b^2)}\int
+ \frac{\frac{\BookBNrM}{a}\BookBNd\BookBNp{\frac{a}{\BookBNrM}\BookBNt}}
+      {\BookBNp{\frac{a}{\BookBNrM}\BookBNt}^2+1}}
+ \BookBNG{2.60}
+ \BookBNAt{31.5}{=\frac1{ac\BookBNrM}\arctan\frac{a\BookBNt}{\BookBNrM}+C\text{；}}
+ \BookBNG{2.40}
+ \BookBNT{当 \(a^2<b^2\) 时，}
+ \BookBNG{2.80}
+ \BookBNAt{26.0}{\BookBNorig=\BookBNF{x}{(a-b\cos cx)(a+b\cos cx)}
+  =\frac1{2a}\BookBNp{\mkern5mu\BookBNMark{s102-i1}{\BookBNF{x}{a-b\cos cx}}\mkern8mu
+    +\mkern8mu\BookBNMark{s102-i2}{\BookBNF{x}{a+b\cos cx}}\mkern5mu}\text{，}}
+ % Only here the two ellipses surround tall reciprocal integrals.
+ \begingroup
+ \renewcommand\BookBNOvalLabel[2]{\BookNOverlay{%
+  \draw[draw=bookline,line width=.48pt]let \p1=(bn-#1.north east),\p2=(bn-#1.south west),
+   \n1={.5*(\x1-\x2)+1.70mm},\n2={.5*(\y1-\y2)+3.20mm}in (bn-#1.center)ellipse[x radius=\n1,y radius=\n2];
+  \node[bn note,anchor=north]at([yshift=-5.10mm]bn-#1.south){#2};}}
+ \BookBNOvalLabel{s102-i1}{\(I_1\)}\BookBNOvalLabel{s102-i2}{\(I_2\)}
+ \endgroup
+ \BookBNG{6.15}
+ \BookBNWhere{其中}{34.6}{I_2=\frac1c\BookBNMark{s102-i2-86}{\BookBNF{(cx)}{a+b\cos cx}}
+  =\frac1{c\BookBNrN}\ln\BookBNAb{\frac{\BookBNrN\tan\BookBNhm+a+b}{\BookBNrN\tan\BookBNhm-a-b}}+C_1\text{，}}
+ \BookBNCite{s102-i2-86}{086}{86}{north}{7.8}{4.10}{76}{169}
+ \BookBNG{4.70}
+ \BookBNAt{34.6}{I_1=\frac1c\BookBNMark{s102-i1-86}{\BookBNF{(cx)}{a+(-b)\cos cx}}
+  =\frac1{c\BookBNrN}\ln\BookBNAb{\frac{\BookBNrN\tan\BookBNhm+a-b}{\BookBNrN\tan\BookBNhm-a+b}}+C_2\text{．}}
+ \BookBNCite{s102-i1-86}{086}{86}{north}{4.0}{4.28}{72}{169}
+ \BookBNG{3.45}
+ \BookBNWhere{\hspace{\parindent}故}{19.9}{\BookBNorig=\frac1{2a}(I_1+I_2)
+ =\frac1{2ac\BookBNrN}\BookBNp{\ln\BookBNAb{\frac{\BookBNrN\tan\BookBNhm+a+b}{\BookBNrN\tan\BookBNhm-a-b}}
+ +\ln\BookBNAb{\frac{\BookBNrN\tan\BookBNhm+a-b}{\BookBNrN\tan\BookBNhm-a+b}}}+C}
+ \BookBNG{3.45}
+ \BookBNAt{28.5}{=\frac1{2ac\BookBNrN}\ln\BookBNAb{\frac{a\BookBNt-\BookBNrN}{a\BookBNt+\BookBNrN}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBNG{4.45}
+\BookBNThreeDigitAnswer{103}
+ 令 \(\displaystyle t=\tan\BookBNhm\)，则 \(\displaystyle x=\frac2c\arctan t,\ \cos cx=\frac{1-t^2}{1+t^2}\)．\par
+ \BookBNG{3.0}
+ \BookBNAt{13.1}{\BookBNorig=\BookBNF{\BookBNp{\frac2c\arctan t}}{a^2+b^2-2ab\frac{1-t^2}{1+t^2}}
+ =\frac2c\BookBNJ{\frac1{a^2+b^2-2ab\frac{1-t^2}{1+t^2}}\frac1{1+t^2}}t
+ =\frac2c\BookBNJ{\frac1{(a^2+b^2)(1+t^2)-2ab(1-t^2)}}t}
+ \BookBNG{3.30}
+ \BookBNAt{21.4}{=\frac2c\BookBNJ{\frac1{(a-b)^2+(a+b)^2t^2}}t
+ =\frac2{c(a+b)}\BookBNF{[(a+b)t]}{(a-b)^2+(a+b)^2t^2}}
+ \BookBNG{3.20}
+ \BookBNAt{21.4}{=\frac2{c(a+b)(a-b)}\BookBNF{\BookBNp{\frac{a+b}{a-b}t}}
+   {1+\BookBNp{\frac{a+b}{a-b}t}^2}
+   =\frac2{c(a+b)(a-b)}\arctan\frac{(a+b)t}{a-b}+C}
+ \BookBNG{2.85}
+ \BookBNAt{21.4}{=\frac2{c(a^2-b^2)}\arctan\BookBNp{\frac{a+b}{a-b}\tan\BookBNhm}+C\text{．}}
+\end{bookBJIntegralAnswer}

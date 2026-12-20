@@ -1,0 +1,58 @@
+% 681 末开的第二组解46直接续算；闭后第三组解1至6（解6续683）。
+\BookBLPage{682}{17.6}{1.38}
+\BookBJCarry[19mm]{\BookBJVar{\frac{t^2}{(1+t^2)^3}}t=\BookBJVar{\frac{\tan^2 k}{\sec^6 k}\cdot\sec^2 k}k
+ =\BookBJVar{\sin^2 k\cdot\cos^2 k}k=\frac14\BookBJVar{\sin^2 2k}k=\frac18\left(k-\frac14\sin4k\right)+C_1}
+\BookBJGap{4.31}
+\BookBJCarry[36mm]{=\frac k8-\frac1{32}\sin4k+C_1
+ =\frac k8-\frac1{32}(4\sin k\cos^3 k-4\sin^3 k\cos k)+C_1}
+\BookBJGap{4.31}
+\BookBJCarry[36mm]{=\frac k8-\frac18\sin k\cos^3 k+\frac18\sin^3 k\cos k+C_1\text{，}}
+\BookBJGap{4.41}
+\BookBJSet{则}{\BookBJInt{\sqrt{(x-a)(b-x)}}=-\frac{(b-a)^2}{4}
+ \left[\arcsin\frac{t}{\sqrt{t^2+1}}+\frac{t(t^2-1)}{(t^2+1)^2}\right]+C\text{．}}
+\BookBJGap{4.31}
+\indent 将 \(t=\sqrt{\dfrac{b-x}{x-a}}\) 代入上式得\par
+\BookBJGap{4.41}
+% 扫描确印反正弦前负号，与原印650的式46一致；另单列校勘，不替源改号。
+\BookBJD{\BookBJInt{\sqrt{(x-a)(b-x)}}=\frac{2x-a-b}{4}\sqrt{(x-a)(b-x)}
+ -\frac{(b-a)^2}{4}\arcsin\sqrt{\frac{x-a}{b-a}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BLJoinRestorePace
+\BookBJGap{9.41}
+\BookBJAnswerGroup{three}{第三组}
+\BookBJGap{5.36}
+\begin{bookBJIntegralAnswer}{001}
+ \BookBJLead{\BookBJInt{\cos^3 ax}=\frac1a\BookBJVar{\cos^3 ax}{(ax)}=\frac1a\BookBJVar{(1-\sin^2 ax)}{(\sin ax)}
+  =\frac1a\sin ax-\frac1{3a}\sin^3 ax+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.31}
+\begin{bookBJIntegralAnswer}{002}
+ \BookBJLead{\BookBJInt{\tan^2 ax}=\frac1a\BookBJVar{(\sec^2 ax-1)}{(ax)}=\frac1a\tan ax-x+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.31}
+\begin{bookBJIntegralAnswer}{003}
+ \BookBJLead{\BookBJInt{\tan^3 ax}=\frac1a\BookBJVar{\tan^3 ax}{(ax)}=\frac1a\BookBJVar{\tan ax(\sec^2 ax-1)}{(ax)}}
+ \BookBJGap{4.71}
+ \BookBJCarry[34mm]{=\frac1a\BookBJVar{\tan ax\sec^2 ax}{(ax)}-\frac1a\BookBJVar{\tan ax}{(ax)}
+  =\frac1{2a}\tan^2 ax+\frac1a\ln\BookBJAbs{\cos ax}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.31}
+\begin{bookBJIntegralAnswer}{004}
+ \BookBJLead{\BookBJInt{\cot^2 ax}=\frac1a\BookBJVar{(\csc^2 ax-1)}{(ax)}=-\frac1a\cot ax-x+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.31}
+\begin{bookBJIntegralAnswer}{005}
+ \BookBJLead{\BookBJInt{\cot^3 ax}=\frac1a\BookBJVar{\cot^3 ax}{(ax)}=\frac1a\BookBJVar{\cot ax(\csc^2 ax-1)}{(ax)}}
+ \BookBJGap{4.71}
+ \BookBJCarry[34mm]{=\frac1a\BookBJVar{\cot ax\csc^2 ax}{(ax)}-\frac1a\BookBJVar{\cot ax}{(ax)}
+  =-\frac1{2a}\cot^2 ax-\frac1a\ln\BookBJAbs{\sin ax}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.31}
+\begin{bookBJIntegralAnswer}{006}
+ \BookBJLead{\BookBJDen{\sin^3 ax}=\frac1a\BookBJVar{\frac1{\sin^3 ax}}{(ax)}
+ =-\frac1a\BookBJVar{\frac1{\sin ax}\cdot\left(-\frac1{\sin^2 ax}\right)}{(ax)}}
+ \BookBJGap{4.71}
+ \BookBJCarry[31mm]{=-\frac1a\BookBJVar{\frac1{\sin ax}}{(\cot ax)}=-\frac1a\cdot\frac{\cot ax}{\sin ax}
+ -\frac1a\BookBJVar{\cot ax\cdot\csc ax\cdot\cot ax}{(ax)}}
+ \BookBJGap{4.71}
+ \BookBJCarry[31mm]{=-\frac1a\cdot\frac{\cot ax}{\sin ax}-\frac1a\BookBJVar{(\csc^2 ax-1)\csc ax}{(ax)}}

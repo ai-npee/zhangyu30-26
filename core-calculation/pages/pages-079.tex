@@ -1,0 +1,59 @@
+% 核心计算原印 79，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{79}{17.3}{3.10}
+\begin{bookBJIntegralAnswer}{007}
+ \BookBOLead{\BookBOI{\frac{\ln x}{(ax+b)^2}}=\frac1a\BookBODif{\frac{\ln x}{(ax+b)^2}}{ax+b}
+  =-\frac1a\BookBODif{\ln x}{\frac1{ax+b}}=-\frac{\ln x}{a(ax+b)}
+   +\frac1a\BookBOI{\frac1{(ax+b)x}}}
+ \BookBOGap{3.760}
+ \BookBORow[33.6mm]{=-\frac{\ln x}{a(ax+b)}
+  +\frac1a\BookBOI{\frac{-\frac ab}{ax+b}}+\frac1a\BookBOI{\frac{\frac1b}{x}}
+  =-\frac{\ln x}{a(ax+b)}-\frac1b\BookBOI{\frac1{ax+b}}+\frac1{ab}\BookBOI{\frac1x}}
+ \BookBOGap{3.760}
+ \BookBORow[33.6mm]{=-\frac{\ln x}{a(ax+b)}-\frac1{ab}\BookBODif{\frac1{ax+b}}{ax+b}+
+  \frac{\ln x}{ab}
+  =-\frac{\ln x}{a(ax+b)}+\frac1{ab}\ln\BookBOA{\frac{x}{ax+b}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.519}
+\begin{bookBJIntegralAnswer}{008}
+ 用分部积分法．\par
+ \BookBOGap{3.622}
+ \BookBORow[21.8mm]{\BookBOOrigin=x\ln\frac{x+a}{x-a}
+  -\BookBOI{x\cdot\frac{x-a}{x+a}\cdot\frac{-2a}{(x-a)^2}}
+  =x\ln\frac{x+a}{x-a}+a\int\frac{\BookBOD(x^2)}{x^2-a^2}}
+ \BookBOGap{3.643}
+ \BookBORow[29.7mm]{=x\ln\frac{x+a}{x-a}+a\ln\BookBOA{x^2-a^2}+C}
+ \BookBOGap{3.643}
+ \BookBORow[29.7mm]{=x\ln\BookBOA{x+a}-x\ln\BookBOA{x-a}
+  +a\ln\BookBOA{x+a}+a\ln\BookBOA{x-a}+C}
+ \BookBOGap{3.643}
+ \BookBORow[29.7mm]{=(x+a)\ln\BookBOA{x+a}-(x-a)\ln\BookBOA{x-a}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.692}
+\begin{bookBJIntegralAnswer}{009}
+ \BookBOToNext{7}{09}{用分部积分法．}\par
+\BookBJCarry[26mm]{\text{\BookBOFromPrior{7}{09}{原式}}=-\BookBJVar{\ln\frac{x+a}{x-a}}{\left(\frac1x\right)}
+ =-\frac1x\ln\frac{x+a}{x-a}+\BookBJInt{\frac1x\cdot\frac{x-a}{x+a}\cdot\frac{-2a}{(x-a)^2}}}
+\BookBJGap{4.18}
+\BookBJCarry[34mm]{=-\frac1x\ln\frac{x+a}{x-a}+\BookBJInt{\frac{-2a}{x(x+a)(x-a)}}}
+\BookBJGap{4.18}
+\BookBJCarry[34mm]{=-\frac1x\ln\frac{x+a}{x-a}-2a\left[\BookBJInt{\left(-\frac1{a^2}\cdot\frac1x\right)}
+ +\frac1{2a^2}\BookBJInt{\frac1{x+a}}+\frac1{2a^2}\BookBJInt{\frac1{x-a}}\right]}
+\BookBJGap{4.18}
+\BookBJCarry[34mm]{=-\frac1x\ln\frac{x+a}{x-a}-2a\left(-\frac1{a^2}\ln\BookBJAbs{x}
+ +\frac1{2a^2}\ln\BookBJAbs{x+a}+\frac1{2a^2}\ln\BookBJAbs{x-a}+C_1\right)}
+\BookBJGap{4.18}
+\BookBJCarry[34mm]{=-\frac1x\ln\frac{x+a}{x-a}+\frac2a\ln\BookBJAbs{x}
+ -\frac1a\ln\BookBJAbs{x+a}-\frac1a\ln\BookBJAbs{x-a}+C}
+\BookBJGap{4.18}
+\BookBJCarry[34mm]{=-\frac1x\ln\frac{x+a}{x-a}
+ -\frac1a(\ln\BookBJAbs{x+a}+\ln\BookBJAbs{x-a}-2\ln\BookBJAbs{x})+C}
+\BookBJGap{4.18}
+\BookBJCarry[34mm]{=\frac1x\ln\frac{x-a}{x+a}-\frac1a\ln\frac{x^2-a^2}{x^2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.83}
+\begin{bookBJIntegralAnswer}{010}
+ \BookBJLead{\BookBJInt{\ln(x^2+a^2)}=x\ln(x^2+a^2)-2\BookBJInt{\frac{x^2+a^2-a^2}{x^2+a^2}}}
+ \BookBJGap{4.38}
+ \BookBJCarry[42mm]{=x\ln(x^2+a^2)-2x+2a^2\BookBJInt{\frac1{x^2+a^2}}
+ =x\ln(x^2+a^2)-2x+2a\arctan\frac xa+C\text{．}}
+\end{bookBJIntegralAnswer}

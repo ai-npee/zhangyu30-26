@@ -1,0 +1,14 @@
+% The source plots y=x^n and y=x^(n+1), with its oblique auxiliary segment.
+\begin{tikzpicture}[x=10mm,y=7.5mm,baseline=(current bounding box.center)]
+\draw[vaxis](-1.15,0)--(2.45,0) node[vlabel,below left]{$x$};
+\draw[vaxis](0,-.82)--(0,1.65) node[vlabel,left]{$y$};
+\draw[vguide](0,1)--(1,1)--(1,0);
+\draw[aablack,line width=.175mm](0,0)--(1,1);
+\draw[aablack,domain=0:1,samples=50]plot(\x,{pow(\x,2)});
+\draw[aablack,domain=0:1,samples=50]plot(\x,{pow(\x,3)});
+\draw[aablack,line width=.15mm](.67,.48)--(.63,1.24);
+\draw[aablack,line width=.15mm](.88,.61)--(1.36,.47);
+\node[vlabel,above] at(.72,1.26){$y=x^n$};
+\node[vlabel,anchor=west] at(1.37,.53){$y=x^{n+1}$};
+\node[vlabel,below left] at(0,0){$O$}; \node[vlabel,left]at(0,1){$1$};\node[vlabel,below]at(1,0){$1$};
+\end{tikzpicture}

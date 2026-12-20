@@ -1,0 +1,54 @@
+% 原印457：同例16.2续分析证；二.①正项级数、(1)收敛原则，例16.3。
+% 二标题右的未命名二维码不嵌入，不解码，不访问。
+\BookAOPage{457}{17.3}{.7}
+\BookAnalysis{\BookAOM{\BookAOLim S_n=S\Leftrightarrow\BookAOSum{n=1}{u_n}=S\text{，}\ 
+ \left.\begin{gathered}\BookAOLim S_{2n}=S\\[.60mm]\BookAOLim u_n=0\end{gathered}\right\}
+ \Rightarrow\BookAOSum{n=1}{u_n}=S}．}
+\begin{bookACproof}
+由于\BookAOM{\BookAOLim u_n=0}，因此\BookAOM{\BookAOLim u_{2n+1}=0}．结合\BookAOM{\BookAOLim S_{2n}=S}，有\par
+\BookAOG{1.6}
+\BookAOD{\BookAOLim S_{2n+1}=\BookAOLim(S_{2n}+u_{2n+1})
+ =\BookAOLim S_{2n}+\BookAOLim u_{2n+1}=S+0=S\text{，}}
+\BookAOG{2.25}
+\noindent 故\BookAOM{\BookAOLim S_{2n}=\BookAOLim S_{2n+1}=S}．所以
+ \BookAOM{\BookAOLim S_n=S}，即\BookAOM{\BookAOSum{n=1}{u_n}=S}．
+\end{bookACproof}
+\end{bookexample}
+\BookAOG{10.5}
+\BookAOMain{级数敛散性的判别方法}{tests}
+\BookAOG{9.6}
+\BookAOMinor{正项级数及其敛散性判别}{positive}
+\BookAOG{4.1}
+\indent 若通项\BookAOUnder{ao457-positive}{u_n\geqslant0}，$n=1,2,\cdots$，
+ 则称\BookAOM{\BookAOSum{n=1}{u_n}}为\textbf{正项级数}．\par
+\BookAOArrow{ao457-positive.north east}{40.2}{6.75}{west}{10}{178}{部分和数列$\{S_n\}$单调不减}
+\BookAOG{2.75}
+\BookAOPart{convergence}{1}{收敛原则．}
+\BookAOG{2.5}
+\indent 正项级数\BookAOM{\BookAOSum{n=1}{u_n}}收敛的充分必要条件是它的部分和数列$\{S_n\}$\BookNUnder{ao457-bound}{有界}．\par
+\BookAOArrow{ao457-bound.north}{13.5}{5.1}{west}{29}{172}{有上界即可}
+\BookAOG{3.35}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.5mm,bottom=3.8mm]
+\BookAOLiteralNote{21.05}由于$\{S_n\}$单调不减，故\BookAOM{\BookAOLim S_n}只有两种可能的结果：
+ 若$\{S_n\}$有界，则\BookAOM{\BookAOLim S_n=S}（有限正数）；
+ 若$\{S_n\}$无界，则\BookAOM{\BookAOLim S_n=+\infty}．除此之外，再无其他结果．
+\end{booknote}
+\BookAOG{4.20}
+\begin{bookexample}{ex-l16-003}
+判别级数\BookAOM{\BookAOSum{n=0}{\dfrac1{n!}}}的敛散性．\par
+\BookAOG{2.2}
+\BookAnalysis{当$S_{2n}$，$S_{2n-1}$均不好算时，可以考虑找$S_n$的上界．}
+\begin{booksolution}
+其部分和$S_{n+1}$满足\par
+\BookAOG{2.7}
+\BookAOD{\begin{aligned}
+ 0<S_{n+1}&=1+1+\dfrac1{2!}+\dfrac1{3!}+\cdots+\dfrac1{n!}\\[2.7mm]
+ &\leqslant1+1+\dfrac1{1\times2}+\dfrac1{2\times3}+\cdots+\dfrac1{(n-1)n}\\[2.7mm]
+ &=1+1+\left(1-\dfrac12\right)+\left(\dfrac12-\dfrac13\right)+\cdots+
+ \left(\dfrac1{n-1}-\dfrac1n\right)=3-\dfrac1n<3\text{，}
+ \end{aligned}}
+\BookAOG{3.25}
+\noindent 即$\{S_{n+1}\}$有界，由\BookNRef{part-l16-convergence}{收敛原则}，有
+ \BookAOM{\BookAOSum{n=0}{\dfrac1{n!}}}收敛．
+\end{booksolution}
+% 原印458页首青注属于同一例16.3。

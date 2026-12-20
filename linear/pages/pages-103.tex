@@ -1,0 +1,40 @@
+% Printed 103, physical 111. Coordinate change theorem and Example 3.13.
+\LinCanvasBegin{226}
+\BFRichline{6.65}{8.64}{145.35}{\BNThm{9}设 \(\BS\alpha\) 在基 \(\BElevenXiList\) 和基 \(\BElevenEtaList\) 下的坐标分别是
+ \(\BS x=[x_1,x_2,\cdots,x_n]^{\mathrm T},\ \BS y=[y_1,\)}
+\LTLine{0}{16.47}{\(y_2,\cdots,y_n]^{\mathrm T}\)，即}
+\LTMath{74.10}{24.37}{\BS\alpha=[\BElevenXiList]\BS x=[\BElevenEtaList]\BS y\text{．}}
+\LTLine{6.65}{32.49}{又由基 \(\BElevenXiList\) 到基 \(\BElevenEtaList\) 的过渡矩阵为 \(\BS C\)，即}
+\LTMath{73.84}{40.36}{[\BElevenEtaList]=[\BElevenXiList]\BS C\text{，}}
+\LTLine{0}{47.81}{则}
+\LTMath{73.90}{55.03}{\BS\alpha=[\BElevenXiList]\BS x=[\BElevenEtaList]\BS y=[\BElevenXiList]\BS C\BS y\text{，}}
+\LTPen{60.72}{45.21}{当使用新的基时，向量在不同基下的坐标发生改变}
+\LinBlueArrow(83.87,53.58)..controls(83.05,51.31)and(84.25,49.98)..(85.82,48.56);
+\LTLine{0}{63.18}{得}
+\LTMath{74.11}{62.91}{\BS x=\BS C\BS y\text{ 或 }\BS y=\BS C^{-1}\BS x\text{．}}
+\LTLine{146.71}{63.18}{\BElevenEqMark{coordinates}{explain}{(**)}}
+\LTLine{6.65}{70.17}{\BElevenRefMark{coordinates}{explain}{(**)} 式称为\BNTerm{坐标变换公式}．}
+\BFRichline{6.65}{77.74}{145.35}{\BElevenQ{13}设 \(\BElevenReal^3\) 中两个基 \(\BTenSetI\)
+ \(\BNAlpha1=[1,1,0]^{\mathrm T},\ \BNAlpha2=[0,1,1]^{\mathrm T},\ \BNAlpha3=[1,0,1]^{\mathrm T}\)，
+ \(\BTenSetII\) \(\BNBeta1=[1,0,0]^{\mathrm T}\)，}
+\LTLine{0}{85.87}{\(\BNBeta2=[1,1,0]^{\mathrm T},\ \BNBeta3=[1,1,1]^{\mathrm T}\)．}
+\LTLine{6.65}{94.06}{\BElevenPartMark{q}{ex313}{1} 求由基 \(\BNBeta1,\BNBeta2,\BNBeta3\) 到基 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 的过渡矩阵；}
+\BFRichline{6.65}{101.66}{145.35}{\BElevenPartMark{q}{ex313}{2} 已知 \(\BS\xi\) 在基 \(\BTenSetII\) \(\BNBeta1,\BNBeta2,\BNBeta3\) 下的坐标为
+ \([1,0,2]^{\mathrm T}\)，求 \(\BS\xi\) 在基 \(\BTenSetI\) \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 下的坐标．}
+\LTLine{6.65}{109.52}{\BElevenA{13}\BElevenPartMark{a}{ex313}{1} 设 \([\BNAlpha1,\BNAlpha2,\BNAlpha3]=[\BNBeta1,\BNBeta2,\BNBeta3]\BS C\)，其中 \(\BS C\) 是过渡矩阵，则}
+\LTMathFit{74.07}{123.37}{148.93}{\BS C=[\BNBeta1,\BNBeta2,\BNBeta3]^{-1}[\BNAlpha1,\BNAlpha2,\BNAlpha3]=
+ \LinMat{1&1&1\\0&1&1\\0&0&1}^{-1}\LinMat{1&0&1\\1&1&0\\0&1&1}=\BElevenCoorC\text{．}}
+\LTLine{6.65}{141.78}{\BElevenPartMark{a}{ex313}{2} 设 \(\displaystyle\BS\xi=[\BNAlpha1,\BNAlpha2,\BNAlpha3]\LinMat{x_1\\x_2\\x_3}
+ =[\BNBeta1,\BNBeta2,\BNBeta3]\LinMat{1\\0\\2}\)，则}
+\LTMath{67.44}{160.93}{\LinMat{x_1\\x_2\\x_3}=
+ \LinUnderline{\(\displaystyle[\BNAlpha1,\BNAlpha2,\BNAlpha3]^{-1}[\BNBeta1,\BNBeta2,\BNBeta3]\)}
+ \LinMat{1\\0\\2}}
+\LTPen{76.34}{151.11}{\(\BS C^{-1}\)}
+\LinBlueArrow(72.15,156.85)..controls(72.42,154.49)and(73.17,153.38)..(75.36,152.47);
+\LTMath{67.63}{179.44}{=\LinMat{1&0&1\\1&1&0\\0&1&1}^{-1}
+ \LinMat{1&1&1\\0&1&1\\0&0&1}\LinMat{1\\0\\2}}
+\LTMath{74.58}{197.50}{=\frac12\LinMat{1&1&-1\\-1&1&1\\1&-1&1}\LinMat{1&1&1\\0&1&1\\0&0&1}\LinMat{1\\0\\2}
+ =\frac12\LinMat{3\\1\\3}\text{，}}
+\LTLine{0}{212.34}{得 \(\BS\xi\) 在基 \(\BTenSetI\) \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 下的坐标为
+ \(\displaystyle\left[\frac32,\frac12,\frac32\right]^{\mathrm T}\)．}
+\LinCanvasEnd

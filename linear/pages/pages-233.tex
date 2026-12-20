@@ -1,0 +1,71 @@
+% Original 233 = source image 241. End of Example 14 and true Example 15.
+\LinCanvasBegin{226}
+\BThirteenNoteBox{0}{8.27}{152}{62.86}
+\BTwentyOnePenLimit{61.82}{4.30}{82.88}{若 \(\BS C=\BTwentyFourE1\BTwentyFourE2\BTwentyFourE3,\ 
+ \BS C^{\mathrm T}\BS A\BS C=\BS\Lambda,\ 
+ \BTwentyFourT3\BTwentyFourT2\BTwentyFourT1\BS A\BTwentyFourE1\BTwentyFourE2\BTwentyFourE3=\BS\Lambda\)}
+\BFNoteLimit{8.15}{13.13}{140.87}{\booknoteicon\bookwordspace “成对初等变换”的原理如下：}
+\BTwentyThreeSmallEq{62.78}{11.62}{30.0}{[\BS A:\BS E]\longrightarrow[\BS\Lambda,\BS C^{\mathrm T}]}
+\LinBlueArrow(68.72,13.38)..controls(69.28,15.31)and(72.42,17.75)..(74.19,18.02);
+\BTwentyOnePenLimit{74.77}{16.44}{46.50}{\(\BS E\) 只作了行变换}
+\BFNoteLimit{8.12}{22.37}{141.40}{因 \(\BS C\) 可逆，故
+ \(\displaystyle\BS C\BookTransformEquals<9.4mm>{可写作}\BTwentyFourE1\BTwentyFourE2\cdots\BTwentyFourE k\)，
+ 即 \(\BS C\) 等于若干（\(k\)）个初等矩阵的乘积，于是 \(\BS C^{\mathrm T}\BS A\BS C=\BS\Lambda\)，即}
+\BFNoteLimit{2.14}{30.41}{147.75}{为
+ \(\BTwentyFourT k\cdots\BTwentyFourT2\BTwentyFourT1\BS A\BTwentyFourE1\BTwentyFourE2\cdots\BTwentyFourE k=\BS\Lambda\)，而
+ \(\BTwentyFourT k\cdots\BTwentyFourT2\BTwentyFourT1\BS E=\BS C^{\mathrm T}\BS E=\BS C^{\mathrm T}\)，
+ 故通过初等行变换“\(\BTwentyFourT k\cdots\BTwentyFourT2\BTwentyFourT1\)”和初等列变}
+\BFNoteLimit{2.14}{37.82}{147.75}{换“\(\BTwentyFourE1\BTwentyFourE2\cdots\BTwentyFourE k\)”将 \(\BS A\) 化成 \(\BS\Lambda\) 的同时，行变换
+ “\(\BTwentyFourT k\cdots\BTwentyFourT2\BTwentyFourT1\)”将 \(\BS E\) 化成 \(\BS C^{\mathrm T}\)，
+ \(\BS C^{\mathrm T}\) 即可求出，写为 \([\BS A:\BS E]\)}
+\BFNoteLimit{2.14}{45.86}{147.75}{\(\displaystyle\xrightarrow{\text{成对初等变换}}[\BS\Lambda:\BS C^{\mathrm T}]\)．需要指出的是，
+ 成对初等变换是指用结合律写成 \(\BTwentyFourT k\cdots[\BTwentyFourT2(\BTwentyFourT1\BS A\BTwentyFourE1)\BTwentyFourE2]
+ \cdots\BTwentyFourE k\)，即}
+\BFNoteLimit{2.14}{54.50}{147.75}{\(\BTwentyFourT i\) 与 \(\BTwentyFourE i\,(i=1,2,\ldots,k)\) 要连续操作．
+ 这种方法要比配方法或正交变换法简单些，供考生参考，}
+\BFNoteLimit{2.14}{60.61}{147.75}{本题亦可用常规的配方法或正交变换法并进一步换元得到．显然，这里所求的 \(\BS C\) 不唯一．}
+\LTPen{5.84}{67.53}{\BTwentyOneStar\BTwentyOneStar（重点复习）}
+\BFRichline{6.68}{74.92}{145.1}{\BTwentyOneExampleQ{15}已知实矩阵
+ \(\displaystyle\BS A=\LinMat{2&2\\2&a}\)，\(\displaystyle\BS B=\LinMat{4&b\\3&1}\)，\(a\) 为正整数，且 \(\BS A\) 与 \(\BS B\) 合同．}
+\LTLine{6.65}{84.5}{\BTwentyThreePart{q}{ex15}{1}\,求 \(a,b\) 的值；}
+\LTLine{6.65}{91.27}{\BTwentyThreePart{q}{ex15}{2}\,求可逆矩阵 \(\BS D\)，使得 \(\BS A=\BS D^{\mathrm T}\BS B\BS D\)．}
+\LTPencil{14.75,92.96}{30.6,92.96}
+\LinBlueArrow(26.62,87.58)..controls(28.8,85.72)and(32.5,84.01)..(34.83,83.72);
+\LTPen{35.45}{81.45}{变换手段}
+\LTPen{64.33}{82.85}{两类题}
+\draw[LinR3Pen,line width=.135mm,decorate,decoration={brace,mirror,amplitude=.61mm}](74.48,80.13)--(74.48,88.71);
+\BTwentyOnePenLimit{76.26}{80.30}{49.67}{已知 \(\BS A,\BS B\) 合同，求变换矩阵\quad \(\BS A\to\BS\Lambda\)}
+\BTwentyOnePenLimit{76.26}{84.56}{49.67}{已知 \(\BS A,\BS B\) 相似，求变换矩阵\quad \(\BS B\to\BS\Lambda\)}
+\draw[LinR3Pen,line width=.135mm,decorate,decoration={brace,amplitude=.61mm}](126.66,79.91)--(126.66,88.68);
+\BTwentyOnePenLimit{128.05}{82.56}{23.49}{二者都合同对角化}
+\BFRichline{6.66}{99.77}{145.06}{\BTwentyOneExampleA{15}\BTwentyThreePart{a}{ex15}{1}\,由于 \(\BS A\) 与 \(\BS B\) 合同，
+ 故存在可逆矩阵 \(\BS D\)，使得 \(\BS A=\BS D^{\mathrm T}\BS B\BS D\)．因 \(\BS A^{\mathrm T}=\BS A\)，故}
+\LTMath{78.05}{106.34}{\BS A^{\mathrm T}=(\BS D^{\mathrm T}\BS B\BS D)^{\mathrm T}
+ =\BS D^{\mathrm T}\BS B^{\mathrm T}\BS D=\BS D^{\mathrm T}\BS B\BS D\text{，}}
+\LTLine{0}{113.31}{由 \(\BS D\) 可逆，故 \(\BS B=\BS B^{\mathrm T},\ b=3\)．}
+\LTPencil{34.91,114.64}{42.95,114.64}
+\LinBlueArrow(40.72,114.88)..controls(42.62,115.64)and(44.73,114.34)..(46.09,112.96);
+\BTwentyOnePenLimit{46.81}{111.25}{74.92}{因为 \(\BS B\) 也为实对称矩阵，对称位置的元素相等}
+\LTLine{6.66}{123.55}{令}
+\LTMath{75.32}{123.35}{f(x_1,x_2)=[x_1,x_2]\LinMat{2&2\\2&a}\BTwentyThreePair{x_1}{x_2}
+ =2x_1^2+ax_2^2+4x_1x_2}
+\LTLine{50.2}{134.62}{\(=2(x_1+x_2)^2+(a-2)x_2^2\)，}
+\LTMath{75.34}{143.72}{g(y_1,y_2)=[y_1,y_2]\LinMat{4&3\\3&1}\BTwentyThreePair{y_1}{y_2}
+ =4y_1^2+y_2^2+6y_1y_2}
+\LTLine{50.2}{156.66}{\(\displaystyle=4\left(y_1+\frac34y_2\right)^2-\frac54y_2^2\)，}
+\LinBlueArrow(85.0,134.61)..controls(87.56,140.16)and(88.06,150.24)..(84.30,156.65);
+\BTwentyOnePenLimit{89.15}{149.53}{56.8}{由于 \(\BS A\) 与 \(\BS B\) 合同，故二次型的}
+\BTwentyOnePenLimit{89.15}{153.55}{56.8}{正、负惯性指数是相同的}
+\BFRichline{0}{168.76}{151.7}{由于 \(\BS A\) 与 \(\BS B\) 合同，记 \(p_A,q_A,p_B,q_B\) 分别为二次型 \(f,g\) 的正、负惯性指数，
+ 故 \(p_A=p_B,\ q_A=q_B\)，于是 \(a-2<0\)，}
+\LTLine{0}{175.17}{即 \(a<2\)，又 \(a\) 为正整数，故 \(a=1\)．}
+\LTLine{6.67}{181.50}{综上所述，\(a=1,\ b=3\)．}
+\LTLine{6.66}{189.07}{\BTwentyThreePart{a}{ex15}{2}\,由 \LinGo{bel-a-part-b23-ex15-1}{(1)} 得}
+\LTMath{73.12}{188.33}{f(x_1,x_2)=2(x_1+x_2)^2-x_2^2\text{，}}
+\BFRichline{0}{200.01}{151.72}{令 \(\displaystyle\BTwentyThreeCompactSystem{z_1=x_1+x_2,\\z_2=x_2,}\)
+ 即 \(\displaystyle\BTwentyThreePair{z_1}{z_2}=\BTwentyFourDOne\BTwentyThreePair{x_1}{x_2}
+ =\BS D_1\BTwentyThreePair{x_1}{x_2}\)，则 \(f(x_1,x_2)=2z_1^2-z_2^2\)；}
+\LTLine{6.66}{213.47}{对于}
+\LTMath{73.12}{212.86}{\BTwentyThreeResultTo{ex15}{g(y_1,y_2)}{}
+ =4\left(y_1+\frac34 y_2\right)^2-\frac54y_2^2\text{，}}
+\LinCanvasEnd

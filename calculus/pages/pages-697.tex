@@ -1,0 +1,59 @@
+% 原印697：接83真实0<b<1，解84含指向78/83的侧批，85跨698。
+\BookBJPage{697}{17.32}{.52}
+ \BookBJCenter{\BookBJVar{\frac{\sec^2t}{\tan^2t+(1-b)}}t
+ =\BookBJFVar{(\tan t)}{\tan^2t+(1-b)}
+ =\frac1{\sqrt{1-b}}\arctan\frac{\tan t}{\sqrt{1-b}}+C_1\text{，}}
+ \BookBJGap{3.856}
+ \BookBJCarry[1.15mm]{\BookBJVar{\frac{1}{\tan^2t+(1-b)}}t
+ \BookBMLong{u=\tan t}
+ \BookBJVar{\frac1{u^2+(1-b)}\cdot\frac1{u^2+1}}u
+ =-\frac tb+\frac1{b\sqrt{1-b}}\arctan\frac{\tan t}{\sqrt{1-b}}+C_2
+ \text{（与 \BookBMAnswerRef{080}{80} 题类似），}}
+ \BookBJGap{3.459}
+ \BookBJCarry[0mm]{\text{故原式}=-\frac{\sqrt{1-b}}{ab}\arctan\frac{\tan ax}{\sqrt{1-b}}+\frac xb+C\text{．}}
+ \BookBJGap{3.351}
+ \indent 当 \(b>1\) 时，\par
+ \BookBJGap{3.459}
+ \BookBJCenter{\BookBJVar{\frac{\sec^2t}{\tan^2t-(b-1)}}t
+ =\BookBJFVar{(\tan t)}{\tan^2t-(b-1)}
+ =\frac{1}{2\sqrt{b-1}}\ln\BookBJAbs{\frac{\tan t-\sqrt{b-1}}{\tan t+\sqrt{b-1}}}+C_1\text{，}}
+ \BookBJGap{3.502}
+ \BookBJCarry[18.8mm]{\BookBJVar{\frac{1}{\tan^2t-(b-1)}}t
+ \BookBMLong{u=\tan t}
+ \BookBJVar{\frac1{u^2-(b-1)}\cdot\frac1{u^2+1}}u
+ =\frac1b\BookBJVar{\left[\frac1{u^2-(b-1)}-\frac1{u^2+1}\right]}u}
+ \BookBJGap{3.384}
+ \BookBJCarry[42.9mm]{=\frac1b\left(\frac{1}{2\sqrt{b-1}}\ln\BookBJAbs{\frac{\tan t-\sqrt{b-1}}{\tan t+\sqrt{b-1}}}-t\right)+C_2\text{，}}
+ \BookBJGap{3.362}
+ \BookBJCarry[0mm]{\text{故原式}=\frac{\sqrt{b-1}}{2ab}\ln\BookBJAbs{\frac{\tan ax-\sqrt{b-1}}{\tan ax+\sqrt{b-1}}}+\frac xb+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBMPace{17.32}
+\BookBJGap{4.039}
+\begin{bookBJIntegralAnswer}{084}
+ \BookBJLead{\text{原式}=\BookBHInt{\frac{1-\sin^2 ax}{1-b\cos^2 ax}}
+ =\BookBJDen{1-b\cos^2 ax}-\BookBHInt{\frac{\sin^2 ax}{1-b\cos^2 ax}}}
+ \BookBJGap{3.738}
+ \BookBJCarry[29.0mm]{=\left\{\begin{aligned}
+ &\frac1{ab\sqrt{1-b}}\arctan\frac{\tan ax}{\sqrt{1-b}}-\frac xb+C,&&0<b<1,\\[4.8pt]
+ &\frac1{2ab\sqrt{b-1}}\ln\BookBJAbs{\frac{\tan ax-\sqrt{b-1}}{\tan ax+\sqrt{b-1}}}-\frac xb+C,&&b>1\text{．}
+ \end{aligned}\right.
+ \BookBMHorizontal{由\BookBMFormulaRef{078}{78式}和\BookBMFormulaRef{083}{83式}}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.050}
+\begin{bookBJIntegralAnswer}{085}
+ 令 \BookBJM{t=\tan\dfrac{x}{2}}，则 \BookBJM{\sin x=\frac{2t}{1+t^2}}，
+ \BookBJM{\BookBJd x=\frac{2}{1+t^2}\BookBJd t}，故\par
+ \BookBJGap{3.652}
+ \BookBJCenter{\text{原式}=\BookBJVar{\frac1{a+\dfrac{2bt}{1+t^2}}\cdot\frac2{1+t^2}}t
+ =2\BookBJVar{\frac1{a(1+t^2)+2bt}}t=2\BookBJVar{\frac1{at^2+2bt+a}}t}
+ \BookBJGap{3.513}
+ \BookBJCarry[32.6mm]{=2\BookBJVar{\frac1{a\left(t^2+2\dfrac ba t+\dfrac{b^2}{a^2}\right)-\dfrac{b^2}{a}+a}}t
+ =\frac2a\BookBJVar{\frac1{\left(t+\dfrac ba\right)^2+\dfrac{a^2-b^2}{a^2}}}t\text{．}}
+ \BookBJGap{3.609}
+ \BookBMTextFit{当 \(a^2>b^2\) 时，原式\BookBJM{=\frac2a\cdot\frac a{\sqrt{a^2-b^2}}
+ \arctan\frac{\left(t+\dfrac ba\right)a}{\sqrt{a^2-b^2}}+C
+ =\frac2{\sqrt{a^2-b^2}}\arctan\frac{a\tan\dfrac x2+b}{\sqrt{a^2-b^2}}+C}；}\par
+ \BookBJGap{4.426}
+ \BookBMTextFit{当 \(a^2<b^2\) 时，原式\BookBJM{=\frac2a\BookBJVar{\frac1{\left(t+\dfrac ba\right)^2-\dfrac{b^2-a^2}{a^2}}}t
+ =\frac2a\cdot\frac{a}{2\sqrt{b^2-a^2}}\cdot
+ \ln\BookBJAbs{\frac{t+\dfrac ba-\dfrac{\sqrt{b^2-a^2}}a}{t+\dfrac ba+\dfrac{\sqrt{b^2-a^2}}a}}+C}}\par

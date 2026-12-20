@@ -1,0 +1,66 @@
+% 原印701：收93（真实蓝注由88式），94–96 全闭；702 不靠本页复开语义。
+\BookBJPage{701}{17.26}{.57}
+ \BookBJCarry[44.5mm]{=\frac1b\BookBJDen{\BookBMCosD}
+ -\text{\tikz[baseline=(bmwn.base)]{%
+  \node[inner sep=0pt,outer sep=0pt](bmwn){\(\displaystyle\frac ab\BookBHInt{\frac1{(\BookBMCosD)^2}}\)};
+  \draw[bm wave]([yshift=-.55mm]bmwn.south west)--([yshift=-.55mm]bmwn.south east);
+  \begin{scope}[overlay]
+   \node[anchor=west,inner sep=0pt](bmwn-tip)at([xshift=4.25mm,yshift=.28mm]bmwn.east)
+    {\BookSmallHand{由\BookBMFormulaRef{088}{88式}}};
+   % Curve leaves the underside once, rises beyond the wave, and stops below 88.
+   \draw[bm arrow]([yshift=-.62mm]bmwn.south)
+    .. controls ([xshift=5mm,yshift=-2.60mm]bmwn.south)
+             and ([xshift=3.3mm,yshift=-2.95mm]bmwn.south east)
+    .. ([xshift=.62mm,yshift=-1.40mm]bmwn-tip.south);
+  \end{scope}}}}
+ \BookBJGap{4.517}
+ \BookBJCarry[44.5mm]{=\frac1b\BookBJDen{\BookBMCosD}
+ -\frac ab\cdot\frac{b\sin x}{(b^2-a^2)(a+b\cos x)}
+ +\frac ab\cdot\frac{a}{b^2-a^2}\BookBJDen{\BookBMCosD}}
+ \BookBJGap{4.111}
+ \BookBJCarry[44.5mm]{=\left[\frac1b+\frac{a^2}{b(b^2-a^2)}\right]\BookBJDen{\BookBMCosD}
+ -\frac{a\sin x}{(b^2-a^2)(a+b\cos x)}}
+ \BookBJGap{4.039}
+ \BookBJCarry[44.5mm]{=\frac b{b^2-a^2}\BookBJDen{\BookBMCosD}
+ -\frac{a\sin x}{(b^2-a^2)(a+b\cos x)}}
+ \BookBJGap{4.087}
+ \BookBJCarry[44.5mm]{=\frac{a\sin x}{(a^2-b^2)(a+b\cos x)}
+ -\frac b{a^2-b^2}\BookBJDen{\BookBMCosD}\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBMPace{17.26}
+\BookBJGap{4.780}
+\begin{bookBJIntegralAnswer}{094}
+ \BookBJLead{\BookBJDen{a^2\cos^2x+b^2\sin^2x}
+ =\int\frac{\sec^2x\,\BookBJd x}{a^2+b^2\tan^2x}
+ =\BookBJFVar{(\tan x)}{a^2+b^2\tan^2x}
+ =\BookBJFVar{\left(\dfrac1{a^2}\tan x\right)}{1+\left(\dfrac ba\tan x\right)^2}}
+ \BookBJGap{4.182}
+ \BookBJCarry[49.2mm]{=\int\frac{\dfrac{1}{ab}\BookBJd\left(\dfrac ba\tan x\right)}{1+\left(\dfrac ba\tan x\right)^2}
+ =\frac{1}{ab}\arctan\frac{b\tan x}{a}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.648}
+\begin{bookBJIntegralAnswer}{095}
+ \BookBJLead{\BookBHInt{\frac{\sin cx}{\BookBMComb}}
+ =\BookBHInt{\frac{A(a\cos cx+b\sin cx)'+B(a\cos cx+b\sin cx)}{\BookBMComb}}\text{，}}
+ \BookBJGap{4.326}
+ \BookBMLineText{其中}{A(a\cos cx+b\sin cx)'+B(a\cos cx+b\sin cx)
+ =-Aac\sin cx+Abc\cos cx+Ba\cos cx+Bb\sin cx=\sin cx\text{．}}
+ \BookBJGap{4.290}
+ \BookBJCarry[6.35mm]{\BookBMSystem{1}{0}{-a}{b}}
+ \BookBJGap{4.182}
+ \BookBJCarry[9.83mm]{I=-\frac a{c(a^2+b^2)}\ln\BookBJAbs{\BookBMComb}+\frac{bx}{a^2+b^2}+C
+ =\frac1{c(a^2+b^2)}\bigl(bcx-a\ln\BookBJAbs{\BookBMComb}\bigr)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.720}
+\begin{bookBJIntegralAnswer}{096}
+ \BookBJLead{\BookBHInt{\frac{\cos cx}{\BookBMComb}}
+ =\BookBHInt{\frac{A(a\cos cx+b\sin cx)'+B(a\cos cx+b\sin cx)}{\BookBMComb}}\text{，}}
+ \BookBJGap{4.326}
+ \BookBMLineText{其中}{A(a\cos cx+b\sin cx)'+B(a\cos cx+b\sin cx)
+ =-Aac\sin cx+Abc\cos cx+Ba\cos cx+Bb\sin cx=\cos cx\text{．}}
+ \BookBJGap{4.290}
+ \BookBJCarry[6.35mm]{\BookBMSystem{0}{1}{b}{a}}
+ \BookBJGap{4.182}
+ \BookBJCarry[10.9mm]{I=\frac b{c(a^2+b^2)}\ln\BookBJAbs{\BookBMComb}+\frac{ax}{a^2+b^2}+C
+ =\frac1{c(a^2+b^2)}\bigl(acx+b\ln\BookBJAbs{\BookBMComb}\bigr)+C\text{．}}
+\end{bookBJIntegralAnswer}

@@ -1,0 +1,27 @@
+\bookbody{9.64}{19.9}
+\begin{bookexample}\label{occupancyexample}\pdfbookmark[1]{例 \arabic{booklecture}.\arabic{bookexample}}{occupancy}
+将$n$个球随机放入$N(n\leqslant N)$个盒子中，\bookwordmark{birthdayclause}{每个盒子可以放任意多个球}．求下列事件的概率：
+$A=\{\text{某指定 }n\text{ 个盒子各有一球}\}$；
+$B=\{\text{恰有 }n\text{ 个盒子各有一球}\}$；
+$C=\{\text{指定 }k(k\leqslant n)\text{ 个盒子各}$\linebreak[4]有一球$\}$．
+\probAside{\probAt{130mm}{18.1mm}{生日问题}\probArrow{birthdayclause.north}{128.7mm}{19.5mm}{68}{177}}
+\begin{booksolution}这是随机占位的问题，设$n$个球，$N$个盒子是可分辨的（例如编号），由于每个盒子可以放任意多个球，因此每个球都有$N$种不同的放置方法．将$n$个球随机放入$N$个盒子的一种放法作为基本事件，则基本事件总数为$N^n$．事件$A$所含的基本事件是$n$个不同球的一种排列，故
+\probwide{\input{pages/figures/p010-boxes-first}}
+\par 事件$B$中的基本事件可以设想为先从$N$个盒子中选出$n$个（共有$\probC{N}{n}$种不同选法），然后把$n$个球随机放入这$n$个盒子中，每盒一球（共有$n!$种不同放法），因此$B$中基本事件数
+\probwide{\input{pages/figures/p010-boxes-second}}
+\par 事件$C$的基本事件可以设想为先从$n$个球中选出$k$个球（有$\probC{n}{k}$种不同选法），再将这$k$个球随机放入指定的$k$个盒子中，每盒一球（有$k!$种不同放法），最后将余下的$n-k$个球随机放入其余的$N-k$个盒子中，每个球都有$N-k$种放置方法，因此共有$(N-k)^{n-k}$种不同放法，故
+\probDisplay{n_C=\probC{n}{k}\cdot k!(N-k)^{n-k},\quad
+ P(C)=\frac{\probC{n}{k}k!(N-k)^{n-k}}{N^n}=\frac{n!(N-k)^{n-k}}{(n-k)!N^n}\text{．}}
+\end{booksolution}
+\vspace{3.75mm}
+\begin{probmethod}必背基本事件个数，将$n$个球放入$n$个盒子，使得每个盒子各有一球，有$n!$种方法．\end{probmethod}
+% One birthday note spans printed pages 10–11; proof emits a deliberate split.
+\begin{booknote}[breakable,lines before break=2,pad at break*=1.6mm,skin first=enhanced,skin last=enhanced,break at=81.55mm,before skip=6.9mm,after skip=4.1mm,top=2.5mm,bottom=2.15mm]
+\bookbody{9.52}{22.2}
+许多问题的结构形式与分球入盒问题相同，都属于随机占位问题．例如生日问题（$n$个人生日，相当于$n$个球随机放入$365$个盒子中，每盒可以放多个球）；住房分配问题（$n$个人被分配到$N$个房间中去，每个房间可住多个人）；乘客下车问题（$n$个乘客在$N$个车站下车的各种可能情况）；等等．对这些问题的求解都可以用“将$n$个球等可能地投放到$N$个盒子中”的思路来考虑．
+\par 比如，$12$个球随机放入$365$个盒子中，每盒可放多个球．
+\par\vspace{1.0mm}$A_1=\{\text{指定 }12\text{ 个盒子，各放 }1\text{ 球}\}$，则 $\displaystyle P(A_1)=\frac{12!}{365^{12}}$；
+\par\vspace{1.0mm}$B_1=\{\text{恰有 }12\text{ 个盒子，各放 }1\text{ 球}\}$，则 $\displaystyle P(B_1)=\frac{\probC{365}{12}12!}{365^{12}}$；
+\par\vspace{1.0mm}$C_1=\{\text{指定 }3\text{ 个盒子，各放 }1\text{ 球}\}$，则 $\displaystyle P(C_1)=\frac{\probC{12}{3}3!(365-3)^{12-3}}{365^{12}}$．
+\par 又比如$12$个人$\omega_1,\ \cdots,\ \omega_{12}$回母校参加校庆，每个人在$365$天中的某一天出生的概率相等．令
+\vspace{3.85mm}\probsplit

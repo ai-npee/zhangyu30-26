@@ -1,0 +1,47 @@
+% Printed 80, physical 88. Section 1 introduction; no invented numbers on the example.
+\LinCanvasBegin{226}
+\ZYThirtyColumnAt{explanation}{-1.74,13.69}{152.3mm}
+\LTSection{0}{24.81}{be-vector-intro}{线性代数中的一号人物——向量}
+\LTOriginalQRMark{134.37}{18.45}
+\BFRichline{6.65}{42.62}{145.25}{有了前面行列式和矩阵这两个话题的铺垫，可以让\textbf{线性代数的主人翁——向量}出场了．前面指出，}
+\BFRichline{0}{49.48}{152.02}{矩阵中的若干个行（列）都是向量，它们之间存在着某种联系，这种联系说到底就是\textbf{线性无关的向量个}}
+\BFRichline{0}{56.07}{152.02}{\textbf{数（独立信息的个数）的问题}，也就是在若干个向量组成的向量组中，其中的某几个就足够代表这个向}
+\LTLine{0}{62.33}{量组了，其他的向量都可以由这几个向量线性表示出来．}
+\LTLine{6.65}{69.83}{\LTDemoPlain\hspace{1.7mm}有这样的一个矩阵}
+\LTMath{77.83}{83.72}{\LTMatGrid{be-intro-matrix}{4.59}{1\&6\&2\\2\&7\&4\\3\&9\&6\\}{
+ \foreach\c in{1,2,3}{%
+  \node[draw=LinR3Pen,dash pattern=on .40mm off .36mm,rounded corners=.7mm,line width=.141mm,
+   fit={(be-intro-matrix-1-\c) (be-intro-matrix-3-\c)},inner xsep=-.13mm,inner ysep=-.05mm,overlay]{};
+  \node[anchor=north,text=LinR3Pen,font=\booknotefont,inner sep=0,overlay]at([yshift=-.42mm]be-intro-matrix-3-\c.south){\(\BS\alpha_{\c}\)};}
+ }\text{，}}
+\LTPencil{71.05,95.07}{85.8,95.07}
+\LinBlueArrow(87.48,93.90)..controls(98.27,94.05)and(103.78,91.42)..(104.03,86.69);
+\LTPen{99.42}{82.09}{向量组}
+\LTLine{0}{100.47}{把这些列定义为列向量，这一组向量 \(\BS\alpha_1,\BS\alpha_2,\BS\alpha_3\) 称为向量组．}
+\BFRichline{6.65}{108.52}{145.35}{向量组 \([1,\,2,\,3]^{\mathrm T},\;[6,\,7,\,9]^{\mathrm T}\) 与
+ \([2,\,4,\,6]^{\mathrm T}\) 是矩阵的三个成员，可是向量 \([2,\,4,\,6]^{\mathrm T}\)
+ 可以由向量 \([1,\,2,\,3]^{\mathrm T}\)}
+\LTLine{0}{116.43}{的2倍来表示，于是向量 \([2,\,4,\,6]^{\mathrm T}\) 就是 “多余” 的，不是独立的信息．}
+\LTLine{6.65}{124.03}{\BEChapterQuestion{1} 向量研究什么？}
+\LTLine{6.65}{130.73}{\BEReply 要用相应的运算，研究数据和数据之间的关系，也就是研究向量和向量之间的关系．}
+\LTLine{6.65}{138.21}{在行列式的运算中，用初等变换，把一个行列式 \(|\BS A|\) 化成 “\(12+1\)” 型行列式．}
+\BFNoteBG{0}{144.63}{152.04}{18.49}
+\BFNoteLimit{8.25}{150.30}{141.45}{\ZYThreeNoteBadge\enspace (1) 从性质上来讲，用初等变换直接得出结果值，我们只在意这个值是否为零．}
+\BFNoteLine{8.25}{158.71}{(2) \(|\BS A|=0\)，则向量组线性相关；\(|\BS A|\ne0\)，则向量组线性无关．}
+\LTLine{6.65}{169.59}{在矩阵中：}
+\LTLine{6.65}{176.31}{(1) 用矩阵运算方法（加减、数乘等）研究矩阵 \(\BS A\) 中向量与向量之间的关系；}
+\LTLine{6.65}{182.89}{(2) 用初等变换把矩阵化简．研究在空间里这两个向量的位置关系（是否平行）．}
+\BFRichline{6.65}{189.93}{145.35}{在示例中，我们可以看出 \LinUnderline{\(2\BS\alpha_1\)}\(=\BS\alpha_3\)，
+ \(\BS\alpha_3\) 是 \(\BS\alpha_1\) 的线性倍数，我们称 \(\BS\alpha_1,\BS\alpha_3\) 线性相关，而
+ \LinUnderline{\(\BS\alpha_1,\BS\alpha_2\) 是线性无}}
+\LTLine{0}{196.59}{\LinUnderline{关}的．}
+\LinBlueArrow(48.15,191.35)..controls(49.88,193.15)and(49.47,194.11)..(48.30,195.34);
+\LTPen{35.82}{195.60}{是 \(\BS\alpha_1\) 的线性运算}
+\LinBlueArrow(140.53,191.76)..controls(144.19,194.38)and(142.91,195.12)..(140.88,196.31);
+\LTPen{112.00}{197.02}{\(\BS\alpha_1\) 无论如何伸缩都表示不了 \(\BS\alpha_2\)}
+\LTLine{6.65}{202.98}{\BEChapterQuestion{2} 在向量中，第一个要研究什么？}
+\LTLine{6.65}{209.09}{\BEReply 要研究向量和向量之间能否线性表示．}
+\BFRichline{6.65}{216.10}{145.35}{从专业的角度来讲，一个向量 \(\BS\alpha\) 如果在另一个向量 \(\BS\beta\) 张成的空间上，
+ \(\BS\alpha\) 就可以被 \(\BS\beta\) 线性表示；如果}
+\LTLine{0}{223.68}{不在，\(\BS\alpha\) 就不可以被 \(\BS\beta\) 线性表示．}
+\LinCanvasEnd

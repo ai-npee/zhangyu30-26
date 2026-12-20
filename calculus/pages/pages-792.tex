@@ -1,0 +1,49 @@
+% 原印792（原物理801）。首分段式续791⑬，不重号不重题头。
+\BookBWPage{792}{18.25}{.10}
+\BookBWIncomingEq{\BookBVcont{bw-follow-791-13}{bv-sumformula-circ-2-13}{\(=\)}
+ \begin{cases}
+ -\dfrac12x\ln(1-x)+\dfrac1{2x}\ln(1-x)+\dfrac12+\dfrac x4,
+     &-1\le x<0\text{或}0<x<1,\\[2.65mm]
+ \dfrac34,&x=1,\\[2.65mm]
+ 0,&x=0.
+ \end{cases}}
+\BookBWGap{3.28}
+\BookBVT{综合“\BookBWCoreRef{polynomial}{1}，\BookBWCoreRef{rational}{2}”，可解决形如
+ \(\BookBVmath{\BookBVS{n=0}{\dfrac{an^3+bn^2+cn+d}{en^2+fn+g}x^n}}\)的和函数问题．}
+\BookBWGap{3.65}
+\BookBVSumMinor{factorial}{\BookBVmath{\BookBVS{n=0}{\dfrac{cn^2+dn+e}{(an+b)!}x^n}}的和函数}{含阶乘的和函数}
+\BookBWGap{2.44}
+\BookBVT{因为以下简单事实：已知}
+\BookBWGap{1.35}
+\BookBWRow[60.8mm]{1}{}{\BookBVS{n=0}{\frac{x^n}{n!}}=\BookBWe^x\text{，}}
+\BookBWGap{1.78}
+\BookBVN{有}
+\BookBWGap{2.30}
+\BookBWRow[42.55mm]{2}{10}{\BookBVS{n=0}{\frac{n}{n!}x^n}
+ =\BookBVS{n=1}{\frac1{(n-1)!}x^n}
+ =x\BookBVS{n=0}{\frac{x^n}{n!}}=x\BookBWe^x\text{，}}
+\BookBWGap{4.35}
+\BookBWRow[55.10mm]{3}{11}{\BookBVS{n=0}{\frac{n+1}{n!}x^n}=(1+x)\BookBWe^x\text{，}}
+\BookBWGap{4.32}
+\BookBWRow[31.3mm]{4}{12}{\BookBVS{n=0}{\frac{n}{(n+1)!}x^{n+1}}=
+ x\BookBVS{n=0}{\frac1{n!}x^n}-\BookBVS{n=0}{\frac1{(n+1)!}x^{n+1}}
+ =(x-1)\BookBWe^x+1\text{，}}
+\BookBWGap{4.32}
+\BookBWRow[55.15mm]{5}{13}{\BookBVS{n=0}{\frac{n^2}{n!}x^n}=x(x+1)\BookBWe^x\text{，}}
+\BookBWGap{4.30}
+\BookBWRow[52.30mm]{6}{14}{\BookBVS{n=0}{\frac1{(2n)!}x^{2n}}=\frac12(\BookBWe^x+\BookBWe^{-x})\text{，}}
+\BookBWGap{4.29}
+\BookBWRow[29.60mm]{7}{15}{\BookBVS{n=1}{\frac{n}{(2n)!}x^{2n}}
+ =\frac12\BookBVS{n=1}{\frac{2n}{(2n)!}x^{2n}}
+ =\frac12\BookBVS{n=1}{\frac1{(2n-1)!}x^{2n}}
+ =\frac{x(\BookBWe^x-\BookBWe^{-x})}{4}\text{，}}
+\BookBWGap{4.32}
+\BookBWRow[52.45mm]{8}{16}{\BookBVS{n=0}{(-1)^n\frac1{(2n)!}x^{2n}}=\cos x\text{，}}
+\BookBWGap{4.38}
+\BookBWRow[50.05mm]{9}{17}{\BookBVS{n=0}{(-1)^n\cdot\frac1{(2n+1)!}x^{2n+1}}=\sin x\text{，}}
+\BookBWGap{6.65}
+\BookBWRow[42.1mm]{10}{18}{\BookBVS{n=0}{(-1)^n\cdot\frac{\BookBWCountMark{n+1}}{(2n+1)!}x^{2n+1}}
+ =\frac12(x\cos x+\sin x)\text{，}}
+\BookBWGap{4.12}
+\BookBWRow[35.50mm]{11}{19}{\BookBVS{n=1}{(-1)^{n-1}\cdot\frac{2n+1}{(2n-1)!}x^{2n}}
+ =(x^2\sin x)'=2x\sin x+x^2\cos x\text{．}}

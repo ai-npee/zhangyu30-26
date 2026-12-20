@@ -1,0 +1,25 @@
+% Conditional-density quotient and the two actual numbered notes.
+\bookbody{9.58}{26.12}
+\probDisplay{f_{Y|X}(y|x)=\frac{f(x,\ y)}{f_X(x)}}
+\par\noindent 为$Y$在“$X=x$”条件下的\bookwordanchor{condpdfword}{\bookterm{条件概率密度}}．
+\probAside{\booklinkaside{condpdfword.south}{3.95mm}{-6.1mm}{-19}
+ {条件概率密度$=\dfrac{\text{联合概率密度}}{\text{边缘概率密度}}$}}
+\vspace{6.2mm}
+\par 同理，可定义$X$在“$Y=y$”条件下的条件概率密度
+\probDisplay{f_{X|Y}(x|y)=\frac{f(x,\ y)}{f_Y(y)}(f_Y(y)>0)\text{．}}
+\par 由以上讨论可知，若$f_X(x)>0$，$f_Y(y)>0$，则有概率密度乘法公式
+\probDisplay{f(x,\ y)=f_X(x)f_{Y|X}(y|x)=f_Y(y)f_{X|Y}(x|y)\text{．}}
+\begin{probnotepanel}[before skip=5.0mm,after skip=6.2mm,top=3.8mm,bottom=5.4mm]{1}
+ \bookbody{9.54}{24.6}
+ 称\enspace $\displaystyle F_{Y|X}(y|x)=\int_{-\infty}^y\bookwordanchor{conddummyreuse}{$f_{Y|X}(y|x)$}\,\mathrm dy
+ =\int_{-\infty}^y\frac{f(x,\ y)}{f_X(x)}\,\mathrm dy$
+ \par\noindent 为$Y$在“$X=x$”条件下的\bookterm{条件分布函数}．
+ \probAside{\booklinkaside{conddummyreuse.south}{28.1mm}{-8.3mm}{-20}
+  {\shortstack[l]{为了避免字母混淆，可以写成\\[.75mm]$\displaystyle F_{Y|X}(y|x)=\int_{-\infty}^{y}f_{Y|X}(t|x)\,\mathrm dt$}}}
+ \par 同理，可定义$X$在“$Y=y$”条件下的条件分布函数
+ \probDisplay{F_{X|Y}(x|y)=\int_{-\infty}^{x} f_{X|Y}(x|y)\,\mathrm dx=\int_{-\infty}^{x}\frac{f(x,\ y)}{f_Y(y)}\,\mathrm dx\text{．}}
+\end{probnotepanel}
+\begin{probnotepanel}[before skip=0pt,after skip=0pt,top=2.75mm,bottom=2.75mm]{2}
+ \par\vspace{2.05mm}
+ \probwide{\input{pages/figures/p068-biv-compare}}
+\end{probnotepanel}

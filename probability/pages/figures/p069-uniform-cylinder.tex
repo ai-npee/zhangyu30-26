@@ -1,0 +1,15 @@
+% Diagram of a constant height over the domain D.
+\begin{tikzpicture}[x=1mm,y=1mm,draw=annotblue,text=annotblue,>=Latex,line width=.50pt,font=\bookbrush\fontsize{8.1bp}{9.55bp}\selectfont]
+ \useasboundingbox(0,-.1)rectangle(36.5,26.35);
+ \begin{scope}[shift={(19.1,17.1)}]
+  \fill[wash!85,draw=annotblue](0,-5.15)ellipse(3.55mm and 1.52mm);
+  \draw(-3.55,-5.15)--(-3.55,1.38)(3.55,-5.15)--(3.55,1.38);
+  \draw(0,1.38)ellipse(3.55mm and 1.52mm);
+  \draw[->](-4.00,0)--(8.75,0)node[above]{$y$};
+  \draw[->](-4.0,0)--(-11.55,-6.0)node[below]{$x$};
+  \node[inner sep=.15mm,above left]at(-4.0,0){$O$};
+  \node[inner sep=.12mm]at(.0,-5.25){$D$};
+ \end{scope}
+ \node[anchor=west,inner sep=.10mm]at(5.2,3.85){$\displaystyle S_D\cdot h=1\Rightarrow h=\frac1{S_D}$};
+ \node[anchor=west,inner sep=.10mm]at(0,-.24){不画图直接算面积也可…！};
+\end{tikzpicture}

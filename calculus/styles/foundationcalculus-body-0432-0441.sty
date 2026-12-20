@@ -1,0 +1,78 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0432-0441}[2026/12/20 Original printed folios 432--441]
+% Load the stable core before the long dependency chain (Windows XeTeX input cap).
+\RequirePackage{foundationcalculus-body-0172-0181}
+\RequirePackage{foundationcalculus-body-0422-0431}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{arrows.meta,calc}
+\newcommand\BookAMPage[4]{\BookVPage{#1}{#2}{#3}{#4}}
+\newcommand\BookAMG[1]{\BookHGap{#1}}
+\newcommand\BookAME{\mathrm e}
+\newcommand\BookAMop{\mathrm D}
+\newcommand\BookAMx[1]{\(\displaystyle#1\)}
+\newcommand\BookAMD[2]{\dfrac{\mathrm d#1}{\mathrm d#2}}
+\newcommand\BookAMDD[2]{\dfrac{\mathrm d^2#1}{\mathrm d#2^2}}
+\newcommand\BookAMAt[2]{\left.#1\right|_{#2}}
+\newcommand\BookAMM[1]{\par\noindent\makebox[\linewidth][c]{\BookIAlignedRow{\BookAMx{#1}}}\par}
+\newcommand\BookAMLeft[2]{\par\noindent\BookIAlignedRow[#1mm]{\BookAMx{#2}}\par}
+\newcommand\BookAMLead[2]{\BookALLine{#1}{#2}}
+\newcommand\BookAMFit[2]{\par\noindent\BookIAlignedRow[#1mm]{#2}\par}
+\newcommand\BookAMPace[2]{\fontsize{#1bp}{#2bp}\selectfont\setlength{\parskip}{.60mm}}
+\newcommand\BookAMN[1]{\BookAMPace{9.85}{#1}}
+\newcommand\BookAMSmallBlue[1]{{\color{bookteal}\bookkai\fontsize{7.65bp}{10.0bp}\selectfont#1}}
+\newcommand\BookAMBlueMath[1]{\BookAMSmallBlue{\(\displaystyle#1\)}}
+\newcommand\BookAMR[2]{\BookNRef{#1}{#2}}
+\newcommand\BookAMMark[2]{\BookNMark{#1}{#2}}
+\newcommand\BookAMMM[2]{\BookALMark{#1}{#2}}
+\newcommand\BookAMOval[2]{\BookNMark{#1}{#2}\BookNOverlay{%
+ \coordinate(am oval mid)at($(#1.north west)!.5!(#1.south east)$);
+ \path[draw=bookteal,line width=.145mm]
+  let \p1=(#1.north east),\p2=(am oval mid) in
+  (am oval mid) ellipse[x radius={\x1-\x2+.40mm},y radius={\y1-\y2+.43mm}];}}
+\newcommand\BookAMBox[2]{\BookACBox{#1}{#2}}
+\newcommand\BookAMUnder[2]{\BookNUnder{#1}{#2}}
+\newcommand\BookAMA[7]{\BookALArrow{#1}{#2}{#3}{#4}{#5}{#6}{#7}}
+\newcommand\BookAMAbs[4]{\BookNOverlay{%
+ \node[inner sep=0pt,anchor=#3]at([xshift=#1mm,yshift=-#2mm]current page.north west){#4};}}
+\newcommand\BookAMNumberBadge[1]{%
+ \begin{tikzpicture}[x=1mm,y=-1mm,baseline=(num-base)]
+ \coordinate(num-base)at(0,3.22);
+ \path[use as bounding box](0,0)rectangle(6.84,4.54);
+ \path[fill=ZYThreeNoteCover,rounded corners=.27mm](.05,.52)--(6.8,.52)--(6.8,4.35)
+  --(3.63,4.35)--(3.42,4.53)--(3.21,4.35)--(.05,4.35)--cycle;
+ \path[fill=ZYThreeNoteCore,rounded corners=.20mm](.46,.05)--(3.12,.05)--(3.42,.29)--(3.72,.05)
+ --(6.36,.05)--(6.36,3.86)--(3.70,3.86)--(3.42,4.06)--(3.14,3.86)--(.46,3.86)--cycle;
+ \draw[ZYThreeNoteHair,line width=.15mm](.42,.59)--(.42,4.0)--(3.13,4.0)--(3.42,4.2)--(3.71,4.0)--(6.39,4.0)--(6.39,.59);
+ \node[anchor=base,inner sep=0pt,text=ZYThreeNoteWhite,
+  font=\normalfont\ZYThreeNoteFace\fontsize{8.0bp}{9.2bp}\selectfont]at(3.42,3.04){注#1};
+ \end{tikzpicture}}
+\newcommand\BookAMNumberedStart[2]{\begingroup
+ \renewcommand\BookNoteBadge{\BookAMNumberBadge{#2}}%
+ \begin{bookhcontinuednote}{#1}}
+\newcommand\BookAMNumberedEnd{\end{bookhcontinuednote}\endgroup}
+\newcommand\BookAMNCols[4]{\par\noindent
+ \begin{minipage}[t]{#1\linewidth}\vspace{0pt}\BookHInsideNote #3\end{minipage}%
+ \hfill\begin{minipage}[t]{#2\linewidth}\vspace{0pt}\BookHInsideNote #4\end{minipage}\par}
+\newcommand\BookAMSeparator[3]{\BookNOverlay{\draw[draw=bookline,line width=.16mm,densely dotted]
+ ([xshift=#2mm,yshift=-.55mm]#1.north west)--++(0,-#3mm);}}
+\newcommand\BookAMCaseLink[1]{\BookALTarget{operator-rule-l15-#1}\BookAMR{operator-example-l15-#1}{注例#1}}
+\makeatletter
+\newcommand\BookAMCase[1]{\par\indent\BookALTarget{operator-example-l15-#1}%
+ \bookmark[level=4,dest=\@currentHref]{注例 #1}%
+ \textbf{\BookAMR{operator-rule-l15-#1}{注例\,#1}}\hspace{1.05em}\ignorespaces}
+\makeatother
+\newcommand\BookAMCaseSol{\par\indent\textbf{解}\hspace{1.20em}\ignorespaces}
+\newcommand\BookAMSub[2]{\BookALMinor{#1}{#2}}
+\newcommand\BookAMMain[2]{\BookALMain{#1}{#2}}
+\newcommand\BookAMPart[3]{\BookALPart{part-l15-#1}{#2}{#3}}
+\newcommand\BookAMMethod[2]{\par\indent\BookALTarget{method-l15-#1}\textbf{方法#2}\hspace{.74em}\ignorespaces}
+\newcommand\BookAMArt[1]{\input{art/l15-am-#1.tex}}
+\newcommand\BookAMFigText[1]{\BookWFigRef{fig-l15-#1}{fig-l15-#1-callout}{15-\number\numexpr#1\relax}}
+\newcommand\BookAMFig[2]{\begin{minipage}{\linewidth}\centering
+ \refstepcounter{bookfigure}\label{fig-l15-#1}\BookAMArt{#2}\par\vspace{.85mm}
+ {\bookhei\fontsize{9.0bp}{10.0bp}\selectfont\BookAMR{fig-l15-#1-callout}{图\,\thebookfigure}}\par
+ \end{minipage}}
+\tikzset{am-axis/.style={draw=black!91,line width=.212mm,-{Stealth[length=1.52mm,width=1.0mm]}},
+ am-path/.style={draw=black!87,line width=.204mm,line join=round,line cap=round},
+ am-dash/.style={am-path,densely dashed,line width=.155mm},am-lab/.style={font=\fontsize{9.0bp}{10bp}\selectfont,inner sep=.22mm}}
+\endinput

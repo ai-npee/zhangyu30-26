@@ -1,0 +1,59 @@
+% Original printed 216. True (2) of Example 5's note cited at 208; then invertibility items 1--19.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BThirteenNoteBox{0}{6.12}{152}{70.31}
+\BFNoteLimit{8.64}{34.54}{21.90}{\LinAt{b22-ex5-note2}\BTwentyTwoPreviousInk{b21-future-ex5-where-used}{(2)} \(\BS A^{-1}=\)}
+\BTwentyOneMathWest{21.31}{34.61}{128.61}{%
+ \LinMat{a&-1&0&\cdots&0&0\\0&a&-1&\cdots&0&0\\0&0&a&\cdots&0&0\\
+ \vdots&\vdots&\vdots&&\vdots&\vdots\\0&0&0&\cdots&a&-1\\0&0&0&\cdots&0&a}_{n\times n}
+ \text{与}\ \BS A=\LinMat{\dfrac1a&\dfrac1{a^2}&\dfrac1{a^3}&\cdots&\dfrac1{a^{n-1}}&\dfrac1{a^n}\\[1.14mm]
+ 0&\dfrac1a&\dfrac1{a^2}&\cdots&\dfrac1{a^{n-2}}&\dfrac1{a^{n-1}}\\[1.14mm]
+ 0&0&\dfrac1a&\cdots&\dfrac1{a^{n-3}}&\dfrac1{a^{n-2}}\\[1.14mm]
+ \vdots&\vdots&\vdots&&\vdots&\vdots\\[1.14mm]0&0&0&\cdots&\dfrac1a&\dfrac1{a^2}\\[1.14mm]
+ 0&0&0&\cdots&0&\dfrac1a}_{n\times n}\quad(a\ne0)\text{ 互为逆矩阵．}}
+\BFNoteLimit{2.43}{66.22}{147.13}{请考生记住\LinGo{b22-ex5-note1}{这两个重要的例子}．}
+\BTwentyTwoMain{0}{81.57}{invertibility}{三}{矩阵可逆的充要条件大观}
+\LTLine{6.65}{99.18}{\(\BTwentyTwoSq{A}\) 可逆\(\iff\)\LinAt{b22-invertible-1}\BTwentyTwoPoint{1}存在方阵 \(\BS B\)，使 \(\BS A\BS B=\BS B\BS A=\BS E\)}
+\BTwentyTwoInversion{105.72}{2}{存在 \(\BS B\)，使 \(\BS B\BS A=\BS E\)}
+\BTwentyTwoInversion{112.23}{3}{存在 \(\BS B\)，使 \(\BS A\BS B=\BS E\)}
+\draw[line width=.14mm,decorate,decoration={brace,amplitude=.82mm}](77.22,98.35)--(77.22,113.35);
+\BTwentyTwoGroup{78.90}{105.73}{definition}{与定义联系}
+\BTwentyTwoInversion{119.14}{4}{\(|\BS A|\ne0\)——}
+\BTwentyTwoGroup{45.26}{119.14}{det}{与行列式联系}
+\BTwentyTwoInversion{125.60}{5}{\(\BS A\) 的等价标准形为 \(\BS E\)}
+\BTwentyTwoInversion{132.19}{6}{\(\BS A\) 可经初等行变换化为 \(\BS E\)（即 \(\BS P_s\cdots\BS P_1\BS A=\BS E\)）}
+\BTwentyTwoInversion{138.75}{7}{\(\BS A\) 可经初等列变换化为 \(\BS E\)（即 \(\BS A\BS P_1\cdots\BS P_s=\BS E\)）}
+\BTwentyTwoInversion{145.18}{8}{\(\BS A\) 可分解为若干个初等矩阵的乘积}
+\draw[line width=.14mm,decorate,decoration={brace,amplitude=.87mm}](98.72,124.24)--(98.72,147.02);
+\BTwentyTwoGroup{100.33}{135.80}{change}{与初等变换、初等矩阵联系}
+\BTwentyTwoInversion{151.75}{9}{\(r(\BS A)=n\)}
+\BTwentyTwoInversion{159.41}{10}{\(\forall\BS C_{n\times s},\ r(\BS A\BS C)=r(\BS C)\)}
+\BTwentyTwoInversion{168.10}{11}{\(\forall\BS C_{n\times n},\ r(\BS A\BS C)=r(\BS C)\)}
+\BTwentyTwoInversion{176.34}{12}{\(\forall\BS C_{n\times n},\ r(\BS C\BS A)=r(\BS C)\)}
+\BTwentyTwoInversion{184.72}{13}{\(\forall\BS C_{s\times n},\ r(\BS C\BS A)=r(\BS C)\)}
+\draw[line width=.14mm,decorate,decoration={brace,amplitude=.87mm}](62.12,150.42)--(62.12,186.46);
+\BTwentyTwoGroup{63.75}{168.64}{rank}{与秩联系}
+\BTwentyOnePenLimit{79.48}{162.44}{71.52}{可逆矩阵左边乘（右边乘）任何矩阵，不改变这个矩阵的秩}
+\LinBlueArrow(68.32,166.49)..controls(70.61,164.42)and(76.38,163.94)..(78.98,164.05);
+\BTwentyTwoInversion{192.08}{14}{\(\BS A\BS x=\BS 0\) 只有零解}
+\BTwentyTwoInversion{199.95}{15}{\(\forall\BTwentyTwoBeta_{n\times1},\ \BS A\BS x=\BTwentyTwoBeta\) 有唯一解}
+\BTwentyTwoInversion{207.96}{16}{\(\forall\BTwentyTwoBeta_{n\times1},\ \BS A\BS x=\BTwentyTwoBeta\) 有解}
+\BTwentyTwoInversion{216.23}{17}{\(\BS A\BS X=\BS O_{n\times s}\ \bigl(\forall s\in\symbf{Z}^{+}\bigr)\) 只有零解}
+\BTwentyTwoInversion{224.36}{18}{\(\forall\BS C_{n\times s},\ \BS A\BS X=\BS C\) 有唯一解}
+\BTwentyTwoInversion{232.57}{19}{\(\forall\BS C_{n\times s},\ \BS A\BS X=\BS C\) 有解}
+\draw[line width=.14mm,decorate,decoration={brace,amplitude=.92mm}](77.64,190.55)--(77.64,234.20);
+\BTwentyTwoGroup{79.14}{212.37}{solutions}{与方程组的解联系}
+\BTwentyOnePenLimit{81.74}{191.27}{69.82}{已知 \(r(\BS A)=n\)，则 \(r(\BS A:\BTwentyTwoBeta)=r(\BS A)=n\)，故 \(\BS A\BS x=\BTwentyTwoBeta\) 有唯一解}
+\LinBlueArrow(46.35,198.20)..controls(56.16,194.32)and(68.63,192.39)..(81.23,192.77);
+\LTPen{78.66}{199.15}{若 \(\BS A_{3\times3}\)，令}
+\BTwentyOneInkWest{93.76}{203.76}{57.88}{\BTwentyTwoBeta_1=\LinMat{1\\0\\0},\
+ \BTwentyTwoBeta_2=\LinMat{0\\1\\0},\
+ \BTwentyTwoBeta_3=\LinMat{0\\0\\1},\quad\text{则}\BS A\BS X=\BS E\implies\BS X=\BS A^{-1}}
+\LinBlueArrow(53.20,203.53)--(78.20,202.63);
+\draw[LinR3Pen,line width=.139mm,{Stealth[length=1.08mm,open]}-{Stealth[length=1.08mm,open]}](52.56,202.32)--(52.56,205.14);
+\BTwentyOnePenLimit{79.75}{222.11}{71.98}{如 \(\BS A[\BS x_1,\BS x_2,\BS x_3]=[\BS 0,\BS 0,\BS 0]\) 只有零解 \(\iff\BS A\BS x_i=\BS 0\) 只有零解}
+\BTwentyOnePenLimit{79.75}{229.73}{71.88}{如 \(\BS A[\BS x_1,\BS x_2,\BS x_3]=[\BS r_1,\BS r_2,\BS r_3]\) 有唯一解 \(\iff\BS A\BS x_i=\BS r_i\) 有唯一解}
+\LinBlueArrow(67.93,218.20)..controls(69.04,220.28)and(72.91,222.90)..(79.20,223.12);
+\LinBlueArrow(61.57,225.92)..controls(63.93,228.03)and(70.49,231.07)..(79.20,231.03);
+\end{scope}
+\LinCanvasEnd

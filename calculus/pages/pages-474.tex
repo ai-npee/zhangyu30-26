@@ -1,0 +1,66 @@
+% 原印474：章三概念(1)(2)，四组原小蓝字与跨475的同一泰勒青注。
+\BookAQPage{474}{17.95}{-.85}{18.50}
+\BookAQMinor{概念}{power-concept}
+\BookAQG{1.85}
+\indent\BookAQKey{part-l16-function-series}(1) 函数项级数．\par
+\BookAQG{1.95}
+\indent 设函数列 \(\{u_n(x)\}\) 定义在区间 \(I\) 上，称\par
+\BookAQG{2.80}
+\noindent\makebox[\linewidth][c]{%
+ \BookAQMathMark{aq474-series}{u_1(x)+u_2(x)+u_3(x)+\cdots+u_n(x)+\cdots}}\par
+\BookAQFixed{aq474-series-note}{94.2}{23.0}{\BookAQBlueBlock{75}{%
+ \(\displaystyle u_1(x)+u_2(x)+u_3(x)+\cdots+u_n(x)+\cdots\BookTransformEquals{\(?\)}u(x)\)\\[.8mm]
+ 无穷多个函数加起来会不会等于某个函数？\\
+ 很显然，把 \(x\) 取成 \(x_0\)，则 \(u_1(x_0)+u_2(x_0)+\cdots+u_n(x_0)+\cdots\) 变为数项级数．
+ 如果这个数项级数是收敛的，那就意味着这个函数项级数在 \(x_0\) 处是有函数值 \(u(x_0)\) 的．
+ 称 \(x_0\) 为收敛点．所有收敛点构成的集合称为收敛域．收敛域就是函数项级数的和函数的定义域}}
+\BookNOverlay{\draw[aq arrow] ([xshift=20mm,yshift=.45mm]aq474-series.north west)
+ to[out=86,in=204]([xshift=-.7mm,yshift=-2.0mm]aq474-series-note.north west);}
+\BookAQG{3.15}
+\noindent 为定义在区间 \(I\) 上的\textbf{函数项级数}，记为 \BookAQM{\BookAQS{u_n(x)}}，当 \(x\) 取确定的值 \(x_0\) 时，
+ \BookAQM{\BookAQS{u_n(x)}} 成为常数项级数 \BookAQM{\BookAQS{u_n(x_0)}}．\par
+\BookAQG{2.55}
+\indent\BookAQKey{part-l16-power-series}(2) \BookAQMark{aq474-power-title}{幂级数．}\par
+\BookAQFixed{aq474-choose}{48.2}{72.9}{\BookAQBlueBlock{119}{%
+ 若要让无数个函数加起来等于确定的某个函数，那么要先确定这个“某个函数”的形式．函数列的函数形式可以有很多种，
+ 如幂函数、三角函数、反三角函数、对数函数和指数函数等．而在数学一、数学三的公共考点中，
+ 在全国范围内的大学数学中最主要的一个，也是最简单的一个，就是幂函数．}}
+\BookNOverlay{\draw[aq arrow] (aq474-power-title.north east) to[out=47,in=189]
+ ([yshift=-2.6mm,xshift=-.75mm]aq474-choose.north west);}
+\BookAQG{2.30}
+\indent 若 \BookAQM{\BookAQS[0]{u_n(x)}} 的一般项 \(u_n(x)\) 是 \(x\) 的 \(n\) 次幂函数，即
+ \(u_n(x)=a_nx^n\) 或 \(u_n(x)=a_n(x-x_0)^n\)，则称 \BookAQM{\BookAQS[0]{u_n(x)}} 为
+ \textbf{幂级数}，其一般形式为\par
+\BookAQG{6.95}
+\noindent\makebox[\linewidth][c]{\BookAQM{\BookAQS[0]{a_n(x-x_0)^n}=}%
+ \BookAQMathMark{aq474-constant}{a_0}%
+ \BookAQMathMark{aq474-general}{+a_1(x-x_0)+a_2(x-x_0)^2+\cdots+a_n(x-x_0)^n+\cdots}\BookAQM{\text{，}}}\par
+\BookAQArrow{aq474-constant.north}{0.0}{6.6}{south}{90}{-90}{}
+\BookAQFixed{aq474-constant-note}{51.1}{105.9}{\BookAQBlueBlock{113}{%
+ 有常数项，与数项级数不同．数项级数有时从 \(n=1\) 开始，有时从 \(n=2\) 开始（如出现“\(\ln n\)”时）．}}
+\BookAQG{2.0}
+\noindent 其标准形式为\par
+\BookAQG{2.2}
+\noindent\makebox[\linewidth][c]{\BookAQMathMark{aq474-standard}{
+ \BookAQS[0]{a_nx^n}=a_0+a_1x+a_2x^2+\cdots+a_nx^n+\cdots}\BookAQM{\text{，}}}\par
+\BookNOverlay{%
+ \coordinate (aq474-r) at ([xshift=2.95mm]aq474-general.north east);
+ \coordinate (aq474-r2) at (aq474-r |- aq474-standard.south);
+ \draw[aq blue] ([xshift=-.62mm]aq474-r)--(aq474-r)--(aq474-r2)--([xshift=-.62mm]aq474-r2);
+ \node[aq text,anchor=west,align=left]at($(aq474-r)!.48!(aq474-r2)+(1.5mm,0)$)
+ {幂函数项级数，\\[-.25mm]简称幂级数};}
+\BookAQG{2.2}
+\noindent 其中 \(a_n(n=0,1,2,\cdots)\) 为\textbf{幂级数的系数}．\par
+\BookAQG{4.2}
+\begin{bookhcontinuednote}{note-l16-power-taylor}
+\BookAQCyan{20.02}若大家在学习过程中勤于思考的话，多联系一下，前面我们讲过的麦克劳林公式，就是泰勒公式啊！
+ 泰勒公式展开是什么样子的呢？比如在 \(x=0\) 处展开，是不是就是 \(a_0+a_1x+a_2x^2+\cdots+a_nx^n+\cdots\) 的形式？
+ 如果在 \(x=x_0\) 处展开，\(x_0\ne0\)，是不是就是 \(a_0+a_1(x-x_0)+a_2(x-x_0)^2+\cdots+a_n(x-x_0)^n+\cdots\) 的形式？
+ 我们当时学的是这样的：在 \(x=0\) 处展开是 \BookAQM{\BookAQS[0]{\dfrac{f^{(n)}(0)}{n!}x^n}}，若在 \(x=x_0\) 处展开，则是
+ \BookAQM{\BookAQS[0]{\dfrac{f^{(n)}(x_0)}{n!}(x-x_0)^n}}．\par
+\BookAQG{3.05}
+\indent 一个函数如果写成它的幂级数的形式，跟这个泰勒公式展开后的泰勒级数是什么关系呢？
+ 我们下一个定论：它们是完全一样的．这就是“泰勒展开式的唯一性”．在收敛的条件下，把一个函数展开成幂函数形式，
+ 它的展开形式是唯一的，无论是在 \(x=0\) 处展开，还是在 \(x=x_0\) 处展开，只要确定了展开点，那么展开表达式是具有唯一性的，
+ 不管用什么方法展开．于是，这里的 \BookAQM{a_n=\dfrac{f^{(n)}(x_0)}{n!}}（在\par
+% 真印页边界：同一泰勒青注和末句承担到475，不印新注签。

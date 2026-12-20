@@ -1,0 +1,23 @@
+% 原印352，图13-4，两个实际的定义截面及中间蓝色截线。
+\begin{tikzpicture}[x=.86mm,y=.86mm]
+ \path[use as bounding box](0,-21.2)rectangle(147,31.5);
+ \begin{scope}[shift={(14.3,0)}]
+  \BookAESurface{1}
+  \node[ablabel,anchor=north]at(19.8,-20.0){\BookAESubFig{004}{a}};
+ \end{scope}
+ \begin{scope}[shift={(76.0,0)}]
+  \draw[abarrow](-17.4,7.10)--(-9.4,7.10);
+  \draw[abarrow](-9.4,-1.60)--(14.38,-1.60)node[right,abinklabel]{\(x\)};
+  \draw[abblue](-7.75,-1.60)..controls(-6.41,14.08)and(-3.27,21.06)..(1.05,21.04)
+    ..controls(6.59,21.26)and(10.18,11.36)..(11.30,-1.6);
+  \draw[abblueguide](1.05,21.03)--(1.05,-1.6)(6.5,18)--(6.5,-1.6);
+  \fill[bookteal](1.05,21.05)circle(.70mm)(6.50,18.00)circle(.70mm);
+  \node[abinklabel,below]at(1.05,-1.65){\(x_0\)};
+  \node[abinklabel,below]at(10.6,-1.85){\(x_0+\Delta x\)};
+ \end{scope}
+ \begin{scope}[shift={(110.8,0)}]
+  \BookAESurface{2}
+  \node[ablabel,anchor=north]at(18.5,-20.0){\BookAESubFig{004}{b}};
+ \end{scope}
+\end{tikzpicture}
+

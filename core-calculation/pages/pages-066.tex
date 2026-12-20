@@ -1,0 +1,55 @@
+% 核心计算原印 66，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{66}{17.3}{3.10}
+\def\BookBNGapRatio{1.12}
+\begin{bookBJIntegralAnswer}{005}
+ \BookBJLead{\BookBNI{\arctan\BookBNxa}=x\arctan\BookBNxa-\BookBNI{\frac{\BookBNxa}{1+\frac{x^2}{a^2}}}
+ =x\arctan\BookBNxa-\frac12\BookBNJ{\frac a{x^2+a^2}}{(x^2)}}
+ \BookBNG{3.75}
+ \BookBNAt{40.7}{=x\arctan\BookBNxa-\frac a2\ln(a^2+x^2)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{10.15}
+\begin{bookBJIntegralAnswer}{006}
+ \BookBJLead{\BookBNI{x\arctan\BookBNxa}=\frac12\BookBNJ{\arctan\BookBNxa}{(x^2)}
+ =\frac12\BookBNb{x^2\arctan\BookBNxa-\BookBNI{\frac{\frac{x^2}{a}}{1+\BookBNp{\BookBNxa}^2}}}}
+ \BookBJGap{9.1}
+ \BookBNAt{41.2}{=\frac12\BookBNb{x^2\arctan\BookBNxa-a\BookBNI{\frac{\frac{x^2}{a^2}+1}{1+\BookBNp{\BookBNxa}^2}}
+ +a^2\BookBNExit{g05-006}{\BookBNJ{\frac{1}{1+\BookBNp{\BookBNxa}^{2}}}{\BookBNp{\BookBNxa}}}}}
+\def\BookBNGapRatio{0.923}
+ \BookBNAt{44.0}{\BookBNEnter{g05-006}{=\frac{x^2}{2}}\arctan\BookBNxa-\frac a2x+\frac{a^2}{2}\arctan\BookBNxa+C}
+ \BookBNG{3.85}
+ \BookBNAt{44.0}{=\frac12(a^2+x^2)\arctan\BookBNxa-\frac a2x+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBNG{5.65}
+\begin{bookBJIntegralAnswer}{007}
+ \BookBJLead{\BookBNI{\arcsin ax}=x\arcsin ax-\BookBNI{(\arcsin ax)'x}
+  =x\arcsin ax-\BookBNI{\frac{ax}{\BookBNri}}}
+ \BookBNG{3.85}
+ \BookBNAt{42.5}{=x\arcsin ax+\frac1{2a}\BookBNJ{\frac{1}{\BookBNri}}{(-a^2x^2)}
+ =x\arcsin ax+\frac{\BookBNri}{a}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBNG{5.3}
+\begin{bookBJIntegralAnswer}{008}
+ 令 \(\displaystyle\arccos ax=t,\ x=\frac{\cos t}{a}\)，\par
+ \BookBNG{4.10}
+ \BookBNAt{38.1}{\BookBNorig=\frac1a\BookBNJ{t}{(\cos t)}
+ =\frac1a\BookBNp{t\cos t-\BookBNJ{\cos t}t}
+ =\frac1a t\cos t-\frac1a\sin t+C\text{．}}
+ \BookBNG{4.0}
+ \BookBNT{回代 \(t=\arccos ax,\ \cos t=ax\)，可得}
+ \BookBNG{3.60}
+ \BookBNWide{\BookBNorig=x\arccos ax-\frac{\BookBNri}{a}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBNG{5.55}
+\begin{bookBJIntegralAnswer}{009}
+ \BookBJLead{\BookBNI{\arctan ax}=x\arctan ax-\BookBNI{\frac{ax}{\BookBNrat}}
+  =x\arctan ax-\frac1{2a}\BookBNF{(a^2x^2)}{\BookBNrat}}
+ \BookBNG{3.85}
+ \BookBNAt{42.5}{=x\arctan ax-\frac1{2a}\ln(1+a^2x^2)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBNG{5.50}
+\begin{bookBJIntegralAnswer}{010}
+ \BookBJLead{\BookBNI{\BookBNcot ax}=x\BookBNcot ax+\BookBNI{\frac{ax}{\BookBNrat}}
+  =x\BookBNcot ax+\frac1{2a}\BookBNJ{\frac1{\BookBNrat}}{(a^2x^2)}}
+ \BookBNG{3.85}
+ \BookBNAt{44.9}{=x\BookBNcot ax+\frac1{2a}\ln(1+a^2x^2)+C\text{．}}
+\end{bookBJIntegralAnswer}

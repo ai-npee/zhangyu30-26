@@ -1,0 +1,46 @@
+% Printed 71, source physical 79. End of Chapter 2 body. Print 72 is a new practice division.
+\LinCanvasBegin{226}
+\LTLine{6.65}{8.81}{\bookstar\bookpoint{7}\LinUnderline{若 \(\BS A_{m\times n}\BS B_{n\times s}=\BSZero\)，则 \(r(\BS A)+r(\BS B)\le n\)}；}
+\LTLine{6.65}{16.53}{\bookstar\bookpoint{8}\(r(\BS A)=r(\BSTr{\BS A})=r(\BSTr{\BS A}\BS A)=r(\BS A\BSTr{\BS A})\)．}
+
+\LTLine{6.65}{30.04}{\BFQuestion{bf-ex-2-19}若矩阵
+ \(\displaystyle\LinMat{1&2&-1&1\\2&0&t&0\\0&-4&5&-2}\) 的秩为2，则 \(t=\)（\hspace{8.6mm}）．}
+\LTLine{6.65}{42.63}{(A) \(0\)}
+\LTLine{42.86}{42.63}{(B) \(1\)}
+\LTLine{79.04}{42.63}{(C) \(2\)}
+\LTLine{115.27}{42.63}{(D) \(3\)}
+\LTLine{6.65}{49.01}{\BFAnswer{bf-ex-2-19}应选 (D)．}
+\BFRichline{6.65}{55.25}{145.30}{\textbf{方法一}\quad 已知该矩阵的秩为2，因此，它的所有3阶子式都为零，于是只要计算出其中含待定常数 \(t\)}
+\LTLine{0}{61.58}{的一个3阶子式即可求出 \(t\) 的值．}
+\LTLine{6.65}{74.39}{由 \(\displaystyle\LinDet{1&2&-1\\2&0&t\\0&-4&5}=-12+4t=0\)，得 \(t=3\)．}
+\LTLine{6.65}{86.85}{\textbf{方法二}\quad 对该矩阵作初等变换，有}
+\LTMathFit{74.25}{99.36}{120.0}{\LinMat{1&2&-1&1\\2&0&t&0\\0&-4&5&-2}
+ \to\LinMat{1&2&-1&1\\0&-4&t+2&-2\\0&-4&5&-2}
+ \to\BFTightMat{bt-end-echelon}{4.79}{1\&2\&-1\&1\\0\&-4\&t+2\&-2\\0\&0\&3-t\&0\\}{
+  \draw[LinR3Pen,line width=.149mm,overlay]
+  ($(bt-end-echelon-1-1.south west)!.5!(bt-end-echelon-2-1.north west)$)-- 
+  ($(bt-end-echelon-1-1.south east)!.5!(bt-end-echelon-2-1.north east)$)--
+  ($(bt-end-echelon-2-1.south east)!.5!(bt-end-echelon-3-1.north east)$)--
+  ($(bt-end-echelon-2-4.south east)!.5!(bt-end-echelon-3-4.north east)$);}
+ \text{，}}
+\LTPen{9.10}{97.05}{\((-2)\)倍加至}
+\LinBlueArrow(31.06,94.23)--(28.91,94.23)--(28.91,99.95)--(31.03,99.95);
+\LTPen{79.15}{106.50}{\((-1)\)倍\\加至}
+\LinBlueArrow(83.46,99.02)--(85.18,99.02)--(85.18,104.6)--(83.54,104.6);
+\LTLine{0}{112.42}{知当 \(t=3\) 时，该矩阵的秩为2．}
+
+\BFRichline{6.65}{119.77}{145.30}{\BFQuestion{bf-ex-2-20}设 \(\BS A\) 为 \(m\times n\) 矩阵，\(\BS B\) 为 \(n\times m\) 矩阵，
+ \(\BSId\) 为 \(m\) 阶单位矩阵．若 \(\BS A\BS B=\BSId\)，则（\hspace{8.6mm}）．}
+\LTLine{6.65}{127.86}{(A) \(r(\BS A)=m,\ r(\BS B)=m\)}
+\LTLine{79.13}{127.86}{(B) \(r(\BS A)=m,\ r(\BS B)=n\)}
+\LTLine{6.65}{135.45}{(C) \(r(\BS A)=n,\ r(\BS B)=m\)}
+\LTLine{79.13}{135.45}{(D) \(r(\BS A)=n,\ r(\BS B)=n\)}
+\LTPen{39.56}{138.16}{不妨设 \(\displaystyle\BS A=[\BSId_m\ \ \BSZero]\)，\(\displaystyle\BS B=\LinMat{\BSId_m\\\BSZero}\)，则}
+\LTPen{39.56}{148.23}{\(\displaystyle\BS A\BS B=[\BSId_m\ \ \BSZero]\LinMat{\BSId_m\\\BSZero}=\BSId_m
+ \Rightarrow r(\BS A)=m,\ r(\BS B)=m\)．}
+\LTLine{6.65}{155.27}{\BFAnswer{bf-ex-2-20}应选 (A)．}
+\BFRichline{6.65}{162.31}{145.30}{由已知可得 \(r(\BS A)\le\min\{m,n\}\le m,\ r(\BS B)\le\min\{m,n\}\le m\)，
+ 又 \(m=r(\BSId)=r(\BS A\BS B)\le\min\{r(\BS A),r(\BS B)\}\)，}
+\LTLine{0}{169.43}{即有 \(r(\BS A)\ge m\) 及 \(r(\BS B)\ge m\)．所以 \(r(\BS A)=r(\BS B)=m\)，应选 (A)．}
+\LinCanvasEnd
+

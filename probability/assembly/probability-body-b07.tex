@@ -1,0 +1,19 @@
+% Numbered/continuing note panels have the same wash and outline as other probability notes.
+\newcommand{\probIndexedNoteGlyph}[1]{\tikz[x=1mm,y=-1mm,baseline=(idxbase)]{
+ \coordinate(idxbase)at(0,3.23);
+ \path[use as bounding box](0,0)rectangle(8.2,4.55);
+ \fill[ZYThreeNoteCover,rounded corners=.28mm](.08,.35)--(8.07,.35)--(8.07,4.34)
+ --(4.61,4.34)--(4.08,4.53)--(3.55,4.34)--(.08,4.34)--cycle;
+ \fill[ZYThreeNoteCore,rounded corners=.19mm](.43,.09)--(7.72,.09)--(7.72,3.88)
+ --(4.62,3.88)--(4.08,4.08)--(3.62,3.88)--(.43,3.88)--cycle;
+ \draw[ZYThreeNoteHair,line width=.37pt](.43,.57)--(.43,3.91)--(3.53,3.91)--(4.08,4.18)--(4.65,3.91)--(7.72,3.91)--(7.72,.57);
+ \node[anchor=base,inner sep=0pt,text=ZYThreeNoteWhite,font=\normalfont\ZYThreeNoteFace\fontsize{8.1bp}{9.2bp}\selectfont]
+ at(4.08,3.10){注\kern.15em{\rmfamily #1}};}}
+\newenvironment{probnotepanel}[2][]{%
+ \begin{tcolorbox}[enhanced,zy30 note,boxsep=0pt,
+ left=2.10mm,right=2.10mm,top=1.48mm,bottom=1.57mm,before skip=4.10mm,after skip=4.10mm,#1]%
+ \ZYThirtyNoteFace\bookbody{9.54}{20.35}%
+ \if\relax\detokenize{#2}\relax\else\indent\probIndexedNoteGlyph{#2}\enspace\fi\ignorespaces}{\end{tcolorbox}}
+\newcommand{\probbracerow}[2]{\probDisplay{\text{#1}\left\{\begin{aligned}#2\end{aligned}\right.}}
+\newcommand{\probReadymapText}[2]{\phantomsection\label{#1}\hyperref[map#1]{#2}}
+\endinput

@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0mm]
+ \fill[ainotefill](-8.8,0)--plot[smooth,domain=-2.22:2.22,samples=40]({3.95*\x},{5.4*exp(-\x*\x)})--(8.8,0)--cycle;
+ \draw[aiblueaxis](-9.45,0)--(12.3,0)node[aibluelabel,anchor=west]{$x$};
+ \draw[aiblueaxis](0,-7.5)--(0,10.4)node[aibluelabel,anchor=east]{$y$};
+ \draw[aiblue]plot[smooth,domain=-2.22:2.22,samples=42]({3.95*\x},{5.4*exp(-\x*\x)});
+ \node[aibluelabel,anchor=north east]at(-.35,.14){$O$};
+ \node[aibluelabel,anchor=west]at(2.6,6.85){$y=\mathrm e^{-x^2}$};
+\end{tikzpicture}

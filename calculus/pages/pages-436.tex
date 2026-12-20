@@ -1,0 +1,56 @@
+% Original 436. Finish note example 7, close note 2 after example 9, then open example 15.17.
+\BookAMPage{436}{18.35}{.37}{17.5}
+\BookAMN{17.8}
+\BookAMM{\dfrac1{1+\BookAMop}=1-\BookAMop+\BookAMop^2+\cdots\text{，}}
+\BookAMG{3.38}
+\noindent 于是\par
+\BookAMG{3.50}
+\BookAMLeft{41.0}{y^*=\dfrac1{\BookAMop}\cdot(\BookAMBox{am436-expand}{1-\BookAMop+\BookAMop^2})(x^2+1)
+ =\left(\dfrac1{\BookAMop}-1+\BookAMop\right)(x^2+1)}
+\BookAMA{am436-expand.north east}{3.8}{7.3}{west}{71}{186}{由于 \(x^2+1\) 为2次多项式，故 \(\dfrac1{1+\BookAMop}\) 展开到2次}
+\BookAMG{3.84}
+\BookAMLeft{44.2}{=\dfrac1{\BookAMop}(x^2+1)-(x^2+1)+\BookAMop(x^2+1)}
+\BookAMG{3.78}
+\BookAMLeft{44.2}{=\dfrac13x^3+x-x^2-1+2x=\dfrac13x^3-x^2+3x-1\text{．}}
+\BookAMG{3.93}
+\indent\BookCirc{4}\BookAMx{\dfrac1{F(\BookAMop)}\BookAME^{\alpha x}v(x)} 型．\par
+\BookAMG{4.85}
+\BookAMFit{6.6}{\BookAMx{y^*=\dfrac1{F(\BookAMop)}\BookAMBox{am436-front}{\BookAME^{\alpha x}}v(x)
+ =\BookAME^{\alpha x}\cdot\dfrac1{F(\BookAMop+\alpha)}v(x)}，这里 \(v(x)\) 是实函数．}
+\BookAMA{am436-front.north east}{13.5}{5.8}{west}{35}{180}{先将 \(\BookAME^{\alpha x}\) 放到最前面．}
+\BookAMG{3.30}
+\BookAMCase8 已知 \(y''+4y'+5y=\BookAME^{-2x}\sin x\)，求 \(y^*\)．\par
+\BookAMG{3.38}
+\BookAMLead{\indent\textbf{解}}{y^*=\dfrac1{\BookAMop^2+4\BookAMop+5}\BookAME^{-2x}\sin x
+ =\BookAME^{-2x}\cdot\dfrac1{(\BookAMop-2)^2+4(\BookAMop-2)+5}\sin x}
+\BookAMG{3.71}
+\BookAMLeft{34.0}{=\BookAME^{-2x}\cdot\dfrac1{\BookAMop^2+1}\sin x
+ =\BookAME^{-2x}\cdot x\,\dfrac1{(\BookAMop^2+1)'}\sin x}
+\BookAMG{3.71}
+\BookAMLeft{34.0}{=\BookAME^{-2x}\cdot x\,\dfrac1{2\BookAMop}\sin x
+ =\dfrac12\BookAME^{-2x}\cdot x(-\cos x)=-\dfrac12x\BookAME^{-2x}\cos x\text{．}}
+\BookAMG{4.10}
+\BookAMCase9 已知 \(y''-3y'+2y=2x\BookAME^x\)，求 \(y^*\)．\quad\BookAMSmallBlue{综合以上多种方法．}\par
+\BookAMG{3.50}
+\BookAMLead{\indent\textbf{解}}{y^*=\dfrac1{\BookAMop^2-3\BookAMop+2}2x\BookAME^x
+ =2\BookAME^x\cdot\dfrac1{(\BookAMop+1)^2-3(\BookAMop+1)+2}x=2\BookAME^x\cdot\dfrac1{\BookAMop^2-\BookAMop}x}
+\BookAMG{3.82}
+\BookAMLeft{33.0}{=2\BookAME^x\cdot\dfrac1{\BookAMop}\cdot\dfrac1{\BookAMop-1}x
+ =2\BookAME^x\cdot\dfrac1{\BookAMop}\cdot(-1-\BookAMop)x
+ =2\BookAME^x\cdot\left(-\dfrac1{\BookAMop}-1\right)x}
+\BookAMG{3.71}
+\BookAMLeft{33.0}{=2\BookAME^x\cdot\left(-\dfrac12x^2-x\right)=-x(x+2)\BookAME^x\text{．}}
+\BookAMNumberedEnd
+\BookNPace{18.35}
+\BookAMG{.7}
+\BookAMPart{nonhomogeneous-general}{4}{通解．}
+\BookAMG{1.41}
+若 \(y(x)=C_1y_1(x)+C_2y_2(x)\) 是 \(y''+py'+qy=0\) 的通解，\(y^*(x)\) 是\par
+\BookAMG{1.41}
+\BookAMM{y''+py'+qy=f(x)}
+\BookAMG{1.36}
+\noindent 的一个特解，则 \BookAMMM{am436-both}{y(x)+y^*(x)} 是 \(y''+py'+qy=f(x)\) 的通解．\par
+\BookAMA{am436-both.south}{.95}{-4.1}{north}{270}{91}{齐通解＋非齐特解}
+\BookAMG{4.51}
+\begin{bookexample}{ex-l15-017}
+求 \(y''-3y'+2y=2\BookAME^{-x}\cos x\) 的通解．\par

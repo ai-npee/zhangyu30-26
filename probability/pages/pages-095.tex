@@ -1,0 +1,38 @@
+% The authentic beginning of solution 3.10, after solution 3.9 ended on 94.
+\bookbody{9.54}{21.65}
+\begin{probanswer}\probresetsteps
+\probAnswerStep{a310first}{q310first}$X_1$与$X_2$的可能取值为$1,\ 2,\ 3$，则
+\vspace{2.8mm}
+\probDisplay{p_{11}=P\{X_1=1,\ X_2=1\}=\frac24\times\frac13=\frac16,\quad
+ p_{12}=P\{X_1=1,\ X_2=2\}=\frac24\times\frac13=\frac16,}
+\vspace{4.15mm}
+\probDisplay{p_{13}=P\{X_1=1,\ X_2=3\}=\frac24\times\frac13=\frac16,\quad
+ p_{21}=P\{X_1=2,\ X_2=1\}=\frac14\times\frac23=\frac16,}
+\vspace{4.15mm}
+\probDisplay{p_{22}=0,\quad p_{23}=P\{X_1=2,\ X_2=3\}=\frac14\times\frac13=\frac1{12},\quad
+ p_{31}=P\{X_1=3,\ X_2=1\}=\frac14\times\frac23=\frac16,}
+\vspace{4.15mm}
+\probDisplay{p_{32}=P\{X_1=3,\ X_2=2\}=\frac14\times\frac13=\frac1{12},\quad p_{33}=0\text{．}}
+\vspace{2.2mm}
+\par 于是$(X_1,\ X_2)$的\probBNineTextLink{a310-table-text}{a310-table}{分布律}为
+\probwide{\input{pages/figures/p095-a310-joint}}
+\vspace{-2.55mm}
+\par 因为$p_{11}\ne p_{1\cdot}\cdot p_{\cdot1}$，所以$X_1$与$X_2$不相独立．
+\vspace{.95mm}
+\probEqPrefix{\hspace{2em}\probAnswerStep{a310second}{q310second}由于}{P\{X_1=1\mid X_2=2\}
+ =\frac{p_{12}}{p_{\cdot2}}=\frac{\frac16}{\frac14}=\frac23,}
+\vspace{4.6mm}
+\probDisplay{P\{X_1=2\mid X_2=2\}=0,\quad P\{X_1=3\mid X_2=2\}
+ =\frac{p_{32}}{p_{\cdot2}}=\frac{\frac1{12}}{\frac14}=\frac13,}
+\vspace{4.55mm}
+\par\noindent 因此在$X_2=2$的条件下，$X_1$的条件分布为$\displaystyle X_1\sim
+ \begin{pmatrix}1&3\\\frac23&\frac13\end{pmatrix}$．
+\vspace{2.9mm}
+\par\probAnswerStep{a310third}{q310third}$Y=X_1X_2$的可能取值为$1,\ 2,\ 3,\ 6$，于是
+\vspace{2.8mm}
+\probDisplay{P\{Y=1\}=p_{11}=\frac16,\quad P\{Y=2\}=p_{12}+p_{21}=\frac13,}
+\vspace{3.4mm}
+\probDisplay{P\{Y=3\}=p_{13}+p_{31}=\frac13,\quad P\{Y=6\}=p_{23}+p_{32}=\frac16,}
+\vspace{3.0mm}
+\probEqPrefix{从而有}{Y\sim\begin{pmatrix}1&2&3&6\\\frac16&\frac13&\frac13&\frac16\end{pmatrix}\text{．}}
+\end{probanswer}

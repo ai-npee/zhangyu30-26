@@ -1,0 +1,38 @@
+% Solution 3.8 continues; this printed leaf ends after the complete solution 3.9 table.
+\bookbody{9.54}{24.5}
+\begingroup\bookbody{9.54}{20.65}\probDisplay{f(x,z-x)=\begin{probcompactcases}2-x-(z-x),&0<x<1,\ 0<z-x<1,\\0,&\text{其他}\end{probcompactcases}
+ =\begin{probcompactcases}2-z,&0<x<1,\ 0<z-x<1,\\0,&\text{其他}.\end{probcompactcases}}
+\endgroup\vspace{1.85mm}
+\par 当$z\leqslant0$或$z\geqslant2$时，$f_Z(z)=0$；
+\par 当$0<z<1$时，$\displaystyle f_Z(z)=\int_0^z(2-z)\,\mathrm dx=z(2-z)$；
+\par 当$1\leqslant z<2$时，$\displaystyle f_Z(z)=\int_{z-1}^1(2-z)\,\mathrm dx=(2-z)^2$．
+\vspace{1.55mm}
+\begingroup\bookbody{9.54}{18.65}\probEqPrefix{\hspace{2em}所以$Z$的概率密度为}{f_Z(z)=\begin{probcompactcases}
+ z(2-z),&0<z<1,\\(2-z)^2,&1\leqslant z<2,\\0,&\text{其他}.\end{probcompactcases}}
+\endgroup\end{probanswer}
+\vspace{1.65mm}
+\begin{probanswer}
+由于$X$与$Y$相互独立，因此
+\vspace{1.2mm}
+\probDisplay{p_{ij}=P\{X=x_i,\ Y=y_j\}=P\{X=x_i\}P\{Y=y_j\}=p_{i\cdot}p_{\cdot j}(i=1,\ 2;\ j=1,\ 2,\ 3)\text{．}}
+\par 由边缘分布的性质，有
+\probDisplay{p_{i\cdot}=P\{X=x_i\}=\sum_{j=1}^3p_{ij},\quad p_{\cdot j}=P\{Y=y_j\}=\sum_{i=1}^2p_{ij},}
+\vspace{3.60mm}
+\par\noindent 于是
+\probDisplay{p_{11}=p_{\cdot1}-p_{21}=\frac16-\frac18=\frac1{24},}
+\vspace{5.25mm}
+\probDisplay{p_{1\cdot}=\frac{p_{11}}{p_{\cdot1}}=\frac1{24}\div\frac16=\frac14,\quad
+ p_{2\cdot}=1-p_{1\cdot}=\frac34,}
+\vspace{5.25mm}
+\probDisplay{p_{\cdot2}=\frac{p_{12}}{p_{1\cdot}}=\frac18\div\frac14=\frac12,\quad
+ p_{\cdot3}=1-p_{\cdot1}-p_{\cdot2}=\frac13,}
+\vspace{5.25mm}
+\probDisplay{p_{22}=p_{2\cdot}p_{\cdot2}=\frac34\times\frac12=\frac38,\quad
+ p_{13}=p_{1\cdot}p_{\cdot3}=\frac14\times\frac13=\frac1{12},}
+\vspace{5.25mm}
+\probDisplay{p_{23}=p_{2\cdot}p_{\cdot3}=\frac34\times\frac13=\frac14\text{．}}
+\vspace{1.75mm}
+\par 因此所得数值填空如\probBNineTextLink{ex39atab-text}{ex39atab}{下表}：
+\probwide{\input{pages/figures/p094-a39-table}}
+\end{probanswer}
+% Printed 95 begins solution 3.10; its text and table are not placed here.

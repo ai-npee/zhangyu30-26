@@ -1,0 +1,56 @@
+
+% Source: pages-084. Same uniqueness note as p83, then example 1.15 continuing on p85.
+\BookDListReset
+\indent\BookDStep\BookDM{\lim_{x\to\infty}\mathrm e^x}不存在，
+因为\BookDM{\lim_{x\to+\infty}\mathrm e^x=+\infty}，
+\BookDM{\lim_{x\to-\infty}\mathrm e^x=0}，
+根据“\BookDPlainUnderline{极限若存在，必唯一}”，
+\BookDPlainUnderline{得原极限不存在}．
+\BookDDiagram{\input{figures/fig-p084-exp.tex}}
+\par\noindent\makebox[0pt][l]{\makebox[\linewidth][r]{\raisebox{-39.2mm}[0pt][0pt]{\scalebox{.89}{\input{figures/fig-p084-right-hand.tex}}}\hspace*{.25mm}}}%
+\hspace*{2em}\BookDStep
+\BookDM{\lim_{x\to0}\frac{\sin x}{|x|}}不存在，因为
+\BookDM{\lim_{x\to0^+}\frac{\sin x}{|x|}=\lim_{x\to0^+}\frac{\sin x}{x}=1,\quad
+ \lim_{x\to0^-}\frac{\sin x}{|x|}=\lim_{x\to0^-}\frac{\sin x}{-x}=-1}．\BookDInk{不唯一}
+\BookDGap{3.7}
+\indent\BookDStep
+\BookDM{\lim_{x\to\infty}\arctan x}不存在，因为
+\BookDM{\lim_{x\to+\infty}\arctan x=\frac\pi2,\quad
+ \lim_{x\to-\infty}\arctan x=-\frac\pi2}．
+\BookDGap{3.0}
+\indent\BookDStep
+\BookDM{\lim_{x\to0}[x]}不存在，因为
+\BookDM{\lim_{x\to0^+}[x]=0,\quad\lim_{x\to0^-}[x]=-1}．
+
+\indent\BookDM{[x]}为不超过\BookDM{x}的最大整数，也就是\BookDM{x}的整数部分．
+
+\indent\BookDStep 分段函数分段点两侧表达式不同，需分别求左、右极限．
+
+在实际考试中，主要是这些函数：一个是指数函数，一个是带绝对值的函数，也就是分段函数．
+如果分段函数在分段点处两端的解析式不同，是需要分别求左、右极限的，这个考点在研究生考试中几乎是必考的．
+所以考生不仅要知道这些唯一性，而且研究生考试中更会通过这些具体的例子去考查考生对唯一性的认识．
+\end{bookdcontinuednote}
+\BookDPace{18.95}\setlength\parskip{.8mm}
+\BookDGap{1.5}
+\begin{bookexample}{ex-l01-015}
+当\BookDM{x\to1}时，函数
+\BookDM{\frac{\mathrm e^{\frac1{x-1}}\ln|1+x|}{(\mathrm e^x-1)(x-2)}}
+的极限\BookDSourceBlank．
+\BookDAtRight{47.5}{-1.1}{\input{figures/fig-p084-one-sides.tex}}
+\BookDGap{3.4}
+\bookchoices[mode=four,content=text]{等于\BookDM 1}{等于\BookDM 0}{为\BookDM\infty}{不存在且不为\BookDM\infty}
+\BookAnalysis{\BookDM{x\to1}，关键看\BookDM{\mathrm e^{\frac1{x-1}}}．}
+\BookDGap{2.0}
+\indent\BookDM{x\to1^+,\ x-1\to0^+,\ 
+ \frac1{\BookDMathBox[belowfar]{x-1}{\parbox[t]{74mm}{你不能用一个非常非常小的正数去代替，后面会专门提无穷小的概念，它不是一个很小很小的数，而是无限趋于零的变量}}}\to+\infty}；
+\BookDGap{3.0}
+\indent\BookDM{\BookDLowSideCallout{x\to1^-}{\BookDM{x}无限趋于\BookDM{1}，但比\BookDM{1}小},
+ \ x-1\to0^-,\ \frac1{x-1}\to-\infty}．
+\BookDGap{4.0}
+\begin{booksolution}
+应选\BookDChoiceRef{D}．
+
+函数\BookDM{\frac{\mathrm e^{\frac1{x-1}}\ln|1+x|}{(\mathrm e^x-1)(x-2)}}
+在\BookDM{x=1}处没有定义，在\BookDM{x=1}的两侧表达式虽然相同，但是注意到当\BookDM{x\to1}时，%
+\BookDM{\frac1{x-1}}左、右极限不相等，因此应该考虑单侧极限．
+% bookexample and booksolution remain open into pages-085.

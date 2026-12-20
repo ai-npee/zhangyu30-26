@@ -1,0 +1,25 @@
+% 原印155。续154同一注，没有第二个注签；之后才闭合例3.6。
+\BookKPage{155}{19.3}\vspace*{-.65mm}
+\begin{booknotetail}[colback=booknotefill!31!white,top=2.65mm,bottom=2.4mm,after skip=0pt]
+\fontsize{9.92bp}{27.65bp}\selectfont\setlength\parindent{2em}
+\BookKNoteItem{diff-l03-abs-note-diff-why}$f(x)$在$x_0$处可导$\BookKNoReverse{\nRightarrow}|f(x)|$在$x_0$处可导．\par
+\vspace{1.1mm}
+比如，$f(x)$在$x_0$点处的微观性态图如\BookKPanelFirst{fig-l03-abs-corner-origin}{3-8}{a}所示（放大足够多倍），其在$x_0$处可导，则$|f(x)|$如\BookKFigPanelRef{fig-l03-abs-corner-origin}{3-8}{b}所示．\par
+\vspace{2.45mm}
+\BookKFig{fig-l03-abs-corner-origin}{\def\BookKMicroID{fig-l03-abs-corner-origin}\def\BookKMicroVariant{4}\input{pages/figures/figure-k-micro-points}}
+\vspace{3.8mm}
+如果说连续，$f(x)$在$x_0$处连续$\Rightarrow |f(x)|$在$x_0$处连续，是的，点与点就是相依相偎在一起的，正如\BookJRef{diff-l03-abs-note-cont-why}{(2)}所述．但说可导，不仅要相依相偎，而且要$\lim\limits_{x\to x_0}\dfrac{f(x)-f(x_0)}{x-x_0}$存在（唯一的数），也就是$f(x)$相依相偎到$f(x_0)$的速度要不比$x\to x_0$的速度慢．（\BookCirc{1}若快，则$\lim\limits_{x\to x_0}\dfrac{f(x)-f(x_0)}{x-x_0}=0$；\BookCirc{2}若同阶，则$\lim\limits_{x\to x_0}\dfrac{f(x)-f(x_0)}{x-x_0}=A\ne0$．）\par
+\vspace{3.05mm}
+请看\BookKFigPanelRef{fig-l03-abs-corner-origin}{3-8}{a}和\BookKFigPanelRef{fig-l03-abs-corner-origin}{3-8}{b}，对于$|f(x)|$，
+$\lim\limits_{x\to x_0^-}\dfrac{|f(x)|-|f(x_0)|}{x-x_0}<0$（\BookKMiniSlope{1}），而
+$\lim\limits_{x\to x_0^+}\dfrac{|f(x)|-|f(x_0)|}{x-x_0}>0$（\BookKMiniSlope{2}），故
+$\lim\limits_{x\to x_0}\dfrac{|f(x)|-|f(x_0)|}{x-x_0}$不存在，$|f(x)|$在$x_0$处不可导，即若$f(x)$在$x_0$处可导，$f(x_0)=0$，$f'(x_0)\ne0$，则$|f(x)|$在$x_0$处必不可导．反例同\BookJRef{diff-l03-abs-note-cont-why}{(2)}．\par
+\vspace{1.05mm}
+现在，试试看，你应该可以清楚地回答了：若$f(x)$在$x_0$处可导，且$f(x_0)\ne0$，则$|f(x)|$在$x_0$处必可导，如\BookKPanelFirst{fig-l03-abs-fixed-sign}{3-9}{a}，\BookKFigPanelRef{fig-l03-abs-fixed-sign}{3-9}{b}所示．\par
+\vspace{1.3mm}\BookKFig{fig-l03-abs-fixed-sign}{\def\BookKMicroID{fig-l03-abs-fixed-sign}\def\BookKMicroVariant{5}\input{pages/figures/figure-k-micro-points}}
+\vspace{4.3mm}
+提示：对于连续或可导函数，只要$f(x_0)\mathrel{\substack{>\\(<)}}0$，无论$f(x_0)$与$0$的距离有多小，它旁边相依相偎的$f(x)$一定$\mathrel{\substack{>\\(<)}}0$，考研中常用这一点．\par
+\end{booknotetail}
+\end{booknoteowner}
+\end{bookexample}
+

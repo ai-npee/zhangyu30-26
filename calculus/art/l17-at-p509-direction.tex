@@ -1,0 +1,25 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](0,-7)rectangle(112,17);
+\begin{scope}[shift={(28,0)}]
+ \draw[at arrow](0,0)--(-5,-7)node[at text,anchor=north]{\(x\)};
+ \draw[at arrow](0,0)--(13,0.9)node[at text,anchor=west]{\(y\)};
+ \draw[at arrow](0,0)--(-.3,13.8)node[at text,anchor=south]{\(z\)};
+ \draw[at arrow](0,0)--(7.0,8.3)node[at text,anchor=south west]{\(\symbfit{a}\)};
+ \draw[at blue](5,0.34)arc(4:47:5.1)
+ (0,5.8)arc(90:52:5.8)
+ (-2.2,-2.8)..controls(-4,1.2)and(-.6,3.7)..(2.84,3.35);
+ \node[at text]at(6.0,2.25){\(\beta\)};
+ \node[at text]at(1.9,7.2){\(\gamma\)};
+ \node[at text]at(-3.7,1.45){\(\alpha\)};
+ \node[at text,anchor=north west]at(0,0){\(O\)};
+ \draw[at arrow](-17,16.6)to[out=-94,in=165](-3.3,5.2);
+\end{scope}
+\begin{scope}[shift={(76,0)}]
+ \draw[at arrow](0,0)--(22,0)node[at text,anchor=west]{\(x\)};
+ \draw[at arrow](0,0)--(10.7,6.6)node[at text,anchor=south]{\(\symbfit{a}\)};
+ \draw[at blue,densely dashed](10.7,6.6)--(10.7,0)node[at text,anchor=north]{\(a_x\)};
+ \draw[at blue](5.4,0)arc(0:31:5.4);
+ \node[at text]at(7.14,1.65){\(\alpha\)};
+ \draw[at arrow](-4.8,-8.2)to[out=119,in=-145](.85,-.2);
+\end{scope}
+\end{tikzpicture}

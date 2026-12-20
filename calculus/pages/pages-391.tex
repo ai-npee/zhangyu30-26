@@ -1,0 +1,54 @@
+% 原印391：轮换青注两项、例14.4四选+真分析/解/总结；计算/直角坐标真起。
+\BookAHPage{391}{18.25}{.70}
+\begin{booknote}[before skip=.35mm,after skip=4.25mm,top=3.2mm,bottom=3.25mm]
+\BookAAPin{note-l14-permutation-1}(1)\,在直角坐标系中，若
+ \(f(x,y)+f(y,x)\BookHSign{=}{>}a\)，则\par
+\BookAHG{1.65}
+\BookAHE{I=\dfrac12\BookAHXY D{[f(x,y)+f(y,x)]}
+ \BookHSign{=}{>}\dfrac12\BookAHXY Da=\dfrac a2S_D\text{．}}
+\BookAHG{1.90}
+\indent\BookAAPin{note-l14-permutation-2}(2)\,要注意区分普通对称性中的\BookNRef{part-l14-sym-yx}{\BookCirc{4}}与这里轮换对称性的区别与联系．
+ 虽然它们都是 \(D\) 关于 \(y=x\) 对称，但普通对称性考查的是 \(f(x,y)\) 与 \(f(y,x)\) 是相等还是相反，
+ 轮换对称性考查的是 \(f(x,y)+f(y,x)\) 是否简单．事实上，当 \(f(x,y)=-f(y,x)\) 时，它们是一回事．
+\end{booknote}
+\begin{bookexample}{ex-l14-004}
+设 \(f(x)=\displaystyle\BookAHD{D(x)}{\dfrac{v\ln\sqrt{u^2+v^2}}{u+v}}{u\mathrm dv}\)，\BookHBreak
+ \(D(x)=\left\{(u,v)\ \middle|\ \dfrac14\leqslant u^2+v^2\leqslant x^2,u>0,v>0\right\}
+ \left(x>\dfrac12\right)\)，则 \(f(x)=\BookHBlank\)．\par
+\BookAHG{2.0}
+\BookIChoiceStart{ex-l14-004}
+\BookHChoiceGrid
+ {\(\displaystyle\tfrac14\BookAHD{D(x)}{\ln(u^2+v^2)}{u\mathrm dv}\)}
+ {\(\displaystyle\tfrac12\BookAHD{D(x)}{\ln(u^2+v^2)}{u\mathrm dv}\)}
+ {\(\displaystyle\BookAHD{D(x)}{\ln(u^2+v^2)}{u\mathrm dv}\)}
+ {\(\displaystyle2\BookAHD{D(x)}{\ln(u^2+v^2)}{u\mathrm dv}\)}
+\BookAHG{1.15}
+\begin{booknanalysis}
+\(D\) 中 \(u,v\) 互换位置，\(D\) 不变，接着看 \(g(u,v)\) 与 \(g(v,u)\) 的关系既不相等，也不相反，
+ 考虑将其加起来，\(g(u,v)+g(v,u)\) 计算简单，所以考虑\BookNRef{part-l14-permutation-symmetry}{轮换对称性}．
+\end{booknanalysis}
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l14-004}{A}．\par
+\indent 由轮换对称性，有\par
+\BookAHG{1.70}
+\BookAHE{f(x)=\BookAHD{D(x)}{\dfrac{v\ln\sqrt{u^2+v^2}}{u+v}}{u\mathrm dv}
+ =\BookAHD{D(x)}{\dfrac{u\ln\sqrt{u^2+v^2}}{u+v}}{u\mathrm dv}}
+\BookAHG{1.50}
+\BookAHL{49.5}{=\dfrac12\BookAHD{D(x)}{\ln\sqrt{u^2+v^2}}{u\mathrm dv}
+ =\dfrac14\BookAHD{D(x)}{\ln(u^2+v^2)}{u\mathrm dv}\text{．}}
+\end{booksolution}
+\BookAHG{2.10}
+\BookMethod{当 \(D\) 关于 \(y=x\) 对称，\(f(x,y)=-f(y,x)\) 或 \(f(x,y)=f(y,x)\) 时，考虑普通对称性，
+ 若不满足，可看 \(f(x,y)+f(y,x)\) 是否简单，考虑轮换对称性．}
+\end{bookexample}
+\BookAHG{8.80}
+\BookAHMain{计算}{section-l14-computation}{computation}
+\BookAHG{6.05}
+\BookAHSide{.579}{%
+ \BookAHSub{直角坐标系下的计算方法}{minor-l14-rectangular}{rectangular}%
+ \BookAHG{1.20}
+ \indent 直角坐标系用平行于坐标系的线切割．\par
+ \indent 问题：先对 \(x\) 积分，还是对 \(y\) 积分？\par
+}{\centering\BookAHArt{p391-mesh}\par}
+{\fontsize{9.79bp}{18.25bp}\selectfont\indent 在直角坐标系下，按照积分次序的不同，一般将二重积分的计算分为两种情况，如\BookAHFigRef{006}{6}所示．\par}
+% 所有体裁闭合；392 从真图14-6组开始，图题回本页锚。

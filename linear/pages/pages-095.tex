@@ -1,0 +1,70 @@
+% Printed 95, physical 103. Equivalent sets, rank of a vector set, and beginning of three rank facts.
+\LinCanvasBegin{226}
+\BTenMinor{6.65}{5.74}{equiv-vectors}{等价向量组}
+\LTArrow{34.91,8.15}{42.36,8.15}
+\LTPen{43.41}{4.40}{不是所谓相等，是一组向量可由另一组向量线性表示，如
+ \(\displaystyle\BSShortSystems{&\BNAlpha1=k_{11}\BNBeta1+k_{12}\BNBeta2\text{，}\\
+ &\BNAlpha2=k_{21}\BNBeta1+k_{22}\BNBeta2}\)}
+\BFRichline{6.65}{17.39}{145.35}{设两个向量组：\(\BTenSetI\ \BNAlist s\)，\(\BTenSetII\ \BNBlist t\)．若 \(\BTenSetI\)
+ 中每个向量 \(\BNAlpha i(i=1,2,\cdots,s)\) 均可由}
+\BFRichline{0}{24.95}{152.01}{\(\BTenSetII\) 中向量线性表示，则称向量组 \(\BTenSetI\) 可由向量组 \(\BTenSetII\) 线性表示；
+ 若向量组 \(\BTenSetI,\BTenSetII\) 可以相互线性表示，}
+\BFRichline{0}{31.21}{152.01}{则称向量组 \(\BTenSetI\) 与向量组 \(\BTenSetII\) 是
+ \BTenBack{equiv-definition}{等价向量组}，记作 \(\BTenSetI\cong\BTenSetII\)．}
+
+\LTPen{53.43}{35.99}{充要条件：\BFPointSmall{1} \(r(\BNAlist s)=r(\BNBlist t)\)，且可单方向表示．}
+\LTPen{53.43}{41.38}{\bookstar \BFPointSmall{2}
+ \(r(\BNAlist s)=r(\BNBlist t)=r(\BNAlist s,\BNBlist t)\)}
+\LTPen{24.62}{42.07}{\BFPointSmall{2}与\BFPointSmall{1}思路相同．}
+\LinBlueArrow(49.90,33.91)..controls(49.75,35.98)and(51.06,37.25)..(53.01,37.37);
+\LinBlueArrow(38.32,41.66)..controls(43.80,39.44)and(49.33,39.39)..(55.22,41.39);
+\BFRichline{6.65}{50.10}{145.35}{在学了极大线性无关组后，去掉向量组中 “躺平” 的向量，即两个向量组等价，意味着两个向量}
+\LTLine{0}{56.68}{组的极大无关组等价．}
+\LTPen{48.53}{59.20}{不妨设 \(\BNAlpha1,\cdots,\BNAlpha s\) 可由 \(\BNBeta1,\cdots,\BNBeta t\) 表示
+ \(\Rightarrow r(\BNAlpha1,\cdots,\BNAlpha s,\BNBeta1,\cdots,\BNBeta t)=r(\BNBeta1,\cdots,\BNBeta t)\)}
+\LTPen{131.03}{64.52}{\(=r(\BNAlpha1,\cdots,\BNAlpha s)\)}
+\LTPencil{94.74,68.56}{149.99,68.56}
+\LTPen{65.45}{70.60}{这个式子意味着 \(\BS\beta\) 们加入 \(\BS\alpha\) 中，向量组的秩未改变
+ \(\Rightarrow \BNBeta1,\cdots,\BNBeta t\)\\[.61mm]
+ 也可以由 \(\BNAlpha1,\cdots,\BNAlpha s\) 表示
+ \(\Rightarrow \BNAlpha1,\cdots,\BNAlpha s\) 与 \(\BNBeta1,\cdots,\BNBeta t\) 等价}
+\LinBlueArrow(150.01,62.89)..controls(157.94,54.76)and(160.27,43.11)..(147.06,37.56);
+
+\LTLine{6.65}{83.95}{等价向量组满足：}
+\LTLine{6.65}{90.29}{\bookpoint{1}\(\BTenSetI\cong\BTenSetI\)（反身性）；}
+\LTLine{6.65}{96.67}{\bookpoint{2}若 \(\BTenSetI\cong\BTenSetII\)，则 \(\BTenSetII\cong\BTenSetI\)（对称性）；}
+\LTLine{6.65}{103.08}{\bookpoint{3}若 \(\BTenSetI\cong\BTenSetII\)，\(\BTenSetII\cong\BTenSetIII\)，则
+ \(\BTenSetI\cong\BTenSetIII\)（传递性）．}
+\LTLine{6.65}{109.67}{向量组和它的极大线性无关组是等价向量组．}
+\BFNoteBG{0}{115.79}{152.03}{9.71}
+\BFNoteLine{8.25}{122.13}{\ZYThreeNoteBadge\enspace 考生应注意 \LinUnderline{等价矩阵}和
+ \BTenBack{equiv-matrix-diff}{等价向量组概念的区别}．}
+\LTPen{95.63}{102.81}{矩阵等价要同型：\(\BS A,\BS B\) 等价 \(\Leftrightarrow r(\BS A)=r(\BS B)\)．\\[.58mm]
+ 向量组等价要同维：\\[.45mm]
+ \(\BTenSetI,\BTenSetII\) 等价 \(\Leftrightarrow r(\mathrm I)=r(\mathrm {II})=r(\mathrm I,\mathrm {II})\)}
+\LinBlueArrow(83.11,118.40)..controls(86.07,113.93)and(89.31,112.34)..(95.27,110.09);
+\LTPen{42.16}{129.46}{定义：\(\BS P\BS A\BS Q=\BS B(\BS P,\BS Q\) 可逆\()\Rightarrow\BS A,\BS B\) 等价．\\[.61mm]
+ 判别法：\(\BS A\) 与 \(\BS B\) 等价 \(\Rightarrow r(\BS A)=r(\BS B)\)．}
+\LinBlueArrow(41.87,124.83)..controls(38.42,127.46)and(38.95,130.52)..(40.91,131.69);
+
+\BTenMinor{6.65}{138.08}{vector-rank}{向量组的秩}
+\BFRichline{6.65}{150.45}{145.35}{向量组 \(\BNAlist s\) 的极大线性无关组 \(\BTenIndex1,\BTenIndex2,\cdots,\BTenIndex r\)
+ 中所含向量的个数 \(r\) 称为向量组的\BTenBack{vector-rank-def}{秩}，记作}
+\LTMath{73.61}{158.09}{r(\BNAlist s)=r\text{．}}
+\LTPen{97.02}{158.42}{向量组中极大线性无关组张成的空间维数}
+\draw[LinR3Pen,line width=.149mm](138.16,149.96)ellipse(2.25mm and 2.31mm);
+\LinBlueArrow(138.15,152.22)..controls(136.78,155.21)and(135.99,156.32)..(135.20,157.01);
+\LTLine{6.65}{165.66}{等价向量组具有相等的秩，反之未必成立．}
+\BFRichline{6.65}{176.01}{145.35}{\LTDemoPlain\hspace{1.65mm}
+ \(\displaystyle\BNAlpha1=\LinMat{1\\0}\)，\(\displaystyle\BNAlpha2=\LinMat{0\\1}\)，
+ \(r(\BNAlpha1)=r(\BNAlpha2)=1\)，但 \(\BNAlpha1,\BNAlpha2\) 线性无关，即 \(\BNAlpha1,\BNAlpha2\) 不能相互线性表示，}
+\LTLine{0}{184.83}{不能推出等价．}
+
+\BTenMinor{6.65}{191.24}{vector-rank-rules}{有关秩的重要定理和公式}
+\LTLine{6.65}{202.10}{(1) 三秩相等．}
+\LTLine{6.65}{208.84}{\(r(\BS A)\)（矩阵的秩）\(=\BS A\) 的行秩（\(\BS A\) 的行向量组的秩）\(=\BS A\) 的列秩（\(\BS A\) 的列向量组的秩）．}
+\LTLine{6.65}{216.26}{(2) 若 \(\BS A\xrightarrow{\text{初等行变换}}\BS B\)，则}
+\LTLine{6.65}{222.69}{\bookpoint{1}\(\BS A\) 的行向量组和 \(\BS B\) 的行向量组是等价向量组；}
+\BTDashed{(67.17,221.31)ellipse(9.03mm and 2.59mm)}
+\LTLine{6.65}{229.20}{\bookpoint{2}\(\BS A\) 和 \(\BS B\) 的任何相应的部分列向量组具有相同的线性相关性．}
+\LinCanvasEnd

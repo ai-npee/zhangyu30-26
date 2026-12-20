@@ -1,0 +1,45 @@
+% 原印473：例16.21的两个收敛边界，章三开栏。保留正文，右下推广二维码不复刻。
+\BookAQPage{473}{17.75}{1.35}{18.4}
+\begin{bookexample}{ex-l16-021}
+级数 \BookAQM{\BookAQS{(-1)^{n+1}\dfrac{\sqrt{n+1}-\sqrt n}{n^p}}} 条件收敛，则 \(p\) 的取值范围为\BookBlank．\par
+\BookAQG{3.6}
+\begin{booksolution}
+应填 \BookAQM{-\dfrac12<p\leqslant\dfrac12}．\par
+\BookAQG{3.0}
+\indent 令 \BookAQM{a_n=}\BookAQMathMark{aq473-fraction}{\dfrac{\sqrt{n+1}-\sqrt n}{n^p}}
+ \((>0)\)，则当 \(n\to\infty\) 时，\par
+\BookAQArrow{aq473-fraction.north east}{11.2}{3.95}{west}{14}{177}{往\BookAQRef{series-l16-p-series}{\(p\)级数}靠拢}
+\BookAQG{3.25}
+\BookAQD{a_n=\dfrac1{(\sqrt{n+1}+\sqrt n)n^p}
+ =\dfrac1{\sqrt n\left(\sqrt{1+\dfrac1n}+1\right)n^p}
+ \sim\dfrac1{2n^{p+\frac12}}\text{，}}
+\BookAQG{3.05}
+\noindent 故当 \BookAQM{p+\dfrac12>1}，即 \BookAQM{p>\dfrac12} 时，
+ \BookAQM{\BookAQS{a_n}} 收敛，则原级数绝对收敛；当 \BookAQM{p+\dfrac12\leqslant1}，即
+ \BookAQM{p\leqslant\dfrac12} 时，\BookAQM{\BookAQS{a_n}} 发散，则原级数非绝对收敛．\par
+\BookAQG{2.9}
+\indent 当 \BookAQM{0<p+\dfrac12\leqslant1}，即 \BookAQM{-\dfrac12<p\leqslant\dfrac12} 时，
+ 显然 \(a_n\to0(n\to\infty)\)．令\par
+\BookAQG{2.65}
+\BookAQD{f(x)=x^p(\sqrt{x+1}+\sqrt x)(x>0)\text{，}}
+\BookAQG{1.94}
+\noindent 由于\par
+\BookAQG{2.35}
+\BookAQD{f'(x)=x^{p-1}(\sqrt{x+1}+\sqrt x)\left(p+\dfrac{\sqrt x}{2\sqrt{x+1}}\right)\text{，}}
+\BookAQG{2.0}
+\noindent 且 \(x^{p-1}>0,\ \sqrt{x+1}+\sqrt x>0\)，而\par
+\BookAQG{2.15}
+\BookAQD{\lim_{x\to+\infty}\left(p+\dfrac{\sqrt x}{2\sqrt{x+1}}\right)=p+\dfrac12>0\text{，}}
+\BookAQG{2.75}
+\noindent 所以当 \(x\) 充分大时，\(f(x)\) 单调增加，于是当 \(n\) 充分大时，
+ \BookAQM{a_n=\dfrac1{f(n)}} 单调减少，故由\BookAQRef{part-l16-leibniz}{莱布尼茨判别法}知，\par
+\BookAQG{2.15}
+\noindent 当 \BookAQM{-\dfrac12<p\leqslant\dfrac12} 时，原级数条件收敛；当
+ \BookAQM{p+\dfrac12\leqslant0}，即 \BookAQM{p\leqslant-\dfrac12} 时，
+ \(a_n\) 不趋于 \(0(n\to\infty)\)，故当 \BookAQM{p\leqslant-\dfrac12} 时，原级数发散．
+\end{booksolution}
+\end{bookexample}
+\BookAQG{9.8}
+\BookAQMain{幂级数及其收敛域}{power}
+\BookAQG{6.6}
+\indent 前面我们花了很大的工夫和精力去判别一个数项级数是否收敛，那么它的意义是什么呢？接下来的内容就会回答这个问题．\par

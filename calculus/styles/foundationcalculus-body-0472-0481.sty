@@ -1,0 +1,56 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0472-0481}[2026/12/20 Original folios 472--481]
+\RequirePackage{foundationcalculus-body-0462-0471}
+\RequirePackage{foundationcalculus-body-0452-0461}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{arrows.meta,calc,decorations.pathreplacing,decorations.pathmorphing}
+\makeatletter
+% Only for a standalone leaf window: resumes the state before the true 472 input.
+\newcommand\BookAQEnterInheritedNote{%
+ \begingroup\def\@currenvir{bookhcontinuednote}\BookHNoteOpentrue
+ \begin{BookHNotePanel}\BookHInsideNote\ignorespaces}
+\makeatother
+\newcommand\BookAQPage[4]{\BookVPage{#1}{#2}{#3}{#4}}
+\newcommand\BookAQG[1]{\BookAPGap{#1}}
+\newcommand\BookAQM[1]{\BookAPM{#1}}
+\newcommand\BookAQD[1]{\BookAPD{#1}}
+\newcommand\BookAQS[2][1]{\BookAPS[#1]{#2}}
+\newcommand\BookAQL{\BookAPLim}
+\newcommand\BookAQRef[2]{\BookNRef{#1}{#2}}
+\newcommand\BookAQKey[1]{\BookAAPin{#1}}
+\newcommand\BookAQBlue[1]{\BookAPBlue{#1}}
+\newcommand\BookAQMark[2]{\BookNMark{#1}{#2}}
+\newcommand\BookAQMathMark[2]{\BookNMark{#1}{\BookAQM{#2}}}
+\newcommand\BookAQUnder[2]{\BookNUnder{#1}{#2}}
+\newcommand\BookAQBox[2]{\BookNRect{#1}{\BookAQM{#2}}}
+\newcommand\BookAQArrow[7]{\BookAOArrow{#1}{#2}{#3}{#4}{#5}{#6}{#7}}
+\newcommand\BookAQPortrait[1]{\input{art/l16-aq-#1.tex}}
+\newcommand\BookAQArt[1]{\input{art/l16-aq-#1.tex}}
+\newcommand\BookAQFixed[4]{%
+ \BookNOverlay{\node[inner sep=0pt,anchor=north west] (#1)
+   at($(current page.north west)+(#2mm,-#3mm)$){#4};}}
+\newcommand\BookAQBlueBlock[2]{\parbox[t]{#1mm}{\raggedright\bookkai\color{bookteal}\fontsize{7.48bp}{10.15bp}\selectfont#2\par}}
+\newcommand\BookAQBlueTight[2]{\parbox[t]{#1mm}{\raggedright\bookkai\color{bookteal}\fontsize{7.48bp}{9.33bp}\selectfont#2\par}}
+\newcommand\BookAQCyan[1]{\BookALNotePace{#1}}
+\newcommand\BookAQMinor[2]{\BookAOMinor{#1}{#2}}
+\newcommand\BookAQMain[2]{\BookAOMain{#1}{#2}}
+\NewDocumentCommand\BookAQNote{O{} m +m}{\begingroup
+ \ifstrempty{#1}{}{\renewcommand\BookNNotePart{\stepcounter{booknnotepart}%
+  \BookAQRef{#1}{(\arabic{booknnotepart})}\hspace{.22em}\ignorespaces}}
+ \BookAPNotePart{note-l16-abstract-convergence}{#2}{#3}\endgroup}
+\newcommand\BookAQFourChoice[5]{\par\noindent\hspace*{2em}%
+ \begin{tabular}{@{}*{4}{p{.247\dimexpr\linewidth-2em\relax}@{}}}
+ \BookAQKey{#1-ch-A}\BookACChoice{#1}{A}{#2}&\BookAQKey{#1-ch-B}\BookACChoice{#1}{B}{#3}&
+ \BookAQKey{#1-ch-C}\BookACChoice{#1}{C}{#4}&\BookAQKey{#1-ch-D}\BookACChoice{#1}{D}{#5}
+ \end{tabular}\par}
+\newcommand\BookAQBracket[3]{\BookNOverlay{%
+ \draw[aq blue] (#1.north west)--(#1.north east)--(#1.south east)--(#1.south west)
+ node[pos=.50,anchor=west,xshift=#2mm]{\BookAQBlue{#3}};}}
+\newcommand\BookAQInlinePanel[2]{\par\noindent\begin{minipage}[t]{#1mm}
+ \setlength\parindent{2em}\setlength\parskip{.45mm}\vspace{0pt}\ignorespaces#2%
+ \end{minipage}\par}
+\tikzset{aq blue/.style={draw=bookteal,line width=.18mm,line cap=round,line join=round},
+ aq arrow/.style={aq blue,-{Stealth[length=1.62mm,width=.91mm]}},
+ aq text/.style={text=bookteal,font=\bookkai\fontsize{7.45bp}{10.1bp}\selectfont,inner sep=.11mm},
+ aq wave/.style={aq blue,decorate,decoration={snake,amplitude=.155mm,segment length=1.43mm}}}
+\endinput

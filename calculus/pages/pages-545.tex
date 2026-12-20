@@ -1,0 +1,41 @@
+% 544换元法的第③项、映射条件，柱面Jacobi及球面首式。
+\BookAXPage{545}{18.0}{.54}
+\indent\BookAXSpot{part-l18-triple-substitution-3}{3}
+ \(\displaystyle\BookAXd x\BookAXd y\BookAXd z\to
+ \left|\BookAXJac{u,v,w}\right|\BookAXd u\BookAXd v\BookAXd w\)\BookNMark{ax545-compare}{．}\par
+\BookAXBlueOverlay{ax545-compare}{8.5}{2.15}{类比：\BookCirc{1}\(\BookAXd x\BookAXd y=r\BookAXd r\BookAXd\theta\)．\\[-.1mm]
+ \hphantom{类比：}\BookCirc{2}\(\BookAXd x\BookAXd y\BookAXd z=r^2\sin\varphi\BookAXd r\BookAXd\varphi\BookAXd\theta\)}
+\BookAXG{2.9}
+\indent 其中\par
+\BookAXG{1.15}
+\indent a. \(\begin{cases}
+ x=x(u,v,w),\\y=y(u,v,w),\\z=z(u,v,w)
+ \end{cases}\)是空间 \((x,y,z)\) 到空间 \((u,v,w)\) 的一一映射；\par
+\BookAXG{2.05}
+\indent b. \(x=x(u,v,w),\,y=y(u,v,w),\,z=z(u,v,w)\) 有一阶连续偏导数，且\par
+\BookAXG{1.25}
+\BookAAPin{def-l18-jacobian}
+\BookAXD{\BookAXJac{u,v,w}=\BookAXMtx uvw\ne0\text{．}}
+\BookAXG{2.5}
+\indent 另外，令 \(\BookNMark{ax545-cyl}{\(\begin{cases}
+ x=r\cos\theta,\\y=r\sin\theta,\\z=z,
+ \end{cases}\)}\)则\par
+\BookAPPoint{ax545-cyl}{2.0}{11.10}{south}{north}{30}{柱面坐标系}
+\BookAXG{1.55}
+\BookAXD{\begin{aligned}
+ \BookAXI{\Omega_{xyz}}{f(x,y,z)\BookAXd x\BookAXd y\BookAXd z}
+ &=\BookAXI{\Omega_{r\theta z}}{f(r\cos\theta,r\sin\theta,z)\left|\BookAXJac{r,\theta,z}\right|\BookAXd r\BookAXd\theta\BookAXd z}\\[1.75mm]
+ &=\BookAXI{\Omega_{r\theta z}}{f(r\cos\theta,r\sin\theta,z)\left|\BookAXMtx r{\theta}z\right|\BookAXd r\BookAXd\theta\BookAXd z}\\[1.75mm]
+ &=\BookAXI{\Omega_{r\theta z}}{f(r\cos\theta,r\sin\theta,z)
+ \left|\begin{vmatrix}
+ \cos\theta&-r\sin\theta&0\\ \sin\theta&r\cos\theta&0\\0&0&1
+ \end{vmatrix}\right|\BookAXd r\BookAXd\theta\BookAXd z}\\[1.55mm]
+ &=\BookAXI{\Omega_{r\theta z}}{f(r\cos\theta,r\sin\theta,z)r\BookAXd r\BookAXd\theta\BookAXd z}\text{．}
+\end{aligned}}
+\BookAXG{.8}
+\indent 这就是直角坐标系到柱面坐标系的换元过程．\par
+\BookAXG{1.2}
+\indent 令 \(\begin{cases}x=r\sin\varphi\cos\theta,\\y=r\sin\varphi\sin\theta,\\z=r\cos\varphi,\end{cases}\)则\par
+\BookAXG{1.6}
+\BookAXD{\BookAXI{\Omega_{xyz}}{f(x,y,z)\BookAXd x\BookAXd y\BookAXd z}
+ =\BookAXI{\Omega_{r\theta\varphi}}{f(\BookAXSphere)\left|\BookAXJac{r,\theta,\varphi}\right|\BookAXd r\BookAXd\varphi\BookAXd\theta}}

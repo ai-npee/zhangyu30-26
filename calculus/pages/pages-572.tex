@@ -1,0 +1,45 @@
+% 原印572：承前页性质1，独立开新的对称性注、两幅真编号图，再开始④计算。
+\BookBAPage{572}{16.45}{.28}
+\BookAYProp{surface-second-orientation}{积分的方向性}\quad
+\BookBAM{\BookBAII{\Sigma^-}{\BookBAF\cdot\BookBAaS}=-\BookBAII{\Sigma^+}{\BookBAF\cdot\BookBAaS}}，其中 \(\Sigma^-\) 为 \(\Sigma^+\) 的另一侧．\par
+\BookBAG{1.15}
+\BookNCentre{\BookBAArt{p572-flux}}\par
+\BookBAG{1.50}
+\BookAYProp{surface-second-add}{积分的可加性}\quad 当
+ \(\Sigma_1\cup\Sigma_2=\Sigma,\ \Sigma_1\cap\Sigma_2=\varnothing\) 时，
+ \BookBAUnder{ba572-add}{\BookBAM{\BookBAII\Sigma{\BookBAF\cdot\BookBAaS}=\BookBAII{\Sigma_1}{\BookBAF\cdot\BookBAaS}+\BookBAII{\Sigma_2}{\BookBAF\cdot\BookBAaS}}}．\par
+\BookNOverlay{\node[ba text,anchor=north]at([yshift=-.80mm,xshift=-1.35mm]ba572-add.south)
+ {大曲面：分成两块，等于流过这两块曲面通量之和．};}
+\BookBAG{8.55}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.75mm,bottom=1.97mm]
+\BookBANoteStyle{18.0}\BookBAK{note-l18-surface-second-symmetry}
+第二型曲面积分的“对称性”．（与第二型曲线积分类似，第二型曲面积分是没有几何上的对称性的，要说对称性，只是在计算出数量后，有一个形式上的抵消或者两倍，仅此而已．）\par
+\BookBAG{1.30}
+\indent 曲面 \(\Sigma\) 是关于 \(xOz\) 面对称的有向曲面，设函数 \(Q(x,y,z)=xy^2z\)（关于 \(y\) 的偶函数），则有\par
+\BookBAG{1.25}
+\BookBAD{\BookBAII\Sigma{Q(x,y,z)\BookBAzx}=\BookBAII\Sigma{xy^2z\BookBAzx}=0\text{．}}
+\BookBAG{1.16}
+\indent 以下从两个角度解释上述结果：\par
+\BookBAG{.75}
+\BookBACirc{note-l18-surface-second-symmetry-1}{1}如\BookBAFigRef{021}所示，对称的两处 \(\BookBAaS\) 的法向量在 \(\symbfit j\) 方向上的投影方向相反，故
+ \(Q(x,y,z)\BookBAzx=xy^2z\BookBAzx\)，\(Q(x,-y,z)(-\BookBAzx)=-xy^2z\BookBAzx\)，于是 \BookBAM{\BookBAII\Sigma{xy^2z\BookBAzx}=0}．\par
+\BookBAG{1.15}
+\BookBACirc{note-l18-surface-second-symmetry-2}{2}从通量的角度来理解，一般规定，流入为负通量，流出为正通量．如\BookBAFigRef{022}所示，从 \(A\) 流入，从 \(B\) 流出，通量为0，故积分为0．\par
+\BookBAG{.50}
+\noindent\hfill
+\begin{minipage}[t]{55mm}\BookBAFig{021}{fig-021}\end{minipage}\hspace{5mm}%
+\begin{minipage}[t]{43mm}\BookBAFig{022}{fig-022}\end{minipage}\hfill\null\par
+\end{booknote}
+\BookBAPace{16.0}
+\BookBAG{3.20}
+\BookBAMinor{计算}{surface-second-calculation}
+\BookBAG{1.10}
+\BookBAPart{surface-second-basic}{(1) 基本方法——化为二重积分．}
+\BookBAFixed{94.7}{200.0}{\BookBAArt{p572-area-review}}
+\BookBAG{.94}
+\BookBACirc{part-l18-surface-second-basic-split}{1}拆成三个积分（如果有的话），一个一个做：\par
+\BookBAG{1.35}
+\BookBAD{\BookBAII\Sigma{P(x,y,z)\BookBAyz+Q(x,y,z)\BookBAzx+R(x,y,z)\BookBAxy}}
+\BookBAG{1.65}
+\BookBAD{{}=\BookBAII\Sigma{P(x,y,z)\BookBAyz}+\BookBAII\Sigma{Q(x,y,z)\BookBAzx}
+ +\BookBAII\Sigma{R(x,y,z)\BookBAxy}\text{．}}

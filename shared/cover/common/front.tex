@@ -1,0 +1,35 @@
+% One 185 x 260 mm composition; the only different painted element is the
+% verified text in the central cartouche. Chinese title art is from the 2026 scan.
+\newcommand\ZYUJFrontTitle{%
+ \begin{scope}[shift={(116.7025,25.5297)},xscale={38.4588/230},yscale={153.5142/912}]
+  \fill[white](0,0)rectangle(230,912);
+  \shade[left color=ZYUJGoldLeft,middle color=ZYUJGoldMiddle,right color=ZYUJGoldRight]
+   (4,4)rectangle(226,908);
+  \fill[white](8.1,8.1)rectangle(221.9,903.9);
+  \shade[left color=ZYUJGoldLeft,right color=ZYUJGoldRight](10,10)rectangle(220,902);
+  \fill[white](11.1,11.1)rectangle(218.9,900.9);
+ \end{scope}
+ \ZYUJPlate{116.7025}{25.5297}{38.4588mm}{153.5142mm}{title-calligraphy}
+ % Accessibility overlay for the true calligraphy, not an invented title.
+ \node[align=center,text opacity=0,font=\ZYUJKai\fontsize{15bp}{16bp}\selectfont]
+  at(137.2,107){考研数学\\基础30讲};}
+\newcommand\ZYUJFrontForeground{%
+ \begin{scope}[x=1mm,y=-1mm]
+  \ZYUJFrontTitle
+  \ZYUJPlate{12.7312}{16.9974}{65.5457mm}{10.0439mm}{series-brands}
+  \node[text opacity=0,anchor=base west,inner sep=0pt,
+   font=\ZYUJSong\fontsize{9bp}{10bp}\selectfont] at(13.2,23.9){启航书课包　云图　2026版};
+  \ZYUJPlate{160.4659}{98.4238}{11.7366mm}{21.4315mm}{course-badge}
+  \ZYUJPlate{100.457}{114.25}{11.2061mm}{64.34mm}{volume-cartouche-long}
+  \ZYUJCenteredVertical{106.08}{146.35}{15.40}{5.02}{ZYUJInk}{\ZYUJVolumeName}
+  \draw[ZYUJText,line width=.21mm](105.6622,47.7)circle[radius=1.4256mm];
+  \draw[ZYUJText,line width=.21mm](105.6622,80.7)circle[radius=1.0444mm];
+  \ZYUJVertical{105.6622}{54.1}{12}{4.8036}{ZYUJText}{主编}
+  \ZYUJVertical{105.6622}{67.6}{12}{4.8708}{ZYUJText}{\ZYUJEditor}
+  \ZYUJVertical{105.6622}{85.8}{9.3}{3.6615}{ZYUJText}{副主编}
+  \ZYUJVertical{105.6622}{99.4}{9.3}{3.7623}{ZYUJText}{\ZYUJDeputy}
+  \ZYUJVertical{166.2016}{27.7804}{12}{5.4587}{ZYUJText}{张宇考研数学系列}
+  \fill[ZYUJText](166.2016,69.9044)circle[radius=.24mm];
+  \draw[ZYUJText,line width=.14mm](164.55,74.9096)--(167.85,74.9096);
+  \ZYUJPublisher{92.5}{239.9}{ZYUJText}{1}
+ \end{scope}}

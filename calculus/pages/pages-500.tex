@@ -1,0 +1,61 @@
+% 原印500继续解答16.1反例，闭1后出真实16.2–16.5。
+\BookASPage{500}{17.78}{.35}{18.0}
+\noindent \(u_n=(-1)^{n-1}\)；对于命题\BookASRef{exr-l16-001-4}{\BookCirc{4}}，令 \(u_n=(-1)^{n-1},\ v_n=(-1)^n\)．\par
+\BookASG{2.25}
+\indent 由级数去掉前面有限项，不改变级数收敛性的性质，可知命题\BookASKey{ans-l16-001-2}\BookASRef{exr-l16-001-2}{\BookCirc{2}}正确．\par
+\BookASG{2.32}
+\indent 若级数满足 \BookASM{\BookASL\dfrac{u_{n+1}}{u_n}} 存在且大于1，则级数发散，可知命题
+ \BookASKey{ans-l16-001-3}\BookASRef{exr-l16-001-3}{\BookCirc{3}}正确．\par
+\BookASG{2.4}
+\indent 综上可知，应选\BookASChoose{exr-l16-001}{B}．
+\end{bookASanswer}
+\BookAPPace{17.78}
+\BookASG{3.15}
+\begin{bookASanswer}{002}
+\BookASAnswerCue{\BookASChoose{exr-l16-002}{B}}\BookASBlackRole{解}
+ 因为级数 \BookASM{\BookASS{a_n^2}}，\BookASM{\BookASS{b_n^2}} 都为正项级数且收敛，
+ 又 \BookASM{\lvert a_n b_n\rvert=\sqrt{a_n^2\cdot b_n^2}\leqslant\dfrac{a_n^2+b_n^2}{2}}，故由
+ \BookASRef{part-l16-comparison}{比较判别法}知，\BookASM{\BookASS{\lvert a_nb_n\rvert}} 收敛，即 \BookASM{\BookASS{a_nb_n}} 绝对收敛．选\BookASChoose{exr-l16-002}{B}．
+\end{bookASanswer}
+\BookASG{3.35}
+\begin{bookASanswer}{003}
+\BookASAnswerCue{\BookASChoose{exr-l16-003}{A}}\BookASBlackRole{解}
+ 由题设知 \BookASM{\BookASS{a_n}} 为正项级数且收敛，故级数 \BookASM{\BookASS{a_{2n}}} 收敛．\par
+\BookASG{2.75}
+\indent 记 \BookASM{u_n=\left|n\sin\dfrac\lambda n\right|a_{2n}}，\(v_n=a_{2n}\)，由于\par
+\BookASG{3.1}
+\BookASD{\BookASL\dfrac{u_n}{v_n}
+ =\BookASL\dfrac{\left|n\sin\dfrac{\lambda}{n}\right|a_{2n}}{a_{2n}}
+ =\BookASL\dfrac{\left|\sin\dfrac{\lambda}{n}\right|}{\dfrac1n}
+ =\BookASL\dfrac{\dfrac{\lambda}{n}}{\dfrac1n}=\lambda>0\text{，}}
+\BookASG{3.10}
+\noindent 故由正项级数\BookASRef{part-l16-limit-comparison}{比较判别法的极限形式}知 \BookASM{\BookASS{u_n}} 与
+ \BookASM{\BookASS{v_n}} 的敛散性相同．又 \BookASM{\BookASS{v_n}=\BookASS{a_{2n}}} 收敛，故
+ \BookASM{\BookASS{\left|n\sin\dfrac{\lambda}{n}\right|a_{2n}}} 收敛，从而
+ \BookASM{\BookASS{(-1)^n\left(n\sin\dfrac{\lambda}{n}\right)a_{2n}}} 绝对收敛．故选\BookASChoose{exr-l16-003}{A}．
+\end{bookASanswer}
+\BookASG{3.65}
+\begin{bookASanswer}{004}
+\BookASAnswerCue{\BookASChoose{exr-l16-004}{C}}\BookASBlackRole{解}利用泰勒展开式\par
+\BookASG{2.95}
+\BookASD{\sin\dfrac1n-k\ln\left(1-\dfrac1n\right)
+ =\dfrac1n-\dfrac1{6n^3}+o\left(\dfrac1{n^3}\right)+\dfrac kn+\dfrac{k}{2n^2}+o\left(\dfrac1{n^2}\right)}
+\BookASG{3.0}
+\BookASD{{}=\dfrac{1+k}{n}+\dfrac{k}{2n^2}+o\left(\dfrac1{n^2}\right)\text{．}}
+\BookASG{2.45}
+\indent 若级数收敛，则 \(1+k=0\)，即 \(k=-1\)，应选\BookASChoose{exr-l16-004}{C}．
+\end{bookASanswer}
+\BookASG{3.15}
+\begin{bookASanswer}{005}
+\BookASAnswerCue{\(-1\)}\BookASBlackRole{分析}一个自然的想法是求出 \(y(x)\)（这是可以的），但借助微分方程 \(y'=x+y\) 及
+ \(y(0)=1\) 求出 \(y'(0)\) 和 \(y''(0)\)，再利用泰勒公式确定
+ \BookASM{u_n=y\left(\dfrac1n\right)+k-\dfrac1n} 关于 \BookASM{\dfrac1n} 的阶数会更简单．\par
+\BookASG{2.6}
+\indent\BookASBlackRole{解}由 \(y'=x+y,\ y(0)=1\) 可得 \(y'(0)=1\)，且由 \(y''=1+y'\) 可得 \(y''(0)=2\)，于是\par
+\BookASG{2.70}
+\BookASD{y(x)=y(0)+y'(0)x+\dfrac12y''(0)x^2+o(x^2)=1+x+x^2+o(x^2)\text{，}}
+\BookASG{2.8}
+\noindent 故 \BookASM{u_n=y\left(\dfrac1n\right)+k-\dfrac1n=\dfrac1{n^2}+1+k+o\left(\dfrac1{n^2}\right)}，当 \(k=-1\) 时，
+ \BookASM{u_n=\dfrac1{n^2}+o\left(\dfrac1{n^2}\right)}，即
+ \BookASM{u_n=y\left(\dfrac1n\right)-1-\dfrac1n\sim\dfrac1{n^2}(n\to\infty)}，故收敛．
+\end{bookASanswer}

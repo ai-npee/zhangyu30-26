@@ -1,0 +1,40 @@
+% End solution 3.13 at its original 3-panel figure, then solution 3.14 with Fig. 3-7 and Fig. 3-8.
+\bookbody{9.54}{21.65}
+\par 又因为$f(x,\ y)$的非零区域与$y<\dfrac12$的交集如
+ \probBNineTextLink{lenssource-c}{lensgraph-c}{图3-6(c)}阴影部分所示，所以
+\vspace{2.05mm}
+\probDisplay{P\left\{Y<\frac12\right\}
+ =6\int_0^{\frac12}\mathrm dy\int_y^{\sqrt y}\mathrm dx
+ =6\int_0^{\frac12}(\sqrt y-y)\,\mathrm dy
+ =\sqrt2-\frac34\text{．}}
+\vspace{2.55mm}
+\probwide{\input{pages/figures/p098-lens-three-panels}}
+\probwide{\probfigurelabel{lens3fig}{lenssource-a}}
+\end{probanswer}
+\vspace{2.05mm}
+\begin{probanswer}由于
+\vspace{2.25mm}
+\probDisplay{1=\int_{-\infty}^{+\infty}\mathrm dx\int_{-\infty}^{+\infty}f(x,y)\,\mathrm dy
+ =\int_0^{+\infty}\mathrm dx\int_x^{+\infty}A\mathrm e^{-y}\,\mathrm dy
+ =A\int_0^{+\infty}\mathrm e^{-x}\,\mathrm dx=A,}
+\vspace{1.65mm}
+\par\noindent 因此$A=1$．
+\vspace{1.75mm}
+\probDisplay{\begin{aligned}[t]
+ P\{X+Y\geqslant1\}&=1-P\{X+Y<1\}=1-\iint_{x+y<1}f(x,y)\,\mathrm dx\,\mathrm dy\\[3.7mm]
+ &=1-\int_0^{\frac12}\mathrm dx\int_x^{1-x}\mathrm e^{-y}\,\mathrm dy
+ =1-\int_0^{\frac12}(\mathrm e^{-x}-\mathrm e^{x-1})\,\mathrm dx\\[3.7mm]
+ &=1-\left(1+\mathrm e^{-1}-2\mathrm e^{-\frac12}\right)
+ =2\mathrm e^{-\frac12}-\mathrm e^{-1},
+ \end{aligned}}
+\vspace{1.65mm}
+\par\noindent 积分区域如\probBNineTextLink{cutxy-text}{cutxy-fig}{图3-7}中阴影部分所示．
+\vspace{1.65mm}
+\probDisplay{P\left\{\frac XY\leqslant\frac12\right\}
+ =\iint_{\frac xy\leqslant\frac12}f(x,y)\,\mathrm dx\,\mathrm dy
+ =\int_0^{+\infty}\mathrm dx\int_{2x}^{+\infty}\mathrm e^{-y}\,\mathrm dy=\frac12,}
+\vspace{1.45mm}
+\par\noindent 积分区域如\probBNineTextLink{ratioxy-text}{ratioxy-fig}{图3-8}中阴影部分所示．
+\vspace{2.25mm}
+\probwide{\input{pages/figures/p098-a314-two-regions}}
+\end{probanswer}

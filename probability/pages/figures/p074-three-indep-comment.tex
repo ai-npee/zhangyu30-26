@@ -1,0 +1,20 @@
+% Author's n=3 specialization and marked order relations. These notes remain blue.
+\begin{tikzpicture}[x=1mm,y=1mm,draw=annotblue,text=annotblue,>=Latex,line width=.43pt,
+ every node/.style={font=\bookbrush\fontsize{8.05bp}{10.55bp}\selectfont,anchor=west,inner sep=.16mm,outer sep=0pt,align=left}]
+ \useasboundingbox(0,0)rectangle(146.5,44.0);
+ \node at(3.8,41.30){以$n=3$为例，%
+  \probboxed{indepthreefactor}{F(x_1,x_2,x_3)=F_1(x_1)\cdot F_2(x_2)\cdot F_3(x_3)}
+  \probFigurePoint{indepbluecircleone}\hyperref[indepbluenotetext]{\bookcircled{1}}};
+ \node at(4.8,36.1){$F_1(x_1)=P\{X_1\leqslant x_1\}$，$x_1$是可以任意取值的．};
+ \node at(4.8,30.7){当$x_1\to+\infty$，$1=P\{\Omega\}$，此时};
+ \node(threefactlim)at(4.8,25.1){$F(x_1,x_2,x_3)=F(x_2,x_3)=F_2(x_2)\cdot F_3(x_3)$．};
+ \node at(4.8,19.8){$F(x_1,x_2)=P\{X_1\leqslant x_1,X_2\leqslant x_2\}$；};
+ \node at(4.8,14.5){$F_1(x_1)=P\{X_1\leqslant x_1\}$；};
+ \node at(4.8,9.30){\probboxed{indepthreeinequal}{F_1(x_1)\geqslant F(x_1,x_2)}%
+  \probFigurePoint{indepbluecircletwo}\hyperref[indepbluenotetext]{\bookcircled{2}}};
+ \node at(68.2,28.06){这个式子其实包含了\\任意的两个变量独立\\的情况，不需要像事\\件的独立性，列多个\\式子};
+ \node at(8.0,3.15){\probFigurePoint{indepbluenotetext}\hyperref[indepbluecircleone]{\bookcircled{1}}、
+  \hyperref[indepbluecircletwo]{\bookcircled{2}}的不等关系和蕴含关系，可以取特殊值，或把定义写出来之后，用不定式、\\
+  单调性对式子进行处理};
+ \draw[-{Straight Barb[length=.9mm]}](61.70,40.48)to[out=-75,in=8](threefactlim.east);
+\end{tikzpicture}

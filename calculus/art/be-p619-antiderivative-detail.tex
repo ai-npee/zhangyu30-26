@@ -1,0 +1,87 @@
+% 原印619：祖孙传承的两组真式；障眼总图及前三个细节。
+\begin{tikzpicture}[x=1mm,y=-1mm]
+ \path[use as bounding box](0,0) rectangle(149.4,219.1);
+ \draw[be longarrow](5.75,-1.1)--(5.75,219.0);
+ \foreach \s/\yy in {检/84.0,索/97.9,思/111.8,路/125.7}{\node[be rail text]at(1.0,\yy){\s};}
+ \node[be heading](generation)at(82.2,4.7)
+ {\BookBEMapDetail{antiderivative-generation}{4.祖孙三代传承法}};
+ \BookBEDetailArrow{generation}
+ \node[be detail](lack)at(82.2,19.5)
+ {若欲证结论“差辈分”，如\(f''(\xi)=f(\xi)\)或\(\displaystyle f'(\xi)=\int_0^\xi f(t)\,\mathrm dt\)};
+ \node[be panel,align=center](make)at(82.2,33.5){补齐辈分，作恒等变形};
+ \draw[be wire](generation.south)--(lack.north) (lack.south)--(make.north);
+ \node[be boxed](l1)at(31.50,51.45){\(f''(\xi)-f'(\xi)\)};
+ \node[be boxed](l2)at(56.00,51.45){\(f'(\xi)-f(\xi)\)};
+ \node[anchor=center,inner sep=0pt]at(43.82,51.45){\(+\)};
+ \node[anchor=west,inner sep=.09mm]at([xshift=.28mm]l2.east){\(=0\)};
+ \node[be boxed](r1)at(101.15,51.45){\(f'(\xi)-f(\xi)\)};
+ \node[be boxed](r2)at(126.60,51.45){\(\displaystyle f(\xi)-\int_0^\xi f(t)\,\mathrm dt\)};
+ \node[anchor=center,inner sep=.05mm]at(112.15,51.45){\(+\)};
+ \node[anchor=west,inner sep=.11mm]at([xshift=.25mm]r2.east){\(=0\)};
+ \draw[be wire](make.south)--(82.2,41.6) (42.72,46.35)--(42.72,41.6)--(114.25,41.6)--(114.25,46.35);
+ \foreach \n in {l1,l2,r1,r2}{%
+  \draw[be wire]([xshift=-3.3mm]\n.south)to[out=-40,in=-140]([xshift=3.3mm]\n.south);
+  \node[be ink,anchor=north]at([yshift=-1.8mm]\n.south){不差辈};}
+ \node[anchor=north west,inner sep=0pt,font=\fontsize{9.65bp}{15.2bp}\selectfont,align=left](ls)at(13.2,66.7)
+ {令\(F'(x)=[f''(x)-f'(x)]\mathrm e^x+[f'(x)-f(x)]\mathrm e^x\)，\\[.6mm]
+  则\(F(x)=[f'(x)-f(x)]\mathrm e^x\)};
+ \node[anchor=north west,inner sep=0pt,font=\fontsize{9.55bp}{15.1bp}\selectfont,align=left](rs)at(81.90,66.7)
+ {令\(\displaystyle F'(x)=\left\{[f'(x)-f(x)]+\left[f(x)-\int_0^x f(t)\,\mathrm dt\right]\right\}\mathrm e^x\)，\\[.6mm]
+  则\(\displaystyle F(x)=\left[f(x)-\int_0^x f(t)\,\mathrm dt\right]\mathrm e^x\)};
+ \draw[be wire](45.0,59.5)--(45.0,64.0) (117.85,59.5)--(117.85,64.0);
+ \node[be heading](tricks)at(76.3,93.1)
+ {\BookBEMapDetail{antiderivative-tricks}{5.小伎俩们（障眼法）}};
+ \BookBEDetailArrow{tricks}
+ \node[be detail,anchor=north](a)at(20.54,108.35)
+ {\BookBEK{optional-map-antiderivative-simple}\BookBEJ{optional-detail-antiderivative-simple}{5.1简单化}};
+ \node[be detail,anchor=north](b)at(47.34,108.35)
+ {\BookBEK{optional-map-antiderivative-degree}\BookBEJ{optional-detail-antiderivative-degree}{\shortstack{5.2升辈\\降辈}}};
+ \node[be detail,anchor=north](c)at(72.36,108.35)
+ {\BookBEK{optional-map-antiderivative-shift}\BookBEJ{optional-detail-antiderivative-shift}{5.3平移}};
+ \node[be detail,anchor=north](d)at(96.40,108.35)
+ {\BookBEK{optional-map-antiderivative-identities}\BookBEJ{optional-detail-antiderivative-identities}{\shortstack{5.4恒等\\变形}}};
+ \node[be detail,anchor=north,align=left](e)at(129.50,108.35)
+ {\begin{minipage}{34mm}\raggedright
+ \BookBEK{optional-map-antiderivative-integrals}\BookBEJ{optional-detail-antiderivative-integrals}{5.5题设或结论中出现}\par
+ \vspace{1.1mm}
+ \BookIAlignedRow{\BookBEJ{optional-detail-antiderivative-integrals}{\(\displaystyle
+  \int_a^b f(x)\,\mathrm dx=c,\int_a^\xi f(x)\,\mathrm dx\text{，}\)}}\par
+ \vspace{.6mm}\BookBEJ{optional-detail-antiderivative-integrals}{\(\displaystyle\int_\xi^b f(x)\,\mathrm dx\)}
+ \end{minipage}};
+ \coordinate (branch)at(76.3,103.2);
+ \draw[be wire](tricks.south)--(branch) (20.54,103.2)--(129.50,103.2);
+ \foreach \n in {a,b,c,d,e}{\draw[be wire](\n.north)--(\n.north|-branch);}
+ \node[be detail](ad)at(46.0,132.35)
+ {\BookBEK{optional-detail-antiderivative-simple}\BookBEJ{optional-map-antiderivative-simple}{5.1简单化}};
+ \BookBEDetailArrow{ad}
+ \node[be panel](at)at(47.0,151.08){\begin{minipage}{76.4mm}\raggedright
+ 见到如下简单式子：\(2\xi-1\to x^2-x,f'(\xi)f(\xi)\to\)\par
+ \vspace{1mm}
+ \(\displaystyle\frac12f^2(x),\,\frac{f'(\xi)}{f(\xi)}\to\ln f(x),\,\frac1\xi\to\ln x\)，不要想复杂了
+ \end{minipage}};
+ \draw[be wire](ad.south)--(ad.south|-at.north);
+ \node[be detail](bd)at(43.8,171.3)
+ {\BookBEK{optional-detail-antiderivative-degree}\BookBEJ{optional-map-antiderivative-degree}{5.2升辈降辈}};
+ \BookBEDetailArrow{bd}
+ \node[be panel](bw1)at(28.45,187.1){\resizebox{33.0mm}{!}{将\(f(x)\)写成\(f'(x)\)（降辈）}};
+ \node[be panel](bw2)at(70.15,187.7){\resizebox{37.25mm}{!}{将\(f(x)\)写成\(\displaystyle\int_0^x f(t)\,\mathrm dt\)（升辈）}};
+ \coordinate (branchb)at(43.8,179.1);
+ \draw[be wire](bd.south)--(branchb) (28.45,179.1)--(70.15,179.1)
+  (bw1.north)--(bw1.north|-branchb) (bw2.north)--(bw2.north|-branchb)
+  (bw1.south)--++(0,4.16) (bw2.south)--++(0,4.0);
+ \node[anchor=north,inner sep=.1mm,font=\fontsize{10.0bp}{13.7bp}\selectfont,align=left]at(28.4,198.70)
+ {如\(\displaystyle [f'(x)\mathrm e^x]'\)\\[1.1mm]\(\displaystyle=\mathrm e^x[f''(x)+f'(x)]\)};
+ \node[anchor=north,inner sep=.1mm,font=\fontsize{10.0bp}{13.7bp}\selectfont,align=left]at(70.0,198.70)
+ {如\(\displaystyle\left[\int_0^x f(t)\,\mathrm dt\cdot\mathrm e^x\right]'\)\\[1.1mm]
+ \(\displaystyle=\mathrm e^x\left[f(x)+\int_0^x f(t)\,\mathrm dt\right]\)};
+ \node[be detail](cd)at(121.75,147.30)
+ {\BookBEK{optional-detail-antiderivative-shift}\BookBEJ{optional-map-antiderivative-shift}{5.3平移}};
+ \BookBEDetailArrow{cd}
+ \node[be panel](ct)at(122.0,175.7){\begin{minipage}{44.7mm}\raggedright
+  \BookCirc{1}\(\displaystyle[f(x)\cdot(x+1)^2]'\)\par\vspace{1.2mm}
+  \BookIAlignedRow{\(\displaystyle=(x+1)[f'(x)(x+1)+2f(x)]\)．}\par\vspace{3.1mm}
+  \BookCirc{2}\(\displaystyle\left[f(x)\cdot\mathrm e^{(x-1)^2}\right]'\)\par\vspace{1.2mm}
+  \BookIAlignedRow{\(\displaystyle=\mathrm e^{(x-1)^2}[f'(x)+2(x-1)f(x)]\)}
+  \end{minipage}};
+ \draw[be wire](cd.south)--(cd.south|-ct.north);
+\end{tikzpicture}

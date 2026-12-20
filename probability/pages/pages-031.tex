@@ -1,0 +1,36 @@
+\bookbody{9.62}{22.15}
+\probDisplay{\begin{aligned}
+ P(B\mid A)&=\frac{P(B)P(A\mid B)}{P(B)P(A\mid B)+P(\overline B)P(A\mid\overline B)}\\[2.50mm]
+ &=\frac{\frac12\times1}{\frac12\times1+\frac12\times\frac12}=\frac23\text{．}
+\end{aligned}}
+\end{probanswer}
+\vspace{9.35mm}
+\begin{probanswer}
+记$A=\{$第一次取出的产品是一等品$\}$，$B=\{$第二次取出的产品是一等品$\}$，则
+\vspace{2.2mm}\probDisplay{p=P(A),\ q=P(B\mid A)=\frac{P(AB)}{P(A)}\text{．}}
+\vspace{1.0mm}\par 要计算$p,\ q$，仅需求出$P(A),\ P(AB)$．而事件$A,\ AB$都是试验的结果，它与其前提条件产品取自哪一箱有关．因此我们自然想到：写出前提条件，应用\hyperref[pfulllaw]{全概率公式}计算$P(A),\ P(AB)$．
+\vspace{1.80mm}\par 记$C_i=\{$产品取自第$i$箱$\}(i=1,\ 2)$，则
+\probDisplay{C_1C_2=\varnothing,\ C_1\cup C_2=\Omega,\ A=AC_1+AC_2,\ AB=ABC_1+ABC_2,}
+\vspace{1.6mm}\probEqPrefix{故}{\begin{aligned}[t]
+ P(A)&=P(AC_1)+P(AC_2)\\[1.3mm]
+ &=P(C_1)P(A\mid C_1)+P(C_2)P(A\mid C_2)\\[1.3mm]
+ &=\frac12\times\frac{10}{50}+\frac12\times\frac{18}{30}=\frac25,
+\end{aligned}}
+\par
+\probDisplay{\begin{aligned}
+ P(AB)&=P(ABC_1)+P(ABC_2)\\[1.3mm]
+ &=P(C_1)P(AB\mid C_1)+P(C_2)P(AB\mid C_2)\\[1.3mm]
+ &=\frac12\times\frac{10}{50}\times\frac9{49}+\frac12\times\frac{18}{30}\times\frac{17}{29}=\frac{276}{1421},
+\end{aligned}}
+\vspace{4.35mm}\probDisplay{p=P(A)=\frac25,\ q=\frac{P(AB)}{P(A)}=\frac{276}{1421}\times\frac52=\frac{690}{1421}\text{．}}
+\end{probanswer}
+\vspace{2.6mm}
+\begin{probanswer}
+题中有两个完备事件组：一是箱中次品的件数为$0,\ 1,\ 2$；二是通过验收是在抽取正品和抽取次品这两种情况下发生．设$A_i(i=0,\ 1,\ 2)$为“箱中有$i$个次品”，$B$为“通过验收”，$B_1$为“抽\linebreak[4]取正品”，于是有
+\probDisplay{P(A_i)=\frac13(i=0,\ 1,\ 2),}
+\probDisplay{P(B_1\mid A_i)=\frac{10-i}{10},}
+\par\noindent 从而由\hyperref[pfulllaw]{全概率公式}得
+\probDisplay{\begin{aligned}
+ P(B_1)&=\sum_{i=0}^{2}P(A_i)P(B_1\mid A_i)\\[1.5mm]
+ &=\frac13\sum_{i=0}^{2}\frac{10-i}{10}=0.9,
+\end{aligned}}

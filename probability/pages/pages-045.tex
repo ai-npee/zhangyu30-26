@@ -1,0 +1,60 @@
+\bookbody{9.61}{20.85}
+\begin{bookexample}\probnewex{lifetime}
+某元件的工作寿命$X$（小时）服从参数为$\lambda(\lambda>0)$的\hyperref[l2exponential]{指数分布}．\probresetsteps
+\par\probPairedStep{lifeqone}{lifeansone}\bookwordmark{lifetquestion}{求该元件正常工作$t$小时的概率}；
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](lifenormal)at([xshift=-31.3mm,yshift=-7.35mm]lifetquestion.south)
+ {\bookannotation{正常工作$t$小时，即工作寿命肯定大于$t$小时．}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.94mm]}](lifetquestion.south)to[out=-42,in=82](lifenormal.north);}}
+\vspace{7.35mm}
+\par\probPairedStep{lifeqtwo}{lifeanstwo}已知该元件已正常工作$10$小时，求在此基础上再工作$10$小时的概率（$\lambda=0.01$）．
+\begin{booksolution}由题意$X\sim F(x)=\begin{cases}1-\mathrm e^{-\lambda x},&x\geqslant0,\\0,&\text{其他}.\end{cases}$\probresetsteps
+\par\probPairedStep{lifeansone}{lifeqone}$P\{X>t\}=1-P\{X\leqslant t\}=1-F(t)=1-(1-\mathrm e^{-\lambda t})=\mathrm e^{-\lambda t}$．
+\vspace{3.15mm}
+\probEqPrefix{\hspace{2em}\probPairedStep{lifeanstwo}{lifeqtwo}}{\begin{aligned}[t]
+ P\{X>20\mid X>10\}&=\frac{P\{X>20,\ X>10\}}{P\{X>10\}}\\[2.6mm]
+ &=\frac{P\{X>20\}}{P\{X>10\}}=\frac{\mathrm e^{-0.01\times20}}{\mathrm e^{-0.01\times10}}
+ =\bookwordanchor{lifememory}{$\mathrm e^{-0.1}$}\text{．}
+\end{aligned}}
+\probAside{\booklinkaside{lifememory.south east}{14.1mm}{.9mm}{31}{$=P\{X>10\}$}}
+\end{booksolution}
+\begin{booknote}[before skip=4.85mm,after skip=4.05mm,top=2.5mm,bottom=3.1mm]
+\bookbody{9.52}{20.45}
+本题第\hyperref[lifeqtwo]{(2)}问的结果，$P\{X>20\mid X>10\}=P\{X>10\}$，即元件正常工作$10$小时的概率与在这之前的工作状态无关，说明指数分布具有\hyperref[l2exponential]{无记忆性}．
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}\probnewex{nonsymprob}
+设$X\sim N(2,\ \sigma^2)$，且$P\{2<X<4\}=0.3$，则$P\{X<0\}=$\probblank．
+\begin{booksolution}应填$0.2$．
+\vspace{1.75mm}
+\par 已知$X\sim N(2,\ \sigma^2)$，故
+\vspace{5.8mm}
+\probDisplay{\bookwordanchor{stdknownint}{$P\{2<X<4\}$}=\Phi\left(\frac{4-2}{\sigma}\right)
+ -\Phi\left(\frac{2-2}{\sigma}\right)=\Phi\left(\frac2{\sigma}\right)-0.5=0.3,\quad\Phi\left(\frac2{\sigma}\right)=0.8,}
+\probAside{\booklinkaside{stdknownint.north}{27.1mm}{12.2mm}{33}
+ {\shortstack[l]{把正态分布进行标准化处理：\\[.7mm]$\displaystyle P\{2<X<4\}=P\left\{\frac{2-2}{\sigma}<\frac{x-2}{\sigma}<\frac{4-2}{\sigma}\right\}$}}}
+\vspace{1.12mm}
+\par\noindent 所以$\displaystyle P\{X<0\}=\Phi\left(\frac{0-2}{\sigma}\right)=1-\Phi\left(\frac2\sigma\right)=0.2$．
+\end{booksolution}
+\begin{booknote}[before skip=4.0mm,after skip=4.0mm,top=2.75mm,bottom=6.0mm]
+\bookbody{9.54}{20.75}
+结合\probFigurePoint{nonsymfigure-text}\probFigureText{nonsymfigure}，本题应用面积求解更为直观、简便．
+\probFloatArtTight{129.6mm}{182.1mm}{35.7mm}{pages/figures/p045-normal-symmetry}{\probfigurelabel{nonsymfigure}{nonsymfigure-text}}
+\par 已知$P\{2<X<4\}=0.3$，故
+\probAside{\probAt{84.9mm}{190.25mm}{也可利用对称性解题$\quad\longrightarrow$}}
+\probDisplay{P\{X<0\}=0.5-0.3=0.2\text{．}}
+\vspace{2.8mm}
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}\probnewex{normalspread}
+设随机变量$X$服从正态分布\bookwordanchor{spreadlaw}{$N(\mu,\ \sigma^2)$}，则随着$\sigma$的增大，$P\{|X-\mu|<1\}$\probblankchoice．
+\bookchoices[mode=four]{单调增加}{单调减少}{保持不变}{先增后减}
+\begin{booksolution}应选(B)．
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](spreadaux)at([xshift=-41.6mm,yshift=-13.0mm]spreadlaw.south west)
+ {\bookannotation{\shortstack[l]{只要不是标准正态分布，就往标\\准正态上想：$\displaystyle\frac{X-\mu}{\sigma}\sim N(0,\ 1)$}}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.94mm]}](spreadlaw.south)to[out=-96,in=28](spreadaux.east);}}
+\vspace{8.85mm}
+\par 讨论$P\{|X-\mu|<1\}$的单调性应在将其标准化之后进行．由$\displaystyle P\{|X-\mu|<1\}
+ =P\left\{\left|\frac{X-\mu}{\sigma}\right|<\frac1\sigma\right\}=$
+% The expression and solution continue at the top of printed 46.

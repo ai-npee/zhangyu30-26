@@ -1,0 +1,25 @@
+\begin{tikzpicture}[x=1mm,y=1mm,font=\fontsize{8.45bp}{9.5bp}\selectfont,
+ every node/.style={inner sep=.20mm,outer sep=0pt}]
+ \path[use as bounding box](-2,-4.0)rectangle(71,27);
+ \begin{scope}[shift={(0,8)}]
+  \draw[br thin](0,0)--(31,0) (0,0)--(0,-5.0) (31,0)--(31,-5.0) (13.45,0)--(13.45,-1.05);
+  \draw[br thin](0,-5)--(-1.52,-6.88)--(1.52,-6.88)--cycle;
+  \draw[br thin](31,-5)--(29.48,-6.88)--(32.52,-6.88)--cycle;
+  \draw[br thin](13.45,-1.05)--(11.99,-2.9)--(14.91,-2.9)--cycle;
+  \node[above]at(.65,1.22){$x_1$};\node[above]at(13.45,1.22){$\bar x$};\node[above]at(30.68,1.22){$x_2$};
+  \node[below]at(0,-7.2){$m_1$};\node[below]at(31,-7.2){$m_2$};
+  \node at(13.45,-10.85){\BookBRSubLabel{001}{a}{(a)}};
+ \end{scope}
+ \begin{scope}[shift={(46,10)}]
+  \draw[br openaxis](-9.65,0)--(15.5,0)node[right]{$x$};
+  \draw[br openaxis](0,-9.20)--(0,13.7)node[above right]{$y$};
+  \node[below left]at(0,0){$O$};
+  \foreach \x/\y in {9.25/9.35,-7.6/6.3,11.75/4.65,6.15/-5.65}{
+   \draw[br coord](\x,0)--(\x,\y)--(0,\y);\fill(\x,\y)circle[radius=.75pt];}
+  \node[right=.50mm]at(9.25,10.1){$m_1$}; \node[above]at(-7.50,7.10){$m_2$};
+  \node[right=.52mm]at(11.75,4.8){$m_i$};\node[below]at(7.32,-7.4){$m_n$};
+  \node[below]at(11.6,0){$x_i$};\node[left]at(-.18,4.15){$y_i$};
+  \node at(3.1,-12.85){\BookBRSubLabel{001}{b}{(b)}};
+ \end{scope}
+\end{tikzpicture}
+

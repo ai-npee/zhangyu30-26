@@ -1,0 +1,45 @@
+% 原印106，分析首段续105（例1.28），例1.29的注续107。
+\BookFPacing{16.8}\BookDPageAnchor{106}\vspace*{-.1mm}
+这个题实际上是个小综合题，注意两点：\par
+\indent\BookCirc{1}等价代换；\BookCirc{2}换元．\par
+这不是一个非常简单的问题，而是一个具有一定综合性，也有一定可以讨论的余地的一个好题目，它在以后还有很多用处．\par
+\begin{booksolution}
+这是“$0\cdot\infty$”型未定式，注意一个事实：当$x\to0$时，$\ln(1+x)\sim x$，将其广义化，得
+\BookFDisplay{\ln(1+u)\sim u(u\to0)\text{，}}
+\noindent 于是在考研中常考的一个式子是\BookBoxHand[above]{$\ln x=\ln(1+x-1)\sim x-1(x\to1)$}{这个公式出现的频率会更高}，则
+\BookFDisplay{\begin{aligned}
+ \lim_{x\to1^-}\ln x\ln(1-x)&=\lim_{x\to1^-}\ln(1+x-1)\ln(1-x)\\[1.45mm]
+ &=\lim_{x\to1^-}(x-1)\ln(1-x)\\[1.65mm]
+ &\BookDEqual{令$1-x=t$}-\lim_{t\to0^+}t\ln t=0\text{．}\BookDMark{ff106replace}
+\end{aligned}}
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=south west,align=left,inner sep=.3mm]at([xshift=3.3mm,yshift=-1.9mm]ff106replace)
+ {\BookSmallHand{极限换元（有二换）：}\\\BookSmallHand{\BookCirc{1}表达式中的超实数换；}\\\BookSmallHand{\BookCirc{2}极限符号的底下换}};
+\end{tikzpicture}\par
+\end{booksolution}
+\phantomsection\label{note-l01-example-028-positive-power}
+\begin{booknote}[top=3.4mm,bottom=3.75mm,before skip=.4mm,after skip=1.30mm]
+\BookCBoundedLine{\dimexpr\linewidth-2em-7.2mm\relax}{事实上，当$\alpha>0$时，$\displaystyle\lim_{x\to0^+}\BookDBlueBox{ff106powalpha}{$x^\alpha$}\ln x
+ =\lim_{x\to0^+}\frac{\ln x}{x^{-\alpha}}
+ =\lim_{x\to0^+}\frac{x^{-1}}{-\alpha x^{-\alpha-1}}
+ =-\frac1\alpha\lim_{x\to0^+}x^\alpha=0$，本题中$\alpha=1$．}
+\end{booknote}
+\vspace{1.25mm}\input{pages/figures/figure-106-log-alpha.tex}\par
+\end{bookexample}
+\vspace{3.75mm}
+\begin{bookexample}{ex-l01-029}
+求$I=\lim\limits_{x\to0}x\left[\BookBoxHand[below]{$\dfrac{10}{x}$}{无穷大}\right]$，其中$[\,\cdot\,]$为取整符号．
+\vspace{1.3mm}\BookAnalysis{该问题的解决用“\ifcsname r@lim-l01-squeeze\endcsname\hyperref[lim-l01-squeeze]{夹逼准则}\else 夹逼准则\fi”．$[\infty]$特殊不存在．}
+\begin{booksolution}
+当$x\to0$时，$\dfrac{10}{x}\to\infty$，对于$[\infty]$，此时想到极限计算的利器——夹逼准则（当常规求极限的方法——比如等价无穷小代换、泰勒公式、洛必达法则——无法使用时，一定要能够想得起这个“两边夹击”的重要方法）．\par
+\vspace{1.65mm}根据$x-1<[x]\leqslant x$，有
+\BookFDisplay{\dfrac{10}{x}-1<\left[\dfrac{10}{x}\right]\leqslant\dfrac{10}{x}\text{，}}
+\vspace{3.4mm}
+\noindent 于是
+\BookFDisplay{\begin{cases}x>0\text{时，有}10-x<x\cdot\left[\dfrac{10}{x}\right]\leqslant10\text{，}\\[1.1mm]
+ x<0\text{时，有}10-x>x\cdot\left[\dfrac{10}{x}\right]\geqslant10\text{．}
+\end{cases}}
+\vspace{3mm}
+可见，无论$x>0$，还是$x<0$，不等式两边均可趋于同一极限，故$I=\lim\limits_{x\to0}x\left[\dfrac{10}{x}\right]=10$．\par
+\end{booksolution}
+

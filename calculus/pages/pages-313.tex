@@ -1,0 +1,65 @@
+% 原印313；例10.2答毕，例10.4分析尚未闭合。
+\BookVPage{313}{17.65}{.7}{14.75}
+\begin{booknanalysis}
+\BookCirc{1}画出摆线（考试不会给出图！！！）．\par
+\BookCirc{2}按照直角坐标系去理解参数方程，套直角坐标系下的面积公式进行计算．
+\BookNMathCentre{\BookAAPair{x=x(t)}{y=y(t)}\Rightarrow
+  \hbox{\BookNMark{aa313-y}{$y$}}=f(\hbox{\BookNMark{aa313-x}{$x$}})
+  =f[x(\hbox{\BookNMark{aa313-t}{$t$}})]=y(t)\text{．}}
+\BookAACyanArrow{aa313-y}{0}{-4.6}{north}{south}{\(y_0\)}
+\BookAACyanArrow{aa313-x}{0}{-4.6}{north}{south}{\(x_0\)}
+\BookAACyanArrow{aa313-t}{0}{-4.6}{north}{south}{\(t_0\)}
+\BookHGap{3.2}
+\BookAAWrap{比如：\(\displaystyle\BookAAPair{x=2t}{y=t^2}
+ \Rightarrow y=\dfrac14x^2=f(x)=f[x(t)]=\dfrac14(2t)^2=t^2=y(t)\)．}
+\BookNMathCentre{S=\BookYI ab{f(x)}x\BookAATrans{\(x=x(t)\)}
+ \int_{x^{-1}(a)}^{x^{-1}(b)}f[x(t)]\,\BookND[x(t)]
+ =\BookYI\alpha\beta{y(t)x'(t)}t\text{．}}
+\end{booknanalysis}
+\begin{booksolution}
+当 \(t=0\) 或 \(t=2\pi\) 时，\(y=0\)．故当 \(t\) 由 \(0\) 变到 \(2\pi\) 时，曲线正好成一拱，所以
+\BookNMathCentre{S=\BookYI0{2\pi a}{y(x)}x
+ \BookTransformEquals[\(y(x)=y[a(t-\sin t)]\)]{\(x=a(t-\sin t)\)}
+ \BookYI0{2\pi}{a(1-\cos t)[a(t-\sin t)]'}t}
+\BookAAIndentBlue{55}{\(\vcenter{\offinterlineskip\halign{$\displaystyle#$\cr
+ =y[x(t)]\cr\noalign{\vskip.65mm}=y(t)\cr\noalign{\vskip.65mm}=a(1-\cos t)\cr}}\)}
+\BookHGap{1.55}
+\BookNMathLeft{31}{=\BookYI0{2\pi}{a^2(1-\cos t)^2}t
+ =a^2\BookYI0{2\pi}{(1-2\cos t+\cos^2t)}t}
+\BookNMathLeft{31}{=a^2\BookYI0{2\pi}{}t
+ -2a^2\BookYI0{2\pi}{\cos t}t+a^2\BookYI0{2\pi}{\cos^2t}t}
+\BookHGap{1.45}\BookNMathLeft{31}{=2a^2\pi+4a^2\BookVBoxedMath{aa313-cos}{\BookYI0{\frac\pi2}{\cos^2t}t}=3a^2\pi\text{．}}
+\BookNAttachedText{aa313-cos}{aa313-fire-note}{north east}{37.7}{.2}{west}{\BookHCyan{用点火公式}}
+\BookNOverlay{\draw[harr]([xshift=.65mm,yshift=.05mm]aa313-cos.north east)
+  to[out=8,in=184]([xshift=-.72mm]aa313-fire-note.west);}
+\BookMethod{参数方程下面积公式的本质：直角坐标系下的面积公式的
+ \BookNRect{aa313-replace}{换元法形式}．}
+\BookAACyanArrow{aa313-replace}{1.4}{-5.65}{north}{south}{\(x=x(t)\)}
+\BookHGap{4.1}
+\end{booksolution}\end{bookYstarred}
+\begin{bookexample}{ex-l10-003}
+伯努利双纽线 \(r^2=a^2\cos2\theta\) 围成的图形的面积为\BookWBlank．
+\begin{booknanalysis}
+\BookCirc{1}画图．\BookCirc{2}套公式，做计算（借助对称性简化计算）．
+\end{booknanalysis}
+\begin{booksolution}
+应填 \(a^2\)．\par
+\BookAASpread{.706}{
+ \noindent 如\BookAAFig{003}{3}所示，利用对称性，所求图形面积是阴影部分面积的4倍．\par
+ \indent 阴影部分的图形由射线 \(\theta=0,\theta=\dfrac\pi4\) 与伯努利双纽线 \(r^2=a^2\cos2\theta\) 围成，\par
+ \noindent 于是所求的平面图形面积为
+ \BookNMathCentre{S=4\BookYI0{\frac\pi4}{\dfrac12a^2\cos2\theta}\theta
+ =a^2\BookYAt{\sin2\theta}0{\frac\pi4}=a^2\text{．}}
+}{\BookAAGraph{003}}
+\end{booksolution}
+\end{bookexample}
+\begin{bookexample}{ex-l10-004}
+求曲线 \(y=\BookYE^{-x}\sin x\ (x\geqslant0)\) 与 \(x\) 轴\BookNRect{aa313-absarea}{所围平面图形的面积}．
+\BookAACyanArrow{aa313-absarea}{8.4}{-6.95}{west}{south}{所围平面图形面积为正}
+\begin{booknanalysis}
+\BookCirc{1}画图：如\BookAAFig{004}{4}所示．\par
+\par\noindent\hspace*{37mm}\parbox[c]{63mm}{\BookAAGraph{004}}
+\quad\parbox[c]{25mm}{
+ \BookHCyan{\BookNRect{aa313-amp}{\(\BookYE^{-x}\)}\(\sin x\)}\par
+ \BookAACyanArrow{aa313-amp}{0}{-5.7}{north west}{south}{振幅（逐渐减小）}
+}\par

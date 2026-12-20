@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \draw[rva](-3.7,0)--(31,0)node[rvtext,right]{$x$};
+ \draw[rva](0,-3.5)--(0,11.3)node[rvtext,left]{$y$};
+ \fill[bookteal!35!booknotefill](15.4,0)--(15.4,8.2)
+    ..controls(17.8,7.8)and(22.0,8.1)..(24.9,9.7)--(24.9,0)--cycle;
+ \draw[rvc](3.25,0)--(3.25,8.3)..controls(7.6,11.7)and(11.4,9.0)..(15.4,8.2)
+   ..controls(17.8,7.8)and(22.0,8.1)..(24.9,9.7)--(24.9,0) (15.4,0)--(15.4,8.2);
+ \node[rvtext,below left]at(0,0){$O$};\node[rvtext,below]at(3.25,0){$a$};
+ \node[rvtext,below]at(15.4,0){$x$};\node[rvtext,below]at(24.9,0){$x+\Delta x$};
+\end{tikzpicture}

@@ -1,0 +1,11 @@
+% 方法二给L补有向线段L1，半圆示意。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[ba cyan](-10.15,0)arc(180:0:10.15 and 10.15)--cycle;
+ \draw[ba ink](-10.15,0)arc(180:0:10.15 and 10.15)--cycle;
+ \draw[ba arrow]plot[domain=74:96,samples=11]({10.15*cos(\x)},{10.15*sin(\x)});
+ \draw[ba arrow](-4.28,0)--(.65,0);
+ \draw[ba arrow](-1.25,3.1)--(-6.60,-3.2);
+ \node[ba text,anchor=north west]at(1.9,0){\(L_1\)};
+ \node[ba small,anchor=east]at(-10.58,0){\(B\)};
+ \node[ba small,anchor=west]at(10.55,0){\(A\)};
+\end{tikzpicture}

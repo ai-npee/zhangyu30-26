@@ -1,0 +1,36 @@
+\begin{tikzpicture}[x=1mm,y=1.075mm,baseline=0mm]
+ \path[use as bounding box](0,-91.4)rectangle(151,0);
+ \tikzset{l04node/.style={anchor=west,inner xsep=1.25mm,inner ysep=.82mm,
+   fill=bookfaint!80!bookpaper,draw=bookline,dash pattern=on .52mm off .46mm,
+   line width=.16mm,font=\booknotefang\fontsize{11.4bp}{12.6bp}\selectfont},
+   l04wire/.style={draw=bookteal!88!bookline,line width=.18mm,line cap=round,line join=round}}
+ \node[l04node](l04a)at(33.1,-2.25){\BookLMapNode{formulas}{minor-l04-formulas}{基本求导公式}};
+ \node[l04node](l04b)at(33.1,-9.7){\BookLMapNode{arithmetic}{minor-l04-arithmetic}{四则运算}};
+ \node[l04node](l04c)at(33.1,-17.15){\BookLMapNode{composition}{minor-l04-composition}{复合函数的导数与微分形式不变性}};
+ \node[l04node](l04d)at(33.1,-24.6){\BookLMapNode{piecewise}{minor-l04-piecewise}{分段函数的导数}};
+ \node[l04node](l04e)at(33.1,-32.05){\BookLMapNode{inverse}{minor-l04-inverse}{反函数的导数}};
+ \node[l04node](l04f)at(33.1,-39.5){\BookLMapNode{implicit}{minor-l04-implicit}{隐函数求导法}};
+ \node[l04node](l04g)at(33.1,-46.95){\BookLMapNode{parametric}{minor-l04-parametric}{参数方程所确定的函数的导数}};
+ \node[l04node](l04h)at(33.1,-54.4){\BookLMapNode{log}{minor-l04-log}{对数求导法}};
+ \node[l04node](l04i)at(33.1,-61.85){\BookLMapNode{power-exponent}{minor-l04-power-exponent}{幂指函数求导法}};
+ \node[l04node](l04j)at(33.1,-76.3){\BookLMapNode{higher}{minor-l04-higher}{高阶导数}};
+ \node[l04node](l04k)at(56.05,-68.9){\BookLMapNode{induction}{l04-higher-induction}{归纳法}};
+ \node[l04node](l04l)at(56.05,-76.3){\BookLMapNode{leibniz}{l04-higher-leibniz}{莱布尼茨公式}};
+ \node[l04node](l04m)at(56.05,-83.8){\BookLMapNode{taylor}{l04-higher-taylor}{泰勒展开式}};
+ \draw[l04wire](30.1,-2.25)--(30.1,-76.3);
+ \foreach \n in {a,b,c,d,e,f,g,h,i,j}{\draw[l04wire](30.1,0|-l04\n.west)--(l04\n.west);}
+ \draw[l04wire](l04j.east)--(53.3,-76.3)(53.3,-68.9)--(53.3,-83.8);
+ \foreach \n in {k,l,m}{\draw[l04wire](53.3,0|-l04\n.west)--(l04\n.west);}
+ \node[anchor=west,inner sep=0pt](l04-r1)at([xshift=7.8mm]l04a.east){\BookHCyan{熟稔于心，\underline{倒背如流}}};
+ \node[anchor=west,inner sep=0pt](l04-r2)at([xshift=7.6mm]l04-r1.east){\BookHCyan{倒着背就是后面的积分公式！}};
+ \draw[harr](l04a.east)--(l04-r1.west) (l04-r1.east)--(l04-r2.west);
+ \node[anchor=west,inner sep=0pt]at([xshift=2.1mm]l04f.east){\BookHCyan{$F(x,y)=0$}};
+ \node[anchor=west,inner sep=0pt](l04-p)at([xshift=1.95mm]l04g.east){\BookHCyan{$\left\{\begin{array}{@{}l@{}}x=x(t),\\y=y(t)\end{array}\right.$}};
+ \node[anchor=west,align=left,inner sep=0pt](l04-req)at([xshift=2.9mm,yshift=6.0mm]l04-p.east){\BookHCyan{在实际问题中很常见！}\\\BookHCyan{是考研的必考题！}};
+ \draw[hline]([xshift=.25mm,yshift=10.4mm]l04-p.east)to[out=0,in=90]++(1.35mm,-1.4mm)--++(0,-10.0mm)to[out=-90,in=0]++(-1.35mm,-1.1mm);
+ \node[anchor=west,inner sep=0pt]at([xshift=1.9mm]l04i.east){\BookHCyan{$u^v=\mathrm e^{v\ln u}$}};
+ \node[anchor=north,align=left,inner sep=0pt](l04-hi)at(25.2,-81.3){\BookHCyan{$f^{(n)}(x)$是考研的}\\\BookHCyan{重点和难点！}};
+ \draw[harr]([xshift=-.8mm]l04j.south west)to[bend left=10](l04-hi.north west);
+ \node[anchor=west,inner sep=0pt](l04-t)at([xshift=8.4mm]l04m.east){\BookHCyan{通项：$\displaystyle\dfrac{f^{(n)}(x_0)}{n!}(x-x_0)^n$}};
+ \draw[harr](l04m.east)--(l04-t.west);
+\end{tikzpicture}

@@ -1,0 +1,34 @@
+% Native lineart for the two small blue sign diagrams on print 214.
+\newcommand\BookQFermatMini{%
+ \begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[qtick](-5,1)--(5,1);
+ \draw[qcurve](-4.2,-3.4)..controls(-2.4,-1.0)and(-1.5,1.0)..(0,1.0)
+ ..controls(2.05,1.0)and(3.18,-1.3)..(4.53,-3.45);
+ \draw[qguide](-2.75,.95)--(-2.75,-4.25) (2.8,.95)--(2.8,-4.25);
+ \node[qplottext,above]at(0,1){$x_0$}; \node[qplottext,below]at(-4.50,-4.2){$x_0-\delta$};
+ \node[qplottext,below]at(4.61,-4.2){$x_0+\delta$}; \node[qplottext,right]at(3.8,3){$f'(x_0)=0$};
+ \node[n-blue-note,anchor=west]at(16.85,3){\BookHCyan{驻点}}; \node[n-blue-note,anchor=west]at(16.85,-1.2){\BookHCyan{极值点}};
+ \end{tikzpicture}}
+\newcommand\BookQNearEndpoints{%
+ \begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+  \draw[qaxis](0,0)--(32.85,0)node[qplottext,right]{$x$};
+  \foreach \x in {2.4,2.95,3.51,4.07,4.62,5.2,5.73,6.3,26.15,26.7,27.3,27.85,28.4,29,29.58,30.2}{\draw[qtick](\x,.04)--(\x,.77);}
+  \draw[qtick](2.4,0)--(2.4,1.23)(6.3,.0)--(6.3,.97)(26.15,0)--(26.15,.97)(30.2,0)--(30.2,1.23);
+  \node[qplottext,below]at(2.4,0){$a$};\node[qplottext,below]at(7.75,0){$a+\delta_1$};
+  \node[qplottext,below]at(24.2,0){$b-\delta_2$};\node[qplottext,below]at(30.2,0){$b$};
+  \node[n-blue-note,anchor=south west]at(0,2.15){\BookHCyan{由此知最大值取在区间内，而}\\
+   \BookHCyan{区间内的最值必为极值，端}\\\BookHCyan{点的最值不一定是极值}};
+  \node[n-blue-note,anchor=north west]at(.5,-4.45){\BookHCyan{（端点不谈论极值，因为在}\\\BookHCyan{区间外侧并无定义）}};
+ \end{tikzpicture}}
+\newcommand\BookQDerivativeFlow{%
+ \begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \node[n-blue-note](of)at(19.0,0){\BookHCyan{$f(x)$}};
+ \node[n-blue-note](oi)at(7.8,0){\BookHCyan{$\displaystyle\int_a^b f(x)\,\BookND x$}};
+ \node[n-blue-note](od)at(29.95,0){\BookHCyan{$f'(x)$}};
+ \node[n-blue-note](on)at(44.55,0){\BookHCyan{$f^{(n)}(x)(n\ge2)$}};
+ \draw[harr](of.west)--(oi.east) (of.east)--(od.west) (od.east)--(on.west);
+ \draw[harr](of.north)to[bend left=39](od.north) (of.south)to[bend left=36](oi.south) (of.south)to[bend right=19](on.south);
+ \node[n-blue-note,anchor=south]at(29.0,4.4){\BookHCyan{\BookQMeanLink{007}{拉格朗日中值定理}}};
+ \node[n-blue-note,anchor=north west]at(3.7,-4.7){\BookHCyan{定积分/积分}\\\BookHCyan{中值定理}};
+ \node[n-blue-note,anchor=north]at(34.5,-4.9){\BookHCyan{\BookQMeanLink{009}{泰勒公式}}};
+ \end{tikzpicture}}

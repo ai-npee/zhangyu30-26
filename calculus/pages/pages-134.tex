@@ -1,0 +1,39 @@
+% 原印134，物理143。继续放缩注(2)圈8–12，再(3)至(5)；例2.9的解延至135。
+\BookILeaf{134}
+\BookHGap{4.1}
+\indent \BookICirc 当 $0<x<\dfrac\pi2$ 时，$\sin x>\dfrac2\pi x$．证明见例6.19.
+\par\vspace{1.25mm}\indent \BookICirc $\arctan x\le x\le\arcsin x(0\le x\le1)$．\BookIMark{p134inv}
+\par\vspace{1.28mm}\indent 可考：当 $x_n>0$ 时，$x_{n+1}=\arctan x_n<x_n$，故 $\{x_n\}$ 单调减少．
+\par\vspace{1.85mm}\indent \BookICirc $\mathrm e^x\ge x+1$（任意 $x$）．\BookIMark{p134exp}
+\par\vspace{1.45mm}\indent 可考：当 $x_{n+1}=\mathrm e^{x_n}-1$ 时，由 $\mathrm e^{x_n}-1\ge x_n$，得 $x_{n+1}\ge x_n$，即 $\{x_n\}$ 单调不减．
+\par\vspace{1.85mm}\indent \BookICirc $x-1\ge\ln x(x>0)$．\BookIMark{p134log}
+\par\vspace{1.45mm}\indent 可考：当 $x_n>0$ 时，若 $x_{n+1}=\ln x_n+1$，由 $\ln x_n+1\le x_n$，得 $x_{n+1}\le x_n$，即 $\{x_n\}$ 单调不增．
+\par\vspace{1.95mm}\indent \BookICirc $\displaystyle\dfrac1{1+x}<\ln\left(1+\dfrac1x\right)<\dfrac1x(x>0)$ 或 $\displaystyle\dfrac{x}{1+x}<\ln(1+x)<x(x>0)$．
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=west,inner sep=0pt](p134invfig)at([xshift=28.8mm,yshift=5.71mm]p134inv){\def\BookICompareCase{1}\input{assets/sequences-132-141/p134-comparisons}};
+ \node[anchor=west,inner sep=0pt](p134expfig)at([xshift=78.5mm,yshift=17.0mm]p134exp){\def\BookICompareCase{2}\scalebox{.93}{\input{assets/sequences-132-141/p134-comparisons}}};
+ \node[anchor=west,inner sep=0pt](p134logfig)at([xshift=73.0mm,yshift=5.65mm]p134log){\def\BookICompareCase{3}\scalebox{.90}[.94]{\input{assets/sequences-132-141/p134-comparisons}}};
+ \draw[harr]([xshift=-3.1mm,yshift=-4.9mm]p134inv)to[bend left=10]([yshift=-2mm]p134invfig.west);
+ \draw[harr](p134exp)to[bend right=15]([yshift=-7.65mm]p134expfig.west);
+ \draw[harr](p134log)to[bend left=4]([yshift=-6.5mm]p134logfig.west);
+\end{tikzpicture}\par
+\BookHGap{1.65}
+\indent\BookIPart 利用闭区间上连续函数必有最大值与最小值．
+\par\indent\BookIPart 利用压缩映射原理．\BookIBlue{（简化版）}
+\setcounter{bookiprinciple}{0}
+\par\vspace{1.65mm}\indent \BookIPrinciple 对数列 $\{x_n\}$，若存在常数 $k\ (0<k<1)$，使得 $|x_{n+1}-a|\le k|x_n-a|$，$n=1,2,\ldots$，则 $\{x_n\}$ 收敛于 $a$．
+\par\indent \BookINoteCue{证}$0\le|x_{n+1}-a|\le k|x_n-a|\le k^2|x_{n-1}-a|\le\cdots\le k^n|x_1-a|$，由于 $\displaystyle\BookILim k^n=0$，根据夹逼准则，有 $\displaystyle\BookILim|x_{n+1}-a|=0$，即 $\{x_n\}$ 收敛于 $a$．
+\par\vspace{1.97mm}\indent \BookIPrinciple 对数列 $\{x_n\}$，若 $x_{n+1}=f(x_n)$，$n=1,2,\ldots$，$f(x)$ 可导，$a$ 是 $f(x)=x$ 的唯一解，且对任意 $x\in\mathbf R$，有 $|f'(x)|\le k<1$，则 $\{x_n\}$ 收敛于 $a$．
+\par\indent \BookINoteCue{证}$\displaystyle|x_{n+1}-a|=|f(x_n)-f(a)|\BookFReason{拉格朗日中值定理}|f'(\xi)||x_n-a|\le k|x_n-a|$，其中 $\xi$ 介于 $a$ 与 $x_n$ 之间，由原理一，有 $\{x_n\}$ 收敛于 $a$．
+\par\indent 以上原理一、二是特殊的压缩映射过程，考生在使用它们时，要写出证明过程．如\BookIRefEx{ex-l02-015}{2.15}.
+\par\indent\BookIPart 利用题设条件来推证（这往往是解答题的第1问）．\BookIBlue{$\longrightarrow$\BookIRefEx{ex-l02-011}{2.11}}
+\end{bookhcontinuednote}
+\BookHGap{4.65}
+\begin{bookexample}{ex-l02-009}
+$\displaystyle\BookILim\left(\dfrac{1}{n^2+n+1}+\dfrac{2}{n^2+n+2}+\cdots+\dfrac{n}{n^2+n+n}\right)=\BookBlank$．
+\BookAnalysis{分母不一样不能相加减，通分又太复杂，故可以利用放缩将分母化成相同的．需要注意：分母越大，分数越小．}
+把分母写成一样的：小$\le\displaystyle\sum_{i=1}^{n}\dfrac{\mathord{\hbox{\BookIMark{p134term}}}i}{n^2+n+i}\le$大．
+\tikz[remember picture,overlay]{\node[anchor=west,inner sep=0pt](p134termt)at([xshift=11mm,yshift=4mm]p134term){\BookIBlue{通项}};
+ \draw[harr](p134term)to[bend left=18](p134termt.west);}\par
+\begin{booksolution}
+应填 $\dfrac12$．

@@ -1,0 +1,58 @@
+% 原印752，原扫前叶例8已闭；(3)及例9、10均新开，原蓝注完整。
+\BookBTPage{752}{16.65}{.15}
+\BookBST[6.75mm]{\BookBScall{optional-intcomp-raise}{bs-map-raise}{(3) 实现等式两边\(f(x)\)的阶数升降}．}
+\BookBTGap{3.45}
+\begin{bookBSExample}{009}
+设 \(f(x)=\BookBTM{\lim_{t\to\infty}}t^2\sin\dfrac xt\cdot
+ \left[g\!\left(2x+\dfrac1t\right)-g(2x)\right]\)，且\(g(x)\)的一个原函数为\(\ln(x+1)\)，求\par
+\BookBTGap{2.35}
+\BookBST{\(\BookBTM{\BookBTI01{f(x)}x}\)．}
+\BookBTGap{7.12}
+\begin{bookBSSolution}{009}
+由题设知，\(f(x)=\BookBTM{\lim_{t\to\infty}
+ \dfrac{\sin\dfrac xt}{\dfrac xt}\cdot x\cdot
+ \dfrac{g\!\left(2x+\dfrac1t\right)-g(2x)}{\dfrac1t}}\)，由于
+\BookBTGap{7.52}
+\BookBTD{\lim_{t\to\infty}\frac{\sin\frac xt}{\frac xt}=1,\,
+ \lim_{t\to\infty}\frac{g\left(2x+\frac1t\right)-g(2x)}{\frac1t}=g'(2x)\text{，}}
+\BookBTGap{5.15}
+\BookBST{故\(f(x)=xg'(2x)\)，则}
+\BookBTGap{4.2}
+\BookBTD{\BookBTI01{f(x)}x=\BookBTI01{xg'(2x)}x
+ \BookBSeq{令\(2x=t\)} \BookBTI02{\frac t2g'(t)\cdot\frac12}t
+ =\frac14\int_0^2x\,\BookBTd[g(x)]}
+\BookBTGap{2.55}
+\BookBTR[49mm]{=\frac14\left[xg(x)\Big|_0^2-\BookBTI02{g(x)}x\right]
+ =\frac14\left[x\cdot\frac{1}{1+x}-\ln(x+1)\right]_0^2}
+\BookBTGap{5.0}
+\BookBTR[49mm]{=\frac14\left(\frac23-\ln3\right)=\frac16-\frac14\ln3.}
+\end{bookBSSolution}
+\BookBTGap{6.85}
+\begin{booknote}[height=22.0mm,before skip=.85mm,after skip=0pt,top=2.22mm,bottom=1.8mm]
+\BookBSnfont{22.8}仔细观察解题过程便可发现，已知的是
+ \(\BookBTM{\int g(x)\BookBTd x}\)，而起点是\(g'(x)\)，要用分部积分法，将\par\noindent \(g'(x)\)变为\(g(x)\)，
+ 再变为\(\BookBTM{\int g(x)\BookBTd x}\)，这叫“降阶”．
+\end{booknote}
+\end{bookBSExample}
+\BookBTGap{4.68}
+\begin{bookBSExample}{010}
+已知\(f(\pi)=1\)，且\(\BookBTM{\BookBTI0\pi{[f(x)+f''(x)]\sin x}x}=3\)，求\(f(0)\)．
+\par
+\BookBTGap{4.75}
+\begin{bookBSSolution}{010}
+因\hspace{10mm}\(\BookBTM{\BookBTI0\pi{[f(x)+f''(x)]\sin x}x
+ =\BookBTI0\pi{f(x)\sin x}x+\BookBTI0\pi{f''(x)\sin x}x}\)，
+\BookBTGap{5.7}
+\BookBSLeft[28.1mm]{而}{\BookBTI0\pi{f''(x)\sin x}x
+ =\int_0^\pi \sin x\,\BookBTd[f'(x)]
+ =f'(x)\sin x\Big|_0^\pi-\BookBTI0\pi{f'(x)\cos x}x}
+\BookBTGap{6.05}
+\BookBTR[50.3mm]{=0-\int_0^\pi\cos x\,\BookBTd[f(x)]
+ =-f(x)\cos x\Big|_0^\pi-\BookBTI0\pi{f(x)\sin x}x\text{，}}
+\BookBTGap{6.2}
+\BookBSLeft[33.45mm]{故}{\BookBTI0\pi{[f(x)+f''(x)]\sin x}x
+ =-f(x)\cos x\Big|_0^\pi=f(\pi)+f(0)=3.}
+\BookBTGap{7.8}
+\BookBSintro{又\(f(\pi)=1\)，从而\(f(0)=2\)．}
+\end{bookBSSolution}
+\end{bookBSExample}

@@ -1,0 +1,40 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-5.3,-12.4)rectangle(33.1,63.0);
+ \begin{scope}[overlay]
+ \begin{scope}[shift={(0,47.5)}]
+ \draw[rva](-5.3,0)--(18.2,0)node[rvtext,right]{$x$};
+ \draw[rva](0,-4.6)--(0,13.1)node[rvtext,right]{$y$};
+ \draw[rvg](5,-.4)--(5,13.8);
+ \draw[rvc](5.77,14.15)..controls(6.07,9.44)and(9.3,6.52)..(14.7,3.5);
+ \foreach \x/\h in {6.4/10.40,7.55/8.50,8.82/7.27,10.10/6.14,11.70/5.17,13.2/4.30,14.7/3.5}
+    \draw[rvc,line width=.145mm](\x,0)--(\x,\h);
+ \node[rvtext,below left]at(0,0){$O$};\node[rvtext,below]at(5,0){$a$};\node[rvtext,below]at(14.7,0){$b$};
+ \draw[rva](12.0,-1.8)--(9.1,-1.8);
+ \draw[bookbluedir](-23.6,4.6)--(-5.7,4.6);
+ \end{scope}
+ \begin{scope}[shift={(0,24.9)}]
+ \draw[rva](-5.3,0)--(18.2,0)node[rvtext,right]{$x$};
+ \draw[rva](0,-5.6)--(0,13.2)node[rvtext,right]{$y$};
+ \draw[rvg](14.6,0)--(14.6,14.2);
+ \draw[rvc](5.45,3.35)..controls(9.19,5.67)and(13.44,8.15)..(13.9,14.14);
+ \foreach \x/\h in {5.45/3.35,6.77/4.26,8.03/5.10,9.38/6.05,10.68/7.18,11.90/8.45,13.0/10.27,13.82/13.52}
+    \draw[rvc,line width=.145mm](\x,0)--(\x,\h);
+ \node[rvtext,below left]at(0,0){$O$};\node[rvtext,below]at(5.45,0){$a$};\node[rvtext,below]at(14.6,0){$b$};
+ \draw[rva](9.05,-1.8)--(12.25,-1.8);
+ \draw[bookbluedir](-25.8,3.4)--(-5.85,3.4);
+ \end{scope}
+ \begin{scope}[shift={(3.45,2.90)}]
+ \draw[rva](-6,0)--(27.7,0)node[rvtext,right]{$x$};
+ \draw[rva](0,-15.3)--(0,12.86)node[rvtext,right]{$y$};
+ \draw[rvg](14.6,-14.7)--(14.6,14.6);
+ \draw[rvc](5.45,3.34)..controls(10.05,6.54)and(13.39,8.53)..(14.0,14.1)
+   (15.18,-14.77)..controls(15.77,-9.1)and(19.62,-6.0)..(24.7,-3.41);
+ \foreach \x/\h in {5.45/3.34,6.77/4.28,8.03/5.18,9.45/6.29,10.87/7.51,12.15/8.99,13.20/10.74,13.88/13.06,
+    15.42/-13.38,16.43/-10.28,17.65/-8.25,19.04/-6.79,20.50/-5.74,21.95/-4.88,23.35/-4.12,24.7/-3.41}
+    \draw[rvc,line width=.145mm](\x,0)--(\x,\h);
+ \node[rvtext,below left]at(0,0){$O$};\node[rvtext,below]at(5.45,0){$a$};
+ \node[rvtext,below left]at(14.65,0){$c$};\node[rvtext,below]at(25.32,0){$b$};
+ \draw[bookbluedir](-24.5,.6)--(-6.05,.6);
+ \end{scope}
+ \end{scope}
+\end{tikzpicture}

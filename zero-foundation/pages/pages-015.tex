@@ -1,0 +1,37 @@
+% Source page: pages-015.
+\ZeroPage{15}{25.4}{-4.0}
+\begin{zeroproof}{015}
+\ZeroPart{1}方程\(f(x)=3ax^2+2bx+c=0\)的判别式
+\ZeroDisplay{\Delta=4(b^2-3ac)=4[(a+c)^2-3ac]=4(a^2+c^2-ac)
+ =4\left[\left(a-\frac12c\right)^2+\frac34c^2\right]\text{，}}
+\ZeroNo{其中\(a\ne0\)．因为若\(a=0\)，}
+\ZeroBLeadDisplay{则有}{b+c=0,\ f(0)f(1)=c(3a+2b+c)=-c^2\le0\text{，}}
+\ZeroNo{矛盾，故\(a\ne0\)．于是\(\Delta>0\)，方程\(f(x)=0\)有实根．}
+\ZeroInd{\ZeroMark{zeroEx015Part2}\ZeroPart{2}\(f(0)f(1)=c(3a+2b+c)=-(a+b)(2a+b)>0\)，}
+\ZeroBLeadDisplay{即}{(a+b)(2a+b)<0\text{，}}
+\ZeroNo{两边同时乘以\(\displaystyle\frac1{a^2}\)，有\(\displaystyle\left(1+\frac ba\right)\left(2+\frac ba\right)<0\)，于是\(\displaystyle-2<\frac ba<-1\)．}
+\ZeroInd{\ZeroPart{3}由根与系数的关系，有\(\displaystyle x_1+x_2=-\frac{2b}{3a},\ x_1\cdot x_2=\frac{c}{3a}\)，故}
+\ZeroDisplay{\begin{aligned}
+ |x_1-x_2|&=\sqrt{(x_1-x_2)^2}=\sqrt{(x_1+x_2)^2-4x_1x_2}\\
+ &=\sqrt{\frac{4b^2}{9a^2}-\frac{4c}{3a}}
+ =\sqrt{\frac{4b^2}{9a^2}+\frac43\cdot\frac{a+b}{a}}
+ =\sqrt{\frac49\cdot\frac{b^2}{a^2}+\frac43\left(1+\frac ba\right)}\\
+ &=\sqrt{\frac49\left(\frac{b^2}{a^2}+3+3\frac ba\right)}
+ =\sqrt{\frac49\left(\frac ba+\frac32\right)^2+\frac13}\text{．}
+\end{aligned}}
+\ZeroNo{由\ZeroRef{zeroEx015Part2}{\ZeroPart{2}}可得\(\displaystyle -2<\frac ba<-1\)，令\(\displaystyle\frac ba=t\)，}
+\ZeroBLeadDisplay{则}{g(t)=\sqrt{\frac49\left(\frac ba+\frac32\right)^2+\frac13}
+ =\sqrt{\frac49\left(t+\frac32\right)^2+\frac13}\text{，}}
+\ZeroNo{当\(t=-2\)时，\(\displaystyle g(-2)=\sqrt{\frac19+\frac13}=\frac23\)，当\(t=-1\)时，
+ \(\displaystyle g(-1)=\sqrt{\frac19+\frac13}=\frac23\)，故\(\displaystyle |x_1-x_2|<\frac23\)．}
+\end{zeroproof}
+\end{zeroexample}
+\ZeroPace{25.4}\ZeroGap{6.9}
+\ZeroMinor{ImportantInequalities}{重要不等式及其应用}
+\ZeroInd{\ZeroPart{1}不等式的三条基本性质．}
+\ZeroInd{\ZeroCirc{1}若\(a>b\)，则\(a+c>b+c\)；}
+\ZeroInd{\ZeroCirc{2}若\(a>b,\ c>0\)，则\(ac>bc\)；}
+\ZeroInd{\ZeroCirc{3}若\(a>b,\ c<0\)，则\(ac<bc\)．}
+\ZeroInd{\ZeroPart{2}几种基本不等式．}
+\ZeroInd{\ZeroMark{zeroIneqAbsMore}\ZeroCirc{1}若\(a>0\)，则\(|x|>a\Leftrightarrow x>a\text{或}x<-a\)．}
+\ZeroInd{\ZeroMark{zeroIneqAbsLess}\ZeroCirc{2}若\(a>0\)，则\(|x|<a\Leftrightarrow -a<x<a\)．}

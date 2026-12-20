@@ -1,0 +1,65 @@
+% 原印398：例14.11方法/公式结束；例14.12 Γ及非Γ印注；例14.13解续399。
+\BookAIPage{398}{17.5}{.15}
+\BookMethod{积分与字母用谁无关！}
+\BookAIG{1.20}
+\indent\BookAIM{\BookAIXY{D_{xy}}{f(x,y)}
+ =\BookAIDouble{D_{yx}}{f(y,x)}{\mathrm dy\mathrm dx}\text{，}\
+ \BookAIInt a b{f(x)}x=\BookAIInt a b{f(t)}t}．\par
+\BookAIG{1.25}
+\BookFormula{\BookAIM{\int\mathrm e^{-x}\mathrm dx=-\mathrm e^{-x}+C}．}
+\end{bookexample}
+\BookAIG{2.6}
+\begin{bookexample}{ex-l14-012}
+计算\BookAIM{\BookAIInt{-\infty}{+\infty}{x^2\mathrm e^{-x^2}}x}．\par
+\BookAIG{1.55}
+\BookAnalysis{\BookNFitAfterBadge{17.5mm}{被积函数为偶函数，因为\BookAIM{\BookAIInt{-\infty}{+\infty}{x^2\mathrm e^{-x^2}}x}收敛，
+ 所以可以用对称性处理，然后借助$\Gamma$函数计算结果．}}
+\begin{booksolution}
+\BookZZWidth{\dimexpr\linewidth-2em-11.8mm\relax}{%
+ \BookAIM{\BookAIInt{-\infty}{+\infty}{x^2\mathrm e^{-x^2}}x=2\BookAIInt0{+\infty}{x^2\mathrm e^{-x^2}}x}，
+ 又由\BookNRef{ex-l09-028}{例9.28}知，\BookAIM{2\BookAIInt0{+\infty}{x^2\mathrm e^{-x^2}}x
+ =2\BookAIInt0{+\infty}{x^{2\cdot\frac32-1}\mathrm e^{-x^2}}x
+ =\Gamma\!\left(\dfrac32\right)=\dfrac12\cdot\Gamma\!\left(\dfrac12\right)=}}\par
+\noindent\BookAIM{\dfrac{\sqrt\pi}{2}}．故\BookAIM{\BookAIInt{-\infty}{+\infty}{x^2\mathrm e^{-x^2}}x=\dfrac{\sqrt\pi}{2}}．\par
+\BookAIG{2.95}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=3.35mm,bottom=3.15mm]
+\phantomsection\label{note-l14-012-no-gamma}本题若不用$\Gamma$函数，对于\BookAIM{\BookAIInt0{+\infty}{x^2\mathrm e^{-x^2}}x}，要这样算：\par
+\BookAIG{4.6}
+\BookAID{\begin{aligned}
+ \BookAIInt0{+\infty}{x^2\mathrm e^{-x^2}}x
+ &=\int_0^{+\infty}\!\left(-\dfrac12\right)x\mathrm e^{-x^2}\,\mathrm d(-x^2)
+  =\int_0^{+\infty}\!\left(-\dfrac12\right)x\,\mathrm d(\mathrm e^{-x^2})\\[3.1mm]
+ &=-\dfrac12\left.x\mathrm e^{-x^2}\right|_0^{+\infty}
+  -\BookAIInt0{+\infty}{\left(-\dfrac12\right)\mathrm e^{-x^2}}x\\[3.15mm]
+ &=0+\dfrac12\BookNRef{note-l14-gaussian-value}{\BookAIM{\BookAIInt0{+\infty}{\mathrm e^{-x^2}}x}}
+  =\dfrac{\sqrt\pi}4\text{，}
+ \end{aligned}}
+\BookAIG{4.0}
+\noindent 故\BookAIM{\BookAIInt{-\infty}{+\infty}{x^2\mathrm e^{-x^2}}x=\dfrac{\sqrt\pi}{2}}，显然，这是相对麻烦的．\par
+\end{booknote}
+\end{booksolution}
+\BookAIG{2.0}
+\BookMethod{$\Gamma$函数的相关结论要牢记：
+ \BookNRef{note-l09-gamma-definition}{\(\displaystyle\Gamma(\alpha)=\BookAIInt0{+\infty}{x^{\alpha-1}\mathrm e^{-x}}x\)}，
+ \BookNRef{note-l09-gamma-recurrence}{$\Gamma(\alpha+1)=\alpha\Gamma(\alpha)$}．}
+\end{bookexample}
+\BookAIG{2.65}
+\begin{bookexample}{ex-l14-013}
+已知\BookAIM{\lim_{x\to+\infty}\dfrac{\BookAIInt0x{t^2\mathrm e^{x^2-t^2}}t+a\mathrm e^{x^2}}{x^b}=-\dfrac12}，
+ 求$a$、$b$的值．\par
+\BookAIG{1.8}
+\BookAnalysis{\BookNFitAfterBadge{17.5mm}{一开始，可能看不出是什么类型的未定式，作恒等变形（分子分母同时除以$\mathrm e^{x^2}$）再看．}}
+\begin{booksolution}
+\makebox[\dimexpr\linewidth-2em-12mm\relax][c]{\BookAIM{\text{原式}=\lim_{x\to+\infty}
+ \dfrac{\BookAIInt0x{t^2\mathrm e^{-t^2}}t+a}{x^b\mathrm e^{-x^2}}=-\dfrac12\text{，}}}\par
+\BookAIG{2.15}
+\noindent 此时不论$b$取何值，\BookAIM{\lim_{x\to+\infty}x^b\mathrm e^{-x^2}=0}，
+即判定为“\BookAIM{\dfrac00}”型（事实上，变形前为“\BookAIM{\dfrac\infty\infty}”型）．\par
+\BookAIG{2.30}
+\BookAILead{\hspace*{2em}故}{\lim_{x\to+\infty}\left(\BookAIInt0x{t^2\mathrm e^{-t^2}}t+a\right)=0\text{，}}
+\BookAIG{1.90}
+\noindent 于是\par
+\BookAIG{1.75}
+\BookAID{a=-\BookAIInt0{+\infty}{t^2\mathrm e^{-t^2}}t
+ =\BookAIMark{ai398-negative-a}{-\dfrac{\sqrt\pi}{4}}\text{．}}
+\BookAIArrow{ai398-negative-a.east}{12.75}{.35}{west}{-20}{183}{由\BookNRef{ex-l14-012}{例14.12}知}

@@ -1,0 +1,31 @@
+\bookbody{9.62}{19.75}
+\probresetsteps
+\par\probstep 拿着饭盆到操场上去，请问大家站在哪里最容易接到这个馅饼？
+\par 站在哪儿都行．在概率论上，$9{:}00$有一个馅饼要落下来，这个馅饼落到操场上任意一个\bookwordanchor{differentialarea}{$\mathrm dS$}，具有等可能性．实际上是有无数个$\mathrm dS$的，即无数个面积微分．所以跟你拿着饭盆站哪里没关系．
+\probAside{\probAt{145.5mm}{20.4mm}{面积的微分}\probArrow{differentialarea.north}{156.2mm}{24.0mm}{15}{-60}}
+\par\probstep 跟饭盆的什么有关系？
+\par\bookbody{9.62}{22.6}与饭盆的形状没关系，但是与饭盆的面积有关系．若饭盆的面积$=$操场面积的$\dfrac12$，则$P\{\text{接到馅}$\linebreak[4]饼$\}=\dfrac12$；若饭盆的面积$=$操场面积，则$P\{\text{接到馅饼}\}=1$．
+\vspace{4.4mm}
+\end{bookillustration}
+\begin{booknote}[before skip=4.45mm,after skip=4.15mm,top=2.6mm,bottom=1.9mm]
+\bookbody{9.55}{18.9}
+古典概型与几何概型的区别：基本事件有限、等可能发生的随机试验为\bookterm{古典概型}；基本事件无限且具有几何度量、等可能发生的随机试验为\bookterm{几何概型}．
+\par 古典概型与几何概型的联系（如下例）．
+\par\noindent\begin{minipage}[t]{.728\linewidth}\bookbody{9.56}{17.95}\indent 操场被平均分成四部分，$A_1,\ A_2,\ A_3,\ A_4$．现假设$4$个人分别拿着与$A_1,\ A_2,\ A_3,\ A_4$同等面积的饭盆，此时相当于对$\Omega$进行均等的划分．
+\par 显然，馅饼落到$4$个饭盆里具有等可能性，且基本事件数只有四个，即基本事件数是有限的，此时就可以把\bookterm{几何概型转化成古典概型}．
+\end{minipage}\hfill\begin{minipage}[t]{.256\linewidth}\vspace{4.1mm}\centering\input{pages/figures/p014-pitch-four}\end{minipage}\par
+\end{booknote}
+\begin{bookexample}\label{geomdiff}\pdfbookmark[1]{例 \arabic{booklecture}.\arabic{bookexample}}{geomdiff}
+在区间$(0,\,1)$中随机地取两个数，则这两个数之差的绝对值小于$0.5$的概率为\leavevmode\rule[-.10ex]{10.2mm}{.34pt}．
+\begin{bookanalysis}\bookbody{9.40}{18.9}
+在区间$(0,\,1)$上随机取两个数，这两个数的取值范围就可构成一个可以度量的几何区域，实际上是二维平面上的一个正方形．理解为“馅饼落在操场任何一个点具有等可能性”．记事件
+\probDisplay{A=\{(x,y)\mid |x-y|<0.5\}\cap\Omega,}
+\par\noindent 则$p=\dfrac{S_A}{S_\Omega}$．
+\end{bookanalysis}
+\begin{booksolution}应填$0.75$．
+\vspace{5.1mm}
+\par\noindent\begin{minipage}[t]{.797\linewidth}\vspace{0pt}\bookbody{9.67}{20.0}\indent 设两个数分别为$x,\ y$，则依题意$(x,y)$的取值范围为正方形区域$D=\{(x,y)\mid 0<x<1,\ 0<y<1\}$．又$|x-y|<0.5$，则所在区域如\phantomsection\label{geomdifftext}图 \ref{geomdifffig} 中阴影部分所示，于是所求概率为
+\end{minipage}\hfill\begin{minipage}[t]{.186\linewidth}\vspace{0pt}\centering\input{pages/figures/p014-square-strip}\par\probfigurelabel{geomdifffig}{geomdifftext}\end{minipage}\par
+\probDisplay{p=\frac{1^2-0.5^2}{1^2}=0.75\text{．}}
+\end{booksolution}
+\end{bookexample}

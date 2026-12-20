@@ -1,0 +1,57 @@
+% Original printed 255, strict sign and the Lagrange integral property.
+\BookUTop{255}{20.7}{-.86}
+\begin{booknotetail}[before skip=0pt,after skip=2.9mm,top=2.8mm,bottom=3.1mm]
+\BookUNotePace{19.1}
+\noindent\hspace*{2em}\BookNoteBadge\,事实上，设 \(f(x)\) 是 \([a,b]\) 上非负的连续函数，只要 \(f(x)\) 不恒等于零，则必有
+\vspace{1.15mm}
+\BookUMath{\BookUF>0\text{．}}
+\vspace{1.45mm}
+在有些积分不等式的证明与定积分值的估计中，要求获得严格的不等式结果，便需要用到这个结论，其证明见\BookURef{ex-l08-007}{例8.7}．\par
+\vspace{1.45mm}
+与极限作区分 \(\left\{\begin{aligned}
+&\text{极限戴帽法：} f(x)>0,\text{ 则 }\lim_{x\to **} f(x)\geqslant0\text{．}\\[2.55mm]
+&\text{极限脱帽法：}\lim_{x\to **} f(x)>0,\text{ 则 } f(x)>0\text{．}
+\end{aligned}\right.\)\par
+\vspace{.35mm}
+积分：\(f(x)-g(x)\leqslant0,\ a<b\)，则 \BookUMark{u255Order}{\(\displaystyle\BookUI ab{[f(x)-g(x)]}x\leqslant0\)}．%
+ \BookUTip{u255Order.south}{-11.5}{-4.85}{north}{若有条件 \(f(x)-g(x)\) 连续，且不恒为 \(0\)，则 \(\BookUI ab{[f(x)-g(x)]}x<0\)．}%
+ \BookNOverlay{\draw[u-arrow]([yshift=-.28mm]u255Order.south)--++(0,-4.36mm);}\par
+\vspace{7.9mm}
+\end{booknotetail}
+\BookUProperty{估值定理}{property-l08-estimates}设 \(M,m\) 分别是 \(f(x)\) 在 \([a,b]\) 上的最大值和最小值，\(L\) 为区间 \([a,b]\) 的长度，则有
+\vspace{1.3mm}
+\BookUMath{mL\leqslant\BookUF\leqslant ML\text{．}}
+\vspace{.95mm}
+\begin{booknote}[before skip=2.45mm,after skip=3.15mm,top=2.85mm,bottom=2.85mm]
+\textbf{证}\quad \BookUMark{u255Estimate}{\(\displaystyle\BookUI ab m x\leqslant\BookUF\leqslant\BookUI ab M x\)}，有
+\(mL\leqslant\BookUF\leqslant ML\)．%
+ \BookNOverlay{%
+ \node[anchor=west,inner sep=.10mm](u255Bounds)at([xshift=49mm,yshift=-.2mm]u255Estimate.north east)
+   {\BookUInk{\(m\leqslant f(x)\leqslant M\)}};
+ \draw[u-arrow](u255Estimate.north east)..controls +(15mm,2.25mm) and +(-15mm,1.30mm)..(u255Bounds.west);}\par
+\end{booknote}
+\BookUStarProperty{中值定理}{property-l08-mean-value}设 \(f(x)\) 在区间 \([a,b]\) 上连续，则在 \([a,b]\) 上至少存在一点 \(\xi\)，使得
+\vspace{1.1mm}
+\BookUMath{\BookUF=f(\xi)(b-a)\text{．}}
+
+\begin{bookexample}{ex-l08-003}
+在区间 \([-1,2]\) 上，以下四个结论：\par
+\BookUItems
+\indent\BookUItem{ex-l08-003-case-1}\(f(x)=\left\{\begin{array}{@{}r@{\quad}l@{}}2,&x>0,\\1,&x=0\\-1,&x<0\end{array}\right.\)，有原函数，但其定积分不存在；\BookUMark{u255Jump}{}%
+ \BookUGraphTo{u255Jump.east}{8.3}{-1.1}{west}{west}{.0}{180}{\BookUJumpSketch}\par
+\vspace{.45mm}
+\indent\BookUItem{ex-l08-003-case-2}\(f(x)=\left\{\begin{array}{@{}l@{\quad}l@{}}
+ 2x\sin\dfrac1{x^2}-\dfrac2x\cos\dfrac1{x^2},&x\ne0,\\[.70mm]0,&x=0
+ \end{array}\right.\)，有原函数，其定积分也存在；\par
+\vspace{.55mm}
+\indent\BookUItem{ex-l08-003-case-3}\(f(x)=\left\{\begin{array}{@{}l@{\quad}l@{}}
+ \dfrac1x,&x\ne0,\\[.65mm]0,&x=0
+ \end{array}\right.\)，没有原函数，其定积分也不存在；\BookUMark{u255Infinite}{}%
+ \BookUGraphTo{u255Infinite.east}{12.3}{.15}{west}{west}{0}{180}{\BookUInfiniteSketch}\par
+\vspace{.55mm}
+\indent\BookUItem{ex-l08-003-case-4}\(f(x)=\left\{\begin{array}{@{}l@{\quad}l@{}}
+ 2x\cos\dfrac1x+\sin\dfrac1x,&x\ne0,\\[.70mm]0,&x=0
+ \end{array}\right.\)，有原函数，其定积分也存在．\par
+正确结论的个数为 \BookUBlank ．
+\BookUChoiceFour{ex-l08-003}{1}{2}{3}{4}
+% Analysis and solution begin on 256 in the same example.

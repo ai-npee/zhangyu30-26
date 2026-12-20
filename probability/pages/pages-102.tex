@@ -1,0 +1,52 @@
+% The two defining cases of expectation and its properties. Every handwritten formula is editable TeX.
+\bookbody{9.55}{24.9}\probresetcues
+\par\probcue[l4discretemean]如果$X$是离散型随机变量，其分布列为$p_i=P\{X=x_i\}(i=1,\ 2,\ \cdots)$．
+若级数$\displaystyle\sum_{i=1}^{\infty}x_i p_i$绝对收敛，则称随机变量$X$的数学期望存在，并将级数
+ $\displaystyle\sum_{i=1}^{\infty}x_i p_i$的和称为随机变量$X$的\bookterm{数学期望}，记为$EX$，即
+\vspace{1.60mm}
+\probDisplay{EX=\sum_{i=1}^{\infty}\bookwordanchor{expecvalue}{$x_i$}\bookwordanchor{expecweight}{$p_i$},}
+\probAside{\probLeftAside{expecvalue.north}{-3.9mm}{6.0mm}{12}{数}
+ \booklinkaside{expecweight.north}{-2.35mm}{6.1mm}{-14}{权重}}
+\vspace{.65mm}
+\par\noindent 否则称$X$的数学期望不存在．
+\vspace{2.6mm}
+\par 若级数$\displaystyle\sum_i g(x_i)p_i$绝对收敛，则称$Y=g(X)$的数学期望$E[g(X)]$存在，
+ 且\bookwordmark{expecdiscretelaw}{$\displaystyle E[g(X)]=\sum_i g(x_i)p_i$}，
+ 否则称$g(X)$的数学期望不存在．
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=.15mm](gXlawexpec)at([xshift=-29.5mm,yshift=-5.55mm]expecdiscretelaw.south west)
+ {\bookannotation{$\displaystyle g(X)=Y\sim\begin{pmatrix}g(x_1)&g(x_2)&\cdots\\p_1&p_2&\cdots\end{pmatrix}$}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](gXlawexpec.east)to[out=9,in=213]([xshift=-4mm]expecdiscretelaw.south);}}
+\vspace{1.4mm}
+\par\probcue[l4continuousmean]如果$X$是连续型随机变量，其概率密度为$f(x)$．若积分
+ $\displaystyle\int_{-\infty}^{+\infty}xf(x)\,\mathrm dx$绝对收敛，则称$X$的数学期望存在，且
+ $\displaystyle EX=\int_{-\infty}^{+\infty}xf(x)\,\mathrm dx$，否则称$X$的数学期望不存在．
+\vspace{2.15mm}
+\par 若积分$\displaystyle\int_{-\infty}^{+\infty}g(x)f(x)\,\mathrm dx$绝对收敛，则称$g(X)$的数学期望存在，且
+ $\displaystyle E[g(X)]=\int_{-\infty}^{+\infty}g(x)f(x)\,\mathrm dx$，否则称$g(X)$的数学期望不存在．
+\vspace{4.40mm}
+\probwide{\input{pages/figures/p102-mass-vs-density}}
+\begin{booknote}[before skip=2.05mm,after skip=4.9mm,top=2.1mm,bottom=2.15mm]
+ \bookbody{9.54}{19.8}\probresetsteps
+ \probstep 数学期望又称为概率平均值，常常简称期望或均值．数学期望是描述随机变量平均取值状况特征的指标，
+ \bookwordmark{expeclocuswords}{它刻画随机变量的一切可能值的集中位置}．
+ \probAside{\booklinkaside{expeclocuswords.east}{8.35mm}{.25mm}{4}{中心位置}}
+ \par\probstep 在数学期望的定义中要求级数（或积分）绝对收敛，否则称期望不存在．
+\end{booknote}
+\probBlueArt{81.55mm}{174.55mm}{pages/figures/p102-expec-gx-diagram}
+\vspace{12.25mm}
+\setcounter{probstep}{1}
+\par\probBTenMapStep{l4meanp}{性质}．
+\vspace{3.7mm}\probresetcues
+\par\probcue[l4meanconstant]$Ea=a$，$E(\bookwordmark{expecouterin}{$EX$})=EX$．
+ \enspace\bookannotation{$E[E(EX)]=EX$}
+\probAside{\tikz[remember picture,overlay]{
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.91mm]}](expecouterin.north)to[out=77,in=193]++(4.7mm,4.4mm)
+ node[right,inner sep=.10mm]{\bookannotation{数}};}}
+\vspace{2.05mm}
+\par\probcue[l4meanlinear]\bookwordmark{l4linearop}{$E(aX+bY)=aEX+bEY$}，
+ $\displaystyle E\left(\sum_{i=1}^n a_iX_i\right)=\bookwordanchor{expeclinearcondition}{$\displaystyle\sum_{i=1}^n a_iEX_i$}$．
+\probAside{\booklinkaside{l4linearop.south}{6.7mm}{-4.9mm}{-15}{线性运算}
+ \booklinkaside{expeclinearcondition.south}{9.15mm}{-5.25mm}{-16}{无条件打开}}
+\vspace{4.55mm}
+\par\probcue[l4meanindep]若$X,\ Y$相互独立，则$E(XY)=EXEY$．

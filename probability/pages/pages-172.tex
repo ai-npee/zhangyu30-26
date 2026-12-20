@@ -1,0 +1,74 @@
+% Solve the parameters and reproduce the original list of seven normal-law consequences.
+\bookbody{9.55}{16.85}\vspace*{-1.0mm}
+\probBSevPanel{210.4mm}{2.7mm}{15.4}
+\noindent 即\(\displaystyle\begin{cases}2m+n=-11,\\ n+m=-7,\end{cases}\) 解得
+ \(\displaystyle\begin{cases}m=-4,\\n=-3,\end{cases}\) 且有
+ \(\displaystyle\begin{cases}
+ \dfrac1{2(1-\rho^2)\sigma_1^2}=1,\\[.8mm]
+ \dfrac1{2(1-\rho^2)\sigma_2^2}=\dfrac12,\\[.8mm]
+ \dfrac{-\rho}{(1-\rho^2)\sigma_1\sigma_2}=1,\\[.8mm]
+ \dfrac1{2\pi\sigma_1\sigma_2\sqrt{1-\rho^2}}=\dfrac1{2\pi},
+ \end{cases}\)
+ 于是\(\displaystyle\begin{cases}\mu_1=4,\\\mu_2=3,\\\sigma_1=1,\\
+ \sigma_2=\sqrt2,\\\rho=-\dfrac{\sqrt2}2.\end{cases}\)
+\vspace{4.3mm}
+\probDisplay{f(x,y)=\frac1{2\pi\cdot1\cdot\sqrt2\cdot\sqrt{1-\frac12}}\,
+ \mathrm e^{-\frac1{2(1-\frac12)}\left[(x-4)^2+
+  2\cdot\frac{\sqrt2}2\cdot\frac{(x-4)(y-3)}{1\cdot\sqrt2}+\frac{(y-3)^2}{2}\right]},}
+\vspace{4.85mm}
+\par\noindent 即\((X,Y)\sim N(4,3;\ 1,2;\ -\dfrac{\sqrt2}2)\)．
+\vspace{7.8mm}
+\probBSevRow{\probBSevAnchor{elect-biv-seven}(3) 重要结论．}
+\probresetcues
+\probBSevRow{\probcue[elect-biv-n1]若\((X_1,X_2)\sim N(\mu_1,\mu_2;\,\sigma_1^2,\sigma_2^2;\,\rho)\)，则}
+\vspace{2mm}
+\probDisplay{X_1\sim N(\mu_1,\sigma_1^2),\quad X_2\sim N(\mu_2,\sigma_2^2).}
+\vspace{.6mm}
+\probBSevRow{\probcue[elect-biv-n2]若\(X_1\sim N(\mu_1,\sigma_1^2),\quad X_2\sim N(\mu_2,\sigma_2^2)\)，且
+ \probBSevTxt{bsevnormalindep}{\(X_1,X_2\)相互独立}，则}
+\vspace{2.25mm}
+\probDisplay{(X_1,X_2)\sim N(\mu_1,\mu_2;\,\sigma_1^2,\sigma_2^2;\,0).}
+\vspace{2.45mm}
+\probBSevRow{\probcue[elect-biv-n3]若\((X_1,X_2)\sim N\)，则\(k_1X_1+k_2X_2\sim N\)（\(k_1,\ k_2\)是不全为\(0\)的常数）．}
+\vspace{2.25mm}
+\probBSevRow{\probcue[elect-biv-n4]\((X_1,X_2)\sim N\)，\(Y_1=a_1X_1+a_2X_2,\quad Y_2=b_1X_1+b_2X_2\)，且}
+\vspace{2.45mm}
+\probDisplay{\begin{vmatrix}a_1&a_2\\b_1&b_2\end{vmatrix}\ne0\Rightarrow(Y_1,Y_2)\sim N.}
+\vspace{3.45mm}
+\probBSevRow{\probcue[elect-biv-n5]设\(X_1,\ X_2\)独立同分布于\(N(\mu,\sigma^2)\)，
+ \(Y_1=aX_1+bX_2,\quad Y_2=aX_1-bX_2\)，则}
+\vspace{1.0mm}
+\probDisplay{\begin{cases}EY_1=(a+b)\mu,\\EY_2=(a-b)\mu,\end{cases}
+ \begin{cases}DY_1=(a^2+b^2)\sigma^2,\\DY_2=(a^2+b^2)\sigma^2,\end{cases}
+ \operatorname{Cov}(Y_1,Y_2)=(a^2-b^2)\sigma^2;\quad
+ \rho_{Y_1Y_2}=\frac{a^2-b^2}{a^2+b^2}.}
+\vspace{3.6mm}
+\probBSevRow{\probcue[elect-biv-n6]\((X_1,X_2)\sim N\)，则\(X_1,\ X_2\)相互独立\(\Leftrightarrow X_1,\ X_2\)不相关．}
+\vspace{2.9mm}
+\probBSevRow{\probcue[elect-biv-n7]\((X,Y)\sim N(\mu_1,\mu_2;\sigma_1^2,\sigma_2^2;\rho)\)，
+ 则二维正态分布的条件分布仍是正态分布，且在\probBSevTxt{bsevncond}{\(Y=y\)条件下}，}
+\vspace{2.45mm}
+\probDisplay{X\sim N\left(\mu_1+\rho\frac{\sigma_1}{\sigma_2}(y-\mu_2),(1-\rho^2)\sigma_1^2\right),}
+\vspace{2.45mm}
+\par\noindent 在\(X=x\)条件下，
+\vspace{1.30mm}
+\probDisplay{Y\sim N\left(\mu_2+\rho\frac{\sigma_2}{\sigma_1}(x-\mu_1),(1-\rho^2)\sigma_2^2\right).}
+\vspace{3.30mm}
+\probBSevRow{如设\((X,Y)\sim N\left(1,2;\ 9,16;\ -\dfrac13\right)\)，则}
+\probBSevEndPanel
+\probAside{\probBSevAbsWave{86.8}{116.8}{120.3}%
+ \probAt{38.4mm}{123.35mm}{独立\(\Rightarrow\)不相关，故\(\rho=0\)}%
+ \probAt{130mm}{119.8mm}{恰好说明：\\ 联合分布\(\Rightarrow\)边缘分布\\ \hspace{11mm}\(\not\Leftarrow\)}%
+ \probAt{123.8mm}{144.8mm}{\(\displaystyle
+  \begin{bmatrix}Y_1\\Y_2\end{bmatrix}
+  =C\begin{bmatrix}X_1\\X_2\end{bmatrix},\quad
+  C=\begin{bmatrix}a_1&a_2\\b_1&b_2\end{bmatrix}\)\\
+  为可逆线性变换矩阵}%
+ \probAt{150.2mm}{200.4mm}{\(E(X\mid Y=y)\)\\ \(D(X\mid Y=y)\)}%
+ \probBSevIto{107.5}{141.5}{122.5}{147.0}{-3}%
+ \probBSevIto{147.5}{195.5}{149.9}{202.1}{-65}%
+ \probBSevAbsWave{135.7}{154.4}{194.2}%
+ \tikz[remember picture,overlay]{\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+  \draw[annotblue,line width=.45pt,rounded corners=1.3mm](127.4,109.1)--(128.3,109.1)--(128.3,121.1)--
+    (129.1,122.1)--(128.3,123.3)--(128.3,138.4)--(126.7,138.4);
+ \end{scope}}}

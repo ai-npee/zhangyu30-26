@@ -1,0 +1,55 @@
+% 原印23 = PDF物理31。页首(*)回指例1.3，再开例1.4。
+\LinCanvasBegin{226}
+\LUMemory{13.95}{\LUStarPair{lin-b3-claw-star-proof}{lin-b3-claw-star-origin}处来自
+ \(\displaystyle\LinDet{a_{11}&a_{12}&\cdots&a_{1,n-1}&a_{1n}\\
+ a_{21}&a_{22}&\cdots&a_{2,n-1}&0\\\vdots&\vdots&&\vdots&\vdots\\a_{n1}&0&\cdots&0&0}
+ =(-1)^{\frac{n(n-1)}2}a_{1n}a_{2,n-1}\cdots a_{n1}\)．}
+\LTLine{6.65}{28.4}{\LTEx{lin-b3-ex-14}计算\(n\)阶行列式}
+\LTMath{79.0}{46.0}{D_n=\LUCommonDet{a}{b}\text{．}}
+\LTLine{6.65}{64.3}{\bookanalysis\bookwordspace{\bookrolefont
+ \bookfittedline{129.8mm}{先找行列式规律．不难发现，此\(n\)阶行列式每行元素差别不大，故可用\hyperref[lin-b3-ex-13]{上题}思路解题．但更精确一点，}}}
+\LTLine{0}{70.7}{{\bookrolefont\bookfittedline{151.9mm}{会发现每行元素都是由1个\(a\)，\(n-1\)个\(b\)构成，故每行元素相加，和都相等，即此为“行和相等”行列式．}}}
+\LUSolution{77.1}{{\booknotefont （主流方法）}}
+\LTMathFit{69.5}{94.4}{119.5}{D_n=
+ \LTDetGrid{uniforma}{4.85}{a\&b\&b\&\cdots\&b\\b\&a\&b\&\cdots\&b\\b\&b\&a\&\cdots\&b\\
+  \vdots\&\vdots\&\vdots\&\&\vdots\\b\&b\&b\&\cdots\&a\\}{}
+ =
+ \LTDetGrid{uniformb}{4.85}{a+(n-1)b\&b\&b\&\cdots\&b\\a+(n-1)b\&a\&b\&\cdots\&b\\
+  a+(n-1)b\&b\&a\&\cdots\&b\\\vdots\&\vdots\&\vdots\&\&\vdots\\
+  a+(n-1)b\&b\&b\&\cdots\&a\\}{\LTFrame{uniformb-1-1}{uniformb-5-1}}
+ = [a+(n-1)b]
+ \LTDetGrid{uniformc}{4.85}{1\&b\&b\&\cdots\&b\\1\&a\&b\&\cdots\&b\\1\&b\&a\&\cdots\&b\\
+  \vdots\&\vdots\&\vdots\&\&\vdots\\1\&b\&b\&\cdots\&a\\}{}}
+\LTPen{24.0}{78.35}{1倍加至}
+\LinBlueArrow(28.4,81.9)to[bend right=30](24.6,82.4);
+\LTPen{25.55}{109.8}{1倍加至\\\hspace{3.35mm}\(\vdots\)\\1倍加至}
+\LinBlueArrow(33.4,106.2)to[bend left=28](22.6,108.45);
+\LinBlueArrow(43.7,106.3)to[out=74,in=155](22.3,109.8);
+\LTPen{68.8}{75.3}{提出 \([a+(n-1)b]\)}
+\LinBlueArrow(58.2,82.2)..controls(73.0,74.55)and(96.4,75.7)..(96.2,91.25);
+\LTPen{132.0}{83.2}{\((-1)\)倍\\加至}
+\LTPen{132.0}{94.9}{\((-1)\)倍加至\\[.1mm]\hspace{9mm}\(\vdots\)}
+\LTPen{132.0}{101.25}{\((-1)\)倍加至}
+\foreach\yy/\xx in{88.5/138.8,94.1/144.0,104.9/149.3}
+ {\LinBlueArrow(130.15,82.8)--(\xx,82.8)--(\xx,\yy)--(130.45,\yy);}
+\LTMath{65.0}{131.1}{=\LUCoef{\LinDet{1&b&b&\cdots&b\\0&a-b&0&\cdots&0\\0&0&a-b&\cdots&0\\
+ \vdots&\vdots&\vdots&&\vdots\\0&0&0&\cdots&a-b}}
+ =[a+(n-1)b](a-b)^{n-1}\text{．}}
+\LUMethod{146.45}{当行列式中每行（列）元素之和相等时，将其余各列（行）加到第1列（行），然后提出公因子是可取的方法．}
+\LUMemory{161.65}{这类字母抽象型行列式具有代表性．如}
+\LTLine{6.65}{179.05}{(1) 当\(a=0,b=1\)时，
+ \(\displaystyle\LUCommonDet{0}{1}_{n\times n}=(n-1)(-1)^{n-1}\)；}
+\LTArrow{61.20,168.75}{88.8,168.75}
+\LTPen{89.7}{166.25}{以下方程组系数矩阵的行列式}
+\LTPen{89.85}{170.30}{\(\left\{
+\begin{aligned}
+ 0\cdot x_1+1\cdot x_2+1\cdot x_3+\cdots+1\cdot x_n&=0,\\
+ 1\cdot x_1+0\cdot x_2+1\cdot x_3+\cdots+1\cdot x_n&=0,\\
+ 1\cdot x_1+1\cdot x_2+0\cdot x_3+\cdots+1\cdot x_n&=0,\\
+ \hfill\cdots\cdots\hfill&\\
+ 1\cdot x_1+1\cdot x_2+1\cdot x_3+\cdots+0\cdot x_n&=0.
+\end{aligned}\right.\)}
+\LTLine{6.65}{207.35}{当\(a=2,b=1\)时，\(\displaystyle\LUCommonDet{2}{1}_{n\times n}=n+1\)．}
+\LinCanvasEnd
+% (2)、(3) 继续在下一印页，不能在示例(1)后补写。
+

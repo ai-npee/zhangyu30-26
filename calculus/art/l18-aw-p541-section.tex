@@ -1,0 +1,14 @@
+% 原印541小蓝图：固定 z 的三角截面在四面体中。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-11,-9.7)rectangle(19.0,22.13);
+ \coordinate(o)at(0,5.8);\coordinate(a)at(-5.66,-.78);\coordinate(b)at(9.9,3.79);\coordinate(c)at(0,15.65);
+ \draw[aw ar](o)--(-10,-7.55)node[aw btext,below]{\(x\)};
+ \draw[aw ar](o)--(17.95,1.55)node[aw btext,right]{\(y\)};
+ \draw[aw ar](o)--(0,21.85)node[aw btext,left]{\(z\)};
+ \draw[aw blue](a)--(b)--(c)--cycle;
+ \draw[aw back](a)--(o)--(b) (o)--(c);
+ \coordinate(e)at($(c)!.56!(a)$);\coordinate(f)at($(c)!.56!(b)$);\coordinate(g)at($(c)!.56!(o)$);
+ \draw[aw blue,fill=bookteal!46](e)--(f)--(g)--cycle;
+ \draw[aw back](g)--(o) (c)--(g);
+ \node[aw btext,below right]at(-.18,5.83){\(O\)};
+\end{tikzpicture}

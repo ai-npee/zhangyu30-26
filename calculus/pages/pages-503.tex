@@ -1,0 +1,53 @@
+% 答案16.12续；16.13全、16.14解开向504。
+\BookATPage{503}{18.4}{.72}
+\BookATD{\frac{[3+(-1)^n]^n}{n}\cdot\frac{(-1)^n}{4^n}=
+ \begin{cases}-\dfrac1{(2k-1)\cdot2^{2k-1}},&n=2k-1,\\[1.4mm]\dfrac1{2k},&n=2k\text{．}\end{cases}}
+\BookATGap{3.1}
+\indent 由于 \(-\displaystyle\sum_{k=1}^\infty\dfrac1{(2k-1)\cdot2^{2k-1}}\) 收敛，
+ \(\displaystyle\sum_{k=1}^\infty\dfrac1{2k}\) 发散，故
+ \(\BookARZ[1]{\dfrac{[3+(-1)^n]^n}{n}\cdot\dfrac{(-1)^n}{4^n}}\) 发散．\par
+\BookATGap{2.95}
+\indent 综上，幂级数的收敛域为 \(\left(-\dfrac14,\dfrac14\right)\)．
+\end{bookATanswer}
+\BookATPace{18.4}
+\BookATGap{1.9}
+\begin{bookATanswer}{013}
+\BookATRole{解} 设\par
+\BookATGap{1.9}
+\BookATD{S(x)=\BookARS[1]{\left(\frac1{2n+1}-1\right)x^{2n}},\quad
+ S_1(x)=\BookARS[1]{\frac{x^{2n}}{2n+1}},\quad S_2(x)=\BookARS[1]{x^{2n}}\text{，}}
+\noindent 则\par
+\BookATGap{.9}
+\BookATD{S(x)=S_1(x)-S_2(x),\quad x\in(-1,1)\text{．}}
+\BookATGap{1.9}
+\indent 由于\par
+\BookATGap{1.45}
+\BookATD{S_2(x)=\BookARS[1]{x^{2n}}=\frac{x^2}{1-x^2}\text{，}}
+\BookATGap{1.7}
+\BookATD{[xS_1(x)]'=\BookARS[1]{x^{2n}}=\frac{x^2}{1-x^2},\quad x\in(-1,1)\text{，}}
+\BookATGap{1.35}
+\noindent 因此\par
+\BookATGap{1.55}
+\BookATD{xS_1(x)=\int_0^x\frac{t^2}{1-t^2}\,\mathrm dt=-x+\frac12\ln\frac{1+x}{1-x}\text{．}}
+\BookATGap{1.45}
+\indent 又由于\hfill \(S_1(0)=0\)，\hfill\mbox{}\par
+\noindent 故\par
+\BookATGap{.75}
+\BookATD{S_1(x)=\begin{cases}
+ -1+\dfrac1{2x}\ln\dfrac{1+x}{1-x},&\lvert x\rvert\in(0,1),\\[1.25mm]
+ 0,&x=0\text{，}\end{cases}}
+\BookATGap{1.1}
+\noindent 因此\par
+\BookATGap{.85}
+\BookATD{S(x)=S_1(x)-S_2(x)=\begin{cases}
+ \dfrac1{2x}\ln\dfrac{1+x}{1-x}-\dfrac1{1-x^2},&\lvert x\rvert\in(0,1),\\[1.25mm]
+ 0,&x=0\text{．}\end{cases}}
+\end{bookATanswer}
+\BookATPace{18.4}
+\BookATGap{1.95}
+\begin{bookATanswer}{014}
+\BookATRole{解}\hfill
+ \(\displaystyle\BookARS{\frac{(-1)^n(n^2-n+1)}{2^n}}
+ =\BookARS[2]{n(n-1)\left(-\frac12\right)^n}+\BookARS{\left(-\frac12\right)^n}\)，\hfill\mbox{}\par
+\BookATGap{1.9}
+\BookATD{\BookARS{\left(-\frac12\right)^n}=\frac1{1+\frac12}=\frac23\text{．}}

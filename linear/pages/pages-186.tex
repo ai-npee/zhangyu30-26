@@ -1,0 +1,44 @@
+% Original folio 186. The note resumes exactly where original 185 stops.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BThirteenNoteBox{0}{6.58}{152}{67.42}
+\BFNoteLimit{8.70}{12.96}{141.45}{取 \(\LinV{\xi}_1=\BSeventeenTri{-2}{1}{0}\)，再求 \(\LinV{\xi}_2\) 时，可先令
+ \(\LinV{\xi}_2\) 和 \(\LinV{\xi}_1\) 正交，取 \(\LinV{\xi}_2=\BSeventeenTri{1}{2}{a}\)（\((\LinV{\xi}_1,\LinV{\xi}_2)=0\)，\(a\) 待定），再}
+\BFNoteLimit{2.32}{24.32}{147.90}{代入方程以确定 \(a\)，即 \(-1-4+2a=0\)，得 \(a=\dfrac52\)，则
+ \(\LinV{\xi}_2=\BSeventeenTri{1}{2}{\dfrac52}\)，取整数得 \(\LinV{\xi}_2'=\BSeventeenTri{2}{4}{5}\)．}
+\BFNoteLimit{8.70}{36.81}{141.45}{\BNineteenP4 计算过程还可作如下验算：\bookpoint1
+ \(\displaystyle\sum_{i=1}^3\lambda_i=\sum_{i=1}^3a_{ii},\,|\BS A|=\prod_{i=1}^3\lambda_i\)；
+ \bookpoint2当 \(\lambda_1\ne\lambda_3\) 时，\((\LinV{\xi}_1,\LinV{\xi}_3)=0\)．}
+\BFNoteLimit{8.70}{52.81}{141.45}{\BNineteenP5 本题用矩阵语言表述：设 \(\displaystyle\BS A=\BNineteenASecond\)，求正交矩阵
+ \(\BS Q\)，使得 \(\BS Q^{-1}\BS A\BS Q=\BS Q^{\mathrm T}\BS A\BS Q=\BSixteenLambda\)，并写}
+\BFNoteLimit{2.32}{64.18}{147.90}{出对角矩阵 \(\BSixteenLambda\)．}
+\LTPen{44.25}{73.62}{看到正交变换一定要想到 \(2,\,1,\,-1\) 为二次型 \(f\) 对应矩阵的特征值}
+\BFRichline{6.65}{81.23}{145.35}{\BFQuestion{b19-ex65}设二次型\(\BEighteenThree\) 在\BEighteenDashedText{正交变换}
+ \(\BS x=\BS P\BS y\) 下的标准形为 \(2y_1^2+y_2^2-y_3^2\)，其中 \(\BS P=\)}
+\LTPen{.68}{83.64}{\(\BS P\) 为对应于特征值 \(2,\,1,\,-1\) 的特征向量．}
+\BFRichline{0}{90.04}{152}{\LinUnderline{\([\LinV e_1,\LinV e_2,\LinV e_3]\)}．
+ 若 \(\BS Q=[\LinV e_1,-\LinV e_3,\LinV e_2]\)，则\(\BEighteenThree\) 在正交变换 \(\BS x=\BS Q\BS y\) 下的标准形为（\hspace{6.50mm}）．}
+\LTLine{6.65}{98.00}{\LinAt{b19-ex65-opt1}\LinGo{b19-ex65-chosen}{\BNineteenOption{1}} \(2y_1^2-y_2^2+y_3^2\)}
+\LTLine{43.70}{98.00}{\BNineteenOption{2} \(2y_1^2+y_2^2-y_3^2\)}
+\LTLine{79.68}{98.00}{\BNineteenOption{3} \(2y_1^2-y_2^2-y_3^2\)}
+\LTLine{115.64}{98.00}{\BNineteenOption{4} \(2y_1^2+y_2^2+y_3^2\)}
+\BNineteenBlueMatrix{81.71}{110.67}{86.33}{[\LinV e_1,\ \LinV e_2,\ \LinV e_3]^{-1}\BS A[\LinV e_1,\ \LinV e_2,\ \LinV e_3]
+ =\LinMat{2& &\\ &1&\\ & &-1}}
+\BNineteenBlueMatrix{82.80}{128.63}{88.71}{[\LinV e_1,\ \BNineteenTermMark{-\LinV e_3},\ \LinV e_2]^{-1}\BS A[\LinV e_1,\ -\LinV e_3,\ \LinV e_2]
+ =\LinMat{2& &\\ &-1&\\ & &1}}
+\draw[LinR3Pen,line width=.142mm,{Stealth[length=1.17mm]}-{Stealth[length=1.17mm]}]
+ (56.06,113.89)--(56.06,126.04)
+ (62.34,113.89)--(69.02,126.01)
+ (68.12,113.89)--(62.97,126.01);
+\LTPen{40.60}{114.85}{还是 \(\LinV e_1\)，故\\[.46mm]对应的特征\\[.46mm]值不变}
+\LTPen{53.78}{134.39}{因为 \(\LinV e_3\) 的特征值为 \(-1\)，\\[.46mm]故 \(-\LinV e_3\) 也为对应于特征\\[.46mm]值为 \(-1\) 的特征向量．}
+\LTLine{6.65}{150.36}{\BFAnswer{b19-ex65}应选 \LinAt{b19-ex65-chosen}\LinGo{b19-ex65-opt1}{\BNineteenOption{1}}．}
+\LTLine{6.65}{158.40}{设二次型矩阵为 \(\BS A\)，则}
+\LTMath{73.78}{172.01}{\BS P^{-1}\BS A\BS P=\BS P^{\mathrm T}\BS A\BS P=\LinMat{2&0&0\\0&1&0\\0&0&-1}\text{，}}
+\BFRichline{0}{184.54}{152}{则 \(\LinV e_1,\LinV e_2,\LinV e_3\) 分别是 \(\BS A\) 的对应于特征值 \(2,1,-1\) 的特征向量，
+ 于是 \(-\LinV e_3\) 也是 \(\BS A\) 的对应于特征值 \(-1\) 的特征}
+\LTLine{0}{191.48}{向量．因此}
+\LTMath{73.86}{204.48}{\BS Q^{-1}\BS A\BS Q=\BS Q^{\mathrm T}\BS A\BS Q=\LinMat{2&0&0\\0&-1&0\\0&0&1}\text{，}}
+\LTLine{0}{216.56}{从而 \(f\) 在正交变换 \(\BS x=\BS Q\BS y\) 下的标准形为 \(2y_1^2-y_2^2+y_3^2\)．}
+\end{scope}
+\LinCanvasEnd

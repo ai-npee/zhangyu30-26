@@ -1,0 +1,32 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0682-0691}[2026/12/20 Optional printed folios 682--691]
+\RequirePackage{foundationcalculus-body-0662-0671}
+\usetikzlibrary{decorations.pathmorphing,arrows.meta}
+% This batch continues the same table and answer counters, rather than adding a
+% second set of labels. The ink marks have source-specific names and no extent.
+\newcommand\BookBLPage[3]{\BookBJPage{#1}{#2}{#3}}
+\newcommand\BookBLMark[2]{\mathord{\BookNMark{#1}{\(\displaystyle#2\)}}}
+\newcommand\BookBLSide[3]{\par\noindent\makebox[0pt][l]{#1}%
+ \hspace*{#2}\BookBFMaxWidth{\dimexpr\linewidth-#2-.65mm\relax}{\(\displaystyle#3\)}\par}
+\newcommand\BookBLRef[2]{\BookBGJ{integral-opt-solve-g03-#1}{#2}}
+\tikzset{book bl arc/.style={draw=bookline,line width=.45pt,
+  -{Stealth[length=1.50mm,width=1.10mm]}},
+ book bl wave/.style={draw=bookline,line width=.38pt,decorate,
+  decoration={snake,amplitude=.22mm,segment length=2.05mm}},
+ book bl note/.style={n-blue-note,text=bookline,font=\bookkai\fontsize{7.75bp}{9.7bp}\selectfont}}
+% In the same box as the exact underlined term: fitting a display also fits
+% the wave uniformly, instead of remembering an unscaled width at shipout.
+\newcommand\BookBLWaveMark[2]{\mathord{\tikz[remember picture,baseline=(#1.base)]{%
+ \node[inner sep=0pt,outer sep=0pt](#1){\(\displaystyle#2\)};%
+ \begin{scope}[overlay]\draw[book bl wave]
+   ([yshift=-1.02mm]#1.south west)--([yshift=-1.02mm]#1.south east);\end{scope}}}}
+\newcommand\BookBLDoubleReturn[2]{\BookNOverlay{%
+ \draw[book bl arc]([yshift=.32mm]#1.north)
+  ..controls ([xshift=25mm,yshift=.72mm]#1.north)
+  and ([xshift=.95mm,yshift=-6.3mm]#2-note.south west)
+  ..([xshift=.95mm,yshift=-.70mm]#2-note.south west);}}
+\newcommand\BookBLArc[9]{\BookNOverlay{%
+  \node[book bl note,anchor=center](#1-note)at([xshift=#5mm,yshift=#6mm]#1.#4)
+     {\BookBLRef{#2}{由#3式}};%
+  \draw[book bl arc](#1.#4)to[out=#7,in=#8](#1-note.#9);}}
+\endinput

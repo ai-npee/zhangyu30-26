@@ -1,0 +1,53 @@
+\begin{mapcanvas}
+\ifdefined\ProbabilitySharedSuite\else
+\path[fill=wash] (366,291) rectangle (574,393);
+\path[fill=white,rounded corners=1.25mm] (370,302)rectangle(565,380);
+\path[fill=pressblue,rounded corners=.2mm] (573,284) rectangle (578,396);
+\path[fill=badgeblue,rounded corners=.82mm] (343,278) rectangle (381,405);
+\path[fill=pressblue,rounded corners=.65mm] (350,268) rectangle (374,282);
+\path[fill=badgeblue,rounded corners=.65mm] (350,401) rectangle (374,414);
+\draw[pressblue!76!white,line width=.37pt] (376,285)--(376,398);
+\node[pressblue,font=\bookbrush\fontsize{19.0bp}{21bp}\selectfont] at (474,342){\booklecturenumber};
+\node[pressblue,anchor=west,inner xsep=0pt,font=\bookbrush\fontsize{16.8bp}{18bp}\selectfont] at (606,345){\booklecturetitle};
+\fi
+\ZYThirtyColumnAt{structure}{151,625}{152.224mm}
+% Reading order: each stem is followed by its own descendants.
+\maproot{basic}{283}{1144}{\mapsource{mapbasic}{basicsection}{\underline{基本概念}}}
+\node[align=center,text=annotblue,font=\bookbrush\fontsize{8.2bp}{9.2bp}\selectfont] at(351,1006){主要对事件\\进行描述\\（类似集合运算）};
+\draw[zy30 map annotation={.44pt}{Straight Barb[length=1mm]}](350,1117)--(350,1060);
+\mapleaf{trial}{462}{722}{\mapsource{mapconceptone}{conceptone}{随机试验}}\mapleaf{event}{462}{787}{\mapsource{mapconcepttwo}{concepttwo}{随机事件}}\mapleaf{space}{462}{851}{\mapsource{mapconceptthree}{conceptthree}{样本空间}}
+\maproot{relation}{462}{1144}{\mapsource{mapconceptfour}{conceptfour}{事件的关系与运算}}
+\mapleaf{rel}{748}{886}{关系}
+\mapleaf{inc}{883}{727}{\mapsource{mapinclude}{inclusion}{包含}}\mapleaf{equal}{883}{789}{\mapsource{mapequal}{equality}{相等}}
+\mapleaf{and}{883}{854}{\mapsource{mapintersect}{intersection}{积（交）}}\mapleaf{compatible}{883}{918}{\mapsource{mapcompat}{compatible}{相容}}
+\mapleaf{exclusive}{883}{983}{\mapsource{mapexclusive}{exclusive}{互斥}}\mapleaf{or}{883}{1046}{\mapsource{mapunion}{union}{和（并）}}
+\mapleaf{diff}{883}{1110}{\mapsource{mapdiff}{difference}{差}}\mapleaf{inverse}{883}{1173}{\mapsource{mapinverse}{complement}{逆（对立）}}
+\mapleaf{ops}{748}{1358}{运算}
+\mapleaf{absorb}{883}{1236}{\mapsource{mapabsorb}{absorb}{吸收律}}\mapleaf{switch}{883}{1297}{\mapsource{mapexchange}{exchange}{交换律}}
+\mapleaf{assoc}{883}{1358}{\mapsource{mapassociate}{associate}{结合律}}\mapleaf{distr}{883}{1418}{\mapsource{mapdistribute}{distribute}{分配律}}
+\mapleaf{demorgan}{883}{1479}{\mapsource{mapdemorgan}{demorgan}{对偶律（德·摩根律）}}
+\maproot{def}{462}{1602}{\mapsource{mapconceptdef}{conceptdef}{概率的定义}}
+\mapleaf{description}{664}{1541}{\mapsource{mapdescription}{description}{描述性定义}}\mapleaf{statdef}{664}{1602}{\mapsource{mapstatdef}{statdef}{统计性定义}}\mapleaf{axiom}{664}{1661}{\mapsource{mapaxiom}{axiom}{公理化定义}}
+\maproot{models}{284}{1819}{\mapsource{mapmodels}{models}{\underline{古典概型}和\underline{几何概型}}}
+\mapcue{347}{1774}\mapcue{493}{1774}
+\mapleaf{classical}{598}{1767}{\mapsource{mapconceptclassical}{conceptclassical}{古典概型}}
+\mapleaf{allocate}{775}{1730}{\mapsource{mapallocation}{allocation}{随机分配问题}}\mapleaf{sample}{775}{1802}{\mapsource{mapsampling}{sampling}{简单随机抽样问题}}
+\mapleaf{geo}{598}{1861}{\mapsource{mapconceptgeo}{conceptgeo}{几何概型}}
+\begin{scope}[on background layer]
+ \draw[zy30 map branch=.53pt] (basic.west)--(261,1144)--(261,1819)--(models.west)
+       (basic.east)--(440,1144) (440,722)--(440,1602);
+ \foreach \n in {trial,event,space,relation,def}{\draw[zy30 map branch=.53pt] (440,0 |- \n.west)--(\n.west);}
+ \draw[zy30 map branch=.53pt] (relation.east)--(726,1144) (726,886)--(726,1358);
+ \foreach \n in {rel,ops}{\draw[zy30 map branch=.53pt] (726,0 |- \n.west)--(\n.west);}
+ \draw[zy30 map branch=.53pt] (rel.east)--(861,886) (861,727)--(861,1173);
+ \foreach \n in {inc,equal,and,compatible,exclusive,or,diff,inverse}{\draw[zy30 map branch=.53pt] (861,0 |- \n.west)--(\n.west);}
+ \draw[zy30 map branch=.53pt] (ops.east)--(861,1358) (861,1236)--(861,1479);
+ \foreach \n in {absorb,switch,assoc,distr,demorgan}{\draw[zy30 map branch=.53pt] (861,0 |- \n.west)--(\n.west);}
+ \draw[zy30 map branch=.53pt] (def.east)--(641,1602) (641,1541)--(641,1661);
+ \foreach \n in {description,statdef,axiom}{\draw[zy30 map branch=.53pt] (641,0 |- \n.west)--(\n.west);}
+ \draw[zy30 map branch=.53pt] (models.east)--(577,1819) (577,1767)--(577,1861);
+ \foreach \n in {classical,geo}{\draw[zy30 map branch=.53pt] (577,0 |- \n.west)--(\n.west);}
+ \draw[zy30 map branch=.53pt] (classical.east)--(752,1767) (752,1730)--(752,1802);
+ \foreach \n in {allocate,sample}{\draw[zy30 map branch=.53pt] (752,0 |- \n.west)--(\n.west);}
+\end{scope}
+\end{mapcanvas}

@@ -1,0 +1,66 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0192-0201}[2026/12/19 Foundation calculus original folios 192--201]
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{shapes.geometric}
+\newcommand\BookOPace[1]{\BookJPacing{#1}}
+\newcommand\BookOStart[3]{\BookGeoPage{#1}{#2}{#3}}
+% An original cyan note has one semantic owner, possibly several complete
+% visual panels across printed leaves. No extra text and no extra badge.
+\newif\ifBookONoteOpen
+\newenvironment{bookOcontinuednote}[1]{\par\BookONoteOpentrue
+  \phantomsection\label{#1}\ignorespaces}{\par}
+\newcommand\BookOClaimContinuedNote[1]{%
+  \ifBookONoteOpen\expandafter\@gobble\else\expandafter\BookOStandaloneNote\fi{#1}}
+\newcommand\BookOStandaloneNote[1]{\begin{bookOcontinuednote}{#1}}
+\newcommand\BookONotePace[1]{\fontsize{9.92bp}{#1bp}\selectfont
+  \parindent=2em\relax\setlength{\parskip}{.34mm}}
+\newcommand\BookOMath[1]{\BookFDisplay{#1}}
+\newcommand\BookOEq[2]{\par\noindent\makebox[0pt][l]{\makebox[\linewidth][r]{#1}}%
+  \makebox[\linewidth][c]{\BookCBoundedLine{.84\linewidth}{$\displaystyle#2$}}\par}
+\newcommand\BookOStack[2]{\mathrel{\mathop{#1}\limits_{\raisebox{.4mm}{$\scriptscriptstyle(#2)$}}}}
+\newcommand\BookODefStack[2]{\ensuremath{\mathop{\text{#1}}\limits_{\scriptscriptstyle\text{（#2）}}}}
+\newcommand\BookOMark[1]{\BookGeoMark{#1}}
+\newcommand\BookOMeasure[2]{\tikz[remember picture,baseline=(#1.base)]{%
+ \node[inner sep=0pt,outer sep=0pt,anchor=base](#1){#2};}}
+\newcommand\BookOUnderline[2]{\tikz[remember picture,baseline=(#1.base)]{%
+ \node[inner sep=0pt,outer sep=0pt,anchor=base](#1){#2};
+ \draw[bookbluecurve,overlay]([yshift=-.43mm]#1.south west)--([yshift=-.43mm]#1.south east);}}
+\newcommand\BookOOverlayText[5]{\tikz[remember picture,overlay,baseline=0pt]{%
+ \node[anchor=#4,inner sep=.05mm,outer sep=0pt] at ([xshift=#2mm,yshift=#3mm]#1){\BookGeoBlue{#5}};}}
+\newcommand\BookOCallout[8]{\tikz[remember picture,overlay,baseline=0pt]{%
+ \node[anchor=#4,inner sep=.12mm,outer sep=0pt](oCallText) at ([xshift=#2mm,yshift=#3mm]#1){\BookGeoBlue{#8}};
+ \draw[bookbluedir] (#1)to[out=#6,in=#7]([xshift=.33mm]oCallText.#5);}}
+\newcommand\BookOArrowRight{\tikz[x=1mm,y=1mm,baseline=-.48mm]{\draw[bookbluedir](0,0)--(7.05,0);}}
+\newcommand\BookOArrowText[1]{\hspace{1.05mm}\BookOArrowRight\hspace{.82mm}\BookGeoBlue{#1}}
+\newcommand\BookOSection[4]{\par\refstepcounter{booksubheading}\label{#2}%
+ \bookmark[level=2,dest=\@currentHref]{#1}%
+ \noindent\BookGeoMapBack{#3}{\ZYThreeMainHeading{\chinese{booksubheading}}{#1}}%
+ \BookOArrowText{#4}\par}
+\newcommand\BookOChoiceBlock[4]{\par\indent\BookCChoice{#1}\par
+ \indent\BookCChoice{#2}\par\indent\BookCChoice{#3}\par\indent\BookCChoice{#4}\par}
+\newcounter{bookoitemowner}[booklecture]
+\newcounter{bookoitem}[bookoitemowner]
+\renewcommand\theHbookoitem{\arabic{booklecture}.\arabic{bookoitemowner}.\arabic{bookoitem}}
+\newcommand\BookOItemGroup{\stepcounter{bookoitemowner}}
+\newcommand\BookOItem[1]{\refstepcounter{bookoitem}\label{#1}\BookCirc{\value{bookoitem}}}
+\newcommand\BookOItemRef[2]{\BookJRef{#1}{\BookCirc{#2}}}
+\newcommand\BookOImportantRef[1]{“\BookJRef{l05-extrema-inflection-conclusions}{五}、\BookOItemRef{l05-conclusion-#1}{#1}”}
+\newcommand\BookOLim[2]{\BookGeoQ{\lim_{#1}#2}}
+\newcommand\BookONoteFig[2]{\begin{minipage}[c]{.78\linewidth}#1\end{minipage}\hfill
+ \begin{minipage}[c]{.20\linewidth}\centering#2\end{minipage}}
+\newcommand\BookOTangentWord[3]{\BookOUnderline{#1}{$\displaystyle#2$}%
+ \BookOCallout{#1.south}{0}{-5.3}{north}{north}{270}{90}{#3}}
+\newcommand\BookOIndentLine[1]{\par\noindent\hspace*{2em}%
+ \BookCBoundedLine{\dimexpr\linewidth-2em\relax}{#1}\par}
+\newcommand\BookOInlineMethod[1]{\BookOIndentLine{\ZYThreeMethodBadge\hspace{.53em}%
+ {\bookkai\fontsize{9.75bp}{13.0bp}\selectfont #1}}}
+\newcommand\BookOFig[3][.85]{%
+ \par\noindent\begin{minipage}{\linewidth}\centering
+ \setlength{\parskip}{0pt}\setlength{\baselineskip}{10.2bp}%
+ \BookPlotStart{#2}\BookCBoundedLine{\linewidth}{#3}\par
+ \vspace{#1mm}\BookCPlotCaption{#2}\end{minipage}\par}
+\newcommand\BookOPanelFirst[3]{\phantomsection\label{back-#1-#3}\BookKPanelFirst{#1}{#2}{#3}}
+\newcommand\BookOPanelOther[3]{\phantomsection\label{back-#1-#3}\BookKFigPanelRef{#1}{#2}{#3}}
+\newcommand\BookOPanelDrawTag[2]{\hypertarget{#1-#2}{}\BookJRef{back-#1-#2}{(#2)}}
+\input{art/l05-o-small.tex}
+\endinput

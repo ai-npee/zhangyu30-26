@@ -1,0 +1,58 @@
+% 恒等变形、性质与逐项求导公式的跨印页句。
+\BookARPage{484}{17.9}{.52}
+\BookARMinor{恒等变形方式}{sum-transform}
+\BookAPGap{2.5}
+\BookARType{rule-l16-sum-shift}{1}{通项、下标一起变．}
+\BookAPGap{2.5}
+\BookARD{\BookARS[k]{a_nx^n}=\BookARS[k+l]{a_{n-l}x^{n-l}}\text{，}}
+\BookAPGap{1.7}
+\noindent 其中 \(l\) 为整数，可正、可负、可为0．\par
+\BookAPGap{2.6}
+\indent 例如，\hfill\(\BookARZ{a_nx^n}=\BookARZ[1]{a_{n-1}x^{n-1}},\
+ \BookARZ[1]{a_nx^n}=\BookARZ{a_{n+1}x^{n+1}}\)．\hfill\mbox{}\par
+\BookAPGap{2.5}
+\BookARType{rule-l16-sum-remove}{2}{只变下标，不变通项．}
+\BookAPGap{2.05}
+\BookARD{\BookARS[k]{a_nx^n}=a_kx^k+a_{k+1}x^{k+1}+\cdots+\BookNMark{ar484-pref}{\(a_{k+l-1}x^{k+l-1}\)}+\BookARS[k+l]{a_nx^n}\text{．}}
+\BookAPPoint{ar484-pref}{26.4}{-3.0}{west}{south}{42}{把前几项写出来}
+\BookAPGap{2.1}
+\indent 例如，\hfill \(\BookARZ{a_nx^n}=a_0x^0+a_1x^1+\BookARZ[2]{a_nx^n}\)．\hfill\mbox{}\par
+\BookAPGap{2.1}
+\BookARType{rule-l16-sum-factor}{3}{只变通项，不变下标．}
+\BookAPGap{2.05}
+\BookARD{\BookARS[k]{a_nx^n}=\BookNMark{ar484-factor}{\(x^l\)}\BookARS[k]{a_nx^{n-l}}\text{．}}
+\BookAPPoint{ar484-factor}{18.7}{-3.9}{west}{south}{34}{提出 \(x^l\) 即可}
+\BookAPGap{2.55}
+\indent 例如，\par
+\BookAPGap{1.45}
+\BookARD{\BookHUnderline{\BookNMark{ar484-subs}{\(\displaystyle\BookARS{a_nx^{2n}}+\BookARS{b_{n+1}x^{2n+2}}\)}}
+ =a_0x^0+\BookARS[1]{a_nx^{2n}}+\BookARS[1]{b_nx^{2n}}=a_0+
+ \BookHUnderline{\BookNMark{ar484-merge}{\(\displaystyle\BookARS[1]{(a_n+b_n)x^{2n}}\)}}\text{．}}
+\BookAPPoint{ar484-subs}{-14}{-8.9}{north west}{south}{50}{注意下标和通项 \(\displaystyle\sum_{n=0}^{\infty}\text{\fbox{\rule{0pt}{.58em}\hspace{.48em}}}\)}
+\BookAPPoint{ar484-merge}{-20}{-7.8}{north west}{south}{57}{下标和 \(x\) 的次数都相同才能合并}
+\BookAPGap{9.55}
+\BookARMinor{性质}{sum-properties}
+\BookAPGap{1.7}
+\BookARType{property-l16-sum-continuity}{1}{幂级数 \(\BookARZ{a_nx^n}\) 的和函数 \(S(x)\)
+ 在其\BookHUnderline{\BookNMark{ar484-cont}{收敛域 \(I\) 上连续}}．}
+\BookAPPoint{ar484-cont}{9.0}{.25}{west}{east}{64}{幂级数的和函数必连续，其他级数的和函数不一定}
+\begin{booknote}[before skip=4.2mm,after skip=3.2mm,top=2.6mm,bottom=2.7mm]
+\BookAAPin{note-l16-sum-endpoints}\BookVNoteSpace{19.0}{.5}
+如果幂级数在收敛区间的端点 \(x=R\)（或 \(x=-R\)）处收敛，则和函数 \(S(x)\) 在
+ \((-R,R]\)（或 \([-R,R)\)）上连续，即
+ \BookHUnderline{\BookNMark{ar484-side}{\(\displaystyle\lim_{x\to R^-}S(x)=S(R)\text{（或}\lim_{x\to -R^+}S(x)=S(-R)\text{）}\)}}．
+\BookAPPoint{ar484-side}{4.5}{-3.7}{west}{south east}{35}{端点处单侧连续}
+\end{booknote}
+\BookAPPace{17.9}
+\BookARType{property-l16-sum-integral}{2}{幂级数 \(\BookARZ{a_nx^n}\) 的和函数 \(S(x)\) 在其收敛域 \(I\) 上可积，且有
+ \BookHBoxed{\BookNMark{ar484-int}{逐项积分公式}}}
+\BookAPPoint{ar484-int}{8.1}{3.7}{west}{north east}{50}{“和的积分＝积分的和”}
+\BookAPGap{1.7}
+\BookARD{\int_0^x S(t)\,\mathrm dt=\int_0^x\left(\BookARS{a_nt^n}\right)\mathrm dt
+ =\BookARS{a_n\int_0^x t^n\,\mathrm dt}=\BookARS{\frac{a_n}{n+1}x^{n+1}}(x\in I)\text{，}}
+\BookAPGap{1.4}
+\noindent 逐项积分后所得到的幂级数与原级数有\BookHUnderline{相同的收敛半径}，但\BookHUnderline{收敛域可能扩大}．\par
+\BookAPGap{1.25}
+\BookARType{property-l16-sum-derivative}{3}{幂级数 \(\BookARZ{a_nx^n}\) 的和函数 \(S(x)\) 在其收敛区间 \((-R,R)\) 内可导，且有
+ \BookHBoxed{\BookNMark{ar484-der}{逐项求导公式}}}
+\BookAPPoint{ar484-der}{-20}{4.1}{west}{north east}{43}{“和的求导＝求导的和”}

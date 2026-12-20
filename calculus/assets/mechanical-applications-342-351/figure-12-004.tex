@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+\draw[adaxis](0,0)--(44,0)node[adlabel,right]{$y$}; \draw[adaxis](0,0)--(0,-37.5)node[adlabel,below]{$x$};
+\draw[adline](0,-8.1)--(34.8,-8.1)..controls(31.25,-21.3)and(35.6,-24.35)..(36.22,-30.5)--(0,-30.5)
+ (11.02,-8.1)..controls(11.1,-19.24)and(6.17,-19.95)..(9.96,-30.5);
+\fill[adfill](9.73,-16.7)--(33.8,-16.7)--(33.87,-19.34)--(9.0,-19.34)--cycle;
+\draw[adline,line width=.14mm](9.73,-16.7)--(33.8,-16.7) (9.0,-19.34)--(33.87,-19.34);
+\draw[adguide](0,-16.7)--(9.73,-16.7) (0,-19.34)--(9.0,-19.34);
+\node[adlabel,above]at(17.95,0){水面};\node[adlabel,above left]at(0,0){$O$};
+\node[adlabel,left]at(0,-8.1){$a$}; \node[adlabel,left]at(0,-16.7){$x$};\node[adlabel,left]at(0,-19.34){$x+\BookND x$};\node[adlabel,left]at(0,-30.5){$b$};
+\foreach \n/\x/\y/\side in {A/11.02/-8.1/above,D/34.8/-8.1/above,B/9.96/-30.5/below,C/36.22/-30.5/below}{
+ \node[adlabel,\side]at(\x,\y){$\n$};}
+\node[adlabel,above]at(22.1,-16.7){$f(x)-h(x)$};
+\node[adlabel,right]at(34.38,-18.02){$\BookND x$};\node[adlabel,left]at(9.32,-24.9){$y=h(x)$};
+\node[adlabel,right]at(36.05,-24.9){$y=f(x)$};
+\end{tikzpicture}

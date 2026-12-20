@@ -1,0 +1,46 @@
+% Finish the joint-sample distribution statement, then the genuine §II and two numbered statistical concepts.
+\bookbody{9.54}{21.25}
+\probDisplay{F(x_1,\ x_2,\ \cdots,\ x_n)=
+ \bookwordanchor{prob6prodCDF}{$\displaystyle\prod_{i=1}^n$}F(x_i)\text{．}}
+\probAside{\booklinkaside{prob6prodCDF.south}{7.5mm}{-3.95mm}{-12}{因为独立，所以可以拆成连乘形式}}
+\vspace{2.3mm}
+\par 相应地：
+\probresetsteps
+\par\probstep 对于离散型随机变量的样本$X_1,\ X_2,\ \cdots,\ X_n$，联合分布为
+\vspace{2.25mm}
+\probDisplay{P\{X_1=x_1,\ X_2=x_2,\ \cdots,\ X_n=x_n\}
+ =\bookwordanchor{prob6prodMass}{$\displaystyle\prod_{i=1}^n$}P\{X_i=x_i\}\text{．}}
+\probAside{\booklinkaside{prob6prodMass.south}{8.0mm}{-4.15mm}{-15}{因为独立，所以可以拆成连乘形式}}
+\vspace{7.15mm}
+\par\probstep 对于连续型随机变量的样本$X_1,\ X_2,\ \cdots,\ X_n$，联合概率密度为
+\vspace{2.05mm}
+\probDisplay{f(x_1,\ x_2,\ \cdots,\ x_n)=
+ \bookwordanchor{prob6prodDensity}{$\displaystyle\prod_{i=1}^n$}f(x_i)\text{．}}
+\probAside{\booklinkaside{prob6prodDensity.south}{9.4mm}{-4.0mm}{-14}{因为独立，所以可以拆成连乘形式}}
+\vspace{12.8mm}
+\probsection{l6statistics}{mapl6statistics}{统计量及其分布}
+\pdfbookmark[1]{统计量及其分布}{prob-l6-statistics}
+\vspace{7.25mm}
+\setcounter{bookconcept}{0}
+\bookconcept{l6statdefinition}{统计量}
+\par 设$X_1,\ X_2,\ \cdots,\ X_n$为来自总体$X$的一个样本，$g(x_1,\ x_2,\ \cdots,\ x_n)$为$n$元函数，
+如果$g$中不含任何未知参数，则称\bookwordmark{l6gUpper}{$g(X_1,\ X_2,\ \cdots,\ X_n)$}为样本$X_1,\ X_2,\ \cdots,\ X_n$的一个
+ \bookwordmark{l6gStat}{\bookterm{统计量}}．若$(x_1,\ x_2,\ \cdots,\ x_n)$为样本值，
+则称$g(x_1,\ x_2,\ \cdots,\ x_n)$为$g(X_1,\ X_2,\ \cdots,\ X_n)$的\bookwordmark{l6gObs}{\bookterm{观测值}}．
+\probAside{\tikz[remember picture,overlay]{
+ \draw[probsixarrow]([xshift=-.8mm]l6gStat.north)to[out=160,in=20](l6gUpper.north east);}
+ \booklinkaside{l6gStat.south}{10.8mm}{-6.4mm}{-12}{注意统计量是大写的$X$}
+ \booklinkaside{l6gObs.south}{7.7mm}{-5.25mm}{-13}{注意是小写的$x$}}
+\vspace{4.5mm}
+\begin{booknote}[before skip=4.3mm,after skip=4.25mm,top=2.55mm,bottom=2.7mm]
+ \bookbody{9.54}{22.1}\probresetsteps
+ \probstep 直观上，统计量就是由统计数据计算得来的量．数学上，统计量是样本$X_1,\ X_2,\ \cdots,\ X_n$的函数：
+ $T=g(X_1,\ X_2,\ \cdots,\ X_n)$．\bookwordmark{l6gUnknown}{统计量不依赖于任何未知参数}．
+ \par\probstep 统计量也是随机变量，且是样本的函数．
+ \probAside{\booklinkaside{l6gUnknown.south}{14.65mm}{-4.45mm}{-9}{只能有样本$X_1,\ X_2,\ \cdots,\ X_n$}}
+\end{booknote}
+\bookconcept{l6commonstat}{常用统计量}
+\par 样本数字特征和顺序统计量都是常用的统计量．统计量是统计分析和统计推断的重要工具．
+\probresetsteps
+\par\probBTenMapStep{l6samplefeatures}{样本数字特征}．
+\par 数学期望（均值）、方差和标准差、矩等都是总体$X$最重要的数字特征．设$X_1,\ X_2,\ \cdots,\ X_n$是来自总体$X$的简单随机样本，则相应的样本数字特征定义如下．

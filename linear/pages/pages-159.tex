@@ -1,0 +1,33 @@
+% Printed 159, physical 167. Two methods for 5.15 completed on the real leaves; Example 5.16 computation continues.
+\LinCanvasBegin{226}
+\LTMath{74.02}{10.28}{\BS P^{-1}\BS A\BS P=\BSixteenDiagThree123\text{，}}
+\LTLine{0}{29.27}{故}
+\LTMathFit{74.11}{29.34}{120.23}{\BS A=\BS P\BSixteenDiagThree123\BS P^{-1}
+ =\LinMat{1&1&1\\0&1&1\\0&0&1}\BSixteenDiagThree123\LinMat{1&-1&0\\0&1&-1\\0&0&1}
+ =\LinMat{1&1&1\\0&2&1\\0&0&3}\text{．}}
+\LTLine{6.65}{42.90}{\LinAt{b16-ex515-method2}\bookmark[level=3,dest=b16-ex515-method2]{例 5.15 方法二}%
+ \BNTerm{方法二}\quad 由题设条件 \(\BS A\BElevenXi i=i\BElevenXi i(i=1,2,3)\)，合并成矩阵形式，得}
+\LTMath{73.32}{51.13}{[\BS A\BElevenXi1,\BS A\BElevenXi2,\BS A\BElevenXi3]
+ =\BS A[\BElevenXi1,\BElevenXi2,\BElevenXi3]=[\BElevenXi1,2\BElevenXi2,3\BElevenXi3]\text{，}}
+\LTLine{0}{59.25}{两端右边乘 \([\BElevenXi1,\BElevenXi2,\BElevenXi3]^{-1}\)，得}
+\LTMath{58.49}{67.92}{\BS A=[\BElevenXi1,2\BElevenXi2,3\BElevenXi3][\BElevenXi1,\BElevenXi2,\BElevenXi3]^{-1}}
+\LTMathFit{81.33}{82.13}{128.40}{=\LinMat{1&2&3\\0&2&3\\0&0&3}\LinMat{1&1&1\\0&1&1\\0&0&1}^{-1}
+ =\LinMat{1&2&3\\0&2&3\\0&0&3}\LinMat{1&-1&0\\0&1&-1\\0&0&1}
+ =\LinMat{1&1&1\\0&2&1\\0&0&3}\text{．}}
+\LTLine{6.65}{96.58}{\BFQuestion{b16-ex516}已知 \(\BS A\) 是3阶矩阵，且}
+\LTMath{73.52}{110.82}{\BS A\sim\BSixteenLambda=\BSixteenDiagThree123\text{．}}
+\LTLine{6.65}{124.05}{设 \(\BS B=\BS A^3-6\BS A^2+11\BS A-8\BFourteenEW\)，则 \(\BS B=\)\rule[-.57ex]{10.35mm}{.46pt}．}
+\LTLine{6.65}{136.80}{\bookanalysis\bookwordspace
+ \(\displaystyle\BS P^{-1}\BS A\BS P=\BSixteenLambda=\BSixteenDiagThree123,\ \
+ \BS B=f(\BS A),\ f(\BS A)\sim f(\BSixteenLambda)\)．}
+\LTLine{6.65}{148.96}{\BFAnswer{b16-ex516}应填 \(-2\BFourteenEW\)．}
+\LTLine{6.65}{162.41}{由 \(\displaystyle\BS A\sim\BSixteenLambda=\BSixteenDiagThree123\) 知，
+ 存在可逆矩阵 \(\BS P\)，使 \(\BS P^{-1}\BS A\BS P=\BSixteenLambda,\ \BS A=\BS P\BSixteenLambda\BS P^{-1}\)，则}
+\LTMathFit{75.60}{176.32}{130.88}{\BS B=\BS A^3-6\BS A^2+11\BS A-8\BFourteenEW
+ =(\BS P\BSixteenLambda\BS P^{-1})^3-6(\BS P\BSixteenLambda\BS P^{-1})^2
+ +11\BS P\BSixteenLambda\BS P^{-1}-8\BFourteenEW}
+\LTMath{54.98}{184.51}{=\BS P(\BSixteenLambda^3-6\BSixteenLambda^2+11\BSixteenLambda-8\BFourteenEW)\BS P^{-1}}
+\LTMathFit{82.17}{199.30}{132.11}{=\BS P\left(\BSixteenDiagThree123^3-6\BSixteenDiagThree123^2
+ +11\BSixteenDiagThree123-8\BSixteenDiagThree111\right)\BS P^{-1}}
+\LTMathFit{71.63}{219.00}{119.12}{=\BS P\BSixteenDiagThree{1-6+11-8}{8-24+22-8}{27-54+33-8}\BS P^{-1}}
+\LinCanvasEnd

@@ -1,0 +1,80 @@
+% Printed 66, physical 74. Proof of 2.16, section six and opening of 2.17.
+\LinCanvasBegin{226}
+\BFNoteLimit{0}{11.01}{151.85}{所以只需设 \(\displaystyle\BSInv{\BS A}=\BTXYBlocks\)，上式左侧进行乘法运算，与右侧对应相等，即可求出 \(\BSInv{\BS A}\)．}
+\LTLine{6.65}{23.71}{\BFAnswer{bf-ex-2-16}因 \(\displaystyle|\BS A|=\LinDet{\BS B&\BSZero\\\BS D&\BS C}=|\BS B||\BS C|\ne0\)，
+ 故 \(\BS A\) 可逆．设 \(\displaystyle\BSInv{\BS A}=\BTXYBlocks\)，由定义，有}
+\LTPen{61.56}{30.67}{矩阵乘法运算}
+\LinBlueArrow(58.00,37.67)..controls(65.63,33.74)and(77.05,33.54)..(83.61,37.17);
+\LTMathFit{73.38}{42.05}{127}{\BS A\BSInv{\BS A}=\BTLowBlocks\BTXYBlocks
+ =\LinMat{\BS B\BS X&\BS B\BS Y\\\BS D\BS X+\BS C\BS Z&\BS D\BS Y+\BS C\BS W}
+ =\BTEyeBlocks\text{，}}
+\LTPen{133.01}{40.07}{牢记推导过程}
+\LTArrow{131.42,42.04}{120.19,42.03}
+\LTLine{0}{53.86}{得}
+\LTMath{73.44}{53.40}{\BS B\BS X=\BSId\text{，即 }\BS X=\BSInv{\BS B}\text{，}\BS B\BS Y=\BSZero
+ \text{，即 }\BS Y=\BSZero(\BS B\text{可逆})\text{，}}
+\LTMathFit{73.46}{61.11}{147.0}{\BS D\BS X+\BS C\BS Z=\BSZero\text{，即 }
+ \BS Z=-\BSInv{\BS C}\BS D\BSInv{\BS B}(\BS X=\BSInv{\BS B})\text{，}\
+ \BS D\BS Y+\BS C\BS W=\BSId\text{，即 }\BS W=\BSInv{\BS C}(\BS Y=\BSZero)\text{，}}
+\LTLine{0}{72.95}{故}
+\LTMath{73.63}{72.43}{\BSInv{\BS A}=\LinMat{\BSInv{\BS B}&\BSZero\\-\BSInv{\BS C}\BS D\BSInv{\BS B}&\BSInv{\BS C}}\text{．}}
+
+\BFNoteBG{0}{82.64}{152.05}{49.40}
+\BFNoteLine{8.25}{88.65}{\ZYThreeNoteBadge\enspace 若}
+\LTMath{73.39}{97.75}{\BS A_1=\LinMat{\BS B&\BS D\\\BSZero&\BS C}\text{，}\
+ \BS A_2=\LinMat{\BSZero&\BS B\\\BS C&\BS D}\text{，}\
+ \BS A_3=\LinMat{\BS D&\BS B\\\BS C&\BSZero}\text{，}}
+\BFNoteLine{2.13}{108.43}{其中 \(\BS B,\BS C\) 可逆，则有}
+\LTMathFit{73.39}{119.51}{144.80}{%
+ \BS A_1^{-1}=\LinMat{\BSInv{\BS B}&-\BSInv{\BS B}\BS D\BSInv{\BS C}\\\BSZero&\BSInv{\BS C}}\text{，}\
+ \BS A_2^{-1}=\LinMat{-\BSInv{\BS C}\BS D\BSInv{\BS B}&\BSInv{\BS C}\\\BSInv{\BS B}&\BSZero}\text{，}\
+ \BS A_3^{-1}=\LinMat{\BSZero&\BSInv{\BS C}\\\BSInv{\BS B}&-\BSInv{\BS B}\BS D\BSInv{\BS C}}\text{．}}
+\BFNoteLimit{8.75}{128.48}{141.21}{请考生用本题的方法推得此类求逆公式，不必记忆，但应理解推导方法，要用时，临时推导即可．}
+
+\BSMain{0}{143.33}{matrix-eq}{矩阵方程}
+\LTOriginalQRMark{134.45}{139.37}
+\LTPen{50.10}{137.21}{含有未知函数的，是函数方程；含有未知函数的导数，称为导\\
+ 数方程，导数也可以写成微分，所以我们也称之为微分方程．\\
+ 含有未知函数的积分的等式，称为积分方程；含有偏导函数\\
+ 的，称为偏导数方程，即偏微分方程．一个等式中未知对象是什\\
+ 么，就把那个等式称为未知对象的方程．}
+\LinBlueArrow(50.09,158.10)..controls(44.25,154.24)and(44.5,150.02)..(48.05,147.11);
+\LTLine{6.65}{161.77}{含有\LinUnderline{未知矩阵}的方程称为\LinUnderline{\textbf{矩阵方程}}．}
+\BTDashed{(24.20,160.2)ellipse(3.61mm and 2.5mm)}
+\BFRichline{6.65}{168.66}{145.34}{解矩阵方程，应先根据题设条件和矩阵的运算规则，将方程进行恒等变形，使方程化成
+ \LinUnderline{\BSInlineMap{matrix-ax}{\(\BS A\BS X=\BS B\)}}，}
+\LTLine{0}{175.47}{\LinUnderline{\BSInlineMap{matrix-xa}{\(\BS X\BS A=\BS B\)}} 或
+ \LinUnderline{\BSInlineMap{matrix-axb}{\(\BS A\BS X\BS B=\BS C\)}} 的形式．}
+\LTPen{42.18}{172.17}{两边同时左乘 \(\BSInv{\BS A}\)，右乘 \(\BSInv{\BS B}\)．\\[.62mm]
+ \(\BSInv{\BS A}\BS A\BS X\BS B\BSInv{\BS B}=\BSInv{\BS A}\BS C\BSInv{\BS B}\)\\[.62mm]
+ \(\Rightarrow\BSId\BS X\BSId=\BSInv{\BS A}\BS C\BSInv{\BS B}\Rightarrow\BS X=\BSInv{\BS A}\BS C\BSInv{\BS B}\)．}
+\LinBlueArrow(23.67,176.29)..controls(28.33,180.71)and(36.33,181.59)..(41.69,179.04);
+\LTPen{97.57}{172.06}{矩阵乘法没有交换律，若想求 \(\BS X\)，\\
+ 就要两边同时左乘 \(\BSInv{\BS A}\)．\\
+ \(\BSInv{\BS A}\BS A\BS X=\BSInv{\BS A}\BS B\Rightarrow\BSId\BS X=\BSInv{\BS A}\BS B
+ \Rightarrow\BS X=\BSInv{\BS A}\BS B\)．}
+\LinBlueArrow(145.92,169.49)..controls(147.39,172.26)and(144.29,173.85)..(142.40,174.00);
+\LTPen{0}{183.4}{两边同时右乘 \(\BSInv{\BS A}\)．\\[.57mm]
+ \(\BS X\BS A\BSInv{\BS A}=\BS B\BSInv{\BS A}\Rightarrow\BS X\BSId=\BS B\BSInv{\BS A}\Rightarrow\BS X=\BS B\BSInv{\BS A}\)．}
+\LinBlueArrow(6.39,176.37)..controls(4.37,178.06)and(3.76,181.02)..(5.09,182.61);
+\BFRichline{6.65}{197.1}{145.35}{若 \(\BS A\) 可逆，或 \(\BS A,\BS B\) 均可逆，则分别可得解为
+ \(\BS X=\BSInv{\BS A}\BS B,\ \BS X=\BS B\BSInv{\BS A},\ \BS X=\BSInv{\BS A}\BS C\BSInv{\BS B}\)．}
+
+\LTLine{6.65}{205.22}{\BFQuestion{bf-ex-2-17}设矩阵 \(\BS A\) 的\LinUnderline{伴随矩阵}}
+\LTPen{0}{215.07}{典型的矩阵方程问题，但是现在的\\
+ 考研中不可能当大题来出题，不过\\填空题是可以出的．}
+\LinBlueArrow(15.62,207.07)..controls(12.24,209.9)and(12.12,212.15)..(15.80,214.05);
+\LTPen{97.63}{200.9}{现阶段遇到伴随矩阵应想到的公式}
+\draw[LinR3Pen,line width=.141mm,densely dashed](100.60,204.5)rectangle(124.08,238.8);
+\LTPen{103.17}{206.36}{\(\displaystyle{\setlength{\jot}{1.55pt}\begin{aligned}
+ &\BSAdj{\BS A}=|\BS A|\BSInv{\BS A}\text{，}\\[.35mm]
+ &|\BSAdj{\BS A}|=|\BS A|^{n-1}\text{，}\\[.35mm]
+ &(\BSAdj{\BS A})^{-1}=(\BSInv{\BS A})^*\text{，}\\[.35mm]
+ &(\BSAdj{\BS A})^{\mathrm T}=(\BSTr{\BS A})^*\text{，}\\[.35mm]
+ &(\BSAdj{\BS A})^*=|\BS A|^{n-2}\BS A\text{，}\\[.35mm]
+ &(\BS A\BS B)^*=\BSAdj{\BS B}\BSAdj{\BS A}\text{，}\\[.35mm]
+ &(k\BS A)^*=k^{n-1}\BSAdj{\BS A}\text{．}
+ \end{aligned}}\)}
+\LinBlueArrow(58.27,205.37)..controls(71.82,203.7)and(90.78,204.60)..(99.67,210.73);
+\LinCanvasEnd
+

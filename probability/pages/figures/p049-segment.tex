@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1mm,y=1mm,draw=annotblue,text=annotblue,>=Latex,line width=.47pt,
+ every node/.style={font=\fontsize{8.12bp}{9.15bp}\selectfont,inner sep=.28mm}]
+ \useasboundingbox(-.4,-3.5)rectangle(21.7,6.5);
+ \draw(0,0)--(21.35,0);
+ \draw(0,-.8)--(0,.75)(5.25,-.8)--(5.25,.75)(21.35,-.8)--(21.35,.75);
+ \draw(0,1.7)to[out=79,in=179](1.2,2.3)--(4.0,2.3)to[out=1,in=93](5.25,1.7)
+      (5.25,1.7)to[out=79,in=179](6.5,2.3)--(20.1,2.3)to[out=1,in=93](21.35,1.7);
+ \path(0,0)node[below]{$0$}(5.25,0)node[below]{$V$}(21.35,0)node[below]{$2$}
+ (2.6,4.15)node{$V$}(12.8,4.15)node{$2-V$};
+\end{tikzpicture}

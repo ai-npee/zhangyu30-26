@@ -1,0 +1,54 @@
+% 原印183：接4.8的末句；开始解答4.1至4.4，四道题均可双向返回。
+\BookGeoPage{183}{21.25}{-.32}
+\indent 在$x=0$处的$n$阶导数$f^{(n)}(0)(n\geqslant3)$．\par
+\end{bookgeopractice}
+\BookJPacing{21.25}
+\vspace{7.45mm}
+\BookFPracticeHeading{l04-answers}{解答}{l04-questions}
+\vspace{7.55mm}
+\begin{bookgeoanswer}{001}[\BookGeoChoiceRef{C}]
+\BookFAnswerCue{解}$h'(x)=\mathrm e^{1+g(x)}\cdot g'(x)$．因$h'(1)=1$，$g'(1)=2$，故
+\BookFDisplay{g(1)=\ln\dfrac{h'(1)}{g'(1)}-1=\ln\dfrac12-1=-\ln2-1\text{．}}
+\end{bookgeoanswer}
+\vspace{3.0mm}
+\begin{bookgeoanswer}{002}[$(1+2x)\mathrm e^{2x}$]
+\BookFAnswerCue{解}$f(x)=\lim\limits_{t\to0}x(1-2t)^{-\frac xt}
+=x\lim\limits_{t\to0}\left[(1-2t)^{-\frac1{2t}}\right]^{2x}=x\mathrm e^{2x}$，因此
+\BookFDisplay{f'(x)=(x\mathrm e^{2x})'=\mathrm e^{2x}+x\mathrm e^{2x}\cdot2
+ =(1+2x)\mathrm e^{2x}\text{．}}
+\end{bookgeoanswer}
+\vspace{3.1mm}
+\begin{bookgeoanswer}{003}[$-\dfrac1{A^2\mathrm e^{2x}}$]
+\BookFAnswerCue{解}设$y=f(x)$，则
+\vspace{3.15mm}
+\BookFDisplay{\dfrac{\mathrm dx}{\mathrm dy}=\dfrac1{\dfrac{\mathrm dy}{\mathrm dx}}=\dfrac1{f'(x)}\text{，}}
+\vspace{3.2mm}
+\BookFDisplay{\begin{aligned}
+ \dfrac{\mathrm d^2x}{\mathrm dy^2}
+ &=\dfrac{\mathrm d\!\left(\dfrac{\mathrm dx}{\mathrm dy}\right)}{\mathrm dy}
+ =\dfrac{\mathrm d\!\left[\dfrac1{f'(x)}\right]}{\mathrm dx}\cdot\dfrac{\mathrm dx}{\mathrm dy}
+ =-\dfrac{f''(x)}{[f'(x)]^2}\cdot\dfrac1{f'(x)}\\[6.15mm]
+ &=-\dfrac{f''(x)}{[f'(x)]^3}=-\dfrac{A\mathrm e^x}{(A\mathrm e^x)^3}=-\dfrac1{A^2\mathrm e^{2x}}\text{．}
+\end{aligned}}
+\end{bookgeoanswer}
+\vspace{3.15mm}
+\begin{bookgeoanswer}{004}[$-\dfrac{(1+2t)(1+t^2)}{2t}$]
+\BookFAnswerCue{解}$\dfrac{\mathrm d^2 y}{\mathrm dx^2}
+=\dfrac{\dfrac{\mathrm dx}{\mathrm dt}\cdot\dfrac{\mathrm d^2y}{\mathrm dt^2}-
+\dfrac{\mathrm d^2x}{\mathrm dt^2}\cdot\dfrac{\mathrm dy}{\mathrm dt}}{\left(\dfrac{\mathrm dx}{\mathrm dt}\right)^3}$
+\vspace{4.05mm}
+\BookGeoBlockMath{52mm}{=\dfrac{
+ \dfrac{2t}{1+t^2}\cdot\left[-\dfrac{4t}{(1+t^2)^2}-2\right]
+ -\dfrac{2-2t^2}{(1+t^2)^2}\cdot\left[\dfrac2{1+t^2}-2(t+1)\right]}{\dfrac{8t^3}{(1+t^2)^3}}}
+\vspace{3.65mm}
+\BookGeoBlockMath{52mm}{=-\dfrac{(1+2t)(1+t^2)}{2t}\text{，}}
+\vspace{1.45mm}
+\BookFWithLabel{或}{\dfrac{\mathrm dy}{\mathrm dx}=\dfrac{\dfrac{\mathrm dy}{\mathrm dt}}{\dfrac{\mathrm dx}{\mathrm dt}}
+ =\dfrac{\dfrac2{1+t^2}-2(t+1)}{\dfrac{2t}{1+t^2}}=-(t^2+t+1)\text{，}}
+\vspace{3.35mm}
+\BookFDisplay{\dfrac{\mathrm d^2y}{\mathrm dx^2}
+ =\dfrac{\mathrm d}{\mathrm dt}[-(t^2+t+1)]\cdot\dfrac{\mathrm dt}{\mathrm dx}
+ =\dfrac{\dfrac{\mathrm d}{\mathrm dt}[-(t^2+t+1)]}{\dfrac{\mathrm dx}{\mathrm dt}}
+ =-\dfrac{(1+2t)(1+t^2)}{2t}\text{．}}
+\end{bookgeoanswer}
+

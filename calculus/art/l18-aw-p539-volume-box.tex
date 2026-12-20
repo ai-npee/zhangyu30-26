@@ -1,0 +1,11 @@
+% 小蓝直角坐标体积元方盒。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-3.25,-3.2)rectangle(33.65,9.3);
+ \draw[aw blue](0,0)--(8.25,0)--(11.37,3.11)--(11.37,8.30)--(3.11,8.30)--(0,5.20)--cycle
+ (0,5.2)--(8.25,5.20)--(11.37,8.30) (8.25,0)--(8.25,5.2);
+ \draw[aw back](0,0)--(3.11,3.11)--(11.37,3.11) (3.11,3.11)--(3.11,8.30);
+ \node[aw btext,below]at(4.18,-.15){\(\BookAWd y\)};
+ \node[aw btext,left]at(-.07,2.65){\(\BookAWd z\)};
+ \node[aw btext,below right=-.08mm]at(10,1.03){\(\BookAWd x\)};
+ \node[aw btext,anchor=west]at(14.4,3.67){\(\BookAWd v=\BookAWd x\BookAWd y\BookAWd z\)};
+\end{tikzpicture}

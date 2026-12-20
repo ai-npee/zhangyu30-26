@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=.75mm,remember picture]
+ \path[use as bounding box](0,-4.5)rectangle(24.3,1.0);
+ \draw[zzdraw](0,0)--(23,0);
+ \foreach \x/\t in {0/0,6.1/\xi_1,12.15/x,17.8/\xi_2,23/1}{
+  \draw[zzdraw](\x,-.75)--(\x,.78);
+  \node[acbluelabel,below]at(\x,-.58){$\t$};
+ }
+ \coordinate(ac-xi-one)at(6.1,.72);\coordinate(ac-xi-two)at(17.8,-.25);
+\end{tikzpicture}

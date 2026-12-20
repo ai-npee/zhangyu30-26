@@ -1,0 +1,67 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0642-0651}[2026/12/20 Optional printed folios 642--651]
+\RequirePackage{foundationcalculus-body-0632-0641}
+\newcommand\BookBHPage[3]{\BookBGPage{#1}{#2}{#3}}
+\newcommand\BookBHG[1]{\BookBGG{#1}}
+\newcommand\BookBHD[1]{\BookBGD{#1}}
+\newcommand\BookBHM[1]{\BookBGM{#1}}
+\newcommand\BookBHI[3]{\BookBGI{#1}{#2}{#3}}
+\newcommand\BookBHT[3]{\BookBGT{#1}{#2}{#3}}
+\newcommand\BookBHE{\mathrm e}
+\newcommand\BookBHd{\mathrm d}
+\newcommand\BookBHInt[1]{\int #1\,\mathrm dx}
+\newcommand\BookBHDen[1]{\int\frac{\mathrm dx}{#1}}
+\newcommand\BookBHAbs[1]{\left\lvert#1\right\rvert}
+\newcommand\BookBHEq[1]{\BookTransformEquals{#1}}
+\newcommand\BookBHNote[3]{%
+ \begin{bookhcontinuednote}{note-optional-improper-case-#1}%
+ \BookBGPanel{#2}#3\par
+ \end{bookhcontinuednote}}
+\newcounter{bookbhimproperexample}[bookbdoptmajor]
+\newcounter{bookbhintegralgroup}[bookbdoptmajor]
+\newcounter{bookbhintegralformula}[bookbhintegralgroup]
+\providecommand\theHbookbhimproperexample{}
+\renewcommand\theHbookbhimproperexample{\arabic{bookbdoptmajor}.\arabic{bookbhimproperexample}}
+\providecommand\theHbookbhintegralgroup{}
+\renewcommand\theHbookbhintegralgroup{\arabic{bookbdoptmajor}.\arabic{bookbhintegralgroup}}
+\providecommand\theHbookbhintegralformula{}
+\renewcommand\theHbookbhintegralformula{\theHbookbhintegralgroup.\arabic{bookbhintegralformula}}
+\makeatletter
+\NewDocumentEnvironment{bookBHImproper}{m}{%
+ \par\refstepcounter{bookbhimproperexample}\label{ex-optional-improper-#1}%
+ \bookmark[level=4,dest=\@currentHref]{例 \arabic{bookbhimproperexample}}%
+ \indent\BookBGJ{sol-ex-optional-improper-#1}{\BookExampleBadge{\arabic{bookbhimproperexample}}}%
+ \nobreak\hspace{.53em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookBHImproperSolution}{m}{%
+ \par\indent\BookBGK{sol-ex-optional-improper-#1}\BookBGJ{ex-optional-improper-#1}{\BookSolutionBadge}%
+ \nobreak\hspace{.50em}\ignorespaces}{\par}
+\newcommand\BookBHGroup[2]{%
+ \par\refstepcounter{bookbhintegralgroup}\label{optional-integral-group-#1}%
+ \bookmark[level=2,dest=\@currentHref]{#2}%
+ \noindent\hspace*{\parindent}%
+ {\bookhei\fontsize{18.7bp}{22bp}\selectfont\color{bookblue}\BookBGJ{optional-map-integral-group-#1-map}{#2}}\par}
+\makeatother
+\newdimen\BookBHFormulaStep
+\newcommand\BookBHSetFormulaStep[1]{\setlength{\BookBHFormulaStep}{#1}}
+\setlength{\BookBHFormulaStep}{12mm}
+\NewDocumentCommand\BookBHFormula{O{\BookBHFormulaStep} m m}{%
+ \par\refstepcounter{bookbhintegralformula}%
+ \ifnum\value{bookbhintegralformula}=\numexpr #2\relax\else
+   \PackageError{foundationcalculus-body-0642-0651}{The original integral row #2 disagrees with its group counter}{Do not reset the counter at a source folio.}%
+ \fi
+ \edef\BookBHCode{g0\arabic{bookbhintegralgroup}-#2}%
+ \label{integral-opt-\BookBHCode}%
+ \nointerlineskip\vbox to #1{\vfil\hbox to \linewidth{%
+  \hskip\parindent\makebox[1.70em][l]{\BookBGJ{integral-opt-solve-\BookBHCode}{\arabic{bookbhintegralformula}.}}%
+  \BookBFMaxWidth{\dimexpr\linewidth-\parindent-2.2em\relax}{\(\displaystyle#3\)}\hfil}\vfil}}
+\newcommand\BookBHMapGroup[2]{\BookBGK{optional-map-integral-group-#1-map}\BookBGJ{optional-integral-group-#1}{#2}}
+\newcommand\BookBHMapDetail[2]{\BookBGJ{optional-integral-group-#1}{#2}}
+\newcommand\BookBHMapFolio[2]{\BookBGJ{integral-opt-#1}{\BookEditionRefFolio{integral-opt-#1}{#2}}}
+\newcommand\BookBHArt[1]{\input{art/bh-#1.tex}}
+\tikzset{
+ bh head/.style={be heading,text width=24.5mm,minimum height=8.5mm,align=center,inner xsep=.45mm,inner ysep=.28mm},
+ bh group/.style={be detail,text width=32.62mm,align=center,font=\fontsize{9.75bp}{13.2bp}\selectfont,minimum height=13.2mm,inner xsep=.6mm,inner ysep=.25mm},
+ bh pages/.style={draw=bookblue,fill=white,line width=.65pt,rounded corners=2.0mm,text width=31mm,minimum height=7.8mm,
+  inner xsep=.55mm,inner ysep=.26mm,align=center,font=\fontsize{9.65bp}{11.7bp}\selectfont}
+}
+\endinput

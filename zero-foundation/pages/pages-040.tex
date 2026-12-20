@@ -1,0 +1,70 @@
+% 例66–68闭合。例69只有题干与四幅真图，外层留待原印41的首枚真实解。
+\ZeroPage{40}{16.05}{.45}
+\begin{zeroexample}{066}
+\ZeroPThirtyFit{\dimexpr\linewidth-\parindent-21.9mm\relax}{定义在\((-\infty,0)\cup(0,+\infty)\)上的函数\(f(x)\)，如果对于任意给定的等比数列\(\{a_n\}\)，
+ \(\{f(a_n)\}\)}\par
+\ZeroNo{仍是等比数列，那么称\(f(x)\)为“保等比数列函数”．现有定义在
+ \((-\infty,0)\cup(0,+\infty)\)上的如下函数：}
+\ZeroGap{1.78}
+\ZeroInd{\ZeroPThirtyCircPart{066}{1}{\(f(x)=x^2\)；}
+ \ZeroPThirtyCircPart{066}{2}{\(f(x)=2^x\)；}
+ \ZeroPThirtyCircPart{066}{3}{\(f(x)=\sqrt{|x|}\)；}
+ \ZeroPThirtyCircPart{066}{4}{\(f(x)=\ln|x|\)．}}
+\ZeroGap{2.28}
+\ZeroInd{其中是“保等比数列函数”的\(f(x)\)的所有序号为\ZeroPThirtyBlank．}
+\ZeroGap{1.00}
+\ZeroChoices{\ZeroPThirtyClaim{066}{1}\ZeroPThirtyClaim{066}{2}}
+ {\ZeroPThirtyClaim{066}{3}\ZeroPThirtyClaim{066}{4}}
+ {\ZeroPThirtyClaim{066}{1}\ZeroPThirtyClaim{066}{3}}
+ {\ZeroPThirtyClaim{066}{2}\ZeroPThirtyClaim{066}{4}}
+\ZeroGap{1.00}
+\begin{zerosolution}{066}
+应选\ZeroAnswerChoice{C}．\par
+\ZeroGap{2.08}
+\ZeroInd{设数列\(\{a_n\}\)满足 \(\ZeroMath{\frac{a_{n+1}}{a_n}}=q\ (q\ne0)\)，对于
+ \ZeroPThirtyCircRef{066}{1}{、}\ZeroPThirtyCircRef{066}{2}{、}\ZeroPThirtyCircRef{066}{3}{、}\ZeroPThirtyCircRef{066}{4}{，}
+ 分别有 \(\ZeroMath{\frac{a_{n+1}^2}{a_n^2}=q^2}\)，
+ \(\ZeroMath{\frac{2^{a_{n+1}}}{2^{a_n}}=2^{a_{n+1}-a_n}}\)，}
+\ZeroGap{2.93}
+\ZeroNo{\(\ZeroMath{\frac{\sqrt{|a_{n+1}|}}{\sqrt{|a_n|}}=\sqrt{\left|\frac{a_{n+1}}{a_n}\right|}=\sqrt{|q|}}\)，
+ \(\ZeroMath{\frac{\ln|a_{n+1}|}{\ln|a_n|}}\)．由题设，要求比值为非零常数，故选\ZeroAnswerChoice{C}．}
+\end{zerosolution}
+\end{zeroexample}
+\ZeroGap{3.13}
+\begin{zeroexample}{067}
+已知数列\(\{x_n\}\)满足：\(x_1=0,\ x_{n+1}=-x_n^2+x_n+c(n\in\mathbb N_+)\)．
+ 证明：数列\(\{x_n\}\)是单调递减数列的充分必要条件是\(c<0\)．\par
+\ZeroGap{2.23}
+\begin{zeroproof}{067}
+充分性：当\(c<0\)时，\(x_{n+1}=-x_n^2+x_n+c\)，由于\(-x_n^2+c<0\)，故\(x_{n+1}<x_n\)；\par
+\ZeroGap{1.86}
+\ZeroInd{必要性：由\(\{x_n\}\)单调递减，故\(x_1>x_2=-x_1^2+x_1+c\)，即\(-x_1^2+c<0,\ c<x_1^2=0\)．证毕．}
+\end{zeroproof}
+\end{zeroexample}
+\ZeroGap{3.13}
+\begin{zeroexample}{068}
+已知函数\(f(x)=x-\sin x\)是\((0,1)\)上的增函数，数列\(\{a_n\}\)满足：\(0<a_1<1,\ a_{n+1}=f(a_n),\
+ n=1,2,3,\cdots\)．证明：\(0<a_{n+1}<a_n<1\)．\par
+\ZeroGap{1.93}
+\begin{zeroproof}{068}
+先证\(0<a_n<1,\ n=1,2,3,\cdots\)．\par
+\ZeroGap{1.78}
+\ZeroInd{\ZeroCirc{1}当\(n=1\)时，\(0<a_1<1\)．}
+\ZeroGap{1.78}
+\ZeroInd{\ZeroCirc{2}设当\(n=k\)时，\(0<a_k<1\)．由于\(f(x)\)在\((0,1)\)上是增函数，故\(f(0)<f(a_k)<f(1)\)，即}
+\ZeroGap{1.83}
+\ZeroPThirtyD{0<a_{k+1}<1-\sin1<1\text{．}}
+\ZeroGap{1.63}
+\ZeroInd{于是\(0<a_n<1,\ n=1,2,3,\cdots\)．}
+\ZeroGap{1.88}
+\ZeroInd{又\(0<a_n<1\)时，有\(a_{n+1}-a_n=a_n-\sin a_n-a_n=-\sin a_n<0\)，即\(a_{n+1}<a_n\)．}
+\ZeroGap{1.73}
+\ZeroInd{综上，\(0<a_{n+1}<a_n<1\)．证毕．}
+\end{zeroproof}
+\end{zeroexample}
+\ZeroGap{2.68}
+\begin{zeroexample}{069}
+对任意\(a_1\in(0,1)\)，由\(a_{n+1}=f(a_n)\)得到的数列\(\{a_n\}\)满足\(a_{n+1}>a_n(n\in\mathbb N_+)\)，
+ 则\(f(x)\)的图像可能是\ZeroPThirtyBlank．\par
+\ZeroGap{2.88}
+\ZeroPThirtyGraphicChoices{069}{040-choicea}{040-choiceb}{040-choicec}{040-choiced}

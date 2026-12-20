@@ -1,0 +1,64 @@
+% 第五组：原33只续结果，原34–36完整，原37开启换元，不挪动到716。
+\BookBOPage{715}{16.8}{3.6}
+ \BookBORow[22mm]{\BookBOFromPrior{5}{33}{原式}=x\left(\BookBOs\right)^3+
+    3\BookBOroot\left(\BookBOs\right)^2-6x\BookBOs-6\BookBOroot+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.148}
+\begin{bookBJIntegralAnswer}{034}
+ 分部积分法．\par
+ \BookBOGap{3.939}
+ \BookBORow[8.5mm]{\BookBOOrigin=\frac12\BookBODif{\BookBOs}{x^2}
+    =\frac12x^2\cdot\BookBOs-\frac12\BookBOI{x^2\cdot\BookBOfac}
+    =\frac12x^2\BookBOs-\frac12\BookBOI{\frac{x^2}{\BookBOroot}}}
+ \BookBOGap{3.900}
+ \BookBORow[14.2mm]{=\frac12x^2\BookBOs+\frac12\BookBOI{\frac{a^2-x^2-a^2}{\BookBOroot}}
+    =\frac12x^2\BookBOs+\frac12\BookBOI{\BookBOroot}
+    -\frac{a^2}2\BookBOI{\frac1{\BookBOroot}}}
+ \BookBOGap{3.900}
+ \BookBORow[14.2mm]{=\frac12x^2\BookBOs+
+    \frac12\!\left(\frac{x}{2}\BookBOroot+\frac{a^2}{2}\BookBOs\right)
+    -\frac{a^2}{2}\BookBOs+C}
+ \BookBOGap{3.900}
+ \BookBORow[14.2mm]{=\left(\frac{x^2}2-\frac{a^2}4\right)\BookBOs+
+    \frac x4\BookBOroot+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.914}
+\begin{bookBJIntegralAnswer}{035}
+ \hspace{17mm}\BookBOLead{\BookBOOrigin=\frac13\BookBODif{\BookBOs}{x^3}
+   =\frac13x^3\BookBOs-\frac13\BookBODif{x^3}{\BookBOs}}
+ \BookBOGap{3.744}
+ \BookBORow[38mm]{=\frac13x^3\cdot\BookBOs-\frac13\BookBOI{x^3\cdot\frac1{\BookBOroot}}\text{，}}
+ \BookBOGap{3.705}
+ \BookBOText[0pt]{其中对于\(\displaystyle\BookBOI{x^3\frac1{\BookBOroot}}\)，
+   令\(x=a\sin t,\ t\in\bigl(-\frac{\pi}2,\frac{\pi}2\bigr)\)，有}
+ \BookBOGap{3.549}
+ \BookBORow[4.0mm]{\BookBOI{x^3\frac1{\BookBOroot}}
+   =\BookBOT{a^3\sin^3t\cdot\frac1{a\cdot\cos t}a\cos t}
+   =a^3\BookBOT{\sin^3t}=-a^3\BookBODif{\sin^2t}{\cos t}
+   =-a^3\BookBODif{(1-\cos^2t)}{\cos t}}
+ \BookBOGap{3.588}
+ \BookBORow[26mm]{=-a^3\int\BookBOD(\cos t)+a^3\BookBODif{\cos^2t}{\cos t}
+   =-a^3\cos t+\frac{a^3}3\cos^3t+C_0\text{．}}
+ \BookBOGap{3.549}
+ \BookBOText{对于\(x=a\sin t\)，即\(\displaystyle \sin t=\frac xa\)，则
+   \(\displaystyle\cos t=\frac{\BookBOroot}{a}\)，故}
+ \BookBOGap{3.432}
+ \BookBORow[8.6mm]{\BookBOOrigin=\frac13 x^3\BookBOs+\frac13a^3\frac{\BookBOroot}{a}
+   -\frac19a^3\frac{(a^2-x^2)^{3/2}}{a^3}+C
+   =\frac{x^3}3\BookBOs+\frac{x^2+2a^2}{9}\BookBOroot+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.680}
+\begin{bookBJIntegralAnswer}{036}
+ 令\(\arcsin x=t,\ t\in\bigl(-\frac{\pi}2,\frac{\pi}2\bigr)\)，有
+ \(x=\sin t,\ \BookBOrootOne=\sqrt{1-\sin^2t}=\cos t\)，故\par
+ \BookBOGap{3.549}
+ \BookBORow[18.85mm]{\BookBOOrigin=\BookBOT{\frac{\sin t\cdot t}{\cos t}\cdot\cos t}
+  =\BookBOT{t\sin t}=-\BookBODif{t}{\cos t}
+  =-t\cos t+\BookBOT{\cos t}=-t\cos t+\sin t+C}
+ \BookBOGap{3.198}
+ \BookBORow[29.95mm]{=x-\BookBOrootOne\arcsin x+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.446}
+\begin{bookBJIntegralAnswer}{037}
+ 令\(\arcsin x=t,\ t\in\bigl(-\frac{\pi}2,\frac{\pi}2\bigr)\)，则
+ \(x=\sin t,\ \BookBOrootOne=\cos t\)，\BookBOToNext{5}{37}{故}\par

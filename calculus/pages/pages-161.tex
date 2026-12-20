@@ -1,0 +1,41 @@
+% 原印161：例3.10的选项、分析、解；例3.11和一题一练；全部闭合。
+\BookKPage{161}{19.15}\vspace*{-.25mm}
+\BookCChoicesFour{$0$}{$\mathrm dx$}{$2\mathrm dx$}{$3\mathrm dx$}
+\BookAnalysis{概念题，转化成导数$\dfrac{\mathrm dy}{\mathrm dx}$代入数值即可．}
+\begin{booksolution}应选\BookCChoiceRef{B}．\par
+\vspace{2.6mm}
+由$\Delta y=\dfrac{y\Delta x}{x+\sqrt{x^2+y^2}}+o(\Delta x)$，知$\dfrac{\mathrm dy}{\mathrm dx}=y'=\dfrac y{x+\sqrt{x^2+y^2}}$，又$f(0)=1$，可得$y'(0)=1$，进而$\left.\mathrm dy\right|_{x=0}=y'(0)\mathrm dx=\mathrm dx$，应选\BookCChoiceRef{B}．
+\end{booksolution}
+\end{bookexample}
+\vspace{1.0mm}
+\begin{bookexample}{ex-l03-011}
+设函数$f(u)$可导，且$y=f(x^2)$，当自变量$x$在$x=-1$处取得增量$\Delta x=-0.1$时，相应的函数增量$\Delta y$的线性主部为$0.1$，则$f'(1)=$（\hspace{2em}）．
+\BookCChoicesFour{$-1$}{$0.1$}{$0.5$}{$1$}
+\BookAnalysis{概念题．对复合函数$y=f[g(x)]$求导，有$y'=f'[g(x)]\cdot g'(x)$．}
+\indent\BookKAnalysisText{必背公式来源：$\Delta y=A\Delta x+o(\Delta x)$，其中$\mathrm dy=A\Delta x=y'\mathrm dx$为线性主部．}\par
+\begin{booksolution}应选\BookCChoiceRef{C}．\par
+本题依然是考查微分的定义．函数的微分是函数增量的线性主部，且$\mathrm dy=y'\mathrm dx=y'\Delta x$，而
+\BookFDisplay{\mathrm dy=f'(x^2)\mathrm d(x^2)=2xf'(x^2)\mathrm dx=2xf'(x^2)\Delta x\text{，}}
+\noindent 因此，由$0.1=-2f'(1)\cdot(-0.1)$，可得$f'(1)=0.5$，故选\BookCChoiceRef{C}．
+\end{booksolution}
+\vspace{.8mm}
+\begin{bookkdrill}{drill-l03-011}
+\BookCBoundedLine{\dimexpr\linewidth-2em-16.10mm\relax}{设函数$f(x)$在$x=1$处可导，且$\Delta f(1)$是$f(x)$在增量为$\Delta x$时的函数值增量，则
+$\lim\limits_{\Delta x\to0}\dfrac{\Delta f(1)-\left.\mathrm df\right|_{x=1}}{\Delta x}=$}\par
+\noindent（\hspace{2em}）．\par
+\BookKDrillChoices{$f'(1)$}{$1$}{$\infty$}{$0$}
+\BookAnalysis{$\Delta y=\mathrm dy+o(\Delta x)$，则$\Delta y-\mathrm dy=o(\Delta x)$，故$\Delta f(x)-\mathrm d[f(x)]=o(\Delta x)$．}
+\vspace{1.30mm}
+由于$\Delta f(1)=f(1+\Delta x)-f(1)$，故$\lim\limits_{\Delta x\to0}\dfrac{\Delta f(1)}{\Delta x}=\lim\limits_{\Delta x\to0}\dfrac{f(1+\Delta x)-f(1)}{\Delta x}=f'(1)$，又
+\vspace{1.0mm}
+\BookFDisplay{\lim_{\Delta x\to0}\dfrac{\left.\mathrm df\right|_{x=1}}{\Delta x}
+ =\lim_{\Delta x\to0}\dfrac{f'(1)\mathrm dx}{\Delta x}
+ =\lim_{\Delta x\to0}\dfrac{f'(1)\Delta x}{\Delta x}=f'(1)\text{，}}
+\vspace{1.5mm}
+\noindent 于是，原式$=f'(1)-f'(1)=$\BookJRef{drill-l03-011-D}{$0$}．\par
+\end{bookkdrill}
+\begin{booknote}[top=1.85mm,bottom=2.25mm,before skip=.10mm,after skip=0pt]
+在微分概念中，由$\Delta y=A\Delta x+o(\Delta x)$，得\BookCArrowUnder{$\mathrm dy=A\Delta x$}{线性主部}，故由$\Delta x=1\cdot\Delta x+o(\Delta x)$，得$\mathrm dx=1\cdot\Delta x$，也就有$\mathrm dy=A\Delta x=A\mathrm dx$．\par
+\end{booknote}
+\end{bookexample}
+

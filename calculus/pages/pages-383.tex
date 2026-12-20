@@ -1,0 +1,63 @@
+% 原印383：定义；从一元到二维、三维的原蓝图/边批；广告二维码不置入。
+\BookAHPage{383}{17.50}{.64}
+\BookAHExplain
+\BookAHG{10.25}
+\BookAHSide{.48}{%
+ \BookAHMain{概念、性质与对称性}{section-l14-concepts}{concepts}%
+ \BookAHG{6.8}
+ \BookAHSub{概念}{minor-l14-concept}{concept}%
+}{%
+ \noindent\BookNMark{ah383-afrom}{\BookAHArt{p383-compare-top}}\par
+}
+\BookAHG{1.60}
+\indent 按照\BookNRef{calculus-lecture-08}{第8讲}中给出定积分定义的方法，可以得到二重积分的定义．\par
+\indent 设 \(f(x,y)\) 是有界闭区域 \(D\) 上的有界函数，\BookNUnder{ah383-partition}{将闭区域 \(D\) 任意分成 \(n\) 个小闭区域}\par
+\BookAACyanArrow{ah383-partition}{33.0}{8.55}{west}{east}{\shortstack[l]{定积分中是对线段的\\分割，这里是平面区\\域的分割！}}
+\BookAHG{1.6}
+\BookAHE{\Delta\sigma_1,\ \Delta\sigma_2,\ \ldots,\ \Delta\sigma_n,}
+\BookAHG{.65}
+\noindent 其中 \(\Delta\sigma_i\)\BookNMark{ah383-area}{表示第 \(i\) 个小闭区域}，也表示它的面积．在每个 \(\Delta\sigma_i\) 上任取一点 \((\xi_i,\eta_i)\)，作乘积\par
+\BookAHG{1.15}
+\noindent\BookNUnder{ah383-volume}{\(\BookAHM{f(\xi_i,\eta_i)\Delta\sigma_i}\)}
+ \((i=1,2,\ldots,n)\)，并作和
+ \BookNUnder{ah383-sum}{\(\displaystyle\sum_{i=1}^n f(\xi_i,\eta_i)\Delta\sigma_i\)}，\BookHBreak 如果当各小闭区域的直径中的最大值 \(\lambda\) 趋于零时，\par
+\BookNNoteText{ah383-volume}{20.2}{16.4}{south}{\BookAHBlue{小柱体体积的近似，定积分 \(f(\xi_i)\Delta x_i\) 是面积的近似}}
+\BookNOverlay{\draw[ahbaxis,rounded corners=1.3mm](ah383-volume.west)--([xshift=-5.6mm]ah383-volume.west)|-(ah383-volume-text.west);}
+\BookAHG{.85}
+\BookAHSide{.632}{%
+ \noindent\BookNUnder{ah383-limit}{和的极限总存在}（与 \(\Delta\sigma_i\) 的分法及点 \((\xi_i,\eta_i)\) 的取法均无关），则称此极限值为函数 \(f(x,y)\) 在闭区域 \(D\) 上的二重积分，记作 \(\BookAHD{D}{f(x,y)}{\sigma}\)，即\par
+ \BookAHG{.7}
+ \BookAAEq{formula-l14-double-definition}{\BookAHD{D}{f(x,y)}{\sigma}=
+  \mathop{\lim}\limits_{\hbox{\BookNUnder{ah383-lambda}{\(\scriptstyle\lambda\to0\)}}}
+  \sum_{i=1}^nf(\xi_i,\eta_i)\Delta\sigma_i,}{}%
+}{%
+ \BookAHG{6.2}
+ \noindent\BookNMark{ah383-summem}{\BookAHBlue{\shortstack[l]{定积分是 \(\sum_{i=1}^nf(\xi_i)\Delta x_i\)，注意 \(\Delta x_i\) 的取\\
+ 值：要求 \(\max\{\Delta x_i\}=\lambda\to0\)，这里也是\\
+ \(\max\{\Delta\sigma_i\}=\lambda\to0\)}}}\par
+}
+\BookAACyanArrow{ah383-limit}{18.1}{5.7}{west}{north east}{取极限}
+\BookNOverlay{\draw[ahbaxis](ah383-sum.south east)to[out=2,in=111](ah383-summem.north west);}
+\BookAACyanArrow{ah383-lambda}{-7.7}{-3.65}{north west}{south}{%
+ \(\lambda\to0\)，这不是一个方向的积分，区域为二维，则有2个积分符号，即 \(\iint\)}
+\BookAHG{3.95}
+\noindent 其中 \(f(x,y)\) 称为被积函数，\(f(x,y)\mathrm d\sigma\) 称为被积表达式，
+ \BookNMark{ah383-element}{\(\mathrm d\sigma\)} 称为面积元素，\(x\) 与 \(y\) 称为积分变量，
+ \(D\) 称为积分区域，\(\displaystyle\sum_{i=1}^n f(\xi_i,\eta_i)\Delta\sigma_i\) 称为积分和．\par
+\BookAACyanArrow{ah383-element}{3.5}{-6.25}{north}{south}{\(\mathrm d\sigma>0\)}
+\BookAHG{2.65}
+\indent 若 \(f(x,y)\) 在有界闭区域 \(D\) 上连续，则二重积分 \(\BookAHD{D}{f(x,y)}{\sigma}\) 一定存在．\par
+\BookAHG{2.65}
+\indent 实际问题：\par
+\BookAHSide{.76}{%
+ \indent\BookAHArt{p383-bar}\,细质杆（可看成一条线）．\BookAHBlue{\(\longrightarrow\)定积分}\par
+ \indent\BookAHArt{p383-plate}\,平面薄板．\BookAHBlue{\(\longrightarrow\)二重积分}\par
+}{\BookAHArt{p383-dimensions}}
+\BookAHG{1.35}
+\indent 通常它们的每一点处的密度不同，如何求它们的总质量？\par
+\indent 数学思想：先把它们分得足够细，也就是测度足够小，在这个测度上近似认为函数值是常数，则一小块的质量为
+ \(f(\xi_i,\eta_i)\Delta\sigma_i\)（定积分是 \(f(\xi_i)\Delta x_i\)），再求和，最后求极限！\par
+\BookAHG{2.00}
+\indent 后面所讲的三重积分也是这个思想！
+ \(\left(\displaystyle\lim_{\lambda\to0}\sum_{i=1}^n f(\xi_i,\eta_i,\zeta_i)\cdot\Delta v_i
+  =\BookAHThree{\Omega}{f(x,y,z)}v\right)\)\par

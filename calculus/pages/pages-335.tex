@@ -1,0 +1,81 @@
+% 原印335：11.7证尾，②拉格朗日、例11.8；③泰勒、11.9证的开始。
+\BookACPage{335}{17.65}{.15}\setlength\parskip{.32mm}
+\indent 由\BookNRef{ex-l11-007-part-1}{(1)}知，\BookACM{\BookACI a x{g(u)}u\leqslant x-a}，即
+ \BookACM{a+\BookACI a x{g(u)}u\leqslant x}，$x\in[a,b]$．又因为$f(x)$单调增加，且$g(x)\geqslant0$，\par
+\BookACG{1.40}
+\noindent\begin{minipage}[c]{.715\linewidth}
+ \noindent 所以$F'(x)\leqslant0$，从而$F(x)$在区间$[a,b]$上单调减少．\par
+ \BookACG{1.70}
+ \hspace*{2em}又$F(a)=0$，故$F(b)\leqslant0$，即
+ \BookACM{\BookACX a{a+\int_a^b g(t)\mathrm dt}{f(x)}\leqslant\BookACX a b{f(x)g(x)}}．
+\end{minipage}\hfill%
+\begin{minipage}[c]{.282\linewidth}\BookZZWidth{\linewidth}{\BookACArt{p335-decreasing}}\end{minipage}\par
+\end{bookACproof}
+\end{bookYstarred}
+\BookACG{1.55}
+\BookQMinor{用拉格朗日中值定理}{minor-l11-ineq-mean}{map-l11-ineq-mean}
+\BookACG{2.6}
+\indent 此方法多用于所给条件为“\BookNMark{ac335-differentiable}{$f(x)$一阶可导}”且某一端点值较简单（甚至为0）的题目．\par
+\BookACArrow{ac335-differentiable.north}{12.7}{3.3}{west}{30}{172}{这是由拉格朗日中值定理的条件决定的}
+\BookACG{1.5}
+\begin{bookexample}{ex-l11-008}
+\BookZZWidth{\dimexpr\linewidth-2em-24.5mm\relax}{设\BookNMark{ac335-fprime-start}{$f(x)$}在$[0,1]$上\BookNUnder{ac335-fprime-ready}{具有一阶连续导数}，且$f(0)=f(1)=0$．记
+ \BookACM{M=\max_{x\in[0,1]}\{|f'(x)|\}}．证明：}\par
+\BookACArrow{ac335-fprime-ready.south}{12.55}{-3.6}{west}{-5}{175}{即$f'(x)$连续}
+\BookNOverlay{%
+ \node[anchor=west,inner sep=.16mm](ac335Lead)at([xshift=-19.7mm,yshift=-8.0mm]ac335-fprime-start.south){\BookACBlue{\BookStar 见到$f(x)$，$f'(x)$，}};
+ \node[anchor=west,inner sep=.16mm](ac335LeadB)at([xshift=2.55mm,yshift=-2.6mm]ac335Lead.west){\BookACBlue{\BookNRef{thm-l06-007}{想拉格朗日中值定理}}};
+ \draw[harr](ac335-fprime-start.south)to[out=-125,in=175](ac335Lead.west);}
+\BookACG{1.5}
+\BookACD{\BookACAbs{\BookACX01{f(x)}}\leqslant\dfrac14 M\text{．}}
+\BookACG{1.55}
+\begin{bookACproof}
+将大区间$[0,1]$分成两个小区间$[0,x]$和$[x,1]$．\par
+\BookACG{1.5}
+\BookZZFit{在\BookNMark{ac335-small-a}{$[0,x]$}上对$f(x)$使用\BookNRef{thm-l06-007}{拉格朗日中值定理}，
+得$f(x)-f(0)=f(x)=f'(\xi_1)x$，其中$\xi_1\in(0,x)$，于是}\par
+\BookZZMathLead{\hspace*{17.2mm}\BookACArt{p335-xi-number-line}}
+ {|f(x)|=|f'(\xi_1)|x\text{．}}
+\BookACG{.5}
+\BookZZFit{在\BookNMark{ac335-small-b}{$[x,1]$}上对$f(x)$使用\BookNRef{thm-l06-007}{拉格朗日中值定理}，
+得$f(1)-f(x)=-f(x)=f'(\xi_2)(1-x)$，其中$\xi_2\in(x,1)$，}\par
+\BookNOverlay{\draw[harr](ac335-small-a.south)to[out=-29,in=135](ac-xi-one.north);
+ \draw[harr](ac335-small-b.north)to[out=27,in=-133](ac-xi-two.south);}
+\BookACG{.95}
+\BookZZMathLead{于是}{|f(x)|=|f'(\xi_2)|(1-x)\text{．}}
+\BookACG{1.20}
+\indent 当$x\in[0,1]$时，因为\BookACM{M=\max\{|f'(x)|\}}，所以\par
+\BookACG{1.15}
+\BookACD{|f(x)|\leqslant Mx\text{，}\ |f(x)|\leqslant M(1-x)\text{，}}
+\BookACG{1.10}
+\noindent 于是\par
+\BookACG{2.15}
+\BookACD{\begin{aligned}
+ \BookACAbs{\BookACX01{f(x)}}
+ &=\BookACAbs{\BookACI0x{f(t)}t+\BookACI x1{f(t)}t}
+ \BookACMark{ac335-triangle}{\leqslant}\BookACAbs{\BookACI0x{f(t)}t}
+  +\BookACAbs{\BookACI x1{f(t)}t}
+ \BookACMark{ac335-estimates}{\leqslant}\BookACI0x{|f(t)|}t+\BookACI x1{|f(t)|}t\\[3.20mm]
+ &\leqslant M\BookACI0x t t+M\BookACI x1{(1-t)}t=M\left[\dfrac{x^2}2+\dfrac{(1-x)^2}2\right]\text{，}
+ \end{aligned}}
+\BookACArrow{ac335-triangle.north}{1.8}{5.65}{west}{89}{173}{利用不等式\(|a+b|\leqslant|a|+|b|\)，
+见第2讲\BookNRef{seq-l02-squeeze-important-inqualities}{“6.夹逼准则”的注(2)\BookCirc{1}}}
+\BookACArrow{ac335-estimates.south}{11.1}{-5.10}{west}{-66}{173}{\BookACSectionTheory{利用第8讲“二、3”的性质4}}
+\BookACG{2.1}
+\noindent 其中，\BookACM{\dfrac{x^2}2+\dfrac{(1-x)^2}2
+ =x^2-x+\dfrac12=\left(x-\dfrac12\right)^2+\dfrac14\geqslant\dfrac14}，故得证．
+\end{bookACproof}
+\end{bookexample}
+\BookACG{2.6}
+\BookQMinor{用泰勒公式}{minor-l11-ineq-taylor}{map-l11-ineq-taylor}
+\BookACG{2.45}
+\indent 此方法多用于所给条件为“$f(x)$二阶可导”且题中有简单函数值（甚至为0）的题目．\par
+\BookACG{1.6}
+\begin{bookexample}{ex-l11-009}
+设$f(x)$在$[0,2]$上\BookNUnder{ac335-fsecond}{二阶导数连续}，且$f(1)=0$．当$x\in[0,2]$时，记$M=\max\{|f''(x)|\}$，证明：
+ \BookACM{\BookACAbs{\BookACX02{f(x)}}\leqslant\dfrac13M}．\par
+\BookACArrow{ac335-fsecond.south}{-.6}{-4.3}{north}{-90}{90}{即$f''(x)$连续}
+\BookACG{1.05}
+\BookAnalysis{\BookZZWidth{\dimexpr\linewidth-2em-24.5mm\relax}{当无法用\BookNRef{formula-l09-newton-leibniz}{牛顿－莱布尼茨公式}时，可考虑用泰勒公式将被积函数$f(x)$展开成多项式再做．}}
+\begin{bookACproof}
+根据题设，选取点$x_0=1$展开成泰勒公式，则\par

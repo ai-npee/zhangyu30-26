@@ -1,0 +1,25 @@
+% 原印340：11.5尾蓝注，11.6证明；保留大留白，讲11结束无开放环境。
+\BookACPage{340}{19.10}{.10}
+\begin{booknote}[before skip=0pt,after skip=4.9mm,top=4.25mm,bottom=4.40mm]
+对积分\BookACM{\BookACAbs{\BookACX0a{f(x)}}}作估计，只要对被积函数$f(x)$作估计即可．条件中给出导数$f'(x)$及
+$f(0)=0$的信息，自然想办法把$f(x)$和$f'(x)$联系起来．在高等数学中，联系$f(x)$和$f'(x)$的有两种常用的办法，
+一是微分学中的\BookNRef{thm-l06-007}{拉格朗日中值定理}（方法一），二是积分学中的\BookNRef{formula-l09-newton-leibniz}{牛顿－莱布尼茨公式}（方法二）．
+\end{booknote}
+\end{bookACanswer}
+\begin{bookACanswer}{006}
+\hspace*{11.5mm}\BookACM{f(x)=f\left(\dfrac12\right)+f'\left(\dfrac12\right)\left(x-\dfrac12\right)
+ +\dfrac{f''(\xi)}{2!}\left(x-\dfrac12\right)^2}，\par
+\BookACG{4.85}
+\noindent 其中$\xi$介于$x$与\BookACM{\dfrac12}之间．又由$f''(x)>0$，则$f''(\xi)>0$，于是\par
+\BookACG{3.35}
+\BookACD{f(x)\geqslant f\left(\dfrac12\right)+f'\left(\dfrac12\right)\left(x-\dfrac12\right)\text{．}}
+\BookACG{3.75}
+\indent 两边在区间$[0,1]$上对$x$积分，得\par
+\BookACG{3.50}
+\BookACD{\begin{aligned}
+ \BookACX01{f(x)}
+ &\geqslant\BookACX01{\left[f\left(\dfrac12\right)+f'\left(\dfrac12\right)\left(x-\dfrac12\right)\right]}\\[4.45mm]
+ &=f\left(\dfrac12\right)+f'\left(\dfrac12\right)\BookACX01{\left(x-\dfrac12\right)}
+ =f\left(\dfrac12\right)=1\text{．}
+ \end{aligned}}
+\end{bookACanswer}

@@ -1,0 +1,48 @@
+% 原印273：解答8.1–8.3；8.3的上端奇积分续到274同一答。
+\BookVPage{273}{17.45}{.0}{18.45}
+\BookHGap{7.95}
+\BookWAnswers
+\BookHGap{8.80}
+\begin{bookWanswer}{001}[\BookWCh C]
+\BookWCue{解}当 $x\in\left(0,\dfrac{\pi}{2}\right)$ 时，$\sin x<x$，故 \BookHM{\dfrac{x}{\sin x}>1>\dfrac{\sin x}{x}}，则\par
+\BookHGap{2.2}
+\BookNMathCentre{I_2=\BookWInAB0{\frac\pi2}{\dfrac{x}{\sin x}}x>\BookWInAB0{\frac\pi2}{\dfrac{\sin x}{x}}x=I_1\text{，}}
+\BookHGap{2.55}
+\noindent 排除选项 \BookWCh A 和 \BookWCh B．\par
+\BookHGap{2.05}
+由\BookNRef{seq-l02-squeeze-important-inqualities}{第2讲“6. 注 (2) \BookCirc{8}”}可知，当 $0<x<\dfrac\pi2$ 时，\BookHM{\dfrac{\sin x}{x}>\dfrac2\pi}，则有\par
+\BookHGap{2.1}
+\BookNMathCentre{I_1=\BookWInAB0{\frac\pi2}{\dfrac{\sin x}{x}}x>\BookWInAB0{\frac\pi2}{\dfrac2\pi}x=1\text{．}}
+\BookHGap{2.15}
+故 \BookWCh C 正确．
+\end{bookWanswer}
+\begin{bookWanswer}{002}[\BookWCh B]
+\BookWCue{解}$x=0$ 是 $f(x)$ 的跳跃间断点，于是\BookWCurveDecision{1}错误；\par
+$f(x)$ 在 $[-1,1]$ 上有界且只有一个间断点，于是\BookWCurveDecision{2}正确；\par
+在 $f(x)$ 的跳跃间断点 $x=0$ 处，$F(x)$ 连续但不可导，于是\BookWCurveDecision{3}错误，\BookWCurveDecision{4}正确．\par
+\BookHGap{1.80}
+\begin{bookhcontinuednote}{note-l08-practice-smoothed-step}
+进一步，本题的 \BookHM{f(x)=\begin{cases}
+ x\text{，}&x<0\text{，}\\[.45mm]\dfrac12\text{，}&x=0\text{，}\\[.45mm]1\text{，}&x>0
+ \end{cases}} 可由 \BookHM{\lim_{t\to0^+}\dfrac{x+\mathrm e^{\frac{x}{t}}}{1+\mathrm e^{\frac{x}{t}}}} 获得，即 \BookHM{f(x)=\lim_{t\to0^+}\dfrac{x+\mathrm e^{\frac{x}{t}}}{1+\mathrm e^{\frac{x}{t}}}}．
+\end{bookhcontinuednote}
+\end{bookWanswer}
+\BookHGap{1.80}
+\begin{bookWanswer}{003}[\BookWCh C]
+\BookWCue{解}此积分为有一个瑕点 $x=0$ 的无穷区间上的反常积分，可写为\par
+\BookHGap{1.85}
+\BookNMathCentre{\BookWInAB0{+\infty}{\BookWFFrac p}x
+ =\BookWInAB0{1}{\BookWFFrac p}x+\BookWInAB1{+\infty}{\BookWFFrac p}x\text{．}}
+\BookHGap{1.80}
+对任意 $\varepsilon>0$，有\par
+\BookHGap{1.35}
+\BookNMathCentre{\lim_{x\to0^+}\dfrac{\BookWFFrac p}{\dfrac1{x^{1-p+\varepsilon}}}
+ =\lim_{x\to0^+}x^\varepsilon\ln x=0\text{，}}
+\BookHGap{1.90}
+若 \BookHM{\BookWInAB0{1}{\dfrac1{x^{1-p+\varepsilon}}}x} 收敛，即 $1-p<1$，$p>0$，则 \BookHM{\BookWInAB0{1}{\BookWFFrac p}x} 也收敛．\par
+\BookHGap{1.70}
+对任意 $\varepsilon>0$，有\par
+\BookHGap{1.35}
+\BookNMathCentre{\lim_{x\to+\infty}\dfrac{\BookWFFrac p}{\dfrac1{x^{2-p-\varepsilon}}}
+ =\lim_{x\to+\infty}\dfrac{\ln x}{x^\varepsilon}=0\text{，}}
+% 答8.3尚开，274续。

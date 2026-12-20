@@ -1,0 +1,69 @@
+% Finish the sample statistics properties and reconstruct the first of the three sampling distributions.
+\bookbody{9.54}{21.6}
+\vspace*{-2.15mm}
+\probDisplay{\bookwordmark{l6statsmeanvar}{$EX_i=\mu,\ DX_i=\sigma^2$}(i=1,\ 2,\ \cdots,\ n),\
+ \bookwordmark{l6barmean}{$E\overline X=EX=\mu$},\
+ \bookwordmark{l6barvar}{$\displaystyle D\overline X=\frac1nDX=\frac{\sigma^2}n$},\
+ E(S^2)=DX=\sigma^2\text{．}}
+\probAside{\tikz[remember picture,overlay]{
+  \node[anchor=north west,inner sep=.08mm](l6sandiid)at([xshift=14.9mm,yshift=-35.25mm]current page.north west)
+   {\bookannotation{\shortstack[l]{因$X_i$独立同分布，\\故有相同的数字特征}}};
+  \node[anchor=north west,inner sep=.08mm](l6meanex)at([xshift=55.1mm,yshift=-35.4mm]current page.north west)
+   {\bookannotation{举例：若$\displaystyle\overline X=\frac{X_1+X_2}{2}$，则}};
+  \node[anchor=north west,inner sep=.08mm](l6varex)at([xshift=110.45mm,yshift=-36.9mm]current page.north west)
+   {\bookannotation{举例：若$\displaystyle\overline X=\frac{X_1+X_2}{2}$，则}};
+  \draw[probsixarrow](l6statsmeanvar.south)to[out=-55,in=16]([xshift=.50mm]l6sandiid.east);
+  \draw[probsixarrow](l6barmean.south)to[out=-72,in=19]([xshift=.48mm]l6meanex.east);
+  \draw[probsixarrow](l6barvar.south)to[out=-73,in=150]([xshift=1.8mm,yshift=.58mm]l6varex.north west);
+  }
+ \probAt{54.9mm}{47.3mm}{$\displaystyle\begin{aligned}[t]
+ E\overline X&=E\left(\frac{X_1+X_2}{2}\right)=\frac12(EX_1+EX_2)\\[1.2mm]
+ &=\frac12\cdot2\mu=\mu
+ \end{aligned}$}
+ \probAt{110.4mm}{48.2mm}{$\displaystyle\begin{aligned}[t]
+ D\overline X&=D\left(\frac{X_1+X_2}{2}\right)=\frac1{2^2}(DX_1+DX_2)\\[.9mm]
+ &=\frac2{2^2}\sigma^2\\[.9mm]
+ &=\frac12\sigma^2
+ \end{aligned}$}}
+\vspace{31.2mm}
+\par\indent\refstepcounter{bookconcept}\phantomsection\label{l6three}%
+\probheadstars{3}\ZYThreeNumberHeading{\arabic{bookconcept}}{\hyperref[mapl6three]{三大分布——$\chi^2$分布、$t$分布和$F$分布}}\par\nobreak\vspace{2.05mm}
+\par $\chi^2$分布、$t$分布和$F$分布是统计推断中最常用的抽样分布．
+考生不必记忆$\chi^2$分布、$t$分布和$F$分布的概率密度，只需了解相应统计量的概念，
+以及它们的分布曲线的示意图和分位数，会查相应分位数的数值表．
+\probresetsteps
+\par\probBTenMapStep{l6chi}{$\chi^2$分布}．
+\probresetcues
+\par\probcue[p6chiconcept]概念．
+\par 若\bookwordmark{l6chiAss}{随机变量$X_1,\ X_2,\ \cdots,\ X_n$相互独立，且都服从标准正态分布}，
+则随机变量$\displaystyle X=\sum_{i=1}^nX_i^2$服从自由度为$n$的$\chi^2$分布，记为
+\bookwordanchor{l6chisizen}{$X\sim\chi^2(n)$}．
+\probAside{\booklinkaside{l6chiAss.north}{4.7mm}{7.2mm}{26}{$X_i\probSixIID N(0,\ 1)$}
+ \tikz[remember picture,overlay]{
+  \node[anchor=west,inner sep=.15mm](l6chiwrite)at([xshift=2.7mm]l6chisizen.east)
+    {\bookannotation{$X=X_1^2+X_2^2+\cdots+X_n^2\sim\chi^2(n)$}};
+  \node[anchor=west,inner sep=.12mm](l6chifree)at([xshift=8.75mm,yshift=-9.25mm]l6chisizen.south east)
+   {\bookannotation{和式中独立变量的个数为自由度}};
+  \draw[probsixarrow]([xshift=-1.85mm]l6chisizen.south east)to[out=-40,in=172](l6chifree.west);}}
+\vspace{6.25mm}
+\par\probcue[p6chiquant]\probBNineTextLink{chi6alpha-proof}{chi6normalcurve}{上$\alpha$分位数}．
+\par 对于给定的$\alpha(0<\alpha<1)$，称满足
+\vspace{1.85mm}
+\probDisplay{\hspace{-11.5mm}P\{\chi^2>\chi_\alpha^2(n)\}=\int_{\chi_\alpha^2(n)}^{+\infty}f(x)\,\mathrm dx=\alpha}
+\vspace{1.15mm}
+\par\noindent 的$\chi_\alpha^2(n)$为$\chi^2(n)$分布的上$\alpha$分位数（见
+ \probBNineTextLink{chi6fig-text}{chi6fig}{图6-1}）．对于不同的$\alpha,\ n$，\par
+ \noindent $\chi^2(n)$分布上$\alpha$分位数可通过查表求得．
+\probFloatArtTight{131.6mm}{155.7mm}{38.7mm}{pages/figures/p134-chi-square-upper-tail}
+ {\probfigurelabel{chi6fig}{chi6fig-text}}
+\probBlueArt{44.8mm}{183.85mm}{pages/figures/p134-normal-upper-tail-blue}
+\vspace{32.1mm}
+\par\probcue[p6chiproperties]性质．
+\par a. 若$X_1\sim\chi^2(n_1)$，$X_2\sim\chi^2(n_2)$，$X_1$与$X_2$相互独立，则
+\vspace{1.25mm}
+\probDisplay{X_1+X_2\sim\chi^2(n_1+n_2)\text{．}}
+\par 此结论可推广至有限多个的和．
+\par b. 若$X\sim\chi^2(n)$，则\bookwordmark{l6chiexpect}{$EX=n$}，\bookwordmark{l6chivar}{$DX=2n$}．
+\probAside{\booklinkaside{l6chiexpect.south}{2.35mm}{-6.55mm}{-11}{\shortstack[l]{期望是\\自由度}}
+ \booklinkaside{l6chivar.south}{4.25mm}{-6.55mm}{-11}{\shortstack[l]{方差是$2$倍\\的自由度}}}
+% Printed 135 opens item (2), the t distribution, not this leaf.

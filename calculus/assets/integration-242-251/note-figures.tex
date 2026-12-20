@@ -1,0 +1,80 @@
+\gdef\BookVPlotDerivativeSummary{\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \node[hlabel,anchor=east]at(0,0){若 $F(x)$ 处处可导 $\Rightarrow F'(x)$};
+ \draw[hline,decorate,decoration={brace,amplitude=.85mm}](1.0,-9.85)--(1.0,9.65);
+ \foreach \y/\s in {8.50/{连续函数或含振荡间断点的函数},3.02/{有介值性},-2.60/{极限存在 $\Leftrightarrow F'(x)$ 连续},-8.2/{$\ne0\Rightarrow F(x)$ 单调}}
+  {\node[hlabel,anchor=west]at(2.14,\y){\s};}
+ \end{tikzpicture}}
+\gdef\BookVSineWave#1#2#3#4#5#6#7{\draw[#7,domain=#1:#2,samples=95,variable=\t]
+ plot ({\t},{#3*sin(#4*(\t-#5)+#6)});}
+\gdef\BookVReciprocalWave#1#2#3#4#5{\draw[vink,domain=#2:#3,samples=235,variable=\t]
+ plot ({#1*#4/\t},{#1*#5*sin(deg(\t))});}
+\gdef\BookVPlotSineDottedLevels{\begin{tikzpicture}[x=.90mm,y=.90mm,baseline=0mm]
+ \draw[vaxis](-2,0)--(47,0);\draw[vaxis](0,-7.1)--(0,7.0);
+ \draw[vguide](0,3.57)--(44,3.57) (0,-3.57)--(44,-3.57);
+ \BookVSineWave{0}{35.8}{3.57}{31}{0}{0}{vink}
+ \node[vlabel,left]at(0,3.57){$1$};\node[vlabel,left]at(0,-3.57){$-1$};
+ \end{tikzpicture}}
+\gdef\BookVPlotSineForward{\begin{tikzpicture}[x=.86mm,y=.86mm,baseline=(v249-sine-x)]
+ \coordinate (v249-sine-x) at(0,0);
+ \draw[vaxis](-1,0)--(36.2,0);\draw[vaxis](0,-10)--(0,12);
+ \BookVSineWave{0}{32.5}{5.73}{29}{0}{0}{vink}
+ \node[below left,vlabel]at(36.7,-5.0){$x\to+\infty$};
+ \end{tikzpicture}}
+\gdef\BookVPlotSineRightCompress{\begin{tikzpicture}[x=.86mm,y=.86mm,baseline=(v249-rec-x)]
+ \coordinate (v249-rec-x) at(0,0);
+ \draw[vaxis](-4,0)--(24.0,0);\draw[vaxis](0,-10)--(0,12);
+ \BookVReciprocalWave{1}{3.80}{29.8}{63.2}{5.7}
+ \end{tikzpicture}}
+\gdef\BookVPlotSineBothLabel{\begin{tikzpicture}[x=.86mm,y=.86mm,baseline=0mm]
+ \draw[vaxis](-19,0)--(23,0);\draw[vaxis](0,-9.8)--(0,12);
+ \BookVReciprocalWave{1}{3.9}{26.2}{65.1}{5.65}
+ \BookVReciprocalWave{-1}{3.9}{26.2}{65.1}{5.65}
+ \draw[vink](-2.48,-5.65)rectangle(2.48,5.65);
+ \foreach \u in {-2,-1.4,-.8,-.21,.38,1,1.59,2.12}{\draw[vink](\u,-5.65)--({\u+.22},5.65);}
+ \node[vlabel,right]at(1,8.8){$\sin\dfrac1x$};
+ \end{tikzpicture}}
+\gdef\BookVPlotSineExpanded{\begin{tikzpicture}[x=.91mm,y=.91mm,baseline=0mm]
+ \draw[vaxis](-15,0)--(20,0);\draw[vaxis](0,-7.0)--(0,11.1);
+ \BookVSineWave{-14.3}{15.4}{5.5}{38}{0}{0}{vink}
+ \end{tikzpicture}}
+\gdef\BookVPlotSineLocalDotted{\begin{tikzpicture}[x=.89mm,y=.89mm,baseline=0mm]
+ \draw[vaxis](-13.7,0)--(20.5,0);\draw[vaxis](0,-6.4)--(0,9.6);
+ \BookVSineWave{-6.5}{7.12}{4.92}{27}{0}{0}{vdot}
+ \end{tikzpicture}}
+\gdef\BookVPlotSineBothFinal{\begin{tikzpicture}[x=.89mm,y=.89mm,baseline=0mm]
+ \draw[vaxis](-18.0,0)--(23.7,0);\draw[vaxis](0,-9.4)--(0,12);
+ \BookVReciprocalWave{1}{3.9}{25.2}{63}{5.46}
+ \BookVReciprocalWave{-1}{3.9}{25.2}{63}{5.46}
+ \draw[vink](-2.50,-5.46)rectangle(2.50,5.46);
+ \foreach \u in {-2,-1.4,-.8,-.21,.38,1,1.59,2.12}{\draw[vink](\u,-5.46)--({\u+.22},5.46);}
+ \end{tikzpicture}}
+\gdef\BookVPlotTwoblocks{\begin{tikzpicture}[x=.91mm,y=.91mm,baseline=0mm]
+ \draw[vaxis](-17,0)--(22.0,0);\draw[vaxis](0,-12.0)--(0,13.2);
+ \foreach \z in {-12.4,6.7}{
+  \draw[vink](\z,-6.9)rectangle({\z+5.15},6.9);
+  \foreach \i in {.50,1.15,1.83,2.48,3.08,3.77,4.43}{\draw[vink]({\z+\i},-6.9)--({\z+\i+.19},6.9);}
+ }
+ \foreach \q in {-4.2,4.2}{\draw[vaxis](-5.7,\q)--(-1.8,\q);\draw[vaxis](5.7,\q)--(1.8,\q);}
+ \end{tikzpicture}}
+\gdef\BookVPlotJumpComparison{\begin{tikzpicture}[x=.83mm,y=.83mm,baseline=(current bounding box.center)]
+ \draw[vaxis](-4,0)--(29.5,0);\draw[vaxis](0,-6.5)--(0,18.7);
+ \draw[vdot](14.7,6.8)--(14.7,16.1);
+ \draw[vink](2.7,8.8)..controls(8,9.3)and(12.6,14.15)..(14.7,16.1);
+ \draw[vink](14.7,6.8)..controls(18.9,6.5)and(23.8,7.36)..(27.8,10.2);
+ \fill[black](14.7,6.8)circle[radius=.40mm];\draw[vink,fill=bookfaint](14.7,16.1)circle[radius=.43mm];
+ \end{tikzpicture}}
+\gdef\BookVPlotHoleComparison{\begin{tikzpicture}[x=.83mm,y=.83mm,baseline=(current bounding box.center)]
+ \draw[vaxis](-3,0)--(29.4,0);\draw[vaxis](0,-10)--(0,14.9);
+ \draw[vdot](12.8,8.2)--(12.8,17.2);
+ \draw[vink](3,4.65)..controls(7.3,5.3)and(9.7,6.55)..(12.8,8.2)
+  ..controls(18.5,11.3)and(22.72,13.1)..(25.65,14.06);
+ \fill[black](12.8,17.2)circle[radius=.40mm];\draw[vink,fill=bookfaint](12.8,8.2)circle[radius=.43mm];
+ \end{tikzpicture}}
+\gdef\BookVPlotSineLongDotted{\begin{tikzpicture}[x=.84mm,y=.84mm,baseline=0mm]
+ \draw[vaxis](-14.2,0)--(17.9,0);\draw[vaxis](0,-11.6)--(0,13);
+ \BookVSineWave{-12.1}{16.2}{5.0}{28}{0}{0}{vdot}
+ \end{tikzpicture}}
+\gdef\BookVPlotSineTwoDotted{\begin{tikzpicture}[x=.87mm,y=.87mm,baseline=0mm]
+ \draw[vaxis](-19.7,0)--(23.7,0);\draw[vaxis](0,-9.1)--(0,11);
+ \BookVSineWave{-19.35}{19.72}{4.0}{18.1}{0}{0}{vdot}
+ \end{tikzpicture}}

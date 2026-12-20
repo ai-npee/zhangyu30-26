@@ -1,0 +1,63 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0302-0311}[2026/12/19 Native original folios 302--311]
+\RequirePackage{foundationcalculus-body-0272-0281}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{arrows.meta,decorations.pathreplacing,angles,patterns.meta}
+\newcommand\BookZZPage[3]{\BookVPage{#1}{#2}{#3}{18.4}}
+\newsavebox\BookZZMeasuredRow
+\newcommand\BookZZWidth[2]{\sbox\BookZZMeasuredRow{#2}%
+ \ifdim\wd\BookZZMeasuredRow>#1\relax\resizebox{#1}{\height}{\usebox\BookZZMeasuredRow}%
+ \else\usebox\BookZZMeasuredRow\fi}
+\newcommand\BookZZMath[1]{\ensuremath{\displaystyle#1}}
+\newcommand\BookZZDisplay[1]{\par\noindent
+ \makebox[\linewidth][c]{\BookZZWidth{\linewidth}{\(\displaystyle#1\)}}\par}
+\newcommand\BookZZMathLead[2]{\par\noindent\makebox[0pt][l]{#1}%
+ \makebox[\linewidth][c]{\BookZZWidth{.78\linewidth}{\(\displaystyle#2\)}}\par}
+\newcommand\BookZZFit[2][2em]{\noindent\hspace*{#1}%
+ \BookZZWidth{\dimexpr\linewidth-#1\relax}{#2}\par}
+\newcommand\BookZZInt[4]{\int_{#1}^{#2}\!#3\,\BookND #4}
+\newcommand\BookZZIX[3]{\BookZZInt{#1}{#2}{#3}x}
+\newcommand\BookZZIndef[2]{\int #1\,\BookND #2}
+\newcommand\BookZZCut[3]{\left.#1\right|_{#2}^{#3}}
+\newcommand\BookZZRowGap[1]{\par\vspace{#1mm}}
+\newcommand\BookZZBlank{\BookWBlank}
+\newcommand\BookZZSolutionWord{\textbf{解}}
+\newcommand\BookZZMethod[1]{\textbf{方法#1}}
+\newcommand\BookZZPracticeBand{\par\phantomsection\label{l09-practice-unit}%
+ \bookmark[level=1,dest=\@currentHref]{基础习题精练}{\advance\linewidth by-.90pt\BookFExerciseBand{基础习题精练}}}
+\newcommand\BookZZQuestions{\BookFPracticeHeading{l09-questions}{习题}{l09-answers}}
+\newcommand\BookZZAnswers{\BookFPracticeHeading{l09-answers}{解答}{l09-questions}}
+\NewDocumentEnvironment{bookZZquestion}{m}{%
+ \par\refstepcounter{bookpractproblem}\label{exr-l09-#1}%
+ \bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}%
+ \indent\textbf{\BookNRef{ans-l09-#1}{\thebookpractproblem}}\hspace{.89em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookZZanswer}{m o}{%
+ \par\refstepcounter{bookpractanswer}\label{ans-l09-#1}%
+ \bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}%
+ \indent\textbf{\BookNRef{exr-l09-#1}{\thebookpractanswer}}\hspace{.89em}%
+ \IfValueT{#2}{#2\hspace{1.22em}}\BookZZSolutionWord\hspace{.88em}\ignorespaces}{\par}
+\newcommand\BookZZAnswerOpen[1]{%
+ \par\refstepcounter{bookpractanswer}\label{ans-l09-#1}%
+ \bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}}
+\newenvironment{bookZZdisplayanswer}[1]{\BookZZAnswerOpen{#1}}{\par}
+\newcommand\BookZZAnswerPrefix[1]{\hspace*{2em}\textbf{\BookNRef{exr-l09-#1}{\thebookpractanswer}}%
+ \hspace{.89em}\BookZZSolutionWord}
+\newcommand\BookZZExplanation{\par\phantomsection\label{explain-l10}%
+ \bookmark[level=1,dest=\@currentHref]{基础内容精讲}\ZYThirtyColumnBand{explanation}{calculusexplanation}}
+% 本讲的最高正文层是蓝色阿拉伯数字签（不同于此前中文一、二、三）。
+\newcommand\BookZZGeometryHeading[3]{\par\refstepcounter{booksubheading}\label{#2}%
+ \bookmark[level=2,dest=\@currentHref]{#1}\indent
+ \BookNRef{map-l10-#3}{\ZYThreeNumberHeading{\arabic{booksubheading}}{#1}}\par}
+\newcommand\BookZZMapNode[3]{\phantomsection\label{map-l10-#1}\BookNRef{#2}{#3}}
+\newcommand\BookZZBlue[1]{\BookHCyan{#1}}
+\newcommand\BookZZArtwork[1]{\input{assets/geometry-0302-0311/#1.tex}}
+\newcommand\BookZZInlineOverlay[1]{\tikz[overlay,remember picture,baseline=0pt,x=1mm,y=1mm]{#1}}
+\newcommand\BookZZBluePara[1]{\par\noindent\BookZZBlue{#1}\par}
+\newcommand\BookZZInkRow[2]{\par\noindent\hspace*{#1mm}\BookZZWidth{\dimexpr\linewidth-#1mm\relax}{\BookZZBlue{#2}}\par}
+\newcommand\BookZZMapTitleMark[1]{\BookNMark{#1}{}}
+\tikzset{zzdraw/.style={draw=bookteal,line width=.22mm,line join=round,line cap=round},
+ zzaxis/.style={zzdraw,-{Stealth[length=1.36mm,width=.9mm]}},
+ zzguide/.style={zzdraw,densely dashed,line width=.15mm},
+ zzlabel/.style={text=bookteal,font=\fontsize{7.9bp}{9.1bp}\selectfont,inner sep=.35mm},
+ zzshaded/.style={fill=bookteal!48!booknotefill,draw=bookteal,line width=.18mm}}
+\endinput

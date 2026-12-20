@@ -1,0 +1,44 @@
+% 原印315；接上页例10.5解，新的例10.6本页仅解起句。
+\BookVPage{315}{19.15}{.6}{15.2}
+\BookAAPin{formula-l10-ex-005-eval}\BookNMathCentre{V=\BookYI0\pi{\pi y^2(x)}x=\BookYI0\pi{\pi\BookYE^{-x}\sin x}x
+ \BookAATrans{\BookNRef{note-l10-ex-005-eval}{见注}}\dfrac12\pi(1+\BookYE^{-\pi})\text{．}}
+\begin{booknote}[before skip=3.05mm,after skip=2.55mm,top=3.65mm,bottom=3.6mm]
+\BookAAPin{note-l10-ex-005-eval}\BookNNoteLine{\(\displaystyle
+ \hbox{\BookNRef{formula-l10-ex-005-eval}{\(\displaystyle\BookYI0\pi{\pi\BookYE^{-x}\sin x}x\)}}=\dfrac\pi2\BookAADet0\pi
+ =-\dfrac\pi2\BookYAt{(\cos x+\sin x)\BookYE^{-x}}0\pi
+ =\dfrac\pi2(\BookYE^{-\pi}+1)\)．}
+\end{booknote}
+\end{booksolution}\end{bookexample}
+\indent\BookAAPin{part-l10-volume-y-axis}(2)\,曲线 \(y=y(x)\) 与 \(x=a,x=b\ (0\leqslant a<b)\) 及 \(x\) 轴围成的曲边梯形绕 \(y\) 轴旋转一周所得的旋转体的体积为
+\BookAAEq{formula-l10-shell}{V_y=2\pi\BookYI ab{x|y(x)|}x\text{．}}
+ {\BookNRef{note-l10-shell-proof}{(*)}}
+\begin{booknote}[before skip=3mm,after skip=2.8mm,top=2.8mm,bottom=1.80mm]
+\BookAAPin{note-l10-shell-proof}公式 \BookNRef{formula-l10-shell}{(*)} 有时用起来很方便，现简单推导如下（微元法）：
+\BookAASpread{.491}{%
+ \indent 取 \([x,x+\Delta x](\Delta x>0)\)，得到一个小竖条，如\BookAAFig{005}{5}的阴影区域所示，此小竖条绕着 \(y\) 轴旋转一周，成为一个“圆柱壳”，将其沿任何一条竖线“切开”，可展开为一个“长方体”，其体积为
+ \BookNMathCentre{\BookND V_y=2\pi x|y(x)|\,\BookND x,}
+ \BookVRow{故}{V_y=2\pi\BookVMathMark{aa315-shell-cue}{\BookYI ab{x|y(x)|}x}\text{．}}
+ \BookAACyanArrow{aa315-shell-cue}{11.45}{5.4}{west}{east}{柱壳法}
+}{\BookAAGraph{005}}
+\end{booknote}
+\par\indent\ZYThreeRoleCapsule{12.66}{4.13}{总结}{\ZYThreeMethodIcon}\nobreak\hspace{.42em}
+ \(\displaystyle V_x=\pi\BookYI ab{\hbox{\BookNMark{aa315-first-slot}{$\hbox{\BookBodyBlockBox}$}}^2}x\)，\par
+\noindent\hspace*{20.0mm}\(\displaystyle V_y=2\pi\BookYI ab{x|\hbox{\BookNMark{aa315-second-slot}{$\hbox{\BookBodyBlockBox}$}}|}x\)．\par
+\BookNAttachedText{aa315-first-slot}{aa315-slot-note}{east}{24.0}{-5.35}{west}{\BookHCyan{往“\(\hbox{\BookBodyBlockBox}\)”里代}}
+\BookNOverlay{
+ \draw[harr](aa315-slot-note.west)to[bend right=42](aa315-first-slot.north);
+ \draw[harr](aa315-slot-note.west)to[bend right=27](aa315-second-slot.north);}
+\BookHGap{1.30}\begin{bookexample}{ex-l10-006}
+设函数 \(f(x)\) 的定义域为 \((0,+\infty)\)，且满足
+ \BookNUnder{aa315-relation}{\(\displaystyle 2f(x)+x^2 f\left(\dfrac1x\right)
+ =\dfrac{x^2+2x}{\sqrt{1+x^2}}\)}．求 \(f(x)\)，并求曲线 \(y=f(x)\)，直线 \(y=\dfrac12,y=\dfrac{\sqrt3}{2}\) 及 \(y\) 轴所围图形绕 \(x\) 轴旋转一周所成旋转体的体积．
+\BookAACyanArrow{aa315-relation}{9.85}{12.2}{west}{north}
+ {“前世今生”，\BookNRef{examplefunctionb}{见例1.2}．}
+\begin{booknanalysis}
+\BookCirc{1}\(x\) 与 \(y\) 地位交换，求出 \(y=f(x)\Rightarrow x=\varphi(y)\)．
+\BookNCentre{\BookAASwapAxes}
+\BookCirc{2}套 \(V_y\) 体积公式，\(y\) 作自变量，\(x\) 作因变量，有
+ \(\displaystyle V_y=\BookYI{\frac12}{\frac{\sqrt3}{2}}{2\pi y\cdot\varphi(y)}y\)．
+\end{booknanalysis}
+\begin{booksolution}
+由\BookNRef{examplefunctionb}{例1.2}知

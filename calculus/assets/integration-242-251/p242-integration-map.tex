@@ -1,0 +1,25 @@
+\begin{tikzpicture}[x=1mm,y=-1mm]
+ \tikzset{vatlas/.style={anchor=west,draw=bookline,densely dotted,line width=.20mm,
+  fill=bookfaint,font=\bookkai\fontsize{10.6bp}{13bp}\selectfont,inner xsep=1.2mm,
+  inner ysep=.5mm,minimum height=6.0mm,text=black},
+  vtrunk/.style={draw=bookteal,line width=.235mm,line join=round}}
+ \node[vatlas](a)at(3,8.0){\BookVMapNode{indef}{section-l08-indef}{不定积分}};
+ \node[vatlas](b)at(3,30.6){\BookVMapNode{def}{section-l08-def}{定积分}};
+ \node[vatlas](c)at(3,53.0){\BookVMapNode{variable}{section-l08-variable}{变限积分}};
+ \node[vatlas](d)at(3,70.8){\BookVMapNode{improper}{section-l08-improper}{反常积分}};
+ \node[vatlas](a1)at(25.8,3.3){\BookVMapNode{indef-definition}{minor-l08-indef-definition}{原函数与不定积分}};
+ \node[vatlas](a2)at(25.8,12.7){\BookVMapNode{indef-existence}{minor-l08-indef-existence}{原函数（不定积分）存在定理}};
+ \node[vatlas](b1)at(23.3,21.1){\BookVMapNode{def-definition}{minor-l08-def-definition}{定义}};
+ \node[vatlas](b2)at(23.3,30.6){\BookVMapNode{def-existence}{minor-l08-def-existence}{存在定理}};
+ \node[vatlas](b3)at(23.3,39.8){\BookVMapNode{def-properties}{minor-l08-def-properties}{性质}};
+ \node[vatlas](c1)at(26.25,48.3){\BookVMapNode{variable-definition}{minor-l08-variable-definition}{概念}};
+ \node[vatlas](c2)at(26.25,57.7){\BookVMapNode{variable-properties}{minor-l08-variable-properties}{性质}};
+ \node[vatlas](d1)at(26.25,66.1){\BookVMapNode{improper-definition}{minor-l08-improper-definition}{概念}};
+ \node[vatlas](d2)at(26.25,76.1){\BookVMapNode{improper-test}{minor-l08-improper-test}{判敛}};
+ \draw[vtrunk](a.west)--(0,8.0)--(0,70.8)--(d.west)(0,30.6)--(b.west)(0,53.0)--(c.west);
+ \draw[vtrunk](a.east)--(22.9,8.0)--(22.9,3.3)--(a1.west)
+   (22.9,8.0)--(22.9,12.7)--(a2.west)
+   (b.east)--(b2.west)(20.3,30.6)--(20.3,21.1)--(b1.west)(20.3,30.6)--(20.3,39.8)--(b3.west)
+   (c.east)--(23.35,53.0)--(23.35,48.3)--(c1.west)(23.35,53.0)--(23.35,57.7)--(c2.west)
+   (d.east)--(23.35,70.8)--(23.35,66.1)--(d1.west)(23.35,70.8)--(23.35,76.1)--(d2.west);
+\end{tikzpicture}

@@ -1,0 +1,56 @@
+% 原印442：同例15.22题干、分析、解及青注；新例15.23及其解跨443。
+\BookANPage{442}{18.3}{.67}
+\indent 现有一质量为 \(m\) 的飞机，着陆时的水平速度为 \(v(0)\)．经测试，减速伞打开后，飞机所受的总阻力与飞机的速度成正比．
+ 比例系数为 \(k,k>0\)．从飞机接触跑道开始计时，设 \(t\) 时刻飞机的滑行距离为 \(x(t)\)，
+ 速度为 \(v(t)\)，则飞机滑行的位移方程为 \BookHBlank．\par
+\BookANG{2.48}
+\BookAKHTwo{ex-l15-022}{\(x(t)=\dfrac mk[v(0)-v(t)]\)}
+ {\(x(t)=\dfrac mk[v(t)-v(0)]\)}
+ {\(x(t)=km[(v(0)-v(t)]\)}
+ {\(x(t)=km[v(t)-v(0)]\)}
+\begin{booknanalysis}
+本题是标准的牛顿第二定律的应用题，列出关系式后再解微分方程即可．
+\end{booknanalysis}
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l15-022}{A}．\par
+\BookANG{2.38}
+\indent 根据牛顿第二定律，得 \(m\BookANPrime vt=-kv\)，又
+ \(\BookANPrime vt=\BookANPrime vx\cdot\BookANPrime xt=v\BookANPrime vx\)，可得
+ \(\mathrm dx=-\dfrac mk\mathrm dv\)，积分得\par
+\BookANG{4.28}
+\BookAND{x(t)=-\dfrac mkv(t)+C\text{．}}
+\BookANG{4.53}
+\indent 由 \(x(0)=0\)，得 \(C=\dfrac mkv(0)\)，从而\par
+\BookANG{4.13}
+\BookAND{x(t)=\dfrac mk[v(0)-v(t)]\text{．}}
+\end{booksolution}
+\begin{booknote}[before skip=4.8mm,after skip=4.4mm,top=3.35mm,bottom=3.45mm]\BookVNoteSpace{22.10}{.51}
+此题中，加速度 \(a=\BookANSecond xt=\BookANPrime vt
+ =\BookANPrime vx\cdot\BookANPrime xt=v\BookVBoxedMath{an442-dvdx}{\BookANPrime vx}\)，
+ 这是因为选项均为 \(x\) 与 \(v\) 的关系式，故用相关变化率的手段写成上述表达形式．
+\BookAACyanArrow{an442-dvdx}{5.7}{-7.1}{west}{south east}{不用考虑实际意义}
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}{ex-l15-023}
+已知高温物体置于低温介质中，\(t\) 时刻物体温度 \(T(t)\,{}^\circ\mathrm C\) 对时间（单位：\(\mathrm{min}\)）的变化率与
+ \(t\) 时刻物体和介质的温差 \(T-T_0\) 成正比（\(T>T_0\)），比例系数为 \(k,k>0\)．
+ 现将一初始温度为 \(120\,{}^\circ\mathrm C\) 的物体在 \(20\,{}^\circ\mathrm C\) 恒温介质中冷却，
+ \(30\,\mathrm{min}\) 后该物体温度降至 \(30\,{}^\circ\mathrm C\)，则 \(T(t)=\BookWBlank\)．
+\BookANG{2.03}
+\begin{booksolution}
+应填 \(100\BookYE^{-\frac{\ln10}{30}t}+20\)．\par
+\BookANG{2.23}
+\indent 由题意得\par
+\BookANG{2.28}
+\BookAND{\BookANPrime Tt=-k(T-20),}
+\BookANG{2.03}
+\noindent 解得\par
+\BookANG{2.33}
+\BookAND{T=C\BookYE^{-kt}+20\text{．}}
+\BookANG{2.18}
+\indent 将初始条件 \(T(0)=120\) 代入上式，解得 \(C=100\)，故\par
+\BookANG{2.23}
+\BookAND{T=100\BookYE^{-kt}+20\text{．}}
+\BookANG{2.48}
+\indent 将 \(t=30,T=30\) 代入上式得 \(k=\dfrac{\ln10}{30}\)，所以\par
+% 同一例15.23与解续443。

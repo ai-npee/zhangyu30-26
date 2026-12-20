@@ -1,0 +1,91 @@
+% Printed 57, source physical 65. Dense blue formula derivations kept as separate live text.
+\LinCanvasBegin{226}
+\LTPen{48.66}{1.18}{当 \(\BS A\) 可逆时，\(\BSAdj{\BS A}\) 与 \(\BSInv{\BS A}\) 只差了非零的倍数}
+\LinBlueArrow(48.37,7.67)..controls(46.16,6.91)and(45.91,4.60)..(47.25,3.15);
+\LTLine{47.80}{9.77}{\(\displaystyle \BSBlueUnder{\BSAdj{\BS A}=|\BS A|\BSInv{\BS A}}\text{，}
+  \BSInv{\BS A}=\frac1{|\BS A|}\BSAdj{\BS A}\text{，}\BS A=|\BS A|(\BSAdj{\BS A})^{-1}\)；}
+\LTLine{47.80}{20.26}{\(\displaystyle\BSBlueUnder{(k\BS A)(k\BS A)^*=|k\BS A|\BSId}\)；}
+\LTLine{47.80}{29.10}{\(\displaystyle\BSTr{\BS A}(\BSTr{\BS A})^*=|\BSTr{\BS A}|\BSId\)；}
+\LTLine{47.80}{38.23}{\(\displaystyle\BSInv{\BS A}(\BSInv{\BS A})^*=|\BSInv{\BS A}|\BSId\)；}
+\LTLine{47.80}{47.30}{\(\displaystyle\BSAdj{\BS A}(\BSAdj{\BS A})^*=|\BSAdj{\BS A}|\BSId\)．}
+\LTPen{.33}{11.37}{\(\BS A\BSAdj{\BS A}=\BSAdj{\BS A}\BS A\)}
+\LTPen{.25}{21.51}{\(\BSInv{\BS A}\BS A\BSAdj{\BS A}=\BSInv{\BS A}\BSAdj{\BS A}\BS A\)}
+\LTPen{.33}{31.52}{\(\BSId\BSAdj{\BS A}=|\BS A|\BSId\BSInv{\BS A}\)}
+\LTPen{.33}{41.64}{\(\BSAdj{\BS A}=|\BS A|\BSInv{\BS A}\)}
+\LTPen{24.80}{11.07}{\(\BS A\BSAdj{\BS A}=|\BS A|\BSId\)}
+\LTPen{24.80}{21.35}{\(\BS A\BSAdj{\BS A}\BSInv{\BS A}=|\BS A|\BSId\BSInv{\BS A}\)}
+\LTPen{24.80}{31.40}{\(\BSAdj{\BS A}\BS A\BSInv{\BS A}=|\BS A|\BSId\BSInv{\BS A}\)}
+\LTPen{32.49}{41.45}{\(\BSAdj{\BS A}=|\BS A|\BSInv{\BS A}\)}
+\foreach \x in {7.15,36.10}{\foreach \y in {16.1,26.16,36.30}{\LTPen{\x}{\y}{\(\Downarrow\)}}}
+\draw[LinR3Pen,line width=.147mm,densely dashed](23.56,9.10)--(23.56,46.59);
+\LinBlueArrow(47.10,8.62)..controls(39.23,6.65)and(31.15,6.42)..(24.48,8.74);
+\LTPen{89.50}{14.60}{\(\displaystyle\BSLeftBraces[1.50]{
+ |k\BS A|=k^n|\BS A|,\\
+ (k\BS A)^{\mathrm T}=k\BSTr{\BS A},\\
+ (k\BS A)^{-1}=\dfrac1k\BSInv{\BS A},\\
+ (k\BS A)^*=k^{n-1}\BSAdj{\BS A}}\)}
+\LinBlueArrow(64.10,22.95)..controls(71.37,27.6)and(80.43,28.32)..(88.95,25.06);
+
+\LTPen{11.78}{57.40}{\(\displaystyle\BSLeftBraces[1.50]{
+ \BSTr{\BS A}(\BSTr{\BS A})^*=|\BSTr{\BS A}|\BSId,\\
+ (\BSTr{\BS A})^{-1}\BSTr{\BS A}(\BSTr{\BS A})^*=(\BSTr{\BS A})^{-1}|\BSTr{\BS A}|,\\
+ (\BSTr{\BS A})^*=(|\BS A|\cdot\BSInv{\BS A})^{\mathrm T}=(\BSAdj{\BS A})^{\mathrm T}}\)}
+\LTPen{55.55}{55.77}{\(\displaystyle\BSLeftBraces[1.29]{
+ |\BS A\BS B|=|\BS A||\BS B|,\\
+ (\BS A\BS B)^{\mathrm T}=\BSTr{\BS B}\BSTr{\BS A},\\
+ (\BS A\BS B)^{-1}=\BSInv{\BS B}\BSInv{\BS A},\\
+ (\BS A\BS B)^*=\BSAdj{\BS B}\BSAdj{\BS A}}\)}
+\LTPen{86.71}{54.70}{\(\displaystyle\BSLeftBraces[1.38]{
+ \lVert\BS A\rVert=|\BS A|,\\
+ (\BSTr{\BS A})^{\mathrm T}=\BS A,\\
+ (\BSInv{\BS A})^{-1}=\BS A,\\
+ (\BSAdj{\BS A})^*=|\BS A|^{n-2}\BS A}\)}
+\LTPen{130.26}{51.54}{\(\displaystyle\BSLeftBraces[1.61]{
+ |\BSInv{\BS A}|=|\BS A|^{-1},\\
+ (\BSInv{\BS A})^{\mathrm T}=(\BSTr{\BS A})^{-1},\\
+ |\BSTr{\BS A}|=|\BS A|^{\mathrm T},\\
+ (\BSAdj{\BS A})^{\mathrm T}=(\BSTr{\BS A})^*,\\
+ (\BSAdj{\BS A})^{-1}=(\BSInv{\BS A})^*,\\
+ |\BSAdj{\BS A}|=|\BS A|^{n-1}}\)}
+\LTLine{6.65}{79.36}{(2) \(\displaystyle
+ \BSBlueUnder{(\BSTr{\BS A})^*=(\BSAdj{\BS A})^{\mathrm T}}\text{，}
+ (\BSInv{\BS A})^*=(\BSAdj{\BS A})^{-1}\text{，}
+ \BSBlueUnder{(\BS A\BS B)^*=\BSAdj{\BS B}\BSAdj{\BS A}}\text{，}
+ \BSBlueUnder{(\BSAdj{\BS A})^*=|\BS A|^{n-2}\BS A}\)．}
+\LinBlueArrow(12.6,78.8)..controls(9.08,76.8)and(8.12,72.43)..(11.04,69.6);
+\LinBlueArrow(56.1,79.11)..controls(52.14,75.72)and(52.37,71.58)..(55.17,69.68);
+\LinBlueArrow(86.87,78.06)..controls(83.21,76.41)and(83.18,71.36)..(85.84,68.10);
+\LTPen{36.48}{82.15}{当且仅当 \(n=2\) 时，有 \((\BSAdj{\BS A})^*=\BS A\)．}
+\LinBlueArrow(93.5,81.31)..controls(90.21,84.80)and(83.69,85.43)..(78.69,84.18);
+\BFNoteBG{0}{85.81}{152.10}{11.44}
+\BFNoteLine{8.25}{92.40}{\ZYThreeNoteBadge\enspace
+ \((\BS A+\BS B)^*\ne\BSAdj{\BS A}+\BSAdj{\BS B}\)，
+ \(|\BS A+\BS B|\ne|\BS A|+|\BS B|\)，
+ \((\BS A+\BS B)^{-1}\ne\BSInv{\BS A}+\BSInv{\BS B}\)，
+ \((\BS A+\BS B)^{\mathrm T}=\BSTr{\BS A}+\BSTr{\BS B}\)．}
+
+\BSMinor{6.65}{102.97}{adj-inverse}{用伴随矩阵求可逆矩阵的逆矩阵}
+\LTLine{6.65}{116.18}{步骤：\bookpoint{1}判断 \(|\BS A|\) 是否为 \(0\)；}
+\LTLine{16.77}{124.17}{\bookpoint{2}写出 \(\BSAdj{\BS A}\)；}
+\LTLine{16.77}{139.87}{\bookpoint{3}\(\displaystyle\BSInv{\BS A}=\frac1{|\BS A|}\BSAdj{\BS A}
+ =\frac1{|\BS A|}\BSAstarMat\)．}
+\LTLine{6.65}{155.07}{注意 \(A_{ij}\) 的位置及正、负号．}
+\LTPen{68.43}{157.98}{即 \(|\BS A|\ne0\)}
+\LTLine{6.65}{165.20}{\BFQuestion{bf-ex-2-7}已知 \(\displaystyle\BS A=\LinMat{a&b\\c&d}\)，
+ \LinUnderline{写出 \(\BS A\) 可逆的一个充要条件}，当 \(\BS A\) 可逆时，求 \(\BSInv{\BS A}\)．}
+\BFNoteLine{6.65}{175.66}{\bookanalysis\bookwordspace 利用 \(\BS A\) 可逆 \(\Leftrightarrow|\BS A|\ne0\) 解题即可．}
+\LTLine{6.65}{186.17}{\BFAnswer{bf-ex-2-7}\(\displaystyle \BS A\) 可逆
+ \(\displaystyle \Leftrightarrow|\BS A|=\LinDet{a&b\\c&d}=ad-bc\ne0\)，且当 \(ad-bc\ne0\) 时，}
+\LTMath{73.12}{198.60}{\BSInv{\BS A}=\frac{1}{|\BS A|}\BSBlueUnder{\BSAdj{\BS A}}=
+ \frac1{ad-bc}\LinMat{d&-b\\-c&a}\text{．}}
+\LTPen{103.6}{188.04}{\(\displaystyle\begin{aligned}
+ A_{11}&=(-1)^{1+1}|d|=d,\\
+ A_{12}&=(-1)^{1+2}|c|=-c,\\
+ A_{21}&=(-1)^{2+1}|b|=-b,\\
+ A_{22}&=(-1)^{2+2}|a|=a
+ \end{aligned}\)}
+\LinBlueArrow(62.71,200.49)..controls(72.2,206.17)and(91.24,206.98)..(102.82,201.95);
+\BFNoteBG{0}{207.30}{152.13}{15.74}
+\BFNoteLine{8.25}{216.69}{\ZYThreeNoteBadge\enspace 利用公式
+ \(\displaystyle\BSInv{\BS A}=\frac1{|\BS A|}\BSAdj{\BS A}\) 求 \(\BSInv{\BS A}\) 时，应注意：}
+\LinCanvasEnd

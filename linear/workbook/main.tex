@@ -1,0 +1,32 @@
+\PassOptionsToPackage{hypertexnames=false}{hyperref}
+\newif\ifZYBOneBody
+\documentclass{foundationlinear}
+\usepackage{zy30-transform-equals,foundationlinearcont}
+% Definition-only mathematical notation. No ordinary-book page is loaded by this driver.
+\usepackage{foundationlinearBtwo,foundationlinearBthree,foundationlinearBfour,foundationlinearBfive,foundationlinearBsix,foundationlinearBseven,foundationlinearBeight,foundationlinearBnine,foundationlinearBten,foundationlinearBeleven,foundationlinearBtwelve,foundationlinearBthirteen,foundationlinearBfourteen,foundationlinearBfifteen,foundationlinearBsixteen,foundationlinearBseventeen,foundationlinearBeighteen,foundationlinearBnineteen,foundationlinearBtwenty,foundationlinearBtwentyone,foundationlinearBtwentytwo,foundationlinearBtwentythree,foundationlinearBtwentyfour}
+\def\ZhangyuStyleRoot{../../shared/latex}
+\usepackage[linear]{zhangyu30}
+\providecommand\songti{\CJKfamily{b01frontsong}}
+\providecommand\heiti{\CJKfamily{b01fronthei}}
+\providecommand\kaishu{\CJKfamily{b01frontkai}}
+\providecommand\fangsong{\CJKfamily{b01frontfang}}
+\setCJKfamilyfont{b01frontsong}{SimSun}[BoldFont=SimHei]
+\setCJKfamilyfont{b01fronthei}{SimHei}
+\setCJKfamilyfont{b01frontkai}{KaiTi}
+\setCJKfamilyfont{b01frontfang}{FangSong}
+\def\ZYFRRoot{toc}
+\usepackage{zhangyu30-frontmatter}
+\input{\ZhangyuStyleRoot/profiles/30/cover-background.tex}
+\def\ZYUJRoot{../../shared/cover}
+\usepackage{zhangyu-unified-jacket}
+\usepackage{zhangyu30-workbook}
+\usepackage{zhangyu30-workbook-linear}
+\usepackage{zhangyu30-linear-workbook-no-hints}
+\hypersetup{hidelinks,pdftitle={[做题本] 张宇基础30讲 线性代数分册}}
+\begin{document}
+\WBFrontmatter
+\input{questions.tex}
+\par\clearpage\global\ZYBOneBodyfalse
+\pagenumbering{Alph}
+\ZYUJBackCover{30-linear}[{\pdfbookmark[0]{封底}{wb-linear-back}}]
+\end{document}

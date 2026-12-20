@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \path[use as bounding box](-4,-9.3)rectangle(23,10.5);
+ \fill[bookline!75!white](0,0)--(8.3,0)--(0,-7.9)--cycle (8.3,0)--(16.6,0)--(16.6,7.9)--cycle;
+ \draw[qaxis](-4.0,0)--(21.35,0)node[qplottext,below]{$x$};
+ \draw[qaxis](0,-9.7)--(0,10.1)node[qplottext,left]{$y$};
+ \draw[qcurve](0,-7.9)--(16.6,7.9) (16.6,0)--(16.6,7.9);
+ \node[qplottext,below left]at(0,0){$O$};
+ \node[qplottext,below]at(8.3,0){$\frac12$};
+ \node[qplottext,below]at(16.6,0){$1$};
+\end{tikzpicture}

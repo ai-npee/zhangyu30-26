@@ -1,0 +1,37 @@
+% 原印202（扫描物理211）：201的最值青注续；原例5.10只发题，203续分析、解。
+\BookPPage{202}{19.90}{0}
+\begin{booknotetail}[top=2.65mm,bottom=2.6mm,after skip=4.8mm]
+\BookPInlineGraph{.752}{%
+\noindent 所以$f(1)=2$为极大值，$f(-1)=-2$为极小值．但$f(x)$在$(-\infty,+\infty)$内无最大值，也无最小值．\par
+由此可见，极值点并不一定是最值点，最值点也不一定是极值点．\par
+但是，下面这个结论是正确的：\par
+\noindent\hspace{2em}\textbf{如果$f(x)$在区间$I$上有最值点$x_0$，并且此最值点$x_0$不是区间$I$的端点而}\par
+}{\input{pages/figures/figure-202-extrema-cubic}}
+\noindent\textbf{是$I$内部的点，那么此$x_0$必是$f(x)$的一个极值点．}\par
+\noindent\hspace{8.0mm}\tikz[x=1mm,y=1mm,baseline=(t.base)]{
+  \node[anchor=west,inner sep=0pt](t)at(0,0){%
+    \BookPInk{即$f(x_0)$在定义域内最大（小），且存在左、右邻域，$f(x_0)$必大（小）于邻域内点的函数值}};
+  \draw[bookbluedir](52.2,5.55)--(52.2,2.0);
+}\par
+\indent 事实上，设$f(x_0)$为$f(x)$在$I$上的最大值，则对一切$x\in I$，有$f(x)\leqslant f(x_0)$，又因为$x_0$为$I$内部的点，故存在一个邻域$U(x_0)\subset I$，当$x\in U(x_0)$时，$f(x)\leqslant f(x_0)$．由极大值的定义知，$f(x_0)$为$f(x)$的一个极大值．
+\end{booknotetail}
+\end{bookOcontinuednote}
+\BookJPacing{21.1}\setlength\parskip{.69mm}
+\BookGeoMinor{\texorpdfstring{求区间 $[a,b]$ 上连续函数 $f(x)$ 的最大值 $M$ 和最小值 $m$}{求区间 [a,b] 上连续函数 f(x) 的最大值 M 和最小值 m}}{minor-l05-range-closed}{range-closed}{}
+\vspace{2.9mm}
+\indent \BookCirc{1}求出$f(x)$在$(a,b)$内的可疑点——\BookPAnchor{l05-range-closed-a}\BookPOver{驻点}{\BookPLetter{a}}与\BookPAnchor{l05-range-closed-b}\BookPOver{不可导点}{\BookPLetter{b}}，并求出这些可疑点处的函数值；\par
+\indent \BookCirc{2}求出端点的函数值\BookPAnchor{l05-range-closed-c}\BookPOver{$f(a)$和$f(b)$}{\BookPLetter{c}}；\par
+\indent \BookCirc{3}比较以上所求得的\BookPUnderMark{所有函数值}{比较\BookJRef{l05-range-closed-a}{\BookPLetter{a}}\BookJRef{l05-range-closed-b}{\BookPLetter{b}}\BookJRef{l05-range-closed-c}{\BookPLetter{c}}中的结果}，其中最大者为$f(x)$在$[a,b]$上的最大值$M$，最小者为$f(x)$在$[a,b]$上的最小值$m$．\par
+\begin{booknote}[before skip=3.6mm,after skip=5.45mm,top=2.37mm,bottom=2.37mm]
+有时这类问题也可命制为“求连续函数$f(x)$在区间$[a,b]$上的值域$[m,M]$”．
+\end{booknote}
+\BookGeoMinor{\texorpdfstring{求区间 $(a,b)$ 内连续函数 $f(x)$ 的最值或取值范围}{求区间 (a,b) 内连续函数 f(x) 的最值或取值范围}}{minor-l05-range-open}{range-open}{\quad\BookPInk{开区间上的连续函数也可能有最值}}
+\vspace{3.5mm}
+\indent \BookPAnchor{l05-range-open-1}\BookCirc{1}求出$f(x)$在$(a,b)$内的可疑点——\BookPAnchor{l05-range-open-a}\BookPOver{驻点}{\BookPLetter{a}}与\BookPAnchor{l05-range-open-b}\BookPOver{不可导点}{\BookPLetter{b}}，并求出这些可疑点处的函数值；\par
+\indent \BookPAnchor{l05-range-open-2}\BookCirc{2}求$(a,b)$两端的单侧极限：若$a,b$为有限常数，则求$\lim\limits_{x\to a^+}f(x)$与$\lim\limits_{x\to b^-}f(x)$；若$a$为$-\infty$，则求$\lim\limits_{x\to-\infty}f(x)$；若$b$为$+\infty$，则求$\lim\limits_{x\to+\infty}f(x)$．记以上所求\BookPUnderMark{左端极限}{$ $}为$A$，\BookPAnchor{l05-range-open-c}\BookPUnderMark{右端极限}{\BookPLetter{c}}为$B$；\par
+\indent \BookCirc{3}比较\BookPUnderMark{\BookJRef{l05-range-open-1}{\BookCirc{1}}、\BookJRef{l05-range-open-2}{\BookCirc{2}}所得结果}{比较\BookJRef{l05-range-open-a}{\BookPLetter{a}}\BookJRef{l05-range-open-b}{\BookPLetter{b}}\BookJRef{l05-range-open-c}{\BookPLetter{c}}中的结果}，确定最值或取值范围．\par
+\vspace{4.15mm}
+\begin{bookjindexednote}[top=1.95mm,bottom=1.95mm,before skip=2.25mm,after skip=6.2mm]{1}这类问题有时没有最大值、最小值．\end{bookjindexednote}
+\begin{bookjindexednote}[top=2.2mm,bottom=2.2mm,after skip=5.80mm]{2}求区间$(a,b]$或$[a,b)$内连续函数$f(x)$的最值或取值范围，只需在区间$(a,b)$内得到的结果基础上加上$f(b)$或$f(a)$的值即可．\end{bookjindexednote}
+\begin{bookexample}{ex-l05-010}
+求数列$\left\{\sqrt[n]{n}\right\}$的最大项．\par

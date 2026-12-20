@@ -1,0 +1,39 @@
+% 常用思路继续；例3的(A)(B)在本叶，(C)(D)与同一解在下一叶。
+\ZeroPage{4}{17.8}{2.9}
+\ZeroInd{\ZeroPart{3}数学归纳（\(\mathrm P_3\)）．}
+\ZeroGap{1.3}
+\ZeroInd{涉及自然数 \(n\) 的命题 \(A\)，包括数列的等式与不等式问题，\(n\) 阶行列式的计算问题等，在试算 \(n\) 较小时的特殊情形后，增加 \(n=k\) 时 \(A\) 成立（第一数学归纳法）或者 \(n<k+1\) 时 \(A\) 成立（第二数学归纳法）这个强有力的条件，推导 \(n=k+1\) 时 \(A\) 成立．}
+\begin{zeronote}{zeroNoteInduction}[top=1.60mm,bottom=1.68mm]
+ 数学归纳法所设 \(n=k\) 时成立或 \(n<k+1\) 时成立是推理中增加的一个强有力的条件．
+\end{zeronote}
+\ZeroGap{.45}
+\ZeroInd{\ZeroPart{4}逆否思路（\(\mathrm P_4\)）．}
+\ZeroGap{.92}
+\ZeroInd{给出命题 \(T\)：“若 \(A\) 成立，则 \(B\) 成立”，其逆否命题为 \(S\)：“若 \(\overline B\) 成立，则 \(\overline A\) 成立”．\(T\) 与 \(S\) 等价，选择 \(T\) 或者 \(S\) 中更易进入思考程序的命题．}
+\ZeroGap{.65}
+\ZeroInd{当然，命题 \(U\)：“若 \(\overline A\) 成立，则 \(\overline B\) 成立”与其逆否命题 \(V\)：“若 \(B\) 成立，则 \(A\) 成立”等价，且 \(T\) 与 \(V\) 互为逆命题，\(T\) 与 \(U\) 互为否命题．}
+\ZeroGap{.65}
+\ZeroInd{用 \(A\Rightarrow B\) 还是用 \(\overline B\Rightarrow\overline A\) 来解决问题呢？这两个命题是同真同假的．也就是说，如果 \(A\Rightarrow B\) 是真命题，那么 \(\overline B\Rightarrow\overline A\) 也是真命题；如果 \(\overline B\Rightarrow\overline A\) 是真命题，那么 \(A\Rightarrow B\) 也是真命题，所以要选择 \(A\Rightarrow B\) 或 \(\overline B\Rightarrow\overline A\) 中更容易理解或更容易操作的．}
+\ZeroGap{1.5}
+\begin{zeroexample}{001}
+ 设 \(a\in\mathbf R\)，则“\(a>1\)”是“\(a^2>a\)”的（\hspace{2.25em}）．\par
+ \ZeroChoices[twoby]{充分非必要条件}{必要非充分条件}{充要条件}{既非充分也非必要条件}
+ \begin{zerosolution}{001}应选 \ZeroAnswerChoice{A}．\par
+ \ZeroInd{由 \(a^2>a\)，解得 \(a>1\) 或 \(a<0\)，故由 \(a>1\) 可以推出 \(a^2>a\)，但 \(a^2>a\) 不能推出 \(a>1\)，因为还有 \(a<0\) 的情形．故 \(a>1\) 是 \(a^2>a\) 的充分非必要条件．}
+ \end{zerosolution}
+\end{zeroexample}
+\ZeroGap{1.7}
+\begin{zeroexample}{002}
+ 设 \(x\in\mathbf R\)，则“\ZeroMath{\left|x-\dfrac12\right|<\dfrac12}”是“\(x^3<1\)”的（\hspace{2.25em}）．\par
+ \ZeroChoices[twoby]{充分非必要条件}{必要非充分条件}{充要条件}{既非充分也非必要条件}
+ \begin{zerosolution}{002}应选 \ZeroAnswerChoice{A}．\par
+ \ZeroGap{1.0}
+ \ZeroInd{记 \ZeroMath{A=\left\{x\left|\left|x-\frac12\right|<\frac12\right.\right\}}，得 \(0<x<1\)；记 \(B=\{x\mid x^3<1\}\)，得 \(x<1\)，故 \(A\subset B,\ B\not\subset A\)．所以“\mbox{\ZeroMath{\left|x-\dfrac12\right|<\dfrac12}}”是“\(x^3<1\)”的充分非必要条件．}
+ \end{zerosolution}
+\end{zeroexample}
+\ZeroGap{1.7}
+\begin{zeroexample}{003}
+ 命题 \(p\)：存在 \(a\in\mathbf R\) 且 \(a\ne0\)，对任意的 \(x\in\mathbf R\)，均有 \(f(x+a)<f(x)+f(a)\) 恒成立．\par
+ \ZeroGap{.62}
+ \ZeroInd{已知命题 \(q_1\)：\(f(x)\) 严格单调减少，且 \(f(x)>0\) 恒成立；命题 \(q_2\)：\(f(x)\) 严格单调增加，且存在 \(x_0<0\)，使得 \(f(x_0)=0\)．则下列说法正确的是（\hspace{2.25em}）．}
+ \ZeroChoiceRow{A}{\(q_1,\ q_2\) 都是 \(p\) 的充分条件}{B}{只有 \(q_1\) 是 \(p\) 的充分条件}

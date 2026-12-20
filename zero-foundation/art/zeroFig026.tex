@@ -1,0 +1,11 @@
+% The polar axis and a sample radius vector, just as on the original leaf.
+\begin{tikzpicture}[zero tail diagram]
+ \coordinate (o) at(0,0);
+ \coordinate (m) at(18.2,11.1);
+ \draw[zero tail axis](o)--(32.4,0)node[right=.14mm]{$x$};
+ \draw[zero tail curve](o)--(m);
+ \foreach \p in {o,m}{\draw[zero tail curve,fill=white](\p) circle[radius=1.14pt];}
+ \node[below left=.34mm and .20mm]at(o){$O$};
+ \node[right=.38mm]at(m){$M$};
+ \node[above left=.27mm and .15mm]at(6.3,3.85){$r$};
+\end{tikzpicture}

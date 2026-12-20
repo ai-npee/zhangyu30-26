@@ -1,0 +1,86 @@
+% 原印564：例18.15解收束、例18.16、原总结；格林公式和正向青注起。
+\BookAZPage{564}{15.8}{.30}
+\BookAZD{\begin{aligned}
+ &=-6\int_0^{\frac\pi2}\sin^4t(1-\sin^2t)\BookAZd t\\[1.15mm]
+ &=-6\times\left(\frac34\times\frac12\times\frac\pi2-\frac56\times\frac34\times\frac12\times\frac\pi2\right)
+ =-\frac3{16}\pi\text{．}
+\end{aligned}}
+\end{booksolution}
+\end{bookexample}
+\BookATPace{15.8}
+\BookAZG{1.95}
+\begin{bookexample}{ex-l18-016}
+在过点 \(O(0,0)\) 和 \(A(\pi,0)\) 的曲线族 \(y=a\sin x(a>0)\) 中，求一条曲线 \(L\)，使沿该曲线从 \(O\) 到 \(A\) 的积分
+ \(\displaystyle\BookNMark{az564-sine-body}{\(\displaystyle\BookAZs L{(1+y^3)\BookAZvx+(2x+y)\BookAZvy}\)}\) 的值最小．\par
+\begingroup\sbox{\BookATArtBoxTmp}{\BookAZArt{p564-sine}}
+ \BookNOverlay{\node[anchor=south west,inner sep=0pt]at([xshift=28.8mm,yshift=-15.1mm]az564-sine-body.east)
+ {\usebox{\BookATArtBoxTmp}};}\endgroup
+\BookAZG{4.0}
+\begin{booknanalysis}
+先将 \(a\) 当作常数代入积分中，利用参数法，令
+ \(\begin{cases}x=x,\\y=a\sin x,\end{cases}\) 再将 \(a\) 当作变量，利用导数为零求得 \(a\)．
+\end{booknanalysis}
+\BookAZG{5.25}
+\begin{booksolution}
+ \(\displaystyle I(a)=\BookNMark{az564-project}{\(\displaystyle\int_0^\pi\)}
+ [1+\BookNUnder{az564-sub-one}{\(a^3\sin^3 x\)}+(2x+\BookNUnder{az564-sub-two}{\(a\sin x\)})\BookNMark{az564-dy}{\(a\cos x\)}]
+ \BookNUnder{az564-compute}{\(\BookAZvx\)}=\pi-4a+\frac43a^3\)．\par
+ \BookNOverlay{\node[at text,anchor=south east](az564-projection-source)at([xshift=-5.15mm,yshift=5.95mm]az564-project.north west){一投};
+ \draw[at arrow](az564-project.north west)to[out=125,in=-26](az564-projection-source.south east);}
+ \BookNOverlay{\node[at text](az564-sub)at([xshift=2.4mm,yshift=5.8mm]az564-sub-one.north east){二代};
+  \draw[at arrow](az564-sub-one.north)to[out=18,in=-126](az564-sub.south west);
+  \draw[at arrow](az564-sub-two.north)to[out=151,in=-27](az564-sub.south east);}
+ \BookNOverlay{\node[at text,anchor=south](az564-dy-note)at([yshift=5.35mm]az564-dy.north){\(\BookAZvy=a\cos x\BookAZvx\)};
+  \draw[at arrow](az564-dy.north)--(az564-dy-note.south);}
+ \BookAPPoint{az564-compute}{7.1}{7.8}{south west}{north}{29}{三计算}
+ \BookAZG{1.45}
+ \indent 令 \(I'(a)=4(a^2-1)=0\)，得 \(a=1(a=-1\text{ 舍去})\)，且 \(a=1\) 是 \(I(a)\) 在 \((0,+\infty)\) 内的唯一驻点．\par
+ \BookAZG{1.4}
+ \indent 又因为 \BookNUnder{az564-test}{\(I''(1)=8>0\)}，所以 \(I(a)\) 在 \(a=1\) 处
+ \BookNUnder{az564-optimal}{取到最小值}．因此所求曲线是\par
+ \BookNOverlay{\node[at text,anchor=north]at([yshift=-1.35mm]az564-test.south){验证};}
+ \BookNOverlay{\node[at text,anchor=east](az564-min-note)at([xshift=-20.0mm,yshift=-3.15mm]az564-optimal.south west){唯一的极小值};
+  \draw[at arrow](az564-optimal.south)to[out=-164,in=12](az564-min-note.east);}
+ \BookAZG{1.65}
+ \BookAZD{y=\sin x(0\leqslant x\leqslant\pi)\text{．}}
+\end{booksolution}
+\begin{booknote}[before skip=1.7mm,after skip=2.2mm,top=2.3mm,bottom=2.25mm]
+ \BookAZK{note-l18-016}\BookAYPanelSpace{16.45}{.48}{2}
+ 本题是一道小的综合题，主要考查平面第二型曲线积分的\BookAZJ{part-l18-curve-second-basic}{基本方法（化为定积分）}及一元函数的最值．
+\end{booknote}
+\end{bookexample}
+\BookATPace{15.8}
+\BookAZSummary{从近几年考查的题型来看，\BookAYEx{015}{15} 这种类型的题目比较容易出解答题，且具有一定区分度；
+ \BookAYEx{016}{16} 这类综合题反而不是很难，更可能出选择题．}
+\BookAZG{2.5}
+\BookAYPart{greens-formula}{\BookStar\BookStar\BookStar\ (2) \BookNMark{az564-green-head}{格林公式}．}\par
+\BookNOverlay{\node[at text,anchor=west](az564-green-tip)at([xshift=11mm,yshift=1.25mm]az564-green-head.east)
+ {\(\begin{array}{l}\text{第二型曲线积分（边界）}\\[-.40mm]\xrightarrow{\text{化为}}\ \text{二重积分（内部）}\end{array}\)};
+ \draw[at arrow](az564-green-head.east)--(az564-green-tip.west);
+ \node[at text,anchor=west,text width=60mm]at([xshift=65mm,yshift=1.05mm]az564-green-head.east)
+ {理论意义：类似 \(\int_a^b f(x)\BookAZvx=\left.F(x)\right|_a^b\)，把一个区间内部要解决的问题移换到端点上去。};}
+\BookAZG{2.6}
+\indent 设平面有界\BookNUnder{az564-closed}{闭区域 \(D\)} 由分段光滑曲线 \(L\) 围成，
+ \BookNUnder{az564-smooth}{\(P(x,y),Q(x,y)\) 在 \(D\) 上具有一阶连续偏导数}，\(L\) 取\BookNUnder{az564-positive}{正向}，则\par
+\BookNOverlay{\node[at text,anchor=north]at([yshift=-1.15mm]az564-closed.south){\BookCirc{1}曲线封闭};
+ \node[at text,anchor=north]at([yshift=-1.15mm]az564-smooth.south){\BookCirc{2}};
+ \node[at text,anchor=north]at([yshift=-1.1mm]az564-positive.south){\BookCirc{3}};}
+\BookAZG{3.3}
+\BookAASpread{.56}{%
+ \BookAZK{formula-l18-greens}\BookAZD{\BookNRect{az564-integral}{\(\displaystyle\oint_L\)}\BookAZPQ
+ =\BookNMark{az564-double}{\(\displaystyle\BookAZu D{\left(\BookAZq-\BookAZp\right)\BookAYsig}\)}\text{．}}
+ \BookNOverlay{\node[at text,anchor=south]at([yshift=1.4mm]az564-integral.north){环路积分};
+ \node[at text,anchor=south]at([yshift=1.42mm]az564-double.north){二重积分};
+ \node[at text,anchor=north](az564-l-conclusion)at([xshift=4.5mm,yshift=-6.4mm]az564-integral.south)
+ {\BookAZJ{note-l18-green-positive}{\(L\) 必为封闭正向曲线}};
+ \draw[at arrow](az564-integral.south)--(az564-l-conclusion.north);
+ \node[at text,anchor=north]at([xshift=-13mm,yshift=-2.5mm]az564-double.south){内部和边界连接};
+ \draw[at blue,{Stealth[length=1mm]}-{Stealth[length=1mm]}]([xshift=-27.6mm,yshift=-1.75mm]az564-double.south)
+ --([xshift=-3.0mm,yshift=-1.75mm]az564-double.south);}
+}{\noindent\BookNMark{az564-story}{\parbox[t]{.977\linewidth}{\BookAYPanelSpace{10.55}{.20}{0}\BookAZBlue{伟大的数学家格林花了七天七夜闭关修炼，创立了格林公式。他出关的时候他的朋友挖苦他：你这个书呆子，七天七夜不和人讲话，你怎么耐得住寂寞？格林轻轻回了一句：我根本没有寂寞，何来寂寞可耐？\\
+ 这个故事送给各位考研的同学，考研需要闭关修炼，闭关修炼的时候你怎么耐得住寂寞？以伟大的数学家格林为榜样——我没有寂寞，何来寂寞可耐！}\par}}\par}
+\BookNOverlay{\draw[at arrow](az564-double.north east)to[out=19,in=171](az564-story.north west);}
+\begin{bookhcontinuednote}{note-l18-green-positive}
+ \BookAYPanelSpace{16.25}{.42}{2}
+ 所谓 \(L\) 取正向，是指当一个人沿着 \(L\) 的这个方向前进时，\textbf{左手始终在 \(L\) 所围成的区域 \(D\) 内}，
+ 如\BookAZFign{016}{16} 所示．试想一下：假如你在学校的环形操场上跑步，你的左手始终在草坪中，说明你跑的方向是正向．\par

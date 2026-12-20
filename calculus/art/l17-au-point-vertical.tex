@@ -1,0 +1,12 @@
+% 原印512：B=0 时直线与横向垂距。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,0)rectangle(25.8,19.7);
+ \draw[au arrow](1,7.9)--(21.4,7.9)node[au text,below]{\(x\)};
+ \draw[au arrow](5.2,1.6)--(5.2,19.2)node[au text,left]{\(y\)};
+ \draw[au blue](11.75,3.3)--(11.75,17.8);
+ \draw[au blue](11.75,15.0)--(19.5,15.0);
+ \fill[bookteal](19.5,15)circle(.70);
+ \node[au text,anchor=south west]at(13.3,16.9){\(P_0(x_0,y_0)\)};
+ \node[au text,anchor=north east]at(4.7,7.15){\(O\)};
+ \node[au text,anchor=north west]at(12.0,4.6){\(x=-\dfrac CA\)};
+\end{tikzpicture}

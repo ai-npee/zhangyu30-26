@@ -1,0 +1,169 @@
+% Axes/contours for the actual quadric and cylinder catalogue on printed 516–517.
+% Curves are parametric analytic traces; back halves are dashed.
+\newcommand\BookAUEllipsoid{%
+ \begin{tikzpicture}[x=1mm,y=1mm,baseline=0pt]
+  \path[use as bounding box](-15.7,-11)rectangle(16.40,13.0);
+  \draw[au black](0,0)ellipse(13.1 and 8.8);
+  \draw[au black]plot[samples=50,domain=188:359]({12.1*cos(\x)},{3.75*sin(\x)+1.05*cos(\x)});
+  \draw[au faint]plot[samples=48,domain=0:188]({12.1*cos(\x)},{3.75*sin(\x)+1.05*cos(\x)});
+  \draw[au black]plot[samples=44,domain=62:243]({8.95*cos(\x)},{7.75*sin(\x)-4.3*cos(\x)});
+  \draw[au faint]plot[samples=44,domain=243:422]({8.95*cos(\x)},{7.75*sin(\x)-4.3*cos(\x)});
+  \draw[au black]plot[samples=44,domain=-142:38]({9.48*cos(\x)},{7.05*sin(\x)+4.55*cos(\x)});
+  \draw[au faint]plot[samples=44,domain=38:218]({9.48*cos(\x)},{7.05*sin(\x)+4.55*cos(\x)});
+  \draw[au axis](-14.35,-7.4)--(14.3,7.4)node[au blacktext,right]{\(y\)};
+  \draw[au axis](-15.1,8.5)--(15.3,-8.75)node[au blacktext,below left]{\(x\)};
+  \draw[au axis](0,-10.2)--(0,12.35)node[au blacktext,right]{\(z\)};
+  \draw[white,line width=.64pt](-6.6,-3.3)--(6.6,3.3) (-7.2,4.0)--(7.2,-4.02) (0,-6.6)--(0,6.2);
+  \draw[au faint](-6.6,-3.3)--(6.6,3.3) (-7.2,4.0)--(7.2,-4.02) (0,-6.6)--(0,6.2);
+  \node[au blacktext,below left]at(.4,0){\(O\)};
+ \end{tikzpicture}}
+\newcommand\BookAUHyperOne{%
+ \begin{tikzpicture}[x=1mm,y=1mm,baseline=0pt]
+  \path[use as bounding box](-14.3,-17.8)rectangle(16.2,18.4);
+  \draw[au black](0,12.9)ellipse(9.40 and 3.38);
+  \draw[au black](-9.4,-12.9)arc(180:360:9.4 and 3.38);
+  \draw[au faint](-9.4,-12.9)arc(180:0:9.4 and 3.38);
+  \draw[au black](-4.3,0)arc(180:360:4.3 and 1.62);
+  \draw[au faint](-4.3,0)arc(180:0:4.3 and 1.62);
+  \foreach \s in {-1,1}{\draw[au black]plot[samples=43,domain=-12.9:12.9]
+   ({\s*4.3*sqrt(1+(\x/6.62)^2)},\x);}
+  \draw[au axis](-13.6,0)--(15.35,0)node[au blacktext,below left]{\(x\)};
+  \draw[au axis](0,13.0)--(0,17.95)node[au blacktext,left]{\(z\)};
+  \draw[au faint](0,-17.2)--(0,12.95);
+  \draw[au faint](-2.2,-16.1)--(6.23,-9.54);
+  \draw[au black](-3.6,9.5)--(3.72,16.15);
+  \draw[au faint](.14,0)--(4.45,3.8);
+  \draw[au axis](4.45,3.8)--(14.01,12.09)node[au blacktext,right]{\(y\)};
+  \node[au blacktext,anchor=north west]at(.0,.28){\(O\)};
+ \end{tikzpicture}}
+\newcommand\BookAUHyperTwo{%
+ \begin{tikzpicture}[x=1mm,y=1mm,baseline=0pt]
+  \path[use as bounding box](-21.4,-12.0)rectangle(24.4,13.2);
+  \foreach \s in {-1,1}{
+   \draw[au black]plot[samples=38,domain=3.30:16.7]
+    ({\s*\x},{9.23*sqrt((\x*\x-10.89)/268)});
+   \draw[au black]plot[samples=38,domain=3.30:16.7]
+    ({\s*\x},{-9.23*sqrt((\x*\x-10.89)/268)});
+   \draw[au black](\s*16.7,0)ellipse(3.25 and 9.23);
+   \draw[au black]plot[samples=32,domain=3.30:16.7]
+    ({\s*\x+2.18*sqrt((\x*\x-10.89)/268)},{-2.74*sqrt((\x*\x-10.89)/268)});
+   \draw[au faint]plot[samples=32,domain=3.30:16.7]
+    ({\s*\x-2.15*sqrt((\x*\x-10.89)/268)},{2.74*sqrt((\x*\x-10.89)/268)});
+  }
+  \draw[au axis](-21.3,0)--(24.35,0)node[au blacktext,below left]{\(x\)};
+  \draw[au axis](0,-10.45)--(0,12.9)node[au blacktext,right]{\(z\)};
+  \draw[au axis](-6.05,-6.9)--(7.5,8.4)node[au blacktext,above]{\(y\)};
+  \node[au blacktext,anchor=north west]at(.1,.23){\(O\)};
+ \end{tikzpicture}}
+% Shared side view of a paraboloid/circular cone, styled black in the catalogue
+% and blue for the original small study cue.
+\newcommand\BookAUUpSurface[5]{%
+ \begin{tikzpicture}[x=#3mm,y=#3mm,baseline=0pt]
+  \path[use as bounding box](-13,-5.65)rectangle(14.3,25.0);
+  \draw[#1](0,15.65)ellipse(11.4 and 3.65);
+  \foreach \s in {-1,1}{\draw[#1]plot[samples=43,domain=0:1]({\s*11.4*\x},{15.65*(\x^#5)});}
+  \draw[#1]plot[samples=33,domain=0:1]({-5.25*\x},{15.12*(\x^#5)-1.71*\x});
+  \draw[#1,densely dashed]plot[samples=33,domain=0:1]({5.20*\x},{16.15*(\x^#5)+2.21*\x});
+  \draw[#2](0,16.0)--(0,24.05)node[#4,right=.08mm]{\(z\)};
+  \draw[#1,densely dashed](0,0)--(0,16.0);
+  \draw[#2](0,0)--(10.65,0)node[#4,below right=-.2mm]{\(y\)};
+  \draw[#2](0,0)--(-7.55,-5.45)node[#4,below]{\(x\)};
+  \node[#4,below right=-.1mm]at(0,0){\(O\)};
+ \end{tikzpicture}}
+\newcommand\BookAUDoubleCone{%
+ \begin{tikzpicture}[x=1mm,y=1mm,baseline=0pt]
+  \path[use as bounding box](-11.2,-15.2)rectangle(11.5,22.5);
+  \draw[au black](0,13.4)ellipse(8.43 and 2.55);
+  \draw[au black](-8.43,-12.85)arc(180:360:8.43 and 2.55);
+  \draw[au faint](-8.43,-12.85)arc(180:0:8.43 and 2.55);
+  \draw[au black](-8.43,13.4)--(8.43,-12.85) (8.43,13.4)--(-8.43,-12.85);
+  \draw[au axis](0,13.4)--(0,22.12)node[au blacktext,right]{\(z\)};
+  \draw[au faint](0,-12.85)--(0,13.4);
+  \draw[au black](-8.4,13.4)--(8.4,13.4) (-2.55,11.1)--(2.55,15.7);
+  \draw[au faint](-8.4,-12.85)--(8.4,-12.85) (-2.55,-15.15)--(2.55,-10.55);
+  \draw[au axis](0,0)--(10.5,0)node[au blacktext,below]{\(y\)};
+  \draw[au axis](0,0)--(-8.7,-7.7)node[au blacktext,left]{\(x\)};
+  \node[au blacktext,above left]at(.12,-.1){\(O\)};
+ \end{tikzpicture}}
+\newcommand\BookAUSaddle[4]{%
+ \begin{tikzpicture}[x=#4mm,y=#4mm,baseline=0pt]
+  \path[use as bounding box](-12,-15.7)rectangle(15.1,16);
+  \foreach \s in {-1,1}{%
+   \draw[#1]plot[samples=39,domain=-1:1]({7.85*\x+2.60*\s},{10.8*(\x*\x-1)+4.60*\s});
+   \draw[#1]plot[samples=39,domain=-1:1]({7.85*\s+2.60*\x},{10.8*(1-\x*\x)+4.60*\x});}
+  \draw[#1]plot[samples=44,domain=-1:1]({7.85*\x},{10.8*(\x*\x)});
+  \draw[#1]plot[samples=41,domain=0:1]({2.60*(-\x)},{-10.8*\x*\x-4.60*\x});
+  \draw[#1,densely dashed]plot[samples=32,domain=0:1]({2.60*\x},{-10.8*\x*\x+4.60*\x});
+  \draw[#1,densely dashed](-10.45,-6.20)--(10.45,-6.20) (-7.85,-6.20)--(-7.85,9.8) (7.85,-6.20)--(7.85,9.8);
+  \draw[#2](0,-.15)--(0,14.9)node[#3,left]{\(z\)};
+  \node[#3,anchor=north east]at(0,-.4){\(O\)};
+  \ifnum\BookAUSaddleRotated=0
+   \draw[#2](0,0)--(12.4,0)node[#3,below]{\(y\)};
+   \draw[#2](0,0)--(-7.25,-7.95)node[#3,below left]{\(x\)};
+  \else
+   \draw[#2](0,0)--(14.07,5.65)node[#3,above]{\(y\)};
+   \draw[#2](0,0)--(12.4,-7.5)node[#3,right]{\(x\)};
+  \fi
+ \end{tikzpicture}}
+\newcommand\BookAUClipSaddle{%
+ \begin{tikzpicture}[x=.84mm,y=.84mm,baseline=0pt]
+  \path[use as bounding box](-14,-15.5)rectangle(19,17.2);
+  \foreach \s in {-1,1}{%
+   \draw[au blue]plot[samples=39,domain=-1:1]({8.7*\x+4.25*\s},{9.0*(\x*\x-1)+5.3*\s});
+   \draw[au blue]plot[samples=39,domain=-1:1]({8.7*\s+4.25*\x},{9.0*(1-\x*\x)+5.3*\x});}
+  \draw[au blue]plot[samples=39,domain=-1:1]({8.7*\x},{9.0*(\x*\x)});
+  \draw[au blue]plot[samples=39,domain=-1:1]({4.25*\x},{-9.0*(\x*\x)+5.3*\x});
+  \draw[au dash](-12.95,-8)--(12.95,-8)--(12.95,6.8) (-10.6,-8)--(-10.6,12);
+  \draw[fill=bookteal!45,au blue](0,0)to[out=-124,in=91](-3.7,-8)
+   --(7.1,-8)--(10.2,4.55)to[out=-142,in=11](0,0)--cycle;
+  \draw[au arrow](0,0)--(0,13.4) node[au text,above]{\(z\)};
+  \draw[au arrow](0,0)--(15.2,7.8) node[au text,right]{\(y\)};
+  \draw[au arrow](0,0)--(14.1,-9.45) node[au text,right]{\(x\)};
+  \node[au text,above right=-.2mm]at(0,0){\(O\)};
+  \node[au text,anchor=north]at(3.04,-2.1){\(x+y=1\)};
+ \end{tikzpicture}}
+\newcommand\BookAUEllipticCylinder{%
+ \begin{tikzpicture}[x=1mm,y=1mm,baseline=0pt]
+  \path[use as bounding box](-15.7,-17.6)rectangle(17.5,19.5);
+  \draw[au black](0,12.15)ellipse(8.72 and 3.89);
+  \foreach \i in {-12.15,0}{
+   \draw[au black](-8.72,\i)arc(180:360:8.72 and 3.89);
+   \draw[au faint](-8.72,\i)arc(180:0:8.72 and 3.89);
+  }
+  \draw[au black](-8.72,-12.15)--(-8.72,12.15) (8.72,-12.15)--(8.72,12.15);
+  \draw[au axis](0,12.15)--(0,19.3)node[au blacktext,right]{\(z\)};
+  \draw[au faint](0,-17.45)--(0,12.15);
+  \draw[au faint](0,0)--(7.75,4.37);
+  \draw[au axis](-8.6,-4.81)--(-15.55,-8.75)node[au blacktext,below right=-.1mm]{\(x\)};
+  \draw[au faint](-8.6,-4.81)--(0,0) (-11.2,0)--(8.72,0);
+  \draw[au axis](8.72,0)--(17.35,0)node[au blacktext,below left]{\(y\)};
+  \node[au blacktext,below right]at(0,0){\(O\)};
+ \end{tikzpicture}}
+\newcommand\BookAUHyperbolicCylinder{%
+ \begin{tikzpicture}[x=1mm,y=1mm,baseline=0pt]
+  \path[use as bounding box](-17.55,-17.15)rectangle(20.0,17.35);
+  \foreach \s in {-1,1}{
+   \draw[au black]plot[samples=39,domain=-1.60:1.60]({\s*5.61*sqrt(1+\x*\x)+3.45*\x},{9.85+2.94*\x});
+   \draw[au black]plot[samples=39,domain=-1.60:1.60]({\s*5.61*sqrt(1+\x*\x)+3.45*\x},{-9.85+2.94*\x});
+   \draw[au faint]plot[samples=39,domain=-1.60:1.60]({\s*5.61*sqrt(1+\x*\x)+3.45*\x},{2.94*\x});
+   \foreach \y in {-1.60,1.60}{\draw[au black]
+    ({\s*5.61*sqrt(1+\y*\y)+3.45*\y},{9.85+2.94*\y})--
+    ({\s*5.61*sqrt(1+\y*\y)+3.45*\y},{-9.85+2.94*\y});}
+  }
+  \draw[au axis](0,-15.57)--(0,17.0)node[au blacktext,right]{\(z\)};
+  \draw[au axis](-5.50,-6.7)--(5.9,6.75)node[au blacktext,above]{\(y\)};
+  \draw[au axis](-13.3,0)--(19.4,0)node[au blacktext,below left]{\(x\)};
+  \node[au blacktext,below right]at(0,.45){\(O\)};
+ \end{tikzpicture}}
+\newcommand\BookAUParabolicCylinder{%
+ \begin{tikzpicture}[x=1mm,y=1mm,baseline=0pt]
+  \path[use as bounding box](-8.7,-14.6)rectangle(17.4,19.1);
+  \foreach \z in {-9.25,9.25}{\draw[au black]plot[samples=37,domain=-1:1]({8.5*\x*\x-4.35*\x},{\z-3.45*\x});}
+  \draw[au black]plot[samples=27,domain=0:1]({8.5*\x*\x-4.35*\x},{-3.45*\x});
+  \draw[au faint]plot[samples=27,domain=-1:0]({8.5*\x*\x-4.35*\x},{-3.45*\x});
+  \foreach \y in {-1,1}{\draw[au black]({8.5-4.35*\y},{9.25-3.45*\y})--({8.5-4.35*\y},{-9.25-3.45*\y});}
+  \draw[au axis](0,-14.25)--(0,18.65)node[au blacktext,right]{\(z\)};
+  \draw[au axis](-4.95,0)--(16.45,0)node[au blacktext,below left]{\(y\)};
+  \draw[au axis](0,0)--(-7.0,-7.68)node[au blacktext,left]{\(x\)};
+  \node[au blacktext,above left]at(0,.1){\(O\)};
+ \end{tikzpicture}}

@@ -1,0 +1,94 @@
+% Common bivariate distributions: original diagram, formulas, and the same source blue notes.
+\bookbody{9.53}{21.45}
+\setcounter{probstep}{2}\probresetcues
+\par\probstep[l3usualbiv]\bookwordmark{usualbivtitle}{常见的二维分布}．%
+ \enspace\bookannotation{$\longrightarrow$《全国硕士研究生招生考试数学考试大纲》要求掌握两种}
+\par\probcue[l3twouniform]\probback{mapl3twouniform}{\bookwordanchor{twouniformhead}{二维均匀分布}}．
+\par 如果$(X,\ Y)$的概率密度为
+\vspace{15.3mm}
+\probDisplay{\hspace{-9mm}f(x,\ y)=\begin{probcompactcases}
+ \bookwordanchor{unifbivdens}{$\displaystyle\frac1{S_D}$},&(x,\ y)\in D,\\
+ 0,&\text{其他},\end{probcompactcases}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](udensonedim)at([xshift=-14.4mm,yshift=19.1mm]unifbivdens.north west)
+ {\bookannotation{\hyperref[l2uniform]{一维均匀分布}：
+  $X\sim f(x)=\begin{probcompactcases}\dfrac1{b-a},&a<x<b,\\0,&\text{其他}\end{probcompactcases}$}};
+ \node[anchor=west,inner sep=0pt](uintervalnote)at([xshift=16.9mm,yshift=3.25mm]udensonedim.north)
+ {\bookannotation{区间长度的倒数}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](twouniformhead.south east)to[out=-5,in=160]([xshift=3.9mm]udensonedim.north west);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}]([xshift=9.5mm,yshift=-.4mm]udensonedim.north)to[out=83,in=180](uintervalnote.west);
+ \node[anchor=west,inner sep=0pt](bivcylarea)at([xshift=37.0mm,yshift=-3.35mm]unifbivdens.east){\input{pages/figures/p069-uniform-cylinder}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](unifbivdens.east)to[out=-13,in=181]([yshift=2.4mm]bivcylarea.west);}}
+\vspace{7.6mm}
+\par\noindent 其中$S_D$为区域$D$的面积，则称$(X,\ Y)$在平面有界区域$D$上服从\bookterm{均匀分布}．
+\par\probheadstars{3}\probcue[l3twonormal]\probback{mapl3twonormal}{\bookwordanchor{twonormalhead}{二维正态分布}}．
+\probAside{\booklinkaside{twonormalhead.north}{16.1mm}{-2.27mm}{18}{记住以下结论即可，不必看证明}}
+\par 如果$(X,\ Y)$的概率密度为
+\vspace{10.25mm}
+\probDisplay{f(x,\ y)=\frac1{\probboxed{bivnormalpi}{2\pi}\probboxed{bivnormalsigmas}{\sigma_1\sigma_2}
+ \sqrt{1-\bookwordanchor{bivnormalrho}{$\rho^2$}}}
+ \exp\left\{-\frac1{2(1-\rho^2)}\left[
+ \left(\frac{x-\mu_1}{\sigma_1}\right)^2-2\rho
+ \left(\frac{x-\mu_1}{\sigma_1}\right)\left(\frac{y-\mu_2}{\sigma_2}\right)
+ +\left(\frac{y-\mu_2}{\sigma_2}\right)^2\right]\right\},}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](normal1d)at([xshift=-24mm,yshift=11.6mm]bivnormalpi.north west)
+ {\bookannotation{\hyperref[l2normal]{一维正态分布}：
+  $\displaystyle X\sim f(x)=\frac1{\sqrt{2\pi}\,\sigma}\,\mathrm e^{-\frac{(x-\mu)^2}{2\sigma^2}}$
+  \enspace$\longrightarrow$记住！考试会考}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}]([xshift=-4.9mm]normal1d.south)to[out=-150,in=65](bivnormalpi.north);
+ \node[anchor=west,rotate=38,inner sep=0pt]at([xshift=-1.8mm,yshift=2.9mm]bivnormalpi.north){\bookannotation{类比记忆}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}]([xshift=-1.8mm]normal1d.south)to[out=-132,in=67](bivnormalsigmas.north east);
+ \node[anchor=north,inner sep=0pt](rhocorr)at([xshift=2.1mm,yshift=-3.7mm]bivnormalrho.south)
+ {\bookannotation{表示$X$与$Y$间的相关系数}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](bivnormalrho.south)--(rhocorr.north);}}
+\vspace{9.45mm}
+\par\noindent 其中\bookwordanchor{muonlyone}{$\mu_1\in\mathbf R$}，\bookwordanchor{muonlytwo}{$\mu_2\in\mathbf R$}，
+ \bookwordanchor{sigmaonlyone}{$\sigma_1>0$}，\bookwordanchor{sigmaonlytwo}{$\sigma_2>0$}，
+ \bookwordmark{rhonegrange}{$-1<\rho<1$}，则称$(X,\ Y)$服从参数为$\mu_1,\ \mu_2,\ \sigma_1^2,\ \sigma_2^2,\ \rho$的\bookterm{二维正态}\vadjust{\vspace{3.5mm}}\linebreak[4]
+\bookterm{分布}，记为$(X,\ Y)\sim N(\bookwordmark{bivfiveparams}{$\mu_1,\ \mu_2;\ \sigma_1^2,\ \sigma_2^2;\ \rho$})$．此时有
+\probAside{\tikz[remember picture,overlay]{
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](muonlyone.north)to[bend left=37](sigmaonlyone.north);
+ \node[anchor=west,inner sep=0pt]at([xshift=2.1mm,yshift=6.05mm]muonlyone.north east){\bookannotation{$X$的期望、标准差}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](muonlytwo.south)to[bend right=35](sigmaonlytwo.south);
+ \node[anchor=west,inner sep=0pt]at([xshift=2.8mm,yshift=-4.13mm]muonlytwo.south west){\bookannotation{$Y$的期望、标准差}};
+ \node[anchor=west,inner sep=0pt](rhoonefalse)at([xshift=4.0mm,yshift=7.3mm]rhonegrange.north west){\bookannotation{$1-\rho^2$}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](rhoonefalse.west)to[out=208,in=96](rhonegrange.north);
+ \node[anchor=north,inner sep=0pt]at([yshift=-.85mm]bivfiveparams.south){\bookannotation{5个参数}};}}
+\probAside{\probAt{101.0mm}{147.85mm}{若$\rho=0,(X,Y)\sim f(x,y)=\dfrac1{2\pi\sigma_1\sigma_2}
+ \mathrm e^{-\frac12\left[\left(\frac{x-\mu_1}{\sigma_1}\right)^2+\left(\frac{y-\mu_2}{\sigma_2}\right)^2\right]}$}
+ \probArrow{rhonegrange.south}{100.15mm}{151.45mm}{-54}{179}
+ \probAt{132.7mm}{164.3mm}{\shortstack[l]{$\displaystyle=\frac1{\sqrt{2\pi}\,\sigma_1}\mathrm e^{-\frac{(x-\mu_1)^2}{2\sigma_1^2}}
+ \cdot\frac1{\sqrt{2\pi}\,\sigma_2}\mathrm e^{-\frac{(y-\mu_2)^2}{2\sigma_2^2}}$\\[1.6mm]$=f_X(x)f_Y(y)$}}
+ \probAt{96.25mm}{164.2mm}{\shortstack[l]{如果$\rho=0$，联合概率\\密度等于两个边缘概率\\密度的乘积。是最简单\\的情况}}
+ \tikz[remember picture,overlay]{
+  \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}]
+   ([xshift=108.4mm,yshift=-155.0mm]current page.north west)--([xshift=108.4mm,yshift=-162.0mm]current page.north west);}}
+\vspace{17.2mm}
+\par a.\enspace 若\bookwordanchor{bivnorm_joint_a}{$(X_1,\ X_2)\sim N(\mu_1,\ \mu_2;\ \sigma_1^2,\ \sigma_2^2;\ \rho)$}，则
+\probDisplay{\bookwordanchor{bivnorm_marg_a}{$X_1\sim N(\mu_1,\ \sigma_1^2),\quad X_2\sim N(\mu_2,\ \sigma_2^2)$}\text{．}}
+\probAside{\booklinkaside{bivnorm_joint_a.south}{-28.6mm}{-8.25mm}{1}{边缘分布一定是正态分布}
+ \tikz[remember picture,overlay]{
+  \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](bivnorm_joint_a.south east)
+  to[out=-32,in=178]([xshift=-2.0mm]bivnorm_marg_a.west);}}
+\vspace{6.0mm}
+\par b.\enspace \bookwordanchor{bivnorm_assumption_b}{若}$X_1\sim N(\mu_1,\ \sigma_1^2)$，$X_2\sim N(\mu_2,\ \sigma_2^2)$且$X_1,\ X_2$\bookwordanchor{bivnorm_ind_b}{相互独立}，则
+\probAside{\booklinkaside{bivnorm_assumption_b.north west}{-1.7mm}{5.0mm}{24}{但两个正态分布联合未必是二维正态分布}}
+\vspace{7.5mm}
+\probDisplay{\bookwordanchor{bivnorm_joint_b}{$(X_1,\ X_2)\sim N(\mu_1,\ \mu_2;\ \sigma_1^2,\ \sigma_2^2;\ 0)$}\text{．}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=east,inner sep=0pt](pairnormalnot)at([xshift=-1mm,yshift=-.5mm]bivnorm_joint_b.west){\bookannotation{独立$\Rightarrow$不相关，故$\rho=0$}};
+ \node[anchor=west,inner sep=0pt,align=left](corrwarn)at([xshift=-1.4mm,yshift=7.65mm]bivnorm_joint_b.north west)
+  {\bookannotation{\shortstack[l]{相关性是指线性相关的程度，不相关即不线性相关，\\但可能有非线性关系，故不相关未必独立}}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}]([xshift=6.25mm]pairnormalnot.north)to[out=73,in=180](corrwarn.west);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}]([xshift=-2.2mm]bivnorm_joint_b.south east)
+  to[out=-165,in=-21](pairnormalnot.south east);
+ \node[anchor=west,inner sep=0pt](normaldoesntimpact)at([xshift=7.1mm,yshift=-8.55mm]pairnormalnot.south west)
+  {\bookannotation{$X_2$取什么值，不影响$X_1$取什么值的概率，反之也是。即$X_1$与$X_2$没有任何关系}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](pairnormalnot.south west)to[out=-72,in=165](normaldoesntimpact.west);
+ \coordinate(bivnormbrace)at([xshift=26.4mm]bivnorm_joint_b.east);
+ \draw[annotblue,line width=.44pt](bivnormbrace|-bivnorm_joint_b.south)--++(1.0mm,0)
+  --([xshift=1mm]bivnormbrace|-bivnorm_joint_a.south)--++(-1.0mm,0);
+ \node[anchor=west,inner sep=.30mm,align=left]at([xshift=2.0mm]bivnormbrace|-bivnorm_ind_b.center)
+ {\bookannotation{\shortstack[l]{恰好说明：\\联合分布$\Rightarrow$边缘分布\\\hspace{9mm}$\nLeftarrow$}}};}}
+% Item c belongs to the same list and is printed on 70.

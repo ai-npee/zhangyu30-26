@@ -1,0 +1,58 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBfifteen}[2026/12/19 Original folios 142--151]
+\RequirePackage{foundationlinearBfourteen}
+% Activate only when the true original 136 data map is also compiled.
+\newcommand\BFifteenLoadChapterMap{%
+ \forcsvlist{\BFourteenMapActivate}{eig-properties,sim-matrix,sim-definition,sim-properties,sim-theory,sim-criteria,sim-parameter}}
+\newcommand\BFifteenXi{\BThirteenXi}
+\newcommand\BFifteenLamSum{\lambda_1+\lambda_2+\lambda_3}
+\newcommand\BFifteenLamPair{\lambda_1\lambda_2+\lambda_1\lambda_3+\lambda_2\lambda_3}
+\newcommand\BFifteenLamProd{\lambda_1\lambda_2\lambda_3}
+\newcommand\BFifteenXPair{k_1\BElevenXi1+k_2\BElevenXi2}
+\newcommand\BFifteenCommonChar{\LinDet{\lambda-a_{11}&-a_{12}&-a_{13}\\-a_{21}&\lambda-a_{22}&-a_{23}\\-a_{31}&-a_{32}&\lambda-a_{33}}}
+\newcommand\BFifteenMarkBlock[3]{%
+ \node[overlay,draw=LinR3Pen,fit={(#1)(#2)},rounded corners=.55mm,
+  inner xsep=.39mm,inner ysep=.39mm,line width=.132mm,dash pattern=on .43mm off .35mm]{};%
+ #3}
+\newcommand\BFifteenExpandCol[2]{%
+ \path[overlay]([xshift=-.65mm]#1-1-#2.west)coordinate(b15-col-y1)
+  ([xshift=-.65mm]#1-3-#2.west)coordinate(b15-col-y3);
+ \draw[LinR3Pen,overlay,line width=.110mm]([yshift=.80mm]b15-col-y1)--([yshift=-.79mm]b15-col-y3);}
+\newcommand\BFifteenExpandRow[2]{%
+ \draw[LinR3Pen,overlay,line width=.110mm]([yshift=-.78mm]#1-#2-1.south west)--([yshift=-.78mm]#1-#2-3.south east);}
+\newcommand\BFifteenEigenVectorNote[2]{\BElevenEqMark{b15-evec#1}{#2}{\bookpoint{#1}}}
+\newcommand\BFifteenEigenVectorRef[2]{\BElevenRefMark{b15-evec#1}{#2}{\bookpoint{#1}}}
+\newcommand\BFifteenMinor[4]{%
+ \ifcsdef{B14MapOK@#3}{%
+  \node[anchor=north west,inner sep=0pt]at(#1,#2){\refstepcounter{booksubsection}\LinAt{b14-sec-#3}%
+   \ZYThreeNumberHeading{\arabic{booksubsection}}{\LinGoInk{white}{b14-map-#3}{#4}}%
+   \bookmark[level=2,dest=\@currentHref]{\arabic{booksubsection} #4}};%
+ }{\LTSubTitle{#1}{#2}{b14-sec-#3}{#4}}}
+\newsavebox{\BFifteenActualMapBox}
+\newcommand\BFifteenActualMapBody[2]{\leavevmode\hbox{%
+ \LinAt{b14-sec-#1}\sbox{\BFifteenActualMapBox}{#2}%
+ \ifcsdef{B14MapOK@#1}{\LinGo{b14-map-#1}{\usebox{\BFifteenActualMapBox}}}{\usebox{\BFifteenActualMapBox}}}}
+\newcommand\BFifteenAdj[1]{\BS #1^{*}}
+\newcommand\BFifteenTrace[1]{\operatorname{tr}(\BS #1)}
+\newcommand\BFifteenSim{\BS P^{-1}\BS A\BS P=\BS B}
+\newcommand\BFifteenBlock[2]{\LinMat{#1&\BSZero\\\BSZero&#2}}
+\newcommand\BFifteenUThree{\LinMat{1\\1\\1}}
+\newcommand\BFifteenEigTable{%
+ \draw[line width=.263mm](0,66.71)--(152,66.71) (0,93.59)--(152,93.59);
+ \draw[line width=.181mm](0,73.97)--(152,73.97)(0,85.81)--(152,85.81);
+ \foreach \xx in {31.00,47.87,64.76,81.63,98.61,115.51,132.42}{
+  \draw[line width=.171mm](\xx,66.71)--(\xx,93.59);}
+ \node[font=\fontsize{9.75bp}{11bp}\selectfont]at(15.5,70.4){矩阵};
+ \node[font=\fontsize{9.75bp}{11bp}\selectfont]at(15.5,79.9){特征值};
+ \node[font=\fontsize{9.75bp}{11bp}\selectfont]at(15.5,89.65){对应的特征向量};
+ \foreach \xx/\mt/\ev/\vec in {
+  39.42/{\BS A}/\lambda/\BFifteenXi,
+  56.32/{k\BS A}/{k\lambda}/\BFifteenXi,
+  73.19/{\BS A^k}/{\lambda^k}/\BFifteenXi,
+  90.10/{f(\BS A)}/{f(\lambda)}/\BFifteenXi,
+  107.06/{\BS A^{-1}}/{\dfrac1\lambda}/\BFifteenXi,
+  123.96/{\BFifteenAdj A}/{\dfrac{|\BS A|}{\lambda}}/\BFifteenXi,
+  142.22/{\BS P^{-1}\BS A\BS P}/\lambda/{\BS P^{-1}\BFifteenXi}}{
+  \LTMath{\xx}{70.4}{\mt}\LTMath{\xx}{79.9}{\ev}\LTMath{\xx}{89.65}{\vec}}
+}
+\endinput

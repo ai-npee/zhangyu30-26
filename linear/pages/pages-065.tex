@@ -1,0 +1,44 @@
+% Printed 65, source physical 73. Example 2.15 closes; Example 2.16 analysis begins.
+\LinCanvasBegin{226}
+\LTLine{0}{8.20}{故}
+\LTMathFit{74.17}{29.93}{122.0}{%
+ \BSInv{\BS A}=\BTZeroInverse=
+ \BFTightMat{bt-inv-five}{5.06}{0\&0\&0\&\dfrac25\&-\dfrac35\\0\&0\&0\&\dfrac15\&\dfrac15\\
+ -\dfrac12\&-\dfrac32\&-\dfrac52\&0\&0\\ \dfrac12\&\dfrac12\&\dfrac12\&0\&0\\0\&1\&1\&0\&0\\}{
+  \node[draw=LinR3Pen,dash pattern=on .41mm off .35mm,rounded corners=.85mm,line width=.15mm,
+    fit={(bt-inv-five-1-1)(bt-inv-five-2-3)},inner sep=.31mm](bt-zz-left){};
+  \node[draw=LinR3Pen,dash pattern=on .41mm off .35mm,rounded corners=.85mm,line width=.15mm,
+    fit={(bt-inv-five-3-4)(bt-inv-five-5-5)},inner xsep=.47mm,inner ysep=.31mm](bt-zz-right){};
+  \node[ellipse,overlay,anchor=west,align=center,inner xsep=1.7mm,inner ysep=.65mm,text=LinR3Pen,font=\booknotefont,
+    draw=LinR3Pen,dash pattern=on .41mm off .35mm,line width=.15mm]
+    (bt-zero-label)at([xshift=22mm,yshift=1.6mm]bt-inv-five-3-5.east){注意零矩阵的形状};
+  \draw[LinR3Pen,overlay,dash pattern=on .41mm off .35mm,line width=.15mm]
+    (bt-zz-left.north east) ..controls([xshift=18mm,yshift=9.5mm]bt-zz-left.north east)
+    and([xshift=-5mm,yshift=16mm]bt-zero-label.west)..(bt-zero-label.north west);
+  \draw[LinR3Pen,overlay,dash pattern=on .41mm off .35mm,line width=.15mm]
+    (bt-zz-right.east)..controls([xshift=10mm,yshift=.7mm]bt-zz-right.east)
+    and([xshift=-9mm,yshift=-6mm]bt-zero-label.west)..(bt-zero-label.south west);
+ }\text{．}}
+\BFNoteBG{0}{54.86}{152.12}{124.25}
+\BFNoteLine{8.25}{60.60}{\ZYThreeNoteBadge\enspace 副对角线分块矩阵的逆，可推广如下：}
+\LTMath{73.26}{75.22}{\BS A=\LinMat{&&&\BS A_1\\&&\BS A_2&\\&\BTAntiDots&&\\\BS A_s&&&}\text{，}}
+\BFNoteLine{2.14}{91.99}{其中 \(\BS A_i(i=1,2,\cdots,s)\) 可逆，则 \(\BS A\) 可逆，且}
+\LTMath{73.26}{107.6}{\BSInv{\BS A}=\LinMat{&&&\BS A_s^{-1}\\&&\BTAntiDots&\\&\BS A_2^{-1}&&\\
+ \BS A_1^{-1}&&&}\text{．}}
+\BFNoteLine{8.25}{123.96}{若}
+\LTMath{73.26}{138.88}{\BS A=\LinMat{\BS A_1&&&\\&\BS A_2&&\\&&\ddots&\\&&&\BS A_s}\text{，}}
+\BFNoteLine{2.14}{154.11}{则}
+\LTMath{73.26}{166.00}{\BSInv{\BS A}=\LinMat{\BS A_1^{-1}&&&\\&\BS A_2^{-1}&&\\&&\ddots&\\&&&\BS A_s^{-1}}\text{．}}
+\BFRichline{6.65}{188.48}{145.34}{\BFQuestion{bf-ex-2-16}已知
+ \(\displaystyle\BS A=\BFTightMat{bt-tri-block}{4.36}{\BS B\&\BSZero\\\BS D\&\BS C\\}{
+   \BTDashed[overlay]{([xshift=-.75mm,yshift=.80mm]bt-tri-block-1-1.north west)
+    --([xshift=-.75mm,yshift=-.54mm]bt-tri-block-2-1.south west)
+    --([xshift=.62mm,yshift=-.54mm]bt-tri-block-2-2.south east)--cycle}}\)，
+ 其中 \(\BS B\) 是 \(r\times r\) 可逆矩阵，\(\BS C\) 是 \(s\times s\) 可逆矩阵．证明 \(\BS A\) 可逆，并求 \(\BSInv{\BS A}\)．}
+\LTPen{70.70}{193.32}{分块三角矩阵}
+\LinBlueArrow(51.02,191.39)..controls(55.8,192.07)and(62.4,193.41)..(69.9,194.83);
+\BFNoteLine{6.65}{199.14}{\bookanalysis\bookwordspace\bookpoint{1}证明 \(\BS A\) 可逆，只需证 \(|\BS A|\ne0\) 即可．}
+\BFNoteLine{6.65}{206.16}{\bookpoint{2}用定义法求 \(\BSInv{\BS A}\)．因为 \(\BS A\BSInv{\BS A}=\BSId\)，即}
+\LTMath{73.0}{214.68}{\BTLowBlocks\BSInv{\BS A}=\BTEyeBlocks\text{，}}
+\LinCanvasEnd
+

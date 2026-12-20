@@ -1,0 +1,41 @@
+% Final page of Lecture 3: 3.16's density, then solution 3.17 and the actual 3.18 endpoint.
+\bookbody{9.54}{22.35}
+\probDisplay{f_Z(z)=\begin{probcompactcases}\dfrac1{(1+z)^2},&z>0,\\0,&\text{其他}.\end{probcompactcases}}
+\end{probanswer}
+\vspace{2.4mm}
+\begin{probanswer}由\hyperref[orderstatthreeeleven]{例3.11}可知$(X,\ Y)$的概率密度为
+\vspace{1.5mm}
+\probDisplay{f(x,y)=\begin{probcompactcases}\dfrac1{(b-a)^2},&a\leqslant x\leqslant b,\ a\leqslant y\leqslant b,\\0,&\text{其他}.\end{probcompactcases}}
+\vspace{1.55mm}
+\par 又由$(X,\ Y)$的取值区域$\{(x,y)\mid a\leqslant x\leqslant b,\ a\leqslant y\leqslant b\}$，
+可知$Z=\min\{X,\ Y\}$的取值区间为$[a,\ b]$．
+\par 当$z<a$或$z>b$时，有$f_Z(z)=0$．
+\par 当$a\leqslant z\leqslant b$时，有
+\vspace{1.7mm}
+\probDisplay{\begin{aligned}[t]
+ F_Z(z)&=P\{Z\leqslant z\}=P\{\min\{X,\ Y\}\leqslant z\}=1-P\{X>z,\ Y>z\}\\[4.5mm]
+ &=1-\iint_{x>z,\ y>z}f(x,y)\,\mathrm dx\,\mathrm dy
+ =1-\int_z^b\mathrm dx\int_z^b\frac1{(b-a)^2}\,\mathrm dy\\[4.45mm]
+ &=1-\frac{(b-z)^2}{(b-a)^2},
+ \end{aligned}}
+\vspace{1.9mm}
+\par\noindent 所以
+\probDisplay{f_Z(z)=F'_Z(z)=\frac{2(b-z)}{(b-a)^2}\text{．}}
+\vspace{2.05mm}
+\par 综上，$Z=\min\{X,\ Y\}$的概率密度为
+\vspace{1.35mm}
+\probDisplay{f_Z(z)=\begin{probcompactcases}\dfrac{2(b-z)}{(b-a)^2},&a\leqslant z\leqslant b,\\0,&\text{其他}.\end{probcompactcases}}
+\end{probanswer}
+\vspace{4.2mm}
+\begin{probanswer}
+$\displaystyle F_Z(z)=P\{XY\leqslant z\}=P\{XY\leqslant z\mid Y=0\}P\{Y=0\}
+ +P\{XY\leqslant z\mid Y=1\}P\{Y=1\}$
+\probDisplay{\hspace{-18.6mm}\begin{aligned}[t]
+ &=\frac12\bigl(P\{XY\leqslant z\mid Y=0\}+P\{XY\leqslant z\mid Y=1\}\bigr)\\[2.1mm]
+ &=\frac12\bigl(P\{0\leqslant z\}+P\{X\leqslant z\}\bigr)\\[2.1mm]
+ &=\begin{probcompactcases}\dfrac12\Phi(z),&z<0,\\[.6mm]
+     \dfrac12[1+\Phi(z)],&z\geqslant0.\end{probcompactcases}
+ \end{aligned}}
+\vspace{1.7mm}
+\par 所以$z=0$是唯一间断点．
+\end{probanswer}

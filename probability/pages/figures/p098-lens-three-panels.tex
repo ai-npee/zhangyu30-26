@@ -1,0 +1,25 @@
+% Fig. 3-6: exact parabola/line and analytic cut boundaries at x=1/2 and y=1/2.
+\begin{tikzpicture}[x=1mm,y=1mm,>=Latex,line width=.46pt,
+ every node/.style={font=\normalfont\fontsize{8.95bp}{10.2bp}\selectfont,inner sep=.18mm}]
+ \useasboundingbox(0,-11.0)rectangle(145.5,38.75);
+ \foreach \xx/\nn/\cc/\ll in {7/a/0/lenssource-a,53/b/1/lenssource-b,99/c/2/lenssource-c}{
+  \begin{scope}[shift={(\xx,0)}]
+  \ifcase\cc
+   \path[fill=gray!46](0,0)--(29,30.6)--plot[domain=29:0,variable=\s,samples=64]({\s},{30.6*(\s/29)^2})--cycle;
+  \or
+   \path[fill=gray!46](14.5,15.3)--(29,30.6)--plot[domain=29:14.5,variable=\s,samples=43]({\s},{30.6*(\s/29)^2})--cycle;
+   \draw(14.5,-2.25)--(14.5,30.6);\node[below,fill=white]at(14.5,-.8){$\frac12$};
+  \or
+   \path[fill=gray!46](0,0)--(14.5,15.3)--(20.506,15.3)--plot[domain=20.506:0,variable=\s,samples=48]({\s},{30.6*(\s/29)^2})--cycle;
+   \draw(0,15.3)--(29,15.3);\node[left]at(0,15.3){$\frac12$};
+  \fi
+  \draw(0,30.6)--(29,30.6)--(29,0);
+  \draw(-3.0,-3.15)--(31.1,32.84);
+  \draw plot[domain=0:29.45,variable=\s,samples=60]({\s},{30.6*(\s/29)^2});
+  \draw[->](-2.65,0)--(39.4,0)node[below right]{$x$};\draw[->](0,-3.0)--(0,36.9)node[left]{$y$};
+  \node[below right]at(0,0){$O$};\node[below]at(29,0){$1$};\node[left]at(0,30.6){$1$};
+  \node at(13.2,19.2){$y=x$};\node at(22.4,7.45){$y=x^2$};
+  \node at(13.1,-8.5){\probBNineTextLink{lensgraph-\nn}{\ll}{(\nn)}};
+  \end{scope}
+ }
+\end{tikzpicture}

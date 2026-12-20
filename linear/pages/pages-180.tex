@@ -1,0 +1,105 @@
+% Printed 180, physical 188. Genuine standard/normal forms, completing-square theorem and orthogonal-change theorem.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.974]
+\LTLine{0}{4.72}{的二次型称为\BNTerm{标准形}．}
+\LTPen{46.14}{2.23}{一般不唯一．}
+\LinBlueArrow(31.94,3.31)..controls(35.08,.77)and(42.05,2.60)..(45.60,4.10);
+\BFRichline{6.65}{12.77}{145.35}{若标准形中，系数 \(d_i(i=1,2,\ldots,n)\) 的取值范围为 \(\{1,-1,0\}\)，即形如
+ \(x_1^2+\cdots+x_p^2-x_{p+1}^2-\cdots-x_{p+q}^2\) 的}
+\LTPen{6.41}{17.73}{如果 \(d_i\ne0,1,-1\)，则可以通过伸缩变换将系数变为 \(0,\pm1\)．例如 \(f\) 中出现了
+ \(\sqrt{d_1}x_1\)，则 \(\sqrt{d_1}x_1=y_1\Rightarrow(\sqrt{d_1}x_1)^2=1\cdot y_1^2\)}
+\LTLine{0}{27.25}{二次型称为\BNTerm{规范形}．}
+\LTPen{43.10}{25.48}{在不考虑 \(d_i\) 顺序时，唯一．}
+\BSixteenWave{69.19,29.60}{77.49,29.60}
+\LinBlueArrow(28.27,26.44)..controls(33.24,23.97)and(38.73,25.46)..(42.43,26.94);
+\LTPen{18.13}{33.64}{给出一个二次型，如 \(f(x_1,x_2)=x_1^2+2x_1x_2+3x_2^2\)}
+\LTPen{83.17}{34.12}{既含平方项又含交叉项或不含平方项\\[.51mm]只含交叉项，叫作一般形，只含平方\\[.51mm]项，不含交叉项，叫作标准形．}
+\LTPen{65.43}{38.91}{交叉项}
+\LTPen{65.21}{46.06}{平方项}
+\LTPencil{60.23,37.57}{63.46,37.57}\LTPencil{67.16,37.57}{72.24,37.57}\LTPencil{73.15,37.57}{78.30,37.57}
+\draw[LinR3Pen,line width=.145mm](61.78,37.59)..controls(66.82,46.72)and(72.66,48.64)..(77.26,37.59);
+\LTPen{8.40}{52.53}{对于一个二次型来说，不论怎么作可逆线性变换，只要是合\\[.48mm]同的状态，其规范形是一样的}
+\LTPen{102.46}{57.19}{\(\BS C\) 只保证可逆，达不到正交矩阵的标准．}
+\LinBlueArrow(114.96,64.18)..controls(113.82,62.84)and(114.66,61.19)..(115.29,60.56);
+\LTPen{66.70}{61.60}{也叫拉格朗日配方法}
+\BFRichline{6.65}{67.55}{145.35}{\bookstar\ \BNTerm{定理1}\quad 任意二次型 \(f(\BS x)=\BS x^{\mathrm T}\BS A\BS x\) 均可通过
+ \BEighteenDashedText{配方法}（作可逆线性变换 \(\BS x=\BS C\BS y\)）化成标准形及规范形，}
+\BFRichline{0}{75.21}{151.99}{用矩阵语言表述：任何实对称矩阵 \(\BS A\)，必存在可逆矩阵 \(\BS C\)，使得
+ \(\BS C^{\mathrm T}\text{\BEighteenDashMath{\BS A}}\BS C=\text{\BEighteenDashMath{\BSixteenLambda}}\)，其中}
+\LTPen{95.88}{68.92}{\(\BS A\) 合同于对角矩阵}
+\draw[LinR3Pen,line width=.14mm](101.85,72.97)..controls(104.33,71.08)and(108.30,71.11)..(110.41,73.11);
+\BSeventeenBlueTight{123.85}{80.94}{49.30}{f=\BS x^{\mathrm T}\BS A\BS x
+ \BookTransformEquals<6.12mm>{\(\BS x=\BS C\BS y\)}(\BS C\BS y)^{\mathrm T}\BS A\BS C\BS y
+ =\BS y^{\mathrm T}\BS C^{\mathrm T}\BS A\BS C\BS y}
+\LTPencil{138.04,82.53}{145.89,82.53}
+\LTPen{140.00}{83.64}{\(\Vert\)\\[.35mm]\(\BS B\)\\[.35mm]\(\Vert\)\\[.35mm]\(\BSixteenLambda\)}
+\LTPen{23.68}{85.17}{可逆矩阵 \(\BS C\) 不是唯一的}
+\LinBlueArrow(75.50,77.71)--(42.67,84.48);
+
+\LTMath{41.73}{104.68}{\BSixteenLambda=\BSixteenDiagFour{d_1}{d_2}{d_n}}
+\LTLine{56.85}{104.80}{或}
+\LTMath{90.30}{104.75}{\BSixteenLambda=
+ \BFTightMat{b18-canon}{4.80}{1\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\\
+ \phantom{-1}\&\ddots\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\\
+ \phantom{-1}\&\phantom{-1}\&1\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\\
+ \phantom{-1}\&\phantom{-1}\&\phantom{-1}\&-1\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\\
+ \phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\ddots\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\\
+ \phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&-1\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\\
+ \phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&0\&\phantom{-1}\&\phantom{-1}\\
+ \phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\ddots\&\phantom{-1}\\
+ \phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&\phantom{-1}\&0\\}{%
+ \foreach \a/\b in {1/3,4/6,7/9}{%
+  \draw[overlay,LinR3Pen,rounded corners=.43mm,dash pattern=on .42mm off .34mm,line width=.12mm]
+   ([xshift=-1.0mm,yshift=-.20mm]b18-canon-\a-\a.center)--
+   ([xshift=.38mm,yshift=1.05mm]b18-canon-\a-\a.center)--
+   ([xshift=1.04mm,yshift=.05mm]b18-canon-\b-\b.center)--
+   ([xshift=-.37mm,yshift=-1.18mm]b18-canon-\b-\b.center)--cycle;}}}
+\LTPen{76.04}{82.66}{将“1”写在开头}
+\LTPen{72.70}{99.43}{将“\(-1\)”写\\[.52mm]在中间}
+\LTPen{85.95}{115.72}{将“0”写在\\[.52mm]最后}
+\LTPen{121.01}{100.01}{[注] 并不是一定要\\[.51mm]按照“1，\(-1\)，0”\\[.51mm]这个顺序写，只\\[.51mm]是这个顺序较为\\[.51mm]美观．}
+\LTLine{33.08}{132.02}{（标准形）}
+\LTLine{81.51}{132.02}{（规范形）}
+\LTPencil{33.78,97.30}{55.29,115.15}
+\LinBlueArrow(43.58,105.43)--(43.58,119.18);
+\LTPen{29.97}{120.18}{平方项前的系数，其他\\[.50mm]位置必须都为0}
+\LinBlueArrow(30.42,123.98)..controls(25.66,125.15)and(23.19,128.34)..(22.51,132.20);
+\LTPen{23.48}{134.05}{因为只要其他位置有不为0的数，就意味着一定含有交叉项}
+
+\BThirteenNoteBox{0}{140.59}{152}{150.20}
+\BFNoteLimit{8.54}{146.68}{140.89}{\booknoteicon\bookwordspace 此处 \(\BS C\) 的列向量一般不是 \(\BS A\) 的特征向量，
+ \(d_i(i=1,2,\ldots,n)\) 一般也不是 \(\BS A\) 的特征值．}
+\LinBlueArrow(8.18,68.93)..controls(-.99,70.68)and(-5.20,72.94)..(-6.22,76.56)
+ ..controls(-10.20,98.31)and(-8.39,130.72)..(12.62,156.02);
+\LTPen{13.04}{154.10}{任何实对称矩阵 \(\BS A\)，必存在可逆矩阵 \(\BS C\)，使得
+ \LinUnderline{\(\BS C^{\mathrm T}\BS A\BS C=\BSixteenLambda\)（即 \(\BS A\) 和 \(\BSixteenLambda\) 合同）}}
+\LTPen{58.58}{162.85}{存在可逆矩阵 \(\BS C\)，使得 \(\BS C^{-1}\BS A\BS C=\BSixteenLambda\)，即
+ \LinUnderline{\(\BS A\) 和 \(\BSixteenLambda\) 相似}，记 \(\BS A\sim\BSixteenLambda\)}
+\LTPencil{90.27,157.89}{90.27,162.53}
+\LinBlueArrow(90.27,159.34)..controls(64.73,158.38)and(26.35,163.34)..(36.97,181.99);
+\LTPen{59.32}{170.02}{其中 \(\BS C\) 是由 \(\BS A\) 的特征向量拼成的，\\[.55mm]
+ \(\BSixteenLambda\) 是由 \(\BS A\) 的特征值拼成的}
+\LTPen{107.44}{170.53}{（或 \(\BS A\) 可以相似对角化）}
+\LinBlueArrow(96.15,165.90)--(96.15,169.17);
+\LinBlueArrow(102.67,166.25)..controls(104.81,172.06)and(103.15,174.91)..(96.87,175.68);
+\LinBlueArrow(114.76,166.85)..controls(116.04,167.40)and(116.20,168.42)..(116.71,169.78);
+\LTPen{13.09}{183.15}{其中 \(\BS C^{\mathrm T}\) 不一定是 \(\BS C^{-1}\)．若 \(\BS C^{\mathrm T}\) 和 \(\BS C^{-1}\) 不相同，则
+ \(\BS C^{\mathrm T}\) 中的 \(\BS C\) 不是由 \(\BS A\) 的特征向量拼成的．\\[.55mm]
+ “\(\BS C^{\mathrm T}\BS A\BS C=\BSixteenLambda\)”中的“\(\BSixteenLambda\)”也不是由 \(\BS A\) 的特征值拼成的；
+ 当 \(\BS C\) 为正交矩阵时，\(\BS C^{\mathrm T}=\BS C^{-1}\)，即 \(\BS C^{\mathrm T}\)\\[.55mm]
+ 中的 \(\BS C\) 也是由 \(\BS A\) 的特征向量拼成的．（对于正交矩阵来说，合同跟相似是一回事）}
+\BFRichline{6.65}{200.01}{145.35}{\bookstar\ \BNTerm{定理2}\quad 任意二次型 \(f(\BS x)=\BS x^{\mathrm T}\BS A\BS x\) 也可以通过
+ 正交变换 \(\BS x=\BS Q\BS y\) 化成标准形，用矩阵语言表述：任}
+\LTLine{0}{207.99}{何实对称矩阵 \(\BS A\)，一定存在正交矩阵 \(\BS Q\)，使得}
+\LTMath{74.00}{215.89}{\BS Q^{-1}\BS A\BS Q=\BS Q^{\mathrm T}\BS A\BS Q=\BSixteenLambda\text{，}}
+\LTPen{68.98}{208.03}{\(\BS Q^{\mathrm T}=\BS Q^{-1}\)}
+\draw[LinR3Pen,line width=.142mm,{Stealth[length=1.15mm]}-{Stealth[length=1.15mm]}](60.66,213.27)
+ ..controls(63.15,210.04)and(69.61,209.89)..(73.99,213.28);
+\LTPen{22.24}{220.40}{正交矩阵 \(\BS Q\) 不是唯一的}
+\LinBlueArrow(47.04,210.31)..controls(44.66,213.11)and(43.05,216.50)..(42.11,219.00);
+\LTPen{95.01}{207.64}{当 \(\BS Q\) 为正交矩阵时，\(\BS A\) 和 \(\BSixteenLambda\) 的合同\\[.53mm]
+ 与 \(\BS A\) 和 \(\BSixteenLambda\) 的相似是一回事．\\[.53mm]
+ \(\BS Q\) 一定是由 \(\BS A\) 的特征向量拼成的，\\[.53mm]
+ \(\BSixteenLambda\) 一定是由 \(\BS A\) 的特征值拼成的}
+\end{scope}
+\LinCanvasEnd

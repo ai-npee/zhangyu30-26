@@ -1,0 +1,34 @@
+% Genuine Lecture 5 opener. Both publicity QR blocks are omitted, with the separately illustrated author preserved.
+\bookbody{9.54}{21.2}
+\probnewlecture{lecturefive}{大数定律与中心极限定理}{25.0}{35.95}\ZYFRTargetLabel{l5}
+\noindent\input{pages/figures/knowledge-map-l05}\par
+\probBlueArt{135.65mm}{29.25mm}{pages/figures/p122-author-gesture}
+\vspace*{133.1mm}
+\probsection{l5convergence}{mapl5convergence}{依概率收敛}
+\pdfbookmark[1]{依概率收敛}{prob-l5-convergence}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=.02mm](pconvseqone)at([xshift=54.55mm,yshift=-166.9mm]current page.north west)
+  {\bookannotation{若$x_n\longrightarrow a$，则对于任意的$\varepsilon>0$，当$n\to\infty$时，有$|x_n-a|<\varepsilon$，}};
+ \node[anchor=west,inner sep=.01mm](pconvseqtwo)at([xshift=54.55mm,yshift=-173.35mm]current page.north west)
+  {\bookannotation{若$X_n\probPto a$，则对于任意的$\varepsilon>0$，当$n\to\infty$时，有$P\{|X_n-a|<\varepsilon\}\to1$．}};
+ \node[anchor=west,inner sep=.09mm](pconvread)at([xshift=46.6mm,yshift=-179.65mm]current page.north west)
+  {\bookannotation{依据概率的}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}]
+  ([xshift=43.75mm,yshift=-170.4mm]current page.north west)to[out=78,in=183]([xshift=-.65mm]pconvseqone.west);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}]
+  ([xshift=1.8mm,yshift=.32mm]pconvseqtwo.south west)--([xshift=14.7mm,yshift=.32mm]pconvseqtwo.south west);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}]([xshift=8.65mm]pconvseqtwo.south west)
+ to[out=-91,in=29]([xshift=1.15mm]pconvread.east);}}
+\vspace{5.45mm}
+\par 设随机变量$X$与随机变量序列$\{X_n\}(n=1,\ 2,\ \cdots)$，如果对任意的$\varepsilon>0$，有
+\vspace{.7mm}
+\probDisplay{\lim_{n\to\infty}P\{|X_n-X|\geqslant\varepsilon\}=0
+ \text{或}\lim_{n\to\infty}P\{|X_n-X|<\varepsilon\}=1,}
+\par\noindent 则称随机变量序列$\{X_n\}$\bookterm{依概率收敛于随机变量$X$}，记为
+\probDisplay{\lim_{n\to\infty}X_n=X(P)\text{或}X_n\probPto X(n\to\infty)\text{．}}
+\begin{booknote}[before skip=5.0mm,after skip=0pt,top=2.55mm,bottom=2.3mm]
+ \bookbody{9.54}{21.25}\probresetsteps
+ \probstep 以上定义中将随机变量$X$写成数$a$也成立．
+ \par\probstep 设$X_n\probPto X$，$Y_n\probPto Y$，$g(x,\ y)$是二元连续函数，则$g(X_n,\ Y_n)\probPto g(X,\ Y)$．
+ \par 一般地，对$m$元连续函数$g(x_1,\ x_2,\ \cdots,\ x_m)$，上述结论亦成立．
+\end{booknote}

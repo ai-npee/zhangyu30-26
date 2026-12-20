@@ -1,0 +1,84 @@
+% Original printed 432. No environment arrives from 431; the section stays the same.
+\BookAMPage{432}{16.9}{.36}{17.0}
+\BookAMSub{二阶常系数非齐次线性微分方程}{second-constant-nonhomogeneous}
+\BookAMG{1.9}
+\BookAMPart{nonhomogeneous-concept}{1}{概念．}
+\BookAMG{1.4}
+方程 \BookAMMM{am432-derived}{y''+py'+qy=f(x)}\((f(x)\ne0)\) 称为二阶常系数非齐次线性微分方程，其中 \(p,q\) 为常数，\(f(x)\) 为已知的连续函数，叫作自由项．\par
+\BookAMA{am432-derived.north}{4.9}{6.34}{west}{48}{179}{\(y''+py'+qy=0\)也称为非齐次方程 \(y''+py'+qy=f(x)(f(x)\ne0)\) 的“导出方程”．}
+\BookAMG{1.5}
+\BookAMPart{nonhomogeneous-structure}{2}{解的结构．}
+\BookAMG{1.45}
+\indent\BookCirc{1}若 \(y_1^*(x)\) 是 \(y''+py'+qy=f_1(x)\) 的解，\(y_2^*(x)\) 是 \(y''+py'+qy=f_2(x)\) 的解，则 \(y_1^*(x)+y_2^*(x)\) 是 \(y''+py'+qy=f_1(x)+f_2(x)\) 的解．\par
+\BookAMG{.80}
+\indent\BookCirc{2}设 \(y_1^*,y_2^*\) 都是 \(y''+py'+qy=f(x)\) 的特解，则 \(y_1^*-y_2^*\) 是对应齐次方程的解．\par
+\BookAMG{1.20}
+\BookAMPart{nonhomogeneous-particular}{3}{\BookAMMark{am432-particular}{特解的设定}．}
+\BookAMA{am432-particular.north east}{5.2}{-.48}{west}{15}{165}{待定系数法＋微分算子法}
+\BookAMG{1.10}
+对于 \(y''+py'+qy=f(x)\)，《全国硕士研究生招生考试数学考试大纲》规定我们需要会求以下两种情况下的特解．\par
+\BookAMG{1.35}
+设 \(P_n(x),P_m(x)\) 分别为 \(x\) 的 \(n\) 次、\(m\) 次多项式．\par
+\BookAMG{1.35}
+\indent\BookCirc{1}当自由项 \(f(x)=P_n(x)\BookAME^{\alpha x}\) 时，特解要设为 \(y^*=\BookAME^{\alpha x}Q_n(x)x^k\)，其中\par
+\BookAMG{.55}
+{\renewcommand\arraystretch{.87}\BookAMM{\begin{cases}
+\BookAME^{\alpha x}\text{照抄，}\\[1.10mm]
+Q_n(x)\text{为 \(x\) 的 \(n\) 次多项式，}\\[1.05mm]
+k=\begin{cases}
+0,&\alpha\text{不是特征根，}\\
+1,&\alpha\text{是单特征根，}\\
+2,&\alpha\text{是二重特征根．}
+\end{cases}
+\end{cases}}}
+\BookAMG{.65}
+\begin{BookHNotePanel}
+\BookALTarget{note-l15-exponential-particular}
+\BookAMNCols{.466}{.477}{%
+ \BookAMN{15.8}
+ \noindent\BookAMMark{am432-left}{\BookNoteBadge}\ \BookAMx{y''+py'+qy=P_n(x)\BookAME^{\alpha x}\text{．}}\par
+ \BookAMG{1.2}
+ \noindent 设 \(y^*=Q_n(x)\BookAME^{\alpha x}\cdot x^k\)，其中\par
+ \BookAMG{1.35}
+ \BookAMFit{.10}{\BookAMx{\begin{cases}
+ \BookAME^{\alpha x}\text{照抄（若没有 \(\BookAME^{\alpha x}\)，表明 \(\alpha=0\)），}\\[1mm]
+ P_n(x)\text{写成 }Q_n(x)\text{，为 \(x\) 的 }\BookAMMM{am432-nform}{n}\text{ 次多项式，}\\[1mm]
+ k=\begin{cases}
+ 0,&\alpha\ne r_{1,2},\\
+ 1,&\alpha=r_1\text{或 }\alpha=r_2(r_1\ne r_2),\\
+ 2,&\BookAMMM{am432-cmp}{\alpha=r_1=r_2}\text{．}
+ \end{cases}
+ \end{cases}}}
+ \BookAMG{.84}
+ \noindent 总结：\BookAMOval{am432-first}{一看}，\BookAMOval{am432-second}{二算}，\BookAMOval{am432-third}{三比较}．\par
+ \BookAMG{6.0}
+}{%
+ \BookAMN{15.8}
+ \noindent 如：\BookAMMM{am432-alpha}{y''-2y'+5y=1\cdot\BookAME^x}．\par
+ \BookAMG{1.1}
+ \noindent 设 \BookAMMM{am432-rightk}{y^*=a\BookAME^x\cdot x^0}\par
+ \noindent\hspace*{12mm}\BookAMx{=a\BookAME^x\text{，}}\par
+ \BookAMG{.9}
+ \BookAMFit{0}{代回方程得 \BookAMx{a\BookAME^x-2a\BookAME^x+5a\BookAME^x=\BookAME^x\Rightarrow4a=1\Rightarrow a=\dfrac14\text{，}}}
+ \BookAMG{1.2}
+ \noindent 则 \BookAMx{y^*=\dfrac14\BookAME^x}，故通解为\par
+ \BookAMG{5.0}
+ \BookAMM{y=\BookAMUnder{am432-hom}{\(\BookAME^x(C_1\cos2x+C_2\sin2x)\)}
+    +\BookAMUnder{am432-inh}{\(\displaystyle\dfrac14\BookAME^x\)}\text{，}}
+ \BookAMG{1.01}
+ \noindent 其中 \(C_1,C_2\) 为任意常数．\par
+}
+\BookAMSeparator{am432-left}{66.5}{57}
+\BookAMA{am432-first.south}{-.6}{-3.7}{north}{269}{91}{自由项中的 \(\alpha\)}
+\BookAMA{am432-second.south}{0}{-4.0}{north}{270}{91}{\(r_{1,2}\)}
+\BookNOverlay{\draw[harr](am432-third.north)to[out=141,in=-12](am432-cmp.south east);}
+\BookAMA{am432-nform.south east}{8.9}{-3.2}{west}{-17}{174}{写一般式}
+\BookNOverlay{\draw[harr]([xshift=-5.0mm]am432-alpha.south east)to[out=-155,in=41](am432-rightk.north);}
+\BookAMA{am432-rightk.north east}{10.5}{-3.75}{west}{8}{146}{\(\begin{cases}\alpha=1,\\r_{1,2}=1\pm2\mathrm i,\\\alpha\ne r_{1,2}\end{cases}\)}
+\BookAMA{am432-hom.north}{5.1}{2.30}{south}{51}{245}{\shortstack[l]{齐次方程\\的通解}}
+\BookAMA{am432-inh.north}{3.25}{2.30}{south}{66}{265}{\shortstack[l]{非齐次方程\\的特解}}
+\end{BookHNotePanel}
+\BookNPace{16.9}
+\BookAMG{.8}
+\indent\BookCirc{2}当自由项 \(f(x)=\BookAME^{\alpha x}[P_m(x)\cos\beta x+P_n(x)\sin\beta x]\) 时，特解要设为\par
+\BookAMM{y^*=\BookAME^{\alpha x}\bigl[Q_l^{(1)}(x)\cos\beta x+Q_l^{(2)}(x)\sin\beta x\bigr]x^k\text{，}}

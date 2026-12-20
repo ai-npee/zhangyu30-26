@@ -1,0 +1,53 @@
+% 16.14同解承；16.15全；16.16第(2)问跨页。
+\BookATPage{504}{18.4}{.80}
+\indent 设 \(S(x)=\BookARZ[2]{n(n-1)x^{n-2}}
+ =\left(\BookARZ{x^n}\right)''=\dfrac2{(1-x)^3},\ \lvert x\rvert<1\)，则\par
+\BookATGap{2.9}
+\BookATD{\BookARS[2]{n(n-1)x^n}=\frac{2x^2}{(1-x)^3},\quad
+ \BookARS[2]{n(n-1)\left(-\frac12\right)^n}=\frac4{27}\text{，}}
+\BookATGap{2.3}
+\noindent 所以\par
+\BookATGap{1.55}
+\BookATD{\BookARS{\frac{(-1)^n(n^2-n+1)}{2^n}}=\frac4{27}+\frac23=\frac{22}{27}\text{．}}
+\end{bookATanswer}
+\BookATPace{18.4}
+\BookATGap{3.2}
+\begin{bookATanswer}{015}
+\BookATRole{解}\hfill \(\displaystyle f(x)=\frac1{x^2-3x+2}=\frac1{1-x}-\frac1{2-x}
+ =\frac1{1-x}-\frac12\cdot\frac1{1-\frac x2}\)，\hfill\mbox{}\par
+\BookATGap{1.65}
+\noindent 由\BookATJ{formula-l16-expand-geometric-minus}{麦克劳林展开式}知\par
+\BookATGap{1.8}
+\BookATD{\frac1{1-x}=1+x+x^2+\cdots+x^n+\cdots=\BookARS[1]{x^{n-1}},\quad x\in(-1,1)\text{，}}
+\BookATGap{2.1}
+\BookATD{\frac1{1-\frac{x}{2}}=1+\frac x2+\left(\frac x2\right)^2+\cdots+\left(\frac x2\right)^n+\cdots
+ =\BookARS[1]{\left(\frac x2\right)^{n-1}},\quad x\in(-2,2)\text{，}}
+\BookATGap{1.5}
+\noindent 从而有\par
+\BookATGap{1.35}
+\BookATD{\begin{aligned}
+ f(x)&=\frac1{x^2-3x+2}=\BookARS[1]{x^{n-1}}-\frac12\BookARS[1]{\left(\frac x2\right)^{n-1}}\\[1.55mm]
+ &=\BookARS[1]{\left(1-\frac1{2^n}\right)x^{n-1}},\quad x\in(-1,1)\text{．}
+ \end{aligned}}
+\end{bookATanswer}
+\BookATPace{18.4}
+\BookATGap{2.7}
+\begin{bookATanswer}{016}
+\BookATRole{解}\BookAAPin{ans-l16-016-1}\BookATJ{exr-l16-016-1}{(1)} 特征方程为 \(r^2-r-2=0\)，得 \(r_1=-1,r_2=2\)，故通解为\par
+\BookATGap{1.6}
+\BookATD{f(x)=C_1\BookATE^{-x}+C_2\BookATE^{2x}\text{．}}
+\BookATGap{1.3}
+\indent 由 \(f(0)=0,f'(0)=1\)，得\par
+\BookATGap{1.2}
+\BookATD{\begin{cases}C_1+C_2=0,\\-C_1+2C_2=1,\end{cases}}
+\BookATGap{1.3}
+\noindent 故 \(C_1=-\dfrac13,C_2=\dfrac13\)，所以\par
+\BookATGap{1.4}
+\BookATD{f(x)=-\frac13\BookATE^{-x}+\frac13\BookATE^{2x}\text{．}}
+\BookATGap{1.9}
+\indent\BookAAPin{ans-l16-016-2}\BookATJ{exr-l16-016-2}{(2)}\par
+\BookATD{\begin{aligned}
+ f(x)&=\BookARS{\frac{a_n}{n!}x^n}=-\frac13\BookATE^{-x}+\frac13\BookATE^{2x}
+ =-\frac13\BookARS{\frac{(-x)^n}{n!}}+\frac13\BookARS{\frac{(2x)^n}{n!}}\\[1.8mm]
+ &=-\frac13\BookARS{\frac{(-1)^nx^n}{n!}}+\frac13\BookARS{\frac{2^n\cdot x^n}{n!}}
+ \end{aligned}}

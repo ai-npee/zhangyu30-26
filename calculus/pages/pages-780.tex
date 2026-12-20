@@ -1,0 +1,56 @@
+% 原印780：38题(2)及证与真青注；39真题证；类目7先只出准则。
+\BookBUPage{780}{17.28}{1.72}{1.280}
+ \BookBUt{\BookBTQPart{038}{2} 若 \(a_n>0\)，\BookBUm{\BookBUone{a_n}} 收敛，
+ 则 \BookBUm{\BookBUone{\frac{b_n}{a_n}}} 收敛．}
+ \BookBUG{2.63}
+ \BookBUProof{038}
+ \BookBTAPart{038}{1} 由 \(a_n>0\) 证 \(b_n>0\Leftrightarrow\BookBUe^{a_n}-a_n>1
+ \Leftrightarrow\BookBUe^{a_n}>1+a_n\)．证明该数列不等式转化为证明函数不等式
+ \(\BookBUe^x>1+x(x>0)\)．\par
+ \BookBUG{2.74}
+ \BookBUt{令 \(f(x)=\BookBUe^x-(1+x)\)，则 \(f'(x)=\BookBUe^x-1>0(x>0)\)．又由 \(f(x)\) 在 \([0,+\infty)\) 上连续，
+ 从而有 \(f(x)\) 在 \([0,+\infty)\) 上单调增加，所以 \(f(x)>f(0)=0(x>0)\)，
+ 即 \(\BookBUe^x>1+x(x>0)\)，因此有 \(\BookBUe^{a_n}-a_n>1\)，即 \(b_n>0\)．}
+ \BookBUG{2.70}
+ \BookBUt{\BookBTAPart{038}{2} 由 \(a_n>0\)，\BookBUm{\BookBUone{a_n}} 收敛，则
+ \BookBUm{\BookBUL a_n=0,\ \BookBUL b_n=\BookBUL\ln(\BookBUe^{a_n}-a_n)=0}，
+ 其中 \BookBUm{\BookBUL(\BookBUe^{a_n}-a_n)=1}．}
+ \BookBUG{2.65}
+ \BookBUt{为证 \BookBUm{\BookBUone{\frac{b_n}{a_n}}} 收敛，考查 \BookBUm{\frac{b_n}{a_n}} 与 \(a_n\) 的关系．}
+ \BookBUG{2.66}
+ \BookBUat{39.8}{\frac{b_n}{a_n}=\frac{\ln(\BookBUe^{a_n}-a_n)}{a_n}
+ =\frac{\ln(\BookBUe^{a_n}-a_n-1+1)}{a_n}
+ \sim\frac{\BookBUe^{a_n}-a_n-1}{a_n}}
+ \BookBUG{2.45}
+ \BookBUat{44.25}{=\frac{\BookBUe^{a_n}-a_n-1}{a_n^2}\cdot a_n
+ \sim\frac12a_n(a_n\to0^+,n\to\infty)\text{，}}
+ \BookBUG{2.55}
+ \BookBUr{于是由 \BookBUm{\BookBUone{\frac12a_n}} 收敛可知，\BookBUm{\BookBUone{\frac{b_n}{a_n}}} 收敛．}
+ \end{bookACproof}
+\end{bookBTseries}
+\BookBTRPace{17.28}
+\BookBUG{3.16}
+\BookBUNote[19.75]{38}{设 \(a_n,\ b_n,\ c_n>0\)．\par
+ \BookBUG{1.14}
+ \BookBUt{若 \BookBUm{\BookBUL\frac{a_n}{\frac{b_n}{c_n}}=\rho\ne0}，当 \BookBUm{\BookBUone{a_n}} 收敛时，
+  \BookBUm{\BookBUone{\frac{b_n}{c_n}}} 收敛；
+ 若 \BookBUm{\BookBUL\frac{a_nb_n}{c_n}=\rho\ne0}，当 \BookBUm{\BookBUone{c_n}} 收敛时，
+ \BookBUm{\BookBUone{a_nb_n}} 收敛．}}
+\BookBUG{3.2}
+\begin{bookBTseries}{039}
+ 设数列 \(\{a_n\},\ \{b_n\}\)，当 \(a_n>0,\ b_n>0\) 且
+ \BookBUm{\frac{a_{n+1}}{a_n}\leqslant\frac{b_{n+1}}{b_n}} 时，
+ \BookBUm{\BookBUone{b_n}} 收敛，证明 \BookBUm{\BookBUone{a_n}} 收敛．\par
+ \BookBUG{2.26}
+ \BookBUProof{039}
+ \BookBTSlab{由题设可知，}{33.35mm}{\frac{a_{n+1}}{b_{n+1}}\leqslant\frac{a_n}{b_n}
+ \leqslant\cdots\leqslant\frac{a_1}{b_1}\Rightarrow0<a_n\leqslant\frac{a_1}{b_1}b_n\text{，}}\par
+ \BookBUG{2.48}
+ \BookBUr{又 \BookBUm{\BookBUone{b_n}} 收敛，所以 \BookBUm{\BookBUone{a_n}} 收敛．}
+ \end{bookACproof}
+\end{bookBTseries}
+\BookBUG{3.09}
+\BookBTKind{07}{\(f(a_n,n^p)\)}{f(aₙ,nᵖ)}
+\BookBUG{2.95}
+\BookBUt{见到 \(f(a_n,n^p)\)，考虑 \BookBUm{|ab|\leqslant\frac{a^2+b^2}2}．}
+

@@ -1,0 +1,89 @@
+% 真续例4的末式，再至例5区间换元和例6。细蓝引线皆指向本式锚，不占栏。
+\BookBSPage{750}{17.75}{.3}
+\BookBSR[49.9mm]{\mbox{\BookBScall{intcomp-ex4-resume}{intcomp-ex4-tail}{\(=\)}}
+ \BookBSI0\pi{\sin x\left(\frac1x-\frac1{x+\pi}\right)}x>0\text{，}}
+\BookBSg{4.20}
+\BookBST{从而\(\displaystyle\BookBSI0{2\pi}{\frac{\sin x}{x}}x>0\)．}
+\end{bookBSSolution}
+\BookBSg{3.70}
+\begin{booknote}[height=21.55mm,before skip=1.7mm,after skip=1.4mm,top=1.55mm,bottom=1.3mm]
+ \BookBSnfont{19.0}
+ 由本题可知，若求\(f(x)=\displaystyle\BookBSI0x{\frac{\sin t}{t}}t\)在\([0,2\pi]\)的零点个数，则只需再求
+ \(f'(x)=\displaystyle\frac{\sin x}{x}\)，分\((0,\pi)\)与\((\pi,2\pi)\)讨论即可．
+\end{booknote}
+\BookBSg{2.65}
+\begin{bookBSExample}{005}
+ 设\(I=\displaystyle\BookBSI0{\frac32\pi}{\frac{\cos x}{2x-3\pi}}x\)，则\(I\)\BookBSopenblank．
+ \BookBSChoices{005}{恒正}{恒负}{存在零点}{发散}
+\end{bookBSExample}
+\BookBSg{1.00}
+\begin{bookBSSolution}{005}
+应选 \BookBSSelected{005}{A}．\par
+\BookBSg{4.15}
+\BookBSR[42.0mm]{\BookBSI0{\frac32\pi}{\frac{\cos x}{2x-3\pi}}x
+ \BookBSeq{\(\text{令 }t=\frac32\pi-x\)}\frac12\BookBSI0{\frac32\pi}{\frac{\sin t}{\BookBSmark{interval}{t}}}t}
+\BookBSg{6.55}
+\BookBSR[37.9mm]{=\frac12\BookBSI0{\frac\pi2}{\frac{\sin t}{t}}t
+ +\frac12\BookBSI{\frac\pi2}{\pi}{\frac{\sin t}{t}}t
+ +\frac12\int_{\pi}^{\frac32\pi}\frac{\sin t}{\BookBSmark{move}{t}}\,\BookBSmark{move-end}{\mathrm dt}}
+\BookBSg{6.25}
+\BookBSR[37.9mm]{=\frac12\BookBSI0{\frac\pi2}{\frac{\sin t}{\BookBSmark{combine-a}{t}}}t
+ +\frac12\BookBSI{\frac\pi2}{\pi}{\frac{\sin t}{t}}t
+ -\frac12\int_0^{\frac\pi2}\frac{\sin u}{\BookBSmark{combine-b}{\pi+u}}\,\BookBSmark{combine-end}{\mathrm du}}
+\BookBSg{9.1}
+\BookBSR[37.9mm]{=\frac12\int_0^{\pi/2}\left(\BookBSmark{sub-positive}{\frac1t-\frac1{\pi+t}}\right)
+   \BookBSmark{sin-positive}{\sin t}\,\mathrm dt
+ +\frac12\BookBSI{\frac\pi2}{\pi}{\frac{\sin t}{\BookBSmark{frac-positive}{t}}}t}
+\BookBSg{5.6}
+\BookBSR[37.9mm]{\BookBSmark{sign-preserved}{>0}\text{，}}
+\BookNOverlay{
+ \node[bs ink,anchor=west](bs-ann-interval)at([xshift=8.2mm,yshift=2.85mm]bs-interval.east)
+    {区间再现换元，被积函数简单易看};
+ \draw[bs blue arrow]([yshift=8.7mm]bs-interval.north west)
+    to[out=23,in=142]([xshift=-1.6mm]bs-ann-interval.north);
+ \node[bs ink,anchor=west](bs-ann-move)at([xshift=15.8mm,yshift=.28mm]bs-move-end.east)
+    {积分可换，\(u+\pi=t\)};
+ \draw[bs blue arrow]([xshift=.85mm]bs-move-end.east)--(bs-ann-move.west);
+ \node[bs ink,anchor=west](bs-ann-move-to)at([xshift=21.8mm,yshift=-.15mm]bs-combine-end.east)
+    {移到同一区间};
+ \draw[bs blue arrow]([xshift=.90mm]bs-combine-end.east)--(bs-ann-move-to.west);
+ \begin{scope}[shift={([xshift=-.45mm,yshift=-2.23mm]bs-move.south)}]
+   \draw[bookline,line width=.34pt](0,0)--(0,-3.15mm)
+      (.66mm,0)--(.66mm,-3.15mm);
+   \node[bs ink,anchor=west]at(1.14mm,-1.65mm){\(u+\pi=t\)};
+ \end{scope}
+ \draw[bookline,line width=.40pt,{Stealth[length=1.1mm,width=.95mm]}-{Stealth[length=1.1mm,width=.95mm]}]
+   ([yshift=-2.70mm]bs-combine-a.south)
+   to[out=-11,in=191]([xshift=-3.2mm,yshift=-2.76mm]bs-combine-b.south);
+ \foreach \key/\xd/\yd in {sub-positive/4.35/-4.95,sin-positive/4.55/-7.35,frac-positive/3.7/-4.45}{
+   \node[bs ink,anchor=west](bs-ann-\key)at([xshift=\xd mm,yshift=\yd mm]bs-\key.south){\(>0\)};
+   \draw[bs blue arrow]([xshift=.15mm,yshift=-.88mm]bs-\key.south)
+      to[out=-87,in=149] (bs-ann-\key.west);
+ }
+ \node[bs ink,anchor=west](bs-ann-preserved)at([xshift=4.8mm,yshift=-4.6mm]bs-sign-preserved.south east){保号性};
+ \draw[bs blue arrow]([yshift=-.50mm]bs-sign-preserved.south)to[out=-74,in=168](bs-ann-preserved.west);
+}
+\BookBSg{5.0}
+\BookBST{故选 \BookBSSelected{005}{A}．}
+\end{bookBSSolution}
+\BookBSg{3.85}
+\begin{bookBSExample}{006}
+证明：\(F(x)=\displaystyle\BookBSI x{x+2\pi}{\BookBSe^{\sin t}\sin t}t>0\)．
+\end{bookBSExample}
+\BookBSg{6.55}
+\begin{bookBSSolution}{006}[proof]\hspace{17.0mm}
+\(\displaystyle F(x)=\BookBSI x{x+2\pi}{\BookBSmark{periodic}{\BookBSe^{\sin t}\sin t}}t
+ =\BookBSI0{2\pi}{\BookBSe^{\sin t}\sin t}t
+ =\BookBSI0\pi{\BookBSe^{\sin t}\sin t}t+\BookBSI\pi{2\pi}{\BookBSe^{\sin t}\sin t}t\)\par
+\BookNOverlay{
+ \node[bs ink,anchor=west](bs-period-small)at([xshift=3.1mm,yshift=6mm]bs-periodic.north east){周期为\(2\pi\)的周期函数};
+ \draw[bs blue arrow]([xshift=-4.15mm,yshift=.62mm]bs-periodic.north)to[out=53,in=178](bs-period-small.west);
+}
+\BookBSg{4.55}
+\BookBSR[39.45mm]{\BookBSeq{第一积分中值定理}\BookBSe^{\sin\xi}\BookBSI0\pi{\sin t}t
+  +\BookBSe^{\sin\eta}\BookBSI\pi{2\pi}{\sin t}t\,(\xi\in(0,\pi),\ \eta\in(\pi,2\pi))}
+\BookBSg{4.0}
+\BookBSR[39.45mm]{=2(\BookBSe^{\sin\xi}-\BookBSe^{\sin\eta})>0\text{，}}
+\BookBSg{3.30}
+\BookBST{从而\(F(x)>0\)．}
+\end{bookBSSolution}

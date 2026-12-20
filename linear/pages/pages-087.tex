@@ -1,0 +1,56 @@
+% Printed 87, physical 95. Theorem 2 proof; Theorem 3 with real (*) and Theorem 4 lead-in.
+\LinCanvasBegin{226}
+\BFNoteBG{0}{3.20}{152.03}{56.08}
+\LTMath{74.22}{7.85}{\BS\beta=\BNCombo{l}{n}}
+\LTMath{76.30}{15.94}{=\BNCombo{h}{n}\text{，}}
+\BFNoteLine{2.13}{23.22}{于是}
+\LTMath{73.60}{30.18}{(l_1-h_1)\BNAlpha1+(l_2-h_2)\BNAlpha2+\cdots+(l_n-h_n)\BNAlpha n=\BNZeroVec\text{，}}
+\BFNoteLine{2.13}{38.25}{因为 \(\BNAlist n\) 线性无关，所以必有}
+\LTMath{73.60}{45.56}{l_i-h_i=0\text{，即 }l_i=h_i,\ i=1,2,\cdots,n\text{，}}
+\BFNoteLine{2.13}{53.88}{与假设矛盾，故 \(\BS\beta\) 由 \(\BNAlist n\) 线性表示的表示法唯一．}
+
+\BFRichline{6.65}{66.63}{145.35}{\BNThm{3}如果向量组 \(\BNBlist t\) 可由向量组 \LinUnderline{\(\BNAlist s\)}
+ 线性表示，且 \(t>s\)，则 \(\BNBlist t\)}
+\LTLine{0}{73.77}{线性相关 \LinUnderline{（以少表多，多的相关）}．}
+\LTPen{51.73}{70.80}{多的可以由少的表示出来，\\[.55mm]那么多的一定是相关的}
+\LinBlueArrow(43.32,75.04)..controls(44.90,77.11)and(48.71,77.52)..(52.12,75.68);
+\LTPen{103.72}{71.45}{不管 \(\BNAlist s\) 是否线性相关}
+\LinBlueArrow(85.12,68.18)..controls(89.76,71.77)and(96.06,72.94)..(102.53,73.43);
+\BFRichline{6.65}{81.58}{145.35}{由定理条件可知，若有 \(\BNBeta1,\BNBeta2,\BNBeta3;\BNAlpha1,\BNAlpha2\)，且
+ \(\BNBeta1,\BNBeta2,\BNBeta3\) 在 \(\BNAlpha1,\BNAlpha2\) 张成的空间中，则在同一空间中的}
+\LTLine{0}{89.88}{\(\BNBeta1,\BNBeta2,\BNBeta3\) 线性相关，无论 \(\BNAlpha1,\BNAlpha2\) 是否线性相关．}
+\BFRichline{6.65}{98.05}{145.35}{若 \(\BNAlpha1,\BNAlpha2\) 线性相关，则 \(\BNAlpha1,\BNAlpha2\) 共线，那么由 \(\BNAlpha1,\BNAlpha2\)
+ 线性表示的 \(\BNBeta1,\BNBeta2,\BNBeta3\) 也在这条线上，即 \(\BNBeta1,\BNBeta2,\BNBeta3\) 线性}
+\LTLine{0}{105.97}{相关．}
+
+\BFNoteBG{0}{113.03}{152.02}{85.33}
+\BFNoteLine{8.25}{119.99}{\ZYThreeNoteBadge\enspace 以 \(t=3,\ s=2\) 来证明，便于考生理解．}
+\BFNoteLimit{8.25}{133.37}{141.44}{\BNProofLabel 设 \(\displaystyle\BSShortSystems{
+ \BNBeta1=k_{11}\BNAlpha1+k_{21}\BNAlpha2\text{，}\\
+ \BNBeta2=k_{12}\BNAlpha1+k_{22}\BNAlpha2\text{，}\\
+ \BNBeta3=k_{13}\BNAlpha1+k_{23}\BNAlpha2\text{，}}\)
+ 欲证 \(\BNBeta1,\BNBeta2,\BNBeta3\) 线性相关，只需证存在不全为零的数 \(l_1,l_2,l_3\)，使得}
+\LTPen{55.58}{121.10}{\(\BNAlpha1,\BNAlpha2\) 张成的空间，\(\BNBeta1,\BNBeta2,\BNBeta3\) 是在这个空间里的}
+\LinBlueArrow(42.75,125.30)..controls(48.55,121.61)and(53.36,120.46)..(54.99,122.80);
+\LTMath{73.61}{147.10}{l_1\BNBeta1+l_2\BNBeta2+l_3\BNBeta3=\BNZeroVec\text{，}}
+\BFNoteLine{2.13}{154.32}{即}
+\LTMath{73.63}{161.04}{l_1(k_{11}\BNAlpha1+k_{21}\BNAlpha2)+l_2(k_{12}\BNAlpha1+k_{22}\BNAlpha2)
+ +l_3(k_{13}\BNAlpha1+k_{23}\BNAlpha2)=\BNZeroVec\text{，}}
+\BFNoteLine{2.13}{168.94}{整理得}
+\LTMathFit{73.68}{175.70}{144.0}{(k_{11}l_1+k_{12}l_2+k_{13}l_3)\BNAlpha1
+ +(k_{21}l_1+k_{22}l_2+k_{23}l_3)\BNAlpha2=\BNZeroVec\text{．}}
+\BFNoteLine{146.05}{175.91}{\BNTag{theorem3}{proof-ref}}
+\BFNoteLimit{8.75}{186.46}{141.01}{当 \(\displaystyle\BSShortSystems{k_{11}l_1+k_{12}l_2+k_{13}l_3=0\text{，}\\
+ k_{21}l_1+k_{22}l_2+k_{23}l_3=0}\) 时，显然 \BNStarRef{theorem3}{proof-ref} 式成立，而这个方程组是3个未知数
+ \(l_1,l_2,l_3\)，2个方程的情形，}
+\BFNoteLimit{2.13}{193.72}{147.52}{未知数个数大于方程个数，必有非零解，即存在不全为零的数 \(l_1,l_2,l_3\)
+ ，故 \(\BNBeta1,\BNBeta2,\BNBeta3\) 线性相关．}
+\BFRichline{6.65}{205.49}{145.35}{其等价命题：如果向量组 \LinUnderline{\(\BNBlist t\)} 可由向量组 \(\BNAlist s\)
+ \LinUnderline{线性表示}，且 \(\BNBlist t\) 线性}
+\LTLine{0}{212.84}{无关，则 \(t\le s\)．}
+\LTPen{45.47}{210.39}{张成 \(t\) 维空间}
+\LTArrow{53.87,206.12}{53.87,210.01}
+\LinBlueArrow(64.56,212.26)..controls(79.71,212.99)and(99.74,211.40)..(109.11,207.50);
+\LTPen{99.78}{210.32}{高维空间能表示低维空间，低维空间不\\[.35mm]能表示高维空间}
+\LTLine{6.65}{220.39}{\BNThm{4}设 \(m\) 个 \(n\) 维向量 \(\BNAlist m\)，其中}
+\LinCanvasEnd

@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=6.3mm,y=5.6mm,line width=.18mm,>=Stealth,font=\fontsize{7.3bp}{9bp}\selectfont]
+ \draw[->](-.48,0)--(2.56,0)node[below,inner sep=.17mm]{$x$};
+ \draw[->](0,-.97)--(0,2.34)node[right,inner sep=.13mm]{$y$};
+ \draw[domain=.001:1.96,samples=69]plot(\x,{exp(\x*ln(\x))*.72});
+ \draw[dashed](.36788,0)--(.36788,.4984);
+ \fill[booknotefill,draw=black](0,.72)circle[radius=.47mm];
+ \node[below,inner sep=.6mm]at(.36788,0){$\frac1{\mathrm e}$};
+ \node[below left,inner sep=.16mm]at(0,0){$O$};
+\end{tikzpicture}

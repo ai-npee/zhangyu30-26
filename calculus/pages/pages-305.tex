@@ -1,0 +1,53 @@
+% 原印305：9.7回代收束，9.8两法，9.9三段常数条件；9.9注在306。
+\BookZZPage{305}{18.30}{.45}
+\BookZZDisplay{=(a+x)\arcsin\sqrt{\dfrac{x}{a+x}}-\sqrt{ax}+C\text{．}}
+\end{bookZZanswer}
+\BookZZRowGap{3.65}
+\begin{bookZZanswer}{008}
+因为不满足凑微分法的条件，所以要用分部积分法．\par
+\BookZZRowGap{3.20}
+\BookZZMathLead{\hspace*{2em}\BookZZMethod{一}}{\begin{aligned}[t]
+ \BookZZIndef{\dfrac{\arctan \mathrm e^x}{\mathrm e^x}}x
+ &=-\int\arctan\mathrm e^x\BookND(\mathrm e^{-x})
+ =-\mathrm e^{-x}\arctan\mathrm e^x+\int\dfrac{\BookND x}{1+\mathrm e^{2x}}\\[4.2mm]
+ &=-\mathrm e^{-x}\arctan\mathrm e^x+\BookZZIndef{\left(1-\dfrac{\mathrm e^{2x}}{1+\mathrm e^{2x}}\right)}x\\[4.1mm]
+ &=-\mathrm e^{-x}\arctan\mathrm e^x+x-\dfrac12\ln(1+\mathrm e^{2x})+C\text{．}
+ \end{aligned}}
+\BookZZRowGap{4.1}
+\indent\BookZZMethod{二}\quad 令$\mathrm e^x=t$，则\par
+\BookZZRowGap{2.15}
+\BookZZDisplay{\begin{aligned}
+ \BookZZIndef{\dfrac{\arctan \mathrm e^x}{\mathrm e^x}}x
+ &=\BookZZIndef{\dfrac{\arctan t}{t^2}}t=-\int\arctan t\BookND\left(\dfrac1t\right)
+ =-\dfrac1t\arctan t+\int\dfrac{\BookND t}{t(1+t^2)}\\[3.1mm]
+ &=-\dfrac1t\arctan t+\int\dfrac{\BookND t}{t}-\int\dfrac{t\BookND t}{1+t^2}
+ =-\dfrac1t\arctan t+\ln t-\dfrac12\ln(1+t^2)+C\\[3.1mm]
+ &=-\dfrac1{\mathrm e^x}\arctan\mathrm e^x+x-\dfrac12\ln(1+\mathrm e^{2x})+C\text{．}
+ \end{aligned}}
+\end{bookZZanswer}
+\BookZZRowGap{3.45}
+\begin{bookZZanswer}{009}
+设$f(x)=\max\{1,|x|\}$，则\par
+\BookZZRowGap{2.1}
+\BookZZDisplay{f(x)=\begin{cases}
+ -x,&x<-1,\\[.65mm]1,&-1\leqslant x\leqslant1,\\[.65mm]x,&x>1.
+ \end{cases}}
+\BookZZRowGap{2.4}
+\indent 由于$f(x)$在$(-\infty,+\infty)$上连续，因此必存在原函数$F(x)$，即\par
+\BookZZRowGap{2.3}
+\BookZZDisplay{F(x)=\begin{cases}
+ -\dfrac{x^2}2+C_1,&x<-1,\\[.75mm]
+ x+C_2,&-1\leqslant x\leqslant1,\\[.75mm]
+ \dfrac{x^2}2+C_3,&x>1,
+ \end{cases}}
+\BookZZRowGap{2.50}
+\BookZZFit[0pt]{又$F(x)$在$(-\infty,+\infty)$上处处连续，可得
+ $\begin{cases}
+ -\dfrac12+C_1=-1+C_2,\\[.90mm]1+C_2=\dfrac12+C_3,
+ \end{cases}$ 令$C_1=C$，则可得\BookZZMath{C_2=\dfrac12+C}，$C_3=1+C$．故}
+\BookZZRowGap{2.20}
+\BookZZDisplay{\text{原式}=\begin{cases}
+ -\dfrac{x^2}2+C,&x<-1,\\[.90mm]
+ x+\dfrac12+C,&-1\leqslant x\leqslant1,\\[.90mm]
+ \dfrac{x^2}2+1+C,&x>1.
+ \end{cases}}

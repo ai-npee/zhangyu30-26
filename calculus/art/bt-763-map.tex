@@ -1,0 +1,66 @@
+\begin{tikzpicture}[x=1mm,y=-1mm]
+ \path[use as bounding box](0,0)rectangle(150,219.8);
+ \BookBTSearchArrow{218.4}{86.4}
+ \node[bt route title](btr4)at(84.2,7.1){\BookBTRouteBody{04}{4.}{见到 \(f(a_n)\)}};
+ \draw[bt junction](btr4.south)--(84.2,17.0)
+ (25.9,22.1)--(25.9,17.0)--(134.1,17.0)--(134.1,22.1)
+ (48.6,17.0)--(48.6,45.4) (66.1,17.0)--(66.1,22.1)
+ (83.5,17.0)--(83.5,45.4) (103.9,17.0)--(103.9,22.1);
+ \node[bt chart words,anchor=north west,text width=38.3mm]at(10.5,23.3)
+ {若 \(\{a_n\}\) 收敛于 \(a(a>0)\)，\\[.85mm]
+ 则当 \(n\to\infty\) 时，\(\displaystyle\begin{cases}|a_n|\le M,\\[1.0mm]a_n>\dfrac a2>0\end{cases}\)};
+ \node[bt chart words,anchor=north west,text width=30.0mm]at(36.2,46.8)
+ {若 \(\{a_n\}\) 单调递减，\\[.85mm]
+ \(\displaystyle\sum_{n=1}^{\infty} a_n\) 收敛，则\\[.90mm]\(\displaystyle\lim_{n\to\infty}na_n=0\)};
+ \node[bt chart words,anchor=north west,text width=29.0mm]at(52.2,23.4)
+ {\BookBFMaxWidth{28.55mm}{若 \(\displaystyle\lim_{n\to\infty}n^2a_n=a>0\)，}\\[.82mm]
+ 则 \(\displaystyle\begin{cases}|n^2a_n|\le M,\\[.9mm]|a_n|\le\dfrac M{n^2}\end{cases}\)};
+ \node[bt chart words,anchor=north west,text width=34.0mm]at(69.4,46.6)
+ {若 \(\displaystyle\lim_{n\to\infty}n^2(a_n-b_n)=\)\\[.56mm]
+ \(1\Rightarrow\displaystyle\sum(a_n-b_n)\)\\[.70mm] 收敛};
+ \node[bt chart words]at(103.8,23.1){对于“\(\dfrac{x}{1\pm x}\)”};
+ \node[bt chart words,anchor=north west,text width=36.2mm,font=\fontsize{8.9bp}{14.7bp}\selectfont]
+  at(113.7,23.2)
+  {设 \(\displaystyle\lim_{n\to\infty}a_n=p\)，则\\[.9mm]
+  \BookBFMaxWidth{35.9mm}{\(\displaystyle\sum_{n=1}^{\infty}\frac1{n^{a_n}}
+  \begin{cases}\text{发散，当 }p<1\text{ 时，}\\
+                \text{收敛，当 }p>1\text{ 时，}\\
+                \text{不定，当 }p=1\text{ 时}\end{cases}\)}};
+ \draw[bt junction](103.9,30.5)--(103.9,49.6)
+ (101.4,62.2)--(101.4,49.6)--(135.5,49.6)--(135.5,62.2);
+ \node[bt chart words]at(101.4,62.7){\(\dfrac x{1+x}\)型放缩};
+ \node[bt chart words]at(135.5,62.7){\(\dfrac x{1-x}\)型放缩};
+ \draw[bt junction](101.4,70.2)--(101.4,74.5)
+ (91.9,78.8)--(91.9,74.5)--(109.4,74.5)--(109.4,78.8)
+ (135.5,70.2)--(135.5,74.5)
+ (127.1,78.8)--(127.1,74.5)--(144.8,74.5)--(144.8,78.8);
+ \node[bt chart words,align=center,font=\fontsize{8.65bp}{14.0bp}\selectfont]
+  at(91.9,80.0){\(x>1\Rightarrow\)\\[.8mm]\(\dfrac x{1+x}>\dfrac12\)};
+ \node[bt chart words,align=center,font=\fontsize{8.65bp}{14.0bp}\selectfont]
+  at(109.4,80.0){\(0<x<1\Rightarrow\)\\[.8mm]\(\dfrac x2<\dfrac x{1+x}<x\)};
+ \node[bt chart words,align=center,font=\fontsize{8.65bp}{14.0bp}\selectfont]
+  at(127.1,80.0){\(0<x<\dfrac12\Rightarrow\)\\[.8mm]\(x<\dfrac x{1-x}<2x\)};
+ \node[bt chart words,align=center,font=\fontsize{8.65bp}{14.0bp}\selectfont]
+  at(144.8,80.0){\(0<x<1\Rightarrow\)\\[.8mm]\(\dfrac x{1-x}>x\)};
+ \node[bt route title](btr5)at(80.2,105.0){\BookBTRouteBody{05}{5.}{见到 \(f(a_n,a_{n+1})\)}};
+ \draw[bt junction](btr5.south)--(80.2,115.3)
+ (46.8,120.5)--(46.8,115.3)--(114.2,115.3)--(114.2,120.5);
+ \node[bt chart words,text width=43mm,font=\fontsize{9.8bp}{15.9bp}\selectfont]
+  at(46.5,122.0){对于所给条件为等式或不等式关系，恒等变形以捋清关系，尤以找到 \(f(a_n)\) 与 \(f(a_{n+1})\) 的递推等式或不等式为方向};
+ \node[bt chart words,text width=46.5mm,font=\fontsize{9.8bp}{15.9bp}\selectfont]
+  at(114.4,122.0){对于所给通项较复杂的情形，考虑写 \(S_n\) 或放缩成 \(f(a_{n+1})-f(a_n)\)，再写 \(S_n\)};
+ \node[bt route title](btr6)at(58.6,152.1){\BookBTRouteBody{06}{6.}{见到 \(f(a_n,b_n)\)}};
+ \node[bt route title](btr7)at(123.7,152.1){\BookBTRouteBody{07}{7.}{见到 \(f(a_n,n^p)\)}};
+ \draw[bt junction](btr6.south)--(58.6,162.2)
+ (38.0,167.5)--(38.0,162.2)--(86.1,162.2)--(86.1,167.5);
+ \draw[bt junction](btr7.south)--(123.7,162.2);
+ \node[bt chart words,text width=48mm,anchor=north west,font=\fontsize{9.8bp}{15.3bp}\selectfont]
+  at(18.5,169.1){将题设通项与欲判通项结合起来找关系：\\
+ \BookCirc{1}\(a_nb_n=na_n\cdot\dfrac{b_n}n\)；\\[1.05mm]
+ \BookCirc{2}\(a_n=a_n-b_n+b_n\)；\\[1.05mm]
+ \BookCirc{3}若 \(0<a_n<\dfrac12\)，则 \(a_nb_n<\dfrac12b_n\)；\\[1.0mm]
+ \BookCirc{4}若 \(0<a_n<\dfrac12,0<b_n<1\)，则\\[1.0mm]
+ \(a_n^2b_n^2<\dfrac14b_n^2<\dfrac14b_n\)，等等};
+ \node[bt chart words,text width=29.5mm]at(86.2,169.3){令 \(\dfrac{b_n}{a_n}=c_n\)，转化\\[.65mm]成 \(f(c_n)\) 处理};
+ \node[bt chart words]at(123.7,164.0){考虑 \(\lvert ab\rvert\le\dfrac{a^2+b^2}2\)};
+\end{tikzpicture}

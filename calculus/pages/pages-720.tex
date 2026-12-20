@@ -1,0 +1,77 @@
+% 第六组解3–9，完整。6保留两个真实条件及各自实式导航。
+\BookBOPage{720}{17.1}{3.35}
+\begin{bookBJIntegralAnswer}{003}
+ \BookBOLead{\BookBOI{x a^x}=\frac1{\ln a}\BookBODif{x}{a^x}
+  =\frac1{\ln a}\left(xa^x-\BookBOI{a^x}\right)
+  =\frac1{\ln a}\left(xa^x-\frac{a^x}{\ln a}+C_1\right)
+  =\frac{x}{\ln a}a^x-\frac{a^x}{(\ln a)^2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.021}
+\begin{bookBJIntegralAnswer}{004}
+ \BookBOLead{\BookBOI{\frac1{1+\BookBOE^x}}
+  =\BookBOI{\frac{\BookBOE^x}{\BookBOE^x(1+\BookBOE^x)}}
+  =\BookBODif{\frac{1+\BookBOE^x-\BookBOE^x}{(1+\BookBOE^x)\BookBOE^x}}{\BookBOE^x}
+  =\BookBODif{\left(\frac1{\BookBOE^x}-\frac1{1+\BookBOE^x}\right)}{\BookBOE^x}
+  =\ln\BookBOE^x-\ln(1+\BookBOE^x)+C}
+ \BookBOGap{4.648}
+ \BookBORow[27.2mm]{=\ln\frac{\BookBOE^x}{1+\BookBOE^x}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.104}
+\begin{bookBJIntegralAnswer}{005}
+ \BookBOLead{\int\frac{\BookBOD x}{a+b\BookBOE^{px}}
+  =\int\frac{b\BookBOE^{px}\BookBOD x}{b\BookBOE^{px}(a+b\BookBOE^{px})}
+  =\frac1p\int\frac{\BookBOD(b\BookBOE^{px})}{b\BookBOE^{px}(a+b\BookBOE^{px})}
+  =\frac1{ap}\BookBODif{\left(\frac1{b\BookBOE^{px}}-\frac1{a+b\BookBOE^{px}}\right)}{b\BookBOE^{px}}}
+ \BookBOGap{4.689}
+ \BookBORow[27.6mm]{=\frac1{ap}\ln b\BookBOE^{px}-\frac1{ap}\ln(a+b\BookBOE^{px})+C_1
+  =\frac1{ap}(\ln b+\ln\BookBOE^{px})-\frac1{ap}\ln(a+b\BookBOE^{px})+C_1}
+ \BookBOGap{4.689}
+ \BookBORow[27.6mm]{=\frac xa-\frac1{ap}\ln(a+b\BookBOE^{px})+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.104}
+\begin{bookBJIntegralAnswer}{006}
+ \BookBOLead{\text{令}\,\sqrt{a+b\BookBOE^{\beta x}}=t\text{，则}\,
+  x=\frac{\ln\left(\frac{t^2-a}b\right)}{\beta}\text{，}\,
+  \int\frac{\BookBOD x}{\sqrt{a+b\BookBOE^{\beta x}}}
+  =\int\frac1t\,\BookBOD\!\left[\frac{\ln\left(\frac{t^2-a}b\right)}{\beta}\right]
+  =\frac2\beta\BookBOT{\frac1{t^2-a}}\text{．}}
+ \BookBOGap{4.274}
+ \BookBOCaseReset
+ \BookBOCase{electint-g6-case6-pos}{当\(a>0,\ b>0\)时，}
+ \BookBOGap{3.901}
+ \BookBOCenter{\BookBOCaseResult{electint-g6-case6-pos}=\frac2\beta\BookBOT{\frac1{t^2-(\sqrt a)^2}}
+  =\frac1{\beta\sqrt a}\ln\frac{\sqrt{a+b\BookBOE^{\beta x}}-\sqrt a}
+                                 {\sqrt{a+b\BookBOE^{\beta x}}+\sqrt a}+C\text{．}}
+ \BookBOGap{4.150}
+ \BookBOCase{electint-g6-case6-neg}{当\(a<0,\ b>0\)时，}
+ \BookBOGap{3.860}
+ \BookBORow[23.8mm]{\BookBOCaseResult{electint-g6-case6-neg}=\frac2\beta\BookBOT{\frac1{t^2-a}}
+  =\frac2\beta\BookBOT{\frac1{t^2+(\sqrt{-a})^2}}
+  =\frac2\beta\cdot\frac1{\sqrt{-a}}\arctan\frac{t}{\sqrt{-a}}+C}
+ \BookBOGap{4.565}
+ \BookBORow[32.3mm]{=\frac2{\beta\sqrt{-a}}\arctan
+  \frac{\sqrt{a+b\BookBOE^{\beta x}}}{\sqrt{-a}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.188}
+\begin{bookBJIntegralAnswer}{007}
+ \BookBOLead{\int\frac{\BookBOD x}{a\BookBOE^{mx}+b\BookBOE^{-mx}}
+  =\BookBOI{\frac{\BookBOE^{mx}}{b+a(\BookBOE^{mx})^2}}
+  =\frac1m\int\frac{\BookBOD(\BookBOE^{mx})}{b+a(\BookBOE^{mx})^2}
+  =\frac1{am}\int\frac{\BookBOD(\BookBOE^{mx})}{\frac ba+(\BookBOE^{mx})^2}}
+ \BookBOGap{4.772}
+ \BookBORow[32.3mm]{=\frac1{am}\cdot\sqrt{\frac ab}\arctan
+  \frac{\BookBOE^{mx}}{\sqrt{\frac ba}}+C
+  =\frac1{m\sqrt{ab}}\arctan\left(\BookBOE^{mx}\sqrt{\frac ab}\right)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.146}
+\begin{bookBJIntegralAnswer}{008}
+ \BookBOLead{\BookBOI{(a^x-a^{-x})}=\BookBOI{a^x}-\BookBOI{a^{-x}}
+  =\frac{a^x}{\ln a}+\BookBODif{a^{-x}}{-x}
+  =\frac{a^x}{\ln a}+\frac{a^{-x}}{\ln a}+C
+  =\frac{a^x+a^{-x}}{\ln a}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.021}
+\begin{bookBJIntegralAnswer}{009}
+ \BookBOLead{\BookBOI{a^{px}}=\frac1p\BookBODif{a^{px}}{px}=\frac1p\cdot
+  \frac{a^{px}}{\ln a}+C=\frac{a^{px}}{p\ln a}+C\text{．}}
+\end{bookBJIntegralAnswer}

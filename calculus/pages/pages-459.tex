@@ -1,0 +1,63 @@
+% 原印459：同一调和级数注1续；注2 p级数；三星例16.5；例16.6两问，注续460。
+\BookAOPage{459}{17.55}{.2}
+\BookAOG{1.45}
+\BookAOD{\dfrac1c=\dfrac12\left(\dfrac1a+\dfrac1b\right)\text{．}}
+\BookAOG{4.7}
+\indent 于是，\BookAOM{\BookAOSum{n=1}{\dfrac1n}}叫作\textbf{调和级数}．
+\end{bookAOcontinuednote}
+\BookAOG{2.7}
+\begin{bookAONumNote}[before skip=0pt,after skip=0pt,top=2.25mm,bottom=2.25mm]{2}
+\BookAOLiteralNote{19.50}\BookAOM{\BookAOSum{n=1}{\dfrac1{n^p}}}叫作\textbf{$p$级数}，调和级数
+ \BookAOM{\BookAOSum{n=1}{\dfrac1n}}是$p$级数中$p=1$时的特殊情况．这里不加证明地给出重要结论：\par
+\BookAOG{2.25}
+\noindent\makebox[\linewidth][c]{\BookAOTarget{series-l16-p-series}\BookAOM{p\text{级数}\ \BookAOSum{n=1}{\dfrac1{n^p}}
+ \begin{cases}\text{发散，}&p\leqslant1,\\[.65mm]\text{收敛，}&p>1.\end{cases}}%
+ \rlap{\hspace{1.0mm}\BookZZWidth{44mm}{\BookAOBlue{对比记忆$p$积分 \(\displaystyle\int_1^{+\infty}\!\dfrac1{x^p}\,\mathrm dx
+  \begin{cases}\text{发散，}&p\leqslant1,\\\text{收敛，}&p>1.\end{cases}\)}}}}\par
+\BookAOG{2.45}
+\indent 这个结论十分重要，在\BookNRef{part-l16-comparison}{比较判别法}中，常选取比较对象为
+ \BookAOM{\BookAOSum{n=1}{\dfrac1{n^p}}}或者\BookAOM{\BookAOSum{n=0}{aq^n}}，在以后的多种场合都会派上用场，考生需牢记．
+\end{bookAONumNote}
+\BookAOG{5.25}
+\begin{bookALfeatured}{ex-l16-005}{ao459-ex-five}
+设\BookNMark{ao459-positive}{正项级数}\BookAOM{\BookAOSum{n=1}{a_n}}收敛，证明：级数
+ \BookAOM{\BookAOSum{n=1}{a_n^2}}收敛．\par
+\BookAOArrow{ao459-positive.south}{7.0}{-5.9}{east}{-91}{48}{回顾：若\(\displaystyle\BookAOLim a_n=a>0\)，则有$a_n>0$}
+\BookAOG{7.1}
+\begin{bookACproof}
+由\BookAOM{\BookAOSum{n=1}{a_n}}收敛可得\BookAOM{\BookAOLim a_n=0}，即当$n\to\infty$时（存在$N>0$，当$n>N$时），
+ $a_n<M$（极限的有界性），于是$a_n^2=a_n\cdot a_n<Ma_n$，则
+ \BookAOM{\BookAOSum{n=1}{a_n^2}<M\BookAOSum{n=1}{a_n}}，故由
+ \BookNRef{part-l16-comparison}{比较判别法}知\BookAOM{\BookAOSum{n=1}{a_n^2}}收敛．
+\end{bookACproof}
+\BookAOG{8.5}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.25mm,bottom=2.3mm]
+\BookAOLiteralNote{18.5}\BookNFitAfterBadge{8.4mm}{本题的结论应当记住，如\BookNRef{ex-l16-006}{下例}就用到了它．同样的方法可以证明
+ \BookAOMark{ao459-cube}{\BookAOSum{n=1}{a_n^3}}，
+ \BookAOMark{ao459-even}{\BookAOSum{n=1}{a_{2n}}}，
+ \BookAOMark{ao459-odd}{\BookAOSum{n=1}{a_{2n+1}}}都收敛．}\par
+\BookAOArrow{ao459-cube.north}{-.1}{6.85}{south east}{112}{-46}{利用\(\displaystyle\sum a_n^3=\sum a_n\cdot a_n^2<M\sum a_n^2\)}
+\BookAOArrow{ao459-even.south}{-.2}{-5.7}{north}{-90}{90}{利用\(\displaystyle\sum a_{2n}<\sum a_n\)}
+\BookAOArrow{ao459-odd.north}{-7.8}{6.45}{south}{88}{-90}{利用\(\displaystyle\sum a_{2n+1}<\sum a_n\)}
+\end{booknote}
+\end{bookALfeatured}
+\BookAOG{8.3}
+\begin{bookexample}{ex-l16-006}
+\BookAOTarget{ex-l16-006-part-1}\BookNFitAfterBadge{22.25mm}{(1) 设\BookAOM{\BookAOSum{n=1}{u_n}}是正项级数，若
+ \BookAOM{\BookAOSum{n=1}{\sqrt{u_nu_{n+1}}}}收敛，且$\{u_n\}$单调减少，
+ 证明：\BookAOM{\BookAOSum{n=1}{u_n}}收敛；}\par
+\BookAOG{2.4}
+\indent\BookAOTarget{ex-l16-006-part-2}(2) 设\BookAOM{\BookAOSum{n=1}{u_n}}和\BookAOM{\BookAOSum{n=1}{v_n}}都是正项级数，
+ 且\BookAOM{\BookAOSum{n=1}{u_n}}和\BookAOM{\BookAOSum{n=1}{v_n}}都收敛，证明：
+ \BookAOM{\BookAOSum{n=1}{u_nv_n}}收敛．\par
+\begin{bookACproof}
+(1) 由$\{u_n\}$单调减少可得$u_{n+1}\leqslant u_n$，两边同时乘以$u_{n+1}$，
+ 进而可得$u_{n+1}^2\leqslant u_nu_{n+1}$，于是$u_{n+1}\leqslant\sqrt{u_nu_{n+1}}$．因为
+ \BookAOM{\BookAOSum{n=1}{\sqrt{u_nu_{n+1}}}}收敛，所以\BookAOM{\BookAOSum{n=1}{u_n}}收敛．\par
+\BookAOG{2.05}
+\begingroup\fontsize{9.08bp}{17.55bp}\selectfont\thinmuskip=1.35mu\medmuskip=1mu\thickmuskip=1.3mu
+\noindent\hspace*{.82\parindent}(2) 由\BookAOM{\BookAOSum{n=1}{u_n}}和\BookAOM{\BookAOSum{n=1}{v_n}}收敛可得
+ \BookAOM{\BookAOSum{n=1}{u_n^2}}和\BookAOM{\BookAOSum{n=1}{v_n^2}}收敛，且
+ \BookAOM{u_nv_n\leqslant\dfrac12(u_n^2+v_n^2)}，故由
+ \BookNRef{part-l16-comparison}{比较判别法}知\BookAOM{\BookAOSum{n=1}{u_nv_n}}收敛．\par\endgroup
+\end{bookACproof}

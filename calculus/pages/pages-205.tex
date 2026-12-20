@@ -1,0 +1,35 @@
+% 原印205（物理214）：图5-8及青注，例5.13、图5-9、带星例5.14开。
+\BookPPage{205}{20.00}{-.6}
+\BookPGraph{fig-l05-008}{fig-l05-008-callout}{\input{pages/figures/figure-205-power}}
+\begin{booknote}[before skip=3.6mm,after skip=6.15mm,top=2.55mm,bottom=2.55mm]
+\BookCBoundedLine{\dimexpr\linewidth-2em-7.25mm\relax}{当$x\to+\infty$时，$\lim\limits_{x\to+\infty}x^x=\exp\left\{\lim\limits_{x\to+\infty}x\ln x\right\}=+\infty$，且速度远超幂函数，从而也无斜渐近线．}
+\end{booknote}
+\end{booksolution}
+\end{bookexample}
+\begin{bookexample}{ex-l05-013}
+画出$y=\dfrac{\mathrm e^x}{x}$的图像．
+\begin{booksolution}
+对于$y=\dfrac{\mathrm e^x}{x}$，$y'=\dfrac{\mathrm e^x(x-1)}{x^2}\BookTransformEquals{令}0$，得驻点$x=1$，且当$x=0$时$y'$不存在．又$y''=\dfrac{\mathrm e^x(x^2-2x+2)}{x^3}\allowbreak=\nobreak\dfrac{\mathrm e^x[(x-1)^2+1]}{x^3}$，当$x>0$时，$y''>0$；当$x<0$时，$y''<0$；当$x=0$时，$y''$不存在．故列表如下．\par
+\vspace{2.75mm}
+\noindent\BookPTable{7.62}{1.7}%
+ {$x$&$(-\infty,0)$&$0$&$(0,1)$&$1$&$(1,+\infty)$}%
+ {$y'$&$-$&&$-$&&$+$}%
+ {$y''$&$-$&&$+$&&$+$}%
+ {$y$&\BookPTrend{1}&&\BookPTrend{2}&$\mathrm e$&\BookPTrend{3}}{}\par
+\vspace{2.4mm}
+\BookPInlineGraph{.724}{%
+\indent 由于$\lim\limits_{x\to-\infty}\dfrac{\mathrm e^x}x=0$，$\lim\limits_{x\to0^-}\dfrac{\mathrm e^x}x=-\infty$，$\lim\limits_{x\to0^+}\dfrac{\mathrm e^x}x=+\infty$，$\lim\limits_{x\to+\infty}\dfrac{\dfrac{\mathrm e^x}x}x=\lim\limits_{x\to+\infty}\dfrac{\mathrm e^x}{x^2}=+\infty$，因此图形有一条水平渐近线$y=0$，一条铅直渐近线$x=0$，没有斜渐近线．\par
+\indent 作图，如\BookPGraphRef{fig-l05-009}{5-9}所示．\par
+}{\BookPGraph{fig-l05-009}{fig-l05-009-callout}{\input{pages/figures/figure-205-exponential}}}
+\end{booksolution}
+\begin{booknote}[before skip=4.6mm,after skip=4.5mm,top=1.92mm,bottom=1.92mm]
+由表达式首先确定定义域为$(-\infty,0)\cup(0,+\infty)$．
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}[*]{ex-l05-014}
+画出$r=\sin^2\theta\ (0\leqslant\theta\leqslant\pi)$在直角坐标系和极坐标系下的图像．
+\BookAnalysis{学会用直角坐标系的观点画极坐标系的图．}
+\begin{booksolution}
+$r=\sin^2\theta=\dfrac{1-\cos 2\theta}2(0\leqslant\theta\leqslant\pi)$．\par
+\vspace{2.15mm}
+\noindent 在直角坐标系的观点下，视$\theta$为$x$，$r$为$y$，即可画出图像，如\BookPGraphRef{fig-l05-010}{5-10}所示．\par

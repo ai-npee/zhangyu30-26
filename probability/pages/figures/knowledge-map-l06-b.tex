@@ -1,0 +1,29 @@
+% The authentic continuation of the Lecture 6 map on printed 131.
+\begin{tikzpicture}[remember picture,overlay,line cap=round,line join=round]
+\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+ \probSixMapRoot{l6interval}{38.7}{31.95}{参数的区间估计（仅数学一）}
+ \probSixNode{l6intervalconcept}{94.1}{26.9}{概念}
+ \probSixNode{l6intervalnormal}{94.1}{35.45}{单个正态总体均值和方差的置信区间}
+ \probSixMapRoot{l6test}{38.7}{56.5}{假设检验（仅数学一）}
+ \probSixNode{l6testconcept}{83.4}{43.45}{概念}
+ \probSixNode{l6nullalternate}{83.4}{51.9}{原假设与备择假设}
+ \probSixNode{l6smallprob}{83.4}{60.95}{小概率原理与显著性水平}
+ \probSixNode{l6normtests}{83.4}{69.75}{正态总体下的六大检验及拒绝域}
+ \probSixMapRoot{l6errors}{38.7}{84.65}{两类错误（仅数学一）}
+ \probSixNode{l6firsterr}{82.85}{79.85}{第一类错误}
+ \probSixNode{l6seconderr}{82.85}{88.85}{第二类错误}
+ \begin{scope}[on background layer]
+  \draw[zy30 map branch=.48pt](35.4,31.95)--(35.4,84.65);
+  \foreach \N in {l6interval,l6test,l6errors}{\probSixLeaf{35.4}{\N}}
+  \probSixBranch{l6interval}{91.2}{l6intervalconcept}{l6intervalnormal}
+  \foreach \N in {l6intervalconcept,l6intervalnormal}{\probSixLeaf{91.2}{\N}}
+  \probSixBranch{l6test}{80.0}{l6testconcept}{l6normtests}
+  \foreach \N in {l6testconcept,l6nullalternate,l6smallprob,l6normtests}{\probSixLeaf{80.0}{\N}}
+  \probSixBranch{l6errors}{79.9}{l6firsterr}{l6seconderr}
+  \foreach \N in {l6firsterr,l6seconderr}{\probSixLeaf{79.9}{\N}}
+ \end{scope}
+ \node[probsixnote](l6erraside)at(114.2,88.8){这里近些年经常考选择题};
+ \draw[probsixarrow](l6seconderr.east)--(l6erraside.west);
+ \ZYThirtyColumnAt{explanation}{18.85,113.04}{152.45mm}
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,42 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBtwentyfour}[2026/12/19 Original folios 232--234, true last leaf]
+\RequirePackage{foundationlinearBtwentythree}
+\newif\ifBTwentyFourPriorEx
+\newcommand\BTwentyFourLoadExFourteen{\BTwentyFourPriorExtrue\BTwentyThreeLoadLaterFourteen}
+\newsavebox\BTwentyFourBackBox
+\newcommand\BTwentyFourBack[3]{\LinAt{#1}\leavevmode\hbox{%
+ \sbox{\BTwentyFourBackBox}{#3}%
+ \ifBTwentyFourPriorEx\LinGo{#2}{\usebox{\BTwentyFourBackBox}}\else\usebox{\BTwentyFourBackBox}\fi}}
+\newcommand\BTwentyFourMethodTwo{\LinAt{b24-ex14-method2}%
+ \bookmark[level=3,dest=b24-ex14-method2]{例14 方法二 成对初等变换法}\BTwentyThreeMethod{二}}
+\newcommand\BTwentyFourT[1]{\BS E_{#1}^{\mathrm T}}
+\newcommand\BTwentyFourE[1]{\BS E_{#1}}
+\newcommand\BTwentyFourMatrixC{\LinMat{
+ \dfrac{\sqrt2}{\sqrt3}&-\sqrt2&0\\[.48mm]0&\dfrac3{\sqrt2}&-\dfrac{\sqrt2}{2}\\[.48mm]0&0&\sqrt2}}
+\newcommand\BTwentyFourDOne{\LinMat{1&1\\0&1}}
+\newcommand\BTwentyFourDTwo{\LinMat{\sqrt2&\dfrac{3\sqrt2}{4}\\[.42mm]0&\dfrac{\sqrt5}{2}}}
+\newcommand\BTwentyFourBlueTimes[3]{\BTwentyOneInkWest{#1}{#2}{18.4}{\times #3}}
+\newcommand\BTwentyFourTimesAdd[4]{\BTwentyOnePenLimit{#1}{#2}{#3}{%
+ \(\displaystyle\left(#4\right)\) 倍加至}}
+% Solid outer brackets and an independently editable dashed divider.
+% Each source-matrix cell has a true vector-anchor name, so arrows cannot drift into digits.
+% #4 = minimum column width, #5 = minimum row height, #6 = position of the original separator.
+\newcommand\BTwentyFourAug[7]{%
+ \matrix[matrix of math nodes,nodes in empty cells,ampersand replacement=\&,anchor=center,
+  row sep=.00mm,column sep=.47mm,inner sep=0pt,outer sep=0pt,
+  nodes={anchor=center,inner xsep=.12mm,inner ysep=.13mm,outer sep=0pt,
+   minimum width=#4mm,minimum height=#5mm,font=\fontsize{9.6bp}{11bp}\selectfont}](#3)at(#1,#2){#7};%
+ \draw[line width=.15mm,line cap=round]([xshift=.54mm,yshift=.39mm]#3.north west)
+ --([xshift=-.76mm,yshift=.39mm]#3.north west)
+ --([xshift=-.76mm,yshift=-.39mm]#3.south west)
+ --([xshift=.54mm,yshift=-.39mm]#3.south west);
+ \draw[line width=.15mm,line cap=round]([xshift=-.54mm,yshift=.39mm]#3.north east)
+ --([xshift=.76mm,yshift=.39mm]#3.north east)
+ --([xshift=.76mm,yshift=-.39mm]#3.south east)
+ --([xshift=-.54mm,yshift=-.39mm]#3.south east);
+ \pgfmathtruncatemacro{\BTwentyFourNeighbor}{#6+1}
+ \coordinate (#3-dash) at ($(#3-1-#6.east)!.5!(#3-1-\BTwentyFourNeighbor.west)$);
+ \draw[line width=.133mm,dash pattern=on .59mm off .48mm]
+  ([yshift=.36mm]#3.north -| #3-dash)--([yshift=-.36mm]#3.south -| #3-dash);}
+\newcommand\BTwentyFourStarLine[2]{\LinAt{b24-#1}\LinGo{b24-#2}{\textbf{(*)}}}
+\endinput

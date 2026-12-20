@@ -1,0 +1,95 @@
+% Native reconstruction of the Lecture 3 map. Incomplete later branches are left unlinked.
+\begin{tikzpicture}[remember picture,overlay,line cap=round,line join=round]
+\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+\tikzset{mleaf/.style={anchor=west,zy30 map plate,
+ inner xsep=1.43mm,inner ysep=1.10mm,minimum height=5.75mm,text=black,font=\ZYThirtyMapTextFace\fontsize{9.43bp}{10.40bp}\selectfont},
+ zy30 map root/.style={font=\ZYThirtyMapPrimaryFace\fontsize{9.43bp}{10.40bp}\selectfont},
+ mpnote/.style={anchor=west,font=\bookbrush\fontsize{8.0bp}{10.45bp}\selectfont,align=left,inner sep=.10mm,text=annotblue},
+ mpline/.style={draw=annotblue,line width=.42pt,-{Straight Barb[length=.90mm]}}}
+ \ZYThirtyColumnAt{structure}{17.1,72.9}{151.30mm}
+ % Real title notes are placed beside the matching two marked subphrases.
+ \draw[annotblue,line width=.38pt,dash pattern=on .65pt off .52pt,rounded corners=.6mm]
+ (88.69,41.58)rectangle(100.85,48.82);
+ \draw[annotblue,line width=.39pt](65.1,48.88)--(76.80,48.88) (78.65,48.88)--(101.3,48.88);
+ \node[mpnote](titlevector)at(96.5,36.9){也可称随机向量};
+ \node[mpnote](titlenext)at(62.18,54.75){在一维基础上，引入两个或更多的随机变量};
+ \draw[mpline](95.15,41.50)to[out=115,in=190](titlevector.west);
+ \draw[mpline](69.7,49.0)to[out=-120,in=80](72.3,53.20);
+ \node[mpnote]at(85.7,68.02){维一致，但需找到多维（二维）与一维的联系与区别};
+ \node[mleaf,zy30 map root](jmain)at(25.10,95.72){\mapsource{mapl3joint}{l3joint}{$n$维随机变量及其分布函数}};
+ \node[mleaf](jdef)at(77.10,86.1){\mapsource{mapl3definition}{l3definition}{概念}};
+ \node[mleaf](jcdf)at(77.10,94.40){\mapsource{mapl3jointcdf}{l3jointcdf}{联合分布函数}};
+ \node[mleaf](jmarg)at(77.10,103.90){\mapsource{mapl3marginal}{l3marginal}{边缘分布函数}};
+ \node[mleaf](jconcept)at(108.0,90.32){\mapsource{mapl3cdfdefinition}{l3cdfdefinition}{概念}};
+ \node[mleaf](jproperties)at(108.0,100.10){\mapsource{mapl3cdfproperties}{l3cdfproperties}{性质}};
+ \node[mleaf,zy30 map root](types)at(25.10,139.23){\mapsource{mapl3types}{l3types}{常见的两类二维随机变量}};
+ \node[mleaf](discrete)at(75.43,120.52){\mapsource{mapl3discrete}{l3discrete}{二维离散型随机变量}};
+ \node[mleaf](continuous)at(75.43,155.75){\mapsource{mapl3continuous}{l3continuous}{二维连续型随机变量}};
+ \node[mleaf](dlaw)at(118.40,111.83){\mapsource{mapl3masslaw}{l3masslaw}{联合分布律}};
+ \node[mleaf](dmarg)at(118.40,120.25){\mapsource{mapl3discretemarginal}{l3discretemarginal}{边缘分布律}};
+ \node[mleaf](dcond)at(118.40,129.44){\mapsource{mapl3discreteconditional}{l3discreteconditional}{条件分布律}};
+ \node[mleaf](cjoint)at(118.40,138.56){\mapsource{mapl3contjointdensity}{l3contjointdensity}{联合概率密度}};
+ \node[mleaf](cmarg)at(118.40,147.20){\mapsource{mapl3contmarginal}{l3contmarginal}{边缘概率密度}};
+ \node[mleaf](ccond)at(118.40,155.54){\mapsource{mapl3contconditional}{l3contconditional}{条件概率密度}};
+ \node[mleaf](cunif)at(118.40,163.32){\mapsource{mapl3twouniform}{l3twouniform}{二维均匀分布}};
+ \node[mleaf](cnorm)at(118.40,171.25){\mapsource{mapl3twonormal}{l3twonormal}{二维正态分布}};
+ \node[mleaf,zy30 map root](indep)at(25.65,193.50){\mapsource{mapl3indep}{l3indep}{独立性}};
+ \node[mleaf](idef)at(46.60,181.52){\mapsource{mapl3idef}{l3idef}{概念}};
+ \node[mleaf](icond)at(46.60,189.70){\mapsource{mapl3icond}{l3icond}{相互独立的充要条件}};
+ \node[mleaf](iprop)at(46.60,197.75){\mapsource{mapl3iproperties}{l3iproperties}{性质}};
+ \node[mleaf](irule)at(46.60,205.50){\mapsource{mapl3irule}{l3irule}{判断}};
+ \node[mleaf](ifunc)at(88.35,180.95){\mapsource{mapl3ifunc}{l3ifunc}{$F(x,y)=F_X(x)\cdot F_Y(y)$}};
+ \node[mleaf](iprob)at(88.35,189.70){\mapsource{mapl3iprob}{l3iprob}{$p_{ij}=p_{i\cdot}p_{\cdot j}$}};
+ \node[mleaf](idens)at(88.35,197.87){\mapsource{mapl3idens}{l3idens}{$f(x,y)=f_X(x)f_Y(y)$}};
+ \node[mleaf,zy30 map root](transform)at(25.85,221.15){\mapsource{mapl3transform}{l3transform}{多维随机变量函数的分布}};
+ \node[mleaf](tdef)at(78.10,214.93){\mapsource{mapl3transformconcept}{l3transformconcept}{概念}};
+ \node[mleaf](trule)at(78.10,225.20){\mapsource{mapl3transformmethod}{l3transformmethod}{\probStars\enspace 求法}};
+ \node[mleaf](tcdf)at(94.75,221.78){\mapsource{mapl3cdfmethod}{l3cdfmethod}{分布函数法}};
+ \node[mleaf](tconv)at(94.75,229.58){\mapsource{mapl3conv}{l3conv}{卷积公式}};
+ \begin{scope}[on background layer]
+  \draw[zy30 map branch=.53pt](22.05,95.72)--(22.05,221.15);
+  \foreach \n in {jmain,types,indep,transform}{\draw[zy30 map branch=.53pt](22.05,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.53pt](jmain.east)--(74.24,95.72)(74.24,86.10)--(74.24,103.90);
+  \foreach \n in {jdef,jcdf,jmarg}{\draw[zy30 map branch=.53pt](74.24,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.53pt](jcdf.east)--(105.04,94.40)(105.04,90.32)--(105.04,100.10);
+  \foreach \n in {jconcept,jproperties}{\draw[zy30 map branch=.53pt](105.04,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.53pt](types.east)--(72.50,139.23)(72.50,120.52)--(72.50,155.75);
+  \foreach \n in {discrete,continuous}{\draw[zy30 map branch=.53pt](72.50,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.53pt](discrete.east)--(115.40,120.52)(115.40,111.83)--(115.40,129.44);
+  \foreach \n in {dlaw,dmarg,dcond}{\draw[zy30 map branch=.53pt](115.40,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.53pt](continuous.east)--(115.40,155.75)(115.40,138.56)--(115.40,171.25);
+  \foreach \n in {cjoint,cmarg,ccond,cunif,cnorm}{\draw[zy30 map branch=.53pt](115.40,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.53pt](indep.east)--(43.70,193.50)(43.70,181.52)--(43.70,205.50);
+  \foreach \n in {idef,icond,iprop,irule}{\draw[zy30 map branch=.53pt](43.70,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.53pt](icond.east)--(83.60,189.70)(83.60,180.95)--(83.60,197.87);
+  \foreach \n in {ifunc,iprob,idens}{\draw[zy30 map branch=.53pt](83.60,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.53pt](transform.east)--(74.70,221.15)(74.70,214.93)--(74.70,225.20);
+  \foreach \n in {tdef,trule}{\draw[zy30 map branch=.53pt](74.70,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.53pt](trule.east)--(91.89,225.20)(91.89,221.78)--(91.89,229.58);
+  \foreach \n in {tcdf,tconv}{\draw[zy30 map branch=.53pt](91.89,0|-\n.west)--(\n.west);}
+ \end{scope}
+ \node[mpnote](gramnote)at(55.4,166.6){在《全国硕士研究生招生考试数学考试\\大纲》中，二维离散的未要求特殊记\\忆，二维连续的需掌握这两种分布};
+ \draw[mpline](gramnote.east)to[out=-10,in=178](117.4,166.0);
+ \draw[annotblue,line width=.41pt](117.4,162.9)--(116.8,162.9)--(116.8,171.35)--(117.4,171.35);
+ \node[mpnote](uneasy)at(146.2,159.35){一点都不难};
+ \node[mpnote]at(146.1,166.50){两种常见的二\\维连续型随机\\变量的分布};
+ \draw[mpline](cunif.north east)to[out=64,in=181](uneasy.west);
+ \draw[annotblue,line width=.41pt](143.7,163.18)--(144.18,163.18)--(144.18,171.40)--(143.7,171.40);
+ \node[mpnote](norminfo)at(127.9,176.16){表达式中蕴含丰富的信息};
+ \draw[mpline](cnorm.south)to[out=-82,in=166](norminfo.west);
+ \node[mpnote](shownow)at(23.3,181.8){现需要将独立\\性拓展到两个\\随机变量上};
+ \node[mpnote](lessonone)at(23.85,206.6){第1讲中提过\\$A,B$两个事件\\独立的概念，\\即$P(AB)=P(A)P(B)$};
+ \draw[mpline](indep.north west)to[out=118,in=-85](shownow.south);
+ \draw[mpline](indep.south west)to[out=-91,in=115](lessonone.north west);
+ \node[mpnote] at([xshift=.8mm]ifunc.east){（分布函数）};
+ \node[mpnote] at([xshift=.8mm]iprob.east){（离散型联合分布律）};
+ \node[mpnote] at([xshift=.8mm]idens.east){（连续型联合概率密度）};
+ \draw[annotblue,line width=.43pt](150.14,181.0)--(150.65,181.0)--(150.65,197.85)--(150.14,197.85);
+ \node[mpnote]at(151.9,190.00){重点};
+ \node[mpnote](prevtrans)at(31.4,231.95){第2讲最后讲的一维随机\\变量函数的分布};
+ \draw[mpline](transform.south west)to[out=-75,in=90](prevtrans.north west);
+ \node[mpnote]at([xshift=.7mm]tcdf.east){（定义法）};
+ \node[mpnote](convnote)at(121.8,229.70){有了二重积分换元法，卷积公式\\不用再记。可以用二重积分换元\\法推出所有卷积公式};
+ \draw[mpline]([xshift=1.4mm]tconv.east)--([xshift=-1.3mm]convnote.west);
+\end{scope}
+\end{tikzpicture}

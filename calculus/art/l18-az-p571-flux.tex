@@ -1,0 +1,35 @@
+% 向量场通量矢量示意，原彩图注、法方向和流线。
+\begin{tikzpicture}[x=1mm,y=.94mm,remember picture]
+ \path[use as bounding box](0,-2)rectangle(63.65,43.7);
+ \node[at text,anchor=north west,text width=56mm]at(.5,43.55)
+  {在一点处切平面的法向量，若该点可微，它的方向就是指向曲面在这点处变化率最快的方向};
+ \coordinate(az571-flux-edge)at(8.6,19.6);
+ \path[draw=bookteal,line width=.19mm]
+  (5.0,14.9)..controls(11.9,24.25)and(22.5,29.15)..(28.3,30.25)
+  ..controls(37.1,31.05)and(42.55,28.3)..(46.0,12.5)
+  ..controls(35.4,13.25)and(24.5,10.2)..(17.85,4.8)
+  ..controls(15.1,9.4)and(11.2,13.63)..(5,14.9);
+ \begin{scope}
+ \clip(5,14.9)..controls(11.9,24.25)and(22.5,29.15)..(28.3,30.25)
+  ..controls(37.1,31.05)and(42.55,28.3)..(46,12.5)
+  ..controls(35.4,13.25)and(24.5,10.2)..(17.85,4.8)
+  ..controls(15.1,9.4)and(11.2,13.63)..(5,14.9);
+ \fill[ay wash](24.2,21.7)..controls(27.3,24.12)and(29.7,25.17)..(32.12,25.5)
+  ..controls(34,24.3)and(35.85,22.4)..(36.63,20.4)
+  ..controls(33.65,19.95)and(30.75,18.7)..(27.7,17.2)..controls(26.65,18.2)and(26.0,20.3)..(24.2,21.7);
+ \draw[az ink](9,11)..controls(22.3,22.55)and(32.04,27.8)..(40.8,26.8)
+  (13,8.35)..controls(23.0,17.5)and(34.65,22.45)..(44.2,22.35)
+  (15.6,6.1)..controls(27.3,14.65)and(37.55,18.4)..(45.4,17.9)
+  (7.1,18.3)..controls(13,16.8)and(19.5,12.25)..(22.48,7.18)
+  (11.75,22.55)..controls(20.3,20.8)and(25.4,13.87)..(28.3,8.5)
+  (18.65,26.6)..controls(26.3,24.05)and(30.8,17.4)..(34.0,10.75)
+  (24.4,29.65)..controls(33,27.7)and(38,20.1)..(40.55,11.65);
+ \end{scope}
+ \draw[at arrow](28.3,22.0)--(28.3,34.2)node[at text,right]{\(\BookAZV n\)};
+ \draw[at arrow](28.3,22.0)--(39.0,26.55)node[at text,above]{\(\BookAZvS\)};
+ \draw[at arrow](4.15,3.2)--(8.0,11.35)
+  (8.2,.95)--(11.2,8.8) (11.9,-.45)--(14.0,6.15);
+ \node[at text,anchor=north west]at(.4,-1.7){向量场 \(\BookAZV v\)（水流）};
+ \node[at text,anchor=west,text width=15.85mm]at(47.05,21.05)
+  {面微分向量：大小和我们前面讲的第一型曲面积分的大小是一个概念};
+\end{tikzpicture}

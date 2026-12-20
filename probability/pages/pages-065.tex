@@ -1,0 +1,45 @@
+% After the probability-law normalization on printed 64, this is actual subsection (2).
+\bookbody{9.59}{21.25}
+\setcounter{probstep}{1}\par\probstep[l3discforms]联合分布函数、边缘分布、条件分布．\probresetcues
+\par\probcue[l3discretecdf]联合分布函数．
+\par 设$(X,\ Y)$的概率分布为$p_{ij}$，$i,\ j=1,\ 2,\ \cdots$，则$(X,\ Y)$的分布函数或$X$和$Y$的联合分布函数为
+\probDisplay{F(x,\ y)=P\{X\leqslant x,\ Y\leqslant y\}=\sum_{x_i\leqslant x}\sum_{y_j\leqslant y}p_{ij}\text{．}}
+\begin{booknote}[before skip=4.0mm,after skip=4.2mm,top=2.75mm,bottom=3mm]
+ \bookbody{9.56}{20.35}它是以$(x,\ y)$为顶点的左下方平面上$(X,\ Y)$取所有可能值的概率的和．
+ \vspace{1.65mm}\probwide{\hspace{34mm}\input{pages/figures/p065-discrete-cdf-scatter}}
+\end{booknote}
+\par 设$G$是平面上的某个区域，则
+\probDisplay{P\{(X,\ Y)\in G\}=\sum_{(x_i,\ y_j)\in G}p_{ij}\text{．}}
+\begin{booknote}[before skip=4.4mm,after skip=4.4mm,top=2.80mm,bottom=3.10mm]
+ \bookbody{9.56}{20.35}$(X,\ Y)$落入$G$的概率等于$(X,\ Y)$在$G$内取所有可能值的概率的和．
+ \par 离散型问题相对来讲不难，考试为了有区分度，出现的频率很低，但要注意与连续型对比．
+ \vspace{1.4mm}\probwide{\hspace{13.0mm}\input{pages/figures/p065-discrete-G-scatter}}
+\end{booknote}
+\par\probcue[l3discretemarginal]\probback{mapl3discretemarginal}{边缘分布}．
+\par $X,\ Y$的\bookterm{边缘分布}分别为
+\vspace{2.05mm}
+\probDisplay{\bookwordanchor{pmargi}{$p_{i\cdot}$}=P\{X=x_i\}=\bookwordanchor{pmargsumy}{$\displaystyle\sum_{j=1}^\infty$}P\{X=x_i,\ Y=y_j\}
+ =\sum_{j=1}^\infty p_{ij}(i=1,\ 2,\ \cdots)\text{；}}
+\vspace{1.90mm}
+\probDisplay{\bookwordanchor{pmargj}{$p_{\cdot j}$}=P\{Y=y_j\}=\bookwordanchor{pmargsumx}{$\displaystyle\sum_{i=1}^\infty$}P\{X=x_i,\ Y=y_j\}
+ =\sum_{i=1}^\infty p_{ij}(j=1,\ 2,\ \cdots)\text{．}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](fixidiscmarg)at([xshift=.45mm,yshift=6.5mm]pmargi.north west)
+ {\bookannotation{固定$x_i$，把所有$y_j$的概率相加}};
+ \node[anchor=west,inner sep=0pt](fixjdiscmarg)at([xshift=-2.4mm,yshift=-6.65mm]pmargj.south west)
+ {\bookannotation{$y_j$不动，把所有$x_i$的概率相加}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](pmargi.north)to[out=80,in=-108]([xshift=2.8mm]fixidiscmarg.south west);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](pmargsumy.north)to[out=100,in=-36]([xshift=-2.4mm]fixidiscmarg.south);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](pmargj.south)to[out=-80,in=104]([xshift=4.1mm]fixjdiscmarg.north west);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](pmargsumx.south)to[out=-110,in=32]([xshift=-.75mm]fixjdiscmarg.north);
+ \coordinate(pmargbracex)at([xshift=85mm]pmargj.east);
+ \draw[annotblue,line width=.44pt](pmargbracex|-pmargj.south)--++(1.0mm,0)--([xshift=1.0mm]pmargbracex|-pmargi.north)--++(-1.0mm,0);
+ \node[anchor=west,inner sep=.4mm]at([xshift=1.1mm]$(pmargbracex|-pmargj.center)!.50!(pmargbracex|-pmargi.center)$)
+ {\bookannotation{\probFigurePoint{l3marg-table-text}\hyperref[l3mass-table]{结合表格计算}}};}}
+\vspace{7mm}
+\par\probheadstars{1}\probcue[l3discreteconditional]\probback{mapl3discreteconditional}{条件分布}．\enspace
+ \bookannotation{$\longrightarrow$不管是离散还是连续都经常考}
+\par 如果$(X,\ Y)\sim p_{ij}(i,\ j=1,\ 2,\ \cdots)$，对固定的$j$，如果
+ $p_{\cdot j}=\bookwordmark{discutfixedcondition}{$P\{Y=y_j\}>0$}$，则称
+\probAside{\booklinkaside{discutfixedcondition.south}{8.75mm}{-4.75mm}{-18}{条件}}
+% Conditional mass formula is printed at the very top of 66.

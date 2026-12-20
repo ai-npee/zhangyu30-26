@@ -1,0 +1,39 @@
+% Original folio 200. Close 6.9, whole 6.10 and first portion of 6.11.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\LTLine{0}{8.70}{故 \(\BS x=\BS Q\BS y\) 即为所求正交变换，且有}
+\LTMathFit{74.40}{23.41}{136.30}{f=\BS x^{\mathrm T}\BS A\BS x
+ \BookTransformEquals<9.58mm>{\(\BS x=\BS Q\BS y\)}
+ \BS y^{\mathrm T}\BS Q^{\mathrm T}\BS A\BS Q\BS y
+ =\BS y^{\mathrm T}\BTwentyGhostDiag{2}{2}{-3}\BS y=2y_1^2+2y_2^2-3y_3^2\text{．}}
+\BFRichline{6.65}{42.43}{145.35}{\BTwentyA{10}\BSeventeenAnswerRole\BTwentyPartA{10}{1}
+ 二次型对应的矩阵为 \(\displaystyle\BS A=\LinMat{5&-1&3\\-1&5&-3\\3&-3&c}\)．因 \(r(\BS A)=2\)，故}
+\LTMath{74.07}{61.63}{|\BS A|=\LinDet{5&-1&3\\-1&5&-3\\3&-3&c}=0\text{，}}
+\LTLine{0}{74.59}{解得 \(c=3\)，容易验证，此时 \(\BS A\) 的秩是 \(2\)．\(\BS A\) 的特征多项式为}
+\LTMathFit{74.07}{88.63}{130}{|\lambda\BS E-\BS A|=
+ \LinDet{\lambda-5&1&-3\\1&\lambda-5&3\\-3&3&\lambda-3}
+ =\lambda(\lambda-4)(\lambda-9)\text{，}}
+\LTLine{0}{101.68}{故所求特征值为 \(\lambda_1=0,\,\lambda_2=4,\,\lambda_3=9\)．}
+\LTLine{6.65}{110.09}{\BTwentyPartA{10}{2} 二次型 \(f\) 的标准形为}
+\LTMath{74.07}{109.29}{f=4y_2^2+9y_3^2\text{，}}
+\LTLine{0}{118.37}{由此可知 \(\BEighteenThree=1\) 所表示的曲面是椭圆柱面．}
+\BFRichline{6.65}{132.26}{145.35}{\BTwentyA{11}\BSeventeenAnswerRole 二次型 \(f\) 的矩阵
+ \(\displaystyle\BS A=\LinMat{2&0&0\\0&3&a\\0&a&3}\)，特征方程为}
+\LTMathFit{74.29}{151.57}{133}{|\lambda\BS E-\BS A|=
+ \BFourteenDet{b20-a11}{\lambda-2\&0\&0\\0\&\lambda-3\&-a\\0\&-a\&\lambda-3\\}{%
+  \node[overlay,fit=(b20-a11-1-1)(b20-a11-1-3),rounded corners=.57mm,draw=LinR3Pen,
+   inner xsep=.35mm,inner ysep=.37mm,line width=.136mm,dash pattern=on .44mm off .32mm](b20-a11-band){};
+  \BTwentyRowArrow{b20-a11-band}{8.6mm}{3.9mm}}
+ =(\lambda-2)(\lambda^2-6\lambda+9-a^2)=0\text{．}}
+\BFRichline{6.65}{164.09}{145.35}{由二次型的标准形可知，\(\BS A\) 的特征值为
+ \(\lambda_1=1,\,\lambda_2=2,\,\lambda_3=5\)．将 \(\lambda_1=1\)（或 \(\lambda_3=5\)）代入特征方程，}
+\LTLine{0}{172.44}{得 \(a^2-4=0,a=\pm2\)．由于 \(a>0\)，故 \(a=2\)．}
+\BFRichline{6.65}{185.23}{145.35}{此处也可根据 \(|\BS A|=\lambda_1\lambda_2\lambda_3\)，得
+ \(\displaystyle\LinDet{2&0&0\\0&3&a\\0&a&3}=1\times2\times5\)，即 \(9-a^2=5\)，所以
+ \(a=\pm2\)，由于 \(a>0\)，故 \(a=2\)．}
+\LTLine{6.65}{198.73}{此时，}
+\LTMath{73.83}{211.29}{\BS A=\LinMat{2&0&0\\0&3&2\\0&2&3}\text{．}}
+\LTLine{6.65}{223.10}{以下逐一求出对应于每一特征值的特征向量，并将其单位化：}
+\LTLine{6.65}{230.43}{当 \(\lambda_1=1\) 时，由 \((\BS E-\BS A)\BS x=\BS 0\)，即}
+\end{scope}
+\LinCanvasEnd

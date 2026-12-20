@@ -1,0 +1,58 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0712-0721}[2026/12/20 Optional integral solutions 712--721]
+\RequirePackage{foundationcalculus-body-0662-0671}
+\RequirePackage{foundationcalculus-body-0672-0681}
+\RequirePackage{foundationcalculus-body-0682-0691}
+% Same printed groups, answer ownership, and conditional links as the preceding material.
+\newcommand\BookBOPage[3]{\BookBJPage{#1}{#2}{#3}}
+\newcommand\BookBOGap[1]{\BookBJGap{#1}}
+\NewDocumentCommand\BookBORow{O{30mm} m}{\BookBJCarry[#1]{#2}}
+\NewDocumentCommand\BookBOText{O{6.8mm} m}{%
+  \par\noindent\hspace*{#1}#2\par}
+\newcommand\BookBOLead[1]{\BookBJLead{#1}}
+\newcommand\BookBOCenter[1]{\BookBJCenter{#1}}
+\newcommand\BookBOGroup[2]{\BookBJAnswerGroup{#1}{#2}}
+\newcommand\BookBOOrigin{\text{原式}}
+\newcommand\BookBOA[1]{\left\lvert#1\right\rvert}
+\newcommand\BookBOD{\mathrm d}
+\newcommand\BookBOE{\mathrm e}
+\newcommand\BookBOI[1]{\int #1\,\mathrm dx}
+\newcommand\BookBOT[1]{\int #1\,\mathrm dt}
+\newcommand\BookBODif[2]{\int #1\,\mathrm d\!\left(#2\right)}
+\newcommand\BookBOcot{\operatorname{arccot}}
+\newcommand\BookBOsec{\operatorname{arcsec}}
+\newcommand\BookBOcsc{\operatorname{arccsc}}
+\newcommand\BookBOs{\arcsin\frac xa}
+\newcommand\BookBOc{\arccos\frac xa}
+\newcommand\BookBOt{\arctan\frac xa}
+\newcommand\BookBOk{\BookBOcot\frac xa}
+\newcommand\BookBOroot{\sqrt{a^2-x^2}}
+\newcommand\BookBOrootOne{\sqrt{1-x^2}}
+\newcommand\BookBOfac{\frac{\frac1a}{\sqrt{1-\left(\frac xa\right)^2}}}
+\newcommand\BookBOxi{1+\left(\frac xa\right)^2}
+\newcommand\BookBOal{a^2+x^2}
+\newcommand\BookBOmark[2]{\mathord{\mbox{\BookNMark{#1}{\(\displaystyle#2\)}}}}
+% Chapter links are active only if the true earlier target is part of the same PDF.
+% The local annotation arrow is anchored at the actual integral, not to trim coordinates.
+\NewDocumentCommand\BookBOrefArc{m m m O{10} O{6} O{55} O{178}}{%
+ \BookNOverlay{%
+  \node[book bl note,anchor=west](#1-tip)at([xshift=#4mm,yshift=#5mm]#1.north east)
+    {\BookBGK{#1-call}\BookBGJ{integral-opt-solve-#2}{由第二组#3式}};%
+  \draw[book bl arc]([yshift=.45mm]#1.north)to[out=#6,in=#7](#1-tip.west);}}
+\newcommand\BookBOResumeText{%
+ \mbox{\BookBGK{electint-g5-sol-20-resume}\BookBGJ{integral-opt-solve-g05-020}{原式}}}
+\newcounter{bookbointegralcase}
+\newcommand\BookBOCaseReset{\setcounter{bookbointegralcase}{0}}
+\newcommand\BookBOCase[2]{\stepcounter{bookbointegralcase}%
+ \BookBOText[1.65em]{\BookBGK{#1}\BookBGJ{#1-eq}{\BookCirc{\arabic{bookbointegralcase}}}#2}}
+\newcommand\BookBOCaseResult[1]{\mbox{\BookBGK{#1-eq}\BookBGJ{#1}{原式}}}
+\NewDocumentCommand\BookBOLeft{O{25mm} m m}{%
+ \par\noindent\makebox[0pt][l]{#2}\hspace*{#1}%
+ \BookBFMaxWidth{\dimexpr\linewidth-#1-.5mm\relax}{\(\displaystyle#3\)}\par}
+% A genuine continuation uses an existing printed fragment as its hotspot.
+\newcommand\BookBOToNext[3]{%
+ \BookBGK{electint-g#1-sol-#2-endcall}\BookBGJ{electint-g#1-sol-#2-resume}{#3}}
+\newcommand\BookBOFromPrior[3]{\mbox{%
+ \BookBGK{electint-g#1-sol-#2-resume}\BookBGJ{electint-g#1-sol-#2-endcall}{#3}}}
+\providecommand\BookBNFromPrior[3]{\BookBOFromPrior{#1}{#2}{#3}}
+\endinput

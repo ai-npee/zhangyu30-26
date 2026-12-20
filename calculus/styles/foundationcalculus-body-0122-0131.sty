@@ -1,0 +1,95 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0122-0131}[2026/12/19 Source-native lecture two and first lecture answer tail]
+\RequirePackage{foundationcalculus-body-0052-0061}
+\RequirePackage{foundationcalculus-body-0112-0121}
+\usetikzlibrary{shapes.geometric}
+\newcommand\BookHPace[1]{\BookBodyPacing{#1}\setlength\parskip{.60mm}\setlength\parindent{2em}%
+  \setlength\abovedisplayskip{4.35pt}\setlength\belowdisplayskip{4.35pt}%
+  \thinmuskip=2.05mu\medmuskip=2.15mu plus .5mu\thickmuskip=2.90mu plus .5mu%
+  \xeCJKsetup{CJKecglue=\hskip .09em plus .025em minus .025em}}
+\newcommand\BookHM[1]{\ensuremath{\displaystyle #1}}
+\newcommand\BookHCyan[1]{{\color{bookteal}\bookkai\fontsize{7.75bp}{9.65bp}\selectfont #1}}
+\newcommand\BookHBlueBlock[1]{\par\noindent\BookHCyan{#1}\par}
+\newcommand\BookHCentered[1]{\par\noindent\makebox[\linewidth][c]{#1}\par}
+\newcommand\BookHDisplay[1]{\BookHCentered{\BookHM{#1}}}
+\newcommand\BookHGap[1]{\par\vspace{#1mm}}
+\newcommand\BookHBreak{\hfil\break}
+\newcommand\BookHE{\mathrm e}
+\newcommand\BookHLN{\lim_{n\to\infty}}
+\newcommand\BookHBlank{\textup{（}\hspace{2.25em}\textup{）}}
+\newcommand\BookHRef[2]{\ifcsname r@#1\endcsname\hyperref[#1]{#2}\else#2\fi}
+\newcommand\BookHBack[2]{\ifcsname r@map-l02-#1\endcsname\hyperref[map-l02-#1]{#2}\else#2\fi}
+\newcommand\BookHMapNode[3]{\phantomsection\label{map-l02-#1}\BookHRef{#2}{#3}}
+\makeatletter
+\newcounter{bookhtheorem}[booklecture]
+\renewcommand\theHbookhtheorem{\arabic{booklecture}.\arabic{bookhtheorem}}
+\newcommand\BookHMinor[3]{\par\refstepcounter{bookminor}\label{#2}%
+ \indent\BookHBack{#3}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}\par
+ \bookmark[level=2,dest=\@currentHref]{#1}}
+\newcommand\BookHTheorem[3]{\par\refstepcounter{bookhtheorem}\label{#2}\indent%
+ \BookHBack{#3}{\textbf{定理 \arabic{bookhtheorem}#1}}\nobreak\hspace{.76em}%
+ \bookmark[level=3,dest=\@currentHref]{定理 \arabic{bookhtheorem}#1}\ignorespaces}
+\newcommand\BookHExplanationBand[1]{\par\refstepcounter{booksubheading}\label{#1}%
+ \bookmark[level=1,dest=\@currentHref]{基础内容精讲}\ZYThirtyColumnBand{explanation}{calculusexplanation}}
+\newcommand\BookHStructureBand[1]{\par\phantomsection\label{#1}%
+ \bookmark[level=1,dest=\@currentHref]{基础知识结构}%
+ \ZYThirtyColumnBand{structure}{calculusstructure}}
+\makeatother
+\newcommand\BookHChoiceTag[1]{\refstepcounter{bookbodychoice}\label{\BookBodyChoiceLabel\Alph{bookbodychoice}}%
+  (\Alph{bookbodychoice})\,#1}
+\newcommand\BookHChoiceRef[1]{\BookHRef{\BookBodyChoiceLabel#1}{(#1)}}
+\newcommand\BookHChoiceGrid[4]{\par\noindent\hspace*{2em}\begin{tabular*}{\dimexpr\linewidth-2em\relax}
+ {@{}p{.49\dimexpr\linewidth-2em\relax}@{\extracolsep{\fill}}p{.49\dimexpr\linewidth-2em\relax}@{}}
+ \BookHChoiceTag{#1}&\BookHChoiceTag{#2}\\[1.25mm]
+ \BookHChoiceTag{#3}&\BookHChoiceTag{#4}
+ \end{tabular*}\par}
+\newcommand\BookHChoiceRows[4]{\par\indent\BookHChoiceTag{#1}\par\indent\BookHChoiceTag{#2}\par
+ \indent\BookHChoiceTag{#3}\par\indent\BookHChoiceTag{#4}\par}
+\newcommand\BookHSign[2]{\mathrel{\mathop{#1}\limits_{\scalebox{.78}{$(#2)$}}}}
+\newcommand\BookHNotePart[1]{\par\indent(#1)\,}
+\newcommand\BookHNoteItem[1]{\par\indent\BookCirc{#1}}
+\newif\ifBookHNoteOpen
+\newtcolorbox{BookHNotePanel}{enhanced,breakable,colback=booknotefill,colframe=bookline,boxrule=.28mm,arc=1.68mm,
+ left=1.65mm,right=1.65mm,top=2.22mm,bottom=2.25mm,boxsep=0pt,before skip=2.18mm,after skip=2.25mm}
+\newcommand\BookHNoteLead{19.45}
+\newcommand\BookHInsideNote{\BookNoteFont\fontsize{9.7bp}{\BookHNoteLead bp}\selectfont
+ \setlength\parindent{2em}\setlength\parskip{.76mm}
+ \xeCJKsetup{CJKecglue=\hskip .07em plus .02em minus .02em}}
+\newenvironment{bookhcontinuednote}[1]{\BookHNoteOpentrue\phantomsection\label{#1}%
+ \begin{BookHNotePanel}\BookHInsideNote\indent\BookNoteBadge\,\ignorespaces
+}{\end{BookHNotePanel}\par}
+\newcommand\BookHNoteTailTurn{\par\end{BookHNotePanel}\BookProofTurn\vspace*{-1.70mm}%
+ \begin{BookHNotePanel}\BookHInsideNote\ignorespaces}
+\newcommand\BookHTurn{\ifBookHNoteOpen\expandafter\BookHNoteTailTurn\else\expandafter\BookProofTurn\fi}
+\newcommand\BookHUnderline[1]{\tikz[baseline=(ht.base)]{\node[inner sep=0pt,outer sep=0pt](ht){#1};%
+ \draw[hline,overlay]([yshift=-.42mm]ht.south west)--([yshift=-.42mm]ht.south east);}}
+\newcommand\BookHBoxed[1]{\tikz[baseline=(ht.base)]{\node[draw=bookline,rounded corners=.55mm,inner sep=.42mm,densely dotted,line width=.19mm](ht){#1};}}
+\tikzset{hline/.style={draw=bookteal,line cap=round,line join=round,line width=.18mm},
+ harr/.style={hline,-{Stealth[length=1.2mm,width=.97mm]}},
+ hguide/.style={hline,densely dashed,line width=.145mm},
+ hlabel/.style={text=bookteal,font=\bookkai\fontsize{7.75bp}{9.65bp}\selectfont,inner sep=.30mm},
+ hcenter/.style={hlabel,align=center},
+ hleft/.style={hlabel,align=left},
+ hbig/.style={font=\normalfont\fontsize{9.3bp}{12bp}\selectfont},
+ htile/.style={draw=bookline,fill=bookmapwash,densely dotted,line width=.20mm,
+    font=\bookkai\fontsize{10.3bp}{11.8bp}\selectfont,inner sep=.9mm,minimum height=5.4mm,anchor=west}}
+% Printed p131 uses two outer drops and two inward arrows; placement is local to the formula.
+\newcommand\BookHSqueezeToZero[4]{%
+ \tikz[baseline=(pHleft.base),every node/.style={inner sep=0pt,outer sep=0pt}]{%
+  \node[anchor=base west](pHleft)at(0,0){$\displaystyle #1$};
+  \node[anchor=base west](pHrelA)at([xshift=.57mm]pHleft.base east){$\displaystyle\le$};
+  \node[anchor=base west](pHmiddle)at([xshift=.57mm]pHrelA.base east){$\displaystyle #2$};
+  \node[anchor=base west](pHrelB)at([xshift=.57mm]pHmiddle.base east){$\displaystyle\le$};
+  \node[anchor=base west](pHbound)at([xshift=.57mm]pHrelB.base east){$\displaystyle #3$};
+  \node[anchor=base west](pHrelC)at([xshift=.67mm]pHbound.base east){$\displaystyle=$};
+  \node[anchor=base west](pHright)at([xshift=.67mm]pHrelC.base east){$\displaystyle #4$};
+  \coordinate(pHfloor)at([yshift=-7.45mm]pHleft.base);
+  \node[anchor=base](pHzeroL)at(pHleft.center|-pHfloor){\BookHCyan{$0$}};
+  \node[anchor=base](pHzeroM)at(pHmiddle.center|-pHfloor){\BookHCyan{$0$}};
+  \node[anchor=base](pHzeroR)at(pHright.center|-pHfloor){\BookHCyan{$0$}};
+  \draw[harr]([yshift=-.55mm]pHleft.south)--([yshift=.45mm]pHzeroL.north);
+  \draw[harr]([yshift=-.55mm]pHright.south)--([yshift=.45mm]pHzeroR.north);
+  \draw[harr]([xshift=.56mm]pHzeroL.east)--([xshift=-.56mm]pHzeroM.west);
+  \draw[harr]([xshift=-.56mm]pHzeroR.west)--([xshift=.56mm]pHzeroM.east);
+ }}
+\endinput

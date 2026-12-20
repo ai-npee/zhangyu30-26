@@ -1,0 +1,49 @@
+% 原印204（物理213）：完整承接例5.11至图5-7，例5.12开至图5-8引用。
+\BookPPage{204}{20.05}{.05}
+\noindent\hspace*{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{其次，用导数工具，$y=(1-x^2)^{\frac32}$，$y'=\dfrac32(1-x^2)^{\frac12}\cdot(-2x)\BookTransformEquals{令}0$，当$x\geqslant0$，$y\geqslant0$时，$x=0,x=1$（驻点）；}\par
+\vspace{4.10mm}
+\noindent 又$y''=3\cdot\dfrac{2x^2-1}{\sqrt{1-x^2}}$，令$y''=0$，解得$x=\dfrac{\sqrt2}2$（拐点横坐标），代入得，拐点$\left(\dfrac{\sqrt2}2,\left(\dfrac12\right)^{\frac32}\right)$．\par
+\vspace{2.0mm}
+\indent 列表如下．\par
+\vspace{1.8mm}
+\BookPGraphAndTable{fig-l05-007}{\input{pages/figures/figure-204-oval}}{%
+ \BookPTable[narrow]{11.65}{3.0}%
+  {$x$&$0$&$\left(0,\dfrac{\sqrt2}2\right)$&$\dfrac{\sqrt2}2$&$\left(\dfrac{\sqrt2}2,1\right)$&$1$}%
+  {$y'$&$0$&$-$&&$-$&$0$}%
+  {$y''$&$-3$&$-$&$0$&$+$&}%
+  {$y$&$1$&\BookPTrend{1}&拐点&\BookPTrend{2}&$0$}{}%
+}
+\vspace{2.8mm}
+\indent 最后，画出图像，如\BookPGraphRef{fig-l05-007}{5-7}所示．\par
+\end{booksolution}
+\begin{booknote}[before skip=3.7mm,after skip=3.8mm,top=1.92mm,bottom=1.92mm]
+也可借助上表分析出由每个分段点分出的区间内函数的单调性与曲线的凹凸性．
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}{ex-l05-012}
+画出$y=x^x(x>0)$的图像．
+\BookAnalysis{幂指函数求导常用公式：$u^v=\mathrm e^{v\ln u}$．}
+\begin{booksolution}
+当$x\to0^+$时，\par
+\vspace{2.15mm}
+\BookPDisplay{\begin{gathered}
+ \lim_{x\to0^+}x^x=\lim_{x\to0^+}\mathrm e^{x\ln x}
+  =\mathrm e^{\lim\limits_{x\to0^+}x\ln x}
+  =\mathrm e^{\lim\limits_{x\to0^+}\frac{\ln x}{\frac1x}}\\[4.4mm]
+ \hspace{11.5mm}=\mathrm e^{\lim\limits_{x\to0^+}\frac{\frac1x}{-\frac1{x^2}}}
+  =\mathrm e^{\lim\limits_{x\to0^+}(-x)}=\mathrm e^0=1\text{．}
+\end{gathered}}
+\vspace{5.8mm}
+\indent 令$y=f(x)$，则\par
+\vspace{1.5mm}
+\BookPDisplay{f'(x)=(x^x)'=(\mathrm e^{x\ln x})'=x^x(1+\ln x)\text{，}\text{\BookPSideInk{求驻点}}}
+\vspace{1.65mm}
+\BookPDisplay{\begin{aligned}
+ f''(x)&=[f'(x)]'=[(1+\ln x)f(x)]'\\[3.3mm]
+ &=(1+\ln x)f'(x)+\dfrac1x f(x)\\[3.3mm]
+ &=x^x\left[(1+\ln x)^2+\dfrac1x\right]\text{．}
+\end{aligned}}
+\vspace{1.1mm}
+\indent 由$x>0$，得$x^x>0$，故$f(x)>0$，$f''(x)>0$．\BookPSideInk{无拐点}\par
+\vspace{2.4mm}
+\indent \BookPUnderArrow[1]{令$f'(x)=0$，解得$x=\dfrac1{\mathrm e}$}{在$\left(0,\frac1{\mathrm e}\right)$上，$f'(x)<0$；在$\left(\frac1{\mathrm e},+\infty\right)$上，$f'(x)>0$．}．因此$f(x)$在$x=\dfrac1{\mathrm e}$处取得极小值，故函数图像如\BookPGraphRef{fig-l05-008}{5-8}所示．\par

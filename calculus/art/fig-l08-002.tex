@@ -1,0 +1,20 @@
+% Editable right-endpoint Riemann rectangles, each bar really samples its right endpoint.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={inner sep=.08mm,font=\fontsize{7.9bp}{9.3bp}\selectfont}]
+ \draw[u-blackaxis](0,0)--(43.2,0)node[below right,xshift=-.53mm]{$x$};
+ \draw[u-blackaxis](0,0)--(0,28.8)node[left]{$y$};
+ \node[below left]at(0,0){$O$};
+ \pgfmathdeclarefunction{uf}{1}{\pgfmathparse{16.7+3.5*sin(11.5*(#1-6))+0.013*(#1-14)^2}}
+ \foreach \i in {1,...,9}{
+  \pgfmathsetmacro{\uL}{5.7+3.38*(\i-1)}
+  \pgfmathsetmacro{\uR}{5.7+3.38*\i}
+  \pgfmathsetmacro{\uH}{uf(\uR)}
+  \draw[u-blackgraph] (\uL,0)rectangle(\uR,\uH);
+ }
+ \draw[u-blackgraph,domain=5.7:36.12,samples=121]plot(\x,{uf(\x)});
+ \node[above]at(20.95,22.2){$y=f(x)$};
+ \node[below left]at(7.50,-.25){$a=\xi_0$};
+ \node[below]at(9.08,-.42){$\xi_1$};\node[below]at(12.46,-.42){$\xi_2$};
+ \node[below]at(22.62,-.42){$\xi_{i-1}$};\node[below]at(26.0,-.42){$\xi_i$};
+ \node[below]at(32.76,-.42){$\xi_{n-1}$};
+ \node[below right]at(33.0,-.78){\(\xi_n=b\)};
+\end{tikzpicture}

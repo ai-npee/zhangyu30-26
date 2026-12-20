@@ -1,0 +1,40 @@
+% 原印251：注5在第二大节前真闭；最后句只写至「取法」。252承「无关」。
+\BookVPage{251}{18.2}{.0}{17.65}
+\BookVNoteSpace{17.65}{1.05}
+\indent 现在可以准确回答这个问题了——振荡间断点是什么样子？它是真的断了吗？\par
+设\par
+\BookHGap{1.15}
+\BookNMathCentre{f(x)=\begin{cases}x^2\cos\dfrac1x\text{，}&x\ne0\text{，}\\[.85mm]0\text{，}&x=0\text{，}\end{cases}}
+\BookHGap{2.1}
+\noindent 其在 $(-\infty,+\infty)$ 上处处可导，且其导函数为\par
+\BookHGap{1.35}
+\BookNMathCentre{f'(x)=\begin{cases}2x\cos\dfrac1x+\sin\dfrac1x\text{，}&x\ne0\text{，}\\[.85mm]0\text{，}&x=0\text{．}\end{cases}}
+\BookHGap{1.75}
+显然，\par
+\BookHGap{.65}
+\phantomsection\label{eq-l08-oscillation-split}
+\BookNMathCentre{\lim_{x\to0}f'(x)\BookVTransformStar\lim_{x\to0}2x\cos\dfrac1x+\lim_{x\to0}\sin\dfrac1x
+ =\lim_{x\to0}\sin\dfrac1x\text{，}}
+\BookHGap{7.2}
+\noindent 极限振荡不存在．请原谅我在\BookNRef{eq-l08-oscillation-split}{(*)}处鲁莽地拆开了，那只是为了让各位更清楚地看到 \BookHM{\lim_{x\to0}\sin\dfrac1x}．如前所述，函数 \BookHM{\begin{cases}\sin\dfrac1x\text{，}&x\ne0\text{，}\\[.9mm]0\text{，}&x=0\end{cases}} 放大无穷倍后的样子为 \BookVInline{SineTwoDotted}．\par
+\BookHGap{1.50}
+导函数的值不会突变，我们可以放心了．\par
+以上我们讨论了函数真实存在的样子，事实上，微积分就是在研究函数微观上的样子，当你懂得了这些，就会逐渐发现它们的威力，并拥有了揭示真实的力量．
+\end{bookqnumberednote}
+\BookHGap{8.25}
+\BookQMajor{定积分}{section-l08-def}{map-l08-def}
+\BookHGap{8.65}
+\BookQMinor{定义}{minor-l08-def-definition}{map-l08-def-definition}
+\BookHGap{2.9}
+\BookIPartStart
+\BookIPart[part-l08-def-concept]\BookNMark{v251-concept}{定积分的概念}．\par
+\BookNAttachedText{v251-concept}{v251-steps}{east}{9.4}{6.0}{west}{%
+ \BookHCyan{\shortstack[l]{\BookCirc{1}分割（分割方法不唯一，只要分成 $n$ 份即\\
+ 可）；\BookCirc{2}近似；\BookCirc{3}求和；\BookCirc{4}取极限．}}}
+\BookNOverlay{\draw[harr](v251-concept.north east)to[bend left=20](v251-steps.west);}
+\BookHGap{.75}
+{\BookVDefText\noindent
+ \BookIAlignedRow[\parindent]{若函数 $f(x)$ 在区间 $[a,b]$ 上有界，在 $(a,b)$ 上任取 $n-1$ 个分点 $x_i$ ($i=1,2,3,\cdots,n-1$)，定义 $x_0=a$}\BookHBreak
+ \BookIAlignedRow{和 $x_n=b$，且 $a=x_0<x_1<x_2<x_3<\cdots<x_{n-1}<x_n=b$，记 $\Delta x_k=x_k-x_{k-1}$，$k=1,2,3,\cdots,n$．并任取一点}\BookHBreak
+ \BookIAlignedRow{$\xi_k\in[x_{k-1},x_k]$，记 \BookHM{\lambda=\max_{1\le k\le n}\{\Delta x_k\}}，若当 $\lambda\to0$ 时，极限 \BookHM{\lim_{\lambda\to0}\sum_{k=1}^n f(\xi_k)\Delta x_k} 存在且与分点 $x_i$ 及点 $\xi_k$ 的取法}\par}
+% 尚无开放蓝注、例题或外部框；252只承接同一概念段。

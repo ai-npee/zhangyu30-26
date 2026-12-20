@@ -1,0 +1,48 @@
+% 解16第二情形直续并收，17完整，18方法开到725。
+\BookBPPage{724}{17.55}{.57}
+\BookBJCarry[26.1mm]{\BookBJInt{x\ln(a^2-x^2)}=\frac12\BookBJVar{\ln(a^2-x^2)}{(x^2)}}
+\BookBJGap{4.10}
+\BookBJCarry[49.5mm]{=\frac12x^2\ln(a^2-x^2)+\BookBJInt{\frac{x^2\cdot x}{a^2-x^2}}}
+\BookBJGap{4.10}
+\BookBJCarry[49.5mm]{=\frac12x^2\ln(a^2-x^2)-\frac12\BookBJVar{\frac{a^2-x^2-a^2}{a^2-x^2}}{(x^2)}}
+\BookBJGap{4.10}
+\BookBJCarry[49.5mm]{=\frac12x^2\ln(a^2-x^2)-\frac12x^2-\frac{a^2}2\BookBJVar{\frac1{a^2-x^2}}{(-x^2)}}
+\BookBJGap{4.10}
+\BookBJCarry[49.5mm]{=\frac12x^2\ln(a^2-x^2)-\frac12x^2-\frac{a^2}2\ln\BookBJAbs{x^2-a^2}+C\text{．}}
+\BookBJGap{3.80}
+\BookBJSet{故}{\BookBJInt{x\ln\BookBJAbs{x^2-a^2}}=\frac12\left[(x^2-a^2)\ln\BookBJAbs{x^2-a^2}-x^2\right]+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBPPace{17.55}
+\BookBJGap{4.65}
+\begin{bookBJIntegralAnswer}{017}
+ 当 \(\BookBJAbs{x}>a\) 时，\par
+ \BookBJGap{3.90}
+ \BookBJCarry[29mm]{\BookBJInt{x^2\ln(x^2-a^2)}=\frac13\BookBJVar{\ln(x^2-a^2)}{(x^3)}
+  =\frac13x^3\ln(x^2-a^2)-\frac23\BookBJInt{\frac{x^4}{x^2-a^2}}}
+ \BookBJGap{4.00}
+ \BookBJCarry[53mm]{=\frac13x^3\ln(x^2-a^2)-\frac23\BookBJInt{\left(\frac{x^4-a^4}{x^2-a^2}+\frac{a^4}{x^2-a^2}\right)}}
+ \BookBJGap{4.00}
+ \BookBJCarry[53mm]{=\frac13x^3\ln(x^2-a^2)-\frac23\BookBJInt{(x^2+a^2)}-\frac23\BookBJInt{\frac{a^4}{x^2-a^2}}}
+ \BookBJGap{4.00}
+ \BookBJCarry[53mm]{=\frac13x^3\ln(x^2-a^2)-\frac29x^3-\frac{2a^2}3x
+  +\frac{a^3}3\ln\BookBJAbs{\frac{x+a}{x-a}}+C\text{；}}
+ \BookBJGap{4.30}
+ \indent 当 \(\BookBJAbs{x}<a\) 时，\par
+ \BookBJGap{4.00}
+ \BookBJCarry[29mm]{\BookBJInt{x^2\ln(a^2-x^2)}=\frac13\BookBJVar{\ln(a^2-x^2)}{(x^3)}
+  =\frac13x^3\ln(a^2-x^2)+\frac23\BookBJInt{\frac{x^3\cdot x}{a^2-x^2}}}
+ \BookBJGap{4.00}
+ \BookBJCarry[53mm]{=\frac13x^3\ln(a^2-x^2)-\frac23\BookBJInt{\left(\frac{a^4-x^4}{a^2-x^2}-\frac{a^4}{a^2-x^2}\right)}}
+ \BookBJGap{4.00}
+ \BookBJCarry[53mm]{=\frac13x^3\ln(a^2-x^2)-\frac23\BookBJInt{(a^2+x^2)}+\frac23a^4\BookBJInt{\frac1{a^2-x^2}}}
+ \BookBJGap{4.00}
+ \BookBJCarry[53mm]{=\frac13x^3\ln(a^2-x^2)-\frac23a^2x-\frac29x^3+\frac{a^3}3\ln\BookBJAbs{\frac{x+a}{x-a}}+C\text{．}}
+ \BookBJGap{4.30}
+ \BookBJSet{故}{\BookBJInt{x^2\ln\BookBJAbs{x^2-a^2}}=\frac13\left(x^3\ln\BookBJAbs{x^2-a^2}-\frac23x^3-2a^2x
+  +a^3\ln\BookBJAbs{\frac{x+a}{x-a}}\right)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.65}
+\begin{bookBJIntegralAnswer}{018}
+ 令 \(\ln x=t,\ x=\BookBPE^t\)，于是\par
+ \BookBJGap{4.00}
+ \BookBJCarry[46mm]{\text{原式}=\BookBJVar{\sin t}{(\BookBPE^t)}=\BookBJVar{\sin t\cdot\BookBPE^t}t}

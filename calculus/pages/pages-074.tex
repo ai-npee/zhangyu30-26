@@ -1,0 +1,32 @@
+% 原印74：页首续73青注(1)，仍在例1.13；三「函数极限的概念与性质」新起。
+\BookBodyPacing{17.6}\vspace*{.16mm}
+\begin{booknotetail}[top=2.35mm,bottom=1.95mm]
+\fontsize{9.9bp}{17.4bp}\selectfont
+\BookCDisplay{\begin{aligned}
+ &-1.99-[-1.99]=-1.99+2=0.01\text{，}\\
+ &-1.99\text{取整的整数部分是}-2\text{，}\\
+ &-1.99\text{取整的小数部分是}0.01\text{．}
+ \end{aligned}}
+\noindent\hspace*{2em}\BookBodyPart $y=|\sin x|$，其图形如\BookCPlotMention{fig-l01-abssine}所示．\par
+\BookCPlot{fig-l01-abssine}{\input{pages/figures/figure-074-abssine.tex}}
+\vspace{3.5mm}
+\noindent\hspace*{2em}\BookBodyPart $y=|\arcsin(\sin x)|$，其图形如\BookCPlotMention{fig-l01-absarcsine}所示．\par
+\BookCPlot{fig-l01-absarcsine}{\input{pages/figures/figure-074-absarcsine.tex}}
+\vspace{2mm}\noindent\hspace*{2em}以后我们算积分的相关题目，这些图都有重要的应用．
+\end{booknotetail}
+\end{booknoteowner}
+\end{bookexample}
+\BookBodyPacing{17.6}
+\vspace{8.1mm}\BookBodyMainHeading{函数极限的概念与性质}{sectionlimits}
+\vspace{4.45mm}
+我们首先要厘清极限的概念，概念懂了，后面的性质是显然的，计算就会遵循概念和性质，从而不会出错．\par
+\vspace{1.5mm}\BookBodySubHeading{邻域}{minneigh}\BookCItemReset
+\BookBodyFloatRight{-7.6mm}{\input{pages/figures/figure-074-neighborhood.tex}\hspace{13mm}}
+\BookCItem{$\delta$邻域．设$x_0$是数轴上一个点，$\delta$是某一正数，则称\BookBodySketchAnchor{neigh-written}{(x_0-\delta,x_0+\delta)}为点$x_0$的$\delta$\textbf{邻域}，记作$U(x_0,\delta)$，即}{neigh-l01-delta}
+\BookCVectorConnector{neigh-written}{neigh-plot-bound}
+\BookCDisplay{U(x_0,\delta)=\{x\mid x_0-\delta<x<x_0+\delta\}=\{x\mid |x-x_0|<\delta\}\text{，}}
+\noindent 其中点$x_0$称为邻域的中心，$\delta$称为邻域的半径．\par
+\BookCItem{\BookCBoundedLine{\dimexpr\linewidth-2em-4mm\relax}{去心$\delta$邻域．定义点$x_0$的去心邻域$\mathring U(x_0,\delta)=\{x\mid0<|x-x_0|<\delta\}$．\hspace{.65mm}\input{pages/figures/figure-074-punctured.tex}}}{neigh-l01-punctured}
+\BookCItem{左、右$\delta$邻域．$\{x\mid0<x-x_0<\delta\}$称为点$x_0$的\textbf{右$\delta$邻域}，记作$U^+(x_0,\delta)$；$\{x\mid0<x_0-x<\delta\}$称为点$x_0$的\textbf{左$\delta$邻域}，记作$U^-(x_0,\delta)$．}{neigh-l01-leftright}
+\begin{bookcleafowner}
+\BookCItem{邻域与区间（区域）．邻域当然属于区间（区域）的范畴，但事实上，邻域通常表示“一个局}{neigh-l01-region}

@@ -1,0 +1,69 @@
+% 原印456：性质4和编号青注1/2/3，矢量 p-积分图；例16.1、16.2。
+% 原扫注3右侧有无可读信息的纯白矩形；本稿不臆补形文。
+\BookAOPage{456}{17.05}{.85}
+\indent\BookAOProperty*{property-l16-necessary}若\BookAOM{\BookAOSum{n=1}{u_n}}收敛，则\BookAOM{\BookAOLim u_n=0}．\par
+\BookAOG{3.6}
+\begin{bookAONumNote}[before skip=0pt,after skip=0pt,top=2.2mm,bottom=4.45mm]{1}
+\BookAOLiteralNote{20.0}\BookNFitAfterBadge{8.65mm}{\textbf{证}\quad
+ \BookAOM{\BookAOSum{n=1}{u_n}}收敛$\Leftrightarrow$\BookAOM{\BookAOLim S_n=A}．
+ 又因为当$n>1$时，$u_n=S_n-S_{n-1}$，所以
+ \BookAOM{\Rightarrow\BookAOLim u_n=\BookAOLim S_n-\BookAOLim S_{n-1}=}}\par
+\noindent\BookAOM{A-A=0}．\par
+\end{bookAONumNote}
+\BookAOG{3.85}
+\begin{bookAONumNote}[before skip=0pt,after skip=0pt,top=2.4mm,bottom=6.9mm]{2}
+\BookAOLiteralNote{18.0}$u_n$的妙用：当$n>1$时，$u_n=S_n-S_{n-1}$．\par
+\BookAOG{2.5}
+\indent 例：对于正项级数\BookAOM{\BookAOSum{n=1}{u_n}}，$S_n$是级数前$n$项和，当$n>1$时，则\par
+\BookAOG{1.65}
+\noindent\makebox[\linewidth][c]{\BookAOBox{ao456-ratio}{\dfrac{u_n}{S_n^2}}
+ \BookAOM{{}=\dfrac{S_n-S_{n-1}}{S_n^2}}\BookAOMark{ao456-le}{\leqslant}
+ \BookAOM{\dfrac{S_n-S_{n-1}}{S_n\cdot S_{n-1}}=\dfrac1{S_{n-1}}-\dfrac1{S_n}}．}\par
+\BookAOArrow{ao456-ratio.south}{.48}{-3.65}{north}{-90}{90}{}
+\BookAOArrow{ao456-le.south}{24.4}{-6.05}{west}{-75}{175}{$\{S_n\}$是单调增加数列}
+\BookAOG{1.7}
+\noindent\hspace{36mm}\BookAOBlue{分析：$u_n$与$S_n^2$不同类，所以要化为同类}\par
+\end{bookAONumNote}
+\BookAOG{3.7}
+\begin{bookAONumNote}[before skip=0pt,after skip=0pt,top=2.4mm,bottom=5.1mm]{3}
+\BookAOLiteralNote{20.5}此性质是\textbf{级数收敛的必要条件}．其逆否命题：若\BookAOM{\BookAOLim u_n\ne0}，则
+ \BookAOM{\BookAOSum{n=1}{u_n}}必发散，且即使\BookAOM{\BookAOLim u_n=0}，也不能保证
+ \BookAOM{\BookAOSum{n=1}{u_n}}收敛，见\BookNRef{ex-l16-013}{例16.13}．\par
+\BookAOG{3.25}
+\noindent\makebox[\linewidth][c]{\BookAOArt{p456-p-integral}}\par
+\BookAOG{1.15}
+\noindent\makebox[\linewidth][c]{\BookAOBlue{\(\displaystyle
+ \int_1^{+\infty}\dfrac1{x^p}\,\mathrm dx\Rightarrow
+ \begin{cases}p>1,\text{收敛},\\p\leqslant1,\text{发散}.\end{cases}
+ \quad\Longleftrightarrow\quad\BookAOSum{n=1}{\dfrac1{n^p}}\Rightarrow
+ \begin{cases}p>1,\text{收敛},\\p\leqslant1,\text{发散}.\end{cases}\)}}\par
+\end{bookAONumNote}
+\BookAOG{22.7}
+\begin{bookexample}{ex-l16-001}
+证明：\BookAOM{\BookAOSum{n=1}{(u_{n+1}-u_n)}}\BookNMark{ao456-example-go}{收敛}$\Leftrightarrow$\BookAOM{\BookAOLim u_n}存在．\par
+\BookNOverlay{%
+ \node[inner sep=0pt,anchor=south west](ao456-application)
+  at([xshift=26.75mm,yshift=-1.5mm]ao456-example-go.east){\parbox{61.5mm}{\BookAOBlue{%
+   \BookAOTarget{note-l16-telescoping-application}应用：判别\(\displaystyle\BookAOSum{n=1}{\ln\left(1+\dfrac1n\right)}\)的敛散性．\par
+   解：因为\(\displaystyle\ln\left(1+\dfrac1n\right)=\ln\dfrac{n+1}{n}=\ln(n+1)-\ln n\)，且
+   \(\displaystyle\BookAOLim\ln n\)不存在，所以
+   \(\displaystyle\BookAOSum{n=1}{\ln\left(1+\dfrac1n\right)}
+   =\BookAOSum{n=1}{[\ln(n+1)-\ln n]}\)发散}}};
+ \draw[ao arrow]([xshift=1mm,yshift=.6mm]ao456-example-go.north)
+  to[out=40,in=175]([yshift=1.5mm]ao456-application.west);}
+\BookAOG{1.25}
+\begin{bookACproof}
+\BookNFitAfterBadge{7.05mm}{\BookAOM{S_n=\sum_{k=1}^{n}(u_{k+1}-u_k)=(u_2-u_1)+(u_3-u_2)+\cdots+(u_{n+1}-u_n)=}
+ \BookAOMark{ao456-telescope}{u_{n+1}-u_1}，故\BookAOM{\BookAOSum{n=1}{(u_{n+1}-u_n)}}收敛$\Leftrightarrow$
+ \BookAOM{\BookAOLim S_n}存}\par
+\BookAOArrow{ao456-telescope.south}{-12.3}{-4.15}{east}{-126}{8}{有限项相加，去括号无影响}
+\BookAOG{2.9}
+\noindent 在，即\BookAOM{\BookAOLim(u_{n+1}-u_1)}存在，也即
+ \BookAOM{\BookAOLim u_{n+1}}存在$\Leftrightarrow$\BookAOM{\BookAOLim u_n}存在．\par
+\end{bookACproof}
+\end{bookexample}
+\BookAOG{4.6}
+\begin{bookexample}{ex-l16-002}
+\BookNFitAfterBadge{22.4mm}{记\BookAOM{\BookAOSum{n=1}{u_n}}的部分和$S_n=u_1+u_2+\cdots+u_n$，若\BookAOM{\BookAOLim u_n=0}，
+ \BookAOM{\BookAOLim S_{2n}=S}（或\BookAOM{\BookAOLim S_{2n+1}=S}），证}\par
+\noindent 明：\BookAOM{\BookAOSum{n=1}{u_n}=S}．\par

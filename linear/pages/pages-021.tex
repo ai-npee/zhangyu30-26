@@ -1,0 +1,54 @@
+% Source: printed 21 = PDF 29. Two distinct numbered notes, Vandermonde, and summary.
+\LinCanvasBegin{226}
+\LTNote{0}{3.8}{151.95}{22.55}{1}{3.9}{\(\LinMat{0&0&0\\0&0&0}\)与
+ \(\LinMat{0&0\\0&0\\0&0}\)均可用矩阵\(\LinV O\)表示．}
+\LTNote{0}{31.1}{151.95}{16.2}{2}{2.35}{\LinAt{lin-b2-12plus1}以后称以上12个行列式为“基本形”行列式，加上下面的“
+ \LinGo{lin-b2-vander}{4. 范德蒙德行列式}”，简称为“12+1”型行列式．}
+\LTSubTitle{6.65}{52.0}{lin-b2-vander}{范德蒙德行列式}
+\LTMath{73.1}{72.0}{%
+ \LTDetGrid{vander}{4.95}{
+  1\&1\&\cdots\&1\\
+  x_1\&x_2\&\cdots\&x_n\\
+  x_1^2\&x_2^2\&\cdots\&x_n^2\\
+  \vdots\&\vdots\&\&\vdots\\
+  x_1^{n-1}\&x_2^{n-1}\&\cdots\&x_n^{n-1}\\}{
+   \draw[LinR3Pen,line width=.147mm](vander-2-1.south west)--(vander-2-4.south east);
+  }
+ =\prod_{1\leq i<j\leq n}(x_j-x_i)\text{．}}
+\LTPen{10.7}{69.9}{盯着第2行，后一项减\\前一项的所有项的乘积．}
+\LinBlueArrow(49.4,73.05)to[bend left=16](41.5,73.75);
+\foreach\xx/\n in{52.2/1,60.45/2,74.6/n}{
+ \LTPen{\xx}{57.8}{\(x_{\n}^0\)}
+ \LTArrow{\xx-2.1,64.2}{\xx+.58,60.0}
+}
+% 原书右下角第一式确为 x_3^3；邻式为 x_3^2。疑为原刊误植，照录。
+\LTLine{6.65}{101.1}{\setcounter{ltdemonstration}{0}\LTDemoNumber
+ \(D_3=\LinDet{1&1&1\\x_1&x_2&x_3\\x_1^2&x_2^2&x_3^3}
+ =\LinDet{x_1^0&x_2^0&x_3^0\\x_1^1&x_2^1&x_3^1\\x_1^2&x_2^2&x_3^2}
+ = (x_3-x_2)(x_3-x_1)(x_2-x_1)\)．}
+\LTLine{6.65}{120.6}{\LTDemoNumber
+ \(\LinDet{1&a&a^2\\1&b&b^2\\1&c&c^2}
+ \BookTransformEquals<14.1mm>{\LTPropertyRef{lin-det-prop-1}}
+ \LinDet{1&1&1\\a&b&c\\a^2&b^2&c^2}=(c-b)(c-a)(b-a)\)．}
+\LTLine{6.65}{148.6}{\LTRoleName{总结}\bookwordspace\bookfittedline{24mm}{行列式的计算方法}}
+\draw[line width=.39pt,rounded corners=.24mm](46.9,132.7)--(46.1,132.7)--(46.1,147.7)--(45.65,148.1)--(46.10,148.55)--(46.1,164.3)--(46.9,164.3);
+\LTLine{47.8}{135.0}{\bookfittedline{64.5mm}{(1) 几何画图，基本行不通，一般是定性分析．}}
+\LTPen{114.0}{132.0}{（不推荐）}
+\LTLine{47.8}{140.8}{(2) \LinGo{lin-b2-prop}{行列式的七大性质}．}
+\LTLine{47.8}{147.3}{(3) \LinGo{lin-b2-inversion}{逆序数法}\(\xRightarrow{\text{一般研究}}\)某一项．}
+\LTLine{47.8}{163.4}{\bookfittedline{17.7mm}{(4) \LinGo{lin-b2-expand-rowcol}{展开公式}}}
+\draw[line width=.39pt,rounded corners=.24mm](67.1,149.1)--(66.4,149.1)--(66.4,161.7)--(65.95,162.15)--(66.4,162.6)--(66.4,174.6)--(67.1,174.6);
+\LTLine{67.8}{151.2}{\bookpoint{1}用\LinGo{lin-b2-prop}{性质}：化出尽可能多的0；}
+\LTLine{67.8}{158.0}{\bookpoint{2}通过性质 \(+\) 展开公式\(\xRightarrow{\text{化为}}\)基本形（“12+1”型）；}
+\LTLine{67.8}{164.8}{\bookpoint{3}找差别不大的行作变换；}
+\LTLine{67.8}{170.9}{\bookpoint{4}找规律（比如\LinGo{lin-b2-vander}{范德蒙德行列式}）；}
+\LTLine{67.8}{177.15}{\bookpoint{5}归纳法 / 递推法．}
+\LTPencil{70.9,177.8}{80.5,177.8}
+\LTPencil{84.9,177.8}{93.0,177.8}
+\LTArrow{75.4,178.3}{75.4,181.9}
+\LinBlueArrow(86.8,177.9)to[bend left=22](94.5,182.05);
+\LTPen{68.70}{183.25}{低阶\(\to\)高阶\\a. \(n=1\)\\b. \(n=k\)\\c. \(n=k+1\)}
+\LTPen{90.4}{183.25}{高阶\(\to\)低阶\\\(D_n\)与\(D_{n-1}\)的关系}
+\LinCanvasEnd
+% Original 22 starts §6 and formal examples 1.2, 1.3; not included.
+

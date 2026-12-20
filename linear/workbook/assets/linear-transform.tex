@@ -1,0 +1,161 @@
+% Native vector fixtures for the original zero-basics transformation figures.
+\newcommand\LinCanvasBegin[1]{%
+ \par\noindent\begin{tikzpicture}[x=1mm,y=-1mm,inner sep=0pt,outer sep=0pt]
+ \coordinate (LinCanvasEast) at (\linewidth,0);\path[use as bounding box] (0,0) rectangle([yshift=-#1mm]LinCanvasEast);
+ \begin{pgfinterruptboundingbox}%
+}
+\newcommand\LinCanvasEnd{\end{pgfinterruptboundingbox}\end{tikzpicture}\par}
+\newcommand\LinAxisCore[4]{%
+ \draw[-{Stealth[length=1.6mm]},line width=.47pt](#1,0)--(#2,0)node[below left=-1pt]{$x$};
+ \draw[-{Stealth[length=1.6mm]},line width=.47pt](0,#3)--(0,#4)node[left=-1pt]{$y$};
+ \node[anchor=north east,inner sep=.35mm]at(0,0){$O$};
+}
+\newcommand\LinInputPicture[2]{%
+ \begin{scope}[shift={(#1,#2)},x=7.1mm,y=7.1mm]
+ \LinAxisCore{-.76}{3.06}{-1.39}{1.81}
+ \foreach \xx/\yy in {0/0,1/0,0/1,1/1} {\fill(\xx,\yy)circle(.55mm);}
+ \node[anchor=west,inner sep=.56mm]at(1,1){$(1,1)$};
+ \end{scope}
+}
+\newcommand\LinFace[4]{%
+ \begin{scope}[cm={#1,#3,#2,#4,(0,0)}]
+ \draw[line width=.40pt] (0,0)rectangle(1,1);
+ \draw[line width=.40pt] (.5,.5)circle(.5);
+ \draw[line width=.42pt,line cap=round]
+   (.19,.66)..controls(.27,.77)and(.34,.78)..(.41,.67)
+   (.59,.67)..controls(.66,.78)and(.73,.77)..(.81,.66)
+   (.39,.36)..controls(.46,.25)and(.55,.25)..(.62,.36);
+ \foreach \xx/\yy in {0/0,1/0,0/1,1/1} {\node[circle,fill,inner sep=0pt,minimum size=1.10mm]at(\xx,\yy){};}
+ \end{scope}
+}
+\newcommand\LinTransUnitMark{%
+ \node[anchor=east,inner sep=.25mm,fill=white]at(0,1){$1$};
+ \node[anchor=north,inner sep=.3mm]at(1,0){$1$};
+}
+\def\LinTransDecompose#1/#2/#3/#4\relax{\def\LinAD{#1}\def\LinAB{#2}\def\LinAC{#3}\def\LinAE{#4}}
+\newcommand\LinPointCaption[2]{\node[anchor=west,align=left,font=\booknotefont,inner sep=0pt,text=LinR3Pen]at#1{#2};}
+\newcommand\LinTransformArt[6]{%
+ % #1 top y; #2 left matrix; #3 result matrix; #4 a/b/c/d; #5 graph arrangement; #6 role variant.
+ \pgfmathsetmacro\LinYO{#1+23.2}
+ \pgfmathsetmacro\LinYT{#1+44.7}
+ \LinTransDecompose#4\relax
+ \LinInputPicture{6.1}{\LinYO}
+ \node[font=\booksmallmath,inner sep=0pt]at(62.5,\LinYO)
+  {$\LinMat{#2}\LinMat{0&1&1&0\\1&1&0&0}=\LinMat{#3}$};
+ \def\LinArrangement{#5}\def\LinPaired{paired}\def\LinMode{#6}%
+ \begin{scope}[shift={(112,\LinYO)},x=7.1mm,y=7.1mm]
+   \ifx\LinArrangement\LinPaired\LinAxisCore{-1.72}{3.02}{-.64}{1.81}\else\LinAxisCore{-1.72}{3.02}{-1.34}{1.81}\fi
+   \LinFace{1}{0}{0}{1}
+   \ifx\LinArrangement\LinPaired
+     \def\LinD{d}\ifx\LinMode\LinD\else\LinTransUnitMark\fi
+   \else
+     \LinFace{\LinAD}{\LinAB}{\LinAC}{\LinAE}
+   \fi
+ \end{scope}
+ \ifx\LinArrangement\LinPaired
+  \begin{scope}[shift={(112,\LinYT)},x=7.1mm,y=7.1mm]
+   \def\LinTall{vy}\ifx\LinMode\LinTall\LinAxisCore{-1.72}{3.02}{-1.20}{2.23}\else\LinAxisCore{-1.72}{3.02}{-1.20}{1.84}\fi
+   \LinFace{\LinAD}{\LinAB}{\LinAC}{\LinAE}
+   \def\LinA{hx}\def\LinB{vy}\def\LinC{cx}\def\LinD{cy}\def\LinE{sh}\def\LinF{sv}\def\LinG{rot}\def\LinH{d}%
+   \ifx\LinMode\LinA
+     \foreach \xx in {1,2}{\node[anchor=north,inner sep=.36mm]at(\xx,0){$\xx$};}
+     \foreach \xx/\yy in {1/0,1/1}{\fill(\xx,\yy)circle(.55mm);}
+     \node[anchor=east,inner sep=.25mm]at(0,1){$1$};
+   \fi
+   \ifx\LinMode\LinB
+     \foreach \yy in {1,2}{\node[anchor=east,inner sep=.36mm]at(0,\yy){$\yy$};}
+     \foreach \xx/\yy in {0/1,1/1}{\fill(\xx,\yy)circle(.55mm);}
+     \node[anchor=north,inner sep=.25mm]at(1,0){$1$};
+   \fi
+   \ifx\LinMode\LinC
+     \node[anchor=north,inner sep=.35mm]at(.5,0){$\dfrac12$};
+     \node[anchor=east,inner sep=.25mm]at(0,1){$1$};
+   \fi
+   \ifx\LinMode\LinD
+     \node[anchor=north,inner sep=.35mm]at(1,0){$1$};
+     \node[anchor=east,inner sep=.25mm]at(0,.5){$\dfrac12$};
+   \fi
+   \ifx\LinMode\LinE
+     \node[anchor=north,inner sep=.34mm]at(1,0){$1$};
+     \node[anchor=west,inner sep=.28mm]at(0,1){$1$};
+   \fi
+   \ifx\LinMode\LinF\LinTransUnitMark\fi
+   \ifx\LinMode\LinG
+     \node[anchor=south west,inner sep=.25mm]at(0,1.36){$\sqrt2$};
+   \fi
+   \ifx\LinMode\LinH
+     \LinBlueArrow (1,.56)to[bend left=15](1.65,.91);
+     \LinPointCaption{(1.67,.92)}{经过变换\\后的图像}
+   \fi
+  \end{scope}
+ \fi
+}
+\newcommand\LinOriginalNotes[3]{%
+ % Notes for the overlaid reflection cases only.
+ \begin{scope}[shift={(112,#1)},x=7.1mm,y=7.1mm]
+ \LinBlueArrow (1,.61)to[bend left=15](1.48,1.05);
+ \LinPointCaption{(1.53,1.06)}{原来的图像}
+ \def\LinMode{#2}\def\LinA{x}\def\LinB{y}%
+ \ifx\LinMode\LinA
+   \LinBlueArrow (.91,-.40)to[bend left=12](1.45,-.73);
+   \LinPointCaption{(1.51,-.80)}{经过变换后\\的图像}
+ \else\ifx\LinMode\LinB
+   \LinBlueArrow (-.63,.12)to[bend left=21](-.91,-.76);
+   \node[anchor=east,font=\booknotefont,inner sep=0pt,text=LinR3Pen]at(-.44,-1.00){经过变换后的图像};
+ \else
+   \LinBlueArrow (-.16,-.23)to[bend left=13](.49,-.62);
+   \LinPointCaption{(.54,-.84)}{经过变换后的图像}
+ \fi\fi
+ \node[anchor=north,inner sep=.1mm,font=\fontsize{8.6bp}{9bp}\selectfont]at(.61,-1.59){#3};
+ \end{scope}
+}
+\newcommand\LinTransformBrace[4]{%
+ \pgfmathsetmacro\LinBraceMid{.5*(#2+#3)}
+ \draw[LinR3Pen,line width=.145mm,rounded corners=.20mm]
+ (#1-.62,#2)--(#1,#2)--(#1,\LinBraceMid-.36)--(#1+.45,\LinBraceMid)
+ --(#1,\LinBraceMid+.36)--(#1,#3)--(#1-.62,#3);
+ \node[anchor=west,align=left,text=LinR3Pen,font=\booknotefont]at(#1+1.40,\LinBraceMid){#4};
+}
+\newcommand\LinIntroTransform{%
+ \node[font=\fontsize{10.5bp}{11bp}\selectfont]at(73,3.3){$\LinV A\LinV\alpha=\LinV\beta$．};
+ \node at(73,9.2){把\(\LinV A\)作用在\(\LinV\alpha\)上输出一个\(\LinV\beta\)};
+ \draw[LinR3Pen,dashed,line width=.15mm](54.8,12.0)--(54.8,70.5);
+ \draw[LinR3Pen,dashed,line width=.15mm](90.3,12.0)--(90.3,70.5);
+ \node at(72.7,19.0){$\LinMat{1&0\\0&-1}\LinMat{1\\1}=\LinMat{1\\-1}$};
+ \foreach \xx/\ww/\sy/\fun/\last in {65.5/矩阵/A/f/A,74.2/向量/\alpha/{(x)}/{(\alpha)},83.0/向量/\beta/y/\beta}{
+  \LinBlueArrow (\xx,24.1)--(\xx,28.0);
+  \node[font=\booknotefont,text=LinR3Pen]at(\xx,30.65){\ww};
+  \node[font=\booknotefont,text=LinR3Pen]at(\xx,33.92){$\LinV{\sy}$};
+  \LinBlueArrow (\xx,38.4)--(\xx,36.0);
+  \node[font=\booknotefont,text=LinR3Pen]at(\xx,43.3){$\fun$};
+  \LinBlueArrow (\xx,45.8)--(\xx,48.6);
+  \node[font=\booknotefont,text=LinR3Pen]at(\xx,51.0){$\last$};
+ }
+ \node[font=\booknotefont,text=LinR3Pen]at(78.55,30.65){$=$};
+ \node[font=\booknotefont,text=LinR3Pen]at(78.55,43.3){$=$};
+ \node[font=\booknotefont,text=LinR3Pen]at(78.55,51.0){$=$};
+ \node[font=\booknotefont,text=LinR3Pen]at(63.75,40.58){对应法则};
+ \node[font=\booknotefont,text=LinR3Pen]at(74.10,40.58){自变量};
+ \node[font=\booknotefont,text=LinR3Pen]at(83.80,40.58){输出};
+ \node[font=\booknotefont,text=LinR3Pen,align=center]at(71.68,59.65){由\\纯\\数};
+ \node[font=\booknotefont,text=LinR3Pen,align=center]at(76.18,60.07){改\\为\\向\\量};
+ \LinBlueArrow (74.2,53.5)--(74.2,66.8);
+ \node[font=\booknotefont,text=LinR3Pen]at(71.9,68.5){即 \(\LinV A\LinV\alpha=\LinV\beta\)};
+ \begin{scope}[shift={(16.2,27.5)},x=7.15mm,y=7.15mm]
+  \LinAxisCore{-.76}{3.02}{-1.37}{1.82}
+  \foreach \xx/\yy in {0/0,0/1,1/0,1/1}{\fill(\xx,\yy)circle(.55mm);}
+  \draw[-{Stealth[length=1.5mm]},line width=.47pt](0,0)--(1,1)node[above right=-1pt]{$(1,1)$};
+  \node[anchor=north west]at(.54,.54){$\LinV\alpha$};
+  \node[anchor=south west,font=\booknotefont,text=LinR3Pen]at(.30,1.72){理解为\([1,1]\)或\(\LinMat{1\\1}\)};
+  \LinBlueArrow (1.09,1.21) to[bend right=17](.87,1.96);
+ \end{scope}
+ \begin{scope}[shift={(111.8,27.85)},x=7.15mm,y=7.15mm]
+  \LinAxisCore{-.75}{3.02}{-1.37}{1.82}
+  \foreach \xx/\yy in {0/0,0/1,0/-1.18,1/0,1/1,1/-1}{\fill(\xx,\yy)circle(.55mm);}
+  \draw[-{Stealth[length=1.5mm]},line width=.47pt](0,0)--(1,1)node[above right=-1pt]{$(1,1)$};
+  \draw[-{Stealth[length=1.5mm]},line width=.47pt](0,0)--(1,-1)node[right=1pt]{$(1,-1)$};
+  \node[anchor=south east]at(.58,.58){$\LinV\alpha$};
+  \node[anchor=north east]at(.58,-.58){$\LinV\beta$};
+ \end{scope}
+}
+

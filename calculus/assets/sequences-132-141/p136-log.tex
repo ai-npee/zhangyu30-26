@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=6.1mm,y=4.8mm,baseline=0mm,color=bookteal]
+ \draw[iaxes](-1.15,0)--(3.46,0)node[itxt,right]{$x$};
+ \draw[iaxes](0,-.68)--(0,3.42)node[itxt,left]{$y$};
+ \draw[icurve,domain=0:3.35,samples=60]plot(\x,{2*ln(1+\x)})node[itxt,right]{$y=2\ln(1+x)$};
+ \node[itxt,below left]at(0,0){$O$};
+\end{tikzpicture}

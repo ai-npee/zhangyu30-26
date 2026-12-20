@@ -1,0 +1,38 @@
+% Printed 43, physical 51. Unlabelled QR data not decoded or reproduced.
+\LinCanvasBegin{226}
+\ZYThirtyColumnAt{explanation}{-.20,15.55}{152.3mm}
+\BFMain{.2}{26.0}{essence}{矩阵的本质}
+\LTOriginalQRMark{134.15}{22.1}
+\BFRichline{6.65}{44.82}{146.1}{假如英语系有98个女生，2个男生；机械系有95个男生，5个女生．你能把这个系统信息表达}
+\LTLine{0.10}{51.0}{出来吗？这个问题的回答是显然而且简单的：}
+\LTLine{64.85}{57.4}{英语系}
+\LTLine{82.2}{57.4}{机械系}
+\LTLine{49.3}{62.22}{男生人数}
+\LTLine{49.3}{68.40}{女生人数}
+\draw[line width=.17mm](66.72,59.62)--(65.57,59.62)--(65.57,68.67)--(66.72,68.67)
+ (90.45,59.62)--(91.60,59.62)--(91.60,68.67)--(90.45,68.67);
+\LTLine{69.55}{62.72}{\(2\)}\LTLine{84.53}{62.72}{\(95\)}
+\LTLine{68.65}{67.77}{\(98\)}\LTLine{85.34}{67.77}{\(5\)}
+\LTLine{91.9}{69.01}{\(\scriptstyle 2\times2\)}
+\LTLine{96.14}{64.97}{．}
+\BFRichline{6.65}{75.18}{146.1}{在这个数表中，我们可以看到：第1列表达了英语系的男、女生人数，第2列表达了机械系的男、}
+\BFRichline{.1}{81.45}{151.2}{女生人数，而第1行表达了不同系的男生人数，第2行表达了不同系的女生人数．}
+\LTLine{6.65}{87.65}{这就是考生对\textbf{矩阵的初步认识——表达系统信息}\bookstar．}
+\LTLine{6.65}{94.13}{\bookoutlinebadge{思考}{12.69}{\draw[fill=none](2.58,2.57)circle(.58);\draw[line width=.75pt](2.18,2.12)--(1.72,1.54);} 如何体现“系统”两字？}
+\LTLine{6.65}{103.92}{\LTDemoPlain\hspace{1.6mm}已知\(\displaystyle \BFv A=\LinMat{a_{11}&a_{12}\\a_{21}&a_{22}}\)，则\(\displaystyle k\BFv A=\LinMat{ka_{11}&ka_{12}\\ka_{21}&ka_{22}}\)．}
+\BFNoteBG{.25}{113.36}{152.3}{54.35}
+\BFNoteLine{8.4}{118.8}{\ZYThreeNoteBadge\enspace (1) 数乘矩阵要将矩阵中的每一个元素都乘 \(k\)，保证系统性不变，即两行、两列间比例未发}
+\BFNoteLine{2.36}{126.41}{生变化．故对矩阵\(\BFv A=(a_{ij})_{n\times n}\)，则}
+\LTMath{73.29}{141.28}{|k\BFv A|=
+ \LinDet{ka_{11}&ka_{12}&\cdots&ka_{1n}\\ ka_{21}&ka_{22}&\cdots&ka_{2n}\\
+ \vdots&\vdots&&\vdots\\ka_{n1}&ka_{n2}&\cdots&ka_{nn}}=k^n|\BFv A|\text{．}}
+\LTPen{93.55}{130.62}{先用数 \(k\) 乘矩阵 \(\BFv A\)，再求行列式}
+\LinBlueArrow(67.6,132.1)..controls(76.3,127.8) and(86.6,128.1)..(92.55,130.78);
+\BFNoteLine{8.3}{160.30}{(2) 数乘行列式只需将行列式的某一列（行）元素乘 \(k\)，即
+ \(\displaystyle k|\BFv A|=\LinDet{ka_{11}&ka_{12}\\a_{21}&a_{22}}\)．}
+\BFMinor{6.65}{170.80}{basis}{\texorpdfstring{\(n\)}{n} 维向量空间中的一个基可表达所有信息}
+\LTLine{6.65}{185.91}{\LTDemoPlain\hspace{1.55mm}现有两个研究指标 \(a,b\)，且取4组数据，构成矩阵
+ \(\displaystyle \BFv A={\LinMat{1&0\\0&1\\2&5\\4&7}}_{4\times2}\)．}
+\BFRichline{6.65}{200.69}{145.2}{将 \(\BFv i=[1,0],\ \BFv j=[0,1]\) 代入2维平面，\(\BFv i,\BFv j\) 为基，可以形成任何向量，即 \(\BFv i,\BFv j\) 张成一个2维平面（2}
+\LTLine{.1}{207.85}{维空间），如\BFFigRef{bf-fig-basis}所示．}
+\LinCanvasEnd

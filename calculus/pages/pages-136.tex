@@ -1,0 +1,66 @@
+% 原印136，物理145。承例2.11解，继⑦。第二个一题一练首句跨137。
+\BookILeaf{136}\vspace*{6.50mm}
+\BookHDisplay{\BookILim\dfrac{a_n}{b_n^2}=\BookILim\dfrac{\mathord{\hbox{\BookIBox{p136cos}{$1-\cos b_n$}}}}{b_n^2}
+ \cdot\dfrac{a_n}{1-\cos b_n}
+ =\dfrac12\BookILim\dfrac{a_n}{1-\cos a_n+a_n}
+ =\dfrac12\BookILim\dfrac{1}{\dfrac{1-\cos a_n}{a_n}+1}=\dfrac12\text{．}}
+\noindent\tikz[overlay,remember picture]{%
+ \node[anchor=south west,inner sep=0pt](p136cosnote)at([xshift=2.2mm,yshift=3.5mm]p136cos.north west){\BookIBlue{$\displaystyle\text{联想到 }1-\cos x\sim\dfrac12x^2(x\to0)$}};
+ \draw[harr](p136cos.north)--++(0,3.2mm);}\par
+\end{booksolution}
+\end{bookexample}
+\BookHGap{2.40}
+\BookHMinor{单调有界准则}{seq-l02-monotonic}{monotonic}
+\BookHGap{1.25}
+单调有界数列必有极限，即若数列 $\{x_n\}$ \BookILine{p136mono}{单调增加（减少）}且\BookILine{p136bound}{有上界（下界）}，则 $\displaystyle\BookILim x_n$ 存在．
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=west,inner sep=0pt](p136doctrine)at([xshift=-37mm,yshift=6.60mm]p136mono.north){\BookIBlue{单调有界准则是讨论数列极限存在的两个最重要的准则之一，另外一个是夹逼准则}};
+ \draw[harr]([xshift=-7.0mm]p136doctrine.west)--([xshift=-.55mm]p136doctrine.west);
+ \node[anchor=north,inner sep=0pt](p136notEqual)at([xshift=1.8mm,yshift=-5.1mm]p136mono.south east){\BookIBlue{不等关系}};
+ \draw[harr](p136mono.south west)to[bend right=15](p136notEqual.west);
+ \draw[harr](p136bound.south)to[bend left=19](p136notEqual.east);
+\end{tikzpicture}\par
+\BookHGap{7.3}
+\noindent\BookIAlignedRow[\parindent]{单调有界准则其实包含两种情况（涉及不等关系，是数学中的难点），第1种情况数列单调增加}\\
+\BookIAlignedRow{并且有上界；第2种情况，数列单调减少并且有下界．在这两种情况下数列极限都是存在的，使用的}\\
+\BookIAlignedRow{时候需要注意，当证明出来数列单调增加时，只需要再去证明数列有上界即可，无须再去证明有下界，}\\
+\BookIAlignedRow{同样如果证明出来数列有上界，则只需要再去证明数列单调增加即可，第二种情况同理．}
+\par\vspace{4.4mm}\indent 记：\BookILine{p136up}{$\displaystyle x_n\le x_{n+1}\le a$，则 $\displaystyle\BookILim x_n$ 存在．}
+\par\vspace{1.0mm}
+\noindent\hspace*{54.3mm}\input{assets/sequences-132-141/p136-increase}
+\par\vspace{3.05mm}\indent\BookILine{p136down}{$\displaystyle a\le x_{n+1}\le x_n$，则 $\displaystyle\BookILim x_n$ 存在．}
+\par\vspace{.9mm}
+\noindent\hspace*{56.2mm}\input{assets/sequences-132-141/p136-decrease}
+
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=west,inner sep=0pt,align=left](p136reltext)at([xshift=.7mm,yshift=-11.4mm]p136up.south west){\BookIBlue{学会用结论即可．}\\\BookIBlue{不必去证明准则本身}};
+ \draw[harr]([xshift=-9.8mm]p136up.south)--([xshift=10.2mm,yshift=.3mm]p136reltext.north west);
+ \draw[harr]([xshift=16.7mm]p136down.north west)--([xshift=9.0mm,yshift=-.5mm]p136reltext.south west);
+\end{tikzpicture}\par
+\BookHGap{3.8}
+证明数列 $\{x_n\}$ 单调性的常用方法：
+\setcounter{bookimethod}{0}
+\BookHGap{5.4}
+\BookIMethod[star] \BookILine{p136diff}{$x_{n+1}-x_n$}
+   $\mathrel{\mathop{>}\limits_{(<)}}0$ 或 $\displaystyle\dfrac{x_{n+1}}{x_n}\mathrel{\mathop{>}\limits_{(<)}}1$（同号）．
+\par\vspace{1.8mm}
+\BookIMethod[star] 利用数学归纳法．\BookIMark{p136induct}
+\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](p136inductt)at([xshift=34mm,yshift=1.1mm]p136induct)
+ {\BookIBlue{$\left\{\begin{array}{@{}l@{}}\text{\BookCirc{1}验 }n=1\text{ 成立；}\\
+ \text{\BookCirc{2}设 }n=k\text{ 成立；}\\
+ \text{\BookCirc{3}证 }n=k+1\text{ 成立．}\end{array}\right.$}};
+ \draw[harr](p136induct)to[bend left=8](p136inductt.west);
+ \node[anchor=north,inner sep=0pt](p136difft)at([yshift=-2.3mm]p136diff.south){\BookIBlue{作差法用得最多．}};
+ \draw[harr](p136diff.south)--(p136difft.north);}\par
+\begin{bookiselfcheck}{seq-l02-selfcheck-log-compare}
+设 $c=2\ln(1+b)$，$b>a>0$，且 $a$ 是方程 $x-2\ln(1+x)=0$ 的唯一非零解，证明 $c>a$．
+\BookAnalysis{由题知，$c=2\ln(1+b)$，$a=2\ln(1+a)$．\BookIMark{p136logfiganchor}}
+令 $f(x)=2\ln(1+x)$，$f'(x)=\dfrac2{1+x}$，则当 $x>0$ 时，$f(x)$ 单调递增．
+\par 由 $b>a>0$，得 $2\ln(1+b)>2\ln(1+a)$，故 $c>a$．
+\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt]at([xshift=23.7mm,yshift=-6.42mm]p136logfiganchor){\input{assets/sequences-132-141/p136-log}};}\par
+\end{bookiselfcheck}
+\vspace{1.6mm}
+\begin{bookiselfcheck}{seq-l02-selfcheck-log-converges}
+{\linewidth=\dimexpr\linewidth-\parindent-15.6mm\relax\BookIAlignedRow{设单调递减数列 $\{x_n\}$ 满足 $x_{n+1}=2\ln(1+x_n)$，$n=1,2,\ldots$，$x_1>a>0$，且 $a$ 是 $x-2\ln(1+x)=0$ 的唯一}}\par

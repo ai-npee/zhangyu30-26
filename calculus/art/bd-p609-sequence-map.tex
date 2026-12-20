@@ -1,0 +1,45 @@
+% 三向解题法：目标、表达式、关系分支与原检索下箭头。未到正文处不伪建立转跳。
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\path[use as bounding box](0,0)rectangle(148,153.7);
+\BookBDMapCell[bd saturated,text width=91mm]{sequence-aim}{76.5}{11.2}
+ {判断\(\{x_n\}\)是否收敛（\(\lim\limits_{n\to\infty}x_n\)是否存在）}
+\BookBDMapCell[bd saturated,text width=32mm]{sequence-expression}{72.4}{27.5}{盯住表达式}
+\BookBDMapCell[bd saturated,text width=52mm]{seq-equation-map}{46.0}{51.3}
+ {\BookBDJ{optional-seq-equation}{见到\(f(x_n,x_{n+1})\)，且其是\\含\(x_n,x_{n+1}\)的等式关系}}
+\BookBDMapCell[bd saturated,text width=37.0mm]{seq-inequality-map}{113.2}{51.3}
+ {\BookBDJ{optional-seq-inequality}{见到\(f(x_n,x_{n+1})\)，且\\其是含\(x_n,x_{n+1}\)的\\不等式关系}}
+\BookBDMapCell[text width=36.1mm,align=left]{sequence-contraction}{30.6}{90.8}
+ {若 \(x_{n+1}=f(x_n)\)，\(f(x)\)易于求导，且求导得\(f'(x)\)满足
+ \mbox{\(\lvert f'(x)\rvert\leqslant k<1\)}，则由压缩映射原理，可知数列\(\{x_n\}\)收敛}
+\BookBDMapCell[text width=34.5mm,align=justify]{sequence-monotone}{77.3}{83.9}
+ {若 \(x_{n+1}=f(x_n)\)，\(f(x)\)不易求导或\(f'(x)\)不满足\(\lvert f'(x)\rvert\leqslant k<1\)}
+\BookBDMapCell[text width=33.0mm]{sequence-inequality-bounds}{117.2}{77.1}
+ {比较\(x_n,x_{n+1}\)的大小，\\定\(x_n\)的上、下界}
+\BookBDMapCell[fill=white,text width=25mm]{sequence-contraction-core}{30.6}{120.9}{压缩映射}
+\BookBDMapCell[fill=white,text width=25.8mm]{sequence-limit-sign}{117.2}{94.3}{用极限保号性}
+\node[bd methods,fill=white,align=left,text width=88.9mm,font=\fontsize{10.0bp}{17.25bp}\selectfont,anchor=north west] (bd-monolist) at(50.8,105.3)
+ {\BookBDK{optional-map-sequence-direct}\BookBDJ{optional-sequence-direct}{\BookCirc{1}直接比较\(x_{n+1}\)与\(x_n\)大小，定单调．}\\
+  \BookBDK{optional-map-sequence-difference}\BookBDJ{optional-sequence-difference}{\BookCirc{2}作差\(x_{n+1}-x_n\)，根据正负定单调．}\\
+  \BookBDK{optional-map-sequence-ratio}\BookIAlignedRow{\BookBDJ{optional-sequence-ratio}{\BookCirc{3}作商\(\dfrac{x_{n+1}}{x_n}\)（\(x_{n+1}\)与\(x_n\)同号），根据与1的大小关系定单调．}}\\
+  \BookBDK{optional-map-sequence-hints}\BookBDJ{optional-sequence-hints}{\BookCirc{4}根据题设提示（往往是(1)问），判有界或单调．}\\
+  \BookBDK{optional-map-sequence-recursive}\BookBDJ{optional-sequence-recursive}{\BookCirc{5}建立递推关系后再判敛散性}};
+\draw[bd net](bd-sequence-aim.south -| bd-sequence-expression.center)--(bd-sequence-expression.north);
+\draw[bd net](bd-sequence-expression.south)--(72.4,37.5)-|(bd-seq-equation-map.north)
+ (72.4,37.5)-|(bd-seq-inequality-map.north);
+\draw[bd net](bd-seq-equation-map.south)--(46,66.4)-|(bd-sequence-contraction.north)
+ (46,66.4)-|(bd-sequence-monotone.north)
+ (bd-seq-inequality-map.south)--(113.2,64.9)--(117.2,64.9)--(bd-sequence-inequality-bounds.north)
+ (bd-sequence-inequality-bounds.south)--(bd-sequence-limit-sign.north)
+ (bd-sequence-contraction.south)--(bd-sequence-contraction-core.north)
+ (bd-sequence-monotone.south)--(77.3,105.3);
+\draw[bd heavyarrow](5,0)--(5,152.4);
+\foreach \t/\y in {检/68.5,索/82.5,思/96.5,路/110.5}{\node[bd source,font=\bookkai\fontsize{12bp}{14bp}\selectfont]at(1.7,\y){\BookBDJ{optional-rule-search}{\t}};}
+\draw[bd heavyarrow](10.2,10.25)--(bd-sequence-aim.west);
+\node[bd source,anchor=south west]at(10.2,9.65){\BookBDJ{optional-rule-goal}{盯住目标}};
+\draw[bd heavyarrow](107.8,27.5)--(bd-sequence-expression.east);
+\node[bd source,anchor=south east]at(107.8,27.25){\BookBDJ{optional-rule-detail}{细节处理}};
+\draw[bd heavyarrow](89.5,50.7)--(bd-seq-equation-map.east);
+\node[bd source,anchor=south east]at(89.5,50.15){\BookBDJ{optional-rule-detail}{细节处理}};
+\draw[bd heavyarrow](147.4,51.5)--(bd-seq-inequality-map.east);
+\node[bd source,anchor=south east]at(147.4,50.9){\BookBDJ{optional-rule-detail}{细节处理}};
+\end{tikzpicture}

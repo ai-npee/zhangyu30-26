@@ -1,0 +1,44 @@
+% 原印109先算例1.32，后同级(4)与(5)及例1.34。例1.34两法在110。
+\BookFPacing{18.75}\BookDPageAnchor{109}\vspace*{.02mm}
+\noindent\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{因为$\displaystyle
+ \lim_{x\to+\infty}\frac1x\ln\left(x+\sqrt{1+x^2}\right)
+=\lim_{x\to+\infty}\frac1{x+\sqrt{1+x^2}}\left(1+\frac{x}{\sqrt{1+x^2}}\right)
+=\lim_{x\to+\infty}\frac1{\sqrt{1+x^2}}=0$，所以}\par
+\vspace{2.3mm}\BookFDisplay{\lim_{x\to+\infty}\left(x+\sqrt{1+x^2}\right)^{\frac1x}=\mathrm e^0=1\text{．}}
+\end{booksolution}
+\end{bookexample}
+\vspace{8.8mm}
+\par\indent\BookDCase[lim-l01-case-oneinf]“$1^\infty$”．\BookBodyArrow{简化公式$\lim u^v=\mathrm e^{\lim v(u-1)}$}\par
+\vspace{3.9mm}
+\begin{bookexample}{ex-l01-033}
+求极限$\lim\limits_{x\to0}\left(\dfrac{\mathrm e^x+\mathrm e^{2x}+\mathrm e^{3x}}3\right)^{\frac{\mathrm e}{x}}$．
+\vspace{2.2mm}\BookAnalysis{“$1^\infty$”型未定式，用好公式“$\lim u^v=\mathrm e^{\lim v(u-1)}$”．}
+\begin{booksolution}
+这是“$1^\infty$”型未定式，是幂指函数的极限，如果$\lim u^v$属于“$1^\infty$”型，则有一个重要且简单的计算方法：$\lim u^v=\mathrm e^{\lim(u-1)v}$．%
+\BookBodyArrow{这类问题不用凑重要极限“$\lim\limits_{x\to0}(1+x)^{\frac1x}=\mathrm e$”，用这个公式解决更快．}\par
+\vspace{5.4mm}
+推导如下：利用第二重要极限公式$\lim\limits_{x\to\infty}\left(1+\dfrac1x\right)^x=\mathrm e$，得
+\vspace{4.65mm}\BookFDisplay{\lim u^v=\lim\left\{\left[1+(u-1)\right]^{\frac1{u-1}}\right\}^{(u-1)v}
+ =\mathrm e^{\lim(u-1)v}\text{，}}
+\vspace{6mm}
+\BookFWithLabel{故}{\text{原式}=\exp\left\{\lim_{x\to0}\frac{\mathrm e}x
+ \left(\frac{\mathrm e^x+\mathrm e^{2x}+\mathrm e^{3x}}3-1\right)\right\}
+=\exp\left\{\lim_{x\to0}\frac{\mathrm e}3\left(\frac{\mathrm e^x-1}x+\frac{\mathrm e^{2x}-1}x+\frac{\mathrm e^{3x}-1}x\right)\right\}}
+\vspace{4.6mm}
+\BookFDisplay{=\exp\left\{\frac{\mathrm e}3\left(\lim_{x\to0}\frac{\mathrm e^x-1}x
++\lim_{x\to0}\frac{\mathrm e^{2x}-1}x+\lim_{x\to0}\frac{\mathrm e^{3x}-1}x\right)\right\}
+=\mathrm e^{\frac{\mathrm e}3(1+2+3)}=\mathrm e^{2\mathrm e}\text{．}}
+\end{booksolution}
+\vspace{4.1mm}
+\begin{booknote}[top=2.25mm,bottom=2.25mm,after skip=9.95mm]
+整体“抄”，不要只算指数部分$\lim v(x)[u(x)-1]$，免得忘记！
+\end{booknote}
+\end{bookexample}
+\par\indent\BookStar\,\BookDCase[lim-l01-case-taylor]泰勒公式．\par
+泰勒公式是极为重要的，它在处理“$\dfrac00$”未定式时，很好用．\par
+\vspace{4.55mm}\begin{bookexample}[star]{ex-l01-034}
+设当$x\to0$时，$\mathrm e^x-(ax^2+bx+1)$是比$x^2$高阶的无穷小，则（\hspace{2em}）．
+\vspace{1.25mm}\BookFChoiceGrid[3.6mm]{$a=\dfrac12,b=1$}{$a=1,b=1$}{$a=-\dfrac12,b=-1$}{$a=-1,b=1$}
+\BookAnalysis{在无穷小比阶相关问题中，可优先考虑“泰勒公式”．}
+\begin{booksolution}应选\BookCChoiceRef{A}．\par
+

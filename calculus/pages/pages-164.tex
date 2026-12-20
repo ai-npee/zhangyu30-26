@@ -1,0 +1,52 @@
+% 原印164，物理173；答3.4计算续入，第3.8题解接165。
+\BookLPace{17.95}\BookLPage{164}\vspace*{-2.50mm}
+\BookHDisplay{\BookLLimD\dfrac{\Delta y-\BookLD y}{\BookLD y}
+=\BookLLimD\dfrac{o(\Delta x)}{f'(x_0)\Delta x}=\BookLLimD\dfrac1{f'(x_0)}\cdot\dfrac{o(\Delta x)}{\Delta x}=0\text{，}}
+\BookHGap{3.25}
+\noindent 故选\BookLChoiceRef{A}．
+\end{booklpracticeanswer}
+\BookHGap{2.15}
+\begin{booklpracticeanswer}{005}[$\varphi(a)$]
+\BookFAnswerCue{分析}概念题．有的同学用公式法求出 $f'(a)$，但这是错误解法，
+\BookHGap{2.1}
+\BookHDisplay{f'(a)=f'(x)\big|_{x=a}=\big[\varphi(x)+(x-a)\cdot\varphi'(x)\big]\big|_{x=a}=\varphi(a)+0=\varphi(a)\text{，}}
+\BookHGap{2.0}
+\noindent 错误，因为 $\varphi(x)$ 仅连续，$\varphi'(x)$ 不一定存在！应该用“导数定义”求出．
+\par\vspace{1.6mm}\indent\BookFAnswerCue{解}导数定义．
+\BookHGap{2.52}
+\BookHDisplay{f'(a)=\lim_{x\to a}\dfrac{f(x)-f(a)}{x-a}
+ =\lim_{x\to a}\dfrac{(x-a)\cdot\varphi(x)-0}{x-a}=\lim_{x\to a}\varphi(x)=\varphi(a)\text{．}}
+\BookHGap{2.0}
+\begin{booknote}[top=2mm,bottom=2.5mm]
+求导数时，当函数不具备“导数存在”的条件时，往往只能用“导数定义”求．
+\end{booknote}
+\end{booklpracticeanswer}
+\begin{booklpracticeanswer}{006}[$-\dfrac14f'(0)$]
+\BookFAnswerCue{解}\hspace{3.0mm}原式 $\displaystyle=\lim_{x\to0}\dfrac{f(1-\sqrt{\cos x})-f(0)}{(1-\sqrt{\cos x})-0}
+ \cdot\lim_{x\to0}\dfrac{1-\sqrt{\cos x}}{\ln(1-x\sin x)}$
+\BookHGap{3.45}
+\BookIFormulaAt{49mm}{=f'(0)\lim_{x\to0}\dfrac{1-\sqrt{\cos x}}{\ln(1-x\sin x)}}
+\BookHGap{4.1}
+\BookIFormulaAt{49mm}{\BookTransformEquals<22.90mm>{等价无穷小替换}f'(0)\lim_{x\to0}\dfrac{\frac12\cdot\frac12 x^2}{-x\sin x}
+=-\dfrac14 f'(0)\lim_{x\to0}\dfrac{x^2}{x^2}=-\dfrac14f'(0)\text{．}}
+\end{booklpracticeanswer}
+\BookHGap{2.7}
+\begin{booklpracticeanswer}{007}[\textbf{证明}]
+\BookFLink{l03-ex7-pos}{(1)} $\displaystyle F'_+(x_0)=\lim_{x\to x_0^+}\dfrac{F(x)-F(x_0)}{x-x_0}
+ \BookTransformEquals<16.85mm>{洛必达法则}\lim_{x\to x_0^+}\dfrac{F'(x)}1=A$．
+\par\vspace{3.25mm}\indent\BookFLink{l03-ex7-neg}{(2)} $\displaystyle F'_-(x_0)=\lim_{x\to x_0^-}\dfrac{F(x)-F(x_0)}{x-x_0}
+ \BookTransformEquals<16.85mm>{洛必达法则}\lim_{x\to x_0^-}\dfrac{F'(x)}1=A$．
+\BookHGap{4.8}
+\begin{booknote}[top=2.35mm,bottom=2.3mm]
+{\advance\linewidth by-\parindent\advance\linewidth by-6.85mm\BookIAlignedRow{满足\BookFLink{l03-ex7-pos}{(1)}，\BookFLink{l03-ex7-neg}{(2)}的条件时，有
+ $\displaystyle\lim_{\substack{x\to x_0^+\\(x_0^-)}}F'(x)\BookTransformEquals<8.30mm>{存在}A$，则
+ $F'_{\substack{+\\(-)}}(x_0)\BookTransformEquals<8.30mm>{存在}A$．但 $\displaystyle\lim_{\substack{x\to x_0^+\\(x_0^-)}}F'(x)$ 不存在时，}}\par
+ \noindent $F'_{\substack{+\\(-)}}(x_0)$ 亦可能存在．如 $F(x)=\begin{cases}x^2\sin\dfrac1x,&x\ne0,\\[1.2mm]0,&x=0.\end{cases}$
+\par\vspace{3.85mm}\indent 当 $x=0$ 时，$\displaystyle F'(0)=\lim_{x\to0}\dfrac{F(x)-F(0)}{x-0}=\lim_{x\to0}x\sin\dfrac1x=0$．
+\par\vspace{4.12mm}\noindent\BookIAlignedRow[\parindent]{当 $x\ne0$ 时，$\displaystyle F'(x)=2x\sin\dfrac1x-\cos\dfrac1x$，$\displaystyle\lim_{x\to0^+}F'(x)$ 不存在．但由 $F'(0)=0$，知 $F'_+(0)=0$（存在）．}\par
+\end{booknote}
+\end{booklpracticeanswer}
+\begin{booklpracticeanswer}{008}
+\BookFAnswerCue{解}由可导与连续的关系有
+\BookHGap{1.75}
+\BookHDisplay{\lim_{x\to0^-}x^2\sin\dfrac\pi x=\lim_{x\to0^+}(ax^2+b)=A\text{，}}

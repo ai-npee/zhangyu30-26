@@ -1,0 +1,61 @@
+% 原印302：例9.29与本页青注全新开户；随后基础习题精练，题1–3。
+\BookZZPage{302}{18.40}{0}
+\begin{bookexample}{ex-l09-029}
+设$f(x)=\begin{cases}
+\dfrac{4x^2}{a^3\sqrt\pi}\mathrm e^{-\frac{x^2}{a^2}},&x>0,\\[.95mm]
+0,&x\leqslant0,
+\end{cases}$ $a$为正常数，则\BookZZMath{\BookZZIX0{+\infty}{x^2f(x)}=\BookZZBlank}．\par
+\BookZZRowGap{2.40}
+\begin{booksolution}
+应填\BookZZMath{\dfrac32a^2}．\par
+\BookZZRowGap{3.75}
+\BookZZDisplay{\begin{aligned}
+ \BookZZIX0{+\infty}{x^2f(x)}
+ &=\dfrac{2a^2}{\sqrt\pi}\cdot2\int_0^{+\infty}
+  \left(\dfrac xa\right)^{2\cdot\frac52-1}\mathrm e^{-\left(\frac xa\right)^2}
+      \BookND\left(\dfrac xa\right)
+  =\dfrac{2a^2}{\sqrt\pi}\cdot\BookNRef{note-l09-gamma-definition}{\Gamma\left(\dfrac52\right)}\\[3.85mm]
+ &=\dfrac{2a^2}{\sqrt\pi}\cdot\dfrac32\cdot\dfrac12
+  \cdot\BookNRef{note-l09-gamma-recurrence}{\Gamma\left(\dfrac12\right)}=\dfrac32a^2\text{．}
+ \end{aligned}}
+\end{booksolution}
+\BookZZRowGap{2.7}
+\begin{booknote}[before skip=2.1mm,after skip=2.35mm,top=2.65mm,bottom=2.45mm]
+\phantomsection\label{note-l09-gamma-convergence}%
+\hspace{24mm}\BookZZMath{\BookNRef{note-l09-gamma-definition}{\Gamma(\alpha)}
+ =\BookZZIX0{+\infty}{x^{\alpha-1}\mathrm e^{-x}}
+ =\BookZZIX01{x^{\alpha-1}\mathrm e^{-x}}+\BookZZIX1{+\infty}{x^{\alpha-1}\mathrm e^{-x}}}．\par
+\BookZZRowGap{2.20}
+\indent\BookCirc{1}当$\alpha-1\geqslant0$时，\par
+\BookZZRowGap{2.10}
+\BookZZDisplay{\lim_{x\to+\infty}\dfrac{x^{\alpha-1}\mathrm e^{-x}}{\dfrac1{x^2}}
+ \BookTransformEquals{\ensuremath{\frac00}}\lim_{x\to+\infty}x^{\alpha+1}\mathrm e^{-x}=0\text{，}}
+\BookZZRowGap{2.9}
+\noindent 由于\BookZZMath{\BookZZIX1{+\infty}{\dfrac1{x^2}}}收敛，因此\BookZZMath{\BookZZIX1{+\infty}{x^{\alpha-1}\mathrm e^{-x}}}收敛．\par
+\BookZZRowGap{2.7}
+\BookZZFit{\BookCirc{2}当$\alpha-1<0$时，\BookZZMath{\BookZZIX01{\dfrac1{x^{1-\alpha}}\mathrm e^{-x}}}
+等价于研究\BookZZMath{\BookZZIX01{\dfrac1{x^{1-\alpha}}}}的敛散性，则$1-\alpha<1$，即当$0<\alpha<1$时，}\par
+\BookZZRowGap{5.30}
+\noindent \BookZZMath{\BookZZIX01{\dfrac1{x^{1-\alpha}}\mathrm e^{-x}}}收敛，显然
+\BookZZMath{\BookZZIX1{+\infty}{\dfrac1{x^{1-\alpha}}\mathrm e^{-x}}}收敛．\par
+\BookZZRowGap{5.40}
+\indent 综上所述，当$\alpha>0$时，$\Gamma(\alpha)$收敛．
+\end{booknote}
+\end{bookexample}
+\BookZZRowGap{8.20}
+\BookZZPracticeBand
+\BookZZRowGap{9.0}
+\BookZZQuestions
+\BookZZRowGap{7.1}
+\begin{bookZZquestion}{001}
+若$\BookZZIndef{xf(x)}x=\arcsin x+C$，则\BookZZMath{\BookZZIndef{\dfrac1{f(x)}}x=\BookZZBlank}．
+\end{bookZZquestion}
+\BookZZRowGap{2.8}
+\begin{bookZZquestion}{002}
+若\BookZZMath{f(x)=\dfrac1{1+x^2}+x^3\BookZZIX01{f(x)}}，则\BookZZMath{\BookZZIX01{f(x)}=\BookZZBlank}．
+\end{bookZZquestion}
+\BookZZRowGap{3.3}
+\begin{bookZZquestion}{003}
+极限\BookZZMath{\lim_{x\to+\infty}
+ \dfrac{\BookZZInt{\mathrm e}{x}{\left(1-\dfrac1t\right)^t\cdot\mathrm e^{\mathrm et}}t}{\mathrm e^{\mathrm ex}}=\BookZZBlank}．
+\end{bookZZquestion}

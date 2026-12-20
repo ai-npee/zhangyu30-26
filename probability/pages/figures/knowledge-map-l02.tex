@@ -1,0 +1,49 @@
+% Lecture II original branching pattern. Later printed topics intentionally stay unlinked until read and typeset.
+\begin{mapcanvas}
+ \ZYThirtyColumnAt{structure}{144,571}{154.1mm}
+ \maproot{rvmain}{307}{701}{\mapsource{mapl2randomsection}{l2randomsection}{一维随机变量}}
+ \mapleaf{rvconcept}{542}{664}{\mapsource{mapl2rvconcept}{l2rvconcept}{概念}}
+ \mapleaf{cdf}{542}{729}{\mapsource{mapl2cdfconcept}{l2cdfconcept}{分布函数}}
+ \mapleaf{cdef}{712}{664}{\mapsource{mapl2cdfdefinition}{l2cdfdefinition}{概念}}
+ \mapleaf{cprop}{712}{729}{\mapsource{mapl2cdfproperties}{l2cdfproperties}{性质}}
+ \mapleaf{capply}{712}{793}{\mapsource{mapl2cdfapplication}{l2cdfapplication}{应用——求概率}}
+ \maproot{discrete}{307}{955}{\mapsource{mapl2discreteconcept}{l2discreteconcept}{一维离散型随机变量}}
+ \mapleaf{dlaw}{614}{861}{\mapsource{mapl2discretelaw}{l2discretelaw}{分布律}}
+ \mapleaf{dprop}{614}{934}{\mapsource{mapl2discreteproperty}{l2discreteproperty}{性质}}
+ \mapleaf{dapply}{614}{1000}{\mapsource{mapl2discreteapplication}{l2discreteapplication}{应用——求概率}}
+ \mapleaf{dfive}{614}{1071}{\mapsource{mapl2five}{l2five}{五大分布}}
+ \mapleaf{drzero}{859}{940}{\mapsource{mapl2bernoullipoint}{l2bernoullipoint}{$0$-$1$分布}}
+ \mapleaf{drbinom}{859}{1005}{\mapsource{mapl2binomial}{l2binomial}{二项分布}}
+ \mapleaf{drpoisson}{859}{1071}{\mapsource{mapl2poisson}{l2poisson}{泊松分布}}
+ \mapleaf{drgeo}{859}{1133}{\mapsource{mapl2geometric}{l2geometric}{几何分布}}
+ \mapleaf{drhypergeo}{859}{1196}{\mapsource{mapl2hypergeom}{l2hypergeom}{超几何分布}}
+ \maproot{continuous}{307}{1349}{\mapsource{mapl2continuousconcept}{l2continuousconcept}{一维连续型随机变量}}
+ \mapleaf{cpdf}{614}{1260}{\mapsource{mapl2densitydef}{l2densitydef}{概率密度}}
+ \mapleaf{cpprop}{614}{1324}{\mapsource{mapl2densityproperties}{l2densityproperties}{性质}}
+ \mapleaf{cpapply}{614}{1392}{\mapsource{mapl2densityapplication}{l2densityapplication}{应用——求概率}}
+ \mapleaf{cpthree}{614}{1456}{\mapsource{mapl2three}{l2three}{三大分布}}
+ \mapleaf{cduniform}{859}{1393}{\mapsource{mapl2uniform}{l2uniform}{均匀分布}}
+ \mapleaf{cdexpo}{859}{1456}{\mapsource{mapl2exponential}{l2exponential}{指数分布}}
+ \mapleaf{cdnormal}{859}{1516}{\mapsource{mapl2normal}{l2normal}{正态分布}}
+ \maproot{ofrv}{307}{1620}{\mapsource{mapl2transform}{l2transform}{一维随机变量函数的分布}}
+ \mapleaf{ofdisc}{661}{1583}{\mapsource{mapl2funcdiscrete}{l2funcdiscrete}{离散型$\to$离散型}}
+ \mapleaf{ofcont}{661}{1643}{\mapsource{mapl2funccontinuous}{l2funccontinuous}{连续型$\to$连续型（或混合型）}}
+ \begin{scope}[on background layer]
+  \draw[zy30 map branch=.54pt](287,701)--(287,1620);
+  \foreach \n in {rvmain,discrete,continuous,ofrv}{\draw[zy30 map branch=.54pt](287,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.54pt](rvmain.east)--(520,701)(520,664)--(520,729);
+  \foreach \n in {rvconcept,cdf}{\draw[zy30 map branch=.54pt](520,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.54pt](cdf.east)--(691,729)(691,664)--(691,793);
+  \foreach \n in {cdef,cprop,capply}{\draw[zy30 map branch=.54pt](691,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.54pt](discrete.east)--(592,955)(592,861)--(592,1071);
+  \foreach \n in {dlaw,dprop,dapply,dfive}{\draw[zy30 map branch=.54pt](592,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.54pt](dfive.east)--(837,1071)(837,940)--(837,1196);
+  \foreach \n in {drzero,drbinom,drpoisson,drgeo,drhypergeo}{\draw[zy30 map branch=.54pt](837,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.54pt](continuous.east)--(592,1349)(592,1260)--(592,1456);
+  \foreach \n in {cpdf,cpprop,cpapply,cpthree}{\draw[zy30 map branch=.54pt](592,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.54pt](cpthree.east)--(837,1456)(837,1393)--(837,1516);
+  \foreach \n in {cduniform,cdexpo,cdnormal}{\draw[zy30 map branch=.54pt](837,0|-\n.west)--(\n.west);}
+  \draw[zy30 map branch=.54pt](ofrv.east)--(640,1620)(640,1583)--(640,1643);
+  \foreach \n in {ofdisc,ofcont}{\draw[zy30 map branch=.54pt](640,0|-\n.west)--(\n.west);}
+ \end{scope}
+\end{mapcanvas}

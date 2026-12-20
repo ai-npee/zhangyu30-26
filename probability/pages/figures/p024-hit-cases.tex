@@ -1,0 +1,10 @@
+% Three original sequences, with draw-only check marks and real times glyphs.
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-.2,-.4)rectangle(41.6,20.0);
+ \draw[line width=.52pt](0,1.6)--(41.1,1.6);
+ \foreach \x in {0,10.27,20.55,30.82,41.1}{\draw[line width=.49pt](\x,1.6)--(\x,3.18);}
+ \foreach \x/\y in {5.15/17.3,35.95/17.3,15.4/11.5,35.95/11.5,25.7/5.7,35.95/5.7}
+  {\draw[shift={(\x,\y)},line width=.64pt,line cap=round,line join=round](-1.22,.13)--(-.25,-1.00)--(1.65,1.96);}
+ \foreach \x/\y in {15.4/17.3,25.7/17.3,5.15/11.5,25.7/11.5,5.15/5.7,15.4/5.7}
+  {\node[inner sep=0pt,font=\fontsize{9.0bp}{10bp}\selectfont]at(\x,\y){$\times$};}
+\end{tikzpicture}

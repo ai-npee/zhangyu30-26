@@ -1,0 +1,82 @@
+% 原印556：第一型曲面积分对称性和计算，三投代步骤、原蓝面微分或投影图。
+\BookAYPage{556}{16.45}{.35}
+\BookAYMinor{普通对称性与轮换对称性}{surface-first-symmetry}
+\BookAYG{2.3}
+\indent 分析方法与二重积分、三重积分和第一型曲线积分完全一样．\par
+\BookAYG{1.45}
+\BookAYPart{surface-first-ordinary-symmetry}{(1) 普通对称性．}\par
+\BookAYG{1.45}
+\indent\BookNMark{ay556-symmetry-text}{假设 \(\Sigma\) 关于 \(xOz\) 面对称，则}\par
+\begingroup\sbox{\BookATArtBoxTmp}{\BookAYArt{p556-symmetry}}
+ \BookNOverlay{\node[anchor=south west,inner sep=0pt]at([xshift=65.0mm,yshift=-.8mm]ay556-symmetry-text.east)
+ {\usebox{\BookATArtBoxTmp}};}\endgroup
+\BookAYG{1.4}
+\BookAYD{\BookAYSurf\Sigma{f(x,y,z)\BookAYdS}=
+ \begin{cases}
+  \displaystyle 2\BookAYSurf{\Sigma_1}{f(x,y,z)\BookAYdS}\text{，}& f(x,y,z)=f(x,-y,z)\text{，}\\[1.4mm]
+  0\text{，}& f(x,y,z)=-f(x,-y,z)\text{，}
+ \end{cases}}
+\BookAYG{1.15}
+\BookAASpread{.64}{%
+ \noindent 其中 \(\Sigma_1\) 是 \(\Sigma\) 在 \(xOz\) 面右边的部分．\par
+ \BookAYG{2.3}
+ \indent 关于其他坐标面对称的情形与此类似．\par
+}{%
+ \noindent\BookAYK{note-l18-surface-first-differentials}
+ \BookNMark{ay556-diff-note}{\parbox[t]{.972\linewidth}{\BookAYBlue{补充：\\[.46mm]
+ \BookAYJ{formula-l18-surface-first-xy}{\BookCirc{1}} \(\left\{\begin{aligned}
+ &\text{面微分 }\BookAYdS=\sqrt{1+(z'_x)^2+(z'_y)^2}\BookAYd x\BookAYd y,\\
+ &\text{弧微分 }\BookAYds=\sqrt{1+(y'_x)^2}\BookAYd x.
+ \end{aligned}\right.\)\\[.7mm]
+ \BookAYJ{formula-l18-surface-first-zx}{\BookCirc{2}} \(\BookAYdS=\sqrt{1+(y'_z)^2+(y'_x)^2}\BookAYd z\BookAYd x\)．\\[.55mm]
+ \BookAYJ{formula-l18-surface-first-yz}{\BookCirc{3}} \(\BookAYdS=\sqrt{1+(x'_y)^2+(x'_z)^2}\BookAYd y\BookAYd z\)}}}\par
+ \BookNOverlay{\draw[at blue]([xshift=-.45mm,yshift=-3.2mm]ay556-diff-note.north west)
+  --([xshift=-2.0mm,yshift=-3.2mm]ay556-diff-note.north west)
+  --([xshift=-2.0mm]ay556-diff-note.south west)--([xshift=-.45mm]ay556-diff-note.south west);
+ \node[at text,anchor=east]at([xshift=-2.7mm,yshift=-1.62mm]ay556-diff-note.west){记忆\BookStar};}
+}
+\BookAYG{1.4}
+\BookAYPart{surface-first-cyclic-symmetry}{(2) 轮换对称性．}\par
+\BookAYG{1.15}
+\indent 当 \(\Sigma:z=z(x,y)\) 为单值函数时，若把 \(x\) 与 \(y\) 对调后，\(\Sigma\) 不变，则
+ \(\displaystyle\BookAYSurf\Sigma{f(x,y,z)\BookNUnder{ay556-unchanged}{\(\BookAYdS\)}}=
+ \BookAYSurf\Sigma{f(y,x,z)\BookAYdS}\)，这就是\textbf{轮换对称性}．\par
+\BookAPPoint{ay556-unchanged}{-.65}{-6.55}{north}{south}{25}{也不变}
+\BookAYG{1.8}
+\indent 关于其他情况与此类似．\par
+\BookAYG{1.65}
+\BookAYMinor{计算}{surface-first-calculation}
+\BookAYG{1.45}
+\indent 因为第一型曲面积分就是由二重积分推广而来的，所以计算第一型曲面积分的基本方法就是将其化为二重积分．口诀为“一投二代三计算”．\par
+\BookAYG{1.25}
+\indent 无论空间曲面 \(\Sigma\) 是由显式 \(z=z(x,y)\) 还是隐式 \(F(x,y,z)=0\) 给出的，我们都需要做三件事（无逻辑上的先后顺序，哪件事情最有利于解题就先做哪件）．\par
+\BookAYG{1.45}
+\BookAYResetItems
+\indent\BookAYCircStep{part-l18-surface-first-project}{note-l18-surface-first-projection}一投：将 \(\Sigma\) 投影到某一平面（比如 \(xOy\) 面）上，设投影区域为 \(D\)（比如 \(D_{xy}\)）；\par
+\BookAYG{1.65}
+\indent\BookAYCircStep{part-l18-surface-first-substitute}{formula-l18-surface-first-xy}二代：将 \(z=z(x,y)\) 或 \(F(x,y,z)=0\) 代入 \(f(x,y,z)\)；\par
+\BookAYG{1.65}
+\indent\BookAYCircStep{part-l18-surface-first-metric}{note-l18-surface-first-differentials}三计算：计算 \(z'_x,z'_y\)，则
+ \(\BookAYdS=\sqrt{1+(z'_x)^2+(z'_y)^2}\BookAYd x\BookAYd y\)．\par
+\BookAYG{1.15}
+\indent 这就把第一型曲面积分化成了二重积分（比如化成关于 \(x,y\) 的二重积分），得到\par
+\BookAYG{1.5}
+\noindent\begin{minipage}[c]{.25\linewidth}\BookNCentre{\BookAYArt{p556-project}}\end{minipage}%
+\begin{minipage}[c]{.73\linewidth}\BookAYK{formula-l18-surface-first-xy}
+\BookAYD{\begin{aligned}
+ &\BookNMark{ay556-flow-int}{\(\displaystyle\iint_\Sigma\)}
+ \BookNMark{ay556-flow-f}{\(f(x,y,z)\)}\BookNMark{ay556-flow-metric}{\(\BookAYdS\)}\\[3.85mm]
+ ={}&\BookNMark{ay556-flow-new-int}{\(\displaystyle\iint_{D_{xy}}\)}
+ \BookNMark{ay556-flow-new-f}{\(f[x,y,z(x,y)]\)}
+ \BookNMark{ay556-flow-new-metric}{\(\sqrt{1+(z'_x)^2+(z'_y)^2}\BookAYd x\BookAYd y\)}\text{．}
+\end{aligned}}
+\BookNOverlay{\draw[at arrow](ay556-flow-int.south)to[out=-74,in=95](ay556-flow-new-int.north);
+ \draw[at arrow](ay556-flow-int.south west)to[out=189,in=-10](ay556-project-marker.east);
+ \draw[at arrow](ay556-flow-f.south)to[out=-107,in=111](ay556-flow-new-f.north);
+ \draw[at arrow](ay556-flow-metric.south)to[out=-30,in=133](ay556-flow-new-metric.north west);
+ \node[at text,anchor=west]at([xshift=1mm,yshift=-2.1mm]ay556-flow-int.south){\BookAYJ{part-l18-surface-first-project}{\BookCirc{1}一投}};
+ \node[at text,anchor=west]at([xshift=1.8mm,yshift=-2.05mm]ay556-flow-f.south){\BookAYJ{part-l18-surface-first-substitute}{\BookCirc{2}二代}};
+ \node[at text,anchor=west]at([xshift=6.45mm,yshift=-1.90mm]ay556-flow-metric.south){\BookAYJ{part-l18-surface-first-metric}{\BookCirc{3}三计算}};}
+\end{minipage}\par
+\BookAYG{1.65}
+\indent 化成关于其他变量的二重积分与此类似．\par

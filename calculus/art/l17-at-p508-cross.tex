@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-4,-10)rectangle(45,15.5);
+\draw[at arrow](0,1.2)--(0,14.2)node[at text,anchor=south]{\(\symbfit{c}=\symbfit{a}\times\symbfit{b}\)};
+\draw[at arrow](0,1.2)--(14.3,-3.2)node[at text,anchor=south east]{\(\symbfit{a}\)};
+\draw[at arrow](0,1.2)--(15.5,8.2)node[at text,anchor=south west]{\(\symbfit{b}\)};
+\draw[at blue](14.3,-3.2)--(29.8,3.8)--(15.5,8.2);
+\draw[at blue,densely dashed](29.8,3.8)--(27.3,-1.9)--(14.3,-3.2);
+\foreach \z in {.14,.26,.38,.50,.62,.74,.86}{
+ \draw[at blue,line width=.45pt]($(0,1.2)!\z!(14.3,-3.2)$)--($(15.5,8.2)!\z!(29.8,3.8)$);}
+\draw[at arrow](26.3,2.8)to[out=-56,in=157](32,-5.4);
+\node[at text,anchor=west]at(32,-5.5){面积为 \(\lvert\symbfit{a}\times\symbfit{b}\rvert\)};
+\end{tikzpicture}

@@ -1,0 +1,45 @@
+% 原印245：承244证明青框②–④。原书只印「积分中值定理」；映射211「定理10」不补字。
+\BookVPage{245}{17.1}{.1}{16.75}
+\BookVNoteSpace{16.75}{.58}
+\BookICirc[note-l08-primitive-aspects-2]\BookNMark{v245-ab}{\BookHM{\BookVInt a b{f(x)}x}} 称为定积分，表示面积．\par
+\noindent\hspace{26mm}\BookNMark{v245-abgraph}{\BookVAsset{Area}}\par
+\BookNOverlay{\draw[harr](v245-ab.south)to[bend right=27]([yshift=4.5mm]v245-abgraph.west);}
+\BookHGap{2.55}
+\BookICirc[note-l08-primitive-aspects-3]\BookNMark{v245-ax}{\BookHM{F(x)=\BookVInt a x{f(t)}t}} 称为变上限积分，表示动态的面积．\par
+\noindent\hspace{35mm}\BookNMark{v245-axgraph}{\BookVAsset{VariableArea}}\par
+\BookNOverlay{\draw[harr](v245-ax.south)to[bend right=28]([yshift=4.5mm]v245-axgraph.west);}
+\BookHGap{1.85}
+\BookICirc[note-l08-primitive-aspects-4]\BookVIntegralTheorem：若函数 $f(x)$ 在区间 $[a,b]$ 上连续，则至少存在一点 $\xi\in[a,b]$，使\par
+\BookHGap{.9}
+\BookNMathCentre{\BookVMathMark{v245-areaform}{\BookVInt a b{f(x)}x}
+ =\BookVMathMark{v245-rectform}{f(\xi)(b-a)}\text{．}}
+\BookHGap{.45}
+\BookNCentre{\BookHCyan{\BookNMark{v245-Sa}{$S_{\text{曲边梯形}}$}$=$\BookNMark{v245-Sb}{$S_{\text{矩形}}$}}}
+\BookNCentre{\BookNMark{v245-areaplot}{\BookVAsset{MeanArea}}\hspace{5mm}\BookNMark{v245-rectplot}{\BookVAsset{MeanRect}}}
+\BookNOverlay{
+ \draw[harr](v245-areaform.west)to[bend right=26]([xshift=-4mm]v245-areaplot.north);
+ \draw[harr](v245-rectform.east)to[bend left=22]([xshift=3mm]v245-rectplot.north);
+ \draw[harr](v245-areaform.south)--(v245-Sa.north);
+ \draw[harr]([xshift=-2mm]v245-rectform.south west)--(v245-Sb.north);}
+\BookHGap{.95}
+总结：\BookHM{f(x)\text{连续}\Rightarrow\begin{cases}
+ \BookVIndef {f(x)}=\BookVInt a x{f(t)}t+C\text{，}\\[1.10mm]
+ \left[\BookVInt a x{f(t)}t\right]'=f(x)\text{．}
+ \end{cases}}
+\end{bookhcontinuednote}
+\BookHGap{2.3}
+\BookIPart[part-l08-antiderivative-missing]含有第一类间断点和无穷间断点的函数 $f(x)$ 在包含\BookNMark{v245-infin}{该间断点}的区间内必没有原函数 $F(x)$．\par
+\BookHGap{1.7}
+\BookNCentre{\BookNMark{v245-types}{\BookVAsset{DiscontTypes}}}
+\BookNOverlay{\draw[harr]([yshift=-.24mm]v245-infin.south)to[out=-62,in=102]([xshift=21mm,yshift=-.48mm]v245-types.north);}
+\BookHGap{1.95}
+\BookQResetNotes
+\BookNNotePartStart
+\begin{bookqnumberednote}{note-l08-primitive-1}
+\BookNNotePart 函数 $f(x)$ 在定义域 $I$ 上可导，则\par
+\BookNMathCentre{f'(x)=\lim_{X\to x}\BookVMathMark{v245-diff}{\dfrac{f(X)-f(x)}{X-x}}=
+ \begin{cases}0\text{，}\\a\ne0\text{．}\end{cases}}
+\BookHGap{.15}
+\BookNLeft{5.7}{\BookHCyan{（可导时，$y$ 与 $Y$ 们比连续时靠得更近）}\quad\BookNMark{v245-slopeplot}{\scalebox{.78}{\BookVAsset{SlopeApproach}}}}
+\BookNOverlay{\draw[harr](v245-diff.south)to[bend right=8]([xshift=-4mm]v245-slopeplot.north);}
+% 注1同一所有者续246。

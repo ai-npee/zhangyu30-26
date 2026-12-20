@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[qaxis](-5,0)--(18.1,0)node[qplottext,right]{$x$};\draw[qaxis](0,-5.5)--(0,9.4)node[qplottext,below left=0mm]{$y$};
+ \draw[qguide](4.7,0)--(4.7,6.8) (12.9,0)--(12.9,-4.8);
+ \draw[qcurve](4.7,4.3)..controls(5.2,8.3)and(7.2,9.4)..(7.8,3.0)
+  ..controls(8.3,-3.2)and(9.5,-5.1)..(11.9,-4.5)..controls(12.4,-4.2)and(12.8,-2.9)..(12.9,-1.5);
+ \draw[qtick](4.8,7.1)--(8.8,7.1) (8.7,-4.65)--(13.48,-4.65);
+ \node[qplottext,below left]at(0,0){$O$};
+ \node[qplottext,below]at(4.7,0){$a$};\node[qplottext,above]at(12.9,0){$b$};
+ \node[qplottext,right]at(8.8,7.1){$y=M$};\node[qplottext,right]at(13.4,-4.65){$y=m$};
+ \node[n-blue-note,anchor=west]at(22.0,2.4){\BookHCyan{有界 $|f(x)|\le M$}};
+\end{tikzpicture}

@@ -1,0 +1,42 @@
+% Original printed 256 begins with analysis of ex-l08-003, not a repeated badge.
+\BookUTop{256}{20.25}{-.3}
+\BookAnalysis{有第一类间断点和无穷间断点的函数 \(f(x)\) 在包含该间断点的区间内必没有原函数．}
+{\bookkai 定积分存在的充分条件：\BookUItemRef{part-l08-exist-continuous}{1}\(f(x)\) 在 \([a,b]\) 上连续；
+ \BookUItemRef{part-l08-exist-finite-breaks}{2}\(f(x)\) 在 \([a,b]\) 上有界，且只有有限个间断点；
+ \BookUItemRef{part-l08-exist-monotonic}{3}\(f(x)\) 在 \([a,b]\) 上单调．\par
+定积分存在的必要条件：\BookURef{part-l08-exist-necessary}{\BookCirc{1}}\([a,b]\) 有限长度；
+ \BookURef{part-l08-exist-necessary}{\BookCirc{2}}\(f(x)\) 在 \([a,b]\) 上有界．\par}
+\begin{booksolution}
+应选\BookUSelect{ex-l08-003}{B}．\par
+本题通过具体的例子考查考生是否能够明确区分不定积分与定积分的存在性．逐个分析即可．\par
+\vspace{1.1mm}
+对于 \(f(x)=\left\{\begin{array}{@{}l@{\quad}l@{}}2,&x>0,\\1,&x=0,\\-1,&x<0,\end{array}\right.\)
+由于 \(x=0\) 是其跳跃间断点，根据不定积分存在定理，在任意一个包含 \(x=0\) 的区间 \([a,b]\) 上，\(f(x)\) 一定不存在原函数，但由于 \(f(x)\) 满足定积分存在定理，故定积分 \(\BookUF\) 存在，所以\BookUItemRef{ex-l08-003-case-1}{1}错误．\par
+\vspace{1.2mm}
+对于 \(f(x)=\left\{\begin{array}{@{}l@{\quad}l@{}}2x\sin\dfrac1{x^2}-\dfrac2x\cos\dfrac1{x^2},&x\ne0,\\[.85mm]
+ 0,&x=0,\end{array}\right.\)
+ \(x=0\) 是其振荡间断点，但是容易验证：\par
+\vspace{1.1mm}
+若 \(F(x)=\left\{\begin{array}{@{}l@{\quad}l@{}}x^2\sin\dfrac1{x^2},&x\ne0,\\[.85mm]
+ 0,&x=0,\end{array}\right.\)
+ 则 \(F'(x)=f(x)\,(-\infty<x<+\infty)\)，所以 \(f(x)\) 存在原函数，但在任意一个包含 \(x=0\) 的区间 \([a,b]\) 上，定积分 \(\BookUF\) 不存在，因为在 \(x=0\) 的邻域内\BookUUnder{u256Unbounded}{\(f(x)\) 无界}，所以\BookUItemRef{ex-l08-003-case-2}{2}错误．%
+\par
+\vspace{-1.45mm}
+\noindent\hspace*{88.0mm}\BookUInk{%
+ \(\displaystyle\lim_{x\to0}\!\left(2x\cdot\sin\frac1{x^2}-\BookUUnder{u256InfiniteCos}{$\displaystyle\frac2x\cos\frac1{x^2}$}\right)\)}%
+\BookNOverlay{\draw[u-arrow](u256Unbounded.south)
+ to[out=270,in=75]([xshift=-2.10mm,yshift=.75mm]u256InfiniteCos.north east);}%
+\BookUCallout{u256InfiniteCos.south}{0}{-4.20}{north}{north}{270}{90}{\(\infty\cdot\cos\infty\) 是无界振荡}\par
+\vspace{12.72mm}
+对于 \(f(x)=\left\{\begin{array}{@{}l@{\quad}l@{}}\dfrac1x,&x\ne0,\\[.85mm]0,&x=0,\end{array}\right.\)
+ 因为 \(x=0\) 是其无穷间断点，所以 \(f(x)\) 在包含 \(x=0\) 的区间 \([a,b]\) 上不存在原函数，定积分 \(\BookUF\) 也不存在，所以\BookUItemRef{ex-l08-003-case-3}{3}正确．\par
+\vspace{1.3mm}
+对于 \(f(x)=\left\{\begin{array}{@{}l@{\quad}l@{}}2x\cos\dfrac1x+\sin\dfrac1x,&x\ne0,\\[.85mm]0,&x=0,\end{array}\right.\)
+ 它在 \((-\infty,+\infty)\) 内存在原函数 \(F(x)=\left\{\begin{array}{@{}l@{\quad}l@{}}x^2\cos\dfrac1x,&x\ne0,\\[.85mm]0,&x=0,\end{array}\right.\)
+ 并且在任意一个包含 \(x=0\) 的区间 \([a,b]\) 上，定积分 \(\BookUF\) 也存在，因为 \BookUUnder{u256Bounded}{\(f(x)\) 有界}且只有一个振荡间断点，所以\BookUItemRef{ex-l08-003-case-4}{4}正确．%
+ \BookUCallout{u256Bounded.south}{-8.9}{-4.6}{north}{north}{253}{66}{%
+ \(\displaystyle\left|2x\cos\frac1x+\sin\frac1x\right|\leqslant2|x|\cdot\left|\cos\frac1x\right|+
+ \left|\sin\frac1x\right|\leqslant2\cdot2\cdot1+1=5\)}\par
+综上所述，答案选择\BookUSelect{ex-l08-003}{B}．\par
+\end{booksolution}
+\end{bookexample}

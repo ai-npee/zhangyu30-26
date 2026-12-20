@@ -1,0 +1,51 @@
+% 原印156：例3.7，导数的几何意义及注例1；注例2在157续解。
+\BookKPage{156}{18.55}\vspace*{-.15mm}
+\begin{bookexample}{ex-l03-007}
+设函数$f(x)$处处可导，$f(0)=-1$，$f'(0)=1$，令$g(x)=|f(x-1)|$，则（\hspace{2em}）．
+\BookJTwoChoice{$g(x)$在$x=0$处必可导}{$g(x)$在$x=0$处必不可导}
+ {$g(x)$在$x=1$处必可导}{$g(x)$在$x=1$处必不可导}
+\begin{booksolution}应选\BookCChoiceRef{C}．\par
+因为$f(x)$处处可导，所以$g(x)=|f(x-1)|$可能不可导的点有且仅有$f(x-1)=0$的点，而当$x=0$时，$f(0-1)$的值不得而知，故$g(x)$可能可导也可能不可导；当$x=1$时，$f(1-1)=f(0)\ne0$，所以$g(x)$在$x=1$处必可导．\par
+\end{booksolution}
+\end{bookexample}
+\vspace{2.6mm}
+\BookKMinor{导数的几何意义}{minor-l03-derivative-geometry}{map-l03-derivative-geometry}{}{}
+\vspace{2.65mm}
+函数$y=f(x)$在点$x_0$处的导数值$f'(x_0)$就是曲线$y=f(x)$在点$(x_0,y_0)$处切线（见\BookKFigFirst{fig-l03-tangent-meaning}{3-10}）的斜率$k$，即$k=f'(x_0)$，于是曲线$y=f(x)$在点$(x_0,y_0)$处的切线方程为$y-y_0=f'(x_0)(x-x_0)$．\par
+\vspace{1.4mm}
+\noindent\hspace{47mm}\begin{minipage}[c]{31mm}
+ \BookKFig{fig-l03-tangent-meaning}{\input{pages/figures/figure-156-tangent}}
+\end{minipage}\hfill
+\begin{minipage}[c]{.46\linewidth}\raggedright
+ \BookDMark{ktangnotetarget}%
+ {\bookkai\color{bookteal}\fontsize{7.54bp}{10.95bp}\selectfont
+ 什么是切线？它就像一把锋利无比的刀，“嗖”地切过点$(x_0,y_0)$．在此瞬间，切线的方向就是点$(x_0,y_0)$运动的方向．想想看，掷铁饼（作为质点）时，运动员旋转轨迹的每一点的切线方向就是铁饼那一瞬时的运动方向．在那一瞬时脱手，铁饼就会沿着该点的切线方向飞出．\par}
+\end{minipage}%
+\begin{tikzpicture}[overlay,remember picture]
+ \draw[bookbluedir](ktangarrow)to[out=53,in=174]([yshift=-.35mm]ktangnotetarget);
+\end{tikzpicture}\par
+\vspace{.0mm}
+\BookKLeadTerm{法线方程为}{y-y_0=-\dfrac1{f'(x_0)}(x-x_0)\bigl(f'(x_0)\ne0\bigr)\text{．}}
+\begin{booknoteowner}{note-l03-tangent-without-derivative}
+\begin{booknote}[top=2.15mm,bottom=3.0mm,before skip=1.5mm,after skip=0pt]
+\fontsize{9.75bp}{20.4bp}\selectfont
+切线存在不代表导数存在，但导数存在切线一定存在．\par
+\setcounter{bookjsubnote}{0}
+\BookJNoteExample{diff-l03-tangent-note-example-1}研究$y=f(x)=|x|$在$x=0$处的切线问题．\par
+\vspace{1.35mm}
+\noindent\begin{minipage}[c]{.742\linewidth}\setlength\parindent{2em}
+\BookKAnalysisText{\indent\BookFAnswerCue{解}}从$x=0$出发，取增量$\Delta x$，有$\Delta y=f(0+\Delta x)-f(0)=|\Delta x|$．\par
+\vspace{2.55mm}
+当$\Delta x>0$时，$\Delta y=\Delta x$，则$f'_+(0)=\lim\limits_{\Delta x\to0^+}\dfrac{\Delta y}{\Delta x}=1\BookTransformEquals<5.10mm>{记}k_+$；\par
+\vspace{2.65mm}
+当$\Delta x<0$时，$\Delta y=-\Delta x$，则$f'_-(0)=\lim\limits_{\Delta x\to0^-}\dfrac{\Delta y}{\Delta x}=-1\BookTransformEquals<5.10mm>{记}k_-$．
+\end{minipage}\hfill
+\begin{minipage}[c]{.252\linewidth}
+ \BookKFig{fig-l03-absolute-corner}{\input{pages/figures/figure-156-absolute-corner}}
+\end{minipage}\par
+\vspace{2.55mm}
+如\BookKFigFirst{fig-l03-absolute-corner}{3-11}所示，曲线$y=f(x)=|x|$在原点$O$处出现了两条\textbf{单侧切线}，这两条单侧切线形成了一个角，数学上称这里的原点$O$为一个\textbf{角点}．不过，虽然此曲线在角点$O$处有两条单侧切线，但按照前面讲到的\BookJRef{diff-l03-equivalent-onesides}{$f(x)$在点$x_0$处可导的充要条件}，这里的$f'_+(0)=k_+\ne k_-=f'_-(0)$，显然$f'(0)$不存在，所以我们说$y=f(x)=|x|$在原点$O$处不可导，也就没有切线．\par
+\vspace{1.65mm}
+\BookJNoteExample{diff-l03-tangent-note-example-2}研究$y=f(x)=x^{\frac13}$在$x=0$处的切线问题．\par
+\end{booknote}
+

@@ -1,0 +1,14 @@
+% 例后答18.6的实际第一卦限三角片，轴上截距1。
+\begin{tikzpicture}[x=.83mm,y=.83mm]
+ \path[use as bounding box](-22,-13)rectangle(24,22);
+ \path[fill=bookteal!67,draw=bookteal,line width=.62pt](-9.4,-8.9)--(16.0,0)--(0,13.4)--cycle;
+ \draw[bb bd](0,0)--(-9.4,-8.9)(0,0)--(16,0)(0,0)--(0,13.4);
+ \draw[bb arrow](16,0)--(23.5,0)node[bb note,right]{\(y\)};
+ \draw[bb arrow](0,13.4)--(0,20.8)node[bb note,right]{\(z\)};
+ \draw[bb arrow](-9.4,-8.9)--(-13.5,-12.0)node[bb note,left]{\(x\)};
+ \draw[bb arrow](-18.2,-10.2)to[out=89,in=-153](-4.4,13.4);
+ \node[bb note,below right]at(-9.4,-8.9){\(1\)};
+ \node[bb note,below]at(16,0){\(1\)};
+ \node[bb note,left]at(0,13.4){\(1\)};
+ \node[bb note,below right]at(0,0){\(O\)};
+\end{tikzpicture}

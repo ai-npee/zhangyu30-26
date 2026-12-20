@@ -1,0 +1,57 @@
+\begin{tikzpicture}[x=1mm,y=-1mm,
+ block/.style={fill=bookmapwash,draw=bookline,densely dotted,line width=.205mm,inner sep=.85mm,
+ minimum height=6.25mm,font=\fontsize{9.97bp}{12bp}\selectfont,anchor=west},
+ branch/.style={bookline,line width=.235mm}]
+ \path[use as bounding box](0,-3.95)rectangle(148,119.4); \coordinate (spx) at(53.25,0);
+ \coordinate (spy) at(31.65,0);
+ \coordinate (spz) at(46.0,0);
+ \coordinate (spa) at(11.6,0);
+
+ \node[block](ca)at(14.70,17.4){\BookGeoMapNode{concavity-tests}{l05-concavity-tests}{凹凸性与拐点的判别}};
+ \node[block](f1)at(56.6,0.05){\BookGeoMapNode{concavity-test}{minor-l05-concavity-test}{判别凹凸性}};
+ \node[block](f2)at(56.6,8.70){\BookGeoMapNode{inflection-necessary}{minor-l05-inflection-necessary}{二阶可导点是拐点的必要条件}};
+ \node[block](f3)at(56.6,17.4){\BookGeoMapNode{inflection-first}{minor-l05-inflection-first}{判别拐点的第一充分条件}};
+ \node[block](f4)at(56.6,25.75){\BookGeoMapNode{inflection-second}{minor-l05-inflection-second}{判别拐点的第二充分条件}};
+ \node[block](f5)at(56.6,34.25){\BookGeoMapNode{inflection-third}{minor-l05-inflection-third}{判别拐点的第三充分条件}};
+ \draw[branch](53.25,.05)--(53.25,34.25) (ca.east)--(53.25,17.4);
+ \foreach \y in {f1,f2,f3,f4,f5}{\draw[branch](spx |- \y.west)--(\y.west);}
+ \node[block](im)at(14.7,43.4){\BookGeoMapNode{extrema-inflection-conclusions}{l05-extrema-inflection-conclusions}{极值点与拐点的重要结论}};
+ \node[block](asy)at(14.7,61.25){\BookGeoMapNode{asymptotes}{l05-asymptotes}{渐近线}};
+ \node[block](v)at(34.7,52.95){\BookGeoMapNode{vertical-asymptote}{minor-l05-vertical-asymptote}{铅直渐近线}};
+ \node[block](h)at(34.7,61.25){\BookGeoMapNode{horizontal-asymptote}{minor-l05-horizontal-asymptote}{水平渐近线}};
+ \node[block](o)at(34.7,69.75){\BookGeoMapNode{oblique-asymptote}{minor-l05-oblique-asymptote}{斜渐近线}};
+ \draw[branch](31.65,52.95)--(31.65,69.75) (asy.east)--(31.65,61.25);
+ \foreach \y in {v,h,o}{\draw[branch](spy |- \y.west)--(\y.west);}
+ \node[block](rg)at(14.7,88.2){\BookGeoMapNode{range}{l05-range}{最值或取值范围}};
+ \node[block](r1)at(49.0,80.4){\BookGeoMapNode{range-def}{minor-l05-range-def}{最值的定义}};
+ \node[block](r2)at(49.0,88.2){\BookGeoMapNode{range-closed}{minor-l05-range-closed}{求闭区间上连续函数的最大值和最小值}};
+ \node[block](r3)at(49.0,96.15){\BookGeoMapNode{range-open}{minor-l05-range-open}{求开区间内连续函数的最值或取值范围}};
+ \draw[branch](46.0,80.4)--(46.0,96.15) (rg.east)--(46.0,88.2);
+ \foreach \y in {r1,r2,r3}{\draw[branch](spz |- \y.west)--(\y.west);}
+ \node[block](fg)at(14.7,104.9){\BookGeoMapNode{function-graph}{l05-function-graph}{作函数图像}};
+ \node[block](curv)at(14.7,112.85){\BookGeoMapNode{curvature}{l05-curvature}{曲率及曲率半径（仅数学一、数学二）}};
+ \draw[branch](11.6,17.4)--(11.6,112.85);
+ \foreach \y in {ca,im,asy,rg,fg,curv}{\draw[branch](spa |- \y.west)--(\y.west);}
+ \node[anchor=west,inner sep=.08mm](caNote)at([xshift=8mm]f1.east){\BookGeoBlue{产生拐点}};
+ \node[anchor=west,inner sep=.08mm](imNote)at([xshift=7.25mm]im.east){\BookGeoBlue{重要}};
+ \node[anchor=south,inner sep=.08mm](a1)at([xshift=-1.8mm,yshift=4.15mm]asy.north){\BookGeoBlue{重要}};
+ \node[anchor=north west,inner sep=.08mm](a2)at([xshift=-2.55mm,yshift=-10.25mm]asy.south west){\BookGeoBlue{3种（渐近线均为直线）}};
+ \node[anchor=west,inner sep=.08mm,align=left,text=bookteal,font=\bookkai\fontsize{7.35bp}{9.95bp}\selectfont]
+  (anote)at(64.5,58.05){当自变量趋向于某一点或无穷大时，\\函数曲线充分靠近某一条直线};
+ \node[anchor=west,inner sep=.08mm](cl)at([xshift=8.1mm]r2.east){\BookGeoBlue{一定有最值}};
+ \node[anchor=west,inner sep=.08mm](op)at([xshift=8.1mm]r3.east){\BookGeoBlue{不一定有最值}};
+ \node[anchor=west,inner sep=.08mm](cu)at(42.0,105.85){\BookGeoBlue{描述曲线一点处的弯曲程度，与曲率圆半径有关}};
+ \draw[bookbluedir](f1.east)--(caNote.west);
+ \draw[bookbluedir](im.east)--(imNote.west);
+ \draw[bookbluedir]([xshift=-1.8mm]asy.north)--(a1.south);
+ \draw[bookbluedir]([xshift=-1.8mm]asy.south)--([xshift=3.85mm]a2.north west);
+ \coordinate(asylane)at([xshift=2.9mm,yshift=-1.22mm]v.south east);
+ \draw[bookbluedir]([xshift=-.53mm]asy.north east)to[out=6,in=175](asylane)
+  --([yshift=1.05mm]anote.west);
+ \draw[bookbluedir](r2.east)--(cl.west);
+ \draw[bookbluedir](r3.east)--(op.west);
+ \coordinate(curlane)at([xshift=1.25mm,yshift=-.78mm]fg.south east);
+ \draw[bookbluedir]([xshift=6.15mm,yshift=-.25mm]curv.north west)
+  to[out=8,in=179](curlane)to[out=17,in=198](cu.west);
+\end{tikzpicture}
+

@@ -1,0 +1,13 @@
+\input{\ZYUJRoot/art/back-brush-outline.tex}
+% Visually registered common deep-blue rear and 30-series brush; normalize to
+% the actual host media box (do not resize page/crop or number the jacket).
+\newcommand\ZYUJBackGround{%
+ \fill[ZYUJRearBase](-.15,-.15)rectangle(100.15,100.15);
+ \begin{scope}\clip(0,0)rectangle(100,100);
+  \shade[top color=ZYUJRearBase,middle color=ZYUJRearWash,bottom color=ZYUJRearBase](0,0)rectangle(100,62.03);
+  \shade[top color=ZYUJRearBase,bottom color=ZYUJRearBase!96!black](0,62)rectangle(100,100);
+  \begin{scope}[shift={(31.0,8.4)},xscale=.767,yscale=.778]
+   \ZYUJBackDrawInscription{ZYUJRearInk}
+  \end{scope}
+  \begingroup\colorlet{ZYUJCoverRipple}{ZYUJRearRipple}\ZYUJCommonRippleStrokes{.92}\endgroup
+ \end{scope}}

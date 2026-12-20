@@ -1,0 +1,86 @@
+% Printed 51, original physical 59. The three-part note to example 2.1 begins on print 52.
+\LinCanvasBegin{226}
+\LTLine{0}{8.13}{其中，\(\BFv A_i=[a_{i1},a_{i2},\cdots,a_{in}](i=1,2,\cdots,m)\) 是 \(\BFv A\) 的一个子块．}
+\LTLine{6.65}{15.09}{\(\BFv B\) 按列分块：}
+\LTMath{72.94}{29.43}{\BFv B=\LTMatGrid{bf-cols}{4.74}{b_{11}\&b_{12}\&\cdots\&b_{1n}\\
+ b_{21}\&b_{22}\&\cdots\&b_{2n}\\ \vdots\&\vdots\&\&\vdots\\ b_{m1}\&b_{m2}\&\cdots\&b_{mn}\\}{
+ \LTFrame{bf-cols-1-1}{bf-cols-4-1}\LTFrame{bf-cols-1-2}{bf-cols-4-2}
+ \LTFrame{bf-cols-1-4}{bf-cols-4-4}
+ \draw[black!80,line width=.117mm,densely dashed]
+  ($(bf-cols-1-1.east)!.5!(bf-cols-1-2.west)+(0,2.35mm)$)--
+  ($(bf-cols-4-1.east)!.5!(bf-cols-4-2.west)+(0,-2.35mm)$)
+  ($(bf-cols-1-2.east)!.5!(bf-cols-1-3.west)+(0,2.35mm)$)--
+  ($(bf-cols-4-2.east)!.5!(bf-cols-4-3.west)+(0,-2.35mm)$)
+  ($(bf-cols-1-3.east)!.5!(bf-cols-1-4.west)+(0,2.35mm)$)--
+  ($(bf-cols-4-3.east)!.5!(bf-cols-4-4.west)+(0,-2.35mm)$);}
+ =[\BFv B_1,\BFv B_2,\cdots,\BFv B_n]\text{，}}
+\LTLine{0}{46.58}{其中，\(\BFv B_j=[b_{1j},b_{2j},\cdots,b_{mj}]^{\mathrm T}(j=1,2,\cdots,n)\) 是 \(\BFv B\) 的一个子块．}
+\LTLine{6.65}{54.02}{\bookpoint{2}分块矩阵的基本运算（以 \(2\times2\) 型分块矩阵为例）．}
+\LTLine{6.65}{63.78}{加法：同型，且\LinUnderline{分法一致}，则}
+\LTMathFit{85.76}{63.64}{66.1}{%
+ \LTMatGrid{bf-add-a}{4.10}{\BFv A_1\&\BFv A_2\\\BFv A_3\&\BFv A_4\\}{\BFGridRuling{bf-add-a}}+
+ \LTMatGrid{bf-add-b}{4.10}{\BFv B_1\&\BFv B_2\\\BFv B_3\&\BFv B_4\\}{\BFGridRuling{bf-add-b}}=
+ \LTMatGrid{bf-add-c}{4.10}{\BFv A_1+\BFv B_1\&\BFv A_2+\BFv B_2\\
+ \BFv A_3+\BFv B_3\&\BFv A_4+\BFv B_4\\}{\BFGridRuling{bf-add-c}}\text{．}}
+\LTPen{86.95}{54.52}{其中 \(\BFv A,\BFv B\) 同型}
+\LTPen{120.04}{65.4}{把 \(\BFv A_i,\BFv B_i\) 当作元素相加}
+\LinBlueArrow(115.1,61.25)..controls(117.81,60.66)and(120.12,62.69)..(120.46,64.87);
+\LTPen{10.1}{66.85}{各子块必须也是同型的}
+\LinBlueArrow(42.92,65.18)..controls(43.38,67.01)and(43.73,68.44)..(40.29,68.76);
+\LTLine{6.65}{77.03}{数乘：\(\displaystyle k\LinMat{\BFv A&\BFv B\\\BFv C&\BFv D}
+ =\LinMat{k\BFv A&k\BFv B\\k\BFv C&k\BFv D}\)．}
+\LTLine{6.65}{89.98}{\bookstar\,\bookstar\,\bookstar\ 乘法：}
+\LTMathFit{59.56}{89.59}{65.55}{%
+ \LTMatGrid{bf-block-a}{4.26}{\BFv A\&\BFv B\\\BFv C\&\BFv D\\}{
+ \BFGridRuling{bf-block-a}\LTFrame{bf-block-a-1-1}{bf-block-a-1-2}}
+ \LTMatGrid{bf-block-b}{4.26}{\BFv X\&\BFv Y\\\BFv Z\&\BFv W\\}{
+ \BFGridRuling{bf-block-b}\LTFrame{bf-block-b-1-1}{bf-block-b-2-1}}=
+ \LinMat{\mathord{\LinUnderline{\(\BFv A\BFv X+\BFv B\BFv Z\)}}&\BFv A\BFv Y+\BFv B\BFv W\\
+ \BFv C\BFv X+\BFv D\BFv Z&\BFv C\BFv Y+\BFv D\BFv W}\text{，}}
+\LTLine{94.96}{89.98}{要可乘、可加．}
+\LTPen{7.10}{91.57}{（常用）}
+\LTPen{90.35}{78.54}{注意顺序不要错，矩阵无交换律}
+\LinBlueArrow(76.08,84.85)..controls(79.42,82.26)and(84.40,80.15)..(89.9,80.26);
+\LinBlueArrow(36.78,85.42)..controls(39.3,84.28)and(40.3,83.87)..(42.10,85.79);
+\LinBlueArrow(36.6,85.46)..controls(45.85,80.55)and(57.5,81.39)..(64.12,85.38);
+\LTLine{6.65}{99.65}{注意：对于乘法的运算要注意，分块相乘后，左边的矩阵仍在左边，右边的矩阵仍在右边．}
+\LTLine{6.65}{106.51}{若 \(\BFv A,\BFv B\) 分别为 \(m,n\) 阶方阵，则分块对角矩阵的幂为}
+\LTMath{72.94}{117.15}{\LinMat{\BFv A&\BFv O\\\BFv O&\BFv B}^{n}
+  =\LinMat{\BFv A^{n}&\BFv O\\\BFv O&\BFv B^n}\text{．}}
+\LTPen{97.00}{103.03}{\(\displaystyle
+ \BFv A=\LinMat{a_1\\a_2\\a_3}[b_1,b_2,b_3]
+ =\LinMat{a_1b_1&a_1b_2&a_1b_3\\a_2b_1&a_2b_2&a_2b_3\\a_3b_1&a_3b_2&a_3b_3}\)}
+\LTPen{97.00}{117.44}{\bookstar\,\bookstar\,\bookstar\ \(\BFv A\) 是秩为1的方阵，几何意义是3\\维空间里的某条直线，非常重要}
+\LinBlueArrow(90.58,126.45)..controls(91.57,120.85)and(93.82,117.79)..(96.48,116.47);
+\LTLine{6.65}{128.55}{\BFQuestion{bf-ex-2-1}设 \(\BFv\alpha=[a_1,a_2,a_3]^{\mathrm T},\
+ \BFv\beta=[b_1,b_2,b_3]^{\mathrm T},\ \BFv A=\BFv\alpha\BFv\beta^{\mathrm T}\)，则 \(\BFv A^{n}=\LVblank\)．}
+\LTPencil{27.6,129.79}{78.9,129.79}\LTPencil{82.3,129.79}{95.54,129.79}
+\LTPencil{100.5,129.79}{106.23,129.79}
+\LTPen{18.42}{119.88}{列向量}
+\LinBlueArrow(28.6,121.1)..controls(31.58,120.75)and(35.69,121.67)..(36.77,124.79);
+\LinBlueArrow(37.49,129.84)..controls(34.37,132.39)and(32.79,135.66)..(33.88,139.42);
+\LinBlueArrow(103.74,129.83)..controls(101.30,132.90)and(101.54,136.80)..(104.02,139.72);
+\LTPen{18.28}{132.95}{\(\displaystyle
+ \text{\BFPointSmall{1}}\ [a_1,a_2,\cdots,a_n]_{1\times n}
+ \LinMat{b_1\\b_2\\\vdots\\b_n}_{n\times1}=u_{1\times1}\)}
+\LTPen{18.28}{152.38}{\(\displaystyle
+ \text{\BFPointSmall{2}}\ \LinMat{b_1\\b_2\\\vdots\\b_n}_{n\times1}
+ [a_1,a_2,\cdots,a_n]_{1\times n}=\BFv A_{n\times n}\)}
+\LTPen{81.0}{140.63}{\LinGoInk{LinR3Pen}{bf-ex-2-1-q}{例2.1}～\LinGoInk{LinR3Pen}{bf-ex-2-3-q}{例2.3}，求 \(\BFv A^n\) 的基本功：\\[.9mm]
+ \BFPointSmall{1}\(\BFv A\) 是方阵，\(r(\BFv A)=1\Rightarrow\BFv A^n=[\operatorname{tr}(\BFv A)]^{n-1}\BFv A\)；\\[.9mm]
+ \BFPointSmall{2}试算 \(\BFv A^2,\BFv A^3\) 等，归纳出结果；\\[.9mm]
+ \BFPointSmall{3}\(\BFv A^n=(\BFv B+\BFv C)^n\)，且满足 \(\BFv B\BFv C=\BFv C\BFv B\)，用二项展开式．}
+\LTLine{6.65}{176.55}{\BFAnswer{bf-ex-2-1}应填 \(\displaystyle \Bigl(\sum_{i=1}^{3}a_i b_i\Bigr)^{n-1}\BFv A\)．}
+\LTMath{66.80}{185.77}{\BFv A^n=(\BFv\alpha\BFv\beta^{\mathrm T})(\BFv\alpha\BFv\beta^{\mathrm T})\cdots(\BFv\alpha\BFv\beta^{\mathrm T})
+ =\BFv\alpha(\BFv\beta^{\mathrm T}\BFv\alpha)(\BFv\beta^{\mathrm T}\BFv\alpha)\cdots(\BFv\beta^{\mathrm T}\BFv\alpha)\BFv\beta^{\mathrm T}}
+\LTPencil{58.37,188.3}{64.45,188.3}\LTPencil{71.2,188.3}{77.44,188.3}
+\LTPen{95.71}{174.95}{观察发现 \(\BFv\alpha\BFv\beta^{\mathrm T}\) 是一个矩阵，而 \(\BFv\beta^{\mathrm T}\BFv\alpha\) 是一个数}
+\LinBlueArrow(61.1,182.84)..controls(71.7,176.56)and(83.82,174.0)..(94.22,176.07);
+\LinBlueArrow(75.65,183.16)..controls(81.60,178.6)and(87.13,177.16)..(94.27,177.53);
+\LTMath{74.30}{198.90}{%
+ =(\BFv\beta^{\mathrm T}\BFv\alpha)^{n-1}\BFv\alpha\BFv\beta^{\mathrm T}=
+ \left([b_1,b_2,b_3]\LinMat{a_1\\a_2\\a_3}\right)^{n-1}\BFv A
+ =\Bigl(\sum_{i=1}^{3}a_i b_i\Bigr)^{n-1}\BFv A\text{．}}
+\LTPen{48.8}{208.03}{\LinAt{bf-ex-2-1-formula}\LinGoInk{LinR3Pen}{bf-ex-2-1-note}{公式}：对秩为1的 \(m\) 阶方阵 \(\BFv A\)，\(\displaystyle \BFv A^n=[\operatorname{tr}(\BFv A)]^{n-1}\BFv A=
+ \Bigl(\sum_{i=1}^{m}a_i b_i\Bigr)^{n-1}\BFv\alpha\BFv\beta^{\mathrm T}\)，其中 \(\BFv A=\BFv\alpha\BFv\beta^{\mathrm T}\)}
+\LinCanvasEnd

@@ -1,0 +1,67 @@
+% 原印188：极值定义注2（四个右栏蓝图和解释），随后二「单调性与极值的判别」。
+\BookGeoPage{188}{18.25}{.67}
+\begin{booknoteowner}{note-l05-extremum-2}
+\begin{bookjindexednote}[top=2.15mm,bottom=3.7mm,before skip=0pt,after skip=7.3mm]{2}
+\fontsize{9.73bp}{17.9bp}\selectfont\BookKResetNoteItems
+结合第1讲的知识，一个常见的问题是：间断点可以是极值点吗？答案是肯定的．举四个例子供考生分析．\par
+\noindent\begin{minipage}[c]{.69\linewidth}\setlength\parindent{2em}
+ \BookKNoteItem{l05-break-removable}$f(x)=\begin{cases}1,&x=0,\\|x|,&x\ne0,\end{cases}x=0$是$f(x)$的可去间断点，但它是$f(x)$的极大值点．\par
+\end{minipage}\hfill
+\begin{minipage}[c]{.291\linewidth}\centering
+ \BookCBoundedLine{\linewidth}{\def\BookGeoBreakCase{1}\input{pages/figures/figure-188-discontinuous-extrema}}
+\end{minipage}\par
+\vspace{.95mm}
+\noindent\begin{minipage}[c]{.69\linewidth}\setlength\parindent{2em}
+ \BookKNoteItem{l05-break-jump}$f(x)=\begin{cases}1,&x>0,\\-x,&x\leqslant0,\end{cases}x=0$是$f(x)$的跳跃间断点，但它是$f(x)$的极小值点．\par
+\end{minipage}\hfill
+\begin{minipage}[c]{.291\linewidth}\centering
+ \BookCBoundedLine{\linewidth}{\def\BookGeoBreakCase{2}\input{pages/figures/figure-188-discontinuous-extrema}}
+\end{minipage}\par
+\vspace{1.20mm}
+\noindent\begin{minipage}[c]{.69\linewidth}\setlength\parindent{2em}
+ \BookKNoteItem{l05-break-infinite}$f(x)=\begin{cases}-1,&x=0,\\\dfrac1{x^2},&x\ne0,\end{cases}x=0$是$f(x)$的无穷间断点，但它是$f(x)$的极小值点．\par
+\end{minipage}\hfill
+\begin{minipage}[c]{.291\linewidth}\centering
+ \BookCBoundedLine{\linewidth}{\def\BookGeoBreakCase{3}\input{pages/figures/figure-188-discontinuous-extrema}}
+\end{minipage}\par
+\vspace{1.10mm}
+\noindent\begin{minipage}[c]{.69\linewidth}\setlength\parindent{2em}
+ \BookKNoteItem{l05-break-oscillatory}$f(x)=\begin{cases}2,&x=0,\\\sin\dfrac1x,&x\ne0,\end{cases}x=0$是$f(x)$的振荡间断点，但它是$f(x)$的极大值点．\par
+\end{minipage}\hfill
+\begin{minipage}[c]{.291\linewidth}\centering
+ \BookCBoundedLine{\linewidth}{\def\BookGeoBreakCase{4}\input{pages/figures/figure-188-discontinuous-extrema}}
+\end{minipage}\par
+\end{bookjindexednote}
+\end{booknoteowner}
+\vspace{5.1mm}
+\BookGeoSection{单调性与极值的判别}{l05-extremum-tests}{extremum-tests}
+\vspace{4.55mm}
+\noindent\begin{minipage}[c]{.31\linewidth}\setlength\parindent{2em}
+ \BookGeoMinor{单调性的判别}{minor-l05-monotonicity}{monotonicity}{}
+\end{minipage}\hfill
+\begin{minipage}[c]{.655\linewidth}\raggedright
+ {\bookkai\color{bookteal}\fontsize{7.26bp}{10.85bp}\selectfont
+ 若任意$x\in(a,b)$，$f'(x)>0$，则$f(x)$在$[a,b]$上严格单调增加．即$(a,b)$内的每一点$x$，对$x$的左边点$x_1$有$f(x_1)<f(x)$，对$x$的右边点$x_2$有$f(x_2)>f(x)$，这样$f(x)$就在$[a,b]$上严格单调增加\par}
+\end{minipage}\par
+\vspace{.85mm}
+设函数$y=f(x)$在$[a,b]$上连续，在$(a,b)$内可导．\par
+\BookCItemReset
+\vspace{1.30mm}\BookCItem{\BookCBoundedLine{\dimexpr\linewidth-2em-4.25mm\relax}{如果在$(a,b)$内$f'(x)\geqslant0$，且\BookBodyHandMark[above]{等号仅在有限个点处成立}{\BookJRef{note-l05-monotonicity}{见注}}，那么函数$y=f(x)$在$[a,b]$上严格单调增加；}}{l05-monotone-increasing}
+\vspace{1.50mm}\BookCItem{\BookCBoundedLine{\dimexpr\linewidth-2em-4.25mm\relax}{如果在$(a,b)$内$f'(x)\leqslant0$，且等号仅在有限个点处成立，那么函数$y=f(x)$在$[a,b]$上严格单调减少．}}{l05-monotone-decreasing}
+\begin{booknoteowner}{note-l05-monotonicity}
+\begin{booknote}[top=1.55mm,bottom=2.15mm,before skip=3.0mm,after skip=0pt]
+\fontsize{9.73bp}{17.9bp}\selectfont
+导数为$0$仅能说明在某点处的函数值变化充分小，而不能说明没变化，即导数大于$0$一定严格单调增加，而严格单调增加不一定导数大于$0$．\par
+例如，函数$y=x^3$在$(-\infty,+\infty)$上连续且可导，且导函数\BookDMark{k188delta}$y'=3x^2\geqslant0$，等号仅在$x=0$处成立，则函数$y=x^3$在$(-\infty,+\infty)$上严格单调增加．\par
+\vspace{1.35mm}
+\noindent\hspace{.404\linewidth}\begin{minipage}[t]{.594\linewidth}
+ \BookDMark{k188bluemark}{\color{bookteal}\bookkai\fontsize{7.27bp}{10.35bp}\selectfont
+ 任意$\delta>0$，这个$\delta$是一个无穷小量，$f(x)=x^3$在$x=0$处导数为$0$，代表$f(\delta)-f(0)$和$f(0)-f(-\delta)$都是无穷小量，即$f(x)=x^3$在$x=0$的无穷小邻域内，函数值变化率极小，所以$f(x)=x^3$在$x=0$处导数值为$0$\par}
+\end{minipage}%
+\begin{tikzpicture}[overlay,remember picture]
+ \coordinate(k188blueproj)at(k188delta |- k188bluemark);
+ \draw[bookbluedir]([yshift=-1.65mm]k188delta)to[out=-93,in=60]([xshift=-3.05mm,yshift=2.0mm]k188blueproj);
+\end{tikzpicture}\par
+\end{booknote}
+\end{booknoteowner}
+

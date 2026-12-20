@@ -1,0 +1,44 @@
+% Printed 55, source physical 63. 2.4 proof, two references to its same-page asterisk, then Example 2.5.
+\LinCanvasBegin{226}
+\LTLine{6.65}{7.76}{因 \(\BS A\BS B=\BS A+\BS B\)，即}
+\LTMath{73.39}{12.91}{\BS A\BS B-\BS A-\BS B=\BSZero\text{，}\BS A\BS B-\BS A-\BS B+\BSId=\BSId\text{，}}
+\LTMath{73.39}{20.08}{\BS A(\BS B-\BSId)-(\BS B-\BSId)=\BSId\text{，}}
+\LTLine{0}{28.00}{即}
+\LTMath{73.63}{33.97}{(\BS A-\BSId)(\BS B-\BSId)=\BSId\text{，}}
+\LTLine{148.02}{34.89}{\BSDefStar}
+\LTLine{0}{42.76}{故 \(\BS A-\BSId\) 可逆，且 \((\BS A-\BSId)^{-1}=\BS B-\BSId\)，应选 (A)．}
+\LTLine{6.65}{49.59}{对于其他选项，可举反例排除．}
+\LTLine{6.65}{58.63}{取 \(\displaystyle\BS A=-\BSId,\ \BS B=\frac{\BSId}{2}\)，则 \(\BS A\BS B=\BS A+\BS B\)，而 \(\BS A+\BSId\) 不是可逆矩阵，故 (B) 不成立．}
+\LTLine{6.65}{68.20}{取 \(\BS A=2\BSId,\ \BS B=2\BSId\)，则 \(\BS A\BS B=\BS A+\BS B\)，而 \(\BS A-2\BSId\) 不是可逆矩阵，故 (C) 不成立．}
+\LTLine{6.65}{77.74}{取 \(\displaystyle\BS A=\frac{\BSId}{2},\ \BS B=-\BSId\)，则 \(\BS A\BS B=\BS A+\BS B\)，而 \(\BS B+\BSId\) 不是可逆矩阵，故 (D) 不成立．}
+\BFNoteBG{0}{83.49}{152.10}{45.43}
+\BFNoteLimit{8.25}{89.65}{142.09}{\ZYThreeNoteBadge\enspace (1) 利用定义求逆矩阵，要求将矩阵满足的关系式 \(\BS A\BS B=\BS A+\BS B\) 作恒等变形，化成“左端为待}
+\BFNoteLine{2.15}{96.00}{求逆的矩阵与另一个矩阵的乘积，右端为单位矩阵”的形式．}
+\BFNoteLimit{8.75}{102.43}{141.62}{(2) 把矩阵的和、差关系化成乘积的一种方法是提取公因子，提公因子时，左边的矩阵（如 \(\BS A\)）}
+\BFNoteLine{2.15}{108.96}{往左边提，右边的矩阵（如 \(\BS B-\BSId\)）往右边提．}
+\BFNoteLimit{8.75}{116.51}{141.62}{(3) 本题中 \LinAt{bf-e24-star-r1}\BSRefStar 式成立已经说明 \(\BS A-\BSId\) 可逆，当然也可在 \BSRefStar 式两边取行列式，说明 \(|\BS A-\BSId|\ne0\)，}
+\BFNoteLine{2.15}{124.70}{从而先证 \(\BS A-\BSId\) 可逆，再求 \((\BS A-\BSId)^{-1}\)．}
+\LTPen{81.0}{132.35}{想办法联系起来}
+\LinBlueArrow(75.32,139.70)..controls(84.84,134.45)and(96.43,134.75)..(104.47,139.63);
+\BFRichline{6.65}{143.04}{145.5}{\BFQuestion{bf-ex-2-5}设 \(\BS A,\BS B\) 是同阶可逆方阵，且
+ \(\BSDashBox{\BSInv{\BS A}+\BSInv{\BS B}}\) 可逆，证明 \(\BSDashBox{\BS A+\BS B}\) 是可逆矩阵，并求 \((\BS A+\BS B)^{-1}\)．}
+\BFNoteLimit{6.65}{150.79}{145.5}{\bookanalysis\hspace{6.18mm}
+ \(a+b=a(1+a^{-1}b)=a(b^{-1}+a^{-1})b\Rightarrow\BS A+\BS B=\BS A(\BSId+\BSInv{\BS A}\BS B)
+   =\BS A(\BSInv{\BS B}+\BSInv{\BS A})\BS B\)，}
+\BFNoteLine{0}{163.92}{而}
+\LTMathFit{73.18}{163.28}{141.40}{|\BS A+\BS B|=|\BS A||\BSInv{\BS B}+\BSInv{\BS A}||\BS B|\ne0
+ \Rightarrow(\BS A+\BS B)^{-1}=\BSInv{\BS B}(\BSInv{\BS B}+\BSInv{\BS A})^{-1}\BSInv{\BS A}\text{．}}
+\LTPen{45.70}{156.78}{\(\BS A+\BS B\) 可逆}
+\LinBlueArrow(37.05,161.25)..controls(38.42,159.0)and(41.2,158.07)..(44.98,157.69);
+\LTLine{6.65}{171.90}{\BSProofA{bf-ex-2-5}因 \(\BS A,\BS B\) 是可逆矩阵，故}
+\LTMath{73.75}{179.87}{\BS A+\BS B=\BS A(\BSId+\BSInv{\BS A}\BS B)
+  =\BS A(\BSInv{\BS B}+\BSInv{\BS A})\BS B\text{．}}
+\LTLine{6.65}{188.12}{又因 \(\BS A,\ \BSInv{\BS A}+\BSInv{\BS B},\ \BS B\) 可逆，故 \(\BS A+\BS B\) 可逆，且}
+\LTMath{73.66}{196.30}{(\BS A+\BS B)^{-1}
+ =\bigl[\BS A(\BSInv{\BS B}+\BSInv{\BS A})\BS B\bigr]^{-1}
+ =\BSInv{\BS B}(\BSInv{\BS A}+\BSInv{\BS B})^{-1}\BSInv{\BS A}\text{．}}
+\BFNoteBG{0}{203.81}{152.11}{17.36}
+\BFNoteLimit{8.25}{210.67}{142.07}{\ZYThreeNoteBadge\enspace (1) 要证 \(\BS A+\BS B\) 可逆，并求 \((\BS A+\BS B)^{-1}\)，应设法将 \(\BS A+\BS B\) 化成已知可逆矩阵
+ \(\BS A,\BS B,\BSInv{\BS A}+\BSInv{\BS B}\) 的乘}
+\BFNoteLine{2.15}{217.53}{积．这里表面上 \(\BS A+\BS B\) 没有公因子，但由于 \(\BS A\) 可逆，故有}
+\LinCanvasEnd

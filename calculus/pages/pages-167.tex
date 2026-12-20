@@ -1,0 +1,54 @@
+% 原印167，物理176。两个正文小节、原蓝批注；青注(1)恰在168续。
+\BookLPace{16.9}\BookLPage{167}\vspace*{-1.28mm}
+\BookHExplanationBand{explanation-l04}
+\BookHGap{11.65}
+\BookLMinor{基本求导公式}{minor-l04-formulas}{formulas}
+\BookHGap{2.65}
+以下公式要熟记．
+\BookHGap{1.35}
+\noindent\input{assets/sequences-162-171/p167-formula-commentary.tex}\par
+\BookHGap{2.8}
+\indent $\displaystyle
+ (\ln|x|)'=\dfrac1x$，{\color{bookteal}$[$}$\displaystyle
+ (\sin x)'=\cos x,\ (\cos x)'=-\sin x,\ (\arcsin x)'=\dfrac1{\sqrt{1-x^2}}$，
+\BookHGap{2.9}
+\indent $\displaystyle
+ (\arccos x)'=-\dfrac1{\sqrt{1-x^2}},\ (\tan x)'=\sec^2x,\ (\cot x)'=-\csc^2x,\ (\arctan x)'=\dfrac1{1+x^2}$，
+\BookHGap{2.75}
+\indent $\displaystyle
+ (\operatorname{arccot}x)'=-\dfrac1{1+x^2},\ (\sec x)'=\sec x\tan x,\ (\csc x)'=-\csc x\cot x$，{\color{bookteal}$]$}\,\BookHCyan{三角函数求导公式}
+\BookHGap{3.45}
+\indent $\displaystyle
+ \left[\ln\left(x+\sqrt{x^2+1}\right)\right]'=\dfrac1{\sqrt{x^2+1}},\
+ \left[\ln\left(x+\sqrt{x^2-1}\right)\right]'=\dfrac1{\sqrt{x^2-1}}$．
+\BookHGap{3.6}
+\BookLMinor{四则运算}{minor-l04-arithmetic}{arithmetic}
+\BookHGap{2.9}
+若以下函数均可导，则
+\par\vspace{.55mm}\indent\textbf{和、差的导数（微分）}\hspace{2.85mm}%
+ \BookILine{p167-sum-a}{$\big[u(x)\pm v(x)\big]'=u'(x)\pm v'(x)$}，%
+ $\BookLD[u(x)\pm v(x)]=\BookLD[u(x)]\pm\BookLD[v(x)]$．
+\tikz[remember picture,overlay]{\node[anchor=west,inner sep=0pt](p167-sum-h)at([xshift=9.65mm,yshift=6.2mm]p167-sum-a.north east){\BookHCyan{加减的导数＝导数的加减．“$'$”代表“$\displaystyle\frac{\BookLD}{\BookLD x}$”}}; \draw[harr]([xshift=-10mm]p167-sum-a.north east)to[bend left=18](p167-sum-h.west);}\par
+\par\vspace{1.4mm}{\fontsize{9.62bp}{16.9bp}\selectfont\indent\textbf{积的导数（微分）}\hspace{2.8mm}%
+ \BookILine{p167-prod-a}{$\big[u(x)v(x)\big]'=u'(x)v(x)+u(x)v'(x)$，$\BookLD[u(x)v(x)]=u(x)\BookLD[v(x)]+v(x)\BookLD[u(x)]$}．
+\tikz[remember picture,overlay]{\node[anchor=west,inner sep=0pt](p167-prod-h)at([xshift=-58mm,yshift=-5.6mm]p167-prod-a.south east){\BookHCyan{乘积的导数＝前导$\times$后不动$+$前不动$\times$后导}}; \draw[harr](p167-prod-a.south)to[bend right=21](p167-prod-h.west);}\par}
+\BookHGap{8.4}
+\begin{bookhcontinuednote}{note-l04-product-differentiation}
+(1) 函数乘积求导公式的证明，设 $f(x)=u(x)v(x)$．（2015年考研考过）
+\BookHGap{2.9}
+\noindent\hspace*{5.4mm}\BookIMark{p167-old-left}$\displaystyle f'(x_0)=\lim_{x\to x_0}\dfrac{f(x)-f(x_0)}{x-x_0}$
+\par\vspace{3.75mm}\noindent\hspace*{15.35mm}$\displaystyle
+ =\lim_{\Delta x\to0}\dfrac{f(x_0+\Delta x)-f(x_0)}{\Delta x}$．\BookIMark{p167-old}
+\par\vspace{3.38mm}\noindent\hspace*{5.4mm}\BookIMark{p167-new-left}$\displaystyle
+ f'(x)=\big[u(x)v(x)\big]'=\lim_{\Delta x\to0}\dfrac{f(x+\Delta x)-f(x)}{\Delta x}$\BookIMark{p167-new}
+\tikz[remember picture,overlay]{
+ \draw[harr]([xshift=4.1mm,yshift=-1.6mm]p167-old-left)to ([xshift=3.5mm,yshift=3.85mm]p167-new-left);
+ \draw[hline]([xshift=-12.2mm,yshift=1.15mm]p167-old)rectangle ++(8.2mm,4.86mm);
+ \draw[hline]([xshift=-8.0mm,yshift=1.05mm]p167-new)rectangle ++(7.2mm,4.8mm);
+ \node[anchor=west,inner sep=0pt](p167-old-word)at([xshift=6.5mm,yshift=1.0mm]p167-old){\BookHCyan{特指点}};
+ \node[anchor=west,inner sep=0pt](p167-new-word)at([xshift=9.6mm,yshift=5.23mm]p167-new){\BookHCyan{泛指点}};
+ \node[anchor=west,inner sep=0pt](p167-def-word)at([xshift=9.9mm,yshift=-2.45mm]p167-new){\BookHCyan{按定义写}};
+ \draw[harr]([xshift=-2.7mm,yshift=3.5mm]p167-old)to[bend left=11](p167-old-word.west);
+ \draw[harr]([xshift=-3.5mm,yshift=5.95mm]p167-new)to[bend left=23](p167-new-word.west);
+ \draw[harr](p167-def-word.west)to[bend left=14]([yshift=.7mm,xshift=-.55mm]p167-new);
+}\par

@@ -1,0 +1,55 @@
+
+% Source: pages-086. Finishes the note of boundedness from p85; example 1.17.
+\BookDListReset
+\indent\BookDStep 设\BookDM{\lim_{x\to\bullet}f(x)}存在，则当\BookDM{x\to\bullet}时，
+\BookDM{f(x)}有界．其中“\BookDM{x\to\bullet}”是指
+\BookDM{x\to x_0,\ x\to x_0^-,\ x\to x_0^+,}\BookDHardLine
+\BookDM{x\to\infty,\ x\to-\infty,\ x\to+\infty}六种情形．
+值得注意的是，极限存在只是函数局部有界的充分条件，并非\BookDHardLine
+\BookBodyHandMark{必要条件}{如\BookDM{y=\sin x}在任意区间上有界，但
+ \BookDM{\lim_{x\to+\infty}\sin x}不存在}．
+
+\indent\BookDStep 若\BookDM{y=f(x)}在\BookDM{[a,b]}上为
+\BookBoxHand{连续}{\BookDM{f(a),\,f(b)}为实数}函数，
+则\BookDM{f(x)}在\BookDM{[a,b]}上必定有界．
+
+这里直观上给大家介绍连续：在黑板上拿粉笔点\BookDM A点，一直到\BookDM B点，中间不要离开黑板．
+
+上界与下界都不是唯一的，下面这条极为重要．
+
+\indent\BookDStep[star] 若\BookDM{f(x)}在\BookDM{(a,b)}内为连续函数，
+\BookBodyHandMark{\BookDPlainUnderline{且\BookDM{\lim_{x\to a^+}f(x)}与
+ \BookDM{\lim_{x\to b^-}f(x)}都存在}}{控制住函数的有界性}，
+则\BookDM{f(x)}在\BookDM{(a,b)}内必定有界．
+
+\indent\BookDStep 有界函数与有界函数的和、差、积仍为有界函数．（商没有这个结论）
+\end{bookdcontinuednote}
+\BookDPace{18.30}
+\begin{bookexample}{ex-l01-017}
+在下列区间内，函数\BookDM{f(x)=\frac{x\sin(x-3)}{(x-1)(x-3)^2}}有界的是\BookDSourceBlank．
+\BookDGap{1.5}
+\bookchoices[mode=four,content=text]{\BookDM{(-2,1)}}{\BookDM{(-1,0)}}{\BookDM{(1,2)}}{\BookDM{(2,3)}}
+\BookAnalysis{考查开区间上的连续函数的有界性．}
+\BookDDiagram{\input{figures/fig-p086-bounds.tex}}
+\begin{booksolution}
+应选\BookDChoiceRef{B}．
+
+所给选项皆为开区间，因此不能直接利用连续函数在闭区间上的有界性定理．
+可以考虑在开区间两个端点处函数的极限是否存在．
+
+由于\BookDM{f(x)}在\BookDM{x_1=1}，\BookDM{x_2=3}处没有定义，
+因此当\BookDM{x\ne1}，\BookDM{x\ne3}时，\BookDM{f(x)}为初等函数且为连续函数．又由
+\BookBodyDisplay{\lim_{x\to1}f(x)=\lim_{x\to1}\frac{x\sin(x-3)}
+ {\BookDMathBox[belowfar]{(x-1)}{超实数}(x-3)^2}=\infty,}
+\BookDGap{3.0}
+\BookBodyDisplay{\lim_{x\to3}f(x)=\lim_{x\to3}\frac{x\sin\BookDMathBox{(x-3)}{超实数}}
+ {(x-1)(x-3)^2}=\infty,}
+\noindent 可知在区间端点为\BookDM 1或\BookDM 3的开区间内，
+\BookDM{f(x)}均为无界函数，故选\BookDChoiceRef{B}．
+\end{booksolution}
+\BookMethod{若\BookDM{f(x)}在\BookDM{(a,b)}内是连续函数，且
+ \BookDM{\lim_{x\to a^+}f(x),\ \lim_{x\to b^-}f(x)}都存在，则
+ \BookDM{f(x)}在\BookDM{(a,b)}内必定有界．}
+\BookFormula{若\BookDM{\lim_{x\to a^+}f(x)}存在，则存在\BookDM{\delta>0}，
+当\BookDM{x\in(a,a+\delta)}时，\BookDM{f(x)}有界．}
+\end{bookexample}

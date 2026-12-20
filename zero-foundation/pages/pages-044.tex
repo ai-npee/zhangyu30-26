@@ -1,0 +1,44 @@
+% Rotation: Fig. 24 and two true coordinate transformations; Example 72 question starts.
+\ZeroPage{44}{14.95}{0}
+\ZeroInd{\ZeroCirc{2}坐标轴的旋转．}
+\ZeroInd{设平面上有两个直角坐标系，坐标系的原点都是 \(O\)，旧坐标系的坐标轴为 \(Ox,Oy\)，新坐标系的坐标轴为 \(OX,OY\)．设由 \(Ox\) 轴绕原点按逆时针方向旋转角 \(\theta\) 得到 \(OX\) 轴，现在要找出点 \(M\) 的新、旧坐标 \((X,Y),(x,y)\) 间的关系（见\ZeroFigRef{024}）．}
+\ZeroGap{1.35}
+\ZeroFigure{024}{\input{art/zeroFig024.tex}}
+\ZeroGap{1.04}
+\ZeroTailLeft{记}{\lvert OM\rvert=r\text{．}}
+\ZeroGap{1.3}
+\ZeroInd{设由 \(Ox\) 轴按逆时针方向旋转到 \(\overline{OM}\) 所成的角为 \(\varphi\)，由 \(OX\) 轴按逆时针方向旋转到 \(\overline{OM}\) 所成的角为 \(\varphi'\)，则}
+\ZeroGap{1.51}
+\ZeroDisplay{\cos\varphi=\frac xr,\ \sin\varphi=\frac yr\text{，}}
+\ZeroGap{1.25}
+\ZeroDisplay{\cos\varphi'=\frac Xr,\ \sin\varphi'=\frac Yr\text{．}}
+\ZeroGap{0.96}
+\ZeroInd{而 \(\varphi,\varphi'\) 与 \(\theta\) 的关系是}
+\ZeroGap{1.25}
+\ZeroDisplay{\varphi=\theta+\varphi'\text{，}}
+\ZeroGap{0.88}
+\ZeroNo{由此可知，}
+\ZeroGap{1.28}
+\ZeroDisplay{\begin{aligned}
+ x&=r\cos\varphi=r\cos(\theta+\varphi')=r\cos\varphi'\cos\theta-r\sin\varphi'\sin\theta\\[.88mm]
+  &=X\cos\theta-Y\sin\theta\text{，}\\[.88mm]
+ y&=r\sin\varphi=r\sin(\theta+\varphi')=r\cos\varphi'\sin\theta+r\sin\varphi'\cos\theta\\[.88mm]
+  &=X\sin\theta+Y\cos\theta\text{，}
+ \end{aligned}}
+\ZeroGap{1.07}
+\ZeroNo{故点 \(M\) 的新、旧坐标间的关系式为}
+\ZeroGap{0.86}
+\ZeroDisplay{\begin{cases}
+ x=X\cos\theta-Y\sin\theta,\\
+ y=X\sin\theta+Y\cos\theta\text{．}
+ \end{cases}}
+\ZeroGap{1.04}
+\ZeroInd{解出 \(X,Y\)，则上式亦可表示为}
+\ZeroGap{0.83}
+\ZeroDisplay{\begin{cases}
+ X=x\cos\theta+y\sin\theta,\\
+ Y=-x\sin\theta+y\cos\theta\text{．}
+ \end{cases}}
+\ZeroGap{1.46}
+\begin{zeroexample}{072}
+已知新坐标轴是由旧坐标轴绕原点依逆时针方向旋转 \(\displaystyle\frac\pi4\) 得到的，一曲线在旧坐标系中\par

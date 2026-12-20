@@ -1,0 +1,55 @@
+% Printed 109, physical 117. The starred system belongs to exercitation 3.8, not example 3.8.
+\LinCanvasBegin{226}
+\LTMath{73.95}{16.44}{\BElevenSystem{x_1+x_2+x_3+x_4=1,\\x_2-x_3+2x_4=1,\\
+ 2x_1+3x_2+(a+2)x_3+4x_4=b+3,\\3x_1+5x_2+x_3+(a+8)x_4=5,}}
+\LTLine{147.61}{17.13}{\BElevenEqMark{exr38}{partone}{(*)}}
+\LTLine{0}{31.70}{对方程组的增广矩阵作初等行变换}
+\LTMath{37.56}{46.84}{\BElevenAug{bel-p380}{4}{4}{5}{1\&1\&1\&1\&1\\0\&1\&-1\&2\&1\\2\&3\&a+2\&4\&b+3\\3\&5\&1\&a+8\&5\\}{%
+ \BElevenRowArrow{bel-p380}{west}{1}{4}{-2.5}\BElevenRowArrow{bel-p380}{east}{1}{3}{2.5}}}
+\LTMath{64.62}{46.94}{\to}
+\LTMath{85.10}{46.84}{\BElevenAug{bel-p381}{4}{4}{5}{1\&1\&1\&1\&1\\0\&1\&-1\&2\&1\\0\&1\&a\&2\&b+1\\0\&2\&-2\&a+5\&2\\}{%
+ \BElevenRowArrow{bel-p381}{east}{2}{3}{2.0}\BElevenRowArrow{bel-p381}{east}{2}{4}{8.75}}}
+\LTMath{113.30}{46.94}{\to}
+\LTMath{132.90}{46.84}{\BElevenAug{bel-p382}{4}{4}{5}{1\&1\&1\&1\&1\\0\&1\&-1\&2\&1\\0\&0\&a+1\&0\&b\\0\&0\&0\&a+1\&0\\}{}\text{．}}
+\LTPen{8.23}{42.73}{\((-3)\)倍\\[-.35mm]加至}
+\LTPen{57.33}{38.85}{\((-2)\)倍\\[-.39mm]加至}
+\LTPen{102.20}{36.50}{\((-2)\)倍\\[-.39mm]加至}
+\LTPen{102.34}{46.13}{\((-1)\)倍\\[-.39mm]加至}
+\BFRichline{6.65}{62.47}{145.35}{\BElevenPartMark{a}{exr38}{1} 当 \(a=-1\) 且 \(b\ne0\) 时，方程组 \BElevenRefMark{exr38}{partone}{(*)} 无解，
+ 此时 \(\BS\beta\) 不能表示成 \(\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4\) 的线性组合．}
+\BFRichline{6.65}{70.61}{145.35}{\BElevenPartMark{a}{exr38}{2} 当 \(a\ne-1\) 时，因为方程组 \BElevenRefMark{exr38}{parttwo}{(*)} 的系数行列式不等于零，
+ 所以该方程组有唯一解，即 \(\BS\beta\) 可由}
+\LTLine{0}{78.19}{\(\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4\) 线性表示，且表示式唯一．易求得}
+\LTMath{73.66}{88.60}{\BS\beta=-\frac{2b}{a+1}\BNAlpha1+\frac{a+b+1}{a+1}\BNAlpha2+\frac{b}{a+1}\BNAlpha3+0\BElevenDot\BNAlpha4\text{．}}
+\LTLine{6.65}{103.23}{\BElevenExerciseA{9}{}}
+\LTLine{32.11}{103.23}{\([\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4]=\)}
+\LTMath{70.57}{103.00}{\BFTightMat{bel-r390}{4.45}{1\&2\&4\&7\\2\&-1\&3\&-1\\-5\&2\&-8\&1\\}{%
+ \BElevenRowArrow{bel-r390}{west}{1}{3}{-3.35}\BElevenRowArrow{bel-r390}{east}{1}{2}{2.22}}}
+\LTMath{92.45}{103.31}{\to}
+\LTMath{107.89}{103.00}{\BFTightMat{bel-r391}{4.45}{1\&2\&4\&7\\0\&-5\&-5\&-15\\0\&12\&12\&36\\}{%
+ \BElevenSideCalc{bel-r391}{2}{8.25}{\times\Bigl(-\frac15\Bigr)}
+ \BElevenSideCalc{bel-r391}{3}{8.25}{\times\frac1{12}}}}
+\LTPen{43.66}{105.60}{5倍加至}
+\LTPen{85.76}{95.85}{\((-2)\)倍\\[-.36mm]加至}
+\LTMath{56.17}{121.69}{\to}
+\LTMath{68.07}{121.36}{\BFTightMat{bel-r392}{4.45}{1\&2\&4\&7\\0\&1\&1\&3\\0\&1\&1\&3\\}{%
+ \BElevenRowArrow{bel-r392}{west}{2}{3}{-1.88}}}
+\LTMath{79.48}{121.69}{\to}
+\LTMath{91.83}{121.36}{\BFTightMat{bel-r393}{4.45}{1\&2\&4\&7\\0\&1\&1\&3\\0\&0\&0\&0\\}{}}
+\LTLine{101.96}{121.92}{\(=[\BNAlpha1',\BNAlpha2',\BNAlpha3',\BNAlpha4']\)．}
+\LTPen{47.85}{123.31}{\((-1)\)倍\\[-.38mm]加至}
+\BFRichline{6.65}{135.36}{145.35}{由 \(\BNAlpha1',\BNAlpha2',\BNAlpha3',\BNAlpha4'\) 知 \(r(\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4)=2\)，
+ 极大线性无关组为 \(\BNAlpha1,\BNAlpha2\)（不唯一），且 \(\BNAlpha3=2\BNAlpha1+\BNAlpha2,\ \BNAlpha4=\)}
+\LTLine{0}{143.18}{\(\BNAlpha1+3\BNAlpha2\)．}
+\BFRichline{6.65}{151.07}{145.35}{\BElevenExerciseA{10}{}因为 \(\BNAlpha1\) 和 \(\BNAlpha2\) 线性无关，
+ \(\BNAlpha3=3\BNAlpha1+2\BNAlpha2\)，所以向量组 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性相关，且秩为2，}
+\LTLine{0}{158.93}{\(\BNAlpha1,\BNAlpha2\) 是它的一个极大线性无关组．}
+\BFRichline{6.65}{166.57}{145.35}{由于向量组 \(\BNBeta1,\BNBeta2,\BNBeta3\) 与 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 具有相同的秩，
+ 故 \(\BNBeta1,\BNBeta2,\BNBeta3\) 线性相关，从而}
+\LTMath{73.42}{179.80}{\LinDet{0&a&b\\1&2&1\\-1&1&0}=0\text{，}}
+\LTLine{0}{192.38}{由此解得 \(a=3b\)．}
+\BFRichline{6.65}{199.51}{145.35}{又 \(\BNBeta3\) 可由 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性表示，从而可由 \(\BNAlpha1,\BNAlpha2\) 线性表示，
+ 所以 \(\BNAlpha1,\BNAlpha2,\BNBeta3\) 线性相关．于是}
+\LTMath{73.43}{212.71}{\LinDet{1&3&b\\2&0&1\\-3&1&0}=0\text{，}}
+\LTLine{0}{225.95}{解得 \(2b-10=0\)，于是得 \(a=15,\ b=5\)．}
+\LinCanvasEnd

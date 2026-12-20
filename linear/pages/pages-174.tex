@@ -1,0 +1,18 @@
+% Printed 174, physical 182. Last genuine answer of Lecture 5. The bottom of this leaf is naturally blank.
+\LinCanvasBegin{226}
+\LTMath{65.29}{8.79}{\BS B^n=\left(\BS P\LinMat{-1&0\\0&2}\BS P^{-1}\right)^n
+ =\BS P\LinMat{-1&0\\0&2}^{n}\BS P^{-1}}
+\LTMath{66.13}{23.35}{=\frac13\LinMat{1&-2\\1&1}\LinMat{(-1)^n&0\\0&2^n}\LinMat{1&2\\-1&1}}
+\LTMathFit{70.26}{37.34}{117.76}{=\frac13
+ \LinMat{(-1)^n+2^{n+1}&(-1)^n\cdot2-2^{n+1}\\(-1)^n-2^n&(-1)^n\cdot2+2^n}\text{．}}
+\LTLine{6.65}{51.25}{对于 \(\displaystyle\BS C=\LinMat{2&1\\0&2}\)，因当 \(n\ge2\) 时，
+ \(\displaystyle\LinMat{0&1\\0&0}^{n}=\BSZero\)，故}
+\LTMathFit{74.15}{65.43}{131.30}{\BS C^n=\left(2\BFourteenEW+\LinMat{0&1\\0&0}\right)^n
+ =2^n\BFourteenEW^n+n\cdot2^{n-1}\BFourteenEW^{n-1}\LinMat{0&1\\0&0}
+ =\LinMat{2^n&n\cdot2^{n-1}\\0&2^n}\text{．}}
+\LTLine{6.65}{75.78}{因此，}
+\LTMathFit{74.07}{95.38}{141.90}{\BS A^n=\BFifteenBlock{\BS B^n}{\BS C^n}
+ =\LinMat{\dfrac13(-1)^n+\dfrac13\cdot2^{n+1}&\dfrac23(-1)^n-\dfrac13\cdot2^{n+1}&0&0\\[1.2mm]
+ \dfrac13(-1)^n-\dfrac13\cdot2^n&\dfrac23(-1)^n+\dfrac13\cdot2^n&0&0\\[1.2mm]
+ 0&0&2^n&n\cdot2^{n-1}\\0&0&0&2^n}\text{．}}
+\LinCanvasEnd

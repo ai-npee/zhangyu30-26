@@ -1,0 +1,76 @@
+% 原印36 = PDF物理44。克拉默法则续注，例1.13(1)(2)全。
+\LinCanvasBegin{227.55}
+\LTNote{0}{2.8}{151.95}{21.75}{}{2.0}{以上两个关于齐次方程组的结论实际上反过来也成立，也就是说它们之间是充分必要关系．\par
+ 就近几年考试风格来看，线性代数的考法越来越与现代技术发展相结合．\par
+ 在学习线性代数时，要转变以往学习高等数学的学习方式，善用线性代数的技巧与思考方式．}
+\LTLine{6.65}{36.85}{\LTEx{lin-b4-ex-113}已知3阶矩阵\LinUnderline{\(\LinV B\ne\LinV O\)}，且\(\LinV B\)的每一个列向量都是以下方程组的解：}
+\LinBlueArrow(50.3,33.35)..controls(80.0,23.65)and(113.45,27.85)..(138.8,39.2);
+\LTPen{32.15}{43.7}{\(\LinV B\)是非零矩阵}
+\LTArrow{50.45,39.01}{45.77,43.05}
+\LTMath{73.75}{51.85}{\LVsys{x_1+2x_2-2x_3&=0,\\2x_1-x_2+\lambda x_3&=0,\\3x_1+x_2-x_3&=0.}}
+\path[draw=LinR3Pen,densely dashed,rounded corners=2.0mm,line width=.151mm](95.4,40.55)rectangle(149.4,58.0);
+\LTPen{97.55}{43.35}{像这样有9个元素的矩阵 \(\LinV B=
+ \LTMatGrid{exb}{3.45}{\bullet\&\bullet\&\bullet\\\bullet\&\bullet\&\bullet\\\bullet\&\bullet\&\bullet\\}{
+ \foreach\k in{1,2,3}{\LTFrame{exb-1-\k}{exb-3-\k}}}\)}
+\LTArrow{139.7,58.2}{136.55,61.85}
+\LTPen{107.8}{62.8}{每块都是一个列向量，且每个\\列向量都是方程组的解}
+\LTLine{6.65}{64.8}{(1) 求\(\lambda\)的值；}
+\LTLine{6.65}{72.55}{(2) 证明\(|\LinV B|=0\).}
+\LTText{0}{77.0}{151.95}{\hspace{6.65mm}\LVSupplement\bookwordspace{\bookrolefont 解的概念：对于方程而言
+ （无论方程、方程组、线性方程组、微分方程和积分方程），把解代入方程中，使得等式恒成立，就被称为解．}}
+\LTLine{6.65}{92.35}{\bookanalysis\bookwordspace{\bookrolefont
+ \bookfittedline{130.5mm}{由于\(\LinV B\)的每个列向量都是方程组的解，根据解的性质，把矩阵列分块代入方程组，方程组成立．}}}
+\LTLine{6.65}{99.65}{(1)\quad\booksolution\quad 把齐次线性方程组记为\(\LinV A\LinV x=\LinV 0\)，并记
+ \(\LinV B=\LVCols{\LVB 1,\LVB 2,\LVB 3}\)．}
+\LTLine{6.65}{113.4}{\bookfittedline{145mm}{系数矩阵
+ \(\LinV A=\LinMat{1&2&-2\\2&-1&\lambda\\3&1&-1},\ \LinV x=\LinMat{x_1\\x_2\\x_3}\)，则
+ \(\LinV A\LinV x=
+ \LTMatGrid{exax}{4.36}{1\&2\&-2\\2\&-1\&\lambda\\3\&1\&-1\\}{\LTFrame{exax-1-1}{exax-1-3}}
+ \LTMatGrid{exX}{4.36}{x_1\\x_2\\x_3\\}{\LTFrame{exX-1-1}{exX-3-1}}
+ =\LinMat{0\\0\\0}=\LinV0\Rightarrow [1,2,-2]\LinMat{x_1\\x_2\\x_3}=0\)．}}
+\LTArrow{91.95,120.4}{91.95,124.5}
+\LTPen{70.0}{125.05}{多行乘一列，得一个列向量．}
+\LTArrow{123.7,117.0}{123.7,124.6}
+\LTPen{114.65}{125.1}{两个向量的内积，得到第1个\\方程 \(x_1+2x_2-2x_3=0\)}
+\LTLine{6.65}{131.8}{又\(\LinV B\)的每一列都是方程组\(\LinV A\LinMat{x_1\\x_2\\x_3}=\LinV0\)的解，故应有
+ \(\LinV A\LVB i=\LinV0\ (i=1,2,3)\)．}
+\LTPen{57.4}{136.1}{代入\(\LVB1,\LVB2,\LVB3\)}
+\LinBlueArrow(51,140.0)to[bend left=27](38.55,145.15);
+\LTArrow{51,140.0}{51,145.2}
+\LinBlueArrow(51,140.0)to[bend right=27](63.65,145.15);
+\LTPen{34.4}{146.25}{\(\LinV A\LVB1=\LinV0,\quad\LinV A\LVB2=\LinV0,\quad\LinV A\LVB3=\LinV0\)}
+\LTLine{6.65}{157.0}{由于\(\bookmarkedcell{b-nonzero}{\LinV B\ne\LinV O}\)，故
+ \(\LVB1,\LVB2,\LVB3\)不全为零向量，即\(\LinV A\LinV x=\LinV0\)有非零解，则其系数行列式为零，即}
+\LTArrow{18.35,159.7}{18.35,163.0}
+\LTPen{7.85}{164.0}{注意这个基本定义}
+\LinBlueArrow(46.8,159.6)to[bend right=16](58.2,163.15);
+\LTPen{59.2}{161.9}{至少有一个非零向量}
+\LinBlueArrow(90.55,159.35)to[bend right=16](102.25,162.95);
+\LTPen{103.2}{161.9}{至少有一个非零解}
+\LTMathFit{75.1}{175.3}{148}{|\LinV A|=
+ \LinDet{1&2&-2\\2&-1&\lambda\\3&1&-1}
+ =\LinDet{1&2&0\\2&-1&\lambda-1\\3&1&0}
+ =(-1)^{2+3}(\lambda-1)(1-6)=5(\lambda-1)=0\text{，}}
+\LinBlueArrow(39.55,182.75)to[bend right=27](46.3,181.6);
+\LTPen{44.9}{184.15}{1倍加至}
+\LTLine{0}{188.55}{得 \(\lambda=1\)．}
+\LTLine{6.65}{196.7}{(2)\quad\LVProofBadge\hspace{12.5mm}
+ \(\LinV O=\LVCols{\LinV A\LVB1,\LinV A\LVB2,\LinV A\LVB3}=
+ \LinV A\LVCols{\LVB1,\LVB2,\LVB3}=\LinV A\LinV B\)，即\(\LinV A\LinV B=\LinV O\)．}
+\LTPen{72.8}{181.15}{\(\LinMat{0&0&0\\0&0&0\\0&0&0}=\LinV O\)}
+\LinBlueArrow(60.8,194.7)to[bend left=18](72.15,187.55);
+\LTPencil{66.1,198.35}{85.7,198.35}
+\LinBlueArrow(70.15,198.8)to[bend right=22](73.4,201.15);
+\LTPen{74.1}{200.15}{多行乘多列}
+\LTLine{6.65}{209.3}{\bookfittedline{145mm}{（反证法）设\LinUnderline{\(|\LinV B|\ne0\)}，则\(\LinV B\)可逆，在
+ \(\LinV A\LinV B=\LinV O\)的两端右边乘\(\LinV B^{-1}\)，得\(\LinV A=\LinV O\)，这与
+ \(\LinV A=\LinMat{1&2&-2\\2&-1&1\\3&1&-1}\ne\LinV O\)}}
+\LTLine{0}{222.3}{矛盾，可见必有\(|\LinV B|=0\)．}
+\LTPen{47.15}{214.25}{类比数：若\(b\ne0\)，则\(bb^{-1}=1\)（1阶）\\
+ \(\Rightarrow ab=0\Rightarrow ab\cdot b^{-1}=0\cdot b^{-1}=0\Rightarrow a=0\)\\
+ 对于矩阵：若\(|\LinV B|\ne0\)，则\(\LinV B\LinV B^{-1}=\LinV E\)（\(n\)阶）\\
+ \(\Rightarrow \LinV A\LinV B=\LinV O\Rightarrow \LinV A\LinV B\cdot\LinV B^{-1}=\LinV O\cdot\LinV B^{-1}=\LinV O
+ \Rightarrow \LinV A=\LinV O\)（矛盾），所以\(|\LinV B|=0\)}
+\LinBlueArrow(26.4,211.25)to[bend left=23](46.8,216.45);
+\LinCanvasEnd
+

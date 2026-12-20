@@ -1,0 +1,59 @@
+% Sum laws (continued), discrete functions (Example 3.7), and Example 3.8's first step.
+\bookbody{9.53}{20.8}
+\par 若$X\sim N(\mu_1,\ \sigma_1^2)$，$Y\sim N(\mu_2,\ \sigma_2^2)$，则$X+Y\sim N(\mu_1+\mu_2,\ \sigma_1^2+\sigma_2^2)$；
+\par 若$X\sim\chi^2(\bookwordanchor{dofn}{$n$})$，$Y\sim\chi^2(\bookwordanchor{dofm}{$m$})$，
+ 则$X+Y\sim\chi^2(\bookwordmark{dofsum}{$n+m$})$．\enspace\bookannotation{$\longrightarrow$\probWhenLinked{l6chisquare}{第6讲再讲}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=north,inner sep=.15mm](dofmeta)at([yshift=-4.1mm]$(dofn.south)!.50!(dofm.south)$){\bookannotation{自由度}};
+ \draw[annotblue,line width=.42pt,-{Straight Barb[length=.90mm]}](dofmeta.west)to[out=138,in=-86](dofn.south);
+ \draw[annotblue,line width=.42pt,-{Straight Barb[length=.90mm]}](dofmeta.east)to[out=43,in=-90](dofm.south);
+ \node[anchor=north,inner sep=.10mm]at([yshift=-.8mm]dofsum.south){\bookannotation{自由度相加}};}}
+\vspace{8.6mm}
+\begin{booknote}[before skip=3.5mm,after skip=4.05mm,top=2.6mm,bottom=2.7mm]
+ \bookbody{9.54}{20.4}上述结果对$n$个相互独立的随机变量也成立．
+\end{booknote}
+\vspace{8.2mm}
+\begin{bookexample}\probnewex{sumdiffmails}
+\bookwordanchor{sumdiffmailstart}{将两封信投入$3$个信箱}，设\probboxed{sumdifmailxone}{X_1}、\probboxed{sumdifmailxtwo}{X_2}分别表示第一个和第二个信箱投进的信的数量，
+求随机变量$Y_1=X_1+X_2$和$Y_2=X_1-X_2$的分布．
+\probAside{\booklinkaside{sumdiffmailstart.north west}{-25.15mm}{7.35mm}{-25}{是对\hyperref[l3discretefunction]{“四、2(1)”}的应用}
+ \tikz[remember picture,overlay]{
+  \node[anchor=west,inner sep=.15mm]at([xshift=-8.8mm,yshift=4.5mm]sumdifmailxone.north){\bookannotation{（离散、离散）$\to$离散}};
+  \node[anchor=west,inner sep=.15mm](mailformulaorigin)at([xshift=-3.0mm,yshift=-6.3mm]sumdifmailxtwo.south west)
+   {\bookannotation{分别对应\hyperref[l3discretefunction]{“四、2(1)”}中的$X$和$Y$}};
+  \draw[annotblue,line width=.42pt,-{Straight Barb[length=.90mm]}](sumdifmailxone.south)to[out=-65,in=121](mailformulaorigin.north west);
+  \draw[annotblue,line width=.42pt,-{Straight Barb[length=.90mm]}](sumdifmailxtwo.south)to[out=-65,in=119]([xshift=3.8mm]mailformulaorigin.north west);}}
+\vspace{2.3mm}\begin{bookanalysis}\fontsize{9.25bp}{18.25bp}\selectfont 利用\hyperref[twomails]{例3.1}的联合分布律，再计算$Y_1=X_1+X_2$的所有可能取值：$0,\ 1,\ 2,\ 3,\ 4$．
+但概率为$0$的可以去掉，即得答案上$Y_1$的分布律，$Y_2$的分布律同理．\end{bookanalysis}
+\vspace{1.75mm}\begin{booksolution}由\hyperref[twomails]{例3.1}知$(X_1,\ X_2)$的分布律，则$Y_1=X_1+X_2$的可能取值为$0,\ 1,\ 2$，于是
+\vspace{3.45mm}\probDisplay{P\{Y_1=0\}=p_{00}=\frac19,\quad P\{Y_1=1\}=p_{01}+p_{10}=\frac49,\quad
+ P\{Y_1=2\}=p_{02}+p_{11}+p_{20}=\frac49,}
+\vspace{2.85mm}\probEqPrefix{从而有}{Y_1\sim\begin{pmatrix}0&1&2\\ \frac19&\frac49&\frac49\end{pmatrix}\text{．}}
+\vspace{2.6mm}\par 又$Y_2=X_1-X_2$的可能取值为$-2,\ -1,\ 0,\ 1,\ 2$，于是
+\vspace{2.05mm}\probDisplay{P\{Y_2=-2\}=p_{02}=\frac19,\quad P\{Y_2=-1\}=p_{01}=\frac29,\quad
+ P\{Y_2=0\}=p_{00}+p_{11}=\frac13,}
+\probDisplay{P\{Y_2=1\}=p_{10}=\frac29,\quad P\{Y_2=2\}=p_{20}=\frac19,}
+\vspace{2.1mm}\probEqPrefix{从而有}{Y_2\sim\begin{pmatrix}-2&-1&0&1&2\\ \frac19&\frac29&\frac13&\frac29&\frac19\end{pmatrix}\text{．}}
+\end{booksolution}
+\end{bookexample}
+\vspace{2.85mm}
+\begin{bookexample}\probnewex{sumexpuniform}
+设随机变量$X,\ Y$相互独立，它们的概率密度分别为
+\probDisplay{\hspace{-13mm}f_X(x)=\begin{probcompactcases}\mathrm e^{-x},&x>0,\\0,&\text{其他},\end{probcompactcases}
+ \quad f_Y(y)=\begin{probcompactcases}2y,&0<y<1,\\0,&\text{其他}.\end{probcompactcases}}
+\probresetsteps
+\par\probPairedStep{convjoint-q}{convjoint-a}\bookwordanchor{convjointfirstq}{求$(X,\ Y)$的概率密度}；
+\probAside{\booklinkaside{convjointfirstq.north west}{-.1mm}{4.30mm}{21}{引导大家走第\hyperref[convsum-q]{(2)}步}
+ \booklinkaside{convjointfirstq.east}{5.0mm}{-2.5mm}{10}
+ {\shortstack[l]{联合概率密度$=$边缘概率密度的乘积，\\但现在考题不会这样送分}}}
+\par\probPairedStep{convsum-q}{convsum-a}求$Z=X+Y$的概率密度．
+\begin{booksolution}\probresetsteps
+\probPairedStep{convjoint-a}{convjoint-q}由于$X,\ Y$相互独立，则$(X,\ Y)$的概率密度为
+\probDisplay{\hspace{-12.8mm}f(x,\ y)=f_X(x)f_Y(y)=\begin{probcompactcases}2y\mathrm e^{-x},&\probboxed{convjointdomain}{x>0,\ 0<y<1},\\0,&\text{其他}.\end{probcompactcases}}
+\probAside{\probAt{132.2mm}{190.8mm}{\shortstack[l]{用卷积公式“三部曲”：\\\bookcircled{1}换字母，$x>0,\ 0<z-x<1\Rightarrow$\\$x>0,\ x<z<x+1$．\\\bookcircled{2}换区域．}}
+ \probArrow{convjointdomain.north east}{131.9mm}{203.1mm}{71}{230}
+ \probArrow{convjointdomain.east}{145.75mm}{233.2mm}{7}{159}}
+\probBlueArt{146.0mm}{201.25mm}{pages/figures/p083-x-y-to-x-z}
+\par\probPairedStep{convsum-a}{convsum-q}\bookterm{方法一}\enspace 在$X,\ Y$相互独立的条件下，用公式
+ \hyperref[l3convsum]{$\displaystyle f_Z(z)=\int_{-\infty}^{+\infty} f_X(x)f_Y(z-x)\,\mathrm dx$}计算，有
+% Printed 84 continues Method One and gives Method Two.

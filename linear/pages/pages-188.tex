@@ -1,0 +1,48 @@
+% Original folio 188. Exact Examples 6.7 and 6.8; two genuine methods for 6.8.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BFRichline{6.65}{8.94}{145.35}{\BFQuestion{b19-ex67}设二次型\(\BEighteenThree=x_1^2-x_2^2+2ax_1x_3+4x_2x_3\) 的负惯性指数为 \(1\)，则 \(a\) 的取值范围}
+\LTLine{0}{16.43}{是\underline{\hspace{10.04mm}}．}
+\LTPen{26.71}{11.72}{对于此类型的题，有两个方法：\\[.45mm]
+ 方法一：采用配方法，配平方之后只有1个平方项前的系数是负的；\\[.45mm]
+ 方法二：写二次型矩阵 \(\BS A\)，求其特征值，保证只有1个负的特征值．\\[.45mm]
+ 而对于本题来说，用配方法更好．}
+\LTLine{6.65}{29.88}{\BFAnswer{b19-ex67}应填 \([-2,2]\)．}
+\LTLine{6.65}{37.89}{因为}
+\LTMath{64.81}{37.24}{\BEighteenThree=x_1^2-x_2^2+2ax_1x_3+4x_2x_3}
+\LTMath{90.85}{45.58}{=x_1^2+2ax_1x_3+a^2x_3^2-x_2^2+4x_2x_3-4x_3^2+4x_3^2-a^2x_3^2}
+\LTMath{83.06}{54.93}{=(x_1+ax_3)^2-(x_2-2x_3)^2+(4-a^2)x_3^2\text{，}}
+\LTLine{0}{63.45}{又因为 \(f\) 的负惯性指数为 \(1\)，所以 \(4-a^2\ge0\)，故 \(-2\le a\le2\)．}
+\BFRichline{6.65}{76.60}{145.35}{\BFQuestion{b19-ex68}设 \(\displaystyle\BS A=\LinMat{1&2&0\\2&1&0\\0&0&1}\)，则下列矩阵中与 \(\BS A\) 合同的是（\hspace{7mm}）．}
+\LTPen{54.20}{69.78}{可以求 \(\BS A\) 的特征值}
+\LTPen{54.20}{81.34}{也可以配方： \(f=x_1^2+x_2^2+x_3^2+4x_1x_2=\LinUnderline{\((x_1+2x_2)^2-3x_2^2+x_3^2\)}\)}
+\LTLine{6.65}{95.19}{\BNineteenOption1 \(\displaystyle\LinMat{1&0&0\\0&1&0\\0&0&1}\)}
+\LTLine{42.58}{95.19}{\LinAt{b19-ex68-choice}\LinGo{b19-ex68-chosen}{\BNineteenOption2}
+ \(\displaystyle\LinMat{1&0&0\\0&1&0\\0&0&-1}\)}
+\LTLine{78.54}{95.19}{\BNineteenOption3 \(\displaystyle\LinMat{1&0&0\\0&-1&0\\0&0&-1}\)}
+\LTLine{114.58}{95.19}{\BNineteenOption4 \(\displaystyle\LinMat{-1&0&0\\0&-1&0\\0&0&-1}\)}
+\LTLine{6.65}{107.61}{\bookanalysis\hspace{1.35mm}在“对称条件”下谈合同，知}
+\LTMath{73.84}{114.82}{\BS A\BEighteenCong\BS B\iff p_A=p_B=2,\ \ q_A=q_B=1\text{．}}
+\LinBlueArrow(111.40,84.39)..controls(111.72,97.12)and(110.74,109.57)..(101.28,115.47);
+\LTLine{6.65}{122.94}{\BFAnswer{b19-ex68}应选 \LinAt{b19-ex68-chosen}\LinGo{b19-ex68-choice}{\BNineteenOption2}．}
+\LTLine{6.65}{130.67}{\BNineteenMethod1\quad \(\BS A\) 对应的二次型为}
+\LTMath{73.18}{138.66}{\BEighteenThree=x_1^2+x_2^2+x_3^2+4x_1x_2\text{，}}
+\LTLine{0}{146.04}{经配方法化为}
+\LTMathFit{73.83}{152.78}{132}{\BEighteenThree=x_1^2+x_2^2+x_3^2+4x_1x_2=(x_1+2x_2)^2-3x_2^2+x_3^2\text{，}}
+\LTLine{0}{160.72}{知 \(r(f)=3\)，正惯性指数 \(p=2\)，与选项 \LinGo{b19-ex68-choice}{\BNineteenOption2} 相同，
+ 故应选 \LinGo{b19-ex68-choice}{\BNineteenOption2}．}
+\LTLine{6.65}{167.72}{\BNineteenMethod2\quad 求 \(\BS A\) 的特征值．由}
+\LTMathFit{73.48}{180.17}{132.42}{|\lambda\BS E-\BS A|=
+ \BFourteenDet{b19-m88}{\lambda-1\&-2\&0\\-2\&\lambda-1\&0\\0\&0\&\lambda-1\\}{%
+  \node[overlay,fit=(b19-m88-3-1)(b19-m88-3-3),rounded corners=.68mm,draw=LinR3Pen,
+   inner xsep=.46mm,inner ysep=.26mm,line width=.137mm,dash pattern=on .43mm off .32mm]{};}
+ =(\lambda-1)(\lambda^2-2\lambda-3)=(\lambda-1)(\lambda-3)(\lambda+1)=0\text{，}}
+\LTPen{64.83}{186.68}{按此行展开}
+\LinBlueArrow(58.74,188.05)..controls(60.66,189.46)and(63.48,189.04)..(64.77,188.95);
+\BFRichline{0}{194.76}{152}{知 \(\BS A\) 的特征值为 \(\lambda_1=1,\,\lambda_2=3,\,\lambda_3=-1\)，且 \(\BS A\) 对应的二次型在正交变换下化为标准形
+ \(y_1^2+3y_2^2-y_3^2\)，与选}
+\LTLine{0}{201.66}{项 \LinGo{b19-ex68-choice}{\BNineteenOption2} 的正、负惯性指数相同，即}
+\LTMath{73.69}{211.58}{\BS A\BEighteenCong\LinMat{1&0&0\\0&1&0\\0&0&-1}\text{，}}
+\LTLine{0}{225.73}{故应选 \LinGo{b19-ex68-choice}{\BNineteenOption2}．}
+\end{scope}
+\LinCanvasEnd

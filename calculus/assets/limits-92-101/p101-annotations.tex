@@ -1,0 +1,21 @@
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+ \node[anchor=west,inner sep=0pt] (d101w) at([xshift=7mm,yshift=2.0mm]d101sevenfrom)
+ {\BookSmallHand{“未定”是由你来定，有可能存在有可能不存在}};
+ \draw[bookbluedir](d101sevenfrom)to[bend left=14](d101w.west);
+ \node[anchor=north west,inner sep=0pt,text width=39.6mm,align=left] (d101inv) at([xshift=-36.4mm,yshift=-6.3mm]d101inverse.south)
+ {\BookDHandText{在表达式中，有一些未知参数，已知这些超实数的极限值，来求这些未知参数，这是一种非常常考的反问题}};
+ \draw[bookbluedir](d101inverse.south)to[bend right=16]([xshift=20.0mm,yshift=.5mm]d101inv.north west);
+ \node[anchor=north west,inner sep=0pt,text width=77.1mm,align=left] (d101unknown) at([xshift=-22.7mm,yshift=-12.9mm]d101given.south)
+ {\BookDHandText{已知一个超实数的极限值，给出另外一个超实数，另外一个超实数跟这个超实数有联系、有区别，需要找到它们的联系和区别，从而用已知来求解未知}};
+ \node[anchor=north west,inner sep=0pt,text width=77.3mm,align=left] (d101order) at([yshift=-3.2mm]d101unknown.south west)
+ {\BookDHandText{在考研数学中，可能无穷小比阶的考题考的量最多的}};
+ \draw[bookbluedir]([xshift=3.5mm]d101given.south west)to[bend right=12](d101unknown.north west);
+ \draw[bookbluedir]([xshift=1.1mm]d101given.south west)to[bend right=16](d101order.north west);
+ \node[anchor=base west,inner sep=0pt] (d101eexpr) at([xshift=-9.8mm,yshift=9mm]d101morph.north west)
+ {\BookSmallHand{当 $x\to0$ 时，如 $\mathrm e^{\sin x}-\mathrm e^{\tan x}=$}};
+ \node[anchor=base west,draw=bookline,line width=.16mm,inner sep=.26mm] (d101tanexp) at(d101eexpr.base east){\BookSmallHand{$\mathrm e^{\tan x}$}};
+ \node[anchor=base west,inner sep=0pt] (d101ebracket) at(d101tanexp.base east){\BookSmallHand{$(\mathrm e^{\mathord{\hbox{\begingroup\setlength\fboxsep{.10mm}\setlength\fboxrule{.12mm}\fcolorbox{bookline}{white}{\color{bookteal}$\scriptstyle\sin x-\tan x$}\endgroup}}}-1)\sim\sin x\cdot\tan x$}};
+ \draw[bookbluedir]([xshift=13.3mm]d101morph.north west)--++(0,5.0mm);
+ \node[anchor=south west,inner sep=.1mm](d101eexprunity)at([xshift=1.7mm,yshift=1.2mm]d101tanexp.north west){\BookSmallHand{$1$}};
+ \draw[bookbluedir](d101tanexp.north)to[bend left=16](d101eexprunity.north west);
+\end{tikzpicture}

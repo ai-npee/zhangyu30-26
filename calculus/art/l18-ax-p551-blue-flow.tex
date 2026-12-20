@@ -1,0 +1,19 @@
+% Isolated folio 551: leaders live in their own lane; original text and anchors unchanged.
+\renewcommand\BookAXFlow[6]{%
+ \BookAXD{\begin{aligned}
+ &\BookNMark{#1-int}{\(\displaystyle\int_{#2}\)}\BookNMark{#1-f}{\(#3\)}\BookNMark{#1-ds}{\(\BookAXds\)}\\[3.65mm]
+ ={}&\BookNMark{#1-limits}{\(\displaystyle#4\)}
+ \BookNMark{#1-new-f}{\(\displaystyle#5\)}
+ \BookNMark{#1-new-ds}{\(\displaystyle#6\)}\text{．}
+ \end{aligned}}%
+ \BookNOverlay{
+  \draw[at arrow]([xshift=-.66mm,yshift=-.37mm]#1-int.south west)
+   to[out=-98,in=102] node[pos=.48,at text,anchor=east,xshift=-.75mm]{\BookAXJ{note-l18-curve-three-step}{一投}}
+    ([xshift=-.12mm,yshift=.44mm]#1-limits.north west);
+  \draw[at arrow]([yshift=-.37mm]#1-f.south)
+   to[out=-79,in=112] node[pos=.54,at text,anchor=east,xshift=-.50mm,yshift=-.22mm]{\BookAXJ{note-l18-curve-three-step}{二代}}
+    ([xshift=3.35mm,yshift=.58mm]#1-new-f.north west);
+  \draw[at arrow]([yshift=-.35mm]#1-ds.south)
+   to[out=-26,in=123] node[pos=.40,at text,anchor=south west,xshift=.5mm,yshift=.50mm]{\BookAXJ{note-l18-curve-three-step}{三计算}}
+    ([xshift=.55mm,yshift=.62mm]#1-new-ds.north west);}%
+}

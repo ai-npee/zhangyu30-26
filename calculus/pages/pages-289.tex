@@ -1,0 +1,60 @@
+% Source page: pages-289.
+\BookXTop{289}{18.5}{-.4}{16.75}
+\BookNStarFormula{eq-l09-009-star}{\makebox[\linewidth][c]{\BookHM{x\equiv A(x^2+1)+(Bx+C)(x-1)\text{，}}}}
+\BookHGap{2.25}
+\noindent 在\BookXRef{eq-l09-009-star}{(*)}式中，令 \(x=1\)，得 \(1=2A,\ A=\dfrac12\)；令 \(x=0\)，得 \(0=A-C,\ C=\dfrac12\)．\par
+\BookHGap{4.7}
+比较\BookXRef{eq-l09-009-star}{(*)}式两端 \(x^2\) 的系数，有 \(0=A+B\)，已求得 \(A=\dfrac12\)，故有 \(B=-\dfrac12\)．于是可得\par
+\BookHGap{1.60}
+\BookXLeftEq{36.9}{\BookXI{\frac{x}{x^3-x^2+x-1}}x
+ =\frac12\int\frac{\BookXD x}{x-1}-\frac12\BookXI{\frac{x-1}{x^2+1}}x}
+\BookHGap{3.82}
+\BookXLeftEq{60.7}{=\frac12\ln|x-1|-\frac14\ln(x^2+1)+\frac12\arctan x+C_1}
+\BookHGap{4.13}
+\BookXLeftEq{60.7}{=\frac14\ln\frac{(x-1)^2}{x^2+1}+\frac12\arctan x+C_1\text{．}}
+\end{booksolution}
+\begin{booknote}[before skip=4.84mm,after skip=2.65mm,top=2.68mm,bottom=3.05mm]
+\BookXNotePace{19.7}
+\BookICircStart\BookICirc[note-l09-rational-trig]形如 \(R(\sin x,\cos x)\) 的有理式称为三角函数有理式．%
+ \BookXInk{\(\longrightarrow\)有理函数}\par
+\BookQLetters
+\BookHGap{1.95}
+\indent\BookQLetter[part-l09-rat-halfangle]令 \(t=\tan\dfrac x2\)，
+ \(\sin x=\dfrac{2t}{1+t^2}\)，\(\cos x=\dfrac{1-t^2}{1+t^2}\)（万能公式），则有\par
+\BookHGap{2.05}
+\BookXEq{\int R(\sin x,\cos x)\BookXD x
+ =\int R\!\left(\frac{2t}{1+t^2},\,\frac{1-t^2}{1+t^2}\right)\frac2{1+t^2}\BookXD t
+ =\BookXI{\frac{P_n(t)}{Q_m(t)}}t\text{．}}
+\BookHGap{1.50}
+\indent\BookQLetter[part-l09-rat-symmetry]\(R(\sin x,\cos x)=-R(-\sin x,\cos x)\)，令 \(\cos x=t\) 凑微分．\par
+\BookHGap{1.05}
+\indent\hspace*{.95em}\(R(\sin x,\cos x)=-R(\sin x,-\cos x)\)，令 \(\sin x=t\) 凑微分．\par
+\BookHGap{1.05}
+\indent\hspace*{.95em}\(R(\sin x,\cos x)=R(-\sin x,-\cos x)\)，令 \(\tan x=t\) 凑微分．\par
+\BookHGap{1.1}
+\BookXLeftEq{6.2}{\text{\BookICirc[note-l09-rational-root]}\BookXI{f(\sqrt{a^2+x^2})}x
+ \xrightarrow{x=a\tan t}\text{有理函数．}}
+\BookHGap{5.1}
+\BookXLeftEq{6.9}{\BookXI{f\left(\sqrt{\dfrac{ax+b}{cx+d}}\right)}x
+ \xrightarrow{t=\sqrt{\frac{ax+b}{cx+d}}}\text{有理函数．}}
+\end{booknote}
+\end{bookexample}
+\BookHGap{1.30}
+\begin{bookexample}{ex-l09-010}
+\(\displaystyle\BookXI{\frac{2x+3}{x^2-x+1}}x=\) \BookWBlank ．
+\BookHGap{1.65}
+\begin{booksolution}
+应填 \(\ln(x^2-x+1)+\dfrac{8\sqrt3}{3}\arctan\dfrac{2x-1}{\sqrt3}+C\)．\par
+\BookHGap{5.40}
+\BookXLeftEq{41.0}{\BookXI{\BookXCalcMark{x289fraction}{\frac{2x+3}{x^2-x+1}}}x
+   =\BookXI{\BookXCalcMark{x289numerator}{\frac{2x-1+4}{x^2-x+1}}}x}
+\BookXPointer{x289fraction}{north east}{32.75}{6.15}{west}{29}{180}{已是最简有理分式，请注意看接下来的积分方法}
+\BookXPointer{x289numerator}{north east}{20.55}{-3.25}{west}{17}{155}{%
+ \shortstack[l]{分子凑为“\(k\)（分母）\( '+\)常数”，用\\[1.25mm]%
+ \(\displaystyle\BookXI{\frac{u'}u}x=\int\frac{\BookXD u}u=\ln|u|+C\)}}
+\BookHGap{3.10}
+\BookXLeftEq{60.85}{=\int\frac1{x^2-x+1}\BookXD(x^2-x+1)
+       +\BookXI{\frac4{x^2-x+1}}x}
+\BookHGap{3.15}
+\BookXLeftEq{60.85}{=\ln(x^2-x+1)+4\BookXI{\frac1{x^2-x+1}}x}
+

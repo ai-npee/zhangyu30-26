@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.51pt,>=Latex,
+ every node/.style={font=\fontsize{7.8bp}{8.9bp}\selectfont,inner sep=.38mm}]
+ \useasboundingbox(-2.2,-3.25)rectangle(33.2,15.3);
+ \foreach \start/\end in {0.3/3.65,25.65/28.7}
+ {\path[fill=red!19!wash] (\start,0)--plot[domain=\start:\end,samples=24,variable=\s]({\s},{11.5*exp(-.5*((\s-14.65)/5.5)^2)})--(\end,0)--cycle;}
+ \draw[->](.02,0)--(32.7,0)node[below]{$x$};
+ \draw[->](3.65,-2.6)--(3.65,15.0)node[left]{$f(x)$};
+ \draw plot[domain=.30:28.7,samples=48,variable=\s]({\s},{11.5*exp(-.5*((\s-14.65)/5.5)^2)});
+ \draw[dashed,line width=.38pt](14.65,0)--(14.65,11.5);
+ \path(3.65,0)node[below left]{$O$}(9.15,0)node[below]{$1$}
+ (14.65,0)node[below]{$2$}(20.15,0)node[below]{$3$}(25.65,0)node[below]{$4$};
+\end{tikzpicture}

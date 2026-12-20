@@ -1,0 +1,72 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0662-0671}[2026/12/20 Optional printed folios 662--671]
+\RequirePackage{foundationcalculus-body-0642-0651}
+\newcommand\BookBJPage[3]{\BookBHPage{#1}{#2}{#3}}
+\newcommand\BookBJGap[1]{\BookBHG{#1}}
+\newcommand\BookBJD[1]{\BookBHD{#1}}
+\newcommand\BookBJM[1]{\BookBHM{#1}}
+\newcommand\BookBJInt[1]{\BookBHInt{#1}}
+\newcommand\BookBJDen[1]{\BookBHDen{#1}}
+\newcommand\BookBJAbs[1]{\BookBHAbs{#1}}
+\newcommand\BookBJVar[2]{\int #1\,\mathrm d#2}
+\newcommand\BookBJFVar[2]{\int\frac{\mathrm d#1}{#2}}
+\newcommand\BookBJd{\mathrm d}
+\newcommand\BookBJcPlus{c^2+x^2}
+\newcommand\BookBJcMinus{c^2-x^2}
+\newcommand\BookBJqMinus{x^2-x+1}
+\newcommand\BookBJqPlus{x^2+x+1}
+\newcommand\BookBJrMinus{x^2-ax+a^2}
+\newcommand\BookBJrPlus{x^2+ax+a^2}
+\newcommand\BookBJrDisc{\sqrt{b^2-4ac}}
+\newcommand\BookBJrAntiDisc{\sqrt{4ac-b^2}}
+\newcommand\BookBJrootm{\sqrt{x^2-a^2}}
+\newcommand\BookBJrootax{\sqrt{ax+b}}
+\newcommand\BookBJthetaR{\frac{2ax+b}{\BookBJrAntiDisc}}
+\newcommand\BookBJshiftm{\frac{x-\frac a2}{\frac{\sqrt3}{2}a}}
+\newcommand\BookBJshiftp{\frac{x+\frac a2}{\frac{\sqrt3}{2}a}}
+\newcommand\BookBJSqLeft{x+\frac{b-\BookBJrDisc}{2a}}
+\newcommand\BookBJSqRight{x+\frac{b+\BookBJrDisc}{2a}}
+\newcommand\BookBJLead[1]{%
+ \BookBFMaxWidth{\dimexpr\linewidth-\parindent-1.8em-12.5mm\relax}{\(\displaystyle#1\)}\par}
+\NewDocumentCommand\BookBJCarry{O{31mm} m}{%
+ \par\noindent\hspace*{#1}\BookBFMaxWidth{\dimexpr\linewidth-#1-.5mm\relax}{\(\displaystyle#2\)}\par}
+\newcommand\BookBJSet[2]{\BookBGIntro{\hspace{\parindent}#1}{#2}}
+\newcommand\BookBJMathFit[1]{\BookBFMaxWidth{\dimexpr\linewidth-\parindent-.5mm\relax}{#1}}
+\newcommand\BookBJCenter[1]{\BookNCentre{\(\displaystyle#1\)}}
+\newcounter{bookbjanswergroup}
+\newcounter{bookbjintegralanswer}[bookbjanswergroup]
+\providecommand\theHbookbjanswergroup{}
+\renewcommand\theHbookbjanswergroup{\arabic{bookbdoptmajor}.\arabic{bookbjanswergroup}}
+\providecommand\theHbookbjintegralanswer{}
+\renewcommand\theHbookbjintegralanswer{\theHbookbjanswergroup.\arabic{bookbjintegralanswer}}
+\makeatletter
+\newcommand\BookBJSolveTitle{%
+ \par\BookBGK{optional-integral-solutions}\bookmark[level=2,dest=\@currentHref]{一元积分公式大观求解过程}%
+ \BookNCentre{\begin{tikzpicture}[baseline=(bj-title.base)]
+  \node[draw=bookblue,fill=white,line width=.86pt,rounded corners=3.2mm,inner xsep=3.1mm,inner ysep=1.5mm,
+        text=bookblue,font=\bookhei\fontsize{16.3bp}{19.5bp}\selectfont](bj-title)
+    {\BookBGJ{optional-integral-drill}{一元积分公式大观求解过程}};
+ \end{tikzpicture}}\par}
+\newcommand\BookBJAnswerGroup[2]{%
+ \par\refstepcounter{bookbjanswergroup}\label{optional-integral-solutions-group-#1}%
+ \bookmark[level=3,dest=\@currentHref]{#2\space 求解过程}%
+ \noindent\hspace*{\parindent}%
+ {\bookhei\fontsize{18.7bp}{22bp}\selectfont\color{bookblue}\BookBGJ{optional-integral-group-#1}{#2}}\par}
+\NewDocumentEnvironment{bookBJIntegralAnswer}{m}{%
+ \par\refstepcounter{bookbjintegralanswer}%
+ \ifnum\value{bookbjintegralanswer}=\numexpr #1\relax\else
+  \PackageError{foundationcalculus-body-0662-0671}{Source solution row #1 does not agree with the actual counter}{A continued answer must not be restarted.}%
+ \fi
+ \edef\BookBJSolveCode{g0\arabic{bookbjanswergroup}-#1}%
+ \label{integral-opt-solve-\BookBJSolveCode}%
+ \indent\makebox[1.65em][l]{\BookBGJ{integral-opt-\BookBJSolveCode}{\arabic{bookbjintegralanswer}.}}%
+ \BookBGJ{integral-opt-\BookBJSolveCode}{\BookSolutionBadge}%
+ \nobreak\hspace{4.5mm}\ignorespaces}{\par}
+\makeatother
+\newcommand\BookBJArc[2]{%
+ \BookNOverlay{\draw[be arrow]([yshift=.15mm]#1.south east)to[out=88,in=-38]([xshift=1.10mm]#2.east);}}
+\newcommand\BookBJEqn[4]{%
+ \par\noindent\makebox[0pt][l]{\makebox[\linewidth][r]{\BookBGK{eq-opt-integral-#1-#2}\BookBGJ{call-opt-integral-#1-#2}{\BookCirc{#2}}}}%
+ \hspace*{#3}\BookBFMaxWidth{\dimexpr\linewidth-#3-7mm\relax}{\(\displaystyle#4\)}\par}
+\newcommand\BookBJEqnRef[2]{\BookBGK{call-opt-integral-#1-#2}\BookBGJ{eq-opt-integral-#1-#2}{\BookCirc{#2}}}
+\endinput

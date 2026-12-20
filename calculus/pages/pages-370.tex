@@ -1,0 +1,77 @@
+% 原印370：例13.18结尾；②无条件极值，必要与充分条件、青框、原印蓝示意及少年团口诀。
+\BookAFPage{370}{16.75}{-.65}
+\BookZZFit{事实上，\BookAFM{a=\BookAFV{\BookAFP{^2f}{x^2}}{(x_0,y_0)}
+ =\BookAFV{\BookAFR{^2[f(x,y_0)]}{x^2}}{x=x_0}}，记$g(x)=f(x,y_0)$，按题设，即$g(x)$在$x=x_0$处取极大值，}
+\BookAFG{2.3}
+\noindent 故由\BookNRef{ex-l05-002}{例5.2}知，有$g'(x_0)=0$，$g''(x_0)\leqslant0$，即
+ \BookAFM{g''(x_0)=\BookAFV{\BookAFR{^2[f(x,y_0)]}{x^2}}{x=x_0}=a\leqslant0}，同理，$b\leqslant0$．
+\end{booksolution}
+\end{bookexample}
+\BookAFG{2.65}
+\BookAFSub{无条件极值}{unconstrained}
+\BookAFG{2.9}
+\indent\phantomsection\label{part-l13-extrema-necessary}(1) 二元函数取极值的必要条件（\BookAFInkMark{af370-analogy}{类比一元函数}）．\par
+\BookAFArrow{af370-analogy.north east}{8.2}{3.4}{west}{35}{175}{%
+ $y=x^3$\hspace{2mm}\raisebox{-3.8mm}{\BookAFArt{p370-cubic}}\hspace{1mm}
+ $f'(0)=0$，但在$x=0$处不取极值}
+\BookAFG{2.4}
+\indent 设$z=f(x,y)$在点$(x_0,y_0)$处%
+ \BookAFM{\begin{cases}\text{一阶偏导数存在，}\\\text{取极值，}\end{cases}}%
+ 则$f'_x(x_0,y_0)=0$，$f'_y(x_0,y_0)=0$．\par
+\BookAFG{2.45}
+\BookAFInkRow{6.25}{一元函数$y=f(x)$在点$x=x_0$处%
+ \(\begin{cases}\text{可导}\\\text{取极值}\end{cases}\Rightarrow f'(x_0)=0\)}
+\BookAFG{1.35}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.35mm,bottom=2.65mm]
+\phantomsection\label{note-l13-stationary-extrema}(1) 该必要条件同样适用于三元及三元以上\BookAFInkMark{af370-variable}{函数}．\par
+\BookAFArrow{af370-variable.east}{7.7}{.35}{north west}{1}{175}{\shortstack[l]{$f'_x(x_0,y_0,z_0)=0$\\[.35mm]
+ $f'_y(x_0,y_0,z_0)=0$\\[.35mm] $f'_z(x_0,y_0,z_0)=0$}}
+\BookAFG{1.20}
+\indent (2) 偏导数不存在的点也可能是\BookAFInkMark{af370-nonsmooth}{极值点}．\par
+\BookAFArrow{af370-nonsmooth.south}{3.6}{-3.85}{west}{-79}{174}{如$z=\sqrt{x^2+y^2}$在$(0,0)$点处取极小值，
+ 但其$z'_x(0,0)$、$z'_y(0,0)$均不存在．}
+\BookAFG{6.55}
+\noindent\begin{minipage}[c]{.53\linewidth}\setlength\parindent{1.7em}
+\noindent\hspace*{1.7em}\BookZZWidth{\dimexpr\linewidth-1.7em\relax}{小结：找可疑点\(
+ \begin{cases}
+  f'_x(x_0,y_0)=0\text{，}\ f'_y(x_0,y_0)=0\text{的点，}\\
+  \BookNUnder{af370-does-not-exist}{偏导数不存在的点．}
+ \end{cases}\)}\par
+\BookAFG{2.05}
+\BookAFArrow{af370-does-not-exist.south}{-6.6}{-4.4}{east}{-124}{6}{$f'_x$不存在和$f'_y$不存在}
+\end{minipage}\hfill%
+\begin{minipage}[c]{.460\linewidth}\makebox[\linewidth][c]{\BookAFArt{p370-cone-and-slice}}\end{minipage}\par
+\end{booknote}
+\BookAFG{2.95}
+\indent\phantomsection\label{part-l13-extrema-sufficient}(2) \BookAFInkMark{af370-sufficient}{二元函数取极值的充分条件}．\par
+\BookAFArrow{af370-sufficient.east}{7.7}{.2}{west}{2}{175}{该充分条件不适用于三元及三元以上函数}
+\BookAFG{2.55}
+\indent 记\BookAFM{\begin{cases}
+ f''_{xx}(x_0,y_0)=A,\\
+ f''_{xy}(x_0,y_0)=B,\\
+ f''_{yy}(x_0,y_0)=C,
+ \end{cases}}则\(\displaystyle\Delta=AC-B^2\begin{cases}
+  >0\Rightarrow\text{极值}\begin{cases}A<0\Rightarrow\text{极大值，}\\A>0\Rightarrow\text{极小值，}\end{cases}\\
+  <0\Rightarrow\text{非极值，}\\
+  =0\Rightarrow\text{方法失效，另谋他法．}
+ \end{cases}\)\par
+\BookAFG{2.65}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.45mm,bottom=2.10mm]
+\fontsize{9.75bp}{14.8bp}\selectfont
+\renewcommand\arraystretch{.86}
+\phantomsection\label{note-l13-delta-signs}若$AC-B^2=\Delta>0\Rightarrow AC>B^2\geqslant0\Rightarrow AC$同号，即：
+ 若\BookAFM{\Delta>0\Rightarrow\begin{cases} A>0,\ C>0,\\A<0,\ C<0.\end{cases}}\par
+\BookAFG{2.35}
+\noindent\begin{minipage}[c]{.580\linewidth}\setlength\parindent{1.8em}
+ \noindent\hspace*{1.7em}\BookZZWidth{\dimexpr\linewidth-1.7em\relax}{开不开心少年团\BookAFM{\begin{cases}
+  \text{“大鼻子爷爷”}\ \Delta=0\Rightarrow\text{方法失效，}\\[.7mm]
+  \text{“小哑巴猪”}\ \Delta<0\Rightarrow\text{不是极值，}\\[.7mm]
+  \text{“开心”}\ \Delta>0,\ A>0\Rightarrow\text{极小值，}\\[.7mm]
+  \text{“不开心”}\ \Delta>0,\ A<0\Rightarrow\text{极大值．}
+ \end{cases}}}
+\end{minipage}\hfill%
+\begin{minipage}[c]{.413\linewidth}\makebox[\linewidth][c]{\BookAFArt{p370-characters}}\end{minipage}\par
+\end{booknote}
+\BookAFG{2.75}
+\indent 综合\BookNRef{part-l13-extrema-necessary}{(1)}，\BookNRef{part-l13-extrema-sufficient}{(2)}，
+可用必要条件求出所有可疑点，再用充分条件判别这些可疑点是不是极值点．\par

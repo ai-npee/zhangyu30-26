@@ -1,0 +1,41 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0312-0321}[2026/12/20 Calculus editable original folios 312--321]
+\RequirePackage{foundationcalculus-body-0292-0301}
+\makeatletter
+\newcommand\BookAAClaimExample{\BookNEnterInheritedExample}
+\newcommand\BookAAReleaseExample{\par\endgroup}% independent shell only, no printed content
+\newcommand\BookAAMajor[3]{\par\refstepcounter{booksubheading}\label{#2}%
+ \bookmark[level=2,dest=\@currentHref]{#1}\indent
+ \BookNRef{map-l10-#3}{\ZYThreeNumberHeading{\arabic{booksubheading}}{#1}}\par}
+\newcommand\BookAAMinor[3]{\par\refstepcounter{bookminor}\label{#2}%
+ \bookmark[level=3,dest=\@currentHref]{#1}\indent
+ \BookNRef{map-l10-#3}{(\arabic{bookminor})\,#1}}
+\newcommand\BookAAPin[1]{\phantomsection\label{#1}}
+\makeatother
+\newcommand\BookAAEq[3]{\par\noindent%
+ \hbox to\linewidth{\hfil\BookAAPin{#1}\BookHM{#2}\hfil\llap{#3}}\par}
+\newcommand\BookAAArt[1]{\input{assets/integral-areas-312-321/#1.tex}}
+\newcommand\BookAAGraph[1]{{\par\centering\refstepcounter{bookfigure}\label{fig-l10-#1}\BookAAArt{figure-#1}\par\vspace{.95mm}{\bookhei\fontsize{9bp}{10bp}\selectfont\BookNRef{call-l10-#1}{图\,\thebookfigure}}\par}}
+\newcommand\BookAAFig[2]{\BookWFigRef{fig-l10-#1}{call-l10-#1}{10-#2}}
+\newcommand\BookAAFigureJump[2]{\BookNRef{fig-l10-#1}{图\,10-#2}}
+\newcommand\BookAASubtle[1]{{\setlength{\parskip}{.15mm}#1}}
+\newcommand\BookAAWrap[1]{\par\noindent\BookIAlignedRow[\parindent]{#1}\par}
+\newcommand\BookAAIndentBlue[2]{\par\noindent\hspace*{#1mm}\BookHCyan{#2}\par}
+\newcommand\BookAATrans[1]{\BookTransformEquals{#1}}
+\newcommand\BookAACyanArrow[6]{\BookWFNote{#1}{#2}{#3}{#4}{#5}{#6}}
+\newcommand\BookAADet[2]{%
+ \left.\begin{vmatrix}(\BookYE^{-x})'&(\sin x)'\\\BookYE^{-x}&\sin x\end{vmatrix}\right|_{#1}^{#2}}
+\newcommand\BookAASpread[3]{\par\noindent\parbox[t]{#1\linewidth}{\vspace{0pt}#2\par}\hfill\parbox[t]{\dimexpr\linewidth-#1\linewidth-1.5mm\relax}{\vspace{0pt}#3\par}\par}
+\newcommand\BookAAInBlue[1]{\BookHCyan{\ensuremath{\displaystyle #1}}}
+\newcommand\BookAAVolGeneral{\dfrac{\pi}{(A^2+B^2)^{\frac32}}
+ \BookYI ab{[Ax+Bf(x)+C]^2\,|Af'(x)-B|}{x}}
+\newcommand\BookAAPair[2]{\begin{cases}#1,\\#2\end{cases}}
+\newcommand\BookAAFromExample[2]{\BookNRef{ex-l10-#1}{例10.#2}}
+\tikzset{aablue/.style={draw=bookteal,line width=.22mm,line cap=round,line join=round},
+ aaaxis/.style={aablue,-{Stealth[length=1.52mm,width=1.02mm]}},
+ aaguide/.style={aablue,densely dashed,line width=.16mm},
+ aalabel/.style={font=\bookkai\fontsize{7.75bp}{9.65bp}\selectfont,inner sep=.08mm,text=bookteal},
+ aablack/.style={vink}, aashade/.style={fill={rgb,255:red,201;green,198;blue,206},draw=none},
+ aablueshade/.style={fill=bookline!40!booknotefill,draw=none}}
+\input{assets/integral-areas-312-321/blue-diagrams.tex}
+\endinput

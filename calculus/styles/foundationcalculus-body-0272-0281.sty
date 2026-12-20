@@ -1,0 +1,47 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0272-0281}[2026/12/19 Editable original folios 272--281]
+\RequirePackage{foundationcalculus-body-0242-0251}
+\makeatletter
+\newcommand\BookWInheritedExampleSolution{\BookNEnterInheritedExample\begingroup\def\@currenvir{booksolution}}
+\newcommand\BookWPracticeBand{\par\phantomsection\label{l08-practice-unit}\bookmark[level=1,dest=\@currentHref]{基础习题精练}{\advance\linewidth by-.85pt\BookFExerciseBand{基础习题精练}}}
+\newcommand\BookWQuestions{\BookFPracticeHeading{l08-questions}{习题}{l08-answers}}
+\newcommand\BookWAnswers{\BookFPracticeHeading{l08-answers}{解答}{l08-questions}}
+\NewDocumentEnvironment{bookWquestion}{m}{%
+ \par\refstepcounter{bookpractproblem}\label{exr-l08-#1}%
+ \bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}%
+ \def\BookWCurrent{#1}\indent\textbf{\BookNRef{ans-l08-#1}{\thebookpractproblem}}\hspace{.89em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookWanswer}{m o}{%
+ \par\refstepcounter{bookpractanswer}\label{ans-l08-#1}%
+ \bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}%
+ \def\BookWCurrent{#1}\indent\textbf{\BookNRef{exr-l08-#1}{\thebookpractanswer}}\hspace{.89em}%
+ \IfValueT{#2}{#2\hspace{.87em}}\ignorespaces}{\par}
+\newcommand\BookWCh[1]{\BookNRef{exr-l08-\BookWCurrent-#1}{(#1)}}
+\newcommand\BookWChLabel[2]{\phantomsection\label{exr-l08-\BookWCurrent-#1}(#1)\,#2}
+\newcommand\BookWClaims[4]{\par\noindent\hspace*{2em}\begin{tabular*}{\dimexpr\linewidth-2em\relax}{@{}l@{\extracolsep{\fill}}l@{}}
+ #1&#2\\[1.55mm]#3&#4\end{tabular*}\par}
+\newcommand\BookWChoice[4]{\par\noindent\hspace*{2em}\makebox[\dimexpr\linewidth-4em\relax][s]{%
+ \BookWChLabel{A}{#1}\hfill\BookWChLabel{B}{#2}\hfill\BookWChLabel{C}{#3}\hfill\BookWChLabel{D}{#4}\hspace{8.0mm}}\par}
+\newcommand\BookWGraph[3]{\par\noindent\begin{minipage}{\linewidth}\centering
+ \refstepcounter{bookfigure}\label{#1}#3\par\vspace{.95mm}
+ {\bookhei\fontsize{9.0bp}{10.0bp}\selectfont\BookNRef{#2}{图\,\thebookfigure}}\par
+ \end{minipage}\par}
+\newcommand\BookWFigRef[3]{\phantomsection\label{#2}\BookNRef{#1}{图\,#3}}
+\newcommand\BookWExplain{\par\phantomsection\label{explain-l09}\bookmark[level=1,dest=\@currentHref]{基础内容精讲}\ZYThirtyColumnBand{explanation}{calculusexplanation}}
+\newcommand\BookWMapNode[3]{\phantomsection\label{map-l09-#1}\BookNRef{#2}{#3}}
+\newcommand\BookWFormulaMark[1]{\BookICirc[formula-l09-basic-#1]}
+\newcommand\BookWFormulasNoteMark[1]{\BookICirc[formula-l09-differential-#1]}
+\newcommand\BookWMapRef[2]{\BookNRef{map-l09-#1}{#2}}
+\makeatother
+\newcommand\BookWBlank{\rule[-.43ex]{10mm}{.30pt}}
+\newcommand\BookWD{\BookND}
+\newcommand\BookWIn[2]{\int #1\,\BookWD #2}
+\newcommand\BookWInAB[4]{\int_{#1}^{#2}\!#3\,\BookWD #4}
+\newcommand\BookWFFrac[1]{\dfrac{\ln x}{(1+x)x^{1-#1}}}
+\newcommand\BookWFNote[6]{\BookNArrowNote{#1}{#2}{#3}{#4}{#5}{\BookHCyan{#6}}}
+\newcommand\BookWCue[1]{\BookFAnswerCue{#1}}
+\newcommand\BookWBlueAsset[1]{\input{assets/improper-practice-272-281/#1.tex}}
+\newcommand\BookWExpCase{\begin{cases}x\text{，}&x<0\text{，}\\[.45mm]\dfrac12\text{，}&x=0\text{，}\\[.45mm]1\text{，}&x>0\text{，}\end{cases}}
+\newcommand\BookWCurvePoint[2]{\phantomsection\label{exr-l08-002-cond-#1}\BookNRef{ans-l08-002-cond-#1}{\BookCirc{#1}}#2}
+\newcommand\BookWCurveDecision[1]{\phantomsection\label{ans-l08-002-cond-#1}\BookNRef{exr-l08-002-cond-#1}{\BookCirc{#1}}}
+\newcommand\BookWCompareNote[2]{\BookNNoteText{#1}{0}{#2}{north}{\BookHCyan{\BookNRef{note-l09-differential-formulas}{常用凑微分公式}}}}
+\endinput

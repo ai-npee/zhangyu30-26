@@ -1,0 +1,60 @@
+% The two convolution methods and only the opening of the note printed 84.
+\bookbody{9.53}{20.3}
+\probDisplay{f_X(x)f_Y(z-x)=\begin{probcompactcases}2(z-x)\mathrm e^{-x},&x>0,\ 0<z-x<1,\\0,&\text{其他}.\end{probcompactcases}}
+\par 当$z<0$时，$f_Z(z)=0$；
+\vspace{1.55mm}\par 当$0<z<1$时，$\displaystyle f_Z(z)=\int_0^z 2(z-x)\mathrm e^{-x}\,\mathrm dx=2z+2\mathrm e^{-z}-2$；
+\vspace{1.5mm}\par 当$z>1$时，$\displaystyle f_Z(z)=\int_{z-1}^{z}2(z-x)\mathrm e^{-x}\,\mathrm dx=2\mathrm e^{-z}$．
+\probAside{\tikz[remember picture,overlay]{
+ \draw[annotblue,line width=.44pt]([xshift=104.3mm,yshift=-39.9mm]current page.north west)--++(1mm,0)--++(0,-25.0mm)--++(-1mm,0);
+ \node[anchor=west,inner sep=0pt,align=left]at([xshift=106.7mm,yshift=-52.3mm]current page.north west)
+ {\bookannotation{\shortstack[l]{\bookcircled{3}背口诀。\\求$z$不积$z$，\\不积先定限，\\限内画条线，\\先变写下限，\\后变写上限}}};}}
+\vspace{.6mm}\par 因此$Z=X+Y$的概率密度为
+\probDisplay{f_Z(z)=\begin{probcompactcases}
+ 2z+2\mathrm e^{-z}-2,&0<z<1,\\2\mathrm e^{-z},&z>1,\\0,&\text{其他}.\end{probcompactcases}}
+\vspace{1.95mm}\par\bookterm{方法二}\enspace 先记$U=X+Y\sim f_U(u)$，令
+ $\begin{probcompactcases}u=x+y,&\\\probboxed{convvchoice}{v=y}.&\end{probcompactcases}$
+\probAside{\probLeftAside{convvchoice.south west}{-1.95mm}{-7.0mm}{-20}
+ {\shortstack[l]{一定有一阶连续偏导数。且\\反函数是唯一的}}
+ \booklinkaside{convvchoice.east}{10.1mm}{5.6mm}{11}{换元法保证两边同维}
+ \probAt{94.0mm}{100.45mm}{\shortstack[l]{保证二重积分换元，二元到二元，几元到几元。元不\\够，凑。类似线性代数中二次型。换元保证维数相同}}}
+\vspace{8.7mm}
+\begin{bookblueaside}
+ \noindent\hspace*{67.5mm}
+ \bookwordanchor{convuvinverse}{$\begin{probcompactcases}x=u-v,&\\y=v,&\end{probcompactcases}$}\enspace 再计算
+ $\displaystyle |J|=\left|\begin{vmatrix}\dfrac{\partial x}{\partial u}&\dfrac{\partial x}{\partial v}\\[.8mm]\dfrac{\partial y}{\partial u}&\dfrac{\partial y}{\partial v}\end{vmatrix}\right|
+ =\left|\begin{vmatrix}1&-1\\0&1\end{vmatrix}\right|=\probboxed{convjacone}{1}$，
+\end{bookblueaside}
+\probAside{\booklinkaside{convjacone.south east}{-11.3mm}{-8.1mm}{16}{\shortstack[l]{说明两个坐标系转\\换后，测度相同}}
+ \tikz[remember picture,overlay]{\draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](convvchoice.south)
+ --++(0,-3.15mm)-|(convuvinverse.west);}}
+\par\noindent 则$f_{U,V}(u,v)=f(u-v,\ v)\cdot1$，故
+\probDisplay{f_U(u)=\int_{-\infty}^{+\infty}f(u-v,\ v)\,\mathrm dv
+ =\int_{-\infty}^{+\infty}f_X(u-v)\cdot f_Y(v)\,\mathrm dv,}
+\par\noindent 又因为$\begin{probcompactcases}x>0,&\\0<y<1,&\end{probcompactcases}$
+ 则$\begin{probcompactcases}u-v>0,&\\0<v<1,&\end{probcompactcases}$
+ 解得\bookwordanchor{convuvdomain}{$\begin{probcompactcases}u>v,&\\0<v<1.&\end{probcompactcases}$}
+\probBlueArt{130.2mm}{148.0mm}{pages/figures/p084-uv-domain}
+\probAside{\probArrow{convuvdomain.north east}{128.75mm}{153.9mm}{3}{147}}
+\probEqPrefix{\hspace{2em}故}{\hspace{-11.9mm}f_U(u)
+ =\begin{probcompactcases}\bookwordanchor{convintbyparts}{$\displaystyle\int_0^u \mathrm e^{-(u-v)}\cdot2v\,\mathrm dv$}
+ =2u-2+2\mathrm e^{-u},&0<u<1,\\
+ 2\mathrm e^{-u},&u>1,\\0,&\text{其他}.\end{probcompactcases}}
+\probAside{\probAt{34.75mm}{176.20mm}{将$u$换为$z$即为答案}
+ \tikz[remember picture,overlay]{
+  \draw[annotblue,line width=.44pt,-{Straight Barb[length=.90mm]}]
+   ([xshift=70.5mm,yshift=-168.4mm]current page.north west)to[out=-146,in=81]([xshift=53.4mm,yshift=-175.7mm]current page.north west);}
+ \probAt{72.5mm}{184.4mm}{\shortstack[l]{$\displaystyle 2\mathrm e^{-u}\int_0^{u}\mathrm e^v\cdot v\,\mathrm dv$\\[1.10mm]
+  $\displaystyle=2\mathrm e^{-u}\left[\left.(v\mathrm e^v-\mathrm e^v)\right|_0^u\right]$\\[1.10mm]
+  $\displaystyle=2\mathrm e^{-u}\left[\left.(v-1)\mathrm e^v\right|_0^u\right]
+  =2\mathrm e^{-u}\left[(u-1)\mathrm e^u+1\right]$\\[1.10mm]
+  $\displaystyle=2(u-1)+2\mathrm e^{-u}$}}
+ \probArrow{convintbyparts.south east}{87.2mm}{185.25mm}{-20}{120}}
+\vspace{30.5mm}
+\probEqPrefix{\hspace{2em}即}{f_Z(z)=\begin{probcompactcases}2z+2\mathrm e^{-z}-2,&0<z<1,\\
+ 2\mathrm e^{-z},&z>1,\\0,&\text{其他}.\end{probcompactcases}}
+\end{booksolution}
+\begin{booknote}[before skip=1.05mm,after skip=0pt,top=2.55mm,bottom=2.6mm]
+ \bookbody{9.54}{20.35}
+ 本题亦可用分布函数法．$(X,\ Y)$的正概率区域$D$与所求概率$F_Z(z)=P\{X+Y\leqslant z\}$的积分区域的公共部分有三种不同的组合形式（见\probFigurePoint{sumconvfig-text}\probWhenLinked{sumconvfig}{图3-3}），于是：
+\end{booknote}
+% Figure 3-3 and the same note's three cases are printed on 85, not here.

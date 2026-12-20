@@ -1,0 +1,73 @@
+% Printed 49, source physical 57. All note continuation groups preserve their sides of the leaf.
+\LinCanvasBegin{226}
+\BFNoteBG{0}{4.30}{152.05}{9.65}
+\BFNoteLine{8.8}{9.93}{(3) \LinUnderline{\(\BFv A\BFv B=\BFv A\BFv C\)} \(\Rightarrow \BFv A(\BFv B-\BFv C)=\BFv O\)，此时即使有 \(\BFv A\ne\BFv O\)，一般也得不出 \(\BFv B=\BFv C\)．}
+\LTPen{16.70}{.62}{不满足消去律}
+\LinBlueArrow(16.9,6.14)..controls(13.30,5.28)and(13.79,3.7)..(16.22,2.28);
+\BFRichline{6.65}{21.7}{145.65}{\BFOp{5}{trans}{\textbf{转置矩阵}}\quad 将 \(m\times n\) 矩阵 \(\BFv A=(a_{ij})_{m\times n}\) 的行与列互换得到的 \(n\times m\) 矩阵，称为矩阵 \(\BFv A\) 的转置矩阵，}
+\LTLine{0}{29.05}{记为 \(\BFv A^{\mathrm T}\)，即}
+\LTMath{73}{43.79}{\BFv A^{\mathrm T}=
+ \LinMat{a_{11}&a_{21}&\cdots&a_{m1}\\a_{12}&a_{22}&\cdots&a_{m2}\\
+ \vdots&\vdots&&\vdots\\a_{1n}&a_{2n}&\cdots&a_{mn}}\text{．}}
+\BFRichline{6.65}{66.01}{8.8}{若\(\BFv A=\)}
+\LTMathFit{25.30}{65.30}{18.60}{\BFTightMat{bf-trans-a}{4.0}{a_{11}\&a_{12}\&a_{13}\\a_{21}\&a_{22}\&a_{23}\\}{
+ \LTFrame{bf-trans-a-1-1}{bf-trans-a-1-3}\LTFrame{bf-trans-a-2-1}{bf-trans-a-2-3}}}
+\BFRichline{35.03}{66.01}{12.3}{，则\(\BFv A^{\mathrm T}=\)}
+\LTMathFit{54.50}{65.30}{13.50}{\BFTightMat{bf-trans-t}{4.05}{a_{11}\&a_{21}\\a_{12}\&a_{22}\\a_{13}\&a_{23}\\}{
+ \LTFrame{bf-trans-t-1-1}{bf-trans-t-3-1}\LTFrame{bf-trans-t-1-2}{bf-trans-t-3-2}}}
+\BFRichline{61.63}{66.01}{12.35}{，\(\BFv A^{\mathrm T}\BFv A=\)}
+\LTMathFit{80.99}{65.30}{13.38}{\BFTightMat{bf-trans-mt}{4.05}{a_{11}\&a_{21}\\a_{12}\&a_{22}\\a_{13}\&a_{23}\\}{
+ \LTFrame{bf-trans-mt-1-1}{bf-trans-mt-1-2}\LTFrame{bf-trans-mt-2-1}{bf-trans-mt-2-2}
+ \LTFrame{bf-trans-mt-3-1}{bf-trans-mt-3-2}}}
+\LTPen{70.0}{57.22}{\(\BFv\alpha_1^{\mathrm T}\)}
+\LTPen{69.82}{67.04}{\(\BFv\alpha_2^{\mathrm T}\)}
+\LTPen{69.82}{71.05}{\(\BFv\alpha_3^{\mathrm T}\)}
+\LTMathFit{97.98}{65.30}{19.48}{\BFTightMat{bf-trans-ma}{4.05}{a_{11}\&a_{12}\&a_{13}\\a_{21}\&a_{22}\&a_{23}\\}{
+ \LTFrame{bf-trans-ma-1-1}{bf-trans-ma-2-1}\LTFrame{bf-trans-ma-1-2}{bf-trans-ma-2-2}
+ \LTFrame{bf-trans-ma-1-3}{bf-trans-ma-2-3}}}
+\LTPen{90.7}{58.97}{\(\BFv\alpha_1\)}
+\LTPen{96.9}{58.97}{\(\BFv\alpha_2\)}
+\LTPen{103.12}{58.97}{\(\BFv\alpha_3\)}
+\LTMathFit{130.35}{65.20}{44.0}{=\LinMat{(\BFv\alpha_1,\BFv\alpha_1)&(\BFv\alpha_1,\BFv\alpha_2)&(\BFv\alpha_1,\BFv\alpha_3)\\
+ (\BFv\alpha_2,\BFv\alpha_1)&(\BFv\alpha_2,\BFv\alpha_2)&(\BFv\alpha_2,\BFv\alpha_3)\\
+ (\BFv\alpha_3,\BFv\alpha_1)&(\BFv\alpha_3,\BFv\alpha_2)&(\BFv\alpha_3,\BFv\alpha_3)}\text{．}}
+\LTLine{6.65}{78.24}{转置矩阵满足下列运算规律：}
+\LTPen{88.88}{77.05}{\bookstar\((\BFv A\BFv B\BFv C)^{\mathrm T}=\BFv C^{\mathrm T}\BFv B^{\mathrm T}\BFv A^{\mathrm T}\)}
+\LTLine{6.65}{85.38}{\bookpoint{1}\((\BFv A^{\mathrm T})^{\mathrm T}=\BFv A\)；\bookpoint{2}\((k\BFv A)^{\mathrm T}=k\BFv A^{\mathrm T}\)；
+ \bookpoint{3}\((\BFv A+\BFv B)^{\mathrm T}=\BFv A^{\mathrm T}+\BFv B^{\mathrm T}\)；
+ \bookpoint{4}\LinUnderline{\((\BFv A\BFv B)^{\mathrm T}=\BFv B^{\mathrm T}\BFv A^{\mathrm T}\)}．}
+\LTPen{121.42}{87.51}{“穿脱”原则：\\先穿内再穿外，\\先脱外再脱内．}
+\LinBlueArrow(106.70,86.94)..controls(109.96,90.34)and(115.25,92.53)..(120.47,93.58);
+\LTLine{6.65}{94.86}{\BFOp{6}{power}{\textbf{方阵的幂}}\quad \(\BFv A\) 是一个 \(n\) 阶方阵，
+ \(\displaystyle \BFv A^m=\BFAboveBrace{\BFv A\BFv A\cdots\BFv A}{\(m\)个}\) 称为 \(\BFv A\) 的 \(m\) 次幂．}
+\BFNoteBG{0}{102.05}{152.05}{60.90}
+\BFNoteLine{8.25}{107.78}{\ZYThreeNoteBadge\enspace (1) 因矩阵乘法不满足交换律，故一般地，}
+\BFRichline{29.4}{115.0}{90.9}{\((\BFv A+\BFv B)^2=(\BFv A+\BFv B)(\BFv A+\BFv B)=\BFv A^2+\BFEllipse{\BFv A\BFv B+\BFv B\BFv A}+\BFv B^2
+ \ne\BFv A^2+\BFEllipse{2\BFv A\BFv B}+\BFv B^2\)，}
+\LTLine{29.4}{123.06}{\((\BFv A-\BFv B)^2=\BFv A^2\BFEllipse{-\BFv A\BFv B-\BFv B\BFv A}+\BFv B^2
+ \ne\BFv A^2\BFEllipse{-2\BFv A\BFv B}+\BFv B^2\)，}
+\LTLine{29.4}{130.8}{\((\BFv A+\BFv B)(\BFv A-\BFv B)=\BFv A^2+\BFEllipse{\BFv B\BFv A-\BFv A\BFv B}-\BFv B^2
+ \ne\BFv A^2-\BFv B^2\)，}
+\LTLine{29.4}{140.8}{\(\displaystyle(\BFv A\BFv B)^m
+ =\BFAboveBrace{(\BFv A\BFv B)(\BFv A\BFv B)\cdots(\BFv A\BFv B)}{\(m\)个}\ne\BFv A^m\BFv B^m\)．}
+
+\draw[LinR3Pen,line width=.15mm,rounded corners=.25mm](122.1,110.95)--(122.75,110.95)--(122.75,126.67)
+ --(123.21,127.13)--(122.75,127.62)--(122.75,143.1)--(122.1,143.1);
+\LTPen{124.3}{125.6}{\(\BFv A\BFv B\ne\BFv B\BFv A\)}
+\BFNoteLine{8.75}{150.41}{\bookstar\,(2) 若 \(f(x)=a_0+a_1x+\cdots+a_mx^m\)，则}
+\LTMath{72.89}{157.63}{f(\BFv A)=a_0\BFv E+a_1\BFv A+\cdots+a_m\BFv A^m\text{．}}
+\LTPencil{51.80,160.71}{92.4,160.71}
+\LTPen{95.67}{156.91}{因为 \(\BFv A\BFv E=\BFv E\BFv A=\BFv A\)，满足交换律}
+\LinBlueArrow(80.03,160.79)..controls(94.25,162.40)and(105.81,162.66)..(111.18,160.4);
+\LTLine{6.65}{169.54}{\BFOp{7}{det}{\textbf{方阵的行列式}}．}
+\LTLine{6.65}{176.89}{当用 \(n\) 阶方阵 \(\BFv A\) 计算行列式时，记成 \(|\BFv A|\)．}
+\BFNoteBG{0}{182.7}{152.05}{45.48}
+\BFNoteLine{8.25}{189.34}{\ZYThreeNoteBadge\enspace\bookpoint{1}\(|k\BFv A|=k^n|\BFv A|\ne k|\BFv A|(n\ge2,\ k\ne0,1)\)；}
+\BFNoteLine{8.25}{197.36}{\bookpoint{2}一般地，\(|\BFv A+\BFv B|\ne|\BFv A|+|\BFv B|\)；}
+\BFNoteLine{1.55}{205.89}{\bookstar\bookstar\,\bookpoint{3}\LinUnderline{\(\BFv A\ne\BFv O\nRightarrow|\BFv A|\ne0\)}；}
+\BFNoteLine{8.25}{214.20}{\bookpoint{4}\LinUnderline{\(\BFv A\ne\BFv B\nRightarrow|\BFv A|\ne|\BFv B|\)}；}
+\BFNoteLine{8.25}{222.67}{\bookpoint{5}\(|\BFv A^{\mathrm T}|=|\BFv A|\)；}
+\LTPen{49.76}{201.61}{理解：对应法则不相等，不能推出它们的某个测度不相等}
+\LinBlueArrow(24.21,208.13)..controls(34.19,210.34)and(42.18,209.52)..(49.27,204.22);
+\LinBlueArrow(25.84,215.49)..controls(35.80,218.85)and(47.16,216.17)..(51.15,204.78);
+\LinCanvasEnd

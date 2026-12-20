@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=7.7mm,y=5.8mm,bookteal,line cap=round,font=\fontsize{8.2bp}{9.8bp}\selectfont]
+ \draw[-{Stealth[length=1.45mm]},line width=.23mm](-1.12,0)--(1.62,0)node[below left,inner sep=.3mm]{$x$};
+ \draw[-{Stealth[length=1.45mm]},line width=.23mm](0,-1.30)--(0,1.46)node[left,inner sep=.3mm]{$y$};
+ \draw[line width=.23mm,domain=-1.05:1.10,samples=80,smooth,variable=\r]plot({\r},{\r*\r*\r});
+ \draw[line width=.20mm](0,0)--(.87,{pow(.87,3)});
+ \fill(.87,{pow(.87,3)})circle(.37mm)node[right,inner sep=.58mm]{$P(x,y)$};
+ \node[below right,inner sep=.38mm]at(0,0){$O$};
+\end{tikzpicture}

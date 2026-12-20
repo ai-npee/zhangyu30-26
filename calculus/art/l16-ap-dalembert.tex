@@ -1,0 +1,48 @@
+% 原印462半身像；灰度矢量重绘，不增图号。
+\begin{tikzpicture}[x=1cm,y=1cm,scale=.90,line cap=round,line join=round]
+\path[use as bounding box](-1.22,-1.60)rectangle(1.22,3.12);
+\shade[left color=black!88,right color=black!69]
+ (-.09,.80) .. controls(-.61,.76)and(-1.01,.31)..(-1.16,-.23)
+ .. controls(-.76,-.50)and(.54,-.47)..(1.11,-.24)
+ .. controls(.98,.20)and(.78,.44)..(.34,.71) --cycle;
+\shade[left color=black!60,right color=black!21]
+ (-.41,.95) .. controls(-.74,.72)and(-.67,.36)..(-.55,.16)
+ .. controls(-.32,.16)and(-.27,.43)..(-.13,.54) --(.14,.60) --(.49,.25)
+ .. controls(.56,.48)and(.47,.80)..(.19,1.00)--cycle;
+\shade[top color=white,bottom color=black!36]
+ (-.19,.60).. controls(-.26,.35)and(-.22,.03)..(-.29,-.28)
+ --(.33,-.30)..controls(.24,-.02)and(.30,.29)..(.23,.54)
+ ..controls(.10,.33)and(.02,.46)..(-.19,.60)--cycle;
+\foreach \z in {-.13,-.05,.04,.14,.24}{\draw[black!46,line width=.16pt](\z,.52)..controls(\z+.08,.29)and(\z-.06,.02)..(\z,-.26);}
+\shade[inner color=white,outer color=black!40]
+ (-.80,1.75)..controls(-1.05,2.58)and(-.58,3.09)..(.06,3.12)
+ ..controls(.68,3.13)and(1.12,2.55)..(.92,1.72)
+ ..controls(.95,1.32)and(.60,1.21)..(.42,1.46)
+ ..controls(.07,1.60)and(-.45,1.46)..(-.55,1.31)
+ ..controls(-.90,1.25)and(-1.00,1.56)..(-.80,1.75)--cycle;
+\foreach \x/\y/\r in {-.78/2.07/.20,-.85/1.88/.18,-.85/1.67/.16,-.74/1.53/.16,-.66/1.75/.13,.82/2.07/.16,.84/1.88/.15,.78/1.67/.15,.72/1.52/.12,-.59/2.44/.19,-.42/2.66/.17,.56/2.53/.18,.67/2.30/.16}{
+ \shade[inner color=white,outer color=black!43](\x,\y)circle(\r);
+ \draw[black!45,line width=.19pt]({\x+.59*\r},\y)arc(0:305:{.59*\r});}
+\shade[left color=black!19,right color=white]
+ (-.57,2.17)..controls(-.53,2.62)and(-.24,2.83)..(.10,2.76)
+ ..controls(.44,2.73)and(.63,2.53)..(.66,2.20)
+ --(.64,1.87)..controls(.80,1.70)and(.74,1.46)..(.56,1.43)
+ ..controls(.53,1.15)and(.38,.92)..(.11,.83)
+ ..controls(-.15,.84)and(-.38,1.00)..(-.52,1.27)
+ ..controls(-.62,1.42)and(-.59,1.75)..(-.57,2.17)--cycle;
+\shade[left color=black!22,right color=white]
+ (-.32,1.15)..controls(-.03,.97)and(.34,.96)..(.45,1.13)
+ --(.29,.67)..controls(.12,.59)and(-.10,.63)..(-.28,.76)--cycle;
+\draw[black!58,line width=.33pt](-.39,2.20) .. controls(-.28,2.24)and(-.12,2.24)..(.00,2.20)
+ (.24,2.20)..controls(.36,2.24)and(.48,2.25)..(.57,2.20);
+\draw[black!83,line width=.36pt](-.37,2.08)..controls(-.26,2.16)and(-.13,2.16)..(-.03,2.09)
+ (.25,2.09)..controls(.34,2.17)and(.48,2.15)..(.56,2.09);
+\fill[black!90](-.13,2.10)ellipse(.055 and .057)(.43,2.11)ellipse(.052 and .055);
+\foreach \q in {-.115,.445}{\fill[white](\q,2.127)circle(.013);}
+\draw[black!47,line width=.25pt](.13,2.16)..controls(.12,1.96)and(.17,1.83)..(.09,1.69)
+ ..controls(.17,1.63)and(.29,1.63)..(.36,1.70);
+\draw[black!79,line width=.30pt](-.02,1.49)..controls(.18,1.47)and(.34,1.47)..(.52,1.52);
+\draw[black!35,line width=.26pt](.09,1.40)..controls(.21,1.36)and(.39,1.39)..(.46,1.44)
+ (.10,1.17)..controls(.21,1.12)and(.37,1.15)..(.44,1.21);
+\BookAPPortraitLabel{达朗贝尔}{1717—1783}
+\end{tikzpicture}

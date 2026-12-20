@@ -1,0 +1,76 @@
+% 核心计算原印 78，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{78}{17.3}{3.10}
+\gdef\CoreGapRatio{1.17}
+ \BookBOCase{electint-g6-case6-neg}{当\(a<0,\ b>0\)时，}
+ \BookBOGap{3.860}
+ \BookBORow[23.8mm]{\BookBOCaseResult{electint-g6-case6-neg}=\frac2\beta\BookBOT{\frac1{t^2-a}}
+  =\frac2\beta\BookBOT{\frac1{t^2+(\sqrt{-a})^2}}
+  =\frac2\beta\cdot\frac1{\sqrt{-a}}\arctan\frac{t}{\sqrt{-a}}+C}
+ \BookBOGap{4.565}
+ \BookBORow[32.3mm]{=\frac2{\beta\sqrt{-a}}\arctan
+  \frac{\sqrt{a+b\BookBOE^{\beta x}}}{\sqrt{-a}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.188}
+\begin{bookBJIntegralAnswer}{007}
+ \BookBOLead{\int\frac{\BookBOD x}{a\BookBOE^{mx}+b\BookBOE^{-mx}}
+  =\BookBOI{\frac{\BookBOE^{mx}}{b+a(\BookBOE^{mx})^2}}
+  =\frac1m\int\frac{\BookBOD(\BookBOE^{mx})}{b+a(\BookBOE^{mx})^2}
+  =\frac1{am}\int\frac{\BookBOD(\BookBOE^{mx})}{\frac ba+(\BookBOE^{mx})^2}}
+ \BookBOGap{4.772}
+ \BookBORow[32.3mm]{=\frac1{am}\cdot\sqrt{\frac ab}\arctan
+  \frac{\BookBOE^{mx}}{\sqrt{\frac ba}}+C
+  =\frac1{m\sqrt{ab}}\arctan\left(\BookBOE^{mx}\sqrt{\frac ab}\right)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.146}
+\begin{bookBJIntegralAnswer}{008}
+ \BookBOLead{\BookBOI{(a^x-a^{-x})}=\BookBOI{a^x}-\BookBOI{a^{-x}}
+  =\frac{a^x}{\ln a}+\BookBODif{a^{-x}}{-x}
+  =\frac{a^x}{\ln a}+\frac{a^{-x}}{\ln a}+C
+  =\frac{a^x+a^{-x}}{\ln a}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.021}
+\begin{bookBJIntegralAnswer}{009}
+ \BookBOLead{\BookBOI{a^{px}}=\frac1p\BookBODif{a^{px}}{px}=\frac1p\cdot
+  \frac{a^{px}}{\ln a}+C=\frac{a^{px}}{p\ln a}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGroup{seven}{第七组}
+\BookBOGap{4.278}
+\begin{bookBJIntegralAnswer}{001}
+ \BookBOLead{\BookBOI{\ln x}=x\ln x-\BookBODif{x}{\ln x}=x\ln x-x+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.416}
+\begin{bookBJIntegralAnswer}{002}
+ \BookBOLead{\int\frac{\BookBOD x}{x\ln x}=\int\frac{\BookBOD(\ln x)}{\ln x}=
+  \ln\BookBOA{\ln x}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.416}
+\begin{bookBJIntegralAnswer}{003}
+ \BookBOLead{\BookBOI{x^n\ln x}=\frac1{n+1}\BookBODif{\ln x}{x^{n+1}}
+  =\frac1{n+1}x^{n+1}\ln x-\frac1{n+1}\BookBOI{x^n}}
+ \BookBOGap{3.795}
+ \BookBORow[36.35mm]{=\frac1{n+1}x^{n+1}\ln x-\frac1{(n+1)^2}x^{n+1}+C
+  =\frac1{n+1}x^{n+1}\left(\ln x-\frac1{n+1}\right)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.519}
+\begin{bookBJIntegralAnswer}{004}
+ 令\(\ln x=t,\ x=\BookBOE^t\)，于是\par
+ \BookBOGap{3.657}
+ \BookBORow[18mm]{\BookBOOrigin=\BookBODif{t^2}{\BookBOE^t}
+  =t^2\BookBOE^t-\BookBODif{\BookBOE^t}{t^2}
+  =t^2\BookBOE^t-2\BookBOT{t\BookBOE^t}
+  =t^2\BookBOE^t-2\BookBODif{t}{\BookBOE^t}
+  =t^2\BookBOE^t-2t\BookBOE^t+2\BookBOT{\BookBOE^t}}
+ \BookBOGap{3.657}
+ \BookBORow[26.0mm]{=t^2\BookBOE^t-2t\BookBOE^t+2\BookBOE^t+C
+  =x(\ln x)^2-2x\ln x+2x+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.485}
+\begin{bookBJIntegralAnswer}{005}
+ \BookBOLead{\BookBOI{x\ln x}=\frac12\BookBODif{\ln x}{x^2}
+  =\frac{x^2}2\ln x-\frac12\BookBOI{x}=\frac{x^2}2\ln x-\frac{x^2}4+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.416}
+\begin{bookBJIntegralAnswer}{006}
+ \BookBOLead{\BookBOI{x^2\ln x}=\frac13\BookBODif{\ln x}{x^3}
+  =\frac{x^3}3\ln x-\frac13\BookBOI{x^2}=\frac{x^3}3\ln x-\frac{x^3}9+C\text{．}}
+\end{bookBJIntegralAnswer}

@@ -1,0 +1,7 @@
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style=abinklabel]
+ \path[use as bounding box](0,-5.0)rectangle(22,12.30);
+ \node[anchor=west]at(0,11.9){复合结构图};
+ \node(z)at(0,0){\(z\)}; \node(u)at(8.3,4.0){\(u\)}; \node(v)at(8.3,-4.0){\(v\)}; \node(t)at(16.9,0){\(t\)};
+ \draw[abblue](z.east)--(u.west)(z.east)--(v.west)(u.east)--(t.west)(v.east)--(t.west);
+\end{tikzpicture}
+

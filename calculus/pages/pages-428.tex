@@ -1,0 +1,59 @@
+% 原印428：续同一例15.11解，②型降阶旁批与青注；例15.12题，分析与解在429。
+\BookALPage{428}{17.7}{.20}
+\indent\BookCirc{1}两边同时除以$x^2$，并令$z=x^{-1}$，有\BookALM{\BookALDiff zy=-\dfrac1{x^2}\BookALDiff xy}，
+ 于是方程化为\BookALM{\BookALDiff zy+}\BookALOval{al428-p}{\dfrac1y}$z={}$\BookALOval{al428-q}{-\dfrac{\ln y}{y}}．\par
+\BookALArrow{al428-p.south}{.85}{-5.2}{north}{-83}{101}{$p(y)$}
+\BookALArrow{al428-q.south}{.9}{-4.90}{north}{-82}{106}{$q(y)$}
+\BookALG{3.20}
+\indent\BookCirc{2}应用一阶线性微分方程的\BookNRef{formula-l15-first-linear-general}{通解公式}，得\par
+\BookALG{3.75}
+\BookALD{\dfrac1x=z=\mathrm e^{-\ln y}
+  \left[\int\left(-\dfrac{\ln y}{y}\mathrm e^{\ln y}\right)\mathrm dy+C\right]
+  =\dfrac1y[y(1-\ln y)+C]\text{，}}
+\BookALG{3.85}
+\noindent 故通解为\BookALM{\dfrac1x=1-\ln y+\dfrac Cy}（$y>0$，$C$为任意常数）．
+\end{booksolution}
+\BookALG{2.95}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.25mm,bottom=1.88mm]
+\BookALNotePace{17}对于无法直接计算的微分方程$y'=f(x,y)$，重点在于通过什么形式的换元将其化成以上几种常见的形式．
+\end{booknote}
+\end{bookexample}
+\BookALG{5.65}
+\BookALMinor{二阶可降阶微分方程（用换元法化为一阶方程）（仅数学一、数学二）}{reducible}
+\BookALG{3.95}
+\BookALPart{part-l15-reducible-no-y}{1}{$y''=f(x,y')$型（方程中不显含未知函数$y$）．}
+\BookALG{6.35}
+\indent\BookCirc{1}令$y'=$\BookALMark{al428-p-x}{p}，$y''=p'$，则原方程变为一阶方程
+ \BookALM{\BookALDiff px=}\BookALMark{al428-no-y}{f(x,p)}；\par
+\BookALArrow{al428-p-x.north}{-1.2}{7.2}{west}{69}{225}{$p=p(x)$}
+\BookALArrow{al428-no-y.north east}{4.0}{7.0}{west}{60}{216}{赶尽杀绝$y$}
+\BookALG{3.55}
+\indent\BookCirc{2}若求得其通解为$p=\varphi(x,C_1)$，即$y'=\varphi(x,C_1)$，
+ 则原方程的通解为\BookALM{y=\int\varphi(x,C_1)\,\mathrm dx+C_2}．\par
+\BookALG{3.50}
+\BookALPart{part-l15-reducible-no-x}{2}{$y''=f(y,y')$型（方程中不显含自变量$x$）．}
+\BookALG{5.85}
+\indent\BookCirc{1}令$y'=$\BookALMark{al428-p-y}{p}，\BookALM{y''=\BookALDiff px=\BookALDiff py\cdot\BookALDiff yx=\BookALDiff py\cdot p}，
+ 则原方程变为一阶方程\BookALM{p\BookALDiff py=}\BookALMark{al428-no-x}{f(y,p)}；\par
+\BookALArrow{al428-p-y.north}{1.35}{7.0}{west}{75}{230}{$p=p(y)$}
+\BookALArrow{al428-no-x.north east}{3.9}{7.0}{west}{60}{220}{斩草除根$x$}
+\BookALG{3.65}
+\indent\BookCirc{2}若求得其通解为$p=\varphi(y,C_1)$，则由\BookALM{p=\BookALDiff yx}
+ 可得\BookALM{\BookALDiff yx=\varphi(y,C_1)}，分离变量得\BookALM{\dfrac{\mathrm dy}{\varphi(y,C_1)}=\mathrm dx}；\par
+\BookALG{4.25}
+\indent\BookCirc{3}两边积分得\BookALM{\int\dfrac{\mathrm dy}{\varphi(y,C_1)}=x+C_2}，即可求得原方程的通解．\par
+\BookALG{4.75}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.25mm,bottom=2.3mm]
+\BookALNotePace{20.0}$y''$若仅写成$p'$，则方程变为$p'=f(y,p)$．\par
+\BookALG{2.31}
+\indent 实际上，由于\BookALM{p'=\BookALDiff px}，则上式变为关于$x$，$y$，$p$的方程，会增加方程的复杂性．所以$y''$不能写成$p'$，
+ 而应写成\BookALM{y''=\BookALDiff px=\BookALDiff py\cdot\BookALDiff yx=p\BookALDiff py}，
+ 从而上式变为\BookALM{p\BookALDiff py=f(y,p)}，变为仅关于$y$，$p$的一阶方程．
+\end{booknote}
+\BookALG{3.41}
+\BookALPart{part-l15-reducible-no-xy}{3}{$y''=f(y')$型．}
+\BookALG{1.86}
+\indent 此类型既不显含$y$，又不显含$x$，按\BookNRef{part-l15-reducible-no-y}{(1)}的办法，即不显含$y$来处理．\par
+\BookALG{2.16}
+\begin{bookexample}{ex-l15-012}
+求微分方程$y''=y'[1+(y')^2]$满足$y(0)=0$，$y'(0)=1$的特解．\par

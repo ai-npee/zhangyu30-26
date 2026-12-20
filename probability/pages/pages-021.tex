@@ -1,0 +1,50 @@
+\bookbody{9.55}{20.25}
+\noindent 故\hfill
+$\displaystyle P\{Y=2\}=\sum_{i=1}^{4}P\{X=i\}P\{Y=2\mid X=i\}
+=\frac14\times0+\frac14\times\frac12+\frac14\times\frac13+\frac14\times\frac14=\frac{13}{48}$．\hfill\mbox{}
+\end{booksolution}
+\end{bookexample}
+\vspace{4.9mm}
+\begin{bookexample}\probnewex{seconddefective}
+一批产品有$10$个正品和$2$个次品，任意抽取两次，每次抽一个，\bookwordanchor{nowithdef}{抽出后不再放回}，则第二次抽出的是次品的概率为\probblank．
+\probAside{\tikz[remember picture,overlay]{%
+ \node[anchor=east,inner sep=0pt](noreplacecaption)at([xshift=-2.8mm,yshift=-4.6mm]nowithdef.south east)
+  {\bookannotation{先后不放回取两次}};
+ \draw[annotblue,line width=.45pt,-{Straight Barb[length=.95mm]}]([xshift=.52mm,yshift=-.32mm]nowithdef.south east)
+  to[out=-81,in=2]([xshift=.55mm]noreplacecaption.east);}}
+\vspace{3.1mm}
+\begin{booksolution}应填$\dfrac16$．
+\par 记$A_i=\{\text{第 }i\text{ 次取得次品}\},\quad i=1,\ 2$，则由已知得
+\vspace{4.15mm}
+\probDisplay{P(A_1)=\frac2{12}=\frac16,\quad P(\overline A_1)=\frac{10}{12}=\frac56,\quad
+ P(A_2\mid A_1)=\frac1{11},\quad P(A_2\mid\overline A_1)=\frac2{11}\text{．}}
+\vspace{4.65mm}
+\par 由\hyperref[pfulllaw]{全概率公式}得$\displaystyle P(A_2)=P(A_1)P(A_2\mid A_1)+P(\overline A_1)P(A_2\mid\overline A_1)
+ =\frac16\times\frac1{11}+\frac56\times\frac2{11}=\frac16$．
+\end{booksolution}
+\begin{booknote}[before skip=5.6mm,after skip=9.9mm,top=3.8mm,bottom=6.8mm]
+\bookbody{9.54}{25.5}
+此例为抓阄模型：有$12$个可辨产品（$10$个正品和$2$个次品）放入$12$个格子，每个格子放$1$个产品，则放法总数为$12!$，现只关注第$2$个格子放两个次品中的一个，则放法总数为$\probC2{1}\cdot1\cdot11!$，故$p=\dfrac{\probC2{1}\cdot1\cdot11!}{12!}=\dfrac16$，此过程与结果表明，从第$1$次到第$12$次取到次品的概率均为$\dfrac16$，即亦可用\hyperref[ballslarge]{例 \ref*{ballslarge}}\probciteref{largefour}的结论直接得出结果$\dfrac16$．
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}\probnewex{twolots}
+设有两批数量相同的零件\bookwordanchor{lotcommagap}{，}已知有一批产品全部合格，另一批产品有$25\%$不合格．从两批产品中任取$1$只，\bookwordmark{lotknown}{经检验是正品，放回原处}，并从原所在批次再取$1$只，求这只产品是次品的概率．
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=south west,inner sep=0pt](lotoriglabel)at([xshift=-7.1mm,yshift=4.3mm]lotcommagap.north west)
+ {\bookannotation{\shortstack[l]{结果已知，正品可能来自第一批，\\也可能来自第二批}}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}]([xshift=.55mm]lotknown.north east)
+ to[out=86,in=-91]([xshift=-.38mm,yshift=-.43mm]lotcommagap.south east)
+ --([xshift=-.38mm,yshift=.52mm]lotcommagap.north east)to[out=87,in=-63]([xshift=-.42mm]lotoriglabel.south west);}}
+\begin{bookanalysis}\bookbody{9.48}{18.75}
+两次抽取情况有不同之处，第一次是在完全不知情的情况下等可能地从两批产品中抽取，第二次是在第一次抽取产品并\bookwordmark{lotnewinfo}{检验合格}后，这时对所抽取是第一批还是第二批产品的概率已有计算，因此计算要分两步走．第一步：在已知抽取产品合格的条件下，计算抽取的是第一批还是第二批产品的概率，属于贝叶斯模型；第二步：事件“从第一批产品中抽取”和“从第二批产品中抽取”构成一个完备事件组，计算第二次抽到次品的概率，属于全概率模型．两个模型的复合，常常是该类题型的特点．
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=east,inner sep=0pt](newinfolabel)at([xshift=-39.5mm,yshift=2mm]lotnewinfo.north west){\bookannotation{新信息}};
+ \draw[annotblue,line width=.45pt,-{Straight Barb[length=.95mm]}](lotnewinfo.north)to[out=165,in=-3](newinfolabel.east);}}
+\end{bookanalysis}
+\begin{booksolution}记$H_i=\{\text{第一次从第 }i\text{ 批产品中抽取}\},\quad i=1,\ 2,\quad
+ P(H_1)=P(H_2)=\dfrac12$．\bookannotation{（等可能性）}
+\vspace{2.2mm}\par 再记$A=\{\text{取到正品}\}$，则$P(A\mid H_1)=1,\ P(A\mid H_2)=\dfrac34$，即
+\vspace{4.15mm}
+\probDisplay{P(A)=P(H_1)P(A\mid H_1)+P(H_2)P(A\mid H_2)=\frac78\text{．}}
+\vspace{2.8mm}\par 又记$C_i=\{$\bookwordanchor{lotsecond}{第二次从第$i$批产品中抽取}$\},\quad i=1,\ 2$，则有
+\probAside{\booklinkaside{lotsecond.south}{6.35mm}{-4.15mm}{-23}{$A$已经发生了}}

@@ -1,0 +1,11 @@
+% 例18.16的未编号示意，真实正弦代表曲线。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-7,-4.8)rectangle(31.5,13.5);
+ \draw[at arrow](-7,0)--(29.2,0)node[at text,right]{\(x\)};
+ \draw[at arrow](0,-3)--(0,12.9)node[at text,left]{\(y\)};
+ \draw[ay ink,domain=0:180,samples=42,variable=\t]plot({21.0*\t/180},{6.05*sin(\t)});
+ \draw[at arrow](7,5.24)--(10,6.0);
+ \node[at text,below left]at(0,0){\(O\)};
+ \node[at text,below]at(21.0,0){\(A\)};
+ \node[at text,anchor=south]at(14.25,6.85){\(y=a\sin x\)};
+\end{tikzpicture}

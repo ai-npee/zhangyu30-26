@@ -1,0 +1,74 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0382-0391}[2026/12/20 Editable printed folios 382--391]
+\RequirePackage{foundationcalculus-body-0342-0351}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{patterns.meta}
+\makeatletter
+\newcommand\BookAHMap[3]{\phantomsection\label{map-l14-#1}\BookNRef{#2}{#3}}
+\newcommand\BookAHMain[3]{\BookMainHeading{\BookNRef{map-l14-#3}{#1}}{#2}%
+ \bookmark[level=2,dest=\@currentHref]{#1}}
+\newcommand\BookAHSub[3]{\par\refstepcounter{bookminor}\label{#2}%
+ \bookmark[level=3,dest=\@currentHref]{#1}\indent
+ \BookNRef{map-l14-#3}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}\par}
+\newcommand\BookAHExplain{\par\phantomsection\label{explain-l14}%
+ \bookmark[level=1,dest=\@currentHref]{基础内容精讲}\ZYThirtyColumnBand{explanation}{calculusexplanation}}
+\newcommand\BookAHMarkPart[3]{\par\indent\phantomsection\label{#2}%
+ \bookmark[level=4,dest=\@currentHref]{#1}\BookNRef{map-l14-#3}{#1}\par}
+\newcommand\BookAHProp[3]{\par\indent\phantomsection\label{property-l14-#1}%
+ \textbf{性质#1（#2）}\quad#3}
+\newcommand\BookAHGraph[1]{{\par\centering\refstepcounter{bookfigure}\label{fig-l14-#1}%
+ \BookAHArt{figure-14-#1}\par\vspace{.9mm}%
+ {\bookhei\fontsize{9bp}{10.4bp}\selectfont\BookNRef{fig-l14-#1-callout}{图\,\thebookfigure}}\par}}
+\newcommand\BookAHSubFigure[3]{\par\phantomsection\label{fig-l14-#1-#2}%
+ \BookAHArt{#3}\par\smallskip\BookNRef{fig-l14-#1-#2-callout}{(#2)}\par}
+\makeatother
+\newcommand\BookAHArt[1]{\input{assets/double-integrals-382-391/#1.tex}}
+\newcommand\BookAHPage[3]{\BookVPage{#1}{#2}{#3}{15.30}}
+\newcommand\BookAHExam[4]{\par\noindent{%
+ \arrayrulecolor{bookline!82!white}\setlength{\dashlinedash}{.36mm}\setlength{\dashlinegap}{.30mm}%
+ \setlength\tabcolsep{1.15mm}\renewcommand\arraystretch{1.10}%
+ \bookexamfont\fontsize{9.52bp}{20.05bp}\selectfont
+ \renewcommand{\tabularxcolumn}[1]{m{##1}}%
+ \begin{tabularx}{\dimexpr\linewidth-2.2pt\relax}{|>{\centering\arraybackslash\columncolor{booknotefill}\color{bookteal}\bookhei}m{12.95mm}:>{\raggedright\arraybackslash}X|}
+ \hline 考题&#1\\\hdashline 题型&#2\\\hdashline 目标&\BookGoalsBegin #3\\\hdashline 重难点&#4\\\hline
+ \end{tabularx}}\par}
+\newtcolorbox{BookAHNotePanel}{enhanced,breakable,colback=booknotefill,colframe=bookline,boxrule=.28mm,arc=1.68mm,
+ left=1.65mm,right=1.65mm,top=3.0mm,bottom=2.6mm,boxsep=0pt,before skip=.35mm,after skip=4.0mm}
+\newcommand\BookAHG[1]{\par\vspace{#1mm}}
+\newcommand\BookAHE[1]{\BookNMathCentre{#1}}
+\newcommand\BookAHL[2]{\BookNMathLeft{#1}{#2}}
+\newcommand\BookAHM[1]{\ensuremath{\displaystyle#1}}
+\newcommand\BookAHD[3]{\iint\limits_{#1}\!#2\,\mathrm d#3}
+\newcommand\BookAHXY[2]{\BookAHD{#1}{#2}{x\mathrm dy}}
+\newcommand\BookAHThree[3]{\iiint\limits_{#1}\!#2\,\mathrm d#3}
+\newcommand\BookAHBlue[1]{\BookHCyan{#1}}
+\newcommand\BookAHBlueAt[3]{\BookNAttachedText{#1}{#1-tip}{west}{#2}{#3}{west}}
+\newcommand\BookAHFigRef[2]{\BookAAPin{fig-l14-#1-callout}\BookNRef{fig-l14-#1}{图\,14-#2}}
+\newcommand\BookAHSubFigRef[3]{%
+ \BookAAPin{fig-l14-#1-#3-callout}\BookNRef{fig-l14-#1-#3}{图\,14-#2(#3)}}
+\newcommand\BookAHCommon[2]{\begin{cases}
+ 2\BookAHD{D_1}{f(x,y)}{\sigma},&f(x,y)=f(#1,#2),\\
+ 0,&f(x,y)=-f(#1,#2),
+ \end{cases}}
+\newcommand\BookAHPoint[2]{\BookAAPin{#1}\BookCirc{#2}}
+\newcommand\BookAHSide[3]{\BookAASpread{#1}{\setlength{\parindent}{2em}#2}{#3}}
+\newcommand\BookAHNotePair[4]{%
+ \BookAHSide{.768}{#1\BookAHE{#2}#3}{\noindent
+ \makebox[0pt][l]{\hspace*{.88\linewidth}\raisebox{11.2mm}[0pt][0pt]{\BookNMark{ah-note-#4}{\strut}}}%
+ \makebox[\linewidth][c]{\BookAHArt{#4}}\par}}
+\newcommand\BookAHChoicesSide[5]{\BookNFour{#1}{#2}{#3}{#4}{#5}}
+\newcommand\BookAHWhy[1]{\BookTransformEquals{#1}}
+\tikzset{ahline/.style={draw=black!92,line width=.16mm,line cap=round,line join=round},
+ ahaxis/.style={ahline,-{Stealth[length=1.45mm,width=1.06mm]}},
+ ahguide/.style={ahline,densely dashed,line width=.10mm},
+ ahlabel/.style={font=\bookkai\fontsize{8.40bp}{9.15bp}\selectfont,inner sep=.15mm,text=black},
+ ahblue/.style={draw=bookteal,line width=.21mm,line cap=round,line join=round},
+ ahbaxis/.style={ahblue,-{Stealth[length=1.40mm,width=.97mm]}},
+ ahbguide/.style={ahblue,densely dashed,line width=.12mm},
+ ahblabel/.style={font=\bookkai\fontsize{7.85bp}{9.11bp}\selectfont,inner sep=.14mm,text=bookteal},
+ ahmap/.style={draw=bookline,densely dotted,line width=.23mm,fill=bookmapwash,anchor=west,
+ inner xsep=1.9mm,inner ysep=1.0mm,font=\fontsize{10.3bp}{12.2bp}\selectfont},
+ ahmapline/.style={draw=bookteal,line width=.25mm,line join=round},
+ ahhatch/.style={pattern={Lines[angle=48,distance=.76mm,line width=.07mm]},pattern color=black!41},
+ ahgrey/.style={fill={rgb,255:red,194;green,188;blue,201}}}
+\endinput

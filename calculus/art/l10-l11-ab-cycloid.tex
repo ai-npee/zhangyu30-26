@@ -1,0 +1,13 @@
+% Source page: pages-327, Figure 10-17.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={ablabel}]
+ \path[use as bounding box](-3.0,-5.45)rectangle(40.5,20.8);
+ \path[fill=black!22] plot[domain=0:360,samples=100]({4.8*(rad(\x)-sin(\x))},{4.61*(1-cos(\x))}) --cycle;
+ \draw[abaxis](-.6,0)--(37.2,0)node[below right]{$x$};
+ \draw[abaxis](0,-4.7)--(0,15.75)node[left]{$y$};
+ \draw[abink,domain=0:360,samples=100]plot({4.8*(rad(\x)-sin(\x))},{4.61*(1-cos(\x))});
+ \draw[abguide](0,9.22)--(15.08,9.22)--(15.08,0);
+ \node[below left]at(0,0){$O$};\node[left]at(0,9.22){$2a$};\node[below]at(15.08,0){$\pi a$};
+ \node[above right]at(2.25,1.85){$x=x_1(y)$};
+ \node[above right]at(20.2,8.52){$x=x_2(y)$};
+\end{tikzpicture}
+

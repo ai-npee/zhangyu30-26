@@ -1,0 +1,68 @@
+% Chapter 3 map, printed 79. Individual boxes and elbow routes remain native.
+\tikzset{beknow/.style={anchor=west,inner xsep=1.55mm,inner ysep=1.12mm,outer sep=0,
+ font=\fontsize{9.90bp}{10.65bp}\selectfont,draw=LinR3BandHair,fill=LinR3BandPaper!73!white,
+ line width=.15mm,dash pattern=on .68mm off .39mm},
+ bepath/.style={draw=LinR3BandInk,line width=.175mm}}
+\node[beknow](be1) at(23.79,106.85){\BEMap{lin-depend}{向量与向量组的线性相关性}};
+\node[beknow](be11) at(76.43,65.45){\BEMap{vector-def}{向量定义}};
+\node[beknow](be12) at(76.43,74.23){\BELater{inner-ortho}{向量的内积与正交}};
+\node[beknow](be13) at(76.43,82.29){\BELater{ortho-mat}{正交矩阵}};
+\node[beknow](be14) at(76.43,90.64){\BELater{lin-combo}{线性组合}};
+\node[beknow](be15) at(76.43,100.68){\BELater{lin-span}{线性表示}};
+\node[beknow](be151) at(100.00,96.78){\BELater{lin-can}{能表示}};
+\node[beknow](be152) at(100.00,104.53){\BELater{lin-cannot}{不能表示}};
+\node[beknow](be16) at(76.43,117.14){\BELater{lin-rel}{线性相关性}};
+\node[beknow](be161) at(103.36,113.12){\BELater{lin-related}{相关}};
+\node[beknow](be162) at(103.36,121.30){\BELater{lin-independent}{无关}};
+\node[beknow](be17) at(76.43,130.11){\BELater{lin-depend-tests}{判别的七大定理}};
+\draw[bepath](be1.east)--(73.30,106.85);
+\draw[bepath](be11.west)--(73.30,65.45)--(73.30,130.11)--(be17.west);
+\coordinate(be-one-spine)at(73.30,65.45);
+\foreach \q in {be12,be13,be14,be15,be16}{\draw[bepath](\q.west)--(\q.west -| be-one-spine);}
+\draw[bepath](be15.east)--(96.75,100.68)
+ (be151.west)--(96.75,96.78)--(96.75,104.53)--(be152.west);
+\draw[bepath](be16.east)--(100.03,117.14)
+ (be161.west)--(100.03,113.12)--(100.03,121.30)--(be162.west);
+\node[beknow](be2) at(23.79,149.82){\BELater{independent-rank}{极大线性无关组与向量组的秩}};
+\node[beknow](be21) at(80.58,141.72){\BELater{independent-set}{极大线性无关组}};
+\node[beknow](be211) at(115.04,137.82){\BELater{independent-definition}{定义}};
+\node[beknow](be212) at(115.04,145.88){\BELater{independent-method}{求法}};
+\node[beknow](be22) at(80.58,157.91){\BELater{vector-rank}{向量组的秩}};
+\node[beknow](be221) at(107.99,153.76){\BELater{vector-rank-def}{定义}};
+\node[beknow](be222) at(107.99,162.09){\BELater{vector-rank-rules}{重要定理和公式}};
+\draw[bepath](be2.east)--(77.89,149.82)
+ (be21.west)--(77.89,141.72)--(77.89,157.91)--(be22.west);
+\draw[bepath](be21.east)--(111.98,141.72)
+ (be211.west)--(111.98,137.82)--(111.98,145.88)--(be212.west);
+\draw[bepath](be22.east)--(104.92,157.91)
+ (be221.west)--(104.92,153.76)--(104.92,162.09)--(be222.west);
+\draw[LinR3Pen,densely dashed,line width=.149mm,rounded corners=.45mm]([xshift=-4.97mm,yshift=-3.08mm]be2.east)
+ rectangle([xshift=-.75mm,yshift=3.02mm]be2.east);
+\LinBlueArrow([xshift=-2.83mm,yshift=-3.12mm]be2.east)..controls(66.8,143.4)and(64.9,142.14)..(63.51,139.58);
+\LTPen{45.5}{135.92}{与矩阵的秩是一个意思}
+\node[beknow](be3) at(23.79,169.82){\BELater{equiv-vectors}{等价向量组}};
+\node[beknow](be31) at(51.28,161.52){\BELater{equiv-definition}{定义}};
+\node[beknow](be32) at(51.28,170.34){\BELater{equiv-test}{判别}};
+\node[beknow](be33) at(51.28,178.35){\BELater{equiv-matrix-diff}{与等价矩阵的区别}};
+\draw[bepath](be3.east)--(48.45,169.82)
+ (be31.west)--(48.45,161.52)--(48.45,178.35)--(be33.west)
+ (48.45,170.34)--(be32.west);
+\node[beknow](be4) at(23.79,203.15){\BELater{vectors-space}{向量空间（仅数学一）}\kern-5.6075bp};
+\node[beknow](be41) at(69.11,195.07){\BELater{vector-space-concept}{概念}};
+\node[beknow](be411) at(84.88,186.46){\BELater{vector-space-basis}{基}};
+\node[beknow](be412) at(84.88,195.07){\BELater{vector-space-coordinate}{坐标}};
+\node[beknow](be413) at(84.88,203.49){\BELater{vector-space-dimension}{维数}};
+\node[beknow](be42) at(69.11,214.73){\BELater{vector-space-transforms}{基变换与坐标变换}};
+\node[beknow](be421) at(106.78,210.72){\BELater{vector-space-eqs}{变换公式}};
+\node[beknow](be422) at(106.78,218.78){\BELater{vector-space-change-mat}{过渡矩阵}};
+\draw[bepath](be4.east)--(66.09,203.15)
+ (be41.west)--(66.09,195.07)--(66.09,214.73)--(be42.west);
+\draw[bepath](be41.east)--(81.86,195.07)--(be412.west)
+ (be411.west)--(81.86,186.46)--(81.86,203.49)--(be413.west);
+\draw[bepath](be42.east)--(103.74,214.73)
+ (be421.west)--(103.74,210.72)--(103.74,218.78)--(be422.west);
+\draw[bepath](be1.west)--(20.73,106.85)--(20.73,203.15)--(be4.west)
+ (20.73,149.82)--(be2.west)
+ (20.73,169.82)--(be3.west);
+\LTArrow{44.44,205.41}{44.44,210.00}
+\LTPen{24.13}{210.96}{数学二、数学三的考生也可以\\[.47mm]看一看，有利于考生做题}

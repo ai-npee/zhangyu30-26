@@ -1,0 +1,81 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0702-0711}[2026/12/20 Optional source solution folios 702--711]
+\RequirePackage{foundationcalculus-body-0662-0671}
+\usetikzlibrary{decorations.pathmorphing,arrows.meta}
+% Values come from aligning the ink rows of the printed leaf 1:1. They do not
+% scale the formulas or change their styles. Reset before every leaf, even a
+% leaf that starts inside a solution from the previous one.
+\newcommand\BookBNGapRatio{1}
+\newcommand\BookBNPage[4]{\BookBJPage{#1}{#2}{#3}\gdef\BookBNGapRatio{#4}}
+\newcommand\BookBNG[1]{\BookBJGap{\fpeval{round((#1)*\BookBNGapRatio,4)}}}
+% The shared BJ proof uses 1.65em for 1--99. In actual three-digit solutions
+% the tag moves right far enough to leave visible paper after the printed dot.
+% Widen only the next genuine BJ answer number box, not its semantic owner.
+\NewCommandCopy\BookBNOriginalMakebox\makebox
+\def\BookBNThreeDigitBox[#1][#2]#3{%
+ \let\makebox\BookBNOriginalMakebox
+ \ifstrequal{#1}{1.65em}{\BookBNOriginalMakebox[2.12em][#2]{#3}}%
+ {\BookBNOriginalMakebox[#1][#2]{#3}}}
+\newcommand\BookBNThreeDigitAnswer[1]{%
+ \AddToHookNext{env/bookBJIntegralAnswer/begin}{\let\makebox\BookBNThreeDigitBox}%
+ \begin{bookBJIntegralAnswer}{#1}%
+ \let\makebox\BookBNOriginalMakebox}
+\newcommand\BookBNAt[2]{\BookBJCarry[#1mm]{#2}}
+\newcommand\BookBNWide[1]{\par\noindent\makebox[\linewidth][c]{%
+ \BookBFMaxWidth{\dimexpr\linewidth-.6mm\relax}{\(\displaystyle#1\)}}\par}
+\newcommand\BookBNLeft[1]{\par\noindent\BookBFMaxWidth{\linewidth}{\(\displaystyle#1\)}\par}
+\newcommand\BookBNT[1]{\par\indent#1\par}
+\newcommand\BookBNWhere[3]{\par\noindent\makebox[0pt][l]{#1}%
+ \hspace*{#2mm}\BookBFMaxWidth{\dimexpr\linewidth-#2mm-.55mm\relax}{\(\displaystyle#3\)}\par}
+\newcommand\BookBNAb[1]{\left\lvert#1\right\rvert}
+\newcommand\BookBNp[1]{\left(#1\right)}
+\newcommand\BookBNb[1]{\left[#1\right]}
+\newcommand\BookBNd{\mathrm d}
+\newcommand\BookBNI[1]{\int #1\,\mathrm dx}
+\newcommand\BookBNJ[2]{\int #1\,\mathrm d#2}
+\newcommand\BookBNF[2]{\int\frac{\mathrm d#1}{#2}}
+\newcommand\BookBNs{\sin cx}
+\newcommand\BookBNc{\cos cx}
+\newcommand\BookBNt{\tan cx}
+\newcommand\BookBNasp{a^2+b^2\sin^2 cx}
+\newcommand\BookBNasm{a^2-b^2\sin^2 cx}
+\newcommand\BookBNacp{a^2+b^2\cos^2 cx}
+\newcommand\BookBNacm{a^2-b^2\cos^2 cx}
+\newcommand\BookBNrP{\sqrt{a^2+b^2}}
+\newcommand\BookBNrM{\sqrt{a^2-b^2}}
+\newcommand\BookBNrN{\sqrt{b^2-a^2}}
+\newcommand\BookBNhm{\frac{cx}{2}}
+\newcommand\BookBNxH{\frac{x}{2}}
+\newcommand\BookBNah{\frac{a}{2}x}
+\newcommand\BookBNphi{\BookBNah+\frac{\pi}{4}}
+\newcommand\BookBNpsi{\BookBNah-\frac{\pi}{4}}
+\newcommand\BookBNrat{1+a^2x^2}
+\newcommand\BookBNri{\sqrt{1-a^2x^2}}
+\newcommand\BookBNro{\sqrt{a^2x^2-1}}
+\newcommand\BookBNxa{\frac{x}{a}}
+\newcommand\BookBNcot{\operatorname{arccot}}
+\newcommand\BookBNsec{\operatorname{arcsec}}
+\newcommand\BookBNcsc{\operatorname{arccsc}}
+\newcommand\BookBNorig{\text{原式}}
+\newcommand\BookBNMethod[1]{\textbf{方法#1}\quad}
+% Real continuation labels are conditional: no links are made to unloaded pages.
+\newcommand\BookBNExit[2]{\BookBGK{bm-#1-tail}\BookBGJ{bm-#1-continued}{#2}}
+\newcommand\BookBNEnter[2]{\BookBGK{bm-#1-continued}\BookBGJ{bm-#1-tail}{#2}}
+\newcommand\BookBNMark[2]{\mathord{\BookNMark{bn-#1}{\(\displaystyle#2\)}}}
+\tikzset{bn note/.style={n-blue-note,text=bookline,font=\bookkai\fontsize{7.75bp}{9.65bp}\selectfont},
+ bn arc/.style={draw=bookline,line width=.48pt,-{Stealth[length=1.45mm,width=1.0mm]}},
+ bn wave/.style={draw=bookline,line width=.4pt,decorate,decoration={snake,segment length=2.10mm,amplitude=.21mm}}}
+\newcommand\BookBNWaveLabel[2]{\BookNOverlay{%
+ \draw[bn wave]([yshift=-.85mm]bn-#1.south west)--([yshift=-.85mm]bn-#1.south east);
+ \node[bn note,anchor=north]at([yshift=-2.09mm]bn-#1.south){#2};}}
+\newcommand\BookBNOvalLabel[2]{\BookNOverlay{%
+ \draw[draw=bookline,line width=.48pt]let \p1=(bn-#1.north east),\p2=(bn-#1.south west),
+  \n1={.5*(\x1-\x2)+1.1mm},\n2={.5*(\y1-\y2)+1.72mm}in (bn-#1.center)ellipse[x radius=\n1,y radius=\n2];
+ \node[bn note,anchor=north]at([yshift=-3.47mm]bn-#1.south){#2};}}
+\newcommand\BookBNWave[1]{\BookNOverlay{\draw[bn wave]
+  ([yshift=-.92mm]bn-#1.south west)--([yshift=-.92mm]bn-#1.south east);}}
+\newcommand\BookBNCite[8]{\BookNOverlay{%
+ \node[bn note,anchor=west](bn-#1-note)at([xshift=#5mm,yshift=#6mm]bn-#1.#4)
+  {\BookBGK{bn-#1-cite}\BookBGJ{integral-opt-solve-g03-#2}{由#3式}};
+ \draw[bn arc](bn-#1.#4)to[out=#7,in=#8](bn-#1-note.west);}}
+\endinput

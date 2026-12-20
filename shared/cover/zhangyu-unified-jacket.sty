@@ -1,0 +1,66 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{zhangyu-unified-jacket}[2026/12/19 Common Zhang Yu jacket, original-book data]
+\RequirePackage{iftex}\RequireXeTeX
+\RequirePackage{xcolor,graphicx,tikz,fontspec,xeCJK}
+\usetikzlibrary{calc,backgrounds,shadings}
+\providecommand\ZYUJRoot{.}
+\IfFontExistsTF{SimSun}{\newCJKfontfamily\ZYUJSong{SimSun}}{\newCJKfontfamily\ZYUJSong{FandolSong-Regular.otf}}
+\IfFontExistsTF{KaiTi}{\newCJKfontfamily\ZYUJKai[AutoFakeBold=1.16]{KaiTi}}{\newCJKfontfamily\ZYUJKai{FandolKai-Regular.otf}}
+\IfFontExistsTF{SimHei}{\newCJKfontfamily\ZYUJHei{SimHei}}{\newCJKfontfamily\ZYUJHei{FandolHei-Regular.otf}}
+\IfFontExistsTF{Arial}{\newfontfamily\ZYUJEnglish{Arial}}{\newfontfamily\ZYUJEnglish{TeX Gyre Heros}}
+\definecolor{ZYUJText}{HTML}{EDF1F7}
+\definecolor{ZYUJSoft}{HTML}{D7E0EB}
+\definecolor{ZYUJRule}{HTML}{A9B6CB}
+\definecolor{ZYUJInk}{HTML}{182337}
+\definecolor{ZYUJGoldLeft}{HTML}{C6A063}
+\definecolor{ZYUJGoldMiddle}{HTML}{E0BD78}
+\definecolor{ZYUJGoldRight}{HTML}{9B592E}
+\definecolor{ZYUJRearBase}{HTML}{22233F}
+\definecolor{ZYUJRearWash}{HTML}{292C4B}
+\definecolor{ZYUJRearInk}{HTML}{35496F}
+\definecolor{ZYUJRearRipple}{HTML}{4B6590}
+\newcommand\ZYUJCanvas[3]{%
+ \clearpage\thispagestyle{empty}#1\null
+ \begin{tikzpicture}[remember picture,overlay,x=.01\paperwidth,y=-.01\paperheight]
+  \begin{scope}[shift={(current page.north west)}]#2#3\end{scope}
+ \end{tikzpicture}\par\clearpage}
+\newcommand\ZYUJMark[4]{\node[anchor=base west,inner sep=0pt,outer sep=0pt,
+ text=ZYUJText,font={\normalfont\ZYUJSong\fontsize{#3bp}{#3bp}\selectfont}]at(#1,#2){#4};}
+\newcommand\ZYUJPlate[5]{\node[anchor=north west,inner sep=0pt,outer sep=0pt]at(#1,#2)
+ {\includegraphics[width=#3,height=#4]{\ZYUJRoot/art/#5.pdf}};}
+\newcommand\ZYUJLoadData[1]{\InputIfFileExists{\ZYUJRoot/data/#1.tex}{}{\PackageError{zhangyu-unified-jacket}{Unknown exact book ID #1}{Use one of the six explicitly verified volume IDs.}}}
+\ExplSyntaxOn
+\tl_new:N \l_zyuj_vertical_tl
+\int_new:N \l_zyuj_vertical_i
+\NewDocumentCommand \ZYUJVertical { m m m m m m } {
+ \tl_set:Ne \l_zyuj_vertical_tl {#6}
+ \int_zero:N \l_zyuj_vertical_i
+ \tl_map_inline:Nn \l_zyuj_vertical_tl {
+  \node[anchor=center,inner~sep=0pt,outer~sep=0pt,text=#5,
+   font={\ZYUJSong\fontsize{#3bp}{#3bp}\selectfont}]
+    at (#1,{\fp_eval:n{#2+\l_zyuj_vertical_i*#4}}){##1};
+  \int_incr:N \l_zyuj_vertical_i
+ }}
+\NewDocumentCommand \ZYUJCenteredVertical { m m m m m m } {
+ \tl_set:Ne \l_zyuj_vertical_tl {#6}
+ \edef\ZYUJTopCoord{\fp_eval:n{#2-(\tl_count:N\l_zyuj_vertical_tl-1)*#4/2}}
+ \ZYUJVertical{#1}{\ZYUJTopCoord}{#3}{#4}{#5}{#6}
+}
+\ExplSyntaxOff
+\input{\ZYUJRoot/common/front-graphics.tex}
+\input{\ZYUJRoot/common/publisher.tex}
+\input{\ZYUJRoot/common/front.tex}
+\input{\ZYUJRoot/common/dedication.tex}
+\input{\ZYUJRoot/common/back-graphics.tex}
+\input{\ZYUJRoot/common/back.tex}
+\NewDocumentCommand\ZYUJFrontCover{m O{}}{%
+ \begingroup\ZYUJLoadData{#1}%
+ \ZYUJCanvas{#2}{\ZYUJThirtyFrontScene}{\ZYUJFrontForeground}%
+ \endgroup}
+\NewDocumentCommand\ZYUJBackCover{m O{}}{%
+ \begingroup\ZYUJLoadData{#1}%
+ \ZYUJCanvas{#2}{\ZYUJBackGround}{\ZYUJBackForeground}%
+ \endgroup}
+\NewDocumentCommand\ZYUJDedication{O{}}{%
+ \ZYUJCanvas{#1}{\fill[white] (0,0) rectangle(100,100);}{\ZYUJDedicationText}}
+\endinput

@@ -1,0 +1,63 @@
+% 核心计算原印 51，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{51}{17.3}{3.10}
+\begin{bookBJIntegralAnswer}{068}
+ \BookBMUcos\par
+ \BookBJGap{3.944}
+ \BookBJCarry[.58mm]{\text{原式}=\BookBJVar{\frac{\dfrac{1-t^2}{1+t^2}}{\left(1-\dfrac{1-t^2}{1+t^2}\right)^2}\cdot\frac2a\cdot\frac1{1+t^2}}t
+ =\frac1{2a}\BookBJVar{\frac{1-t^2}{t^4}}t
+ =-\frac1{6at^3}+\frac1{2at}+C
+ =-\frac1{6a}\cot^3\BookBMHalf+\frac1{2a}\cot\BookBMHalf+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.556}
+\begin{bookBJIntegralAnswer}{069}
+ 令 \(ax=t\)，则\par
+ \BookBJGap{3.217}
+ \BookBJCenter{\begin{aligned}
+ \text{原式}&=\frac1a\BookBJVar{\frac1{1+\cos t+\sin t}}t
+ \BookBMLong{u=\tan\frac t2}
+ \frac1a\int\frac1{1+\dfrac{1-u^2}{1+u^2}+\dfrac{2u}{1+u^2}}\cdot\frac{2\BookBJd u}{1+u^2}\\[4.6pt]
+ &=\frac1a\BookBJVar{\frac1{1+u}}u=\frac1a\ln\BookBJAbs{1+u}+C
+ =\frac1a\ln\BookBJAbs{1+\tan\BookBMHalf}+C\text{．}
+ \end{aligned}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.411}
+\begin{bookBJIntegralAnswer}{070}
+ \BookBJLead{\BookBJDen{1+\sin^2 ax}=\frac1a\BookBJFVar{(ax)}{1+\sin^2 ax}
+ \BookBMLong{ax=t}\frac1a\BookBJFVar{t}{1+\sin^2t}\text{，其中}}
+ \BookBJCenter{\BookBJFVar{t}{1+\sin^2t}=\BookBJFVar{t}{2\sin^2t+\cos^2t}
+ =\BookBJFVar{(\tan t)}{2\tan^2t+1}
+ =\frac1{\sqrt2}\arctan(\sqrt2\tan t)+C_1\text{，}}
+ \BookBJGap{2.974}
+ \BookBMLeft{故}{\text{原式}=\frac1{\sqrt2 a}\arctan(\sqrt2\tan ax)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{3.833}
+\begin{bookBJIntegralAnswer}{071}
+ \BookBJLead{\BookBJDen{1+b\sin^2 ax}\BookBMLong{ax=t}
+ \frac1a\BookBJFVar{t}{1+b\sin^2t}=\frac1a\BookBJFVar{t}{(b+1)\sin^2t+\cos^2t}
+ =\frac1a\BookBJFVar{(\tan t)}{(b+1)\tan^2t+1}}
+ \BookBJGap{3.623}
+ \BookBJCarry[36.0mm]{=\frac1{a\sqrt{1+b}}\arctan(\sqrt{1+b}\tan ax)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{3.987}
+\begin{bookBJIntegralAnswer}{072}
+ \BookBJLead{\BookBJDen{1-\sin^2 ax}\BookBMLong{ax=t}
+ \frac1a\BookBJFVar{t}{1-\sin^2t}=\frac1a\BookBJVar{\sec^2t}t=\frac1a\tan ax+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{3.976}
+\begin{bookBJIntegralAnswer}{073}
+ 令 \(t=ax\)，原式\BookBJM{=\frac1a\BookBJFVar{t}{1-b\sin^2t}}．\par
+ \BookBJGap{3.667}
+ \BookBMTextFit{当 \(0<b<1\) 时，原式\BookBJM{=\frac1a\BookBJFVar{t}{(1-b)\sin^2t+\cos^2t}
+ =\frac1a\BookBJFVar{(\tan t)}{(1-b)\tan^2t+1}
+ =\frac1{a\sqrt{1-b}}\arctan(\sqrt{1-b}\tan ax)+C}；}\par
+ \BookBJGap{3.656}
+ \BookBMTextFit{当 \(b>1\) 时，原式\BookBJM{=-\frac1a\BookBJFVar{t}{-\cos^2t+(b-1)\sin^2t}
+ =\frac{-1}{a}\BookBJFVar{(\tan t)}{(-1)+(b-1)\tan^2t}
+ =\frac1{2a\sqrt{b-1}}\ln\BookBJAbs{\frac{\sqrt{b-1}\tan t+1}{\sqrt{b-1}\tan t-1}}+C}}\par
+ \BookBJGap{3.359}
+ \BookBJCarry[24.2mm]{=\frac1{2a\sqrt{b-1}}\ln\BookBJAbs{\frac{\sqrt{b-1}\tan ax+1}{\sqrt{b-1}\tan ax-1}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.097}
+\begin{bookBJIntegralAnswer}{074}
+ \BookBJLead{\BookBJDen{(1-b\sin^2 ax)^2}\BookBMLong{t=ax}
+ \frac1a\BookBJFVar{t}{(1-b\sin^2t)^2}\text{，其中}}

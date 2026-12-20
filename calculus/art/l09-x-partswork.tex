@@ -1,0 +1,21 @@
+% Original pages-283: parallel instructor worked notes.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={xsketch}]
+ \path[use as bounding box](0,0)rectangle(124,31.2);
+ \node[anchor=west]at(0,27.30){如 \(\displaystyle\int\ln(1+x^2)\BookXD x=\int\ln(1+x^2)\cdot x'\BookXD x\)};
+ \foreach \xa/\sym in {8.45/u,16.85/v,28.7/u,36.3/v'}{
+   \draw[xvector](\xa,24.95)--(\xa,21.4);
+   \node[below]at(\xa,21.1){$\sym$};}
+ \node[anchor=north west]at(17.7,18.5){\(\begin{aligned}
+  &=\ln(1+x^2)\cdot x-\int x\cdot\frac{2x}{1+x^2}\BookXD x\\[1.0mm]
+  &=x\ln(1+x^2)-2\int\frac{x^2+1-1}{x^2+1}\BookXD x\\[1.0mm]
+  &=x\ln(1+x^2)-2x+2\arctan x+C\text{．}
+ \end{aligned}\)};
+ \node[anchor=north west,font=\bookkai\fontsize{6.75bp}{9.15bp}\selectfont]at(82.8,30.60){\(\begin{aligned}
+ &\text{如 }\int x^3\mathrm e^x\BookXD x=\int x^3\BookXD(\mathrm e^x)
+     =x^3\mathrm e^x-\int\mathrm e^x\cdot3x^2\BookXD x\\[.92mm]
+ &\hspace{12.5mm}=x^3\mathrm e^x-3\int x^2\BookXD(\mathrm e^x)\\[.92mm]
+ &\hspace{12.5mm}=x^3\mathrm e^x-3\left(x^2\mathrm e^x-\int\mathrm e^x\cdot2x\BookXD x\right)\\[.92mm]
+ &\hspace{12.5mm}=x^3\mathrm e^x-3x^2\mathrm e^x+6x\mathrm e^x-6\mathrm e^x+C
+ \end{aligned}\)};
+\end{tikzpicture}
+

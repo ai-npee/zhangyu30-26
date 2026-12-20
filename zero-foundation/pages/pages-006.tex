@@ -1,0 +1,46 @@
+% 承接例6证明③，原标(*)有连续长等号、蓝注往返；后例7。
+\ZeroPage{6}{17.8}{4.70}
+\ZeroDisplay{\begin{aligned}
+ (k+1)!&=k!(k+1)<\left(\frac{k+2}{2}\cdot\frac{k+1}{k+2}\right)^k\cdot(k+1)\\[4.50mm]
+ &=\left(\frac{k+2}{2}\right)^k\cdot\frac{(k+1)^{k+1}}{(k+2)^k}\\[4.50mm]
+ &=\frac{(k+2)^{k+1}}{2^k}\cdot\left(\frac{k+1}{k+2}\right)^{k+1}
+ \BookTransformEquals{\ZeroMark{zeroEqEx006Star}\ZeroRef{zeroNoteEx006Star}{(*)}}
+ 2\left(\frac{k+2}{2}\right)^{k+1}\cdot\frac{1}{\left(\frac{k+2}{k+1}\right)^{k+1}}\\[4.50mm]
+ &=2\left(\frac{k+2}{2}\right)^{k+1}\cdot\frac{1}{\left(1+\frac{1}{k+1}\right)^{k+1}}\text{．}
+ \end{aligned}}
+\ZeroGap{2.40}
+\ZeroInd{由\ZeroRef{zeroEx005}{例 5}中的不等式，有}
+\ZeroGap{2.30}
+\ZeroDisplay{\left(1+\frac{1}{k+1}\right)^{k+1}>1+(k+1)\cdot\frac{1}{k+1}=2\text{，}}
+\ZeroGap{2.2}
+\ZeroNo{所以}
+\ZeroGap{2.20}
+\ZeroDisplay{(k+1)!<2\left(\frac{k+2}{2}\right)^{k+1}\cdot\frac12=\left(\frac{k+2}{2}\right)^{k+1}\text{，}}
+\ZeroGap{2.00}
+\ZeroNo{故当 \(n=k+1\) 时，命题成立．证毕．}
+\end{zeroproof}
+\begin{zeronote}{zeroNoteEx006Star}[top=2.0mm,bottom=2.0mm]
+ 本题关键要制造出 \ZeroRef{zeroEqEx006Star}{(*)} 处的 \ZeroMath{\left(\frac{k+2}{2}\right)^{k+1}}，这样变形过程就顺理成章了．
+\end{zeronote}
+\end{zeroexample}
+\ZeroGap{2.10}
+\begin{zeroexample}{007}
+ 证明：\ZeroMath{1^3+2^3+3^3+\cdots+n^3=\left[\frac n2(n+1)\right]^2}．\par
+ \ZeroGap{2.15}
+ \begin{zeroproof}{007}
+ \ZeroCirc{1}当 \(n=1\) 时，\(1=1\)，成立．\par
+ \ZeroGap{2.55}
+ \ZeroInd{\ZeroCirc{2}设当 \(n=k(k\geqslant1)\) 时，\ZeroMath{1^3+2^3+3^3+\cdots+k^3=\left[\frac k2(k+1)\right]^2}．}
+ \ZeroGap{2.35}
+ \ZeroInd{\ZeroCirc{3}当 \(n=k+1\) 时，}
+ \ZeroGap{1.75}
+ \ZeroDisplay{\begin{aligned}
+ 1^3+2^3+3^3+\cdots+k^3+(k+1)^3
+ &=\left[\frac k2(k+1)\right]^2+(k+1)^3\\[3.90mm]
+ &=\left[\frac12(k+1)\right]^2\left[k^2+4(k+1)\right]\\[3.90mm]
+ &=\left[\frac12(k+1)(k+2)\right]^2\text{，}
+ \end{aligned}}
+ \ZeroGap{4.15}
+ \ZeroNo{故当 \(n=k+1\) 时，命题成立．证毕．}
+ \end{zeroproof}
+\end{zeroexample}

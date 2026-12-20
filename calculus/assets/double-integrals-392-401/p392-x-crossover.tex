@@ -1,0 +1,16 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0mm]
+ \draw[aiblueaxis](-3.1,0)--(29.4,0)node[aibluelabel,anchor=west]{$x$};
+ \draw[aiblueaxis](0,-4.4)--(0,12.1)node[aibluelabel,anchor=east]{$y$};
+ \node[aibluelabel,anchor=north east]at(0,0){$O$};
+ \draw[aiblue](5.4,3.25)..controls(10.34,2.15)and(16.3,5.7)..(20.56,8.80)
+  (5.4,7.72)..controls(10.22,8.02)and(16.07,5.94)..(20.56,2.35)
+  (5.4,3.25)--(5.4,7.72)(20.56,2.35)--(20.56,8.80);
+ \draw[aibluedotted](5.4,0)--(5.4,3.25)(13.98,0)--(13.98,5.20)(20.56,0)--(20.56,2.35);
+ \foreach \x/\t in {5.4/a,13.98/c,20.56/b}{\node[aibluelabel,anchor=north]at(\x,0){$\t$};}
+ \draw[aiblueaxis](16.16,6.03)..controls(15.70,9.75)and(17.95,12.0)..(22.5,13.05)
+  node[aibluelabel,anchor=west]{$\varphi_1(x)$};
+ \draw[aiblueaxis](18.4,4.26)..controls(19.35,5.61)and(21.54,5.97)..(24.41,5.85)
+  node[aibluelabel,anchor=west]{$\varphi_2(x)$};
+ \foreach \x/\y/\t in {10.36/9.2/上,18.55/9.9/上,10.2/1.1/下,17.75/1.0/下}{
+  \node[aibluelabel]at(\x,\y){\t};}
+\end{tikzpicture}

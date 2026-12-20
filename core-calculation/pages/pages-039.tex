@@ -1,0 +1,59 @@
+% 核心计算原印 39，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{39}{16.75}{2.10}
+\gdef\CoreGapRatio{0.875}
+ \indent 令 \BookBJM{\tan u=\sqrt{\frac{x-a}{b-x}}}，则
+ \BookBJM{u=\arctan\sqrt{\frac{x-a}{b-x}}}，
+ \BookBJM{\sin u=\sqrt{\frac{x-a}{b-a}}}，
+ \BookBJM{u=\arcsin\sqrt{\frac{x-a}{b-a}}}，所以\par
+ \BookBJGap{4.164}
+ \BookBJCenter{\BookBJDen{\sqrt{(x-a)(b-x)}}=2\arcsin\sqrt{\frac{x-a}{b-a}}+C,\quad a<b\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.177}
+\begin{bookBJIntegralAnswer}{046}
+ \BookBJLead{\text{因}(x-a)(b-x)>0\text{且 }a<b,\text{故 }a<x<b,\text{则有 }\BookBHInt{\sqrt{(x-a)(b-x)}}
+ =\BookBHInt{(x-a)\sqrt{\frac{b-x}{x-a}}}\text{．}}
+ \BookBJGap{4.022}
+ \indent 令 \BookBJM{t=\sqrt{\frac{b-x}{x-a}}}，则 \BookBJM{x=\frac{b+at^2}{1+t^2}}，
+ \BookBJM{\BookBJd x=\frac{2t(a-b)}{(1+t^2)^2}\BookBJd t}，所以\par
+ \BookBJGap{4.267}
+ \BookBJCenter{\BookBHInt{\sqrt{(x-a)(b-x)}}
+ =\BookBJVar{\frac{b-a}{1+t^2}\cdot t\cdot\frac{2t(a-b)}{(1+t^2)^2}}t
+ =-2(a-b)^2\BookBJVar{\frac{t^2}{(1+t^2)^3}}t\text{．}}
+ \BookBJGap{4.190}
+ \indent 对于 \BookBJM{\BookBJVar{\frac{t^2}{(1+t^2)^3}}t}，令 \(t=\tan k\)，
+ \((t^2+1)^3=\sec^6 k\)，\BookBJM{\BookBJd t=\sec^2 k\,\BookBJd k}，则\par
+\BookBJCarry[19mm]{\BookBJVar{\frac{t^2}{(1+t^2)^3}}t=\BookBJVar{\frac{\tan^2 k}{\sec^6 k}\cdot\sec^2 k}k
+ =\BookBJVar{\sin^2 k\cdot\cos^2 k}k=\frac14\BookBJVar{\sin^2 2k}k=\frac18\left(k-\frac14\sin4k\right)+C_1}
+\BookBJGap{4.31}
+\BookBJCarry[36mm]{=\frac k8-\frac1{32}\sin4k+C_1
+ =\frac k8-\frac1{32}(4\sin k\cos^3 k-4\sin^3 k\cos k)+C_1}
+\BookBJGap{4.31}
+\BookBJCarry[36mm]{=\frac k8-\frac18\sin k\cos^3 k+\frac18\sin^3 k\cos k+C_1\text{，}}
+\BookBJGap{3.35}
+\BookBJSet{则}{\BookBJInt{\sqrt{(x-a)(b-x)}}=-\frac{(b-a)^2}{4}
+ \left[\arcsin\frac{t}{\sqrt{t^2+1}}+\frac{t(t^2-1)}{(t^2+1)^2}\right]+C\text{．}}
+\BookBJGap{4.31}
+\BookBJGap{3.35}
+\noindent 将 \BookBJM{t=\sqrt{\dfrac{b-x}{x-a}}} 代入上式得\par
+\BookBJD{\BookBJInt{\sqrt{(x-a)(b-x)}}=\frac{2x-a-b}{4}\sqrt{(x-a)(b-x)}
+ +\frac{(b-a)^2}{4}\arcsin\sqrt{\frac{x-a}{b-a}}+C\text{，}}
+ \indent 其中 \BookBJM{\arcsin\sqrt{\frac{x-a}{b-a}}+\arcsin\sqrt{\frac{b-x}{b-a}}=\frac{\pi}{2}}．\par
+\end{bookBJIntegralAnswer}
+\BookBJGap{9.41}
+\BookBJAnswerGroup{three}{第三组}
+\BookBJGap{5.36}
+\begin{bookBJIntegralAnswer}{001}
+ \BookBJLead{\BookBJInt{\cos^3 ax}=\frac1a\BookBJVar{\cos^3 ax}{(ax)}=\frac1a\BookBJVar{(1-\sin^2 ax)}{(\sin ax)}
+  =\frac1a\sin ax-\frac1{3a}\sin^3 ax+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.31}
+\begin{bookBJIntegralAnswer}{002}
+ \BookBJLead{\BookBJInt{\tan^2 ax}=\frac1a\BookBJVar{(\sec^2 ax-1)}{(ax)}=\frac1a\tan ax-x+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.31}
+\begin{bookBJIntegralAnswer}{003}
+ \BookBJLead{\BookBJInt{\tan^3 ax}=\frac1a\BookBJVar{\tan^3 ax}{(ax)}=\frac1a\BookBJVar{\tan ax(\sec^2 ax-1)}{(ax)}}
+ \BookBJGap{4.71}
+ \BookBJCarry[34mm]{=\frac1a\BookBJVar{\tan ax\sec^2 ax}{(ax)}-\frac1a\BookBJVar{\tan ax}{(ax)}
+  =\frac1{2a}\tan^2 ax+\frac1a\ln\BookBJAbs{\cos ax}+C\text{．}}
+\end{bookBJIntegralAnswer}

@@ -1,0 +1,16 @@
+% 图17-1：绕一般直线 L 的纬圆。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,0)rectangle(36.6,30.6);
+ \coordinate (m) at(5.65,4.90);\coordinate (p) at(24.82,11.80);\coordinate (s) at(19.42,23.72);
+ \draw[au black](.5,1.85)--(33.2,23.45)node[au blacktext,anchor=west]{\(L\)};
+ \draw[au black](3.45,17.30)to[out=1,in=-156](14.9,19.77)to[out=20,in=243](23.10,29.0);
+ \draw[au black] (21.78,17.29) ellipse[x radius=7.8,y radius=3.53,rotate=-55];
+ \draw[au arrow](24.9,21.05)--(28.7,30.35)node[au text,above right=-.2mm]{纬圆};
+ \draw[au axis](m)--(s) (m)--(p) (s)--(p);
+ \draw[au axis]($(m)+(5.15,3.37)$)--($(m)+(11.5,7.65)$)node[au blacktext,below left]{\(\BookAUV\tau\)};
+ \fill (m)circle(.51) (p)circle(.45) (s)circle(.45);
+ \node[au blacktext,anchor=north west]at(4.50,4.65){\(M_0\)};
+ \node[au blacktext,anchor=south east]at(19.3,24.15){\(M_1\)};
+ \node[au blacktext,anchor=north west]at(25.2,11.45){\(P\)};
+ \node[au blacktext,anchor=south west]at(5.48,17.59){\(\Gamma\)};
+\end{tikzpicture}

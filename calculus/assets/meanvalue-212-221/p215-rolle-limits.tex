@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \path[use as bounding box](0,-7.3)rectangle(91,9.2);
+ \draw[qaxis](0,0)--(27.25,0)node[qplottext,right]{$x$};
+ \draw[qguide](3.6,0)--(3.6,4.5) (3.6,4.5)--(17.6,4.5) (17.6,4.5)--(17.6,0);
+ \draw[qcurve](3.63,4.5)..controls(8.48,9.8)and(9.6,6.05)..(11.42,1.34)
+ ..controls(13.27,-3.5)and(13.53,-5.6)..(16.54,-4.39)..controls(18.1,-3.65)and(17.85,1.2)..(17.6,4.5);
+ \draw[qcurve,fill=white](3.6,4.5)circle(.45)(17.6,4.5)circle(.45);
+ \node[qplottext,below]at(3.6,0){$a$}; \node[qplottext,below]at(17.6,0){$b$}; \node[qplottext,right]at(17.7,4.5){$A$};
+ \node[n-blue-note,anchor=west]at(29.8,8.3){\BookHCyan{\BookCirc{1}$f(a)=f(b)$；}};
+ \node[n-blue-note,anchor=west]at(29.8,3.6){\BookHCyan{\BookCirc{2}$\lim_{x\to a^+} f(x)=\lim_{x\to b^-} f(x)$；}};
+ \node[n-blue-note,anchor=west]at(29.8,-2.75){\BookHCyan{\BookCirc{3}$\lim_{x\to a^+}f(x)=\underset{(-\infty)}{+\infty}$，$\lim_{x\to b^-} f(x)=\underset{(-\infty)}{+\infty}$．}};
+ \draw[hline](77.4,9.04)--(78.1,9.04)--(78.1,-6.1)--(77.4,-6.1);
+ \node[n-blue-note,anchor=west]at(78.9,1.45){\BookHCyan{$\overset{\text{罗尔}}{\Longrightarrow}f'(\xi)=0$}};
+\end{tikzpicture}

@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1mm,y=1mm,remember picture,draw=annotblue,text=annotblue,
+ every node/.style={font=\fontsize{8.5bp}{9.5bp}\selectfont,inner sep=.5mm}]
+ \path[use as bounding box](0,-.6)rectangle(24.75,34.4);
+ \begin{scope}[shift={(1,19.7)}]
+  \fill[wash](7.0,7.46)ellipse(6.0 and 4.34) (15.0,7.46)ellipse(6.0 and 4.34);
+  \draw[line width=.61pt](0,0)rectangle(22.0,14.25) (7.0,7.46)ellipse(6.0 and 4.34) (15.0,7.46)ellipse(6.0 and 4.34);
+  \node at(5.55,7.5){$A$};\node at(16.6,7.45){$B$};\node[anchor=west]at(22.2,11.2){$\Omega$};
+ \end{scope}
+ \begin{scope}[shift={(1,3.9)}]
+  \draw[line width=.61pt](0,0)rectangle(22.0,14.25) (7.0,7.45)ellipse(6 and 4.34) (15.0,7.45)ellipse(6 and 4.34);
+  \node at(5.55,7.5){$A\overline B$};\node at(17.3,7.45){$B\overline A$};
+  \draw[line width=.44pt](11.0,5.8)--(11.0,-1.7)node[below]{$AB$};
+  \coordinate(unionareas) at(0,.8);
+ \end{scope}
+\end{tikzpicture}

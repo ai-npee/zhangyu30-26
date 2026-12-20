@@ -1,0 +1,19 @@
+% 同一青注的两个真实示意：552为实心球域，553为单位球面的大圆。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \ifnum\BookAYBallMode=1
+ \begin{scope}[scale=.84]
+ \path[use as bounding box](-10,-8)rectangle(10,8);
+ \fill[ay wash](0,0)circle(7.55);
+ \draw[ay ink](0,0)circle(7.55);
+ \draw[ay guide](-7.55,0)arc[start angle=180,end angle=0,x radius=7.55,y radius=2.85];
+ \draw[ay ink](7.55,0)arc[start angle=0,end angle=-180,x radius=7.55,y radius=2.85];
+ \end{scope}\else
+ \path[use as bounding box](-12,-10)rectangle(12,10);
+ \draw[ay ink](0,0)circle(9.7);
+ \begin{scope}[rotate=-42]
+ \draw[ay guide](-9.7,0)arc[start angle=180,end angle=0,x radius=9.7,y radius=3.2];
+ \draw[ay ink](9.7,0)arc[start angle=0,end angle=-180,x radius=9.7,y radius=3.2];
+ \end{scope}
+ \fill[bookteal](1.15,.55)circle(.43);
+ \fi
+\end{tikzpicture}

@@ -1,0 +1,61 @@
+% Printed 139, physical 147. Numbered Note 2 begins; this is an original single-page note field.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=0.981]
+\BThirteenNoteBox{0}{8.74}{152.00}{229.81}
+\LTPen{37.00}{3.33}{\BFourteenPreviousExNineteen 讲过这样的行列式．}
+\LinBlueArrow(28.41,10.95)..controls(29.19,7.18)and(32.75,4.78)..(36.13,5.12);
+\LTPen{113.11}{3.29}{这种方法不容易想，耗费时间}
+\LinBlueArrow(127.28,12.62)..controls(124.26,9.95)and(124.99,7.71)..(126.83,7.20);
+\BFNoteLimit{8.58}{13.89}{140.86}{\LTNumberedNoteBadge{2}\bookwordspace 用 \(|\BFourteenChar|=0\) 求出全部的
+ \(\lambda\) 是起步，也是关键．上面的例子都是用\LinUnderline{行列式的性质}写成了}
+\BFNoteLimit{2.39}{22.99}{147.29}{\(|\BFourteenChar|=(\lambda-\lambda_1)(\lambda-\lambda_2)\cdots(\lambda-\lambda_n)\)
+ 的形式，但如果有些技巧想不到，而直接展开成 \(\lambda\) 的 \(n\) 次多项式}
+\BFNoteLine{2.39}{30.49}{\(f(\lambda)\)，那又该如何求特征根呢？}
+\BFNoteLimit{8.58}{44.00}{141.20}{例如，设 \(\displaystyle\BS A=\LinMat{2&-2&0\\-2&1&-2\\0&-2&0}\)，
+ 求矩阵 \(\BS A\) 的特征多项式 \(|\BFourteenChar|\) 及 \(\BS A\) 的全部特征值．}
+\LTLine{8.58}{63.75}{\textbf{解}}
+\LTMath{44.22}{63.75}{|\BFourteenChar|=}
+\LTMath{64.01}{63.75}{\BFourteenDet{b14-g1}{\lambda-2\&2\&0\\2\&\lambda-1\&2\\0\&2\&\lambda\\}{}}
+\LTMath{78.26}{63.75}{=}
+\LTMath{95.60}{63.75}{\BFourteenDet{b14-g2}{\lambda+2\&2\&0\\2(\lambda+2)\&\lambda-1\&2\\2(\lambda+2)\&2\&\lambda\\}{%
+ \BTwelveColumnsBox{b14-g2}{1}{1}{3}}}
+\LTPen{62.46}{72.86}{2倍加至}
+\LTPen{62.04}{78.64}{2倍加至}
+\LinBlueArrow(68.46,70.21)..controls(66.03,71.65)and(60.07,72.33)..(58.87,70.51);
+\LinBlueArrow(76.04,70.07)..controls(73.20,83.37)and(58.20,80.11)..(57.13,70.62);
+\LTPen{85.99}{74.09}{提出 \(\lambda+2\)}
+\LinBlueArrow(87.88,71.10)..controls(84.15,90.35)and(59.89,73.25)..(55.45,93.00);
+\LTMath{55.34}{95.51}{=(\lambda+2)}
+\LTMath{71.44}{95.51}{\BFourteenDet{b14-g3}{1\&2\&0\\2\&\lambda-1\&2\\2\&2\&\lambda\\}{}}
+\LTMath{86.94}{95.51}{=(\lambda+2)}
+\LTMath{102.77}{95.51}{\BFourteenDet{b14-g4}{1\&0\&0\\2\&\lambda-5\&2\\2\&-2\&\lambda\\}{%
+ \BTwelveColumnsBox{b14-g4}{1}{3}{1}}}
+\LTPen{62.25}{84.57}{\((-2)\)倍加至}
+\LinBlueArrow(65.26,88.76)..controls(66.91,87.57)and(70.19,87.64)..(72.42,89.02);
+\LTPen{113.50}{82.00}{按此行展开}
+\LinBlueArrow(106.60,88.49)..controls(109.25,86.01)and(110.74,85.64)..(112.45,84.10);
+\LTLine{51.11}{111.92}{\(\displaystyle=(\lambda+2)\LinDet{\lambda-5&2\\-2&\lambda}
+ =(\lambda+2)(\lambda^2-5\lambda+4)\)}
+\LTLine{51.11}{122.53}{\(\displaystyle=(\lambda+2)(\lambda-1)(\lambda-4)\)，}
+\BFNoteLine{2.39}{130.41}{所以 \(\BS A\) 的特征值为 \(-2,1,4\)．}
+\BFNoteLine{8.58}{137.71}{但以上过程可能有的考生一时想不到，而直接展开：}
+\LTMath{75.76}{150.64}{\LinDet{\lambda-2&2&0\\2&\lambda-1&2\\0&2&\lambda}
+ =\lambda(\lambda-1)(\lambda-2)-4(\lambda-2)-4\lambda}
+\LTLine{66.85}{163.69}{\(\displaystyle=\BFourteenCubicOne\)．}
+\BFNoteLimit{8.58}{172.16}{140.86}{矩阵 \(\BS A\) 的特征多项式 \(f(\lambda)=|\BFourteenChar|\) 求出来了，
+ 但 \(f(\lambda)\) 是 \(\lambda\) 的三次多项式，求特征根有些困难．为}
+\BFNoteLine{2.39}{180.39}{此介绍三个简单而有效的 \(k\) 次多项式方程}
+\LTMath{73.52}{188.04}{f(\lambda)=a_k\lambda^k+\cdots+a_1\lambda+a_0=0}
+\LTPen{101.12}{190.45}{考研一般考三次的}
+\LinBlueArrow(89.48,190.23)..controls(92.81,194.88)and(96.11,194.97)..(100.66,192.48);
+\BFNoteLine{2.39}{195.07}{的求根方法：}
+\BFNoteLine{8.58}{202.41}{\bookpoint{1}若 \(a_0=0\)，则 \(f(0)=0\)，所以此时0是 \(f(\lambda)=0\) 的根．}
+\BFNoteLine{8.58}{210.36}{\bookpoint{2}若 \(a_k+a_{k-1}+\cdots+a_1+a_0=0\)，则 \(f(1)=0\)，
+ 所以此时1是 \(f(\lambda)=0\) 的根．}
+\BFNoteLimit{8.58}{218.26}{140.86}{\bookpoint{3}若 \(f(\lambda)\) 的偶次项（包括 \(a_0\)）系数之和等于奇次项系数之和，
+ 则 \(f(-1)=0\)，所以此时 \(-1\) 是}
+\BFNoteLine{2.39}{226.24}{\(f(\lambda)=0\) 的根．}
+\LTPen{39.13}{224.09}{例：\(2\lambda^3+3\lambda^2-\lambda-2=0\)}
+\LinBlueArrow(24.79,220.61)..controls(29.36,225.35)and(33.33,226.68)..(38.61,226.01);
+\end{scope}
+\LinCanvasEnd

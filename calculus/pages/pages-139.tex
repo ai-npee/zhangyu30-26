@@ -1,0 +1,40 @@
+% 原印139，物理148。承例2.14证；同例的青注中图2-4跨页，留在140。
+\BookILeaf{139}\vspace*{-3.43mm}
+\noindent\begin{minipage}[t]{108mm}\vspace{0pt}\setlength{\parindent}{2em}
+{\fontsize{9.62bp}{16.85bp}\selectfont\xeCJKsetup{CJKecglue=\hskip .048em plus .019em}
+\noindent\BookIAlignedRow[\parindent]{又 $F(0)=0$，$F(1)=1-2\ln2<0$，$F(+\infty)=\displaystyle\lim_{x\to+\infty}[x-2\ln(1+x)]=+\infty>0$，}\\
+\BookIAlignedRow{如\hypertarget{p139-logf-ref}{}\BookIFigRef{seq-l02-fig-log-zero}{2-2}所示，故 $F(x)$ 在 $(0,1)$ 内无零点，在 $(1,+\infty)$ 上有唯一零点，因}\\
+\BookIAlignedRow{此原方程在 $(0,+\infty)$ 内有唯一实根 $\xi$．}\par}
+\vspace{2.6mm}\indent\BookIPart 由\BookHRef{seq-l02-log-root}{(1)}得 $\xi=2\ln(1+\xi)$，$\xi>0$．令 $x_{n+1}=f(x_n)$，$f(x)=2\ln(1+x)$．
+\par\vspace{1.6mm}\indent\BookICircStart\BookICirc[seq-l02-log-induct-1] 验：$x_1>\xi$．
+\BookHGap{1.45}
+\BookHDisplay{x_2=2\ln(1+x_1),\quad 2\ln(1+\xi)=\xi\text{，}}
+\end{minipage}\hfill%
+\begin{minipage}[t]{40mm}\vspace{-.45mm}
+ \BookIFig{seq-l02-fig-log-zero}{p139-logf-ref}{\input{assets/sequences-132-141/p139-log-root}}
+\end{minipage}\par
+\par\vspace{2.95mm}\noindent 因为 $x_1-2\ln(1+x_1)>0$，故 $x_1>2\ln(1+x_1)=x_2>2\ln(1+\xi)=\xi$．
+\par\vspace{1.6mm}\indent\BookICirc[seq-l02-log-induct-2] 设：$x_{k-1}>x_k>\xi$．
+\par\vspace{1.6mm}\indent\BookICirc 证：$x_k>x_{k+1}>\xi$．
+\par\vspace{1.20mm}\indent 由\BookHRef{seq-l02-log-induct-2}{\BookCirc{2}}知，
+\BookHGap{1.55}
+\BookHDisplay{x_{k+1}=2\ln(1+x_k)>2\ln(1+\xi)=\xi\text{，}}
+\BookHGap{1.20}
+\par\noindent\makebox[\linewidth][c]{%
+ $\displaystyle x_k=$\BookILine{p139incr}{$2\ln(1+x_{k-1})>2\ln(1+x_k)$}$=x_{k+1}$，}%
+ \tikz[remember picture,overlay]{
+ \node[anchor=north,inner sep=0pt](p139incrt)at([yshift=-3.1mm]p139incr.south){\BookIBlue{$\ln(1+x)$ 为增函数}};
+ \draw[harr](p139incr.south)--(p139incrt.north);}\par
+\par\vspace{5.1mm}\noindent 故得证 $x_k>x_{k+1}>\xi$．
+\par\vspace{2.25mm}\indent 综上，$\{x_n\}$ 单调递减有下界，于是
+\BookHGap{1.5}
+\BookHDisplay{\BookILim x_n\BookTransformEquals[记为]<11.4mm>{存在}a\text{．}}
+\par\vspace{2.15mm}\indent 在 $x_{n+1}=2\ln(1+x_n)$ 两边取极限，有 $a=2\ln(1+a)$．
+\par\vspace{.95mm}\indent 又由\BookHRef{seq-l02-log-root}{(1)}知，$\xi$ 是 $x=2\ln(1+x)$ 在 $(0,+\infty)$ 内的唯一实根，故 $a=\xi$．
+\end{bookiproof}
+\BookHGap{3.76}
+\begin{bookhcontinuednote}{seq-l02-note-log-iterations}
+题目解答过程需要背诵．考生可画出如\hypertarget{p139-logdown-ref}{}\BookIFigRef{seq-l02-fig-log-down}{2-3}所示的情形，加深理解．
+\BookHGap{1.95}
+\BookIFig{seq-l02-fig-log-down}{p139-logdown-ref}{\def\BookILogCobVariant{1}\scalebox{1}[.81]{\input{assets/sequences-132-141/p139-140-log-iteration}}}
+\par\vspace{1.5mm}\indent 引申：若题目改为 $x_1<\xi$，则如\hypertarget{p139-logup-ref}{}\BookIFigRef{seq-l02-fig-log-up}{2-4}所示．

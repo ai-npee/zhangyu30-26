@@ -1,0 +1,66 @@
+% 6.5 finishes; 6.6 and its blue t diagram; the authentic starred opening of point estimation.
+\bookbody{9.54}{21.0}
+\begin{booksolution}应选(C)．
+\par 由\hyperref[l6chi]{$\chi^2$分布}的概念，知
+\vspace{4.05mm}
+\probDisplay{\chi_1^2=\frac{X_1^2+X_2^2+\cdots+X_{10}^2}{9}\text{和}
+ \chi_2^2=\frac{X_{11}^2+X_{12}^2+\cdots+X_{15}^2}{9}}
+\vspace{3.55mm}
+\par\noindent 分别服从自由度为$10$和$5$的$\chi^2$分布，且相互独立．从而，由\hyperref[l6f]{$F$分布}的概念，知
+\vspace{3.85mm}
+\probDisplay{Y=\frac12\frac{X_1^2+X_2^2+\cdots+X_{10}^2}{X_{11}^2+X_{12}^2+\cdots+X_{15}^2}
+ =\frac{\dfrac{\chi_1^2}{10}}{\dfrac{\chi_2^2}{5}}}
+\vspace{2.95mm}
+\par\noindent 服从自由度为$(10,\ 5)$的$F$分布，故选(C)．
+\end{booksolution}
+\end{bookexample}
+\vspace{2.8mm}
+\begin{bookexample}\probnewex{prob6-t-f-tails}
+设随机变量$X\sim t(n)$，$Y\sim F(1,\ n)$，给定$\alpha(0<\alpha<0.5)$，常数$c$满足$P\{X>c\}=\alpha$，则
+ $P\{Y>c^2\}=$\probblankchoice．
+\bookchoices[mode=four]{$\alpha$}{$1-\alpha$}{$2\alpha$}{$1-2\alpha$}
+\begin{booksolution}应选(C)．
+\par 由$X\sim t(n)$，可得$X^2\sim F(1,\ n)$，从而
+\vspace{1.45mm}
+\probDisplay{\hspace{-7.0mm}\bookwordanchor{p66prob}{$\displaystyle
+ P\{Y>c^2\}=P\{X^2>c^2\}=P\{X>c\}+P\{X<-c\}=2\alpha$},}
+\par\noindent 故正确选项为(C)．
+\probBlueArt{132.35mm}{113.7mm}{pages/figures/p139-t-two-tails-blue}
+\end{booksolution}
+\begin{booknote}[before skip=4.05mm,after skip=1.5mm,top=3.05mm,bottom=2.65mm]
+ \bookbody{9.54}{20.85}\raggedright 此题只能有概率$P\{Y>c^2\}$与$P\{X^2>c^2\}$相等，而不能说$Y=X^2$，因为
+ \bookwordmark{p66different}{服从相同分布}的随机变量并不一定相同．
+\end{booknote}
+\probAside{\probAt{120.75mm}{164.35mm}{\shortstack[l]{
+  例如：$X\sim U(0,\ 1)$，\\[.95mm]$\qquad Y=1-X\sim U(0,\ 1)$，\\[.95mm]
+  $X$和$Y$服从相同的分布但$X\ne Y$}}
+ \tikz[remember picture,overlay]{\draw[probsixarrow](p66different.south east)to[out=-75,in=131]
+([xshift=136.95mm,yshift=-163.8mm]current page.north west);}}
+\end{bookexample}
+\vspace{19.3mm}
+\refstepcounter{booksection}
+\par\noindent\hspace{-2.4mm}\probheadstars{3}\ZYThreeMainHeading{\chinese{booksection}}{\probRhoMark{l6point}{参数的点估计}}\par
+\pdfbookmark[1]{参数的点估计}{prob-l6-point}
+\setcounter{bookconcept}{0}
+\probAside{\probAt{51.2mm}{179.7mm}{属于必考知识点}
+ \probAt{59.45mm}{192.0mm}{估计客观存在的未知参数，接近实际参数值}
+ \tikz[remember picture,overlay]{
+  \draw[probsixarrow]([xshift=40.4mm,yshift=-184.0mm]current page.north west)
+   to[out=28,in=180]([xshift=50.0mm,yshift=-180.5mm]current page.north west);
+  \draw[probsixarrow]([xshift=55.1mm,yshift=-189.5mm]current page.north west)
+   to[out=-35,in=162]([xshift=59.1mm,yshift=-193.2mm]current page.north west);}}
+\vspace{5.4mm}
+\par 设总体$X$的分布函数为$F(x;\ \theta)$（可以是多维的），其中$\theta$是一个未知参数，
+$X_1,\ X_2,\ \cdots,\ X_n$是取自总体$X$的一个样本．由样本构造一个适当的
+ \bookwordmark{p6pointstat}{统计量$\widehat\theta(X_1,\ X_2,\ \cdots,\ X_n)$}作为参数$\theta$的估计，
+则称统计量\\
+$\widehat\theta(X_1,\ X_2,\ \cdots,\ X_n)$为$\theta$的
+ \bookwordmark{p6pointest}{\probBNineTextLink{l6pointconcept}{mapl6pointconcept}{\bookterm{估计量}}}．
+\probAside{\booklinkaside{p6pointstat.south}{3.8mm}{-4.95mm}{-13}{用样本来估计}
+ \booklinkaside{p6pointest.south}{3.7mm}{-5.05mm}{-15}{大写的样本$X$}}
+\vspace{4.9mm}
+\par 如果$x_1,\ x_2,\ \cdots,\ x_n$是样本的一个观测值，将其代入估计量$\widehat\theta$中得值
+ \bookwordmark{p6pointval}{$\widehat\theta(x_1,\ x_2,\ \cdots,\ x_n)$}，统计学中称这个值为未知参数
+ \bookwordmark{p6pointvalue}{$\theta$的\bookterm{估计值}}．
+\probAside{\booklinkaside{p6pointvalue.south east}{9.1mm}{-2.25mm}{-11}{小写的样本$x$\probInkRelation{left}小写时为样本值}
+ \booklinkaside{p6pointval.south}{-3.4mm}{-5.3mm}{-11}{$\widehat\theta$为估计值\probInkRelation{right}具体的数}}

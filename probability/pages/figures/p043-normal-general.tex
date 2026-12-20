@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.54pt,>=Latex,every node/.style={font=\fontsize{8.35bp}{9.3bp}\selectfont,inner sep=.42mm}]
+ \useasboundingbox(0,-4.65)rectangle(55.5,26.5);
+ \draw[->](0,0)--(55.0,0)node[below]{$x$};
+ \draw[->](13.1,-4)--(13.1,25.3)node[above]{$f(x)$};
+ \draw plot[domain=14.8:45.2,samples=52,variable=\s]({\s},{16.62*exp(-.5*((\s-30.8)/6.45)^2)});
+ \draw[dashed,line width=.40pt](13.1,16.62)--(30.8,16.62)
+ (24.35,0)--(24.35,10.081) (30.8,0)--(30.8,16.62) (37.25,0)--(37.25,10.081);
+ \path(13.1,0)node[below left]{$O$}(24.35,0)node[below]{$\mu-\sigma$}
+  (30.8,0)node[below]{$\mu$}(37.25,0)node[below]{$\mu+\sigma$};
+ \node[anchor=east]at(12.1,17.20){$\displaystyle\frac{1}{\sqrt{2\pi}\sigma}$};
+\end{tikzpicture}

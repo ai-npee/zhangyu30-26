@@ -1,0 +1,14 @@
+% 图1：三插值点、线性弦、二次插值及原函数各自为可编辑曲线。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-3.5,-3)rectangle(35.0,24.0);
+\draw[bf axes](-3.4,0)--(34.25,0)node[bf axistext,below]{\(x\)};
+\draw[bf axes](0,-2.65)--(0,23.0)node[bf axistext,left]{\(y\)};
+\node[bf axistext,below left]at(0,0){\(O\)};
+\draw[bf solid,domain=2.15:29.4,variable=\p,samples=48]plot({\p},{6.8+.37*\p});
+\draw[bf solid,smooth,domain=2.65:26.0,variable=\p,samples=54]plot({\p},{6.8+.37*\p+.056*(\p-6)*(\p-22)});
+\draw[bf solid,smooth,domain=2.65:23.5,variable=\p,samples=58]plot({\p},{6.8+.37*\p+.056*(\p-6)*(\p-22)+.0039*(\p-6)*(\p-14)*(\p-22)});
+\foreach \x/\y in {6/9.02,14/8.396,22/14.94}{\fill (\x,\y)circle(.49);}
+\node[bf axistext,right]at(26.8,21.85){\(y_{(2)}\)};
+\node[bf axistext,right]at(29.2,17.80){\(y_{(1)}\)};
+\node[bf axistext,below right]at(16.15,7.85){\(f(x)\)};
+\end{tikzpicture}

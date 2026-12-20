@@ -1,0 +1,49 @@
+\bookbody{9.59}{21.35}
+\probresetsteps
+\par\probstep[q217subone]求$X$的分布函数；
+\par\probstep[q217subtwo]求$Y$的概率密度．
+\end{probexercise}
+\begin{probexercise}
+设随机变量$X\sim U(-1,\ 2)$，求$Y=|X|$的概率密度．
+\end{probexercise}
+\vspace{7.3mm}
+\probPracticeTab{answers-two}{2}{解答}
+\vspace{7.55mm}
+\begin{probanswer}[(D)]
+应用分布函数的\hyperref[l2cdfproperties]{充要条件}求解．由于\probresetcues
+\probEqPrefix{\hspace{2em}\probPairedCue{a21one}{q21one}}{aF(+\infty)=a\ne1,}
+\probEqPrefix{\hspace{2em}\probPairedCue{a21two}{q21two}}{F(-\infty)+F(+\infty)=1\ne0,}
+\probEqPrefix{\hspace{2em}\probPairedCue{a21three}{q21three}}{F(-\infty)-F(+\infty)=-1\ne0,}
+\probEqPrefix{\hspace{2em}\probPairedCue{a21four}{q21four}}{F(+\infty)\cdot F(-\infty)=0\ne1,}
+\par\noindent 因此\probcircleref{a21one}，\probcircleref{a21two}，\probcircleref{a21three}，\probcircleref{a21four}都不能作为分布函数，故选(D)．
+\end{probanswer}
+\begin{probanswer}[(A)]
+由题设$\displaystyle P\{X\geqslant1\}=\frac59=1-P\{X=0\}=1-\probC20 p^0(1-p)^2$，即$(1-p)^2=\dfrac49$，解得$p=\dfrac13$，从而有
+\probDisplay{P\{Y\geqslant1\}=1-P\{Y=0\}=1-\probC40 p^0(1-p)^4=1-\left(\frac23\right)^4=\frac{65}{81},}
+\par\noindent 故选(A)．
+\end{probanswer}
+\vspace{1.0mm}
+\begin{probanswer}[(A)]
+所有有关正态分布不等式的判别都应先\hyperref[l2normal]{标准化}，即由
+\probDisplay{P\{|X-\mu_1|<1\}>P\{|Y-\mu_2|<1\},}
+\par\noindent 有
+\vspace{2.5mm}
+\probDisplay{P\left\{\left|\frac{X-\mu_1}{\sigma_1}\right|<\frac1{\sigma_1}\right\}
+ >P\left\{\left|\frac{Y-\mu_2}{\sigma_2}\right|<\frac1{\sigma_2}\right\},}
+\vspace{2.4mm}
+\probEqPrefix{从而有}{\Phi\left(\frac1{\sigma_1}\right)>\Phi\left(\frac1{\sigma_2}\right)\text{．}}
+\vspace{2.5mm}
+\par 又由函数$\Phi(x)$的单调增加性，有$\dfrac1{\sigma_1}>\dfrac1{\sigma_2}>0$，即$\sigma_1<\sigma_2$，故选(A)．
+\end{probanswer}
+\vspace{1.4mm}
+\begin{probanswer}[$1-\mathrm e^{-1}$；$0$]
+$\displaystyle P\{0\leqslant X\leqslant1\}=P\{X\leqslant1\}-P\{X<0\}=F(1)-F(0-0)$
+\probDisplay{{}=1-\mathrm e^{-1}-0=1-\mathrm e^{-1}\text{；}}
+\vspace{-1.15mm}
+\probDisplay{P\{0<X<1\}=P\{X<1\}-P\{X\leqslant0\}=F(1-0)-F(0)=\frac12-\frac12=0\text{．}}
+\end{probanswer}
+\vspace{-.65mm}
+\begin{probanswer}[$\displaystyle X\sim{\renewcommand{\arraystretch}{.80}\begin{pmatrix}-1&2&3\\0.4&0.4&0.2\end{pmatrix}}$；$1$；$0.6$]
+分布函数的分段点即为离散型随机变量的正概率点，正概
+% Printed 55 continues this same answer with “率点的概率即为对应点的跃度”;
+% only the bounded proof closes the environment in its main entry.

@@ -1,0 +1,53 @@
+% Original independence conclusions, Chebyshev's inequality, and Example 4.9.
+\bookbody{9.54}{20.25}\setcounter{probstep}{2}
+\par\probstep[l4indconclusions]几个重要结论：
+\probresetcues
+\par\probcue[l4indconclusionone]如果\bookwordmark{l4indnolink}{$X$与$Y$独立}，则$X,\ Y$不相关，反之不然；
+\probAside{\booklinkaside{l4indnolink.north east}{3.15mm}{5.8mm}{18}{没有任何关系}}
+\par\probcue[l4indnormal]如果$(X,\ Y)$服从二维正态分布，则$X,\ Y$独立$\Leftrightarrow X,\ Y$不相关；
+\par\probcue[l4indcontrapos]由\probcircleref{l4indconclusionone}知，如果$X$与$Y$相关，则$X,\ Y$不独立．
+\par 综上所述，我们在讨论随机变量$X$与$Y$的不相关性、独立性时，总是先计算$\operatorname{Cov}(X,\ Y)$，
+而后按下列程序进行判断或再计算：
+\vspace{1.05mm}
+\probDisplay{\text{\probheadstars{1}}\probboxed{l4covjudge}{
+ \operatorname{Cov}(X,Y)=E(XY)-EXEY
+ \begin{probcompactcases}
+ \ne0\Leftrightarrow X\text{与}Y\text{相关}\Rightarrow X\text{与}Y\text{不独立},&\\[-.9mm]
+ =0\Leftrightarrow X\text{与}Y\text{不相关，通过分布推断}\begin{probcompactcases}
+ X,\ Y\text{独立},&\\ X,\ Y\text{不独立}.\end{probcompactcases}&
+ \end{probcompactcases}}}
+\begin{booknote}[before skip=2.3mm,after skip=4.2mm,top=2.6mm,bottom=2.8mm]
+ \bookbody{9.54}{19.8}上述讨论均假设方差存在且不为零．
+\end{booknote}
+\bookconcept{l4cheb}{切比雪夫不等式}
+\par 如果随机变量$X$的期望$EX$和方差$DX$存在，则对任意$\varepsilon>0$，有
+\vspace{1.4mm}
+\probDisplay{\bookwordmark{chebnearphrase}{$\displaystyle P\{|X-EX|\geqslant\varepsilon\}\leqslant\frac{DX}{\varepsilon^2}$}
+ \text{或}\ P\{|X-EX|<\varepsilon\}\geqslant1-\frac{DX}{\varepsilon^2}\text{．}}
+\probAside{\probLeftAside{chebnearphrase.south west}{2.3mm}{-5.95mm}{-12}{\shortstack[l]{随机变量离中心点\\应当相差不远}}}
+\vspace{9.45mm}
+\begin{booknote}[before skip=2.9mm,after skip=3.8mm,top=2.95mm,bottom=3.1mm]
+ \bookbody{9.54}{21.2}
+ 由切比雪夫不等式知，当$DX$越小时，概率$P\{|X-EX|<\varepsilon\}$越大，这表明方差是刻画随机变量
+ 与其期望值偏离程度的量，是描述随机变量$X$“分散程度”特征的指标．
+\end{booknote}
+\begin{bookexample}\probnewex{var49covequal}
+设随机变量$(X,\ Y)$服从二维正态分布，则随机变量$U=X+Y,\ V=X-Y$不相关的充分必要条件为\probblankchoice．
+\bookchoices{$EX=EY$}{$E(X^2)-(EX)^2=E(Y^2)-(EY)^2$}
+ {$E(X^2)=E(Y^2)$}{$E(X^2)+(EX)^2=E(Y^2)+(EY)^2$}
+\vspace{1.25mm}
+\begin{bookanalysis}
+\resizebox{.845\linewidth}{!}{$\operatorname{Cov}(X+Y,X-Y)=0\Leftrightarrow E[(X+Y)(X-Y)]=E(X+Y)\cdot E(X-Y)
+ \Leftrightarrow E(X^2)-E(Y^2)=(EX)^2-(EY)^2\text{．}$}
+\end{bookanalysis}
+\begin{booksolution}应选(B)．
+\par 随机变量$U,\ V$不相关的充分必要条件是协方差$\operatorname{Cov}(U,\ V)=0$，由
+\probDisplay{E(UV)=E(X^2)-E(Y^2),\quad EU=EX+EY,\quad EV=EX-EY,}
+\probEqPrefix{得}{\begin{aligned}[t]
+ \operatorname{Cov}(U,V)&=E(UV)-EUEV=E(X^2)-E(Y^2)-(EX+EY)(EX-EY)\\[.85mm]
+ &=E(X^2)-(EX)^2-[E(Y^2)-(EY)^2],
+ \end{aligned}}
+\par\noindent 因此，随机变量$U,\ V$不相关的充分必要条件为$E(X^2)-(EX)^2-[E(Y^2)-(EY)^2]=0$，
+即$E(X^2)-(EX)^2=E(Y^2)-(EY)^2$，故选择(B)．
+\end{booksolution}
+\end{bookexample}

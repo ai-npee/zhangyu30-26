@@ -1,0 +1,37 @@
+% The source-specific note closes the unnumbered village example from printed 17.
+\bookbody{9.60}{20.2}
+\begin{booknote}[before skip=0pt,after skip=4.9mm,top=2.8mm,bottom=3.2mm]
+\bookbody{9.56}{18.6}\probresetsteps\probresetcues
+\probstep 对比．\probcue 在村子没有失窃的情况下，那三个原因具有等可能性，即在没有任何信息的情况下，并不知道哪个人去偷，所以只能认为他们具有等可能性．
+\par\probcue 当信息增加时，即当我们获取了一定信息的时候，比如知道村子丢东西了，当这个信息进来以后，第$i$个人偷盗的这三个事件发生的概率就悄然发生了变化．
+\par\probstep 总结．在整个试验过程中，当我们增加一些信息的时候，原来所谓的在没有任何信息的条件下所设立的那些可能性，在信息增加之后，它们的概率就随之变化．这是很重要的一个思想，叫作逆概率公式（执果索因）．发生变化的原因是权重发生了变化．
+\end{booknote}
+\end{bookillustration}
+\vspace{7.4mm}
+\setcounter{probstep}{6}
+\par\probstep[bayeslaw]\probback{mappbayes}{贝叶斯公式（又称逆概率公式）}：如果\bookwordanchor{bayesmunion}{$\displaystyle\bigcup_{i=1}^n A_i$}$=\Omega,\ A_iA_j=\varnothing(i\ne j;\ i,\ j=1,\ 2,\ \cdots,\ n),\ P(A_i)>0$，则对任一事件$B$，只要$P(B)>0$，就有
+\probAside{\booklinkaside{bayesmunion.north east}{28mm}{5.4mm}{24}{存在$n=\infty$的情形}}
+\vspace{2.75mm}
+\probDisplay{P(A_j\mid B)=\frac{P(A_j)P(B\mid A_j)}{\displaystyle\sum_{i=1}^{n}P(A_i)P(B\mid A_i)}\ (j=1,\ 2,\ \cdots,\ n)\text{．}}
+\vspace{1.9mm}
+\begin{probmethodpaper}
+如果一个事件或者说一个结果的发生是复杂的，它是由多个原因引起的，那么这个时候一定要考虑到全集分解，把原因拉进来处理问题．
+\end{probmethodpaper}
+\begin{booknote}[before skip=4.9mm,after skip=3.15mm,top=3.4mm,bottom=6.1mm]
+\bookbody{9.50}{21.65}
+全概率公式用于计算某个“结果”$B$发生的可能性大小．如果一个“结果”$B$的发生总是与多个“原因”$A_i$相联系，那么在计算$P(B)$时，我们一般这样处理：
+\vspace{1.9mm}
+\probDisplay{B=B\Omega=B\left(\bigcup_{i=1}^{n}A_i\right)=\bigcup_{i=1}^{n}A_iB,}
+\par\noindent 然后应用全概率公式计算$P(B)$，我们常称这种方法为\bookterm{全集分解法}．如果在“结果”$B$发生的条件下，探求导致这一“结果”的各种“原因”，即$A_i$发生的可能性大小$P(A_i\mid B)$，则要应用贝叶斯公式．
+\par 在引入随机变量之后，还有相应的很多场合要用到全集分解思想．
+\end{booknote}
+\begin{bookexample}\probnewex{conjcheck}
+设$A,\ B$为两个随机事件，则\probblankchoice．
+\bookchoices{$P(AB)+P(\overline A\overline B)\leqslant1$}%
+ {$P(AB)+P(\overline A\overline B)\geqslant1$}%
+ {$P(A-B)\leqslant P(A)-P(B)$}%
+ {$P(A\cup B)+P(\overline A\cup\overline B)\leqslant1$}
+\begin{booksolution}应选(A)．
+\par 本题涉及事件之间的关系，由于$AB\subset A\cup B$，即有$P(AB)\leqslant P(A\cup B)$，从而有
+\probDisplay{P(AB)\leqslant P(A\cup B)=1-P(\overline{A\cup B})=1-\bookwordmark{conjupper}{$P(\overline A\overline B)$},}
+\probAside{\booklinkaside{conjupper.south east}{15.0mm}{-1.50mm}{-34}{$P(\overline{\overline A\overline B})=P(A\cup B)$}}

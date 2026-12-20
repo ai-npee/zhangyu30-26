@@ -1,0 +1,47 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBfour}[2026/12/19 Linear algebra original folios 32--41]
+\RequirePackage{foundationlinearBthree}
+% Standalone copy has no target on original folio 31. Enable only when the real two leaves are assembled.
+\newif\ifLinBfourJoined
+\newcommand\LVPreviousStar{\ifLinBfourJoined
+  \LinGo{lin-b3-abstract-starone}{\textbf{(*)}}\else\textbf{(*)}\fi}
+\newcommand\LVNextResultTerm[1]{\ifLinBfourJoined
+  \LinGo{lin-b4-abstract-starone-second}{#1}\else #1\fi}
+\newcommand\LVSupplement{\bookoutlinebadge{补充}{12.55}{%
+  \begin{scope}[shift={(2.55,2.10)},rotate=44,rounded corners=.31mm]
+  \draw[fill=none](-1,-.36)rectangle(.14,.36);
+  \draw[fill=none](-.14,-.36)rectangle(1,.36);\end{scope}}}
+\newcommand\LVMemConclusion{\bookoutlinebadge{必背结论}{18.60}{%
+  \begin{scope}[shift={(2.55,2.10)},rotate=44,rounded corners=.31mm]
+  \draw[fill=none](-1,-.36)rectangle(.14,.36);
+  \draw[fill=none](-.14,-.36)rectangle(1,.36);\end{scope}}}
+\newcommand\LVProofBadge{\tikz[x=1mm,y=1mm,inner sep=0pt,baseline=(type.base)]{
+  \path[use as bounding box](0,-.92)rectangle(5.1,5.20);
+  \path[fill=booklabelblue,rounded corners=.49mm](0,-.91)--(2.55,.10)--(5.1,-.91)--(5.1,5.20)--(0,5.20)--cycle;
+  \node[anchor=base,text=white,font=\CJKfamily{linearchapter}\fontsize{10.3bp}{10.4bp}\selectfont](type)at(2.55,1.40){证};}}
+\newcommand\LVeqmark[1]{\LinAt{lin-b4-cof-eq-#1}\LinGo{lin-b4-cof-ref-#1}{\bookpoint{#1}}}
+\newcommand\LVeqref[1]{\LinAt{lin-b4-cof-ref-#1}\LinGo{lin-b4-cof-eq-#1}{\bookpoint{#1}}}
+\newcommand\LVB[1]{\LinV{\beta}_{#1}}
+\newcommand\LVCols[1]{\left[\,#1\,\right]}
+\newcommand\LVsys[1]{\left\{\begin{aligned}#1\end{aligned}\right.}
+\newcommand\LVblank{\underline{\hspace{10.0mm}}}
+\newcounter{lvexercise}
+\newcounter{lvanswer}
+\newcommand\LVQ[1]{\refstepcounter{lvexercise}%
+  \ifnum\value{lvexercise}=#1\relax\else\PackageError{foundationlinearBfour}{Exercise order}{Match the original 1.x sequence.}\fi
+  \bookmark[level=2,dest=\@currentHref]{习题 1.#1}%
+  \LinAt{lin-b4-q-#1}\LinGo{lin-b4-a-#1}{\textbf{1.#1}}\hspace{3.55mm}}
+\newcommand\LVA[2]{\refstepcounter{lvanswer}%
+  \ifnum\value{lvanswer}=#1\relax\else\PackageError{foundationlinearBfour}{Answer order}{Match the original 1.x sequence.}\fi
+  \bookmark[level=2,dest=\@currentHref]{解答 1.#1}%
+  \LinAt{lin-b4-a-#1}\LinGo{lin-b4-q-#1}{\textbf{1.#1}}\hspace{3.55mm}#2\hspace{3.6mm}\textbf{解}\hspace{3.4mm}}
+\newcommand\LVChoices[5]{%
+  \LTLine{6.65}{#1}{(A) #2}\LTLine{43.4}{#1}{(B) #3}%
+  \LTLine{80.1}{#1}{(C) #4}\LTLine{116.75}{#1}{(D) #5}}
+\newcommand\LVMarkSwap[4]{%
+  \draw[LinR3Pen,line width=.145mm,{Stealth[length=1.06mm]}-{Stealth[length=1.06mm]}]
+  (#1,#3)to[bend left=#4](#2,#3);}
+\newcommand\LVRoleLinkStar[2]{\LinGoInk{LinR3Pen}{#1}{#2}}
+\input{assets/b4-exercises-bezel.tex}
+\endinput
+

@@ -1,0 +1,47 @@
+\begingroup\fontsize{9.35bp}{12.75bp}\selectfont\setlength\parskip{.25mm}
+\def\BookLChainLine#1{\par\noindent\hspace*{5.8mm}\BookHCyan{#1}\par}
+\BookLChainLine{$\displaystyle
+ \BookILine{p169-both}{$\{f[g(x)]\}'$}=\dfrac{\BookLD\{f[g(x)]\}}{\BookLD x}=
+ \dfrac{\BookLD\{f[g(x)]\}}{\BookLD[g(x)]}\cdot\dfrac{\BookLD[g(x)]}{\BookLD x}=f'[g(x)]\cdot g'(x)$．}
+\tikz[remember picture,overlay]{
+ \draw[harr](p169-chain-main.south west)to[bend right=9]([xshift=3.32mm,yshift=3.3mm]p169-both.north east);}\par
+\BookHGap{.45}
+\BookLChainLine{$\displaystyle
+ \BookILine{p169-fullvar}{$\{f[g(x)]\}'$}=\dfrac{\BookLD\{f[g(x)]\}}{\BookLD x}$，而
+ $\displaystyle\BookILine{p169-inner}{$f'[g(x)]$}=\dfrac{\BookLD\{f[g(x)]\}}{\BookLD[g(x)]}$．要看清楚求导符号的位置，不要弄错了．}
+\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](p169-no1)at([xshift=.70mm,yshift=-5.35mm]p169-fullvar.south west){\BookHCyan{整体对 $x$ 求导}};
+ \node[anchor=west,inner sep=0pt](p169-no2)at([xshift=.8mm,yshift=-5.35mm]p169-inner.south west){\BookHCyan{代表对中间变量求导}};
+ \draw[harr](p169-fullvar.south west)to[bend right=24](p169-no1.west);
+ \draw[harr](p169-inner.south west)to[bend right=24](p169-no2.west);}\par
+\BookHGap{2.95}
+\BookLChainLine{一元复合函数求导规则图（链式求导法则）：}
+\noindent\hspace*{6mm}\begin{tikzpicture}[x=1mm,y=1mm,baseline=(ll.base)]
+ \node[hlabel,anchor=base,inner sep=0pt,font=\fontsize{8.55bp}{9.8bp}\selectfont](ll)at(0,0){$f$};
+ \node[hlabel,anchor=base,inner sep=0pt,font=\fontsize{8.55bp}{9.8bp}\selectfont](lm)at(6.5,0){$u$};
+ \node[hlabel,anchor=base,inner sep=0pt,font=\fontsize{8.55bp}{9.8bp}\selectfont](lr)at(12.6,0){$x$};
+ \draw[harr](ll.east)--(lm.west);
+ \draw[harr](lm.east)--(lr.west);
+ \draw[harr](ll.north)to[bend left=30](lm.north);
+ \draw[harr](lm.north)to[bend left=30](lr.north);
+\end{tikzpicture}\par
+\BookLChainLine{$\{f[g(x)]\}'=f'(u)\cdot u'=f'[g(x)]\cdot g'(x)$．}
+\BookLChainLine{再来一层：}
+\noindent\hspace*{6mm}\begin{tikzpicture}[x=1mm,y=1mm,baseline=(ll.base)]
+ \node[hlabel,anchor=base,inner sep=0pt,font=\fontsize{8.55bp}{9.8bp}\selectfont](ll)at(0,0){$f$};
+ \node[hlabel,anchor=base,inner sep=0pt,font=\fontsize{8.55bp}{9.8bp}\selectfont](lm)at(6.3,0){$u$};
+ \node[hlabel,anchor=base,inner sep=0pt,font=\fontsize{8.55bp}{9.8bp}\selectfont](lr)at(12.6,0){$v$};
+ \node[hlabel,anchor=base,inner sep=0pt,font=\fontsize{8.55bp}{9.8bp}\selectfont](ls)at(18.9,0){$x$};
+ \draw[harr](ll.east)--(lm.west);
+ \draw[harr](lm.east)--(lr.west);
+ \draw[harr](lr.east)--(ls.west);
+ \draw[harr](ll.north)to[bend left=30](lm.north);
+ \draw[harr](lm.north)to[bend left=30](lr.north);
+ \draw[harr](lr.north)to[bend left=30](ls.north);
+\end{tikzpicture}\par
+\BookHGap{.05}
+\BookLChainLine{$\displaystyle f'_x\{u[v(x)]\}=f'_u\cdot u'_v\cdot v'_x
+ =\dfrac{\BookLD f}{\BookLD u}\cdot\dfrac{\BookLD u}{\BookLD v}\cdot\dfrac{\BookLD v}{\BookLD x}$．}
+\BookLChainLine{正如歌词：如果你愿意一层一层一层地剥开“它”的心，你会发现，你会讶异……}
+\BookLChainLine{考试最多3层，对于多元函数的链式求导法则后面会讲！}
+\endgroup

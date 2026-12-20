@@ -1,0 +1,80 @@
+% Continue the normal-population conclusion, Examples 6.1/6.2, and only the first analysis portion of 6.3.
+\bookbody{9.54}{20.95}
+\probDisplay{\hspace{-4.25mm}\bookwordanchor{p6normalfratio}{$\displaystyle\frac{n(\overline X-\mu)^2}{S^2}$}\sim F(1,\ n-1)\text{．}}
+% The handwritten fraction uses independent nodes so its two dashed sections actually frame the right terms.
+\probAside{\probAt{138.0mm}{19.4mm}{$\sim N(0,\ 1)$}
+ \probAt{127.45mm}{24.95mm}{$\displaystyle\left(\frac{\overline X-\mu}{\sigma/\sqrt n}\right)^2/1$}
+ \probAt{126.25mm}{34.55mm}{$\displaystyle\frac{(n-1)S^2}{\sigma^2}/(n-1)$}
+ \probAt{148.4mm}{29.15mm}{$\displaystyle=\frac{n(\overline X-\mu)^2}{S^2}$}
+ \probAt{108.5mm}{45.05mm}{$\sim\chi^2(n-1)$}
+ \probAt{132.75mm}{44.4mm}{乘以$(n-1)$，再除以$(n-1)$}
+ \tikz[remember picture,overlay]{\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+  \draw[annotblue,line width=.49pt](125.7,33.9)--(148.0,33.9);
+  \draw[probsixarrow](p6normalfratio.south east)to[out=-37,in=178](125.15,33.9);
+  \draw[annotblue,dashed,rounded corners=.55mm,line width=.40pt]
+  (127.5,25.5)rectangle(138.65,33.5) (126.05,34.8)rectangle(138.7,42.15)
+  (140.1,35.25)rectangle(147.25,40.9);
+  \draw[probsixarrow](133.75,25.5)to[out=57,in=189](137.7,21.15);
+  \draw[probsixarrow](126.05,41.15)to[out=219,in=12](121.1,46.0);
+  \end{scope}}}
+\vspace{20.6mm}
+\begin{bookexample}\probnewex{prob6-residual-var}
+设$X_1,\ X_2,\ \cdots,\ X_n(n>2)$为独立同分布的随机变量，且均服从正态分布$N(0,\ 1)$，记
+$\displaystyle\overline X=\frac1n\sum_{i=1}^nX_i$，$Y_i=X_i-\overline X$，
+$i=1,\ 2,\ \cdots,\ n$．则$Y_i$的方差$DY_i=$\probblank．
+\probAside{\probAt{115.05mm}{66.0mm}{考点：结合\hyperref[lecturefour]{第4讲}\quad 随机变量的数字特征}}
+\vspace{3.5mm}
+\begin{booksolution}应填$\dfrac{n-1}{n}$．
+\vspace{5.45mm}
+\probDisplay{\begin{aligned}[t]
+ DY_i&=D(X_i-\overline X)=D\left(\bookwordanchor{p61twiceleft}{$X_i$}-
+ \frac{\bookwordmark{p61twiceright}{$X_1+X_2+\cdots+X_n$}}{n}\right)\\[5.2mm]
+ &=D\left[\left(1-\frac1n\right)X_i-\frac1n\sum_{k\ne i}X_k\right]
+ =\left(1-\frac1n\right)^2+\frac{n-1}{n^2}\\[4.45mm]
+ &=\frac{n-1}{n},\quad i=1,\ 2,\ \cdots,\ n\text{．}
+ \end{aligned}}
+\probAside{\probShapeMark{p61twiceleft}\probShapeMark{p61twiceright}
+ \tikz[remember picture,overlay]{
+  \node[anchor=west,inner sep=.2mm](p61twiceNote)at([xshift=15.0mm,yshift=8.3mm]p61twiceleft.north)
+     {\bookannotation{会有一个相同的$X_i$}};
+  \draw[probsixarrow]([yshift=.6mm]p61twiceleft.north)
+    to[out=98,in=187]([xshift=-.75mm]p61twiceNote.west);
+  \draw[probsixarrow]([yshift=.45mm]p61twiceright.north)
+    to[out=85,in=-75]([xshift=3.6mm,yshift=-.55mm]p61twiceNote.south west);}}
+\end{booksolution}
+\end{bookexample}
+\vspace{1.3mm}
+\begin{bookexample}\probnewex{prob6-weighted-variance}
+已知总体$X$的期望$EX=0$，方差$DX=\sigma^2$，从总体$X$中抽取容量为$n$的
+ \bookwordmark{p62iid}{简单随机样本}，其样本均值、样本方差分别为$\overline X,\ S^2$．
+记$\displaystyle S_k^2=\frac nk\overline X^2+\frac1kS^2(k=1,\ 2,\ 3,\ 4)$，则\probblankchoice．
+\probAside{\booklinkaside{p62iid.south}{-7.6mm}{-6.0mm}{-14}{$X_1,\ \cdots,\ X_n\probSixIID X$}}
+\bookchoices{$E(S_1^2)=\sigma^2$}{$E(S_2^2)=\sigma^2$}{$E(S_3^2)=\sigma^2$}{$E(S_4^2)=\sigma^2$}
+\vspace{1.8mm}
+\begin{booksolution}应选(B)．
+\vspace{3.65mm}
+\par 由$E\overline X=EX=0$，$\displaystyle D\overline X=\frac{DX}{n}=\frac{\sigma^2}n$，
+ \bookwordmark{p62variance}{$E(S^2)=\sigma^2$}，且$\displaystyle E(\overline X^2)=D\overline X+(E\overline X)^2
+ =D\overline X=\frac{\sigma^2}n$，故
+\probAside{\booklinkaside{p62variance.north}{5.55mm}{7.05mm}{19}
+ {$\displaystyle S^2=\frac1{n-1}\sum_{i=1}^n(X_i-\overline X)^2$}}
+\vspace{1.7mm}
+\probDisplay{E(S_k^2)=\frac nkE(\overline X^2)+\frac1kE(S^2)
+ =\frac nk\cdot\frac{\sigma^2}n+\frac1k\sigma^2=\frac2k\sigma^2\text{．}}
+\par 当$k=2$时，$E(S_2^2)=\sigma^2$，选择(B)．
+\end{booksolution}
+\end{bookexample}
+\vspace{3.5mm}
+\begin{bookexample}\probnewex{prob6-two-chisquared}
+设$X_1,\ X_2,\ X_3,\ X_4$是来自正态总体$N(0,\ 2^2)$的简单随机样本，记
+\probDisplay{X=a(X_1-2X_2)^2+b(3X_3-4X_4)^2,}
+\par\noindent 若统计量$X$服从自由度为$2$的$\chi^2$分布，则$ab=$\probblank．
+\vspace{1.8mm}
+\begin{bookanalysis}
+若$X_i\probSixIID N(0,\ 1)$，则$X_1^2+\cdots+X_n^2\sim\chi^2(n)$，故
+\probDisplay{X=\bookwordanchor{p63left}{$a(X_1-2X_2)^2$}+\bookwordanchor{p63right}{$b(3X_3-4X_4)^2$}}
+\probAside{\probShapeMark{p63left}\probShapeMark{p63right}
+ \tikz[remember picture,overlay]{
+  \draw[annotblue,line width=.43pt](p63left.south west)to[out=-38,in=-148](p63right.south east);}
+ \booklinkaside{p63left.south east}{-2.0mm}{-8.55mm}{-12}{自变量无重叠，故独立}}
+% The same analysis continues with the normalized sum at the top of 138.

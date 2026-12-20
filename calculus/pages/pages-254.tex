@@ -1,0 +1,38 @@
+% Continuation of the real sufficient-condition list from printed 253.
+\BookUTop{254}{20.7}{.12}
+\indent\BookUItem{part-l08-exist-finite-breaks}若 \(f(x)\) 在 \([a,b]\) 上有界，且只有\BookUUnder{u254Breaks}{有限个间断点}，则 \(\BookUF\) 存在．%
+ \BookUCallout{u254Breaks.south}{6.0}{-5.65}{west}{west}{-74}{172}{不包含无穷间断点，因为无穷间断点会导致无界}\par
+\vspace{6.15mm}
+\indent\BookUItem{part-l08-exist-class-one}若 \(f(x)\) 在 \([a,b]\) 上有有限个第一类间断点，则 \(\BookUF\) 存在．\par
+\indent\BookIPart[part-l08-exist-necessary]定积分存在的必要条件．\par
+可积函数必有界，即若定积分 \(\BookUF\) 存在，则 \(f(x)\) 在 \([a,b]\) 上必有界．\par
+\begin{bookjindexednote}[before skip=4.25mm,after skip=3.05mm,top=2.65mm,bottom=2.65mm]{1}
+\BookUNotePace{19.8}
+关于定积分存在的必要条件，不妨这样理解：当我们任意分割图形底边为若干小段时，若 \(f(x)\) 在区间 \([a,b]\) 上无界，则至少存在一个小段 \(\Delta x\)，在 \(\Delta x\) 上，\(f(x)\) 可以任意大，于是一个“小竖条”的面积 \(f(x)\Delta x\) 便可以无穷大，这样整个曲边梯形的面积就是无穷大，于是极限就不存在了，所以可积函数必有界．\par
+注意与反常积分作区分：反常积分有可能出现函数无界的情况．
+\end{bookjindexednote}
+\begin{bookjindexednote}[before skip=2.65mm,after skip=3.8mm,top=2.7mm,bottom=2.7mm]{2}
+函数不定积分存在定理与定积分存在定理的区别与联系见\BookURef{ex-l08-003}{例8.3}．
+\end{bookjindexednote}
+
+\BookQMinor{性质（假设以下积分均存在）}{minor-l08-def-properties}{map-l08-def-properties}
+\vspace{1.0mm}
+两个规定：\par
+\BookIPartStart
+\indent\BookIPart[part-l08-integral-same-limits]当 \(b=a\) 时，\(\BookUI aa{f(x)}x=0\)；\par
+\indent\BookIPart[part-l08-integral-reversed-limits]当 \(a>b\) 时，\(\BookUF=-\BookUI ba{f(x)}x\)．\par
+\BookUProperty{求区间长度}{property-l08-length}假设 \(a<b\)，则 \BookUMark{u254Length}{\(\BookUI ab{}x=b-a=L\)}，其中 \(L\) 为区间 \([a,b]\) 的长度．%
+\BookUGraphTo{u254Length.north east}{9.2}{12.10}{west}{west}{72}{226}{\BookURectLength}\par
+\BookUProperty{积分的线性性质}{property-l08-linearity}\BookNFitAfterBadge{42mm}{设 \(k_1,k_2\) 为常数，则 \(\BookUI ab{[k_1f(x)\pm k_2g(x)]}x
+ =k_1\BookUF\pm k_2\BookUI ab{g(x)}x\)．}\par
+\BookUProperty{积分的可加（拆）性}{property-l08-additive}无论 \(a,b,c\) 的大小如何，总有 \(\BookUF=\BookUI ac{f(x)}x+\BookUI cb{f(x)}x\)．\par
+\BookUProperty{积分的保号性}{property-l08-order}若在区间 \([a,b]\) 上 \(f(x)\leqslant g(x)\)，则有 \(\BookUF\leqslant\BookUI ab{g(x)}x\)．\par
+\vspace{1.55mm}
+\BookUPrompt{\hspace{2em}特殊地，有}{\BookUUnder{u254Abs}{$\left|\BookUF\right|$}\leqslant
+ \BookUUnder{u254AbsInside}{$\BookUI ab{|f(x)|}x$}\text{．}%
+ \BookUCallout{u254Abs.south}{0}{-4.2}{north}{north}{270}{90}{“亡羊补牢”}%
+ \BookUCallout{u254AbsInside.south}{0}{-4.2}{north}{north}{270}{90}{“未雨绸缪”}%
+ \BookUGraphTo{u254Abs.south west}{-12.0}{-7.4}{north east}{north east}{204}{45}{\BookUSignedSketch}}
+\vspace{19.1mm}
+\noindent\hspace*{2em}\BookUInk{由图可得，\(\left|\BookUF\right|=|5-3|=2\)，\(\BookUI ab{|f(x)|}x=5+3=8\)，则有
+ \(\left|\BookUF\right|\leqslant\BookUI ab{|f(x)|}x\)．}\par

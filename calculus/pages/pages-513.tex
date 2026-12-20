@@ -1,0 +1,70 @@
+% 原印513：位置关系第(5)第三条；例17.2/3全闭，17.4题及(A)(B)留到514。
+\BookAUPage{513}{15.60}{.42}{17.7}
+\begingroup\fontsize{9.60bp}{15.60bp}\selectfont\medmuskip=1.62mu\thickmuskip=2.37mu
+\BookAUCriterion{line-plane-angle}直线 \(L\) 与平面 \(\pi\) 的夹角
+ \BookAUM{\theta=\arcsin\dfrac{\lvert\BookAUV\tau\cdot\BookAUV n\rvert}{\BookAUN{\BookAUV\tau}{\BookAUV n}}},
+ 其中 \BookAQMathMark{au513-angle}{\theta=\left|\dfrac\pi2-\BookAUAngle{\BookAUV\tau}{\BookAUV n}\right|
+ \in\left[0,\dfrac\pi2\right]}\,．\par\endgroup
+\BookAUFixed{au513-angle-figure}{134.52}{23.45}{\BookAUKey{diagram-l17-line-plane-angle}%
+ \BookAURef{formula-l17-line-plane-angle}{\BookAUArt{line-plane-angle}}}
+\BookNOverlay{\draw[au arrow]([xshift=-4.55mm,yshift=-.5mm]au513-angle.south east)
+ to[out=-29,in=167]([yshift=7.40mm,xshift=.10mm]au513-angle-figure.south west);}
+\BookAUG{3.25}
+\begin{bookexample}{ex-l17-002}
+与两直线\par
+\BookAUG{1.50}
+\noindent\makebox[\linewidth][c]{\BookAUM{\begin{cases}
+ \BookAQBox{au513-x1}{x=1},\\[.75mm]y=-1+t,\\[.75mm]z=2+t,
+ \end{cases}\ \dfrac{x+1}{1}=\dfrac{y+2}{2}=\dfrac{z-1}{1}}}\par
+\BookAUArrow{au513-x1.north east}{4.25}{1.40}{west}{36}{172}{\(x=1+0\cdot t\)}
+\BookAUG{2.85}
+\noindent 都平行，且过原点的平面方程为\BookBlank．\par
+\BookAUG{2.30}
+\BookAnalysis{两直线的方向向量分别为 \(\BookAUV\tau_1,\ \BookAUV\tau_2\)，则所求平面的法向量
+ \(\BookAUV n=\BookAUV\tau_1\times\BookAUV\tau_2\)．}
+\BookAUG{2.07}
+\begin{booksolution}
+应填 \(x-y+z=0\)．\par
+\BookAUG{1.75}
+\indent 所求平面法向量可取为\par
+\BookAUG{1.20}
+\BookAUD{\BookAUV n=\begin{vmatrix}\BookAUV i&\BookAUV j&\BookAUV k\\
+ 0&1&1\\1&2&1\end{vmatrix}=-\BookAUV i+\BookAUV j-\BookAUV k\text{．}}
+\BookAUG{2.35}
+\indent 由题设可知所求平面过原点，则所求平面方程为\par
+\BookAUG{1.35}
+\BookAUD{-1\cdot(x-0)+1\cdot(y-0)-1\cdot(z-0)=0\text{，}}
+\BookAUG{1.5}
+\noindent 即\hfill \(x-y+z=0\)．\hfill\mbox{}\par
+\end{booksolution}
+\end{bookexample}
+\BookAUG{2.65}
+\begin{bookexample}{ex-l17-003}
+已知直线 \(L\) 是直线 \(L_0\)：\par
+\BookAUG{1.45}
+\BookAUD{\begin{cases}2x-z-3=0,\\y-2z+4=0\end{cases}}
+\BookAUG{2.0}
+\noindent 在平面 \(x+y-z=5\) 上的\BookAQUnder{au513-projection}{投影方程}，求 \(L\) 的表达式．\par
+\BookAUArrow{au513-projection.south}{5.22}{-3.0}{west}{-32}{173}{用交面式方程表示}
+\BookAUG{5.65}
+\begin{booksolution}
+设过直线 \(L_0\) 的平面束方程为 \((2x-z-3)+\lambda(y-2z+4)=0\)，即\par
+\BookAUG{2.04}
+\BookAUD{2x+\lambda y-(2\lambda+1)z+4\lambda-3=0\text{，}}
+\BookAUG{2.25}
+\noindent 其中 \(\lambda\) 为待定常数．此平面与平面 \(x+y-z=5\) 垂直的条件是\par
+\BookAUG{1.85}
+\BookAUD{2\cdot1+\lambda\cdot1-(2\lambda+1)\cdot(-1)=0\text{，}}
+\BookAUG{1.75}
+\noindent 解得 \(\lambda=-1\)，故直线 \(L\) 为\par
+\BookAUG{1.48}
+\BookAUD{\begin{cases}2x-y+z-7=0,\\x+y-z=5.\end{cases}}
+\end{booksolution}
+\end{bookexample}
+\BookAUG{2.92}
+\begin{bookexample}{ex-l17-004}
+\BookNFitAfterBadge{22.05mm}{设有直线 \BookAUM{L_1:\ \dfrac{x-1}{1}=\dfrac{y-5}{-2}=\dfrac{z+8}{1}}
+ 与 \(L_2:\) \BookAUM{\begin{cases}x-y=6,\\2y+z=3,\end{cases}} 则 \(L_1\) 与 \(L_2\) 的夹角为\BookALChoiceBlank．}\par
+\BookAUG{2.10}
+\BookAUSplitAB
+% 514 从(C)(D)起，保持本例所有权，不预开解。

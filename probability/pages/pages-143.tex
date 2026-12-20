@@ -1,0 +1,66 @@
+% Original Example 6.8 through the log-likelihood, with part (2) continuing on 144.
+\bookbody{9.54}{20.0}
+\vspace*{-3.5mm}
+\begin{bookexample}\probnewex{prob6-life-estimator}
+设某种产品的使用寿命$T$的分布函数$F(t)$满足方程
+ \bookwordmark{p68ode}{$\displaystyle F'(t)+\frac{2t}{\theta^2}[F(t)-1]=0,\ t\geqslant0$}，\\[4.6mm]
+$F(0)=0$，其中$\theta$为大于$1$的参数，且产品性能$\displaystyle Q(\theta)=\frac{\theta^2}2\ln\theta-\frac34\theta^2+\theta$．
+\probAside{\booklinkaside{p68ode.south west}{7.7mm}{-4.6mm}{-16}{求解该微分方程，得到$F(t)$}}
+\vspace{2.6mm}
+\probresetsteps
+\par\probPairedStep{p68survival-q}{p68survival-a}求概率$P\{T>t\}$与$P\{T>s+t\mid T>s\}$，其中$s>0,\ t>0$；
+\par\probPairedStep{p68theta-q}{p68theta-a}任取$n$个这种产品做寿命试验，测得它们的寿命分别为$t_1,\ t_2,\ \cdots,\ t_n$，
+求$\theta$的最大似然估计值$\widehat\theta$；
+\par\probPairedStep{p68Q-q}{p68Q-a}求产品性能$Q$的最大似然估计值$\widehat Q$．
+\vspace{3.65mm}
+\begin{booksolution}
+首先求$F(t)$，由\bookwordanchor{p68odeLinear}{$\displaystyle F'(t)+\frac{2t}{\theta^2}F(t)=\frac{2t}{\theta^2}$}，知
+\vspace{4.25mm}
+\probDisplay{\begin{aligned}[t]
+ \bookwordanchor{p68odeF}{$F(t)$}&=\mathrm e^{-\int\frac{2t}{\theta^2}\,\mathrm dt}
+ \left(\int\mathrm e^{\int\frac{2t}{\theta^2}\,\mathrm dt}\frac{2t}{\theta^2}\,\mathrm dt+C\right)\\[4.1mm]
+ &=\mathrm e^{-\frac{t^2}{\theta^2}}\left[\int\mathrm e^{\frac{t^2}{\theta^2}}\,\mathrm d\left(\frac{t^2}{\theta^2}\right)+C\right]\\[4.1mm]
+ &=\mathrm e^{-\frac{t^2}{\theta^2}}\left(\mathrm e^{\frac{t^2}{\theta^2}}+C\right)
+ =1+C\mathrm e^{-\frac{t^2}{\theta^2}},\ t\geqslant0\text{．}
+ \end{aligned}}
+\probAside{\probAt{25.5mm}{85.1mm}{\shortstack[l]{一阶线性微分方程，直接\\用公式法求解}}
+ \tikz[remember picture,overlay]{\draw[probsixarrow](p68odeLinear.south)
+   to[out=-72,in=176]([xshift=-1.85mm]p68odeF.west);}}
+\vspace{2.35mm}
+\par 由$F(0)=0$，知$C=-1$，故
+\vspace{.8mm}
+\probDisplay{F(t)=\begin{probcompactcases}1-\mathrm e^{-\frac{t^2}{\theta^2}},&t\geqslant0,\\0,&\text{其他}.\end{probcompactcases}}
+\probresetsteps
+\par\probPairedStep{p68survival-a}{p68survival-q}由条件知
+\vspace{.8mm}
+\probDisplay{P\{T>t\}=\mathrm e^{-\frac{t^2}{\theta^2}},}
+\vspace{3.65mm}
+\probDisplay{\begin{aligned}[t]
+ P\{T>s+t\mid T>s\}
+ &=\frac{\bookwordanchor{p68conditional}{$P\{T>s+t,\ T>s\}$}}{P\{T>s\}}\\[2.8mm]
+ &=\frac{P\{T>s+t\}}{P\{T>s\}}\\[2.8mm]
+ &=\mathrm e^{-\frac{t^2+2ts}{\theta^2}}\text{．}
+ \end{aligned}}
+\probAside{\probAt{65.7mm}{157.3mm}{\hyperref[pcondlaw]{条件概率公式}}
+ \tikz[remember picture,overlay]{\draw[probsixarrow]([xshift=79.25mm,yshift=-159.3mm]current page.north west)
+  to[out=22,in=180]([xshift=-1.0mm]p68conditional.north west);}}
+\par\probPairedStep{p68theta-a}{p68theta-q}总体$T$的概率密度为
+\vspace{.9mm}
+\probDisplay{f(t;\ \theta)=\begin{probcompactcases}\dfrac{2t}{\theta^2}\mathrm e^{-\frac{t^2}{\theta^2}},&t>0,\\
+ 0,&\text{其他}.\end{probcompactcases}}
+\vspace{1.05mm}
+\par 似然函数为
+\vspace{1.2mm}
+\probDisplay{L(\theta)=\begin{probcompactcases}
+ 2^n\theta^{-2n}t_1t_2\cdots t_n\mathrm e^{-\frac1{\theta^2}\sum_{i=1}^nt_i^2},
+ &\bookwordanchor{p68conditionts}{$t_1,\ t_2,\ \cdots,\ t_n>0$},\\[1.15mm]
+ 0,&\text{其他}.
+ \end{probcompactcases}}
+\vspace{2.2mm}
+\par 当$t_1,\ t_2,\ \cdots,\ t_n>0$时，
+ $\displaystyle \ln L(\theta)=n\ln2-2n\ln\theta+\sum_{i=1}^n\ln t_i-
+ \bookwordanchor{p68logfactor}{$\displaystyle\frac1{\theta^2}\sum_{i=1}^nt_i^2$}$．
+\probAside{\probAt{126.45mm}{234.25mm}{两边同时取对数}
+ \tikz[remember picture,overlay]{\draw[probsixarrow](p68conditionts.south east)
+  to[out=-57,in=17]([xshift=1.28mm]p68logfactor.north east);}}
+% The likelihood derivative belongs to 144, not this leaf.

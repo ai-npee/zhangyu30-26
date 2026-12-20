@@ -1,0 +1,64 @@
+% Original printed 258. The three circled transformation labels are printed above real equals signs.
+\BookUTop{258}{20.8}{-.08}
+\begin{bookexample}{ex-l08-006}
+\(\displaystyle\lim_{n\to\infty}\left(\frac{n+1}{n^2+1}+\frac{n+2}{n^2+4}+
+ \frac{n+3}{n^2+9}+\cdots+\frac{n+n}{n^2+n^2}\right)=\) \BookUBlank ．
+\vspace{1.3mm}
+\BookUChoiceFour{ex-l08-006}{\(\displaystyle\BookUI01{\frac{1+x}{1+x^2}}x\)}
+ {\(\displaystyle\BookUI01{\frac1{1+x}}x\)}
+ {\(\displaystyle\BookUI01{\frac{x}{1+x^2}}x\)}
+ {\(\displaystyle\BookUI01{\frac{2x}{1+x^2}}x\)}
+\vspace{1.5mm}
+\BookAnalysis{\(\displaystyle\lim_{n\to\infty}\sum_{i=1}^n f\!\left(\frac in\right)\cdot\frac1n=\BookUI01{f(x)}x,\quad
+ \lim_{n\to\infty}\sum_{i=1}^n f\!\left(\frac{2i-1}{2n}\right)\frac1n=\BookUI01{f(x)}x\)．}
+如 \(\displaystyle\lim_{n\to\infty}\left(\frac1{n^2+n+1}+\frac2{n^2+n+2}+\cdots+
+ \frac n{n^2+n+n}\right)\)，利用夹逼准则，有
+\vspace{1.2mm}
+\BookUMath{\BookUMark{u258FirstLeft}{$\displaystyle\frac{\dfrac{n(n+1)}2}{n^2+n+n}$}
+ \leqslant\sum_{i=1}^n\frac{i}{n^2+n+i}\leqslant
+ \BookUMark{u258FirstRight}{$\displaystyle\frac{\dfrac{n(n+1)}2}{n^2+n+1}$},%
+ \BookUCallout{u258FirstLeft.south}{0}{-3.95}{north}{north}{270}{90}{\(\dfrac12\)}%
+ \BookUCallout{u258FirstRight.south}{0}{-3.95}{north}{north}{270}{90}{\(\dfrac12\)}}
+\vspace{8.2mm}
+\noindent 故 \(\displaystyle\lim_{n\to\infty}\sum_{i=1}^n\dfrac{i}{n^2+n+i}=\dfrac12\)．\par
+此题若用夹逼准则，有
+\vspace{1.1mm}
+\BookUMath{\BookUMark{u258SecondLeft}{$\displaystyle\frac{n^2+\dfrac{n(n+1)}2}{n^2+n^2}$}
+ <\sum_{i=1}^n\frac{n+i}{n^2+i^2}<
+ \BookUMark{u258SecondRight}{$\displaystyle\frac{n^2+\dfrac{n(n+1)}2}{n^2+1}$},%
+ \BookUCallout{u258SecondLeft.south}{0}{-3.85}{north}{north}{270}{90}{\begin{tabular}{@{}c@{}}\(\dfrac34\)\\[.9mm]夹不住\end{tabular}}%
+ \BookUCallout{u258SecondRight.south}{0}{-3.85}{north}{north}{270}{90}{\(\dfrac32\)}}
+\vspace{12.6mm}
+\noindent\BookIAlignedRow{所以此题采用“凑定积分定义”法，即对于 \(\displaystyle\lim_{n\to\infty}\sum_{i=1}^n g(n,i)\)，判别 \(g(n,i)\) 能否写成
+ \(f\!\left(\dfrac in\right)\cdot\dfrac1n\) 或 \(\dfrac1n f\!\left(\dfrac{2i-1}{2n}\right)\)．}\par
+\begin{booksolution}
+应选\BookUSelect{ex-l08-006}{A}．\par
+\vspace{1.2mm}
+\BookULeftLine{7.45}{\lim_{n\to\infty}\left(\frac{n+1}{n^2+1}+\frac{n+2}{n^2+4}
+ +\frac{n+3}{n^2+9}+\cdots+\frac{n+n}{n^2+n^2}\right)=
+ \lim_{n\to\infty}\sum_{i=1}^n\BookUMark{u258Fit}{$\displaystyle\frac{n+i}{n^2+i^2}$}%
+ \BookUCallout{u258Fit.north east}{10.15}{3.95}{west}{north west}{47}{169}{%
+ \begin{tabular}{@{}l@{}}对于 \(n\) 项和的极限，先提 \(\dfrac1n\)；\\[1.1mm]
+ 若能凑成 \(f\left(\dfrac in\right)\)，则用定积分定义；\\[1.1mm]
+ 若不能，则考虑夹逼准则．\end{tabular}}}
+\vspace{1.8mm}
+\BookULeftLine{6.1}{\BookUStepEqual{1}{eq-l08-006-step-1}\lim_{n\to\infty}\sum_{i=1}^n\frac{n^2+ni}{n^2+i^2}\cdot\frac1n
+ \BookUStepEqual{2}{eq-l08-006-step-2}\lim_{n\to\infty}\sum_{i=1}^n
+ \frac{1+\dfrac in}{1+\left(\dfrac in\right)^2}\cdot\frac1n
+ \BookUStepEqual{3}{eq-l08-006-step-3}\BookUI 01{\frac{1+x}{1+x^2}}x\text{．}}
+\end{booksolution}
+\begin{booknote}[before skip=5.55mm,after skip=2.55mm,top=3.6mm,bottom=4.0mm]
+\BookUNotePace{21.15}
+“凑定积分定义”的步骤如下：\par
+\indent\BookUItemRef{eq-l08-006-step-1}{1}先提出 \(\dfrac1n\)；
+\BookUItemRef{eq-l08-006-step-2}{2}再凑出 \(\dfrac in\)；
+\BookUItemRef{eq-l08-006-step-3}{3}由于 \(\dfrac in=0+\dfrac{1-0}{n}i\)，故
+\(\dfrac in\) 可以读作“\(0\) 到 \(1\) 上的 \(x\)”，且 \(\dfrac1n=\dfrac{1-0}{n}\)，读作“\(0\) 到 \(1\) 上的 \(\mathrm dx\)”，于是，“凑定义”完毕．
+\end{booknote}
+\end{bookexample}
+
+\begin{bookexample}{ex-l08-007}
+设 \(f(x)\) 是 \([a,b]\) 上非负的连续函数，且 \(f(x)\) 不恒等于零，证明必有 \(\BookUF>0\)．
+\begin{bookiproof}
+因函数 \(f(x)\) 在 \([a,b]\) 上不恒等于零，且非负，故至少存在一点 \(x_0\in(a,b)\)，使得 \(f(x_0)\ne0\)，即 \(f(x_0)>0\)．\par
+% Same ex-l08-007 proof continues on 259.

@@ -1,0 +1,63 @@
+% Complete the genuine proof on 163, then elective Examples 2 and 3.
+\bookbody{9.54}{17.6}\vspace*{-2.05mm}
+\probDisplay{P(AB)-P(A)P(AB)>P(A)P(B)-P(A)P(AB),}
+\vspace{1.8mm}
+\probEqPrefix{于是}{P(AB)[1-P(A)]>P(A)[P(B)-P(AB)],}
+\vspace{1.8mm}
+\probEqPrefix{即}{P(AB)P(\overline A)>P(A)P(B\overline A),}
+\vspace{2.0mm}
+\probEqPrefix{故}{\frac{P(AB)}{P(A)}>\frac{P(B\overline A)}{P(\overline A)},}
+\vspace{1.7mm}
+\probEqPrefix{即}{P(B\mid A)>P(B\mid\overline A)\text{．}}
+\vspace{1.65mm}
+\par 证毕．
+\end{probbookproof}
+\begin{booknote}[height=8.25mm,before skip=4.15mm,after skip=2.65mm,top=1.1mm,bottom=1.0mm]
+ \bookbody{9.54}{17.2}
+ 本题即证$A$与$B$相互有利$\Leftrightarrow B$与$A$相互有利，也即相互有利的对称性．
+\end{booknote}
+\end{bookexample}
+\bookbody{9.54}{17.25}
+\begin{bookexample}\probnewex{elective-example-two}
+设$A$、$B$为随机事件，且$0<P(B)<1$，则下列命题中为假命题的是
+\probBNineTextLink{electex2-question}{electex2-answer}{\probblankchoice}．
+\par\probBNineTextLink{electex2A-q}{electex2A-a}{(A)} 若$P(A\mid B)>P(A)$，则$P(\overline A\mid\overline B)>P(\overline A)$
+\par\probBNineTextLink{electex2B-q}{electex2B-a}{(B)} 若$P(A\mid B)=P(A)$，则$P(A\mid\overline B)=P(A)$
+\par\probBNineTextLink{electex2C-q}{electex2C-a}{(C)} 若$P(A\mid B)>P(A\mid\overline B)$，则$P(A\mid B)>P(A)$
+\par\probBNineTextLink{electex2D-q}{electex2D-a}{(D)} 若$P(A\mid A\cup B)>P(\overline A\mid A\cup B)$，则$P(A)>P(B)$
+\vspace{.4mm}
+\begin{booksolution}\probBNineTextLink{electex2-answer}{electex2-question}{应选(D)}．
+\par \probBNineTextLink{electex2A-a}{electex2A-q}{选项(A)}，由$P(A\mid B)>P(A)$可得$P(AB)>P(A)P(B)$，即$A$与$B$相互有利，于是
+$\overline A$与$\overline B$相互有利，则$P(\overline A\mkern1.5mu\overline B)>P(\overline A)P(\overline B)$，
+即$\displaystyle\frac{P(\overline A\mkern1.5mu\overline B)}{P(\overline B)}>P(\overline A)$，
+也即$P(\overline A\mid\overline B)>P(\overline A)$．故选项(A)正确．
+\par \probBNineTextLink{electex2B-a}{electex2B-q}{选项(B)}，由$P(A\mid B)=P(A)$，知$A$、$B$相互独立，
+故$A$与$\overline B$相互独立，于是$P(A\mid\overline B)=P(A)$，选项(B)显然正确．
+\par \probBNineTextLink{electex2C-a}{electex2C-q}{选项(C)}，由$P(A\mid B)>P(A\mid\overline B)$知，
+$A$与$B$相互有利，于是$P(A\mid B)>P(A)$，故选项(C)正确．
+\par \probBNineTextLink{electex2D-a}{electex2D-q}{选项(D)}，
+$\displaystyle P(A\mid A\cup B)=\frac{P[A(A\cup B)]}{P(A\cup B)}
+ =\frac{P(A)}{P(A\cup B)}=\frac{P(A)}{P(A)+P(B)-P(AB)}$，
+\vspace{.9mm}
+\probDisplay{P(\overline A\mid A\cup B)=\frac{P[\overline A(A\cup B)]}{P(A\cup B)}
+ =\frac{P(\overline AB)}{P(A\cup B)}=\frac{P(B)-P(AB)}{P(A)+P(B)-P(AB)},}
+\par\noindent 则有$P(A)>P(B)-P(AB)$，不能说明$P(A)>P(B)$一定成立，故选项(D)不正确．
+\end{booksolution}
+\end{bookexample}
+\vspace{1.15mm}
+\begin{bookexample}\probnewex{elective-example-three}
+{\bookbody{9.29}{17.25}设随机事件$A$与$B$相互独立，$0<P(A)<1$，$P(C)=1$，则下列事件中不相互独立的是\probBNineTextLink{electex3-question}{electex3-answer}{(\hspace{.80em})}．\par}
+\bookchoices[mode=four]{$A$，$B$，$A\cup C$}{$A$，$B$，$A-C$}{$A$，$B$，$AC$}{$A$，$B$，$\overline A\mkern1.5mu\overline C$}
+\begin{booksolution}\probBNineTextLink{electex3-answer}{electex3-question}{应选(C)}．
+\par 由$P(C)=1$，有$P(\overline C)=1-P(C)=0$，且$P(A\cup C)\geqslant P(C)=1$，故$P(A\cup C)=1$．
+\par $P(A-C)=P(A\overline C)\leqslant P(\overline C)=0$，故$P(A-C)=0$．
+\par $P(AC)=P(A)-P(A\overline C)=P(A)$，由题设，$0<P(AC)<1$．
+\par $P(\overline A\mkern1.5mu\overline C)\leqslant P(\overline C)=0$，故$P(\overline A\mkern1.5mu\overline C)=0$．
+\par 又根据“概率为$0$或$1$的事件与任何事件相互独立”，而$A$、$B$也相互独立，所以选项(A)、(B)、(D)中的事件相互独立，
+如$P[AB(A\cup C)]=P(AB)P(A\cup C)=P(A)P(B)P(A\cup C)$，而
+\vspace{1.0mm}
+\probDisplay{P(AAC)=P(AC)=P(A)\ne P(A)P(AC),}
+\vspace{.9mm}
+\par\noindent 所以选项(C)中的事件$A$、$B$、$AC$不相互独立，故选(C)．
+\end{booksolution}
+\end{bookexample}

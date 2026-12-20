@@ -1,0 +1,31 @@
+\BookBGPage{638}{18.6}{.35}
+\BookBGD{\BookBGL{\sum_{i=1}^n f\left(0+\frac{x-0}n i\right)\frac{x-0}n}
+ =\BookBGT{0}{x}{f(t)}\text{．}}
+\BookBGG{2.23}
+\begin{bookBGSum}{005}
+\BookBGfit{21.2}{设 \BookBGM{f(x)=\begin{cases}
+ \displaystyle\BookBGL{\frac1n}
+ \left(1+\cos\frac xn+\cos\frac{2x}n+\cdots+\cos\frac{n-1}n x\right),&x>0,\\[.58mm]
+ a,&x=0,\\
+ f(-x),&x<0
+ \end{cases}} 连续，则 \(a=\BookBGBlank\)．}\par
+\BookBGG{2.70}
+\BookBDSolution{sum-005}
+\begin{booksolution}
+应填1．\par
+\BookBGG{2.65}
+\BookBGIntro{\hspace{\parindent}当 \(x>0\) 时，}{f(x)=\BookBGL{\frac1n\sum_{i=0}^{n-1}\cos\frac xn i}
+  =\BookBGL{\frac1x\sum_{i=0}^{n-1}\cos\frac xn i\cdot\frac xn}}
+\BookBGG{1.78}
+\BookBGD{=\frac1x\BookBGT{0}{x}{\cos t}=\frac1x\left.\sin t\right|_0^x=\frac{\sin x}x\text{；}}
+\BookBGG{2.20}
+\indent 当 \(x<0\) 时，\BookBGM{f(x)=f(-x)=\frac{\sin(-x)}{-x}=\frac{\sin x}x}．\par
+\BookBGG{3.43}
+\indent 综上所述，\BookBGM{f(x)=\begin{cases}\frac{\sin x}x,&x\ne0,\\[.40mm]a,&x=0,\end{cases}}
+ 故由 \(f(x)\) 连续，得 \BookBGM{a=\lim_{x\to0}\frac{\sin x}x=1}．
+\end{booksolution}
+\end{bookBGSum}
+\BookBGG{10.65}
+\BookBDMajor{improper-comprehensive}{反常积分敛散性的综合判别法}
+\BookBGG{18.30}
+\BookNCentre{\BookBGArt{p638-improper-map}}\par

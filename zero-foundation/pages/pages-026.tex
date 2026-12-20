@@ -1,0 +1,25 @@
+% Original printed folio 26. Still inside the actual example 36 from 25.
+\ZeroPage{26}{22.0}{0.22}
+\ZeroChoices[vertical]{在区间 $[-2,-1]$ 上单调增加，在区间 $[3,4]$ 上单调增加}{在区间 $[-2,-1]$ 上单调增加，在区间 $[3,4]$ 上单调减少}{在区间 $[-2,-1]$ 上单调减少，在区间 $[3,4]$ 上单调增加}{在区间 $[-2,-1]$ 上单调减少，在区间 $[3,4]$ 上单调减少}
+\begin{zerosolution}{036}
+应选 \ZeroAnswerChoice{B}．\par
+\ZeroInd{由 $f(x)$ 是偶函数，则 $f(x)$ 关于 $x=0$ 对称．由 $f(x)=f(2-x)$，则 $f(x)$ 又关于 $x=1$ 对称，如\ZeroFigRef{006}所示．所以在区间 $[-2,-1]$ 上单调增加，在区间 $[3,4]$ 上单调减少．}
+\ZeroFigure{006}{\input{art/zero026-even-periodic.tex}}
+\end{zerosolution}
+\end{zeroexample}
+\ZeroPace{22.9}
+\begin{zeroexample}{037}
+设函数 $f(x)=\ln\lvert2x+1\rvert-\ln\lvert2x-1\rvert$，则 $f(x)$ \ZeroCBlankChoice．\par
+\begingroup\ZeroPace{25.05}
+\ZeroChoices[vertical]{是偶函数，且在区间 $\left(\dfrac12,+\infty\right)$ 上单调增加}{是奇函数，且在区间 $\left(-\dfrac12,\dfrac12\right)$ 上单调减少}{是偶函数，且在区间 $\left(-\infty,-\dfrac12\right)$ 上单调增加}{是奇函数，且在区间 $\left(-\infty,-\dfrac12\right)$ 上单调减少}
+\endgroup
+\begin{zerosolution}{037}
+应选 \ZeroAnswerChoice{D}．\par
+\ZeroCTight{\ZeroInd{已知 $f(x)=\ln\lvert2x+1\rvert-\ln\lvert2x-1\rvert$，故 $\begin{cases}2x+1\ne0,\\2x-1\ne0,\end{cases}$ 即 $x\ne\pm\dfrac12$，$f(x)$ 的定义域为\allowbreak $\left\{x\mid x\in\mathbb R,x\ne\pm\dfrac12\right\}$，关于坐标原点对称．}}
+\ZeroInd{又 $f(-x)=\ln\lvert1-2x\rvert-\ln\lvert-2x-1\rvert=\ln\lvert2x-1\rvert-\ln\lvert2x+1\rvert=-f(x)$，故 $f(x)$ 为奇函数；}
+\ZeroGap{2.05}
+\ZeroCTight{\ZeroInd{当 $x\in\left(-\dfrac12,\dfrac12\right)$ 时，$f(x)=\ln(2x+1)-\ln(1-2x)$，有 $\ln(2x+1)$ 在 $\left(-\dfrac12,\dfrac12\right)$ 上单调增加，}
+\ZeroNo{$-\ln(1-2x)$ 亦单调增加，故 $f(x)$ 在 $\left(-\dfrac12,\dfrac12\right)$ 上单调增加；}}
+\ZeroGap{5.55}
+\ZeroInd{当 $x\in\left(-\infty,-\dfrac12\right)$ 时，$f(x)=\ln(-2x-1)-\ln(1-2x)=\ln\dfrac{2x+1}{2x-1}=\ln\left(1+\dfrac2{2x-1}\right)$．}
+% Example 37 and the same solution both continue on printed folio 27.

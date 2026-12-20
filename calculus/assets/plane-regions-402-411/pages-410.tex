@@ -1,0 +1,44 @@
+% Editable coordinate charts, drawn from printed folio 410.
+\BookAJGraph{curve}{43}{%
+\BookAJP{6.25}{6.1}{-2.44}{2.51}{-1.84}{2.22}{%
+\path[ajarea]plot[samples=127,domain=0:360,variable=\t]
+ ({cos(\t)/sqrt(1+cos(\t)*sin(\t))},{sin(\t)/sqrt(1+cos(\t)*sin(\t))})--cycle;
+ \BookAJLabel{north west}{(0,0)}O
+ \BookAJLabel{east}{(0,-1.18)}{-1}\BookAJLabel{west}{(0,1.12)}1
+ \BookAJLabel{north}{(-1.14,0)}{-1}\BookAJLabel{north}{(.95,0)}1}}
+
+\BookAJGraph{curve}{44}{%
+\BookAJP{9.1}{8.8}{-0.31}{2.75}{-0.52}{2.7}{%
+\path[ajarea](0,0)--(0,2)--(.5,2)-- plot[samples=61,domain=.5:2,variable=\t]({\t},{1/\t})--(2,0)--cycle;
+ \draw[ajedge](.5,2)--(2,2)--(2,.5);
+ \draw[ajguide](.5,2)--(.5,0) (0,.5)--(2,.5);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,2)}2
+ \BookAJLabel{east}{(0,.52)}{\dfrac12}\BookAJLabel{north}{(.5,-.07)}{\dfrac12}\BookAJLabel{north}{(2,0)}2
+ \BookAJLabel{west}{(2.03,.53)}{y=\dfrac1x}}}
+
+\BookAJGraph{polar}{1}{%
+\BookAJP{11.6}{11.2}{-0.45}{1.64}{-0.54}{1.91}{%
+\path[ajarea](0,0)--(0,1)--(1,1)--cycle;
+ \draw[ajedge](-.44,1)--(1.58,1) (-.44,-.44)--(1.36,1.36);
+ \BookAJLabel{south east}{(0,0)}O\BookAJLabel{south east}{(0,1)}1}}
+
+\BookAJGraph{polar}{2}{%
+\BookAJP{16.1}{16.1}{-0.26}{1.6}{-0.28}{1.55}{%
+\path[ajarea](0,0)--(1,0)--(1,1)--cycle;
+ \draw[ajedge](-.18,-.18)--(1.14,1.14) (1,-.20)--(1,1.13);
+ \BookAJLabel{north west}{(0,0)}O\BookAJLabel{north}{(1.07,0)}1
+ \BookAJLabel{west}{(1.05,1.02)}{y=x}}}
+
+\BookAJGraph{polar}{3}{%
+\BookAJPlot{10.3}{12.8}{-0.52}{2.53}{-0.49}{1.72}{\theta}{r}{%
+\path[ajarea](0,0)--(0,1)--(2,1)--cycle;
+ \draw[ajguide](2,1)--(2,0);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}{\pi}
+ \BookAJLabel{north}{(1.98,0)}{2\pi}\BookAJLabel{south west}{(1.89,1.03)}{r=\dfrac{\theta}{2}}}}
+
+\BookAJGraph{polar}{4}{%
+\BookAJP{14.9}{14.9}{-0.39}{1.46}{-0.51}{1.09}{%
+\path[ajarea](0,0)--(1,0)arc[start angle=0,end angle=45,radius=1]--cycle;
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{north}{(1,0)}1
+ \BookAJLabel{south east}{(.48,.48)}{y=x}\BookAJLabel{west}{(.93,.48)}{x^2+y^2=1}}}
+

@@ -1,0 +1,70 @@
+% Original 222 (source PDF physical 230). Continues 221(ii); no repeated section title.
+\LinCanvasBegin{226}
+\BTwentyThreeAxis(60.2,20.1)--(60.2,9.55);
+\BTwentyThreeAxis(60.2,20.1)--(55.4,25.4);
+\draw[line width=.145mm,dash pattern=on .78mm off .46mm](60.2,20.1)--(67.8,20.1);
+\BTwentyThreeAxis(67.9,18.85)--(70.65,17.10);
+\LTLine{61.6}{11.0}{\(\BElevenReal^{n}\)}
+\LTLine{68.4}{20.8}{\(\BS x\)}
+\BTwentyThreeAxis(74.8,20.1)--(87.1,20.1);
+\LTLine{79}{19.1}{\(\BS A\)}
+\LTLine{70.4}{26.2}{\(\BS A\)：线性映射}
+\BTwentyThreeAxis(96,20.1)--(96,9.55);
+\BTwentyThreeAxis(96,20.1)--(91.4,25.55);
+\draw[line width=.145mm,dash pattern=on .78mm off .46mm](96,20.1)--(101.2,24.0);
+\BTwentyThreeAxis(99.25,20.85)--(100.1,18.35);
+\LTLine{97.1}{11.05}{\(\BElevenReal^{m}\)}
+\LTLine{100.8}{21.7}{\(\BS b\)}
+\BTwentyOnePenLimit{105.7}{20.0}{39.3}{\(\BS A\) 作用在向量 \(\BS x\) 上，\(\BS x\) 经过一}
+\BTwentyOnePenLimit{105.7}{24.15}{39.3}{系列的变换，变成了向量 \(\BS b\)}
+\node[anchor=base]at(79.8,32.1){\BTwentyThreeFigOne};
+\BThirteenNoteBox{0}{35.0}{152}{52.7}
+\BFNoteLimit{8.0}{41.7}{141.3}{\booknoteicon\bookwordspace 要注意的是，线性映射 \(\BS A\) 可能可以作矩阵分解：
+ \(\BS A=\BS A_1\BS A_2\BS A_3\cdots\)，其中 \(\BS A_i\) 表示不同类型的映射，}
+\BFNoteLimit{2.1}{49.8}{146.2}{如 \(\BS A_1\) 为旋转映射，\(\BS A_2\) 为伸缩映射，\(\BS A_3\) 为剪切映射，……}
+\LTLine{6.62}{59.97}{\BTwentyThreeDot{3}\(\BS A\BS x=\BS b\Rightarrow\BS A^{\mathrm T}\BS A\BS x=\BS A^{\mathrm T}\BS b\) 必有解．}
+\LTLine{6.62}{67.36}{\BTwentyThreeDot{4}\(\BS A\) 的 4 个子空间（见\BTwentyThreeFigTwoRef）．}
+% The two gray planes, five direction arrows, and all labels are native editable vector.
+\filldraw[fill=black!28,draw=black,line width=.15mm](79.2,86.6)--(70.85,85.9)--(67.4,79.05)--(75.65,79.75)--cycle;
+\filldraw[fill=black!28,draw=black,line width=.15mm](79.2,86.6)--(89.65,83.35)--(95.45,89.7)--(85.20,92.95)--cycle;
+\BTwentyThreeAxis(79.2,86.6)--(79.2,73.42);
+\BTwentyThreeAxis(79.2,86.6)--(86.65,76.50);
+\BTwentyThreeAxis(79.2,86.6)--(75.65,79.75);
+\BTwentyThreeAxis(79.2,86.6)--(70.85,85.9);
+\BTwentyThreeAxis(79.2,86.6)--(89.65,83.35);
+\BTwentyThreeAxis(79.2,86.6)--(85.2,92.95);
+\BTwentyThreeAxis(81.15,74.0)..controls(82.35,74.15)and(83.78,75.33)..(84.0,76.31);
+\LTLine{72.6}{71.82}{\(V_1\colon\BS A\)}
+\LTLine{82.4}{73.45}{\(\BS A\BS x_2=\BS b\)}
+\LTLine{87.9}{77.7}{\(V_3\colon\BS b\)}
+\LTLine{52.95}{89.75}{\(V_4(\BS x_3)\colon\BS A^{\mathrm T}\BS x_3=\BS0\)}
+\LTLine{83.7}{96.8}{\(V_2(\BS x_1)\colon\BS A\BS x_1=\BS0\)}
+\node[anchor=base]at(80.1,104.25){\BTwentyThreeFigTwo};
+\LTLine{6.7}{116.1}{\(V_1\colon\) \(\BS A\) 的行向量%
+ \(\displaystyle\LinMat{\BTwentyThreeAlpha1\\\BTwentyThreeAlpha2\\\vdots\\\BTwentyThreeAlpha m}\)空间．}
+\LTLine{6.7}{133.0}{\(V_2(\BS x_1)\colon\) \(\BS A\) 的行向量归零空间．%
+ \(\BS A\BTwentyThreeMarked{\BS x_1}=\BS0\) 的解空间．}
+\LTLine{6.7}{141.2}{\(V_3\colon\) \(\BS A\) 的列向量空间%
+ \(\BS b=\BS A\BS x_2=x_1\BTwentyThreeBeta1+\cdots+x_n\BTwentyThreeBeta n\)．}
+\LTLine{6.7}{149.0}{\(V_4(\BS x_3)\colon\) \(\BS A\) 的列向量归零空间．%
+ \(\BS A^{\mathrm T}\BTwentyThreeMarked{\BS x_3}=\BS0\) 的解空间．}
+\LTPen{-.3}{121.5}{“\(\perp\)”}
+\draw[LinR3Pen,line width=.15mm](5.72,115.1)..controls(3.66,120.8)and(3.96,127.7)..(5.72,132.3);
+\LTPen{-.3}{143.5}{“\(\perp\)”}
+\draw[LinR3Pen,line width=.15mm](5.74,139.79)..controls(4.10,141.60)and(4.36,146.28)..(5.74,148.0);
+\node[anchor=base,scale=.93]at(57.70,128.74){\BTwentyOneStar};
+\node[anchor=base,scale=.93]at(59.34,144.75){\BTwentyOneStar};
+\LTLine{6.67}{156.0}{(2) \BNTerm{重要结论}．}
+\BFRichline{6.67}{163.0}{145.10}{\BTwentyThreeDot{1}设 \(\BTwentyThreeAlpha1,\BTwentyThreeAlpha2,\ldots,\BTwentyThreeAlpha n\)
+ 是非齐次线性方程组 \(\BS A\BS x=\BS b\,(\BS b\ne\BS0)\) 的解，则}
+\LTLine{6.72}{175.85}{a.\ 当 \(k_1\BTwentyThreeAlpha1+k_2\BTwentyThreeAlpha2+\cdots+k_n\BTwentyThreeAlpha n=\BS0\) 时，
+ \(\displaystyle\sum_{i=1}^{n}k_i=0\)；}
+\LTLine{6.72}{189.0}{b.\ 若 \(k_1\BTwentyThreeAlpha1+k_2\BTwentyThreeAlpha2+\cdots+k_n\BTwentyThreeAlpha n\) 是
+ \(\BS A\BS x=\BS b\) 的解，则 \(\displaystyle\sum_{i=1}^{n}k_i=1\)．}
+\BThirteenNoteBox{0}{194.57}{152}{224.3}
+\BFNoteLimit{8.1}{200.05}{140.3}{\BTwentyThreeProof{\LinAt{b23-proof-222-a}\LinGo{b23-proof-223-b}{a.}\ 在
+ \(k_1\BTwentyThreeAlpha1+k_2\BTwentyThreeAlpha2+\cdots+k_n\BTwentyThreeAlpha n=\BS0\) 两端左边乘 \(\BS A\)，得}}
+\LTMath{77.15}{209.93}{k_1\BS A\BTwentyThreeAlpha1+k_2\BS A\BTwentyThreeAlpha2+\cdots+k_n\BS A\BTwentyThreeAlpha n
+ =\sum_{i=1}^{n}k_i\cdot\BS b=\BS0\text{，}}
+\BFNoteLimit{2.16}{219.65}{147}{因 \(\BS b\ne\BS0\)，故 \(\displaystyle\sum_{i=1}^{n}k_i=0\)．}
+\LinCanvasEnd

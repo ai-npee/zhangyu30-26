@@ -1,0 +1,16 @@
+% Native y=e^x/x with y=k, minimum x=1 and the e tick linked by guides.
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,line width=.194mm,
+ every node/.style={font=\fontsize{8.85bp}{10.00bp}\selectfont,inner sep=.14mm}]
+ \draw[->](-17.1,0)--(25.6,0)node[below right,xshift=-.46mm]{$x$};
+ \draw[->](0,-13.95)--(0,14.65)node[below left]{$y$};
+ \node[below right]at(.18,0){$O$};
+ \begin{scope}
+ \clip(-17.1,-13.95)rectangle(26.05,14.2);
+ \draw[domain=-1.62:-.026,samples=129]plot({9.7*\x},{1.83*exp(\x)/(\x)});
+ \draw[domain=.06:2.65,samples=168]plot({9.7*\x},{1.83*exp(\x)/(\x)});
+ \end{scope}
+ \draw[densely dashed,line width=.145mm](0,{1.83*exp(1)})--(9.7,{1.83*exp(1)})--(9.7,0);
+ \node[left]at(0,{1.83*exp(1)}){\(\mathrm e\)};
+ \node[below]at(9.7,0){$1$};
+ \draw(-5.1,7.43)--(25.65,7.43)node[right]{$y=k$};
+\end{tikzpicture}

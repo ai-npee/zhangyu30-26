@@ -1,0 +1,58 @@
+% New roles for true exercise continuations and the separately numbered elective part.
+\newcommand\probBSixteenAnswerNumber{%
+ \par\indent\refstepcounter{probanswer}\label{probans:\theprobanswer}%
+ \makebox[7.2mm][l]{\hyperref[probex:\theprobanswer]{\bfseries\theprobanswer}}\ignorespaces}
+\newcommand\probBSixteenET[1]{\begin{aligned}[t]
+ ET&=E\left(\overline X^2-\frac1nS^2\right)=E(\overline X^2)-\frac1nE(S^2)\\[3.65mm]
+ &=D\overline X+(E\overline X)^2-\frac1nE(S^2)
+ =\frac{\sigma^2}n+\mu^2-\frac{\sigma^2}n\\[3.65mm]
+ &=\mu^2#1
+ \end{aligned}}
+
+% An independent printed part after Lecture 6, with its own true marks and examples.
+\newcount\probBSixteenElectiveFolio
+\global\probBSixteenElectiveFolio=32767\relax
+\let\probBSixteenPriorChrome\bookprintchrome
+\renewcommand\bookprintchrome{%
+ \ifnum\value{page}<\probBSixteenElectiveFolio
+   \probBSixteenPriorChrome
+ \else
+   \ifnum\value{page}=\probBSixteenElectiveFolio
+      \ZYThirtyRenderPageChrome{1}{}{选学内容}{\thepage}%
+   \else
+      \ZYThirtyRenderPageChrome{0}{}{选学内容}{\thepage}%
+   \fi
+ \fi}
+\newcounter{probElectiveSection}
+\newcommand\probBSixteenElectiveOpen{%
+ \global\probBSixteenElectiveFolio=\value{page}\relax
+ \setcounter{bookexample}{0}\setcounter{probElectiveSection}{0}%
+ \gdef\theHbookexample{electives.\arabic{bookexample}}%
+ \gdef\thebookexample{\arabic{bookexample}}%
+ \renewcommand\bookexamplebadge{\ZYExampleBadge{\arabic{bookexample}}}%
+ \phantomsection\label{prob-elective}\ZYFRTargetLabel{elective}\pdfbookmark[0]{选学内容}{prob-elective-open}%
+ \par\noindent\makebox[\linewidth][c]{%
+  \begin{tikzpicture}[x=1mm,y=1mm,line cap=round,line join=round]
+  \useasboundingbox(0,0)rectangle(43.8,19.3);
+  \fill[ruleblue!75] (2.4,2.65)--(42.9,2.65)--(42.9,16.95)--(2.4,16.95)--cycle;
+  \fill[white,rounded corners=.73mm] (4.5,3.85)rectangle(41.42,15.8);
+  \draw[pressblue,line width=.85pt](43.05,2.15)--(43.05,17.25);
+  \fill[ruleblue] (.00,1.38)rectangle(4.82,17.91);
+  \fill[badgeblue,rounded corners=.85mm] (.77,.40)rectangle(3.85,19.2);
+  \fill[pressblue!80!ruleblue] (.00,1.38)rectangle(1.1,18.00);
+  \node[inner sep=.1mm,anchor=center,font=\bookbrush\fontsize{19.1bp}{21.1bp}\selectfont,text=pressblue]
+   at(22.9,9.75){\ZYBOneReturn{toc}{选学内容}};
+  \end{tikzpicture}}\par}
+\newcommand\probBSixteenElectiveSection[2]{%
+ \par\noindent\refstepcounter{probElectiveSection}\phantomsection\label{#1}\ZYFRTargetLabel{e\arabic{probElectiveSection}}\pdfbookmark[1]{#2}{prob-#1}%
+ \ZYThreeMainHeading{\chinese{probElectiveSection}}{\ZYBOneReturn{toc}{#2}}\par}
+\usetikzlibrary{decorations.pathmorphing}
+\newcommand\probBSixteenHollowStar{%
+ \tikz[baseline=.01ex,x=.67mm,y=.67mm,line join=round]{%
+  \filldraw[fill=wash,draw=badgeblue,line width=.55pt](0:1.28)--(36:.61)--(72:1.28)--(108:.61)--(144:1.28)--
+   (180:.61)--(216:1.28)--(252:.61)--(288:1.28)--(324:.61)--cycle;}}
+\newcommand\probBSixteenWave[1]{\tikz[remember picture,overlay]{
+ \draw[annotblue,decorate,decoration={snake,amplitude=.27mm,segment length=1.6mm},line width=.46pt]
+ ([yshift=-.27mm]#1.south west)--([yshift=-.27mm]#1.south east);}}
+\newcommand\probBSixteenBlueProof[2]{\probBNineTextLink{#1}{#2}{\bookterm{证}}\hspace{.85em}}
+\endinput

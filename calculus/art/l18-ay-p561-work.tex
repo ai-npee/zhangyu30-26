@@ -1,0 +1,21 @@
+% 有向弧段受力做功A→B，力和弧微分要分清箭向。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-5,-3.3)rectangle(51.5,32.3);
+\draw[at arrow](-5,0)--(33.75,0)node[at text,right]{\(x\)};
+\draw[at arrow](0,-3.0)--(0,26.8)node[at text,left]{\(y\)};
+\node[at text,below left]at(0,.2){\(O\)};
+\draw[ay ink](8.65,5.35)..controls(9.35,13.35)and(14.5,15.4)..(22.2,15.5)
+ ..controls(27.7,15.5)and(30.2,18.45)..(31.4,23.5);
+\draw[at arrow](12.1,12.7)--(17.85,17.5)node[at text,above]{\(\BookAYVec F\)};
+\draw[at arrow](21.95,15.5)to[out=3,in=-142](28.2,17.95);
+\node[at text,above]at(26.35,19.85){\(\BookAYvds\)};
+\node[at text,below]at(8.75,5.4){\(A\)};
+\node[at text,right]at(31.4,23.76){\(B\)};
+\node[at text]at(19.6,28.35){\(\BookAYVec F=(P,Q)\)};
+\node[at text,align=center]at(38.9,26.3){水平\\方向\\投影};
+\node[at text,align=center]at(47.9,26.3){铅直\\方向\\投影};
+\node[at text,align=center]at(42.4,12.25){\(\BookAYvds=(\BookAYd x,\BookAYd y)\)};
+\draw[at arrow](38.8,14.0)--(38.8,20.25) (47.6,14.0)--(47.6,20.25);
+\node[at text,anchor=west]at(36,7.5){弧微分向量};
+\draw[at arrow](33.55,11.15)to[out=-95,in=161](35.15,7.7);
+\end{tikzpicture}

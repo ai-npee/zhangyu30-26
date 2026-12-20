@@ -1,0 +1,73 @@
+% 原印32 = PDF物理40。例1.10跨页收尾；与印31互跳仅在真实两页都存在时启用。
+\LinCanvasBegin{226}
+\LTText{0}{6.7}{151.95}{\hspace{6.65mm}\LinAt{lin-b4-abstract-starone-second}然后，看\LVPreviousStar
+ 式等号右边第二个式子\(\LUDetCols{\LUalpha 3,\LUalpha 1,\LUalpha 3,\LinV{\gamma}}\)，第1，3列相等，根据行列式性质，两列成比例，
+ 行列式为0，故\LVPreviousStar 式等号右边第二个式子为0．}
+\LTLine{6.65}{23.9}{综上，本题结果为\(a+b\)．}
+\LTLine{6.65}{31.2}{\LTRoleName{总结}\bookwordspace{\bookrolefont
+ \bookfittedline{132.0mm}{线性代数比高等数学的解题方法更容易训练．盯住要求的，转化为与已知有联系的，一步步去解决．}}}
+\LTNote{0}{36.2}{151.95}{29.5}{}{2.2}{高阶带字母行列式，通常指4阶及4阶以上带字母的行列式，比较抽象．有两种基本类型，
+ 一种与高阶数值型行列式类似，元素排列有序，有一定规律性，且计算有一定规律，可通过初等变换最终化为三角形行列式定值，
+ 这类题一般阶数不大，即使大一些，但计算量不大，大家通过一定练习即可掌握．另一种如本题，主要通过行、列变换，与已知行列式对应，代值计算．}
+\LTLine{6.65}{73.25}{\LTEx{lin-b4-ex-111}设\(\LUalpha 1,\LUalpha 2,\LUalpha 3\)均为3维列向量，已知}
+\LTMathFit{76.0}{81.55}{149}{%
+ \LinV A=\LVCols{\LUalpha 1,\LUalpha 2,\LUalpha 3},\
+ \LinV B=\LVCols{\LUalpha 1-\LUalpha 2+2\LUalpha 3,\ 2\LUalpha 1+3\LUalpha 2-5\LUalpha 3,\
+ \LUalpha 1+2\LUalpha 2-\LUalpha 3}\text{，}}
+\LTLine{0}{89.5}{且\(|\LinV A|=2\)，则\(|\LinV B-\LinV A|=\LVblank\)．}
+\LUAnalysis{94.45}{本题\(\LinV A,\LinV B\)都是3维列向量拼起来的矩阵，虽然也是抽象的列与列之间的关系，但与上题不同，
+ 本题希望考生掌握向量与向量之间点积（内积）的情况．来实践一下，如果能够凑出来两个方阵相乘，那么
+ \(|\LinV A\LinV B|=|\LinV A|\cdot|\LinV B|\)（此公式考试常用）．}
+\LUSolution{117.15}{应填10．}
+\LTPen{28.45}{118.75}{此为所有对应的列相减}
+\LTPen{103.7}{118.75}{此运算要掌握第2讲所学的矩阵运算}
+\LinBlueArrow(63.35,123.1)--(60.4,120.55);
+\LinBlueArrow(98.9,123.1)--(102.65,121.0);
+\path[draw=LinR3Pen,rounded corners=.84mm,densely dashed,line width=.145mm](60.3,122.65)rectangle(143.4,130.75);
+\LTPen{62.1}{124.9}{即\(\LinV B-\LinV A=\LVCols{-\LUalpha 2+2\LUalpha 3,\ 2\LUalpha 1+2\LUalpha 2-5\LUalpha 3,\ \LUalpha 1+2\LUalpha 2-2\LUalpha 3}\)}
+\LTPen{24.75}{134.7}{两个矩阵相减即对应元素相减}
+\LinBlueArrow(15.25,139.25)to[bend left=22](24.35,136.2);
+\LinBlueArrow(59.5,133.0)--(61.3,130.8);
+\LTMathFit{69.9}{139.6}{132.4}{|\LinV B-\LinV A|=
+ \LUDetCols{-\LUalpha 2+2\LUalpha 3,\ 2\LUalpha 1+2\LUalpha 2-5\LUalpha 3,\ \LUalpha 1+2\LUalpha 2-2\LUalpha 3}
+ \mathrel{\overset{\text{\LUStarPair{lin-b4-coeff-star}{lin-b4-coeff-discuss}}}{=\joinrel=\joinrel=}}
+ \left|\LVCols{\LUalpha 1,\LUalpha 2,\LUalpha 3}
+ \LinMat{0&2&1\\-1&2&2\\2&-5&-2}\right|}
+\LTPen{11.3}{145.0}{\bookstar\bookstar\bookstar 很重要}
+\LTPen{61.5}{148.55}{\bookstar\bookstar\bookstar 很重要}
+\LinBlueArrow(22.0,148.9)--(22.0,154.2);
+\LinBlueArrow(78.0,148.85)--(80.55,145.15);
+\LTPen{3.15}{155.7}{矩阵实际上是一种数据的\\储存表格，表格相减，即\\表格对应的数据相减}
+\LTPen{88.0}{152.6}{作为基准}
+\LTArrow{93.5,151.8}{93.5,146.75}
+\LTPencil{86.4,146.55}{101.25,146.55}
+\LTPen{126.0}{148.4}{系数矩阵}
+\LinBlueArrow(114.3,145.35)to[bend right=23](125.3,149.2);
+\LTPen{81.5}{158.9}{\LVRoleLinkStar{lin-b4-coeff-star}{(*)}}
+\LTArrow{80.1,162.5}{90.85,162.5}
+\LTPen{91.5}{160.7}{拆分（组合矩阵拆成两个矩阵乘积，\\[.52mm]分块矩阵当作元素来运算）}
+\LTArrow{90.8,173.15}{80.8,173.15}
+\LTPen{91.5}{171.4}{乘积的运算}
+\LTPen{82.0}{175.3}{（多练）}
+\LTMath{37.75}{174.95}{=
+ \LUDetCols{\LUalpha 1,\LUalpha 2,\LUalpha 3}
+ \LinDet{0&2&1\\-1&2&2\\2&-5&-2}\text{，}}
+\LTPen{11.7}{184.65}{\(|\LinV A\LinV B|=|\LinV A|\cdot|\LinV B|\)}
+\path[draw=LinR3Pen,densely dashed,line width=.145mm](14.1,186.5)circle(3.1mm);
+\LinBlueArrow(18.1,184.9)--(18.1,179.6);
+\LinBlueArrow(15.3,189.1)to[bend right=23](31.5,190.0);
+\LTPen{32.3}{184.7}{意义：表示从一个坐标系到另一个坐标系变化的测度，等于分\\
+ 别的两个测度的乘积．（测度是数学专业“实变函数”课程中的\\
+ 名词，可简单理解为长度、面积、体积等．）}
+\LTLine{0}{199.5}{其中\(\LUDetCols{\LUalpha 1,\LUalpha 2,\LUalpha 3}=|\LinV A|=2\)．又}
+\LTMath{74.5}{212.9}{%
+ \LinDet{0&2&1\\-1&2&2\\2&-5&-2}
+ =\LTDetGrid{coefflast}{4.67}{0\&2\&1\\-1\&2\&2\\0\&-1\&2\\}{\LUSolidBox{coefflast-1-1}{coefflast-3-1}}
+ =\LinDet{2&1\\-1&2}=5\text{，}}
+\LTPen{32.5}{214.0}{2倍加至}
+\LinBlueArrow(42.75,211.85)to[bend right=13](42.7,216.65);
+\LTPen{75.8}{200.0}{按此列展开}
+\LinBlueArrow(71.6,206.45)to[bend left=17](75.3,201.5);
+\LTLine{0}{224.05}{故\(|\LinV B-\LinV A|=10\)．}
+\LinCanvasEnd
+

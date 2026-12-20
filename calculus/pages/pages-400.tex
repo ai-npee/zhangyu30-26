@@ -1,0 +1,69 @@
+% 原印400：例14.14公式尾；④换元法、①②及双层长等号与Jacobian公式。
+\BookAIPage{400}{17.85}{.15}
+\BookFormula{\BookAIM{\int\cos\theta\,\mathrm d\theta=\sin\theta+C}，
+ \BookAIM{\int\sin\theta\,\mathrm d\theta=-\cos\theta+C}．}
+\end{bookexample}
+\BookAIG{2.80}
+\BookAIPolarSub{换元法}{substitution}
+\BookAIG{2.70}
+\indent 二重积分亦有和定积分一脉相承的换元法，有时很有用，现介绍于此，供参考，若能够用上，可直接使用，不必证明．\par
+\BookAIG{1.9}
+\indent 先回顾一元函数积分换元法，见“\BookNRef{formula-l14-substitution-1d}{\BookCirc{1}}”，
+ 再看二重积分换元法，见“\BookNRef{formula-l14-substitution-2d}{\BookCirc{2}}”．\par
+\BookAIG{1.85}
+\indent\phantomsection\label{formula-l14-substitution-1d}\BookCirc{1}\BookAIM{\BookAIInt a b{f(x)}x
+ \BookAIWhy{\(x=\varphi(t)\)}\BookAIInt\alpha\beta{f[\varphi(t)]\varphi'(t)}t}．\par
+\BookAIG{1.8}
+\indent\BookNMark{ai400-swap-first}{a. \(f(x)\to f[\varphi(t)]\)．}\par
+\BookAIG{1.15}
+\indent\BookAIM{\text{b. }\int_a^b\to\int_\alpha^\beta}．\par
+\BookAIG{1.25}
+\indent\BookNMark{ai400-swap-last}{c. \(\mathrm dx\to\varphi'(t)\mathrm dt\)．}\par
+\BookNOverlay{%
+  \coordinate(ai400-swap-top)at([xshift=1.8mm]ai400-swap-first.north east);
+ \draw[aiblue,decorate,decoration={brace,amplitude=1.05mm}]
+ (ai400-swap-top)--(ai400-swap-top |- ai400-swap-last.south east)
+ node[midway,right=1.7mm,aibluelabel]{换元的三换};}
+\BookAIG{1.6}
+\indent 注意：$x=\varphi(t)$单调，存在一阶连续导数．\par
+\BookAIG{2.1}
+\indent\phantomsection\label{formula-l14-substitution-2d}\BookCirc{2}%
+ \BookAIM{\BookAIXY{D_{xy}}{f(x,y)}\BookTransformEquals[\(y=y(u,v)\)]{\(x=x(u,v)\)}
+ \BookAIDouble{D_{uv}}{f[x(u,v),y(u,v)]\left|\dfrac{\partial(x,y)}{\partial(u,v)}\right|}
+  {\mathrm du\mathrm dv}}．\par
+\BookAIG{2.10}
+\indent a. $f(x,y)\to f[x(u,v),y(u,v)]$．\par
+\BookAIG{1.45}
+\indent\BookAIM{\text{b. }\iint\limits_{D_{xy}}\to\iint\limits_{D_{uv}}}．\par
+\BookAIG{1.75}
+\indent c. \BookAIM{\mathrm dx\mathrm dy\to
+ \BookAIUnder{ai400-abs-jacobian}{\left|\dfrac{\partial(x,y)}{\partial(u,v)}\right|}
+ \mathrm du\mathrm dv}．\par
+\BookAIArrow{ai400-abs-jacobian.south east}{11.95}{.3}{west}{-26}{184}{$J$行列式的绝对值}
+\BookAIG{2.1}
+\BookZZFit{注意：其中\BookAIM{\begin{cases}x=x(u,v)\text{，}\\y=y(u,v)\end{cases}}是$(x,y)$面到$(u,v)$面的一一映射，
+ $x=x(u,v)$，$y=y(u,v)$存在一阶连}
+\BookAIG{1.20}
+\noindent 续偏导数，\phantomsection\label{formula-l14-jacobian}\BookAIM{
+ \dfrac{\partial(x,y)}{\partial(u,v)}=
+ \BookAIUnder{ai400-jacobian}{\begin{vmatrix}
+  \BookAFP x u & \BookAFP x v\\[1.1mm]
+  \BookAFP y u & \BookAFP y v\end{vmatrix}}\ne0}．\par
+\BookAIArrow{ai400-jacobian.south east}{11.25}{.2}{west}{-16}{180}{二阶行列式，称为$J$行列式}
+\BookAIG{2.05}
+\indent 另外，令\BookAIM{\begin{cases}x=r\cos\theta\text{，}\\y=r\sin\theta\text{，}\end{cases}}则\par
+\BookAIG{2.35}
+\BookAID{\begin{aligned}
+ \BookAIXY{D_{xy}}{f(x,y)}
+ &=\BookAIDouble{D_{r\theta}}{f(r\cos\theta,r\sin\theta)
+ \left|\begin{vmatrix}
+ \BookAFP x r&\BookAFP x \theta\\[1.1mm]
+ \BookAFP y r&\BookAFP y \theta
+ \end{vmatrix}\right|}{\mathrm dr\mathrm d\theta}\ \BookAIMark{ai400-conversion-tag}{}\\[1.75mm]
+ &=\BookAIDouble{D_{r\theta}}{f(r\cos\theta,r\sin\theta)\left|
+  \begin{vmatrix}\cos\theta&-r\sin\theta\\\sin\theta&r\cos\theta\end{vmatrix}\right|}{\mathrm dr\mathrm d\theta}
+ =\BookAIDouble{D_{r\theta}}{f(r\cos\theta,r\sin\theta)}{r\mathrm dr\mathrm d\theta}\text{．}
+ \end{aligned}}
+\BookNOverlay{\node[aibluelabel,anchor=west]at([xshift=3.9mm]ai400-conversion-tag.east){“换元法”};}
+\BookAIG{1.2}
+\indent 这就是直角坐标系到极坐标系的换元过程．\par

@@ -1,0 +1,28 @@
+% 图18-12，第一卦限四分之一柱面；上左为原有微蓝投影。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-13,-8.2)rectangle(35.9,42.6);
+ \begin{scope}[shift={(-7.2,31.8)}]
+  \fill[ay wash](0,0)rectangle(6.8,8);
+  \draw[ay ink](0,0)rectangle(6.8,8);
+  \draw[at arrow](-4,0)--(12.2,0)node[at text,right]{\(x\)};
+  \draw[at arrow](0,-2.1)--(0,10.4)node[at text,right]{\(z\)};
+  \node[at text,left]at(0,8){\(1\)};\node[at text,below]at(6.8,0){\(R\)};
+  \node[at text,below left]at(0,0){\(O\)};
+ \end{scope}
+ \begin{scope}[shift={(14,0.0)}]
+  \fill[ay shade](-7.4,-6.85)..controls(1.5,-8.6)and(13,-3.45)..(16,0)
+   --(16,20.1)..controls(12.0,15.0)and(1.75,9.6)..(-7.4,12.35)--cycle;
+  \draw[ay axis](16,0)--(28.3,0)node[ay label,right]{\(y\)};
+  \draw[ay axis](-7.4,-6.85)--(-12.5,-11.8)node[ay label,below]{\(x\)};
+  \draw[ay axis](0,20.1)--(0,27.35)node[ay label,right]{\(z\)};
+  \draw[ax soft](0,0)--(0,20.1) (0,0)--(-7.4,-6.85) (0,0)--(16,0);
+  \draw[ay line](0,20.1)--(16,20.1)..controls(12.0,15.0)and(1.75,9.6)..(-7.4,12.35)--cycle;
+  \draw[ay line](16,20.1)--(16,0)..controls(13,-3.45)and(1.5,-8.6)..(-7.4,-6.85)--(-7.4,12.35);
+  \node[ay label,below right]at(0,0){\(O\)};
+  \node[ay label,above left]at(0,20.1){\(1\)};
+  \node[ay label,above right]at(16,0){\(R\)};
+  \node[ay label,left]at(-7.4,-6.85){\(R\)};
+ \end{scope}
+ \node[at text,anchor=west,align=left](ay557-warning)at(-17.9,4.0){往 \(xOy\) 面投时，\\有重合点，所\\以不可往 \(xOy\)\\面投};
+ \draw[at arrow](15.6,-3.95)to[out=190,in=-13](ay557-warning.east);
+\end{tikzpicture}

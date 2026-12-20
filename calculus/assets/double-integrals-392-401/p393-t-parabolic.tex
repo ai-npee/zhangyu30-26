@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0mm]
+ \fill[ainotefill](0,0)plot[smooth,domain=0:14,samples=32](\x,{.078*\x*\x})--(14,0)--cycle;
+ \draw[aiblueaxis](-9.35,0)--(29.0,0)node[aibluelabel,anchor=north]{$t$};
+ \draw[aiblueaxis](0,-10.1)--(0,22.2)node[aibluelabel,anchor=east]{$y$};
+ \draw[aiblue]plot[smooth,domain=0:14,samples=36](\x,{.078*\x*\x})--(14,0);
+ \draw[aibluedotted](0,15.288)--(14,15.288);
+ \draw[aiblueaxis](7.55,-6.80)--(7.55,13.50);
+ \node[aibluelabel,anchor=north east]at(-.18,-.1){$O$};
+ \node[aibluelabel,anchor=east]at(-.15,15.25){$x^2$};
+ \node[aibluelabel,anchor=north]at(14,-.12){$x$};
+ \node[aibluelabel]at(9.4,3.15){$D$};
+\end{tikzpicture}

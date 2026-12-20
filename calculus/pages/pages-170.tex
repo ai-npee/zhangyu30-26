@@ -1,0 +1,57 @@
+% 原印170，物理179；承例4.3题下分析，例4.4当页完。
+\BookLPace{17.55}\BookLPage{170}\vspace*{-4.7mm}
+\BookAnalysis{本题是分段函数和复合函数的综合，不要盲目地先求出 $f[f(x)]$ 的表达式，应先看看对应的求导表达式是什么．}
+\begin{booksolution}
+应填 $\dfrac1{\mathrm e}$．
+\BookHGap{3.7}
+\BookFLeadMath{\hspace*{2em}因为}{\left.\dfrac{\BookLD y}{\BookLD x}\right|_{x=\mathrm e}
+ =f'[f(x)]f'(x)\big|_{x=\mathrm e}=f'[f(\mathrm e)]f'(\mathrm e)\text{，}}
+\par\vspace{2.40mm}\noindent 其中
+\BookHGap{2.45}
+\BookHDisplay{f(\mathrm e)=\ln\sqrt{x}\big|_{x=\mathrm e}=\dfrac12,\quad
+ f'[f(\mathrm e)]=f'\left(\dfrac12\right)=(2x-1)'\bigg|_{x=\frac12}=2,\quad
+ f'(\mathrm e)=(\ln\sqrt{x})'\big|_{x=\mathrm e}=\dfrac1{2\mathrm e}\text{，}}
+\par\vspace{2.62mm}\noindent 所以
+\BookHGap{2.11}
+\BookHDisplay{\left.\dfrac{\BookLD y}{\BookLD x}\right|_{x=\mathrm e}=2\cdot\dfrac1{2\mathrm e}=\dfrac1{\mathrm e}\text{．}}
+\end{booksolution}
+\BookHGap{1.55}
+\BookMethod{本题求的是某一点的导数值，不是求导函数，所以无须先求 $f[f(x)]$ 的表达式．}
+\BookFormula{$\displaystyle\{f[f(x)]\}'=f'[f(x)]\cdot f'(x)$．}
+\end{bookexample}
+\BookHGap{2.2}
+\begin{bookexample}{ex-l04-004}
+设 $y=\mathrm e^{\sin(\ln x)}$，求 $\BookLD y$ 及 $\dfrac{\BookLD y}{\BookLD x}$．
+\BookAnalysis{本题是函数求导的题目，可以直接用复合函数的链式求导法则，先求导数，后求微分．也可以用微分形式不变性先求微分，再求导．}
+\par\vspace{.55mm}\indent 方法一：链式求导法则；
+\par\vspace{.6mm}\indent 方法二：微分形式的不变性．
+\BookHGap{1.30}
+\BookHDisplay{\BookLD\{f[g(x)]\}=f'[g(x)]g'(x)\BookLD x=f'[g(x)]\BookLD[g(x)]\text{．}}
+\begin{booksolution}
+由\BookILine{p170-invariance}{一阶微分形式的不变性}，得
+\BookHGap{7.6}
+\BookHDisplay{\mathord{\hbox{\BookIMark{p170-e-d}}}\BookLD[\mathrm e^{\sin(\ln x)}]
+ =\mathrm e^{\sin(\ln x)}\BookLD[\sin(\ln x)]\mathord{\hbox{\BookIMark{p170-s-d}}}}
+\BookHGap{2.45}
+\BookIFormulaAt{56mm}{=\mathrm e^{\sin(\ln x)}\cos(\ln x)\BookLD(\ln x)}
+\BookHGap{2.75}
+\BookIFormulaAt{56mm}{=\mathrm e^{\sin(\ln x)}\cos(\ln x)\dfrac1x\BookLD x\text{，}}
+\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](p170-var-u)at([xshift=26.2mm,yshift=1.45mm]p170-invariance.north east){\BookHCyan{$\BookLD[f(u)]=f'(u)\BookLD u$．令 $u=g(x)$ 为中间变量，形式不变！}};
+ \node[anchor=west,inner sep=0pt](p170-var-x)at([xshift=16.15mm,yshift=-6.4mm]p170-invariance.south east){\BookHCyan{若 $u$ 就是 $x$，则 $\BookLD[f(x)]=f'(x)\BookLD x$．这就是一阶微分形式不变性！}};
+ \draw[harr]([xshift=-2.8mm]p170-invariance.south east)to[bend right=16](p170-var-x.west);
+ \foreach \dx/\dy in {17.2/5.4,25.9/10.7,32.25/15.2}{\draw[harr]([yshift=2.20mm,xshift=\dx mm]p170-var-x.base west)to[bend right=9]([yshift=-.80mm,xshift=\dy mm]p170-var-u.base west);}
+ \node[anchor=west,inner sep=0pt](p170-e-tex)at([xshift=12.0mm,yshift=1.8mm]p170-s-d){\BookHCyan{$\BookLD(\mathrm e^u)=(\mathrm e^u)'\BookLD u=\mathrm e^u\BookLD u$}};
+ \node[anchor=west,inner sep=0pt](p170-s-tex)at([xshift=12.0mm,yshift=-4.1mm]p170-s-d){\BookHCyan{$\BookLD(\sin v)=(\sin v)'\BookLD v=\cos v\BookLD v$}};
+ \draw[harr]([xshift=8.3mm,yshift=4.35mm]p170-e-d)to[bend left=12](p170-e-tex.west);
+ \draw[harr]([xshift=-10.1mm,yshift=-1.4mm]p170-s-d)to[bend right=12](p170-s-tex.west);
+}\par
+\par\vspace{.95mm}\noindent 所以
+\BookHGap{1.55}
+\BookHDisplay{\BookLD y=\mathrm e^{\sin(\ln x)}\cos(\ln x)\dfrac1x\BookLD x,\quad
+ \dfrac{\BookLD y}{\BookLD x}=\mathrm e^{\sin(\ln x)}\cos(\ln x)\dfrac1x\text{．}}
+\end{booksolution}
+\BookHGap{1.1}
+\BookLMethodOneRow{求微分的题目可以选择用链式求导法则，也可以选择用一阶微分形式不变性处理．}
+\BookFormula{$\displaystyle(\mathrm e^x)'=\mathrm e^x$，$(\sin x)'=\cos x$，$\displaystyle(\ln x)'=\dfrac1x$．}
+\end{bookexample}

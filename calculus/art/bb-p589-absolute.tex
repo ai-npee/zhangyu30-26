@@ -1,0 +1,24 @@
+% 图5 左图翻负象限，右图只镜像x>=0部分，用虚线留示原被替换段。
+\begin{tikzpicture}[x=1mm,y=.846mm]
+\path[use as bounding box](-47,-17.5)rectangle(47,20.5);
+\begin{scope}[shift={(-23.4,-1.1)}]
+ \draw[bb axis](-12.8,0)--(21,0)node[bb small,below left]{\(x\)};
+ \draw[bb axis](0,-9.8)--(0,21.35)node[bb small,left]{\(y\)};
+ \draw[bb curve,domain=-10.25:12.05,samples=61,variable=\p]plot({\p},{abs(.153*(\p-1.0)^2-4.17)});
+ \draw[bb hidden,domain=-4.22:6.22,samples=33,variable=\p]plot({\p},{.153*(\p-1.0)^2-4.17});
+ \node[bb small,below right]at(0,0){\(O\)};
+ \node[bb small,right]at(10.4,7.8){\(y=|f(x)|\)};
+ \node[bb small,below right]at(.65,-4.35){\(y=f(x)\)};
+ \node[bb small,below]at(5.55,-11.95){\BookBBSubCaption{5}{a}};
+\end{scope}
+\begin{scope}[shift={(23,-1.1)}]
+ \draw[bb axis](-14.5,0)--(18.6,0)node[bb small,below left]{\(x\)};
+ \draw[bb axis](0,-9.65)--(0,21.35)node[bb small,left]{\(y\)};
+ \draw[bb curve,domain=-12.55:12.55,samples=81,variable=\p]plot({\p},{15.4-.452*(abs(\p)-5.3)^2});
+ \draw[bb hidden,domain=-13:0,samples=43,variable=\p]plot({\p},{-4.9+.410*(\p+4.78)^2});
+ \node[bb small,below right]at(0,0){\(O\)};
+ \node[bb small,anchor=east]at(-6.75,16.78){\(y=f(|x|)\)};
+ \node[bb small,below]at(-4.7,-6.33){\(y=f(x)\)};
+ \node[bb small,below]at(0,-12.1){\BookBBSubCaption{5}{b}};
+\end{scope}
+\end{tikzpicture}

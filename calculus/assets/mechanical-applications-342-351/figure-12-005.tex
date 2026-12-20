@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+\draw[adaxis](-24,0)--(32.1,0)node[adlabel,below]{$x$};
+\draw[adaxis](0,15.1)--(0,-26.7)node[adlabel,below left]{$y$};
+\draw[adline](-14.5,0)--(0,-14.5)--(14.5,0);
+\fill[adfill](-6.72,-7.78)--(6.72,-7.78)--(4.19,-10.31)--(-4.19,-10.31)--cycle;
+\draw[adline,line width=.14mm](-6.72,-7.78)--(6.72,-7.78) (4.19,-10.31)--(-4.19,-10.31);
+\draw[adaxis](17.0,-7.45)--(12.12,-2.39);
+\node[adlabel,below left]at(0,0){$O$};\node[adlabel,below left]at(-14.5,0){$-a$};
+\node[adlabel,below right]at(14.5,0){$a$};\node[adlabel,right]at(0,-14.5){$a$};
+\node[adlabel,left]at(11.2,-7.78){$y$};\node[adlabel,below right]at(4.42,-9.7){$y+\BookND y$};
+\node[adlabel,anchor=west]at(16.79,-7.9){$y=a-x$};
+\end{tikzpicture}

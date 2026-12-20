@@ -1,0 +1,48 @@
+% 原印388：①y轴公式、偏移两青注，②x轴、③原点、④y=x五原蓝图。
+\BookAHPage{388}{17.08}{.36}
+\BookAHE{\BookAHD D{f(x,y)}{\sigma}=\BookAHCommon{-x}y}
+\BookAHG{1.10}
+\noindent 其中 \(D_1\) 是 \(D\) 在 \(y\) 轴右侧的部分．\par
+\BookAHG{1.40}
+\begin{booknote}[before skip=2.05mm,after skip=2.25mm,top=2.0mm,bottom=2.1mm]
+若 \BookNUnder{ah388-xa}{\(D\) 关于 \(x=a(a\ne0)\) 对称}，\((x,y)\) 关于 \(x=a\) 的对称点为 \((2a-x,y)\)，则\par
+\BookAACyanArrow{ah388-xa}{-19.5}{-7.6}{north}{south}{\shortstack[l]{相当于将 \(x=0\) 平\\移了 \(a\) 个单位长度}}
+\BookAHNotePair{%
+ \BookAHG{.65}
+ }{\BookAHD D{f(x,y)}{\sigma}=\BookAHCommon{2a-x}y}
+ {\noindent 其中 \(D_1\) 是 \(D\) 在 \(x=a\) 右侧的部分．\par}
+ {p388-xa}
+\BookNOverlay{\node[align=left,anchor=east,inner sep=.18mm](ah388-oddxa)
+ at([xshift=94.0mm,yshift=7.7mm]ah388-xa.east){\scalebox{.89}{\BookAHBlue{如 \(\BookAHD D{(x-a)}{\sigma}\)，因 \(f(x,y)=x-a\)，而 \(f(2a-x,y)=a-x\)，故 \(\BookAHD D{(x-a)}{\sigma}=0\)．}}};
+ \draw[ahbaxis](ah-note-p388-xa.north east)to[out=111,in=-60]([xshift=-14.8mm]ah388-oddxa.south east);}
+\end{booknote}
+\BookAHSide{.798}{%
+ \indent \BookAHPoint{part-l14-sym-x}{2}若 \(D\) 关于 \(x\) 轴对称，则\par
+ \BookAHG{.88}
+ \BookAHE{\BookAHD D{f(x,y)}{\sigma}=\BookAHCommon x{-y}}
+ \BookAHG{.80}
+ \noindent 其中 \(D_1\) 是 \(D\) 在 \(x\) 轴上侧的部分．\par
+}{\centering\BookAHArt{p388-xaxis}\par}
+\begin{booknote}[before skip=2.15mm,after skip=2.0mm,top=2.15mm,bottom=2.0mm]
+若 \(D\) 关于 \(y=a(a\ne0)\) 对称，\((x,y)\) 关于 \(y=a\) 的对称点为 \((x,2a-y)\)，则\par
+\BookAHNotePair{\BookAHG{.75}}{\BookAHD D{f(x,y)}{\sigma}=\BookAHCommon x{2a-y}}
+ {\noindent 其中 \(D_1\) 是 \(D\) 在 \(y=a\) 上侧的部分．\par}{p388-ya}
+\end{booknote}
+\BookAAIndentBlue{5.5}{\shortstack[l]{关键两点：\\
+ \BookCirc{1}看 \(D\) 关于谁对称；\\
+ \BookCirc{2}将点代入 \(f(x,y)\)，相等则2倍，相反则为0．}}
+\BookAHG{.30}
+\indent \BookAHPoint{part-l14-sym-origin}{3}若\BookNUnder{ah388-origin}{\(D\) 关于原点对称}，则\par
+\BookAACyanArrow{ah388-origin}{-.7}{-5.55}{north}{south}{%
+ \shortstack[l]{\((x,y)\) 关于原点的对称\\点为 \((-x,-y)\)}}
+\BookAHNotePair{\BookAHG{.60}}{\BookAHD D{f(x,y)}{\sigma}=\BookAHCommon{-x}{-y}}
+ {\noindent 其中 \(D_1\) 是 \(D\) 关于原点对称的半个部分．\par}{p388-origin}
+\BookAHG{.30}
+\indent \BookAHPoint{part-l14-sym-yx}{4}若\BookNUnder{ah388-yx}{\(D\) 关于 \(y=x\) 对称}，则\par
+\BookAACyanArrow{ah388-yx}{0}{-4.95}{north}{south}{\shortstack[l]{\((x,y)\) 关于 \(y=x\) 的\\对称点为 \((y,x)\)}}
+\BookAHNotePair{\BookAHG{1.0}}{\BookAHD D{f(x,y)}{\sigma}=\begin{cases}
+ 2\BookAHD{D_1}{f(x,y)}{\sigma},&
+   \hbox{\BookNUnder{ah388-fswap}{\(f(x,y)=f(y,x)\)}}\text{，}\\
+ 0,&f(x,y)=-f(y,x)\text{，}
+ \end{cases}}{\noindent 其中 \(D_1\) 是 \(D\) 关于 \(y=x\) 对称的半个部分．\par}{p388-yx}
+\BookAACyanArrow{ah388-fswap}{3.0}{7.45}{south}{north west}{\(x,y\) 对调，\(f(x,y)=f(y,x)\)}

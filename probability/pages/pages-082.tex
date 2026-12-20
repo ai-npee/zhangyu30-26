@@ -1,0 +1,58 @@
+% Extremes, their special equal-law forms, and the first two additivity cases.
+\bookbody{9.55}{20.25}
+\setcounter{probstep}{4}
+\par\probstep[l3convmax]$\max\{X,\ Y\}$分布．
+\par 设$(X,\ Y)\sim f(x,\ y)$，则$Z=\max\{X,\ Y\}$的分布函数为
+\probDisplay{F_{\max}(z)=P\{\max\{X,\ Y\}\leqslant z\}=P\{X\leqslant z,\ Y\leqslant z\}=F(z,\ z)\text{．}}
+\par 当$X$与$Y$独立时，
+\probDisplay{F_{\max}(z)=F_X(z)\cdot F_Y(z)\text{．}}
+\par\probstep[l3convmin]$\min\{X,\ Y\}$分布．
+\par 设$(X,\ Y)\sim f(x,\ y)$，则$Z=\min\{X,\ Y\}$的分布函数为
+\probDisplay{\begin{aligned}
+ F_{\min}(z)&=P\{\min\{X,\ Y\}\leqslant z\}=P\{\bookwordmark{minpluslaw}{$\{X\leqslant z\}\cup\{Y\leqslant z\}$}\}\\[.65mm]
+ &=P\{X\leqslant z\}+P\{Y\leqslant z\}-P\{X\leqslant z,\ Y\leqslant z\}\\[.65mm]
+ &=F_X(z)+F_Y(z)-\bookwordmark{minreducer}{$F(z,\ z)$}\text{．}\end{aligned}}
+\probAside{\booklinkaside{minpluslaw.south east}{4.15mm}{-4.2mm}{-19}{\hyperref[paddlaw]{加法公式}}}
+\par 当$X$与$Y$独立时，
+\probDisplay{\hspace{-16.5mm}\begin{aligned}
+ \bookwordmark{minindependentfunc}{$F_{\min}(z)$}
+ &=F_X(z)+F_Y(z)-\bookwordmark{minprodfxfy}{$F_X(z)F_Y(z)$}\\[.75mm]
+ &=1-[1-F_X(z)][1-F_Y(z)]\text{．}
+ \end{aligned}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt,align=left](minfromsurv)at([xshift=7.35mm,yshift=-3.4mm]minprodfxfy.north east)
+  {\bookannotation{\shortstack[l]{$F_{\min}(z)=P\{\min\{X,Y\}\leqslant z\}$\\[.7mm]
+  $\qquad=1-P\{\min\{X,Y\}>z\}$\\[.7mm]
+  $\qquad=1-P\{X>z\}P\{Y>z\}$\\[.7mm]
+  $\qquad=1-[1-F_X(z)][1-F_Y(z)]$}}};
+ \node[anchor=west,inner sep=0pt](minsurvname)at([xshift=2.75mm,yshift=-3.25mm]minfromsurv.east)
+ {\bookannotation{生存函数}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](minindependentfunc.south west)
+ ..controls([xshift=15mm,yshift=-19mm]minindependentfunc.south)and([xshift=-6mm,yshift=-16mm]minfromsurv.south west)..
+ ([yshift=4.2mm]minfromsurv.west);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](minreducer.south)to[out=-69,in=122](minprodfxfy.north);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}]([xshift=-4mm,yshift=-1.9mm]minfromsurv.east)to[out=53,in=98](minsurvname.north);}}
+\vspace{1.05mm}
+\begin{booknote}[before skip=4.6mm,after skip=4.55mm,top=3.10mm,bottom=4.45mm]
+ \bookbody{9.54}{21.60}上述结果容易推广到\bookwordmark{minnind}{$n$个}相互独立的随机变量$X_1,\ X_2,\ \cdots,\ X_n$的情况，即
+ \probAside{\probLeftAside{minnind.north west}{-7.7mm}{8.4mm}{-24}{一般不考，或放数理统计里考}}
+ \probDisplay{F_{\max}(z)=F_{X_1}(z)F_{X_2}(z)\cdots F_{X_n}(z),}
+ \probDisplay{F_{\min}(z)=1-[1-F_{X_1}(z)][1-F_{X_2}(z)]\cdots[1-F_{X_n}(z)]\text{．}}
+ \par 特别地，当$X_i(i=1,\ 2,\ \cdots,\ n)$相互独立且有相同的分布函数$F(x)$与概率密度$f(x)$时，
+ \probDisplay{F_{\max}(x)=[F(x)]^n,}
+ \probDisplay{\bookwordanchor{minnthord}{$f_{\max}(x)=n[F(x)]^{n-1}f(x)$}\text{．}}
+ \probAside{\probLeftAside{minnthord.north west}{-16.3mm}{.35mm}{-10}{\probWhenLinked{orderstatthreeeleven}{见例3.11应用}}}
+ \probDisplay{F_{\min}(x)=1-[1-F(x)]^n,}
+ \probDisplay{f_{\min}(x)=n[1-F(x)]^{n-1}f(x)\text{．}}
+ \par 这些结果在数理统计部分是要用到的．
+\end{booknote}
+\bookbody{9.55}{20.85}\par\probstep[l3additive]常见分布的可加性．
+\par 有些相互独立且服从同类型分布的随机变量，其和的分布也是同类型的，它们是二项分布、泊松分布、正态分布与$\chi^2$分布．
+\par 设随机变量$X$与$Y$相互独立，则
+\par 若\bookwordmark{sumBininput}{$X\sim B(n,\ p)$，$Y\sim B(m,\ p)$}，则$X+Y\sim B(\bookwordmark{sumBinn}{$n+m$},\ p)$（注意$p$相同）；
+\probAside{\booklinkaside{sumBininput.north east}{1.85mm}{3.95mm}{-16}{二项分布}
+ \booklinkaside{sumBinn.north}{8.12mm}{3.40mm}{16}{次数相加}}
+\par 若$X\sim P(\lambda_1)$，$Y\sim P(\lambda_2)$，则$X+Y\sim P(\bookwordmark{sumPoissonlam}{$\lambda_1+\lambda_2$})$．
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=north,inner sep=0pt]at([yshift=-.7mm]sumPoissonlam.south){\bookannotation{强度相加}};}}
+% Printed 83 continues the normal and chi-square additivity cases.

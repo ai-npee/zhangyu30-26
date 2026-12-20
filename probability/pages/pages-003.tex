@@ -1,0 +1,28 @@
+% Source: pages-003. The opening continuation is part of the same paragraph.
+\booksourceleafbreak 已经投$10$次了，再投第$11$次，可能就会比较累了，所以这个同条件在学科中实际上是在近似的相同条件下可重复）．
+\begin{bookparts}[resume]
+\item 试验所有可能结果明确可知，且不止一个，只有“投中”和“投不中”两种可能．
+\item 每一次投篮，“投中”或“投不中”，事先未知．
+\end{bookparts}\end{bookdemonstration}
+\begin{bookdemonstration}掷硬币．
+\begin{bookparts}[topsep=1.15mm]
+\item 相同条件下可重复．
+\item 试验结果明确可知，且不止一个，只有“正面”和“反面”两种可能．
+\item 硬币落下之前，不知道会是“正面”还是“反面”．
+\end{bookparts}\end{bookdemonstration}
+\begin{booknote}[before skip=5.75mm]
+在不少情况下，不能确切知道某一随机试验的全部可能结果，但可以知道它不超出某个范围．这时，也可以用这个范围来作为该试验的全部可能结果的集合．例如，需要记录某个城市一天的交通事故数量，则试验结果将是非负整数$x$，无法确定$x$的可能取值的确切范围，但可以把这个范围取为$[0,+\infty)$，将上限取到$+\infty$，扩大范围，它总能包含一切可能的试验结果，尽管明知某些结果——如$x>10\,000$是不会出现的．甚至把这个范围取为$(-\infty,+\infty)$也无妨．这里体现了一定的数学抽象，它可以带来很大的方便．
+\par 怎样去描述这个取值范围的扩大？
+\par 比如正态分布（两边低中间高）．
+\par\smallskip\noindent\makebox[\linewidth][c]{\hspace{5.1mm}\input{pages/figures/normal-curve}}\par\smallskip
+\bookbody{9.67}{17.65}
+\begin{bookpoints}
+\item 在大样本的情况下，根据中心极限定理，所有分布最终都会收敛于正态分布．这是自然规律中的一个神秘规律．
+\item 普通现象的概率肯定是高的，而极端现象的概率是低的．
+\end{bookpoints}
+\par 比如，人的身高基本上集中在某一个范围内．那么像姚明的身高，是少数的，然后身高往下走，变成负的，那是不可能的事情．但是正态分布里$x$的范围就是从$-\infty$到$+\infty$，这相当于做了范围的扩大，能够使得概率分布完全对应上高斯曲线，极大方便了数学处理．实际上，曲线两端取值的可能性非常小，几乎取不到．
+\begin{bookpoints}[resume]
+\item 疑问：身高怎么可能取负值呢？
+\end{bookpoints}
+\par 答：并非是身高取负值，而是对自然现象进行了范围扩大．比如研究某学校学生身高的分布、体重的分布或者其他健康指标的分布．用什么函数来研究它呢？总不能用截断的部分区间的函数去研究，而将$x$的范围扩大后刚好可以用这样一条从$-\infty$到$+\infty$上的著名曲线来研究概率规律．
+\end{booknote}

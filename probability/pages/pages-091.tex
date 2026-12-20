@@ -1,0 +1,48 @@
+% Genuine exercises 3.13–3.18, then the original answer divider and solution 3.1.
+\bookbody{9.54}{22.0}
+\begin{probexercise}
+设二维随机变量$(X,\ Y)$的概率密度为
+\probDisplay{f(x,y)=\begin{probcompactcases}k,&0<x^2<y<x<1,\\0,&\text{其他}.\end{probcompactcases}}
+\probresetsteps
+\par\probBNineQ{q313first}{a313first}求常数$k$；
+\par\probBNineQ{q313second}{a313second}求$P\left\{X>\dfrac12\right\}$和$P\left\{Y<\dfrac12\right\}$．
+\end{probexercise}
+\vspace{6.0mm}
+\begin{probexercise}
+已知随机变量$(X,\ Y)$的概率密度
+\probDisplay{f(x,y)=\begin{probcompactcases}A\mathrm e^{-y},&0<x<y,\\0,&\text{其他},\end{probcompactcases}}
+\par\noindent 求常数$A$，并计算概率$P\{X+Y\geqslant1\},\ P\left\{\dfrac XY\leqslant\dfrac12\right\}$．
+\end{probexercise}
+\vspace{5.35mm}
+\begin{probexercise}
+已知随机变量$X$与$Y$相互独立，$X$服从参数为$\lambda$的指数分布，$\displaystyle P\{Y=-1\}=\frac14$，
+$\displaystyle P\{Y=1\}=\frac34$，求概率$P\{X-Y\leqslant1\},\ P\{XY\leqslant2\}$．
+\end{probexercise}
+\vspace{1.65mm}
+\begin{probexercise}
+设随机变量$X,\ Y$相互独立，且都服从指数分布，它们的概率密度分别为
+\probDisplay{f_X(x)=\begin{probcompactcases}\lambda\mathrm e^{-\lambda x},&x\geqslant0,\\0,&\text{其他},\end{probcompactcases}
+ \quad f_Y(y)=\begin{probcompactcases}\lambda\mathrm e^{-\lambda y},&y\geqslant0,\\0,&\text{其他},\end{probcompactcases}}
+\par\noindent 求$Z=\dfrac XY$的概率密度．
+\end{probexercise}
+\vspace{1.08mm}
+\begin{probexercise}
+设随机变量$X,\ Y$相互独立，且都在区间$[a,\ b]$上服从均匀分布，求$Z=\min\{X,\ Y\}$的概率密度．
+\end{probexercise}
+\begin{probexercise}
+设随机变量$X$与$Y$相互独立，且$X$服从标准正态分布$N(0,\ 1)$，$Y$的概率分布为$P\{Y=0\}=\break
+ P\{Y=1\}=\dfrac12$，记$F_Z(z)$为随机变量$Z=XY$的分布函数，求函数$F_Z(z)$的间断点．
+\end{probexercise}
+\vspace{7.05mm}
+\probPracticeTab{answers-three}{2}{解答}
+\vspace{8.95mm}
+\begin{probanswer}[(D)]
+函数$f(x,\ y)$为某二维连续型随机变量的概率密度的充分必要条件是
+\probDisplay{f(x,y)\geqslant0,\ \ \int_{-\infty}^{+\infty}\mathrm dx\int_{-\infty}^{+\infty}f(x,y)\,\mathrm dy=1,}
+\par\noindent 即同时有
+\probDisplay{f(x,y)=af_1(x,y)+bf_2(x,y)\geqslant0,}
+\probDisplay{\int_{-\infty}^{+\infty}\mathrm dx\int_{-\infty}^{+\infty}f(x,y)\,\mathrm dy
+ =a\int_{-\infty}^{+\infty}\mathrm dx\int_{-\infty}^{+\infty}f_1(x,y)\,\mathrm dy
+ +b\int_{-\infty}^{+\infty}\mathrm dx\int_{-\infty}^{+\infty}f_2(x,y)\,\mathrm dy=a+b=1,}
+\par\noindent 故选择(D)．
+\end{probanswer}

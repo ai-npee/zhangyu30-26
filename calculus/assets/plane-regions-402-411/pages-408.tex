@@ -1,0 +1,75 @@
+% Editable coordinate charts, drawn from printed folio 408.
+\BookAJGraph{curve}{27}{%
+\BookAJP{28}{27.2}{-0.11}{0.99}{-0.14}{1.1}{%
+\path[ajarea](.50,.50)--(.707107,.707107)
+  -- plot[samples=65,domain=.707107:.537285,variable=\t]({\t},{.5/\t})
+  --(.379918,.658037)
+  -- plot[samples=65,domain=.379918:.50,variable=\t]({\t},{.25/\t})--cycle;
+ \draw[ajedge]plot[samples=55,domain=.475:.91,variable=\t]({\t},{.5/\t})
+  plot[samples=55,domain=.280:.89,variable=\t]({\t},{.25/\t})
+  (0,0)--(.62,{.62*sqrt(3)}) (0,0)--(.78,.78);
+ \BookAJLabel{north east}{(0,0)}O
+ \BookAJLabel{west}{(.62,1.00)}{y=\sqrt3 x}\BookAJLabel{west}{(.78,.77)}{y=x}
+ \BookAJLabel{west}{(.87,.58)}{2xy=1}\BookAJLabel{west}{(.78,.295)}{4xy=1}}}
+
+\BookAJGraph{curve}{28}{%
+\BookAJP{9.7}{7.4}{-1.65}{2.01}{-0.42}{2.82}{%
+\path[ajarea](0,0)--(0,2)-- plot[samples=45,domain=0:-1,variable=\t]({\t},{2-\t*\t})--cycle;
+ \draw[ajedge]plot[samples=71,domain=-1.414214:1.414214,variable=\t]({\t},{2-\t*\t})
+  (-1.46,1.46)--(0,0);
+ \draw[ajguide](-1,0)--(-1,1);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{west}{(0,2.12)}2\BookAJLabel{north}{(-1.07,0)}{-1}
+ \BookAJLabel{west}{(.94,1.27)}{y=2-x^2}\BookAJLabel{south east}{(-1.26,1.30)}{y=-x}}}
+
+\BookAJGraph{curve}{29}{%
+\BookAJP{13.4}{4.3}{-0.37}{2.09}{-0.97}{6.56}{%
+\path[fill=ajwater](0,0)
+  -- plot[samples=53,domain=0:.786,variable=\t]({\t},{9*\t*\t})
+  --(1.179,5.56)-- plot[samples=53,domain=1.179:0,variable=\t]({\t},{4*\t*\t})--cycle;
+ \draw[ajedge]plot[samples=53,domain=0:.786,variable=\t]({\t},{9*\t*\t})
+  plot[samples=53,domain=0:1.179,variable=\t]({\t},{4*\t*\t});
+ \BookAJLabel{north east}{(0,0)}O
+ \BookAJLabel{south east}{(.81,5.39)}{y=9x^2}\BookAJLabel{south west}{(1.19,5.39)}{y=4x^2}}}
+
+\BookAJGraph{curve}{30}{%
+\BookAJP{12.7}{13.2}{-0.27}{2.03}{-0.22}{1.89}{%
+\path[ajarea](0,0)--(1.414214,0)arc[start angle=0,end angle=45,radius=1.414214]
+  -- plot[samples=55,domain=1:0,variable=\t]({\t},{\t*\t})--cycle;
+ \draw[ajedge](1,1)arc[start angle=45,end angle=90,radius=1.414214];
+ \draw[ajguide](0,1)--(1,1)--(1,0);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}1
+ \BookAJLabel{east}{(0,1.414214)}{\sqrt2}\BookAJLabel{north}{(1,0)}1\BookAJLabel{north}{(1.414214,0)}{\sqrt2}}}
+
+\BookAJGraph{curve}{31}{%
+\BookAJP{8.9}{8.9}{-2.48}{1.02}{-0.42}{2.68}{%
+\path[ajarea](-2,0)--(0,0)arc[start angle=270,end angle=90,radius=1]
+  --(-2,2)--cycle;
+ \BookAJLabel{north west}{(0,0)}O\BookAJLabel{north}{(-2,0)}{-2}\BookAJLabel{west}{(0,2)}2}}
+
+\BookAJGraph{curve}{32}{%
+\BookAJP{15.5}{14.8}{-0.19}{1.67}{-0.24}{1.55}{%
+\path[ajarea](0,0)--(.25,.25)--(.5,.25)
+  -- plot[samples=41,domain=.5:0,variable=\t]({\t},{\t*\t})--cycle;
+ \draw[ajedge](0,0)--(1.17,1.17) plot[samples=54,domain=.5:1.17,variable=\t]({\t},{\t*\t});
+ \draw[ajguide](0,1)--(1,1)--(1,0) (0,.25)--(.25,.25) (.5,.25)--(.5,0);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}1
+ \BookAJLabel{east}{(0,.255)}{\dfrac14}\BookAJLabel{north}{(.5,0)}{\dfrac12}\BookAJLabel{north}{(1,0)}1
+ \BookAJLabel{south}{(1.07,1.38)}{y=x^2}\BookAJLabel{west}{(1.18,1.14)}{y=x}}}
+
+\BookAJGraph{curve}{33}{%
+\BookAJP{6.35}{6}{-2.54}{2.9}{-2.46}{2.68}{%
+\path[ajarea,even odd rule](0,0)circle[radius=2] (-1,0)circle[radius=1];
+ \fill[ajink](-1,0)circle[radius=.36mm];
+ \BookAJLabel{north west}{(0,0)}O\BookAJLabel{north}{(-2.16,0)}{-2}
+ \BookAJLabel{north}{(-.76,0)}{-1}\BookAJLabel{north}{(2.18,0)}2}}
+
+\BookAJGraph{curve}{34}{%
+\BookAJP{18.1}{18.1}{-0.14}{1.36}{-0.17}{1.38}{%
+\path[fill=ajdense](0,0)rectangle(1,1);
+ \path[fill=ajwater](0,0)--(1,0)arc[start angle=0,end angle=90,radius=1]--cycle;
+ \draw[ajedge](0,0)rectangle(1,1) (1,0)arc[start angle=0,end angle=90,radius=1];
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}1\BookAJLabel{north}{(1,0)}1
+ \BookAJLabel{center}{(.43,.39)}{D_1}\BookAJLabel{center}{(.81,.84)}{D_2}
+ \draw[ajedge](.85,.53)--(1.11,.65);
+ \BookAJLabel{west}{(1.12,.65)}{x^2+y^2=1}}}
+

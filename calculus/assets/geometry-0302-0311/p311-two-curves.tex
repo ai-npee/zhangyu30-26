@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=-1.4mm]
+ \path[use as bounding box](-4,-5)rectangle(33,21);
+ \draw[zzaxis](-3.7,0)--(31.8,0)node[zzlabel,right]{$x$};
+ \draw[zzaxis](0,-3.4)--(0,20.55)node[zzlabel,left]{$y$};
+ \path[zzshaded](5.5,15.4)..controls(11.65,16.1)and(12.58,11.96)..(15.1,11.1)
+   ..controls(11.58,9.6)and(9.4,9.35)..(5.5,9.55)--cycle
+   (15.1,11.1)..controls(18.05,12.7)and(21.82,14.9)..(26.7,16.6)
+   --(26.7,10.5)..controls(22.7,9.18)and(17.67,9.75)..(15.1,11.1)--cycle;
+ \draw[zzguide](5.5,0)--(5.5,9.55)(26.7,0)--(26.7,10.5);
+ \node[zzlabel,below left]at(0,0){$O$};\node[zzlabel,below]at(5.5,0){$a$};\node[zzlabel,below]at(26.7,0){$b$};
+ \node[zzlabel,above right]at(4.7,15.7){$y_1(x)$};
+ \node[zzlabel,below right]at(6.0,9.55){$y_2(x)$};
+ \draw[zzaxis,overlay](-27.1,13.2)..controls(-18.6,14.57)and(-8.42,13.98)..(-5.25,13.2);
+\end{tikzpicture}

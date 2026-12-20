@@ -1,0 +1,71 @@
+% 原印366：例13.15算式尾；例13.16 問/分析/解及青注首，注内续367。
+\BookAFPage{366}{18.55}{.16}
+\noindent\begin{minipage}[t]{.603\linewidth}\vspace{0pt}\setlength\parindent{2em}
+\indent 令\BookNUnder{af366-formula-law}{\(F(x,y,z)=\mathrm e^{x+2y+3z}+xyz-1\)}，则由\BookNRef{thm-l13-implicit-two}{公式法}，知\par
+\BookAFG{3.55}
+\BookAFD{\BookAFP z x=-\dfrac{F'_x}{F'_z}
+ =-\dfrac{\mathrm e^{x+2y+3z}\cdot1+yz}{\mathrm e^{x+2y+3z}\cdot3+xy}\text{，}}
+\BookAFG{2.95}
+\BookAFD{\BookAFP z y=-\dfrac{F'_y}{F'_z}
+ =-\dfrac{\mathrm e^{x+2y+3z}\cdot2+xz}{\mathrm e^{x+2y+3z}\cdot3+xy}\text{，}}
+\end{minipage}\hfill%
+\begin{minipage}[t]{.385\linewidth}\vspace{0pt}\raggedright
+\BookAFInkMark{af366-law-ink}{\parbox[t]{\linewidth}{\raggedright
+ \BookAFBlue{公式法求导时，$x$，$y$，$z$是独立的，对$x$求导时，$y$，$z$都当作常数；对$y$和对$z$求导时同理．即：}}}\par
+\BookAFG{.30}
+\noindent\raisebox{-.50mm}{\BookAFArt{p366-f-top}}\hspace{1.1mm}%
+ \BookAFBlue{\(\BookAFP F x=\BookAFBox{af366-first}{F'_x}\cdot1+
+    \BookAFBox{af366-third}{F'_z}\cdot\BookAFP z x=0\)}\par
+\BookAFG{1.5}
+\noindent\BookAFBlue{\(\Rightarrow\BookAFP z x=-\dfrac{F'_x}{F'_z}\)}\hspace{1.3mm}%
+ \BookAFInkMark{af366-number1}{\BookAFBlue{第1个位置}}\quad\BookAFInkMark{af366-number3}{\BookAFBlue{第3个位置}}
+\end{minipage}\par
+\BookNOverlay{\draw[harr](af366-formula-law.south east)to[out=-9,in=192](af366-law-ink.west);
+ \draw[harr](af366-first.south)to[out=-51,in=101](af366-number1.north);
+ \draw[harr](af366-third.south)to[out=-62,in=102](af366-number3.north);}
+\BookAFG{3.65}
+\noindent 当$x=0$，$y=0$，$z=0$时，\BookAFM{\BookAFP z x=-\dfrac13\text{，}\
+ \BookAFP z y=-\dfrac23}，则\par
+\BookAFG{2.55}
+\BookAFD{\BookAFV{\mathrm dz}{(0,0)}=-\dfrac13\mathrm dx-\dfrac23\mathrm dy\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookAFG{3.0}
+\begin{bookexample}{ex-l13-016}
+设函数$z=z(x,y)$由方程$F(x+zy^{-1},\,y+zx^{-1})=0$所确定，其中$F$具有连续偏导数，
+且$xF'_1+yF'_2\ne0$，则\BookAFM{x\BookAFP z x+y\BookAFP z y=\BookZZBlank}．\par
+\BookAFG{3.1}
+\BookAnalysis{\raisebox{-4.0mm}{\BookAFArt{p366-f-analysis}}．\hspace{2.0mm}\BookAFBlue{将$x$，$y$，$z$当作独立变量}}
+\BookAFG{1.2}
+\begin{booksolution}
+应填$z-xy$．\par
+\BookAFG{1.9}
+\indent 令$G(x,y,z)=F(x+zy^{-1},\,y+zx^{-1})$，则由\BookNRef{thm-l13-implicit-two}{公式法}得\par
+\BookAFG{2.55}
+\BookAFD{\BookAFP z x=-\dfrac{G'_x}{G'_z}
+ =-\dfrac{F'_1-\dfrac{z}{x^2}F'_2}{\dfrac1yF'_1+\dfrac1xF'_2}\text{，}\
+ \BookAFP z y=-\dfrac{G'_y}{G'_z}
+ =-\dfrac{-\dfrac{z}{y^2}F'_1+F'_2}{\dfrac1yF'_1+\dfrac1xF'_2}\text{，}}
+\BookAFG{3.15}
+\BookAFLead{所以}{\begin{aligned}[t]
+ x\BookAFP z x+y\BookAFP z y
+ &=\dfrac{\left(-xF'_1+\dfrac zxF'_2\right)+\left(\dfrac zyF'_1-yF'_2\right)}
+   {\dfrac1yF'_1+\dfrac1xF'_2}\\[2.7mm]
+ &=\dfrac{(-x^2y+xz)F'_1+(yz-xy^2)F'_2}{xF'_1+yF'_2}\\[2.7mm]
+ &=\dfrac{xF'_1(-xy+z)+yF'_2(z-xy)}{xF'_1+yF'_2}\\[2.8mm]
+ &=z-xy\text{．}
+ \end{aligned}}
+\BookAFG{.65}
+\begin{bookhcontinuednote}{note-l13-016-alternative}
+此题还有以下两种解法，一是复合函数求导法，二是\BookNRef{note-l13-016-alt-invariance}{利用全微分形式不变性}．\par
+\BookAFG{1.30}
+\BookZZFit{\textbf{复合函数求导法}\quad 在等式\BookAFM{F\left(x+\dfrac zy,y+\dfrac zx\right)=0}两边对$x$求偏导，
+并注意到\BookNUnder{af366-independent}{$x$，$y$是自变量，$z$是因}}
+\noindent\BookNUnder{af366-independent-tail}{变量}，有\par
+\BookNOverlay{%
+ \coordinate(af366-right)at([xshift=-22.2mm]current page.east);
+ \coordinate(af366-low)at([yshift=-3.25mm]af366-independent.south);
+ \node[afblabel,anchor=north east](af366-z-dependent)at(af366-right |- af366-low){%
+   \BookAFBlue{注意，$z$是关于$x$、$y$的函数，即$z=z(x,y)$}};
+ \draw[harr](af366-independent.south)to[out=-99,in=86]([xshift=18mm]af366-z-dependent.north west);}
+

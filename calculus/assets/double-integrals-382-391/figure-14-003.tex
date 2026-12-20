@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=9.10mm,y=9.4mm]
+  \path[ahgrey,even odd rule](0,0)ellipse({sqrt(2)} and 1)ellipse(1 and {sqrt(2)});
+  \draw[ahline](0,0)ellipse({sqrt(2)} and 1)ellipse(1 and {sqrt(2)});
+  \draw[ahaxis](-1.82,0)--(1.95,0)node[ahlabel,right]{\(x\)};
+  \draw[ahaxis](0,-1.7)--(0,1.87)node[ahlabel,right]{\(y\)};
+  \node[ahlabel,below left]at(0,0){\(O\)};
+  \draw[ahline](.23,1.12)--(.78,1.65)node[ahlabel,above]{\(D_{41}\)}
+   (1.04,.43)--(1.66,.76)node[ahlabel,right]{\(D_{31}\)}
+   (-1.13,-.30)--(-1.6,-.61)node[ahlabel,left]{\(D_{32}\)}
+   (.34,-1.07)--(.78,-1.52)node[ahlabel,right]{\(D_{42}\)};
+\end{tikzpicture}

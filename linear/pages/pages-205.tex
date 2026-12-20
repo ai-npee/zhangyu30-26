@@ -1,0 +1,64 @@
+% Original folio 205, optional topic 2. Two genuine circled proof equations and Example 1.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BThirteenNoteBox{0}{5.91}{152}{28.51}
+\BFNoteLimit{8.64}{14.12}{142.16}{\booknoteicon\bookwordspace 舒尔公式可以把一般分块矩阵 \(\displaystyle\BTwentyOneBlockA\)
+ 化成上三角形分块矩阵、下三角形分块矩阵或对角线分块}
+\BFNoteLimit{2.40}{24.48}{148.76}{矩阵．}
+\BTwentyOneMinor{6.65}{33.82}{2}{\BTwentyOneStar\kern.12mm\BTwentyOneStar\kern.12mm\BTwentyOneStar}
+ {\(\left\lvert\BS A+\BTwentyOneAlpha\BTwentyOneBeta^{\mathrm T}\right\rvert\)型行列式}
+ {|A+αβᵀ|型行列式}
+\BFRichline{6.65}{53.12}{145.95}{设 \(\BS A\) 可逆，\(\BTwentyOneAlpha,\BTwentyOneBeta\) 是 \(n\) 维列向量，
+ \(\displaystyle\BTwentyOneAlpha=\BTwentyOneAlphaColumn\)，\(\displaystyle\BTwentyOneBeta=\BTwentyOneBetaColumn\)，则 \(\BTwentyOneTwin=\BTwentyOneTermRankOne\)．}
+\BThirteenNoteBox{0}{66.03}{152}{134.37}
+\BFNoteLimit{8.66}{73.72}{18.6}{\booknoteicon\bookwordspace \BNTerm{证}}
+\LTMathFit{83.13}{74.49}{113.0}{\LinMat{\BS E&-\BTwentyOneAlpha\\\BS 0&1}
+ \LinMat{\BS A&\BTwentyOneAlpha\\-\BTwentyOneBeta^{\mathrm T}&1}
+ =\LinMat{\BS A+\BTwentyOneAlpha\BTwentyOneBeta^{\mathrm T}&\BS 0\\-\BTwentyOneBeta^{\mathrm T}&1}\text{，}}
+\LTLine{146.06}{74.29}{\BTwentyOneEqNumber{rankone}{1}{1}}
+\LTMathFit{83.14}{88.38}{113.0}{\LinMat{\BS E&\BS 0\\\BTwentyOneBeta^{\mathrm T}\BS A^{-1}&1}
+ \LinMat{\BS A&\BTwentyOneAlpha\\-\BTwentyOneBeta^{\mathrm T}&1}
+ =\BTwentyOneM{b21-205-zero}{\BS A\&\BTwentyOneAlpha\\\BS 0\&1+\BTwentyOneBeta^{\mathrm T}\BS A^{-1}\BTwentyOneAlpha\\}{%
+   \node[overlay,fit=(b21-205-zero-2-1),ellipse,draw=LinR3Pen,line width=.16mm,inner sep=-.10mm]{};}\text{，}}
+\LTLine{146.08}{88.26}{\BTwentyOneEqNumber{rankone}{2}{2}}
+\BFNoteLimit{2.40}{97.81}{147.5}{\BTwentyOneEqRef{rankone}{1}{1}，\BTwentyOneEqRef{rankone}{2}{2}均取行列式，有}
+\LTPen{70.31}{97.09}{为了化为 \(0\)}
+\LinBlueArrow(56.24,92.88)..controls(68.27,96.09)and(82.17,97.46)..(90.11,92.68);
+\LTMath{75.29}{106.14}{\BTwentyOneTwin=\BTwentyOneTermRankOne\text{．}}
+\BFNoteLimit{8.67}{115.61}{140.41}{特别地，有 \(\left\lvert\BS A+\BTwentyOneAlpha\BTwentyOneAlpha^{\mathrm T}\right\rvert
+ =|\BS A|(1+\BTwentyOneAlpha^{\mathrm T}\BS A^{-1}\BTwentyOneAlpha)\)．}
+\BFNoteLimit{8.67}{127.20}{116.15}{且由 \(\displaystyle\BTwentyOneTwin=\LinDet{\BS A&\BTwentyOneAlpha\\-\BTwentyOneBeta^{\mathrm T}&1}\)，即可推广至
+ “\LinAt{b21-rankone-to-border}\LinGo{b21-optional-rule3}{3. 类加边行列式}”的计算公式了．}
+\BTwentyOneInkWest{126.24}{126.02}{13.31}{\LinMat{\BS A&\BTwentyOneAlpha\\-\BTwentyOneBeta^{\mathrm T}&1}}
+\LTPen{116.22}{118.19}{方阵}
+\LTPen{143.03}{117.31}{1列}
+\LTPen{116.20}{128.92}{1行}
+\LTPen{142.61}{128.91}{1个数}
+\LinBlueArrow(130.19,122.53)..controls(126.91,121.29)and(125.53,120.42)..(122.96,120.04);
+\LinBlueArrow(137.72,121.85)..controls(139.75,119.98)and(140.45,119.35)..(142.72,119.19);
+\LinBlueArrow(129.70,130.67)..controls(127.41,131.36)and(125.80,131.65)..(122.26,131.23);
+\LinBlueArrow(137.83,130.70)..controls(139.60,131.68)and(140.99,131.63)..(142.36,131.62);
+\LTLine{6.65}{158.63}{\BTwentyOneExampleQ{1}计算}
+\BTwentyOneMathWest{31.11}{158.58}{51.3}{\LinDet{2&1&1&1&1\\[1.38mm]
+ 1&\dfrac32&1&1&1\\[1.38mm]1&1&\dfrac43&1&1\\[1.38mm]1&1&1&\dfrac54&1\\[1.38mm]1&1&1&1&\dfrac65}\text{．}}
+\LTLine{6.65}{202.31}{\BTwentyOneExampleA{1}}
+\BTwentyOneMathWest{36.96}{202.31}{88.1}{\LinMat{2&1&1&1&1\\[1.05mm]1&\dfrac32&1&1&1\\[1.05mm]
+ 1&1&\dfrac43&1&1\\[1.05mm]1&1&1&\dfrac54&1\\[1.05mm]1&1&1&1&\dfrac65}
+ =\LinMat{1&&&&\\[1.05mm]&\dfrac12&&&\\[1.05mm]&&\dfrac13&&\\[1.05mm]&&&\dfrac14&\\[1.05mm]&&&&\dfrac15}
+ +\LinMat{1\\1\\1\\1\\1}[1,1,1,1,1]\text{，}}
+\LTPen{90.70}{173.08}{\(\BS A\)}
+\LinBlueArrow(87.46,181.20)..controls(88.08,179.23)and(89.25,177.26)..(90.52,175.98);
+\LTPen{102.68}{177.60}{\(\BTwentyOneAlpha\BTwentyOneAlpha^{\mathrm T}\)}
+\LinBlueArrow(101.17,194.20)..controls(101.74,189.44)and(103.12,183.66)..(104.28,181.47);
+\BFRichline{0}{229.33}{120.6}{则 \(\displaystyle\BS B=\BS A+\BTwentyOneAlpha\BTwentyOneAlpha^{\mathrm T}\)，
+ \(\displaystyle|\BS B|=|\BS A+\BTwentyOneAlpha\BTwentyOneAlpha^{\mathrm T}|
+ =\BNineteenTermMark{|\BS A|}(1+\BTwentyOneAlpha^{\mathrm T}\BNineteenTermMark{\BS A^{-1}}\BTwentyOneAlpha)
+ =\frac1{5!}(1+1+2+3+4+5)=\frac{16}{120}=\frac2{15}\)．}
+\LTPen{35.60}{234.59}{主对角线元素相乘}
+\LTPen{72.72}{233.86}{\(\BS A\) 主对角线元素的倒数}
+\LinBlueArrow(47.98,232.06)--(47.98,234.24);
+\LinBlueArrow(61.70,231.46)..controls(65.49,233.73)and(68.26,234.75)..(72.23,235.03);
+\BTwentyOneInkWest{116.88}{217.93}{37.93}{[1,1,1,1,1]\LinMat{1&&&&\\&2&&&\\&&3&&\\&&&4&\\&&&&5}\LinMat{1\\1\\1\\1\\1}}
+\LinBlueArrow(95.02,225.88)..controls(102.43,222.78)and(110.44,219.91)..(116.17,218.50);
+\end{scope}
+\LinCanvasEnd

@@ -1,0 +1,45 @@
+% Printed 199; note 3 continues as the actual flow chart on 200.
+\BookOStart{199}{21.55}{-.25}
+\BookGeoMinor{斜渐近线}{minor-l05-oblique-asymptote}{oblique-asymptote}{}
+\vspace{3.15mm}
+\BookOIndentLine{若 \BookOLim{x\to+\infty}{\frac{f(x)}x=a_1\,(a_1\ne0),\ \lim_{x\to+\infty}\bigl[f(x)-a_1x\bigr]=b_1}，
+则 \(y=a_1x+b_1\) 是曲线 \(y=f(x)\) 的一条斜渐近线；}
+\vspace{2.85mm}
+\BookOIndentLine{若 \BookOLim{x\to-\infty}{\frac{f(x)}x=a_2\,(a_2\ne0),\ \lim_{x\to-\infty}\bigl[f(x)-a_2x\bigr]=b_2}，
+则 \(y=a_2x+b_2\) 是曲线 \(y=f(x)\) 的一条斜渐近线；}
+\vspace{1.85mm}
+若 \BookOLim{x\to+\infty}{\frac{f(x)}x=\lim_{x\to-\infty}\frac{f(x)}x=a\,(a\ne0),\ \lim_{x\to+\infty}\bigl[f(x)-ax\bigr]=\lim_{x\to-\infty}\bigl[f(x)-ax\bigr]=b}，
+则 \(y=ax+b\) 是曲线 \(y=f(x)\) 的一条斜渐近线．\par
+
+\begin{bookjindexednote}[before skip=1.75mm,top=2.65mm,bottom=2.65mm,after skip=3.55mm]{1}
+\BookONotePace{21.25}
+\(f(x)\) 向直线 \(y=ax+b\) 趋近，表明二者在无穷远处无限接近．即对任意 \(\varepsilon>0\) 都有 \(\left|f(x)-(ax+b)\right|<\varepsilon\)，也即
+\BookOItemGroup
+\vspace{1.2mm}
+\BookOEq{\BookOItem{eq-l05-asymptote-offset}}{\lim_{x\to\infty}[f(x)-(ax+b)]=0,}
+\vspace{.8mm}
+\noindent 从而
+\BookOEq{\BookOItem{eq-l05-asymptote-slope}}{\lim_{x\to\infty}\frac{f(x)-(ax+b)}x=0,\quad
+ \text{即 }\lim_{x\to\infty}\frac{f(x)}x=a\,(a\ne0)\text{．}}
+\vspace{1.0mm}
+将\BookOItemRef{eq-l05-asymptote-slope}{2}结果代入\BookOItemRef{eq-l05-asymptote-offset}{1}，可知
+\BookOEq{\BookOItem{eq-l05-asymptote-intercept}}{\lim_{x\to\infty}[f(x)-ax]=b,}
+\vspace{.8mm}
+\noindent 由\BookOItemRef{eq-l05-asymptote-slope}{2}，\BookOItemRef{eq-l05-asymptote-intercept}{3}，可以得出 \(a\) 与 \(b\)，即可得到斜渐近线．
+\end{bookjindexednote}
+
+\begin{bookjindexednote}[before skip=2.30mm,top=2.65mm,bottom=2.7mm,after skip=2.95mm]{2}
+\(x\to+\infty\) 与 \(x\to-\infty\) 时的斜渐近线可能相同，也可能不同．有时需分左右两侧分别去求．
+\end{bookjindexednote}
+
+\begin{bookOcontinuednote}{note-l05-asymptote-flow}
+\begin{bookjindexednote}[before skip=3.45mm,top=3.25mm,bottom=3.75mm,after skip=0pt]{3}
+\BookONotePace{23.05}
+寻找渐近线的顺序：铅直渐近线、水平渐近线、斜渐近线．\par
+若求曲线 \(y=f(x)\) 的渐近线，要先找函数的\BookOUnderline{o199Undefined}{无定义点}，定义区间的\BookOUnderline{o199Endpoint}{端点}或分段函数的\BookOUnderline{o199Piece}{分段点}，具体说来，若
+\BookOLim{x\to x_0^+}{f(x)=\infty}（或 \BookOLim{x\to x_0^-}{f(x)=\infty}），则 \(x=x_0\) 为一条铅直渐近线；然后判别 \BookOLim{x\to\infty}{f(x)} 是否为常数，若是常数，则存在水平渐近线；若是 \(\infty\)，则最后判别 \BookOLim{x\to\infty}{\frac{f(x)}x} 是否为非零常数 \(a\)，若是，则求出常数 \(a\)，再求 \(b=\BookOLim{x\to\infty}{[f(x)-ax]}\)，当 \(a,b\) 都存在时，则存在斜渐近线，否则就没有斜渐近线．可总结成\BookJRef{l05-asymptote-flow}{如下程序}．%
+\BookOOverlayText{o199Undefined.south}{0}{-1.35}{north}{\BookJRef{l05-asymptote-undefined-mark}{\BookCirc{1}}}%
+\BookOOverlayText{o199Endpoint.south}{0}{-1.35}{north}{\BookJRef{l05-asymptote-endpoint-mark}{\BookCirc{2}}}%
+\BookOOverlayText{o199Piece.south}{0}{-1.35}{north}{\BookJRef{l05-asymptote-piece-mark}{\BookCirc{3}}}\par
+\end{bookjindexednote}
+% Original note 3 remains open for the discovery flow on 200.

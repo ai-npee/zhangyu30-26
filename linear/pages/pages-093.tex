@@ -1,0 +1,38 @@
+% Printed 93, physical 101. Answer 3.4; Example 3.5 Vandermonde argument opens.
+\LinCanvasBegin{226}
+\BFNoteLimit{6.65}{8.06}{145.35}{\bookanalysis\bookwordspace 题目的意思是找出一个选项，它的4个向量也可以表示由
+ \(\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4\) 张成的这个空间，即找出4维}
+\BFNoteLine{0}{14.74}{空间的另一个基．}
+\LTLine{6.65}{21.13}{\BTenA{4}应选 (D)．}
+\LTLine{6.65}{27.26}{\BNTerm{方法一}\quad 排除法．}
+\LTLine{6.65}{34.77}{选项 (A)，\((\BNAlpha1-\BNAlpha2)+(\BNAlpha2-\BNAlpha3)+(\BNAlpha3-\BNAlpha4)+(\BNAlpha4-\BNAlpha1)=\BNZeroVec\)；}
+\LTLine{6.65}{42.65}{选项 (B)，\((\BNAlpha1+\BNAlpha2)-(\BNAlpha2+\BNAlpha3)+(\BNAlpha3+\BNAlpha4)-(\BNAlpha4+\BNAlpha1)=\BNZeroVec\)；}
+\LTLine{6.65}{50.83}{选项 (C)，\((\BNAlpha1+\BNAlpha2)-(\BNAlpha2+\BNAlpha3)+(\BNAlpha3-\BNAlpha4)+(\BNAlpha4-\BNAlpha1)=\BNZeroVec\)．}
+\LTLine{6.65}{58.30}{故选项 (A)，(B)，(C) 均是线性相关的向量组，由排除法，应选 (D)．}
+\LTLine{6.65}{73.43}{\LinAt{bel-method34}\LinGo{bel-note-method34}{\BNTerm{方法二}}\quad
+ \(\displaystyle[\BNAlpha1+\BNAlpha2,\BNAlpha2+\BNAlpha3,\BNAlpha3+\BNAlpha4,\BNAlpha4-\BNAlpha1]=
+ [\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4]\BTenFourMat\)，}
+\LTLine{0}{88.79}{两边取行列式，因 \(\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4\) 线性无关，
+ 则 \(|\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4|\ne0\)．又}
+\LTMath{73.50}{104.79}{\LinDet{1&0&0&-1\\1&1&0&0\\0&1&1&0\\0&0&1&1}=2\ne0\text{，}}
+\BFRichline{0}{120.76}{152.04}{故 \(|\BNAlpha1+\BNAlpha2,\BNAlpha2+\BNAlpha3,\BNAlpha3+\BNAlpha4,\BNAlpha4-\BNAlpha1|\ne0\)，
+ 向量组 \(\BNAlpha1+\BNAlpha2,\BNAlpha2+\BNAlpha3,\BNAlpha3+\BNAlpha4,\BNAlpha4-\BNAlpha1\) 线性无关，应选 (D)．}
+
+\BFRichline{6.65}{128.86}{145.35}{\BTenQ{5}设 \(a_1,a_2,\cdots,a_s\) 是 \(s\) 个互不相同的数，试讨论 \(s\) 个 \(n\) 维列向量
+ \(\BNAlpha i=[1,a_i,a_i^2,\cdots,a_i^{n-1}]^{\mathrm T}\)}
+\LTLine{0}{136.25}{\((i=1,2,\cdots,s)\) 的线性相关性．}
+\BFRichline{6.65}{157.65}{145.35}{\bookanalysis\bookwordspace{\bookrolefont 若 \(s<n\)，则} \(\displaystyle\BS A=
+ \BFTightMat{bt10-vand}{4.12}{\BTenVandMain}{%
+ \node[draw=LinR3Pen,dash pattern=on .48mm off .33mm,rounded corners=.52mm,line width=.146mm,
+ fit={(bt10-vand-1-1) (bt10-vand-5-4)},inner xsep=.35mm,inner ysep=.26mm,overlay]{};}\)．}
+\LTArrow{77.30,154.11}{101.82,154.11}
+\LTPen{78.28}{150.05}{范德蒙德行列式}
+\LTPen{102.56}{150.68}{\(\displaystyle\prod_{1\le i<j\le s}(a_j-a_i)\ne0\)}
+\BFRichline{6.65}{192.30}{145.35}{{\bookrolefont 即}
+ \(\displaystyle\BTenVSmall{\BTenVShort1},\BTenVSmall{\BTenVShort2},\cdots,\BTenVSmall{\BTenVShort s}\)
+ {\bookrolefont 线性无关} \(\Rightarrow\)
+ \(\displaystyle\BTenVSmall{\BTenVLong1},\BTenVSmall{\BTenVLong2},\cdots,\BTenVSmall{\BTenVLong s}\)
+ {\bookrolefont 线性无关} \(\Rightarrow \BNAlist s\) {\bookrolefont 线性无关．}}
+\BFRichline{6.65}{214.55}{145.35}{\BTenA{5}若 \(s>n\)，则 \(\BNAlist s\) 线性相关（向量个数超过向量维数时，向量组必线性相关）．}
+\LTLine{6.65}{222.08}{若 \(s=n\)，则由范德蒙德行列式}
+\LinCanvasEnd

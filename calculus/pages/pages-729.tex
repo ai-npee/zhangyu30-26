@@ -1,0 +1,39 @@
+% 续表三几何对象；本题例1、图1、解①至②的提示真续730。
+\BookBPPage{729}{17.25}{.35}
+\BookBPContinuation
+\BookBJGap{1.46}
+\BookBPTable{113.9}{
+ \BookBPRow{cycloid}{main}{22.8}{\BookBPShape{cycloid}{11.0}{9.1}}%
+ {\BookBPCell{\BookBPFormula{\begin{cases}x=a(t-\sin t),\\y=a(1-\cos t)\end{cases}}\\[2mm]\BookBPFormula{(a>0)}}}
+ {\BookBPCell{\BookBPFormula{3\pi a^2}\\[2mm]\BookBPFormula{(0\le t\le2\pi)}}}
+ {\BookBPCell{\BookBPFormula{5\pi^2a^3}\\[2mm]\BookBPFormula{(0\le t\le2\pi)}（绕 \(x\) 轴）}}
+ {\BookBPCell{\BookBPFormula{8a}\\[2mm]\BookBPFormula{(0\le t\le2\pi)}}}
+ \BookBPRow{astroid}{main}{43.6}{\BookBPShape{astroid}{15.4}{9.1}}%
+ {\BookBPCell{\BookBPFormula{\begin{cases}x=a\cos^3t,\\y=a\sin^3t\end{cases}}\\[2mm]
+    或 \BookBPFormula{x^{\frac23}+y^{\frac23}=a^{\frac23}}\\[2mm]\BookBPFormula{(a>0)}}}
+ {\BookBPCell{\BookBPFormula{\frac38\pi a^2}\\[2mm]\BookBPFormula{(0\le t\le2\pi)}}}
+ {\BookBPCell{\BookBPFormula{\frac{32\pi}{105}a^3}\\[2mm]（绕 \(x\) 轴）}}
+ {\BookBPCell{\BookBPFormula{6a}\\[2mm]\BookBPFormula{(0\le t\le2\pi)}}}
+ \BookBPRow{folium}{main}{37.2}{\BookBPShape{folium}{12.8}{9.1}}%
+ {\BookBPCell{\BookBPFormula{x^3+y^3-3axy=0}\\[2mm]或\\[2mm]
+   \BookBPFormula{\begin{cases}x=\dfrac{3at}{1+t^3},\\y=\dfrac{3at^2}{1+t^3}\end{cases}(a>0)}}}
+ {\BookBPFormula{\frac32a^2}}{/}{/}
+}
+\BookBJGap{4.7}
+\begin{bookBPexample}{001}
+ 求心形线 \(r=a(1-\cos\theta)(a>0,\,0\le\theta\le2\pi)\)（见\BookBPFigCall{001}{图\,1}）的弧长（\textbf{仅数学一、数学二}）、所围图形的面积以及绕 \(Ox\) 轴旋转得到的旋转体的体积．\par
+ \BookBJGap{1.55}
+ \BookBPDrawing{001}{heart-left}{9.4}{10.0}
+ \BookBJGap{2.1}
+ \begin{bookBPsolution}{001}
+  \BookBPStep{001}{1}心形线的弧长为\par
+  \BookBJGap{1.6}
+  \BookBJCarry[37mm]{s=2\BookBPDef0\pi{\sqrt{r^2(\theta)+[r'(\theta)]^2}}\theta
+  =2\BookBPDef0\pi{\sqrt{a^2(1-\cos\theta)^2+a^2\sin^2\theta}}\theta}
+  \BookBJGap{3.2}
+  \BookBJCarry[39mm]{=2\BookBPDef0\pi{\sqrt{a^2(1-2\cos\theta+\cos^2\theta)+a^2\sin^2\theta}}\theta}
+  \BookBJGap{3.2}
+  \BookBJCarry[39mm]{=2\sqrt2a\BookBPDef0\pi{\sqrt{1-\cos\theta}}\theta
+  =2\sqrt2a\BookBPDef0\pi{\sqrt{2\sin^2\frac\theta2}}\theta=4a\BookBPDef0\pi{\sin\frac\theta2}\theta=8a\text{．}}
+  \BookBJGap{3.6}
+  \indent\BookBPStep{001}{2}所围图形的面积为\par

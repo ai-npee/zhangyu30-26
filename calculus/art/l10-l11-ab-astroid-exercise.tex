@@ -1,0 +1,11 @@
+% Source page: pages-326, Figure 10-16.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={ablabel}]
+ \path[use as bounding box](-16.4,-16.2)rectangle(16.4,16.9);
+ \draw[abaxis](-15.9,0)--(16.55,0)node[below right]{$x$};
+ \draw[abaxis](0,-15.55)--(0,16.45)node[right]{$y$};
+ \draw[abink,domain=0:360,samples=170]plot({12.05*cos(\x)^3},{12.45*sin(\x)^3});
+ \node[below left]at(0,0){$O$};\node[below]at(12.05,0){$1$};
+ \node[below]at(-12.05,0){$-1$};\node[left]at(0,12.44){$1$};
+ \node[left]at(0,-12.44){$-1$};
+\end{tikzpicture}
+

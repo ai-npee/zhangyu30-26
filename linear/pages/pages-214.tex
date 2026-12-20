@@ -1,0 +1,54 @@
+% Original folio 214. Main optional section II, matrix product shapes (1)--(7).
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BTwentyTwoMain{0}{7.86}{product-shapes}{二}{矩阵乘法的各种形状}
+\LTPen{34.48}{18.30}{\((\BTwentyTwoAlpha,\BTwentyTwoBeta)=\|\BTwentyTwoAlpha\|\cdot\|\BTwentyTwoBeta\|\cos\theta\)}
+\BTwentyOneInkWest{34.45}{28.85}{115.95}{\BS A=[\BTwentyTwoAlpha,\BTwentyTwoBeta]_{3\times2},\
+ \BS A^{\mathrm T}=\LinMat{\BTwentyTwoAlpha^{\mathrm T}\\\BTwentyTwoBeta^{\mathrm T}}_{2\times3},\quad
+ \BS A^{\mathrm T}\BS A=\LinMat{\BTwentyTwoAlpha^{\mathrm T}\\\BTwentyTwoBeta^{\mathrm T}}
+ [\BTwentyTwoAlpha,\BTwentyTwoBeta]
+ =\LinMat{\BTwentyTwoAlpha^{\mathrm T}\BTwentyTwoAlpha&\BTwentyTwoAlpha^{\mathrm T}\BTwentyTwoBeta\\
+ \BTwentyTwoBeta^{\mathrm T}\BTwentyTwoAlpha&\BTwentyTwoBeta^{\mathrm T}\BTwentyTwoBeta}
+ =\LinMat{\|\BTwentyTwoAlpha\|^2&\|\BTwentyTwoAlpha\|\|\BTwentyTwoBeta\|\cos\theta\\
+ \|\BTwentyTwoAlpha\|\|\BTwentyTwoBeta\|\cos\theta&\|\BTwentyTwoBeta\|^2}}
+\LinBlueArrow(37.77,42.60)..controls(30.68,36.55)and(27.36,24.93)..(33.64,20.13);
+\BFRichline{6.65}{45.79}{145.45}{\BTwentyTwoSentence{1}{%
+ \(\BTwentyTwoShape{row}\,\BTwentyTwoShape{col}=\BTwentyTwoShape{num}\)．（\LinUnderline{内积}：大小 \(+\) 角度；
+ 列1矩阵：行向求和，如 \(\displaystyle[x_1,x_2,x_3]\LinMat{1\\1\\1}=x_1+x_2+x_3\)；行}}
+\LTLine{0}{64.79}{1矩阵：列向求和，如 \(\displaystyle [1,1,1]\BTwentyTwoTri{x}=x_1+x_2+x_3\)．）}
+\BFRichline{6.65}{83.90}{145.45}{\BTwentyTwoSentence{2}{%
+ \(\BTwentyTwoShape{col}\,\BTwentyTwoShape{row}=\BTwentyTwoShape{square}\)．（列1矩阵：行向量复制，如
+ \(\displaystyle\LinMat{1\\1\\1}\BTwentyTwoAlpha^{\mathrm T}
+ =\LinMat{\BTwentyTwoAlpha^{\mathrm T}\\\BTwentyTwoAlpha^{\mathrm T}\\\BTwentyTwoAlpha^{\mathrm T}}\)；行1矩阵：列向量复制，如}}
+\LTLine{0}{97.59}{\(\BTwentyTwoBeta[1,1,1]=[\BTwentyTwoBeta,\BTwentyTwoBeta,\BTwentyTwoBeta]\)；
+ 秩1矩阵，如 \(\BS A=\BTwentyTwoAlpha\BTwentyTwoBeta^{\mathrm T},\
+ \BS A^n=[\operatorname{tr}(\BS A)]^{n-1}\BS A\)．）}
+\BFRichline{6.65}{111.94}{145.45}{\BTwentyTwoSentence{3}{%
+ \(\BTwentyTwoShape{row}\,\BTwentyTwoShape{square}=\BTwentyTwoShape{row}\)．（行1矩阵：列向求和，如
+ \(\displaystyle\frac13[1,1,1]\LinMat{x_{11}&x_{12}&x_{13}\\x_{21}&x_{22}&x_{23}\\x_{31}&x_{32}&x_{33}}
+ =\left[\frac13\sum_{i=1}^3x_{i1},\frac13\sum_{i=1}^3x_{i2},\right.\)}}
+\LTLine{0}{128.46}{\(\displaystyle \left.\frac13\sum_{i=1}^3x_{i3}\right]
+ =[\bar{x}_1,\bar{x}_2,\bar{x}_3]\BookTransformEquals<10.65mm>{定义为}\BS E\BS X\)，质心矩阵．）}
+\BFRichline{6.65}{151.78}{145.37}{\BTwentyTwoSentence{4}{%
+ \(\BTwentyTwoShape{square}\,\BTwentyTwoShape{col}=\BTwentyTwoShape{col}\)．（列1矩阵：行向求和，如
+ \(\displaystyle\LinMat{x_{11}&x_{12}&x_{13}\\x_{21}&x_{22}&x_{23}\\x_{31}&x_{32}&x_{33}}\LinMat{1\\1\\1}
+ =\LinMat{\displaystyle\sum_{j=1}^3x_{1j}\\[.45mm]\displaystyle\sum_{j=1}^3x_{2j}\\[.45mm]\displaystyle\sum_{j=1}^3x_{3j}}\)．）}}
+\LTPen{17.83}{164.25}{\(\BTwentyOneTwin=|\BS A|+\BTwentyTwoBeta^{\mathrm T}\BS A^*\BTwentyTwoAlpha\)}
+\LinBlueArrow(9.25,175.30)..controls(10.70,171.11)and(13.43,167.74)..(17.31,165.96);
+\BFRichline{6.65}{178.86}{145.48}{\BTwentyTwoSentence{5}{%
+ \(\BTwentyTwoShape{row}\,\BTwentyTwoShape{square}\,\BTwentyTwoShape{col}=\BTwentyTwoShape{num}\)．（行1、列1夹逼矩阵：
+ 全求和，如 \(\displaystyle[1,1,1]\LinMat{x_{11}&x_{12}&x_{13}\\x_{21}&x_{22}&x_{23}\\x_{31}&x_{32}&x_{33}}
+ \LinMat{1\\1\\1}=\sum_{i=1}^3\sum_{j=1}^3x_{ij}\)．）}}
+\BFRichline{6.65}{198.92}{145.36}{\BTwentyTwoSentence{6}{%
+ \(\BTwentyTwoShape{square}\,\BTwentyTwoShape{diag}=\BTwentyTwoShape{square}\)．（列放缩，
+ 如 \(\displaystyle[\BS a_1,\BS a_2,\BS a_3]\BTwentyGhostDiag{\lambda_1}{\lambda_2}{\lambda_3}
+ =[\lambda_1\BS a_1,\lambda_2\BS a_2,\lambda_3\BS a_3]\)．）}}
+\BFRichline{6.65}{218.32}{145.36}{\BTwentyTwoSentence{7}{%
+ \(\BTwentyTwoShape{diag}\,\BTwentyTwoShape{square}=\BTwentyTwoShape{square}\)．（行放缩，
+ 如 \(\displaystyle\BTwentyGhostDiag{\lambda_1}{\lambda_2}{\lambda_3}
+ \LinMat{\BTwentyTwoBeta_1\\\BTwentyTwoBeta_2\\\BTwentyTwoBeta_3}
+ =\LinMat{\lambda_1\BTwentyTwoBeta_1\\\lambda_2\BTwentyTwoBeta_2\\\lambda_3\BTwentyTwoBeta_3}\)．）}}
+\LTPen{113.84}{220.71}{\(\BTwentyTwoBeta_i(i=1,2,3)\) 为行向量}
+\LinBlueArrow(88.41,226.11)..controls(97.27,229.14)and(110.88,230.09)..(113.47,224.07);
+\end{scope}
+\LinCanvasEnd

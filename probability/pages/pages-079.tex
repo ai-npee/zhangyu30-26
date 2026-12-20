@@ -1,0 +1,76 @@
+% Method (3), the general Jacobian formula, and source proof's true annotated equality.
+\bookbody{9.54}{21.35}
+\setcounter{probstep}{2}
+\par\probstep[l3cdfmethod]如果$(X,\ Y)$是二维连续型随机变量，即$(X,\ Y)\sim f(x,\ y)$，则$Z=g(X,\ Y)$的\probback{mapl3cdfmethod}{分布函数}
+\probDisplay{F(z)=P\{g(X,\ Y)\leqslant z\}=\bookwordanchor{transformdomainint}{$\displaystyle\iint_{g(x,y)\leqslant z}$} f(x,\ y)\,\mathrm dx\,\mathrm dy,}
+\probAside{\booklinkaside{transformdomainint.south}{-5.7mm}{-4.0mm}{-14}{其中$-\infty<z<+\infty$，讨论起来会复杂一些}}
+\vspace{4.1mm}
+\par\noindent 要求\bookwordmark{transformfgoal}{概率密度$f(z)$}，亦可直接用下面的\hyperref[l3conv]{“四、3．”}中所讲公式，具体见\hyperref[sumexpuniform]{例3.8}，\probWhenLinked{rectproduct}{例3.9}．
+\probAside{\booklinkaside{transformfgoal.south}{12.4mm}{-6.45mm}{-24}
+ {\shortstack[l]{求概率密度前一般先求分布函数$F(z)$，再求导得到$f(z)$\\[2.0mm]
+ \hspace{45mm}$\hookrightarrow F(z)=P\{Z\leqslant z\}$}}}
+\vspace{21.45mm}
+\begin{booknote}[before skip=4.25mm,after skip=0pt,top=3mm,bottom=3.45mm]
+ \bookbody{9.51}{21.05}\begingroup\raggedright\parindent=2em 设$(X,\ Y)$是二维连续型随机变量，且$(X,Y)\sim f(x,y)$，若
+ $\begin{probcompactcases}u=u(x,\ y),&\\v=v(x,\ y),&\end{probcompactcases}$
+ 且$u,\ v$具有一阶连续偏导数．
+ \bookwordanchor{jacreverse}{$\begin{probcompactcases}x=x(u,\ v),&\\y=y(u,\ v)&\end{probcompactcases}$}
+ 是其唯一反函数，则\bookwordmark{jacinput}{$(X,Y)$}的函数
+ $\begin{probcompactcases}U=U(X,Y),&\\ V=V(X,Y)&\end{probcompactcases}$
+ 的\bookwordmark{jacoutdens}{$f_{U,V}(u,v)=f[x(u,v),y(u,v)]$}$\cdot$\probboxed{jacabsfirst}{|J|}，
+ \probAside{\booklinkaside{jacreverse.north east}{5.9mm}{3.95mm}{-13}{这么写是为了表达严谨性，反解出来即可}
+  \tikz[remember picture,overlay]{
+   \node[anchor=north,inner sep=0pt]at([yshift=-.6mm]jacinput.south){\bookannotation{已知$f(x,\ y)$}};
+   \node[anchor=north,inner sep=0pt]at([yshift=-.7mm]jacoutdens.south){\bookannotation{欲求的$f$}};}
+  \booklinkaside{jacabsfirst.east}{11.65mm}{-4.15mm}{-17}{\shortstack[l]{雅可比行列式\\的绝对值}}}
+ \par\endgroup\vspace{3.55mm}\par\noindent 其中$\displaystyle J=\frac{\partial(x,y)}{\partial(u,v)}=
+ \begin{vmatrix}\dfrac{\partial x}{\partial u}&\dfrac{\partial x}{\partial v}\\[1.25mm]
+ \dfrac{\partial y}{\partial u}&\dfrac{\partial y}{\partial v}\end{vmatrix}
+ =\left[\frac{\partial(u,v)}{\partial(x,y)}\right]^{-1}
+ =\begin{vmatrix}\dfrac{\partial u}{\partial x}&\dfrac{\partial u}{\partial y}\\[1.25mm]
+ \dfrac{\partial v}{\partial x}&\dfrac{\partial v}{\partial y}\end{vmatrix}^{-1}\ne0$，那么
+ \vspace{1.40mm}
+ \probDisplay{\bookwordmark{jacmargu}{$\displaystyle U\sim f_U(u)=\int_{-\infty}^{+\infty}f[x(u,v),y(u,v)]|J|\,\mathrm dv$},}
+ \probDisplay{\bookwordmark{jacmargv}{$\displaystyle V\sim f_V(v)=\int_{-\infty}^{+\infty}f[x(u,v),y(u,v)]|J|\,\mathrm du$}\text{．}}
+ \probAside{\tikz[remember picture,overlay]{
+  \draw[annotblue,line width=.42pt]([xshift=3.2mm]jacmargu.north east)--++(1.0mm,0)
+   --([xshift=4.2mm]jacmargv.south east)--++(-1mm,0);
+  \node[anchor=west,inner sep=.20mm,align=left]at([xshift=5.4mm]$(jacmargu.east)!.50!(jacmargv.east)$)
+  {\bookannotation{\shortstack[l]{直接用这两个\\公式即可}}};}}
+ \probEqPrefix{\hspace{2em}\bookterm{证}}{\begin{aligned}[t]
+ F_{U,V}(u,v)&=P\{U\leqslant u,V\leqslant v\}\\[.60mm]
+ &=P\{\bookwordmark{jacucond}{$U(X,Y)\leqslant u$},\ \bookwordmark{jacvcond}{$V(X,Y)\leqslant v$}\}\\[3.0mm]
+ &=\iint_{D_{xy}}\bookwordanchor{jacoldfunc}{$f(x,y)$}\,\mathrm dx\,\mathrm dy\\[1.9mm]
+ &\BookTransformEquals[\(y=y(u,v)\)]{\(x=x(u,v)\)}
+  \iint_{\bookwordanchor{jacnewdomain}{$D_{uv}$}}\bookwordmark{jacnewfunc}{$f[x(u,v),y(u,v)]$}
+  \probboxed{jacabssecond}{|J|}\bookwordmark{jacnewdiff}{$\,\mathrm du\,\mathrm dv$},
+ \end{aligned}}
+ \probAside{\tikz[remember picture,overlay]{
+  \node[anchor=east,inner sep=.15mm](jacorigarea)at([xshift=-5.1mm,yshift=-4.0mm]jacucond.south west)
+   {\bookannotation{$X,Y$的一个范围}};
+  \node[anchor=west,inner sep=.15mm](jacnextarea)at([xshift=3.3mm,yshift=-4.0mm]jacvcond.south east)
+   {\bookannotation{$X,Y$的另一个范围}};
+  \node[anchor=north,inner sep=.10mm]at([yshift=-4.6mm]$(jacucond.south east)!.50!(jacvcond.south west)$)
+   {\bookannotation{即两个区域的交集}};
+  \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](jacucond.south)to[out=-95,in=15](jacorigarea.east);
+  \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](jacvcond.south)to[out=-85,in=165](jacnextarea.west);
+  \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](jacoldfunc.south east)to[out=-19,in=102](jacnewfunc.north);
+  \node[anchor=east,inner sep=.12mm]at([xshift=-2.1mm,yshift=2.85mm]jacnewfunc.north)
+   {\bookannotation{换被积函数}};
+  \node[anchor=east,inner sep=.15mm](jacwordchange)at([xshift=-32.5mm,yshift=4.4mm]jacnewfunc.north west){\bookannotation{换元}};
+  \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}]([xshift=5mm,yshift=-4.3mm]jacwordchange.east)to[out=145,in=8](jacwordchange.east);
+  \node[anchor=east,inner sep=.15mm](jacareanew)at([xshift=-2.3mm,yshift=-5.6mm]jacnewdomain.south west)
+   {\bookannotation{换积分区域}};
+  \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](jacnewdomain.south)to[out=-93,in=14](jacareanew.east);
+  \node[anchor=west,inner sep=.15mm](jacvarnew)at([xshift=5.7mm,yshift=-3.8mm]jacnewdiff.south)
+   {\bookannotation{换积分变量}};
+  \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](jacnewdiff.south)to[out=-85,in=168](jacvarnew.west);
+  \node[anchor=west,align=left,inner sep=.15mm](jacfactorgeo)at([xshift=2.1mm,yshift=-10.20mm]jacabssecond.south east)
+   {\bookannotation{\shortstack[l]{换雅可比行列式的绝对值，\\表示从一个坐标系到另一个\\坐标系几何度量上的转换系数}}};
+  \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](jacabssecond.south)to[out=-96,in=171](jacfactorgeo.west);}}
+ \vspace{9.1mm}
+ \par\noindent 故$\displaystyle f_{U,V}(u,v)=\frac{\partial^2F_{U,V}(u,v)}{\partial u\partial v}
+ =f[x(u,v),y(u,v)]|J|$．由$U,V$的联合概率密度可得$U,V$的边缘概率密度，如上所写．
+ \par 在高等数学中，我们已经熟练掌握了二重积分的换元积分法，故在此给出换元法求$f_{U,V}(u,v)$，
+ 这是比卷积公式更为有用且极为简便的方法．
+\end{booknote}

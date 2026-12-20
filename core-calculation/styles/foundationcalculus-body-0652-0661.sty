@@ -1,0 +1,11 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0652-0661}[2026/12/20 Optional printed folios 652--661]
+\RequirePackage{foundationcalculus-body-0642-0651}
+\providecommand\arccot{\operatorname{arccot}}
+\providecommand\arcsec{\operatorname{arcsec}}
+\providecommand\arccsc{\operatorname{arccsc}}
+% Recurring indefinite integral refers to an actual earlier row, not a placeholder.
+\newcommand\BookBIDenRef[2]{\BookBGJ{integral-opt-g03-#1}{\BookBHDen{#2}}}
+\NewDocumentCommand\BookBIFormula{O{\BookBHFormulaStep} m m}{%
+ \BookBHFormula[#1]{#2}{\ifnum\numexpr#2\relax>99\kern.90mm\fi#3}}
+\endinput

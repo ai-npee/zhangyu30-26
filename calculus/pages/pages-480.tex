@@ -1,0 +1,64 @@
+% 原印480：例16.22同一解闭、16.23、16.24，例16.24解在481继续。
+\BookAQPage{480}{17.55}{.24}{18.0}
+\BookAQD{\BookAQL\sqrt[n]{a_n}=\BookAQL\sqrt[n]{1+\dfrac12+\cdots+\dfrac1n}\text{．}}
+\BookAQG{1.9}
+\indent 由\BookAQRef{exr-l02-006}{习题2.6}知\par
+\BookAQG{1.5}
+\BookAQD{\BookAQL\sqrt[n]{a_n}=1\text{，}}
+\BookAQG{1.65}
+\noindent 即级数 \BookAQM{\BookAQS{a_nx^n}} 的收敛半径为1．
+\end{booksolution}
+\end{bookexample}
+\BookAPPace{17.55}
+\BookAQG{2.30}
+\begin{bookexample}{ex-l16-023}
+幂级数 \BookAQM{\BookAQS{\dfrac{(-1)^{n-1}}{2n-1}x^{2n}}} 的收敛域为\BookBlank．\par
+\BookAQG{2.15}
+\begin{booksolution}
+应填 \([-1,1]\)．\par
+\BookAQG{1.9}
+\indent 记 \BookAQM{u_n(x)=\dfrac{(-1)^{n-1}}{2n-1}x^{2n}}，由于
+ \BookAQM{\BookAQL\left|\dfrac{u_{n+1}(x)}{u_n(x)}\right|=\BookAQL\dfrac{2n-1}{2n+1}x^2=x^2}，故\par
+\BookAQG{2.13}
+\indent 当 \(\lvert x\rvert<1\) 时，\BookAQM{\BookAQS{u_n(x)}} 收敛；\par
+\BookAQG{1.92}
+\indent 当 \(\lvert x\rvert>1\) 时，\BookAQM{\BookAQS{u_n(x)}} 发散；\par
+\BookAQG{2.05}
+\indent 当 \(x=\pm1\) 时，\BookAQM{\BookAQS{u_n(\pm1)}=\BookAQS{\dfrac{(-1)^{n-1}}{2n-1}}}，
+ 根据\BookAQRef{part-l16-leibniz}{莱布尼茨判别法}知此级数收敛．\par
+\BookAQG{2.12}
+\indent 综上，幂级数 \BookAQM{\BookAQS{\dfrac{(-1)^{n-1}}{2n-1}x^{2n}}} 的收敛域为 \([-1,1]\)．
+\end{booksolution}
+\end{bookexample}
+\BookAQG{2.15}
+\begin{bookexample}{ex-l16-024}
+设 \BookAQM{f(x)=\BookAQS[0]{x^n},\ g(x)=\int_0^x f(t)\,\mathrm dt}，则
+ \(f(x)\) 与 \(g(x)\) 的收敛域分别为\BookALChoiceBlank．\par
+\BookAQG{1.90}
+\BookAOFourChoices{ex-l16-024}{\((-1,1),\,(-1,1)\)}{\((-1,1),\,[-1,1)\)}{\([-1,1),\,(-1,1)\)}{\([-1,1),\,[-1,1)\)}
+\begin{booksolution}
+应选\BookAQRef{ex-l16-024-choice-B}{(B)}．\par
+\BookAQG{1.7}
+\indent 对于 \BookAQM{f(x)=\BookAQS[0]{x^n}}，有\par
+\BookAQG{1.75}
+\BookAQD{\BookAQL\left|\dfrac{a_{n+1}}{a_n}\right|=1=\rho\text{，}}
+\BookAQG{3.95}
+\begingroup\fontsize{9.25bp}{17.55bp}\selectfont\medmuskip=1.45mu\thickmuskip=1.85mu
+\noindent 所以收敛半径 \(R=1\)，故收敛区间为 \((-1,1)\)．又当 \(x=\pm1\) 时，
+ 级数 \BookAQMathMark{aq480-needed}{\BookAQS[0]{(\pm1)^n}} 发散，故收敛域为 \((-1,1)\)．\par
+\endgroup
+\BookAQArrow{aq480-needed.north east}{13.55}{5.65}{west}{41}{179}{不满足\BookAQRef{property-l16-necessary}{级数收敛的必要条件}}
+\BookAQG{2.20}
+\indent 对于 \BookAQM{g(x)=\int_0^x f(t)\,\mathrm dt}，因为\par
+\BookAQG{1.30}
+\noindent\makebox[\linewidth][c]{\BookAQM{g(x)={}}%
+ \BookAQMathMark{aq480-sum-original}{\int_0^x\BookAQS[0]{t^n}\,\mathrm dt}%
+ \BookAQM{{}={}}%
+ \BookAQMathMark{aq480-sum-integrated}{\BookAQS[0]{\int_0^x t^n\,\mathrm dt}}%
+ \BookAQM{{}=\BookAQS[0]{\dfrac1{n+1}x^{n+1}}\text{，}}}\par
+\BookNOverlay{%
+ \draw[aq arrow]([xshift=1.5mm,yshift=-.45mm]aq480-sum-original.south)
+ to[out=-23,in=-152]([xshift=-2.1mm,yshift=-.45mm]aq480-sum-integrated.south);
+ \node[aq text,anchor=north east]at([xshift=8.5mm,yshift=-2.7mm]aq480-sum-original.south west)
+ {收敛时，可\BookAQRef{note-l16-power-domain-shift-002}{逐项积分}};}
+% 481从同解的b_{n+1}/b_n继续。

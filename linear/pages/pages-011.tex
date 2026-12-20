@@ -1,0 +1,51 @@
+% Original folio 11, PDF page 19. The final extension continues on original folio 12.
+\begingroup\renewcommand{\arraystretch}{.82}
+\LinGap{1.6mm}
+线性代数可以作“线性推广”——3阶行列式\(D_3=\LinDet{a_{11}&a_{12}&a_{13}\\a_{21}&a_{22}&a_{23}\\a_{31}&a_{32}&a_{33}}\)是什么？我希望考生能够仿照上述定义回答出：\textbf{3阶行列式是由三个3维向量\(\LinV\alpha_1=[a_{11},a_{12},a_{13}]\)，\(\LinV\alpha_2=[a_{21},a_{22},a_{23}]\)，\(\LinV\alpha_3=[a_{31},a_{32},a_{33}]\)组成的，其（运算规则的）结果为以这三个向量为邻边的平行六面体的体积}．如\LinFigRef{lin-fig-volume}所示．\par
+\LinGap{1.3mm}
+\noindent\makebox[\linewidth][c]{\LinTwoSolids}\par
+\noindent\makebox[\linewidth][c]{\LinFigCap{lin-fig-volume}}\par
+\LinGap{.45mm}
+\noindent\hspace*{\parindent}\LinExtension\bookwordspace 计算3阶行列式：画线法（或沙路法）．
+\hspace{.5mm}\tikz[baseline=(titlefork.base),x=1mm,y=1mm]{\node[inner sep=0pt](titlefork){\LinBlueText{“叉子法”}};\LinBlueArrow (-15,-.8)to[bend left=14]([xshift=-.6mm]titlefork.west);}\par
+\LinGap{1.55mm}
+{\fontsize{8.85bp}{12.0bp}\selectfont
+ \LinLead{}{\LinSarrus
+ =a_{11}a_{22}a_{33}+a_{13}a_{21}a_{32}+a_{12}a_{23}a_{31}
+ \bookmarkterm{l-det-minus1}{\(-\)}a_{13}a_{22}a_{31}
+ \bookmarkterm{l-det-minus2}{\(-\)}a_{11}a_{23}a_{32}
+ \bookmarkterm{l-det-minus3}{\(-\)}a_{12}a_{21}a_{33}\text{．}}
+}
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=south,font=\booknotefont,text=LinR3Pen](lin-minustext)at([yshift=5.35mm]l-det-minus2.north){注意是减号};
+ \LinBlueArrow (l-det-minus1.north)to[bend left=14](lin-minustext.west);
+ \LinBlueArrow(l-det-minus2.north)--(lin-minustext.south);
+ \LinBlueArrow(l-det-minus3.north)to[bend right=13](lin-minustext.east);
+\end{tikzpicture}\par
+\LinGap{.4mm}
+如\par
+\LinLead{}{\LinDet{5&2&1\\1&2&5\\34&1&34}=5\times2\times34+1\times1\times1+2\times5\times34-1\times2\times34-5\times5\times1-2\times1\times34=520\text{．}}
+\LinGap{.7mm}
+再如\par
+\LinLead{}{\LinDet{\text{我}&0&\text{生}\\0&\text{有}&0\\\text{你}&0&\text{幸}}=\text{我有幸}
+ \bookmarkterm{lin-word-dash}{\(-\)}\text{生有你．}}
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=west,align=left,font=\booknotefont,text=LinR3Pen](lin-poem)at([xshift=9.15mm,yshift=6.4mm]lin-word-dash.north)
+ {若把减号“\(-\)”看为汉字“一”，\\一个浪漫的公式便产生了};
+ \LinBlueArrow([yshift=.6mm]lin-word-dash.north)to[bend left=16]([xshift=-.65mm]lin-poem.west);
+\end{tikzpicture}\par
+\LinGap{.45mm}
+依次类推，我们便可以给出\(n\)阶行列式\(D_n=\LinDet{a_{11}&\cdots&a_{1n}\\\vdots&&\vdots\\a_{n1}&\cdots&a_{nn}}\)的本质定义：\par
+\textbf{\(n(n\geq3)\)阶行列式是由\(n\)个\(n\)维向量\(\LinV\alpha_1=[a_{11},a_{12},\cdots,a_{1n}]\)，\(\LinV\alpha_2=[a_{21},a_{22},\cdots,a_{2n}]\)，\(\cdots\)，\(\LinV\alpha_n=[a_{n1},a_{n2},\cdots,a_{nn}]\)组成的，其（运算规则的）结果为以这\(n\)个向量为邻边的\(n\)维图形的体积}．\par
+由此看来，一个重要观点出现了：考生一开始就应该\textbf{把行列式看作是由若干个向量拼成的，并且要把这些向量作运算}．以3阶行列式为例，若\(D_3\ne0\)，则意味着\bookmarkterm{lin-a11-volume}{体积不为0}，则称组成该行列式的三个向量\textbf{线性无关}；若\(D_3=0\)，则称\textbf{线性相关}．\par
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=west,align=left,font=\booknotefont,text=LinR3Pen](lin-11-dep)at([xshift=8.7mm,yshift=-5.3mm]lin-a11-volume.south)
+ {行列式为0，向量组线性相关；\\行列式不为0，向量组线性无关};
+ \LinBlueArrow(lin-a11-volume.south)to[bend right=19]([xshift=-.8mm]lin-11-dep.west);
+\end{tikzpicture}\par
+\LinGap{.5mm}
+\noindent\hspace*{\parindent}\LinAt{lin-extension-detmatrix}\LinExtension\bookwordspace
+行列式的概念由矩阵而来，是变换的一种性质．如何体现这种变换的性质呢？以线性变换 \(\LinV A=\LinMat{1&0\\0&-1}\) 为例进行说明．\par
+\endgroup
+% Carry-over owner: lin-extension-detmatrix. Its next body is original printed folio 12.
+

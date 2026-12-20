@@ -1,0 +1,75 @@
+% Original 224. Beginning of the true elective Section 7.
+\LinCanvasBegin{226}
+\BTwentyTwoMain{0}{5.50}{seven}{七}{线性方程组公共解与同解的综合问题}
+\BTwentyTwoSub{6.70}{20.20}{common}{1}{非齐次方程组的公共解}{非齐次方程组的公共解}
+\LTLine{6.66}{32.92}{设（I）\(\BS A_{m\times n}\BS x=\BS\beta\) 与（II）\(\BS B_{s\times n}\BS x=\BS\gamma\) 均有解，则}
+\LTLine{6.66}{44.54}{\BTwentyThreeDot1（I）与（II）有公共解的充要条件是
+ \(\displaystyle\BTwentyThreeABrank=\BTwentyThreeABaug\)．}
+\BTwentyOnePenLimit{103.0}{27.8}{47.9}{\(\displaystyle\BTwentyThreeSystem{\BS A\BS x=\BS\beta,\\\BS B\BS x=\BS\gamma}\) 有解
+ \(\Rightarrow\displaystyle\BTwentyThreePair{\BS A}{\BS B}\BS x=\BTwentyThreePair{\BS\beta}{\BS\gamma}\) 有解}
+\LTPencil{68.2,48.8}{96.7,48.8}
+\LinBlueArrow(91.27,38.80)..controls(92.82,35.20)and(98.09,32.72)..(101.25,31.82);
+\BFRichline{6.66}{55.81}{144.90}{\BTwentyThreeDot2若（I）与（II）有公共解，且
+ \(\BTwentyThreeXi1,\BTwentyThreeXi2,\ldots,\BTwentyThreeXi{m_1}\) 是（II）的 \(n-r(\BS B)+1\) 个线性无关的解，则存在数}
+\LTLine{0}{66.68}{\(k_1,k_2,\ldots,k_{m_1}\)，使得将 \(k_1\BTwentyThreeXi1+\cdots+k_{m_1}\BTwentyThreeXi{m_1}\) 代入（I），
+ 有 \(k_1\BS A\BTwentyThreeXi1+\cdots+k_{m_1}\BS A\BTwentyThreeXi{m_1}=\BS\beta\)，且
+ \(\displaystyle\sum_{i=1}^{m_1}k_i=1\)．}
+\LTPen{107.05}{47.25}{即等于 \(m_1\)}
+\LTPencil{91.72,58.45}{107.16,58.45}
+\LinBlueArrow(100.48,52.81)..controls(101.25,50.85)and(104.29,49.05)..(106.83,48.9);
+\LTPen{43.05}{59.35}{公共解}
+\LinBlueArrow(37.65,64.05)..controls(37.65,61.96)and(40.13,60.21)..(42.74,60.40);
+\LTPencil{32.87,69.08}{55.3,69.08}
+\LinBlueArrow(34.54,69.15)--(34.54,73.7);
+\LTPen{29.48}{74.4}{要满足}
+\BTwentyOnePenLimit{37.15}{70.56}{86.6}{\(\displaystyle\left\{
+ \begin{array}{l}
+ \text{\bookpoint1}\,\BS B(k_1\BTwentyThreeXi1+\cdots+k_{m_1}\BTwentyThreeXi{m_1})=\BS\gamma
+ \Rightarrow k_1\BS B\BTwentyThreeXi1+k_2\BS B\BTwentyThreeXi2+\cdots+k_{m_1}\BS B\BTwentyThreeXi{m_1}
+ =\displaystyle\sum_{i=1}^{m_1}k_i\cdot\BS\gamma,\\[.24mm]
+ \text{\bookpoint2}\,\BS A(k_1\BTwentyThreeXi1+\cdots+k_{m_1}\BTwentyThreeXi{m_1})=\BS\beta
+ \end{array}\right.\)}
+\BFRichline{6.66}{88.08}{145.16}{\BTwentyThreeDot3若（I）与（II）有公共解，且
+ \(\BTwentyThreeXi1,\BTwentyThreeXi2,\ldots,\BTwentyThreeXi{m_1}\) 是（I）的 \(n-r(\BS A)+1\) 个线性无关的解，}
+\BFRichline{0}{96.68}{151.2}{\(\BS\eta_1,\BS\eta_2,\ldots,\BS\eta_{m_2}\) 是（II）的 \(n-r(\BS B)+1\) 个线性无关的解，
+ 则存在数 \(k_1,k_2,\ldots,k_{m_1}\) 与 \(l_1,l_2,\ldots,l_{m_2}\)，使得}
+\LTMath{76.4}{105.02}{k_1\BTwentyThreeXi1+k_2\BTwentyThreeXi2+\cdots+k_{m_1}\BTwentyThreeXi{m_1}
+ -l_1\BS\eta_1-l_2\BS\eta_2-\cdots-l_{m_2}\BS\eta_{m_2}=\BS0\text{，}}
+\LTLine{0}{116.25}{且 \(\displaystyle\sum_{i=1}^{m_1}k_i=1,\ \displaystyle\sum_{j=1}^{m_2}l_j=1\)．}
+\LTPen{117.3}{81.30}{即等于 \(m_1\)}
+\LTPencil{99.5,90.85}{115.36,90.85}
+\LinBlueArrow(109.45,85.97)..controls(111.56,83.63)and(114.25,82.89)..(117.08,83.03);
+\LTPen{18.65}{100.32}{即等于 \(m_2\)}
+\LTPencil{35.8,99.75}{52.3,99.75}
+\LinBlueArrow(44.60,99.8)..controls(42,101.16)and(37.85,101.87)..(31.5,101.91);
+\BTwentyTwoSub{6.70}{124.65}{same}{2}{同解方程组大观}{同解方程组大观}
+\LTLine{6.67}{137.24}{(1) \BNTerm{齐次线性方程组}．}
+\BTwentyOnePenLimit{107.8}{112.00}{42.9}{若 \(\displaystyle\BS A=\LinMat{\BTwentyThreeAlpha1\\\vdots\\\BTwentyThreeAlpha m},\ 
+ \BS B=\LinMat{\BTwentyThreeBeta1\\\vdots\\\BTwentyThreeBeta s}\)，则}
+\BTwentyThreeSmallEq{107.75}{126.65}{43.3}{r(\BS A^{\mathrm T})=r(\BS B^{\mathrm T})=r(\BS A^{\mathrm T}:\BS B^{\mathrm T})\text{，即}}
+\BTwentyThreeSmallEq{107.75}{135.46}{40.9}{r(\BS A)=r(\BS B)=\BTwentyThreeABrank}
+\BFRichline{6.68}{144.38}{145.05}{\BTwentyThreeDot1方程组 \(\BS A_{m\times n}\BS x=\BS0\) 与 \(\BS B_{s\times n}\BS x=\BS0\)
+ 同解的充要条件是 \(\BS A\) 的行向量组与 \(\BS B\) 的行向量组等价．}
+\LTPencil{76.35,146.0}{119.9,146.0}
+\LinBlueArrow(94.51,141.5)..controls(96.9,135.4)and(99.25,123.70)..(106.72,118.07);
+\BFRichline{6.68}{152.31}{145.05}{\BTwentyThreeDot2设矩阵 \(\BS A_{m\times n},\ \BS B_{s\times n}\)，
+ 则 \(\BS A\BS x=\BS0\) 与 \(\BS B\BS x=\BS0\) 同解的充要条件是存在矩阵 \(\BS P,\BS Q\)，使得
+ \(\BS B=\BS P\BS A,\ \BS A=\BS Q\BS B\)．}
+\BThirteenNoteBox{0}{157.48}{152}{224.72}
+\BFNoteLimit{8.12}{164.30}{140.38}{\BTwentyThreeProof{设 \(\BS A\BS x=\BS0\) 与 \(\BS B\BS x=\BS0\) 的通解分别为
+ \(\BS x_A,\ \BS x_B\)，先证 \(\BS x_A\) 可由 \(\BS x_B\) 线性表示的充要条件是存在 \(s\times m\)}}
+\BFNoteLimit{2.1}{171.51}{147.3}{矩阵 \(\BS P\)，使得 \(\BS P\BS A=\BS B\)．}
+\BTwentyOnePenLimit{112.3}{168.5}{38.1}{即 \(\BS A\BS x=\BS0\) 的解都是 \(\BS B\BS x=\BS0\) 的解}
+\BFNoteLimit{8.11}{179.73}{141.6}{若 \(\BS P\BS A=\BS B\)，设 \(\BS x_A\) 是 \(\BS A\BS x=\BS0\) 的解，则
+ \(\BS A\BS x_A=\BS0\)，于是 \(\BS P\BS A\BS x_A=\BS B\BS x_A=\BS0\)，即 \(\BS x_A\) 为
+ \(\BS B\BS x=\BS0\) 的解，\(\BS x_A\) 可由 \(\BS x_B\)}
+\BFNoteLimit{2.16}{186.72}{147.1}{线性表示．}
+\LTPencil{2.11,188.39}{14.71,188.39}
+\LTPencil{135.21,181.25}{150.02,181.25}
+\LinBlueArrow(142.36,177.36)--(142.36,173.0);
+\BFNoteLimit{8.13}{196.52}{141.34}{反过来，若 \(\BS A\BS x=\BS0\) 的解均为 \(\BS B\BS x=\BS0\) 的解，则
+ \(\BS A\BS x=\BS0\) 与 \(\displaystyle\BTwentyThreePair{\BS A}{\BS B}\BS x=\BS0\) 同解，即 \(\BS x_A\) 可由 \(\BS x_B\) 线性表示，从而}
+\BFNoteLimit{2.13}{210.20}{147.0}{\(\displaystyle\BTwentyThreeABrank=r(\BS A)\)，即 \(\BS B\) 的行向量组可由
+ \(\BS A\) 的行向量组线性表示．故存在 \(s\times m\) 矩阵 \(\BS P\)，使得 \(\BS P\BS A=\BS B\)．}
+\BFNoteLimit{8.12}{220.39}{140.4}{同理可证 \(\BS A=\BS Q\BS B\)．}
+\LinCanvasEnd

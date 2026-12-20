@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x=1mm,y=.74mm,line width=.54pt,>=Latex,every node/.style={font=\fontsize{8.3bp}{9.3bp}\selectfont,inner sep=.38mm}]
+ \useasboundingbox(0,-3.45)rectangle(51.8,23.8);
+ \draw[->](0,0)--(50.9,0)node[below]{$x$};
+ \draw[->](4.0,-3.2)--(4.0,23.0)node[right]{$F(x)$};
+ \node at(2.36,-1.55){$O$};\node at(2.15,18.0){$1$};
+ \draw[dashed,line width=.44pt](4.0,17.65)--(47.0,17.65);
+ \draw plot[domain=0:38.5,samples=52,variable=\s]({4.0+\s},{17.65*(1-exp(-\s/8.45))});
+\end{tikzpicture}

@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=1mm,y=1mm,draw=annotblue,text=annotblue,>=Latex,line width=.50pt,
+ every node/.style={font=\fontsize{8.15bp}{9.05bp}\selectfont,inner sep=.31mm}]
+ \useasboundingbox(0,-5)rectangle(32.3,18.7);
+ \draw[->](.1,0)--(32,0)node[below]{$x$};
+ \draw[->](11.0,-4.25)--(11.0,18.7)node[above right]{$F(x)$};
+ \draw[dashed,line width=.40pt](14.2,0)--(14.2,3.795) (24.8,0)--(24.8,10.12)
+  (11,3.795)--(14.2,3.795) (11,10.12)--(24.8,10.12);
+ \draw(14.2,3.795)--(24.8,10.12) (24.8,15.18)--(31.2,15.18);
+ \draw[fill=white](14.2,0)circle[radius=.48mm](24.8,10.12)circle[radius=.48mm];
+ \fill[annotblue](14.2,3.795)circle[radius=.51mm](24.8,15.18)circle[radius=.51mm];
+ \path(10.0,-2.05)node[left]{$O$}(14.2,0)node[below]{$1$}(24.8,0)node[below]{$4$}
+ (10.8,3.795)node[left]{$\frac14$}(10.8,10.12)node[left]{$\frac23$}(10.8,16.05)node[left]{$1$};
+\end{tikzpicture}

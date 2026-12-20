@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={abinklabel}]
+ \path[use as bounding box](0,-.8)rectangle(18.7,14.5);
+ \begin{scope}[rotate=22]
+  \draw[abblue](5.3,10.45)ellipse(3.3mm and 1.48mm);
+  \draw[abblue](5.45,3.18)ellipse(3.65mm and 1.66mm);
+  \draw[abblue](5.41,12.05)--(5.41,1.48)
+   (0,11.66)--(10.05,11.66)(.62,2.38)--(11.32,2.38);
+  \node[above left]at(5.43,11.84){\(P_1\)};
+  \node[below right]at(5.43,2.16){\(P_2\)};
+  \node[right]at(9.65,10.72){\(\Gamma_1\)};
+  \node[right]at(9.85,4.04){\(\Gamma_2\)};
+ \end{scope}
+\end{tikzpicture}
+

@@ -1,0 +1,58 @@
+% Example 3.3: exact triangular support, marginal densities and a conditional density.
+\bookbody{9.53}{20.55}
+\begin{bookexample}\probnewex{triangleuniform}
+已知二维随机变量$(X,\ Y)$在$G$上\bookwordmark{bivexunifword}{服从均匀分布}，$G$由直线$x-y=0$，$x+y=2$与$y=0$围成，求：\probresetsteps
+\probAside{\booklinkaside{bivexunifword.south}{4.8mm}{-5.0mm}{-17}{连续型}}
+\par\probPairedStep{triangleone-q}{triangleone-a}边缘概率密度$f_X(x)$和$f_Y(y)$；
+\par\probPairedStep{triangletwo-q}{triangletwo-a}条件概率密度$f_{X|Y}(x|y)$．
+\begin{bookanalysis}先画图，求面积，再写出联合概率密度．由联合概率密度求边缘概率密度几乎必考，很重要．\end{bookanalysis}
+\begin{booksolution}
+$(X,\ Y)$的正概率密度区域如\probFigurePoint{triuniffig-text}\probFigureText{triuniffig}所示．
+\vspace{1.1mm}
+\probwide{\hspace{29.2mm}\input{pages/figures/p072-tri-uniform}}
+\probwide{\probfigurelabel{triuniffig}{triuniffig-text}}
+\par 由题设，$(X,\ Y)$的概率密度为
+\probDisplay{f(x,\ y)=\begin{probcompactcases}1,&\bookwordmark{trianglevalid}{$0\leqslant y\leqslant1,\ y\leqslant x\leqslant2-y$},\\0,&\text{其他}.\end{probcompactcases}}
+\vspace{4.8mm}\probresetsteps
+\probEqPrefix{\hspace{2em}\probPairedStep{triangleone-a}{triangleone-q}}{\hspace{-15.0mm}\begin{aligned}[t]
+ f_X(x)&=\bookwordanchor{triintegraly}{$\displaystyle\int_{-\infty}^{+\infty}f(x,\ y)\,\mathrm dy$}
+ =\begin{probcompactcases}\displaystyle\int_0^x1\,\mathrm dy,&\bookwordanchor{trixboundsone}{$0<x<1$},\\
+ \displaystyle\int_0^{2-x}1\,\mathrm dy,&\bookwordanchor{trixboundstwo}{$1<x<2$},\\0,&\text{其他}\end{probcompactcases}\\[1.25mm]
+ &=\begin{probcompactcases}x,&0<x<1,\\ 2-x,&1<x<2,\\0,&\text{其他},\end{probcompactcases}
+ \end{aligned}}
+\probAside{\booklinkaside{triintegraly.north}{-15.3mm}{4.0mm}{-18}{求谁不积谁}
+ \tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](triopenlim)at([xshift=1.85mm,yshift=15.75mm]trixboundsone.north east){\bookannotation{不积先定限}};
+ \node[anchor=west,inner sep=0pt,align=left](tridensitymemory)at([xshift=13.2mm,yshift=3.1mm]trixboundsone.east)
+  {\bookannotation{\shortstack[l]{求边缘概率密度\probboxed{tri口诀}{\text{口诀}}：\\求谁不积谁，\\不积先定限，\\限内画条线，\\先变写下限，\\后变写上限}}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](trixboundsone.east)to[out=39,in=-61](triopenlim.south west);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](trixboundstwo.east)to[out=30,in=-55](triopenlim.south east);
+ \node[anchor=west,inner sep=0pt](triedgebothsides)at([xshift=-4.8mm,yshift=-16.25mm]trixboundstwo.south west)
+  {\bookannotation{或$=\begin{probcompactcases}x,&0\leqslant x<1,\\2-x,&1\leqslant x\leqslant2,\\0,&\text{其他}\end{probcompactcases}$}};
+ \node[anchor=west,inner sep=0pt](triedgeok)at([xshift=.8mm,yshift=2.15mm]triedgebothsides.east)
+  {\bookannotation{等号归哪里都可…！}};
+ \draw[annotblue,line width=.42pt,-{Straight Barb[length=.90mm]}]([xshift=2.05mm]triedgebothsides.north) |-
+ ([yshift=2.8mm]triedgeok.north west)--(triedgeok.north west);}}
+\vspace{5.7mm}
+\probDisplay{\hspace{-6.7mm}f_Y(y)=\bookwordanchor{triintegralx}{$\displaystyle\int_{-\infty}^{+\infty}f(x,\ y)\,\mathrm dx$}
+ =\begin{probcompactcases}\displaystyle\int_y^{2-y}1\,\mathrm dx,&\bookwordmark{triyvalid}{$0<y<1$},\\0,&\text{其他}\end{probcompactcases}
+ =\begin{probcompactcases}2-2y,&0<y<1,\\0,&\text{其他}.\end{probcompactcases}}
+\probAside{\booklinkaside{triintegralx.north}{-12.1mm}{3.05mm}{-19}{求谁不积谁}
+ \booklinkaside{triyvalid.south}{7.0mm}{-10.15mm}{-19}{不积先定限}}
+\vspace{4.15mm}
+\par\probPairedStep{triangletwo-a}{triangletwo-q}在$0<y<1$的条件下，条件概率密度
+\probDisplay{f_{X|Y}(x|\probboxed{triwhereafter}{y})=\frac{f(x,\ y)}{\probboxed{trifydenom}{f_Y(y)}}=\frac1{2-2y},\ y\leqslant x\leqslant2-y,}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=east,inner sep=0pt](tripdftext)at([xshift=-7.3mm,yshift=-8.3mm]triwhereafter.south west)
+  {\bookannotation{条件概率密度$=\dfrac{\text{联合概率密度}}{\text{边缘概率密度}}$}};
+ \node[anchor=west,inner sep=0pt](trigateword)at([xshift=-5.15mm,yshift=-8.12mm]trifydenom.south)
+  {\bookannotation{帘子后边的}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](triwhereafter.south)--([yshift=1.2mm]trigateword.north west);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](trifydenom.south)--([yshift=1.2mm]trigateword.north east);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](tripdftext.east)--(trigateword.west);}}
+\vspace{6.15mm}
+\par\noindent 所以在$Y=y(0<y<1)$的条件下，$X$的条件概率密度为
+ $\displaystyle f_{X|Y}(x|y)=\begin{probcompactcases}\dfrac1{2-2y},&\bookwordanchor{trixranlast}{$y\leqslant x\leqslant2-y$},\\0,&\text{其他}.\end{probcompactcases}$
+\probAside{\booklinkaside{trixranlast.north east}{4.25mm}{4.25mm}{19}{$x$的范围}}
+\end{booksolution}
+\end{bookexample}

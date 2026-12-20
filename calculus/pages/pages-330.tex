@@ -1,0 +1,71 @@
+% Source page: pages-330.
+\BookABPage{330}{18.45}{.2}{17.75}
+\noindent 证明，可用函数的单调性（见\BookABExampleRef{007}{7}）、拉格朗日中值定理（见\BookABExampleRef{008}{8}）、
+ 泰勒公式（见\BookABExampleRef{009}{9}）、积分法（见\BookABExampleRef{010}{10}）与牛顿－莱布尼茨公式
+ （见\BookABExampleRef{011}{11}）来解决．\par
+\BookABGap{8.3}
+\BookQMajor{积分等式}{section-l11-integral-equality}{map-l11-equality}
+\BookABGap{5.7}
+\BookQMinor{用中值定理}{minor-l11-equality-mean}{map-l11-eq-mean}
+\BookABGap{2.4}
+\BookIPartStart
+\begin{bookexample}{ex-l11-001}
+\BookNExampleLine{\BookIPart[ex-l11-001-part-1]设 \(f(x),g(x)\) 在 \([a,b]\) 上连续，且 \(g(x)\) 在 \([a,b]\) 上
+ \BookABUnder{ab330sign}{不变号}，证明：存在 \(\xi\in(a,b)\)，使得}\par
+\BookABArrow{ab330sign}{north}{4.9}{6.5}{west}{51}{185}{\(g(x)\) 恒正、恒负或恒为 \(0\)}
+\BookABGap{2.40}
+\phantomsection\label{thm-l11-weighted-integral-mean}
+\BookABEq{\BookABIX ab{f(x)g(x)}=f(\xi)\BookABMathMark{ab330weight}{\BookABIX ab{g(x)}}\text{；}}
+\BookABArrow{ab330weight}{north east}{6.40}{.38}{west}{5}{171}{推广的积分中值定理（考试可直接使用）}%
+\BookABArrow{ab330weight}{south}{-.40}{-5.55}{north}{270}{90}{当 \(g(x)=1>0\) 时，即
+ \(\displaystyle\BookABIX ab{f(x)}=f(\xi)(b-a),\ \xi\in[a,b]\)（\BookABRef{property-l08-mean-value}{积分中值定理}）}
+\BookABGap{10.45}
+\indent\BookYStarSet{3}\BookStar\,\BookIPart[ex-l11-001-part-2]设 \(f(x)\) 在 \([1,2]\) 上连续，计算
+ \BookABMark{ab330lim}{\(\displaystyle\lim_{n\to\infty}\BookABIX12{f(x)\mathrm e^{-x^n}}\)}．%
+ \BookABArrow{ab330lim}{east}{9.15}{.0}{west}{0}{180}{\(\displaystyle\lim_{n\to\infty}\int_a^b\ne\int_a^b\lim_{n\to\infty}\)}\par
+\BookABGap{1.35}
+\noindent\hspace*{\parindent}\BookABRef{ex-l11-001-part-1}{(1)}\;\BookProofBadge\,
+ 若 \(g(x)\equiv0\)，结论显然成立；\par
+若 \(g(x)\not\equiv0\)，由于不变号，不妨设 \(g(x)>0\)．令\par
+\BookABGap{2.45}
+\BookABEq{F(x)=\BookABI ax{f(t)g(t)}t,\quad
+ \BookABMathMark{ab330constant}{G(x)=\BookABI ax{g(t)}t}\text{，}}
+\BookABArrow{ab330constant}{north east}{6.95}{.30}{west}{45}{168}{常数变量化}
+\BookABGap{1.7}
+\noindent 在 \([a,b]\) 上应用\BookABUnder{ab330cauchy}{\BookQMeanLink{008}{柯西中值定理}}，
+ 有 \(\dfrac{F(b)-F(a)}{G(b)-G(a)}=\dfrac{F'(\xi)}{G'(\xi)}\)，即\par
+\BookABTip{ab330cauchy}{south}{0}{-2.2}{north}{适用于两个函数}
+\BookABGap{3.15}
+\BookABEq{\frac{\displaystyle\BookABIX ab{f(x)g(x)}-0}{\displaystyle\BookABIX ab{g(x)}-0}
+ =\frac{f(\xi)g(\xi)}{g(\xi)}=f(\xi)\text{，}}
+\BookABGap{3.45}
+\BookABEq{\BookABIX ab{f(x)g(x)}=f(\xi)\BookABIX ab{g(x)},\quad \xi\in(a,b)\text{，}}
+\BookABGap{1.1}
+\noindent 其中 \BookABUnder{ab330positive}{\(\displaystyle\BookABIX ab{g(x)}>0\)}．同理可得 \(g(x)<0\) 时成立．得证．\par
+\BookABArrow{ab330positive}{south}{0}{-4.55}{north}{270}{90}{利用\BookABRef{property-l08-order}{积分保号性}}
+\BookABGap{6.10}
+\noindent\BookIAlignedRow[\parindent]{\BookABRef{ex-l11-001-part-2}{(2)}\;\BookSolutionBadge\,
+ 由\BookABRef{ex-l11-001-part-1}{(1)}知，
+ \(\displaystyle\BookABIX12{f(x)\hbox{\BookABUnder{ab330gt}{\(\mathrm e^{-x^n}\)}}}
+  =\BookABMathMark{ab330xin}{f(\xi_n)}\BookABIX12{\mathrm e^{-x^n}},\ 1<\xi_n<2\)．
+ 因 \(f(x)\) 在 \([1,2]\) 上连续，则 \(f(\xi_n)\) 有界；}\par
+\BookABArrow{ab330gt}{north}{0}{6.05}{south}{90}{270}{\(g(x)>0\)}
+\BookABArrow{ab330xin}{north}{-1.2}{6.15}{south}{91}{272}{\BookABRef{note-l11-001-n-parameter}{见注(2)}}
+\BookABGap{2.15}
+\noindent 又在 \((1,2)\) 内，\BookABUnder{ab330exp}{\(\mathrm e^{x^n}>x^n+1>0\)}，即
+ \(\dfrac1{\mathrm e^{x^n}}<\dfrac1{x^n+1}<\BookABMathMark{ab330bound}{\dfrac1{x^n}}\)．\par
+\BookABTip{ab330exp}{south}{-4.8}{-2.55}{north}{见第2讲\BookABRef{seq-l02-squeeze-important-inqualities}{“6.夹逼准则”的注(2)\BookCirc{10}}}
+\BookABArrow{ab330bound}{east}{7.55}{-.82}{west}{2}{174}{放缩法}
+\BookABGap{2.1}
+\BookABPrompt{\hspace{2em}于是}{0<\BookABIX12{\mathrm e^{-x^n}}
+ <\BookABMathMark{ab330xneg}{\BookABIX12{x^{-n}}}
+ =\frac1{1-n}\BookABVal{x^{1-n}}12=\frac1{1-n}(2^{1-n}-1)\text{，}}
+\BookABArrow{ab330xneg}{south east}{48.5}{.0}{west}{-14}{191}{\BookABRef{property-l08-order}{积分保号性}}
+\BookABGap{3.6}
+\BookABEq{\lim_{n\to\infty}\frac1{1-n}(2^{1-n}-1)=0\text{，}}
+\BookABGap{2.45}
+\noindent\BookIAlignedRow{由夹逼准则得 \(\displaystyle\lim_{n\to\infty}\BookABIX12{\mathrm e^{-x^n}}=0\)．
+ 故 \(\displaystyle\lim_{n\to\infty}\BookABIX12{f(x)\mathrm e^{-x^n}}
+   =f(\xi_n)\lim_{n\to\infty}\BookABIX12{\mathrm e^{-x^n}}=\BookABMathMark{ab330zero}{0}\)．}%
+ \BookABArrow{ab330zero}{east}{4.55}{-.55}{west}{0}{177}{有界\(\times\)无穷小量}\par
+

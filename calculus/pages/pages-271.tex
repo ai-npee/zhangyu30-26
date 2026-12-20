@@ -1,0 +1,51 @@
+% 原印271：例8.18续；例8.19题、比较法综述及带「0/0」变形；最后保留真跨页例/解。
+\BookRVPage{271}{18.95}{0}
+\vspace{10.1mm}
+\BookPDisplay{\BookRVArg{ratio271a}{\lim_{x\to0^+}x^{\alpha+\varepsilon}\dfrac{\ln x}{x^\alpha}}
+ =\lim_{x\to0^+}x^\varepsilon\ln x=\lim_{x\to0^+}\dfrac{\ln x}{x^{-\varepsilon}}
+ =\lim_{x\to0^+}\dfrac{\frac1x}{-\varepsilon x^{-\varepsilon-1}}
+ =\lim_{x\to0^+}\left(-\dfrac1\varepsilon x^\varepsilon\right)=0\text{，}%
+ \BookRVBlueNoteOn{ratio271a.north east}{61.0}{8.75}{9}{$\lim\limits_{x\to0^+}
+ \dfrac{\frac{\ln x}{x^\alpha}}{\frac1{x^{\alpha+\varepsilon}}}$是比较判别法的极限形式}}
+\vspace{3.05mm}
+\noindent 故当$x\to0^+$时，$\dfrac1{x^{\alpha+\varepsilon}}$是比$\dfrac{\ln x}{x^\alpha}$高阶的无穷大量，因为当$\alpha+\varepsilon<1$时，
+ $\BookRVInt01{\dfrac1{x^{\alpha+\varepsilon}}}$收敛，于是$\BookRVInt01{\dfrac{\ln x}{x^\alpha}}$收敛，选项\BookRVChoiceGo{ex-l08-018}{B}正确；\par
+\vspace{3.3mm}
+\indent 当$\alpha\ge1$时，由于\BookRVArg{ratio271b}{\lim_{x\to0^+}x^\alpha\dfrac{\ln x}{x^\alpha}=\infty}，故当$x\to0^+$时，$\dfrac1{x^\alpha}$是比$\dfrac{\ln x}{x^\alpha}$低阶的无穷大量，因为当$\alpha\ge1$时，
+ $\BookRVInt01{\dfrac1{x^\alpha}}$发散，于是$\BookRVInt01{\dfrac{\ln x}{x^\alpha}}$发散．%
+ \BookRVBlueNoteOn{ratio271b.south}{67.0}{-6.1}{-9}{$\lim\limits_{x\to0^+}
+ \dfrac{\frac{\ln x}{x^\alpha}}{\frac1{x^\alpha}}$是比较判别法的极限形式}\par
+\end{booksolution}
+\begin{booknote}[before skip=4.4mm,after skip=4.30mm,top=2.0mm,bottom=2.0mm]
+$\BookRVInt01{\dfrac{\ln x}{x^p}}\begin{cases}\text{收敛，}&0<p<1,\\[.8mm]
+ \text{发散，}&p\ge1.\end{cases}$
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}{ex-l08-019}
+已知$\alpha>0$，则对于反常积分$\BookRVInt1{+\infty}{\dfrac{\ln x}{x^\alpha}}$的敛散性的判别，正确的是$\BookJHalfOpen$．
+\BookRVTwoCol{ex-l08-019}{当$0<\alpha\le1$时，积分收敛}{当$\alpha>1$时，积分收敛}
+ {敛散性与$\alpha$无关，必收敛}{敛散性与$\alpha$无关，必发散}
+\BookAnalysis{反常积分判别敛散性．}
+\vspace{1.65mm}
+\indent 比较判别法$\left\{\begin{array}{@{}l@{}}
+ \text{\BookCirc{1}放缩法 }0\leqslant f(x)\leqslant g(x)\text{；}\\[1.85mm]
+ \text{\BookCirc{2}计算极限 }\dfrac00,\dfrac{\infty}{\infty}\text{；}\\[1.7mm]
+ \text{\BookCirc{3} 4个结论}\left\{\begin{array}{@{}l@{}}
+ \BookRVInt01{\frac1{x^p}},\ \BookRVInt01{\frac{\ln x}{x^p}}
+ \begin{cases}\text{收敛，}&0<p<1.\\[.45mm]\text{发散，}&p\ge1.\end{cases}\\[1.15mm]
+ \BookRVInt1{+\infty}{\frac1{x^p}},\ \BookRVInt1{+\infty}{\frac{\ln x}{x^p}}
+ \begin{cases}\text{收敛，}&p>1.\\[.45mm]\text{发散，}&0<p\le1.\end{cases}
+ \end{array}\right.
+ \end{array}\right.$\par
+\vspace{2.55mm}
+\indent 补充：若$\lim\limits_{x\to+\infty}x^p f(x)=\lambda\ge0$，且\BookRVArg{pgt271}{p>1}，则$\BookRVInt1{+\infty}{f(x)}$收敛．%
+ \BookRVBlueNoteOn{pgt271.south east}{32.0}{-2.65}{-10}{\shortstack[l]{$\lim\limits_{x\to+\infty}\dfrac{f(x)}{\frac1{x^p}}=0$，$p>1$时，$\BookRVInt1{+\infty}{\frac1{x^p}}$收敛，\\故$\BookRVInt1{+\infty}{f(x)}$收敛．}}\par
+\begin{booksolution}
+应选\BookRVChoiceGo{ex-l08-019}{B}．\par
+\indent 当$0<\alpha\le1$且$x$充分大时，$\dfrac{\ln x}{x^\alpha}>\dfrac1{x^\alpha}$，由于
+ $\BookRVInt1{+\infty}{\dfrac1{x^\alpha}}$发散，因此$\BookRVInt1{+\infty}{\dfrac{\ln x}{x^\alpha}}$发散；\par
+\vspace{2.7mm}
+\noindent\hspace*{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{当$\alpha>1$时，取充分小的正数$\varepsilon$，使$\alpha-\varepsilon>1$，由
+ $\lim\limits_{x\to+\infty}\dfrac{\dfrac{\ln x}{x^\alpha}}{\dfrac1{x^{\alpha-\varepsilon}}}
+ \BookTransformEquals{\text{“}\ensuremath{\frac00}\text{”}}\lim\limits_{x\to+\infty}\dfrac{\ln x}{x^\varepsilon}=0$，
+ 且$\BookRVInt1{+\infty}{\dfrac1{x^{\alpha-\varepsilon}}}$收敛，}\par

@@ -1,0 +1,77 @@
+% Original folio 182. A genuinely new example after folio 181's finished comparison.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\LTLine{6.65}{8.23}{\BFQuestion{b19-ex62}化二次型}
+\LTMathFit{73.33}{22.52}{71.10}{\BEighteenThree=
+ \BNineteenTermMark{x_1^2}+2\BNineteenTermMark{x_1x_2}+2\BNineteenTermMark{x_1x_3}
+ -\BNineteenTermMark{x_2^2}-2\BNineteenTermMark{x_2x_3}-\BNineteenTermMark{x_3^2}}
+\LTPen{72.26}{7.02}{平方项}\LTPen{73.88}{33.07}{交叉项}
+\LTPencil{78.08,11.57}{61.42,19.64}
+\LTPencil{78.08,11.57}{88.06,19.64}
+\LTPencil{78.08,11.57}{105.24,19.64}
+\LTPencil{80.25,31.80}{70.08,25.69}
+\LTPencil{80.25,31.80}{80.19,25.69}
+\LTPencil{80.25,31.80}{97.10,25.69}
+\LTPen{109.90}{15.00}{既含有平方项，又含有交叉项，\\[.38mm]故此二次型为一般形，即}
+\BNineteenBlueMatrix{132.61}{29.12}{35.00}{\BS A=\BNineteenPOriginal}
+\LTLine{0}{37.17}{为标准形，并写出所作的可逆线性变换．}
+\LTLine{6.65}{44.03}{\bookanalysis\hspace{1.15mm}\(f=\BNineteenTermMark{x_1^2+2x_1x_2+2x_1x_3}-x_2^2-2x_2x_3-x_3^2\)}
+\LTPen{4.00}{47.75}{这三项均有 \(x_1\)，配成此式}
+\LinBlueArrow(37.50,46.04)..controls(40.21,49.64)and(38.30,52.46)..(35.62,54.13);
+\LTLine{21.55}{56.64}{\(=\BNineteenTermMark{(x_1+x_2+x_3)^2}\BNineteenTermMark{-2x_2^2-4x_2x_3}-2x_3^2\)}
+\LTPen{21.18}{58.97}{拿此项跟原式作比\\[.43mm]较，缺什么补什么}
+\LTPen{52.73}{58.80}{这两项均有 \(x_2\)，\\[.43mm]继续配成完全平方}
+\LinBlueArrow(48.58,58.27)..controls(52.18,60.18)and(52.73,64.13)..(50.60,67.25);
+\LTLine{21.55}{69.60}{\(=(x_1+x_2+x_3)^2-\BNineteenTermMark{2(x_2+x_3)^2}\text{．}\)}
+\BFRichline{6.65}{78.22}{145.35}{\BFAnswer{b19-ex62}先对 \(x_1^2\) 及所有含 \(x_1\) 的混合项 \(2x_1x_2,\,2x_1x_3\) 配完全平方，有}
+\LTMathFit{80.00}{86.51}{115}{\BEighteenThree=(x_1+x_2+x_3)^2-x_2^2-x_3^2-2x_2x_3-x_2^2-2x_2x_3-x_3^2}
+\LTMath{80.35}{93.65}{=(x_1+x_2+x_3)^2-2x_2^2-4x_2x_3-2x_3^2\text{．}}
+\LTLine{6.65}{102.48}{再对 \(2x_2^2\) 及所有含 \(x_2\) 的混合项 \(-4x_2x_3\) 配完全平方，有}
+\LTMathFit{74.97}{110.19}{67.0}{\BEighteenThree=
+ \BNineteenTermMark{(x_1+x_2+x_3)^2}-2\BNineteenTermMark{(x_2+x_3)^2}\text{．}}
+\BThirteenMathInk{111.05}{110.08}{+0\cdot x_3^2}
+\BSixteenWave{44.44,113.12}{59.32,113.12}
+\LTPen{46.32}{113.97}{三元函数}
+\LTLine{6.65}{118.30}{作线性变换}
+\LTMathFit{72.32}{131.44}{54}{%
+ \BNineteenTermMark{\BElevenSystem{y_1=\BNineteenTermMark{x_1+x_2+x_3},\\y_2=\BNineteenTermMark{x_2+x_3},\\y_3=\BNineteenTermMark{x_3},}}
+ \text{即}\BElevenSystem{x_1=y_1-y_2,\\x_2=y_2-y_3,\\x_3=y_3,}}
+\LTPen{6.13}{126.64}{要将三个变量改为另外三个\\[.54mm]变量，故此步必不可少}
+\LinBlueArrow(34.86,133.65)..controls(38.51,140.24)and(45.44,139.19)..(50.04,138.71);
+\LTPencil{70.12,113.23}{65.56,123.92}
+\LinBlueArrow(96.33,113.26)..controls(77.05,115.31)and(80.89,127.85)..(67.30,131.30);
+\LTPen{63.36}{141.21}{保证变量\\[.43mm]的个数．}
+\LinBlueArrow(75.13,139.20)..controls(86.40,153.24)and(101.51,150.20)..(109.74,139.35);
+\LTPen{125.12}{106.66}{可逆的}
+\LinBlueArrow(121.51,114.48)..controls(121.83,112.05)and(124.62,110.10)..(127.67,109.97);
+\BNineteenBlueMatrix{130.29}{121.99}{36.65}{\BNineteenTermMark{\LinMat{1&1&1\\0&1&1\\0&0&1}}\BSeventeenXcol
+ =\LinMat{y_1\\y_2\\y_3}}
+\BNineteenBlueMatrix{129.81}{135.31}{41.50}{\Rightarrow\BSeventeenXcol=
+ \LinMat{1&1&1\\0&1&1\\0&0&1}^{-1}\LinMat{y_1\\y_2\\y_3}}
+\BNineteenBlueMatrix{129.81}{148.93}{41.50}{\Rightarrow\BSeventeenXcol
+ =\BNineteenCFirst\LinMat{y_1\\y_2\\y_3}}
+\LTPen{111.45}{161.67}{\(\BS x=\BS C\BS y\)（切忌写成 \(\BS y=\BS C\BS x\) 的形式）}
+\BFRichline{0}{154.13}{109}{把二次型化为标准形\(\BEighteenThree
+ \BookTransformEquals<9.13mm>{\(\BS x=\BS C\BS y\)}
+ \textcolor{LinR3Pen}{1\cdot}y_1^2\BNineteenTermMark{-2}y_2^2+\textcolor{LinR3Pen}{0\cdot y_3^2}\text{．}\)}
+\LTLine{6.65}{161.63}{将线性变换表示成矩阵形式，即}
+\LTPen{47.73}{163.89}{\(1,-2,0\) 不一定是 \(\BS A\) 的特征值\\[.52mm]
+ （正惯性指数 \(p_A=1\)，负惯性指数 \(q_A=1\)）}
+\LTPencil{59.68,155.37}{67.84,163.15}\LTPencil{67.42,156.28}{67.84,163.15}
+\LTPencil{76.09,154.78}{67.84,163.15}
+\LTMath{73.89}{174.97}{\BS x=\BS C\BS y\text{，}}
+\LTPen{6.90}{172.87}{不一定是 \(\BS A\) 的特征向量}
+\LTPencil{21.19,177.47}{15.80,183.26}
+\LTPencil{21.19,177.47}{21.83,183.26}
+\LTPencil{21.19,177.47}{28.02,183.26}
+\BFRichline{0}{189.94}{152}{其中 \(\displaystyle\BS C=
+ \BFTightMat{b19-ac}{4.32}{1\&-1\&0\\0\&1\&-1\\0\&0\&1\\}{%
+  \foreach \j in {1,2,3}{\node[overlay,fit=(b19-ac-1-\j)(b19-ac-3-\j),rounded corners=.53mm,draw=LinR3Pen,
+   inner xsep=.48mm,inner ysep=.28mm,line width=.131mm,dash pattern=on .45mm off .31mm]{};}}
+ \text{．}\)由于 \(\displaystyle|\BS C|=\LinDet{1&-1&0\\0&1&-1\\0&0&1}=1\ne0\)，故所作变换是可逆线性变换．}
+\BThirteenNoteBox{0}{201.19}{152}{223.76}
+\BFNoteLimit{8.6}{207.87}{141.66}{\booknoteicon\bookwordspace\BNineteenFirstNoteStart{\BNineteenP1} 用配方法化二次型为标准形时，要遵循“将某个变量的平方项及与其有关的混合项一}
+\BFNoteLimit{2.32}{214.59}{147.91}{次配完，配成一个完全平方，减少一个未配完全平方的变量，使得总的平方项的项数小于等于变量}
+\BFNoteLimit{2.32}{220.91}{147.91}{个数”．目的是保证所用变换是可逆的．}
+\end{scope}
+\LinCanvasEnd

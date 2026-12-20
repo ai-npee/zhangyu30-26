@@ -1,0 +1,76 @@
+% I_z,I_O承547；空间引力三分量，例18.6和18.7，原蓝导线与投影。
+\BookAXPage{548}{17.75}{.58}
+\BookAASpread{.77}{%
+ \BookAXD{I_z=\BookAXI{\Omega}{(x^2+y^2)\rho(x,y,z)\BookAXdv}\text{，}\quad
+ I_O=\BookAXI{\Omega}{(x^2+y^2+z^2)\rho(x,y,z)\BookAXdv}\text{．}}
+}{\BookAXArt{p548-inertia}}
+\BookAXG{1.45}
+\BookAXPart{triple-gravitation}{(4) 对于空间物体，若体密度为 \(\rho(x,y,z)\)，\(\Omega\) 是物体所占的空间区域，则
+ 计算该物体对物体外一点 \(M_0(x_0,y_0,z_0)\) 处的质量为 \(m\) 的质点的引力
+ \BookNRect{ax548-force}{\((F_x,F_y,F_z)\)} 公式为}\par
+\BookAXG{1.75}
+\BookAXD{\begin{aligned}
+ F_x&=Gm\BookAXI{\Omega}{\frac{\rho(x,y,z)(x-x_0)}
+ {[(x-x_0)^2+(y-y_0)^2+(z-z_0)^2]^{\frac32}}\BookAXdv}\text{，}\\[1.75mm]
+ F_y&=Gm\BookAXI{\Omega}{\frac{\rho(x,y,z)(y-y_0)}
+ {[(x-x_0)^2+(y-y_0)^2+(z-z_0)^2]^{\frac32}}\BookAXdv}\text{，}\\[1.75mm]
+ F_z&=Gm\BookAXI{\Omega}{\frac{\rho(x,y,z)(z-z_0)}
+ {[(x-x_0)^2+(y-y_0)^2+(z-z_0)^2]^{\frac32}}\BookAXdv}\text{．}
+\end{aligned}}
+\BookAXG{2.0}
+\begin{bookexample}{ex-l18-006}
+设 \(\Omega=\{(x,y,z)\mid\BookNMark{ax548-qell}{\(4x^2+y^2+z^2-2z\leqslant3\)}\}\)，则
+ \(\displaystyle\BookAXI{\Omega}{z\BookAXdv}=\)\BookWBlank．
+\BookAPPoint{ax548-qell}{3.8}{-9.0}{north}{south}{61}{\(\displaystyle x^2+\frac{y^2}4+\frac{(z-1)^2}4\leqslant1\)为椭球体}
+\begin{booksolution}
+应填 \(\dfrac{16}3\pi\)．\par
+\BookAXG{3.15}
+\indent 由于 \(\displaystyle\Omega=\left\{(x,y,z)\middle|x^2+\frac{y^2}4+\frac{(z-1)^2}4\leqslant1\right\}\)，
+ 其形心坐标为 \((0,0,1)\)，于是\par
+\BookAXG{1.25}
+\BookAXD{\BookAXI{\Omega}{z\BookAXdv}=\bar z\cdot V_\Omega
+ =1\cdot\frac43\cdot\pi\cdot
+ \BookNMark{ax548-abc}{\(1\cdot2\cdot2\)}
+ =\frac{16}3\pi\text{．}\hspace{19mm}}
+\BookNOverlay{
+ \foreach \x/\a in {-3.52/a,0/b,3.6/c}{
+  \node[at text,anchor=north]at([xshift=\x mm,yshift=-.8mm]ax548-abc.south){\(\a\)};}
+ \node[at text,anchor=west](ax548-ell-volume)at([xshift=21mm,yshift=1.9mm]ax548-abc.east)
+ {椭球体 \(\displaystyle\frac{x^2}{a^2}+\frac{y^2}{b^2}+\frac{z^2}{c^2}\leqslant1\) 的体积为 \(\displaystyle\frac43\pi abc\)};
+ \draw[at arrow](ax548-abc.north)to[out=30,in=142](ax548-ell-volume.west);}
+\end{booksolution}
+\end{bookexample}
+\BookATPace{17.75}
+\BookAXG{1.75}
+\begin{bookexample}{ex-l18-007}
+设 \(\Omega=\{(x,y,z)\mid x^2+y^2\leqslant z\leqslant1\}\)，则 \(\Omega\) 的形心的竖坐标 \(\bar z=\)\BookWBlank．
+\begin{booksolution}
+应填 \(\dfrac23\)．\par
+\indent 设 \(\BookNMark{ax548-disk-condition}{\(D=\{(x,y)\mid x^2+y^2\leqslant1\}\)}\)，则\par
+\begingroup\sbox{\BookATArtBoxTmp}{\BookAXArt{p548-paraboloid}}
+\BookNOverlay{\node[inner sep=0pt,anchor=east](ax548-shadow)at([xshift=107mm,yshift=-2.65mm]ax548-disk-condition.east)
+ {\usebox{\BookATArtBoxTmp}};}\endgroup
+\BookAXG{1.65}
+\BookAXD{\begin{aligned}
+ \BookAXI{\Omega}{\BookAXd x\BookAXd y\BookAXd z}
+ &=\BookAXII{D}{\BookAXd x\BookAXd y\int_{x^2+y^2}^1\BookAXd z}
+  =\BookAXII{D}{\BookNMark{ax548-polar-comp}{\((1-x^2-y^2)\BookAXd x\BookAXd y\)}}\\[.85mm]
+ &=\int_0^{2\pi}\BookAXd\theta\int_0^1(1-r^2)r\BookAXd r=\frac\pi2\text{，}
+\end{aligned}}
+\BookNOverlay{
+ \draw[at arrow]([xshift=-10.8mm,yshift=.45mm]ax548-polar-comp.north east)
+ to[out=31,in=178]([xshift=4.5mm,yshift=.80mm]ax548-shadow.west);
+ \node[at text,anchor=south east]at([xshift=-2.35mm,yshift=3.05mm]ax548-shadow.west){极坐标系算出};}
+\BookAXG{1.4}
+\BookAXD{\begin{aligned}
+ \BookAXI{\Omega}{z\BookAXd x\BookAXd y\BookAXd z}
+ &=\BookAXII{D}{\BookAXd x\BookAXd y\int_{x^2+y^2}^1z\BookAXd z}
+  =\frac12\BookAXII{D}{[1-(x^2+y^2)^2]\BookAXd x\BookAXd y}\\[.85mm]
+ &=\frac12\int_0^{2\pi}\BookAXd\theta\int_0^1(1-r^4)r\BookAXd r=\frac\pi3\text{，}
+\end{aligned}}
+\BookAXG{.75}
+\noindent 所以 \(\displaystyle\bar z=
+ \frac{\BookAXI{\Omega}{z\BookAXd x\BookAXd y\BookAXd z}}
+ {\BookAXI{\Omega}{\BookAXd x\BookAXd y\BookAXd z}}=\frac23\)．
+\end{booksolution}
+\end{bookexample}

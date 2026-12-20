@@ -1,0 +1,53 @@
+% The joint expectation definitions continue, then the true covariance/correlation concept.
+\bookbody{9.54}{22.0}
+\probDisplay{p_{ij}=P\{X=x_i,\ Y=y_j\}(i,\ j=1,\ 2,\ \cdots),}
+\vspace{2.35mm}
+\par\noindent 若级数$\displaystyle\sum_i\sum_j g(x_i,y_j)p_{ij}$绝对收敛，则定义
+\vspace{2.8mm}
+\probDisplay{E[g(X,\ Y)]\BookTransformEquals{\(Z=g(X,\ Y)\)}EZ
+ =\sum_i\sum_j g(x_i,y_j)\bookwordmark{jmeanmass}{$p_{ij}$}\text{．}}
+\probAside{\booklinkaside{jmeanmass.north}{2.3mm}{8.35mm}{-21}{概率取值没变}}
+\vspace{2.8mm}
+\setcounter{probstep}{1}
+\par\probstep[l4jointcontinuousmean]如果$(X,\ Y)$为连续型随机变量，其概率密度为$f(x,\ y)$，
+若积分$\displaystyle\int_{-\infty}^{+\infty}\int_{-\infty}^{+\infty}g(x,y)f(x,y)\,\mathrm dx\,\mathrm dy$绝对收敛，则定义
+\vspace{2.1mm}
+\probDisplay{E[g(X,\ Y)]\BookTransformEquals{\(Z=g(X,\ Y)\)}EZ
+ =\int_{-\infty}^{+\infty}\int_{-\infty}^{+\infty}g(x,y)f(x,y)\bookwordanchor{jdifferential}{$\,\mathrm dx\,\mathrm dy$}\text{．}}
+\probAside{\booklinkaside{jdifferential.north}{-4.3mm}{5.6mm}{22}{二重积分}
+ \probAt{73.9mm}{84.7mm}{\shortstack[l]{$DZ=E(Z^2)-(EZ)^2$．\\[1.23mm]
+   $\displaystyle E(Z^2)=\int_{-\infty}^{+\infty}\int_{-\infty}^{+\infty}g^2(x,y)f(x,y)\,\mathrm dx\,\mathrm dy$}}}
+\vspace{15.55mm}
+\bookconcept{l4cov}{两个随机变量的协方差与相关系数}
+\probresetsteps
+\par\probBTenMapStep{l4covc}{概念}．
+\probAside{\probAt{47.75mm}{110.4mm}{描述两个随机变量之间的关系}
+ \tikz[remember picture,overlay]{\draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}]
+ ([xshift=44.95mm,yshift=-105.1mm]current page.north west)
+ to[out=-84,in=165]([xshift=47.1mm,yshift=-112.1mm]current page.north west);}}
+\par 如果随机变量$X$与$Y$的方差存在且$DX>0$，$DY>0$，则称$E[(X-EX)(Y-EY)]$为随机变量$X$与$Y$的
+ \bookterm{协方差}，并记为$\operatorname{Cov}(X,Y)$，即
+\vspace{8.95mm}
+\probDisplay{\bookwordanchor{covintro}{$\operatorname{Cov}(X,Y)$}
+ =E[(X-EX)(Y-EY)]=\bookwordanchor{covinterform}{$E(XY)-EX\cdot EY$},}
+\probAside{\booklinkaside{covintro.north}{5.25mm}{8.2mm}{21}{若$X=Y$，则$\operatorname{Cov}(X,Y)=E[(X-EX)^2]=DX$}
+ \booklinkaside{covinterform.north east}{4.3mm}{4.05mm}{18}
+ {\shortstack[l]{要想求出$\operatorname{Cov}(X,Y)$，\\需要先求$EX,\ EY,\ E(XY)$}}}
+\par\noindent 其中
+\vspace{1.35mm}
+\probDisplay{E(XY)=\begin{probcompactcases}\displaystyle\sum_i\sum_jx_i y_jP\{X=x_i,\ Y=y_j\}\text{（离散型）},&\\[.85mm]
+ \displaystyle\int_{-\infty}^{+\infty}\int_{-\infty}^{+\infty}xyf(x,y)\,\mathrm dx\,\mathrm dy\text{（连续型）}.\end{probcompactcases}}
+\vspace{1.75mm}
+\par 称$\displaystyle\rho_{XY}=\frac{\operatorname{Cov}(X,Y)}{\sqrt{DX}\sqrt{DY}}$为随机变量$X$与$Y$的\bookterm{相关系数}．
+如果$\rho_{XY}=0$，则称$X$与$Y$\bookterm{不相关}；如果$\rho_{XY}\ne0$，则称$X$与$Y$\bookterm{相关}．
+\vspace{2.3mm}
+\par 若有随机变量$X$，数字特征为$EX,\ DX$，有$X^*=\probboxed{l4stnorm}{\dfrac{X-EX}{\sqrt{DX}}}$为$X$的标准化；
+类似的，有随机变量$Y$，$Y^*$为$Y$的标准化，则
+\probAside{\booklinkaside{l4stnorm.south}{3.6mm}{-6.6mm}{12}
+ {$EX^*=0$（去中心化），$DX^*=1$（去扰动，去量纲）}}
+\vspace{3.2mm}
+\probDisplay{\begin{aligned}[t]
+ \operatorname{Cov}(X^*,Y^*)&=\operatorname{Cov}\left(\frac{X-EX}{\sqrt{DX}},\frac{Y-EY}{\sqrt{DY}}\right)\\[2.7mm]
+ &=\frac{\operatorname{Cov}(X-EX,\ Y-EY)}{\sqrt{DX}\sqrt{DY}}
+ =\frac{\operatorname{Cov}(X,Y)}{\sqrt{DX}\sqrt{DY}}=\rho_{XY}\text{．}
+ \end{aligned}}

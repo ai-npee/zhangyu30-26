@@ -1,0 +1,22 @@
+% Probability B12 components. The table remains editable as a grid of mathematical cells.
+\newenvironment{probBareAnswer}{%
+ \par\indent\refstepcounter{probanswer}\label{probans:\theprobanswer}%
+ \makebox[7.2mm][l]{\hyperref[probex:\theprobanswer]{\bfseries\theprobanswer}}\ignorespaces}{\par}
+\newcommand\probBTwelveGrid[3]{%
+ \begin{tikzpicture}[x=1mm,y=-.95mm,line cap=round,line width=.47pt,
+  every node/.style={inner sep=.11mm,outer sep=0pt,font=\fontsize{9.54bp}{10.6bp}\selectfont}]
+  \useasboundingbox(0,-.3)rectangle(152.10,51.25);
+  \draw(0,0)--(152,0) (0,13.66)--(152,13.66) (0,38.51)--(152,38.51)
+      (0,51.1)--(152,51.1) (38,0)--(38,51.1) (114,0)--(114,51.1) (0,0)--(38,13.66);
+  \node at(28.24,3.95){#1};\node at(10.2,10.4){$X$};
+  \node at(57,7.25){$0$};\node at(95,7.25){$1$};\node at(133,7.25){#2};
+  \node at(19.0,20.0){$0$};\node at(19.0,32.40){$1$};\node at(19,44.5){$p_{\cdot j}$};
+  \foreach \X/\Y/\E in {#3}{\node at(\X,\Y){\E};}
+ \end{tikzpicture}}
+\newcommand\probBTwelveTheory[3]{\par\noindent\hspace{1.98em}%
+ \probBNineTextLink{#1}{map#1}{\bookterm{定理#2（#3）}}\enspace\ignorespaces}
+\newcommand\probPto{\overset{P}{\longrightarrow}}
+\newcommand\probBTwelveCue[5]{\tikz[remember picture,overlay]{
+ \node[anchor=south,inner sep=.02mm,text=annotblue,font=\fontsize{6.9bp}{7.2bp}\selectfont]
+  at([yshift=#4]#3){\probBNineTextLink{#1}{#2}{\bookcircled{#5}}};}}
+\endinput

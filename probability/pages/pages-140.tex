@@ -1,0 +1,89 @@
+% Point-estimation definition continues; original moment and likelihood methods.
+\bookbody{9.54}{20.35}
+\par 建立一个适当的统计量作为未知参数$\theta$的估计量，并以相应的观测值作为未知参数估计值的问题，
+称为参数$\theta$的\bookwordmark{p6pointdef}{\bookterm{点估计问题}}．
+\probAside{\booklinkaside{p6pointdef.south east}{5.2mm}{-4.35mm}{-9}{“以点估点”，即由样本求出参数$\theta$的估计值．}
+ \probAt{63.2mm}{43.6mm}{$\widehat\theta\to\theta$\quad 两者是不等的，因为当$\widehat\theta$为连续型变量时，$P\{\widehat\theta=\theta\}=0$}
+ \probAt{51.1mm}{49.7mm}{估计量}
+ \probAt{71.5mm}{49.7mm}{客观参数}
+ \tikz[remember picture,overlay]{
+  \draw[probsixarrow]([xshift=65.4mm,yshift=-47.1mm]current page.north west)--([xshift=60.4mm,yshift=-51.2mm]current page.north west);
+  \draw[probsixarrow]([xshift=70.4mm,yshift=-47.2mm]current page.north west)--([xshift=73.6mm,yshift=-51.1mm]current page.north west);}}
+\vspace{23.4mm}
+\bookconcept{l6momentestimate}{矩估计}
+% Manually aligned blue annotation anchors avoid hyperlink nodes inside boxed math text.
+\probresetsteps
+\par\probstep[p6ml-one-param]\probBNineTextLink{l6pointmethods}{mapl6pointmethods}{对于一个参数}
+ $\left\{\begin{array}{@{}l@{}}
+  \text{\bookcircled{1}用一阶矩建立方程：令$\overline X=EX$，}\\[4.65mm]
+  \text{\bookcircled{2}若“\bookcircled{1}”不能用，用二阶矩建立方程：令}
+       \displaystyle\frac1n\sum_{i=1}^nX_i^2=E(X^2)\text{．}
+ \end{array}\right.$
+\probAside{\probAt{57.35mm}{74.65mm}{一阶原点矩}
+ \probAt{46.9mm}{88.15mm}{\hyperref[p6matmean]{\bookcircled{1}}中等式没有参数$\theta$或解出$\theta$很困难}
+ \probAt{124.85mm}{84.9mm}{\shortstack[l]{求解方法：\bookcircled{1}$Y=X^2$，求$EY$；\\[1.0mm]
+ \hspace{14.1mm}\bookcircled{2}$E(X^2)=DX+(EX)^2$}}
+ \probAt{117.0mm}{54.85mm}{\shortstack[l]{均值$\overline X$与期望$EX$是不相等的，若令\\[1.0mm]
+ $\hspace{10mm}\overline X\BookTransformEquals[相等]{强行}EX$\\[1.0mm]
+ \hspace{11.0mm}（数据）\quad（客观）．\\[1.25mm]
+ 从而建立方程，可求出参数$\theta$}}
+ \tikz[remember picture,overlay]{\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+  \node[inner sep=0pt,outer sep=0pt]at(54,71){\probFigurePoint{p6matmean}};
+  \node[inner sep=0pt,outer sep=0pt]at(54,82){\probFigurePoint{p6matsecond}};
+  \draw[annotblue,line width=.40pt](85.8,72.9)--(99.0,72.9) (62.8,83.6)--(78.2,83.6)
+   (119.1,83.6)--(132.6,83.6);
+  \draw[probsixarrow](97.5,72.9)to[out=4,in=216](116.6,63.6);
+  \draw[probsixarrow](70.75,83.65)--(70.75,88.0);
+  \draw[probsixarrow](129.3,83.6)to[out=254,in=74](127.55,87.85);
+  \end{scope}}}
+\vspace{7.8mm}
+\par 一个方程解出一个参数即可作为矩估计．
+\vspace{4.3mm}
+\par\probstep 对于两个参数，用一阶矩与二阶矩建立两个方程，即\hyperref[p6matmean]{\bookcircled{1}}$\overline X=EX$与
+ \hyperref[p6matsecond]{\bookcircled{2}}$\displaystyle\frac1n\sum_{i=1}^nX_i^2=E(X^2)$，两个方程解出两个参数即可作为矩估计．
+\begin{booknote}[before skip=6.3mm,after skip=3.75mm,top=3.45mm,bottom=3.6mm]
+ \bookbody{9.54}{23.35}
+ 显然，一般情况下，将$\displaystyle\frac1n\sum_{i=1}^nX_i^{\bookwordanchor{p6matorder}{$k$}}=
+ E(X^k)(k=1,\ 2,\ \cdots,\ m)$联立，即可求$m$个参数的矩估计．那么，
+ 若求一个参数的矩估计，是否$k$可任取一个正整数呢？答案是否定的，在统计的问题中，一般以低阶为原则，即取能解出含参数的方程的最小$k$值．
+ \probAside{\booklinkaside{p6matorder.north}{5.15mm}{9.95mm}{28}
+ {\shortstack[l]{$k$不是随便取的，优先用低阶的，能用一阶绝不用二阶，一阶不能\\用时才考虑二阶}}}
+\end{booknote}
+\bookconcept{l6mle}{最大似然估计}
+\vspace{2.15mm}
+\par 对未知参数$\theta$进行估计时，在该参数可能的取值范围内选取，使“样本获此观测值$x_1,\ x_2,\ \cdots,\ x_n$”
+的\bookwordmark{p6likepeak}{概率最大的参数值}$\widehat\theta$作为$\theta$的估计，这样选定的$\widehat\theta$最有利于
+$x_1,\ x_2,\ \cdots,\ x_n$的出现，即“参数$\theta=?$时，\bookwordmark{p6liketext}{观测值出现的概率最大}”．
+\probAside{\booklinkaside{p6liketext.south west}{1.2mm}{-7.65mm}{-17}
+ {即$P\{x_1,x_2,\cdots,x_n\mid\theta=?\}$为最大．}
+ \probAt{18.65mm}{201.2mm}{$X_i\probSixIID F(i=1,2,3)$为连续型随机变量时，$(x_1,\ x_2,\ x_3)$出现的概率
+ $=f(x_1,\ x_2,\ x_3;\ \theta)\,\mathrm dx_1\mathrm dx_2\mathrm dx_3$}
+ \tikz[remember picture,overlay]{
+  \draw[probsixarrow]([xshift=63.0mm,yshift=-195.2mm]current page.north west)
+   to[out=12,in=152]([xshift=121.0mm,yshift=-199.1mm]current page.north west);}}
+\vspace{28.10mm}
+\probresetsteps
+{\fontsize{8.96bp}{11.25bp}\selectfont\raggedright
+\par\probstep 写似然函数$L(x_1,\ x_2,\ \cdots,\ x_n;\ \theta)=
+ \left\{\begin{array}{@{}l@{}}
+ \displaystyle\prod_{i=1}^np(x_i;\ \theta)\text{（这是离散型总体$X$取$x_1,\ x_2,\ \cdots,\ x_n$的概率），}\\[8.95mm]
+ \displaystyle\prod_{i=1}^nf(x_i;\ \theta)\text{（这是连续型总体$X$取$x_1,\ x_2,\ \cdots,\ x_n$的联合概率密度）．}
+ \end{array}\right.$\par}
+\probAside{\probAt{24.05mm}{224.1mm}{为方便求解$\widehat\theta$，也可取对数，即}
+ \probAt{23.8mm}{228.15mm}{$\displaystyle \ln L(\theta)=\left\{\begin{array}{l}
+ \sum_{i=1}^n\ln p(x_i;\ \theta),\\[.8mm]\sum_{i=1}^n\ln f(x_i;\ \theta)
+ \end{array}\right.$}
+ \probAt{90.2mm}{217.15mm}{$\displaystyle
+ p(x_1,x_2,\cdots,x_n;\theta)=p_1(x_1;\theta)p_2(x_2;\theta)\cdots p_n(x_n;\theta)=\prod_{i=1}^n p(x_i;\theta)$}
+ \probAt{90.2mm}{233.6mm}{$\displaystyle
+ f(x_1,x_2,\cdots,x_n;\theta)=f_1(x_1;\theta)f_2(x_2;\theta)\cdots f_n(x_n;\theta)=\prod_{i=1}^n f(x_i;\theta)$}
+ \probAt{111.85mm}{213.7mm}{独立}
+ \probAt{154.85mm}{213.7mm}{同分布}
+ \probAt{111.85mm}{231.2mm}{独立}
+ \probAt{154.85mm}{243.5mm}{同分布}
+ \tikz[remember picture,overlay]{
+  \draw[probsixarrow]([xshift=111.3mm,yshift=-217.75mm]current page.north west)to[out=35,in=144]([xshift=123.9mm,yshift=-217.75mm]current page.north west);
+  \draw[probsixarrow]([xshift=154.2mm,yshift=-217.75mm]current page.north west)to[out=35,in=143]([xshift=165.3mm,yshift=-217.75mm]current page.north west);
+  \draw[probsixarrow]([xshift=111.3mm,yshift=-235.65mm]current page.north west)to[out=35,in=144]([xshift=123.9mm,yshift=-235.75mm]current page.north west);
+  \draw[probsixarrow]([xshift=153.9mm,yshift=-241.8mm]current page.north west)to[out=-39,in=-145]([xshift=165.2mm,yshift=-241.8mm]current page.north west);}}
+% The two further steps are on 141.

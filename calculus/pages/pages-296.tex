@@ -1,0 +1,61 @@
+% 原印296：闭9.19，开四/①求导公式；例9.21题首到“则”，下一页补 abc 空线。
+\BookVPage{296}{18.55}{.5}{18.45}
+\noindent 如果能得出 $f(1), f'(x)$，即可求解本题．\par
+\BookHGap{2.05}
+令 $x=1$，由 $f(x)$ 表达式可得 \BookHM{f(1)=\BookYI11{\BookYE^{-t^2}}t=0}，又
+ $f'(x)=\BookYE^{-x^4}(x^2)'=2x\BookYE^{-x^4}$，因此\par
+\BookHGap{1.80}
+\BookNMathLeft{28.2}{\begin{aligned}
+ \BookYI01{xf(x)}x&=-\BookYI01{\dfrac{x^2}2\cdot2x\BookYE^{-x^4}}x
+ =-\BookYI01{x^3\BookYE^{-x^4}}x
+ =\dfrac14\int_0^1\BookYE^{-x^4}\,\BookWD(-x^4)\\[2.35mm]
+ &=\dfrac14\BookYAt{\BookYE^{-x^4}}01=\dfrac14(\BookYE^{-1}-1)\text{．}
+ \end{aligned}}
+\BookHGap{2.65}
+故选 \BookNChoiceRef{ex-l09-019}{B}．
+\end{booksolution}
+\end{bookYstarred}
+\BookNPace{18.55}
+\BookHGap{6.90}
+\BookQMajor{变限积分的计算}{section-l09-variable}{map-l09-variable}
+\BookHGap{6.15}
+\BookQMinor{求导公式}{minor-l09-variable-formula}{map-l09-variable-formula}
+\BookHGap{3.0}
+设 \BookHM{F(x)=\BookYI{\varphi_1(x)}{\varphi_2(x)}{f(t)}t}，其中 $f(x)$ 在 $[a,b]$ 上连续，可导函数 $\varphi_1(x)$ 和 $\varphi_2(x)$ 的值域在 $[a,b]$ 上，则在函数 $\varphi_1(x)$ 和 $\varphi_2(x)$ 的公共定义域上，有\par
+\BookHGap{1.90}
+\BookNMathCentre{F'(x)=\dfrac{\BookWD}{\BookWD x}
+ \left[\BookVMathMark{y296-deriv}{\BookYI{\varphi_1(x)}{\varphi_2(x)}{f(t)}t}\right]
+ =f[\varphi_2(x)]\varphi_2'(x)-f[\varphi_1(x)]\varphi_1'(x)\text{．}}
+\BookHGap{1.45}
+\BookNLeft{48.05}{\BookNMark{y296-subcase}{\BookHCyan{如 \BookHM{\left[\BookYI{x^2}{\sin^2x}{f(t^2)}t\right]'
+ =2\sin x\cos x\cdot f(\sin^4x)-2x\cdot f(x^4)}}}}
+\BookNOverlay{\draw[harr](y296-deriv.south)to[out=-80,in=94]([xshift=4mm]y296-subcase.north west);}
+\BookHGap{2.2}
+\begin{bookhcontinuednote}{note-l09-integration-variable-scope}
+\BookYCompactNote{17.7}{.72}
+我们称上面公式中的 $x$ 为“求导变量”，$t$ 为“积分变量”．当被积函数中只含“积分变量”\\
+$t$ 时，才能用求导公式，若被积函数中有 \BookNUnder{y296-var}{“求导变量” $x$}，\BookHUnderline{则必须通过恒等变形（比如变量代换等）将}\\
+\BookNUnder{y296-var-tail}{其移出被积函数，才能使用变限积分求导公式}．\par
+\BookHGap{.1}
+\BookNLeft{80.65}{\BookNMark{y296-change}{\BookHCyan{如 $f(xt)$ 中令 $xt=u$（$x$ 当作常量）}}}
+\BookNOverlay{\draw[harr]([xshift=.65mm,yshift=-.15mm]y296-var-tail.south east)to[out=-48,in=158]([xshift=-.75mm]y296-change.west);}
+\end{bookhcontinuednote}
+\BookHGap{1.75}
+\begin{bookexample}{ex-l09-020}
+曲线 \BookHM{y=\BookYI0{\sin x}{\BookYE^{t^2}}t} 在点 $(0,0)$ 处的法线方程为\BookYEmpty．
+\BookHGap{1.95}
+\BookNFour{ex-l09-020}{\BookHM{y=\dfrac12x}}{\BookHM{y=-\dfrac12x}}{$y=x$}{$y=-x$}
+\begin{booknanalysis}
+欲求曲线在给定点处的法线方程，应先检查此点是否在曲线上，如果此点在曲线上，再求该点处切线的斜率，最后利用点斜式求法线方程．
+\end{booknanalysis}
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l09-020}{D}．\par
+易知点 $(0,0)$ 在曲线 \BookHM{y=\BookYI0{\sin x}{\BookYE^{t^2}}t} 上．\par
+\BookHGap{2.40}
+由于 $y'=\BookYE^{\sin^2x}\cdot\cos x$，$\left.y'\right|_{x=0}=1$，可知切线斜率 $k=1$，法线斜率为 $-\dfrac1k=-1$，因此所求法线方程为 $y=-x$．故选 \BookNChoiceRef{ex-l09-020}{D}．
+\end{booksolution}
+\end{bookexample}
+\BookHGap{.95}
+\begin{bookYstarred}{ex-l09-021}{3}
+\BookNFitAfterBadge{34mm}{\BookHM{F(x)=\BookYI0{\frac\pi2}{|\sin x-\sin t|}t}\,$(x\ge0)$ 在 $x\to0^+$ 处的二次泰勒多项式为 $a+bx+cx^2$，则}
+% 真题仍开，297首再给 abc。

@@ -1,0 +1,32 @@
+% 心形线四式分别按极坐标绘，画轴和尖点在真实原点。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-74,-18.9)rectangle(74.1,20.8);
+\begin{scope}[shift={(-50,3.1)}]
+ \draw[bb curve,domain=0:360,variable=\p,samples=101]plot({8.9*(1-cos(\p))*cos(\p)},{8.9*(1-cos(\p))*sin(\p)});
+ \draw[bb axis](0,0)--(9.5,0)node[bb small,below left]{\(x\)};
+ \node[bb small,below left]at(-.38,.3){\(O\)};
+ \node[bb small]at(-9.5,-16.05){\(r=a(1-\cos\theta)\,(a>0)\)};
+ \node[bb small]at(-9.5,-21.65){(a)};
+\end{scope}
+\begin{scope}[shift={(-30.5,3.1)}]
+ \draw[bb curve,domain=0:360,variable=\p,samples=101]plot({8.9*(1+cos(\p))*cos(\p)},{8.9*(1+cos(\p))*sin(\p)});
+ \draw[bb axis](0,0)--(24.75,0)node[bb small,below left]{\(x\)};
+ \node[bb small,below left]at(-.05,.15){\(O\)};
+ \node[bb small]at(10.25,-16.05){\(r=a(1+\cos\theta)\,(a>0)\)};
+ \node[bb small]at(10.25,-21.65){(b)};
+\end{scope}
+\begin{scope}[shift={(13.0,11.25)}]
+ \draw[bb curve,domain=0:360,variable=\p,samples=101]plot({8.85*(1-sin(\p))*cos(\p)},{8.85*(1-sin(\p))*sin(\p)});
+ \draw[bb axis](0,0)--(21.7,0)node[bb small,below left]{\(x\)};
+ \node[bb small,above]at(-.15,.45){\(O\)};
+ \node[bb small]at(0,-24.20){\(r=a(1-\sin\theta)\,(a>0)\)};
+ \node[bb small]at(0,-29.8){(c)};
+\end{scope}
+\begin{scope}[shift={(52.45,-5.5)}]
+ \draw[bb curve,domain=0:360,variable=\p,samples=101]plot({8.85*(1+sin(\p))*cos(\p)},{8.85*(1+sin(\p))*sin(\p)});
+ \draw[bb axis](0,0)--(19.6,0)node[bb small,below left]{\(x\)};
+ \node[bb small,below left]at(-.02,-.4){\(O\)};
+ \node[bb small]at(0,-7.45){\(r=a(1+\sin\theta)\,(a>0)\)};
+ \node[bb small]at(0,-13.05){(d)};
+\end{scope}
+\end{tikzpicture}

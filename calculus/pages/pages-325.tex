@@ -1,0 +1,49 @@
+% Source page: pages-325.
+\BookABPage{325}{17.45}{-.55}{18.7}
+\noindent \(y=2x^2\) 和直线 \(y=0,\ x=a\) 所围成的平面区域，其中 \(0<a<2\)．\par
+\BookIPartStart
+\BookABGap{1.67}
+\indent\BookABQPart{007-p1}求 \(D_1\) 绕 \(x\) 轴旋转一周而成的旋转体体积 \(V_1\)，
+ \(D_2\) 绕 \(y\) 轴旋转一周而成的旋转体体积 \(V_2\)；\par
+\indent\BookABQPart{007-p2}问当 \(a\) 为何值时，\(V_1+V_2\) 取得最大值？并求此最大值．
+\end{bookABquestion}
+\BookABGap{1.7}
+\begin{bookABquestion}{008}
+计算由摆线 {\renewcommand\arraystretch{.79}\(\begin{cases}x=a(t-\sin t)\text{，}\\[-.8mm]y=a(1-\cos t)\end{cases}\)}
+ \((a>0,\ 0\leqslant t\leqslant2\pi)\) 与 \(x\) 轴所围平面图形绕 \(y\) 轴旋转一周所得旋转体的体积．
+\end{bookABquestion}
+\BookABGap{1.95}
+\begin{bookABquestion}{009}
+求曲线 \(y=3-|x^2-1|\) 与 \(x\) 轴围成的封闭图形绕直线 \(y=3\) 旋转一周所得旋转体的体积．
+\end{bookABquestion}
+\BookABGap{5.7}
+\BookABAnswers
+\BookABGap{7.9}
+\begin{bookABanswer}{001}[\(\dfrac{\pi^2}2\)]
+所求体积为\par
+\BookABGap{1.42}
+\BookABEq{\BookABIX0{+\infty}{\pi\left(\frac1{\sqrt{1+x^2}}\right)^2}
+ =\lim_{b\to+\infty}\pi\BookABIX0b{\frac1{1+x^2}}
+ =\pi\lim_{b\to+\infty}\BookABVal{\arctan x}0b=\frac{\pi^2}2\text{．}}
+\end{bookABanswer}
+\BookABGap{2.25}
+\begin{bookABanswer}{002}[\(2\pi^2k^2b\)]
+\BookNFitAfterBadge{32mm}{如\BookABFig{015}{15}所示，上半圆周为 \(y_2=b+\sqrt{k^2-x^2}\)，下半圆周为 \(y_1=b-\sqrt{k^2-x^2}\)．}\par
+其体积微元为\par
+\BookABGap{1.7}
+\BookABLeftEq{42.60}{\BookABD V=(\pi y_2^2-\pi y_1^2)\BookABD x}
+\BookABGap{1.42}
+\BookABLeftEq{46.55}{=\pi[(b+\sqrt{k^2-x^2})^2-(b-\sqrt{k^2-x^2})^2]\BookABD x}
+\BookABGap{1.2}
+\BookABLeftEq{46.55}{=4\pi b\sqrt{k^2-x^2}\BookABD x\text{，}}
+\BookABGap{1.40}
+\noindent 则所求旋转体的体积为\par
+\BookABGap{1.25}
+\BookABLeftEq{50.60}{V=4\pi b\BookABIX{-k}k{\sqrt{k^2-x^2}}}
+\BookABGap{1.2}
+\BookABLeftEq{53.65}{=8\pi b\BookABIX0k{\sqrt{k^2-x^2}}}
+\BookABGap{1.2}
+\BookABLeftEq{53.65}{=8\pi b\cdot\frac{\pi k^2}4=2\pi^2k^2b\text{．}}
+\BookABGap{.85}
+\BookABFigure{015}{torus}
+

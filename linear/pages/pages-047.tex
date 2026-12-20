@@ -1,0 +1,54 @@
+% Printed 47, source physical 55. No fabricated URL for unlabelled QR.
+\LinCanvasBegin{226}
+\BFRichline{0}{8.40}{152.1}{\([6,7,9]\) 与 \([2,4,6]\) 组成的，也可以看作是由三个列向量 \([1,6,2]^{\mathrm T}\)，\([2,7,4]^{\mathrm T}\) 与 \([3,9,6]^{\mathrm T}\) 组成的．}
+\BFRichline{6.65}{14.70}{145.8}{\textbf{重要观点2\quad \LinUnderline{矩阵不能运算}，但是其若干行（列）向量之间可能存在着某种关系}——你是否看到}
+\BFRichline{0}{20.42}{152.1}{\([1,2,3]\) 与 \([2,4,6]\) 这两个向量是平行的（存在线性关系），而 \([1,2,3]\) 与 \([6,7,9]\)，\([2,4,6]\) 与}
+\BFRichline{0}{26.08}{152.1}{\([6,7,9]\) 之间却不存在这种线性关系．\textbf{这种关系反映了矩阵的本质——矩阵的秩}——这个矩阵的秩是2．}
+\LTPen{1.61}{29.78}{行列式的两竖线就相当于一个对应法则，但是矩阵没有，它只能表达系统信息，本身不涉及运算}
+\LinBlueArrow(30.21,16.32)..controls(27.1,17.82)and(8.3,17.10)..(-1.42,17.48)
+ ..controls(-2.22,18.32)and(-2.16,26.00)..(-1.38,28.32)
+ ..controls(-.92,29.12)and(.03,29.55)..(.92,29.58);
+\BFMain{0}{35.4}{definition}{矩阵的定义及其基本运算}
+\LTOriginalQRMark{134.38}{29.88}
+\BFMinor{6.65}{48.75}{define}{矩阵的定义}
+\LTLine{6.65}{61.56}{由 \(m\times n\) 个数 \(a_{ij}(i=1,2,\cdots,m;\ j=1,2,\cdots,n)\) 排成的 \(m\) 行 \(n\) 列的矩形表格}
+\LTMath{73.20}{77.17}{\LinMat{a_{11}&a_{12}&\cdots&a_{1n}\\a_{21}&a_{22}&\cdots&a_{2n}\\
+ \vdots&\vdots&&\vdots\\a_{m1}&a_{m2}&\cdots&a_{mn}}}
+\draw[LinR3Pen,line width=.152mm,rounded corners=.21mm](58.25,66.60)--(58.25,65.95)--(72.98,65.95)
+ --(73.16,65.52)--(73.36,65.95)--(88.04,65.95)--(88.04,66.6);
+\LTPen{71.5}{62.70}{\(n\) 列}
+\draw[LinR3Pen,line width=.152mm,rounded corners=.21mm](88.30,67.18)--(88.91,67.18)--(88.91,76.6)
+ --(89.38,77.0)--(88.91,77.4)--(88.91,86.8)--(88.30,86.8);
+\LTPen{90.0}{75.66}{\(m\) 行}
+\BFRichline{0}{93.8}{152.25}{称为一个 \(m\times n\) 矩阵，简记为 \(\BFv A\) 或 \((a_{ij})_{m\times n}(i=1,2,\cdots,m;\ j=1,2,\cdots,n)\)．当 \(m=n\) 时，称 \(\BFv A\) 为 \(n\) 阶方阵．两}
+\BFRichline{0}{102.1}{152.25}{个矩阵 \(\BFv A=(a_{ij})_{m\times n},\ \BFv B=(b_{ij})_{s\times k}\)，若 \(m=s,\,n=k\)，则称 \(\BFv A\) 与 \(\BFv B\) 为同型矩阵．\LinBlueText{（两个矩阵的行数、列数相等）}}
+\LTPen{53.2}{106.6}{注意 \(\BFv A,\ \BFv B\) 不一定是方阵，但 \(\BFv A^{\mathrm T}\BFv A,\ \BFv B^{\mathrm T}\BFv B\) 一定是方阵}
+\LinBlueArrow(38.83,104.42)..controls(42.27,107.65)and(47.9,108.55)..(52.82,108.11);
+\BFMinor{6.65}{109.0}{operations}{矩阵的基本运算}
+\LTPen{27.85}{113.67}{反映出两个矩阵包含的信息完全一致}
+\LinBlueArrow(19.83,117.50)..controls(21.84,114.66)and(24.76,113.87)..(27.10,114.82);
+\BFRichline{6.65}{120.83}{145.7}{\BFOp{1}{equal}{\textbf{相等}}\quad
+ \(\BFv A=(a_{ij})_{m\times n}=\BFv B=(b_{ij})_{s\times k}\iff m=s,\,n=k\)，且 \(a_{ij}=b_{ij}(i=1,2,\cdots,m;\ j=1,2,\cdots,n)\)，即}
+\LTLine{0}{128.50}{\(\BFv A,\BFv B\) 是同型矩阵，且对应元素相等．\LinBlueText{\((a_{11}=b_{11},\ a_{12}=b_{12},\cdots)\)}}
+\LTLine{6.65}{135.42}{\BFOp{2}{add}{\textbf{加法}}\quad 两个矩阵是同型矩阵时，可以相加，即}
+\LTMath{72.95}{141.3}{\BFv C=\BFv A+\BFv B=(a_{ij})_{m\times n}+(b_{ij})_{m\times n}
+  =(c_{ij})_{m\times n}\text{，}}
+\LTLine{0}{150.75}{其中，\(c_{ij}=a_{ij}+b_{ij}(i=1,2,\cdots,m;\ j=1,2,\cdots,n)\)，即对应元素相加．}
+\LTLine{6.65}{158.08}{\BFOp{3}{scalar}{\textbf{数乘矩阵}}\quad 设 \(k\) 是一个数，\(\BFv A\) 是一个 \(m\times n\) 矩阵．数 \(k\) 和 \(\BFv A\) 的乘积称为数乘矩阵，即}
+\LTMath{83.10}{172.3}{k\BFv A=\BFv Ak=k
+ \LinMat{a_{11}&a_{12}&\cdots&a_{1n}\\a_{21}&a_{22}&\cdots&a_{2n}\\
+ \vdots&\vdots&&\vdots\\a_{m1}&a_{m2}&\cdots&a_{mn}}
+ =
+ \LinMat{ka_{11}&ka_{12}&\cdots&ka_{1n}\\ka_{21}&ka_{22}&\cdots&ka_{2n}\\
+ \vdots&\vdots&&\vdots\\ka_{m1}&ka_{m2}&\cdots&ka_{mn}}}
+\LTLine{44.8}{188.69}{\(=(ka_{ij})_{m\times n}\)，}
+\LTLine{0}{194.4}{即 \(\BFv A\) 的每个元素都乘以 \(k\)．}
+\LTLine{6.65}{200.86}{加法运算和数乘运算统称为矩阵的线性运算，满足下列运算规律：}
+\LTLine{6.65}{207.40}{\bookpoint{1}\textbf{交换律}\quad \(\BFv A+\BFv B=\BFv B+\BFv A\)；}
+\LTLine{6.65}{214.17}{\bookpoint{2}\textbf{结合律}\quad \((\BFv A+\BFv B)+\BFv C=\BFv A+(\BFv B+\BFv C)\)；}
+\LTLine{6.65}{221.43}{\bookpoint{3}\textbf{分配律}\quad \(k(\BFv A+\BFv B)=k\BFv A+k\BFv B,\ (k+l)\BFv A=k\BFv A+l\BFv A\)；}
+\LTLine{6.65}{228.42}{\bookpoint{4}\textbf{数和矩阵相乘的结合律}\quad \(k(l\BFv A)=(kl)\BFv A=l(k\BFv A)\)．}
+\draw[LinR3Pen,line width=.132mm,rounded corners=.24mm](85.46,202.85)--(86.11,202.85)--(86.11,215.9)
+ --(86.57,216.2)--(86.11,216.52)--(86.11,230.05)--(85.46,230.05);
+\LTPen{87.64}{215.28}{基本运算（跟中学代数计算无区别）}
+\LinCanvasEnd

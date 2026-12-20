@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=8mm]
+ \draw[afarrow](-7.9,0)--(30.9,0)node[afblabel,anchor=west]{$x$};
+ \draw[afarrow](1.35,-6.9)--(1.35,20.75)node[afblabel,anchor=east]{$y$};
+ \node[afblabel,anchor=north east]at(1.1,-.2){$O$};
+ \draw[afpathblue](10.05,-5.8)--(10.05,18.85);
+ \draw[afpathblue](13.05,0)--(13.05,18.35);
+ \draw[afpathblue](5,6.9)..controls(9.1,7.15)and(13.05,8.30)..(13.05,10.58)
+  ..controls(13.05,14.35)and(9.93,17.28)..(7.75,17.45);
+ \fill[bookteal](13.05,10.58)circle(.72)(13.05,0)circle(.64);
+ \node[afblabel,anchor=north]at(13.05,-.4){$x_0$};
+ \node[afblabel,anchor=west]at(15.85,8.55){斜率为$\infty$};
+\end{tikzpicture}

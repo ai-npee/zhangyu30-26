@@ -1,0 +1,73 @@
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,line width=.20mm,font=\fontsize{8.8bp}{10bp}\selectfont]
+ \path[use as bounding box](0,-.2)rectangle(132,191.5);
+ \def\axes#1#2{\draw[->](-11.5,0)--(#1,0)node[below,inner sep=.35mm]{$x$};
+   \draw[->](0,-#2)--(0,15.2)node[left,inner sep=.42mm]{$y$};
+   \node[below left,inner sep=.42mm]at(0,0){$O$};}
+ \def\fbase{\draw (5.1,-8.4)..controls(7.4,.1)and(11.4,4.8)..(19.6,8.8);}
+ \node at(7.0,174.1){\BookChoicePlot};
+ \begin{scope}[shift={(21.6,167.5)}]
+  \axes{23.2}{9.6}\fbase
+  \node[right,inner sep=.35mm]at(19.6,8.8){$f(x)$};
+ \end{scope}
+ \begin{scope}[shift={(77.6,167.5)}]
+  \axes{23.2}{9.6}
+  \draw (9.0,0)..controls(12.0,3.8)and(15.7,6.7)..(19.6,8.8)
+    node[right,inner sep=.72mm]{$|f(x)|$};
+  \draw[bookline](5.0,7.75)..controls(6.1,4.9)and(7.5,1.8)..(9.0,0);
+  \draw[bookline,dashed](5.1,-8.4)..controls(5.8,-4.7)and(7.5,-1.8)..(9.0,0);
+ \end{scope}
+ \draw[bookline,-{Stealth[length=1.65mm]}](44.0,179.7)..controls(59.9,190.4)and(78.6,187.9)..(97.8,179.7);
+ \node[inner sep=.2mm]at(72.5,188.1){\BookSmallHand{保留$f(x)\geqslant0$部分，$f(x)<0$部分去掉，关于$x$轴对称过来}};
+ \node at(7.0,132.5){\BookChoicePlot};
+ \begin{scope}[shift={(21.6,127.7)}]
+  \axes{25.7}{16.2}
+  \draw(-3.4,-14.6)..controls(.6,-4.7)and(8.3,4.0)..(21.2,12.9)
+    node[right,inner sep=.7mm]{$f(x)$};
+ \end{scope}
+ \begin{scope}[shift={(87.5,127.7)}]
+  \axes{25.9}{16.4}
+  \draw(0,-7.6)..controls(5.2,.7)and(12.6,7.5)..(21.2,12.9)
+    node[right,inner sep=.7mm]{$f(|x|)$};
+  \draw[bookline](0,-7.6)..controls(-5.2,.7)and(-12.6,7.5)..(-21.2,12.9);
+  \draw[bookline,dashed](0,-7.6)..controls(-1.8,-10.8)and(-2.8,-13.2)..(-3.6,-15.1);
+ \end{scope}
+ \draw[bookline,-{Stealth[length=1.65mm]}](46,144)..controls(67,153)and(91,153)..(112.1,143.3);
+ \node[inner sep=.2mm]at(72,153.35){\BookSmallHand{保留$x\geqslant0$部分，$x<0$部分消去，关于$y$轴对称}};
+ \node at(7.0,88.8){\BookChoicePlot};
+ \begin{scope}[shift={(21.6,87.9)}]
+  \axes{23.2}{17.0}
+  \draw(4.3,-12.1)..controls(6.8,-2.4)and(12.1,4.4)..(20.0,11.7)
+   node[right,inner sep=.45mm](beforeC){$f(x)$};
+ \end{scope}
+ \begin{scope}[shift={(86.0,87.9)}]
+  \axes{16.3}{17.0}
+  \draw(-4.3,-12.1)..controls(-6.8,-2.4)and(-12.1,4.4)..(-20.0,11.7);
+  \node[right,inner sep=.6mm]at(-16.1,11.0){$f(-x)$};
+ \end{scope}
+ \draw[bookline,-{Stealth[length=1.65mm]}](45.5,103.6)..controls(54.4,104.8)and(61.8,104.5)..(70.5,101.6);
+ \node[inner sep=.3mm]at(56.15,106.4){\BookSmallHand{两者关于$y$轴对称}};
+ \begin{scope}[shift={(72.9,52.6)},bookline,color=bookteal]
+  \axes{27.7}{17.1}
+  \draw(5.9,10.35)..controls(7.9,1.2)and(13.8,-7.1)..(22.2,-13.6);
+  \node[inner sep=.3mm](negativeC)at(28,7.3){$-f(x)$};
+ \end{scope}
+ \draw[bookline,-{Stealth[length=1.65mm]}](beforeC.south)..controls(57.6,88.9)and(82.1,68.6)..(negativeC.north west);
+ \node[inner sep=.2mm]at(56.1,77.7){\BookSmallHand{两者关于$x$轴对称}};
+ \node at(7.0,12.3){\BookChoicePlot};
+ \begin{scope}[shift={(17.0,11.9)}]
+  \draw[->](-6.5,0)--(27.9,0)node[below,inner sep=.35mm]{$x$};
+  \draw[->](0,-17.0)--(0,15.2)node[left,inner sep=.42mm]{$y$};
+  \node[below left,inner sep=.42mm]at(0,0){$O$};
+  \draw(8.2,-11.8)..controls(12.6,-.8)and(17.1,6.6)..(24.0,12.0)
+   node[right,inner sep=.5mm]{$f(x)$};
+ \end{scope}
+ \begin{scope}[shift={(86.0,13.3)}]
+  \draw[->](-17.4,0)--(28.2,0)node[below,inner sep=.35mm]{$x$};
+  \draw[->](0,-17.1)--(0,15.4)node[left,inner sep=.42mm]{$y$};
+  \node[below left,inner sep=.42mm]at(0,0){$O$};
+  \draw(-23.0,-10.5)..controls(-15.3,-5.1)and(-10.8,2.6)..(-6.9,12.4);
+  \node[inner sep=.42mm]at(-11.45,12.2){$-f(-x)$};
+ \end{scope}
+ \draw[bookline,-{Stealth[length=1.65mm]}](44.2,28.0)..controls(50.8,31.2)and(58.4,31.0)..(70.1,27.1);
+ \node[inner sep=.25mm]at(55.9,32.1){\BookSmallHand{关于原点对称}};
+\end{tikzpicture}

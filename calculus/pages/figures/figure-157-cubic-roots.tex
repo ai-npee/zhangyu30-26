@@ -1,0 +1,18 @@
+% Mathematically faithful vertical tangent: parametric x=t^3, y=+/-t.
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,line width=.22mm,
+ font=\fontsize{7.70bp}{9.1bp}\selectfont]
+ \draw[->](-12.55,0)--(13.05,0)node[right,inner sep=.14mm]{$x$};
+ \draw[->](0,-11.65)--(0,12.20)node[right,inner sep=.15mm]{$y$};
+ \draw[->](0,1.1)--(0,6.6);
+ \draw[->](0,-1.1)--(0,-7.1);
+ \ifnum\BookKCubicRootSign=1
+  \node[below right,inner sep=.2mm]at(0,0){$O$};
+  \draw[line width=.25mm,domain=-1:1,samples=51,variable=\t]plot({11.42*\t*\t*\t},{8.55*\t});
+  \node[anchor=west,inner sep=.05mm]at(4.65,3.90){$y=x^{\frac13}$};
+ \else
+  \node[below left,inner sep=.2mm]at(0,0){$O$};
+  \draw[line width=.25mm,domain=-1:1,samples=51,variable=\t]plot({11.42*\t*\t*\t},{-8.55*\t});
+  \node[anchor=east,inner sep=.05mm]at(-3.8,4.3){$y=-x^{\frac13}$};
+ \fi
+\end{tikzpicture}
+

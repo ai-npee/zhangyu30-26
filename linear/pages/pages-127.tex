@@ -1,0 +1,61 @@
+% Printed 127, physical 135. End of Example 4.12; new real map target 同解方程组 and Example 4.13.
+\LinCanvasBegin{226}
+\LTLine{6.65}{5.65}{或}
+\LTMath{73.82}{5.61}{2l_2\BElevenEta1+l_2\BElevenEta2=l_2(2\BElevenEta1+\BElevenEta2)
+ =l_2\BThirteenRn{-1,1,2,1}\text{，}}
+\LTLine{0}{13.90}{其中 \(l_2\) 是任意常数．}
+\BTwelveMain{0}{26.48}{equivalent-systems}{同解方程组}
+\LTOriginalQRMark{135.88}{23.58}
+\LTLine{31.66}{30.78}{\BTwelveStarSeq{3}}
+\LTPen{43.10}{26.56}{重要！！！经常用来\\[1.10mm]证明秩相等的问题}
+\LTPen{71.71}{24.78}{证 \(r(\BS A)\le r(\BS B)\)，常用向量组来证明}
+\LTPen{71.70}{32.76}{证 \(r(\BS A)=r(\BS B)\Rightarrow\)}
+\LTPen{94.06}{30.52}{证 \(a\le\cdots\le r(\BS A)\le r(\BS B)\le\cdots\le a\)\\[.65mm]
+ 或 \(\BTwelveAx=\BNZeroVec\) 与 \(\BTwelveBx=\BNZeroVec\) 同解}
+\draw[LinR3Pen,line width=.147mm] (70.57,25.11)..controls(69.52,25.10)and(69.76,25.88)..(69.76,28.52)
+ ..controls(69.76,30.50)and(69.55,31.09)..(69.19,31.21)
+ ..controls(69.78,31.49)and(69.64,32.64)..(69.73,33.78)
+ ..controls(69.80,36.60)and(69.62,37.71)..(70.54,38.04);
+\LTLine{6.65}{45.26}{若两个方程组 \(\BS A_{m\times n}\BS x=\BNZeroVec\) 和
+ \(\BS B_{s\times n}\BS x=\BNZeroVec\)\LinUnderline{有完全相同的解}，则称它们为同解方程组．}
+\LTPen{96.45}{48.95}{（仅数学一）解空间完全一样}
+\LinBlueArrow(69.02,47.22)..controls(75.56,49.23)and(85.92,50.97)..(95.71,50.73);
+\LTLine{6.65}{53.12}{于是，\qquad\quad \(\BTwelveAx=\BNZeroVec\)，\(\BTwelveBx=\BNZeroVec\) 是同解方程组}
+\BFRichline{20.68}{60.65}{130.54}{\(\Leftrightarrow\) \(\BTwelveAx=\BNZeroVec\) 的解满足
+ \(\BTwelveBx=\BNZeroVec\)，且 \(\BTwelveBx=\BNZeroVec\) 的解满足 \(\BTwelveAx=\BNZeroVec\)（互相把解代入求出结果即可）}
+\BFRichline{20.68}{68.12}{130.54}{\(\Leftrightarrow r(\BS A)=r(\BS B)\)，且 \(\BTwelveAx=\BNZeroVec\) 的解满足
+ \(\BTwelveBx=\BNZeroVec\)（或 \(\BTwelveBx=\BNZeroVec\) 的解满足 \(\BTwelveAx=\BNZeroVec\)）}
+\LTLine{20.68}{78.92}{\(\displaystyle\Leftrightarrow r(\BS A)=r(\BS B)=r\left(\LinMat{\BS A\\\BS B}\right)\)（三秩相同）．}
+\LTPen{79.50}{76.51}{\BTwelveStarSeq{3}主要用该结论来证明方程组是否同解}
+\LTPen{75.30}{84.15}{此方法较方便}
+\LinBlueArrow(68.02,81.57)..controls(69.86,83.17)and(71.30,85.15)..(74.59,85.57);
+\BThirteenNoteBox{0}{88.75}{152.00}{110.09}
+\BFNoteLine{8.15}{92.62}{\booknoteicon\bookwordspace (1) 以上三条是理论分析，着眼于客观试题．}
+\BFNoteLimit{8.15}{100.22}{141.13}{(2) 对于齐次线性方程组 \(\BTwelveAx=\BNZeroVec\) 和 \(\BTwelveBx=\BNZeroVec\)，
+ 因其必有零公共解，故要求公共解，主要着眼于求非}
+\BFNoteLine{2.41}{106.60}{零公共解，联立方程组求解是基本办法．}
+\LTLine{6.65}{116.45}{\BTwelveQ{13}设线性方程组}
+\LTMath{73.27}{130.72}{\BThirteenLocalEq{ex413-I}{add}{\text{\BThirteenI}}\BElevenSystem{%
+ x_1+3x_3+5x_4=0,\\x_1-x_2-2x_3+2x_4=0,\\2x_1-x_2+x_3+3x_4=0.}}
+\LTLine{6.65}{144.04}{在 \BThirteenFirstRef{ex413-I}{\BThirteenI} 的基础上，添加一个方程
+ \(4x_1+ax_2+bx_3+13x_4=0\)，得}
+\LTMath{73.29}{160.08}{\BThirteenLocalEq{ex413-II}{part2}{\text{\BThirteenII}}\BElevenSystem{%
+ x_1+3x_3+5x_4=0,\\x_1-x_2-2x_3+2x_4=0,\\2x_1-x_2+x_3+3x_4=0,\\4x_1+ax_2+bx_3+13x_4=0.}}
+\LTLine{6.65}{175.08}{\BThirteenPart{q}{ex413}{1}求方程组 \BThirteenLocalRef{ex413-I}{\BThirteenI} 的通解；}
+\LTLine{6.65}{181.92}{\BThirteenPart{q}{ex413}{2} \(a,b\) 满足什么条件时，方程组
+ \BThirteenLocalRef{ex413-I}{\BThirteenI}，\BThirteenFirstRef{ex413-II}{\BThirteenII} 是同解方程组？}
+\LTLine{6.65}{188.86}{\BTwelveA{13}\BThirteenPart{a}{ex413}{1}对方程组 \BThirteenLocalRef{ex413-I}{\BThirteenI} 的系数矩阵作初等行变换，即}
+\LTMath{39.82}{201.76}{\BFTightMat{btt-dA}{4.66}{1\&0\&3\&5\\1\&-1\&-2\&2\\2\&-1\&1\&3\\}{%
+ \BElevenRowArrow{btt-dA}{west}{1}{3}{-15.94}\BElevenRowArrow{btt-dA}{west}{1}{2}{-1.94}}}
+\LTPen{7.10}{196.89}{\((-2)\)倍\\[-.31mm]加至}
+\LTPen{18.10}{199.55}{\((-1)\)倍\\[-.31mm]加至}
+\LTMath{53.93}{201.80}{\to}
+\LTMath{68.87}{201.76}{\BFTightMat{btt-dB}{4.66}{1\&0\&3\&5\\0\&-1\&-5\&-3\\0\&-1\&-5\&-7\\}{%
+ \BElevenRowArrow{btt-dB}{east}{2}{3}{2.49}}}
+\LTPen{83.10}{203.63}{\((-1)\)倍\\[-.31mm]加至}
+\LTMath{90.04}{201.80}{\to}
+\LTMath{106.86}{201.76}{\BFTightMat{btt-dC}{4.66}{1\&0\&3\&5\\0\&-1\&-5\&-3\\0\&0\&0\&-4\\}{}\text{．}}
+\BFRichline{6.65}{215.30}{145.35}{将自由未知量 \(x_3\) 赋值为1，代回方程组，得基础解系
+ \(\BThirteenXi=\BThirteenRn{-3,-5,1,0}\)，故方程组 \BThirteenLocalRef{ex413-I}{\BThirteenI} 的通解为}
+\LTLine{0}{223.81}{\(k\BThirteenRn{-3,-5,1,0}\)，\(k\) 是任意常数．}
+\LinCanvasEnd

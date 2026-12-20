@@ -1,0 +1,33 @@
+% 原印80首青框续79，(4)(5)继续超实数小节上层，80末①②续81首③。
+\BookBodyPacing{18.25}\vspace*{-.30mm}
+\begin{booknotetail}[top=3.05mm,bottom=3.65mm]
+\fontsize{9.7bp}{18.35bp}\selectfont
+由于当$x\to0$时，$1-\cos x$与$\dfrac12x^2$是等价无穷小量，即它们趋核速度相同，用趋核运算来刻画，即\par
+\vspace{4.85mm}
+\noindent\BookCOutline{\lim\limits_{x\to0}\dfrac{1-\cos x}{\frac12x^2}}{equivalence-value}$=1$，
+故$\lim\limits_{x\to0}\dfrac{1-\cos x}{x^2}=\lim\limits_{x\to0}\dfrac{\frac12x^2}{x^2}\cdot1$，这是此问题的正确来由．
+\vspace{4.1mm}\noindent\BookSmallHand{$1-\cos x$与$\dfrac12x^2$趋核速度相同}\par
+\vspace{13.25mm}
+\noindent\hspace{2em}显然，上述$\lim\limits_{x\to0}\dfrac{1-\cos x}{\frac12x^2}=1$涉及“趋核速度”，需要详细说一说．
+\end{booknotetail}
+\end{booknoteowner}
+\BookBodyPacing{18.25}
+\BookBodyPart 趋核速度．\par
+既然一个核值$x_0$周围有无数个光环，这些光环的本质区别是什么呢？这就要提出“趋核速度”的问题了．\par
+比如，如\BookCPlotMention{fig-l01-approach-same}所示．\par
+\BookCPlot{fig-l01-approach-same}{\input{pages/figures/figure-080-same-approach.tex}}
+\vspace{1.5mm}$\sin x(x\to0)$与$x(x\to0)$均以$0$为核值，且趋核速度相同，则用下式来刻画这种关系：
+\BookCDisplay{\BookCOutline{\lim\limits_{x\to0}\dfrac{\sin x}{x}}{approach-sinc}=1\text{．}}
+\noindent\hspace{62mm}\BookSmallHand{$\sin x(x\to0)$与$x(x\to0)$趋核速度相同}\par
+\vspace{4.7mm}
+于是，有下面的结论：\par
+若$f(x)(x\to x_0)$与$g(x)(x\to x_0)$均以$0$为核值，则
+$\lim\limits_{x\to x_0}\dfrac{f(x)}{g(x)}=a\ne0\Longleftrightarrow f(x)(x\to x_0)$与$g(x)(x\to x_0)$趋核速度相同．\par
+\vspace{2mm}$\lim\limits_{x\to x_0}\dfrac{f(x)}{g(x)}=0\Longleftrightarrow f(x)(x\to x_0)$比$g(x)(x\to x_0)$趋核速度快．\par
+\vspace{2mm}$\lim\limits_{x\to x_0}\dfrac{f(x)}{g(x)}=\infty\Longleftrightarrow f(x)(x\to x_0)$比$g(x)(x\to x_0)$趋核速度慢．\par
+\vspace{1.45mm}\BookBodyPart 极限四则运算规则．\par
+这也称为超实数趋核四则运算规则．\par
+设$\lim\limits_{x\to x_0}f(x)=A$，$\lim\limits_{x\to x_0}g(x)=B$，则有
+\BookCItemReset
+\BookCItem{$\lim\limits_{x\to x_0}[f(x)\pm g(x)]=A\pm B$；}{lim-l01-rule-sum}
+\BookCItem{$\lim\limits_{x\to x_0}f(x)g(x)=AB$；}{lim-l01-rule-product}

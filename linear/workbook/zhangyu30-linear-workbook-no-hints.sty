@@ -1,0 +1,32 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{zhangyu30-linear-workbook-no-hints}[2026/12/20 Suppress non-stem annotations only in the linear workbook]
+% These eight native ink helpers mark explanatory hints, not statement data.
+% Keep each original TeX atom / TikZ content node and baseline; remove only
+% the dashed frame or annotation node. The ordinary book never loads this.
+\newcommand\LinWBNoPartUp[3]{}
+\newcommand\LinWBNoDashDiag[2]{}
+\newcommand\LinWBNoBTDashed[2][]{}
+\newcommand\LinWBNoBSDashBox[1]{%
+ \mathord{\tikz[baseline=(t.base)]{\node[inner sep=0pt,outer sep=0pt](t){\(\displaystyle #1\)};}}}
+\newcommand\LinWBNoBTwelveInkBox[1]{\tikz[baseline=(btw-mark.base)]{%
+ \node[inner sep=0pt,outer sep=0pt](btw-mark){#1};}}
+\newcommand\LinWBNoBEighteenDashMath[1]{\tikz[baseline=(b18formula.base)]{%
+ \node[inner sep=0pt,outer sep=0pt](b18formula){\(\displaystyle #1\)};}}
+\newcommand\LinWBNoBEighteenDashedText[1]{\tikz[baseline=(b18textmark.base)]{%
+ \node[inner sep=0pt,outer sep=0pt](b18textmark){#1};}}
+% Local only: do not affect cover, contents, running/chapter headings, source
+% art on ordinary leaves, given-text underlines, matrix grids or other ink.
+\let\LinWBNativeSlice\LinWBSlice
+\RenewDocumentCommand\LinWBSlice{m m +m}{%
+ \begingroup
+ \let\BTenPartUp\LinWBNoPartUp
+ \let\BTDashed\LinWBNoBTDashed
+ \let\LUDashDiag\LinWBNoDashDiag
+ \let\LTDiag\LinWBNoDashDiag
+ \let\BSDashBox\LinWBNoBSDashBox
+ \let\BTwelveInkBox\LinWBNoBTwelveInkBox
+ \let\BEighteenDashMath\LinWBNoBEighteenDashMath
+ \let\BEighteenDashedText\LinWBNoBEighteenDashedText
+ \LinWBNativeSlice{#1}{#2}{#3}%
+ \endgroup}
+\endinput

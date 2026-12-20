@@ -1,0 +1,46 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{core-reuse-bridge}[2026/12/20 Scoped dependencies for the verified calculation source]
+\newcounter{bookbdoptmajor}
+\makeatletter
+\newcommand\BookBGJ[2]{\ifcsname r@#1\endcsname\hyperref[#1]{#2}\else#2\fi}
+\newcommand\BookBGK[1]{\phantomsection\label{#1}}
+\makeatother
+\newcommand\BookNMark[2]{\tikz[remember picture,baseline=(#1.base)]{\node[inner sep=0pt,outer sep=0pt](#1){#2};}}
+\newcommand\BookNOverlay[1]{%
+ \ifvmode
+   \begingroup\dimen0=\prevdepth\nointerlineskip
+   \hbox to 0pt{\tikz[remember picture,overlay]{#1}\hss}\prevdepth=\dimen0\endgroup
+ \else
+   \tikz[remember picture,overlay]{#1}%
+ \fi}
+\newcommand\BookNCentre[1]{\par\noindent\makebox[\linewidth][c]{#1}\par}
+
+\providecommand\CoreGapRatio{1}
+\newcommand\BookBGG[1]{\par\vspace{\fpeval{(#1)*\CoreGapRatio}mm}}
+
+\newcommand\BookBGM[1]{\ensuremath{\displaystyle #1}}
+\newcommand\BookBGD[1]{\BookNCentre{\BookBGM{#1}}}
+\newcommand\BookBGI[3]{\int_{#1}^{#2}#3\,\mathrm dx}
+\let\BookBGT\BookBGI
+\newcommand\BookBGPage[3]{\CorePage{#1}{#2}{#3}}
+\newcommand\BookBGPanel[1]{\fontsize{10.08bp}{#1bp}\selectfont\setlength\parindent{2em}}
+\newcommand\BookBAPace[1]{\CorePace{#1}}
+\newcommand\BookBGIntro[2]{\par\noindent\makebox[0pt][l]{#1}\makebox[\linewidth][c]{\BookBGM{#2}}\par}
+\newsavebox{\CoreFitBox}
+% The inherited verified width clamp is horizontal only; math and integral glyph height remain unchanged.
+\newcommand\BookBFMaxWidth[2]{\begingroup\sbox{\CoreFitBox}{#2}%
+ \ifdim\wd\CoreFitBox>#1\relax\resizebox{#1}{\height}{\usebox{\CoreFitBox}}%
+ \else\usebox{\CoreFitBox}\fi\endgroup}
+\tikzset{
+ n-blue-note/.style={inner sep=0pt,align=left,font=\fontsize{7.75bp}{9.65bp}\selectfont},
+ be wire/.style={draw=bookblue!76!bookline,line width=.60pt,line cap=round,line join=round},
+ be arrow/.style={draw=bookblue!91!cyan,line width=.64pt,-{Stealth[length=1.7mm,width=1.17mm]}},
+ be target/.style={draw=bookblue,line width=.94pt,fill=bookmapwash,rounded corners=2mm,
+    font=\bookhei\fontsize{14.6bp}{17.1bp}\selectfont,text=bookblue,align=center,inner xsep=2mm,inner ysep=1.7mm},
+ be heading/.style={draw=bookblue,line width=.88pt,fill=bookmapwash,rounded corners=2.07mm,
+    font=\bookhei\fontsize{12.0bp}{15.2bp}\selectfont,text=bookblue,align=center,inner xsep=2.04mm,inner ysep=1.42mm},
+ be detail/.style={draw=bookblue,line width=.82pt,fill=bookmapwash,rounded corners=1.86mm,
+    font=\fontsize{10.3bp}{13.6bp}\selectfont,align=center,inner xsep=1.55mm,inner ysep=1.55mm},
+ be ink/.style={text=bookteal,font=\bookkai\fontsize{8.35bp}{10.3bp}\selectfont,inner sep=.05mm}}
+\endinput
+

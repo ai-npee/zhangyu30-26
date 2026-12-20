@@ -1,0 +1,56 @@
+% Original folio 183. Earlier example's note, followed by the actual Example 6.3.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BThirteenNoteBox{0}{4.39}{152}{119.77}
+\BFNoteLimit{8.81}{10.49}{141.0}{\BNineteenFirstNoteNext{\BNineteenP2} 当总的完全平方项的项数小于变量个数时，例如本题是三元二次型，完全平方项个数是2，}
+\BFNoteLine{2.43}{16.84}{应视作}
+\LTMath{75.71}{24.68}{\BEighteenThree=(x_1+x_2+x_3)^2-2(x_2+x_3)^2+0x_3^2\text{，}}
+\BFNoteLine{2.43}{32.83}{变换为}
+\LTMath{76.92}{44.46}{\BElevenSystem{y_1=x_1+x_2+x_3,\\y_2=x_2+x_3,\\y_3=x_3\text{．}}}
+\BFNoteLine{8.81}{57.40}{如变换为}
+\LTMath{76.92}{68.56}{\BElevenSystem{y_1=x_1+x_2+x_3,\\y_2=x_2+x_3,}}
+\BFNoteLine{2.43}{78.32}{显然是不可逆的．}
+\BFNoteLimit{8.81}{84.73}{141.0}{\BNineteenP3 配方法中配方次序可以不同，故所作可逆线性变换不唯一，标准形不唯一，但标准形中不为}
+\BFNoteLimit{2.43}{91.72}{147.25}{零的项数（\(r(f)\)）、正项个数（正惯性指数）、负项个数（负惯性指数）是不变的．}
+\BFNoteLimit{8.81}{104.98}{141.02}{\BNineteenP4 本题用矩阵语言表述：设 \(\displaystyle\BS A=\BNineteenPOriginal\)，求可逆矩阵 \(\BS C\)，
+ 使得 \(\BS C^{\mathrm T}\BS A\BS C=\BSixteenLambda\)，并写出对角矩}
+\BFNoteLine{2.43}{116.78}{阵 \(\BSixteenLambda\)．}
+\BFRichline{6.65}{126.79}{145.35}{\BFQuestion{b19-ex63}将二次型\(\BEighteenThree=\LinUnderline{\(x_1x_2+x_1x_3-x_2x_3\)}\) 化为规范形，并求所用的可逆线性变换．}
+\LTPen{87.83}{130.03}{一般形}
+\LinBlueArrow(82.56,129.49)..controls(83.27,131.36)and(84.67,132.02)..(87.36,132.44);
+\LTLine{6.65}{135.46}{\BFAnswer{b19-ex63}令}
+\LTPen{50.23}{134.26}{变量有几个就作几次变换．}
+\LinBlueArrow(67.32,137.42)..controls(66.77,138.76)and(65.71,139.89)..(65.55,141.68);
+\LTMath{73.20}{149.70}{\BElevenSystem{x_1=y_1+y_2,\\x_2=y_1-y_2,\\\BNineteenTermMark{x_3=y_3},}}
+\BEighteenDashed{64.83}{141.08}{69.24}{158.08}
+\LTPen{82.41}{153.35}{一定要写出来，否则写不出来3阶矩阵}
+\LinBlueArrow(81.77,155.63)..controls(79.78,154.36)and(76.08,154.08)..(74.48,155.15);
+\LTLine{0}{161.78}{则}
+\LTMathFit{80.09}{169.02}{130.0}{\BEighteenThree=\BNineteenTermMark{y_1^2-y_2^2}
+ +\BNineteenTermMark{y_1y_3+y_2y_3}+\BNineteenTermMark{-y_1y_3+y_2y_3}
+ =y_1^2\BNineteenTermMark{-y_2^2+2y_2y_3}}
+\BThirteenMathInk{60.08}{162.48}{x_1x_2}
+\BThirteenMathInk{75.73}{162.48}{x_1x_3}
+\BThirteenMathInk{92.53}{162.48}{-x_2x_3}
+\draw[LinR3Pen,line width=.124mm](59.87,164.69)--(59.87,166.20)(60.53,164.69)--(60.53,166.20)
+ (75.01,164.69)--(75.01,166.20)(75.67,164.69)--(75.67,166.20)
+ (91.97,164.69)--(91.97,166.20)(92.63,164.69)--(92.63,166.20);
+\LTMath{70.18}{177.61}{=\BNineteenTermMark{y_1^2}-\BNineteenTermMark{(y_2-y_3)^2}+\BNineteenTermMark{y_3^2}\text{．}}
+\LTPen{100.02}{173.63}{配 \(y_2\)，写成 \(-(y_2-y_3)^2\) 与原\\[.54mm]
+ 式差了一个 \(y_3^2\)，故补一个 \(y_3^2\)}
+\LinBlueArrow(137.90,182.21)..controls(117.99,193.17)and(95.47,190.53)..(82.18,180.10);
+\LTLine{6.65}{185.05}{令}
+\LTMath{76.25}{198.06}{\BElevenSystem{z_1=\BNineteenTermMark{y_1},\\z_2=\BNineteenTermMark{y_2-y_3},\\z_3=\BNineteenTermMark{y_3},}
+ \text{即}\BNineteenYChange}
+\LTPencil{56.22,180.07}{60.46,192.64}
+\LTPencil{67.50,180.32}{66.70,196.97}
+\LinBlueArrow(82.18,179.89)..controls(65.89,184.83)and(76.74,200.93)..(63.00,202.15);
+\LTLine{0}{210.79}{得二次型的规范形为}
+\LTMath{73.83}{217.23}{\BEighteenThree\BookTransformEquals<9.62mm>{\(\BS x=\BS C\BS z\)}
+ \LinUnderline{\(z_1^2-z_2^2+z_3^2\)}\text{．}}
+\LTLine{6.65}{225.46}{所用线性变换为}
+\LTPen{77.82}{220.12}{既是标准形也是规范形，\\[.43mm]
+ \(1\)（二重），\(-1\) 不一定为二次型 \(f\) 对应矩阵的特征值，\\[.43mm]
+ 对应的变换手段也不一定是它的特征向量．}
+\end{scope}
+\LinCanvasEnd

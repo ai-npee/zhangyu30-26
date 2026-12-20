@@ -1,0 +1,57 @@
+% Printed 126, physical 134. Every printed matrix of Method 1; methods 2 and 3 continue the same example.
+\LinCanvasBegin{226}
+\LTLine{0}{4.56}{其基础解系为}
+\LTMath{73.56}{4.62}{\BElevenEta1=\BThirteenRn{0,1,1,0}\text{，}\ \BElevenEta2=\BThirteenRn{-1,-1,0,1}\text{．}}
+\BFRichline{6.65}{15.33}{145.35}{\BThirteenPart{a}{ex412}{2}\textbf{方法一}\quad 直接解
+ \BThirteenLocalRef{ex412-I}{\BThirteenI}，\BThirteenLocalRef{ex412-II}{\BThirteenII} 的联立方程组，即求解
+ \(\displaystyle\LinMat{\BS A\\\BS B}\BS x=\BNZeroVec\)．因}
+\LTMath{45.57}{34.03}{\LinMat{\BS A\\\BS B}=}
+\LTMath{61.43}{34.03}{\BFTightMat{btt-cA}{4.70}{1\&1\&0\&0\\0\&1\&0\&-1\\1\&-1\&1\&0\\0\&1\&-1\&1\\}{}}
+\LinBlueArrow(49.44,27.23)..controls(33.00,25.55)and(24.20,28.15)..(25.54,34.62)
+ ..controls(27.14,42.29)and(38.30,42.23)..(49.33,38.34);
+\LinBlueArrow(49.24,31.44)..controls(43.00,26.50)and(40.80,26.38)..(39.72,28.61)
+ ..controls(35.34,37.60)and(41.87,41.90)..(49.21,42.09);
+\LTPen{15.80}{26.20}{\((-1)\)倍\\[-.23mm]加至}
+\LTPen{28.40}{31.12}{\((-1)\)倍\\[-.23mm]加至}
+\LTMath{76.01}{34.16}{\to}
+\LTMath{90.51}{34.03}{\BFTightMat{btt-cB}{4.70}{1\&1\&0\&0\\0\&1\&0\&-1\\0\&-2\&1\&0\\0\&0\&-1\&2\\}{%
+ \BElevenRowArrow{btt-cB}{east}{2}{3}{3.00}}}
+\LTPen{104.31}{30.29}{2倍\\[-.24mm]加至}
+\LTMath{47.43}{57.69}{\to}
+\LTMath{61.48}{57.57}{\BFTightMat{btt-cC}{4.70}{1\&1\&0\&0\\0\&1\&0\&-1\\0\&0\&1\&-2\\0\&0\&-1\&2\\}{%
+ \BElevenRowArrow{btt-cC}{west}{3}{4}{-2.65}}}
+\LTPen{42.29}{59.39}{1倍\\[-.24mm]加至}
+\LTMath{75.97}{57.69}{\to}
+\LTMath{90.55}{57.57}{\BFTightMat{btt-cD}{4.70}{1\&1\&0\&0\\0\&1\&0\&-1\\0\&0\&1\&-2\\0\&0\&0\&0\\}{%
+ \BElevenRowArrow{btt-cD}{east}{2}{1}{2.07}}}
+\LTPen{102.88}{48.82}{\((-1)\)倍\\[-.24mm]加至}
+\LTMath{109.09}{57.69}{\to}
+\LTMath{125.60}{57.57}{\BFTightMat{btt-cE}{4.70}{1\&0\&0\&1\\0\&1\&0\&-1\\0\&0\&1\&-2\\0\&0\&0\&0\\}{}\text{，}}
+\LTLine{0}{73.18}{故得方程组 \BThirteenLocalRef{ex412-I}{\BThirteenI}，\BThirteenLocalRef{ex412-II}{\BThirteenII}
+ 的公共解为 \(k\BThirteenRn{-1,1,2,1}\)，其中 \(k\) 是任意常数．}
+\BFRichline{6.65}{81.03}{145.35}{\textbf{方法二}\quad 在方程组 \BThirteenLocalRef{ex412-I}{\BThirteenI} 的通解中找出满足方程组
+ \BThirteenLocalRef{ex412-II}{\BThirteenII} 的解（或在 \BThirteenLocalRef{ex412-II}{\BThirteenII} 的通解中找出满足
+ \BThirteenLocalRef{ex412-I}{\BThirteenI} 的解），}
+\LTLine{0}{87.21}{即是 \BThirteenLocalRef{ex412-I}{\BThirteenI}，\BThirteenLocalRef{ex412-II}{\BThirteenII} 的公共解．}
+\BFRichline{6.65}{95.00}{145.35}{方程组 \BThirteenLocalRef{ex412-I}{\BThirteenI} 的通解为
+ \(k_1\BElevenXi1+k_2\BElevenXi2=\BThirteenRn{-k_2,k_2,k_1,k_2}\)，代入方程组 \BThirteenLocalRef{ex412-II}{\BThirteenII}，得}
+\LTMath{73.33}{106.05}{\BElevenSystem{-k_2-k_2+k_1=0,\\k_2-k_1+k_2=0.}}
+\BFRichline{6.65}{117.34}{145.35}{解得 \(k_1=2k_2\)，代入方程组 \BThirteenLocalRef{ex412-I}{\BThirteenI}
+ 的通解，得方程组 \BThirteenLocalRef{ex412-I}{\BThirteenI}，\BThirteenLocalRef{ex412-II}{\BThirteenII} 的公共解是}
+\LTMath{73.84}{125.59}{\BThirteenRn{-k_2,k_2,2k_2,k_2}=k_2\BThirteenRn{-1,1,2,1}\text{，}}
+\LTLine{0}{133.84}{其中 \(k_2\) 是任意常数．}
+\LTLine{6.65}{141.48}{\textbf{方法三}\quad 从方程组 \BThirteenLocalRef{ex412-I}{\BThirteenI}，
+ \BThirteenLocalRef{ex412-II}{\BThirteenII} 的通解中找出公共解．}
+\BFRichline{6.65}{148.95}{145.35}{\BThirteenLocalRef{ex412-I}{\BThirteenI} 的通解为 \(k_1\BElevenXi1+k_2\BElevenXi2\)，
+ \BThirteenLocalRef{ex412-II}{\BThirteenII} 的通解为 \(l_1\BElevenEta1+l_2\BElevenEta2\)，则公共解应满足
+ \(k_1\BElevenXi1+k_2\BElevenXi2=l_1\BElevenEta1+l_2\BElevenEta2\)，即}
+\LTMath{73.80}{165.23}{k_1\LinMat{0\\0\\1\\0}+k_2\LinMat{-1\\1\\0\\1}
+ =l_1\LinMat{0\\1\\1\\0}+l_2\LinMat{-1\\-1\\0\\1}\text{．}}
+\LTLine{6.65}{180.42}{由上式可得 \(k_2=l_2,k_2=l_1-l_2,k_1=l_1\)．故}
+\LTMath{73.32}{188.79}{k_2=l_1-l_2=k_1-k_2\text{，得 }k_1=2k_2\text{，}}
+\LTLine{0}{196.10}{或}
+\LTMath{73.53}{196.73}{k_2=l_2=l_1-l_2\text{，得 }l_1=2l_2\text{．}}
+\LTLine{6.65}{203.92}{因此，公共解为}
+\LTMath{73.55}{211.56}{2k_2\BElevenXi1+k_2\BElevenXi2=k_2(2\BElevenXi1+\BElevenXi2)=k_2\BThirteenRn{-1,1,2,1}\text{，}}
+\LTLine{0}{219.53}{其中 \(k_2\) 是任意常数；}
+\LinCanvasEnd

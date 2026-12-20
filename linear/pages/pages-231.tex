@@ -1,0 +1,54 @@
+% Original 231. Finishes Example 13; Section Ten then true Example 14.
+\LinCanvasBegin{226}
+\LTMath{77.5}{8.39}{\BTwentyThreeResultFrom{ex13}{f(\BS x)}=2y_1^2+4y_2^2+4y_3^2
+ \ge2y_1^2+2y_2^2+2y_3^2=2\BS y^{\mathrm T}\BS y=2\BTwentyThreeSquares\text{．}}
+\BFRichline{6.66}{22.4}{145.15}{因此，当 \(\BS x\ne\BS0\) 时，\(\displaystyle\frac{f(\BS x)}{\BTwentyThreeSquares}\ge2\)，
+ 令 \(\displaystyle\BS x_0=\BS Q\LinMat{1\\0\\0}\)，得
+ \(\displaystyle\frac{f(\BS x_0)}{\BS x_0^{\mathrm T}\BS x_0}=2\)，故 \(\displaystyle\BTwentyThreeOptMin=2\)．}
+\BTwentyTwoMain{0}{40.22}{ten}{十}{再谈实对称矩阵的合同}
+\LTLine{6.64}{56.77}{(1) \BNTerm{同阶实对称矩阵 \(\BS A,\BS B\) 合同的判定}．}
+\LTLine{6.64}{63.25}{\BTwentyThreeDot1用定义法：\(\BS A,\BS B\) 合同 \(\iff\) 存在可逆矩阵 \(\BS C\)，使得
+ \(\BS C^{\mathrm T}\BS A\BS C=\BS B\)．}
+\LTLine{6.64}{69.55}{\BTwentyThreeDot2用正、负惯性指数：\(\BS A,\BS B\) 合同 \(\iff p_A=p_B,\ q_A=q_B\)（相同的正、负惯性指数）．}
+\BThirteenNoteBox{0}{75.65}{152}{83.56}
+\BFNoteLimit{8.13}{80.9}{141.35}{\booknoteicon\bookwordspace 事实上，\(\BS A\) 与 \(\BS B\) 的正、负特征值的个数分别对应相同．}
+\LTLine{6.64}{90.15}{\BTwentyThreeDot3用传递性：\(\BS A\) 合同于 \(\BS C\)，\(\BS C\) 合同于 \(\BS B\)，则 \(\BS A\) 合同于 \(\BS B\)．}
+\LTLine{6.64}{96.58}{\BTwentyThreeDot4用相似：同阶实对称矩阵 \(\BS A,\BS B\) 相似必合同．}
+\LTLine{6.64}{103.01}{(2) \BNTerm{已知 \(\BS A,\BS\Lambda\)（\(\BS\Lambda\) 是对角矩阵），求可逆矩阵 \(\BS C\)，使得
+ \(\BS C^{\mathrm T}\BS A\BS C=\BS\Lambda\)．}}
+\LTLine{6.64}{109.32}{(3) \BNTerm{已知 \(\BS A,\BS B\)（\(\BS B\) 不是对角矩阵），求可逆矩阵 \(\BS C\)，使得
+ \(\BS C^{\mathrm T}\BS A\BS C=\BS B\)．}}
+\BFRichline{6.64}{121.35}{145.1}{\BTwentyOneExampleQ{14}已知 \(\displaystyle\BS A=\BTwentyThreeFourteenA,\ 
+ \BS\Lambda=\BTwentyThreeFourteenD\)，求可逆矩阵 \(\BS C\)，使得
+ \(\BS C^{\mathrm T}\BS A\BS C=\BS\Lambda\)．}
+\LTPencil{83.5,123.06}{125.22,123.06}
+\LinBlueArrow(121.39,123.19)--(121.39,126.20);
+\BTwentyOnePenLimit{115.1}{126.63}{36.08}{是配方法的语言表达形式．}
+\BTwentyOnePenLimit{115.1}{130.32}{36.08}{已知结果 \(\BS\Lambda\)，反求变换手段 \(\BS C\)}
+\LTLine{6.64}{134.63}{\BTwentyOneExampleA{14}\BTwentyThreeMethod{一}}
+\BFRichline{43.32}{134.63}{70.43}{\(f=\BTwentyThreeQF=3x_1^2+2x_2^2+x_3^2+4x_1x_2+2x_1x_3+2x_2x_3\)}
+\LTLine{48.0}{143.94}{\(\displaystyle\hspace{0pt}\BookTransformEquals<9.7mm>{\BTwentyThreeFutureMark}
+ (x_1^2+2x_1x_2+x_2^2+2x_1x_3+2x_2x_3+x_3^2)+(x_1^2+2x_1x_2+x_2^2)+x_1^2\)}
+\LinBlueArrow(49.0,141.43)..controls(46.1,141.38)and(43.40,141.52)..(39.80,142.74);
+\BTwentyOnePenLimit{8.9}{142.0}{31.9}{配方时，不一定要先配}
+\BTwentyOnePenLimit{8.9}{146.19}{31.9}{\(x_1,x_2\)，再配 \(x_3\)，看哪个}
+\BTwentyOnePenLimit{8.9}{150.38}{31.9}{最容易配，就先配哪个}
+\LTLine{48.31}{153.08}{\(=x_1^2+(x_1+x_2)^2+(x_1+x_2+x_3)^2\)}
+\LTLine{48.32}{164.25}{\(\displaystyle=\BTwentyThreeMarked{2}\left(\frac{x_1}{\sqrt2}\right)^2+
+ \BTwentyThreeMarked{3}\left(\frac{x_1+x_2}{\sqrt3}\right)^2+
+ \BTwentyThreeMarked{1}\cdot(x_1+x_2+x_3)^2\)．}
+\LinBlueArrow(52.65,165.19)..controls(52.92,167.21)and(53.22,169.6)..(53.54,170.70);
+\LinBlueArrow(69.95,165.19)..controls(70.25,167.34)and(70.59,169.68)..(70.96,170.70);
+\LinBlueArrow(93.23,165.19)..controls(93.38,167.43)and(93.87,169.73)..(94.30,170.70);
+\BTwentyOnePenLimit{51.42}{171.02}{100.1}{盯着 \(\BS\Lambda\) 的对角线元素，平方项分别提出 2，3，1．}
+\BFRichline{6.64}{186.47}{145.13}{令
+ \(\displaystyle\BTwentyThreeSystem{y_1=\dfrac{x_1}{\sqrt2},\\[.55mm]y_2=\dfrac{x_1+x_2}{\sqrt3},\\[.55mm]y_3=x_1+x_2+x_3,}\)
+ 即 \(\displaystyle\BTwentyThreeSystem{x_1=\sqrt2y_1,\\x_2=-\sqrt2y_1+\sqrt3y_2,\\x_3=-\sqrt3y_2+y_3,}\)
+ 于是有 \(\displaystyle\LinMat{x_1\\x_2\\x_3}=\BTwentyThreeFourteenC\LinMat{y_1\\y_2\\y_3}\)，
+ 记 \(\BS x=\BS C\BS y\)，其中}
+\BFRichline{0}{211.08}{151.7}{\(\displaystyle\BS C=\BTwentyThreeFourteenC\)，则
+ \(f=\BTwentyThreeQF=(\BS C\BS y)^{\mathrm T}\BS A(\BS C\BS y)=\BS y^{\mathrm T}\BS C^{\mathrm T}\BS A\BS C\BS y
+ =\BS y^{\mathrm T}\BS\Lambda\BS y\)，即矩阵 \(\BS C\) 可使 \(\BS C^{\mathrm T}\BS A\BS C=\BS\Lambda\)．}
+\BFNoteLimit{6.68}{225.87}{145.18}{\BTwentyThreeSummary 本题属于配方法的基本问题，已知 \(\BS A\) 和 \(\BS\Lambda\)，反求矩阵
+ \(\BS C\)，其正向问题是已知矩阵 \(\BS A\)，直接通过\BTwentyThreeLaterSummary{配方}}
+\LinCanvasEnd

@@ -1,0 +1,59 @@
+% 原印460：例16.6青注，例16.7、(3)比较判别法的极限形式、例16.8解续461。
+\BookAOPage{460}{17.55}{.05}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.5mm,bottom=2.25mm]
+\BookAOLiteralNote{19.15}第\BookNRef{ex-l16-006-part-2}{(2)}问利用公式
+ \BookAOM{ab\leqslant\dfrac{a^2+b^2}{2}}，同理还有
+ \BookAOM{ab=2a\dfrac b2}，\BookAOM{ab=\dfrac ab b^2}等．
+\end{booknote}
+\end{bookexample}
+\BookAOG{3.95}
+\begin{bookexample}{ex-l16-007}
+设有方程$x^n+nx-1=0$，其中$n$为正整数．证明此方程存在唯一的正实根$x_n$，并证明当$a>1$时，
+ 级数\BookAOM{\BookAOSum{n=1}{x_n^a}}收敛．\par
+\BookAOG{2.9}
+\begin{bookACproof}
+由\BookNRef{ex-l06-018}{例6.18}知，此方程存在唯一的正实根$x_n$，且$0<x_n<1$．\par
+\BookAOG{3.1}
+\indent 因为$x_n^n+nx_n-1=0$，且$0<x_n<1$，所以\par
+\BookAOG{3.1}
+\BookAOD{0<x_n=\dfrac{1-x_n^n}{n}<\dfrac1n\text{，}}
+\BookAOG{3.35}
+\BookAOLine{当$a>1$时，有}{0<x_n^a<\left(\dfrac1n\right)^a\text{．}}
+\BookAOG{3.55}
+\indent 又当$a>1$时，正项级数\BookAOM{\BookAOSum{n=1}{\dfrac1{n^a}}}收敛，所以级数
+ \BookAOM{\BookAOSum{n=1}{x_n^a}}收敛．
+\end{bookACproof}
+\BookAOG{3.75}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.45mm,bottom=3.6mm]
+\BookAOLiteralNote{20.45}记$f_n(x)=x^n+nx-1$，若是观察到
+ \BookAOM{f_n\left(\dfrac1n\right)=\left(\dfrac1n\right)^n>0}，则此时\BookAOM{0<x_n<\dfrac1n}，
+ 进而有\BookAOM{0<x_n^a<\dfrac1{n^a}}，这样更简单．
+\end{booknote}
+\end{bookexample}
+\BookAOG{3.35}
+\BookAOPart{limit-comparison}{3}{比较判别法的极限形式（无穷小比阶）．}
+\BookAOG{2.7}
+\indent 给出两个正项级数\BookAOM{\BookAOSum{n=1}{u_n}}和\BookAOM{\BookAOSum{n=1}{v_n}}，
+ $v_n\ne0(n=1,2,\cdots)$，且\BookAOMark{ao460-zero}{\BookAOLim\dfrac{u_n}{v_n}=A}．\par
+\BookAOArrow{ao460-zero.east}{5.85}{0.0}{west}{0}{180}{\(\displaystyle\dfrac00\)时才有“意义”}
+\BookAOG{2.0}
+\indent\BookAOTarget{part-l16-limit-zero}\BookCirc{1}若$A=0$，则当\BookAOM{\BookAOSum{n=1}{v_n}}收敛时，
+ \BookAOM{\BookAOSum{n=1}{u_n}}也收敛；\par
+\BookAOG{2.1}
+\indent\BookAOTarget{part-l16-limit-infinite}\BookCirc{2}若$A=+\infty$，则当\BookAOM{\BookAOSum{n=1}{v_n}}发散时，
+ \BookAOM{\BookAOSum{n=1}{u_n}}也发散；\par
+\BookAOG{2.25}
+\indent\BookAOTarget{part-l16-limit-finite}\BookStar\BookCirc{3}若$0<A<+\infty$，则\BookAOM{\BookAOSum{n=1}{u_n}}与
+ \BookAOM{\BookAOSum{n=1}{v_n}}有相同的\BookNMark{ao460-equiv}{敛散性}．\par
+\BookAOArrow{ao460-equiv.north}{8.6}{5.3}{west}{28}{180}{同阶无穷小}
+\BookAOG{2.6}
+\begin{bookexample}{ex-l16-008}
+设$\alpha>0$，级数\BookAOM{\BookAOSum{n=2}{\sin(n^{-\alpha}\ln n)}}收敛，则\BookALChoiceBlank．\par
+\BookAOG{3.15}
+\BookAOFourChoices{ex-l16-008}
+ {$\alpha\leqslant1$}{$\alpha<1$}{$\alpha\geqslant1$}{$\alpha>1$}
+\begin{booksolution}
+应选\BookNRef{ex-l16-008-choice-D}{(D)}．\par
+\BookAOG{1.65}
+\indent 对任意给定的$\alpha>0$，\BookAOM{\BookAOLim\dfrac{\ln n}{n^\alpha}=0}，所以当$n$足够大时，有
+ \BookAOM{0<n^{-\alpha}\ln n<\dfrac\pi2}，故$\sin(n^{-\alpha}\ln n)>0$，则目标级数为正项级数．\par

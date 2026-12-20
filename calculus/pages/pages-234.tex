@@ -1,0 +1,61 @@
+% 原印234：续物理量第三项，原有蓝字/箭头，讲相关变化率；例7.1题干跨至235。
+\BookSPage{234}{18.95}{.05}
+\indent \BookSPhysics{l07-physics-newton}牛顿第二定律（\BookSMark{force234}{$F$}$=$\BookSMark{mass234}{$m$}\BookSMark{acc234}{$a$}）．%
+\BookSNotes{
+ \node[anchor=north,inner sep=0pt] (f)at([xshift=-1.3mm,yshift=-3.6mm]force234.south){\BookSBlue{力}};
+ \node[anchor=north,inner sep=0pt] (m)at([xshift=-.8mm,yshift=-3.6mm]mass234.south){\BookSBlue{质量}};
+ \node[anchor=north west,inner sep=0pt] (a)at([xshift=.75mm,yshift=-3.6mm]acc234.south){\BookSBlue{加速度}};
+ \draw[bookbluedir](force234.south)to[out=-109,in=34](f.north);
+ \draw[bookbluedir](mass234.south)to[out=-85,in=53](m.north);
+ \draw[bookbluedir](acc234.south)to[out=-44,in=129](a.north west);
+}\par
+\vspace{6.3mm}
+\indent 已知质点运动的位移$s$关于时间$t$的函数为$s=s(t)$，称它为质点的运动方程（位移方程），则其速度为\par
+\vspace{2.6mm}
+\BookPDisplay{v(t)=\lim_{\Delta t\to0}\dfrac{\Delta s}{\Delta t}=\BookSMark{velocity234}{$s'(t)$}\text{，}
+ \BookSNotes{\node[anchor=west,inner sep=0pt](t)at([xshift=15mm,yshift=4mm]velocity234.east){\BookSBlue{$v(t)=\dfrac{\BookSd s}{\BookSd t}$}};
+ \draw[bookbluedir](velocity234.north east)to[out=23,in=175](t.west);}}
+\vspace{2.3mm}
+\noindent 其加速度为\par
+\vspace{2.4mm}
+\BookPDisplay{\BookSMark{accel234}{$\displaystyle a(t)=\lim_{\Delta t\to0}\dfrac{\Delta v}{\Delta t}=v'(t)=s''(t)$}\text{．}
+ \BookSNotes{\node[anchor=east,inner sep=0pt](alt)at([xshift=-3.7mm,yshift=.7mm]accel234.west)
+    {\BookSBlue{\fontsize{7.05bp}{9.0bp}\selectfont$a(t)=\dfrac{\BookSd v}{\BookSd t}=\dfrac{\BookSd v}{\BookSd s}\cdot
+    \dfrac{\BookSd s}{\BookSd t}\left(\text{或 }a(t)=
+    \dfrac{\BookSd\left(\frac{\BookSd s}{\BookSd t}\right)}{\BookSd t}
+    =\dfrac{\BookSd^2s}{\BookSd t^2}\right)$}};
+ \node[anchor=north west,inner sep=0pt](dv)at([xshift=.05mm,yshift=-4.8mm]alt.south west){\BookSBlue{$\dfrac{\BookSd v}{\BookSd s}\cdot v$}};
+ \node[anchor=west,inner sep=.25mm](why)at(dv.east){\BookSBlue{（更利于解决含$s$、$v$不涉及$t$的相关微分方程问题，\BookJRef{calculus-lecture-15}{第15讲}再学习）}};
+ \draw[bookbluedir]([xshift=4.2mm]accel234.north west)to[out=112,in=-20](alt.north east);
+ \draw[bookbluecurve]([xshift=2mm]alt.west)--([xshift=2mm,yshift=-8mm]alt.west)
+ ([xshift=2.6mm]alt.west)--([xshift=2.6mm,yshift=-8mm]alt.west);
+ \draw[bookbluecurve](dv.south west)--([xshift=1.19mm]dv.south);
+ \draw[bookbluedir](dv.south)to[out=-21,in=-155]([xshift=9.05mm]why.south west);
+ }}
+\vspace{11.8mm}
+\indent 这就是导数的物理意义．\par
+\BookSMinor{相关变化率}{minor-l07-related-rates}{related-rates}{}
+\vspace{3.8mm}
+\indent 研究$\dfrac{\BookSd A}{\BookSd B}=\dfrac{\BookSd A}{\BookSd C}\cdot\dfrac{\BookSd C}{\BookSd B}$．\par
+\vspace{3.6mm}
+\indent \BookCirc{1}若已知$\dfrac{\BookSd A}{\BookSd B}$，$\dfrac{\BookSd C}{\BookSd B}$，则$\dfrac{\BookSd A}{\BookSd C}=\dfrac{\dfrac{\BookSd A}{\BookSd B}}{\dfrac{\BookSd C}{\BookSd B}}$（通过已知求未知）；\par
+\vspace{3.7mm}
+\indent \BookCirc{2}该等式建立了$\dfrac{\BookSd A}{\BookSd B}$与$\dfrac{\BookSd C}{\BookSd B}$的关系，$A$，$B$，$C$可以扩展为很多实际的量，比如某冰块质量（$m$）对温度（$c$）随时间（$t$）的变化率\par
+\vspace{2.30mm}
+\BookPDisplay{\dfrac{\BookSd m}{\BookSd t}=\dfrac{\BookSd m}{\BookSd c}\cdot\dfrac{\BookSd c}{\BookSd t}
+ \Rightarrow\dfrac{\BookSd m}{\BookSd c}=\dfrac{\dfrac{\BookSd m}{\BookSd t}}{\dfrac{\BookSd c}{\BookSd t}}\text{．}}
+\begin{booknote}[before skip=3.8mm,after skip=5.1mm,top=1.7mm,bottom=1.7mm]
+微分学中经济应用较多，积分学中物理应用较多．
+\end{booknote}
+\vspace{3.75mm}
+\indent 若函数$y=f(x)$由参数方程$\begin{cases}x=x(t),\\ y=y(t)\end{cases}$确定且可导，则
+$\dfrac{\BookSd y}{\BookSd t}=\dfrac{\BookSd y}{\BookSd x}\cdot\dfrac{\BookSd x}{\BookSd t}
+ =\BookSMark{known234}{$f'(x)$}\dfrac{\BookSd x}{\BookSd t}$，上式中，$\dfrac{\BookSd y}{\BookSd t}$与$\dfrac{\BookSd x}{\BookSd t}$由$f'(x)$联系在一起，这种相互关联的变化率称为\textbf{相关变化率}．%
+ \BookSNotes{\node[anchor=west,inner sep=0pt](t)at([xshift=-3.25mm,yshift=9.2mm]known234.north west)
+  {\BookSBlue{$f'(x)$已知，若告知$\dfrac{\BookSd x}{\BookSd t}$，则$\dfrac{\BookSd y}{\BookSd t}$便可求．}};
+ \draw[bookbluedir](known234.north)to[out=75,in=-122]([xshift=10mm]t.south west);}\par
+\begin{booknote}[before skip=3.4mm,after skip=3.7mm,top=2.0mm,bottom=2.0mm]
+单独出题不难，常见的是速度、位移、加速度与相关变化率的综合题，难度在于和微分方程相结合．
+\end{booknote}
+\begin{bookexample}{ex-l07-001}
+\BookCBoundedLine{\dimexpr\linewidth-2em-21.15mm\relax}{已知动点$P$在曲线$y=x^3$上运动，记坐标原点与点$P$间的距离为$l$．若点$P$的横坐标对}\par

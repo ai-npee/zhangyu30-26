@@ -1,0 +1,20 @@
+% 同一知识树的首段。可见圆码从组计数器产生；本次只链接真实存在的节。
+\noindent\begin{tikzpicture}[x=1mm,y=-1mm,M/.style={anchor=west,draw=bookline,densely dotted,fill=bookmapwash,line width=.21mm,inner xsep=1.50mm,inner ysep=.93mm,font=\fontsize{10bp}{11bp}\selectfont},C/.style={draw=bookline,line width=.24mm}]
+\path[use as bounding box](0,0)rectangle(149,63.6);
+\node[M](concept) at(26.3,16.9){\hyperref[sectionconcept]{函数的概念与特性}};
+\node[anchor=north west,inner sep=0pt]at([xshift=6.2mm,yshift=-.7mm]concept.south west){\BookGraphIndex};
+\node[M](function) at(63.55,4.9){\hyperref[minfunction]{函数$y=f(x)$}};
+\node[M](inverse) at(63.55,12.9){反函数$y=f^{-1}(x)$};
+\node[M](composite) at(63.55,20.9){复合函数$y=f[g(x)]$};
+\node[M](implicit) at(63.55,28.3){隐函数};
+\node[M](properties) at(63.55,45.7){四种特性};
+\draw[C](concept.east)--(60.65,16.9) (60.65,4.9)--(60.65,45.7);
+\foreach \n/\yy in {function/4.9,inverse/12.9,composite/20.9,implicit/28.3,properties/45.7}{\draw[C](60.65,\yy)--(\n.west);}
+\node[M](bounds)at(85.5,33.85){有界性};
+\node[M](monotone)at(85.5,41.55){单调性};
+\node[M](parity)at(85.5,49.65){奇偶性};
+\node[M](period)at(85.5,57.65){周期性};
+\node[M](conclusion)at(105.45,45.7){重要结论};
+\draw[C](properties.east)--(82.65,45.7) (82.65,33.85)--(82.65,57.65) (103.55,33.85)--(103.55,57.65) (103.55,45.7)--(conclusion.west);
+\foreach \n/\yy in {bounds/33.85,monotone/41.55,parity/49.65,period/57.65}{\draw[C](82.65,\yy)--(\n.west) (\n.east)--(103.55,\yy);}
+\end{tikzpicture}\par

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0mm]
+ \foreach \x/\t in {0/$y_n$,12.1/$x_n$,24.1/$z_n$}{
+  \node[hlabel]at(\x,0){\t};
+  \draw[harr](\x,-1.65)--(\x,-4.11);
+  \node[hlabel]at(\x,-7.25){$a$};
+  \node[hlabel]at(\x,-10.5){$(+\infty)$};
+  \node[hlabel]at(\x,-14.2){$(-\infty)$};
+ }
+ \node[hlabel,anchor=east]at(-2.0,-3.6){$n\to\infty$};
+ \foreach \y/\a/\b in {7.28/\le/<,3.70/</<,0/\le/\le,-3.58/</\le,-7.25/\Rightarrow/\Leftarrow}{
+ \node[hlabel]at(6.10,\y){$\a$}; \node[hlabel]at(18.13,\y){$\b$};}
+\end{tikzpicture}

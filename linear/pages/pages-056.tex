@@ -1,0 +1,60 @@
+% Printed 56, physical 64. Note for 2.5 closes; section four Adjoints begins.
+\LinCanvasBegin{226}
+\BFNoteBG{0}{4.02}{152.03}{38.23}
+\LTMath{73.50}{7.95}{\BS A+\BS B=\BS A+\BSId\BS B=\BS A+\BS A\BSInv{\BS A}\BS B
+ =\BS A(\BSId+\BSInv{\BS A}\BS B)\text{．}}
+\BFNoteLine{8.75}{16.28}{同理，\(\BS B\) 可逆，有}
+\LTMath{73.72}{22.79}{\BS A(\BSId+\BSInv{\BS A}\BS B)
+ =\BS A(\BSInv{\BS B}\BS B+\BSInv{\BS A}\BS B)
+ =\BS A(\BSInv{\BS B}+\BSInv{\BS A})\BS B\text{，}}
+\BFNoteLine{2.15}{31.06}{从而将 \(\BS A+\BS B\) 化成了已知可逆矩阵的乘积．提公因子是和、差化积的一个好办法．}
+\BFNoteLimit{8.75}{38.14}{141.18}{(2) 由 \(\BS A,\BS B\) 均可逆，并不能得出 \(\BS A+\BS B\) 可逆，在增加条件 \(\BSInv{\BS A}+\BSInv{\BS B}\) 可逆时，才能保证 \(\BS A+\BS B\) 可逆．}
+\LTLine{0}{57.90}{\bookstar\,\bookstar\,\bookstar}
+\BSMain{10.18}{53.66}{adj}{伴随矩阵}
+\LTOriginalQRMark{133.40}{51.40}
+\BSMinor{6.65}{70.62}{adj-def}{伴随矩阵的定义}
+\BFRichline{6.65}{83.41}{145.35}{将行列式 \(|\BS A|\) 的 \(n^2\) 个元素的代数余子式按如下形式排成的矩阵称为 \(\BS A\) 的伴随矩阵，记作 \(\BSAdj{\BS A}\)，即}
+\LTMath{74.15}{98.41}{\BSAdj{\BS A}=\BSAstarMat\text{，}}
+\LTPen{40.45}{90.13}{注意下标}
+\LinBlueArrow(66.01,90.18)..controls(64.26,85.32)and(58.70,86.75)..(53.3,91.0);
+\LTPencil{64.24,93.78}{66.85,93.78}\LTPencil{64.24,98.98}{66.85,98.98}
+\LTPen{95.14}{92.50}{(1) \(A_{ij}=(-1)^{i+j}M_{ij}\)，\(M_{ij}\) 是去掉 \(i\) 行 \(j\) 列的行列式．\\[.80mm]
+ (2) 注意 \(A_{ij}\) 在 \(\BSAdj{\BS A}\) 中的位置：\(\BS A\) 的第 \(i\) 行元素的代\\数余子式写在 \(\BSAdj{\BS A}\) 的第 \(i\) 列上．}
+\LinBlueArrow(87.40,87.33)..controls(97.07,84.98)and(106.80,86.74)..(111.21,90.91);
+\LTLine{0}{114.76}{且有}
+\LTMath{73.03}{114.00}{\BS A\BSAdj{\BS A}=\BSAdj{\BS A}\BS A=|\BS A|\BSId\text{．}}
+\LTLine{6.65}{125.41}{\BFQuestion{bf-ex-2-6}已知 \(\displaystyle\BS A=
+ \BFTightMat{bs-cofa}{4.03}{a_{11}\&a_{12}\\ a_{21}\&a_{22}\\}{
+  \node[draw=LinR3Pen,line width=.15mm,fit={(bs-cofa-1-1)(bs-cofa-1-2)},inner sep=.13mm]{};
+  \node[draw=LinR3Pen,line width=.15mm,fit={(bs-cofa-2-1)(bs-cofa-2-2)},inner sep=.13mm]{};}\)，
+ \(\displaystyle\BSAdj{\BS A}=
+ \BFTightMat{bs-coft}{4.03}{A_{11}\&A_{21}\\A_{12}\&A_{22}\\}{
+   \node[draw=LinR3Pen,line width=.15mm,fit={(bs-coft-1-1)(bs-coft-2-1)},inner sep=.13mm]{};
+   \node[draw=LinR3Pen,line width=.15mm,fit={(bs-coft-1-2)(bs-coft-2-2)},inner sep=.13mm]{};
+   \LTFrame{bs-coft-1-2}{bs-coft-1-2}\LTFrame{bs-coft-2-1}{bs-coft-2-1}
+   \draw[LinR3Pen,{Stealth[length=.97mm]}-{Stealth[length=.97mm]},line width=.142mm]
+      (bs-coft-2-1.north east)--(bs-coft-1-2.south west);}\)，计算 \(\BS A\BSAdj{\BS A}\)．}
+\LTLine{6.65}{135.86}{\BFAnswer{bf-ex-2-6}由行列式展开定理，有}
+\LTMath{73.30}{147.22}{\BSShortSystems{a_{11}A_{11}+a_{12}A_{12}&=|\BS A|\text{，}\\
+ a_{21}A_{21}+a_{22}A_{22}&=|\BS A|\text{，}}}
+\LTLine{0}{161.00}{又 \(\displaystyle a_{11}A_{21}+a_{12}A_{22}=\LinDet{a_{11}&a_{12}\\a_{11}&a_{12}}=0\)，
+ \(\displaystyle a_{21}A_{11}+a_{22}A_{12}=\LinDet{a_{21}&a_{22}\\a_{21}&a_{22}}=0\)，故}
+\LTMath{73.52}{174.91}{\BS A\BSAdj{\BS A}=\LinMat{|\BS A|&0\\0&|\BS A|}
+ =|\BS A|\LinMat{1&0\\0&1}=|\BS A|\BSId\text{．}}
+\BSMinor{6.65}{184.65}{adj-prop}{伴随矩阵的性质与重要公式}
+\LTLine{6.65}{197.19}{(1) 对任意 \(n\) 阶方阵 \(\BS A\)，都有伴随矩阵 \(\BSAdj{\BS A}\)，且有公式}
+\LTMath{73.16}{204.29}{\BS A\BSAdj{\BS A}=\BSAdj{\BS A}\BS A=|\BS A|\BSId\text{，}
+ |\BSAdj{\BS A}|=|\BS A|^{n-1}\text{．}}
+\LTPencil{51.38,207.20}{67.65,207.20}
+\LTPencil{78.20,207.20}{93.62,207.20}
+\LTPen{89.0}{192.01}{可交换的公式}
+\LTPen{107.58}{185.44}{\(\displaystyle\BSLeftBraces[1.33]{\BS A\cdot k\BSId=k\BSId\cdot\BS A,\\
+ \BS A\BSInv{\BS A}=\BSInv{\BS A}\BS A=\BSId,\\
+ \BS A\BSAdj{\BS A}=\BSAdj{\BS A}\BS A=|\BS A|\BSId}\)}
+\LinBlueArrow(65.35,201.83)..controls(68.12,193.37)and(77.94,187.52)..(86.3,190.96);
+\LTPen{97.55}{202.18}{\(|\BS A\BSAdj{\BS A}|=\bigl||\BS A|\BSId\bigr|=|\BS A|^n\Rightarrow|\BSAdj{\BS A}|=|\BS A|^{n-1}\)}
+\LinBlueArrow(90.58,207.26)..controls(95.47,211.48)and(102.62,211.49)..(109.07,208.68);
+\LTLine{6.65}{214.68}{当 \LinUnderline{\(|\BS A|\ne0\)} 时，有}
+\LTPen{24.35}{204.40}{\(\BS A\) 可逆}
+\LinBlueArrow(14.15,210.42)..controls(15.89,208.46)and(20.0,206.24)..(23.28,206.03);
+\LinCanvasEnd

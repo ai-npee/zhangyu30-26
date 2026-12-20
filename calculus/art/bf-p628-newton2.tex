@@ -1,0 +1,14 @@
+% 图2：两点直线和经过示意点的三次近似；中点切线联系给定导数。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-3.4,-2.9)rectangle(35.25,25.5);
+\draw[bf axes](-3.4,0)--(34.25,0)node[bf axistext,below]{\(x\)};
+\draw[bf axes](0,-2.45)--(0,23.0)node[bf axistext,left]{\(y\)};
+\node[bf axistext,below left]at(0,0){\(O\)};
+\draw[bf solid,domain=2.2:30.5,variable=\p,samples=42]plot({\p},{6.2+.41*\p});
+\draw[bf solid,smooth,domain=4.8:26.7,variable=\p,samples=65]
+ plot({\p},{6.2+.41*\p+.058*(\p-7)*(\p-23)+.003*(\p-7)*(\p-15.4)*(\p-23)});
+\draw[bf solid](12.2,7.966)--(17.75,9.437);
+\foreach \x/\y in {7/9.07,15.4/8.814,23/15.63}{\fill(\x,\y)circle(.46);}
+\node[bf axistext,right]at(30.7,18.0){\(y_{(1)}\)};
+\node[bf axistext,right]at(28.45,23.85){\(y_{(3)}\)};
+\end{tikzpicture}

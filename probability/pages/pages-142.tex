@@ -1,0 +1,55 @@
+% Definitive continuation of 6.7's table, original sample, two estimators and verification note.
+\bookbody{9.54}{21.3}
+\vspace*{-2.7mm}
+\par\noindent 其中$\theta\left(0<\theta<\dfrac12\right)$是未知参数，从总体$X$中抽取容量为$8$的一组样本，其样本值为$3,\ 1,\ 3,\ 0,\ 3,\ 1,\ 2,\ 3$．
+\vspace{1.15mm}
+\par\noindent 求$\theta$的矩估计值和最大似然估计值．
+\vspace{.85mm}
+\begin{booksolution}
+由于总体分布仅含一个未知参数，因此矩法方程为$EX=\overline X$，其中
+\vspace{2.45mm}
+\probDisplay{\overline x=\frac18\sum_{i=1}^8x_i,}
+\vspace{2.95mm}
+\probDisplay{\bookwordanchor{p67ex}{$EX$}=0\times\theta^2+1\times2\theta(1-\theta)+2\theta^2+3(1-2\theta)=3-4\theta,}
+\probAside{\probLeftAside{p67ex.north}{-3.0mm}{1.5mm}{19}{概率论知识去计算}}
+\vspace{1.35mm}
+\par\noindent 令$3-4\theta=\overline X$，解得$\theta$的矩估计量为
+ \bookwordmark{p67moment}{$\displaystyle\widehat\theta=\frac{3-\overline X}{4}$}，由样本值算得
+\probAside{\probAt{73.7mm}{84.2mm}{估计值}}
+\vspace{4.95mm}
+\probDisplay{\bookwordanchor{p67samplemean}{$\overline x$}=\frac18\times(3+1+3+0+3+1+2+3)=2,}
+\probAside{\booklinkaside{p67samplemean.south}{7.2mm}{-8.25mm}{-18}{抽样数据}}
+\vspace{8.7mm}
+\par\noindent 所以$\theta$的矩估计值为$\displaystyle\widehat\theta=\frac{3-2}4=\frac14$．
+\vspace{2.45mm}
+\par 已知总体$X$的概率分布为$p_i=P\{X=x_i\}=p(x_i;\ \theta)$，故样本值$x_i(1\leqslant i\leqslant8)$的似然函数为
+\vspace{2.55mm}
+\probDisplay{\begin{aligned}[t]
+ L(\theta)&=L(x_1,\ \cdots,\ x_8;\ \theta)
+ =\prod_{i=1}^8p(x_i;\ \theta)=\theta^2[2\theta(1-\theta)]^2\theta^2(1-2\theta)^4\\[2.6mm]
+ &=4\theta^6(1-\theta)^2(1-2\theta)^4,
+ \end{aligned}}
+\vspace{2.45mm}
+\probEqPrefix{取对数，}{\ln L(\theta)=\ln4+6\ln\theta+2\ln(1-\theta)+4\ln(1-2\theta),}
+\vspace{2.05mm}
+\probEqPrefix{令}{\frac{\mathrm d[\ln L(\theta)]}{\mathrm d\theta}
+ =\frac6\theta-\frac2{1-\theta}-\frac8{1-2\theta}
+ =\frac{24\theta^2-28\theta+6}{\theta(1-\theta)(1-2\theta)}=0,}
+\vspace{2.85mm}
+\par\noindent 即$12\theta^2-14\theta+3=0$，解得$\displaystyle\theta=\frac{7\pm\sqrt{13}}{12}$，
+因为$\displaystyle\frac{7+\sqrt{13}}{12}>\frac12$不合题意，故$\theta$最大似然估计值为
+$\displaystyle\widehat\theta=\frac{7-\sqrt{13}}{12}$．
+\begin{booknote}[before skip=5.35mm,after skip=0pt,top=3.65mm,bottom=3.7mm]
+ \bookbody{9.54}{23.3}
+ 似然方程满足条件的解$\widehat\theta$一般就认为是最大似然估计而不加以验证．原则上是需要证明的，
+ 然而有些问题证明是不容易的，甚至是不可能的．如果能断言$L(\theta)$有最大值点，而且似然方程只有唯一解$\widehat\theta$，
+ 则$\widehat\theta$为最大似然估计．此外有些问题可用微积分方法来验证，如本例．事实上，由于
+ \vspace{1.65mm}
+ \probDisplay{\frac{\mathrm d^2[\ln L(\theta)]}{\mathrm d\theta^2}
+ =-\frac6{\theta^2}-\frac2{(1-\theta)^2}-\frac{16}{(1-2\theta)^2}<0,}
+ \vspace{1.25mm}
+ \par\noindent 因此$\displaystyle\widehat\theta=\frac{7-\sqrt{13}}{12}$使$L(\theta)$达到最大，
+ 因而满足条件的解为$\displaystyle\widehat\theta=\frac{7-\sqrt{13}}{12}$．
+\end{booknote}
+\end{booksolution}
+\end{bookexample}

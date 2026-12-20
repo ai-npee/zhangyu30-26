@@ -1,0 +1,49 @@
+% Lecture 4's 16 authored branches. The optional edges resolve only after actual owning targets exist.
+\begin{tikzpicture}[remember picture,overlay,line cap=round,line join=round]
+\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+ \tikzset{lmap/.style={anchor=west,zy30 map plate,
+  inner xsep=1.43mm,inner ysep=1.0mm,minimum height=5.85mm,text=black,font=\ZYThirtyMapTextFace\fontsize{9.54bp}{10.7bp}\selectfont},
+ zy30 map root/.style={font=\ZYThirtyMapPrimaryFace\fontsize{9.54bp}{10.7bp}\selectfont},
+  lmnote/.style={anchor=west,text=annotblue,font=\bookbrush\fontsize{8.05bp}{10.6bp}\selectfont,align=left,inner sep=.13mm},
+  lmarr/.style={draw=annotblue,line width=.43pt,-{Straight Barb[length=.92mm]}}}
+ \ZYThirtyColumnAt{structure}{18.9,75.95}{152.45mm}
+ \node[lmap,zy30 map root](one)at(32.75,101.85){\probBNineTextLink{mapl4one}{l4one}{一维随机变量的数字特征}};
+ \node[lmap](mean)at(81.8,92.7){\probBNineTextLink{mapl4mean}{l4mean}{数学期望}};
+ \node[lmap](mc)at(106.1,88.75){\probBNineTextLink{mapl4meanc}{l4meanc}{概念}};
+ \node[lmap](mp)at(106.1,96.95){\probBNineTextLink{mapl4meanp}{l4meanp}{性质}};
+ \node[lmap](var)at(81.8,109.7){\probBNineTextLink{mapl4var}{l4var}{方差、标准差}};
+ \node[lmap](vc)at(113.8,105.2){\probBNineTextLink{mapl4varc}{l4varc}{概念}};
+ \node[lmap](vp)at(113.8,114.65){\probBNineTextLink{mapl4varp}{l4varp}{性质}};
+ \node[lmap,zy30 map root](two)at(32.75,130.25){\probBNineTextLink{mapl4two}{l4two}{二维随机变量的数字特征}};
+ \node[lmap](jmean)at(81.8,124.55){\probBNineTextLink{mapl4jmean}{l4jmean}{数学期望}};
+ \node[lmap](cov)at(81.8,135.3){\probBNineTextLink{mapl4cov}{l4cov}{协方差与相关系数}};
+ \node[lmap](cc)at(120.45,131.07){\probBNineTextLink{mapl4covc}{l4covc}{概念}};
+ \node[lmap](cp)at(120.45,140.0){\probBNineTextLink{mapl4covp}{l4covp}{性质}};
+ \node[lmap,zy30 map root](ind)at(32.0,161.45){\probBNineTextLink{mapl4ind}{l4ind}{独立性与不相关性的判定、切比雪夫不等式}};
+ \node[lmap](id)at(113.75,152.1){\probBNineTextLink{mapl4inddist}{l4inddist}{用分布判定独立性}};
+ \node[lmap](iu)at(113.75,161.05){\probBNineTextLink{mapl4uncorr}{l4uncorr}{用数字特征判定不相关性}};
+ \node[lmap](it)at(113.75,169.6){\probBNineTextLink{mapl4cheb}{l4cheb}{切比雪夫不等式}};
+ \begin{scope}[on background layer]
+  \draw[zy30 map branch=.51pt] (29.55,101.85)--(29.55,161.45);
+  \foreach \N in {one,two,ind}{\draw[zy30 map branch=.51pt](29.55,0|-\N.west)--(\N.west);}
+  \draw[zy30 map branch=.51pt](one.east)--(78.7,101.85)(78.7,92.7)--(78.7,109.7);
+  \foreach \N in {mean,var}{\draw[zy30 map branch=.51pt](78.7,0|-\N.west)--(\N.west);}
+  \draw[zy30 map branch=.51pt](mean.east)--(103.2,92.7)(103.2,88.75)--(103.2,96.95);
+  \foreach \N in {mc,mp}{\draw[zy30 map branch=.51pt](103.2,0|-\N.west)--(\N.west);}
+  \draw[zy30 map branch=.51pt](var.east)--(110.8,109.7)(110.8,105.2)--(110.8,114.65);
+  \foreach \N in {vc,vp}{\draw[zy30 map branch=.51pt](110.8,0|-\N.west)--(\N.west);}
+  \draw[zy30 map branch=.51pt](two.east)--(78.8,130.25)(78.8,124.55)--(78.8,135.3);
+  \foreach \N in {jmean,cov}{\draw[zy30 map branch=.51pt](78.8,0|-\N.west)--(\N.west);}
+  \draw[zy30 map branch=.51pt](cov.east)--(117.05,135.3)(117.05,131.07)--(117.05,140.0);
+  \foreach \N in {cc,cp}{\draw[zy30 map branch=.51pt](117.05,0|-\N.west)--(\N.west);}
+  \draw[zy30 map branch=.51pt](ind.east)--(110.45,161.45)(110.45,152.1)--(110.45,169.6);
+  \foreach \N in {id,iu,it}{\draw[zy30 map branch=.51pt](110.45,0|-\N.west)--(\N.west);}
+ \end{scope}
+ \node[lmnote]at(126.7,119.3){明确这四个数字特征反映\\的是什么，并会计算这些\\数字特征};
+ \node[lmnote](l4together)at(50.9,155.25){两个同时考，可以出四个选项};
+ \node[lmnote](l4remember)at(93.15,168.25){要记住公式};
+ \draw[lmarr]([xshift=12.85mm]ind.north west)to[out=76,in=190](l4together.west);
+ \draw[lmarr]([xshift=-21.5mm]ind.south east)to[out=-36,in=178](l4remember.west);
+ \ZYThirtyColumnAt{explanation}{18.85,193.97}{152.45mm}
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,53 @@
+% 原印49知识树续段。保留左直干、树枝、手写提示和原顺序 (3')。
+\noindent\begin{tikzpicture}[x=1mm,y=-1mm,M/.style={anchor=west,draw=bookline,densely dotted,fill=bookmapwash,line width=.21mm,inner xsep=1.45mm,inner ysep=.80mm,font=\fontsize{9.75bp}{10.6bp}\selectfont},C/.style={draw=bookline,line width=.23mm},H/.style={text=bookteal,font=\bookkai\fontsize{7.05bp}{8.45bp}\selectfont,inner sep=0pt,align=left},N/.style={anchor=north west,inner sep=0pt}]
+\path[use as bounding box](0,0)rectangle(149,184.15);
+\node[M](image)at(46.9,7.7){函数的图像};
+\node[N]at([xshift=2.45mm,yshift=-.75mm]image.south west){\BookGraphIndex};
+\node[M](basic)at(73.55,3.42){基本初等函数与初等函数};
+\node[M](piece)at(73.55,11.52){分段函数};
+\draw[C](image.east)--(70.35,7.7) (70.35,3.42)--(70.35,11.52) (70.35,3.42)--(basic.west) (70.35,11.52)--(piece.west);
+\node[M](limit)at(46.9,57.2){函数极限的概念与性质};
+\node[N]at([xshift=2.45mm,yshift=-.72mm]limit.south west){\BookGraphIndex};
+\foreach \n/\yy/\tx in {neighbour/19.75/邻域,deflimit/27.62/函数极限的定义,hyperreal/35.72/超实数及其在极限中的应用,props/44.4/函数极限的性质,defsmall/52.5/无穷小的定义,propsmall/60.85/无穷小的性质,order/69.32/无穷小的比阶,equiv/77.87/常用的等价无穷小,large/86.12/无穷大的定义}{
+\node[M](\n)at(92.85,\yy){\tx};\draw[C](89.6,\yy)--(\n.west);}
+\draw[C](limit.east)--(89.6,57.2) (89.6,19.75)--(89.6,86.12);
+\node[H,anchor=west]at([xshift=1.28mm]equiv.east){（记住）};
+\node[M](calc)at(46.9,126.2){计算};
+\node[N]at([xshift=2.1mm,yshift=-.59mm]calc.south west){\BookGraphIndex};
+\node[M](method)at(63.0,112.4){方法};
+\node[M](seven)at(63.0,154.35){七种未定式的计算};
+\draw[C](calc.east)--(60.00,126.2) (60.00,112.4)--(60.00,154.35) (60.00,112.4)--(method.west) (60.00,154.35)--(seven.west);
+\setcounter{bookmethod}{0}
+\def\methrow#1#2#3{\stepcounter{bookmethod}\node[M](#1)at(79.12,#2){{\color{bookteal}(\arabic{bookmethod})}#3};\draw[C](76.15,#2)--(#1.west);}
+\methrow{arith}{95.4}{极限四则运算规则}
+\methrow{hopital}{103.9}{\underline{洛必达法则}}
+\methrow{taylor}{112.12}{\underline{泰勒公式}}
+\edef\taynum{\arabic{bookmethod}}
+\methrow{smallop}{120.8}{无穷小的运算}
+\node[M](expansion)at(79.12,129.2){{\color{bookteal}(\taynum$'$)}泰勒公式应用时的展开原则};
+\draw[C](76.15,129.2)--(expansion.west);
+\methrow{important}{137.68}{两个重要极限}
+\methrow{squeeze}{145.78}{夹逼准则}
+\draw[C](method.east)--(76.15,112.4) (76.15,95.4)--(76.15,145.78);
+\node[H,anchor=west]at([xshift=.65mm]hopital.east){\BookStar};
+\node[H,anchor=west]at([xshift=.65mm]taylor.east){\BookStar};
+\draw[C]([xshift=4.05mm,yshift=1.25mm]hopital.east)--++(.90,0)coordinate (braceTop)
+  (braceTop)--(braceTop|-taylor.south)--++(-.9,0);
+\node[H,anchor=west]at([xshift=1.45mm,yshift=-4.6mm]braceTop){重中之重};
+\node[M](cont)at(46.9,167.12){函数的连续与间断};
+\node[N]at([xshift=2.45mm,yshift=-.6mm]cont.south west){\BookGraphIndex};
+\node[M](pointc)at(87.4,163.0){连续点的定义};
+\node[M](pointd)at(87.4,170.85){间断点的定义与{\setlength\fboxsep{.22mm}\setlength\fboxrule{.16mm}\fcolorbox{bookline}{bookmapwash}{分类}}};
+\draw[C](cont.east)--(83.9,167.12) (83.9,163.0)--(83.9,170.85) (83.9,163.0)--(pointc.west) (83.9,170.85)--(pointd.west);
+\draw[C](44.15,7.7)--(44.15,167.12);
+\foreach \n/\yy in {image/7.7,limit/57.2,calc/126.2,cont/167.12}{\draw[C](44.15,\yy)--(\n.west);}
+\node[H] (topword)at(50,114.8){重头戏};\draw[C,-{Stealth[length=1mm]}](topword.south)--([xshift=.6mm]calc.north);
+\node[H] (botword)at(54.9,136.5){考题};\draw[C,-{Stealth[length=1mm]}](botword.north)--([xshift=1.4mm]calc.south);
+\node[H,anchor=north west,text width=30.3mm] (minor) at(11.25,122.9){%
+\BookCirc{1}考题主要集中在七种未定式的计算上，考研中有6个方法．\\
+\BookCirc{2}单调有界准则主要是对数列使用，函数的单调有界准则目前还未考到，我们到强化阶段布防．};
+\draw[C,-{Stealth[length=1mm]}](calc.north west)to[bend right=21]([xshift=-1.9mm]minor.north east);
+\node[H,anchor=north west]at(63.9,171.9){\BookCirc{5}是\BookCirc{4}的应用};
+\node[H,anchor=north west,text width=73.0mm] (comment)at(64.6,176.25){考到连续点和间断点其实是让大家算极限．《考研数学基础30讲》是全面、准确地符合考研要求的，间断点的分类按《全国硕士研究生招生考试数学考试大纲》来办．};
+\draw[C,-{Stealth[length=1mm]}]([xshift=-4.2mm]pointd.south east)--++(0,2.1);
+\end{tikzpicture}\par

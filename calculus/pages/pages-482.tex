@@ -1,0 +1,51 @@
+% 原印482承481同例16.26解，无重题牌；新例16.27及四、求和函数。
+\BookARPage{482}{18.3}{.65}
+\noindent 移到1，即将收敛区间平移到 \((-1,3)\)，得 \(\BookARZ[1]{a_n(x-1)^n}\)，收敛半径不变；\par
+\BookAPGap{4.3}
+\indent 根据“三、4.(2)注3\BookARJ{note-l16-power-domain-shift-001}{(1)}、\BookARJ{note-l16-power-domain-shift-002}{(2)}和
+ \BookARJ{note-l16-power-domain-shift-003}{(3)}”，对 \(\BookARZ[1]{a_n(x-1)^n}\) 逐项求导，得
+ \(\BookARZ[1]{na_n(x-1)^{n-1}}\)，再乘以 \((x-1)\)\par
+\BookAPGap{.3}
+\noindent 得 \(\BookARZ[1]{na_n(x-1)^n}\)，收敛半径不变．\par
+\BookAPGap{4.1}
+\indent 故 \(\BookARZ[1]{na_n(x-1)^n}\) 的收敛区间为 \((-1,3)\)，因为 \(x=2\) 在收敛区间内部，所以在该点处级数绝对收敛，
+ 故选择 \BookNChoiceRef{ex-l16-026}{A}．
+\end{booksolution}
+\end{bookexample}
+\BookAPPace{18.3}
+\BookAPGap{3.0}
+\begin{bookexample}{ex-l16-027}
+幂级数 \(\BookARZ[2]{\left(\frac1{n\ln n}+\frac1{2^n}\right)x^n}\) 的收敛域为\BookLBlank．
+\begin{booknanalysis}
+思路 \(\left\{\begin{array}{l}\text{\BookCirc{1}能拆开则拆开；}\\[.5mm]\text{\BookCirc{2}不能拆开找子列．}\end{array}\right.\)
+\end{booknanalysis}
+\begin{booksolution}
+应填 \([-1,1)\)．\par
+\BookAPGap{3.0}
+\indent 对于 \(\BookARZ[2]{\frac1{n\ln n}x^n}\)，
+ \(\displaystyle\frac1{R_1}=\BookAPLim\frac{n\ln n}{(n+1)\ln(n+1)}=1\)．\par
+\BookAPGap{3.9}
+\indent 当 \(x=1\) 时，\(\BookARZ[2]{\frac1{n\ln n}}\) 发散；当 \(x=-1\) 时，由\BookARJ{part-l16-leibniz}{莱布尼茨判别法}，
+ \(\BookARZ[2]{\frac{(-1)^n}{n\ln n}}\) 收敛，所以其收敛域为 \([-1,1)\)．\par
+\BookAPGap{3.45}
+\indent 对于 \(\BookARZ[2]{\frac1{2^n}x^n}\)，\( \displaystyle R_2=\BookAPLim\frac{\frac1{2^n}}{\frac1{2^{n+1}}}=2\)．\par
+\BookAPGap{3.6}
+\indent 当 \(x=2\) 时，\(\BookARZ[2]{1}\) 发散；当 \(x=-2\) 时，
+ \(\BookARZ[2]{\frac1{2^n}\cdot(-2)^n}=\BookARZ[2]{(-1)^n}\) 发散，所以其收敛域为 \((-2,2)\)．\par
+\BookAPGap{1.1}
+\indent 综上所述，原级数的收敛域为 \([-1,1)\)．
+\end{booksolution}
+\end{bookexample}
+\BookAPPace{18.3}
+\BookAPGap{5.7}
+\BookARMajor{幂级数求和函数}{convergence-sum}
+\BookNOverlay{\node[anchor=west,inner sep=0pt]at([xshift=13.6mm,yshift=-4.0mm]ar-h-convergence-sum.east){\BookAPBlue{（解答题/客观题）}};}
+\BookAPGap{7.9}
+\BookARMinor{概念}{sum-concept}
+\BookAPGap{3.4}
+\indent 在收敛域上，记 \(S(x)=\BookARZ[1]{u_n(x)}\)，并称 \(S(x)\) 为 \(\BookARZ[1]{u_n(x)}\) 的和函数．\par
+\BookAPGap{3.5}
+\indent 如\BookHUnderline{\BookNMark{ar482-domain}{\(\lvert x\rvert<1\)}}时，
+ \(\BookARZ[1]{x^n}=\BookNMark{ar482-sum}{\(\dfrac{x}{1-x}\)}=S(x)\)．\par
+\BookAPPoint{ar482-domain}{-11}{-7.1}{north west}{south}{33}{\BookCirc{1}（前提）求收敛域；}
+\BookAPPoint{ar482-sum}{-4}{-7.1}{north west}{south}{33}{\BookCirc{2}求和函数}

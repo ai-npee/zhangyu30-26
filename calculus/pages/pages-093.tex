@@ -1,0 +1,42 @@
+% 原印93。大节四；本页下部例1.21在94页继续。\BookBodyTurn 不闭合例环境。
+% 页眉附近 QR 为导流材料，依订单保留留白、不重印广告图。
+\BookDPageAnchor{093}%
+\vspace*{9.95mm}
+\BookMainHeading{计算}{lim-l01-section-calculation}
+\vspace{8.2mm}
+在学习了极限的定义和性质，尤其是了解了超实数的理论后，我们对于极限的计算方法有了一个完整、全面和深刻的认识．更为重要的是，今后在计算极限时，就不会再犯错误，什么位置该替换，什么位置不能替换，就能从一个新的角度，更加全面地去分析．
+\vspace{2.1mm}
+\BookMinorHeading{方法}{lim-l01-calculation-methods}
+\vspace{2.0mm}
+\BookDMethodStart
+\BookDMethodItem{lim-l01-arithmetic-limit}{极限四则运算规则．}
+若 $\lim f(x)=A$，$\lim g(x)=B$，那么
+\BookDCircleStart
+\par\indent\BookDCircle $\lim[kf(x)\pm lg(x)]=k\lim f(x)\pm l\lim g(x)=kA\pm lB$，其中 $k$，$l$ 为常数．
+\par\vspace{1.6mm}\indent
+\BookDCircle $\lim[f(x)\cdot g(x)]=\lim f(x)\cdot\lim g(x)=A\cdot B$．特别地，若 $\lim f(x)$ 存在，$n$ 为正整数，则
+\BookBodyMath{\lim[f(x)]^n=\lim {\color{bookteal}\underbrace{\color{black}f(x)\cdot\ldots\cdot f(x)}_{\text{\BookSmallHand{$n$个}}}}=[\lim f(x)]^n\text{．}}
+\par\vspace{2.1mm}\indent\BookDCircle $\displaystyle\lim\dfrac{f(x)}{g(x)}=\dfrac{\lim f(x)}{\lim g(x)}=\dfrac AB(B\ne0)$．
+\par\vspace{2.2mm}
+上面定理可以用一句话概括：当 $f(x)$ 与 $g(x)$ 极限都存在时，函数的加减乘除分别等于极限的加减乘除（除要求分母的极限不为零）．
+\vspace{4.3mm}
+\begin{bookexample}[star]{lim-l01-ex-quotient-rules}
+证明：\BookDCaseStart\BookDCase[lim-l01-ex-quotient-rule-one] 若 $\displaystyle\lim\dfrac{f(x)}{g(x)}=A$，且 $\lim g(x)=0$，则 $\lim f(x)=0$；
+\par\vspace{4.3mm}\indent\BookDCase[lim-l01-ex-quotient-rule-two] 若 $\displaystyle\lim\dfrac{f(x)}{g(x)}=A\ne0$，且 $\lim f(x)=0$，则 $\lim g(x)=0$．
+\BookAnalysis{恒等变形．}
+\begin{booklimitproof}
+\BookDCaseStart\BookDCase 由于 $f(x)=\dfrac{f(x)}{g(x)}\cdot g(x)$，则
+\vspace{1.85mm}
+\BookBodyMath{\lim f(x)=\lim\dfrac{f(x)}{g(x)}\cdot g(x)=
+ \lim\dfrac{f(x)}{g(x)}\cdot\lim g(x)\BookDEqual{四则运算法则}A\cdot0=0\text{．}}
+\par\vspace{4.4mm}\indent\BookDCase 由于 $\displaystyle g(x)=\dfrac{f(x)}{\dfrac{f(x)}{g(x)}}$，则 $\displaystyle
+ \lim g(x)=\lim\dfrac{f(x)}{\dfrac{f(x)}{g(x)}}=
+  \dfrac{\lim f(x)}{\lim\dfrac{f(x)}{g(x)}}\BookDEqual{四则运算法则}\dfrac0A=0$．
+\end{booklimitproof}
+\begin{booknote}[before skip=1.25mm,after skip=5.9mm]
+以上结论非常重要，以后在有关定参数的题目中可直接使用，\hyperref[lim-l01-ex-find-a-b]{如下例}．
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}{lim-l01-ex-find-a-b}
+设 $\displaystyle\lim_{x\to0}\dfrac{\sin x}{\mathrm e^x-a}(\cos x-b)=5$，则 $b={}$（\hspace{5.4mm}）．
+\bookchoices[mode=four,content=math]{-4}{-3}{-2}{-1}

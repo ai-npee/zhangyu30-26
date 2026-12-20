@@ -1,0 +1,64 @@
+% 原印700：接88，末93真跨701。88的I2首行两次dx照印，另列校勘。
+\BookBJPage{700}{17.33}{.54}
+ \BookBJCarry[4.6mm]{=\frac{\sin x}{b(a+b\cos x)}-\frac1b\BookBHInt{\frac{\cos x}{\BookBMCosD}}
+ =\frac{\sin x}{b(a+b\cos x)}-\frac1{b^2}\BookBHInt{\frac{b\cos x+a-a}{\BookBMCosD}}}
+ \BookBJGap{4.167}
+ \BookBJCarry[4.6mm]{=\frac{\sin x}{b(a+b\cos x)}-\frac{x}{b^2}+\frac a{b^2}\BookBJDen{\BookBMCosD}\text{，}}
+ \BookBJGap{4.193}
+ \BookBJCarry[.20mm]{\BookBMDef{088-I2}{I_2}=\BookBHInt{\frac{\cos^2 x\,\BookBJd x}{(\BookBMCosD)^2}}
+ =\BookBHInt{\frac{(a+b\cos x)^2-a^2-2ab\cos x}{b^2(\BookBMCosD)^2}}
+ =\BookBHInt{\left[\frac1{b^2}-\frac{a^2}{b^2(\BookBMCosD)^2}-\frac{2ab\cos x}{b^2(\BookBMCosD)^2}\right]}}
+ \BookBJGap{4.180}
+ \BookBJCarry[4.7mm]{=\BookBHInt{\left[\frac1{b^2}-\frac{a^2}{b^2(\BookBMCosD)^2}
+ -\frac{2a(a+b\cos x)-2a^2}{b^2(\BookBMCosD)^2}\right]}}
+ \BookBJGap{4.180}
+ \BookBJCarry[4.7mm]{=\frac{x}{b^2}-\frac{2a}{b^2}\BookBJDen{\BookBMCosD}
+ +\frac{a^2}{b^2}\BookBJDen{(\BookBMCosD)^2}\text{．}}
+ \BookBJGap{4.470}
+ \BookBMLeft{故}{\BookBMDef{088-I}{I}=I_1+I_2=\frac{\sin x}{b(a+b\cos x)}
+ -\frac{x}{b^2}+\frac{a}{b^2}\BookBJDen{\BookBMCosD}
+ +\frac{x}{b^2}-\frac{2a}{b^2}\BookBJDen{\BookBMCosD}
+ +\frac{a^2}{b^2}\BookBMBlueUnder{088-I-repeat}{088-I}{I}{\BookBJDen{(\BookBMCosD)^2}}\text{，}}
+ \BookBJGap{4.721}
+ \BookBMLeft{则}{\left(1-\frac{a^2}{b^2}\right)I=\frac{\sin x}{b(a+b\cos x)}
+ -\frac{a}{b^2}\BookBJDen{\BookBMCosD}\text{，}}
+ \BookBJGap{4.092}
+ \BookBMLeft{故}{I=\left[\frac{\sin x}{b(a+b\cos x)}-\frac{a}{b^2}\BookBJDen{\BookBMCosD}\right]\cdot\frac{b^2}{b^2-a^2}}
+ \BookBJGap{4.041}
+ \BookBJCarry[37.2mm]{=\frac{b\sin x}{(b^2-a^2)(a+b\cos x)}
+ -\frac a{b^2-a^2}\BookBJDen{\BookBMCosD}\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBMPace{17.33}
+\BookBJGap{4.734}
+\begin{bookBJIntegralAnswer}{089}
+ \BookBJLead{\BookBJDen{\sin x(a+b\sin x)}
+ =\BookBHInt{\frac A{\sin x}}+\BookBHInt{\frac B{\BookBMSinD}}
+ =\BookBHInt{\frac{A(a+b\sin x)+B\sin x}{\sin x(a+b\sin x)}}\text{，}}
+ \BookBJGap{4.533}
+ \BookBJCarry[0mm]{\text{则有 }Aa+Ab\sin x+B\sin x=1\text{，即}
+ \left\{\begin{aligned}Aa&=1,\\Ab+B&=0,\end{aligned}\right.
+ \text{解得}\left\{\begin{aligned}A&=\frac1a,\\[2pt]B&=-\frac ba,\end{aligned}\right.\text{故}}
+ \BookBJGap{4.344}
+ \BookBJCarry[18.1mm]{\text{原式}=\frac1a\BookBHInt{\frac1{\sin x}}-\frac ba\BookBHInt{\frac1{\BookBMSinD}}
+ =\frac1a\ln\BookBJAbs{\tan\dfrac{x}{2}}-\frac ba\BookBHInt{\frac1{\BookBMSinD}}\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.784}
+\begin{bookBJIntegralAnswer}{090}
+ \BookBJLead{\BookBJDen{\cos x(a+b\cos x)}
+ =\frac1a\BookBHInt{\frac1{\cos x}}-\frac ba\BookBHInt{\frac1{\BookBMCosD}}
+ =\frac1a\ln\BookBJAbs{\tan\left(\frac\pi4+\frac{x}{2}\right)}-\frac ba\BookBHInt{\frac1{\BookBMCosD}}\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.470}
+\begin{bookBJIntegralAnswer}{091}
+ \BookBJLead{\BookBHInt{\frac{\sin x}{\BookBMSinD}}
+ =\frac1b\BookBHInt{\frac{a+b\sin x-a}{\BookBMSinD}}=\frac xb-\frac ab\BookBHInt{\frac1{\BookBMSinD}}\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.470}
+\begin{bookBJIntegralAnswer}{092}
+ \BookBJLead{\BookBHInt{\frac{\cos x}{\BookBMCosD}}
+ =\frac1b\BookBHInt{\frac{a+b\cos x-a}{\BookBMCosD}}=\frac xb-\frac ab\BookBJDen{\BookBMCosD}\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.482}
+\begin{bookBJIntegralAnswer}{093}
+ \BookBJLead{\BookBHInt{\frac{\cos x}{(\BookBMCosD)^2}}
+ =\frac1b\BookBHInt{\frac{a+b\cos x-a}{(\BookBMCosD)^2}}}

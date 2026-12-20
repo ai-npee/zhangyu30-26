@@ -1,0 +1,56 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0162-0171}[2026/12/19 Editable source folios 162--171]
+\RequirePackage{foundationcalculus-body-0132-0141}
+\RequirePackage{foundationcalculus-body-0142-0151}
+\makeatletter
+\newcommand\BookLPracticeUnit{\par\hypertarget{l03-practice-unit}{}\bookmark[level=1,dest=l03-practice-unit]{基础习题精练}{\advance\linewidth by -.85pt\BookFExerciseBand{基础习题精练}}}
+\NewDocumentEnvironment{booklpractice}{m}{%
+ \par\refstepcounter{bookpractproblem}\label{exr-l03-#1}%
+ \bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}\indent%
+ \textbf{\BookFLink{ans-l03-#1}{\thebookpractproblem}}\hspace{.85em}%
+ \def\BookLChoiceOwner{exr-l03-#1}\ignorespaces}{\par}
+\NewDocumentEnvironment{booklpracticeanswer}{m o}{%
+ \par\refstepcounter{bookpractanswer}\label{ans-l03-#1}%
+ \bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}\indent%
+ \textbf{\BookFLink{exr-l03-#1}{\thebookpractanswer}}\hspace{.85em}%
+ \def\BookLChoiceOwner{exr-l03-#1}%
+ \IfValueT{#2}{#2\hspace{.91em}}\ignorespaces}{\par}
+\newcommand\BookLChoice[2]{\phantomsection\label{\BookLChoiceOwner-#1}(#1)\,#2}
+\newcommand\BookLChoiceRef[1]{\BookFLink{\BookLChoiceOwner-#1}{(#1)}}
+\newcommand\BookLChoicesGrid[4]{\par\noindent\hspace*{\parindent}
+ \makebox[.49\dimexpr\linewidth-\parindent\relax][l]{\BookLChoice{A}{#1}}\BookLChoice{B}{#2}\par
+ \noindent\hspace*{\parindent}
+ \makebox[.49\dimexpr\linewidth-\parindent\relax][l]{\BookLChoice{C}{#3}}\BookLChoice{D}{#4}\par}
+\newcommand\BookLChoicesLine[4]{\par\noindent\hspace*{\parindent}%
+ \begin{tabular*}{\dimexpr\linewidth-\parindent\relax}{@{}l@{\extracolsep{\fill}}lll@{}}
+ \BookLChoice{A}{#1}&\BookLChoice{B}{#2}&\BookLChoice{C}{#3}&\BookLChoice{D}{#4}\end{tabular*}\par}
+\newcommand\BookLMapNode[3]{\phantomsection\label{map-l04-#1}\BookFLink{#2}{#3}}
+\newcommand\BookLMapReturn[2]{\BookFLink{map-l04-#1}{#2}}
+\newcommand\BookLMinor[3]{\par\refstepcounter{bookminor}\label{#2}%
+ \indent\BookLMapReturn{#3}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}\par
+ \bookmark[level=2,dest=\@currentHref]{#1}}
+\newcommand\BookLMapNext[2]{\BookLMapReturn{#1}{#2}}
+\newcommand\BookLMapFormula[1]{\BookLMapReturn{formulas}{#1}}
+\makeatother
+\newcommand\BookLPace[1]{\BookHPace{#1}\setlength\parskip{.52mm}}
+\newcommand\BookLPage[1]{\hypertarget{calculus-print-#1}{}}
+\newcommand\BookLQ[1]{\ensuremath{\displaystyle#1}}
+\newcommand\BookLD{\mathop{}\!\mathrm d}
+\newcommand\BookLBlank{\rule[-.22ex]{11mm}{.33pt}}
+\newcommand\BookLLimD{\lim_{\Delta x\to0}}
+\newcommand\BookLBlueLine[2]{\BookIFormulaAt{#1}{\color{bookteal}#2}}
+\newcommand\BookLBText[2]{\par\noindent\hspace*{#1}\BookHCyan{#2}\par}
+\newcommand\BookLArrowText[4]{\tikz[remember picture,overlay]{%
+ \node[anchor=west,inner sep=0pt](#1-target)at([xshift=#2,yshift=#3]#1.east){\BookHCyan{#4}};%
+ \draw[harr](#1.south)to[bend right=15](#1-target.west);}}
+\newcommand\BookLIntroTable[4]{\par\noindent{%
+ \arrayrulecolor{bookline!71!white}\setlength{\dashlinedash}{.36mm}\setlength{\dashlinegap}{.30mm}%
+ \setlength\tabcolsep{1.15mm}\renewcommand\arraystretch{1.11}%
+ \bookexamfont\fontsize{9bp}{16.25bp}\selectfont
+ \renewcommand{\tabularxcolumn}[1]{m{##1}}%
+ \begin{tabularx}{\dimexpr\linewidth-2.2pt\relax}{|>{\centering\arraybackslash\columncolor{bookfaint}\color{bookteal}\bookhei}m{12.7mm}:>{\raggedright\arraybackslash}X|}
+ \hline 考题&#1\\\hdashline 题型&#2\\\hdashline 目标&\BookGoalsBegin #3\\\hdashline 重难点&#4\\\hline
+ \end{tabularx}}\par}
+\newcommand\BookLMethodOneRow[1]{\par\smallskip\indent\BookRoleBadge{2}{方法总结}\nobreak\hspace{.4em}%
+ {\bookkai\advance\linewidth by-\parindent\advance\linewidth by-22.0mm\BookIAlignedRow{#1}}\par}
+\endinput

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=.75mm,y=.96mm]
+ \draw[ahbaxis](-11.0,0)--(11.4,0)node[ahblabel,below]{\(x\)};
+ \draw[ahbaxis](0,-8.8)--(0,9.0)node[ahblabel,above]{\(y\)};
+ \node[ahblabel,above left]at(0,0){\(O\)};
+ \draw[ahblue](0,0)..controls(1.3,2.0)and(2.0,6.7)..(4.4,7.6)
+ ..controls(10.1,9.88)and(9.15,4.95)..(4.45,2.16)
+ ..controls(3.2,1.2)and(1.2,.8)..(0,0)
+ ..controls(-1.3,-2.0)and(-2.0,-6.7)..(-4.4,-7.6)
+ ..controls(-10.1,-9.88)and(-9.15,-4.95)..(-4.45,-2.16)
+ ..controls(-3.2,-1.2)and(-1.2,-.8)..(0,0);
+ \draw[ahblue](2.95,4.85)rectangle(4.05,3.75) (-2.95,-4.85)rectangle(-4.05,-3.75)
+  (3.45,4.3)--(11.4,6.5)node[ahblabel,right]{\((x,y)\)}
+  (-3.45,-4.3)--(-9.8,-9.1)node[ahblabel,below left]{\((-x,-y)\)};
+\end{tikzpicture}

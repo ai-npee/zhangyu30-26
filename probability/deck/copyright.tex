@@ -1,0 +1,37 @@
+% Original CIP top block; preserves the different wrap in the probability volume.
+\newcommand\ZYCpRule[1]{\draw[ZYProofRule,line width=.59bp](\ZYCpLeft,#1)--(\ZYCpRight,#1);}
+\newcommand\ZYCpHeader[2]{\ZYLeafAt{#1}{#2}{9.3}{\ZYProofHei 版权专有\hspace{1em}侵权必究}}
+\newcommand\ZYCpCipHeader[1]{\ZYLeafAt{\ZYCpIndent}{#1}{10.05}{\ZYProofHei 图书在版编目（\textbf{CIP}）数据}}
+\newcommand\ZYCpEditor[4]{%
+  \ZYLeafAt{\ZYCpLeft}{#1}{9.18}{{\ZYProofHei #2：}#3}%
+  \ZYLeafAt{\ZYCpEditTwo}{#1}{9.18}{#4}}
+\newcommand\ZYCpEntry[3]{%
+ \ZYLeafAt{\ZYCpLeft}{#1}{9.12}{\makebox[13mm][s]{\ZYProofHei #2}}%
+ \ZYLeafAt{\ZYCpSlash}{#1}{9.12}{／}\ZYLeafAt{\ZYCpText}{#1}{9.12}{#3}}
+\newcommand\ZYCpCipBody[5]{%
+  \ZYLeafAt{\ZYCpIndent}{#1}{10.05}{\ZYCpWork}%
+  \ZYLeafAt{\ZYCpLeft}{#2}{10.05}{\ZYCpCity}%
+  \ZYLeafAt{\ZYCpLeft}{#3}{10.05}{ISBN \ZYCpSpacedISBN}%
+  \ZYLeafAt{\ZYCpIndent}{#4}{10.05}{I．O13}%
+  \ZYLeafAt{\ZYCpIndent}{#5}{10.05}{中国国家版本馆CIP数据核字第\ZYCIPCode 号}}
+\newcommand\ZYCpPublication[6]{%
+ \ZYCpEntry{#1}{出版发行}{北京理工大学出版社有限责任公司}%
+ \ZYCpEntry{#2}{社\hfill 址}{北京市丰台区四合庄路6号}%
+ \ZYCpEntry{#3}{邮\hfill 编}{100070}%
+ \ZYCpEntry{#4}{电\hfill 话}{（010）68944451（大众售后服务热线）}%
+ \ZYLeafAt{\ZYCpText}{#5}{9.12}{（010）68912824（大众售后服务热线）}%
+ \ZYCpEntry{#6}{网\hfill 址}{http://www.bitpress.com.cn}}
+\newcommand\ZYCpPrinting[6]{%
+ \ZYCpEntry{#1}{版\hfill 印\hfill 次}{2024年10月第1版第1次印刷}%
+ \ZYCpEntry{#2}{印\hfill 刷}{\ZYPrinter}%
+ \ZYCpEntry{#3}{开\hfill 本}{787 mm × 1092 mm\qquad 1/16}%
+ \ZYCpEntry{#4}{印\hfill 张}{\ZYSheetCount}%
+ \ZYCpEntry{#5}{字\hfill 数}{\ZYWordThousands 千字}%
+ \ZYCpEntry{#6}{定\hfill 价}{\ZYBookPrice 元}}
+\newcommand\ZYCpChiefCredits[2]{%
+ \ZYCpEditor{#1}{责任编辑}{多海鹏}{{\ZYProofHei 文案编辑：}多海鹏}%
+ \ZYCpEditor{#2}{责任校对}{周瑞红}{{\ZYProofHei 责任印制：}李志强}}
+\NewDocumentCommand\ZYThirtyCopyright{O{}}{%
+ \ZYCoverCanvas{#1}{}{%
+  \ZYCpCoordinates
+ }}

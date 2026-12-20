@@ -1,0 +1,43 @@
+% Printed p121, physical p129. Original demonstration and Examples 4.6 and 4.7 in full.
+\LinCanvasBegin{226}
+\LTLine{6.65}{8.06}{\LTDemoPlain}
+\BFRichline{6.65}{23.53}{145.35}{\bookpoint{1}\(\displaystyle[\BS A:\BS b]=
+ \BElevenAug{bt12-demo121}{4}{3}{4}{1\&2\&0\&3\\0\&-1\&1\&-2\\0\&0\&0\&0\\0\&0\&0\&0\\}{}\)，
+ \(\BTwelveAx=\BNZeroVec\) 的通解为 \(k\BElevenXi1=k[-2,1,1]^{\mathrm T}\)，其中 \(k\) 为任意常数．}
+\LTLine{6.65}{39.46}{\bookpoint{2}求特解 \(\BS\eta=[3,\,\LinUnderline{\(0\)},\,-2]^{\mathrm T}\)．}
+\LTPen{51.08}{37.56}{特解中令自由变量全为0}
+\LinBlueArrow(34.46,41.31)..controls(39.47,44.63)and(47.05,45.79)..(53.43,41.19);
+\LTLine{6.65}{47.83}{\bookpoint{3}非齐次线性方程组通解 \(\BS x=k\BElevenXi1+\BS\eta\)，其中 \(k\) 为任意常数．}
+\LTMath{74.51}{61.61}{\LinMat{x_1\\x_2\\x_3}
+ =k\LinMat{-2\\1\\1}+\LinMat{3\\0\\-2}
+ =\LinMat{-2k+3\\k\\k-2}\ \text{（\(k\) 为任意常数）．}}
+\LTLine{6.65}{75.24}{故 \(\BS b=(-2k+3)\BNAlpha1+k\BNAlpha2+(k-2)\BNAlpha3\)．}
+
+\LTLine{6.65}{83.57}{\BTwelveQ{6}设非齐次线性方程组为 \(\BS A_{m\times n}\BS x=\BS b\)，则 \(\BEOptBlank\)．}
+\BEChoiceRow{91.78}{(A) 当 \(r(\BS A)=m\) 时，方程组有解}{(B) 当 \(r(\BS A)=n\) 时，方程组有唯一解}
+\BEChoiceRow{99.22}{(C) 当 \(m=n\) 时，方程组有唯一解}{(D) 当 \(r(\BS A)<n\) 时，方程组有无穷多解}
+\BFNoteLine{6.65}{111.84}{\bookanalysis\bookwordspace 考查非齐次线性方程组有解的条件：}
+\LTMath{101.78}{111.43}{\BElevenSystem{
+ r(\BS A)=r([\BS A,\BS b])=n,\ \text{\bookrolefont 唯一解；}\\
+ r(\BS A)=r([\BS A,\BS b])<n,\ \text{\bookrolefont 无穷多解；}\\
+ r(\BS A)\ne r([\BS A,\BS b]),\ \text{\bookrolefont 无解．}}}
+\BFNoteLine{6.65}{123.93}{\(\BTwelveAx=\BS b\) 有解（无解）\(\Leftrightarrow r(\BS A)=r([\BS A,\BS b])(r(\BS A)\ne r([\BS A,\BS b]))\)．}
+\BFNoteLine{6.65}{130.90}{题设条件未提及 \(r([\BS A,\BS b])\)，这正是要求考生考虑的问题．}
+\LTLine{6.65}{137.65}{\BTwelveA{6}应选 (A)．}
+\BFRichline{6.65}{144.21}{145.35}{因 \(r(\BS A)=m\) 时，\(\BS A\) 的行向量组线性无关，增广矩阵在 \(\BS A\) 的基础上增加一列，
+ 即行向量增加一个分量，}
+\LTLine{0}{151.89}{仍线性无关，故有 \(r(\BS A)=m=r([\BS A,\BS b])\)，方程组有解，应选 (A)．}
+\BFRichline{6.65}{159.48}{145.35}{选项 (B)，\(r(\BS A)=n\) 时也可能无解；选项 (C)，也可能无解或有无穷多解；选项 (D)，也可能无解，均}
+\LTLine{0}{166.02}{排除．}
+
+\BFRichline{6.65}{173.42}{145.35}{\BTwelveStarSeq{3}\BTwelveQ{7}设 \(\BS A\) 是 \(m\times n\) 实矩阵，则对任意 \(m\) 维列向量 \(\BS b\)，
+ 线性方程组 \(\BSTr{\BS A}\BS A\BS x=\BSTr{\BS A}\BS b\) \(\BEOptBlank\)．}
+\BEChoiceRow{180.96}{(A) 无解}{(B) 有解}
+\BEChoiceRow{187.45}{(C) 必有唯一解}{(D) 必有无穷多解}
+\LTLine{6.65}{193.54}{\BTwelveA{7}应选 (B)．}
+\LTLine{6.65}{200.75}{对任意 \(m\) 维列向量 \(\BS b\)，由于 \([\BSTr{\BS A}\BS A:\BSTr{\BS A}\BS b]=\BSTr{\BS A}[\BS A:\BS b]\)，故}
+\LTMath{72.74}{208.51}{r([\BSTr{\BS A}\BS A,\BSTr{\BS A}\BS b])\le r(\BSTr{\BS A})=r(\BS A)\text{，}}
+\BFRichline{0}{216.52}{151.99}{又 \(r(\BS A)=r(\BSTr{\BS A}\BS A)\le r([\BSTr{\BS A}\BS A,\BSTr{\BS A}\BS b])\)，故
+ \(r(\BSTr{\BS A}\BS A)=r([\BSTr{\BS A}\BS A,\BSTr{\BS A}\BS b])\)，因此 \(\BSTr{\BS A}\BS A\BS x=\BSTr{\BS A}\BS b\) 有解．由于不知 \(\BSTr{\BS A}\BS A\)}
+\LTLine{0}{223.65}{是否满秩，故 (C)，(D) 不正确，选 (B)．}
+\LinCanvasEnd

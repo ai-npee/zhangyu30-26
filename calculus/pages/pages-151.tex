@@ -1,0 +1,50 @@
+% 原印151先续例3.2。末例3.4方法二原式以逗号收，保持例与解由152接续。
+\BookJPacing{18.6}\BookJPage{151}\vspace*{-.42mm}
+\noindent\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{又$f'\left(\dfrac12\right)>0$，由\BookJRef{choose-l3-1-C}{例3.1(C)}选项的结论，知$f'(x)$也是以$2$为周期的周期函数，则$f'\left(\dfrac32\right)={}$}\par
+\vspace{2.1mm}\noindent\BookCBoundedLine{\linewidth}{$f'\left(\dfrac32-2\right)=f'\left(-\dfrac12\right)=f'\left(\dfrac12\right)>0$，
+故$f\left(-\dfrac12\right)<f''(0)<f'\left(\dfrac32\right)$，即$M<K<N$，应选\BookCChoiceRef{C}．}\par
+\end{booksolution}
+\end{bookexample}
+\vspace{1.2mm}
+\begin{bookexample}{ex-l03-003}
+设$f(x)$在$x=0$的某邻域内有定义，并且$|f(x)|\leqslant1-\cos x$，则$f(x)$在$x=0$处（\hspace{2em}）．
+\BookJTwoChoice{极限存在但不连续}{连续但不可导}{可导且$f'(0)=0$}{可导且$f'(0)\ne0$}
+\begin{booksolution}应选\BookCChoiceRef{C}．\par
+可分为三个层次去做题．\par
+第一层次：夹逼准则找极限．\par
+因为$0\leqslant|f(x)|\leqslant1-\cos x$，且$\lim\limits_{x\to0}(1-\cos x)=0$，所以由夹逼准则知$\lim\limits_{x\to0}|f(x)|=0$，故$\lim\limits_{x\to0}f(x)=0$．\par
+第二层次：特殊点找函数值．\par
+将$x=0$代入所给不等式，有$|f(0)|\leqslant1-\cos0=0$，所以$f(0)=0$，故$\lim\limits_{x\to0}f(x)=f(0)$，得$f(x)$在$x=0$处连续，且
+\BookFDisplay{|f(x)-f(0)|=|f(x)-0|=|f(x)|\leqslant1-\cos x\text{．}}
+第三层次：夹逼准则找极限，此时极限是\BookJRef{eq-l03-derivative-inc}{导数的定义}．
+\BookFDisplay{0\leqslant\left|\dfrac{f(x)-f(0)}{x-0}\right|\leqslant\dfrac{1-\cos x}{|x|}\text{．}}
+\noindent\hspace{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{因为$\displaystyle\lim_{x\to0}\dfrac{1-\cos x}{|x|}
+=\lim_{x\to0}\dfrac{\frac12x^2}{|x|}=0$，再次使用夹逼准则，有
+$\displaystyle\lim_{x\to0}\left|\dfrac{f(x)-f(0)}{x-0}\right|=0$，也即$\displaystyle\lim_{x\to0}\dfrac{f(x)-f(0)}{x-0}=0$，}\par
+\noindent 故$f'(0)=0$，应选\BookCChoiceRef{C}．\par
+\end{booksolution}
+\BookMethod{$f(x)$是抽象函数，利用抽象函数和具体函数的关系式，通过具体函数的信息去求抽象函数的点信息．}
+\end{bookexample}
+\vspace{1.05mm}
+\begin{bookexample}{ex-l03-004}
+设函数$f(x)=(\mathrm e^x-1)(\mathrm e^{2x}-2)\cdots(\mathrm e^{nx}-n)$，\BookDMark{jproductfrom}其中$n$为正整数，则$f'(0)=$（\hspace{2em}）．
+\BookCChoicesFour{$(-1)^{n-1}(n-1)!$}{$(-1)^n(n-1)!$}{$(-1)^{n-1}n!$}{$(-1)^nn!$}
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=north,inner sep=.10mm](jpnote)at([xshift=-8.7mm,yshift=-11.75mm]jproductfrom)
+  {\BookJBlueInk{关于多项式相乘函数在一个点处的导数问题}};
+ \coordinate (jparrow) at ([xshift=-16.9mm,yshift=-.9mm]jproductfrom);
+ \draw[bookbluedir](jparrow)--(jparrow |- jpnote.north);
+\end{tikzpicture}\par
+\begin{booksolution}应选\BookCChoiceRef{A}．\par
+\BookFMethod[diff-l03-004-definition]利用导数的定义，有
+\BookFDisplay{\begin{aligned}
+ f'(0)&=\lim_{x\to0}\dfrac{f(x)-f(0)}{x-0}
+ =\lim_{x\to0}\dfrac{(\mathrm e^x-1)(\mathrm e^{2x}-2)\cdots(\mathrm e^{nx}-n)-0}{x}\\[2.4mm]
+ &=\lim_{x\to0}\dfrac{\mathrm e^x-1}{x}\cdot\lim_{x\to0}[(\mathrm e^{2x}-2)\cdots(\mathrm e^{nx}-n)]
+ =(-1)^{n-1}(n-1)!\text{．}
+\end{aligned}}
+\BookFMethod[diff-l03-004-product]公式法．
+\BookFDisplay{f'(x)=(\mathrm e^x-1)'(\mathrm e^{2x}-2)\cdots(\mathrm e^{nx}-n)
+ +(\mathrm e^x-1)(\mathrm e^{2x}-2)'\cdots(\mathrm e^{nx}-n)+\cdots
+ +(\mathrm e^x-1)(\mathrm e^{2x}-2)\cdots(\mathrm e^{nx}-n)'\text{，}}
+

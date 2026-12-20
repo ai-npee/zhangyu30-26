@@ -1,0 +1,40 @@
+% Printed 104, physical 112. Orthogonalization example and original figure 3-3.
+\LinCanvasBegin{226}
+\BFRichline{6.65}{13.05}{145.35}{\BElevenQ{14}设向量空间 \(V\) 是由向量
+ \(\displaystyle\BNAlpha1=\LinMat{1\\0\\1}\)，\(\displaystyle\BNAlpha2=\LinMat{1\\2\\3}\)，
+ \(\displaystyle\BNAlpha3=\LinMat{2\\2\\4}\) 张成的，即 \(V=\operatorname{span}\{\BNAlpha1,\BNAlpha2,\BNAlpha3\}=\)}
+\LTLine{0}{26.21}{\(\{k_1\BNAlpha1+k_2\BNAlpha2+k_3\BNAlpha3\mid k_1,k_2,k_3\in\BElevenReal\}\)，则 \(V\) 的一个规范正交基为\BEBlank．}
+\BFNoteLimit{6.65}{34.29}{145.35}{\bookanalysis\bookwordspace
+ \(\BNAlpha3=\BNAlpha1+\BNAlpha2\)，且 \(\BNAlpha1,\BNAlpha2\) 不成比例，则 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 可张成3维空间中的2维子空间．}
+\BFNoteLine{6.65}{41.30}{\bookstar\enspace 施密特正交化：}
+\LTMath{73.60}{50.70}{\BNBeta1=\BNAlpha1\text{，}\quad
+ \BNBeta2=\BNAlpha2-\frac{(\BNAlpha2,\BNBeta1)}{(\BNBeta1,\BNBeta1)}\BNBeta1\text{．}}
+\BFNoteLimit{6.65}{59.09}{145.35}{如何理解施密特正交化的过程呢？给出两个原向量 \(\BNAlpha1,\BNAlpha2\)，如何构造一个与
+ \(\BNAlpha1\) 垂直的向量呢？可以结合向量}
+\BFNoteLimit{0}{66.50}{151.99}{内积的定义加以理解．如 \BFFigRef{bel-fig-projection} 所示，从向量 \(\BNAlpha2\) 向向量 \(\BNAlpha1\)
+ 作垂线，得向量 \(\BS\gamma\)，则向量 \(\BS\gamma\) 的长度为 \(\BNNorm{\BNAlpha2}\BElevenDot\cos\theta\)，方向为}
+\BFNoteLimit{0}{75.40}{151.99}{\(\displaystyle\frac{\BNAlpha1}{\BNNorm{\BNAlpha1}}\)，故向量 \(\BS\gamma\) 为
+ \(\displaystyle\BNNorm{\BNAlpha2}\BElevenDot\cos\theta\BElevenDot\frac{\BNAlpha1}{\BNNorm{\BNAlpha1}}\)，
+ 向量 \(\displaystyle\BNBeta2=\BNAlpha2-\BS\gamma=\BNAlpha2-\BNNorm{\BNAlpha2}\cos\theta\BElevenDot\frac{\BNAlpha1}{\BNNorm{\BNAlpha1}}\)
+ 即为与 \(\BNAlpha1\) 垂直的向量，又因为}
+\LTMath{76.76}{86.75}{\BNBeta2=\BNAlpha2-\BNNorm{\BNAlpha2}\cos\theta\BElevenDot\frac{\BNAlpha1}{\BNNorm{\BNAlpha1}}}
+\LTMath{78.51}{95.38}{=\BNAlpha2-\BNNorm{\BNAlpha1}\BNNorm{\BNAlpha2}\cos\theta\BElevenDot
+ \frac{\BNAlpha1}{\BNNorm{\BNAlpha1}^2}}
+\LTMath{73.56}{104.54}{=\BNAlpha2-\frac{(\BNAlpha2,\BNBeta1)}{(\BNBeta1,\BNBeta1)}\BNBeta1\text{，}}
+\BTDashed{(93.01,96.23)ellipse(3.73mm and 5.23mm)}
+\LTPen{99.45}{81.34}{\(\displaystyle\frac{\BNBeta1}{\BNNorm{\BNBeta1}^2}\)}
+\LinBlueArrow(96.08,94.55)..controls(98.95,94.12)and(100.39,91.64)..(101.54,90.58);
+\BElevenProjection
+\BFNoteLine{0}{115.03}{便得到了施密特正交化中的 \(\BNBeta2\)．}
+\LTLine{6.65}{127.20}{\BElevenA{14}应填 \(\displaystyle\BElevenAnsOne,\ \BElevenAnsTwo\)．}
+\BFRichline{6.65}{140.83}{145.35}{由题设可得 \(\BNAlpha3=\BNAlpha1+\BNAlpha2\)，所以 \(V\) 中的任意向量均可由
+ \(\BNAlpha1,\BNAlpha2\) 线性表示，又 \(\BNAlpha1,\BNAlpha2\) 线性无关，故}
+\LTLine{0}{148.93}{\(\BNAlpha1,\BNAlpha2\) 为向量空间 \(V\) 的一个基，将其标准正交化，得}
+\LTMath{71.44}{161.28}{\BNBeta1=\BNAlpha1=\LinMat{1\\0\\1}\text{，}\ 
+ \BNBeta2=\BNAlpha2-\frac{(\BNBeta1,\BNAlpha2)}{(\BNBeta1,\BNBeta1)}\BNBeta1=\LinMat{-1\\2\\1}\text{，}}
+\LTMath{74.10}{179.71}{\BS\gamma_1=\frac{1}{\BNNorm{\BNBeta1}}\BNBeta1=\BElevenAnsOne\text{，}\ 
+ \BS\gamma_2=\frac{1}{\BNNorm{\BNBeta2}}\BNBeta2=\BElevenAnsTwo\text{，}}
+\LTLine{0}{198.95}{从而 \(\displaystyle\BElevenAnsOne,\ \BElevenAnsTwo\) 为向量空间 \(V\) 的一个规范正交基．}
+\LTPen{84.87}{195.19}{这里填两个向量而不是三个向量，这是\\[.55mm]因为此向量空间的维数是2．}
+\LinBlueArrow(73.85,197.28)..controls(76.85,195.67)and(82.20,194.84)..(84.63,195.65);
+\LinCanvasEnd

@@ -1,0 +1,28 @@
+
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,-32.4)rectangle(119.8,4.2);
+ \draw[bookDaxis](1,-1.4)--(41.5,-1.4);
+ \foreach \x/\v in {9.8/-2,14.9/-1,20/0,25.1/1,30.2/2,35.3/3}{
+  \draw[bookDline](\x,-1.4)--++(0,.8);\node[bookDlabel,below]at(\x,-1.55){$\v$};}
+ \draw[bookDline](43.9,1.1)--(75.8,1.1);
+ \draw[bookDline,line width=.32mm](47.8,1.1)--(72.8,1.1);
+ \foreach \x in {44.1,47.8,72.8,75.7}{\draw[bookDline](\x,-.16)--(\x,2.4);}
+ \node[bookDlabel,anchor=north east,inner xsep=.12mm]at(44.30,-.20){$a$};
+ \node[bookDlabel,below]at(48.65,-1.68){$a+\delta_1$};
+ \node[bookDlabel,below]at(71.70,-1.68){$b-\delta_2$};
+ \node[bookDlabel,anchor=north west,inner xsep=.12mm]at(75.60,-.20){$b$};
+ \node[bookDlabel,above]at(60.2,1.13){实数};
+ \draw[bookDarrow](45.5,-.6)..controls(44.4,-2.4)and(42.2,-6.5)..(50.9,-8.5);
+ \draw[bookDarrow](74.2,.15)..controls(75.5,-2.8)and(77.55,-8.25)..(67.7,-8.8);
+ \node[bookDlabel]at(59.7,-11.07){理解为“超实数部分”};
+ \node[bookDlabel]at(53.0,-15.7){$\displaystyle\lim_{x\to a^+}f(x)$存在};
+ \node[bookDlabel]at(70.9,-15.7){$\displaystyle\lim_{x\to b^-}f(x)$存在};
+ \node[bookDlabel]at(53.0,-19.9){$\Downarrow$};
+ \node[bookDlabel]at(70.9,-19.9){$\Downarrow$};
+ \node[bookDlabel]at(53.0,-23.7){有界};
+ \node[bookDlabel]at(70.9,-23.7){有界};
+ \node[bookDlabel]at(61.4,-27.8){“三段有界，则总的有界”};
+ \node[bookDlabel,anchor=west,align=left]at(81.0,-5.1)
+ {$\displaystyle\lim_{x\to-2^+}\frac{x\sin(x-3)}{(x-1)(x-3)^2}$\\[1.55mm]
+  $\displaystyle=\frac{-2\sin(-5)}{(-3)\cdot(-5)^2}=A$（存在）\\[1.15mm]$\Rightarrow$有界};
+\end{tikzpicture}

@@ -1,0 +1,40 @@
+% Example 3.1 part (2), then Example 3.2 and its full solution.
+\bookbody{9.57}{21.15}
+\vspace*{5.60mm}
+\setcounter{probstep}{1}
+\probEqPrefix{\hspace{2em}\probPairedStep{mailtwo-a}{mailtwo-q}}{\bookwordmark{mailparttwo}{$P\{X_1=0\mid X_2=1\}$}
+ =\frac{p_{01}}{\probboxed{mailpartdenom}{\probFigurePoint{mail-cond-pdotone}\hyperref[mail-table-pdotone]{p_{\cdot 1}}}}
+ =\frac{\dfrac29}{\dfrac49}=\frac12,}
+\probAside{\booklinkaside{mailparttwo.north}{25.8mm}{10.7mm}{20}
+ {\shortstack[l]{没有独立性前提，在一个事件发生的条件下，\\会影响另一个事件的概率}}
+ \booklinkaside{mailpartdenom.south}{-17.9mm}{-5.65mm}{-25}{按数字标}}
+\vspace{4.7mm}
+\probDisplay{P\{X_1=1\mid X_2=1\}=\frac{p_{11}}{p_{\cdot1}}=\frac{\dfrac29}{\dfrac49}=\frac12,}
+\probDisplay{P\{X_1=2\mid X_2=1\}=0,}
+\par\noindent 所以在条件$X_2=1$下，$X_1$的条件分布为
+\probDisplay{X_1\sim\begin{pmatrix}0&1\\\frac12&\frac12\end{pmatrix}\text{．}}
+\end{booksolution}
+\end{bookexample}
+\bookbody{9.57}{21.15}
+\vspace{2.90mm}
+\begin{bookexample}\probnewex{twoprobsolve}
+二维随机变量$(X,\ Y)$的概率分布为
+\probwide{\input{pages/figures/p071-ab-law-table}}
+\par 若随机事件$\{X=0\}$与$\{X+Y=1\}$相互独立，则\probblankchoice．
+\bookchoices[mode=two]{$a=0.2,\ b=0.3$}{$a=0.1,\ b=0.4$}{$a=0.3,\ b=0.2$}{$a=0.4,\ b=0.1$}
+\begin{booksolution}应选(D)．
+\par 由联合分布、边缘分布及条件分布的性质，有
+\probDisplay{P\{X=0\}=p_{00}+p_{01}=0.4+a,}
+\probDisplay{P\{X+Y=1\}=p_{01}+p_{10}=a+b,}
+\probDisplay{p_{00}+p_{01}+p_{10}+p_{11}=\bookwordmark{abnormalization}{$a+b+0.5$}=1\Rightarrow a+b=0.5,}
+\probAside{\booklinkaside{abnormalization.south east}{1.6mm}{-2.5mm}{-12}{归一性}}
+\probDisplay{P\{X=0,\ X+Y=1\}=P\{X=0,\ Y=1\}=a\text{．}}
+\par 又$\{X=0\}$与$\{X+Y=1\}$相互独立，故
+\probDisplay{\begin{aligned}
+ P\{X=0,\ X+Y=1\}&=P\{X=0\}\cdot\bookwordmark{abxboth}{$P\{X+Y=1\}$}\\[.7mm]
+ &=(0.4+a)\bookwordanchor{abplus}{$(a+b)$}\\[.7mm]
+ &=0.5(0.4+a)\text{．}\end{aligned}}
+\probAside{\probnoteoutline{abxboth.south}{abplus.north east}}
+\par 因此$0.5(0.4+a)=a$，解得$a=0.4$，$b=0.5-0.4=0.1$，故选择(D)．
+\end{booksolution}
+\end{bookexample}

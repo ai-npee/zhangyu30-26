@@ -1,0 +1,52 @@
+% 同一多元命题真续，不再印小节；原蓝字锚在量词式，随后第②小节。
+\ZeroPage{3}{17.9}{6.65}
+\ZeroDisplay{\text{“}\lim_{n\to\infty}x_n=a\text{”}\Leftrightarrow
+ \text{“}\forall\varepsilon>0,\ZeroEquationMark{zeroPThreeExists}\exists N>0,\forall n>N\Rightarrow\lvert x_n-a\rvert<\varepsilon\text{”．}}
+\ZeroOverlay{%
+ \node[anchor=base west,inner sep=0pt] (quantnote) at ([xshift=10mm,yshift=8.0mm]zeroPThreeExists)
+  {\ZeroInk{以后会学到，这里先认识形式符}};
+ \node[anchor=base west,inner sep=0pt]at([yshift=-2.85mm]quantnote.base west)
+  {\ZeroInk{号如何书写，逻辑正确即可．}};
+ \draw[bookline,line width=.41pt,-{Stealth[length=1.4mm]}]([xshift=.65mm,yshift=3.0mm]zeroPThreeExists)
+  to[out=75,in=178]([yshift=-.67mm]quantnote.west);}
+\ZeroGap{1.7}
+\begin{zeronote}{zeroNoteMultipleNegative}[top=1.75mm,bottom=1.55mm]
+ 其逆否命题：\par
+ \ZeroGap{.80}
+ \ZeroDisplay{\text{“}a\text{ 不是 }\{x_n\}\text{ 的极限”}\Leftrightarrow
+ \text{“}\exists\varepsilon>0,\forall N>0,\exists n>N\Rightarrow\lvert x_n-a\rvert\geqslant\varepsilon\text{”．}}
+\end{zeronote}
+\ZeroMinor{LogicMethods}{常用思路}
+\ZeroGap{1.55}
+\ZeroInd{如何套用上述各种命题呢？按照解题角度说，可分析如下．}
+\ZeroGap{.72}
+\ZeroInd{\ZeroPart{1}常规思路（\(\mathrm P_1\)）．}
+\ZeroGap{1.45}
+\ZeroInd{\ZeroMark{zeroLogicForward}\ZeroCirc{1}正向思路（\(\mathrm P_{11}\)）．}
+\ZeroGap{1.45}
+\ZeroInd{从已知条件出发，按照所学过的基本方法、典范思路进行下去，最终得到结果或结论．}
+\begin{zeronote}{zeroNoteForward}[top=1.53mm,bottom=1.64mm]
+ \fontsize{9.92bp}{16.85bp}\selectfont
+ \ZeroPart{1}\(A\Rightarrow B\)，即：若 \(A\) 成立，则 \(B\) 成立，称 \(A\) 是 \(B\) 的充分条件．\par
+ \ZeroInd{\ZeroPart{2}有时要分情形证明，如 \(x>0,\ x\leqslant0\) 这两种不同情况（cover all the possibilities），确保了证明的完整性．}
+ \ZeroInd{\ZeroPart{3}若命题是错误的，只需要举出一个反例即可．}
+\end{zeronote}
+\ZeroInd{\ZeroMark{zeroLogicBackward}\ZeroCirc{2}反向思路（\(\mathrm P_{12}\)）．}
+\ZeroGap{.65}
+\ZeroInd{从结论出发，反向思考：如果要得到此结果或结论 \(A\)，按照所学过的基本方法、典范思路，只要 \(B\) 成立即可，那么为了得到 \(B\)，继续推理，只要 \(C\) 成立即可，依次类推，直到推理至已知条件，因已知条件成立，则 \(A\) 成立，从而思路完成．}
+\begin{zeronote}{zeroNoteBackward}[top=1.50mm,bottom=1.48mm]
+ \(A\Leftarrow B\)，即：若 \(B\) 成立，则 \(A\) 成立，称 \(A\) 是 \(B\) 的必要条件．
+\end{zeronote}
+\ZeroInd{\ZeroCirc{3}双向思路（\(\mathrm P_{13}\)）．}
+\ZeroGap{.62}
+\ZeroInd{结合\ZeroRef{zeroLogicForward}{\ZeroCirc{1}}、\ZeroRef{zeroLogicBackward}{\ZeroCirc{2}}，即从已知条件出发，尽量往下走；再从欲得结果或结论出发，尽量往上走．若推导过程衔接成立，则思路完成．}
+\begin{zeronote}{zeroNoteBothWays}[top=1.50mm,bottom=1.48mm]
+ \(A\Leftrightarrow B\)，即：若 \(A\) 成立，则 \(B\) 成立；若 \(B\) 成立，则 \(A\) 成立．此时称 \(A\) 和 \(B\) 互为充分必要条件．
+\end{zeronote}
+\ZeroGap{2.3}
+\ZeroInd{\ZeroPart{2}反证思路（\(\mathrm P_2\)）．}
+\ZeroGap{1.95}
+\ZeroInd{当欲证结论出现如下两种情形：\ZeroCirc{1}显而易见但不易说明时；\ZeroCirc{2}与常见形式对立时，一般可假设其对立结论（即否定命题）成立，推导出与已知成立的某条件矛盾，则思路完成．}
+\begin{zeronote}{zeroNoteContradiction}[top=1.43mm,bottom=1.48mm]
+ 反证法所给出的“否定命题”是推理中增加的一个强有力的条件．
+\end{zeronote}

@@ -1,0 +1,47 @@
+% 原印184：解答4.5至4.8的第一方法；同一4.8解至185。
+\BookGeoPage{184}{21.1}{-.30}
+\begin{bookgeoanswer}{005}[$(n-1)!\mathrm e^n$]
+\BookFAnswerCue{解}对$f'(x)=\mathrm e^{f(x)}$两边关于$x$求导，得
+\BookFDisplay{f''(x)=\mathrm e^{f(x)}\cdot f'(x)=\mathrm e^{2f(x)}\text{，}}
+\noindent 两边再对$x$求导，得
+\BookFDisplay{f'''(x)=\mathrm e^{2f(x)}\cdot2f'(x)=2!\mathrm e^{3f(x)}\text{，}}
+\noindent 两边再对$x$求导，得
+\BookFDisplay{f^{(4)}(x)=2\mathrm e^{3f(x)}\cdot3f'(x)=3!\mathrm e^{4f(x)}\text{，}}
+\noindent 由以上导数规律可得
+\BookFDisplay{f^{(n)}(x)=(n-1)!\mathrm e^{nf(x)}\text{，}}
+\noindent 所以$f^{(n)}(2)=(n-1)!\mathrm e^n$．
+\end{bookgeoanswer}
+\vspace{4.35mm}
+\begin{bookgeoanswer}{006}
+\BookFAnswerCue{解}在方程中令$x=0$可得$0=\ln\dfrac{\mathrm e}{y(0)}+1$，故$y(0)=\mathrm e^2$．将方程两边对$x$求导，得
+\BookFDisplay{\cos(xy)(y+xy')=\dfrac1{x+\mathrm e}-\dfrac{y'}y\text{．}}
+将$x=0$，$y(0)=\mathrm e^2$代入，有$\mathrm e^2=\dfrac1{\mathrm e}-\dfrac{y'(0)}{\mathrm e^2}$，即$y'(0)=\mathrm e-\mathrm e^4$．
+\end{bookgeoanswer}
+\vspace{3.02mm}
+\begin{bookgeoanswer}{007}[\textbf{证明}]
+根据导数定义，有
+\BookFDisplay{f'(0)=\lim_{x\to0}\dfrac{\dfrac{g(x)}x-0}{x-0}=\lim_{x\to0}\dfrac{g(x)}{x^2}
+ =\lim_{x\to0}\dfrac{g'(x)}{2x}=\dfrac12\lim_{x\to0}\dfrac{g'(x)-g'(0)}{x-0}
+ =\dfrac12g''(0)\text{．}}
+\vspace{4.35mm}
+当$x\ne0$时，$f'(x)=\dfrac{xg'(x)-g(x)}{x^2}$，则
+\BookFDisplay{\begin{aligned}
+ \lim_{x\to0}f'(x)&=\lim_{x\to0}\dfrac{xg'(x)-g(x)}{x^2}
+ =\lim_{x\to0}\dfrac{g'(x)}x-\lim_{x\to0}\dfrac{g(x)}{x^2}\\[4.35mm]
+ &=g''(0)-\dfrac12g''(0)=\dfrac12g''(0)=f'(0)\text{，}
+\end{aligned}}
+\vspace{1.8mm}
+\noindent 所以$f(x)$的导函数在$x=0$处连续．
+\end{bookgeoanswer}
+\vspace{2.25mm}
+\begin{bookgeoanswer}{008}
+\BookFMethodReset\BookFAnswerCue{解}\BookFPracticeMethod{由\BookJRef{eq-l04-leibniz}{莱布尼茨公式}}
+\BookFDisplay{(uv)^{(n)}=u^{(n)}v+\mathrm C_n^1u^{(n-1)}v'+\mathrm C_n^2u^{(n-2)}v''+\cdots+uv^{(n)}\text{，}}
+\vspace{3.1mm}
+\BookFWithLabel{及}{[\ln(1+x)]^{(k)}=\dfrac{(-1)^{k-1}(k-1)!}{(1+x)^k}\text{（}k\text{为正整数），}}
+\noindent 得当$n\geqslant3$时，
+\BookFDisplay{f^{(n)}(x)=x^2\dfrac{(-1)^{n-1}(n-1)!}{(1+x)^n}
+ +2nx\dfrac{(-1)^{n-2}(n-2)!}{(1+x)^{n-1}}
+ +n(n-1)\cdot\dfrac{(-1)^{n-3}(n-3)!}{(1+x)^{n-2}}\text{，}}
+\noindent 所以\par
+

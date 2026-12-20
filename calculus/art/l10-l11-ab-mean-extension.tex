@@ -1,0 +1,19 @@
+% Source page: pages-331, printed blue extension, not reader handwriting.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={abinklabel}]
+ \path[use as bounding box](0,0)rectangle(57.0,37.0);
+ \node[anchor=west]at(0,36.15){拓展：若 \(f(a)=f(b)=f(c)\)，用三次\BookQMeanLink{006}{罗尔定理}，};
+ \foreach \X/\Y in {23.9/31.7,7.85/12.35,30.05/12.35}{
+  \begin{scope}[shift={(\X,\Y)}]
+   \draw[abblue](0,0)--(14.00,0);
+   \draw[abblue](0,0)..controls(1.98,2.58)and(4.9,3.25)..(7.0,0)
+    ..controls(10.05,2.15)and(13.0,3.30)..(14,0)
+    (3.6,0)..controls(4.48,-4.9)and(9.35,-4.88)..(10.7,0);
+   \node[below]at(0,0){$a$};\node[below]at(7.0,0){$b$};\node[below]at(14.0,0){$c$};
+  \end{scope}}
+ \node[anchor=west]at(17.7,25.15){$f'(\xi_1)=f'(\xi_2)=0$．};
+ \node[anchor=west]at(23.95,20.9){$f''(\xi)=0$．};
+ \node[anchor=west]at(0,16.65){若 \(f(a)\ne f(b)\ne f(c)\)，用三次\BookQMeanLink{007}{拉格朗日中值定理}．};
+ \node[anchor=west]at(0,6.55){由 \(f'(\xi_1)<0,\ f'(\xi_2)>0\)，\qquad 由 \(f'(\xi_1)>0,\ f'(\xi_2)<0\)．};
+ \node[anchor=west]at(0,1.6){得 \(f''(\xi)>0\)\qquad\qquad 得 \(f''(\xi)<0\)（\BookABRef{exr-l11-001}{习题11.1}）};
+\end{tikzpicture}
+

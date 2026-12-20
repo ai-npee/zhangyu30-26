@@ -1,0 +1,65 @@
+% 直线全与位置关系(1)，无体裁留至512。
+\BookATPage{511}{16.95}{.60}
+\BookATMinor{直线方程}{line-equation}
+\BookATGap{2.6}
+\indent 以下假设直线的方向向量 \(\BookATV\tau=(l,m,n)\)．\par
+\BookATGap{2.8}
+\BookATPart{line-general}{\BookNMark{at511-general}{\BookCirc{1}一般式：}
+ \(\begin{cases}
+ A_1x+B_1y+C_1z+D_1=0,\ \BookATV n_1=(A_1,B_1,C_1),\\
+ A_2x+B_2y+C_2z+D_2=0,\ \BookATV n_2=(A_2,B_2,C_2),
+ \end{cases}\)其中 \(\BookATV n_1\) 不平行于 \(\BookATV n_2\)．}\par
+\BookNOverlay{\node[at text,anchor=north west]at([xshift=-16.7mm,yshift=-4.4mm]at511-general.south){（交面式方程）};}
+\begin{booknote}[before skip=4.5mm,after skip=5.25mm,top=2.65mm,bottom=2.78mm]
+其几何背景很直观，是两个平面的交线，且该直线的方向向量
+ \BookHUnderline{\BookNMark{at511-cross}{\(\BookATV\tau=\BookATV n_1\times\BookATV n_2\)}}．
+\BookAPPoint{at511-cross}{-13.1}{-8.2}{north west}{south}{44}{\(\tau\) 既垂直 \(\BookATV n_1\) 也垂直 \(\BookATV n_2\)}
+\end{booknote}
+\BookATPace{16.95}
+\BookATGap{2.75}
+\BookATPart{line-point-direction}{\BookCirc{2}点向式：
+ \BookNMark{at511-direction}{\(\displaystyle\frac{x-x_0}{l}=\frac{y-y_0}{m}=\frac{z-z_0}{n}\)}．}\par
+\BookNOverlay{
+ \node[at text,anchor=west](at511-two-elements)at([xshift=4.85mm]at511-direction.east)
+ {二要素 \(\left\{\begin{array}{l}\text{方向向量 }\BookATV\tau\\\text{过一点 }P_0\end{array}\right.\)};
+ \draw[at arrow]([xshift=-13mm,yshift=.1mm]at511-direction.south east)
+ to[out=-29,in=205]([xshift=1.3mm,yshift=1.4mm]at511-two-elements.west);}
+\BookATGap{2.85}
+\begingroup\renewcommand{\arraystretch}{.84}
+\BookATPart{line-parametric}{\BookCirc{3}参数式：\(\begin{cases}
+ x=x_0+lt,\\ y=y_0+mt,\\ z=z_0+nt,\end{cases}\)
+ \(P_0(x_0,y_0,z_0)\) 为直线上的已知点，\(t\) 为参数．}\par\endgroup
+\BookATGap{3.15}
+\par\indent\BookAAPin{part-l17-line-two-points}\BookATJ{map-l17-line-two-points}{\BookCirc{4}}\BookATJ{diagram-l17-two-points}{两点式：}
+ \(\displaystyle\frac{x-x_1}{x_2-x_1}=\frac{y-y_1}{y_2-y_1}
+ =\BookNMark{at511-frac}{\(\displaystyle\frac{z-z_1}{z_2-z_1}\)}\)
+ （直线过不同的两点 \(P_i(x_i,y_i,z_i),i=1,2\)）．\par
+\BookATGap{1.15}
+\BookAAPin{diagram-l17-two-points}\BookNCentre{\BookATJ{part-l17-line-two-points}{\BookATArt{p511-two-points}}}\par
+\BookNOverlay{\draw[at arrow]([xshift=1.1mm]at511-frac.south east)to[out=-39,in=141](at511-line-proportion);}
+\BookATGap{2.65}
+\BookATMinor{位置关系}{position}
+\BookATGap{1.95}
+\BookATPart{point-line-distance}{(1) 点到直线的距离．}\par
+\BookATGap{2.2}
+\indent 点 \(M_1(x_1,y_1,z_1)\) 到直线
+ \(L:\displaystyle\frac{x-x_0}{l}=\frac{y-y_0}{m}=\frac{z-z_0}{n}\) 的距离\par
+\BookATGap{1.9}
+\noindent\hspace*{30.2mm}\begin{minipage}[c]{.50\linewidth}
+\centering\BookAAPin{formula-l17-point-line-distance}
+\(\displaystyle \BookATJ{diagram-l17-point-line-distance}{d}=\frac{\left|\BookATV\tau\times\overrightarrow{M_1M_0}\right|}{\lvert\BookATV\tau\rvert}
+ =\BookNMark{at511-double}{\(\displaystyle
+ \frac{\left|\begin{vmatrix}\BookATV i&\BookATV j&\BookATV k\\l&m&n\\x_0-x_1&y_0-y_1&z_0-z_1\end{vmatrix}\right|}
+ {\sqrt{l^2+m^2+n^2}}\)}\)，\par
+\end{minipage}\hfill
+\begin{minipage}[c]{.285\linewidth}\BookAAPin{diagram-l17-point-line-distance}\BookATJ{formula-l17-point-line-distance}{\BookATMarkArt{at511-distancefig}{p511-distance}}\end{minipage}\par
+\BookNOverlay{
+ \draw[at arrow](at511-double.north east)to[out=26,in=169]
+ ([xshift=.75mm,yshift=-5.8mm]at511-distancefig.north west);
+ \node[at text,anchor=north west](at511-bars)at([xshift=-48mm,yshift=-6.2mm]at511-double.south east)
+ {内层竖线为行列式，\\外层竖线为向量大小};
+ \draw[at arrow]([xshift=2.0mm,yshift=-5.65mm]at511-double.east)
+ to[out=-37,in=4,looseness=1.42](at511-bars.east);}
+\BookATGap{8.50}
+\noindent 其中向量 \(\overrightarrow{M_1M_0}=(x_0-x_1,y_0-y_1,z_0-z_1),\
+ M_0=(x_0,y_0,z_0),\ \BookATV\tau=(l,m,n)\)．\par

@@ -1,0 +1,30 @@
+% 真原印476/477的三个收敛区间矢量。模式0内部, 1外部, 2两端不定。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\ifcase\BookAQRangeMode\relax
+ \path[use as bounding box](-39,-4.7)rectangle(40,6.7);
+ \draw[aq arrow](-38,0)--(39,0);
+ \foreach \x/\t in {-15/{-\lvert x_1\rvert},0/0,15/{\lvert x_1\rvert}}{
+  \draw[aq blue](\x,0)--++(0,1); \node[aq text,below=.35mm]at(\x,0){\(\t\)};}
+ \draw[aq blue](-15,0)..controls(-4,6.98)and(6.4,6.8)..(15,0);
+\or
+ \path[use as bounding box](-48.0,-4.8)rectangle(48.0,7.2);
+ \draw[aq arrow](-26,0)--(47,0);
+ \foreach \x/\t in {-21/{-\lvert x_2\rvert},4/0,26/{\lvert x_2\rvert}}{
+  \draw[aq blue](\x,0)--++(0,1.0); \node[aq text,below=.34mm]at(\x,0){\(\t\)};}
+ \draw[aq blue](-48,6.65) ..controls(-35,5.75)and(-23,3.75)..(-21,0);
+ \draw[aq blue](26,0)..controls(33.6,4.17)and(40.9,6.04)..(43,5.7);
+\or
+ \path[use as bounding box](-46,-4.9)rectangle(51,12.1);
+ \draw[aq arrow](-42,0)--(47,0);
+ \draw[aq blue](-46,11.1)..controls(-34.5,9.0)and(-29,5.75)..(-28,0)
+  ..controls(-22,10.3)and(1,12.2)..(26,0)..controls(34,7.8)and(42,9.3)..(52,8.2);
+ \draw[aq blue](0,0)--++(0,1.02);
+ \foreach \v/\t in {-28/{-R},26/R}{
+  \filldraw[fill=white,aq blue](\v,0)circle(.70mm);
+  \node[aq text,below=.80mm]at(\v,0){\(\t\)};}
+ \node[aq text,below=.35mm]at(0,0){0};
+ \node[aq text,above=.55mm]at(-39,0){发散};
+ \node[aq text,above=.82mm]at(0,0){绝对收敛};
+ \node[aq text,above=.55mm]at(35.8,0){发散};
+\fi
+\end{tikzpicture}

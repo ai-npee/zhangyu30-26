@@ -1,0 +1,48 @@
+% Continuation of example 6.17 solution, no repeated 解 badge.
+\BookRTop{225}{20.15}{-.8}
+\BookRMethod{ex-l06-017-direct}{直接法．}
+令 \(F(x)=\mathrm e^x-kx\)，则 \(F'(x)=\mathrm e^x-k\)，当 \(k<0\) 时，\(F'(x)>0\)，\(F(x)\) 单调增加，又 \(\displaystyle\lim_{x\to-\infty}F(x)=-\infty,\ \lim_{x\to+\infty}F(x)=+\infty\)，则 \(F(x)=0\) 有且仅有一个实根；\par
+当 \(k=0\) 时，\(F(x)=\mathrm e^x\)，\(F(x)\) 恒大于 \(0\)，显然不满足；\par
+当 \(k>0\) 时，令 \(F'(x)=0\)，有 \(x=\ln k\)，则当 \(x\in(-\infty,\ln k)\) 时，\(F(x)\) 单调减少，当 \(x\in(\ln k,+\infty)\) 时，\(F(x)\) 单调增加，又 \(\displaystyle\lim_{x\to+\infty}F(x)=+\infty,\ \lim_{x\to-\infty}F(x)=+\infty\)，则当且仅当 \(F(\ln k)=0\) 时，\(F(x)=0\) 有且仅有一个实根，解得 \(k=\mathrm e\)．\par
+综上，当 \(k=\mathrm e\) 或 \(k<0\) 时，方程 \(\mathrm e^x=kx\) 有且仅有一个实根．\par
+\vspace{1.6mm}
+\BookRMethod{ex-l06-017-separation}{分离法．}
+联立方程组 \(\left\{\begin{array}{@{}l@{}}y=\dfrac{\mathrm e^x}{x},\\[.12mm]y=k,\end{array}\right.\)
+且由\BookNRef{ex-l05-013}{例5.13}，可得\BookRFigRef{fig-l06-001}{6-1}．\par
+\vspace{1.75mm}
+\BookRFigure{fig-l06-001}{\input{art/fig-l06-001}}
+\vspace{1.75mm}
+故当 \(k=\mathrm e\) 或 \(k<0\) 时，\(y=\dfrac{\mathrm e^x}{x}\) 与 \(y=k\) 有且仅有一个交点，即方程 \(\mathrm e^x=kx\) 有且仅有一个实根．\par
+\end{booksolution}
+\end{bookexample}
+
+\BookRPace{20.0}
+\begin{bookexample}{ex-l06-018}
+已知方程 \(x^n+nx-1=0\)，其中 \(n\) 为正整数．证明此方程存在唯一正实根 \(x_n\)．
+\begin{bookiproof}
+记 \(f_n(x)=x^n+nx-1\)．当 \(x>0\) 时，\(f_n'(x)=nx^{n-1}+n>0\)，故 \(f_n(x)\) 在 \([0,+\infty)\) 上\BookRUnder{r225Mono}{单调增加}．%
+\BookRCallout{r225Mono.south}{.7}{-6.25}{north}{north}{270}{90}{至多有一个实根}\par
+\vspace{-1.85mm}
+由于 \BookRUnder{r225Exist}{\(f_n(0)=-1<0,\ f_n(1)=n\ge1\)}，根据连续函数的\BookRZeroth 知方程%
+\BookRCallout{r225Exist.south}{0}{-4.8}{north}{north}{269}{90}{至少有一个实根}\par
+\BookRMath{x^n+nx-1=0}
+\noindent 存在唯一正实根 \(x_n\)，且 \(0<x_n<1\)．\par
+\end{bookiproof}
+\begin{booknote}[breakable=false,before skip=7.00mm,after skip=0pt,top=2.72mm,bottom=2.55mm]
+\BookRNotePace{19.5}\setlength{\jot}{1.55pt}
+新概念：\(\{f_n(x)\}\) 函数列——一族函数．\par
+\vspace{1.1mm}
+\BookRMath{\begin{aligned}
+ f_n(x)&=x^n+nx-1=0,\\[.7mm]
+ f_1(x)&=x+x-1=0&&\BookRMark{r225GroupTop}{\(\Rightarrow x_1\)},\\[.7mm]
+ f_2(x)&=x^2+2x-1=0&&\Rightarrow x_2,\\[.7mm]
+ &\phantom{\,\ =\ }\cdots&&\phantom{\Rightarrow\,}\cdots\\[.7mm]
+ f_n(x)&=x^n+nx-1=0&&\BookRMark{r225GroupBottom}{\(\Rightarrow x_n\)}\text{．}
+ \end{aligned}%
+ \BookNOverlay{%
+  \draw[r-under]([xshift=-.65mm,yshift=.38mm]r225GroupTop.north west)
+    rectangle ([xshift=.62mm,yshift=-.43mm]r225GroupBottom.south east);
+  \node[anchor=north,inner sep=.10mm]at([yshift=-.98mm]r225GroupBottom.south){\BookRInk{解的数族}};}}
+\vspace{3.25mm}
+\end{booknote}
+\end{bookexample}

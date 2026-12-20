@@ -1,0 +1,42 @@
+% 可编辑文本；父栏及实际定理锚；未入当前合订的正文目标仅显示，不设假锚。
+\begin{tikzpicture}[x=1mm,y=-1mm,
+  m/.style={anchor=west,outer sep=0pt,inner xsep=1.65mm,inner ysep=1.28mm,
+    fill=bookmapwash,draw=bookteal!82!bookline,line width=.23mm,densely dotted,
+    font=\fontsize{10.15bp}{11.2bp}\selectfont},
+  v/.style={bookline!78!bookteal,line width=.23mm},node distance=0pt]
+ \node[m](r)at(1.5,34.8){\hypertarget{l06-map-thm-main}{}\phantomsection\label{l06-map-thm-main}
+   \BookLsixFromMap{section-l06-meanvalue}{中值定理}};
+ \node[m](f)at(25,16.5){\hypertarget{l06-map-thm-function}{}\phantomsection\label{l06-map-thm-function}
+   \BookLsixFromMap{minor-l06-meanvalue-function}{涉及函数}};
+ \node[m](d)at(25,50.1){\hypertarget{l06-map-thm-derivative}{}\phantomsection\label{l06-map-thm-derivative}
+   \BookLsixFromMap{minor-l06-meanvalue-derivative}{涉及导数（微分）}};
+ \node[m](i)at(25,74.2){\hypertarget{l06-map-thm-integral}{}\phantomsection\label{l06-map-thm-integral}涉及积分};
+ \node[m](f1)at(48.1,3.55){\BookPLsixNode{001}{定理1（有界与最值定理）}};
+ \node[m](f2)at(48.1,11.55){\BookPLsixNode{002}{定理2（介值定理）}};
+ \node[m](f3)at(48.1,19.50){\BookPLsixNode{003}{定理3（\BookPUnderMark{平均值定理}{}）}};
+ \node[m](f4)at(48.1,27.50){\BookPLsixNode{004}{定理4（零点定理）}};
+ \node[m](d1)at(61.65,35.50){\BookPLsixNode{005}{定理5（费马定理）}};
+ \node[m](d2)at(61.65,43.50){\BookPLsixNode{006}{定理6（罗尔定理）}};
+ \node[m](d3)at(61.65,51.40){\BookPLsixNode{007}{定理7（拉格朗日中值定理）}};
+ \node[m](d4)at(61.65,59.38){\BookPLsixNode{008}{定理8（柯西中值定理）}};
+ \node[m](d5)at(61.65,67.42){\BookPLsixNode{009}{定理9（泰勒公式）}};
+ \node[m](i1)at(48.1,75.35){\BookPLsixNode{010}{定理10（积分中值定理）}};
+ \draw[v](r.east)--(22.6,34.8) (f.west)--(22.6,16.5)--(22.6,74.2)--(i.west) (22.6,50.1)--(d.west);
+ \draw[v](f.east)--(45.2,16.5) (f1.west)--(45.2,3.55)--(45.2,27.50)--(f4.west)
+   (f2.west)--(45.2,11.55) (f3.west)--(45.2,19.50);
+ \draw[v](d.east)--(58.75,50.1) (d1.west)--(58.75,35.50)--(58.75,67.42)--(d5.west)
+   (d2.west)--(58.75,43.50) (d3.west)--(58.75,51.40) (d4.west)--(58.75,59.38);
+ \draw[v](i.east)--(45.7,74.2)|-(i1.west);
+ \node[anchor=west,inner sep=0pt]at(28.5,22.0){\BookPInk{$f(x)$}};
+ \node[anchor=west,inner sep=0pt]at(28.35,56.0){\BookPInk{$f'(x),\,f^{(n)}(x)(n\geqslant2)$}};
+ \node[anchor=west,inner sep=0pt]at(28.35,67.5){\BookPInk{$\int_a^b f(t)\mathrm dt$}};
+ \node[anchor=west,inner sep=0pt,align=left]at(91.20,19.25){%
+   \BookPInk{由介值定理推出！}\\[-.85mm]\BookPInk{考过很多次了！！！}};
+ \draw[v,line width=.16mm](129.3,.47)--(130,.47)--(130,77.45)--(129.3,77.45);
+ \node[anchor=west,inner sep=0pt,align=left]at(131.2,40.0){%
+  \BookPInk{10大定理}\\[-.62mm]\BookPInk{（可直接用！}\\[-.62mm]\BookPInk{无须证明）}};
+ \draw[bookbluedir](i1.12)to[out=-18,in=175](102.1,71.2);
+ \node[anchor=west,inner sep=0pt]at(102.8,71.45){\BookPInk{拉格朗日中值定理推广}};
+ \draw[bookbluedir]([xshift=-5.7mm]i1.south east)to[out=-20,in=204](100.7,78.6);
+ \node[anchor=south,inner sep=0pt]at(100.55,77.05){\BookPInk{\BookJRef{ex-l08-008}{见例8.8}}};
+\end{tikzpicture}

@@ -1,0 +1,64 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{zerofoundation-pages-021-030}[2026/12/20 Zero Foundation foliated vector diagrams and special table]
+\newcommand\ZeroCBlank{\ZeroBlank}
+\newcommand\ZeroCBlankChoice{\ZeroPartBlank}
+\providecommand\ZeroPartBlank{\mbox{(\hspace{1.7em})}}
+\newcommand\ZeroCStar{\textnormal{(*)}}
+\newcommand\ZeroCTag[3]{\par\noindent
+  \makebox[\linewidth][c]{\ZeroMark{#1}\ZeroMath{#3}}%
+  \makebox[0pt][r]{\ZeroRef{#2}{\ZeroCStar}\hspace{.1mm}}\par}
+\newcommand\ZeroCProofDisplay[1]{\makebox[.81\linewidth][c]{\ZeroMath{#1}}\par}
+\newcommand\ZeroCLead[1]{\AddToHookNext{para/begin}{\makebox[0pt][l]{\hspace*{1.16em}#1}\hspace*{.55em}}}
+\newcommand\ZeroCCircPair[2]{%
+  \ZeroMark{zeroEx045#2#1}%
+  \ifstrequal{#2}{q}{\ZeroRef{zeroEx045s#1}{\ZeroCirc{#1}}}{\ZeroRef{zeroEx045q#1}{\ZeroCirc{#1}}}}
+\newcommand\ZeroCSided[4]{%
+ \par\noindent
+ \begin{minipage}[t]{#1\linewidth}\vspace{0pt}\setlength\parindent{2em}\setlength\parskip{.35mm}#3\end{minipage}\hfill
+ \begin{minipage}[t]{#2\linewidth}\vspace{0pt}#4\end{minipage}\par}
+\newcommand\ZeroCTableLead{\rule[-2.22mm]{0pt}{7.25mm}}
+\newcommand\ZeroCSymmetryTable{%
+ \par\noindent
+ \begingroup\arrayrulecolor{black!77}\setlength\arrayrulewidth{.40bp}\setlength\tabcolsep{1.1mm}\renewcommand\arraystretch{1}%
+ \begin{tabularx}{\linewidth}{|*{4}{>{\centering\arraybackslash}X|}}\hline
+ \ZeroCTableLead 对称轴（中心） & 点 $P(x,y)$ & 函数 $y=f(x)$ & 方程 $f(x,y)=0$\\\hline
+ \ZeroCTableLead $x=0$ & $(-x,y)$ & $y=f(-x)$ & $f(-x,y)=0$\\\hline
+ \ZeroCTableLead $y=0$ & $(x,-y)$ & $y=-f(x)$ & $f(x,-y)=0$\\\hline
+ \ZeroCTableLead $(0,0)$ & $(-x,-y)$ & $y=-f(-x)$ & $f(-x,-y)=0$\\\hline
+ \ZeroCTableLead $y=x$ & $(y,x)$ & $x=f(y)$ & $f(y,x)=0$\\\hline
+ \ZeroCTableLead $y=-x$ & $(-y,-x)$ & $x=-f(-y)$ & $f(-y,-x)=0$\\\hline
+ \ZeroCTableLead $x=m$ & $(2m-x,y)$ & $y=f(2m-x)$ & $f(2m-x,y)=0$\\\hline
+ \ZeroCTableLead $y=n$ & $(x,2n-y)$ & $y=2n-f(x)$ & $f(x,2n-y)=0$\\\hline
+ \ZeroCTableLead $(m,0)$ & $(2m-x,-y)$ & $y=-f(2m-x)$ & $f(2m-x,-y)=0$\\\hline
+ \ZeroCTableLead $(0,n)$ & $(-x,2n-y)$ & $y=2n-f(-x)$ & $f(-x,2n-y)=0$\\\hline
+ \ZeroCTableLead $(m,n)$ & $(2m-x,2n-y)$ & $y=2n-f(2m-x)$ & $f(2m-x,2n-y)=0$\\\hline
+ \ZeroCTableLead $y=x+b$ & $(y-b,x+b)$ & $x=f(y-b)-b$ & $f(y-b,x+b)=0$\\\hline
+ \ZeroCTableLead $y=-x+b$ & $(b-y,b-x)$ & $x=b-f(b-y)$ & $f(b-y,b-x)=0$\\\hline
+ \end{tabularx}\par\endgroup
+ \ZeroGap{1.45}}
+\definecolor{zeroCcurveblue}{HTML}{146FD0}
+\tikzset{zeroCplot/.style={line cap=round,line join=round,
+  every node/.style={font=\fontsize{7.25bp}{8.65bp}\selectfont,inner sep=.17mm,outer sep=0pt}},
+  zeroCaxis/.style={line width=.48bp,-{Stealth[length=1.55mm,width=1.14mm]},black!93},
+  zeroCcurve/.style={line width=.56bp,black!91},
+  zeroCtick/.style={line width=.43bp,black!91},
+  zeroCguide/.style={line width=.42bp,black!88,dash pattern=on 1.05mm off .68mm},
+  zeroCextra/.style={line width=.55bp,zeroCcurveblue},
+  zeroCextraLabel/.style={text=zeroCcurveblue,font=\fontsize{6.75bp}{7.95bp}\selectfont}}
+\newcommand\ZeroCAxes[4]{%
+ \draw[zeroCaxis] (#1,0)--(#2,0) node[anchor=west]{$x$};
+ \draw[zeroCaxis] (0,#3)--(0,#4) node[anchor=south]{$y$};}
+\newcommand\ZeroCOrigin{\node[below right=-.55mm] at (0,0){$O$};}
+\newcommand\ZeroCTickX[2]{\draw[zeroCtick] ([yshift=-.47mm]#1,0)--([yshift=.47mm]#1,0);
+ \node[anchor=north] at ([yshift=-.60mm]#1,0){#2};}
+\newcommand\ZeroCTickY[2]{\draw[zeroCtick] ([xshift=-.45mm]0,#1)--([xshift=.45mm]0,#1);
+ \node[anchor=east] at ([xshift=-.6mm]0,#1){#2};}
+\newcommand\ZeroCTickAbove[2]{\draw[zeroCtick] ([yshift=-.47mm]#1,0)--([yshift=.47mm]#1,0);
+ \node[anchor=south] at ([yshift=.55mm]#1,0){#2};}
+\newcommand\ZeroCTight[1]{\begingroup\thinmuskip=1.5mu\medmuskip=1.52mu plus .35mu\thickmuskip=2.25mu plus .4mu\xeCJKsetup{CJKecglue=\hskip .04em plus .015em minus .02em}#1\endgroup}
+\newcommand\ZeroCWideAhead[3]{%
+ \par\noindent
+ \begin{minipage}[t]{.95\linewidth}\vspace{0pt}\setlength\parindent{2em}\setlength\parskip{.35mm}#2\end{minipage}%
+ \hspace*{-.18\linewidth}\begin{minipage}[t]{#1\linewidth}\vspace{0pt}#3\end{minipage}\par}
+\newcommand\ZeroCSubCaption[2]{\ZeroMark{zeroFig#1#2}\ZeroRef{zeroFig#1Call#2}{(#2)}}
+\endinput

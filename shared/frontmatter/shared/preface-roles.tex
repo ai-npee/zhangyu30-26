@@ -1,0 +1,27 @@
+
+\RequirePackage{accsupp}
+\newcommand\ZYFRPrefaceStrong[1]{{\heiti #1}}
+\newcommand\ZYFRPrefaceContinues{\noindent\ignorespaces}
+% Body is flowing, justified, two ideographs of first-line indentation.
+% One placement per true print leaf preserves the original continuation points.
+\newcommand\ZYFRPrefaceAt[6]{%
+ \node[anchor=north west,inner sep=0pt,outer sep=0pt] at (#1,#2)
+ {\vbox{\hsize=#3mm\relax
+   \normalfont\songti\linespread{1}\fontsize{#4bp}{#5bp}\selectfont
+   \def\ZYFRPrefaceLeading{#5}\parindent=2em\parskip=0pt\parfillskip=0pt plus 1fil
+   \xeCJKsetup{PunctStyle=kaiming,CJKecglue=\hskip .12em plus .05em minus .04em}
+   #6\par}};}
+% Tune only an anomalous source paragraph; keep true paragraph boundaries.
+\newcommand\ZYFRPrefaceCompactParagraph[2]{%
+ \par\begingroup
+ \fontsize{#1bp}{\ZYFRPrefaceLeading bp}\selectfont
+ #2\par\endgroup}
+\newcommand\ZYFRPrefaceSignatureAt[5]{%
+ \BeginAccSupp{method=pdfstringdef,unicode,ActualText={张宇}}%
+ \begin{scope}[shift={(#1,#2)},x=#3mm,y=#3mm]
+  \input{\ZYFRRoot/assets/signature-\ZYFRVolume.tex}
+ \end{scope}%
+ \EndAccSupp{}%
+ \node[anchor=base east,inner sep=0pt,outer sep=0pt,
+  font=\normalfont\kaishu\fontsize{10.79bp}{12bp}\selectfont]
+ at (#5,#4) {2024\kern.19em 年\kern.18em 10\kern.18em 月\kern1.38em 于北京};}

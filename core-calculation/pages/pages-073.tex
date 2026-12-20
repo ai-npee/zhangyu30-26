@@ -1,0 +1,65 @@
+% 核心计算原印 73，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{73}{17.3}{3.10}
+\gdef\CoreGapRatio{1.22}
+ \BookBORow[4.0mm]{\BookBOI{x^3\frac1{\BookBOroot}}
+   =\BookBOT{a^3\sin^3t\cdot\frac1{a\cdot\cos t}a\cos t}
+   =a^3\BookBOT{\sin^3t}=-a^3\BookBODif{\sin^2t}{\cos t}
+   =-a^3\BookBODif{(1-\cos^2t)}{\cos t}}
+ \BookBOGap{3.588}
+ \BookBORow[26mm]{=-a^3\int\BookBOD(\cos t)+a^3\BookBODif{\cos^2t}{\cos t}
+   =-a^3\cos t+\frac{a^3}3\cos^3t+C_0\text{．}}
+ \BookBOGap{3.549}
+ \BookBOText{对于\(x=a\sin t\)，即\(\displaystyle \sin t=\frac xa\)，则
+   \(\displaystyle\cos t=\frac{\BookBOroot}{a}\)，故}
+ \BookBOGap{3.432}
+ \BookBORow[8.6mm]{\BookBOOrigin=\frac13 x^3\BookBOs+\frac13a^3\frac{\BookBOroot}{a}
+   -\frac19a^3\frac{(a^2-x^2)^{3/2}}{a^3}+C
+   =\frac{x^3}3\BookBOs+\frac{x^2+2a^2}{9}\BookBOroot+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.680}
+\begin{bookBJIntegralAnswer}{036}
+ 令\(\arcsin x=t,\ t\in\bigl(-\frac{\pi}2,\frac{\pi}2\bigr)\)，有
+ \(x=\sin t,\ \BookBOrootOne=\sqrt{1-\sin^2t}=\cos t\)，故\par
+ \BookBOGap{3.549}
+ \BookBORow[18.85mm]{\BookBOOrigin=\BookBOT{\frac{\sin t\cdot t}{\cos t}\cdot\cos t}
+  =\BookBOT{t\sin t}=-\BookBODif{t}{\cos t}
+  =-t\cos t+\BookBOT{\cos t}=-t\cos t+\sin t+C}
+ \BookBOGap{3.198}
+ \BookBORow[29.95mm]{=x-\BookBOrootOne\arcsin x+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.446}
+\begin{bookBJIntegralAnswer}{037}
+ 令\(\arcsin x=t,\ t\in\bigl(-\frac{\pi}2,\frac{\pi}2\bigr)\)，则
+ \(x=\sin t,\ \BookBOrootOne=\cos t\)，\BookBOToNext{5}{37}{故}\par
+ \BookBORow[29.4mm]{\BookBOFromPrior{5}{37}{原式}=\BookBOT{\frac{\sin^2t\cdot t}{\cos t}\cdot\cos t}
+  =\BookBOT{t\sin^2t}=\BookBOT{t\frac{1-\cos2t}2}
+  =\frac14t^2-\frac12\BookBOT{t\cdot\cos2t}}
+ \BookBOGap{3.863}
+ \BookBORow[36.5mm]{=\frac14t^2-\frac14\BookBODif{t}{\sin2t}
+  =\frac14t^2-\frac14t\cdot\sin2t+\frac14\BookBOT{\sin2t}}
+ \BookBOGap{3.863}
+ \BookBORow[36.5mm]{=\frac14t^2-\frac14t\cdot\sin2t-\frac18\cos2t+C_1
+  =\frac14t^2-\frac12t\sin t\cos t-\frac18(1-2\sin^2t)+C_1}
+ \BookBOGap{3.863}
+ \BookBORow[36.5mm]{=\frac14(\arcsin x)^2-\frac12\arcsin x\cdot x\cdot\BookBOrootOne
+  -\frac18(1-2x^2)+C_1}
+ \BookBOGap{3.863}
+ \BookBORow[36.5mm]{=\frac{x^2}{4}-\frac x2\BookBOrootOne\arcsin x+
+  \frac14(\arcsin x)^2+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.988}
+\begin{bookBJIntegralAnswer}{038}
+ 令\(\arcsin x=t,\ t\in\bigl(-\frac{\pi}2,\frac{\pi}2\bigr)\)，则
+ \(x=\sin t,\ \BookBOrootOne=\cos t\)，因此\par
+ \BookBOGap{3.787}
+ \BookBOCenter{\BookBOOrigin=\BookBOT{\frac{\sin^3 t\cdot t}{\cos t}\cdot\cos t}
+   =\BookBOT{t\sin^3t}\text{，}}
+ \BookBOGap{3.787}
+ \BookBOLeft[21.3mm]{其中}{I=\BookBOI{x\sin^3x}=-\BookBODif{x(1-\cos^2x)}{\cos x}
+   =-\BookBODif{x}{\cos x}+\BookBODif{x\cos^2x}{\cos x}}
+ \BookBOGap{3.825}
+ \BookBORow[23.5mm]{=-x\cos x+\sin x+x\cos^3x-
+   \BookBOI{\cos x(\cos^2x-2x\cos x\sin x)}\text{，}}
+ \BookBOGap{3.825}
+ \BookBORow[25.4mm]{\BookBOI{\cos x(\cos^2x-2x\cos x\sin x)}
+   =\BookBODif{(1-\sin^2x)}{\sin x}-\BookBOI{2x(1-\sin^2x)\sin x}}

@@ -1,0 +1,81 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0322-0331}[2026/12/19 Editable original folios 322--331]
+\RequirePackage{foundationcalculus-body-0312-0321}
+\RequirePackage{zy30-transform-equals}
+\usetikzlibrary{arrows.meta,angles,quotes,patterns.meta}
+\tikzset{abink/.style={draw=black,line width=.19mm,line cap=round,line join=round},
+ abaxis/.style={abink,-{Stealth[length=1.40mm,width=.97mm]}},
+ abguide/.style={abink,densely dashed,line width=.145mm},
+ abblue/.style={draw=bookteal,line width=.19mm,line cap=round,line join=round},
+ abarrow/.style={abblue,-{Stealth[length=1.38mm,width=.97mm]}},
+ abblueguide/.style={abblue,densely dashed,line width=.13mm},
+ ablabel/.style={text=black,font=\fontsize{8.15bp}{9.40bp}\selectfont,inner sep=.15mm},
+ abinklabel/.style={font=\bookkai\fontsize{7.6bp}{9.2bp}\selectfont,text=bookteal,inner sep=.16mm}}
+\newcommand\BookABPage[4]{\BookVPage{#1}{#2}{#3}{#4}}
+\newcommand\BookABPace[1]{\BookNPace{#1}}
+\newcommand\BookABGap[1]{\BookHGap{#1}}
+\newcommand\BookABD{\BookND}
+\newcommand\BookABI[4]{\int_{#1}^{#2}\!#3\,\BookABD #4}
+\newcommand\BookABIX[3]{\BookABI{#1}{#2}{#3}x}
+\newcommand\BookABEq[1]{\BookNMathCentre{#1}}
+\newcommand\BookABLeftEq[2]{\BookNMathLeft{#1}{#2}}
+\newcommand\BookABPrompt[2]{\BookVRow{#1}{#2}}
+\newcommand\BookABVal[3]{\left.#1\right|_{#2}^{#3}}
+\newcommand\BookABBlank{\BookWBlank}
+\newcommand\BookABRef[2]{\BookNRef{#1}{#2}}
+\newcommand\BookABExampleRef[2]{\BookABRef{ex-l11-#1}{例11.#2}}
+\newcommand\BookABInk[1]{{\bookkai\color{bookteal}\fontsize{7.55bp}{9.85bp}\selectfont #1}}
+\newcommand\BookABInkLine[2]{\BookNLeft{#1}{\BookABInk{#2}}}
+\newcommand\BookABMark[2]{\BookNMark{#1}{#2}}
+\newcommand\BookABMathMark[2]{\BookVMathMark{#1}{#2}}
+\newcommand\BookABUnder[2]{\BookNUnder{#1}{#2}}
+\newcommand\BookABTip[6]{\BookNOverlay{\node[abinklabel,anchor=#5](#1-abtip)
+ at([xshift=#3mm,yshift=#4mm]#1.#2){\BookABInk{#6}};}}
+\newcommand\BookABArrow[8]{\BookABTip{#1}{#2}{#3}{#4}{#5}{#8}%
+ \BookNOverlay{\draw[abarrow](#1.#2)to[out=#6,in=#7](#1-abtip.#5);}}
+\newcommand\BookABArt[1]{\input{art/l10-l11-ab-#1.tex}}
+\newsavebox\BookABArtBox
+\newcommand\BookABMarkArt[2]{\sbox\BookABArtBox{\BookABArt{#2}}\BookABMark{#1}{\usebox\BookABArtBox}}
+\newcommand\BookABFig[2]{\BookAAFig{#1}{#2}}
+\newcommand\BookABFigure[2]{\BookWGraph{fig-l10-#1}{call-l10-#1}{\BookABArt{#2}}}
+\newcommand\BookABInset[7]{\BookNOverlay{%
+ \node[inner sep=0pt,anchor=#5](#1-art)at([xshift=#3mm,yshift=#4mm]#1.#2){#6};%
+ #7}}
+\newcommand\BookABSideFig[3]{%
+ \begin{minipage}{#3mm}\centering\refstepcounter{bookfigure}\label{fig-l10-#1}%
+  \BookABArt{#2}\par\vspace{1.15mm}{\bookhei\fontsize{9.0bp}{10.2bp}\selectfont
+  \BookABRef{call-l10-#1}{图\,\thebookfigure}}\par
+ \end{minipage}}
+\newcommand\BookABPractice{\par\phantomsection\label{l10-practice-unit}%
+ \bookmark[level=1,dest=\@currentHref]{基础习题精练}%
+ {\advance\linewidth by-.90pt\BookFExerciseBand{基础习题精练}}}
+\newcommand\BookABQuestions{\BookFPracticeHeading{l10-questions}{习题}{l10-answers}}
+\newcommand\BookABAnswers{\BookFPracticeHeading{l10-answers}{解答}{l10-questions}}
+\NewDocumentEnvironment{bookABquestion}{m}{%
+ \par\refstepcounter{bookpractproblem}\label{exr-l10-#1}%
+ \bookmark[level=3,dest=\@currentHref]{习题 \thebookpractproblem}%
+ \indent\textbf{\BookABRef{ans-l10-#1}{\thebookpractproblem}}\hspace{.89em}\ignorespaces}{\par}
+\NewDocumentEnvironment{bookABanswer}{m o}{%
+ \par\refstepcounter{bookpractanswer}\label{ans-l10-#1}%
+ \bookmark[level=3,dest=\@currentHref]{解答 \thebookpractanswer}%
+ \indent\textbf{\BookABRef{exr-l10-#1}{\thebookpractanswer}}\hspace{.89em}%
+ \IfValueT{#2}{#2\hspace{.86em}}\textbf{解}\hspace{.87em}\ignorespaces}{\par}
+\newcommand\BookABQPart[1]{\refstepcounter{bookipart}\label{exr-l10-#1}\BookABRef{ans-l10-#1}{(\arabic{bookipart})}\,\ignorespaces}
+\newcommand\BookABAPart[1]{\phantomsection\label{ans-l10-#1}%
+ \stepcounter{bookipart}\BookABRef{exr-l10-#1}{(\arabic{bookipart})}\,\ignorespaces}
+\newcommand\BookABExamTable[4]{\par\noindent{%
+ \arrayrulecolor{bookline!82!white}\setlength{\dashlinedash}{.36mm}\setlength{\dashlinegap}{.30mm}%
+ \setlength\tabcolsep{1.15mm}\renewcommand\arraystretch{1.24}%
+ \bookexamfont\fontsize{9.20bp}{18.9bp}\selectfont
+ \renewcommand{\tabularxcolumn}[1]{m{##1}}%
+ \begin{tabularx}{\dimexpr\linewidth-2.2pt\relax}{|>{\centering\arraybackslash\columncolor{booknotefill!86!white}\color{bookteal}\bookhei}m{12.95mm}:>{\raggedright\arraybackslash}X|}
+ \hline 考题&#1\\\hdashline 题型&#2\\\hdashline 目标&\BookGoalsBegin #3\\\hdashline 重难点&#4\\\hline
+ \end{tabularx}}\par}
+\newcommand\BookABExplain{\par\phantomsection\label{explain-l11}%
+ \bookmark[level=1,dest=\@currentHref]{基础内容精讲}\ZYThirtyColumnBand{explanation}{calculusexplanation}}
+\newcommand\BookABMapNode[3]{\phantomsection\label{map-l11-#1}\BookABRef{#2}{#3}}
+\newcommand\BookABStars[1]{\ifnum#1>0 \BookStar\expandafter\BookABStars\expandafter{\number\numexpr#1-1\relax}\fi}
+\newcommand\BookABProofBadge{%
+ \makebox[0pt][l]{\raisebox{.0mm}{\BookLocalSolutionBadge}}\hspace{.0pt}}
+\endinput
+

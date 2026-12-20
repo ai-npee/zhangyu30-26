@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0mm]
+ \node[aflabel](f)at(0,0){$F$};
+ \node[aflabel](a)at(9.8,4.55){$\displaystyle x+\frac zy$};
+ \node[aflabel](b)at(9.8,-4.55){$\displaystyle y+\frac zx$};
+ \node[aflabel](x)at(23.1,4.55){$x$};\node[aflabel](y)at(23.1,0){$y$};
+ \node[aflabel](z)at(23.1,-4.55){$z$};
+ \draw[afpath](f.east)--(a.west)(f.east)--(b.west)
+  (a.east)--(x.west)(a.east)--(y.west)(a.east)--(z.west)
+  (b.east)--(x.west)(b.east)--(y.west)(b.east)--(z.west);
+\end{tikzpicture}

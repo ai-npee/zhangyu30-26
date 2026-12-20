@@ -1,0 +1,44 @@
+% This is the continuation of starred Example 5.3, not a newly numbered example.
+\bookbody{9.54}{21.7}
+\bookchoices[mode=four]{$\dfrac18$}{$\dfrac16$}{$\dfrac13$}{$\dfrac12$}
+\vspace{2.8mm}
+\begin{booksolution}应选(B)．
+\vspace{2.65mm}
+\probDisplay{E(X_1^2)=\int_{-\infty}^{+\infty}x^2f(x)\,\mathrm dx
+ =\int_{-1}^1x^2(1-|x|)\,\mathrm dx
+ =2\int_0^1x^2(1-x)\,\mathrm dx=\frac16\text{．}}
+\vspace{2.45mm}
+\par 依题意知随机变量序列$X_1^2,\ X_2^2,\ \cdots,\ X_n^2,\ \cdots$独立同分布，从而由
+ \hyperref[l5khinchin]{辛钦大数定律}知，当$n\to\infty$时，\\
+$\displaystyle\frac1n\sum_{i=1}^nX_i^2$依概率收敛于$E(X_1^2)$，即依概率收敛于$\dfrac16$．故选(B)．
+\end{booksolution}
+\end{probstarexample}
+\vspace{12.65mm}
+\probsection{l5clt}{mapl5clt}{中心极限定理}
+\pdfbookmark[1]{中心极限定理}{prob-l5-clt}
+\vspace{8.0mm}
+\probBTwelveTheory{l5lindeberg}{4}{列维-林德伯格定理}
+假设$\{X_n\}(n=1,\ 2,\ \cdots)$是独立同分布的随机变量序列，如果
+\vspace{2.45mm}
+\probDisplay{EX_i=\mu,\ DX_i=\sigma^2>0(i=1,\ 2,\ \cdots)}
+\par\noindent 存在，则对任意的实数$x$，有
+\vspace{2.65mm}
+\probDisplay{\lim_{n\to\infty}P\left\{\frac{\displaystyle\sum_{i=1}^nX_i-n\mu}{\sqrt n\,\sigma}\leqslant x\right\}
+ =\frac1{\sqrt{2\pi}}\int_{-\infty}^x\mathrm e^{-\frac{t^2}2}\,\mathrm dt=\Phi(x)\text{．}}
+\begin{booknote}[before skip=4.3mm,after skip=3.25mm,top=3.6mm,bottom=3.9mm]
+ \bookbody{9.54}{24.4}\probresetsteps
+ \probstep 定理的三个条件“独立、同分布、期望和方差存在”，缺一不可．
+ \par\probstep 只要$X_n$满足定理条件，那么当$n$很大时，独立同分布随机变量的和
+ $\displaystyle\sum_{i=1}^nX_i$近似服从正态分布$N(n\mu,\ n\sigma^2)$．由此可知，当$n$很大时，有
+ \vspace{2.05mm}
+ \probDisplay{P\left\{a<\sum_{i=1}^nX_i<b\right\}
+  \approx\Phi\left(\frac{b-n\mu}{\sqrt n\,\sigma}\right)-\Phi\left(\frac{a-n\mu}{\sqrt n\,\sigma}\right),}
+ \vspace{2.7mm}
+ \par\noindent 这常常是解题的依据．只要题目涉及独立同分布随机变量的和$\displaystyle\sum_{i=1}^nX_i$，
+ 我们就要考虑独立同分布中心极限定理．
+\end{booknote}
+\probBTwelveTheory{l5laplace}{5}{棣莫弗-拉普拉斯定理}
+假设随机变量$Y_n\sim B(n,\ p)(0<p<1,\ n\geqslant1)$，则对任意实数$x$，有
+\vspace{3.7mm}
+\probDisplay{\lim_{n\to\infty}P\left\{\frac{Y_n-np}{\sqrt{np(1-p)}}\leqslant x\right\}
+ =\frac1{\sqrt{2\pi}}\int_{-\infty}^x\mathrm e^{-\frac{t^2}2}\,\mathrm dt=\Phi(x)\text{．}}

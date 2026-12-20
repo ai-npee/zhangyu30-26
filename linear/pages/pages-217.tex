@@ -1,0 +1,57 @@
+% Original 217. Invertibility items 20--28, main optional section IV, and beginning of scenario (6).
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BTwentyTwoInversion{11.45}{20}{\(\BS A\) 的列向量组线性无关\(\iff\)\(\BS A\) 的列向量组是 \(\symbf{R}^n\) 的一个基}
+\BTwentyTwoInversion{18.09}{21}{\(\BS A\) 的行向量组线性无关\(\iff\)\(\BS A\) 的行向量组是 \(\symbf{R}^n\) 的一个基}
+\draw[line width=.14mm,decorate,decoration={brace,amplitude=.79mm}](116.76,10.29)--(116.76,19.69);
+\BTwentyTwoGroup{118.49}{15.24}{basis}{与基联系}
+\BTwentyTwoInversion{24.58}{22}{\(0\) 不是 \(\BS A\) 的特征值——}
+\BTwentyTwoGroup{61.17}{24.58}{eigen}{与特征值联系}
+\BTwentyTwoInversion{31.09}{23}{\(\BS A^{\mathrm T}\BS A\) 正定}
+\BTwentyTwoInversion{37.74}{24}{\(\BS A\BS A^{\mathrm T}\) 正定}
+\BTwentyTwoInversion{44.48}{25}{\(\BS A^{\mathrm T}\BS A\) 的特征值全为正}
+\BTwentyTwoInversion{51.21}{26}{\(\BS A^{\mathrm T}\BS A\) 与 \(\BS E\) 合同}
+\BTwentyTwoInversion{57.87}{27}{\(\BS A^{\mathrm T}\BS A\) 的正惯性指数为 \(n\)}
+\BTwentyTwoInversion{64.32}{28}{\(\BS A^{\mathrm T}\BS A\) 的顺序主子式全为正}
+\draw[line width=.14mm,decorate,decoration={brace,amplitude=.88mm}](69.87,30.68)--(69.87,65.44);
+\BTwentyTwoGroup{71.56}{48.45}{positive}{与正定性联系}
+\LTPen{74.63}{53.69}{存在可逆矩阵 \(\BS P\)，使得 \(\BS P^{\mathrm T}\BS A^{\mathrm T}\BS A\BS P=\BS E\)\\[.40mm]
+ 注意：\(\BS A^{\mathrm T}\BS A\) 是正定矩阵}
+\LinBlueArrow(48.19,51.37)..controls(54.29,51.45)and(66.64,52.42)..(74.13,54.67);
+\BTwentyTwoMain{0}{75.95}{elimination}{四}{初等变换使用的各种场合}
+\LTLine{6.65}{93.95}{\LinAt{b22-gauss-case-1}(1) 用于联系初等变换前、后行列式的关系．}
+\LTLine{6.65}{101.40}{若 \(\BS E_{ij}\BS A=\BS B\)，则 \(-|\BS A|=|\BS B|\)；
+ 若 \(\BS E_i(k)\BS A=\BS B\)，则 \(k|\BS A|=|\BS B|\)；若 \(\BS E_{ij}(k)\BS A=\BS B\)，则 \(|\BS A|=|\BS B|\)．}
+\LTLine{6.65}{109.08}{\LinAt{b22-gauss-case-2}(2) 用于求逆矩阵．}
+\LTLine{6.65}{119.22}{若 \(\BS A\) 可逆，则 \(\displaystyle
+ [\BS A:\BS E]\xrightarrow{\text{行}}[\BS E:\BS A^{-1}]\) 或 \(\displaystyle
+ \LinMat{\BS A\\\BS E}\xrightarrow{\text{列}}\LinMat{\BS E\\\BS A^{-1}}\)．}
+\LTLine{6.65}{129.33}{\LinAt{b22-gauss-case-3}(3) 用于求矩阵的秩（\LinUnderline{可行可列}）．}
+\LTPen{58.07}{127.94}{只要有一个 \(k\) 阶子式不为 \(0\) 即可}
+\LinBlueArrow(47.13,131.67)..controls(50.10,132.77)and(55.02,133.08)..(57.76,131.15);
+\LTLine{6.65}{136.15}{\LinAt{b22-gauss-case-4}\LinGo{b22-gauss-case-4-note}{(4)} 用于解线性方程组．}
+\LTLine{6.65}{143.10}{若 \(\BS A\BS x=\BTwentyTwoBeta\)，则 \([\BS A:\BTwentyTwoBeta]\longrightarrow[\BS P\BS A:\BS P\BTwentyTwoBeta]\)．}
+\LTLine{6.65}{151.20}{\LinAt{b22-gauss-case-5}(5) 用于解矩阵方程．}
+\BFRichline{6.65}{158.69}{145.44}{若 \(\BS A\BS X=\BS B\)，且 \(\BS A\) 可逆，则 \(\BS X=\BS A^{-1}\BS B\)，于是
+ \([\BS A:\BS B]\xrightarrow{\text{行}}[\BS E:\BS A^{-1}\BS B]\)
+ 或若 \(\BS X\BS A=\BS B\)，且 \(\BS A\) 可逆，则 \(\BS X=\BS B\BS A^{-1}\)，于}
+\BFRichline{0}{170.22}{152}{是 \(\displaystyle\LinMat{\BS A\\\BS B}\xrightarrow{\text{列}}\LinMat{\BS E\\\BS B\BS A^{-1}}\)．
+ 在求解 \LinUnderline{\(\BS P^{-1}\BS A\BS P=\BS B\) 中的 \(\BS A\) 时}，可写成 \(\BS A\BS P=\BS P\BS B\)，于是
+ \(\displaystyle\LinMat{\BS P\\\BS P\BS B}\xrightarrow{\text{列}}\LinMat{\BS E\\\BS P\BS B\BS P^{-1}}=\LinMat{\BS E\\\BS A}\)．}
+\LTPen{4.60}{177.93}{通常用\LinAt{b22-gauss-case-4-note}\LinGoInk{LinR3Pen}{b22-gauss-case-4}{(4)}的方法来解矩阵方程．}
+\LTPen{4.60}{182.57}{\(\BS A\BS X=[\BTwentyTwoBeta_1,\BTwentyTwoBeta_2,\BTwentyTwoBeta_3]
+ \implies[\BS A:\BTwentyTwoBeta_1,\BTwentyTwoBeta_2,\BTwentyTwoBeta_3]
+ \implies[\BS P\BS A:\BS P\BTwentyTwoBeta_1,\BS P\BTwentyTwoBeta_2,\BS P\BTwentyTwoBeta_3]
+ \implies\BS X=[\BS x_1,\BS x_2,\BS x_3]\)，看成三个方程组．}
+\LTPen{4.60}{192.23}{设}
+\BTwentyOneInkWest{7.85}{193.79}{112.7}{\BS P=\LinMat{-1&-1&1\\1&0&1\\0&1&1},\
+ \BS B^n=\BTwentyGhostDiag{1}{1}{3^n}\text{，若 }\BS P^{-1}\BS A^n\BS P=\BS B^n\text{，求 }\BS A^n\text{．}}
+\LTPen{4.60}{201.75}{方法一：求 \(\BS P^{-1}\)，再计算 \(\BS P\BS B^n\BS P^{-1}=\BS A^n\)．}
+\LTPen{4.60}{208.10}{方法二：}
+\BTwentyOneInkWest{16.73}{209.44}{108.4}{\BS A^n\BS P=\BS P\BS B^n\implies
+ \LinMat{\BS P\\\BS P\BS B^n}\xrightarrow{\text{列}}\LinMat{\BS E\\\BS P\BS B^n\BS P^{-1}}}
+\LTLine{6.65}{218.09}{\LinAt{b22-gauss-case-6}\LinGo{b22-gauss-case-6-ref}{(6)} 用于求极大线性无关组．}
+\LTLine{6.65}{224.37}{根据初等行变换不改变列向量组的相关性．}
+\LTLine{6.65}{230.77}{\LinAt{b22-gauss-stair-step1}\LinGo{b22-gauss-stair-matrix}{\bookpoint{1}}作初等行变换，化 \(\BS A\) 为行阶梯形．}
+\end{scope}
+\LinCanvasEnd

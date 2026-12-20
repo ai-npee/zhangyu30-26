@@ -1,0 +1,28 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0482-0491}[2026/12/20 Editable folios 482--491]
+\RequirePackage{foundationcalculus-body-0462-0471}
+\RequirePackage{zy30-transform-equals}
+\makeatletter
+% Standalone shell only. The real 481 keeps the prior solution open.
+\newcommand\BookAREnterSolution{\begingroup\def\@currenvir{booksolution}}
+\newcommand\BookARMajor[2]{%
+ \BookMainHeading{\BookNRef{map-l16-#2}{\BookNMark{ar-h-#2}{#1}}}{section-l16-#2}%
+ \bookmark[level=2,dest=\@currentHref]{#1}}
+\newcommand\BookARMinor[2]{\par\refstepcounter{bookminor}\label{minor-l16-#2}%
+ \bookmark[level=3,dest=\@currentHref]{#1}%
+ \indent\BookNRef{map-l16-#2}{\BookNMark{ar-m-#2}{\ZYThreeNumberHeading{\arabic{bookminor}}{#1}}}\par}
+\makeatother
+\newcommand\BookARPage[3]{\BookVPage{#1}{#2}{#3}{17.45}}
+\newcommand\BookARD[1]{\BookAHE{#1}}
+\newcommand\BookARJ[2]{\BookNRef{#1}{#2}}
+\newcommand\BookARS[2][0]{\sum_{n=#1}^{\infty}#2}
+\newcommand\BookARZ[2][0]{\ensuremath{\displaystyle\BookARS[#1]{#2}}}
+\newcommand\BookARType[3]{\par\indent\BookAAPin{#1}(#2)\,#3\par}
+\newcommand\BookARMethod[1]{\par\indent\BookRoleBadge{2}{方法总结}\hspace{.55em}#1\par}
+\newcommand\BookARFormula[2]{\par\indent\BookAAPin{#1}\BookRoleBadge{3}{公式}\hspace{.55em}#2\par}
+\newcommand\BookARBox[2]{\BookVBoxedMath{#1}{#2}}
+\newcommand\BookARArt[1]{\input{art/l16-ar-#1.tex}}
+\newcommand\BookARRightTag[3]{\BookAAEq{#1}{#2}{\BookCirc{#3}}}
+\newcommand\BookARArrow[3]{\BookHUnderline{\BookNMark{#1}{#2}}\BookAPPoint{#1}{4.7}{-6.65}{north west}{south}{48}{#3}}
+\newcommand\BookARSlot[1]{\overset{#1}{\vphantom{I}\text{\tikz[baseline=-.3mm]\draw[hline] (0,0)rectangle(.37cm,.23cm);}}}
+\endinput

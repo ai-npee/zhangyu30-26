@@ -1,0 +1,26 @@
+% Figure 3-3, original printed 104. Black alpha arrows and the blue annotation
+% strokes are separate vector objects; the small right arrow points to the beta2 side.
+\newcommand\BElevenProjection{%
+ \begin{scope}
+ \coordinate (bel-project-O) at (112.41,103.52);
+ \coordinate (bel-project-base) at (128.81,103.52);
+ \coordinate (bel-project-top) at (128.81,80.25);
+ \draw[black,line width=.238mm,-{Latex[length=2.06mm,width=1.41mm]}](bel-project-O)--(146.14,103.52);
+ \draw[black,line width=.238mm,-{Latex[length=2.06mm,width=1.41mm]}](bel-project-O)--(bel-project-top);
+ \draw[black,dash pattern=on .83mm off .65mm,line width=.172mm](bel-project-base)--(bel-project-top);
+ \draw[black,line width=.184mm](116.14,103.52)..controls(116.57,102.34)and(115.81,100.77)..(114.46,100.46);
+ \draw[black,line width=.198mm,-{Stealth[length=1.98mm,open,width=1.63mm]}]
+   (129.77,91.10)--(137.21,91.10);
+ \draw[LinR3Pen,line width=.174mm,-{Stealth[length=1.88mm,open,width=1.59mm]}](bel-project-base)+(0,.23)--(129.22,80.21);
+ \draw[LinR3Pen,line width=.18mm,-{Stealth[length=1.79mm,open,width=1.64mm]}](120.04,103.58)--(128.50,103.58);
+ \LTLine{146.80}{104.11}{\(\BNAlpha1\)}
+ \LTLine{130.38}{81.47}{\(\BNAlpha2\)}
+ \LTLine{137.76}{92.08}{\(\BNBeta2\)}
+ \LTLine{127.85}{107.17}{\(\BS\gamma\)}
+ \LTLine{117.67}{101.74}{\(\theta\)}
+ \node[inner sep=0pt,outer sep=0pt]at(128.43,112.15){\LinFigCap{bel-fig-projection}};
+ \LTPen{116.16}{115.09}{长度：\(\displaystyle\BNNorm{\BNAlpha2}\BElevenDot\cos\theta\)}
+ \LTPen{115.97}{122.08}{加方向：\(\displaystyle\BNNorm{\BNAlpha2}\BElevenDot\cos\theta\BElevenDot\frac{\BNAlpha1}{\BNNorm{\BNAlpha1}}\)}
+ \LinBlueArrow(119.98,104.25)..controls(113.62,108.14)and(110.53,112.75)..(115.17,116.79);
+ \end{scope}}
+

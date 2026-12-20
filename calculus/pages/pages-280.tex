@@ -1,0 +1,63 @@
+% 原印280：同一注2续③–⑬；页下起例9.1而解续281。
+\BookVPage{280}{18.5}{.0}{18.10}
+\BookVNoteSpace{18.35}{1.26}
+\BookVTightLine{\BookWFormulasNoteMark{003}由于 \BookHM{\dfrac{\BookWD x}{\sqrt x}=2\,\BookWD(\sqrt x)}，故
+ \BookHM{\BookWIn{\dfrac{f(\sqrt x)}{\sqrt x}}x
+ =2\int f(\sqrt x)\,\BookWD(\sqrt x)=2\BookWIn{f(u)}u\text{．}}}
+\BookHGap{3.05}
+\BookVTightLine{\BookWFormulasNoteMark{004}由于 \BookHM{\dfrac{\BookWD x}{x^2}=\BookWD\!\left(-\dfrac1x\right)}，故
+ \BookHM{\BookWIn{\dfrac{f\!\left(-\dfrac1x\right)}{x^2}}x
+ =\int f\!\left(-\dfrac1x\right)\BookWD\!\left(-\dfrac1x\right)=\BookWIn{f(u)}u\text{．}}}
+\BookHGap{3.00}
+\BookVTightLine{\BookWFormulasNoteMark{005}由于当 $x>0$ 时，\BookHM{\dfrac1x\,\BookWD x=\BookWD(\ln x)}，故
+ \BookHM{\BookWIn{\dfrac{f(\ln x)}x}x
+ =\int f(\ln x)\,\BookWD(\ln x)=\BookWIn{f(u)}u\text{．}}}
+\BookHGap{2.70}
+\BookVTightLine{\BookWFormulasNoteMark{006}由于 \BookHM{\mathrm e^x\,\BookWD x=\BookWD(\mathrm e^x)}，故
+ \BookHM{\BookWIn{\mathrm e^x f(\mathrm e^x)}x=\int f(\mathrm e^x)\,\BookWD(\mathrm e^x)=\BookWIn{f(u)}u\text{．}}}
+\BookHGap{2.65}
+\BookVTightLine{\BookWFormulasNoteMark{007}由于 \BookHM{a^x\,\BookWD x=\dfrac1{\ln a}\BookWD(a^x)}，$a>0$，$a\ne1$，故
+ \BookHM{\BookWIn{a^x f(a^x)}x=\dfrac1{\ln a}\int f(a^x)\,\BookWD(a^x)=\dfrac1{\ln a}\BookWIn{f(u)}u\text{．}}}
+\BookHGap{2.65}
+\BookVTightLine{\BookWFormulasNoteMark{008}由于 \BookHM{\sin x\,\BookWD x=\BookWD(-\cos x)}，故
+ \BookHM{\BookWIn{\sin x\cdot f(-\cos x)}x=\int f(-\cos x)\,\BookWD(-\cos x)=\BookWIn{f(u)}u\text{．}}}
+\BookHGap{2.70}
+\BookVTightLine{\BookWFormulasNoteMark{009}由于 \BookHM{\cos x\,\BookWD x=\BookWD(\sin x)}，故
+ \BookHM{\BookWIn{\cos x\cdot f(\sin x)}x=\int f(\sin x)\,\BookWD(\sin x)=\BookWIn{f(u)}u\text{．}}}
+\BookHGap{2.70}
+\BookVTightLine{\BookWFormulasNoteMark{010}由于 \BookHM{\dfrac{\BookWD x}{\cos^2x}=\sec^2x\,\BookWD x=\BookWD(\tan x)}，故
+ \BookHM{\BookWIn{\dfrac{f(\tan x)}{\cos^2x}}x=\int f(\tan x)\,\BookWD(\tan x)=\BookWIn{f(u)}u\text{．}}}
+\BookHGap{2.55}
+\BookVTightLine{\BookWFormulasNoteMark{011}由于 \BookHM{\dfrac{\BookWD x}{\sin^2x}=\csc^2x\,\BookWD x=\BookWD(-\cot x)}，故
+ \BookHM{\BookWIn{\dfrac{f(-\cot x)}{\sin^2x}}x=\int f(-\cot x)\,\BookWD(-\cot x)=\BookWIn{f(u)}u\text{．}}}
+\BookHGap{2.45}
+\BookVTightLine{\BookWFormulasNoteMark{012}由于 \BookHM{\dfrac1{1+x^2}\,\BookWD x=\BookWD(\arctan x)}，故
+ \BookHM{\BookWIn{\dfrac{f(\arctan x)}{1+x^2}}x=\int f(\arctan x)\,\BookWD(\arctan x)=\BookWIn{f(u)}u\text{．}}}
+\BookHGap{2.40}
+\BookVTightLine{\BookNMark{w280-arcsin-line}{\BookWFormulasNoteMark{013}由于}
+ \BookHM{\dfrac1{\sqrt{1-x^2}}\,\BookWD x=\BookWD(\arcsin x)}，故
+ \BookHM{\BookWIn{\dfrac{f(\arcsin x)}{\sqrt{1-x^2}}}x=\int f(\arcsin x)\,\BookWD(\arcsin x)=\BookWIn{f(u)}u\text{．}}}
+\BookHGap{2.45}
+\BookNLeft{10.50}{\BookHCyan{\BookNMark{w280-say}{如} \BookHM{\BookVMathMark{w280-arcsin-base}{\BookWIn{\dfrac{(\arcsin x)^2}{\sqrt{1-x^2}}}x}
+ =\int(\arcsin x)^2\,\BookWD(\arcsin x)
+ \BookTransformEquals{\(\arcsin x=u\)}\BookWIn{u^2}u
+ =\dfrac13u^3+C=\dfrac13\arcsin^3x+C}}}
+\BookNOverlay{\draw[harr](w280-arcsin-line.south west)to[out=-89,in=116](w280-say.north);}
+\BookHGap{5.0}
+\BookNLeft{11.6}{\BookHCyan{\BookNMark{w280-derive}{选择复杂部分求导}\,\BookNMark{w280-gx}{\BookHM{(\arcsin x)'}}
+ \BookHM{=\dfrac1{\sqrt{1-x^2}}}}}
+\BookNOverlay{\draw[harr]([xshift=-.2mm]w280-arcsin-base.south)to[out=-89,in=90](w280-derive.north);}
+\BookWFNote{w280-gx}{.15}{-4.5}{north}{south}{$g(x)$}
+\BookHGap{5.2}
+\end{bookqnumberednote}
+\BookHGap{4.4}
+\begin{bookexample}{ex-l09-001}
+求不定积分 \BookHM{\BookWIn{\dfrac{\sqrt x}{\sqrt{4-x^3}}}x}．\par
+\BookHGap{2.15}
+\begin{booksolution}
+\BookNFromBadge{\BookSolutionBadge}{.38em}{-.1mm}{\BookHM{
+ \BookWIn{\dfrac{\sqrt x}{\sqrt{4-x^3}}}x
+ \mathrel{\BookVMathMark{w280-eq}{=}}\dfrac23\int\dfrac{\BookWD(x^{\frac32})}{\sqrt{4-(x^{\frac32})^2}}
+ =\dfrac23\int\dfrac{\BookWD(x^{\frac32})}{2\sqrt{1-\left(\dfrac12x^{\frac32}\right)^2}}}}
+\BookWFNote{w280-eq}{4.30}{7.30}{south west}{north}{注2的\BookNRef{formula-l09-differential-002}{\BookCirc{2}}}
+% 例9.1和同一解未闭，281续最后等式。

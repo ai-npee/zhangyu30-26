@@ -1,0 +1,73 @@
+% 原印235：例7.1续、复利与连续复利，保留全部蓝注分组/公式；例7.2发题。
+\BookSPage{235}{19.55}{.0}
+\noindent 时间的变化率为常数$v_0$，则当点$P$运动到点$(1,1)$时，$l$对时间的变化率是\BookJQuestionBlank．\par
+\begin{booksolution}
+应填$2\sqrt2 v_0$．\par
+\AddToHookNext{shipout/foreground}{\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=north east,inner sep=0pt]at([xshift=-31.1mm,yshift=-33.70mm]current page.north east)
+ {\input{pages/figures/figure-235-path-cubic}};
+ \end{tikzpicture}}
+\noindent 由题设知$l=\sqrt{x^2+y^2}=\sqrt{x^2+x^6}$，则\par
+\vspace{1.8mm}
+\BookPDisplay{\dfrac{\BookSd l}{\BookSd t}=
+  \BookSBox{ldx235}{$\dfrac{\BookSd l}{\BookSd x}$}\cdot
+  \BookSBox{dxt235}{$\dfrac{\BookSd x}{\BookSd t}$}=
+  \dfrac{2x+6x^5}{\BookSMark{rad235}{$2\sqrt{x^2+x^6}$}}\cdot
+  \BookSMark{vel235}{$v_0$}\text{，}%
+  \BookSNotes{
+   \draw[bookbluedir]([yshift=.85mm]dxt235.north east)to[out=10,in=90](vel235.north);
+   \draw[bookbluedir]([xshift=.2mm,yshift=-.95mm]ldx235.south west)to[out=-16,in=-126](rad235.south);
+  }}
+\vspace{2.9mm}
+\BookPDisplay{\left.\dfrac{\BookSd l}{\BookSd t}\right|_{x=1}=\dfrac8{2\sqrt2}v_0=2\sqrt2v_0\text{．}}
+\end{booksolution}
+\BookMethod{涉及相关变化率问题：\BookCirc{1}建立相关变量方程；\BookCirc{2}求导找出相关变化率，进而通过已知变化率求未知变化率．}
+\begin{booknote}[before skip=3.3mm,after skip=7.9mm,top=2.0mm,bottom=2.0mm]
+更为综合的物理应用会涉及微分方程，将在\BookJRef{calculus-lecture-15}{第15讲}学习．
+\end{booknote}
+\end{bookexample}
+\BookSMain{复利与连续复利（仅数学三）}{section-l07-compounding}{compounding}
+\vspace{5.5mm}
+\indent \textbf{复利计算公式为}\par
+\vspace{1.2mm}
+\BookPDisplay{\BookSMark{amt235}{$A_m=A(1+r)^m$}\text{，}\BookSNotes{
+ \node[anchor=west,inner sep=0pt](x)at([xshift=8.4mm,yshift=2.2mm]amt235.east){%
+   \BookSBlue{$A\underbrace{(1+r)(1+r)\cdots(1+r)}_{m\text{个}}$}};
+ \draw[bookbluedir](amt235.north east)to[out=10,in=173](x.west);}}
+\vspace{2.50mm}
+\noindent 其中$A$表示一开始的本金，$r$表示每一期的利率，$m$表示复利的总期数，$A_m$表示$m$期后的余额．\par
+\indent \BookCirc{1}如果年利率为$r$的利息一年支付1次，那么当初始存款为$A$元时，$t$年后余额$A_t$则为\par
+\vspace{1.2mm}
+\BookPDisplay{A_t=A(1+r)^t\text{．}}
+\vspace{1.55mm}
+\indent \BookCirc{2}如果年利率为$r$的利息一年支付$n$次，那么当初始存款为$A$元时，$t$年后余额$A_t$则为\par
+\vspace{3.15mm}
+\BookPIndentedDisplay{53.75mm}{\BookSMark{compound235}{$\displaystyle A_t=A\left(1+\dfrac rn\right)^{nt}$}\text{．}
+ \BookSNotes{\node[anchor=west,inner sep=0pt](br)at([xshift=7.7mm,yshift=.55mm]compound235.east)
+ {\BookCBoundedLine{67.5mm}{\BookSBlue{$\displaystyle A\,\BookSCompExp$}}};
+ \draw[bookbluedir](compound235.north east)to[out=23,in=170](br.west);}}
+\vspace{6.70mm}
+\indent \BookCirc{3}对于\BookCirc{2}，当\BookSLine{ntoinf235}{$n\to\infty$}时，
+$\lim\limits_{n\to\infty}A_t=\lim\limits_{n\to\infty}A\BookSMark{pow235}{$\displaystyle\left(1+\dfrac rn\right)^{nt}$}
+ =\BookSMark{exp235}{$A\BookSe^{rt}$}$，这称为\BookSMark{continuous235}{\textbf{连续复利}．}%
+\BookSNotes{
+ \node[anchor=west,inner sep=0pt](brief)
+   at([xshift=5.1mm]continuous235.east){\BookSBlue{掌握至此即可，无须深入学习}};
+ \draw[bookbluedir](continuous235.east)--(brief.west);
+ \node[anchor=north,inner sep=0pt](many)at([xshift=-.2mm,yshift=-3.85mm]ntoinf235.south){\BookSBlue{支付无数次}};
+ \draw[bookbluedir](ntoinf235.south)to[out=-89,in=94](many.north);
+ \node[anchor=west,inner sep=0pt](d)at([xshift=2.1mm,yshift=5.6mm]exp235.north east){%
+  \BookSBlue{记$A\BookSe^{rt}=R\Rightarrow A=R\BookSe^{-rt}$}};
+ \draw[bookbluedir](exp235.north)to[out=26,in=177](d.west);
+ \node[anchor=north west,inner sep=0pt](current)at([xshift=-2.8mm,yshift=-1.75mm]d.south east){\BookSBlue{现值}};
+ \draw[bookbluedir](current.west)to[out=155,in=-48]([xshift=19.32mm]d.south west);
+ \node[anchor=north west,inner sep=0pt](lim)at([xshift=7.2mm,yshift=-3.8mm]pow235.south){%
+  \BookSBlue{$A\cdot\BookSe^{\lim\limits_{n\to\infty}nt\cdot\frac rn}=A\BookSe^{rt}$}};
+ \draw[bookbluedir](pow235.south)to[out=-64,in=172](lim.west);
+}\par
+\vspace{4.2mm}
+\begin{booknote}[before skip=3.75mm,after skip=3.8mm,top=1.84mm,bottom=1.84mm]
+考试时要弄清楚\BookCirc{1}，\BookCirc{2}，\BookCirc{3}三种情况，题目会明确告知．
+\end{booknote}
+\begin{bookexample}{ex-l07-002}
+设某酒厂有一批新酿的好酒，如果现在（假定$t=0$）就售出，总收入为$R_0$元；如果窖藏起来，待来日按陈酒价格出售，$t$年末总收入为$R=R_0\BookSe^{\frac25\sqrt t}$．假定银行的年利率$r$为$6\%$，并以连续复利计息，若$t_0$年售出可使总收入的现值最大，则窖藏的时间$t_0=$\BookJQuestionBlank．\par

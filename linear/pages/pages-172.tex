@@ -1,0 +1,32 @@
+% Printed 172, physical 180. Starts with the actual continuation of 5.13's 171 determinant; no invented answer badge.
+\LinCanvasBegin{226}
+\LTMathFit{79.42}{10.48}{132.28}{\BEighteenOptionalEq
+ \BFourteenDet{b18-172-ct}{\lambda-1\&2\&-4\\0\&\lambda-2\&0\\-2\&-4\&\lambda+6\\}{%
+  \node[overlay,fit={(b18-172-ct-2-1)(b18-172-ct-2-3)},rounded corners=.68mm,draw=LinR3Pen,
+   inner xsep=.52mm,inner ysep=.27mm,line width=.137mm,dash pattern=on .43mm off .32mm]{};}
+ =(\lambda-2)\LinDet{\lambda-1&-4\\-2&\lambda+6}}
+\LTPen{29.23}{2.46}{按此行展开}
+\LinBlueArrow(53.92,9.42)..controls(51.85,8.97)and(50.59,9.33)..(49.04,8.99)
+ ..controls(47.90,6.29)and(46.64,4.43)..(45.24,3.85);
+\LTLine{49.61}{23.92}{\(=(\lambda-2)(\lambda^2+5\lambda-14)\)}
+\LTLine{49.61}{32.48}{\(=(\lambda-2)^2(\lambda+7)\)，}
+\LTLine{0}{40.61}{令 \(|\lambda\BFourteenEW-\BS A|=0\)，得 \(\lambda_1=\lambda_2=2,\lambda_3=-7\)．}
+\LTLine{6.65}{49.56}{对于 \(\lambda_1=\lambda_2=2\)，由 \((\lambda_1\BFourteenEW-\BS A)\BS x=\BNZeroVec\)，即}
+\LTMath{73.52}{63.27}{\LinMat{1&2&-2\\2&4&-4\\-2&-4&4}\BSeventeenXcol=\LinMat{0\\0\\0}\text{，}}
+\LTLine{0}{76.58}{得 \(\lambda_1=\lambda_2=2\) 对应的线性无关的特征向量
+ \(\BElevenXi1=\BSeventeenTri{2}{-1}{0},\ \BElevenXi2=\BSeventeenTri201\)．}
+\LTLine{6.65}{85.19}{对于 \(\lambda_3=-7\)，由 \((\lambda_3\BFourteenEW-\BS A)\BS x=\BNZeroVec\)，即}
+\LTMath{73.52}{98.77}{\LinMat{-8&2&-2\\2&-5&-4\\-2&-4&-5}\BSeventeenXcol=\LinMat{0\\0\\0}\text{，}}
+\LTLine{0}{112.03}{得 \(\lambda_3=-7\) 对应的特征向量 \(\BElevenXi3=\BSeventeenTri{1}{2}{-2}\)．}
+\BFRichline{6.65}{120.40}{145.35}{对于 \(\lambda_1=\lambda_2=2\) 对应的线性无关的特征向量
+ \(\BElevenXi1=\BSeventeenTri{2}{-1}{0},\ \BElevenXi2=\BSeventeenTri201\)．用施密特正交化公式，}
+\LTLine{0}{128.09}{先正交化，得}
+\LTMath{73.48}{135.43}{\BSeventeenBeta1=\BElevenXi1\text{，}}
+\LTMath{76.03}{145.49}{\BSeventeenBeta2=\BElevenXi2-\frac{(\BSeventeenBeta1,\BElevenXi2)}{(\BSeventeenBeta1,\BSeventeenBeta1)}\BSeventeenBeta1}
+\LTMath{81.83}{161.31}{=\LinMat{2\\0\\1}-\frac45\LinMat{2\\-1\\0}=\frac15\LinMat{2\\4\\5}\text{，}}
+\LTLine{0}{171.56}{再将 \(\BSeventeenBeta1,\BSeventeenBeta2\) 单位化，得}
+\LTMath{72.70}{183.25}{\BElevenEta1=\BSeventeenTri{\frac{2\sqrt5}{5}}{-\frac{\sqrt5}{5}}{0}\text{，}}
+\LTMath{72.70}{198.12}{\BElevenEta2=\BSeventeenTri{\frac{2\sqrt5}{15}}{\frac{4\sqrt5}{15}}{\frac{\sqrt5}{3}}\text{．}}
+\BFRichline{6.65}{211.96}{145.35}{对于 \(\lambda_3=-7\) 对应的特征向量 \(\BElevenXi3=\BSeventeenTri{1}{2}{-2}\)，
+ 单位化得 \(\displaystyle\BElevenEta3=\BSeventeenTri{\frac13}{\frac23}{-\frac23}\)，取正交矩阵}
+\LinCanvasEnd

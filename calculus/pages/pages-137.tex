@@ -1,0 +1,73 @@
+% 原印137，物理146。第二练承上，随后星标c、d、e；例2.12证至138首。
+\BookILeaf{137}\vspace*{-2.73mm}
+\noindent 非零解．证明：$\{x_n\}$ 收敛．
+\BookICircStart
+\BookAnalysis{\BookICirc 验：$x_1>a>0$．}
+\par\vspace{1.35mm}\indent\BookICirc 设：$x_k>a>0$．
+\par\vspace{1.15mm}\indent\BookICirc 证：$x_{k+1}>a>0$．
+\par\vspace{1.15mm}\indent $x_{k+1}=2\ln(1+x_k)$，$2\ln(1+a)=a$．
+\par\vspace{.8mm}\indent 由于 $f(x)=2\ln(1+x)$ 在 $x>0$ 时单调递增，因此 $2\ln(1+x_k)>2\ln(1+a)$，故 $x_{k+1}>a$，于是 $\{x_n\}$ 有下界．
+\par\vspace{1.3mm}\indent 再由 $\{x_n\}$ 单调递减，知 $\{x_n\}$ 收敛．
+\end{bookiselfcheck}
+\BookHGap{1.1}
+\BookIMethod[star] 利用重要不等式（见\BookHRef{seq-l02-squeeze-important-inqualities}{夹逼准则的注(2)}）．
+\par\vspace{2.0mm}
+\BookIMethod \BookIMark{p137sign} $x_n-x_{n-1}$ 与 $x_{n-1}-x_{n-2}$ 同号，则 $\{x_n\}$ 单调．
+\par\vspace{1.4mm}
+\BookIMethod[star] 利用结论：$x_{n+1}=f(x_n)(n=1,2,\ldots)$，$x_n\in\text{区间 }I$．
+\par\vspace{3.3mm}\indent 若 \BookILine{p137fp}{$f'(x)>0$}，$x\in\text{区间 } I$，则\BookILine{p137monotone}{数列 $\{x_n\}$ 单调}，且
+$\left\{\begin{array}{@{}l@{}}
+ \text{当 }x_2>x_1\text{ 时，数列 }\{x_n\}\text{ 单调增加，}\\[1.2mm]
+ \text{当 }x_2<x_1\text{ 时，数列 }\{x_n\}\text{ 单调减少．}
+\end{array}\right.$\BookIMark{p137casesending}
+\par\vspace{1.6mm}\indent 若 \BookILine{p137fm}{$f'(x)<0$}，$x\in\text{区间 } I$，则\BookILine{p137notmono}{数列 $\{x_n\}$ 不单调}．
+\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt](p137rare)at([xshift=4mm,yshift=4.65mm]p137sign){\BookIBlue{用得不多}};
+ \draw[harr](p137sign)to[bend left=24](p137rare.west);
+ \node[anchor=south east,inner sep=0pt](p137mdir)at([xshift=1.5mm,yshift=2.1mm]p137monotone.north west){\BookIBlue{无法确定是单调递增还是单调递减}};
+ \draw[harr](p137monotone.north)to[bend right=13](p137mdir.east);
+ \node[anchor=north,inner sep=0pt](p137mt)at([yshift=-2.9mm]p137fp.south){\BookIBlue{$f(x)$ 单调增加}};
+ \node[anchor=north,inner sep=0pt](p137nmt)at([yshift=-2.65mm]p137fm.south){\BookIBlue{$f(x)$ 单调减少}};
+ \draw[harr](p137fp.south)--(p137mt.north);
+ \draw[harr](p137fm.south)--(p137nmt.north);
+ \node[anchor=north,inner sep=0pt](p137proofref)at([xshift=-6.4mm,yshift=-3.60mm]p137monotone.south west){\BookIBlue{证明见\BookIRefEx{ex-l02-013}{2.13}}};
+ \draw[harr](p137monotone.south)to[bend left=12](p137proofref.east);
+ \draw[harr](p137notmono.north)to[bend right=12](p137proofref.south east);
+ \node[anchor=west,inner sep=0pt,align=left]at([xshift=3.1mm]p137casesending){\BookIBlue{可以通过例题}\\\BookIBlue{帮助理解结论}};
+ \draw[hline]([xshift=.85mm,yshift=7.5mm]p137casesending)--([xshift=1.8mm,yshift=7.5mm]p137casesending)--([xshift=1.8mm,yshift=-6.7mm]p137casesending)--([xshift=.85mm,yshift=-6.7mm]p137casesending);
+}\par
+\BookHGap{4.15}
+\begin{bookexample}{ex-l02-012}
+{\fontsize{9.79bp}{16.9bp}\selectfont\xeCJKsetup{CJKecglue=\hskip .05em plus .02em}\linewidth=\dimexpr\linewidth-\parindent-20.2mm\relax\BookIAlignedRow{设 $0<x_1<3$，$x_{n+1}=\sqrt{x_n(3-x_n)}(n=1,2,\ldots)$，证明数列 $\{x_n\}$ 的极限存在，并求此极限．}\par}
+\BookAnalysis{证明这种由递推形式给出的数列的收敛性，一般都是根据“单调有界数列必收敛”这一准则进行证明；在证明了极限存在的前提下再求极限．}
+\begin{bookiproof}
+由\BookIRefEx{ex-l02-001}{2.1}知数列 $\{x_n\}$ 是有界的，对任意正整数 $n>1$，都有 \BookILine{p137sqrt}{$0<x_n\le\dfrac32$}．
+\par\vspace{1.4mm}\indent 再证明 $\{x_n\}$ 单调：当 $n>1$ 时，
+\BookHGap{1.45}
+\BookHDisplay{x_{n+1}-x_n=\sqrt{x_n(3-x_n)}-x_n=\sqrt{x_n}\left(\sqrt{3-x_n}-\sqrt{x_n}\right)}
+\BookHGap{1.35}
+\BookHDisplay{\qquad\qquad=\dfrac{2\sqrt{x_n}\left(\dfrac32-x_n\right)}{\sqrt{3-x_n}+\sqrt{x_n}}
+ =\sqrt{x_n}\cdot\dfrac{3-2x_n}{\sqrt{3-x_n}+\sqrt{x_n}}\ge0\mathord{\hbox{\BookIMark{p137positive}}}\text{，}}
+\par\vspace{1.4mm}\noindent 即 $x_{n+1}\ge x_n(n>1)$，所以数列 $\{x_n\}(n>1)$ 是单调增加的．
+\par\vspace{4.55mm}\indent 根据单调有界数列必有极限的准则知\BookILine{p137exist}{$\displaystyle\BookILim x_n$ 存在，设其为 $a$}，则
+\BookHGap{1.5}
+\BookHDisplay{a\mathord{\hbox{\BookIMark{p137limitL}}}=\BookILim x_n
+ =\BookILim\sqrt{x_{n-1}(3-x_{n-1})}=\sqrt{a(3-a)}\mathord{\hbox{\BookIMark{p137limitR}}}\text{，}}
+\par\vspace{2.8mm}\noindent 解得 $a=\dfrac32$ 或 $a=0$（舍去）．故\BookIMark{p137reject}
+\begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=west,inner sep=0pt](p137sqrtt)at([xshift=8.4mm,yshift=.6mm]p137sqrt.east){\BookIBlue{$\displaystyle\sqrt{ab}\le\dfrac{a+b}2(a,b>0)$}};
+ \draw[harr](p137sqrt.east)--(p137sqrtt.west);
+ \node[anchor=north,inner sep=0pt]at(p137sqrtt.south){\BookIBlue{重要不等式}};
+ \node[anchor=west,inner sep=0pt,text width=30.5mm,align=left](p137positivet)at([xshift=6.45mm,yshift=-.85mm]p137positive)
+ {\BookIBlue{由 $x_n\le\dfrac32$，得 $3-2x_n\ge0$．\par 再由 $\sqrt{x_n}\ge0$，$\sqrt{3-x_n}\ge0$，得 $x_{n+1}-x_n\ge0$}};
+ \draw[harr](p137positive)to[bend right=15](p137positivet.west);
+ \node[anchor=east,inner sep=0pt](p137denom)at([xshift=-2mm,yshift=6.1mm]p137positive){\BookIBlue{分子有理化}};
+ \draw[harr](p137denom.west)to[bend left=8]++(-9mm,-2.2mm);
+ \node[anchor=south east,inner sep=0pt](p137existt)at([xshift=-2mm,yshift=2.05mm]p137exist.north west){\BookIBlue{可以写成 $\displaystyle\BookILim x_n\BookTransformEquals[记为]<7.6mm>{存在} a$}};
+ \draw[harr](p137exist.north)to[bend right=18](p137existt.east);
+ \node[anchor=north,inner sep=0pt](p137limitt)at([xshift=23mm,yshift=-5.8mm]p137limitL){\BookIBlue{对题干等式两边取极限}};
+ \draw[harr](p137limitL)to[bend right=13](p137limitt.west);
+ \draw[harr](p137limitR)to[bend left=13](p137limitt.east);
+ \node[anchor=north east,inner sep=0pt](p137rejectt)at([xshift=4mm,yshift=-7.1mm]p137reject){\BookIBlue{由于 $\{x_n\}$ 单调增加，且 $x_n>0$，故 $a>0$}};
+ \draw[harr]([xshift=-22mm]p137reject)to[bend left=15](p137rejectt.north);
+\end{tikzpicture}\par

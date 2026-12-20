@@ -1,0 +1,48 @@
+% 原印515：空间曲线投影、真蓝注、空间曲面开始，无表格到516前。
+\BookAUPage{515}{17.80}{.53}{17.9}
+\BookAUPart{space-projection}{在坐标面上的投影．}
+\BookAUG{2.55}
+\noindent\BookIAlignedRow[\parindent]{以求曲线 \(\Gamma\) 在 \(xOy\) 平面上的投影曲线为例．将 \(\Gamma:\)
+ \BookAQMathMark{au515-system}{\begin{bookaucases}[.93]F(x,y,z)=0,\\G(x,y,z)=0\end{bookaucases}}
+ 中的 \(z\) 消去，得到 \(\varphi(x,y)=0\)，}\par
+\BookAUG{2.03}
+\noindent 则曲线 \(\Gamma\) 在 \(xOy\) 面上的投影曲线包含于曲线
+ \BookAQMathMark{au515-proj}{\begin{bookaucases}[.93]\varphi(x,y)=0,\\z=0.\end{bookaucases}}\par
+\BookAUFixed{au515-how}{113.8}{47.9}{\BookAUBLBox{54}{%
+ \BookCirc{1}往 \(xOy\) 面投影，消 \(z\)；往 \(xOz\) 面投影，消 \(y\)；往 \(yOz\) 面投影，消 \(x\)．\\[.65mm]
+ \BookCirc{2}联立方程，且令 \(z=0\) 或 \(y=0\) 或 \(x=0\)．}}
+\BookAUFixed{au515-cylinder-xy}{71.1}{65.50}{\BookAUKey{diagram-l17-space-projection}%
+ \BookAURef{part-l17-space-projection}{\BookAUArt{space-projection}}}
+\BookNOverlay{%
+ \draw[au arrow]([xshift=-5.7mm]au515-system.south east)to[out=-61,in=136]
+ ([xshift=8.53mm,yshift=.12mm]au515-how.north west);
+ \draw[au arrow]([xshift=-5.75mm,yshift=-.43mm]au515-proj.south east)to[out=-47,in=68]
+ ([xshift=3.70mm,yshift=-1.10mm]au515-cylinder-xy.north);}
+\BookAUG{1.9}
+\indent 曲线 \(\Gamma\) 在其他平面上的投影曲线可类似求得．\par
+\BookAUG{30.93}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=3.05mm,bottom=3.15mm]
+\BookAUNPace{16.45}\fontsize{9.55bp}{16.45bp}\selectfont\BookAUKey{note-l17-space-projection}将
+ \(\begin{bookaucases}[.91]F(x,y,z)=0,\\G(x,y,z)=0\end{bookaucases}\) 消去某变量（例如消去 \(z\)），便得该曲线在 \(z=0\) 平面上的投影曲线方程
+ \(\begin{bookaucases}[.91]f(x,y)=0,\\z=0,\end{bookaucases}\) 如果 \(f(x,y)=0\) 能容易地写出它的参数式：\par
+\BookAUG{1.9}
+\BookAUD{x=x(t),\ y=y(t),\ t\in I\text{，}}
+\BookAUG{1.55}
+\noindent 其中 \(I\) 为某区间，则以 \(x=x(t),\ y=y(t)\) 代入原曲线的方程中，
+ 若能解得单值的 \(z=z(t)\)，则得原曲线的参数式：\par
+\BookAUG{1.7}
+\BookAUD{x=x(t),\ y=y(t),\ z=z(t),\ t\in I\text{．}}
+\BookAUG{1.45}
+\indent 如将 \(\Gamma:\ \begin{bookaucases}[.91]x^2+y^2=1,\\z=x+y\end{bookaucases}\) 的方程化为参数形式\par
+\BookAUG{1.2}
+\BookAUD{\begin{bookaucases}[.91]x=\cos t,\\y=\sin t,\\z=\cos t+\sin t\end{bookaucases}\quad(0\leqslant t\leqslant2\pi)\text{．}}
+\end{booknote}
+\BookAUFlow{515}{17.80}
+\BookAUG{5.4}
+\BookATMinor{空间曲面}{space-surface}
+\BookAUStartParts
+\BookAUG{2.60}
+\BookAUPart{surface-equation}{曲面方程：\(F(x,y,z)=0\)．}
+\BookAUG{2.15}
+\BookAUPart{quadrics}{二次曲面．}
+% 原印516才开真实二次曲面表，515不提前发新表题。

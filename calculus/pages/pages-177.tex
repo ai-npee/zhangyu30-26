@@ -1,0 +1,40 @@
+% 原印177；例4.14解与常用高阶导数蓝框，例4.15分析延至178。
+\BookNTop{177}{17.05}{1.1}
+但这样算下去，很难找到规律．想到 $\displaystyle\cos x=\sin\left(x+\dfrac\pi2\right)$，则有
+\BookHGap{3.90}
+\BookNMathCentre{y'=(\sin x)'=\cos x=\sin\left(x+\dfrac\pi2\right)\text{，}}
+\BookHGap{4.8}
+\BookNMathCentre{y''=\left[\sin\left(x+\dfrac\pi2\right)\right]'=\cos\left(x+\dfrac\pi2\right)=
+ \sin\left(x+\dfrac\pi2+\dfrac\pi2\right)=\sin\left(x+2\cdot\dfrac\pi2\right)\text{，}}
+\BookHGap{4.9}
+\BookNMathCentre{y'''=\left[\sin\left(x+2\cdot\dfrac\pi2\right)\right]'=
+ \cos\left(x+2\cdot\dfrac\pi2\right)=\sin\left(x+3\cdot\dfrac\pi2\right)\text{，}}
+\BookHGap{4.8}
+\noindent 于是\par
+\BookHGap{3.47}
+\BookNMathCentre{y^{(n)}=\sin\left(x+n\cdot\dfrac\pi2\right)\text{，}}
+\BookHGap{3.87}
+\noindent 即\par
+\BookHGap{4.45}
+\BookNMathCentre{(\sin x)^{(n)}=\sin\left(x+n\cdot\dfrac\pi2\right),\ n=1,\,2,\,\cdots\text{．}}
+\end{booksolution}
+
+\BookHGap{.82}
+\BookMethod{在没有相应的高阶公式情况下，可以逐阶求导，探索规律，写出通项的表达式．}
+\BookFormula{$(\sin x)'=\cos x$，$(\cos x)'=-\sin x$．}
+\BookHGap{.18}
+\begin{booknote}[top=2.22mm,bottom=2.28mm]
+常用高阶导数（$n$ 为正整数）：\par
+\noindent\input{assets/derivative-172-181/p177-higher-derivatives-note}\par
+\indent 考生若能记住这些式子，那是最好的．若记不住，学会推导的方式，在考试中快速计算出来，也是可以的．\par
+\end{booknote}
+\end{bookexample}
+\BookHGap{.75}
+
+\begin{bookexample}{ex-l04-015}
+设 $\displaystyle y=\dfrac{1-x}{1+x}$，则 $y^{(n)}(0)=$（\BookNOpenAnswer）．
+\BookNFour{ex-l04-015}{$(-1)^n2\cdot n!$}{$-2^n\cdot n!$}{$2^n\cdot(n-1)!$}{$-2^n\cdot(n-1)!$}
+\BookHGap{.37}
+\begin{booknanalysis}
+\BookNAnalysisLine{本题不能直接套用常用高阶导数公式，可考虑先转化为有常用高阶导数公式的式子．因}\par
+% 真实分析跨页，在178闭合。

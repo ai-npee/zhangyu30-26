@@ -1,0 +1,64 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zy30-transform-equals}[2026/12/19 Shared semantic labelled equality with uninterrupted vector rules]
+\RequirePackage{amsmath}
+\RequirePackage{graphicx}
+\RequirePackage{extarrows}
+\RequirePackage{accsupp}
+\RequirePackage{pgf}
+\makeatletter
+% Use the original measured shaft only as a size witness. No glyphs are tiled.
+% The visible strokes are two PDF vector rules, painted in the active colour.
+\newcommand*{\zyThirty@SolidShaft}{%
+ \hbox{%
+  \vrule width0pt height\zyThirty@ShaftHeight depth\zyThirty@ShaftDepth
+  \BeginAccSupp{method=escape,ActualText={=}}%
+  % An invisible selectable equals retains the semantic character in readers
+  % that ignore ActualText placed on drawing-only nodes.
+  \smash{\rlap{\pgfsys@beginscope\pgfsetfillopacity{0}%
+                      \hbox{$\m@th\textstyle=$}\pgfsys@endscope}}%
+  $\m@th\textstyle\smash{\vcenter{\offinterlineskip
+   \hrule width\zyThirty@ShaftWidth height\zyThirty@ShaftStroke
+   \kern\zyThirty@ShaftSpace
+   \hrule width\zyThirty@ShaftWidth height\zyThirty@ShaftStroke}}$%
+  \EndAccSupp{}}}
+\newcommand{\zyThirty@Label}[1]{%
+ \text{\fontsize{\zyThirty@LabelSize}{\zyThirty@LabelLead}\selectfont
+  \setbox\@tempboxa=\hbox{#1}%
+  \ifdim\wd\@tempboxa<\zyThirty@LabelMin
+    \hbox to\zyThirty@LabelMin{\hfil\box\@tempboxa\hfil}%
+  \else\box\@tempboxa\fi}}
+\newcommand{\zyThirty@Transform}[2]{%
+ \begingroup
+ \IfBlankTF{#1}{\def\zyThirty@Lower{}}{\def\zyThirty@Lower{\zyThirty@Label{#1}}}%
+ \IfBlankTF{#2}{\def\zyThirty@Upper{}}{\def\zyThirty@Upper{\zyThirty@Label{#2}}}%
+ \setbox\z@\hbox{\xlongequalsignfill@\displaystyle}%
+ \edef\zyThirty@ShaftHeight{\the\ht\z@}%
+ \edef\zyThirty@ShaftDepth{\the\dp\z@}%
+ \setbox\tw@\vbox{\m@th
+  \hbox{$\scriptstyle\mkern8mu{\zyThirty@Lower}\mkern8mu$}%
+  \hbox{$\scriptstyle\mkern8mu{\zyThirty@Upper}\mkern8mu$}%
+  \copy\z@}%
+ \edef\zyThirty@ShaftWidth{\the\wd\tw@}%
+ \dimen@=.047\dimexpr\f@size pt\relax\edef\zyThirty@ShaftStroke{\the\dimen@}%
+ \dimen@=.122\dimexpr\f@size pt\relax\edef\zyThirty@ShaftSpace{\the\dimen@}%
+ \mathrel{\mathop{\zyThirty@SolidShaft}\limits
+  \IfBlankF{#2}{^{\zyThirty@Upper}}%
+  \IfBlankF{#1}{_{\zyThirty@Lower}}}%
+ \endgroup}
+\NewDocumentCommand{\BookTransformEquals}{O{} D<>{0pt} m}{%
+ \IfBlankTF{#1#3}{=}{%
+  \mathrel{\begingroup
+   \dimen@=.865\dimexpr\f@size pt\relax
+   \edef\zyThirty@LabelSize{\the\dimen@}%
+   \dimen@=1.165\dimen@
+   \edef\zyThirty@LabelLead{\the\dimen@}%
+   \dimen@=\dimexpr #2-2.13mm\relax
+   \ifdim\dimen@<0pt\dimen@=0pt\fi
+   \edef\zyThirty@LabelMin{\the\dimen@}%
+   \mathchoice
+   {\zyThirty@Transform{#1}{#3}}
+   {\zyThirty@Transform{#1}{#3}}
+   {\scalebox{.735}{$\m@th\textstyle\zyThirty@Transform{#1}{#3}$}}
+   {\scalebox{.565}{$\m@th\textstyle\zyThirty@Transform{#1}{#3}$}}\endgroup}}}
+\makeatother
+\endinput

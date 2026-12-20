@@ -1,0 +1,30 @@
+% Both tangent lines are analytic tangents to the respective quadratic arcs.
+\begin{tikzpicture}[x=1mm,y=1mm,>=Stealth,line width=.185mm,
+ every node/.style={inner sep=0pt,outer sep=.16mm,font=\fontsize{8.75bp}{10bp}\selectfont}]
+ \begin{scope}
+  \draw[->](-4.4,0)--(34.2,0) node[below right,xshift=-.47mm,yshift=-.20mm]{$x$};
+  \draw[->](0,-4.2)--(0,19.6) node[left]{$y$};
+  \node[below left]at(0,0){$O$};
+  \draw[domain=5.8:25.7,samples=70]plot(\x,{8.9+.35*(\x-15.4)+.085*(\x-15.4)^2});
+  \draw(8.25,{8.9+.35*(8.25-15.4)})--(29.0,{8.9+.35*(29-15.4)});
+  \draw[densely dashed,line width=.135mm](5.8,0)--(5.8,13.3736)(15.4,0)--(15.4,8.9)
+       (25.7,0)--(25.7,21.52265);
+  \fill(15.4,8.9)circle(.32);
+  \node[below]at(5.8,0){$a$};\node[below]at(15.4,0){$x_0$};\node[below]at(25.7,0){$b$};
+  \node[above]at(27,21.35){$y=f(x)$};
+  \node at(15.4,-6.8){\BookKPanelTag{fig-l05-003}{a}};
+ \end{scope}
+ \begin{scope}[xshift=46.8mm]
+  \draw[->](-4.4,0)--(34.2,0) node[below right,xshift=-.47mm,yshift=-.20mm]{$x$};
+  \draw[->](0,-4.2)--(0,19.6) node[left]{$y$};
+  \node[below left]at(0,0){$O$};
+  \draw[domain=2.5:25.3,samples=70]plot(\x,{15.1+.29*(\x-11.4)-.073*(\x-11.4)^2});
+  \draw(3.5,{15.1+.29*(3.5-11.4)})--(21.2,{15.1+.29*(21.2-11.4)});
+  \draw[densely dashed,line width=.135mm](2.5,0)--(2.5,6.73667)
+        (11.4,0)--(11.4,15.1)(25.3,0)--(25.3,5.02667);
+  \fill(11.4,15.1)circle(.32);
+  \node[below]at(2.5,0){$a$};\node[below]at(11.4,0){$x_0$};\node[below]at(25.3,0){$b$};
+  \node[above right]at(23.6,10.9){$y=f(x)$};
+  \node at(15.4,-6.8){\BookKPanelTag{fig-l05-003}{b}};
+ \end{scope}
+\end{tikzpicture}

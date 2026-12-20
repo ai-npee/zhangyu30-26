@@ -1,0 +1,19 @@
+% 蓝色小图的几何意义：真曲线、在x0处的切线及微分与增量。
+\begin{tikzpicture}[x=1mm,y=1mm,line cap=round,bookteal,font=\fontsize{7.45bp}{8.4bp}\selectfont]
+ \draw[-{Stealth[length=1.35mm]},line width=.21mm](-4.9,0)--(18.6,0)node[below left,inner sep=.34mm]{$x$};
+ \draw[-{Stealth[length=1.35mm]},line width=.21mm](0,-2.2)--(0,13.4)node[right,inner sep=.25mm]{$y$};
+ \def\fx{2.55+.245*(2.0+2)+.038*(2.0+2)^2}
+ \def\fy{2.55+.245*(11.6+2)+.038*(11.6+2)^2}
+ \def\dyt{.245+.076*(2.0+2)}
+ \draw[line width=.21mm,domain=-3:14.5,samples=57,smooth,variable=\r]
+   plot({\r},{2.55+.245*(\r+2)+.038*(\r+2)^2});
+ \draw[line width=.19mm](-.38,{(\fx)+(\dyt)*(-.38-2)})--(15.3,{(\fx)+(\dyt)*(15.3-2)});
+ \draw[densely dashed,line width=.15mm](2.0,0)--(2.0,{\fx})--(11.6,{\fx}) (11.6,0)--(11.6,{\fy});
+ \draw[decorate,decoration={brace,amplitude=.62mm},line width=.16mm](11.65,{\fx})--(11.65,{(\fx)+9.6*(\dyt)})
+  node[midway,left,inner sep=.37mm]{$\mathrm dy$};
+ \draw[decorate,decoration={brace,mirror,amplitude=.76mm},line width=.16mm](12.82,{\fx})--(12.82,{\fy})
+  node[midway,right,inner sep=.40mm]{$\Delta y$};
+ \node[below left,inner sep=.45mm]at(0,0){$O$};
+ \node[below,inner sep=.50mm]at(2.04,0){$x_0$};
+ \node[below,inner sep=.50mm]at(11.63,0){$x_0+\Delta x$};
+\end{tikzpicture}

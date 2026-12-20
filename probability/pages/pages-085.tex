@@ -1,0 +1,54 @@
+% Example 3.8's existing note continues on this leaf without a new badge.
+\bookbody{9.54}{21.9}
+\begin{probnotepanel}[before skip=0pt,after skip=4.0mm,top=2.8mm,bottom=1.85mm]{}
+ \bookbody{9.54}{25.0}
+ \par 当$z<0$时，$F_Z(z)=0$；
+ \par 当$0\leqslant z<1$时，$\displaystyle F_Z(z)=\int_0^z\mathrm dx\int_0^{z-x}2y\mathrm e^{-x}\,\mathrm dy
+  =z^2-2z-2\mathrm e^{-z}+2$；
+ \par 当$z\geqslant1$时，$\displaystyle F_Z(z)=1-\int_0^1\mathrm dy\int_{z-y}^{+\infty}2y\mathrm e^{-x}\,\mathrm dx
+  =1-2\mathrm e^{-z}$．
+ \par 因此$Z=X+Y$的概率密度为
+ \begingroup\bookbody{9.54}{16.5}\probDisplay{\hspace{-13.7mm}f_Z(z)=\begin{probcompactcases}
+  2z+2\mathrm e^{-z}-2,&0<z<1,\\[.62mm]2\mathrm e^{-z},&z>1,\\[.62mm]0,&\text{其他}.\end{probcompactcases}}\endgroup
+ \probFloatArtTight{122.45mm}{30.95mm}{46.65mm}{pages/figures/p085-sum-cdf}{\probfigurelabel{sumconvfig}{sumconvfig-text}}
+\end{probnotepanel}
+\end{bookexample}
+\begin{bookexample}\probnewex{rectproduct}
+设二维随机变量$(X,\ Y)$在矩形区域$D=\{(x,\ y)\mid0\leqslant x\leqslant2,\ 0\leqslant y\leqslant1\}$上服从均匀分布，
+求边长为$X$和$Y$的矩形面积$Z$的概率密度．
+\vspace{2.85mm}
+\begin{booksolution}\bookterm{方法一}\enspace
+令$\begin{probcompactcases}u=xy,&\\v=y,&\end{probcompactcases}$，
+则$\begin{probcompactcases}x=\probboxed{rectvdenom}{\dfrac uv},&\\y=v,&\end{probcompactcases}$则雅可比行列式为
+\probAside{\booklinkaside{rectvdenom.north east}{6.7mm}{3.8mm}{20}{$v\ne0$}}
+\vspace{3.8mm}
+\probDisplay{J=\begin{vmatrix}\dfrac1v&-\dfrac u{v^2}\\[.95mm]0&1\end{vmatrix}=\frac1v,}
+\vspace{3.2mm}
+\probEqPrefix{则}{f(u,v)=\frac12\cdot\frac1{|v|}=\frac1{2v},}
+\vspace{3.8mm}
+\probEqPrefix{所以}{\begin{aligned}[t]
+ f_U(u)&=\int_{-\infty}^{+\infty}\frac1{2v}\,\mathrm dv
+  =\int_{\frac u2}^{1}\frac1{2v}\,\mathrm dv=\bookwordanchor{rectuintarg}{$\displaystyle\left.\frac12\ln v\right|_{\frac u2}^{1}$}\\[3mm]
+ &=\frac12(\ln2-\ln u),0<u<2,
+ \end{aligned}}
+\probBlueArt{134.95mm}{139.45mm}{pages/figures/p085-product-uv}
+\probAside{\probArrow{rectuintarg.east}{134.1mm}{149.7mm}{14}{142}}
+\vspace{2.7mm}
+\probEqPrefix{即}{f_Z(z)=\begin{probcompactcases}\dfrac12(\ln2-\ln z),&0<z<2,\\0,&\text{其他}.\end{probcompactcases}}
+\par\bookterm{方法二}\enspace 由题设$Z=XY$，$(X,\ Y)$的概率密度为
+\vspace{1.8mm}
+\par\indent $\displaystyle f(x,y)=\begin{probcompactcases}\probboxed{rectuniforminv}{\dfrac12},&
+ \bookwordanchor{rectproductbounds}{$0\leqslant x\leqslant2,\ 0\leqslant y\leqslant1$},\\0,&\text{其他}.\end{probcompactcases}$
+\probAside{\probLeftAside{rectuniforminv.north west}{-5.0mm}{-.45mm}{14}{$\displaystyle\frac1{S_D}$}
+ \probAt{104.95mm}{187.95mm}{\shortstack[l]{用卷积公式“三部曲”：\\\bookcircled{1}换字母。\\[1.1mm]
+  $0<x\leqslant2,\ 0\leqslant\frac zx\leqslant1\Rightarrow0<x\leqslant2,\ 0\leqslant z\leqslant x$。\\[1.0mm]\bookcircled{2}换区域。}}
+ \probArrow{rectproductbounds.north east}{104.1mm}{192.75mm}{14}{196}
+ \probArrow{rectproductbounds.south west}{102.8mm}{206.0mm}{-16}{189}
+ \probAt{81.5mm}{198.9mm}{$y\to\frac zx$}}
+\probBlueArt{105.45mm}{209.0mm}{pages/figures/p085-product-domain}
+\vspace{1.65mm}
+\par 用卷积公式
+\vspace{2.2mm}
+\par\indent$\displaystyle f_Z(z)=\int_{-\infty}^{+\infty}\frac1{|x|}f\left(x,\frac zx\right)\mathrm dx,
+ \quad0\leqslant z\leqslant x\leqslant2$．
+% Example 3.9's method two and its note continue on printed 86.

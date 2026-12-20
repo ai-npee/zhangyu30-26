@@ -1,0 +1,68 @@
+% 原印221，例6.12完整；原例6.13题干跨页，仅起同一个例。
+\BookQTop{221}{17.16}{-1.55}
+\begin{bookexample}{ex-l06-012}
+设函数 $f(x)$ 在 $[0,1]$ 上二阶可导，且 $\BookQIntegral01{f(x)}=0$，则（\BookNOpenAnswer）．
+\BookHGap{1.3}
+\BookQChoiceGrid{ex-l06-012}{当 $f'(x)<0$ 时，\BookHM{f(\frac12)<0}}{当 $f''(x)<0$ 时，\BookHM{f(\frac12)<0}}%
+ {当 $f'(x)>0$ 时，\BookHM{f(\frac12)<0}}{当 $f''(x)>0$ 时，\BookHM{f(\frac12)<0}}
+\BookHGap{1.20}
+\BookAnalysis{与二阶及高阶导数有关的不等式考虑泰勒公式．}
+\begin{booksolution}
+应选 \BookQChoiceReturn{ex-l06-012}{D}．
+\BookHGap{.60}
+\BookNSolutionMethod{已知 $f(x)$ 在 $[0,1]$ 上二阶可导，则由带拉格朗日余项的\BookQMeanLink{009}{泰勒公式}有}
+\BookHGap{3.39}
+\BookNMathCentre{f(x)=f\!\left(\dfrac12\right)+f'\!\left(\dfrac12\right)\!\left(x-\dfrac12\right)
+ +\dfrac12f''(\xi)\left(x-\dfrac12\right)^2\text{，}}
+\BookHGap{2.92}
+\noindent 其中 $\xi$ 介于 $x$ 与 $\displaystyle\dfrac12$ 之间．对上式在 $[0,1]$ 上取积分得\par
+\BookHGap{4.15}
+\BookNMathLeft{6.0}{\BookQIntegral01{f(x)}=\BookQIntegral01{f\!\left(\dfrac12\right)}
+ +\BookNUnder{p221-zero-integral}{$\displaystyle\BookQIntegral01{f'\!\left(\dfrac12\right)\left(x-\dfrac12\right)}$}
+ +\dfrac12\BookQIntegral01{f''(\xi)\left(x-\dfrac12\right)^2}}
+\BookNAttachedText{p221-zero-integral}{p221-signed-area}{east}{47.95}{0.03}{west}{\BookQAsset{p221-signed-area}}
+\BookNAttachedText{p221-signed-area}{p221-signed-text}{north west}{-1.25}{2.08}{south west}{%
+ \BookHCyan{可以从几何上直接得出}\\[.29mm]\BookHCyan{$\BookQIntegral0{2x_0}{(x-x_0)}=0$}}
+\BookNArrow{p221-zero-integral.north east}{p221-signed-text.west}{-10}
+\BookHGap{4.75}
+\BookNMathLeft{19.9}{=f\!\left(\dfrac12\right)+f'\!\left(\dfrac12\right)\cdot\dfrac12
+ \left.\left(x-\dfrac12\right)^2\right|_{0}^{1}
+ +\dfrac12\BookQIntegral01{f''(\xi)\left(x-\dfrac12\right)^2}=0\text{，}}
+\BookHGap{4.65}
+\noindent 移项整理得 $\displaystyle f\!\left(\dfrac12\right)=-\dfrac12\BookQIntegral01{\BookNUnder{p221-not-constant}{$f''(\xi)$}\left(x-\dfrac12\right)^2}$．\par
+\BookNAttachedText{p221-not-constant}{p221-variable-why}{east}{25.56}{2.55}{west}{%
+ \BookHCyan{$f''(\xi)$ 不能提至积分号外，因为此处的 $\xi$ 与 $x$ 有}\\
+ \BookHCyan{关，是 $\xi=\xi(x)$，不是常数．}}
+\BookNOverlay{\draw[harr](p221-not-constant.south)to[out=-19,in=220]([xshift=-.46mm]p221-variable-why.south west);}
+\BookHGap{3.58}
+\indent 故当 $f''(x)>0$ 时，有 $f''(\xi)>0$，则 \BookNUnder{p221-negative}{$\displaystyle f\!\left(\dfrac12\right)<0$}．因此选 \BookQChoiceReturn{ex-l06-012}{D}．\par
+\BookNAttachedText{p221-negative}{p221-integral-sign}{east}{22.0}{-.47}{west}{\BookHCyan{由积分保号性，$\displaystyle\BookQIntegral01{f''(\xi)\left(x-\dfrac12\right)^2}>0$}}
+\BookNArrow{p221-negative.south}{p221-integral-sign.west}{21}
+\BookHGap{6.70}
+\BookNSolutionMethod{先写出泰勒公式 $\displaystyle f(x)=f\!\left(\dfrac12\right)+f'\!\left(\dfrac12\right)\!\left(x-\dfrac12\right)+%
+ \BookNRect{p221-positive-term}{$\displaystyle\dfrac{f''(\xi)}2\left(x-\dfrac12\right)^2$}$．}
+\BookNAttachedText{p221-positive-term}{p221-term-nonnegative}{east}{5.45}{2.0}{west}{\BookHCyan{非负}}
+\BookNArrow{p221-positive-term.east}{p221-term-nonnegative.west}{-5}
+\BookNAttachedText{p221-positive-term}{p221-xi-range}{south east}{4.2}{-1.2}{north west}{%
+ \BookHCyan{$\displaystyle\xi\in\left(x,\dfrac12\right)\subset(0,1)$}\\[.47mm]
+ \BookHCyan{$\displaystyle\left(\text{或 }\left(\dfrac12,x\right)\right)$}}
+\BookNArrow{p221-positive-term.south}{p221-xi-range.west}{12}
+\BookHGap{3.95}
+若 $f''(\xi)>0$，则 $\displaystyle\dfrac{f''(\xi)}2\left(x-\dfrac12\right)^2\ge0$，故
+$\displaystyle f(x)\ge f\!\left(\dfrac12\right)+f'\!\left(\dfrac12\right)\!\left(x-\dfrac12\right)$．
+\BookHGap{3.20}
+对上式两边同时积分，在 $[0,1]$ 上有
+\BookHGap{3.5}
+\BookNMathCentre{\BookQIntegral01{f(x)}>
+ \BookQIntegral01{\left[f\!\left(\dfrac12\right)+f'\!\left(\dfrac12\right)\!\left(x-\dfrac12\right)\right]}\text{，}}
+\BookHGap{3.74}
+\BookNPromptMath{故}{\BookQIntegral01{\left[f\!\left(\dfrac12\right)+f'\!\left(\dfrac12\right)\!\left(x-\dfrac12\right)\right]}<0\text{，}}
+\BookHGap{3.1}
+\noindent 因为 $\displaystyle\BookQIntegral01{f'\!\left(\dfrac12\right)\!\left(x-\dfrac12\right)}=0$，所以 $\displaystyle\BookQIntegral01{f\!\left(\dfrac12\right)}<0$，
+$\displaystyle f\!\left(\dfrac12\right)<0$．\par
+\end{booksolution}
+\end{bookexample}
+\BookHGap{1.95}
+\begin{bookexample}{ex-l06-013}
+\BookNExampleLine{设函数 $f(x)$ 在区间 $[-1,1]$ 上具有三阶连续导数，且 $f(-1)=0$，$f(1)=1$，$f'(0)=0$，证}\par
+% 真实原印222页首为「明：在区间…」；合订继续本题，不闭例。

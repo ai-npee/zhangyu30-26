@@ -1,0 +1,68 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0672-0681}[2026/12/20 Optional printed folios 672--681]
+\RequirePackage{foundationcalculus-body-0662-0671}
+\newcommand\BookBKrootp{\sqrt{a^2-x^2}}
+\newcommand\BookBKTpow[1]{(a^2-x^2)^{#1}}
+\newcommand\BookBKlim{\left(-\frac{\pi}{2}<t<\frac{\pi}{2}\right)}
+\newcommand\BookBKTrigCall[2]{%
+ \BookNMark{bk-#1-start}{\BookBGK{call-opt-integral-tri-#1}\BookBGJ{fig-opt-integral-tri-#1}{#2}}}
+% Editable source triangles. x is from the trim; dy is from the true source text.
+% Id, right-angle flip, x mm, downward mm, opposite/base/hypotenuse/angle.
+\newcommand\BookBKTrigDraw[4]{\BookBKTri{#1}{#2}{#3}{#4}{x}{\BookBKrootp}{a}{t}}
+\newcommand\BookBKTri[8]{%
+ \BookNOverlay{%
+  \coordinate(bk-#1-X)at([xshift=#3mm]current page.north west);
+  \coordinate(bk-#1-Y)at([yshift={\dimexpr 0mm-#4mm\relax}]bk-#1-start.base);
+  \coordinate(bk-#1-origin)at(bk-#1-X |- bk-#1-Y);
+  \begin{scope}[shift={(bk-#1-origin)},x=1mm,y=1mm,
+   bkblue/.style={draw=bookblue!65!bookline,line width=.24mm,line cap=round,line join=round},
+   bklabel/.style={text=bookblue!70!bookline,inner sep=.18mm,font=\fontsize{9.05bp}{10bp}\selectfont}]
+   \ifnum#2=0\relax
+     \draw[bkblue] (0,0)--(21,0)--(21,11)--cycle;
+     \draw[bkblue,line width=.15mm] (2.58,0) arc[start angle=0,end angle=26.2,radius=2.58];
+     \node[bklabel,anchor=south west] at(4,.15){\(#8\)};
+     \node[bklabel,anchor=west] at(21.3,5){\(#5\)};
+     \node[bklabel,anchor=south] at(10.7,6.5){\BookBGK{fig-opt-integral-tri-#1}\BookBGJ{call-opt-integral-tri-#1}{\(#7\)}};
+     \coordinate(bk-#1-end)at(6.1,7.2);
+   \else
+     \draw[bkblue] (0,0)--(21,0)--(0,11)--cycle;
+     \draw[bkblue,line width=.15mm] (18.42,0) arc[start angle=180,end angle=153.8,radius=2.58];
+     \node[bklabel,anchor=south east] at(16.8,.14){\(#8\)};
+     \ifnum#1=25\relax
+       \node[bklabel,anchor=east] at(-.27,3.05){\(#5\)};
+     \else
+       \node[bklabel,anchor=east] at(-.27,5){\(#5\)};
+     \fi
+     \ifnum#1=26\relax
+       \node[bklabel,anchor=south] at(11.8,8.3){\BookBGK{fig-opt-integral-tri-#1}\BookBGJ{call-opt-integral-tri-#1}{\(#7\)}};
+     \else
+       \node[bklabel,anchor=south] at(11,6.4){\BookBGK{fig-opt-integral-tri-#1}\BookBGJ{call-opt-integral-tri-#1}{\(#7\)}};
+     \fi
+     \ifnum#1=26\relax\coordinate(bk-#1-end)at(-2.7,-1.8);\else\coordinate(bk-#1-end)at(-3.4,8.05);\fi
+   \fi
+   \node[bklabel,anchor=north] at(10.7,-.9){\(#6\)};
+  \end{scope}
+  \ifnum#1=26\relax
+    \draw[draw=bookblue!65!bookline,line width=.215mm,-{Stealth[length=1.78mm,width=1.34mm]}]
+      ([xshift=1.7mm]bk-#1-start.east)to[out=-9,in=229](bk-#1-end);
+  \else
+    \draw[draw=bookblue!65!bookline,line width=.215mm,-{Stealth[length=1.78mm,width=1.34mm]}]
+      ([xshift=1.7mm]bk-#1-start.east)to[out=9,in=160](bk-#1-end);
+  \fi
+ }}
+\newcommand\BookBKPartRef[2]{\text{\BookBGJ{eq-opt-integral-#1-#2}{\BookCirc{#2}}}}
+\newcommand\BookBKUnderAns[3]{\mathop{\underline{#3}}\limits_{\text{\fontsize{9.15bp}{9.9bp}\selectfont\BookBGK{call-opt-integral-#1-#2}\BookBGJ{eq-opt-integral-#1-#2}{\BookCirc{#2}}}}}
+\newcommand\BookBKPartLabel[2]{\text{\BookBGK{eq-opt-integral-#1-#2}\BookBGJ{call-opt-integral-#1-#2}{\BookCirc{#2}}}}
+\newcommand\BookBKReserve[3]{\par\noindent\hspace*{#1}%
+ \BookBFMaxWidth{\dimexpr\linewidth-#1-#2\relax}{\(\displaystyle#3\)}\par}
+\newcommand\BookBKLeft[2]{\par\noindent\makebox[0pt][l]{#1}%
+ \hspace*{15mm}\makebox[\dimexpr\linewidth-15mm\relax][c]{%
+ \BookBFMaxWidth{\dimexpr\linewidth-15.2mm\relax}{\(\displaystyle#2\)}}\par}
+\newcommand\BookBKInlineLeft[2]{\par\noindent#1\hspace{1mm}%
+ \BookBFMaxWidth{\dimexpr\linewidth-18mm\relax}{\(\displaystyle#2\)}\par}
+\makeatletter
+% Standalone shell only: resumes the one inherited answer group without drawing a badge
+% or creating a false target for the omitted predecessor. Omits this when merging.
+\newcommand\BookBKResumeAns{\begingroup\def\@currenvir{bookBJIntegralAnswer}}
+\makeatother
+\endinput

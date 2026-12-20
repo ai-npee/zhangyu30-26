@@ -1,0 +1,20 @@
+\begin{tikzpicture}[x=.87mm,y=.87mm,every node/.style=abinklabel]
+ \path[use as bounding box](-9.6,-12.3)rectangle(65,24);
+ \draw[abarrow](0,0)--(-9,-9.5)node[below]{\(x\)};
+ \draw[abarrow](0,0)--(31.2,0)node[right]{\(y\)};
+ \draw[abarrow](0,0)--(0,19.8)node[left]{\(z\)};
+ \node[below left]at(0,0){\(O\)};
+ \draw[abblue](2.0,-5.3)..controls(3.7,4.3)and(8.4,9.0)..(12.0,9.27)
+ ..controls(17.8,9.2)and(22.3,4.5)..(24.8,-5.0)
+ ..controls(26.9,-11.6)and(1.4,-11.8)..(2.0,-5.3);
+ \draw[abblueguide](2.1,-5.6)..controls(7.2,-.87)and(21.7,-1.25)..(24.8,-5.4);
+ \draw[abblue](.6,4.78)--(9.1,14.25)--(31.6,15.82)--(24.0,6.68)--cycle;
+ \draw[abarrow](29.3,10.45)to[out=6,in=185](38.68,14.77)node[right]{切平面（数学一）};
+ \draw[abblueguide](11.8,9.18)--(11.86,-6.23)(7.53,7.5)--(7.53,-7.60);
+ \fill[bookteal](11.8,9.18)circle(.48mm)(11.86,-6.23)circle(.44mm)(7.53,-7.60)circle(.44mm);
+ \node[below right]at(11.86,-6.23){\((x,y)\)};
+ \node[below]at(10.55,-10){\((x+\Delta x,y+\Delta y)\)};
+ \draw[abarrow](8.00,7.13)to[out=193,in=12](-4.8,5.65)node[left]{\(\Delta z\)};
+ \draw[abarrow](9.5,-7.23)to[out=-97,in=90](11.7,-15.6)node[below]{\(\rho\)};
+\end{tikzpicture}
+

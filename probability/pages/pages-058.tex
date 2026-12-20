@@ -1,0 +1,43 @@
+% 2.14（续）及2.15证明、2.16两个小问。
+\bookbody{9.58}{25.10}
+\probDisplay{{}=\left.\left(2t-\frac{t^2}2\right)\right|_1^x+\left.\frac{t^2}2\right|_0^1
+ =2x-\frac{x^2}2-1\text{；}}
+\par 当$x\geqslant2$时，
+\probDisplay{F(x)=\int_{-\infty}^x f(t)\,\mathrm dt=\int_0^1t\,\mathrm dt+\int_1^2(2-t)\,\mathrm dt}
+\probDisplay{{}=\left.\frac{t^2}2\right|_0^1+\left.\left(2t-\frac{t^2}2\right)\right|_1^2=1\text{．}}
+\par 所以
+\probDisplay{F(x)=\begin{probcompactcases}
+ 0,&x<0,\\ \dfrac{x^2}2,&0\leqslant x<1,\\2x-\dfrac{x^2}2-1,&1\leqslant x<2,\\1,&x\geqslant2.\end{probcompactcases}}
+\end{probanswer}
+\bookbody{9.58}{25.10}
+\vspace{1.35mm}
+\begin{probproofanswer}
+因为$f(x)$是一个偶函数，所以$f(-x)=f(x)$，且
+ $\displaystyle1=\int_{-\infty}^{+\infty}f(x)\,\mathrm dx=2\int_0^{+\infty}f(x)\,\mathrm dx$，可得
+\probDisplay{\int_0^{+\infty}f(x)\,\mathrm dx=0.5\text{．}}
+\probresetsteps
+\par\probAnswerStep{a215subone}{q215subone}$\displaystyle F(-a)=\int_{-\infty}^{-a}f(x)\,\mathrm dx$，令$x=-t$，则
+ $\displaystyle F(-a)=\int_{+\infty}^a f(t)(-\mathrm dt)=\int_a^{+\infty}f(t)\,\mathrm dt=1-F(a)$．
+\probDisplay{\begin{aligned}
+ F(-a)&=\int_a^{+\infty}f(t)\,\mathrm dt=\int_0^{+\infty}f(t)\,\mathrm dt-\int_0^a f(t)\,\mathrm dt\\
+ &=0.5-\int_0^a f(x)\,\mathrm dx\text{．}
+ \end{aligned}}
+\probEqPrefix{\hspace{2em}\probAnswerStep{a215subtwo}{q215subtwo}}{\begin{aligned}[t]
+ P\{|X|<a\}&=P\{-a<X<a\}=F(a-0)-F(-a)\\[.8mm]
+ &=F(a)-[1-F(a)]\\[.8mm]
+ &=2F(a)-1\text{．}\end{aligned}}
+\probEqPrefix{\hspace{2em}\probAnswerStep{a215subthree}{q215subthree}}{\begin{aligned}[t]
+ P\{|X|>a\}&=P\{X<-a\}+P\{X>a\}=F(-a-0)+1-F(a)\\[.8mm]
+ &=1-F(a)+1-F(a)\\[.8mm]
+ &=2[1-F(a)]\text{．}\end{aligned}}
+\end{probproofanswer}
+\vspace{1.40mm}
+\begin{probanswer}\probresetsteps
+\probAnswerStep{a216subone}{q216subone}由于
+\probDisplay{\int_{-\infty}^{+\infty} f_X(x)\,\mathrm dx=\int_{-\infty}^{+\infty}\frac{k}{1+x^2}\,\mathrm dx
+ =\left.k\arctan x\right|_{-\infty}^{+\infty}=k\pi=1,}
+\par\noindent 因此$k=\dfrac1\pi$．
+\vspace{1.15mm}
+\par\probAnswerStep{a216subtwo}{q216subtwo}$X$的概率密度为
+ $\displaystyle f_X(x)=\frac1{\pi(1+x^2)}(x\in\mathbf R)$．随机变量$Y=1-\sqrt[3]X$的分布函数为
+% 2.16 的分布函数计算接印59。

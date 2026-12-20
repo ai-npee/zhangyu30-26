@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \path[use as bounding box](-7,-6)rectangle(25,14.6);
+ \draw[qaxis](-4.6,0)--(25.6,0)node[qplottext,right]{$x$};\draw[qaxis](0,-1.0)--(0,13.45)node[qplottext,above]{$f(x)$};
+ \draw[qguide](0,5.7)--(4.3,5.7)--(4.3,0) (0,10.2)--(21,10.2)--(21,0) (6.4,9.03)--(6.4,0);
+ \draw[qcurve](4.3,5.7)..controls(6.45,12.12)and(8.29,9.35)..(12.1,6.72)
+ ..controls(15.24,4.43)and(18.62,6.2)..(21,10.2);
+ \draw[qcurve](4.3,5.7)--(21,10.2) (2.22,7.9)--(11.86,10.44);
+ \node[qplottext,below left]at(0,0){$O$};\node[qplottext,left]at(0,5.7){$f(a)$};\node[qplottext,left]at(0,10.2){$f(b)$};
+ \node[qplottext,below]at(4.3,0){$a$};\node[qplottext,below]at(6.55,-.75){$\xi$};\node[qplottext,below]at(21,0){$b$};
+\end{tikzpicture}

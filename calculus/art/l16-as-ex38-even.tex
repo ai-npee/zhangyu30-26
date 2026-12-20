@@ -1,0 +1,17 @@
+% 原印497真实 f(x)=x 与 2−2x 向左偶延拓，端点开闭精确。
+\begin{tikzpicture}[x=15.1mm,y=14.2mm]
+ \path[use as bounding box](-1.62,-.63)rectangle(1.61,1.43);
+ \draw[aq arrow](-1.56,0)--(1.43,0)node[aq text,right=.25mm]{\(x\)};
+ \draw[aq arrow](0,-.55)--(0,1.32)node[aq text,right=.34mm]{\(y\)};
+ \foreach \u in {-1,1}{
+  \draw[aq blue](0,0)--({.5*\u},.5) ({.5*\u},1)--(\u,0);
+  \draw[aq blue,densely dashed]({.5*\u},0)--({.5*\u},1);
+  \fill[bookteal]({.5*\u},.5)circle(.60mm);
+  \filldraw[aq blue,fill=white]({.5*\u},1)circle(.60mm);}
+ \foreach \i/\j in {-1/{-1},-.5/{-\tfrac12},.5/{\tfrac12},1/{1}}
+  \node[aq text,below=.36mm]at(\i,0){\(\j\)};
+ \foreach \i/\j in {.5/{\tfrac12},1/1}{
+  \draw[aq blue](0,\i)--(.061,\i);
+  \node[aq text,left=.29mm]at(0,\i){\(\j\)};}
+ \node[aq text,below left=-.08mm]at(0,0){\(O\)};
+\end{tikzpicture}

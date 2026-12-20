@@ -1,0 +1,61 @@
+% 原印676：续25，真实蓝三角2幅；26、27和28前半。
+\BookBJPage{676}{17.1}{.46}
+ \indent 令 \(x+a=a\sec t\)，\BookBKTrigCall{025}{\BookBJM{\BookBJd x=a\sec t\tan t\,\BookBJd t}}．\par
+ \BookBKTri{025}{1}{146.2}{13.70}{\sqrt{(x+a)^2-a^2}}{a}{\raisebox{1.55mm}{\ensuremath{x+a}}}{t}
+ \BookBJGap{5.043}
+ \BookBJCenter{\begin{aligned}
+ \text{原式}&=\BookBJVar{\frac{a\sec t\tan t}{a\tan t}}t
+ =\BookBJVar{\sec t}t=\ln\BookBJAbs{\sec t+\tan t}+C_1\\[3.55pt]
+ &=\ln\BookBJAbs{\frac{x+a}{a}+\frac{\sqrt{2ax+x^2}}{a}}+C_1
+ =\ln\BookBJAbs{x+a+\sqrt{2ax+x^2}}+C\text{．}
+ \end{aligned}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.554}
+\begin{bookBJIntegralAnswer}{026}
+ 令 \BookBJM{t=x^{\frac n2}}，\BookBJM{\ln t=\frac n2\ln x}，
+ \BookBJM{\frac1t\BookBJd t=\frac n2\frac1x\BookBJd x}，则\par
+ \BookBJGap{4.428}
+ \BookBJCenter{\BookBHInt{\frac{1}{x\sqrt{x^n+a^2}}}
+ =\frac2n\BookBJVar{\frac{1}{t\sqrt{t^2+a^2}}}t\text{．}}
+ \BookBJGap{4.035}
+ \indent 令 \(t=a\tan u\)，\BookBJM{\BookBJd t=a\sec^2u\,\BookBJd u}，\BookBKTrigCall{026}{则}\par
+ \BookBKTri{026}{1}{123.8}{-5.8}{t}{a}{\sqrt{a^2+t^2}}{u}
+ \BookBJGap{4.519}
+ \BookBJCenter{\begin{aligned}
+ \text{原式}&=\frac2n\BookBJVar{\frac{1}{a\tan u\cdot a\sec u}a\sec^2u}u
+ =\frac{2}{an}\BookBJVar{\frac1{\sin u}}u\\[4.15pt]
+ &=\frac{2}{an}\ln\BookBJAbs{\csc u-\cot u}+C
+ =\frac{2}{an}\ln\BookBJAbs{\frac{\sqrt{a^2+t^2}}{t}-\frac at}+C\\[4.15pt]
+ &=\frac{2}{an}\ln\BookBJAbs{\frac{\sqrt{a^2+x^n}}{x^{\frac n2}}-\frac{a}{x^{\frac n2}}}+C
+ =\frac{2}{an}\ln\frac{\sqrt{a^2+x^n}-a}{\sqrt{x^n}}+C\text{．}
+ \end{aligned}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.004}
+\begin{bookBJIntegralAnswer}{027}
+ 令 \BookBJM{t=x^{\frac n2}}，\BookBJM{\ln t=\frac n2\ln x}，
+ \BookBJM{\frac1t\BookBJd t=\frac n2\frac1x\BookBJd x}，则\par
+ \BookBJGap{4.192}
+ \BookBJCenter{\BookBHInt{\frac{1}{x\sqrt{x^n-a^2}}}
+ =\frac2n\BookBJVar{\frac1t\frac1{\sqrt{t^2-a^2}}}t\text{．}}
+ \BookBJGap{4.100}
+ \indent 令 \(t=a\csc u\)，\BookBJM{\BookBJd t=-a\csc u\cot u\,\BookBJd u}，则\par
+ \BookBJGap{4.087}
+ \BookBJCenter{\begin{aligned}
+ \text{原式}&=-\frac2n\BookBJVar{\frac1{a\csc u\cdot a\cot u}a\csc u\cot u}u
+ =-\frac2n\BookBJVar{\frac1a}u=-\frac2{an}u+C=-\frac2{an}\arcsin\frac at+C\\[3.2pt]
+ &=-\frac2{an}\arcsin\frac{a}{\sqrt{x^n}}+C\text{．}
+ \end{aligned}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.978}
+\begin{bookBJIntegralAnswer}{028}
+ 令 \(t=\sqrt x\)，\(x=t^2\)，\BookBJM{\BookBJd x=2t\,\BookBJd t}．\par
+ \BookBJGap{4.362}
+ \BookBJCenter{\BookBJInt{\sqrt{\frac{x}{a^3-x^3}}}
+ =\BookBJVar{\frac{t}{\sqrt{a^3-t^6}}2t}t
+ =\frac23\BookBJVar{\frac1{\sqrt{a^3-t^6}}}{(t^3)}\text{，}}
+ \BookBJGap{4.388}
+ \noindent 令 \(t^3=u\)，则\par
+ \BookBJGap{3.930}
+ \BookBJCenter{\text{原式}=\frac23\BookBJVar{\frac1{\sqrt{a^3-u^2}}}u\text{，}}
+ \BookBJGap{3.930}
+ \noindent 令 \BookBJM{u=a^{\frac32}\sin z}，则 \BookBJM{\BookBJd u=a^{\frac32}\cos z\,\BookBJd z}．\par

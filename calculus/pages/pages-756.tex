@@ -1,0 +1,66 @@
+% 原印756：例13证尾，例14、15；页尾只有例16题干，解在下页。
+\BookBTPage{756}{17.55}{1.6}
+\BookBSintro{故\(\BookBTM{\lim_{x\to+\infty}\dfrac1x\BookBTI0x{[f(t)-a]}t}=0\)，也即
+ \(\BookBTM{\lim_{x\to+\infty}\dfrac1x\BookBTI0x{f(t)}t
+ =\lim_{x\to+\infty}\dfrac1x\BookBTI0x at}=a\)．}
+\end{bookBSSolution}
+\end{bookBSExample}
+\BookBTPace{17.55}
+\BookBTGap{2.83}
+\begin{bookBSExample}{014}
+\BookBFMaxWidth{\dimexpr\linewidth-\parindent-21.00mm\relax}{设\(f(x)\)在\([0,1]\)上具有二阶连续导数，\(f(0)=f(1)=0,\ f''(x)<0\)，证明：对于任意}\par\noindent\(x\in(0,1)\)，\(\BookBTM{\BookBTI01{\left|\dfrac{f''(x)}{f(x)}\right|}x}\ge4\)．
+\BookBTGap{5.6}
+\begin{bookBSSolution}{014}[proof]
+令\(f(x_0)=\max\{f(x)\}\)，则\(\dfrac1{|f(x)|}\ge\dfrac1{|f(x_0)|}\)．
+\BookBTGap{5.07}
+\BookBST[6.80mm]{\BookBFMaxWidth{\dimexpr\linewidth-6.9mm\relax}{于是\(\BookBTM{\BookBTI01{\left|\dfrac{f''(x)}{f(x)}\right|}x
+ \ge\dfrac1{|f(x_0)|}\BookBTI01{|f''(x)|}x}\)，且
+ \(\begin{cases}
+ f(x_0)-f(0)=f'(\xi_1)x_0,&\xi_1\in(0,x_0),\\
+ f(1)-f(x_0)=f'(\xi_2)(1-x_0),&\xi_2\in(x_0,1),
+ \end{cases}\)
+ 于是有}}
+\BookBTGap{4.0}
+\BookBTD{\begin{cases}
+ f'(\xi_1)=\dfrac{f(x_0)}{x_0},\\[2.4mm]
+ f'(\xi_2)=\dfrac{-f(x_0)}{1-x_0},
+ \end{cases}}
+\BookBTGap{4.91}
+\BookBSLeft[13.6mm]{又}{\BookBTI01{|f''(x)|}x\ge
+ \BookBTI{\xi_1}{\xi_2}{|f''(x)|}x\ge
+ \left|\BookBTI{\xi_1}{\xi_2}{f''(x)}x\right|
+ =|f'(\xi_2)-f'(\xi_1)|=|f(x_0)|\cdot\frac1{x_0(1-x_0)}\ge4|f(x_0)|\text{，}}
+\BookBTGap{5.0}
+\BookBST{其中\(x_0(1-x_0)=-\left(x_0-\dfrac12\right)^2+\dfrac14\le\dfrac14\)，
+ \(x_0\in(0,1)\)．故\(\BookBTM{\BookBTI01{\left|\dfrac{f''(x)}{f(x)}\right|}x}\ge 4\)．}
+\end{bookBSSolution}
+\end{bookBSExample}
+\BookBTGap{5.26}
+\begin{bookBSExample}{015}
+设\(f(x)\)在\([a,b]\)上单调递增且连续，证明
+ \(\BookBTM{\BookBTI ab{xf(x)}x\ge\dfrac{a+b}2\BookBTI ab{f(x)}x}\)．
+\BookBTGap{4.56}
+\begin{bookBSSolution}{015}[proof]
+\hspace{8.2mm}\(\BookBTM{\BookBTI ab{\left(x-\frac{a+b}2\right)f(x)}x
+ =\BookBTI a{\frac{a+b}2}{\left(x-\frac{a+b}2\right)f(x)}x
+ +\BookBTI{\frac{a+b}2}b{\left(x-\frac{a+b}2\right)f(x)}x}\)
+\BookBTGap{4.78}
+\BookBTR[55mm]{=f(\xi_1)\BookBTI a{\frac{a+b}2}{\left(x-\frac{a+b}2\right)}x
+ +f(\xi_2)\BookBTI{\frac{a+b}2}b{\left(x-\frac{a+b}2\right)}x}
+\BookBTGap{3.98}
+\BookBTR[55mm]{=-f(\xi_1)\frac{(b-a)^2}{8}+f(\xi_2)\frac{(b-a)^2}{8}\text{，}}
+\BookBTGap{3.92}
+\BookBST{其中\(a<\xi_1<\dfrac{a+b}2<\xi_2<b\)．}
+\BookBTGap{2.45}
+\BookBSintro{又\(f(x)\)在\([a,b]\)上单调递增，且\(\xi_2>\xi_1\)，则\(f(\xi_2)\ge f(\xi_1)\)，即}
+\BookBTGap{2.45}
+\BookBTD{-f(\xi_1)+f(\xi_2)\ge0\text{，}}
+\BookBTGap{2.41}
+\BookBTD{[-f(\xi_1)+f(\xi_2)]\cdot\frac18(b-a)^2\ge0\text{，}}
+\BookBTGap{3.05}
+\BookBSLeft[56.0mm]{故}{\BookBTI ab{xf(x)}x\ge\frac{a+b}2\BookBTI ab{f(x)}x\text{．}}
+\end{bookBSSolution}
+\end{bookBSExample}
+\BookBTGap{3.47}
+\begin{bookBSExample}{016}
+求极限\(\BookBTM{\lim_{n\to\infty}\BookBTI01{x^2\sin^2 n\pi x}x}\)．\par

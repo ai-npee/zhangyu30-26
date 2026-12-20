@@ -1,0 +1,75 @@
+% 原印418：同一14.8收束，14.9~14.12及真图14-15/16；整讲结束。
+\BookAKPage{418}{16.30}{.27}
+\BookAKE{I=I_1+I_2=\dfrac\pi2\ln2\text{．}}
+\end{bookAKanswer}
+\BookAKG{1.5}
+\begin{bookAKanswer}{009}
+设 \(D_1=\{(x,y)\mid0\leqslant x\leqslant1,0\leqslant y\leqslant x\}\)，
+ \(D_2=\{(x,y)\mid0\leqslant x\leqslant1,x\leqslant y\leqslant1\}\)，则\par
+\BookAKG{1.55}
+\BookAKE{\BookAKXY D{\BookYE^{\max\{x^2,y^2\}}}
+ =\BookAKXY{D_1}{\BookYE^{\max\{x^2,y^2\}}}+\BookAKXY{D_2}{\BookYE^{\max\{x^2,y^2\}}}
+ =\BookAKXY{D_1}{\BookYE^{x^2}}+\BookAKXY{D_2}{\BookYE^{y^2}}}
+\BookAKG{1.55}
+\BookAKEL{41.8}{=\BookAKTwoInt01x0x{\BookYE^{x^2}}y
+ +\BookAKTwoInt01y0y{\BookYE^{y^2}}x
+ =\BookAKInt01{x\BookYE^{x^2}}x+\BookAKInt01{y\BookYE^{y^2}}y=\BookYE-1\text{．}}
+\end{bookAKanswer}
+\BookAKG{1.8}
+\begin{bookAKanswer}{010}
+{\fontsize{9.48bp}{16.30bp}\selectfont 先画出积分区域 \(D\)（见\BookAKFigRef{015}{15}），然后将积分化为直角坐标系下的二重积分，再去计算，即\par}
+\BookAHSide{.773}{%
+ \BookAKG{.85}
+ \BookAKE{I=\BookAKDouble D{r^2\sin\theta\sqrt{1-r^2\cos^2\theta+r^2\sin^2\theta}}{r\,\mathrm d\theta}
+  =\BookAKXY D{y\sqrt{1-x^2+y^2}}}
+ \BookAKG{1.35}
+ \BookAKEL{14.8}{=\dfrac12\int_0^1\!\mathrm dx\int_0^x\!\sqrt{1-x^2+y^2}\,\mathrm d(1-x^2+y^2)
+ =\dfrac13\BookAKInt01{\left.(1-x^2+y^2)^{\frac32}\right|_0^x}x}
+ \BookAKG{1.20}
+ \BookAKEL{14.8}{=\dfrac13\BookAKInt01{\left[1-(1-x^2)^{\frac32}\right]}x\text{．}}
+ \BookAKG{.65}
+}{%
+ \BookAKG{4.4}
+ \noindent\makebox[0pt][l]{\hspace{14mm}\raisebox{-10.3mm}[0pt][0pt]{\BookNMark{ak418-fig15-mark}{\strut}}}
+ \BookAKFigure{015}%
+}
+\BookNNoteText{ak418-fig15-mark}{-23}{-11.1}{east}{\BookAKSmallText{\shortstack[l]{\(r=\sec\theta\)，即 \(r=\dfrac1{\cos\theta}\)，\\
+ 也即 \(r\cos\theta=1\)，得 \(x=1\)}}}
+\BookNArrow{ak418-fig15-mark.west}{ak418-fig15-mark-text.east}{-20}
+\BookAKG{1.55}
+\indent 设 \(x=\sin t\)，则
+ \(I=\dfrac13-\dfrac13\BookAKInt0{\frac\pi2}{\cos^4t}t
+ =\dfrac13-\dfrac13\times\dfrac34\times\dfrac12\times\dfrac\pi2=\dfrac13-\dfrac\pi{16}\)．
+\end{bookAKanswer}
+\BookAKG{1.30}
+\begin{bookAKanswer}{011}
+积分区域 \(D\) 为\BookAKFigRef{016}{16}中阴影部分，转换成直角坐标进行计算．\par
+\BookAHSide{.837}{%
+ \BookAKG{1.9}
+ \BookAKE{I=\BookAKXY D{x\BookYE^{-y^2}}
+ =\int_0^{+\infty}\!\BookYE^{-y^2}\,\mathrm dy\int_0^y\!x\,\mathrm dx
+ =\dfrac12\BookAKInt0{+\infty}{y^2\BookYE^{-y^2}}y
+ \BookTransformEquals{由\BookNRef{ex-l14-012}{例14.12}}\dfrac{\sqrt\pi}{8}\text{．}}
+}{\BookAKFigure{016}}
+\end{bookAKanswer}
+\BookAKG{1.45}
+\begin{bookAKanswer}{012}
+\BookAKSubA{1}~由二重积分的性质可知，当积分区域 \(D\) 包含了所有使被积函数 \(1-2x^2-y^2\) 大于等于零的区域，
+ 而不包含使被积函数 \(1-2x^2-y^2\) 小于零的区域，即当 \(D\) 是椭圆 \(2x^2+y^2=1\) 所围的平面闭区域时，
+ 此二重积分的值达到最大．\par
+\BookAKG{1.0}
+\indent\BookAKSubA{2}~由 \BookNRef{ans-l14-012-p1}{(1)} 知 \(D=\{(x,y)\mid2x^2+y^2\leqslant1\}\)，此时令
+ \(\begin{cases}x=\dfrac1{\sqrt2}r\cos\theta,\\y=r\sin\theta,\end{cases}\) 则\par
+\BookAKG{1.02}
+\BookAKE{\BookAKDouble D{(1-2x^2-y^2)}{\sigma}
+ =\BookAKTwoInt0{2\pi}\theta01{\left(1-r^2\cos^2\theta-r^2\sin^2\theta\right)\cdot
+ \left|\begin{vmatrix}\dfrac{\partial x}{\partial r}&\dfrac{\partial x}{\partial\theta}\\
+ \dfrac{\partial y}{\partial r}&\dfrac{\partial y}{\partial\theta}\end{vmatrix}\right|}r}
+\BookAKG{.92}
+\BookAKEL{53.9}{=\BookAKTwoInt0{2\pi}\theta01{(1-r^2)\dfrac1{\sqrt2}r}r}
+\BookAKG{.84}
+\BookAKEL{53.9}{=2\pi\cdot\dfrac1{\sqrt2}\BookAKInt01{(r-r^3)}r}
+\BookAKG{-.45}
+\BookAKEL{53.9}{=\sqrt2\pi\left.\left(\dfrac12r^2-\dfrac14r^4\right)\right|_0^1
+  =\dfrac{\sqrt2\pi}4\text{．}}
+\end{bookAKanswer}

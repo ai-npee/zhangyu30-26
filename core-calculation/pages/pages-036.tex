@@ -1,0 +1,59 @@
+% 核心计算原印 36，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{36}{17.3}{3.10}
+ \indent 令 \BookBJM{\frac1x=t}，则 \BookBJM{x=\frac1t(t\ne0)}，\par
+ \BookBJGap{3.615}
+ \BookBJCenter{\begin{aligned}
+ -\BookBJVar{\frac1{\sqrt{x^2+a^2}}}{\left(\dfrac1x\right)}
+ &=-\BookBJVar{\frac1{\sqrt{\dfrac1{t^2}+a^2}}}t
+ =-\BookBJVar{\frac{t}{\sqrt{1+a^2t^2}}}t\\[3.40pt]
+ &=-\frac1{2a^2}\BookBJVar{\frac1{\sqrt{1+a^2t^2}}}{(1+a^2t^2)}
+ =-\frac1{a^2}\sqrt{1+a^2t^2}+C\text{，}
+ \end{aligned}}
+ \BookBJGap{3.556}
+ \noindent 将 \BookBJM{t=\frac1x} 代回上式得\par
+ \BookBJCenter{\BookBJDen{x^2\sqrt{x^2+a^2}}=-\frac{\sqrt{x^2+a^2}}{a^2x}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.751}
+\begin{bookBJIntegralAnswer}{038}
+ \BookBJLead{\BookBJInt{\sqrt{x^2+a^2}}=x\sqrt{x^2+a^2}-\BookBJVar{x}{(\sqrt{x^2+a^2})}}
+ \BookBJGap{3.545}
+ \BookBJCarry[37.4mm]{=x\sqrt{x^2+a^2}-\BookBJInt{\frac{x^2}{\sqrt{x^2+a^2}}}
+ =x\sqrt{x^2+a^2}-\BookBJInt{\sqrt{x^2+a^2}}+a^2\BookBJDen{\sqrt{x^2+a^2}}\text{，}}
+ \BookBJGap{3.632}
+ \BookBKInlineLeft{移项即得}{\BookBJInt{\sqrt{x^2+a^2}}
+ =\frac x2\sqrt{x^2+a^2}+\frac{a^2}{2}\BookBJDen{\sqrt{x^2+a^2}}
+ =\frac x2\sqrt{x^2+a^2}+\frac{a^2}{2}\ln(x+\sqrt{x^2+a^2})+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.502}
+\begin{bookBJIntegralAnswer}{039}
+ \BookBJLead{\BookBJInt{x\sqrt{x^2+a^2}}
+ =\frac12\BookBJVar{\sqrt{x^2+a^2}}{(x^2+a^2)}
+ =\frac12\times\frac23(x^2+a^2)^{\frac32}+C
+ =\frac13\sqrt{(x^2+a^2)^3}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.154}
+\begin{bookBJIntegralAnswer}{040}
+ 令 \BookBJM{x=a\tan t\left(-\frac{\pi}2<t<\frac{\pi}2\right)}，\BookBJM{\BookBJd x=a\sec^2t\,\BookBJd t}，则\par
+ \BookBJGap{4.079}
+ \BookBJCarry[12.0mm]{\BookBJInt{\frac{\sqrt{x^2+a^2}}{x^2}}
+ =\BookBJVar{\frac{\sec t}{a\tan^2t}\cdot a\sec^2t}t
+ =\BookBJVar{\frac{\sec t}{\tan^2t}(1+\tan^2t)}t
+ =\BookBJVar{\frac{\sec t}{\tan^2t}}t+\BookBJVar{\sec t}t}
+ \BookBJGap{3.681}
+ \BookBJCarry[29.65mm]{=\BookBJVar{\frac{\cos t}{\sin^2t}}t+\BookBJVar{\sec t}t
+ =\BookBJVar{\frac1{\sin^2t}}{(\sin t)}+\BookBJVar{\sec t}t
+ =\ln\BookBJAbs{\sec t+\tan t}-\frac1{\sin t}+C_1}
+ \BookBJGap{3.209}
+ \BookBJCarry[29.65mm]{=-\frac{\sqrt{x^2+a^2}}x+\ln(x+\sqrt{x^2+a^2})+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.627}
+\begin{bookBJIntegralAnswer}{041}
+ 当 \(b^2-4ac>0\) 时，\par
+ \BookBJGap{4.353}
+ \BookBJCarry[16.3mm]{\BookBJDen{\sqrt{ax^2+bx+c}}
+ =2\sqrt a\BookBJDen{\sqrt{(2ax+b)^2-(\sqrt{b^2-4ac})^2}}
+ =\frac{2\sqrt a}{2a}\BookBJFVar{(2ax+b)}{\sqrt{(2ax+b)^2-(\sqrt{b^2-4ac})^2}}}
+ \BookBJGap{4.104}
+ \BookBJCarry[38.0mm]{=\frac1{\sqrt a}\ln\BookBJAbs{2ax+b+\sqrt{(2ax+b)^2-(\sqrt{b^2-4ac})^2}}+C}
+ \BookBJGap{3.047}
+ \BookBJCarry[38.0mm]{=\frac1{\sqrt a}\ln\BookBJAbs{2ax+b+2\sqrt a\sqrt{ax^2+bx+c}}+C\text{；}}

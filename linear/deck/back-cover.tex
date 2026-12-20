@@ -1,0 +1,85 @@
+% True rear jacket panels: vertical rules, bio, book-series titles and EAN bars.
+% Scan noise, clipped scanner margins and promotions from the other flaps are not reproduced.
+\input{profiles/30/back-brush-outline.tex}
+\newcommand\ZYBackAt[4]{%
+ \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=ZYProofWhiteInk,
+       font={\FrontLabelFont\fontsize{#3bp}{#3bp}\selectfont}] at (#1,#2){#4};}
+\newcommand\ZYBackBioLine[2]{%
+ \ZYBackAt{\ZYBackTextX}{\ZYBackBioY+#1*\ZYBackBioGap}{\ZYBackBioFont}{%
+  \resizebox{\dimexpr\paperwidth*\ZYBackBioWidth/10000\relax}{\height}{#2}}}
+\newcommand\ZYBackBio{%
+ \ZYBackBioLine{0}{博士，全国著名考研数学辅导专家，教育部“国家精品课程建设骨干教师”，}%
+ \ZYBackBioLine{1}{全国畅销书《考研数学基础30讲》《张宇考研数学题源探析经典1000题》}%
+ \ZYBackBioLine{2}{《张宇高等数学18讲》《张宇线性代数9讲》《张宇概率论与数理统计9讲》}%
+ \ZYBackBioLine{3}{《考研数学真题大全解·基础篇》《考研数学真题大全解·强化篇》《考研数}%
+ \ZYBackBioLine{4}{学命题人终极预测8套卷》《张宇考研数学最后4套卷》《张宇经济类综合能}%
+ \ZYBackBioLine{5}{力数学通关优题库》作者，高等教育出版社原《全国硕士研究生入学统一考试}%
+ \ZYBackBioLine{6}{数学考试大纲解析》及《全国硕士研究生招生考试经济类专业学位联考综合能}%
+ \ZYBackBioLine{7}{力考试大纲解析》编者之一，北京、上海、广州、西安等全国著名考研数学辅}%
+ \ZYBackAt{\ZYBackTextX}{\ZYBackBioY+8*\ZYBackBioGap}{\ZYBackBioFont}{导班首席主讲。}}
+\newcommand\ZYBackSideBar[4]{%
+  \fill[ZYProofWhiteStrong](\ZYBackGutterX,#1)circle[radius=.82mm];
+  \draw[ZYProofWhiteStrong,line width=.78bp](\ZYBackRuleX,#1-.36)--(\ZYBackRuleX,#2);
+  \FrontVertical{\ZYBackGutterX}{#3}{\ZYBackSideFont}{\ZYBackSideStep}{ZYProofWhiteStrong}{#4}}
+\newcommand\ZYBackHeading[2]{%
+  \draw[ZYProofWhiteStrong,line width=.62bp](\ZYBackTextX+.38,#1-0.53)circle[radius=.63mm];
+  \ZYBackAt{\ZYBackTextX+1.65}{#1}{\ZYBackHeadFont}{#2}}
+\newcommand\ZYBackTag{%
+ \hspace{.7em}\tikz[baseline=-.63ex,x=.88mm,y=.78mm]{%
+ \path[fill=white,draw=ZYProofWhiteInk,line width=.52bp]
+  (0,.01)--(1.78,2.04)--(10.05,2.04)--(9.23,.01)--(10.01,-2.03)--(1.78,-2.03)--cycle;
+ \draw[ZYProofInk,line width=.24bp] (.45,.01)--(2.0,1.64)--(9.56,1.64)--(8.9,.01)--(9.52,-1.64)--(2.0,-1.64)--cycle;
+ \node[anchor=center,text=ZYProofInk,inner sep=0pt,outer sep=0pt,font={\ZYProofHei\fontsize{5.9bp}{6bp}\selectfont}] at (5.15,0){书课包};}}
+\newcommand\ZYBackTextbookRow[2]{%
+ \ZYBackAt{\ZYBackTextX}{\ZYBackBookTop+#1*\ZYBackRowGap}{\ZYBackListFont}{%
+  \ifnum\ZYBackCurrentRow=#1\relax{\ZYProofHei\color{ZYProofWhiteStrong}#2}%
+  \else#2\fi\ZYBackTag}}
+\newcommand\ZYBackExerciseRow[2]{%
+ \ZYBackAt{\ZYBackTextX}{\ZYBackExerciseTop+#1*\ZYBackRowGap}{\ZYBackListFont}{#2}}
+\newcommand\ZYBackSeriesList{%
+ \ZYBackHeading{\ZYBackSeriesY}{教材类}%
+ \ZYBackTextbookRow{0}{考研数学基础30讲·高等数学分册}%
+ \ZYBackTextbookRow{1}{考研数学基础30讲·线性代数分册}%
+ \ZYBackTextbookRow{2}{考研数学基础30讲·概率论与数理统计分册}%
+ \ZYBackTextbookRow{3}{张宇高等数学18讲}%
+ \ZYBackTextbookRow{4}{张宇线性代数9讲}%
+ \ZYBackTextbookRow{5}{张宇概率论与数理统计9讲}%
+ \ZYBackHeading{\ZYBackExerciseY}{题集类}%
+ \ZYBackExerciseRow{0}{张宇考研数学题源探析经典1000题\ZYBackThreePapers}%
+ \ZYBackExerciseRow{1}{考研数学真题大全解·基础篇-【1987—2012年】\ZYBackThreePapers}%
+ \ZYBackExerciseRow{2}{考研数学真题大全解·强化篇-【2013—\ZYBackLastExam 年】\ZYBackThreePapers}%
+ \ZYBackExerciseRow{3}{考研数学命题人终极预测8套卷\ZYBackThreePapers}%
+ \ZYBackExerciseRow{4}{张宇考研数学最后4套卷\ZYBackThreePapers}}
+\newcommand\ZYBackThreePapers{{\fontsize{6.7bp}{7.0bp}\selectfont（分数学一、数学二、数学三）}}
+\newcommand\ZYBackEAN[4]{%
+ \begin{scope}[shift={(#1,#2)},xscale={#3/115},yscale={#4/100}]
+  \fill[white](0,0)rectangle(115,100);
+  \node[anchor=base,inner sep=0pt,outer sep=0pt,text=ZYProofInk,font=\fontsize{7.1bp}{7.2bp}\selectfont] at (57.5,11)
+   {\resizebox{.154\paperwidth}{\height}{\textbf{ISBN \ZYISBNPrint}}};
+  \ZYBackBars
+  \node[anchor=base,inner sep=0pt,outer sep=0pt,text=ZYProofInk,font=\fontsize{7.1bp}{7.2bp}\selectfont] at (6.5,96){\ZYISBNInitial};
+  \node[anchor=base,inner sep=0pt,outer sep=0pt,text=ZYProofInk,font=\fontsize{7.1bp}{7.2bp}\selectfont] at (34.5,96){\ZYISBNLeft};
+  \node[anchor=base,inner sep=0pt,outer sep=0pt,text=ZYProofInk,font=\fontsize{7.1bp}{7.2bp}\selectfont] at (81.5,96){\ZYISBNRight};
+  \node[anchor=base,inner sep=0pt,outer sep=0pt,text=ZYProofInk,font=\fontsize{7.1bp}{7.2bp}\selectfont] at (112,96){>};
+ \end{scope}}
+\newcommand\ZYBackGround{%
+ \begingroup
+ \input{\ZhangyuStyleRoot/profiles/30/scene-\ZhangyuVolume.tex}%
+ \fill[ZYRearBase](-.1,-.1)rectangle(100.1,100.1);
+ \begin{scope}\clip(0,0)rectangle(100,100);
+ \shade[top color=ZYRearBase,middle color=ZYRearWash,bottom color=ZYRearBase] (0,0)rectangle(100,62.03);
+ \shade[top color=ZYRearBase,bottom color=ZYRearBase!96!black](0,62)rectangle(100,100);
+ \begin{scope}[shift={(\ZYBackArtX,\ZYBackArtY)},xscale=\ZYBackArtSX,yscale=\ZYBackArtSY]
+  \ZYBackDrawInscription{ZYRearInk}
+ \end{scope}
+ \ZYCommonRippleStrokes{\ZYBackRipples}
+ \end{scope}\endgroup}
+\NewDocumentCommand\ZYThirtyBackCover{O{}}{%
+ \ZYCoverCanvas{#1}{\ZYBackGround}{%
+  \ZYBackSideBar{\ZYBackTopDot}{\ZYBackTopRuleEnd}{\ZYBackNameY}{张宇}%
+  \ZYBackSideBar{\ZYBackBottomDot}{\ZYBackBottomRuleEnd}{\ZYBackLabelY}{\ZYBackListName}%
+  \ZYBackBio
+  \ZYBackSeriesList
+  \ZYBackEAN{\ZYBackISBNX}{\ZYBackISBNY}{\ZYBackISBNW}{\ZYBackISBNH}%
+  \ZYBackImprint
+ }}

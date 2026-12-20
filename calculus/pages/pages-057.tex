@@ -1,0 +1,32 @@
+% 原印57，上半续例1.6证；末尾例1.7的解在58开始。
+\BookBodyPacing{18.55}\vspace*{3.60mm}
+\noindent 由不等式$\dfrac{a+b}2\geqslant\sqrt{ab}(a,b>0)$，
+有$\dfrac1{|x|}+|x|\geqslant2\sqrt{\dfrac1{|x|}|x|}=2$，即$|f(x)|\leqslant\dfrac12$．\par\vspace{2.45mm}
+当$x=0$时，$f(0)=0$．综上，函数$f(x)$在$(-\infty,+\infty)$内有界．\par
+\vspace{1.5mm}\indent\BookBodyMethodTitle 当$x\ne0$时，$\dfrac{1+x^2}2\geqslant\sqrt{1\cdot x^2}=|x|$，则$1+x^2\geqslant 2|x|$，故
+$\dfrac1{1+x^2}\leqslant\dfrac1{2|x|}$，则\par\vspace{2mm}
+\BookBodyDisplay{|f(x)|=\frac{|x|}{1+x^2}\leqslant\frac{|x|}{2|x|}=\frac12\text{．}}\vspace{1.1mm}
+当$x=0$时，$f(0)=0$．综上，函数$f(x)$在$(-\infty,+\infty)$内有界．
+\end{bookbodyproof}\vspace{2.05mm}
+\BookMethod{用基本不等式，找$M$，使$|f(x)|\leqslant M$．}
+\vspace{1.75mm}\BookFormula{$\dfrac{a+b}2\geqslant\sqrt{ab}(a,b>0)$；
+$\dfrac2{\dfrac1a+\dfrac1b}\leqslant\sqrt{ab}\leqslant\dfrac{a+b}2\leqslant\sqrt{\dfrac{a^2+b^2}2}(a,b>0)$．}
+\end{bookexample}
+\BookBodyPacing{19.15}
+\vspace{1.95mm}\BookPropertyHeading[\BookBodyArrow{整个考研数学，离不开单调性这个话题}]{单调性}{prop-l01-monotone}
+设$f(x)$的定义域为$D$，区间$I\subset D$．如果对于区间$I$上任意两点$x_1,x_2$，当$x_1<x_2$时，恒有$f(x_1)<f(x_2)$，则称$f(x)$在区间$I$上\textbf{单调增加}．如果对于区间$I$上任意两点$x_1,x_2$，当$x_1<x_2$时，恒有$f(x_1)>f(x_2)$，则称$f(x)$在区间$I$上\textbf{单调减少}．\par
+\begin{booknote}[top=2.10mm,bottom=2.05mm,before skip=1.7mm]\BookBodyPartReset
+\fontsize{9.92bp}{18.0bp}\selectfont\setlength\parskip{1.31mm}
+\BookBodyPart 以上是定义法，是充要条件．\par
+\BookBodyPart\label{note-l01-monotone-def} 后面会看到，在考研试题中常常用求导的方法来讨论函数在某个区间上的单调性，但是定义法不可以忘记．试题中也常用到如下定义法的判别形式，请考生留意．\par
+对任意$x_1,x_2\in D$，$x_1\ne x_2$，有
+\BookBodyDisplay{f(x)\text{是}\BookBodyHandMark{\text{单调增}}{\text{严格单增}}\text{函数}\Longleftrightarrow(x_1-x_2)[f(x_1)-f(x_2)]>0\text{；}}
+\vspace{1.15mm}\BookBodyDisplay{f(x)\text{是}\BookBodyHandMark{\text{单调减}}{\text{严格单减}}\text{函数}\Longleftrightarrow(x_1-x_2)[f(x_1)-f(x_2)]<0\text{；}}
+\BookBodyDisplay{f(x)\text{是单调不减函数}\Longleftrightarrow(x_1-x_2)[f(x_1)-f(x_2)]\geqslant0\text{；}}
+\BookBodyDisplay{f(x)\text{是单调不增函数}\Longleftrightarrow(x_1-x_2)[f(x_1)-f(x_2)]\leqslant0\text{．}}
+\end{booknote}
+在考研数学中，函数的单调性虽然是基础知识，但也会有综合应用．\par
+\begin{bookexample}{ex-l01-007}
+{\fontsize{9.55bp}{17.7bp}\selectfont\xeCJKsetup{CJKecglue={\hskip0pt plus .02em}}\medmuskip=2mu 设$f(x)$在$(-\infty,+\infty)$上有定义，任给$x_1,x_2$，$x_1\ne x_2$，均有\BookBodyHandMark{$(x_1-x_2)\cdot[f(x_1)-f(x_2)]>0$}{$f(x)$是严格单增的}，则以下函数一定单调增加的是（\hspace{2em}）．\par}
+\bookchoices[mode=four,label=paren]{$|f(x)|$}{$f(|x|)$}{$f(-x)$}{$-f(-x)$}
+\BookAnalysis{由条件知$f(x)$是严格单调增加函数，利用图形的变换，去讨论其他函数的单调性．}

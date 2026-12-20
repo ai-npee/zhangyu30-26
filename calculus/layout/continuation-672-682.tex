@@ -1,0 +1,34 @@
+
+\makeatletter
+\let\BKDefaultCJKGlue\CJKecglue
+\edef\BKJoinRestorePace{%
+  \noexpand\fontsize{\f@size pt}{\the\baselineskip}\noexpand\selectfont
+  \noexpand\parskip=\the\parskip\noexpand\relax
+  \noexpand\parindent=\the\parindent\noexpand\relax
+  \noexpand\smallskipamount=\the\smallskipamount\noexpand\relax
+  \noexpand\abovedisplayskip=\the\abovedisplayskip\noexpand\relax
+  \noexpand\belowdisplayskip=\the\belowdisplayskip\noexpand\relax
+  \noexpand\abovedisplayshortskip=\the\abovedisplayshortskip\noexpand\relax
+  \noexpand\belowdisplayshortskip=\the\belowdisplayshortskip\noexpand\relax
+  \noexpand\thinmuskip=\the\thinmuskip\noexpand\relax
+  \noexpand\medmuskip=\the\medmuskip\noexpand\relax
+  \noexpand\thickmuskip=\the\thickmuskip\noexpand\relax
+  \noexpand\xeCJKsetup{CJKecglue=\noexpand\BKDefaultCJKGlue}}
+\makeatother
+
+\makeatletter
+\let\BLDefaultCJKGlue\CJKecglue
+\edef\BLJoinRestorePace{%
+  \noexpand\fontsize{\f@size pt}{\the\baselineskip}\noexpand\selectfont
+  \noexpand\parskip=\the\parskip\noexpand\relax
+  \noexpand\parindent=\the\parindent\noexpand\relax
+  \noexpand\smallskipamount=\the\smallskipamount\noexpand\relax
+  \noexpand\abovedisplayskip=\the\abovedisplayskip\noexpand\relax
+  \noexpand\belowdisplayskip=\the\belowdisplayskip\noexpand\relax
+  \noexpand\abovedisplayshortskip=\the\abovedisplayshortskip\noexpand\relax
+  \noexpand\belowdisplayshortskip=\the\belowdisplayshortskip\noexpand\relax
+  \noexpand\thinmuskip=\the\thinmuskip\noexpand\relax
+  \noexpand\medmuskip=\the\medmuskip\noexpand\relax
+  \noexpand\thickmuskip=\the\thickmuskip\noexpand\relax
+  \noexpand\xeCJKsetup{CJKecglue=\noexpand\BLDefaultCJKGlue}}
+\makeatother

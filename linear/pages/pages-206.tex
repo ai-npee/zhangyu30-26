@@ -1,0 +1,70 @@
+% Original printed 206. Three genuine rank-one applications in one cyan note, then Example 2.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BThirteenNoteBox{0}{6.32}{152}{134.60}
+\BFNoteLimit{8.62}{20.63}{30.6}{{\color{booklabelblue}\BTwentyOneStar}\booknoteicon\bookwordspace (1) 当 \(a\ne0\) 时，}
+\BTwentyOneMathWest{38.35}{20.63}{112.8}{\BS B=\LinMat{
+ a+a_1b_1&a_1b_2&\cdots&a_1b_n\\
+ a_2b_1&a+a_2b_2&\cdots&a_2b_n\\
+ \vdots&\vdots&&\vdots\\
+ a_nb_1&a_nb_2&\cdots&a+a_nb_n}
+ =\LinMat{a&&&\\&a&&\\&&\ddots&\\&&&a}
+  \;+\;\LinMat{a_1\\a_2\\\vdots\\a_n}[b_1,b_2,\ldots,b_n]\text{，}}
+\LTPen{10.43}{28.48}{\(\displaystyle \BS A=a\BS E,\ \BS A^{-1}=\frac1a\BS E\)}
+\LTPen{109.11}{34.10}{\(\BS A+\BTwentyOneAlpha\BTwentyOneBeta^{\mathrm T}\)}
+\LinBlueArrow(14.85,37.16)--(14.42,32.98);
+\LinBlueArrow(108.23,35.35)..controls(105.45,35.37)and(102.52,33.70)..(102.13,31.29);
+\LinBlueArrow(119.89,35.30)..controls(122.38,34.35)and(123.18,32.79)..(123.72,31.29);
+\BFNoteLimit{2.45}{39.50}{145.3}{则 \(\displaystyle
+ |\BS B|=|a\BS E+\BTwentyOneAlpha\BTwentyOneBeta^{\mathrm T}|
+ =|a\BS E|\left(1+\BTwentyOneBeta^{\mathrm T}\frac1a\BS E\BTwentyOneAlpha\right)
+ =a^n\cdot\left(1+\frac{a_1b_1+\cdots+a_nb_n}{a}\right)\)．}
+\BFNoteLimit{8.66}{58.22}{26.7}{(2) 当 \(a\ne0\) 时，}
+\BTwentyOneMathWest{42.17}{57.82}{107}{\BS A=\LinMat{1+a&2&\cdots&n\\1&2+a&\cdots&n\\
+ \vdots&\vdots&&\vdots\\1&2&\cdots&n+a}
+ =a\BS E+\LinMat{1\\1\\\vdots\\1}[1,2,\ldots,n]\text{，}}
+\BFNoteLimit{2.45}{76.67}{145.10}{则 \(\displaystyle|\BS A|=|a\BS E+\BTwentyOneAlpha\BTwentyOneBeta^{\mathrm T}|
+ =|a\BS E|[1+\BTwentyOneBeta^{\mathrm T}(a\BS E)^{-1}\BTwentyOneAlpha]
+ =a^n\left(1+\sum_{i=1}^n\frac1a i\right)
+ =a^n\left[1+\frac{n(n+1)}{2a}\right]\)．}
+\BFNoteLimit{8.66}{95.16}{25}{(3)}
+\BTwentyOneMathWest{26.40}{95.10}{83.80}{\BS B=\LinMat{
+ a_{11}+x&a_{12}+x&\cdots&a_{1n}+x\\
+ a_{21}+x&a_{22}+x&\cdots&a_{2n}+x\\
+ \vdots&\vdots&&\vdots\\
+ a_{n1}+x&a_{n2}+x&\cdots&a_{nn}+x}
+ =\BS A+\LinMat{x\\x\\\vdots\\x}[1,1,\ldots,1]\text{，}}
+\LTPen{114.23}{85.18}{\(\BS A=(a_{ij})_{n\times n}\)，以 \(n=2\) 为例，}
+\LinBlueArrow(80.32,93.01)..controls(78.28,81.10)and(96.81,82.42)..(112.23,86.21);
+\BTwentyOneInkWest{113.90}{95.35}{36.2}{\BTwentyOneBeta^{\mathrm T}\BS A^*\BTwentyOneAlpha=[1,1]
+ \LinMat{A_{11}&A_{21}\\A_{12}&A_{22}}\LinMat{x\\x}}
+\BTwentyOneInkWest{111.98}{105.49}{39.1}{=[A_{11}+A_{12},A_{21}+A_{22}]\LinMat{x\\x}}
+\BTwentyOneInkWest{111.98}{112.51}{38.0}{=x(A_{11}+A_{12}+A_{21}+A_{22})}
+\BFNoteLimit{2.46}{114.02}{101.90}{则 \(\displaystyle |\BS B|=\BTwentyOneTwin=\BTwentyOneTermRankOne
+ =|\BS A|+\BTwentyOneBeta^{\mathrm T}\BS A^*\BTwentyOneAlpha
+ =|\BS A|+x\sum_{i=1}^n\sum_{j=1}^n A_{ij}\)．}
+\LTPen{66.06}{120.19}{\(|\BS A|\BS A^{-1}=\BS A^*\)}
+\LinBlueArrow(64.02,116.30)..controls(62.09,118.52)and(63.52,120.41)..(65.67,121.96);
+\BFNoteLimit{8.73}{127.43}{55.67}{特别地，\(\displaystyle
+ \left\lvert(a_{ij}+1)_{n\times n}\right\rvert=|\BS A|+
+ \BNineteenTermMark{\sum_{i=1}^n\sum_{j=1}^n A_{ij}}\)．}
+\LTPen{67.41}{127.46}{所有代数余子式之和}
+\LinBlueArrow(59.88,126.48)..controls(62.14,126.36)and(64.91,127.44)..(66.85,128.62);
+\LTLine{6.65}{151.81}{\BTwentyOneExampleQ{2}计算}
+\BTwentyOneMathWest{31.80}{151.77}{64.0}{\LinDet{3&1&1&\cdots&1\\
+ 1&4&1&\cdots&1\\1&1&5&\cdots&1\\\vdots&\vdots&\vdots&&\vdots\\1&1&1&\cdots&n+1}_{n-1}\text{．}}
+\LTLine{6.65}{182.43}{\BTwentyOneExampleA{2}其矩阵可表示为}
+\BTwentyOneMathWest{37.80}{182.39}{83.2}{\LinMat{1\\1\\1\\\vdots\\1}[1,1,1,\ldots,1]
+ +\LinMat{2&&&\\&3&&\\&&\ddots&\\&&&n}
+ =\BTwentyOneAlpha\BTwentyOneAlpha^{\mathrm T}+\BS A\text{．}}
+\LTPen{68.15}{164.82}{全是1的 \(n-1\) 阶方阵}
+\LinBlueArrow(51.45,179.47)..controls(54.48,173.05)and(60.12,168.52)..(67.45,165.88);
+\BFRichline{6.65}{204.49}{60.25}{故 \(\displaystyle
+ |\BTwentyOneAlpha\BTwentyOneAlpha^{\mathrm T}+\BS A|=|\BS A|+
+ \BNineteenTermMark{\sum_{i=1}^{n-1}\sum_{j=1}^{n-1}A_{ij}}
+ =n!\left(1+\sum_{i=2}^n\frac1i\right)\)．}
+\BTwentyOneInkWest{70.08}{207.20}{78}{\BS A^*=|\BS A|\BS A^{-1}=n!\LinMat{\dfrac12&&\\&\ddots&\\&&\dfrac1n},
+ \;\sum_{i=1}^{n-1}\sum_{j=1}^{n-1}A_{ij}=n!\left(\frac12+\cdots+\frac1n\right)}
+\LinBlueArrow(44.13,199.34)..controls(56.50,196.46)and(65.97,199.54)..(69.72,204.52);
+\end{scope}
+\LinCanvasEnd

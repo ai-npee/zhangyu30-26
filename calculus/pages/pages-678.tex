@@ -1,0 +1,64 @@
+% 原印678：解32–36完整，37至「将t=1/x代回上式得」。
+\BookBJPage{678}{17.20}{.55}
+\begin{bookBJIntegralAnswer}{032}
+ 令 \(x=a\tan t\)，\BookBJM{\BookBJd x=a\sec^2t\,\BookBJd t}，
+ \BookBJM{\sec t=\frac{\sqrt{x^2+a^2}}a}．\par
+ \BookBJGap{3.650}
+ \BookBJCenter{\begin{aligned}
+ \BookBJDen{\sqrt{x^2+a^2}}
+ &=\BookBJVar{\frac{a\sec^2t}{\sqrt{a^2(1+\tan^2t)}}}t
+ =\BookBJVar{\sec t}t=\ln\BookBJAbs{\sec t+\tan t}+C_1\\[3.68pt]
+ &=\ln\BookBJAbs{\frac{\sqrt{x^2+a^2}}a+\frac xa}+C_1
+ =\ln(x+\sqrt{x^2+a^2})+C\text{．}
+ \end{aligned}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.268}
+\begin{bookBJIntegralAnswer}{033}
+ 令 \(x=a\tan t\)，\BookBJM{\BookBJd x=a\sec^2t\,\BookBJd t}．\par
+ \BookBJGap{3.673}
+ \BookBJCarry[6.3mm]{\BookBJDen{\sqrt{(x^2+a^2)^3}}
+ =\BookBJVar{\frac1{a^3\sec^3t}\cdot a\sec^2t}t
+ =\frac1{a^2}\BookBJVar{\frac1{\sec t}}t=\frac1{a^2}\BookBJVar{\cos t}t
+ =\frac1{a^2}\sin t+C=\frac{x}{a^2\sqrt{x^2+a^2}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.175}
+\begin{bookBJIntegralAnswer}{034}
+ \BookBJLead{\BookBHInt{\frac{x}{\sqrt{x^2+a^2}}}
+ =\frac12\BookBJVar{\frac1{\sqrt{x^2+a^2}}}{(x^2+a^2)}
+ =\frac12\times2(x^2+a^2)^{\frac12}+C=\sqrt{x^2+a^2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.104}
+\begin{bookBJIntegralAnswer}{035}
+ \BookBJLead{\BookBHInt{\frac{x}{\sqrt{(x^2+a^2)^3}}}
+ =\frac12\BookBJVar{\frac1{\sqrt{(x^2+a^2)^3}}}{(x^2+a^2)}
+ =\frac12\cdot(-2)\cdot(x^2+a^2)^{-\frac12}+C=-\frac{1}{\sqrt{x^2+a^2}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.256}
+\begin{bookBJIntegralAnswer}{036}
+ \BookBJLead{\BookBHInt{\frac{x^2}{\sqrt{x^2+a^2}}}=\BookBHInt{\frac{x^2+a^2-a^2}{\sqrt{x^2+a^2}}}
+ =\BookBHInt{\sqrt{x^2+a^2}}-a^2\BookBHInt{\frac1{\sqrt{x^2+a^2}}}\text{，}}
+ \BookBJGap{4.081}
+ \BookBKLeft{其中}{\BookBHInt{\sqrt{x^2+a^2}}=\frac x2\sqrt{x^2+a^2}+\frac{a^2}{2}\ln(x+\sqrt{x^2+a^2})+C_1\text{，}}
+ \BookBJGap{3.615}
+ \BookBJCenter{\BookBHInt{\frac1{\sqrt{x^2+a^2}}}=\ln(x+\sqrt{x^2+a^2})+C_2\text{，}}
+ \BookBJGap{3.824}
+ \BookBKLeft{所以}{\BookBHInt{\frac{x^2}{\sqrt{x^2+a^2}}}=\frac x2\sqrt{x^2+a^2}+\frac{a^2}{2}\ln(x+\sqrt{x^2+a^2})
+ -a^2\ln(x+\sqrt{x^2+a^2})+C}
+ \BookBJGap{3.324}
+ \BookBJCarry[42.6mm]{=\frac x2\sqrt{x^2+a^2}-\frac{a^2}{2}\ln(x+\sqrt{x^2+a^2})+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.256}
+\begin{bookBJIntegralAnswer}{037}
+ \BookBJLead{\BookBJDen{x^2\sqrt{x^2+a^2}}=-\BookBJVar{\frac1{\sqrt{x^2+a^2}}}{\left(\frac1x\right)}\text{．}}
+ \BookBJGap{3.673}
+ \indent 令 \BookBJM{\frac1x=t}，则 \BookBJM{x=\frac1t(t\ne0)}，\par
+ \BookBJGap{3.615}
+ \BookBJCenter{\begin{aligned}
+ -\BookBJVar{\frac1{\sqrt{x^2+a^2}}}{\left(\dfrac1x\right)}
+ &=-\BookBJVar{\frac1{\sqrt{\dfrac1{t^2}+a^2}}}t
+ =-\BookBJVar{\frac{t}{\sqrt{1+a^2t^2}}}t\\[3.40pt]
+ &=-\frac1{2a^2}\BookBJVar{\frac1{\sqrt{1+a^2t^2}}}{(1+a^2t^2)}
+ =-\frac1{a^2}\sqrt{1+a^2t^2}+C\text{，}
+ \end{aligned}}
+ \BookBJGap{3.556}
+ \noindent 将 \BookBJM{t=\frac1x} 代回上式得\par

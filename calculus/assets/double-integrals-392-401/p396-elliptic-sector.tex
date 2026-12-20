@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=2mm]
+ \def\aiScale{7.7}
+ \fill[ainotefill]
+  plot[smooth,domain=0:60,samples=46]({\aiScale*sqrt(2/(1-cos(\x)*sin(\x)))*cos(\x)},{\aiScale*sqrt(2/(1-cos(\x)*sin(\x)))*sin(\x)})
+  --plot[smooth,domain=60:0,samples=44]({\aiScale*sqrt(1/(1-cos(\x)*sin(\x)))*cos(\x)},{\aiScale*sqrt(1/(1-cos(\x)*sin(\x)))*sin(\x)})--cycle;
+ \draw[aiblueaxis](-6.9,0)--(25.4,0)node[aibluelabel,anchor=north]{$x$};
+ \draw[aiblueaxis](0,-6.05)--(0,22.7)node[aibluelabel,anchor=east]{$y$};
+ \draw[aiblue]plot[smooth,domain=0:90,samples=64]({\aiScale*sqrt(2/(1-cos(\x)*sin(\x)))*cos(\x)},{\aiScale*sqrt(2/(1-cos(\x)*sin(\x)))*sin(\x)});
+ \draw[aiblue]plot[smooth,domain=0:90,samples=64]({\aiScale*sqrt(1/(1-cos(\x)*sin(\x)))*cos(\x)},{\aiScale*sqrt(1/(1-cos(\x)*sin(\x)))*sin(\x)});
+ \draw[aiblue](0,0)--(60:20.0)node[aibluelabel,anchor=west]{$y=\sqrt3x$};
+ \draw[aiblue](0,0)--(45:18.25)node[aibluelabel,anchor=west]{$y=x$};
+ \node[aibluelabel,anchor=north east]at(-.20,-.12){$O$};
+ \node[aibluelabel,anchor=east]at(-.10,7.70){$1$};
+ \node[aibluelabel,anchor=east]at(-.10,10.889){$\sqrt2$};
+ \node[aibluelabel,anchor=north]at(7.70,0){$1$};
+ \node[aibluelabel,anchor=north]at(11.15,-.08){$\sqrt2$};
+\end{tikzpicture}

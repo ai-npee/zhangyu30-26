@@ -1,0 +1,50 @@
+% 原印113，物理122。接间断点条目编号（2）至（4）。
+\BookFPage{113}\vspace*{-2.75mm}
+\begin{booknote}[top=2.45mm,bottom=2.9mm]
+只要修改或者补充 $f(x_0)$，使得 $f(x_0)=A=\displaystyle\lim_{x\to x_0}f(x)$，就会使得函数在点 $x_0$ 处连续，于是，这个点叫作可去间断点，也叫作\textbf{可补间断点}．
+\end{booknote}
+\vspace{1.12mm}
+\BookFDiscont{lim-l01-jump}{跳跃间断点．}
+\vspace{1.0mm}
+若 $\displaystyle\lim_{x\to x_0^-}f(x)$ 与 $\displaystyle\lim_{x\to x_0^+}f(x)$ 都存在，但
+ $\displaystyle\lim_{x\to x_0^-}f(x)\ne\lim_{x\to x_0^+}f(x)$，则 $x=x_0$ 称为\BookFLine{p113jumpline}{\textbf{跳跃间断点}}．
+\par
+可去间断点和跳跃间断点统称为\textbf{第一类间断点}．
+\par\noindent\hspace*{1.8em}\BookSmallHand{第一类间断点在考研中是要求考生区分的．第一类间断点只有可去间断点和跳跃间断点}
+\par\vspace{14.25mm}
+\begin{booknote}[top=1.82mm,bottom=1.95mm]
+按此定义，跳跃间断点和 $f(x_0)$ 的值无关．
+\end{booknote}
+\vspace{1.45mm}
+\BookFDiscont{lim-l01-second-discont}{无穷间断点．（第二类间断点）}
+\vspace{1.35mm}
+若 $\displaystyle\lim_{x\to x_0}f(x)=\infty$ 或 $\displaystyle\lim_{x\to x_0^+}f(x)=\infty$ 或 $\displaystyle\lim_{x\to x_0^-}f(x)=\infty$，则 $x=x_0$ 称为\BookFLine{p113inflabel}{\textbf{无穷间断点}}，如点 $x=0$ 为函数 $y=\dfrac1x$ 的无穷间断点．$x_0$ 点的左、右极限至少有一个无穷大．
+\par\vspace{11.25mm}
+说明：
+\BookBodyNoteCircleStart
+\BookBodyNoteCircle 无穷间断点，不是说这一点的值是无穷大，是说这一点的左、右两侧，至少有一个极限值趋向无穷大．
+\BookBodyNoteCircle 无穷间断点是第二类间断点．
+\BookFDiscont{lim-l01-oscillating}{振荡间断点．}
+\vspace{3.35mm}
+若 $\displaystyle\lim_{x\to x_0}f(x)$ 振荡不存在，则 $x=x_0$ 称为\textbf{振荡间断点}，如函数 $y=\sin\dfrac1x$ 在点 $x=0$ 处没有定义，且当 $x\to0$ 时，函数值在 $-1$ 与 $1$ 这两个数之间交替振荡取值，极限不存在，故点 $x=0$ 为函数 $y=\sin\dfrac1x$ 的振荡间断点．
+\par\vspace{2.85mm}
+\BookBodyDiagram{\input{assets/continuity-112-121/p113-oscillation}}
+\vspace{.8mm}
+无穷间断点和振荡间断点都属于\textbf{第二类间断点}．\enspace\BookSmallHand{（第二类还有其他，但与考研无关）}
+\par\vspace{4.25mm}
+\BookBodyMath{\text{研究对象}\left\{\begin{array}{@{}l@{}}
+   \displaystyle\lim_{x\to x_0^+}f(x)\text{；}\\[1.3mm]
+   \displaystyle\lim_{x\to x_0^-}f(x)\text{；}\\[1.3mm]
+   f(x_0)\text{．}
+ \end{array}\right.\quad
+ \text{情况}\left\{\begin{array}{@{}l@{}}
+   \text{\BookFLink{lim-l01-removable}{\BookCirc{1}可去间断点}} \text{；}\\[1.0mm]
+   \text{\BookFLink{lim-l01-jump}{\BookCirc{2}跳跃间断点}}\text{；}\\[1.0mm]
+   \text{\BookFLink{lim-l01-second-discont}{\BookCirc{3}第二类间断点}}\text{；}\\[1.0mm]
+   \text{\BookFLink{mincontinuous-point}{\BookCirc{4}}}f(x_0)\triangleq \displaystyle\lim_{x\to x_0}f(x)\text{．}
+ \end{array}\right.}
+\noindent\tikz[overlay,remember picture]{%
+ \node[anchor=west,inner sep=0pt](p113jumpfigure)at([xshift=-6.8mm,yshift=-14.3mm]p113jumpline.south west){\input{assets/continuity-112-121/p113-jump}};
+ \draw[bookbluedir]([xshift=4.9mm]p113jumpline.south west)to[bend right=24]([xshift=1.0mm,yshift=3.3mm]p113jumpfigure.west);
+ \node[anchor=west,inner sep=0pt](p113infgraphs)at([xshift=-11.8mm,yshift=-14.0mm]p113inflabel.south west){\input{assets/continuity-112-121/p113-infinity}};
+ \draw[bookbluedir]([xshift=9.6mm]p113inflabel.south west)--++(0,-4.7mm);}\par

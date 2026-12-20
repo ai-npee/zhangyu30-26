@@ -1,0 +1,32 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBthree}[2026/12/19 Linear algebra original folios 22--31]
+\RequirePackage{foundationlinearcont}
+\RequirePackage{foundationlinearBtwo}
+\newcommand\LUAnalysis[2]{\LTText{0}{#1}{151.95}{%
+  \bookrolefont\hspace{6.65mm}\bookanalysis\bookwordspace #2}}
+\newcommand\LUMethod[2]{\LTText{0}{#1}{151.95}{%
+  \bookrolefont\hspace{6.65mm}\bookmethod\bookwordspace #2}}
+\newcommand\LUMemory[2]{\LTLine{6.65}{#1}{\bookmemory\bookwordspace{\bookrolefont #2}}}
+\newcommand\LUSolution[2]{\LTLine{6.65}{#1}{\booksolution\bookwordspace #2}}
+\newcommand\LUStarPair[2]{\LinAt{#1}\LinGo{#2}{\textbf{(*)}}}
+\newcommand\LUBaseRef[2]{\ifcsname r@#1\endcsname\hyperref[#1]{#2}\else #2\fi}
+\newcommand\LUDashDiag[2]{\draw[LinR3Pen,dash pattern=on .48mm off .34mm,line width=.145mm](#1.center)--(#2.center);}
+\newcommand\LUSolidBox[2]{\node[draw=LinR3Pen,line width=.145mm,fit={(#1) (#2)},inner xsep=.10mm,inner ysep=.08mm]{};}
+\newcommand\LUNotesAfterBox[2]{% chapter-tied branch without altering the artifact's paragraph width
+   \draw[LinR3Pen,line width=.145mm](#1)--(#2);}
+\newcommand\LUAnnotationArrow[2]{\LinBlueArrow(#1)to[out=36,in=180](#2);}
+\newcommand\LUCommonDet[2]{%
+ \LinDet{#1&#2&#2&\cdots&#2\\#2&#1&#2&\cdots&#2\\#2&#2&#1&\cdots&#2\\
+  \vdots&\vdots&\vdots&&\vdots\\#2&#2&#2&\cdots&#1}}
+\newcommand\LUUpDots{\mathinner{\mkern1mu\raise1pt\hbox{.}\mkern1.4mu\raise4pt\hbox{.}\mkern1.4mu\raise7pt\hbox{.}\mkern1mu}}
+\newcommand\LUXDet[4]{%
+ \LinDet{#1&&&&&#2\\ &\ddots&&&\LUUpDots&\\ &&#3&#4&&\\
+    &&#4&#3&&\\ &\LUUpDots&&&\ddots&\\ #2&&&&&#1}}
+\newcommand\LUCoef[1]{[a+(n-1)b]#1}
+\newcommand\LUOrigSrc[1]{\input{assets/#1.tex}}
+\newcommand\LUPanelWord[3]{\LinAt{back-#1-#2}\LinGo{panel-#1-#2}{#3}}
+\newcommand\LUDetCols[1]{\left|\,#1\,\right|}
+\newcommand\LUalpha[1]{\LinV{\alpha}_{#1}}
+\input{assets/b3-composition.tex}
+\endinput
+

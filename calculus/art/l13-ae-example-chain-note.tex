@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style=abinklabel]
+ \path[use as bounding box](0,0)rectangle(61.7,39.0);
+ \node[anchor=west]at(0,37.7){注：没有复合函数的情况下求导，如};
+ \node[anchor=west]at(0,33.55){\(z=f(x,y)\) 的偏导数可以写成 \(f'_x(x,y),f'_y(x,y)\)．};
+ \node(z)at(1.35,26.0){\(z\)};\node(x)at(8.10,29.0){\(x\)};\node(y)at(8.10,23.0){\(y\)};
+ \draw[abblue](z.east)--(x.west)(z.east)--(y.west);
+ \node[anchor=west](ae361notation)at(0,20.05){如果是复合函数，一般用 \(1,2\) 来表示．};
+ \draw[abblue](22.9,18.42)--(32.14,18.42);
+ \node[anchor=west]at(0,11.25){即};
+ \begin{scope}[shift={(4.4,10.9)},scale=.83]
+  \BookAEChainGraph{\(z\)}{\(u\)}{\(v\)}{\(x\)}{\(y\)}{abblue}
+  \node at(8.4,7.3){\(1\)};\node at(8.4,-1.2){\(2\)};
+ \end{scope}
+ \node[anchor=west](ae361easy)at(26.55,11.25){数字写起来方便};
+ \draw[abarrow](29.4,18.35)--(29.4,13.55);
+ \node[anchor=west]at(0,2.25){\(\displaystyle\frac{\partial z}{\partial u}=z_u'=z'_1\)};
+\end{tikzpicture}
+

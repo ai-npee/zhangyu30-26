@@ -1,0 +1,18 @@
+\begin{tikzpicture}[x=11.9mm,y=11.9mm,zpt math]
+ \path[use as bounding box](-1.09,-1.07)rectangle(1.22,1.07);
+ \coordinate(O) at(0,0);
+ \coordinate(A) at(1,0);
+ \coordinate(P) at(33:1);
+ \coordinate(M) at(P |- O);
+ \coordinate(D) at($(O)!(M)!(P)$);
+ \draw[zpt curve](O)circle[radius=1];
+ \draw[zpt curve](-1,0)--(A) (O)--(P)--(M)--(D);
+ \ZeroPThirtyRightAngle{M}{P}{O}
+ \ZeroPThirtyRightAngle{D}{M}{O}
+ \draw[zpt curve] (.19,0)arc[start angle=0,end angle=33,radius=.19];
+ \node[anchor=south west]at(.199,.025){\(x\)};
+ \node[anchor=north]at(0,0){\(O\)};
+ \node[anchor=north]at(M){\(M\)};
+ \node[anchor=west]at(A){\(A\)};
+ \node[anchor=south west]at(P){\(P\)};
+\end{tikzpicture}

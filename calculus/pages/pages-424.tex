@@ -1,0 +1,52 @@
+% 原印424：例15.5的青注；②齐次型与例15.6；③一阶线性微分方程。
+\BookALPage{424}{17.2}{.25}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.9mm,bottom=3.55mm]
+\BookALNotePace{18.45}事实上，在本题解析过程中的\BookNRef{ex-l15-005-step-2}{\BookCirc2}处，
+ 分离变量得\BookALM{\dfrac{\mathrm du}{1+\sin u}=\mathrm dx}时，默认了一件事情，那就是$\sin u\ne-1$，
+ 回避了$1+\sin u=0$的情况，从而丢掉了全部解中的部分解（可称为“奇解”）．当$\sin u=-1$时，得\par
+\BookALG{2.2}
+\BookALD{x+y+100=2k\pi-\dfrac\pi2\text{，}}
+\BookALG{2.3}
+\noindent 其中$k=0,\pm1,\pm2,\cdots$．在《全国硕士研究生招生考试数学考试大纲》中，只要求求通解，并不要求\par
+\BookALG{.10}
+\noindent\BookNMark{al424-singular}{求出全部解．}\hspace{5.8mm}
+\BookNMark{al424-singular-below}{\BookALBlue{\shortstack[l]{
+ 非线性方程：全部解$=$通解$+$奇解．\\线性方程：全部解$=$通解．}}}\par
+\BookALArc{al424-singular.east}{al424-singular-below.north west}{17}{185}
+\end{booknote}
+\end{bookexample}
+\BookALG{5.36}
+\BookALMinor{齐次型微分方程}{homogeneous}
+\BookALG{2.3}
+\indent 形如\BookALM{\BookALDiff yx=\varphi\left(\dfrac yx\right)}的方程叫作齐次型微分方程．其解法为令\BookALM{u=\dfrac yx}，
+ 则\BookALM{y=ux\Rightarrow\BookALDiff yx=u+x\BookALDiff ux}，于是原方程变为\BookALM{x\BookALDiff ux+u=\varphi(u)}，
+ 即\BookALM{\dfrac{\mathrm du}{\varphi(u)-u}=\dfrac{\mathrm dx}{x}}．\par
+\BookALG{7.35}
+\begin{bookexample}{ex-l15-006}
+设$L$是一条平面曲线，其上任意一点$P(x,y)(x>0)$到坐标原点的距离恒等于该点处的切线在$y$轴上的截距，
+ 且$L$经过点\BookALM{\left(\dfrac12,0\right)}．求曲线$L$的方程．\par
+\BookALG{7.65}
+\begin{booksolution}
+\BookNFitAfterBadge{6.06mm}{设曲线$L$过点$P(x,y)$的切线方程为\BookALMark{al424-tangent}{Y-y=y'(X-x)}．令$X=0$，得该切线\BookNUnder{al424-intersect}{在$y$轴上的截距为}}\par
+\noindent$y-xy'$．\par
+\BookALArrow{al424-tangent.north}{9.75}{5.6}{west}{52}{184}{由于$(x,y)$为泛指的点，故用$X$、$Y$表示坐标系}
+\BookALArrow{al424-intersect.south east}{-1.4}{-5.4}{east}{-102}{20}{与$y$轴交点的纵坐标}
+\BookALG{7.0}
+\BookZZFit{由题设知$\sqrt{x^2+y^2}=y-xy'$，\BookALM{\sqrt{1+\left(\dfrac yx\right)^2}=\dfrac yx-y'}，
+ 令\BookALM{u=\dfrac yx}，则此方程可化为\BookALM{\dfrac{\mathrm du}{\sqrt{1+u^2}}=-\dfrac{\mathrm dx}{x}}，解得}
+\BookALG{1.80}
+\BookALD{y+\sqrt{x^2+y^2}=C\text{．}}
+\BookALG{2.15}
+\indent 由$L$经过点\BookALM{\left(\dfrac12,0\right)}，知\BookALM{C=\dfrac12}．
+ 于是$L$的方程为\BookALMark{al424-root}{y+\sqrt{x^2+y^2}=\dfrac12}，即\BookALM{y=\dfrac14-x^2\ (x>0)}．\par
+\BookALArrow{al424-root.north}{8.3}{8.3}{west}{68}{210}{$x^2+y^2=\left(\frac12-y\right)^2=\frac14+y^2-y$}
+\end{booksolution}
+\end{bookexample}
+\BookALG{8.05}
+\BookALMinor{一阶线性微分方程}{first-linear}
+\BookALG{2.3}
+\indent 形如$y'+p(x)y=q(x)$的方程叫作一阶线性微分方程，其中$p(x)$，$q(x)$为已知的连续函数，其通解公式为\par
+\BookALG{1.70}
+\BookALTarget{formula-l15-first-linear-general}\BookALD{\BookALLinForm\text{．}}
+\BookALG{2.05}
+\indent 请大家一定要掌握该公式的\BookNRef{note-l15-linear-derivation}{推导过程}，这是一个很好的锻炼机会，不要错过．\par

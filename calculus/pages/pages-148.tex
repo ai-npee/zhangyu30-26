@@ -1,0 +1,65 @@
+% 原印148。该青注在149首同一语义续，六项和星号公式各自真锚。
+\BookJPacing{18.85}\BookJPage{148}\vspace*{-.45mm}
+\begin{booknoteowner}{note-l03-derivative-intro}
+\begin{booknote}[top=2.2mm,bottom=2.1mm,before skip=0pt,after skip=0pt]
+这里有几点需要说明．\par
+\setcounter{bookjnoteseq}{0}
+\BookJPart{diff-l03-note-general-increment}在考题中，增量$\Delta x$一般会被命题人广义化为“狗”：\par
+\vspace{.75mm}
+\noindent\vphantom{\BookJBlueInk{增量式}}%
+\BookJNoteStar{eq-l03-general-increment}{\BookDMark{jincleft}f'(x_0)=\lim_{\Delta x\to0}
+\dfrac{f(x_0+\Delta x)-f(x_0)}{\Delta x}
+\BookDEqual{\BookDMark{jgen}广义化}
+\lim_{\BookDDog\to0}\dfrac{f(x_0+\BookDDog)-f(x_0)}{\BookDDog}\text{．}}
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=base west,inner sep=.1mm]at([xshift=-10.7mm,yshift=-.2mm]jincleft){\BookJBlueInk{增量式}};
+ \node[anchor=south,inner sep=.1mm]at([xshift=-7.5mm,yshift=5.0mm]jgen)
+  {\BookJBlueInk{可能考$-\Delta x$、$(\Delta x)^2$等}};
+\end{tikzpicture}\par
+\BookJPart{diff-l03-note-function-form}若在上面\BookJFormulaRef{eq-l03-derivative-inc}{1}式中，令$x_0+\Delta x=x$，则可将导数定义式写成
+\BookJNoteStar{eq-l03-derivative-func}{\text{\BookJBlueInk{函数式}}\quad
+ f'(x_0)=\lim_{x\to x_0}\dfrac{f(x)-f(x_0)}{x-x_0}\text{，}}
+\noindent \BookDMark{jformcompanchor}\BookJFormulaRef{eq-l03-general-increment}{2}，\BookJFormulaRef{eq-l03-derivative-func}{3}两式等价，考生将会在各种场合见到这两种等价写法．%
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=south west,inner sep=.05mm](jformbluenote)
+  at([xshift=11.0mm,yshift=4.05mm]jformcompanchor)
+  {\BookJBlueInk{增量式$\Longleftrightarrow$函数式}};
+ \draw[bookbluedir]([xshift=1.1mm,yshift=-2.2mm]jformbluenote.south)--(jformbluenote.south);
+\end{tikzpicture}\par
+\BookJPart{diff-l03-note-equivalents}下面这三种提法是等价的．\par
+\BookCItemReset
+\BookCItem{$y=f(x)$在点$x_0$处可导；}{diff-l03-note-equivalent-a}
+\BookCItem{$y=f(x)$在点$x_0$处导数存在；}{diff-l03-note-equivalent-b}
+\BookCItem{$f'(x_0)=A$（$A$为有限数）．}{diff-l03-note-equivalent-c}
+\BookJPart{diff-l03-note-equiv-onesided}函数在一点可导的充要条件．\BookJBlueInk{考研必考}\par
+\BookCItemReset
+\BookCItem{\textbf{单侧导数}．}{diff-l03-one-sided}
+\BookFDisplay{\lim_{\Delta x\to0^-}\dfrac{f(x_0+\Delta x)-f(x_0)}{\Delta x}
+ \BookDEqual{记}f'_-(x_0)\text{，}\text{\BookJBlueInk{左边瞬时变化率}}}
+\BookFDisplay{\lim_{\Delta x\to0^+}\dfrac{f(x_0+\Delta x)-f(x_0)}{\Delta x}
+ \BookDEqual{记}f'_+(x_0)\text{，}\text{\BookJBlueInk{右边瞬时变化率}}}
+\noindent 这里，$f'_-(x_0)$，$f'_+(x_0)$分别是$f(x)$在点$x_0$处的左导数、右导数，统称为单侧导数．\par
+\noindent\hspace{12mm}\BookJBlueInk{注意：在实际问题中，在一点处可导$\Longleftrightarrow$左、右的变化率均存在且相等；}\par
+\noindent\hspace{12mm}\BookJBlueInk{在几何上，有斜着的切线或水平的切线，但是没有铅直切线}\par
+\BookCItem{\BookCArrowUnder{$f'(x_0)$存在$\Longleftrightarrow$其左导数$f'_-(x_0)$与右导数$f'_+(x_0)$均存在且相等}{}．这一点当然是与极限存在的充分必要条件（左、右极限均存在且相等）对应．因为从本质上来说，导数的定义就是一个极限问题．}{diff-l03-equivalent-onesides}
+\BookJPart{diff-l03-note-necessary}函数在一点可导的必要条件：\BookDBlueUnderline{jdiffimpliescont}{若$f(x)$在一点可导，则$f(x)$在该点连续}．反之未必．\par
+如：$f(x)=|x|$在$x=0$处的情形．\par
+\noindent\begin{minipage}[t]{.54\linewidth}\setlength\parindent{2em}\vspace{0pt}\indent
+再如：\BookJIncCase{f(x)=\begin{cases}x^2,&x\in\text{有理数},\\0,&x\in\text{无理数}\end{cases}
+=x^2D(x)}在$x=0$处的情形．
+\end{minipage}\hfil\begin{minipage}[t]{.445\linewidth}\vspace{0pt}
+\noindent\BookCBoundedLine{\linewidth}{\input{pages/figures/figure-148-blue-proof.tex}}
+\end{minipage}\par
+\noindent\hspace{2em}\BookJBlueInk{$\displaystyle f'(0)=\lim_{x\to0}\dfrac{f(x)-f(0)}{x-0}
+=\lim_{x\to0}\dfrac{f(x)}x=\lim_{x\to0}\dfrac{x^2D(x)}x
+=\BookDBlueUnderline{jproofzero}{$\displaystyle\lim_{x\to0}xD(x)=0$}$}%
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=west,inner sep=.1mm](jproofzerocta)at([xshift=7mm]jproofzero.east)
+  {\BookJBlueInk{无穷小量$\times$有界量$=$无穷小量}};
+ \draw[bookbluedir]([xshift=-1.6mm,yshift=-.66mm]jproofzero.south east)
+  to[out=-20,in=236](jproofzerocta.south west);
+\end{tikzpicture}\par
+\BookJPart{diff-l03-note-intuition}还记得在\BookJRef{mincontinuous-point}{函数连续性}那里的直观解释吗？现在把可导放进来，再看一遍．\par
+存在是说，给了一个$x$，就有一个$y$对应在那里（见\mbox{\BookCPlotMention{fig-l03-deriv-existence}}），它附近的点$X$们所对应的$Y$们，也是如此，它们只是在那里，无牵无挂；连续是说，$Y$们充分靠近$y$（见\mbox{\BookCPlotMention{fig-l03-deriv-continuous}}），它们彼此的距离小到无法用任何小的\par
+\end{booknote}
+

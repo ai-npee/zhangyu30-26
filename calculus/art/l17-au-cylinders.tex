@@ -1,0 +1,21 @@
+% 原印517 柱面三种准线、真黑图与蓝侧批。原书此表没有列眉。
+\begin{tikzpicture}[x=1mm,y=1mm,inner sep=0pt]
+ \path[use as bounding box](0,-114.6)rectangle(149.5,0);
+ \foreach \h in {0,41.6,77.63,114.6}\draw[au black](0,-\h)--(149.5,-\h);
+ \draw[au black](32.7,0)--(32.7,-114.6) (70.4,0)--(70.4,-114.6);
+ \node[anchor=center] at(16.18,-20.85){\BookAUKey{cylinder-l17-ellipse}椭圆柱面};
+ \node[anchor=center] at(51.24,-20.85){\(\displaystyle\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1\)};
+ \node[anchor=center] at(96.26,-21.06){\BookAUEllipticCylinder};
+ \node[au text,anchor=west]at(119.3,-23.22){准线是椭圆或圆};
+ \draw[au arrow](112.78,-23.18)--(118.5,-23.18);
+ \node[anchor=center] at(16.18,-59.63){\BookAUKey{cylinder-l17-hyperbola}双曲柱面};
+ \node[anchor=center] at(51.24,-59.63){\(\displaystyle\dfrac{x^2}{a^2}-\dfrac{y^2}{b^2}=1\)};
+ \node[anchor=center] at(96.0,-60.2){\BookAUHyperbolicCylinder};
+ \node[au text,anchor=west]at(122.1,-61.27){准线是双曲线};
+ \draw[au arrow](115.93,-61.29)--(121.35,-61.29);
+ \node[anchor=center] at(16.18,-95.98){\BookAUKey{cylinder-l17-parabola}抛物柱面};
+ \node[anchor=center] at(51.24,-95.98){\(y=ax^2(a>0)\)};
+ \node[anchor=center] at(96.1,-96.05){\BookAUParabolicCylinder};
+ \node[au text,anchor=west]at(117.3,-98.53){准线是抛物线};
+ \draw[au arrow](111.82,-98.55)--(116.76,-98.55);
+\end{tikzpicture}

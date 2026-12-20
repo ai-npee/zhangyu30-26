@@ -1,0 +1,48 @@
+% 原印238：弹性的原图小蓝批；三种价格弹性；例7.3发题与解首。
+\BookSPage{238}{20.35}{.06}
+\indent $\left.\eta\right|_{x=x_0}$表示在$x_0$处，当自变量\BookSLine{one238}{$x$改变$1\%$时}，因变量$y$将改变
+ \BookSLine{point238}{$\left|\left.\eta\right|_{x=x_0}\right|\%=\left|\dfrac{x_0}{f(x_0)}f'(x_0)\right|\%$}，其符号反映自变量$x$与因变量$y$的改变是同向还是反向．%
+ \BookSNotes{
+  \node[anchor=west,inner sep=0pt](ratio)at([xshift=2.9mm,yshift=-8.15mm]point238.south west)
+    {\BookSBlue{取$\eta=0.54=\dfrac{0.54\%}{1\%}$}};
+  \node[anchor=west,inner sep=0pt](ry)at([xshift=5.45mm,yshift=2.8mm]ratio.east)
+    {\BookSBlue{因变量改变$0.54\%$}};
+  \node[anchor=west,inner sep=0pt](rx)at([xshift=5.45mm,yshift=-4.25mm]ratio.east)
+    {\BookSBlue{自变量改变$1\%$}};
+  \draw[bookbluedir](one238.south)to[out=-29,in=176](ratio.west);
+  \draw[bookbluedir]([xshift=1.35mm]point238.south west)to[out=-78,in=130](ratio.north west);
+  \draw[bookbluedir]([yshift=1.13mm]ratio.east)--(ry.west);
+  \draw[bookbluedir]([xshift=-3mm,yshift=-2.3mm]ratio.east)--(rx.west);
+ }\par
+\indent 用弹性函数来分析经济量的变化叫\textbf{弹性分析}．\par
+\indent (1) 需求的价格弹性．\par
+\vspace{2.40mm}
+\BookPDisplay{\eta_d=\dfrac{EQ}{Ep}=\dfrac pQ\dfrac{\BookSd Q}{\BookSd p}=\dfrac p{Q(p)}Q'(p)\text{．}}
+\vspace{2.25mm}
+\indent 一般地，需求函数单调减少，故$Q'(p)<0$，从而$\eta_d<0$．\par
+\indent 其经济意义：当价格为$p$时，若提价（降价）$1\%$，则需求量将减少（增加）$|\eta_d|\%$．\par
+\begin{booknote}[before skip=3.5mm,after skip=3.3mm,top=2.6mm,bottom=2.6mm]
+若题设要求$\eta_d>0$，则取$\eta_d=-\dfrac p{Q(p)}Q'(p)$．
+\end{booknote}
+\indent (2) 供给的价格弹性．\par
+\vspace{2.35mm}
+\BookPDisplay{\eta_s=\dfrac{Eq}{Ep}=\dfrac pq\dfrac{\BookSd q}{\BookSd p}=\dfrac p{q(p)}q'(p)\text{．}}
+\vspace{2.0mm}
+\indent 一般地，供给函数单调增加，故$q'(p)>0$，从而$\eta_s>0$．\par
+\indent 其经济意义：当价格为$p$时，若提价（降价）$1\%$，则供给量将增加（减少）$\eta_s\%$．\par
+\indent (3) 收益的价格弹性．\par
+\vspace{2.35mm}
+\BookPDisplay{\eta_r=\dfrac{ER}{Ep}=\dfrac pR\dfrac{\BookSd R}{\BookSd p}=\dfrac p{R(p)}R'(p)\text{．}}
+\vspace{2.25mm}
+\indent 一般地，收益函数单调增加，故$R'(p)>0$，从而$\eta_r>0$．\par
+\indent 其经济意义：当价格为$p$时，若提价（降价）$1\%$，则收益将增加（减少）$\eta_r\%$．\par
+\begin{bookexample}{ex-l07-003}
+设生产某商品的固定成本为$60\,000$元，可变成本为20元/件，价格函数为$p=60-\dfrac Q{1\,000}$（$p$是单价，单位：元；$Q$是销量，单位：件）．已知产销平衡，求：\par
+\indent (1) 该商品的边际利润函数；\par
+\indent (2) 当$p=50$元时的边际利润，并解释其经济意义；\BookPSideInk{数学三的热门考点}\par
+\indent (3) 使得利润最大的单价$p$．\par
+\BookAnalysis{\BookCirc{1}先写利润函数，再对$Q$求偏导数得到边际利润；}
+\indent \BookCirc{2}代入价格函数求$Q$，再代入$L'(Q)$；\par
+\indent \BookCirc{3}令$L'(Q)=0$，解出$Q$再代入价格函数，求$p$．\par
+\begin{booksolution}
+(1) 成本函数$C(Q)=60\,000+20Q$，收益函数$R(Q)=pQ=60Q-\dfrac{Q^2}{1\,000}$，利润函数\par

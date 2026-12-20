@@ -1,0 +1,47 @@
+% Printed 152, physical 160. Printed note continuing Example 5.6, 5.7/5.8 and new Fifth Section.
+\LinCanvasBegin{226}
+\BThirteenNoteBox{0}{.55}{152.00}{14.70}
+\BFNoteLimit{8.54}{5.18}{140.99}{\booknoteicon\bookwordspace 选项 \BSixteenPrev{b15-ex56-q}{(A)，(B)，(C)}
+ 均不满足与 \(\BS W\) 相似的必要条件，应排除，利用必要条件来排除不成立}
+\BFNoteLimit{2.46}{12.50}{147.05}{的结论是选择题常用的方法，此题在考场上不必验证 \BSixteenPrev{b15-ex56-a}{(D)}．}
+\LTLine{6.65}{22.65}{\BFQuestion{b16-ex57}已知}
+\LTMath{73.4}{36.53}{\BS A=\LinMat{2&0&0\\0&0&1\\0&1&a},\
+ \BS B=\BSixteenDiagThree{2}{b}{-1}\text{，}}
+\LTLine{0}{50.15}{且 \(\BS A\sim\BS B\)，则 \((a,b)=\)\rule[-.65ex]{10.40mm}{.46pt}．}
+\BFNoteLimit{6.65}{57.85}{145.35}{\bookanalysis\bookwordspace 由 \(\BS A\sim\BS B\)，利用
+ \(\BFifteenTrace A=\BFifteenTrace B\)，\(|\BS A|=|\BS B|\)来解决问题．}
+\LTLine{6.65}{65.61}{\BFAnswer{b16-ex57}应填 \((0,1)\)．}
+\BFRichline{6.65}{74.50}{145.35}{因为 \(\BS A\sim\BS B\)，所以 \(|\BS A|=|\BS B|\)，
+ \(\BFifteenTrace A=\BFifteenTrace B\)，得 \(|\BS A|=-2=|\BS B|=-2b\)，则 \(b=1\)；
+ \(\BFifteenTrace A=2+a=\BFifteenTrace B=\)}
+\LTLine{0}{82.27}{\(1+b\)，则 \(a=0\)．}
+\BFRichline{6.65}{89.89}{145.35}{\BFQuestion{b16-ex58}已知可逆矩阵 \(\BS A\) 相似于 \(\BS B\)，则下列选项不正确的是 \(\BEOptBlank\)．}
+\LTLine{6.65}{97.97}{(A) \(\BFifteenAdj A+\BS A^{-1}\) 与 \(\BFifteenAdj B+\BS B^{-1}\) 相似}
+\LTLine{79.22}{97.97}{(B) \(\BS A^{2}+\BS A^{-1}\) 与 \(\BS B^2+\BS B^{-1}\) 相似}
+\LTLine{6.65}{105.20}{(C) \(\BS A^2+\BFifteenAdj A\) 与 \(\BS B^2+\BFifteenAdj B\) 相似}
+\LTLine{79.22}{105.20}{(D) \(\BS A^2+\BS A^{\mathrm T}\) 与 \(\BS B^2+\BS B^{\mathrm T}\) 相似}
+\LTLine{6.65}{113.09}{\BFAnswer{b16-ex58}应选 (D)．}
+\BFRichline{6.65}{121.17}{145.35}{由 \BSixteenPrev{b14-sec-sim-theory}{“四、3．重要结论”} 的
+ \BSixteenPrev{b15-sim-thm1}{(1)} \(\sim\) \BSixteenPrev{b15-sim-thm4}{(4)} 可知，选项
+ (A)、(B)、(C) 正确，(D) 不正确．故选 (D)．}
+\BFourteenMain{0}{131.03}{diag-matrix}{矩阵的相似对角化}
+\LTOriginalQRMark{134.22}{129.14}
+\LTPen{50.55}{129.60}{这里不要与我们前面学的等价标准形混了，}
+\LTPen{50.55}{138.00}{等价标准形 \(\displaystyle\BS P\BS A\BS Q=\LinMat{\BS E_r&\BSZero\\\BSZero&\BSZero}\)，
+ 其中 \(\BS P\)、\(\BS Q\) 为可逆矩阵．}
+\LTPen{50.55}{145.24}{\bookpoint{1}等价标准形 \(\BS A\) 可以不是方阵；\\[.60mm]
+ \bookpoint{2}手段不限制，只要左边乘 \(\BS P\)，右边乘 \(\BS Q\) 就行．}
+\BFifteenMinor{6.65}{149.39}{diag-definition}{定义}
+\LTPen{107.19}{154.18}{最“好看”的矩阵．}
+\LinBlueArrow(78.48,159.64)..controls(73.22,158.19)and(70.65,155.97)..(69.10,152.86);
+\LinBlueArrow(92.68,159.48)..controls(95.62,155.94)and(101.28,156.10)..(105.99,155.92);
+\BFRichline{6.65}{163.65}{145.35}{设 \(\BS A\) 为 \(n\) 阶矩阵，若存在 \(n\) 阶可逆矩阵 \(\BS P\)，
+ 使得 \(\BS P^{-1}\BS A\BS P=\BSixteenLambda\)，其中 \(\BSixteenLambda\) 是对角矩阵，则称
+ \(\BS A\) 可相似对}
+\LTLine{0}{170.79}{角化，记 \(\BS A\sim\BSixteenLambda\)，称 \(\BSixteenLambda\) 是 \(\BS A\) 的相似标准形．}
+\BFifteenMinor{6.65}{175.70}{diag-criteria}{矩阵可相似对角化的条件}
+\BFRichline{6.65}{190.20}{145.35}{由定义可知，若 \(\BS A\) 可相似对角化，即
+ \(\BS P^{-1}\BS A\BS P=\BSixteenLambda\)，其中 \(\BS P\) 可逆，等式两边同时左边乘 \(\BS P\)，有}
+\LTLine{0}{197.16}{\(\BS A\BS P=\BS P\BSixteenLambda\)，记}
+\LTMath{72.94}{210.39}{\BS P=\BSixteenXiBasis,\ \BSixteenLambda=\BSixteenLdiag\text{，}}
+\LinCanvasEnd

@@ -1,0 +1,66 @@
+% 续题50(1)，本页闭50、51；52的式后真续786。
+\BookBVPage{785}{17.4}{2.55}
+\BookBVN{\BookBVmath{\lim_{x\to+\infty}\frac{\ln x}{x}=0}，故
+ \BookBVmath{\BookBVS{n=2}{(-1)^n\frac{\ln n}{n}}} 满足莱布尼茨判别法的条件，从而收敛．}
+\BookBVg{2.75}
+\BookBVT{\BookBTAPart{050}{2} 因为}
+\BookBVg{2.9}
+\BookBVR[16.3mm]{\sin(\pi\sqrt{n^2+1})=\sin\left[(\pi\sqrt{n^2+1}-n\pi)+n\pi\right]
+ =(-1)^n\sin\left(\pi\sqrt{n^2+1}-n\pi\right)
+ =(-1)^n\sin\frac{\pi}{\sqrt{n^2+1}+n}\text{，}}
+\BookBVg{2.78}
+\BookBVN{根据莱布尼茨判别法可知级数收敛．}
+\BookBVg{2.65}
+\BookBVT{\BookBTAPart{050}{3} 由于
+ \BookBVmath{\left\{\frac{(-1)^n}{\sqrt{n+(-1)^n}}\right\}} 没有单调性，故不能直接应用莱布尼茨判别法．}
+\BookBVg{3.95}
+\BookBVT{考虑 \BookBVmath{S_{2n}=\frac1{\sqrt3}-\frac1{\sqrt2}+\frac1{\sqrt5}-\frac1{\sqrt4}
+ +\cdots+\frac1{\sqrt{2n+1}}-\frac1{\sqrt{2n}}}，则\(\{S_{2n}\}\)单调递减，且}
+\BookBVg{3.80}
+\BookBVR[20.45mm]{S_{2n}=\frac1{\sqrt3}-\frac1{\sqrt2}+\frac1{\sqrt5}-\frac1{\sqrt4}
+ +\cdots+\frac1{\sqrt{2n+1}}-\frac1{\sqrt{2n}}}
+\BookBVg{3.8}
+\BookBVR[28.0mm]{=-\frac1{\sqrt2}+\left(\frac1{\sqrt3}-\frac1{\sqrt4}\right)
+ +\left(\frac1{\sqrt5}-\frac1{\sqrt6}\right)+\cdots
+ +\left(\frac1{\sqrt{2n-1}}-\frac1{\sqrt{2n}}\right)+\frac1{\sqrt{2n+1}}>-\frac1{\sqrt2}\text{，}}
+\BookBVg{3.65}
+\BookBVN{所以 \BookBVmath{\BookBVL S_{2n}} 存在，易知 \BookBVmath{\BookBVL S_{2n+1}=\BookBVL S_{2n}}，故
+ \BookBVmath{\BookBVL S_n} 存在．所以级数
+ \BookBVmath{\BookBVS{n=2}{\frac{(-1)^n}{\sqrt{n+(-1)^n}}}} 收敛．}
+\end{bookBTsolution}
+\end{bookBTseries}
+\BookBVPace{17.1}
+\BookBVg{8.0}
+\BookBVSub{09}{2}{见到 \BookBVmath{\sum\frac{f(n)\pm g(n)}{h(n)}}，考虑拆项为
+ \BookBVmath{\sum\frac{f(n)}{h(n)}\pm\sum\frac{g(n)}{h(n)}}，瓦解敌人，各个击破．}{拆开分子中的两项}
+\BookBVg{3.26}
+\begin{bookBTseries}{051}
+判别级数 \BookBVmath{\BookBVS{n=1}{\frac{(-2)^{1-n}\cdot n+2^n}{n\cdot2^n}}} 的敛散性．
+\end{bookBTseries}
+\BookBVg{2.55}
+\begin{bookBTsolution}{051}
+由于\par
+\BookBVg{3.5}
+\BookBVC{\BookBVS{n=1}{\frac{(-2)^{1-n}\cdot n+2^n}{n\cdot2^n}}
+ =\BookBVS{n=1}{\frac{(-1)^{1-n}\cdot2^{1-n}\cdot n}{n\cdot2^n}}
+ +\BookBVS{n=1}{\frac{2^n}{n\cdot2^n}}
+ =\BookBVS{n=1}{\frac{(-1)^{n-1}}{2^{2n-1}}}+\BookBVS{n=1}{\frac1n}\text{，}}
+\BookBVg{3.72}
+\BookBVN{又因为 \BookBVmath{\BookBVS{n=1}{\frac{(-1)^{n-1}}{2^{2n-1}}}} 收敛，
+ \BookBVmath{\BookBVS{n=1}{\frac1n}} 发散，所以
+ \BookBVmath{\BookBVS{n=1}{\frac{(-2)^{1-n}\cdot n+2^n}{n\cdot2^n}}} 发散．}
+\end{bookBTsolution}
+\BookBVg{8.0}
+\BookBVSub{09}{3}{见到 \BookBVmath{\sum\frac{h(n)}{f(n)\cdot g(n)}}，考虑拆项为
+ \BookBVmath{\sum f_1(n)\pm\sum f_2(n)}，瓦解敌人，各个击破．}{拆开分母乘积型}
+\BookBVg{3.05}
+\begin{bookBTseries}{052}
+判别级数 \BookBVmath{\BookBVS{n=1}{(-1)^{n-1}\cdot\frac{n-1}{n+1}\cdot\frac1{\sqrt[10]n}}} 的敛散性．\par
+\BookBVg{2.5}
+\begin{bookBTsolution}{052}
+由于 \BookBVmath{\frac{n-1}{n+1}\cdot\frac1{\sqrt[10]n}
+ =\frac1{\sqrt[10]n}-\frac2{(n+1)\sqrt[10]n}}，因此\par
+\BookBVg{3.18}
+\BookBVC{\BookBVS{n=1}{(-1)^{n-1}\cdot\frac{n-1}{n+1}\cdot\frac1{\sqrt[10]n}}
+ =\BookBVS{n=1}{(-1)^{n-1}\cdot\frac1{\sqrt[10]n}}
+ -\BookBVS{n=1}{(-1)^{n-1}\cdot\frac2{(n+1)\sqrt[10]n}}\text{，}}

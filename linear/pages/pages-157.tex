@@ -1,0 +1,55 @@
+% Printed 157, physical 165. Example 5.13 and Example 5.14(1), (2) begins; 158 continues the same problem.
+\LinCanvasBegin{226}
+\LTPen{3.32}{1.46}{考查概念与性质}
+\LinBlueArrow(2.26,3.07)..controls(-.48,5.84)and(1.23,9.27)..(6.15,10.21);
+\BFRichline{6.65}{10.26}{145.35}{\BFQuestion{b16-ex513}设 \(\BS A\) 为3阶矩阵，
+ \(\BS P\) 为3阶可逆矩阵，且 \(\displaystyle\BS P^{-1}\BS A\BS P=\LinMat{1&0&0\\0&1&0\\0&0&2}\)．若
+ \(\BS P=\BSixteenBasis\)，}
+\LTPen{125.55}{1.13}{良好局面}
+\LinBlueArrow(116.31,4.44)..controls(120.71,2.25)and(122.47,2.25)..(124.74,2.77);
+\LTLine{0}{24.35}{\(\BS Q=[\BSixteenAlpha1+\BSixteenAlpha2,\BSixteenAlpha2,\BSixteenAlpha3]\)，则 \(\BS Q^{-1}\BS A\BS Q=\BEOptBlank\)．}
+\LTLine{6.65}{38.02}{(A) \(\displaystyle\LinMat{1&0&0\\0&2&0\\0&0&1}\)}
+\LTLine{43.22}{38.02}{(B) \(\displaystyle\LinMat{1&0&0\\0&1&0\\0&0&2}\)}
+\LTLine{79.55}{38.02}{(C) \(\displaystyle\LinMat{2&0&0\\0&1&0\\0&0&2}\)}
+\LTLine{115.75}{38.02}{(D) \(\displaystyle\LinMat{2&0&0\\0&2&0\\0&0&1}\)}
+\LTLine{6.65}{51.49}{\BFAnswer{b16-ex513}应选 (B)．}
+\BFRichline{6.65}{66.15}{145.35}{由 \(\displaystyle\BS P^{-1}\BS A\BS P=\LinMat{1&0&0\\0&1&0\\0&0&2}\)，
+ 知矩阵 \(\BS A\) 可相似对角化，因而其相似变换矩阵 \(\BS P\) 的列向量
+ \(\BSixteenAlpha1,\BSixteenAlpha2,\BSixteenAlpha3\) 是 \(\BS A\) 的}
+\BFRichline{0}{80.39}{151.99}{分别属于特征值 \(\lambda_1=1,\lambda_2=1,\lambda_3=2\) 的特征向量．
+ 由于 \(\lambda_1=\lambda_2=1\) 是 \(\BS A\) 的二重特征值，因此 \(\BSixteenAlpha1+\BSixteenAlpha2\) 仍是}
+\BFRichline{0}{88.05}{151.99}{\(\BS A\) 的属于特征值1的特征向量，即
+ \(\BS A(\BSixteenAlpha1+\BSixteenAlpha2)=1(\BSixteenAlpha1+\BSixteenAlpha2)\)，从而有}
+\LTMathFit{74.32}{102.01}{118.30}{\BS Q^{-1}\BS A\BS Q=
+ [\BSixteenAlpha1+\BSixteenAlpha2,\BSixteenAlpha2,\BSixteenAlpha3]^{-1}\BS A
+ [\text{\BSixteenSolidOval{\(\BSixteenAlpha1+\BSixteenAlpha2\)}},
+  \text{\BSixteenSolidOval{\(\BSixteenAlpha2\)}},\text{\BSixteenSolidOval{\(\BSixteenAlpha3\)}}]
+ =\BFTightMat{b16-157-ans13}{4.55}{1\&0\&0\\0\&1\&0\\0\&0\&2\\}{%
+  \foreach \i in {1,2,3}{\draw[overlay,LinR3Pen,line width=.145mm]
+   (b16-157-ans13-\i-\i.center)circle[radius=1.58mm];}}\text{．}}
+\draw[LinR3Pen,{Stealth[length=1.24mm]}-{Stealth[length=1.24mm]},line width=.145mm]
+ (106.56,95.37)..controls(103.67,91.10)and(88.08,94.85)..(81.63,100.02);
+\draw[LinR3Pen,{Stealth[length=1.24mm]}-{Stealth[length=1.24mm]},line width=.145mm]
+ (109.73,99.99)..controls(106.82,98.89)and(96.10,97.15)..(90.91,100.16);
+\draw[LinR3Pen,{Stealth[length=1.24mm]}-{Stealth[length=1.24mm]},line width=.145mm]
+ (96.05,104.22)..controls(99.09,110.23)and(108.08,111.51)..(112.89,108.12);
+\BFRichline{6.65}{115.75}{145.35}{\BFQuestion{b16-ex514}设 \(\BS A\) 为3阶矩阵，已知
+ \(\BSixteenAlpha1,\BSixteenAlpha2,\BSixteenAlpha3\) 是线性无关的3维列向量，且满足}
+\LTMath{74.52}{124.20}{\BS A\BSixteenAlpha1=\BSixteenAlpha1+\BSixteenAlpha2+\BSixteenAlpha3,\quad
+ \BS A\BSixteenAlpha2=2\BSixteenAlpha2+\BSixteenAlpha3,\quad
+ \BS A\BSixteenAlpha3=2\BSixteenAlpha2+3\BSixteenAlpha3\text{．}}
+\LTLine{6.65}{132.23}{\BElevenPartMark{q}{b16-ex514}{1}求矩阵 \(\BS B\)，使得 \(\BS A\BSixteenBasis=\BSixteenBasis\BS B\)；}
+\LTLine{6.65}{139.67}{\BElevenPartMark{q}{b16-ex514}{2}求矩阵 \(\BS A\) 的特征值；}
+\LTLine{6.65}{146.19}{\BElevenPartMark{q}{b16-ex514}{3}求可逆矩阵 \(\BS P\)，使得 \(\BS P^{-1}\BS A\BS P\) 为对角矩阵．}
+\LTLine{6.65}{154.04}{\BFAnswer{b16-ex514}\BElevenPartMark{a}{b16-ex514}{1}将题设条件合并成矩阵形式有}
+\LTMathFit{75.02}{163.70}{132.45}{\BS A\BSixteenBasis
+ =[\BS A\BSixteenAlpha1,\BS A\BSixteenAlpha2,\BS A\BSixteenAlpha3]
+ =[\BSixteenAlpha1+\BSixteenAlpha2+\BSixteenAlpha3,\,2\BSixteenAlpha2+\BSixteenAlpha3,\,2\BSixteenAlpha2+3\BSixteenAlpha3]}
+\LTMath{67.07}{175.46}{=\BSixteenBasis\LinMat{1&0&0\\1&2&2\\1&1&3}\text{，}}
+\LTLine{0}{194.52}{故}
+\LTMath{73.72}{194.52}{\BS B=\LinMat{1&0&0\\1&2&2\\1&1&3}\text{．}}
+\BFRichline{6.65}{207.13}{145.35}{\BElevenPartMark{a}{b16-ex514}{2}因 \(\BSixteenAlpha1,\BSixteenAlpha2,\BSixteenAlpha3\)
+ 线性无关，故 \(\BS C=\BSixteenBasis\) 是可逆矩阵，且有 \(\BS C^{-1}\BS A\BS C=\BS B\)，即
+ \(\BS A\) 和 \(\BS B\) 相似，相似}
+\LTLine{0}{214.67}{矩阵有相同的特征值．因}
+\LinCanvasEnd

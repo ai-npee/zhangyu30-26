@@ -1,0 +1,28 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0792-end}[2026/12/20 Original printed 792--795; end of higher calculus]
+\RequirePackage{foundationcalculus-body-0782-0791}
+\usetikzlibrary{shapes.geometric}
+\newcommand\BookBWe{\mathrm e}
+\newcommand\BookBWPage[3]{\BookBVPage{#1}{#2}{#3}}
+\newcommand\BookBWGap[1]{\BookBVg{#1}}
+\newcommand\BookBWCoreRef[2]{\BookBGJ{optional-sumformula-#1}{#2}}
+\NewDocumentCommand\BookBWRow{O{33mm} m m m}{%
+ \par\noindent%
+ \makebox[0pt][l]{\hspace*{\parindent}\BookBVSumNumber{3}{#2}}%
+ \ifstrempty{#3}{}{%
+  \makebox[0pt][l]{\makebox[\linewidth][r]{\BookBVcall{eq-optional-sum-12-#3}{eq-opt-sum-cite-#3-1}{(12-#3)}}}}%
+ \hspace*{#1}\BookBFMaxWidth{\dimexpr\linewidth-#1-13.65mm\relax}{\(\displaystyle#4\)}\par}
+\newcommand\BookBWIncomingEq[1]{%
+ \par\noindent\makebox[0pt][l]{\makebox[\linewidth][r]{\BookBVcall{eq-optional-sum-12-9}{bv-sumformula-circ-2-13}{(12-9)}}}%
+ \hspace*{35.5mm}\BookBFMaxWidth{\dimexpr\linewidth-35.5mm-13.7mm\relax}{\(\displaystyle#1\)}\par}
+% 792(12-18): a single picture aligns the blue ring/arrow with the real numerator without reflow.
+\newcommand\BookBWCountMark[1]{\mathord{\mbox{\tikz[baseline=(n.base),x=1mm,y=1mm]{
+ \node[inner sep=0pt,outer sep=0pt](n)at(0,0){\(\textstyle#1\)};
+ \node[overlay,ellipse,draw=bookline,line width=.44pt,inner sep=.32mm,minimum width=7.6mm,
+  minimum height=3.70mm,outer sep=.22mm](ring)at(n.center){};
+ \node[overlay,anchor=east,inner sep=0pt,font=\bookkai\fontsize{7.82bp}{9.7bp}\selectfont,text=bookline]
+  (bw-count-decompose)at(-21.2,5.48){\(\displaystyle\frac12(2n+1+1)\)};
+ \draw[overlay,draw=bookline,line width=.47pt,-{Stealth[length=1.50mm,width=1.05mm]}]
+  (ring.north west)to[out=142,in=-7]([xshift=1.55mm]bw-count-decompose.east);
+}}}}
+\endinput

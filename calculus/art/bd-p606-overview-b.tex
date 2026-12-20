@@ -1,0 +1,37 @@
+% 选学总览次叶独立矢量树：练习七组、几何量、古鲁金、综合题、齐次函数。
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\path[use as bounding box](0,0)rectangle(148.1,188.0);
+\BookBDMapNode{integral-drill}{6.2}{34.5}{一元函数积分学的计算训练题组}
+\BookBDMapNode{geometry-measurements}{6.2}{79}{基本图形的相关几何量大观}
+\BookBDMapNode{guldin}{6.2}{104.2}{古鲁金定理及其应用（仅数学一、数学二）}
+\BookBDMapNode{integral-comprehensive}{6.2}{143.2}{一元函数积分学的综合题}
+\BookBDMapNode{homogeneous}{6.2}{174.0}{\(k\)次齐次函数与欧拉碎碎念}
+\def\BookBDPairTrain#1#2#3#4{%
+ \BookBDMapNode{integral-group-#1}{65.2}{#2}{第#3组}
+ \BookBDMapNode{integral-group-#1-description}{82.6}{#2}{#4}
+ \BookBDMapBranch{integral-drill}{2.04}{integral-group-#1}
+ \draw[bd net](bd-integral-group-#1.east)--(bd-integral-group-#1-description.west);}
+\BookBDPairTrain{one}{3.9}{一}{含有\(x\)的多项式的积分（不带根号）}
+\BookBDPairTrain{two}{14.1}{二}{含有\(x\)的多项式的积分（带根号）}
+\BookBDPairTrain{three}{24.3}{三}{含有三角函数的有理式的积分（不带根号）}
+\BookBDPairTrain{four}{34.5}{四}{含有三角函数的无理式的积分（带根号）}
+\BookBDPairTrain{five}{44.7}{五}{含有反三角函数的积分（\(a>0\)）}
+\BookBDPairTrain{six}{54.9}{六}{含有指数函数的积分}
+\BookBDPairTrain{seven}{65.1}{七}{含有对数函数的积分}
+\BookBDMapNode{guldin-centers}{80.5}{90.0}{“三心”的概念}
+\BookBDMapNode{guldin-moment}{80.5}{99.8}{质心计算公式与力矩计算公式}
+\BookBDMapNode{guldin-first}{80.5}{109.6}{古鲁金第一定理}
+\BookBDMapNode{guldin-second}{80.5}{119.4}{古鲁金第二定理}
+\BookBDMapNode{integral-comprehensive-substitution}{57.3}{133.6}{再谈定积分的换元积分法}
+\BookBDMapNode{integral-comprehensive-parts}{57.3}{143.4}{再谈定积分的分部积分法}
+\BookBDMapNode{integral-comprehensive-riemann}{57.3}{153.2}{黎曼思想及其应用}
+\BookBDMapNode{homogeneous-definition}{54.8}{164.3}{齐次函数的定义}
+\BookBDMapNode{homogeneous-form}{54.8}{174.1}{一般表达式}
+\BookBDMapNode{homogeneous-euler}{54.8}{183.9}{欧拉碎碎念}
+\draw[bd net](3.2,34.5)--(3.2,174);
+\foreach \t/\yy in {integral-drill/34.5,geometry-measurements/79,guldin/104.2,integral-comprehensive/143.2,homogeneous/174}{\draw[bd net](3.2,\yy)--(bd-\t.west);}
+\foreach \p/\c/\xx in {guldin/guldin-centers/2.25,guldin/guldin-moment/2.25,guldin/guldin-first/2.25,guldin/guldin-second/2.25,
+  integral-comprehensive/integral-comprehensive-substitution/2.25,integral-comprehensive/integral-comprehensive-parts/2.25,
+  integral-comprehensive/integral-comprehensive-riemann/2.25,homogeneous/homogeneous-definition/2.05,
+  homogeneous/homogeneous-form/2.05,homogeneous/homogeneous-euler/2.05}{\BookBDMapBranch{\p}{\xx}{\c}}
+\end{tikzpicture}

@@ -1,0 +1,50 @@
+% Printed 82, physical 90. The angle formula from print 81 continues into product and norm definitions.
+\LinCanvasBegin{226}
+\LTLine{0}{8.55}{其中 \(\BS\alpha=\BEListAlpha,\BS\beta=\BEListBeta\)，则}
+\LTMath{78.60}{17.24}{(\BS\alpha,\BS\beta)=a_1b_1+a_2b_2+\cdots+a_nb_n\text{，}}
+\LTMath{74.56}{23.78}{\BNNorm{\BS\alpha}=\sqrt{a_1^2+a_2^2+\cdots+a_n^2}\text{，}}
+\LTMath{74.56}{30.66}{\BNNorm{\BS\beta}=\sqrt{b_1^2+b_2^2+\cdots+b_n^2}\text{，}}
+\LTLine{0}{37.61}{由此，两向量的夹角就得出了．}
+\BFRichline{6.65}{44.96}{145.35}{\BNTerm{相等}\quad 若 \(\BS\alpha=\BEListAlpha,\ \BS\beta=\BEListBeta\) 都是 \(n\) 维向量，则当且仅当
+ \(a_i=b_i(i=1,2,\cdots,n)\)}
+\LTLine{0}{53.03}{时，\(\BS\alpha=\BS\beta\)．}
+\LTPen{19.2}{50.77}{（对应元素都相等）}
+\LTLine{6.65}{60.78}{\BNTerm{加法}\quad \(\BS\alpha+\BS\beta=[a_1+b_1,a_2+b_2,\cdots,a_n+b_n]\)（\(\BS\alpha,\BS\beta\) 同上）．}
+\LTPen{94.60}{58.52}{（对应元素相加）}
+\LTLine{6.65}{68.64}{\BNTerm{数乘}\quad \(k\BS\alpha=[ka_1,ka_2,\cdots,ka_n]\)（\(\BS\alpha\) 同上，\(k\) 为实数）．}
+\LTPen{86.50}{66.27}{（用常数乘向量中每一个元素）}
+\BFNoteBG{0}{76.67}{152.0}{9.77}
+\BFNoteLine{8.25}{82.54}{\ZYThreeNoteBadge\enspace 可以把向量看成 \(n\times1\) 或 \(1\times n\) 的矩阵，当然这些性质也与矩阵类似．}
+
+\BNMinor{6.65}{91.70}{inner-ortho}{向量的内积与正交}
+\LTLine{6.65}{105.35}{\BNTerm{内积}\quad 设 \(\BS\alpha=\BEListAlpha^{\mathrm T},\
+ \BS\beta=\BEListBeta^{\mathrm T}\)，则称}
+\LTMath{73.51}{116.74}{(\BS\alpha,\BS\beta)=\BSTr{\BS\alpha}\BS\beta
+ =\sum_{i=1}^{n}a_ib_i=a_1b_1+a_2b_2+\cdots+a_nb_n}
+\LTLine{0}{127.18}{为向量 \(\BS\alpha,\BS\beta\) 的内积（或点积），记作 \((\BS\alpha,\BS\beta)\)，即
+ \((\BS\alpha,\BS\beta)=\BSTr{\BS\alpha}\BS\beta\)．}
+\LTPen{94.42}{119.12}{可看成 \(\displaystyle \BEListAlpha\LinMat{b_1\\b_2\\\vdots\\b_n}\)}
+\LinBlueArrow(75.37,124.31)..controls(80.25,121.16)and(88.05,121.23)..(93.45,124.35);
+\LTPen{9.98}{135.20}{\(\displaystyle\sum_{i=1}^{n}a_ib_i=(\BS\alpha,\BS\beta)
+ =\BNNorm{\BS\alpha}\cdot\BNNorm{\BS\beta}\cos\theta
+ \Rightarrow\cos\theta=\frac{(\BS\alpha,\BS\beta)}{\BNNorm{\BS\alpha}\cdot\BNNorm{\BS\beta}}\)}
+\LTPen{10.02}{144.13}{这个在之前我们有提到过．}
+\LTPen{89.79}{138.51}{可研究向量之间的位置关系}
+\LinBlueArrow(57.12,137.15)..controls(64.82,133.55)and(81.80,132.83)..(90.30,137.30);
+
+\LTLine{6.65}{154.02}{\BNRoleReview\bookwordspace Gram 矩阵（以下是最简单的矩阵）．}
+\LTLine{6.65}{161.83}{\bookpoint{1}设矩阵 \(\BS A=[a,b]\)，则}
+\LTMath{80.24}{171.91}{\BSTr{\BS A}\BS A=\LinMat{a\\b}[a,b]=\LinMat{a\cdot a&a\cdot b\\a\cdot b&b\cdot b}\text{．}}
+\LTPen{109.14}{160.70}{数与数之间夹角为0}
+\LinBlueArrow(96.67,167.47)..controls(99.70,163.79)and(103.74,161.81)..(108.04,161.98);
+\BFRichline{6.65}{181.83}{145.30}{\bookpoint{2}有这样一个非方阵 \(\BS A\)，为了研究方便，我们对 \(\BS A\) 左边乘 \(\BSTr{\BS A}\)，
+ 则 \(\BSTr{\BS A}\BS A\) 是一个方阵．为了好理解，不妨设}
+\LTLine{0}{189.19}{\(\BS A=[\BS\alpha,\BS\beta]\)（\(\BS\alpha,\BS\beta\) 为3维列向量），则}
+\LTMath{76.93}{199.16}{\BSTr{\BS A}\BS A=\LinMat{\BSTr{\BS\alpha}\\\BSTr{\BS\beta}}[\BS\alpha,\BS\beta]
+ =\LinMat{\BSTr{\BS\alpha}\BS\alpha&\BSTr{\BS\alpha}\BS\beta\\\BSTr{\BS\beta}\BS\alpha&\BSTr{\BS\beta}\BS\beta}}
+\LTMath{83.18}{211.38}{=\BNGram{\BNNorm{\BS\alpha}\BNNorm{\BS\beta}\cos\theta}\text{．}}
+\LTLine{6.65}{220.88}{\BNTerm{正交}\quad 当 \(\BSTr{\BS\alpha}\BS\beta=0\) 时，称向量 \(\BS\alpha,\BS\beta\) 是正交向量．}
+\LinBlueArrow(9.25,222.30)..controls(9.15,226.94)and(12.53,231.91)..(17.12,230.27);
+\LTPen{17.68}{226.62}{一种位置关系 \(\to \left\{\begin{array}{@{}l@{}}
+ \text{2维：垂直}\\[-.3mm]\text{3维及以上：正交}\end{array}\right.\)}
+\LinCanvasEnd

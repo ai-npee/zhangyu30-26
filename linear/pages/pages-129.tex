@@ -1,0 +1,46 @@
+% Printed 129, physical 137. The final two lines of the proof refer back to the real p128 proof stages.
+\LinCanvasBegin{226}
+\LTLine{0}{4.66}{\BThirteenFirstRef{ex415-II}{\BThirteenII} 的解．}
+\BFRichline{6.65}{12.44}{145.35}{\BElevenEqMark{ex415-proof2}{concl}{\bookpoint{2}}若存在 \(\BS x\)，使
+ \(\BS A^{\mathrm T}\BTwelveAx=\BNZeroVec\)，则在两端左边乘 \(\BS x^{\mathrm T}\)，得
+ \(\BS x^{\mathrm T}\BS A^{\mathrm T}\BTwelveAx=(\BTwelveAx)^{\mathrm T}\BTwelveAx=\BNZeroVec\)．}
+\BFRichline{6.65}{23.30}{145.35}{因 \(\BS A\) 是实矩阵，故 \(\BTwelveAx\) 是实向量．设
+ \(\BTwelveAx=\BThirteenRn{a_1,a_2,\cdots,a_n}\)，则
+ \(\displaystyle(\BTwelveAx)^{\mathrm T}\BTwelveAx=\sum_{i=1}^n a_i^2=0\)，得 \(a_i=0(i=1,\)}
+\LTLine{0}{33.98}{\(2,\cdots,n)\)，故 \(\BTwelveAx=\BNZeroVec\)，从而知方程组 \BThirteenLocalRef{ex415-II}{\BThirteenII} 的解必是方程组
+ \BThirteenLocalRef{ex415-I}{\BThirteenI} 的解．}
+\LTLine{6.65}{41.08}{由\BElevenRefMark{ex415-proof1}{concl}{\bookpoint{1}}，
+ \BElevenRefMark{ex415-proof2}{concl}{\bookpoint{2}}知，方程组 \BThirteenLocalRef{ex415-I}{\BThirteenI}，
+ \BThirteenLocalRef{ex415-II}{\BThirteenII} 是同解方程组．}
+\BThirteenNoteBox{0}{48.99}{152.00}{75.19}
+\BFNoteLine{8.29}{53.65}{\booknoteicon\bookwordspace (1) 若 \(\BS A\) 是 \(m\times n\) 实矩阵，则
+ \(\BTwelveAx=\BNZeroVec\) 和 \(\BS A^{\mathrm T}\BTwelveAx=\BNZeroVec\) 也是同解方程组．}
+\BFNoteLine{8.29}{61.52}{(2) 方程组 \(\BTwelveAx=\BNZeroVec\) 和
+ \(\BS A^{\mathrm T}\BTwelveAx=\BNZeroVec\) 是同解方程组，从而有 \(r(\BS A)=r(\BS A^{\mathrm T}\BS A)\)．}
+\BFNoteLine{8.29}{69.35}{\BTwelveStarSeq{3}(3) 因 \(r(\BS A)=r(\BS A^{\mathrm T})\)，故
+ \(r(\BS A)=r(\BS A^{\mathrm T})=r(\BS A^{\mathrm T}\BS A)=r(\BS A\BS A^{\mathrm T})\)（四秩相同）．}
+\LTPen{83.78}{77.90}{经常用到，要牢记}
+\LinBlueArrow(69.95,71.51)..controls(68.19,76.75)and(73.46,79.98)..(82.84,80.22);
+\BThirteenPractice{-1.08}{94.89}
+\LVPracticeTile{75.95}{109.96}{\texorpdfstring{习\,题}{习题}}{btt-ch4-exercises}
+\LTLine{6.65}{129.85}{\BThirteenExQ{1}设线性方程组
+ \(\displaystyle\BElevenSystem{x_1+2x_2+\lambda x_3=\mu+1,\\x_1-4x_3=\mu-1,\\x_1+2x_2-2x_3=0}\)
+ 无解，则 \(\lambda,\mu\) 应满足条件 \(\BEOptBlank\)．}
+\BEChoiceRow{143.86}{(A) \(\lambda=-2,\ \mu\ne-1\)}{(B) \(\mu=0,\ \lambda\ne0\)}
+\BEChoiceRow{151.12}{(C) \(\lambda=0,\ \mu\ne1\)}{(D) \(\lambda=0,\ \mu\ne-1\)}
+\BFRichline{6.65}{158.49}{145.35}{\BThirteenExQ{2}设 \(\BS A\) 是 \(m\times n\) 矩阵，
+ \(\BTwelveAx=\BNZeroVec\) 是非齐次线性方程组 \(\BTwelveAx=\BS b\) 所对应的齐次线性方程组，则下列结论}
+\LTLine{0}{165.12}{正确的是 \(\BEOptBlank\)．}
+\LTLine{6.65}{171.87}{(A) 若 \(\BTwelveAx=\BNZeroVec\) 仅有零解，则 \(\BTwelveAx=\BS b\) 有唯一解}
+\LTLine{6.65}{178.85}{(B) 若 \(\BTwelveAx=\BNZeroVec\) 有非零解，则 \(\BTwelveAx=\BS b\) 有无穷多解}
+\LTLine{6.65}{185.94}{(C) 若 \(\BTwelveAx=\BS b\) 有无穷多解，则 \(\BTwelveAx=\BNZeroVec\) 仅有零解}
+\LTLine{6.65}{192.97}{(D) 若 \(\BTwelveAx=\BS b\) 有无穷多解，则 \(\BTwelveAx=\BNZeroVec\) 有非零解}
+\LTLine{6.65}{200.53}{\BThirteenExQ{3}已知线性方程组 \(\BS A_{4\times4}\BS x=\BNZeroVec\) 有基础解系}
+\LTMath{73.80}{208.78}{\BElevenXi1=\BThirteenRn{1,2,-3,0}\text{，}\
+ \BElevenXi2=\BThirteenRn{2,-1,0,1}\text{，}\ \BElevenXi3=\BThirteenRn{1,0,-2,1}\text{，}}
+\LTLine{0}{215.63}{则下列向量是该方程组的解的是 \(\BEOptBlank\)．}
+\LTLine{6.65}{222.63}{(A) \(\BThirteenRn{-1,5,3,7}\)}
+\LTLine{42.79}{222.63}{(B) \(\BThirteenRn{0,4,-9,1}\)}
+\LTLine{79.00}{222.63}{(C) \(\BThirteenRn{1,2,-3,1}\)}
+\LTLine{115.99}{222.63}{(D) \(\BThirteenRn{2,-1,-2,0}\)}
+\LinCanvasEnd

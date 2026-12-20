@@ -1,0 +1,74 @@
+% Proof to ⑤a from 161, then genuine circled results ⑥–⑧ and the start of elective Example 1.
+\bookbody{9.54}{19.15}
+\vspace*{-2.5mm}
+\begin{booknote}[height=27.2mm,before skip=0pt,after skip=3.4mm,top=1.45mm,bottom=1.35mm]
+\bookbody{9.54}{18.6}
+\probBSixteenBlueProof{electind5-a}{electind5-q}
+由$A$与$B$相互有利，有$P(AB)>P(A)P(B)$，于是
+\vspace{2.8mm}
+\probDisplay{P(B\mid A)=\frac{P(AB)}{P(A)}>\frac{P(A)P(B)}{P(A)}=P(B)\text{．}}
+\vspace{2.8mm}
+\par 以上过程可逆，证毕．
+\end{booknote}
+\bookbody{9.54}{19.5}
+\par b. 若$P(B)>0$，则$A$与$B$相互有利$\Leftrightarrow P(A\mid B)>P(A)$．
+\vspace{2.2mm}
+\par\probcue[electind6-q]\probFigurePoint{electrelstar-one}若$0<P(A)<1$，则$A$与$B$相互独立
+$\overset{\hyperref[electrelproof-one]{\text{(*)}}}{\Longleftrightarrow} P(B\mid\overline A)=P(B\mid A)$
+\par\noindent\hspace{57.9mm}\probFigurePoint{electrelstar-two}
+$\overset{\hyperref[electrelproof-two]{\text{(**)}}}{\Longleftrightarrow} P(B\mid A)+P(\overline B\mid\overline A)=1$．
+\begin{booknote}[height=29.6mm,before skip=2.1mm,after skip=3.3mm,top=1.45mm,bottom=1.35mm]
+\bookbody{9.54}{18.65}
+\probBSixteenBlueProof{electind6-a}{electrelstar-one}
+由$P(B\mid\overline A)=P(B\mid A)$，有
+$\displaystyle\frac{P(B\overline A)}{P(\overline A)}=\frac{P(B)-P(AB)}{1-P(A)}=\frac{P(AB)}{P(A)}$，即
+\vspace{2.4mm}
+\probDisplay{P(A)P(B)-P(A)P(AB)=P(AB)-P(A)P(AB),}
+\vspace{2.15mm}
+\par\noindent 也即$P(A)P(B)=P(AB)$．上述过程可逆，故\probBNineTextLink{electrelproof-one}{electrelstar-one}{(*)}成立．
+又$P(B\mid\overline A)=1-P(\overline B\mid\overline A)$，故\probBNineTextLink{electrelproof-two}{electrelstar-two}{(**)}成立．
+\end{booknote}
+\bookbody{9.54}{19.4}
+\par\probPairedCue{electind7-q}{electind7-a}若$0<P(A)<1$，则$A$与$B$相互有利$\Leftrightarrow P(B\mid A)>P(B\mid\overline A)$．
+\begin{booknote}[height=33.5mm,before skip=2.8mm,after skip=3.2mm,top=1.55mm,bottom=1.35mm]
+\bookbody{9.54}{18.8}
+\probBSixteenBlueProof{electind7-a}{electind7-q}
+由$A$与$B$相互有利，有$P(AB)>P(A)P(B)$，于是
+\vspace{2.25mm}
+\probDisplay{P(AB)-P(A)P(AB)>P(A)P(B)-P(A)P(AB),}
+\vspace{2.05mm}
+\par\noindent 即$\displaystyle\frac{P(AB)}{P(A)}>\frac{P(B)-P(AB)}{1-P(A)}=\frac{P(B\overline A)}{P(\overline A)}$，
+也即$P(B\mid A)>P(B\mid\overline A)$．
+\vspace{2.75mm}
+\par 以上过程可逆，证毕．
+\end{booknote}
+\bookbody{9.54}{19.45}
+\par\probPairedCue{electind8-q}{electind8-a}若$0<P(A)<1$，$0<P(B)<1$，且$A$与$B$互斥或存在包含关系，则$A$与$B$一定不独立．
+\begin{booknote}[height=14.7mm,before skip=2.5mm,after skip=2.65mm,top=1.35mm,bottom=1.25mm]
+\bookbody{9.54}{18.55}
+\probBSixteenBlueProof{electind8-a}{electind8-q}
+若$AB=\varnothing$，则$P(AB)=0\ne P(A)P(B)$，故$A$、$B$不独立．
+\bookannotation{\hspace{.55em}$\longrightarrow$\,抑止}
+\par 若$A\subseteq B$，则$AB=A$，从而$P(AB)=P(A)\ne P(A)P(B)$，故$A$、$B$不独立．
+\bookannotation{\hspace{.5em}$\longrightarrow$\,有利}
+\end{booknote}
+\bookbody{9.54}{18.9}
+\begin{bookexample}\probnewex{elective-example-one}
+设$A$、$B$为随机事件，$0<P(A)<1$，$0<P(B)<1$．若$P(A\mid B)>P(A\mid\overline B)$，
+\probBNineTextLink{electex1-question}{electex1-proof}{证明}
+\vspace{1.6mm}
+\probDisplay{P(B\mid A)>P(B\mid\overline A)\text{．}}
+\begin{probbookproof}
+\probBNineTextLink{electex1-proof}{electex1-question}{由}$P(A\mid B)>P(A\mid\overline B)$，有
+\vspace{1.7mm}
+\probDisplay{\frac{P(AB)}{P(B)}>\frac{P(A)-P(AB)}{1-P(B)},}
+\vspace{1.8mm}
+\par\noindent 即
+\vspace{1.5mm}
+\probDisplay{P(AB)-P(B)P(AB)>P(A)P(B)-P(B)P(AB),}
+\vspace{1.6mm}
+\par\noindent 也即
+\vspace{1.4mm}
+\probDisplay{P(AB)>P(A)P(B)\text{．}}
+\vspace{1.55mm}
+\par 两边同时减去$P(A)P(AB)$，有

@@ -1,0 +1,74 @@
+% 第17讲基础内容、向量与数量积/向量积。蓝色未编号图均为矢量。
+\BookATPage{508}{17.75}{.48}
+\BookATExpr
+\BookATGap{7.2}
+\BookATMajor{向量代数}{vector}
+\BookATGap{10.9}
+\BookATMinor{向量及其表达形式}{vector-representation}
+\BookATGap{2.05}
+\indent 既有大小又有方向的量称为\textbf{向量}．\par
+\begin{booknote}[before skip=4.25mm,after skip=5.55mm,top=2.6mm,bottom=3.3mm]
+\BookAAPin{note-l17-free-vector}\BookVNoteSpace{19.1}{.52}
+两个向量，只要它们的大小相等，方向相同，它们就是相等的向量，与它们在空间中的位置无关（这也称为\textbf{向量的自由性}）．\par
+\BookATGap{1.1}
+\indent 向量的表达形式为\hfill
+ \(\displaystyle\BookARBox{at508-a}{\BookATV a}=(a_x,a_y,a_z)=a_x\BookATV i+a_y\BookATV j+a_z\BookATV k\)．\hfill\mbox{}\par
+\BookAPPoint{at508-a}{50.5}{-7.9}{north west}{south}{66}{高等数学中手写要打箭头：\(\vec a\)．\\[1mm]
+线性代数中不需要，\(\BookATV a=\left[\begin{smallmatrix}1\\1\\2\end{smallmatrix}\right]\)}
+\end{booknote}
+\BookATPace{17.75}
+\BookATMinor{向量的运算及其应用}{vector-operations}
+\BookATGap{2.3}
+\indent 设 \(\BookATV a=(a_x,a_y,a_z),\BookATV b=(b_x,b_y,b_z),\BookATV c=(c_x,c_y,c_z)\)，
+ \(\BookATV a,\BookATV b,\BookATV c\) 均是非零向量．\par
+\BookATGap{.95}
+\BookATPart{dot-product}{(1) \BookHUnderline{\BookNMark{at508-dot}{数量积}}（内积、点积）及其应用．}\par
+\BookAPPoint{at508-dot}{5.6}{-6.5}{west}{south}{34}{结果是数}
+\BookATGap{2.3}
+\indent\BookAAPin{formula-l17-dot-coordinate}\BookCirc{1}\(
+ \BookATV a\cdot\BookATV b=(a_x,a_y,a_z)\cdot(b_x,b_y,b_z)=a_xb_x+a_yb_y+a_zb_z\)．\par
+\BookATGap{4.8}
+\indent\BookAAPin{formula-l17-dot-angle}\BookCirc{2}\(\BookNMark{at508-angle}{\(\BookATV a\cdot\BookATV b
+ =\lvert\BookATV a\rvert\lvert\BookATV b\rvert\cos\theta\)}\)，则
+ \(\displaystyle\cos\theta=\frac{\BookATV a\cdot\BookATV b}{\lvert\BookATV a\rvert\lvert\BookATV b\rvert}
+ =\BookNMark{at508-cos}{\(\displaystyle\frac{a_xb_x+a_yb_y+a_zb_z}{\sqrt{a_x^2+a_y^2+a_z^2}\cdot\sqrt{b_x^2+b_y^2+b_z^2}}\)}\)，
+ 其中 \(\theta\) 为 \(\BookATV a,\BookATV b\) 的夹角．\par
+\BookAPPoint{at508-angle}{8}{5.20}{south west}{north}{61}{可以用此公式反求夹角}
+\BookAPPoint{at508-cos}{21}{-6.55}{west}{south}{44}{定“位置关系”}
+\BookATGap{3.45}
+\indent\BookAAPin{formula-l17-dot-orthogonal}\BookCirc{3}\(\BookNMark{at508-orth}{\(\BookATV a\perp\BookATV b\)}
+ \Leftrightarrow\theta=\dfrac{\pi}{2}\Leftrightarrow\BookATV a\cdot\BookATV b
+ =\lvert\BookATV a\rvert\lvert\BookATV b\rvert\cos\theta=0
+ \Leftrightarrow\BookARBox{at508-linear}{a_xb_x+a_yb_y+a_zb_z=0}\)．\par
+\BookAPPoint{at508-orth}{.5}{-6.2}{north west}{south}{90}{例，若 \((1,2,1)\) 与 \((a,1,-1)\) 垂直，则 \(a+2-1=0\)，即 \(a=-1\)}
+\BookNOverlay{\node[at text,anchor=west]at([xshift=2.1mm]at508-linear.east){垂直方程最常用};}
+\BookATGap{8.75}
+\indent\BookAAPin{formula-l17-projection}\BookCirc{4}\(
+ \BookARBox{at508-prj}{\operatorname{Prj}_{\BookATV b}\BookATV a}=
+ \dfrac{\BookATV a\cdot\BookATV b}{\lvert\BookATV b\rvert}=
+ \dfrac{a_xb_x+a_yb_y+a_zb_z}{\sqrt{b_x^2+b_y^2+b_z^2}}\)，
+ 称为 \(\BookATV a\) 在 \(\BookATV b\) 上的\BookNMark{at508-prjtext}{投影}．\par
+\BookAPPoint{at508-prj}{5.9}{5.80}{south west}{north}{32}{\(=\lvert\BookATV a\rvert\cos\theta\)}
+\begingroup\sbox{\BookATArtBoxTmp}{\BookATArt{p508-projection}}
+\BookNOverlay{\node[anchor=north west,inner sep=0pt](at508-proj-art)
+ at([xshift=13mm,yshift=-3.6mm]at508-prjtext.south){\usebox{\BookATArtBoxTmp}};
+ \draw[at arrow](at508-prjtext.south)to[out=-84,in=136](at508-proj-art.west);}\endgroup
+\BookATGap{1.45}
+\BookATPart{cross-product}{(2) 向量积（外积、叉积）及其应用．}\par
+\BookATGap{1.05}
+\indent\BookAAPin{formula-l17-cross-coordinate}\BookCirc{1}\(\displaystyle
+ \BookATV a\times\BookATV b=\begin{vmatrix}\BookATV i&\BookATV j&\BookATV k\\a_x&a_y&a_z\\b_x&b_y&b_z\end{vmatrix}\)，其中
+ \(\lvert\BookATV a\times\BookATV b\rvert=\lvert\BookATV a\rvert\lvert\BookATV b\rvert\sin\theta\)，
+ 用右手规则\BookNMark{at508-right}{确定方向}（转向角不超过 \(\pi\)），\(\theta\) 为 \(\BookATV a,\BookATV b\) 的夹角．\par
+\BookATGap{2.05}
+\indent\BookAAPin{formula-l17-cross-parallel}\BookCirc{2}\(\BookATV a\mathrel{//}\BookATV b\Leftrightarrow \theta=0\) 或
+ \BookARBox{at508-pi}{\pi}\(\Leftrightarrow\)
+ \BookARBox{at508-parallel}{\dfrac{a_x}{b_x}=\dfrac{a_y}{b_y}=\dfrac{a_z}{b_z}}．\par
+\BookAPPoint{at508-pi}{4.5}{6.6}{south west}{north}{31}{反平行}
+\BookAPPoint{at508-parallel}{1.95}{-6.7}{north west}{south}{32}{平行方程}
+\begingroup\sbox{\BookATArtBoxTmp}{\BookATArt{p508-cross}}
+\BookNOverlay{\node[anchor=north west,inner sep=0pt](at508-cross-art)
+ at([xshift=7.0mm,yshift=-7.95mm]at508-right.south west){\usebox{\BookATArtBoxTmp}};
+ \draw[at arrow](at508-right.south)to[out=-90,in=88](at508-cross-art.north west);}\endgroup
+\BookATGap{1.55}
+\BookATPart{mixed-product}{(3) 混合积及其应用．}\par

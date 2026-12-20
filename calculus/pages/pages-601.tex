@@ -1,0 +1,42 @@
+% 原印601：首句接600自然对数命名；新②双曲函数，图2在真实602。
+\BookBCPage{601}{18.35}{.28}
+\noindent 为自然对数．\par
+\BookBCGap{1.52}
+\indent 自然对数与普通以10为底的对数的联系是\par
+\BookBCGap{1.75}
+\BookBCMath{\ln x=\ln10\cdot\lg x(\ln10\approx2.302\,585)\text{，}}
+\BookBCGap{2.15}
+\BookBCMath{\lg x=\lg\mathrm e\cdot\ln x(\lg\mathrm e\approx0.434\,294)\text{．}}
+\BookBCGap{3.31}
+\BookBCSection{ap05-hyperbolic}{双曲函数}
+\BookBCGap{3.45}
+\indent 双曲函数是由指数函数 \(\mathrm e^x\) 与 \(\mathrm e^{-x}\) 构成的初等函数．\par
+\BookBCGap{2.16}
+\BookBCSub{ap05-hyperbolic-definition}{\textbf{(1) 定义．}}
+\BookBCGap{2.45}
+\BookBCDefinitionLine{双曲正弦函数}{\BookBCSh x=\frac{\mathrm e^x-\mathrm e^{-x}}2\text{．}}
+\BookBCGap{3.77}
+\BookBCDefinitionLine{双曲余弦函数}{\BookBCCh x=\frac{\mathrm e^x+\mathrm e^{-x}}2\text{．}}
+\BookBCGap{4.03}
+\BookBCDefinitionLine{双曲正切函数}{\BookBCTh x=\frac{\BookBCSh x}{\BookBCCh x}
+ =\frac{\mathrm e^x-\mathrm e^{-x}}{\mathrm e^x+\mathrm e^{-x}}\text{．}}
+\BookBCGap{3.80}
+\BookBCMath{\BookBCSh(-x)=\frac{\mathrm e^{-x}-\mathrm e^x}2
+ =-\frac{\mathrm e^x-\mathrm e^{-x}}2=-\BookBCSh x\text{，}}
+\BookBCGap{3.80}
+\BookBCMath{\BookBCCh(-x)=\frac{\mathrm e^{-x}+\mathrm e^x}2
+ =\frac{\mathrm e^x+\mathrm e^{-x}}2=\BookBCCh x\text{，}}
+\BookBCGap{3.72}
+\BookBCMath{\BookBCTh(-x)=\frac{\BookBCSh(-x)}{\BookBCCh(-x)}
+ =\frac{-\BookBCSh x}{\BookBCCh x}=-\BookBCTh x\text{，}}
+\BookBCGap{2.03}
+\noindent 故 \(\BookBCSh x,\ \BookBCTh x\) 都是奇函数，\(\BookBCCh x\) 是偶函数．\par
+\BookBCGap{2.47}
+\indent 想要画出这三种函数的图形，只要先画出右半平面的曲线部分（\(x\geqslant0\)），再根据对称性就能画出整个曲线（见\BookBCFigRef{05}{002}）．注意到\par
+\BookBCGap{2.25}
+\BookBCMath{\BookBCSh x=\frac12\mathrm e^x-\frac12\mathrm e^{-x}\text{，}}
+\BookBCGap{2.75}
+\BookBCMath{\BookBCCh x=\frac12\mathrm e^x+\frac12\mathrm e^{-x}\text{，}}
+\BookBCGap{2.40}
+\noindent 先作出 \BookBAM{y=\frac12\mathrm e^x} 与 \BookBAM{y=\frac12\mathrm e^{-x}} 的图形，\(\BookBCSh x\) 的值正是这两条曲线在点 \(x\) 处的纵坐标之差，\(\BookBCCh x\) 的值正是这两条曲线在点 \(x\) 处的纵坐标之和．容易看出，当 \(x\) 很大时，\(\BookBCCh x\) 总是大于 \BookBAM{\frac12\mathrm e^x}，但很接近它，\(\BookBCSh x\) 总是小于 \BookBAM{\frac12\mathrm e^x}，也很接近它．\par
+% 不开任何假图或容器；602首真实图2（ch/sh）后为图3（th）。

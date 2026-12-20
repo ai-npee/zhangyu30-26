@@ -1,0 +1,72 @@
+% 原印336：11.9页首同证明，④11.10、⑤11.11；式①在本页，②续337。
+\BookACPage{336}{18.35}{.20}
+\BookACD{f(x)=f(1)+f'(1)(x-1)+\dfrac{f''(\xi)}2(x-1)^2
+ \,\text{（}\xi\text{是介于}x,1\text{之间的关于}x\text{的函数）}\text{，}}
+\BookACG{3.2}
+\BookACD{\BookACX02{f(x)}=f'(1)\BookACUnderline{ac336-sym-int}{\BookACX02{(x-1)}}+
+ \BookACX02{\dfrac{f''(\xi)}2(x-1)^2}=\dfrac12\BookACX02{f''(\xi)(x-1)^2}\text{，}}
+\BookACArrow{ac336-sym-int.south}{14.9}{-6.4}{west}{-27}{171}{利用\(\BookACX0{2x_0}{(x-x_0)}=0\)}
+\BookACG{6.6}
+\BookACD{\BookACAbs{\BookACX02{f(x)}}\BookACMark{ac336-order-a}{\leqslant}\dfrac12\BookACX02{|f''(\xi)|(x-1)^2}
+ \leqslant\dfrac12M\BookACX02{(x-1)^2}=\dfrac13M\text{，}}
+\BookACArrow{ac336-order-a.north}{-6.7}{5.25}{east}{116}{5}{\BookACSectionTheory{利用第8讲“二、3”的性质4}}
+\BookACG{1.65}
+\noindent 故得证．
+\end{bookACproof}
+\end{bookexample}
+\BookACG{2.8}
+\BookQMinor{用积分法}{minor-l11-ineq-integration}{map-l11-ineq-integration}
+\BookACG{2.8}
+\begin{bookexample}{ex-l11-010}
+设$f(x)$在$[0,2\pi]$上\BookNUnder{ac336-cont}{具有一阶连续导数}，且$f'(x)\geqslant0$，证明：对任意正整数$n$有\par
+\BookACArrow{ac336-cont.north}{12}{4.0}{west}{43}{172}{即$f'(x)$连续}
+\BookACG{1.80}
+\BookACD{\BookACAbs{\BookACX0{2\pi}{f(x)\sin nx}}\leqslant\dfrac2n[f(2\pi)-f(0)]\text{．}}
+\BookACG{1.60}
+\BookAnalysis{被积函数是两项相乘的形式，故用分部积分法去做．}
+\BookACG{1.65}
+\begin{bookACproof}
+\BookACM{\BookACAbs{\BookACX0{2\pi}{f(x)\sin nx}}
+ =\BookACAbs{\dfrac1n\int_0^{2\pi}f(x)\mathrm d(\cos nx)}
+ =\BookACMark{ac336-parts}{\BookACAbs{\BookZZCut{\dfrac1nf(x)\cos nx}0{2\pi}
+ -\dfrac1n\BookACX0{2\pi}{f'(x)\cos nx}}}}\par
+\BookACG{1.80}
+\BookACD{\begin{aligned}
+ &\leqslant\BookACAbs{\BookZZCut{\dfrac1nf(x)\cos nx}0{2\pi}}
+   +\BookACAbs{\dfrac1n\BookACX0{2\pi}{f'(x)\cos nx}}\\[4.05mm]
+ &\leqslant\dfrac1n\BookACUnderline{ac336-difference}{[f(2\pi)-f(0)]}
+   +\dfrac1n\BookACX0{2\pi}{|f'(x)\cos nx|}\\[4.05mm]
+ &\leqslant\dfrac1n[f(2\pi)-f(0)]+\dfrac1n\BookACX0{2\pi}{f'(x)}\\[4.05mm]
+ &=\dfrac2n[f(2\pi)-f(0)]\text{．}
+ \end{aligned}}
+\BookACArrow{ac336-difference.south}{-24.0}{-5.1}{east}{-138}{10}{\shortstack[l]{由于$f'(x)\geqslant0$，故$f(2\pi)\geqslant f(0)$，\\$f(2\pi)-f(0)\geqslant0$}}
+\BookACArrow{ac336-parts.east}{4.65}{-20.0}{north east}{-48}{86}{%
+ \(\begin{gathered}
+  \text{利用该公式}\\[-.3mm]
+  \begin{aligned}
+   \left|\int_a^b u\mathrm dv\right|&=\left|\BookZZCut{uv}ab-\int_a^b v\mathrm du\right|\\
+   &\leqslant\left|\BookZZCut{uv}ab\right|+\left|\int_a^b v\mathrm du\right|\\
+   &\leqslant\left|\BookZZCut{uv}ab\right|+\int_a^b|v|\mathrm du\text{，}
+  \end{aligned}\\[-.1mm]\text{可得．}
+ \end{gathered}\)}
+\end{bookACproof}
+\end{bookexample}
+\BookACG{4.3}
+\BookQMinor{用牛顿－莱布尼茨公式}{minor-l11-ineq-newton}{map-l11-ineq-newton}
+\BookACG{2.5}
+\begin{bookexample}{ex-l11-011}
+设$f'(x)$在$[a,b]$上连续，且$f(a)=f(b)=0$．证明：\par
+\BookACG{1.75}
+\BookACD{|f(x)|\leqslant\dfrac12\BookACX a b{|f'(x)|}\text{．}}
+\BookACG{1.50}
+\BookAnalysis{证明$f(x)$与\(\BookACX a b{f'(x)}\)的关系用\BookNRef{formula-l09-newton-leibniz}{牛顿－莱布尼茨公式}．}
+\BookACG{1.55}
+\begin{bookACproof}
+由\BookACM{f(x)=f(x)-f(a)=\BookACI a x{f'(t)}t}，得\par
+\BookACG{3.2}
+{\def\BookACLocalEqMark{\BookCirc{1}}
+\BookACEqFolio{eq-l11-011-1}{|f(x)|=\BookACAbs{\BookACI a x{f'(t)}t}
+ \BookACMark{ac336-order-b}{\leqslant}\BookACI a x{|f'(t)|}t\text{，}}}
+\BookACArrow{ac336-order-b.north}{8.7}{4.25}{west}{82}{174}{\BookACSectionTheory{第8讲“二、3”的性质4}}
+\BookACG{2.95}
+\noindent 由\BookACM{f(x)=f(x)-f(b)=\BookACI b x{f'(t)}t}，得\par

@@ -1,0 +1,22 @@
+% 由小向大及由大向小的两只数轴箭头。
+\begin{tikzpicture}[x=1mm,y=1mm,remember picture]
+ \path[use as bounding box](-.3,-5.7)rectangle(45.0,13.95);
+ \begin{scope}[shift={(3.3,4.35)}]
+  \draw[az ink](0,0)--(12.2,0) (0,.8)--(0,-.7) (9.6,.8)--(9.6,-.7);
+  \node[at text,below]at(0,0){\(a\)};\node[at text,below]at(12.2,0){\(b\)};
+  \node[at text,above]at(6.1,1.05){从小\(\to\)大};
+  \draw[at arrow](4,-4.05)--(9.65,-4.05);
+  \node[at text,below]at(6.95,-4){\(\BookAZvx>0\)};
+  \node[at text,above]at(6.95,-3.8){\(\BookAZvx\)};
+  \coordinate(az563-forward)at(13,-4.75);
+ \end{scope}
+ \begin{scope}[shift={(26.1,4.35)}]
+  \draw[az ink](0,0)--(12.2,0) (0,.8)--(0,-.7) (9.6,.8)--(9.6,-.7);
+  \node[at text,below]at(0,0){\(b\)};\node[at text,below]at(12.2,0){\(a\)};
+  \node[at text,above]at(6.1,1.05){从大\(\to\)小};
+  \draw[at arrow](9.65,-4.05)--(4,-4.05);
+  \node[at text,below]at(6.95,-4){变为 \(-\BookAZvx\)};
+  \node[at text,above]at(6.95,-3.8){\(\BookAZvx\)};
+  \coordinate(az563-backward)at(13,-4.75);
+ \end{scope}
+\end{tikzpicture}

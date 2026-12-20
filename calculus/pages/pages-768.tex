@@ -1,0 +1,54 @@
+% 同例15解(1)续后证明(2)；新例16解(1)与(2)前半真开到769。
+\BookBTRPage{768}{17.5}{.72}
+\BookBTNo{故 \(f(x)=0\) 在 \BookBTMath{\left(n\pi-\frac\pi2,n\pi+\frac\pi2\right)} 内有实根，\(n=1,2,\ldots\)．}
+\BookBJGap{4.91}
+\BookBTInd{因为 \(\tan x_n=x_n\)，又 \BookBTMath{x_n>n\pi-\frac\pi2,\quad \BookBTL x_n=+\infty}，故}
+\BookBJGap{4.01}
+\BookBJD{\BookBTL x_n=\BookBTL\tan x_n=\BookBTL\tan(x_n-n\pi)=+\infty\text{，}}
+\BookBJGap{4.16}
+\BookBTNo{又 \BookBTMath{-\frac\pi2<x_n-n\pi<\frac\pi2}，于是 \BookBTMath{\BookBTL(x_n-n\pi)=\frac\pi2}．}
+\end{bookBTsolution}
+\BookBTRPace{17.5}
+\BookBJGap{6.86}
+\BookBTInd{\BookBTAPart{015}{2}\BookProofBadge\hspace{.4em}由于 \BookBTMath{x_n>n\pi-\frac\pi2}，则
+ \BookBTMath{\frac1{x_n^2}<\frac1{\left(n\pi-\frac\pi2\right)^2}}，由正项级数的比较判别法，知 \BookBTMath{\BookBTSeries{n=1}{\frac1{x_n^2}}} 收敛．}
+\end{bookBTseries}
+\BookBTRPace{17.5}
+\BookBJGap{4.86}
+\begin{bookBTseries}{016}
+ 设 \(a_n(x)\) 满足\par
+ \BookBJGap{2.86}
+ \BookBJD{a_n'(x)-\frac{n}{(1+x)\ln(1+x)}a_n(x)+\ln^n(1+x)=0,\quad x>0,\quad n=1,2,\ldots,\quad
+ a_n(1)=0\text{．}}
+ \BookBJGap{3.06}
+ \BookBTInd{\BookBTQPart{016}{1} 求 \(a_n(x)\) 的表达式；}
+ \BookBJGap{3.06}
+ \BookBTInd{\BookBTQPart{016}{2} 判别 \BookBTMath{\BookBTSeries{n=1}{\int_0^1a_n(x)\,\BookBJd x}} 的敛散性．}
+ \BookBJGap{3.46}
+ \begin{bookBTsolution}{016}
+ \BookBTAPart{016}{1} 所给方程为 \BookBTMath{a_n'(x)-\frac n{(1+x)\ln(1+x)}a_n(x)=-\ln^n(1+x)}，
+ 令 \BookBTMath{p_n(x)=-\frac n{(1+x)\ln(1+x)}}，则\par
+ \BookBJGap{2.66}
+ \BookBJD{\BookBTE^{-\int p_n(x)\,\BookBJd x}
+ =\BookBTE^{n\int\frac{\BookBJd x}{(1+x)\ln(1+x)}}
+ =\BookBTE^{n\int\frac{\BookBJd[\ln(1+x)]}{\ln(1+x)}}}
+ \BookBJGap{2.66}
+ \BookBJCarry[69mm]{=\BookBTE^{n\ln[\ln(1+x)]}=\ln^n(1+x)\text{．}}
+ \BookBJGap{3.66}
+ \BookBTInd{同理 \BookBTMath{\BookBTE^{\int p_n(x)\,\BookBJd x}=\frac1{\ln^n(1+x)}}，由一阶线性微分方程的通解公式，有}
+ \BookBJGap{3.66}
+ \BookBJCarry[37mm]{a_n(x)=\ln^n(1+x)\left\{\BookBJInt{\frac1{\ln^n(1+x)}\cdot[-\ln^n(1+x)]}+C\right\}}
+ \BookBJGap{2.81}
+ \BookBJCarry[45mm]{=\ln^n(1+x)\cdot(-x+C)\text{，}}
+ \BookBJGap{3.21}
+ \BookBTNo{又由 \(a_n(1)=0\)，得 \(C=1\)，于是}
+ \BookBJGap{1.81}
+ \BookBJD{a_n(x)=(1-x)\ln^n(1+x),\quad x>0\text{．}}
+ \BookBJGap{3.11}
+ \BookBTLMath{\hspace*{\parindent}\BookBTAPart{016}{2}}{45mm}{\BookBTSeries{n=1}{\int_0^1 a_n(x)\,\BookBJd x}
+ =\BookBTSeries{n=1}{\int_0^1(1-x)\ln^n(1+x)\,\BookBJd x}}
+ \BookBJGap{2.71}
+ \BookBTNo{为正项级数，由 \(\ln(1+x)<x\)，知}
+ \BookBJGap{2.41}
+ \BookBJD{\int_0^1(1-x)\ln^n(1+x)\,\BookBJd x\le\int_0^1(1-x)x^n\,\BookBJd x
+ =\int_0^1(x^n-x^{n+1})\,\BookBJd x=\frac1{n+1}-\frac1{n+2}=\frac1{(n+1)(n+2)}\text{．}}

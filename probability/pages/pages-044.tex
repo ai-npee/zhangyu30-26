@@ -1,0 +1,51 @@
+\bookbody{9.57}{21.1}
+\par $1$分钟内通过路口的汽车数量$X$服从参数为$\lambda$的\hyperref[l2poisson]{泊松分布}．由已知，
+\vspace{2.85mm}\probDisplay{\bookwordanchor{poissonfirstcar}{$\displaystyle P\{X\geqslant1\}=1-\frac{\lambda^0}{0!}\mathrm e^{-\lambda}=0.7$},}
+\probAside{\booklinkaside{poissonfirstcar.east}{8.0mm}{.25mm}{8}{\shortstack[l]{首先求出参数$\lambda$，再根据\\具体问题分析}}}
+\vspace{3.3mm}\par\noindent 得$\lambda=-\ln0.3$，于是$\displaystyle P\{X\leqslant1\}=\frac{\lambda^0}{0!}\mathrm e^{-\lambda}
+ +\frac{\lambda^1}{1!}\mathrm e^{-\lambda}=\mathrm e^{\ln0.3}(1-\ln0.3)=0.3(1-\ln0.3)$，故选择(C)．
+\end{booksolution}
+\end{bookexample}
+\vspace{1.5mm}
+\begin{bookexample}\probnewex{observe-twice}
+设随机变量$X$的概率密度为$\displaystyle f(x)=\begin{cases}2^{-x}\ln2,&x>0,\\0,&\text{其他}.\end{cases}$，对$X$进行独立重复的观测，\bookwordmark{stopwatch}{直到}
+ 第$2$个大于$3$的观测值出现时停止，记$Y$为观测次数．求$Y$的概率分布．
+\probAside{\probAt{152.5mm}{52.0mm}{首中停止}}
+\begin{bookanalysis}$2^{-x}\ln2=\mathrm e^{-x\ln2}\cdot\ln2$．先求大于$3$的概率．\end{bookanalysis}
+\vspace{2.66mm}\begin{booksolution}记$p$为“观测值大于$3$”的概率，则$\displaystyle p=P\{X>3\}=\int_3^{+\infty}2^{-x}\ln2\,\mathrm dx=\dfrac18$．
+\par 依题意，$Y$为离散型随机变量，而且取值为$2,\ 3,\ \cdots$，则$Y$的概率分布为
+\vspace{3.1mm}\probDisplay{P\{Y=k\}=\probC{k-1}{1}p(1-p)^{k-2}\cdot p=\probC{k-1}{1}p^2(1-p)^{k-2}
+ =(k-1)\left(\frac18\right)^2\left(\frac78\right)^{k-2},\ k=2,\ 3,\ \cdots\text{．}}
+\end{booksolution}
+\begin{booknote}[before skip=4.4mm,after skip=6.15mm,top=2.45mm,bottom=2.55mm]
+\bookbody{9.45}{20.25}
+$k$只能从$2$开始．\bookwordanchor{prevattempts}{$\times\cdots\times\checkmark\cdots\times$}$\checkmark$，前$k-1$次包含一个$\checkmark$，第$k$次出现第$2$个$\checkmark$．
+\probAside{\tikz[remember picture,overlay]{
+ \draw[annotblue,line width=.44pt]([yshift=-3.25mm]prevattempts.south west)--([yshift=-3.25mm]prevattempts.south east);
+ \node[anchor=north,inner sep=.48mm]at([yshift=-3.45mm]prevattempts.south){\bookannotation{$k-1$}};}}
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}\probnewex{infer-uniform}
+已知$X\sim U(a,\ b)(a>0)$，且$P\{0<X<3\}=\dfrac14,\ P\{X>4\}=\dfrac12$，求$X$的概率密度及$P\{1<X<5\}$．
+\begin{booksolution}如\probFigurePoint{intervalsupport-text}\probFigureText{intervalsupport}所示，$X\sim U(a,\ b)$．
+\probFloatArt{121.6mm}{147.0mm}{46.2mm}{pages/figures/p044-uniform-events}{\probfigurelabel{intervalsupport}{intervalsupport-text}}
+\vspace{4.3mm}\par 由$\displaystyle P\{X>4\}=\frac12$，且$\displaystyle P\left\{X>\frac{a+b}{2}\right\}=\frac12$，得$\dfrac{a+b}2=4$，即$a+b=8$．
+\vspace{6.9mm}\par 由于$\displaystyle P\{3<X<4\}=1-P\{X\geqslant4\}-P\{X\leqslant3\}=1-P\{X>4\}-P\{0<X<3\}=1-\frac12-\frac14=\frac14$，又$P\{3<X<4\}=\dfrac{4-3}{b-a}$，故$\dfrac{4-3}{b-a}=\dfrac14$，得$b-a=4$．
+\par 联立得$\begin{cases}a+b=8,\\ b-a=4,\end{cases}$解得\bookwordanchor{uniformanswer}{$\begin{cases}a=2,\\ b=6.\end{cases}$}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=north west,inner sep=0pt](altuniform)at([xshift=87.05mm,yshift=-179.15mm]current page.north west)
+ {\begin{minipage}{83.5mm}\bookbody{8.02}{11.0}\bookbrush\color{annotblue}\raggedright\setlength{\parindent}{0pt}
+ $a,\ b$值的另一种解法．因为只在$(a,\ b)$内取值且$P\{0<X<3\}$不为$0$，所以$3$只能大于$a$．同理，$4$只能小于$b$，则有\par
+ $\displaystyle\left\{\begin{array}{l}P\{0<X<3\}=P\{a<X<3\}=\frac14,\\[1.25mm]P\{X>4\}=P\{4<X<b\}=\frac12,\end{array}\right.
+ \text{ 即 }\left\{\begin{array}{l}\frac{3-a}{b-a}=\frac14,\ \bookcircled{1}\\[1.25mm]
+ \frac{b-4}{b-a}=\frac12,\ \bookcircled{2}\end{array}\right.$\par
+ \bookcircled{1}与\bookcircled{2}联立，解得$a=2,\ b=6$．
+ \end{minipage}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.94mm]}](uniformanswer.north east)to[out=57,in=174](altuniform.west);}}
+\vspace{4.0mm}
+\probEqPrefix{\hspace{2em}所以$X$的概率密度为}{f(x)=\begin{cases}\dfrac14,&2<x<6,\\0,&\text{其他}.\end{cases}}
+\vspace{3.55mm}
+\probEqPrefix{\hspace{2em}于是}{P\{1<X<5\}=P\{2<X<5\}=\frac{5-2}{6-2}=\frac34\text{．}}
+\end{booksolution}
+\end{bookexample}
+% Printed 45 opens Example 2.9; no part of it appears in this proof.

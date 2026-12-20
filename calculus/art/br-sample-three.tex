@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=4.65mm,y=4.65mm,font=\fontsize{7.3bp}{8.0bp}\selectfont,text=bookteal,
+ every node/.style={inner sep=.17mm,outer sep=0pt}]
+ \fill[bookline!77!bookblue,even odd rule](4,0)arc[start angle=0,end angle=180,radius=2]--cycle
+   (2,0)arc[start angle=0,end angle=180,radius=1]--cycle;
+ \draw[br bluegeom](4,0)arc[start angle=0,end angle=180,radius=2]
+   (2,0)arc[start angle=0,end angle=180,radius=1];
+ \draw[br blueaxis](-1.0,0)--(4.87,0)node[right]{$x$};
+ \draw[br blueaxis](0,-.95)--(0,2.79)node[above left]{$y$};
+ \draw[br bluegeom,dashed,dash pattern=on 1.3pt off 1pt](0,2)--(2,2);
+ \draw[br bluegeom](0,1)--(2.08,1) (0,.35)--(1.03,.35) (3.13,1.63)--(3.62,2.17);
+ \fill[bookteal](1.03,.35)circle[radius=.9pt] (2.08,1)circle[radius=.9pt];
+ \node[above right]at(3.62,2.17){$D$};
+ \foreach \p in {1,2,4}{\node[below]at(\p,0){\(\p\)};}
+ \foreach \p in {1,2}{\node[left]at(0,\p){\(\p\)};}
+ \node[below left]at(0,0){$O$};
+\end{tikzpicture}
+

@@ -1,0 +1,55 @@
+% 原印553：青注(1)同框续，(2)对(*)；⑤应用的重心、弧长、惯量，惯量公式在554。
+\BookAYPage{553}{16.65}{.36}
+\BookAYPanelSpace{16.35}{.56}{2}
+\indent 如果在三重积分中，被积函数里出现 \(x^2+y^2+z^2\)，那么
+ \(\displaystyle\BookAXI{\Omega:x^2+y^2+z^2\leqslant1}{(x^2+y^2+z^2)\BookAXdv}\)
+ 是不能直接将被积函数代为 \(1\) 的．\par
+\BookAYG{1.35}
+\BookAASpread{.84}{%
+ \indent\BookAYK{note-l18-010-curve-on-sphere}\BookNNotePart
+ \(\Gamma:\begin{cases}x^2+y^2+z^2=1,\\x+y+z=0,\end{cases}\)
+ 曲线既在单位球面上，又在平面上，即为两个面的交线，故曲线、曲面积分的积分区域只有边界线或边界面．\par
+}{\BookNCentre{\def\BookAYBallMode{2}\BookAYArt{p552-553-spheres}}}
+\BookAYG{.65}
+\indent 如果在曲线、曲面积分中，积分区域本身就是闭合曲线，那么可以将积分曲线或曲面代入被积函数，
+ 如本题中\BookAYJ{eq-l18-010-star}{(*)}处来自曲线方程
+ \(\begin{cases}x^2+y^2+z^2=1,\\x+y+z=0,\end{cases}\)
+ 可直接代入被积函数，从而化简计算．\par
+\end{bookhcontinuednote}
+\BookATPace{16.65}
+\BookAYG{1.4}
+\BookAYMinor{应用}{curve-first-application}
+\BookAYG{2.05}
+\BookAYResetItems
+\indent\BookAYSub{part-l18-curve-first-arc-length}{property-l18-curve-length}
+ 对于空间光滑曲线 \(\Gamma\)，若其由参数式
+ \(\begin{cases}x=x(t),\\y=y(t),\\z=z(t)\end{cases}\)
+ \((\alpha\leqslant t\leqslant\beta)\) 给出，则计算空间曲线的长度（弧长）的公式为\par
+\BookAYG{1.0}
+\BookAYK{formula-l18-curve-first-arc-length}
+\BookAYD{l=\int_\alpha^\beta\sqrt{[x'(t)]^2+[y'(t)]^2+[z'(t)]^2}\BookAYd t\text{．}}
+\BookAYG{1.4}
+\indent\BookAYSub{part-l18-curve-first-centroid}{note-l18-curve-first-centroid}
+ 对于空间光滑曲线 \(L\)，若线密度为 \(\rho(x,y,z)\)，则计算重心 \((\bar x,\bar y,\bar z)\) 的公式为\par
+\BookAYG{1.65}
+\BookAYD{\bar x=\frac{\BookAYCurveMoment x}{\BookAYCurveMoment {}},\
+ \bar y=\frac{\BookAYCurveMoment y}{\BookAYCurveMoment {}},\
+ \bar z=\frac{\BookAYCurveMoment z}{\BookAYCurveMoment {}}\text{．}}
+\begin{booknote}[before skip=2.8mm,after skip=3.1mm,top=2.5mm,bottom=2.7mm]
+ \BookAYK{note-l18-curve-first-centroid}\BookAYPanelSpace{16.55}{.65}{2}
+ \BookNNotePartStart\BookAYNotePair{note-l18-curve-first-centroid-1}{part-l18-curve-first-centroid}
+ 在考研的范畴内，重心就是质心．\par
+ \indent\BookAYK{note-l18-curve-first-centroid-2}\BookNNotePart 当密度 \(\rho(x,y)\) 或者 \(\rho(x,y,z)\) 为常数时，重心就成了\textbf{形心}．\par
+ \indent\BookAYK{note-l18-curve-first-centroid-3}\BookNNotePart 形心公式的逆用．\par
+ \BookAYG{1.55}
+ \BookAYNoteLine x；\par
+ \BookAYG{2.2}
+ \BookAYNoteLine y；\par
+ \BookAYG{2.2}
+ \BookAYNoteLine z．\par
+\end{booknote}
+\BookATPace{16.65}
+\BookAYG{.95}
+\indent\BookAYSub{part-l18-curve-first-inertia}{formula-l18-curve-first-inertia}
+ 对于光滑曲线 \(L\)，线密度为 \(\rho(x,y,z)\)，则计算该曲线对 \(x\) 轴、\(y\) 轴、\(z\) 轴和原点
+ \(O\) 的转动惯量 \(I_x,I_y,I_z\) 和 \(I_O\) 公式分别为\par

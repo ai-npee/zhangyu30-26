@@ -1,0 +1,208 @@
+% Rotations, ruled cylinders, planes, ellipsoids and first quadric primitives.
+% All 3-D coordinates below use the explicit printed projection in aw xyz / aw yxz.
+\newcommand\BookAWDeclareShape[2]{\expandafter\def\csname BookAWGeom#1\endcsname{#2}}
+\newcommand\BookAWShape[1]{%
+ \begin{tikzpicture}[x=1mm,y=1mm,baseline=0pt]
+  \path[use as bounding box](-19.7,-15.5)rectangle(20.0,20.5);
+  \csname BookAWGeom#1\endcsname
+ \end{tikzpicture}}
+\newcommand\BookAWAxes[3]{%
+ \draw[aw ar](0,0,0)--(#1,0,0)node[aw btext,below=.22mm]{\(x\)};
+ \draw[aw ar](0,0,0)--(0,#2,0)node[aw btext,below=.24mm]{\(y\)};
+ \draw[aw ar](0,0,0)--(0,0,#3)node[aw btext,left=.24mm]{\(z\)};
+ \node[aw btext,anchor=north east]at(0,0,0){\(O\)};
+}
+\newcommand\BookAWZring[6]{%
+ \draw[#1]plot[samples=49,domain=#2,variable=\qq]
+ ({#3*cos(\qq)},{#4+#5*sin(\qq)},#6);}
+\newcommand\BookAWYring[6]{%
+ \draw[#1]plot[samples=49,domain=#2,variable=\qq]
+ ({#3*cos(\qq)},#4,{#5+#6*sin(\qq)});}
+\newcommand\BookAWZAxial[6]{%
+ % style, end parameter, meridian radius function, x multiplier, y multiplier, angle
+ \draw[#1]plot[samples=37,domain=#2,variable=\zz]
+ ({(#3)*#4*cos(#6)},{(#3)*#5*sin(#6)},\zz);}
+\newcommand\BookAWPointLabel[4]{\node[aw btext,anchor=#4]at(#1,#2,#3)}
+\newcommand\BookAWCylinderZ[2]{%
+ \begin{scope}[aw xyz]
+  \BookAWAxes{1.89}{1.75}{2.35}
+  \BookAWZring{aw blue}{0:360}{#1}{0}{#2}{1.95}
+  \BookAWZring{aw blue}{0:180}{#1}{0}{#2}{-1.45}
+  \BookAWZring{aw back}{180:360}{#1}{0}{#2}{-1.45}
+  \BookAWZring{aw blue}{0:180}{#1}{0}{#2}{0}
+  \BookAWZring{aw back}{180:360}{#1}{0}{#2}{0}
+  \draw[aw blue]({#1*cos(147)},{#2*sin(147)},-1.45)--({#1*cos(147)},{#2*sin(147)},1.95)
+               ({#1*cos(-33)},{#2*sin(-33)},-1.45)--({#1*cos(-33)},{#2*sin(-33)},1.95);
+  \draw[aw back](0,0,-1.53)--(0,0,1.95);
+  \node[aw btext,below right=.1mm]at(#1,0,0){\(a\)};
+  \node[aw btext,above right=.12mm]at(0,#2,0){\(b\)};
+ \end{scope}}
+\newcommand\BookAWCylinderY[3]{%
+ \begin{scope}[aw xyz]
+  \BookAWAxes{1.66}{2.08}{2.07}
+  \BookAWYring{aw blue}{-90:90}{#1}{-1.10}{#3}{#2}
+  \BookAWYring{aw back}{90:270}{#1}{-1.10}{#3}{#2}
+  \BookAWYring{aw blue}{-90:90}{#1}{0}{#3}{#2}
+  \BookAWYring{aw back}{90:270}{#1}{0}{#3}{#2}
+  \BookAWYring{aw blue}{0:360}{#1}{1.45}{#3}{#2}
+  \draw[aw blue]({#1*cos(117)},-1.10,{#3+#2*sin(117)})--({#1*cos(117)},1.45,{#3+#2*sin(117)})
+               ({#1*cos(297)},-1.10,{#3+#2*sin(297)})--({#1*cos(297)},1.45,{#3+#2*sin(297)});
+  \draw[aw back](0,-1.10,#3)--(0,1.45,#3) (0,0,0)--(0,0,1.55);
+ \end{scope}}
+\BookAWDeclareShape{A}{% the true crossed cylinders
+ \begin{scope}[aw xyz]
+  \BookAWAxes{2.1}{1.79}{2.28}
+  \draw[aw blue]plot[samples=35,domain=0:90,variable=\qq]({1.23*cos(\qq)},{1.23*sin(\qq)},0);
+  \draw[aw blue]plot[samples=35,domain=0:90,variable=\qq]({1.23*cos(\qq)},0,{1.23*sin(\qq)});
+  \draw[aw blue]plot[samples=35,domain=0:90,variable=\qq]({1.23*cos(\qq)},{1.23*sin(\qq)},{1.23*sin(\qq)});
+  \draw[aw blue](0,1.23,0)--(0,1.23,1.23)--(0,0,1.23);
+  \draw[aw back](0,0,0)--(0,0,1.23) (0,0,0)--(0,1.23,0)
+   (1.23,0,0)--(1.23,0,1.55)--(0,0,2.1)--(0,1.23,2.1)--(0,1.23,1.23)
+   (1.23,0,0)--(1.23,-.55,0)--(1.23,-.55,1.23)--(0,-.55,1.23)--(0,0,1.23);
+  \draw[aw back]plot[samples=26,domain=0:90,variable=\qq]({1.23*cos(\qq)},{-.55},{1.23*sin(\qq)});
+  \node[aw btext,below right]at(0,1.23,0){\(R\)};
+ \end{scope}}
+\BookAWDeclareShape{B}{% generic cylindrical surface above C in xy plane
+ \begin{scope}[aw xyz]\BookAWAxes{1.37}{2.02}{1.89}\end{scope}
+ \draw[aw blue](-5.1,2.3)to[out=83,in=196](1.1,8.1)to[out=11,in=174](10.8,6.24)
+ to[out=19,in=270](12.65,10.35)to[out=91,in=325](11.50,12.0)
+ (-5.1,-10.97)to[out=75,in=192](1.1,-5.2)to[out=11,in=174](10.8,-7.06)
+ to[out=19,in=270](12.65,-2.96);
+ \draw[aw blue](-5.1,2.3)--(-5.1,-10.97) (12.65,10.35)--(12.65,-2.96);
+ \draw[aw back](11.50,12.0)--(11.50,-1.30) (-4.55,-.25)--(11.98,-.25);
+ \draw[aw blue](-5.03,-.44)to[out=73,in=190](.5,1.27)to[out=7,in=175](11.5,-.55);
+ \node[aw btext,below right]at(3.08,1.1){\(C\)};
+}
+\BookAWDeclareShape{C}{\BookAWCylinderY{.91}{.86}{.86}%
+ \node[aw btext,anchor=east]at(-.98,6.8){\(a\)};\fill[bookteal](0,6.85)circle(.42);}
+\BookAWDeclareShape{D}{% z-vertical elliptic cylinder offset along x from O
+ \begin{scope}[aw xyz]\BookAWAxes{2.06}{1.56}{2.16}
+  \begin{scope}[shift={(.56,0,0)}]
+   \BookAWZring{aw blue}{0:360}{.56}{0}{.84}{1.78}
+   \BookAWZring{aw blue}{0:180}{.56}{0}{.84}{0}
+   \BookAWZring{aw back}{180:360}{.56}{0}{.84}{0}
+   \draw[aw blue]({.56*cos(151)},{.84*sin(151)},0)--({.56*cos(151)},{.84*sin(151)},1.78)
+    ({.56*cos(-29)},{.84*sin(-29)},0)--({.56*cos(-29)},{.84*sin(-29)},1.78)
+    (.56,0,0)--(.56,0,1.78)--(-.56,0,1.78);
+  \end{scope}
+  \draw[aw back](0,0,0)--(0,0,1.80) (0,0,0)--(1.12,0,0);
+  \node[aw btext,anchor=north west]at(1.16,0,0){\(a\)};
+ \end{scope}}
+\BookAWDeclareShape{E}{\BookAWCylinderZ{.84}{1.0}}
+\BookAWDeclareShape{F}{\BookAWCylinderY{1.0}{.90}{0}%
+ \node[aw btext,anchor=east]at(.0,7.46){\(b\)};
+ \node[aw btext,anchor=south east]at(-6.55,-4.64){\(a\)};}
+\BookAWDeclareShape{G}{% hyperbolic cylinder, opening along y
+ \begin{scope}[aw xyz]\BookAWAxes{1.92}{2.02}{2.26}
+  \foreach \sg in {-1,1}{
+   \draw[aw blue]plot[samples=45,domain=-1.18:1.18,variable=\qq]
+    ({\qq},{\sg*.63*sqrt(1+1.03*\qq*\qq)},1.43);
+   \draw[aw blue]plot[samples=45,domain=-1.18:1.18,variable=\qq]
+    ({\qq},{\sg*.63*sqrt(1+1.03*\qq*\qq)},-1.28);
+   \draw[aw back]plot[samples=43,domain=-1.18:1.18,variable=\qq]
+    ({\qq},{\sg*.63*sqrt(1+1.03*\qq*\qq)},0);
+   \foreach \xx in {-1.18,1.18}{
+    \draw[aw blue](\xx,{\sg*.63*sqrt(1+1.03*\xx*\xx)},-1.28)
+    --(\xx,{\sg*.63*sqrt(1+1.03*\xx*\xx)},1.43);}
+  }
+ \end{scope}}
+\BookAWDeclareShape{H}{% parabolic cylinder y²=x, with x increasing to the right
+ \begin{scope}[aw yxz]\BookAWAxes{2.04}{1.43}{2.15}
+  \foreach \zlev in {-1.18,1.27}{
+   \draw[aw blue]plot[samples=39,domain=-1.05:1.05,variable=\qq]({.88*\qq*\qq},\qq,\zlev);}
+  \draw[aw blue]({.88*1.05^2},-1.05,-1.18)--({.88*1.05^2},-1.05,1.27)
+  ({.88*1.05^2},1.05,-1.18)--({.88*1.05^2},1.05,1.27);
+  \draw[aw back]plot[samples=34,domain=0:1.05,variable=\qq]({.88*\qq*\qq},\qq,0);
+  \draw[aw blue]plot[samples=34,domain=-1.05:0,variable=\qq]({.88*\qq*\qq},\qq,0);
+ \end{scope}}
+\BookAWDeclareShape{I}{% parabolic trough z=y²
+ \begin{scope}[aw xyz]\BookAWAxes{2.27}{1.73}{1.87}
+  \foreach \xx in {0,1.90}{
+   \draw[aw blue]plot[samples=42,domain=-1.10:1.10,variable=\qq]
+    (\xx,\qq,{.95*\qq*\qq});}
+  \draw[aw blue](0,-1.10,1.1495)--(1.90,-1.10,1.1495) (0,1.10,1.1495)--(1.90,1.10,1.1495);
+  \draw[aw blue](0,0,0)--(1.90,0,0);
+ \end{scope}}
+\BookAWDeclareShape{J}{% roof z=1−x², y-directed
+ \begin{scope}[aw xyz]\BookAWAxes{2.26}{1.80}{1.95}
+  \foreach \yy in {-1.05,.49,1.65}{
+   \draw[aw blue]plot[samples=44,domain=-1:1,variable=\qq](\qq,\yy,{1-\qq*\qq});}
+  \draw[aw blue](1,-1.05,0)--(1,1.65,0) (0,-1.05,1)--(0,1.65,1) (-1,-1.05,0)--(-1,1.65,0);
+  \draw[aw back](-1,-1.05,0)--(1,-1.05,0) (-1,.49,0)--(1,.49,0) (-1,1.65,0)--(1,1.65,0);
+ \end{scope}}
+\newcommand\BookAWPlaneVert[4]{%
+ \begin{scope}[aw xyz]\BookAWAxes{1.80}{1.55}{2.18}
+  \draw[aw blue](#1,#2,-1.23)--(#3,#4,-1.23)--(#3,#4,1.69)--(#1,#2,1.69)--cycle;
+  \draw[aw blue](#1,#2,0)--(#3,#4,0);
+  \draw[aw back](0,-1.39,0)--(0,0,0) (0,0,0)--(1.30,0,0);
+ \end{scope}}
+\BookAWDeclareShape{K}{\BookAWPlaneVert{0}{0}{-1.38}{-1.38}}
+\BookAWDeclareShape{L}{\BookAWPlaneVert{0}{-1.37}{1.42}{0}%
+ \begin{scope}[aw xyz]\node[aw btext,above left]at(0,-1.37,0){\(-2\)};
+  \node[aw btext,below right]at(1.42,0,0){\(3\)};\end{scope}}
+\BookAWDeclareShape{M}{% plane y+z=1 parallel x
+ \begin{scope}[aw xyz]\BookAWAxes{2.01}{1.78}{2.22}
+  \draw[aw blue](1.11,-.18,1.34)--(1.11,1.21,-.28)--(-.86,1.21,-.28)--(-.86,-.18,1.34)--cycle;
+  \draw[aw blue](0,0,1.14)--(0,1.03,0);
+  \draw[aw back](0,0,0)--(0,1.03,0) (0,0,0)--(0,0,1.14)
+    (0,0,0)--(-1.37,0,0);
+  \node[aw btext,left]at(0,0,1.14){\(1\)};
+  \node[aw btext,below]at(0,1.03,0){\(1\)};
+ \end{scope}}
+\BookAWDeclareShape{N}{% generic curved patch F(x,y,z)=0
+ \begin{scope}[aw xyz]\BookAWAxes{1.4}{1.91}{2.46}\end{scope}
+ \draw[aw blue](-7.20,8.2)to[out=39,in=182](3.74,14.03)to[out=-5,in=148](18.38,8.0)
+  to[out=177,in=49](3.80,1.46)to[out=127,in=-6](-7.20,8.2)
+  (7.08,4.40)to[out=-27,in=148](9.32,3.63)to[out=41,in=183](18.38,8.0);
+ \draw[aw back](0,8.15)--(0,14.67);
+}
+\newcommand\BookAWGlobe[3]{% horizontal radius, vertical radius, main ellipsoid angle
+ \begin{scope}[rotate=#3]
+ \draw[aw blue](0,0)ellipse(#1 and #2);
+ \draw[aw blue](-#1,0) arc(180:360:#1 and {#2*.33});
+ \draw[aw back](-#1,0) arc(180:0:#1 and {#2*.33});
+ \draw[aw blue](0,#2)arc(90:270:{#1*.50} and #2);
+ \draw[aw back](0,#2)arc(90:-90:{#1*.50} and #2);
+ \end{scope}
+}
+\BookAWDeclareShape{O}{\BookAWGlobe{13.8}{8.46}{-25}%
+ \begin{scope}[aw xyz]\BookAWAxes{2.21}{1.86}{1.93}\draw[aw back](0,0,-1.19)--(0,0,1.18)
+ (0,0,0)--(-1.4,0,0) (0,-1.24,0)--(0,0,0);\end{scope}}
+\BookAWDeclareShape{P}{\BookAWGlobe{11.0}{11.45}{0}%
+ \begin{scope}[aw xyz]\BookAWAxes{2.09}{1.93}{2.29}\draw[aw back](0,0,-1.38)--(0,0,1.39)
+ (0,0,0)--(-1.23,0,0) (0,-1.155,0)--(0,0,0);\end{scope}
+ \draw[aw blue](0,11.45)arc(90:-90:6.17 and 11.45);}
+\BookAWDeclareShape{Q}{% unspecified rotational surface, original sloping side silhouette
+ \begin{scope}[aw xyz]\BookAWAxes{1.79}{1.81}{2.25}\end{scope}
+ \draw[aw blue](0,10.95)ellipse(4.24 and 1.32);
+ \draw[aw blue](-4.24,10.95)to[out=-92,in=43](-9.85,-4.44)
+ (-9.85,-4.44)arc(180:360:9.85 and 2.45)
+ (9.85,-4.44)to[out=133,in=-85](4.24,10.95);
+ \draw[aw back](-9.85,-4.44)arc(180:0:9.85 and 2.45)
+ (0,-4.44)--(0,10.95) (0,-4.44)--(9.85,-4.44);
+}
+\BookAWDeclareShape{R}{% z=−x²/(2p)+y²/(2q)
+ \begin{scope}[aw xyz]\BookAWAxes{1.66}{1.7}{2.16}
+  \foreach \s in {-1,1}{
+   \draw[aw blue]plot[samples=41,domain=-1:1,variable=\qq](\s,\qq,{1.24*\qq*\qq-.82});
+   \draw[aw blue]plot[samples=41,domain=-1:1,variable=\qq](\qq,\s,{1.24-.82*\qq*\qq});
+  }
+  \draw[aw blue]plot[samples=38,domain=-1:1,variable=\qq](0,\qq,{1.24*\qq*\qq});
+  \draw[aw blue]plot[samples=31,domain=0:1,variable=\qq](\qq,0,{-.82*\qq*\qq});
+  \draw[aw back]plot[samples=31,domain=-1:0,variable=\qq](\qq,0,{-.82*\qq*\qq});
+  \draw[aw back](-1,-1,-.57)--(-1,1,-.57)--(1,1,-.57) (-1,-1,-.57)--(-1,-1,.41);
+ \end{scope}}
+\newcommand\BookAWParabZ[2]{% sign, power height of broad outer rim
+ \begin{scope}[aw xyz]\BookAWAxes{2.01}{1.77}{2.19}
+  \BookAWZring{aw blue}{0:360}{1.03}{0}{1.12}{#1*#2}
+  \draw[aw blue]plot[samples=37,domain=0:1,variable=\qq]
+   ({1.03*cos(144)*\qq},{1.12*sin(144)*\qq},{#1*#2*\qq*\qq});
+  \draw[aw blue]plot[samples=37,domain=0:1,variable=\qq]
+   ({1.03*cos(-36)*\qq},{1.12*sin(-36)*\qq},{#1*#2*\qq*\qq});
+  \draw[aw blue]plot[samples=37,domain=0:1,variable=\qq](\qq,0,{#1*#2*\qq*\qq});
+  \draw[aw back]plot[samples=37,domain=0:1,variable=\qq](-\qq,0,{#1*#2*\qq*\qq});
+  \draw[aw back](0,0,0)--(0,0,{#1*#2});
+  \draw[aw back](-1.03,0,{#1*#2})--(1.03,0,{#1*#2});
+ \end{scope}}
+\BookAWDeclareShape{S}{\BookAWParabZ{1}{1.57}}
+\BookAWDeclareShape{T}{\BookAWParabZ{-1}{1.57}}

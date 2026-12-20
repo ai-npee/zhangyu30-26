@@ -1,0 +1,92 @@
+% Original folio 208. First page of the note after Optional Rule 3. Real ①② cited on 209.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.963]
+\BThirteenNoteBox{0}{5.78}{152}{235.18}
+\LTPen{5.54}{19.56}{以 \(n=3\) 为例，当 \(a\ne0\) 时，}
+\BTwentyOneInkWest{40.03}{20.90}{74.6}{\LinMat{a&-1&0\\0&a&-1\\0&0&a}^{-1}
+ =\LinMat{\dfrac1a&\dfrac1{a^2}&\dfrac1{a^3}\\[1.05mm]0&\dfrac1a&\dfrac1{a^2}\\[1.05mm]0&0&\dfrac1a},
+ \quad \LinMat{1&-1&0\\0&1&-1\\0&0&1}^{-1}=\LinMat{1&1&1\\0&1&1\\0&0&1}}
+\LTPen{128.07}{23.68}{\BTwentyOneCiteFive}
+\LinBlueArrow(106.41,33.37)..controls(114.18,28.94)and(120.91,25.80)..(127.52,25.25);
+\LTPen{43.22}{36.51}{主对角线上方元素为 \(-1\)}
+\LinBlueArrow(49.12,43.09)--(49.09,40.23);
+\BFNoteLimit{8.64}{58.12}{34.7}{\booknoteicon\bookwordspace \LinAt{b21-block-note1}\LinGo{b21-block-note1-mention}{(1)} 当 \(a\ne0\) 时，由}
+\BTwentyOneMathWest{43.21}{58.17}{105.91}{%
+ \BTwentyOneM{b21-uppernote}{a\&-1\&0\&\cdots\&0\&0\\0\&a\&-1\&\cdots\&0\&0\\
+ 0\&0\&a\&\cdots\&0\&0\\\vdots\&\vdots\&\vdots\&\&\vdots\&\vdots\\0\&0\&0\&\cdots\&a\&-1\\
+ 0\&0\&0\&\cdots\&0\&a\\}{%
+ \draw[LinR3Pen,overlay,line width=.14mm,rounded corners=1.36mm,dash pattern=on .49mm off .34mm]
+ ([xshift=-.55mm,yshift=.20mm]b21-uppernote-1-2.north west)--
+ ([xshift=.78mm,yshift=.20mm]b21-uppernote-1-2.north east)--
+ ([xshift=.56mm,yshift=.20mm]b21-uppernote-5-6.north east)--
+ ([xshift=.56mm,yshift=-.22mm]b21-uppernote-5-6.south east)--
+ ([xshift=-.58mm,yshift=-.22mm]b21-uppernote-5-6.south west)--
+ ([xshift=-.55mm,yshift=-.28mm]b21-uppernote-1-2.south west)--cycle;}
+_{n-1}^{-1}=\LinMat{
+  \dfrac1a&\dfrac1{a^2}&\dfrac1{a^3}&\cdots&\dfrac1{a^{n-2}}&\dfrac1{a^{n-1}}\\[1.20mm]
+  0&\dfrac1a&\dfrac1{a^2}&\cdots&\dfrac1{a^{n-3}}&\dfrac1{a^{n-2}}\\[1.20mm]
+  0&0&\dfrac1a&\cdots&\dfrac1{a^{n-4}}&\dfrac1{a^{n-3}}\\[1.18mm]
+  \vdots&\vdots&\vdots&&\vdots&\vdots\\[1.18mm]0&0&0&\cdots&\dfrac1a&\dfrac1{a^2}\\[1.18mm]
+  0&0&0&\cdots&0&\dfrac1a}_{n-1}\text{，有}}
+\BTwentyOneMathWest{8.64}{103.29}{94.80}{%
+ \BTwentyOneNodeMatrix{|}{b21-208-application}{a\&-1\&0\&\cdots\&0\&0\\
+ 0\&a\&-1\&\cdots\&0\&0\\0\&0\&a\&\cdots\&0\&0\\
+ \vdots\&\vdots\&\vdots\&\&\vdots\&\vdots\\0\&0\&0\&\cdots\&a\&-1\\
+ a_n\&a_{n-1}\&a_{n-2}\&\cdots\&a_2\&a+a_1\\}{%
+  \BTwentyOneFitBox{b21-208-application-1-1}{b21-208-application-5-5}
+  \BTwentyOneFitBox{b21-208-application-1-6}{b21-208-application-5-6}
+  \BTwentyOneFitBox{b21-208-application-6-1}{b21-208-application-6-5}
+  \BTwentyOneFitBox{b21-208-application-6-6}{b21-208-application-6-6}}
+ =\LinDet{\BS A&\BTwentyOneAlpha\\\BTwentyOneBeta^{\mathrm T}&b}
+ =|\BS A|(a+a_1-\BTwentyOneBeta^{\mathrm T}\BNineteenTermMark{\BS A^{-1}}\BTwentyOneAlpha)}
+\LTPen{74.70}{92.35}{利用上方结论}
+\LinBlueArrow(94.01,101.98)--(94.01,82.45);
+\LTPen{101.12}{91.40}{以 \(n=4\) 为例}
+\BTwentyOneInkWest{100.84}{102.24}{48.69}{\BTwentyOneBeta^{\mathrm T}\BS A^{-1}\BTwentyOneAlpha
+ =[a_4,a_3,a_2]\LinMat{a^{-1}&a^{-2}&a^{-3}\\0&a^{-1}&a^{-2}\\0&0&a^{-1}}\LinMat{0\\0\\-1}}
+\BTwentyOneInkWest{111.14}{112.87}{40.58}{=-(a_4a^{-3}+a_3a^{-2}+a_2a^{-1})}
+\BTwentyOnePenLimit{74.44}{116.91}{74.87}{推广到 \(n\)，则
+ \(\BTwentyOneBeta^{\mathrm T}\BS A^{-1}\BTwentyOneAlpha
+ =-[a_na^{-(n-1)}+a_{n-1}a^{-(n-2)}+\cdots+a_2a^{-1}]\)}
+\BTwentyOneMathWest{59.78}{125.06}{86.3}{=a^{n-1}[a+a_1+a_na^{-(n-1)}+a_{n-1}a^{-(n-2)}+\cdots+a_2a^{-1}]}
+\BTwentyOneMathWest{59.78}{133.81}{86.3}{=a^n+a_1a^{n-1}+a_2a^{n-2}+\cdots+a_n\text{．}}
+\BFNoteLimit{8.73}{155.78}{48.0}{\LinAt{b21-block-note2}(2) 同
+ \LinAt{b21-block-note1-mention}\LinGo{b21-block-note1}{(1)}，当 \(x\ne0\) 时，有 \(f(x)=\)}
+\BTwentyOneMathWest{56.52}{155.79}{92.88}{\LinDet{
+ x&-1&0&\cdots&0&0\\0&x&-1&\cdots&0&0\\0&0&x&\cdots&0&0\\
+ \vdots&\vdots&\vdots&&\vdots&\vdots\\0&0&0&\cdots&x&-1\\a_n&a_{n-1}&a_{n-2}&\cdots&a_2&a_1+x}
+ =x^n+a_1x^{n-1}+a_2x^{n-2}+\cdots+a_n\text{．}}
+\BFNoteLimit{8.69}{190.42}{38.20}{(3) 当 \(x\ne0\) 时，有 \(f(x)=\)}
+\BTwentyOneMathWest{47.12}{190.69}{102.10}{%
+ \BTwentyOneNodeMatrix{|}{b21-208-border-first}{a_0\&-1\&0\&\cdots\&0\&0\\
+ a_1\&x\&-1\&\cdots\&0\&0\\a_2\&0\&x\&\cdots\&0\&0\\
+ \vdots\&\vdots\&\vdots\&\&\vdots\&\vdots\\a_{n-1}\&0\&0\&\cdots\&x\&-1\\a_n\&0\&0\&\cdots\&0\&x\\}{%
+ \draw[LinR3Pen,overlay,line width=.128mm,dash pattern=on .35mm off .30mm]
+ ([yshift=-.21mm]b21-208-border-first-1-1.south west)--([yshift=-.21mm]b21-208-border-first-1-6.south east)
+ ([xshift=-.14mm]b21-208-border-first-1-2.north west)--([xshift=-.14mm]b21-208-border-first-1-2.north west|-b21-208-border-first-6-2.south west);}_{(n+1)\times(n+1)}
+ =\BTwentyOneNodeMatrix{|}{b21-208-border-two}{a_0\&-1\&0\&\cdots\&0\\a_1\&\&\&\&\\a_2\&\&\&\&\\
+ \vdots\&\&\BS A\&\&\\a_{n-1}\&\&\&\&\\a_n\&\&\&\&\\}{%
+ \draw[LinR3Pen,overlay,line width=.128mm,dash pattern=on .35mm off .30mm]
+ ([yshift=-.21mm]b21-208-border-two-1-1.south west)--([yshift=-.21mm]b21-208-border-two-1-5.south east)
+ ([xshift=-.14mm]b21-208-border-two-1-2.north west)--([xshift=-.14mm]b21-208-border-two-1-2.north west|-b21-208-border-two-6-2.south west);}_{(n+1)\times(n+1)}=\LinDet{a_0&\BTwentyOneBeta^{\mathrm T}\\\BTwentyOneAlpha&\BS A}\text{．}}
+\BFNoteLimit{8.70}{214.09}{18}{又}
+\path[bto frame](42.06,207.79) rectangle(87.36,234.05);
+\BTwentyOneMathWest{42.97}{214.32}{44.2}{\LinMat{\BS 0&\BS E_n\\1&\BS 0}
+ \LinMat{a_0&\BTwentyOneBeta^{\mathrm T}\\\BTwentyOneAlpha&\BS A}
+ =\LinMat{\BTwentyOneAlpha&\BS A\\a_0&\BTwentyOneBeta^{\mathrm T}}\text{，}}
+\LTLine{146.42}{214.31}{\BTwentyOneEqNumber{rotate}{1}{1}}
+\BTwentyOneMathWest{42.97}{228.03}{44.2}{\LinMat{\BTwentyOneAlpha&\BS A\\a_0&\BTwentyOneBeta^{\mathrm T}}
+ \LinMat{\BS 0&1\\\BS E_n&\BS 0}
+ =\LinMat{\BS A&\BTwentyOneAlpha\\\BTwentyOneBeta^{\mathrm T}&a_0}\text{，}}
+\LTLine{146.42}{228.01}{\BTwentyOneEqNumber{rotate}{2}{2}}
+\LinBlueArrow(87.32,218.30)--(89.81,218.33);
+\LTPen{89.94}{217.06}{把}
+\BTwentyOneInkWest{93.59}{219.92}{16.57}{\BTwentyOneNodeMatrix{.}{b21-sw-one}{a_0\&\BTwentyOneBeta^{\mathrm T}\\\BTwentyOneAlpha\&\BS A\\}{%
+ \BTwentyOneFitBox{b21-sw-one-1-1}{b21-sw-one-1-1}\BTwentyOneFitBox{b21-sw-one-1-2}{b21-sw-one-1-2}
+ \BTwentyOneFitBox{b21-sw-one-2-1}{b21-sw-one-2-1}\BTwentyOneFitBox{b21-sw-one-2-2}{b21-sw-one-2-2}}}
+\LTPen{110.76}{216.89}{变换成}
+\BTwentyOneInkWest{120.05}{219.74}{19.8}{\BTwentyOneNodeMatrix{.}{b21-sw-two}{\BS A\&\BTwentyOneAlpha\\\BTwentyOneBeta^{\mathrm T}\&a_0\\}{%
+ \BTwentyOneFitBox{b21-sw-two-1-1}{b21-sw-two-1-1}\BTwentyOneFitBox{b21-sw-two-1-2}{b21-sw-two-1-2}
+ \BTwentyOneFitBox{b21-sw-two-2-1}{b21-sw-two-2-1}\BTwentyOneFitBox{b21-sw-two-2-2}{b21-sw-two-2-2}}\text{，}}
+\end{scope}
+\LinCanvasEnd

@@ -1,0 +1,26 @@
+% The companion marginal equation and the printed bivariate discrete mass table.
+\bookbody{9.57}{20.55}
+\par 同理，有$F_Y(y)=F(+\infty,\ y)$．
+\probwide{\input{pages/figures/p064-random-dimension-comparison}}
+\vspace{1.55mm}
+\probsection{l3types}{mapl3types}{常见的两类二维随机变量——离散型随机变量与连续型随机变量}
+\pdfbookmark[1]{常见的两类二维随机变量}{prob-l3-types}
+\vspace{7.45mm}\setcounter{bookconcept}{0}
+\bookconcept{l3discrete}{二维离散型随机变量的%
+ \bookwordanchor{discretejointbadge}{概率分布}、边缘分布和\bookwordanchor{discretecondbadge}{条件分布}}
+\probAside{\booklinkaside{discretejointbadge.south}{.75mm}{-4.55mm}{-23}{也称分布律}
+ \booklinkaside{discretecondbadge.north}{4mm}{5.55mm}{25}{是根据实际问题来的}
+ \booklinkaside{discretecondbadge.south}{3.6mm}{-4.55mm}{-20}{考试重点}}
+\probresetsteps\probresetcues
+\par\probstep[l3masslaw]\probback{mapl3masslaw}{概率分布}．
+\par\probcue[l3jointdiscretefirst]如果二维随机变量$(X,\ Y)$的可能取值是有限对值或\bookwordmark{countablemany}{可列无穷}对值，则称$(X,\ Y)$为\bookterm{二维离散型随机变量}．
+\probAside{\booklinkaside{countablemany.south}{5.8mm}{-5.15mm}{-20}{无穷可列个（比如像正整数$1,2,3,\cdots$）}}
+\probEqPrefix{\hspace{2em}称}{p_{ij}=P\{X=x_i,\ Y=y_j\},\ i,\ j=1,\ 2,\ \cdots}
+\par\noindent 为$(X,\ Y)$的\bookterm{分布律}或随机变量$X$和$Y$的\bookterm{联合分布律}，记为$(X,\ Y)\sim p_{ij}$．联合分布律常用表格形式表示．
+\vspace{2.55mm}
+\probwide{\input{pages/figures/p064-mass-combined-table}}
+\par\probcue[l3jointdiscretenormalized]数列$\{p_{ij}\}$，$i,\ j=1,\ 2,\ \cdots$是某一二维离散型随机变量的概率分布的充分必要条件为
+\probDisplay{p_{ij}\geqslant0,\quad \bookwordmark{allpijmass}{$\displaystyle\sum_{i=1}^\infty\sum_{j=1}^\infty p_{ij}$}\bookwordmark{allpijone}{$=1$}\text{．}}
+\probAside{\booklinkaside{allpijone.south}{3.4mm}{-3.10mm}{-16}{归一性}
+ \booklinkaside{allpijmass.south}{5.25mm}{-6.75mm}{-16}{所有$p_{ij}$相加}}
+% 印65首行另起 (2) 联合分布函数、边缘分布、条件分布；本页不预写。

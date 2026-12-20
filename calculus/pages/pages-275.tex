@@ -1,0 +1,50 @@
+% 原印275：解8.5/8.6全收；页末8.7分析断于「是历届考生复习」，续276。
+\BookVPage{275}{17.75}{.0}{18.4}
+\noindent 于是，先对 \BookHM{\sum_{i=1}^n\dfrac{\sin\dfrac{i\pi}{n}}{n+\dfrac1i}} 进行放缩，有\par
+\BookHGap{3.20}
+\BookNMathCentre{\sum_{i=1}^n\dfrac{\sin\dfrac{i\pi}{n}}{n+1}
+ \le\sum_{i=1}^n\dfrac{\sin\dfrac{i\pi}{n}}{n+\dfrac1i}
+ \le\sum_{i=1}^n\dfrac{\sin\dfrac{i\pi}{n}}{n}\text{，}}
+\BookHGap{3.75}
+\noindent 由于\par
+\BookHGap{3.55}
+\BookNMathCentre{\lim_{n\to\infty}\sum_{i=1}^n\dfrac{\sin\dfrac{i\pi}{n}}{n}
+ =\lim_{n\to\infty}\dfrac1n\sum_{i=1}^n\sin\dfrac in\pi
+ =\BookWInAB01{\sin\pi x}x=\dfrac2\pi\text{，}}
+\BookHGap{4.15}
+\BookNMathCentre{\lim_{n\to\infty}\sum_{i=1}^n\dfrac{\sin\dfrac{i\pi}{n}}{n+1}
+ =\lim_{n\to\infty}\dfrac n{n+1}\cdot\dfrac1n\sum_{i=1}^n\sin\dfrac in\pi
+ =1\cdot\BookWInAB01{\sin\pi x}x=\dfrac2\pi\text{，}}
+\BookHGap{3.75}
+\noindent 因此，由\BookNRef{seq-l02-squeeze}{夹逼准则}得\par
+\BookHGap{2.45}
+\BookNMathCentre{\lim_{n\to\infty}\sum_{i=1}^n\dfrac{\sin\dfrac{i\pi}{n}}{n+\dfrac1i}=\dfrac2\pi\text{．}}
+\end{bookWanswer}
+\BookHGap{4.40}
+\begin{bookWanswer}{006}[1]
+\BookWCue{解}设 $f(x)=x-[x]$，其图形如\BookWFigRef{fig-l08-007}{fig-l08-007-callout}{8-7}所示．
+\BookHGap{1.1}
+\BookWGraph{fig-l08-007}{fig-l08-007-callout}{\BookWBlueAsset{p275-fractional-part}}
+\BookHGap{4.30}
+\BookWCue{方法一}因为 $x=1$ 是 $y=f(x)$ 的跳跃间断点，所以\par
+\BookHGap{1.6}
+\BookNMathCentre{F'_-(1)=\lim_{x\to1^-}f(x)=1\text{，}F'_+(1)=\lim_{x\to1^+}f(x)=0\text{，}}
+\BookHGap{1.40}
+\noindent 故 $F'_-(1)+F'_+(1)=1$．\par
+\BookHGap{2.65}
+\BookVRow{\hspace{2em}\BookWCue{方法二}}{F'_-(1)=\lim_{x\to1^-}\dfrac{F(x)-F(1)}{x-1}
+ =\lim_{x\to1^-}\dfrac{\BookWInAB0x{t}t-\dfrac12}{x-1}
+ =\lim_{x\to1^-}\dfrac{x}{1}=1\text{，}}
+\BookHGap{2.20}
+\BookNMathCentre{\begin{aligned}
+ F'_+(1)&=\lim_{x\to1^+}\dfrac{F(x)-F(1)}{x-1}
+ =\lim_{x\to1^+}\dfrac{\BookWInAB01{t}t+\BookWInAB1x{(t-1)}t-\dfrac12}{x-1}\\[2.45mm]
+ &=\lim_{x\to1^+}\dfrac{\BookWInAB1x{(t-1)}t}{x-1}
+ =\lim_{x\to1^+}\dfrac{x-1}{1}=0\text{，}
+ \end{aligned}}
+\BookHGap{2.00}
+\noindent 故 $F'_-(1)+F'_+(1)=1$．
+\end{bookWanswer}
+\begin{bookWanswer}{007}
+{\fontsize{9.35bp}{17.45bp}\selectfont\BookWCue{分析}本题考查反常积分敛散性的判别法（通过计算结果来判别是否收敛），是历届考生复习\par}
+% 276续分析最后一小句，尚未到解；没有另开分析环境。

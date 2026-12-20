@@ -1,0 +1,114 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{zy30-badges-number-example}[2026/12/19 v0.3 two native 30 lecture badges]
+% Renderer only. The book class keeps the numbers, anchors and paragraph logic.
+\RequirePackage{fontspec}
+\RequirePackage{xeCJK}
+\RequirePackage{tikz}
+
+\definecolor{ZYThreeNEBlue}{HTML}{0568F3}
+\definecolor{ZYThreeNEDiamondPaper}{HTML}{DDF5F5}
+\definecolor{ZYThreeNEDiamondRim}{HTML}{8DBBC8}
+\definecolor{ZYThreeNEDiamondLightRim}{HTML}{B1DCE5}
+\definecolor{ZYThreeNEDiamondInk}{HTML}{246BC9}
+\definecolor{ZYThreeNEBookInk}{HTML}{096EDC}
+\newCJKfontfamily\ZYThreeNEHeadingFont{SimHei}
+\newCJKfontfamily\ZYThreeNEExampleFont{SimHei}
+\newfontfamily\ZYThreeNECounterFont{Arial Narrow}[BoldFont={Arial Narrow Bold}]
+\newfontfamily\ZYThreeNEExampleCounterFont{Times New Roman}[BoldFont={Times New Roman Bold},LetterSpace=2.75]
+% High mathematics proof uses regular. Other editions can set their role once.
+\newcommand\ZYThreeNEExampleNumberWeight{\mdseries}
+\newsavebox{\ZYThreeNETitleBox}
+\newsavebox{\ZYThreeNENumberBox}
+\newlength{\ZYThreeNEWidth}
+
+% The number is set in a left diamond, not a rotated text box.
+% Part of the diamond occludes the left end of the blue bar.
+% Coordinate units mm. Baseline is 1.15 mm above the bottom of the layout box.
+\DeclareRobustCommand\ZYThreeNumberHeading[2]{%
+  \begingroup
+  \sbox{\ZYThreeNETitleBox}{\color{white}\xeCJKsetup{CJKglue={\hskip.25mm}}\ZYThreeNEHeadingFont\mdseries\upshape\fontsize{9.70bp}{11bp}\selectfont#2}%
+  \sbox{\ZYThreeNENumberBox}{\color{ZYThreeNEDiamondInk}\ZYThreeNECounterFont\bfseries\upshape\fontsize{10.47bp}{10.47bp}\selectfont#1}%
+  \setlength{\ZYThreeNEWidth}{\dimexpr 9.19mm+\wd\ZYThreeNETitleBox\relax}%
+  \ifdim\ZYThreeNEWidth<16.30mm\setlength{\ZYThreeNEWidth}{16.30mm}\fi
+  \begin{tikzpicture}[x=1mm,y=1mm,baseline=1.15mm]
+    \path[use as bounding box] (0,0) rectangle (\ZYThreeNEWidth,5.15mm);
+    \begin{pgfinterruptboundingbox}
+      \coordinate (neck) at ([xshift=-2.26mm]\ZYThreeNEWidth,.315mm);
+      \path[fill=ZYThreeNEBlue]
+        (2.57,.315)--(neck) arc[start angle=-90,end angle=90,radius=2.26mm]--(2.57,4.835)--cycle;
+      % No square corners: the four short cubic segments resolve the scanned rounding.
+      \path[fill=ZYThreeNEDiamondPaper,draw=ZYThreeNEDiamondLightRim,line width=.18mm]
+        (.203,2.286) .. controls (.053,2.445) and (.053,2.695) .. (.203,2.854)
+        -- (2.277,4.930) .. controls (2.443,5.096) and (2.694,5.096) .. (2.860,4.930)
+        -- (4.935,2.854) .. controls (5.092,2.695) and (5.092,2.445) .. (4.935,2.286)
+        -- (2.860,.209) .. controls (2.694,.048) and (2.443,.048) .. (2.277,.209)
+        -- cycle;
+      \draw[ZYThreeNEDiamondRim,line width=.21mm,line cap=round]
+        (2.860,4.930) .. controls (2.694,5.096) and (2.443,5.096) .. (2.277,4.930)
+        -- (.203,2.854) .. controls (.053,2.695) and (.053,2.445) .. (.203,2.286)
+        -- (2.277,.209) .. controls (2.443,.048) and (2.694,.048) .. (2.860,.209);
+      \node[anchor=base,inner sep=0pt,outer sep=0pt,text=ZYThreeNEDiamondInk] at (2.382,1.202)
+        {\ifdim\wd\ZYThreeNENumberBox>3.1mm\resizebox{3.1mm}{!}{\usebox{\ZYThreeNENumberBox}}%
+          \else\usebox{\ZYThreeNENumberBox}\fi};
+      \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=white] at (6.39,1.362)
+        {\usebox{\ZYThreeNETitleBox}};
+    \end{pgfinterruptboundingbox}
+  \end{tikzpicture}%
+  \endgroup
+}
+
+% The open book is three separate colored regions: cover and two pages.
+% The paper-colored interstices are genuine negative space. Nothing is raster.
+\newcommand\ZYThreeNEOpenBook{%
+  \path[fill=ZYThreeNEBookInk]
+    (1.600,3.674) .. controls (1.600,3.761) and (1.712,3.809) .. (1.810,3.809)
+    -- (1.902,3.809) -- (1.902,2.257)
+    .. controls (1.902,2.189) and (1.925,2.143) .. (1.990,2.121)
+    .. controls (2.321,2.006) and (2.727,1.939) .. (3.169,1.899)
+    .. controls (3.617,1.939) and (4.022,2.006) .. (4.344,2.121)
+    .. controls (4.409,2.143) and (4.436,2.189) .. (4.436,2.257)
+    -- (4.436,3.809) -- (4.523,3.809)
+    .. controls (4.620,3.809) and (4.678,3.757) .. (4.678,3.674)
+    -- (4.678,1.665) -- (1.600,1.665) -- cycle;
+  \path[fill=ZYThreeNEBookInk]
+    (2.044,4.135) .. controls (2.106,4.177) and (2.190,4.155) .. (2.290,4.134)
+    .. controls (2.554,4.080) and (2.807,4.013) .. (3.083,3.972)
+    -- (3.083,2.046) .. controls (2.697,2.092) and (2.357,2.162) .. (2.044,2.254)
+    .. controls (2.015,2.263) and (2.007,2.290) .. (2.007,2.320)
+    -- (2.007,4.077) .. controls (2.007,4.103) and (2.020,4.123) .. (2.044,4.135) -- cycle;
+  \path[fill=ZYThreeNEBookInk]
+    (4.291,4.135) .. controls (4.229,4.177) and (4.145,4.155) .. (4.045,4.134)
+    .. controls (3.781,4.080) and (3.528,4.013) .. (3.252,3.972)
+    -- (3.252,2.046) .. controls (3.639,2.092) and (3.978,2.162) .. (4.291,2.254)
+    .. controls (4.319,2.263) and (4.329,2.290) .. (4.329,2.320)
+    -- (4.329,4.077) .. controls (4.329,4.103) and (4.315,4.123) .. (4.291,4.135) -- cycle;
+}
+
+% Measured physical box: 19.05 x 5.50 mm. Up to 1.12 fits unchanged.
+% Exceptionally long labels extend the right side without stretching the icon.
+\DeclareRobustCommand\ZYThreeExampleBadge[1]{%
+  \begingroup
+  \sbox{\ZYThreeNENumberBox}{\color{white}\ZYThreeNEExampleCounterFont\ZYThreeNEExampleNumberWeight\upshape\fontsize{9.2bp}{10bp}\selectfont#1}%
+  \setlength{\ZYThreeNEWidth}{\dimexpr 13.28mm+\wd\ZYThreeNENumberBox\relax}%
+  \ifdim\ZYThreeNEWidth<19.05mm\setlength{\ZYThreeNEWidth}{19.05mm}\fi
+  \begin{tikzpicture}[x=1mm,y=1mm,baseline=1.52mm]
+    \path[use as bounding box] (0,0) rectangle (\ZYThreeNEWidth,5.5mm);
+    \begin{pgfinterruptboundingbox}
+      \coordinate (neck) at ([xshift=-2.75mm]\ZYThreeNEWidth,0pt);
+      % The left end has just two short fillets; the right end is a true half-circle.
+      \path[fill=ZYThreeNEBlue] (.78,0)--(neck)
+        arc[start angle=-90,end angle=90,radius=2.75mm] -- (.78,5.50)
+        .. controls (.349,5.50) and (0,5.151) .. (0,4.72)
+        -- (0,.78) .. controls (0,.349) and (.349,0) .. (.78,0) -- cycle;
+      \path[fill=white,rounded corners=.75mm] (.865,.570) rectangle (5.545,5.045);
+      \begin{scope}[yshift=.09mm]\ZYThreeNEOpenBook\end{scope}
+      \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=white] at (6.20,1.56)
+        {\ZYThreeNEExampleFont\mdseries\upshape\fontsize{9.62bp}{11bp}\selectfont 例};
+      \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=white] at (10.74,1.67)
+        {\usebox{\ZYThreeNENumberBox}};
+    \end{pgfinterruptboundingbox}
+  \end{tikzpicture}%
+  \endgroup
+}
+\endinput
+

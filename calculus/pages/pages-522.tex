@@ -1,0 +1,57 @@
+% 521 场论初步①的黑定义句续；不另开体裁。图17-4，方向导数定理、②梯度、两青注。
+\BookAVPage{522}{17.25}{.52}
+\BookAVD{\begin{cases}
+x-x_0=\Delta x=\BookNUnder{av522-ca}{\(t\cos\alpha\)},\\
+y-y_0=\Delta y=\BookHUnderline{\(t\cos\beta\)},\\
+z-z_0=\Delta z=\BookHUnderline{\(t\cos\gamma\)}\text{．}
+\end{cases}}
+\BookAPPoint{av522-ca}{11.1}{-4.7}{west}{east}{34}{三个方向向量}
+\BookAVG{2.45}
+\noindent 以 \(t=\BookAVRad\) 表示 \(P\) 与 \(P_0\) 之间的距离，如\BookAVFigRef{004}{4} 所示，若极限\par
+\BookAVG{1.7}
+\BookAAPin{formula-l17-directional-definition}
+\BookAVD{\lim_{t\to0^+}\frac{u(P)-u(P_0)}t
+ =\lim_{t\to0^+}\frac{u(x_0+t\cos\alpha,\;y_0+t\cos\beta,\;z_0+t\cos\gamma)-u(x_0,y_0,z_0)}t}
+\BookAVG{2.1}
+\BookAASpread{.69}{%
+ \noindent 存在，则称此极限为函数 \(u=u(x,y,z)\) 在点 \(P_0\) 沿方向 \(l\) 的\textbf{方向导数}，记作
+ \(\displaystyle\BookAVAt{u}{l}{P_0}\)．\par
+ \BookAVG{2.0}
+ \indent\BookAAPin{thm-l17-directional-derivative}\BookAVRole{定理（方向导数的计算公式）}设三元函数
+ \(u=u(x,y,z)\) 在点 \(P_0(x_0,y_0,z_0)\) 处可微，则 \(u=u(x,y,z)\) 在点 \(P_0\) 处沿任一方向 \(l\)
+ 的方向导数都存在，且\par
+}{\BookAVFig{004}{p522-directional}}
+\BookAVG{1.15}
+\BookAVD{\begin{aligned}
+\BookAVAt{u}{l}{P_0}
+ &=\lim_{t\to0^+}\frac{\BookNRect{av522-du}{\(u(x_0+\Delta x,\;y_0+\Delta y,\;z_0+\Delta z)-u(x_0,y_0,z_0)\)}}{\BookAVRad}\\[2.35mm]
+ &=\lim_{t\to0^+}\frac{u'_x(P_0)\Delta x+u'_y(P_0)\Delta y+u'_z(P_0)\Delta z+\BookNMark{av522-ot}{\(o(t)\)}}{\BookAVRad}\\[1.65mm]
+ &=u'_x(P_0)\cos\alpha+u'_y(P_0)\cos\beta+u'_z(P_0)\cos\gamma\text{，}
+\end{aligned}\hspace{24mm}}
+\BookAPPoint{av522-du}{54}{-2.9}{west}{east}{13}{\(\Delta u\)}
+\BookAPPoint{av522-ot}{8.55}{3.40}{north west}{east}{41}{其中\\[-.35mm]
+\(\displaystyle\frac{\Delta x}{\BookAVRad}=\cos\alpha\)，\\[.8mm]
+\(\displaystyle\frac{\Delta y}{\BookAVRad}=\cos\beta\)，\\[.8mm]
+\(\displaystyle\frac{\Delta z}{\BookAVRad}=\cos\gamma\)}
+\BookAVG{.8}
+\noindent 其中 \BookNUnder{av522-cos}{\(\cos\alpha,\cos\beta,\cos\gamma\)} 为方向 \(l\) 的方向余弦．\par
+\BookAPPoint{av522-cos}{-16.9}{-5.30}{north west}{south}{59}{\((\cos\alpha,\cos\beta,\cos\gamma)\)一定是单位向量}
+\BookAVG{5.15}
+\begin{booknote}[before skip=2.15mm,after skip=3.1mm,top=2.3mm,bottom=2.45mm]
+\BookAAPin{note-l17-directional-two-var}二元函数 \(f(x,y)\) 的情况与三元函数类似．
+\end{booknote}
+\BookATMinor{梯度}{gradient}
+\BookAVG{2.45}
+\indent\BookAAPin{def-l17-gradient}\BookAVRole{定义}设三元函数 \(u=u(x,y,z)\) 在点 \(P_0(x_0,y_0,z_0)\) 处具有一阶连续偏导数，则定义\par
+\BookAVD{\BookNMark{av522-grad}{\(\displaystyle\BookAVGradAt{u}{P_0}=(u'_x(P_0),u'_y(P_0),u'_z(P_0))\)}}
+\BookNOverlay{
+ \node[at text,anchor=west](av522-grad-normal)at([xshift=7.30mm,yshift=-.85mm]av522-grad.east)
+ {等于该点处切平面的法向量};
+ \draw[at arrow](av522-grad.east)to[out=-5,in=175](av522-grad-normal.west);}
+\noindent 为函数 \(u=u(x,y,z)\) 在点 \(P_0\) 处的\textbf{梯度}．\par
+\begin{booknote}[before skip=2.4mm,after skip=0mm,top=2.8mm,bottom=2.9mm]
+\BookAAPin{note-l17-gradient-rules}\BookVNoteSpace{17.0}{.38}
+\(\BookAVGrad(u\pm v)=\BookAVGrad u\pm\BookAVGrad v\)；\par
+\indent \(\BookAVGrad(uv)=v\BookAVGrad u+u\BookAVGrad v\)；\par
+\indent \(\displaystyle\BookAVGrad\left(\frac uv\right)=\frac{v\BookAVGrad u-u\BookAVGrad v}{v^2}(v\ne0)\)．
+\end{booknote}

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=6.20mm,y=8.7mm,baseline=0mm,color=bookteal]
+ \draw[iaxes](-.28,0)--(2.22,0)node[itxt,right]{$x$};
+ \draw[iaxes](0,-.93)--(0,1.20)node[itxt,left,xshift=-.46mm,yshift=.36mm]{$y$};
+ \draw[icurve,domain=0:pi/2,samples=55]plot(\x,{sin(deg(\x))});
+ \draw[icurve,domain=0:pi/2,samples=55]plot(\x,{cos(deg(\x))});
+ \draw[idash](pi/4,0)--(pi/4,{sqrt(.5)}) (pi/2,0)--(pi/2,1);
+ \node[itxt,below]at(pi/4,0){$\dfrac\pi4$};
+ \node[itxt,below]at(pi/2,0){$\dfrac\pi2$};
+ \node[itxt,above right]at(.30,1.13){$y=\cos x$};
+ \node[itxt,right]at(pi/2,1){$y=\sin x$};
+ \node[itxt,below left]at(0,0){$O$};
+\end{tikzpicture}

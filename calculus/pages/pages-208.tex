@@ -1,0 +1,39 @@
+% 原印208：最后习题两道、解答5.1/5.2，末未闭5.2。
+\BookPPage{208}{20.1}{-.2}
+\begin{bookpquestion}{008}（仅数学一、数学二）曲线$y=x^2+x(x<0)$上曲率为$\dfrac{\sqrt2}2$的点的坐标是\BookJQuestionBlank．\end{bookpquestion}
+\vspace{3.0mm}
+\begin{bookpquestion}{009}
+设函数$y=y(x)$由方程
+\vspace{1.4mm}
+\BookPDisplay{2y^3-2y^2+2xy-x^2=1}
+\vspace{2.0mm}
+\noindent 所确定，试求$y=y(x)$的驻点，并判别它是否为极值点．
+\end{bookpquestion}
+\vspace{6.15mm}
+\BookFPracticeHeading{l05-answers}{解答}{l05-questions}
+\vspace{7.5mm}
+\BookJPacing{23.35}
+\begin{bookpanswer}{001}[\BookPChoiceRef{B}]
+\BookFAnswerCue{解}由于$g(x_0)$是$g(x)$的极值，故由题设知$g'(x_0)=0$．记$y=f[g(x)]$，则\par
+\noindent$\left.\dfrac{\mathrm dy}{\mathrm dx}\right|_{x=x_0}=f'(a)g'(x_0)=0$，从而$x=x_0$是函数$y=f[g(x)]$的驻点．由于\par
+\vspace{2.0mm}
+\BookPDisplay{\dfrac{\mathrm d^2y}{\mathrm dx^2}=\{f'[g(x)]g'(x)\}'
+  =f''[g(x)][g'(x)]^2+f'[g(x)]g''(x)\text{，}}
+\vspace{3.7mm}
+\BookPLeadDisplay{则}{\left.\dfrac{\mathrm d^2 y}{\mathrm dx^2}\right|_{x=x_0}=f'(a)g''(x_0)\text{．}}
+\vspace{3.3mm}
+\indent 由题设知$g''(x_0)<0$，所以，若$f'(a)>0$，则可得到$\left.\dfrac{\mathrm d^2y}{\mathrm dx^2}\right|_{x=x_0}<0$，这正是函数$y=f[g(x)]$在驻点$x=x_0$处取得极大值的充分条件，从而可知选项\BookPChoiceRef{B}正确．\par
+\indent 若$f'(a)<0$，则可推出函数$f[g(x)]$在$x_0$处取得极小值，故选项\BookPChoiceRef{A}不正确．\par
+\indent $f[g(x)]$在$x_0$处取得极大值，与$f''(a)$的取值无关，即当$f''(a)>0$和$f''(a)<0$时都可能使$f[g(x)]$在$x_0$处取得极大值．\par
+\indent 例如，取$g(x)=-x^2$，$f(x)=\mathrm e^x$，$x_0=0$，则$g'(x)=-2x$，$g''(x)=-2<0$，$g(0)=0$是$g(x)$的极大值，$f[g(x)]=\mathrm e^{-x^2}$在$x=0$处取极大值，但$f''(0)=\mathrm e^0=1>0$，故选项\BookPChoiceRef{C}不是充分条件．\par
+\indent 又例如，取$g(x)=-x^2$，$f(x)=\ln(1+x)$，$x_0=0$，则$f[g(x)]=\ln(1-x^2)$在$x=0$处显然取得极大值，但此时$f''(0)=\left.-\dfrac1{(1+x)^2}\right|_{x=x_0}=-1<0$，故选项\BookPChoiceRef{D}不是充分条件．
+\end{bookpanswer}
+\vspace{3.4mm}
+\begin{bookpanswer}{002}[\BookPChoiceRef{D}]
+\BookFAnswerCue{解}因为$f(a)$是最小值，所以$f(x)\geqslant f(a),x\in(a,b]$，又$f'_+(a)$存在，故\par
+\vspace{1.3mm}
+\BookPDisplay{f'_+(a)=\lim_{x\to a^+}\dfrac{f(x)-f(a)}{x-a}\geqslant0\text{．}}
+\vspace{2.1mm}
+\noindent 因为$f(b)$是最大值，所以$f(x)\leqslant f(b),x\in[a,b)$，又$f'_-(b)$存在，故\par
+\vspace{1pt}
+\BookPDisplay{f'_-(b)=\lim_{x\to b^-}\dfrac{f(x)-f(b)}{x-b}\geqslant0\text{．}}

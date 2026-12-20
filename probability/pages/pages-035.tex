@@ -1,0 +1,46 @@
+% The two earlier properties are on printed 34; continue the same counter.
+\bookbody{9.60}{21.5}
+\par\probcue[cdfendlimits]\bookwordanchor{cdfendmath}{$\displaystyle F(-\infty)=\lim_{x\to-\infty}F(x)=0,\quad
+ F(+\infty)=\lim_{x\to+\infty}F(x)=1$}．
+\probAside{\booklinkaside{cdfendmath.east}{12.3mm}{.1mm}{-.5}
+ {\shortstack[l]{分布函数是事件的概率，由此知$0\leqslant F(x)\leqslant1$，\\即$F(x)$是有界函数}}}
+\begin{booknote}[before skip=7.4mm,after skip=5.15mm,top=2.85mm,bottom=3.15mm]
+\bookbody{9.58}{22.35}
+满足以上三条性质的函数$F(x)$必是某个随机变量$X$的分布函数，所以，这三条性质也是判断函数$F(x)$是否为某一随机变量$X$的分布函数的充要条件．
+\end{booknote}
+\bookconcept{l2cdfapplication}{分布函数的应用——求概率}
+\probBlueArt{109.5mm}{65.6mm}{pages/figures/p035-jump}
+\probFormulaLine{P\{X\leqslant a\}=F(a)\text{；}}
+\probFormulaLine{P\{X<a\}=F(a-0)\text{；}}
+\probFormulaLine{P\{X=a\}=F(a)-F(a-0)\text{；}}
+\probFormulaLine{P\{a<X<b\}=F(b-0)-F(a)\text{；}}
+\probFormulaLine{P\{a\leqslant X<b\}=F(b-0)-F(a-0)\text{；}}
+\probFormulaLine{P\{a<X\leqslant b\}=F(b)-F(a)\text{；}}
+\probFormulaLine{P\{a\leqslant X\leqslant b\}=F(b)-F(a-0)\text{．}}
+\probAside{\tikz[remember picture,overlay]{%
+ \begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm,>=Latex]
+ \node[anchor=west,inner sep=0pt]at(101,91.3){\probBBlue{\probheadstars{3}$F(x)=P\{X\leqslant x\},\ x\in(-\infty,+\infty)$．}};
+ \node[anchor=west,inner sep=0pt]at(94.8,97.0){\probBBlue{针对离散型：\enspace
+ $F(a)=P\{X\leqslant a\}=P\{X<a\}+P\{X=a\}$}};
+ \draw[annotblue,->,line width=.42pt](143.2,98.9)--(143.2,102.7)node[below]{\probBBlue{$F(a-0)$}};
+ \draw[annotblue,->,line width=.42pt](162.2,98.9)--(162.2,102.7)node[below]{\probBBlue{$F(a)-F(a-0)$}};
+ \end{scope}}}
+\vspace{.6mm}
+\begin{bookexample}\probnewex{cdfparameters}
+设随机变量$X$的分布函数为
+\probDisplay{X\sim F(x)=\begin{cases}a+b\mathrm e^{-x},&x>0,\\0,&x\leqslant0.\end{cases}}
+\par 求常数$a,\ b$及概率$P\{|X|<2\}$．
+\begin{bookanalysis}
+$F(x)$中含有$2$个未知参数，依据分布函数的性质建立两个独立方程解之．
+\end{bookanalysis}
+\begin{booksolution}由分布函数的\hyperref[l2cdfproperties]{性质}，有
+\probBlueArt{126.35mm}{159.7mm}{pages/figures/p035-exponential-cdf}
+\probAside{\probAt{149.3mm}{165.2mm}{满足：\probcircleref{cdfmonotone}单调不减；\\\hspace{4.5em}\probcircleref{cdfcontinuous}右连续；\\\hspace{4.5em}\probcircleref{cdfendlimits}极限性质}}
+\probDisplay{F(+\infty)=\lim_{x\to+\infty}F(x)=\lim_{x\to+\infty}(a+b\mathrm e^{-x})=1,}
+\par\noindent 得$a=1$．又$F(x)$在$x=0$处右连续，有
+\probDisplay{\lim_{x\to0^+}F(x)=\lim_{x\to0^+}(a+b\mathrm e^{-x})=a+b=0,}
+\probEqPrefix{得$b=-1$．所以}{F(x)=\begin{cases}1-\mathrm e^{-x},&x>0,\\0,&x\leqslant0.\end{cases}}
+\par\noindent 从而有
+\probDisplay{P\{|X|<2\}=P\{-2<X<2\}=F(2-0)-F(-2)=1-\mathrm e^{-2}-0=1-\mathrm e^{-2}\text{．}}
+\end{booksolution}
+\end{bookexample}

@@ -1,0 +1,51 @@
+% 18真实续句，第二类与例19，同图第三类及例20、21。21仅题干。
+\BookBTRPage{770}{17.45}{.55}
+\BookBTNo{由于 \BookBTMath{\BookBTSeries{n=1}{\left(\frac{\sqrt2+1}3\right)^n}} 收敛，故级数
+ \BookBTMath{\BookBTSeries{n=1}{\frac{(\sqrt2+\cos n\pi)^n}{3^n}}} 收敛．}
+\end{bookBTsolution}
+\end{bookBTseries}
+\BookBTRPace{17.45}
+\BookBJGap{5.45}
+\BookBTKind{02}{\(f(n),\ f'(n)\)}{f(n) 与 f′(n)}
+\BookBJGap{3.45}
+\BookBTInd{见到 \(f(n)\) 与 \(f'(n)\) 的关系，考虑}
+\BookBJGap{2.75}
+\BookBTInd{\BookCirc{1}拉格朗日中值定理；}
+\BookBJGap{2.75}
+\BookBTInd{\BookCirc{2}\BookBTMath{\sum_{k=1}^n[f(k+1)-f(k)]=f(n+1)-f(1)}．}
+\BookBJGap{3.95}
+\begin{bookBTseries}{019}
+ \BookBTProblemLine{已知函数 \(f(x)\) 二阶可导，且 \BookBTMath{f'(x)>0,\ f''(x)<0,\ \lim_{x\to+\infty}f(x)=a}，
+ 证明级数 \BookBTMath{\BookBTSeries{n=1}{f'(n)}} 收敛．}
+ \BookBJGap{3.25}
+ \BookBTUseProofBadge{019}
+ \begin{bookACproof}\BookBTProofAnchor{019}
+ 由题设，有\par
+ \BookBJGap{1.90}
+ \BookBJD{0<f'(n+1)<f'(\xi)=f(n+1)-f(n),\quad \xi\in(n,n+1)\text{．}}
+ \BookBJGap{3.20}
+ \BookBTInd{级数 \BookBTMath{\BookBTSeries{n=1}{[f(n+1)-f(n)]}} 的前 \(n\) 项和为}
+ \BookBJGap{3.20}
+ \BookBJD{S_n=\sum_{k=1}^n[f(k+1)-f(k)]=f(n+1)-f(1)\text{．}}
+ \BookBJGap{3.20}
+ \BookBTInd{因为 \BookBTMath{\BookBTL S_n=a-f(1)}，所以级数 \BookBTMath{\BookBTSeries{n=1}{[f(n+1)-f(n)]}} 收敛，故由正项级数的比较判别法，知级数 \BookBTMath{\BookBTSeries{n=1}{f'(n)}} 收敛．}
+ \end{bookACproof}
+\end{bookBTseries}
+\BookBJGap{4.55}
+\BookBTKind{03}{\(f(n)-f(n-1)\)}{差型 f(n)−f(n−1)}
+\BookBJGap{2.90}
+\BookBTInd{见到 \(f(n)-f(n-1)\)，考虑\BookCirc{1}有理化（重点在分子）；\BookCirc{2}通分（重点在分母）．}
+\BookBJGap{4.00}
+\begin{bookBTseries}{020}
+ 设 \(p\) 为常数，判别级数 \BookBTMath{\BookBTSeries{n=1}{\frac{\left(\sqrt{n+1}-\sqrt n\right)^p}{n}}} 的敛散性．\par
+ \BookBJGap{3.40}
+ \begin{bookBTsolution}{020}\BookBTSlab{当 \(n\to\infty\) 时，}{29.0mm}{\frac{\left(\sqrt{n+1}-\sqrt n\right)^p}{n}
+ =\frac1{n\left(\sqrt{n+1}+\sqrt n\right)^p}\sim\frac1{2^p\cdot n^{1+\frac p2}}\text{，}}
+ \BookBJGap{3.25}
+ \BookBTNo{因此当 \BookBTMath{1+\frac p2>1}，即 \(p>0\) 时，级数 \BookBTMath{\BookBTSeries{n=1}{\frac{\left(\sqrt{n+1}-\sqrt n\right)^p}{n}}} 收敛；
+ 当 \BookBTMath{1+\frac p2\le1}，即 \(p\le0\) 时，级数 \BookBTMath{\BookBTSeries{n=1}{\frac{\left(\sqrt{n+1}-\sqrt n\right)^p}{n}}} 发散．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBJGap{3.55}
+\begin{bookBTseries}{021}
+ 设 \(p\) 为常数，判别级数 \BookBTMath{\BookBTSeries{n=1}{\left[\frac1{n^p}-\frac1{(n+1)^p}\right]}} 的敛散性．\par

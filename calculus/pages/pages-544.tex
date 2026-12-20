@@ -1,0 +1,89 @@
+% 543三动作后球面积分公式；原例18.3和18.4、图18-8、换元法条件长等号。
+\BookAXPage{544}{17.55}{.44}
+\noindent 于是\par
+\BookAXG{2.7}
+\BookAAPin{formula-l18-spherical-transform}
+\BookAXD{\begin{aligned}
+ \BookAXI{\Omega}{f(x,y,z)\BookAXdv}
+ &=\iiint\limits_\Omega f\BookNUnder{ax544-sphere}{\((\BookAXSphere)\)}
+ \BookNUnder{ax544-sin}{\(\BookAXSphJ\)}\BookAXd r\BookAXd\varphi\BookAXd\theta\\[2.05mm]
+ &=\int_{\theta_1}^{\theta_2}\BookAXd\theta
+ \int_{\varphi_1(\theta)}^{\varphi_2(\theta)}\BookAXd\varphi
+ \int_{r_1(\varphi,\theta)}^{r_2(\varphi,\theta)}
+ f(\BookAXSphere)\BookAXSphJ\BookAXd r\text{．}
+\end{aligned}}
+\BookNOverlay{\node[at text,anchor=south](ax544-remember)at([xshift=3.9mm,yshift=5.4mm]ax544-sin.north){记住即可．};
+ \draw[at arrow](ax544-sphere.north east)to[out=50,in=169](ax544-remember.west);
+ \draw[at arrow](ax544-sin.north)to[out=100,in=-93](ax544-remember.south);}
+\BookAXG{2.25}
+\begin{bookexample}{ex-l18-003}
+设 \(\Omega=\{(x,y,z)\mid x^2+y^2+z^2\leqslant1\}\)，则
+ \(\displaystyle\BookAXI{\Omega}{z^2\BookAXd x\BookAXd y\BookAXd z}=\)\BookWBlank．
+\begin{booksolution}
+应填 \(\dfrac{4\pi}{15}\)．\par
+\BookAXG{1.4}
+\indent 由\BookAXJ{part-l18-triple-cyclic-symmetry}{轮换对称性}可知，
+ \(\displaystyle\BookAXI{\Omega}{z^2\BookAXd x\BookAXd y\BookAXd z}=
+ \BookAXI{\Omega}{x^2\BookAXd x\BookAXd y\BookAXd z}=
+ \BookAXI{\Omega}{y^2\BookAXd x\BookAXd y\BookAXd z}\)，所以\par
+\BookAXG{1.35}
+\BookAXD{\begin{aligned}
+ \BookAXI{\Omega}{z^2\BookAXd x\BookAXd y\BookAXd z}
+ &=\frac13\BookAXI{\Omega}{(x^2+y^2+z^2)\BookAXd x\BookAXd y\BookAXd z}\\[1.10mm]
+ &=\frac13\cdot\int_0^{2\pi}\BookAXd\theta\int_0^\pi\BookAXd\varphi\int_0^1r^2\cdot r^2\sin\varphi\BookAXd r\\[1.05mm]
+ &=\frac{2\pi}3\int_0^\pi\sin\varphi\BookAXd\varphi\int_0^1r^4\BookAXd r=\frac{4\pi}{15}\text{．}
+\end{aligned}}
+\end{booksolution}
+\end{bookexample}
+\BookATPace{17.55}
+\BookAXG{2.0}
+\begin{bookexample}{ex-l18-004}
+设 \(\Omega=\{(x,y,z)\mid\BookNUnder{ax544-cone-cond}{\(\sqrt{x^2+y^2}\leqslant z\leqslant1\)}\}\)，则
+ \(\displaystyle\BookAXI{\Omega}{\frac1{\sqrt{x^2+y^2+z^2}}\BookAXdv}=\)\BookWBlank．
+\BookNOverlay{\node[at text,anchor=north]at([yshift=-1.60mm]ax544-cone-cond.south){锥面};}
+\begin{booksolution}
+应填 \((\sqrt2-1)\pi\)．\par
+\BookAASpread{.76}{%
+ \indent 如\BookAXFigRef{008}{8} 所示，从原点引射线穿过 \(\Omega\)，从 \(z=1\) 穿出，即 \(r\cos\varphi=1\)，则
+ \(r=\dfrac1{\cos\varphi}\) 为上限，于是\par
+ \BookAXG{.85}
+ \BookAXD{I=\int_0^{2\pi}\BookAXd\theta\int_0^{\frac\pi4}\BookAXd\varphi
+ \int_0^{\frac1{\cos\varphi}}\frac1r\cdot r^2\sin\varphi\BookAXd r
+ =2\pi\int_0^{\frac\pi4}\left.\frac12r^2\right|_0^{\frac1{\cos\varphi}}\cdot\sin\varphi\BookAXd\varphi}
+}{\BookAXFigure{008}{p544-cone}}
+\BookAXG{1.35}
+\BookAXD{=\pi\int_0^{\frac\pi4}\frac1{\cos^2\varphi}\cdot\sin\varphi\BookAXd\varphi
+ =-\pi\int_0^{\frac\pi4}\frac1{\cos^2\varphi}\BookAXd(\cos\varphi)
+ =\pi\cdot\left.\frac1{\cos\varphi}\right|_0^{\frac\pi4}=(\sqrt2-1)\pi\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookATPace{17.55}
+\BookAXG{2.6}
+\BookAXPart{triple-substitution}{(4) 换元法．}\par
+\BookAXG{1.0}
+\BookAAPin{formula-l18-triple-substitution}
+\BookAXD{\begin{aligned}
+ &\iiint\limits_{\BookNRect{ax544-domain}{\(\scriptstyle\Omega_{xyz}\)}}f(x,y,z)\BookAXd x\BookAXd y\BookAXd z\\[1.55mm]
+ &\BookNMark{ax544-shaft}{\(\displaystyle\BookTransformEquals[\(z=z(u,v,w)\)]{
+ \shortstack[l]{\(x=x(u,v,w)\)\\\(y=y(u,v,w)\)}}\)}\quad
+ \iiint\limits_{\Omega_{uvw}}f[x(u,v,w),\,y(u,v,w),\,z(u,v,w)]
+ \BookNMark{ax544-jac}{\(\displaystyle\left|\BookAXJac{u,v,w}\right|\)}
+ \BookAXd u\BookAXd v\BookAXd w\text{．}
+\end{aligned}}
+\BookNOverlay{
+ \node[at text,anchor=west](ax544-change-region)at([xshift=7.0mm]ax544-domain.east){重积分盯着区域来换元};
+ \draw[at arrow](ax544-domain.east)--(ax544-change-region.west);
+ \draw[at blue]([xshift=-.7mm]ax544-shaft.north west)--([xshift=-1.23mm]ax544-shaft.north west)
+ --([xshift=-1.23mm]ax544-shaft.south west)--([xshift=-.7mm]ax544-shaft.south west);
+ \node[at text,anchor=east]at([xshift=-2.2mm]ax544-shaft.west){\(x,y,z\)换为\\\(u,v,w\)};
+ \node[at text,anchor=south]at([xshift=-37mm,yshift=2.55mm]ax544-jac.north)
+ {古怪的 \(\Omega_{xyz}\) \(\to\) 常规的 \(\Omega_{uvw}\)};
+ \node[at text,anchor=south west](ax544-jac1)at([xshift=3.75mm,yshift=2.15mm]ax544-jac.north){雅可比行列式};
+ \node[at text,anchor=north west](ax544-jac2)at([xshift=2.2mm,yshift=-2.6mm]ax544-jac.south){雅可比行列式的绝对值};
+ \draw[at arrow](ax544-jac.north east)to[out=62,in=179](ax544-jac1.west);
+ \draw[at arrow](ax544-jac.south west)to[out=-24,in=179](ax544-jac2.west);}
+\BookAXG{1.75}
+\indent\BookAXSpot{part-l18-triple-substitution-1}{1}\(f(x,y,z)\to f[x(u,v,w),\,y(u,v,w),\,z(u,v,w)]\)．\par
+\BookAXG{1.2}
+\indent\BookAXSpot{part-l18-triple-substitution-2}{2}\(\displaystyle
+ \BookAXI{\Omega_{xyz}}{}\to\BookAXI{\Omega_{uvw}}{}\)．\par

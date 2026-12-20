@@ -1,0 +1,46 @@
+\bookbody{9.53}{21.1}
+\booksection{常见的两类随机变量——离散型随机变量和连续型随机变量}\label{l2twotypes}
+\pdfbookmark[1]{常见的两类随机变量}{prob-l2-two-types}
+\setcounter{bookconcept}{0}
+\vspace{8.2mm}
+\bookconcept{l2discreteconcept}{离散型随机变量及其概率分布}
+\par 如果随机变量$X$只可能取有限个或可列无限个值$x_1,\ x_2,\ \cdots$，则称$X$为\bookterm{离散型随机变量}，称
+\probDisplay{P\{X=x_i\}=p_i,\ i=1,\ 2,\ \cdots}
+\par\noindent 为$X$的分布列、\phantomsection\label{l2discretelaw}\bookterm{\hyperref[mapl2discretelaw]{分布律}}或\bookterm{概率分布}，记为$X\sim p_i$，概率分布常用表格形式或矩阵形式表示，即
+\par\noindent\hspace*{26.8mm}\begin{minipage}[c]{56.0mm}
+ \probMassTable{$X$&$x_1$&$x_2$&$\cdots$}{$P$&$p_1$&$p_2$&$\cdots$}
+\end{minipage}\quad 或\bookwordanchor{massmatrix}{$\displaystyle X\sim
+ \begin{pmatrix}x_1&x_2&\cdots\\p_1&p_2&\cdots\end{pmatrix}$}．
+\probAside{\probAt{79.0mm}{91.1mm}{如掷骰子，$X$的概率分布为$X\sim
+ \left(\begin{array}{@{}rrrrrr@{}}1&2&3&4&5&6\\[.8mm]\frac16&\frac16&\frac16&\frac16&\frac16&\frac16\end{array}\right)$．}
+ \probArrow{massmatrix.south west}{109.7mm}{96.4mm}{-130}{70}}
+\vspace{16.5mm}
+\par\phantomsection\label{l2discreteproperty}数列$\{p_i\}(i=1,\ 2,\ \cdots)$是离散型随机变量的概率分布的\hyperref[mapl2discreteproperty]{充要条件}：$p_i\geqslant0(i=1,\ 2,\ \cdots)$，且\bookwordanchor{massnorm}{$\displaystyle\sum p_i=1$}．
+\probAside{\booklinkaside{massnorm.south}{-10.6mm}{-5.68mm}{-37}{归一性}}
+\vspace{1.6mm}\par 设离散型随机变量$X$的概率分布为$P\{X=x_i\}=p_i,\ i=1,\ 2,\ \cdots$，则$X$的分布函数
+\vspace{2.0mm}\probDisplay{F(x)=P\{X\leqslant x\}=\sum_{x_i\leqslant x}P\{X=x_i\},}
+\probDisplay{\bookwordanchor{masspoint}{$P\{X=x_i\}$}=P\{X\leqslant x_i\}-P\{X<x_i\}=F(x_i)-F(x_i-0),}
+\probAside{\tikz[remember picture,overlay]{%
+ \node[anchor=west,inner sep=0pt](masspointword)at([xshift=-7.4mm,yshift=6.5mm]masspoint.north){\bookannotation{某点概率}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}](masspoint.north west)to[out=108,in=-58]([xshift=.55mm,yshift=-.36mm]masspointword.south east);}}
+\par\noindent 并且对实数轴上的任一集合$B$，有
+\vspace{2.3mm}\probDisplay{\bookwordanchor{massset}{$P\{X\in B\}$}=\sum_{x_i\in B}P\{X=x_i\},}
+\vspace{2.1mm}\probEqPrefix{\phantomsection\label{l2discreteapplication}\hyperref[mapl2discreteapplication]{特别地}，}{
+ \bookwordanchor{massinterval}{$P\{a<X\leqslant b\}$}=P\{X\leqslant b\}-P\{X\leqslant a\}=F(b)-F(a)\text{．}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=east,inner sep=0pt](massrangeword)at([xshift=-11.2mm,yshift=2.75mm]massset.north west){\bookannotation{区间概率}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}](massset.north west)to[out=142,in=-6](massrangeword.east);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}](massinterval.north west)to[out=67,in=-112](massrangeword.south west);}}
+\vspace{3.2mm}\bookconcept{l2continuousconcept}{连续型随机变量及其概率密度}
+\par 如果随机变量$X$的分布函数可以表示为
+\vspace{2.4mm}\probDisplay{F(x)=\probboxed{densityintegral}{\int_{-\infty}^{x}f(t)\,\mathrm dt}\ (x\in\mathbf R),}
+\probBlueArt{112.3mm}{175.6mm}{pages/figures/p036-density}
+\probAside{\probArrow{densityintegral.north east}{114.8mm}{182.6mm}{24}{177}}
+\par\noindent 其中$f(x)$是非负可积函数，则称$X$为\bookterm{连续型随机变量}，称$f(x)$为$X$的\phantomsection\label{l2densitydef}\bookterm{\hyperref[mapl2densitydef]{概率密度函数}}，简称\bookterm{概率密度}，记为$X\sim f(x)$．
+\vspace{2.0mm}\begin{bookblueaside}
+\noindent\hspace*{2em}离散型随机变量 $X\sim p_i,\quad F(x)=P\{X\leqslant x\}=\displaystyle\sum_{x_i\leqslant x}p_i$．\par
+\noindent 对比\par
+\noindent\hspace*{2em}连续型随机变量 $X\sim f(x),\quad F(x)=P\{X\leqslant x\}=\displaystyle\int_{-\infty}^{x}f(t)\,\mathrm dt$．
+\end{bookblueaside}
+\vspace{1.7mm}\par\phantomsection\label{l2densityproperties}$f(x)$为某一随机变量$X$的概率密度的\hyperref[mapl2densityproperties]{充分必要条件}：$f(x)\geqslant0$，且\bookwordmark{densitynorm}{$\displaystyle\int_{-\infty}^{+\infty}f(x)\,\mathrm dx=1$}（由此可知，在保
+\probAside{\booklinkaside{densitynorm.north east}{7.7mm}{8.4mm}{24}{归一性}}

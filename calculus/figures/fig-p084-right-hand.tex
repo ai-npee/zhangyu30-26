@@ -1,0 +1,25 @@
+
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \begin{scope}[yshift=22.5mm]
+  \draw[bookDaxis](-8.3,0)--(12.2,0)node[bookDlabel,right]{$x$};
+  \draw[bookDaxis](0,-8.2)--(0,8.2)node[bookDlabel,above left]{$y$};
+  \draw[bookDline,dashed](-10.1,5.6)--(15.5,5.6) (-10.1,-5.6)--(15.5,-5.6);
+  \draw[bookDline] plot[domain=-3.5:5.2,samples=50]({2.3*\x},{.0615*atan(\x)});
+  \node[bookDlabel,below right] at (0,0){$O$};
+  \node[bookDlabel,right] at (.2,8.1){$\frac\pi2$};
+  \node[bookDlabel,right] at (.2,-8.4){$-\frac\pi2$};
+ \end{scope}
+ \begin{scope}[yshift=-1.25mm,xshift=2.6mm]
+  \draw[bookDaxis](-10.55,0)--(11.2,0)node[bookDlabel,right]{$x$};
+  \draw[bookDaxis](0,-9.0)--(0,8.0)node[bookDlabel,right]{$y$};
+  \draw[bookDline,line width=.30mm] (0,0)--(5.16,0) (-4.85,-5.14)--(0,-5.14);
+  \fill[bookteal](0,0)circle(.57) (-4.85,-5.14)circle(.57);
+  \fill[booknotefill,draw=bookteal,line width=.18mm](5.16,0)circle(.55) (0,-5.14)circle(.55);
+  \node[bookDlabel,below left]at(0,0){$O$};
+  \node[bookDlabel,above]at(-5.65,0){$-1$};
+  \node[bookDlabel,below]at(5.16,0){$1$};
+  \node[bookDlabel,right]at(0,-5.14){$-1$};
+  \draw[bookDarrow](-4.3,4.60)--(-.72,4.60);
+  \draw[bookDarrow](4.3,4.60)--(.72,4.60);
+ \end{scope}
+\end{tikzpicture}

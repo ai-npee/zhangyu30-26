@@ -1,0 +1,32 @@
+\begin{tikzpicture}[x=1mm,y=-1mm,every node/.style={anchor=center,inner sep=0pt},anno/.style={font=\booknotefont,text=bookink,align=left},guide/.style={bookink,line width=.43pt,-{Stealth[length=1.30mm,width=.9mm]}},
+ det/.style={anchor=center,matrix of math nodes,ampersand replacement=\&,left delimiter=|,right delimiter=|,inner sep=.4mm,nodes={font=\booksmallmath,inner xsep=.3mm,minimum width=3.5mm,minimum height=5.05mm},column sep=.2mm,row sep=.1mm},
+ marked/.style={rounded corners=.65mm,draw=bookink,dash pattern=on 1.1pt off .7pt,inner xsep=.4mm,inner ysep=0pt,line width=.38pt}]
+ \path[use as bounding box] (0,0) rectangle (151.92,50);
+ \node[anchor=west] at (6.8,19.0){\booksolution};
+ \matrix[det] (m) at (23.35,19.05){1\&1\&1\&1\\1\&2\&0\&0\\1\&0\&3\&0\\1\&0\&0\&4\\};
+ \node at (38.96,19.05){\(=2{\times}3{\times}4\)};
+ \matrix[det,row sep=.1mm,nodes={inner xsep=.3mm,minimum width=3.65mm,minimum height=7.2mm,font=\booksmallmath}] (d) at (54.68,19.12){1\&1\&1\&1\\\dfrac12\&1\&0\&0\\\dfrac13\&0\&1\&0\\\dfrac14\&0\&0\&1\\};
+ \node at (79.35,19.34){\(=24\)};
+ \matrix[det,nodes={inner xsep=.2mm,minimum width=3.56mm,minimum height=7.2mm,font=\booksmallmath}] (r) at (100.64,19.58){1-\dfrac12-\dfrac13-\dfrac14\&0\&0\&0\\\dfrac12\&1\&0\&0\\\dfrac13\&0\&1\&0\\\dfrac14\&0\&0\&1\\};
+ \foreach \i in {2,3,4}{\node[marked,fit=(m-\i-1)(m-\i-4)]{};}
+ \draw[guide] (m-2-3.north east) to[out=23,in=115] (34.8,17.5);
+ \draw[guide] (m-3-4.south east) to[out=4,in=235] (39.4,20.1);
+ \draw[guide] (m-4-4.south east) to[out=0,in=245] (44.1,20.2);
+ \node[anno] at (35.88,13.74){提出2};\node[anno] at (35.88,24.15){提出3};\node[anno] at (38.03,29.22){提出4};
+ \draw[guide] (d-2-1.west) to[out=135,in=220] (d-1-1.west);
+ \node[anno] at (37.05,5.67){\((-1)\)倍\\加至};
+ \draw[guide](34.0,5.4) to[out=151,in=3](27.0,5.1);
+ \node[anno,anchor=east] at (27.4,5.37){\(a_{22}\)消\(a_{12}\)为0};
+ \draw[guide] ([xshift=.08mm]d-3-4.east) to[out=77,in=-60,looseness=1.12] ([xshift=.17mm]d-1-4.east);
+ \draw[guide] ([xshift=.05mm]d-4-4.east)
+     .. controls +(13.45mm,-10.75mm) and +(16.84mm,-7.0mm) .. ([xshift=.24mm]d-1-4.east);
+ \node[anno] at (69.90,14.30){\((-1)\)倍\\加至};
+ \node[anno] at (74.36,28.92){\((-1)\)倍\\加至};
+ \draw[guide] (d-1-4.east) --++(4.1,-2.1);
+ \node[anno,anchor=west] at (65.73,3.4){\(a_{33}\)消\(a_{13}\)为0};
+ \draw[guide] (d-4-4.east) --++(4.5,3.3);
+ \node[anno,anchor=west] at (66.12,36.77){\(a_{44}\)消\(a_{14}\)为0};
+ \node[marked,fit=(r-1-1)(r-1-4)] (rowtop){};
+ \draw[guide] (rowtop.south east) to[out=13,in=152] ++(11.0,-1.3) node[anchor=west,anno]{按此行展开};
+ \node at (64.35,45.45){\(\displaystyle =24\times\left(1-\frac12-\frac13-\frac14\right)=24-12-8-6=-2\)．};
+\end{tikzpicture}

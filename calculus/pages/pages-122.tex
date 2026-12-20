@@ -1,0 +1,23 @@
+% Original printed 122. End of Lecture 1. The white lower area is in the scan.
+\BookHPace{18.7}\vspace*{-.75mm}
+\begin{bookpracticeanswer}{016}[\textbf{解}]
+先作恒等变形：\BookHM{f(x)=x-a\sin x-\frac12 b\sin2x}，再利用泰勒展开式，由
+\BookHGap{3.2}
+\BookHDisplay{\sin x=x-\frac{x^3}{6}+\frac{x^5}{120}+o(x^5),}
+\BookHGap{2.6}
+\BookHDisplay{\sin2x=2x-\frac{(2x)^3}{6}+\frac{(2x)^5}{120}+o(x^5)
+ =2x-\frac43 x^3+\frac4{15}x^5+o(x^5),}
+\BookHGap{2.1}
+\noindent 可得
+\BookHGap{2.2}
+\BookHDisplay{f(x)=(1-a-b)x+\left(\frac a6+\frac{2b}3\right)x^3
+ -\left(\frac{a}{120}+\frac{2b}{15}\right)x^5+o(x^5).}
+\BookHGap{2.05}
+欲使在\BookHM{x\to0}时，函数\BookHM{f(x)}是\BookHM{x}的\,5\,阶无穷小，则
+\BookHM{\begin{cases}
+1-a-b=0,\\[1mm]
+\dfrac a6+\dfrac{2b}3=0,\\[1mm]
+\dfrac a{120}+\dfrac{2b}{15}\ne0,
+\end{cases}}
+解得\BookHM{a=\frac43,\ b=-\frac13}．
+\end{bookpracticeanswer}

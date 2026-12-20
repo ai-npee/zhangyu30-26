@@ -1,0 +1,44 @@
+% Example 6.15 finishes on this leaf, with the authentic two types of error and Example 6.16.
+\bookbody{9.54}{21.5}\vspace*{-3.2mm}
+\probDisplay{\hyperref[p615rejtunknown]{\probBFifteenRejectBoth{\probBFifteenHalfStudent}},}
+\vspace{1.95mm}
+\par\noindent 代入数值，计算得$(-\infty,\ 9.486\,8]\cup[9.913\,2,\ +\infty)$，由$\overline x=10$知，落入拒绝域，故否定$H_0$，即认为$\mu\ne9.7$．
+\end{booksolution}
+\end{bookexample}
+\vspace{9.1mm}
+\probBFifteenChapter{l6errors}{两类错误（仅数学一）}
+\vspace{7.3mm}
+\par\probRhoMark{l6firsterr}{第一类错误}（“弃真”）：若$H_0$为真，按检验法则否定$H_0$，此时犯了“弃真”的错误，这种错误称为第一类错误，
+犯第一类错误的概率为\bookwordmark{p615alpha}{$\alpha=P\{\text{拒绝 }H_0\mid H_0\text{为真}\}$}．
+\probAside{\booklinkaside{p615alpha.south east}{4.1mm}{-1.2mm}{-24}{\probBFifteenCompactBlue{小概率事件的概率，也称为显著性水平}}}
+\vspace{.6mm}
+\par\probRhoMark{l6seconderr}{第二类错误}（“取伪”）：若$H_0$不真，按检验法则接受$H_0$，此时犯了“取伪”的错误，这种错误称为第二类错误，
+犯第二类错误的概率为\bookwordmark{p615beta}{$\beta=P\{\text{接受 }H_0\mid H_0\text{为假}\}=P\{\text{接受 }H_0\mid H_1\text{为真}\}$}．
+\begin{booknote}[height=26.8mm,before skip=9.0mm,after skip=3.2mm,top=2.4mm,bottom=1.85mm]
+\bookbody{9.54}{21.2}犯两类错误的概率\bookwordmark{p615notcomplement}{$\alpha$与$\beta$，并不满足$\beta=1-\alpha$}，在固定样本容量$n$的条件下，
+$\alpha$小，$\beta$就大；$\beta$小，$\alpha$就大．在实际应用中，我们总是在控制$\alpha$的条件下，尽量使$\beta$小，
+这是因为人们常常把拒绝$H_0$比错误地接受$H_0$看得更重要些．
+\probAside{\booklinkaside{p615notcomplement.north}{12.75mm}{9.45mm}{27}{即两类错误不是对立事件}}
+\end{booknote}
+\begin{bookexample}\probnewex{prob6-two-errors}
+假定$X$是连续型随机变量，$U$是对$X$的一次观测值．关于其概率密度$f(x)$有如下假设：
+\vspace{1.8mm}
+\probDisplay{H_0:\ f(x)=\begin{probcompactcases}\frac12,&0\leqslant x\leqslant2,\\[.6mm]0,&\text{其他},\end{probcompactcases}
+\quad H_1:\ f(x)=\begin{probcompactcases}\frac x2,&0\leqslant x\leqslant2,\\[.6mm]0,&\text{其他},\end{probcompactcases}}
+\vspace{2.8mm}
+\par\noindent 检验规则：当事件$\displaystyle V=\left\{U>\frac32\right\}$出现时，否定假设$H_0$，接受$H_1$．
+则犯第一类错误的概率$\alpha$与犯第二类错误的概率$\beta$分别为\probBNineTextLink{p616-q}{p616-a}{\probblankchoice}．
+\vspace{5.0mm}
+\bookchoices[mode=four]{$\dfrac34,\ \dfrac7{16}$}{$\dfrac7{16},\ \dfrac34$}{$\dfrac9{16},\ \dfrac14$}{$\dfrac14,\ \dfrac9{16}$}
+\vspace{2.1mm}
+\begin{booksolution}\probBNineTextLink{p616-a}{p616-q}{应选(D)}．
+\par 由$\alpha$和$\beta$的意义，知
+\vspace{1.8mm}
+\probDisplay{\alpha=P\left\{U>\frac32\ \middle|\ H_0\right\}=\int_{\frac32}^2\frac12\,\mathrm dx=\frac14,}
+\vspace{4.9mm}
+\probDisplay{\beta=P\left\{U\leqslant\frac32\ \middle|\ H_1\right\}=\int_0^{\frac32}\frac x2\,\mathrm dx=\frac9{16}\text{．}}
+\vspace{3.5mm}
+\par\noindent 故选(D)．
+\end{booksolution}
+\end{bookexample}
+% The original 155 alone starts 基础习题精练.

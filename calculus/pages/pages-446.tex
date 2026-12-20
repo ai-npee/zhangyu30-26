@@ -1,0 +1,64 @@
+% 原印446：同题15.9收、15.10~15.15；解答牌、15.1/15.2及答15.3首式。
+\BookANPage{446}{16.88}{.37}
+\noindent 分方程的特解，求此非齐次线性微分方程．\par
+\end{bookANquestion}
+\BookANG{1.20}
+\begin{bookANquestion}{010}\fontsize{9.26bp}{16.88bp}\selectfont
+设函数 \(f(t)\) 在 \([0,+\infty)\) 上连续，且满足方程
+ \(f(t)=\BookYE^{4\pi t^2}+\displaystyle\BookAKXY{x^2+y^2\leqslant4t^2}{f\left(\dfrac12\sqrt{x^2+y^2}\right)}\)，求 \(f(t)\)．
+\end{bookANquestion}
+\BookANG{1.7}
+\begin{bookANquestion}{011}
+设四阶常系数齐次线性微分方程 \(y^{(4)}-y''' +y''-y'=0\)．\par
+\BookANG{1.35}
+\indent \BookANQuestionPart{1}求上述微分方程的通解 \(y(x)\)；\par
+\BookANG{1.35}
+\indent \BookANQuestionPart{2}求在 \(x\to0\) 时是 \(x\) 的三阶无穷小的解 \(y(x)\)．
+\end{bookANquestion}
+\BookANG{1.55}
+\begin{bookANquestion}{012}
+（仅数学一、数学二）设函数 \(y(x)\) 具有二阶导数，且曲线 \(l:y=y(x)\) 与直线 \(y=x\) 相切于原点．
+ 记 \(\alpha\) 为曲线 \(l\) 在点 \((x,y)\) 处切线的倾角，若 \(\BookANPrime\alpha x=\BookANPrime yx\)，求 \(y(x)\) 的表达式．
+\end{bookANquestion}
+\BookANG{1.55}
+\begin{bookANquestion}{013}\fontsize{9.71bp}{16.88bp}\selectfont
+（仅数学一、数学二）设函数 \(f(x)\) 可导，且 \(f'(x)>0\)．曲线 \(y=f(x)(x\geqslant0)\) 经过坐标原点 \(O\)，
+ 其上任意一点 \(M\) 处的切线与 \(x\) 轴交于 \(T\)，又 \(MP\) 垂直 \(x\) 轴于点 \(P\)．
+ 已知由曲线 \(y=f(x)\)，直线 \(MP\) 以及 \(x\) 轴所围图形的面积与 \(\triangle MTP\) 的面积之比恒为 \(3:2\)，
+ 求满足上述条件的曲线的方程．
+\end{bookANquestion}
+\BookANG{1.55}
+\begin{bookANquestion}{014}（仅数学三）求一阶非齐次线性差分方程 \(\Delta y_x=3\) 满足初始条件 \(y_0=2\) 的特解．\end{bookANquestion}
+\BookANG{1.55}
+\begin{bookANquestion}{015}（仅数学三）求方程 \(y_{t+1}-3y_t=2^t-1,y_0=1\) 的特解．\end{bookANquestion}
+\BookANG{6.35}
+\BookANAnswers
+\BookANG{5.75}
+\begin{bookANanswer}{001}[\BookANAnsChoice{001}{B}]
+原微分方程所对应齐次方程的特征方程为 \(r^2-4r+4=0\)，特征根 \(r_{1,2}=2\)．
+ 而 \(f_1(x)=x^2,\lambda_1=0\) 非特征根，故 \(y_1^*=ax^2+bx+c\)．
+ 又 \(f_2(x)=8\BookYE^{2x},\lambda_2=2\) 是二重特征根，所以 \(y_2^*=dx^2\BookYE^{2x}\)．
+ \(y_1^*+y_2^*\) 就是特解的形式，选 \BookANAnsChoice{001}{B}．
+\end{bookANanswer}
+\BookANG{1.55}
+\begin{bookANanswer}{002}[\(y=\BookYE^{3x}-\BookYE^x-x\BookYE^{2x}\)]
+记 \(\overline y_1=y_1-y_3=\BookYE^{3x},\overline y_2=y_2-y_3=\BookYE^x\)，
+ 则 \(\overline y_1,\overline y_2\) 是题设二阶常系数非齐次线性微分方程对应的齐次方程的两个解，且
+ \(\overline y_1\) 和 \(\overline y_2\) 线性无关．由此可得题设微分方程的通解是\par
+\BookANG{1.15}
+\BookAND{y=C_1\overline y_1+C_2\overline y_2+y_3,}
+\BookANG{1.15}
+\BookVRow{即}{y=C_1\BookYE^{3x}+C_2\BookYE^x-x\BookYE^{2x},}
+\BookANG{1.2}
+\noindent 代入初始条件 \(\left.y\right|_{x=0}=0,\left.y'\right|_{x=0}=1\)，得\par
+\BookANG{1.6}
+\BookAND{\begin{cases}
+ C_1+C_2=0,\\3C_1+C_2-1=1,
+ \end{cases}}
+\BookANG{1.4}
+\noindent 解得 \(C_1=1,C_2=-1\)，故所求特解为 \(y=\BookYE^{3x}-\BookYE^x-x\BookYE^{2x}\)．
+\end{bookANanswer}
+\BookANG{1.5}
+\begin{bookANanswer}{003}[\(\ln y=C\sin x\) 或 \(y=\BookYE^{C\sin x}\)，其中 \(C\) 为任意常数]
+原方程分离变量，有 \(\dfrac{\mathrm dy}{y\ln y}=\dfrac{\cos x}{\sin x}\mathrm dx\)，\par
+% 答案15.3跨447，保留同一个答案拥有者。

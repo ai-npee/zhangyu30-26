@@ -1,0 +1,32 @@
+% The eight authentic branches. Center-limit nodes gain links only where those sections really appear.
+\begin{tikzpicture}[remember picture,overlay,line cap=round,line join=round]
+\begin{scope}[shift={(current page.north west)},x=1mm,y=-1mm]
+ \tikzset{lmap/.style={anchor=west,zy30 map plate,inner xsep=1.43mm,inner ysep=1.0mm,
+  minimum height=6.25mm,text=black,font=\ZYThirtyMapTextFace\fontsize{9.54bp}{10.7bp}\selectfont},
+ zy30 map root/.style={font=\ZYThirtyMapPrimaryFace\fontsize{9.54bp}{10.7bp}\selectfont},
+  lmnote/.style={anchor=west,text=annotblue,font=\bookbrush\fontsize{8.05bp}{10.7bp}\selectfont,align=left,inner sep=.13mm},
+  lmarr/.style={draw=annotblue,line width=.43pt,-{Straight Barb[length=.92mm]}}}
+ \ZYThirtyColumnAt{structure}{18.9,72.6}{152.45mm}
+ \node[lmap,zy30 map root](conv)at(49.9,84.55){\probBNineTextLink{mapl5convergence}{l5convergence}{依概率收敛}};
+ \node[lmap,zy30 map root](laws)at(49.9,103.9){\probBNineTextLink{mapl5law}{l5law}{大数定律}};
+ \node[lmap](cheb)at(74.9,95.4){\probBNineTextLink{mapl5cheblaw}{l5cheblaw}{切比雪夫大数定律}};
+ \node[lmap](bern)at(74.9,103.9){\probBNineTextLink{mapl5bernoulli}{l5bernoulli}{伯努利大数定律}};
+ \node[lmap](khin)at(74.9,112.35){\probBNineTextLink{mapl5khinchin}{l5khinchin}{辛钦大数定律}};
+ \node[lmap,zy30 map root](clt)at(49.9,127.1){\probBNineTextLink{mapl5clt}{l5clt}{中心极限定理}};
+ \node[lmap](lind)at(79.6,122.5){\probBNineTextLink{mapl5lindeberg}{l5lindeberg}{列维-林德伯格定理}};
+ \node[lmap](lap)at(79.6,131.45){\probBNineTextLink{mapl5laplace}{l5laplace}{棣莫弗-拉普拉斯定理}};
+ \begin{scope}[on background layer]
+  \draw[zy30 map branch=.51pt](46.65,84.55)--(46.65,127.1);
+  \foreach \N in {conv,laws,clt}{\draw[zy30 map branch=.51pt](46.65,0|-\N.west)--(\N.west);}
+  \draw[zy30 map branch=.51pt](laws.east)--(71.45,103.9)(71.45,95.4)--(71.45,112.35);
+  \foreach \N in {cheb,bern,khin}{\draw[zy30 map branch=.51pt](71.45,0|-\N.west)--(\N.west);}
+  \draw[zy30 map branch=.51pt](clt.east)--(77.2,127.1)(77.2,122.5)--(77.2,131.45);
+  \foreach \N in {lind,lap}{\draw[zy30 map branch=.51pt](77.2,0|-\N.west)--(\N.west);}
+ \end{scope}
+ \node[lmnote](future)at(81.45,84.65){第6讲会涉及};
+ \draw[lmarr](future.west)--(conv.east);
+ \node[lmnote](sumapprox)at(65.65,138.25){无论原来服从什么分布，只要加起来就近似服从正态分布};
+ \draw[lmarr](sumapprox.west)to[out=181,in=-57]([xshift=-3.45mm,yshift=-.80mm]clt.south);
+ \ZYThirtyColumnAt{explanation}{18.85,157.8}{152.45mm}
+\end{scope}
+\end{tikzpicture}

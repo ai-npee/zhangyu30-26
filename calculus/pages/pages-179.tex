@@ -1,0 +1,76 @@
+% 原印179：莱布尼茨公式与精确的（*）反向引用；泰勒级数定义续180。
+\BookNTop{179}{16.05}{-2.45}
+\BookNHigherMethod{leibniz}{l04-higher-leibniz}{\texorpdfstring{\BookNMark{p179-leibniz}{莱布尼茨公式}}{莱布尼茨公式}}
+\BookNAttachedText{p179-leibniz}{p179-leibniz-text}{east}{7.5}{-.18}{west}{\BookHCyan{主要考乘积形式}}
+\BookNArrow{p179-leibniz.east}{p179-leibniz-text.west}{-7}
+\BookHGap{1.10}
+设 $u=u(x)$，$v=v(x)$ 均 $n$ 阶可导，则
+\BookHGap{1.19}
+\BookNMathCentre{(u\pm v)^{(n)}=u^{(n)}\pm v^{(n)}\text{，}}
+\BookHGap{1.40}
+\BookNLeft{19.5}{\BookNMark{p179-terms}{\resizebox{103.5mm}{!}{\BookHM{%
+ (uv)^{(n)}=u^{(n)}v+\BookNCombo n1u^{(n-1)}v'+\BookNCombo n2u^{(n-2)}v''
+ +\cdots+\BookNCombo nk u^{(n-k)}v^{(k)}+\cdots+\BookNCombo n{n-1}u'v^{(n-1)}+uv^{(n)}}}}}
+\BookNAttachedText{p179-terms}{p179-total}{east}{1.75}{-.25}{west}{\BookHCyan{共 $n+1$ 项}}
+\BookHGap{2.35}
+\BookNStarFormula{eq-l04-leibniz}{\hspace*{28mm}\BookHM{%
+ =\sum_{k=0}^{n}\BookNCombo nk
+ \BookNUnder{p179-deriv-k}{$u^{(n-k)}v^{(k)}$}\text{．}}}
+\BookNArrowNote{p179-deriv-k}{12.7}{2.05}{west}{north east}{\BookHCyan{此消彼长，次数相加等于 $n$}}
+\BookHGap{1.92}
+\BookNLeft{6.6}{\BookHCyan{考研中往往给出的是低次幂的幂函数作为 $u(x)$ 或 $v(x)$．}}
+\BookNLeft{6.6}{\BookHCyan{例如，给出的 $u(x)$ 或 $v(x)$ 为 $x^2$，其三阶导数为 $0$，则 $u(x)\cdot v(x)$ 的 $n$ 阶导数只有 $3$ 项}}
+\BookHGap{1.70}
+\indent \BookNRef{eq-l04-leibniz}{(*)} 式，就是求函数乘积的高阶导数的\textbf{莱布尼茨公式}，其中 $u^{(0)}=u$，$v^{(0)}=v$．\par
+\BookHGap{1.66}
+\begin{booknote}[top=2.07mm,bottom=2.31mm]
+\BookNNotePartStart\BookNNoteLine{\BookNNotePart 见到求两个函数乘积的高阶导数，一般用莱布尼茨公式即可，有时要结合“\BookNRef{l04-higher-induction}{(1)归纳法}”}\BookHBreak
+\BookIAlignedRow{中的通式；\BookNUnder{p179-convert}{当一个函数求高阶导数较困难时，若能转化成两个函数的乘积形式，亦可用莱布尼茨公式．}}\par
+\BookHGap{.50}
+\indent\BookNNotePart 若 $n$ 不太大，其系数 $\BookNCombo n0$，$\BookNCombo n1$，$\BookNCombo n2$，$\cdots$，$\BookNCombo n{n-1}$，$\BookNCombo nn$ 的记忆方法可按下述“三角形”：\par
+\BookHGap{.60}
+\noindent\begin{minipage}[t]{.613\linewidth}\vspace{0pt}
+ \BookHGap{4.9}
+ \BookNLeft{0}{\BookNMark{p179-arcsin}{\BookHCyan{如 $(\arcsin x)'=\displaystyle\dfrac1{\sqrt{1-x^2}}$，则 $(\arcsin x)'\cdot\sqrt{1-x^2}=1$．}}}
+ \BookNLeft{0}{\BookHCyan{令 $u=(\arcsin x)'$，$v=\sqrt{1-x^2}$，故 $u\cdot v=1$，所以 $(u\cdot v)^{(n-1)}=1^{(n-1)}=0$．}}
+ \BookNLeft{0}{\BookHCyan{即 $\BookNCombo{n-1}0(\arcsin x)^{(n)}\sqrt{1-x^2}+\cdots+\BookNCombo{n-1}{n-1}(\arcsin x)'(\sqrt{1-x^2})^{(n-1)}=0$．}}
+\end{minipage}\hfill
+\begin{minipage}[t]{.342\linewidth}\vspace{0pt}\centering
+ \input{assets/derivative-172-181/p179-pascal-triangle}
+\end{minipage}\par
+\BookNOverlay{\draw[harr]([xshift=8.9mm]p179-convert.south west)to[bend left=12]([xshift=-3.0mm]p179-arcsin.north);}
+\end{booknote}
+\BookHGap{2.55}
+
+\begin{bookexample}{ex-l04-017}
+设 $f(x)=x\BookNE^x$，则 $f^{(n)}(x)=$\BookLBlank．
+\BookAnalysis{本题是两类不同函数乘积的 $n$ 阶导数，且其中 $u(x)=x$ 是低次幂函数，可以考虑莱布尼茨公式，最后只有 $2$ 项！}
+\begin{booksolution}
+应填 $(n+x)\BookNE^x$．
+\BookHGap{1.58}
+\BookNMathCentre{f^{(n)}(x)=(x\BookNE^x)^{(n)}=(\BookNE^x)^{(n)}x+\BookNCombo n1(\BookNE^x)^{(n-1)}\cdot1
+ =x\BookNE^x+n\BookNE^x=(n+x)\BookNE^x\text{．}}
+\end{booksolution}
+\BookMethod{求两类不同函数乘积的 $n$ 阶导数，用莱布尼茨公式．}
+\par\smallskip\noindent\hspace*{\parindent}\BookRoleBadge{3}{公式}\nobreak\hspace{.44em}%
+{\advance\linewidth by-\parindent\advance\linewidth by-16.5mm\BookIAlignedRow{\BookHM{(uv)^{(n)}=u^{(n)}v+\BookNCombo n1u^{(n-1)}v'+\BookNCombo n2u^{(n-2)}v''+\cdots+
+ \BookNCombo nk u^{(n-k)}v^{(k)}+\cdots+\BookNCombo n{n-1}u'v^{(n-1)}+uv^{(n)}
+ =\sum_{k=0}^{n}\BookNCombo nk u^{(n-k)}v^{(k)}}．}}\par
+\end{bookexample}
+
+\BookHGap{2.10}
+\BookNHigherMethod{taylor}{l04-higher-taylor}{泰勒展开式}
+\BookICircStart
+\indent\BookNMark{p179-taylor-first}{\BookICirc[taylor-l04-generic]}\BookNUnder{p179-smooth}{任何一个无穷阶可导}的函数都可写成\par
+\BookNArrowNote{p179-smooth}{13.4}{4.1}{west}{north east}{\BookHCyan{也称任意阶可导．}}
+\BookNArrowNote{p179-taylor-first}{0.78}{-9.1}{north west}{south}{\BookHCyan{抽象展开}}
+\BookHGap{.95}
+\BookNMathCentre{y=f(x)=\sum_{n=0}^{\infty}\dfrac{f^{(n)}(x_0)}{n!}(x-x_0)^n\text{，}}
+\BookHGap{.43}
+\BookNPromptMath{或者}{y=f(x)=\sum_{n=0}^{\infty}\dfrac{f^{(n)}(0)}{n!}\BookNMark{p179-zero-base}{$x^n$}\text{．}}
+\BookNArrowNote{p179-zero-base}{14.1}{6.35}{west}{north}{\BookHCyan{$x_0=0$}}
+\BookHGap{1.05}
+\noindent\BookIAlignedRow[\parindent]{\BookNMark{p179-taylor-second}{\BookICirc[taylor-l04-specific]}%
+ 题目给出一个具体的无穷阶可导函数 $y=f(x)$，可以通过已知公式展开成幂级数．这些已知公式为}\par
+\BookNNoteText{p179-taylor-second}{6.53}{6.88}{west}{\BookHCyan{具体展开}}
+\BookNArrow{p179-taylor-second.north}{p179-taylor-second-text.south west}{-13}

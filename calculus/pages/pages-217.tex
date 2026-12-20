@@ -1,0 +1,59 @@
+% 续216 同一说明。“不／妨”跨页的页接续遵从原印。
+\BookQTop{217}{16.70}{1.4}
+\noindent\BookIAlignedRow{妨设 $a<b<c$），分别在 $[a,b]$，$[b,c]$ 上使用\BookQMeanLink{006}{罗尔定理}，有 $f'(\xi_1)=f'(\xi_2)=0$，$\xi_1\in(a,b)$，$\xi_2\in(b,c)$，}\par
+\BookHGap{2.03}
+\noindent\BookIAlignedRow{进而在 $[\xi_1,\xi_2]$ 上再对 $f'(x)$ 使用\BookQMeanLink{006}{罗尔定理}，得 $f''(\xi)=0$，其中 $\xi\in(\xi_1,\xi_2)\subset(a,c)$．如\BookNRef{ex-l06-006}{例6.6}．}\par
+\end{bookhcontinuednote}
+\BookNPace{17.10}\BookHGap{1.40}
+\BookNCentre{\BookQAsset{p217-twice-rolle}}
+\BookHGap{2.12}
+\begin{bookexample}{ex-l06-006}
+\BookNExampleLine{设函数 $f(x)$ 在 $[0,1]$ 上连续，在 $(0,1)$ 内二阶可导，过点 $A(0,f(0))$ 与点 $B(1,f(1))$ 的}\BookHBreak 直线与曲线 $y=f(x)$ 相交于点 $C(c,f(c))$，其中 $0<c<1$，证明：存在 $\xi\in(0,1)$，使得 $f''(\xi)=0$．
+\begin{bookiproof}
+根据题意，过点 $A$ 与点 $B$ 的直线方程为 $y_1=[f(1)-f(0)]x+f(0)$．
+\BookHGap{2.20}
+\noindent\BookIAlignedRow[\parindent]{令 $F(x)=f(x)-y_1=f(x)-[f(1)-f(0)]x-f(0)$，又 $f(c)=[f(1)-f(0)]\cdot c+f(0)$，且 $F(0)=0$，$F(1)=0$，}\par
+\BookHGap{.95}
+\noindent\BookIAlignedRow{$F(c)=f(c)-[f(1)-f(0)]\cdot c-f(0)=0$，则 \BookNMark{p217-rolle-cases}{$F(x)$ 在 $[0,c]$ 与 $[c,1]$ 上}均满足\BookQMeanLink{006}{罗尔定理}的条件，于是可得}\par
+\BookHGap{.95}
+\noindent $F'(\xi_1)=F'(\xi_2)=0$，$\xi_1\in(0,c)$，$\xi_2\in(c,1)$．\par
+\BookNAttachedText{p217-rolle-cases}{p217-inline-graph}{east}{27.5}{-8.60}{east}{\resizebox{48.5mm}{!}{\BookQAsset{p217-three-zeroes}}}
+\BookNArrow{p217-rolle-cases.south}{p217-inline-graph.west}{21}
+\BookHGap{3.07}
+再由\BookQMeanLink{006}{罗尔定理}可得 $F''(\xi)=f''(\xi)=0$，$\xi\in(\xi_1,\xi_2)\subset(0,1)$，命题得证．
+\end{bookiproof}
+\BookHGap{1.05}
+\BookFormula{直线方程 $\displaystyle y_1-f(0)=\dfrac{f(1)-f(0)}{1-0}(x-0)$．}
+\end{bookexample}
+\BookHGap{2.05}
+\begin{booknote}[top=2.26mm,bottom=2.22mm]
+大于等于 $2$ 阶为高阶．
+\BookHGap{1.40}
+若证 $f^{(n)}(\xi)=0$ 用罗尔定理可能性大；
+\BookHGap{1.43}
+若证 $f^{(n)}(\xi)\ne0$（不等式）用泰勒公式可能性大．
+\end{booknote}
+\BookHGap{2.72}
+\begin{bookexample}{ex-l06-007}
+\BookNExampleLine{设函数 $f(x)$ 在区间 \BookNUnder{p217-twice}{$[0,1]$ 上具有二阶导数}，且 $f(1)>0$，$\displaystyle\lim_{x\to0^+}\dfrac{f(x)}x<0$．证明：方程}\BookHBreak
+$f(x)f''(x)+[f'(x)]^2=0$ 在区间 $(0,1)$ 内至少存在两个不同实根．
+\BookNAttachedText{p217-twice}{p217-closed}{east}{10.7}{-8.2}{west}{\BookHCyan{说明函数 $f(x)$ 在闭区间上左端点右连续，右}\\
+ \BookHCyan{端点左连续}}
+\BookNArrow{p217-twice.south east}{p217-closed.west}{21}
+\BookHGap{1.25}
+\BookAnalysis{辅助函数为 $F(x)=f(x)\cdot f'(x)$，即证
+$\begin{cases}F'(\xi_1)=0,\\[.66mm]F'(\xi_2)=0,\end{cases}$其中 $\xi_1$ 与 $\xi_2$ 不相等．}
+\begin{bookiproof}
+由题设知 $f(x)$ 连续且 $\displaystyle\lim_{x\to0^+}\dfrac{f(x)}x$ 存在，所以 \BookNMark{p217-fzero}{$f(0)=0$}．又由\BookNRef{ex-l06-002}{例6.2}知 $f(b)=0$，$b\in(0,1)$，由\BookQMeanLink{006}{罗尔定理}知，存在 $c\in(0,b)\subset(0,1)$，使得
+\BookNAttachedText{p217-fzero}{p217-fzero-why}{east}{1.0}{-5.65}{west}{\BookHCyan{由 $\displaystyle\lim_{x\to0^+}\dfrac{f(x)}x<0$ 知 $\displaystyle\lim_{x\to0^+}f(x)=0=f(0)$}}
+\BookNArrow{p217-fzero.south}{p217-fzero-why.west}{17}
+\BookNMathCentre{f'(c)=0\text{．}}
+\BookHGap{.38}
+令 $F(x)=f(x)f'(x)$，由题设知 $F(x)$ 在区间 $[0,b]$ 上可导，且
+\BookNMathCentre{F(0)=0,\;\BookNMark{p217-Fc}{$F(c)=0$},\;F(b)=0\text{．}}
+\BookNAttachedText{p217-Fc}{p217-Fc-note}{east}{17.75}{3.40}{west}{\BookHCyan{由 $f'(c)=0$ 得到}}
+\BookNArrow{p217-Fc.north}{p217-Fc-note.west}{-20}
+\BookHGap{2.58}
+根据\BookQMeanLink{006}{罗尔定理}，存在 $\xi\in(0,c)$，$\eta\in(c,b)$，使得 $F'(\xi)=F'(\eta)=0$，即 $\xi$，$\eta$ 是方程 $f(x)f''(x)+[f'(x)]^2=0$ 在区间 $(0,1)$ 内的两个不同实根．
+\end{bookiproof}
+\end{bookexample}

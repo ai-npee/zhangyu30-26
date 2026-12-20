@@ -1,0 +1,47 @@
+% 原印110首承例1.34的方法一。例1.35方法一在本印页至a,b,c，111始「故选(A)」。
+\BookFPacing{18.45}\BookDPageAnchor{110}\vspace*{-.15mm}
+\BookFMethod[lim-l01-034-expand]由泰勒公式可知\hspace{12mm}$\displaystyle\mathrm e^x=1+x+\frac{x^2}{2!}+o(x^2)$．\par
+\vspace{5.05mm}
+\BookFWithLabel{\hspace{2em}由题设可知}{\lim_{x\to0}\dfrac{\mathrm e^x-(ax^2+bx+1)}{x^2}=0\text{，}}
+\vspace{1.8mm}
+\BookFWithLabel{即}{\lim_{x\to0}\dfrac{\left(\frac12-a\right)x^2+(1-b)x+o(x^2)}{x^2}=0\text{，}\BookDMark{ff110littleo}}
+\begin{tikzpicture}[overlay,remember picture,x=1mm,y=1mm]
+ \node[anchor=west,inner sep=.15mm](ff110littleotext)at([xshift=9.7mm,yshift=-4.7mm]ff110littleo)
+  {\BookSmallHand{$\dfrac{o(x^2)}{x^2}=0$}};
+ \draw[bookbluedir]([xshift=-10.2mm,yshift=-2.65mm]ff110littleo)to[out=-21,in=191](ff110littleotext.west);
+\end{tikzpicture}\par\vspace{3.15mm}
+\noindent 则$a=\dfrac12$，$b=1$．\par
+\BookFMethod[lim-l01-034-hop]由洛必达法则可知\par\vspace{2.25mm}
+\BookFDisplay{\lim_{x\to0}\dfrac{\mathrm e^x-(ax^2+bx+1)}{x^2}
+=\lim_{x\to0}\dfrac{\mathrm e^x-2ax-b}{2x}\text{，}}
+\vspace{1.7mm}\noindent 若$b\ne1$，上式右端趋于无穷，从而左端也趋于无穷，与原题设矛盾，所以$b=1$．因此
+\vspace{1.85mm}\BookFDisplay{\lim_{x\to0}\dfrac{\mathrm e^x-2ax-b}{2x}
+=\lim_{x\to0}\dfrac{\mathrm e^x-1}{2x}-a=\dfrac12-a=0\text{，}}
+\vspace{3.45mm}
+\noindent 故$a=\dfrac12$，所以应选\BookCChoiceRef{A}．\par
+\end{booksolution}
+\vspace{2.85mm}\BookFormula{当$x\to0$时，$\mathrm e^x=1+x+\dfrac{x^2}{2!}+o(x^2)$．}
+\end{bookexample}
+\vspace{3.8mm}
+\begin{bookexample}{ex-l01-035}
+设函数$f(x)=\dfrac{\sin x}{1+x^2}$在$x=0$处的$3$次泰勒多项式为$ax+bx^2+cx^3$，则（\hspace{2em}）．
+\vspace{1.45mm}\BookFChoiceGrid[3.25mm]{$a=1,b=0,c=-\dfrac76$}{$a=1,b=0,c=\dfrac76$}{$a=-1,b=-1,c=-\dfrac76$}{$a=-1,b=-1,c=\dfrac76$}
+\begin{booksolution}应选\BookCChoiceRef{A}．\par
+\vspace{1.55mm}\BookFMethod[lim-l01-035-expand]由于在$x=0$处有泰勒展开式
+\vspace{1.65mm}\BookFDisplay{\sin x=x-\dfrac{x^3}{3!}+\cdots,\quad\dfrac1{1+x^2}=1-x^2+x^4-\cdots\text{，}}
+\noindent 因此
+\vspace{1.6mm}\BookFDisplay{\dfrac{\sin x}{1+x^2}=
+ \left(\BookDMark{ff110x}x-\BookDMark{ff110xthird}\dfrac{x^3}{3!}+\cdots\right)
+ \left(\BookDMark{ff110one}1-\BookDMark{ff110xsecond}x^2+x^4-\cdots\right)
+ =x-\BookDMark{ff110result}\dfrac76 x^3+\cdots\text{．}}
+\begin{tikzpicture}[overlay,remember picture,x=1mm,y=1mm]
+ \draw[bookbluedir]([xshift=1mm,yshift=2mm]ff110x)to[out=39,in=147]([xshift=1.1mm,yshift=2.05mm]ff110xsecond);
+ \draw[bookbluedir]([xshift=1.4mm,yshift=-2.7mm]ff110xthird)to[out=-31,in=-103]([xshift=.75mm,yshift=-.75mm]ff110one);
+ \node[anchor=base,inner sep=.10mm](ff110cubic)at([xshift=12.4mm,yshift=-5.3mm]ff110one)
+   {\BookSmallHand{构成$x^3$项}};
+ \draw[bookbluedir](ff110cubic.east)to[out=-13,in=-95]([xshift=1.5mm,yshift=-2.2mm]ff110result);
+\end{tikzpicture}\par\vspace{2.7mm}
+又由题设知，在$x=0$处有
+\BookFDisplay{\dfrac{\sin x}{1+x^2}=ax+bx^2+cx^3+\cdots\text{，}}
+\vspace{2.85mm}\BookFWithLabel{所以}{a=1,\ b=0,\ c=-\dfrac76\text{．}}
+

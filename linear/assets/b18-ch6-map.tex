@@ -1,0 +1,57 @@
+% Source chapter map. No artificial positive-definite destinations before those real leaves are built.
+\tikzset{b18map/.style={anchor=west,inner xsep=1.63mm,inner ysep=1.18mm,outer sep=0,
+ font=\fontsize{10.06bp}{11bp}\selectfont,draw=LinR3BandHair,fill=LinR3BandPaper!73!white,
+ line width=.145mm,dash pattern=on .59mm off .37mm},
+ b18wire/.style={draw=LinR3BandInk,line width=.173mm}}
+\node[b18map](b18-q)at(42.25,48.76){\BEighteenMapHere{quadratic}{二次型的定义与矩阵表示}};
+\node[b18map](b18-c)at(42.25,65.63){\BEighteenMapHere{canonical}{\bookstar 化二次型为标准形与规范形}};
+\node[b18map](b18-m1)at(98.72,53.40){\BEighteenMapHere{squares}{配方法}};
+\node[b18map](b18-m2)at(98.72,61.56){\BEighteenMapHere{ortho}{正交变换法}};
+\node[b18map](b18-m3)at(98.72,69.73){\BEighteenMapHere{congruence}{合同}};
+\node[b18map](b18-m4)at(98.72,77.94){\BEighteenMapHere{inertia}{惯性定理}};
+\node[b18map](b18-p)at(42.25,95.08){\BEighteenMapHere{positive}{正定二次型}};
+\node[b18map](b18-p1)at(69.65,83.06){\BEighteenMapHere{pos-definition}{定义}};
+\node[b18map](b18-p2)at(69.65,91.30){\BEighteenMapHere{pos-iff}{充要条件}};
+\node[b18map](b18-p3)at(69.65,99.58){\BEighteenMapHere{pos-necessary}{必要条件}};
+\node[b18map](b18-p4)at(69.65,107.76){\BEighteenMapHere{pos-test}{判定}};
+\draw[b18wire](b18-q.west)--(39.10,48.76)--(39.10,95.08)--(b18-p.west)
+ (39.10,65.63)--(b18-c.west) (b18-c.east)--(95.69,65.63)
+ (b18-m1.west)--(95.69,53.40)--(95.69,77.94)--(b18-m4.west)
+ (95.69,61.56)--(b18-m2.west) (95.69,69.73)--(b18-m3.west)
+ (b18-p.east)--(66.70,95.08)
+ (b18-p1.west)--(66.70,83.06)--(66.70,107.76)--(b18-p4.west)
+ (66.70,91.30)--(b18-p2.west) (66.70,99.58)--(b18-p3.west);
+\BSixteenWave{47.14,70.22}{92.44,70.22}
+\LTPen{43.87}{71.93}{（此为这一讲的核心）}
+\LTPen{.40}{71.69}{对图形来说，封闭和非封闭\\[.51mm]
+ 都很重要．\\[.51mm]凡是正定二次型，在3维空\\[.51mm]间中是抛物面形状的，用\\[.51mm]
+ \(z=1\)去截，如图所示，截出\\[.51mm]来的是一条封闭的曲线}
+\BSixteenWave{15.71,94.05}{30.80,94.05}
+\LinBlueArrow(31.32,94.48)..controls(27.70,101.58)and(22.58,102.38)..(16.50,99.50);
+\draw[LinR3Pen,line width=.246mm](1.70,98.15)..controls(5.77,95.08)and(10.51,95.05)..(16.13,98.15)
+ ..controls(10.97,101.62)and(6.70,101.61)..(1.70,98.15)
+ ..controls(4.10,105.83)and(5.85,110.23)..(8.62,110.73)
+ ..controls(11.55,111.11)and(14.14,106.16)..(16.13,98.15);
+\LTPen{.58}{112.62}{在4维空间中，用 \(z=1\) 去\\[.51mm]切，切成的是一个椭球面类\\[.51mm]的图形，如图所示}
+\begin{scope}[shift={(11.25,131.65)}]
+ \draw[LinR3Pen,line width=.173mm](0,0)ellipse (10.14mm and 6.02mm);
+ \draw[LinR3Pen,line width=.162mm](-10.14,0)..controls(-8.17,3.02)and(8.17,3.02)..(10.14,0)
+ (0,-6.02)..controls(-2.29,-4.84)and(-2.29,4.84)..(0,6.02);
+ \draw[LinR3Pen,line width=.150mm,dash pattern=on .54mm off .45mm](-10.14,0)..controls(-8.17,-2.06)and(8.17,-2.06)..(10.14,0)
+ (0,-6.02)..controls(2.28,-4.84)and(2.28,4.84)..(0,6.02);
+\end{scope}
+\LTPen{22.96}{130.28}{（也是封闭的）}
+\LTPen{90.55}{87.90}{对于封闭曲面，具有重要的研究意义，\\[.55mm]
+ 比如，对于源的研究（这个源在不在封\\[.55mm]闭空间里面？里面是否有源头？）}
+\BSixteenWave{120.33,95.10}{143.26,95.10}
+\BSixteenWave{90.80,99.06}{133.67,99.06}
+\LinBlueArrow(120.03,99.57)..controls(121.54,103.38)and(125.39,105.08)..(129.90,105.55);
+\LTPen{131.13}{103.11}{这个问题用曲面\\[.54mm]积分就能解决}
+\begin{scope}[shift={(110.93,115.37)}]
+ \draw[LinR3Pen,line width=.196mm](0,0)ellipse (15.30mm and 8.98mm);
+ \draw[LinR3Pen,line width=.182mm](-15.30,0)..controls(-12.25,4.47)and(12.25,4.47)..(15.30,0)
+ (0,-8.98)..controls(-2.87,-8.03)and(-2.87,8.03)..(0,8.98);
+ \draw[LinR3Pen,line width=.173mm,dash pattern=on .82mm off .60mm](-15.30,0)..controls(-12.25,-3.39)and(12.25,-3.39)..(15.30,0)
+ (0,-8.98)..controls(2.88,-8.03)and(2.88,8.03)..(0,8.98);
+\end{scope}
+\LTPen{128.42}{113.56}{源}

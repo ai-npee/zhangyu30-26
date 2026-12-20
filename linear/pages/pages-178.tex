@@ -1,0 +1,75 @@
+% Printed 178, physical 186. Source congruence definition and the actual scalar substitution with two labelled long equals.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.966]
+\BFRichline{0}{13.04}{151.99}{记 \(\displaystyle\BS x=\BEighteenCol{x},\
+ \BS C=\LinMat{c_{11}&c_{12}&\cdots&c_{1n}\\c_{21}&c_{22}&\cdots&c_{2n}\\\vdots&\vdots&&\vdots\\c_{n1}&c_{n2}&\cdots&c_{nn}},
+ \ \BS y=\BEighteenCol{y}\)，则 \BElevenRefMark{b18-lin-x}{linear}{(*)} 式可写为}
+\LTMath{73.46}{29.02}{\BS x=\BS C\BS y\text{，}}
+\BFRichline{0}{37.14}{151.99}{其中 \LinGo{bel-eqn-b18-lin-x}{(*)} 式称为\BNTerm{线性变换}．若线性变换的系数矩阵 \(\BS C\)
+ 可逆，即 \(|\BS C|\ne0\)，则称为\BNTerm{可逆线性变换}．现给出}
+\BSixteenWave{117.65,39.21}{138.21,39.21}
+\LTLine{0}{45.52}{\(f(\BS x)=\BS x^{\mathrm T}\BS A\BS x\)，令 \BEighteenDashMath{\BS x=\BS C\BS y}，则}
+\LTPen{39.07}{51.05}{变换手段}
+\LinBlueArrow(29.06,48.30)..controls(29.17,51.62)and(33.59,52.90)..(37.84,52.44);
+\LTPen{113.97}{41.02}{\(x=2y\) 也为可逆线性变换}
+\LinBlueArrow(119.18,45.37)--(119.18,47.78);
+\LTPen{108.98}{49.24}{看成一个1阶矩阵，是可逆的}
+\LTPen{109.19}{55.70}{例如：}
+\BSeventeenBlueTight{129.40}{62.61}{44.02}{f(x)=\text{\BEighteenDashMath{3x^2}}
+ \BookTransformEquals<18.95mm>{照着二次型写} x^{\mathrm T}\!\cdot3\cdot x}
+\LTPen{140.00}{55.02}{“\(x\)”（因为 \(x\) 是\\[.46mm]一个数）}
+\draw[LinR3Pen,line width=.134mm](141.09,59.04)--(141.09,60.96)(141.70,59.04)--(141.70,60.96);
+\LTMathFit{80.50}{71.52}{56.73}{f(\BS x)=\text{\BEighteenDashMath{(\BS C\BS y)^{\mathrm T}}}\BS A(\BS C\BS y)
+ =\BS y^{\mathrm T}\text{\BEighteenDashMath{(\BS C^{\mathrm T}\BS A\BS C)}}\BS y\text{．}}
+\LTPen{13.11}{61.10}{用“穿脱原则”打开}
+\LinBlueArrow(64.20,68.92)..controls(50.61,68.35)and(41.13,67.27)..(34.47,64.85);
+\LTPen{69.25}{55.82}{通过线性变换（换元），\\[.49mm]将 \(\BS A\) 换成了 \(\BS C^{\mathrm T}\BS A\BS C\)}
+\LinBlueArrow(93.72,68.52)..controls(93.55,66.12)and(91.46,65.00)..(89.72,64.57);
+\LTPen{114.53}{69.25}{\(\displaystyle\BookTransformEquals<6.53mm>{\(x=2y\)}(2y)^{\mathrm T}\!\cdot3\cdot2y\)\\[.70mm]
+ \(\displaystyle=y^{\mathrm T}\!\cdot2\cdot3\cdot2\cdot y\)\\[.70mm]
+ \(\displaystyle=4\cdot3y^2\)\\[.70mm]
+ \(\displaystyle=\text{\BEighteenDashMath{12y^2}}\)．}
+\LTPen{141.16}{70.76}{通过线性变换\\[.62mm]\(3x^2=12y^2\)}
+\LinBlueArrow(123.63,65.10)..controls(145.02,66.56)and(143.28,77.60)..(125.92,86.51);
+\LTLine{6.65}{79.44}{记 \(\BS B=\BS C^{\mathrm T}\BS A\BS C\)，则}
+\LTMath{73.25}{87.36}{f(\BS x)=\BS y^{\mathrm T}\text{\BEighteenDashMath{\BS B}}\BS y=g(\BS y)\text{．}}
+\LTPen{47.60}{78.31}{这个过程即为合同变换}
+\LinBlueArrow(93.05,73.24)--(73.11,84.74);
+\LTPen{110.21}{91.08}{当 \(x\) 取2时，即 \(y\) 取1，实际上作的\\[.54mm]
+ 是“伸缩变换”（将 \(x\) 换到 \(y\)，从\\[.54mm]一元函数的角度来说，即换元法）}
+\BFRichline{6.65}{108.69}{145.35}{此时，二次型 \(f(\BS x)=\BS x^{\mathrm T}\BS A\BS x\) 通过线性变换
+ \(\BS x=\BS C\BS y\) 得到一个新二次型 \(g(\BS y)=\BS y^{\mathrm T}\BS B\BS y\)．}
+\LTPen{20.90}{114.66}{唯一对应二次型的矩阵 \(\BS A\)．}
+\LTPen{97.66}{116.17}{唯一对应二次型的矩阵 \(\BS B\)．}
+\LinBlueArrow(33.30,111.78)..controls(36.22,115.24)and(39.40,115.14)..(41.37,111.32);
+\LinBlueArrow(107.54,112.50)..controls(109.91,116.03)and(115.01,115.90)..(117.42,111.56);
+\BEighteenSub{6.65}{121.91}{congruence}{矩阵合同的定义与性质}
+\LTLine{6.65}{133.51}{考生不难发现，上述二次型 \(f(\BS x)\) 与 \(g(\BS y)\) 的系数矩阵 \(\BS A\) 与 \(\BS B\) 有下述关系}
+\LTMath{73.39}{141.92}{\BS B=\BS C^{\mathrm T}\BS A\BS C\text{，}}
+\LTLine{0}{149.13}{这种关系叫什么呢？下面就给出数学上的描述．}
+\LTLine{6.65}{156.23}{\BNTerm{定义}\quad 设 \(\BS A,\BS B\) 为 \(n\) 阶矩阵，若存在可逆矩阵 \(\BS C\)，使得}
+\LTMath{73.75}{164.37}{\BS C^{\mathrm T}\BS A\BS C=\BS B\text{，}}
+\BFRichline{0}{172.36}{151.99}{则称 \(\BS A\) 与 \(\BS B\) \BNTerm{合同}，记作
+ \(\BS A\text{\BEighteenDashMath{\BEighteenCong}}\BS B\)．此时称
+ \LinUnderline{其对应的二次型 \(f(\BS x)\) 与 \(g(\BS y)\) 为\BNTerm{合同二次型}}．}
+\LTPen{35.56}{175.18}{\(\BEighteenCong\) 合同\\[.53mm]\(\cong\) 等价\\[.53mm]\(\sim\) 相似}
+\LTPen{101.45}{177.11}{二次型合同，也称矩阵合同．}
+\LTPen{89.50}{180.91}{例如，空间向量的伸缩：\\[.53mm]
+ 从原来一个空间变成另一个空间，所有的向量\\[.53mm]
+ 都进行了伸缩．\\[.53mm]
+ 再如：一个二次型从原来空间到另外一个新的\\[.53mm]
+ 空间作了旋转的变换，这两个二次型实际上是\\[.53mm]
+ 同一个二次型，这两个二次型为合同关系．}
+\LinBlueArrow(79.53,174.21)..controls(76.26,184.46)and(79.22,190.49)..(86.98,194.83);
+\LTPen{51.30}{205.85}{不是一个表达形式而已}
+\LTPen{113.91}{205.77}{即在一个新的坐标系下的状态}
+\BFRichline{6.65}{211.86}{145.35}{可以看出，\BNTerm{在二次型背景下}，\(\BS A\) 表征的是
+ \(f(\BS x)=\BS x^{\mathrm T}\BS A\BS x\) 的“形态”，\(\BS B\) 表征的是
+ \LinUnderline{\(g(\BS y)=\BS y^{\mathrm T}\BS B\BS y\)} 的“形}
+\BFRichline{0}{219.65}{151.99}{态”，但是毕竟 \LinUnderline{\(f(\BS x)=g(\BS y)\) 是同一个东西}，之所以
+ \(\BS A,\BS B\) 分别表征了不同的“形态”，无非是因为在}
+\BFRichline{0}{227.81}{151.99}{\(\BS x=[x_1,x_2,\ldots,x_n]^{\mathrm T}\) 的参照系下与在
+ \(\BS y=[y_1,y_2,\ldots,y_n]^{\mathrm T}\) 的参照系下看到的是同一个事物的不同“形}
+\LinBlueArrow(43.51,218.65)..controls(48.00,217.54)and(50.63,212.75)..(50.21,207.39);
+\end{scope}
+\LinCanvasEnd

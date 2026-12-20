@@ -1,0 +1,38 @@
+% Example 6.12, Mathematics III solution resumes on original 148, without a repeated badge.
+\bookbody{9.54}{18.4}
+\begin{bookexample}\probnewex{prob6-weighted-convergence}
+设$X_1,\ X_2,\ \cdots,\ X_n$是来自总体$X$的一个简单随机样本，$EX=\mu$，$DX=\sigma^2$．
+\vspace{2.55mm}
+\par\probBFifteenVariant{p612one-q}{p612one-a}{一}证明统计量$\displaystyle Y=\frac2{n(n+1)}\sum_{i=1}^n iX_i$是$\mu$的无偏相合估计量．
+\vspace{3.25mm}
+\par\probBFifteenVariant{p612three-q}{p612three-a}{三}求统计量$\displaystyle Y=\frac2{n(n+1)}\sum_{i=1}^n iX_i$的数学期望，并证明$Y$依概率收敛到$\mu$．
+\vspace{3.0mm}
+\par\probBFifteenVariant{p612one-a}{p612one-q}{一}\probProofRibbon\enspace 由于
+\vspace{1.5mm}
+\probDisplay{\begin{aligned}[t]\probBFifteenYMeanA\\[3.15mm]\probBFifteenYMeanB\\[2.8mm]&=\mu,\end{aligned}}
+\vspace{1.9mm}
+\par\noindent 从而知，$Y$是$\mu$的无偏估计量．
+\vspace{1.1mm}
+\par 又因
+\vspace{1.95mm}
+\probDisplay{\begin{aligned}[t]\probBFifteenYVarA\\[3.05mm]\probBFifteenYVarB\\[3.05mm]\probBFifteenYVarC\end{aligned}}
+\vspace{2.2mm}
+\par\noindent 于是由\hyperref[l4cheb]{切比雪夫不等式}，对任意实数$\varepsilon>0$，有
+\vspace{3.1mm}
+\probDisplay{\probBFifteenYCheb}
+\vspace{2.85mm}
+\par\noindent 两边取极限，由$\displaystyle \lim_{n\to\infty}1\geqslant
+\lim_{n\to\infty}\left[1-\frac23\cdot\frac{(2n+1)\sigma^2}{n(n+1)\varepsilon^2}\right]=1$，有
+\vspace{1.65mm}
+\probDisplay{\bookwordanchor{p612goal}{$\displaystyle\lim_{n\to\infty}P\{|Y-\mu|<\varepsilon\}=1,$}}
+\probAside{\tikz[remember picture,overlay,baseline]{%
+ \coordinate(goalaside)at([xshift=8.25mm,yshift=1.25mm]p612goal.east);
+ \draw[annotblue,line width=.45pt,{Straight Barb[length=.95mm]}-]([xshift=1.0mm]p612goal.east)to[bend right=15](goalaside);
+ \node[anchor=west,inner xsep=.8mm,inner ysep=0]at(goalaside){\bookannotation{这是我们的目标}};}}
+\vspace{1.6mm}
+\par\noindent 所以$Y$是$\mu$的无偏相合估计量．
+\vspace{2.55mm}
+\par\probBFifteenVariant{p612three-a}{p612three-q}{三}\booksolutionbadge
+\quad$\displaystyle\begin{aligned}[t]\probBFifteenYMeanA\\[3.0mm]\probBFifteenYMeanB\\[2.7mm]&=\mu,\end{aligned}$
+\vspace{2.8mm}
+\probDisplay{\begin{aligned}[t]\probBFifteenYVarA\end{aligned}}

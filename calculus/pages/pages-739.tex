@@ -1,0 +1,47 @@
+% 原印739：总力矩真续738；实印(8-1)至(8-3)、图2、古鲁金第一定理和三笔蓝字。
+\BookBRPage{739}{16.65}{0.70}{1.050}
+\BookBRAt{32.1}{\BookBGK{elect-pappus-moment-resume}\BookBGJ{elect-pappus-moment-lead}{M_{L_0}}
+ =\lim_{n\to\infty}\sum_{i=1}^n\Delta M_{iL_0}
+ =\lim_{n\to\infty}\sum_{i=1}^n r_i\rho(\xi_i)\Delta s_i
+ =\BookBRD ab{\BookBRR\rho(x)}s}
+\BookBRGap{2.55}
+\BookBREqn{1}{39.5}{\BookBGK{optional-pappus-moment-eq}\BookBGJ{optional-map-pappus-moment-eq}
+  {=\BookBRD ab{\BookBRR\rho(x)\BookBRs}x}\text{．}}
+\BookBRGap{2.25}
+\BookBRText{当 \(\rho=\) 常数时，则有}
+\BookBRGap{2.5}
+\BookBREqn{2}{40.8}{\BookBRr=\frac{M_{L_0}}{M}
+ =\frac{\displaystyle\BookBRD ab{\BookBRR\BookBRs}x}{\displaystyle\BookBRD ab{\BookBRs}x}\text{，}}
+\BookBRGap{2.8}
+\BookBRRaw{其中 \(\BookBRr\) 指形心 \((\bar x,\bar y)\) 到直线 \(L_0\) 的距离．}
+\BookBRGap{2.2}
+\BookBRPappusFig{002}{pappus-2}
+\BookBRGap{2.29}
+\BookBGK{optional-pappus-theory}
+\BookBRMinor{first}{古鲁金第一定理}{古鲁金第一定理}
+\BookBRGap{2.46}
+\BookBRText{如\BookBRCall{003}{图\,3}所示，\BookBGJ{optional-map-pappus-theory}{将曲线段 \(L\) 任意切分成 \(n\) 段}，
+ \(\Delta s_i(i=1,2,\cdots,n)\) 为每一小段的长度，在 \(\Delta s_i\) 上任取一点 \((\xi_i,\eta_i)\)，
+ 记 \(\displaystyle\lambda=\max_i\{\Delta s_i\}\)，则 \(\Delta s_i\) 绕直线 \(L_0\) 旋转一周的侧面积为}
+\BookBRGap{2.25}
+\BookBRMath{\Delta A_i=2\pi r_i\Delta s_i=2\pi\cdot\BookBRRi\Delta s_i\text{，}}
+\BookBRGap{2.2}
+\BookBRRaw{故曲线段 \(L\) 绕直线 \(L_0\) 旋转一周的侧面积为}
+\BookBRGap{1.92}
+% 本叶第二个极限未印求和符，忠实照录；不将推导改写成“更正确”的另一版。
+\BookBRAt{45.65}{A=\lim_{\lambda\to0}\sum_{i=1}^n\Delta A_i=
+ \lim_{\lambda\to0}2\pi\cdot\BookBRRi\Delta s_i}
+\BookBRGap{2.3}
+\BookBREqn{3}{50.2}{=\BookBRD ab{2\pi\cdot\BookBRR\BookBRs}x\text{．}}
+\BookBRGap{2.34}
+\BookBRText{与公式 \BookBREqRef{2} 比较，得}
+\BookBRGap{2.1}
+\BookBRMath{\BookBRr=\frac{M_{L_0}}M=\frac{2\pi M_{L_0}}{2\pi M}
+  =\frac{A}{2\pi\cdot l}\text{，}}
+\BookBRGap{2.4}
+\BookBRWhere{即}{57.8}{\BookBGK{optional-pappus-first-eq}
+ \BookBGJ{optional-map-pappus-first-eq}{%
+  \BookBRMark{key-firsta}{A}=2\pi\BookBRMark{key-firsts}{l}\cdot\BookBRMark{key-firstr}{\BookBRr}}\text{．}\BookBRStar}
+\BookBRKeyAnnot{1}{first}{侧面积}
+\BookBRGap{8.5}
+

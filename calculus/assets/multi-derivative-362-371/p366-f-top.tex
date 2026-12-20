@@ -1,0 +1,7 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0mm]
+ \node[afblabel](f)at(0,0){$F$};
+ \node[afblabel](x)at(6.0,3.5){$x$}; \node[afblabel](y)at(6.0,0){$y$}; \node[afblabel](z)at(6.0,-3.5){$z$};
+ \node[afblabel](xx)at(13.8,3.5){$x$};\node[afblabel](yy)at(13.8,0){$y$};
+ \draw[afpathblue](f.east)--(x.west)(f.east)--(y.west)(f.east)--(z.west)
+  (x.east)--(xx.west)(y.east)--(yy.west)(z.east)--(xx.west)(z.east)--(yy.west);
+\end{tikzpicture}

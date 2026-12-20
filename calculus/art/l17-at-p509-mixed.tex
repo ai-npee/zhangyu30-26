@@ -1,0 +1,21 @@
+\begin{tikzpicture}[remember picture,x=1mm,y=1mm,baseline=(at-mixed-top.base)]
+\path[use as bounding box](-1,-31)rectangle(54,0);
+\node[inner sep=0pt] (at-mixed-top) at(0,-1){};
+\coordinate(at509-mixed-cuboid)at(8,-8);
+\begin{scope}[shift={(10,-11)}]
+ \draw[at blue](0,0)--(16,0)--(22,3.9)--(22,15.5)--(7.0,15.5)--(0,13.4)--cycle
+ (0,13.4)--(16,13.4)--(22,15.5)(16,13.4)--(16,0);
+ \draw[at blue,densely dashed](0,0)--(7.0,4.1)--(22,4.1)(7.0,4.1)--(7.0,15.5);
+ \draw[at arrow](0,0)--(15,0)node[at text,anchor=north]{\(\symbfit{a}\)};
+ \draw[at arrow](0,0)--(7.1,4.15)node[at text,anchor=south east]{\(\symbfit{b}\)};
+ \draw[at arrow](0,0)--(0,13.4)node[at text,anchor=east]{\(\symbfit{c}\)};
+ \node[at text,anchor=west]at(23,2){等于它\\的体积};
+\end{scope}
+\coordinate(at509-mixed-plane)at(7,-22);
+\begin{scope}[shift={(10,-26.0)}]
+ \draw[at blue](-4,-4)--(22,-5)--(32,6)--(7,7)--cycle;
+ \draw[at arrow](9,0)--(9.9,5.2)node[at text,anchor=east]{\(\symbfit{a}\)};
+ \draw[at arrow](9,0)--(16.5,4.35)node[at text,anchor=west]{\(\symbfit{b}\)};
+ \draw[at arrow](9,0)--(16.3,-1.1)node[at text,anchor=north west]{\(\symbfit{c}\)};
+\end{scope}
+\end{tikzpicture}

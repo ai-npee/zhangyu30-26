@@ -1,0 +1,65 @@
+% 原印28 = PDF物理36。例1.7注2，上下承接；定义函数形式并开例1.8。
+\LinCanvasBegin{227.15}
+\LTNote{0}{4.7}{151.95}{99.45}{2}{2.20}{对于\(n\)阶行列式，记\(\Delta=k^2-4bc\)，有}
+\LTMath{75.2}{28.4}{%
+  \LinDet{k&b&&\\c&\ddots&\ddots&\\ &\ddots&\ddots&b\\ &&c&k}_n
+  =
+  \begin{cases}
+   (n+1)\cdot\left(\dfrac{k}{2}\right)^n,&k^2=4bc,\\[1.2mm]
+   \dfrac{(k+\sqrt{\Delta})^{n+1}-(k-\sqrt{\Delta})^{n+1}}{2^{n+1}\sqrt{\Delta}},&k^2\ne4bc.
+  \end{cases}}
+\LTLine{8.10}{47.0}{{\bookrolefont\bookfittedline{141.4mm}{将此结论用于
+ \hyperref[lin-b3-ex-17]{例1.7}，当\(a=-1\)时，\((1-a)^2=-4a\)，
+ \(D_4=(4+1)\bigl(\dfrac{1-a}{2}\bigr)^4=5\)．当\(a\ne-1\)时，}}}
+\LTLine{2.12}{55.0}{{\bookrolefont \((1-a)^2\ne-4a\)，\(\Delta=(1-a)^2+4a=(1+a)^2\)，则}}
+\LTMath{76.0}{65.8}{%
+ D_4=\frac{(1-a+|1+a|)^5-(1-a-|1+a|)^5}{2^5|1+a|}
+ =\frac{2^5+2^5a^5}{2^5(1+a)}=\frac{1+a^5}{1+a}\text{．}}
+\LTLine{8.15}{76.15}{{\bookrolefont 再如（真题中考过），}}
+\LTMath{73.9}{90.75}{%
+ \LTDetGrid{rec-sh}{4.7}{2a\&a^2\&\&\\1\&\ddots\&\ddots\&\\\&\ddots\&\ddots\&a^2\\\&\&1\&2a\\}{
+   \draw[LinR3Pen,dashed,line width=.145mm] (rec-sh-1-1)circle(2.27mm);}
+ {}_n=(n+1)\cdot\left(\frac{2a}{2}\right)^n=(n+1)\cdot a^n\text{．}}
+\LTPen{47.4}{74.55}{\((2a)^2=4\cdot a^2\cdot1\)}
+\LinBlueArrow(43.85,81.2)to[bend left=16](47.0,76.2);
+\LTSubTitle{6.65}{109.7}{lin-b3-functions}{行列式表示的函数和方程}
+\LinBlueArrow(49.7,109.15)to[bend left=21](67.8,108.35);
+\LTPen{68.3}{108.4}{行列式在特殊情况下是数字，考研线代试题中大多是\(\lambda\)的函数，\\即关于\(\lambda\)的多项式．}
+\LTText{0}{118.2}{151.95}{\hspace{6.65mm}这类问题的行列式元素\(a_{ij}\)往往不是具体数值，而是含\(x\)或\(\lambda\)等的函数，可能会在计算之外给考生带来新的困难和麻烦，自然也会给命题人带来新的角度．请考生重视对此类问题的研究．}
+\LTPen{.40}{133.75}{若\(a_{ij}\)是具体数值，则行列式也是一个具体数值．\\[.31mm]
+ 若\(a_{ij}\)是含有\(x\)或\(\lambda\)等的函数，则行列式可能是自变量为\(x\)或\(\lambda\)等的函数．}
+\LTLine{6.65}{151.5}{\LTEx{lin-b3-ex-18}设 \(f(x)=\LinDet{1&0&x\\1&2&x^2\\1&3&x^3}\)，求\(f(x+1)-f(x)\)．}
+\LTPen{63.9}{144.10}{关于\(x\)的函数．}
+\LinBlueArrow(54.45,146.65)to[bend left=13](63.25,145.35);
+\LUAnalysis{161.75}{属于无规律的行列式．}
+\LUSolution{175.15}{}
+\LTMath{69.0}{175.85}{f(x+1)-f(x)=
+ \LTDetGrid{fun-minus1}{4.51}{1\&0\&x+1\\1\&2\&(x+1)^2\\1\&3\&(x+1)^3\\}{
+ \LTFrame{fun-minus1-1-3}{fun-minus1-3-3}}
+ -\LinDet{1&0&x\\1&2&x^2\\1&3&x^3}}
+\LTPen{77.5}{162.15}{将第3列的\(x\)都换为\(x+1\)}
+\LinBlueArrow(72.5,169.33)to[bend left=19](76.9,163.75);
+\LTMath{83.0}{194.2}{=
+ \LinDet{1&0&x+1\\1&2&x^2+2x+1\\1&3&x^3+3x^2+3x+1}
+ -\LinDet{1&0&x\\1&2&x^2\\1&3&x^3}}
+\LTPen{110.7}{187.35}{注意：行列式只有对\\应的某一列（行）不\\同时才可加减（单行\\（列）的可加/拆性）．}
+\LinBlueArrow(85.0,186.6)to[bend left=16](110.1,187.2);
+\LTMath{85.11}{217.15}{=
+ \LTDetGrid{fun-minus2}{4.44}{1\&0\&1\\1\&2\&2x+1\\1\&3\&3x^2+3x+1\\}{
+   \LTFrame{fun-minus2-1-1}{fun-minus2-3-2}}
+ =
+ \LTDetGrid{fun-minus3}{4.44}{1\&0\&0\\1\&2\&0\\1\&3\&3x^2\\}{
+   \draw[LinR3Pen,densely dashed,rounded corners=.74mm,line width=.14mm]
+   (fun-minus3-1-1.north east)--(fun-minus3-1-1.west)--
+   (fun-minus3-3-3.south west)--(fun-minus3-3-3.east)--cycle;}
+ =6x^2\text{．}}
+\LTPen{37.4}{209.0}{前两列不动}
+\LinBlueArrow(61.7,210.8)to[bend right=16](54.7,210.05);
+\LTPen{62.1}{204.0}{\((-1)\)倍加至}
+\LinBlueArrow(62.4,209.6)--(62.4,207.9)--(77.8,207.9)--(77.8,209.65);
+\LTPen{65.6}{226.05}{\((-x)\)倍加至}
+\LinBlueArrow(66.4,224.1)--(66.4,225.0)--(81.9,225.0)--(81.9,224.05);
+\LTPen{109.15}{222.55}{主对角线元素乘积}
+\LinBlueArrow(102.55,222.85)to[bend right=18](110.0,218.55);
+\LinCanvasEnd
+

@@ -1,0 +1,25 @@
+% 图18-6真实三块：(a) 四面体，(b) 定z截面，(c) xy投影。
+\noindent\hfill
+\begin{minipage}[t]{38mm}\centering
+\BookAWSub{006}{a}{\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,-1.15)rectangle(35.5,34.1);
+ \coordinate(o)at(14.0,11.85);
+ \coordinate(xb)at(6.5,3.65);\coordinate(yb)at(28.78,11.85);\coordinate(zb)at(14,26.8);
+ \draw[aw kar](xb)--(3.02,.58)node[aw ktext,below left]{\(x\)};
+ \draw[aw kar](yb)--(33.8,11.85)node[aw ktext,right]{\(y\)};
+ \draw[aw kar](zb)--(14,31.3)node[aw ktext,left]{\(z\)};
+ \draw[aw black](xb)--(yb)--(zb)--cycle;
+ \draw[aw kback](xb)--(o)--(yb) (o)--(zb);
+ \node[aw ktext,anchor=north east]at(13.75,13.56){\(O\)};
+ \node[aw ktext]at(18.71,16.55){\(\Omega\)};
+ \end{tikzpicture}}\par\vspace{.68mm}
+ \fontsize{9.25bp}{10.40bp}\selectfont (a)
+\end{minipage}\hfill
+\begin{minipage}[t]{36.2mm}\centering
+\BookAWSub{006}{b}{\BookAWTriangle{1-z}{D(z)}}\par\vspace{.68mm}
+ \fontsize{9.25bp}{10.40bp}\selectfont (b)
+\end{minipage}\hfill
+\begin{minipage}[t]{36.2mm}\centering
+\BookAWSub{006}{c}{\BookAWTriangle{1}{D_{xy}}}\par\vspace{.68mm}
+ \fontsize{9.25bp}{10.40bp}\selectfont (c)
+\end{minipage}\hfill\null

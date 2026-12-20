@@ -1,0 +1,120 @@
+\input{deck/native-chapters.tex}
+\makeatletter
+
+\newif\ifWBCalcElective
+\WBCalcElectivefalse
+\let\WBCalcOrdinaryChrome\ZYThirtyRenderPageChrome
+\renewcommand\ZYThirtyRenderPageChrome[4]{%
+ \ifWBCalcElective
+   \ifodd\value{page}\relax
+     \WBCalcOrdinaryChrome{1}{#2}{#3}{#4}%
+     \ZYThirtyOverlay{\ZYThirtyOddHeadNode{}{\ZYFRLink{elective}{选学内容}}}%
+   \else
+     \WBCalcOrdinaryChrome{0}{#2}{#3}{#4}%
+   \fi
+ \else
+   \WBCalcOrdinaryChrome{#1}{#2}{#3}{#4}%
+ \fi}
+
+\newcommand\WBCalcAlias[2]{\expandafter\def\csname WBCalcAlias@#1\endcsname{#2}}
+\newcommand\WBCalcOriginalRef[2]{%
+ \ifcsname WBCalcAlias@#1\endcsname
+   \expandafter\WBRef\expandafter{\csname WBCalcAlias@#1\endcsname}{#2}%
+ \else\IfRefUndefinedExpandable{#1}{#2}{\hyperref[#1]{#2}}\fi}
+\newcommand\WBCalcState[4]{%
+ % Count displays, braces and optional parts retain their compiled role.
+ \setcounter{bookexample}{#3}%
+ \edef\WBCalcPad{\ifnum#3<100 0\fi\ifnum#3<10 0\fi#3}%
+ \edef\BookLChoiceOwner{exr-l03-\WBCalcPad}%
+ \edef\BookGeoChoiceOwner{exr-l04-\WBCalcPad}%
+ \edef\BookPChoiceOwner{exr-l05-\WBCalcPad}%
+ \edef\BookRCurrentNumber{\WBCalcPad}%
+ \edef\BookWCurrent{\WBCalcPad}%
+ \edef\BookADItem{\WBCalcPad}%
+ \edef\BookAGItem{\WBCalcPad}%
+ \setcounter{bookipart}{0}\setcounter{bookeq}{0}\setcounter{bookmethod}{0}%
+ \@ifundefined{c@bookbodychoice}{}{\setcounter{bookbodychoice}{0}}%
+ \@ifundefined{c@bookbodychoiceplot}{}{\setcounter{bookbodychoiceplot}{0}}%
+ \@ifundefined{c@bookcchoice}{}{\setcounter{bookcchoice}{0}}%
+ \@ifundefined{c@bookbvsumexample}{}{\setcounter{bookbvsumexample}{#3}}%
+ \@ifundefined{c@bookbsintegralexample}{}{\setcounter{bookbsintegralexample}{#3}}%
+ \@ifundefined{c@bookbdoptexample}{}{\setcounter{bookbdoptexample}{#3}}%
+}
+\newcommand\WBCalcSetClass[1]{\expandafter\WBCalcSetClassAux#1\WBCalcStop}
+\def\WBCalcSetClassAux calc-#1#2\WBCalcStop{\def\WBCalcClass{#1}}
+\renewcommand\WBFrontmatter{\ZYBOneCover}
+\renewcommand\ZYBOneBack{\global\ZYBOneBodyfalse\input{native-back-cover.tex}}
+\renewcommand\WBChapterTitle[3]{%
+ \WBCalcSetClass{#1}%
+ \ifnum\pdfstrcmp{\WBCalcClass}{l}=0
+   \setcounter{booklecture}{#2}\global\bookfirsttrue
+   \gdef\BookChapterTitle{#3}\ZYFRTargetLabel{l#2}%
+   \AddToHookNext{shipout/foreground}{%
+     \begingroup
+       \edef\ZYThirtyLectureX{\csname WBCalcArtX@#2\endcsname}%
+       \def\ZYThirtyLectureY{33.85}%
+       \ZYLectureHeading{#2}{\csname WBCalcArtTitle@#2\endcsname}%
+     \endgroup}%
+   \AddToHookNext{shipout/after}{\global\bookfirstfalse}\par\vspace*{42.65mm}%
+ \else
+   \global\WBCalcElectivetrue\gdef\BookChapterTitle{选学内容}\global\bookfirstfalse
+   \setcounter{bookbdoptmajor}{#2}%
+   \ZYFRTargetLabel{e#2}\ifnum#2=1\ZYFRTargetLabel{elective}\fi
+   \noindent\ZYThreeMainHeading{\zhnumber{#2}}{\ZYFRLink{toc}{#3}}\par\vspace{6.5mm}%
+ \fi}
+\renewcommand\WBChapterOutlineTitle[3]{%
+ \ifcsname WBCalcArtTitle@#2\endcsname #3\else #3\fi}
+\newcommand\BookJNoteExampleStyle{\BookExampleBadge{}}
+\renewcommand\WBQuestionMark[2]{%
+ \strcaseWB{#1}{example}{\strcaseWB{#2}{注例 1}{\textbf{注例\,1}}{\strcaseWB{#2}{注例 2}{\textbf{注例\,2}}{\strcaseWB{#2}{注例}{\textbf{注例}}{\BookExampleBadge{#2}}}}\nobreak\hspace{.55em}}{%
+  \strcaseWB{#1}{exercise}{\ifstrequal{#2}{一题一练}{\BookKDrillTag}{\ifstrequal{#2}{自测}{\BookISelfBadge}{{\bookhei #2}}}\nobreak\hspace{.44em}}{%
+    {\bookhei #2．}\nobreak\hspace{1em}}}}
+
+\let\WBCalcDefaultOutline\WBQuestionOutlineTitle
+\renewcommand\WBQuestionOutlineTitle[2]{%
+ \strcaseWB{#2}{注例 1}{#2}{\strcaseWB{#2}{注例 2}{#2}{%
+   \strcaseWB{#2}{一题一练}{#2}{\strcaseWB{#2}{自测}{#2}{\strcaseWB{#2}{注例}{#2}{\strcaseWB{#2}{原书注2·填空}{#2}{\strcaseWB{#2}{原书注·(2)}{#2}{\WBCalcDefaultOutline{#1}{#2}}}}}}}}}
+
+\newcommand\strcaseWB[2]{\ifnum\pdfstrcmp{#1}{#2}=0 \expandafter\@firstoftwo\else
+ \expandafter\@secondoftwo\fi}
+% Retain matched query labels and quoted source labels without any dead GoTo.
+\AtBeginDocument{%
+  \RenewDocumentCommand\BookNRef{m m}{\WBCalcOriginalRef{#1}{#2}}%
+  \RenewDocumentCommand\BookABRef{m m}{\WBCalcOriginalRef{#1}{#2}}%
+  \RenewDocumentCommand\BookBGJ{m m}{\WBCalcOriginalRef{#1}{#2}}%
+  \providecommand\pdfstrcmp[2]{\strcmp{#1}{#2}}%
+}
+
+\let\WBCalcBPFigLabel\BookBPFigLabel
+\renewcommand\BookBPFigLabel[1]{%
+ \setcounter{bookbpgeometryfigure}{\numexpr#1-1\relax}\WBCalcBPFigLabel{#1}}
+\let\WBCalcAAGraph\BookAAGraph
+\renewcommand\BookAAGraph[1]{%
+ \setcounter{bookfigure}{\numexpr#1-1\relax}\WBCalcAAGraph{#1}}
+\let\WBCalcADGraph\BookADGraph
+\renewcommand\BookADGraph[2]{%
+ \setcounter{bookfigure}{\numexpr#2-1\relax}\WBCalcADGraph{#1}{#2}}
+\renewcommand\BookIAlignedRow[2][]{#2}
+\renewcommand\BookNExampleLine[1]{#1}
+\renewcommand\BookILine[2]{#2}
+
+\renewcommand\BookBAShortStem[2]{#2}
+\renewcommand\BookQComment[2]{}
+\renewcommand\BookNOverlay[1]{}
+\providecommand\WBQuestionStemBreak{\par\noindent}
+
+\makeatother
+\expandafter\def\csname WBCalcFormulaGroup@calc-opt06-g01\endcsname{含有 \(x\) 的多项式的积分（不带根号）．}
+\expandafter\def\csname WBCalcFormulaGroup@calc-opt06-g02\endcsname{含有 \(x\) 的多项式的积分（带根号）．\par 在以下含有 \(\sqrt{a^2\pm x^2}\)，\(\sqrt{x^2\pm a^2}\) 类似的式子中，均默认 \(a>0\)．}
+\expandafter\def\csname WBCalcFormulaGroup@calc-opt06-g03\endcsname{含有三角函数的有理式的积分（不带根号）．}
+\expandafter\def\csname WBCalcFormulaGroup@calc-opt06-g04\endcsname{含有三角函数的无理式的积分（带根号）．}
+\expandafter\def\csname WBCalcFormulaGroup@calc-opt06-g05\endcsname{含有反三角函数的积分\((a>0)\)．}
+\expandafter\def\csname WBCalcFormulaGroup@calc-opt06-g06\endcsname{含有指数函数的积分．}
+\expandafter\def\csname WBCalcFormulaGroup@calc-opt06-g07\endcsname{含有对数函数的积分．}
+\renewcommand\WBGroupTitle[2]{%
+ \ifcsname WBCalcFormulaGroup@#1\endcsname
+    \noindent{\color{bookteal}\bookhei #2}\par
+    \noindent \csname WBCalcFormulaGroup@#1\endcsname\par\smallskip
+ \fi}
+
+\pdfstringdefDisableCommands{\def\({}\def\){}\def\textbf#1{#1}\def\displaystyle{}\def\kern#1{}\def\quad{ }\def\hspace#1{ }}

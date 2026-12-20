@@ -1,0 +1,107 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBtwentyone}[2026/12/19 Original folios 202--211]
+\RequirePackage{foundationlinearBtwenty}
+\newcounter{btwentyoneexample}
+\newif\ifBTwentyOnePriorExercises
+\newif\ifBTwentyOneFutureFive
+\newsavebox{\BTwentyOneCandidateInk}
+\newcommand\BTwentyOneLoadPriorExercises{\BTwentyOnePriorExercisestrue\BTwentyLoadLaterAnswers}
+\newcommand\BTwentyOneLoadFutureFive{\BTwentyOneFutureFivetrue}
+\newcommand\BTwentyOneOldInk[2]{\leavevmode\hbox{%
+ \sbox{\BTwentyOneCandidateInk}{#2}%
+ \ifBTwentyOnePriorExercises\LinGo{#1}{\usebox{\BTwentyOneCandidateInk}}\else\usebox{\BTwentyOneCandidateInk}\fi}}
+\newcommand\BTwentyOnePriorPart[2]{\LinAt{b20-a-#1-#2}\BTwentyOneOldInk{b20-q-#1-#2}{\BNineteenP{#2}}}
+\newcommand\BTwentyOnePriorAnswer[1]{%
+ \ifBTwentyOnePriorExercises
+  \stepcounter{btwentya}%
+  \ifnum\value{btwentya}=#1\relax\else\PackageError{foundationlinearBtwentyone}{Chapter 6 answer continuity}{Use a true 192--201 predecessor.}\fi
+ \fi
+ \LinAt{b20-a-#1}\bookmark[level=2,dest=b20-a-#1]{解答 6.#1}%
+ \BTwentyOneOldInk{b20-q-#1}{\textbf{6.#1}}\hspace{3.55mm}}
+\newcommand\BTwentyOneRootTwo{\dfrac{\sqrt2}{2}}
+\newcommand\BTwentyOneOptionalStart{\bookopeningtrue\def\booktitletext{选学内容}}
+\newcommand\BTwentyOneScroll{%
+ \begin{scope}[shift={(54.60,6.45)}]
+  \path[fill=bookcloud,rounded corners=.64mm](1.45,3.1)rectangle(44.2,17.05);
+  \path[fill=white,rounded corners=1.25mm](4.35,4.58)rectangle(42.65,15.63);
+  \path[fill=booklabelblue,rounded corners=.37mm](43.98,2.63)rectangle(44.72,17.52);
+  \path[fill=booklabelblue,rounded corners=.52mm](.98,0)rectangle(3.99,19.90);
+  \path[fill=LinR3NumberBlue,rounded corners=.68mm](0,1.57)rectangle(5.02,18.28);
+  \path[fill=booklabelblue!80!bookcloud](0,3.0)rectangle(5.02,16.92);
+  \node[anchor=center,inner sep=0pt,text=booklabelblue,font=\CJKfamily{linearhead}\fontsize{20.8bp}{22bp}\selectfont]
+    at (23.24,10.52){\LinAt{b21-optional}\bookmark[level=0,dest=b21-optional]{选学内容}\hspace{.2mm}\ZYFRTargetLabel{elective}\ZYBOneReturn{toc}{选\,学\,内\,容}};
+ \end{scope}}
+\newcommand\BTwentyOneMain[4]{%
+ \node[anchor=north west,inner sep=0pt,outer sep=0pt]at(#1,#2){%
+ \LinAt{b21-optional-det}\bookmark[level=1,dest=b21-optional-det]{一、#4}%
+ \ZYFRTargetLabel{e1}\ZYThreeMainHeading{#3}{\ZYBOneReturn{toc}{#4}}};}
+\newcommand\BTwentyOneMinor[6]{%
+ \node[anchor=north west,inner sep=0pt,outer sep=0pt]at(#1,#2){%
+ \LinAt{b21-optional-rule#3}\bookmark[level=2,dest=b21-optional-rule#3]{#3 #6}%
+ \if\relax\detokenize{#4}\relax\else{\color{booklabelblue}#4}\,\fi
+ \ZYThreeNumberHeading{#3}{#5}};}
+\newcommand\BTwentyOneShortBadge[1]{%
+ \begin{tikzpicture}[x=1mm,y=1mm,baseline=1.52mm]
+  \path[use as bounding box](0,0)rectangle(15.10,5.5);
+  \begin{pgfinterruptboundingbox}
+   \path[fill=ZYThreeNEBlue](.78,0)--(12.35,0)arc[start angle=-90,end angle=90,radius=2.75]
+    --(.78,5.50)..controls(.349,5.50)and(0,5.151)..(0,4.72)
+    --(0,.78)..controls(0,.349)and(.349,0)..(.78,0)--cycle;
+   \path[fill=white,rounded corners=.75mm](.865,.570)rectangle(5.545,5.045);
+   \begin{scope}[yshift=.09mm]\ZYThreeNEOpenBook\end{scope}
+   \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=white]at(6.20,1.56)
+     {\ZYThreeNEExampleFont\mdseries\upshape\fontsize{9.62bp}{11bp}\selectfont 例};
+   \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=white]at(10.44,1.67)
+     {\ZYThreeNEExampleCounterFont\ZYThreeNEExampleNumberWeight\upshape\fontsize{9.28bp}{10bp}\selectfont#1};
+  \end{pgfinterruptboundingbox}
+ \end{tikzpicture}}
+\newcommand\BTwentyOneExampleQ[1]{\stepcounter{btwentyoneexample}%
+ \ifnum\value{btwentyoneexample}=#1\relax\else\PackageError{foundationlinearBtwentyone}{Elective example order}{Only genuine source examples are numbered.}\fi
+ \LinAt{b21-ex#1-q}\bookmark[level=2,dest=b21-ex#1-q]{例 #1}%
+ \LinGo{b21-ex#1-a}{\BTwentyOneShortBadge{#1}}\hspace{1.82mm}}
+\newcommand\BTwentyOneExampleA[1]{\BFAnswer{b21-ex#1}}
+\newcommand\BTwentyOneMathWest[4]{\node[anchor=west,inner sep=0pt,outer sep=0pt]at(#1,#2){%
+ \bookfittedline{#3mm}{\(\displaystyle #4\)}};}
+\newcommand\BTwentyOneInkWest[4]{\node[anchor=west,text=LinR3Pen,font=\booknotefont,inner sep=0pt,outer sep=0pt]at(#1,#2){%
+ \bookfittedline{#3mm}{\(\displaystyle #4\)}};}
+\newcommand\BTwentyOneNodeMatrix[4]{%
+ \left#1\vcenter{\hbox{\begin{tikzpicture}[inner sep=0pt,outer sep=0pt,ampersand replacement=\&]
+  \matrix[matrix of math nodes,nodes in empty cells,nodes={anchor=center,inner xsep=.36mm,inner ysep=.27mm,minimum height=4.48mm},
+    row sep=.10mm,column sep=.45mm](#2){#3};#4
+ \end{tikzpicture}}}\right#1}
+\newcommand\BTwentyOneM[3]{%
+ \left[\vcenter{\hbox{\begin{tikzpicture}[inner sep=0pt,outer sep=0pt,ampersand replacement=\&]
+  \matrix[matrix of math nodes,nodes in empty cells,nodes={anchor=center,inner xsep=.42mm,inner ysep=.26mm,minimum height=4.43mm},
+    row sep=.08mm,column sep=.38mm](#1){#2};#3
+ \end{tikzpicture}}}\right]}
+\tikzset{bto frame/.style={overlay,rounded corners=.62mm,draw=LinR3Pen,
+ inner xsep=.42mm,inner ysep=.32mm,line width=.14mm,dash pattern=on .42mm off .32mm}}
+\newcommand\BTwentyOneFitBox[2]{\node[bto frame,fit=(#1)(#2)]{};}
+\newcommand\BTwentyOneRow[3]{\LTLine{6.65}{#1}{#2}\BTwentyOneMathWest{10.92}{#1}{99.35}{#3}}
+\newcommand\BTwentyOneOpMark[3]{\LinAt{b21-swap-#1}%
+ \if\relax\detokenize{#2}\relax\bookpoint{#1}\else\LinGo{b21-swap-ref-#1}{\bookpoint{#1}}\fi}
+\newcommand\BTwentyOneOpRef[1]{\LinAt{b21-swap-ref-#1}\LinGoInk{LinR3Pen}{b21-swap-#1}{\bookpoint{#1}}}
+\newcommand\BTwentyOneEqNumber[3]{\LinAt{b21-eq-#1-#2}\LinGo{b21-eq-ref-#1-#2}{\bookpoint{#3}}}
+\newcommand\BTwentyOneEqRef[3]{\LinAt{b21-eq-ref-#1-#2}\LinGo{b21-eq-#1-#2}{\bookpoint{#3}}}
+\newcommand\BTwentyOneE{\BS E}
+\newcommand\BTwentyOneO{\BS O}
+\newcommand\BTwentyOneBlockA{\LinMat{\BS A&\BS B\\\BS C&\BS D}}
+\newcommand\BTwentyOneAlpha{\BS\alpha}
+\newcommand\BTwentyOneBeta{\BS\beta}
+\newcommand\BTwentyOneAlphaColumn{\LinMat{x_1\\\vdots\\x_n}}
+\newcommand\BTwentyOneBetaColumn{\LinMat{y_1\\\vdots\\y_n}}
+\newcommand\BTwentyOneTwin{\left\lvert\BS A+\BTwentyOneAlpha\BTwentyOneBeta^{\mathrm T}\right\rvert}
+\newcommand\BTwentyOneTermRankOne{\left\lvert\BS A\right\rvert(1+\BTwentyOneBeta^{\mathrm T}\BS A^{-1}\BTwentyOneAlpha)}
+\newcommand\BTwentyOneCiteFive{\LinAt{b21-future-ex5-where-used}%
+ \ifBTwentyOneFutureFive\LinGoInk{LinR3Pen}{b22-ex5-note2}{见例5的注（2）}\else 见例5的注（2）\fi}
+\newcommand\BTwentyOneExFourContinuation[1]{\LinAt{b21-example4-last-display}#1}
+% Printed five-point emphasis star as actual vector. It is never a missing math font glyph.
+\newcommand\BTwentyOneStar{\tikz[x=1mm,y=1mm,baseline=-.46mm]{
+ \path[use as bounding box](-1.27,-1.17)rectangle(1.27,1.29);
+ \fill[booklabelblue](0,1.27)--(.35,.37)--(1.24,.37)--(.54,-.23)--(.79,-1.09)
+ --(0,-.56)--(-.79,-1.09)--(-.54,-.23)--(-1.24,.37)--(-.35,.37)--cycle;}}
+% Fixed body width for a handwritten long statement, with no footprint in the prose.
+\newcommand\BTwentyOnePenLimit[4]{%
+ \node[anchor=north west,align=left,font=\booknotefont,inner sep=0pt,outer sep=0pt,text=LinR3Pen]at(#1,#2){%
+  \bookfittedline{#3mm}{#4}};}
+\endinput

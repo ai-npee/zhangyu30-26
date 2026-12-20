@@ -1,0 +1,45 @@
+% 原印190：同一第二充分条件推导；第三充分条件和洛必达三连真长等号；例5.1的解跨191。
+\BookGeoPage{190}{20.25}{-.27}
+\BookKResetNoteItems
+\BookKNoteItem{l05-second-proof-a}当$x\in(x_0-\delta,x_0)$时，$x-x_0<0$，从而$f'(x)<0$，所以$f(x)$在$x_0$的左邻域单调递减；\par
+\BookKNoteItem{l05-second-proof-b}当$x\in(x_0,x_0+\delta)$时，$x-x_0>0$，从而$f'(x)>0$，所以$f(x)$在$x_0$的右邻域单调递增．\par
+所以$f(x)$在$x=x_0$处取得极小值．\par
+同理，当$f''(x_0)<0$时，$f(x)$在$x=x_0$处取得极大值．\par
+\end{booknoteowner}
+\BookJPacing{20.25}
+上述\BookJRef{minor-l05-second-extremum}{第二充分条件}可以推广为\BookJRef{minor-l05-third-extremum}{第三充分条件}．\par
+\vspace{1.45mm}
+\BookGeoMinor{判别极值的第三充分条件}{minor-l05-third-extremum}{third-extremum}{%
+ \begin{tikzpicture}[baseline=-.40mm,x=1mm,y=1mm]
+  \node[anchor=base west,inner sep=.1mm](derivhighernote)at(6.0,0){\BookGeoBlue{持续求导，直至$n$阶导数不为$0$．}};
+  \draw[bookbluedir](.20,.1)--(derivhighernote.west);
+ \end{tikzpicture}}
+\vspace{1.05mm}
+设$f(x)$在$x=x_0$处$n$阶可导，且$f^{(m)}(x_0)=0(m=1,2,\cdots,n-1)$，$f^{(n)}(x_0)\ne0(n\geqslant2)$，则
+\BookCItemReset
+\BookCItem{当$n$为偶数且$f^{(n)}(x_0)<0$时，$f(x)$在$x_0$处取得极大值；}{minor-l05-third-maximum}
+\BookCItem{当$n$为偶数且$f^{(n)}(x_0)>0$时，$f(x)$在$x_0$处取得极小值．}{minor-l05-third-minimum}
+第三充分条件的证明用洛必达法则或泰勒展开式，《全国硕士研究生招生考试数学考试大纲》对此不作要求．\par
+\begin{booknoteowner}{proof-l05-extremum-third}
+\begin{booknote}[top=2.2mm,bottom=4.60mm,before skip=1.40mm,after skip=3.7mm]
+\fontsize{9.75bp}{23.1bp}\selectfont
+上述第三充分条件的证明如下：由于$n$为偶数，因此令$n=2k$，构造极限
+\vspace{1.8mm}
+\BookGeoHopitalProof
+\vspace{4.6mm}
+上述洛必达法则成立的依据是，最后的结果$\dfrac1{(2k)!}f^{(2k)}(x_0)$是存在的．\par
+\vspace{3.5mm}
+当$f^{(2k)}(x_0)<0$时，由函数极限的局部保号性知，存在$x_0$的某去心邻域，对于该邻域内的任意$x$，有
+$\dfrac{f(x)-f(x_0)}{(x-x_0)^{2k}}<0$，即$f(x)<f(x_0)$，故$x_0$为极大值点；\par
+\vspace{3.5mm}
+当$f^{(2k)}(x_0)>0$时，由函数极限的局部保号性知，存在$x_0$的某去心邻域，对于该邻域内的任意$x$，有
+$\dfrac{f(x)-f(x_0)}{(x-x_0)^{2k}}>0$，即$f(x)>f(x_0)$，故$x_0$为极小值点．\par
+\end{booknote}
+\end{booknoteowner}
+\begin{bookexample}{ex-l05-001}
+设函数$f(x)$可导，且$f(x)f'(x)>0$，则（\hspace{2em}）．
+\BookCChoicesFour{$f(1)>f(-1)$}{$f(1)<f(-1)$}{$|f(1)|>|f(-1)|$}{$|f(1)|<|f(-1)|$}
+\BookAnalysis{见到$f(x)\cdot f'(x)$，联想$\{[f(x)]^2\}'=2f(x)\cdot f'(x)$．}
+\begin{booksolution}应选\BookCChoiceRef{C}．\par
+由$f(x)f'(x)>0$知\par
+

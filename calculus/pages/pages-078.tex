@@ -1,0 +1,32 @@
+% 原印78，承77上层(2)后接(3)，例子/注签不新增。
+\BookBodyPacing{18.75}\vspace*{-.25mm}
+在实数轴上任取一点$x_0$，称为核．\par
+$x_0+x^*$是以$x_0$为核的有限超实数，称为核$x_0$的光环，由于$x^*$是任意一个非零无穷小，故$x_0$的光环有无穷多个．\par
+为方便，记$X^*=x_0+x^*=\operatorname{std}(X^*)+[X^*-\operatorname{std}(X^*)]$，$x_0=\operatorname{std}(X^*)$也称为超实数$X^*$的标准实数部分，$x^*=X^*-\operatorname{std}(X^*)$即为非零无穷小量．\par
+\noindent\begin{minipage}[t]{.677\linewidth}
+\parindent=2em\indent
+如$x_0=0$，$x_1^*=\sin x(x\to0)$，则$X_1^*=x_0+x_1^*=\sin x(x\to0)$是以$0$为核，以$\sin x$为无穷小量的超实数．
+\end{minipage}\hfill\begin{minipage}[t]{.306\linewidth}
+\raisebox{-7.6mm}[0pt][0pt]{\resizebox{\linewidth}{!}{\input{pages/figures/figure-078-small-large.tex}}}
+\end{minipage}\par\vspace{1.75mm}
+如$x_0=0$，$x_2^*=2x(x\to0)$，则$X_2^*=x_0+x_2^*=2x(x\to0)$是以$0$为核，以$2x$为无穷小量的超实数．\par
+如$x_0=0$，$x_3^*=\dfrac1x(x\to0)$，则$X_3^*=x_0+x_3^*=\dfrac1x(x\to0)$是以$0$为核，以$\dfrac1x$为无穷大量的超实数．\par
+如$x_0=0$，$x_4^*=\dfrac1{x^2}(x\to0)$，则$X_4^*=x_0+x_4^*=\dfrac1{x^2}(x\to0)$是以$0$为核，以$\dfrac1{x^2}$为无穷大量的超实数．\par
+{\fontsize{9.75bp}{18.75bp}\selectfont\xeCJKsetup{CJKecglue={\hskip0pt plus .012em}}\medmuskip=2mu
+显然，上述$4$个超实数到它们的核的距离$|\sin x|,\allowbreak\ |2x|,\allowbreak\ \left|\dfrac1x\right|,\allowbreak\ \left|\dfrac1{x^2}\right|(x\to0)$均不是实数，
+$|\sin x|,\ |2x|(x\to0)$是比任何正实数都小的量，$\left|\dfrac1x\right|,\ \left|\dfrac1{x^2}\right|(x\to0)$是比任何正实数都大的量．\par}
+\vspace{2.75mm}\BookBodyPart 超实数与极限的关系与运算．\par
+先举个例子．如
+\BookBodyFloatRight{3.8mm}{\input{pages/figures/figure-078-sinc-core.tex}}
+\BookCDisplay{\lim_{x\to0}\dfrac{\sin x}{x}=1\text{，}}
+\vspace{2.0mm}\BookCItemReset
+\noindent 其中，\BookCItemInline{core-l01-real-operation}$\dfrac{\sin x}{x}$在未作极限运算时，为\BookCArrowUnder{实数运算}{}．\par
+\BookCItem{$\lim\limits_{x\to0}\dfrac{\sin x}{x}$称为\BookCArrowUnder{趋核运算}{}，此时的$\dfrac{\sin x}{x}$称为\BookCArrowUnder{超实数}{}，$\lim\limits_{x\to0}\dfrac{\sin x}{x}$的结果为\BookCArrowUnder{其核值$1$}{}．于是}{core-l01-nuclear-operation}
+\vspace{1.75mm}\BookStar\,设$\lim\limits_{x\to x_0}f(x)=A$，其运算（及其运算顺序）为
+\BookCLetterReset
+\BookCLetter{core-l01-order-real}$f(x)$为实数运算．\par
+\BookCLetter{core-l01-order-nuclear}$\lim\limits_{x\to x_0}f(x)$为趋核运算，$A$为核值，当$A$唯一时，称趋核运算存在，$\lim\limits_{x\to x_0}f(x)$存在；否则称趋核运算不存在，$\lim\limits_{x\to x_0}f(x)$不存在．\par
+如$\lim\limits_{x\to0}\BookCMathMark{(x-x)}{实数运算}=\BookCMathMark{\lim\limits_{x\to0}0=0}{趋核运算$=$核值$0$}$．\par
+\vspace{3.5mm}
+再如，$\lim\limits_{x\to0}(x-\sin x)\ne\lim\limits_{x\to0}(x-x)=0$，当然不等，$\lim\limits_{x\to0}(x-\sin x)$首先要作实数运算．由于$\sin x\ne x$，
+\BookCMathMark{x-\sin x\ne x-x}{实数运算错误}，故趋核运算便无从谈起了．\par

@@ -1,0 +1,66 @@
+% Source page: pages-354; continue example 13.3 and open 13.4.
+\BookAEPage{354}{17.25}{.45}{17.0}
+\BookAEChoices{\BookAEChoice{003}{A}{\(\displaystyle\BookAEPdAt fx{(0,1)}\) 不存在，\(\displaystyle\BookAEPdAt fy{(0,1)}\) 存在}}
+ {\BookAEChoice{003}{B}{\(\displaystyle\BookAEPdAt fx{(0,1)}\) 存在，\(\displaystyle\BookAEPdAt fy{(0,1)}\) 不存在}}
+\BookAEGap{3.9}
+\BookAEChoices{\BookAEChoice{003}{C}{\(\displaystyle\BookAEPdAt fx{(0,1)},\ \BookAEPdAt fy{(0,1)}\) 均存在}}
+ {\BookAEChoice{003}{D}{\(\displaystyle\BookAEPdAt fx{(0,1)},\ \BookAEPdAt fy{(0,1)}\) 均不存在}}
+\BookAEGap{2.7}
+\BookAnalysis{\(\displaystyle\BookAEPdAt fx{(0,1)}
+ =\lim_{\Delta x\to0}\frac{f(0+\Delta x,1)-f(0,1)}{\Delta x}
+ =\lim_{\Delta x\to0}\frac{\ln(1+\BookAEBoxMark{ae354ln}{|\Delta x\cdot\sin1|})-0}{\Delta x}\)．}
+\BookABArrow{ae354ln}{north east}{11.8}{1.2}{west}{11}{181}{\(\to0\)．}
+\BookABTip{ae354ln}{east}{8.9}{-2.5}{west}{利用当 \(x\to0\) 时，\(\ln(1+x)\sim x\)}
+\BookAEGap{1.7}
+\BookAELeft{6.9}{\BookAEPdAt fy{(0,1)}
+ =\lim_{\Delta y\to0}\frac{f(0,1+\Delta y)-f(0,1)}{\Delta y}
+ =\lim_{\Delta y\to0}\frac{\ln(1+\Delta y)-0}{\Delta y}\text{．}}
+\BookAEGap{1.80}
+\begin{booksolution}
+\BookAEChosen{003}{A}\par
+\BookAEGap{1.80}
+因为 \(f(x,y)=\ln\bigl(y+|x\sin y|\bigr)\)，所以\par
+\BookAEGap{2.6}
+\BookAEEq{f(0,1)=\ln(1+0)=0,\ f(x,1)=\ln(1+|x\sin1|),\
+ f(0,y)=\ln(y+0)=\ln y\text{，}}
+\BookAEGap{3.0}
+\BookABPrompt{因此}{\BookAEPdAt fx{(0,1)}
+ =\lim_{x\to0}\frac{f(x,1)-f(0,1)}{x-0}
+ =\lim_{x\to0}\frac{\ln(1+|x\sin1|)}x=\lim_{x\to0}\frac{|x\sin1|}x\text{，}}
+\BookAEGap{3.55}
+\BookAEEq{\BookAEPdAt fy{(0,1)}=\lim_{y\to1}\frac{f(0,y)-f(0,1)}{y-1}
+ =\lim_{y\to1}\frac{\ln y}{y-1}=\lim_{y\to1}\frac1y=1\text{，}}
+\BookAEGap{3.40}
+\noindent 所以 \(\displaystyle\BookAEPdAt fx{(0,1)}\) 不存在，\(\displaystyle\BookAEPdAt fy{(0,1)}\) 存在．\par
+\end{booksolution}
+\BookAEGap{6.40}
+\begin{bookhcontinuednote}{note-l13-003-partial-definitions}
+\BookAENoteSpace{17.8}{.78}
+\(\displaystyle f_x'(x_0,y_0)=\lim_{\Delta x\to0}\frac{\BookAEBoxMark{ae354increment}{f(x_0+\Delta x,y_0)-f(x_0,y_0)}}{\Delta x}\)\par
+\BookABArrow{ae354increment}{east}{7.8}{.0}{west}{0}{178}{增量式}
+\BookAEGap{3.25}
+\BookAELeft{28.65}{\BookAELabelMath{}{20.4mm}{\(x_0+\Delta x=x\)}
+ \lim_{x\to x_0}\frac{\BookAEBoxMark{ae354difference}{f(x,y_0)-f(x_0,y_0)}}{x-x_0}\text{．}}
+\BookABArrow{ae354difference}{east}{5.0}{.35}{west}{3}{184}{函数差值式}
+\BookAEGap{3.65}
+\noindent\BookIAlignedRow[5.55mm]{同理，\(\displaystyle f_y'(x_0,y_0)=\lim_{\Delta y\to0}\frac{f(x_0,y_0+\Delta y)-f(x_0,y_0)}{\Delta y}
+ \BookAELabelMath{}{20.4mm}{\(y_0+\Delta y=y\)}\lim_{y\to y_0}\frac{f(x_0,y)-f(x_0,y_0)}{y-y_0}\)．}\par
+\end{bookhcontinuednote}
+\end{bookexample}
+\BookABPace{17.25}
+\BookAEGap{3.65}
+\begin{bookexample}{ex-l13-004}
+\BookABMark{ae354split}{设}函数 \(f(t)\) 连续，令 \(F(x,y)=\BookABI0{x-y}{(x-y-t)f(t)}{t}\)，则\BookAEAsk ．\par
+\BookABArrow{ae354split}{north west}{7.9}{3.65}{west}{45}{182}{可拆分型}
+\BookAEGap{1.0}
+\BookAEChoices{\BookAEChoice{004}{A}{\(\displaystyle\BookAEPd Fx=\BookAEPd Fy,\ \BookAESecond F{\partial x^2}=\BookAESecond F{\partial y^2}\)}}
+ {\BookAEChoice{004}{B}{\(\displaystyle\BookAEPd Fx=\BookAEPd Fy,\ \BookAESecond F{\partial x^2}=-\BookAESecond F{\partial y^2}\)}}
+\BookAEGap{1.2}
+\BookAEChoices{\BookAEChoice{004}{C}{\(\displaystyle\BookAEPd Fx=-\BookAEPd Fy,\ \BookAESecond F{\partial x^2}=\BookAESecond F{\partial y^2}\)}}
+ {\BookAEChoice{004}{D}{\(\displaystyle\BookAEPd Fx=-\BookAEPd Fy,\ \BookAESecond F{\partial x^2}=-\BookAESecond F{\partial y^2}\)}}
+\BookAEGap{.70}
+\begin{booksolution}
+\BookAEChosen{004}{C}\par
+\BookAEGap{.9}
+由题知，\(F(x,y)=x\BookABI0{x-y}{f(t)}t-y\BookABI0{x-y}{f(t)}t-\BookABI0{x-y}{tf(t)}t\)，则\par
+

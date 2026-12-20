@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0mm]
+ \draw[bookbluedir] (0,0)--(59.5,0);
+ \draw[bookbluecurve] (26.8,0)--(26.8,1.7);
+ \node[bookbluegraph,below] at(26.8,0){$\infty$};
+ \foreach \x/\y in {24.2/2.0,23.05/4.90,21.85/7.65,20.72/10.35}{
+  \draw[bookbluecurve] (\x,\y) to[bend left=25] ++(2.0,.78);}
+ \foreach \x/\y in {28.03/2.13,29.31/4.81,30.39/7.59,31.58/10.26}{
+  \draw[bookbluecurve] (\x,\y+.65)to[bend left=30]++(2.0,-.88);}
+ \foreach \x/\y in {21.44/-2.89,19.64/-5.04,17.63/-7.03,15.25/-9.20}{
+  \draw[bookbluecurve] (\x,\y)to[bend right=31]++(1.77,-1.36);}
+ \foreach \x/\y in {33.07/-3.02,35.34/-5.05,37.42/-7.13,39.60/-9.31}{
+  \draw[bookbluecurve] (\x,\y)to[bend left=34]++(-1.68,-1.29);}
+ \node[bookbluegraph,anchor=west] at(62.3,0){\BookSmallHand{$x\to\infty$ 分为 $x\to+\infty$，$x\to-\infty$ 两种情况}};
+ \node[bookbluegraph] at(34.0,15.3){$\dfrac1{f(x)}$};
+ \node[bookbluegraph,anchor=west] at(42.4,14.9){\BookSmallHand{$f(x)$ 是无穷小，但不是零，$\dfrac1{f(x)}$ 就是无穷大}};
+ \draw[bookbluedir] (34.3,11.9)to[bend right=16](43.5,12.45);
+\end{tikzpicture}

@@ -1,0 +1,37 @@
+% 原印59，承58解的最后一句；没有重印解签。
+\BookBodyPacing{16.62}\setlength\parskip{.50mm}\vspace*{-.65mm}
+\noindent 调性与$f(x)$的正负相关，$f(|x|)$为偶函数，在$(-\infty,+\infty)$上无单调性[见\BookJRef{ap01-symmetry}{附录1(2)的}\BookJRef{ap01-absolute-output}{\BookCirc{5}}，\BookJRef{ap01-absolute-input}{\BookCirc{6}}]，故选\BookBodyChoiceRef{D}．
+\end{booksolution}
+\BookMethod{$f(ax),af(x)$等可参考\BookBodyAppendix{附录1}．}
+\BookFormula{$f(x)$与$f(-x)$关于$y$轴对称；$f(x)$与$-f(x)$关于$x$轴对称；$f(x)$与$-f(-x)$关于原点对称．}
+\end{bookexample}
+\BookBodyPacing{16.62}\setlength\parskip{.50mm}
+\vspace{3.0mm}\BookPropertyHeading[\BookBodyArrow{这个是四大特性中最重要的性质，原因：\BookCirc{1}题目易出；\BookCirc{2}对称美．}]{奇偶性}{prop-l01-parity}
+设$f(x)$的定义域$D$关于原点对称（若$x\in D$，则$-x\in D$）．如果对于任一$x\in D$，恒有$f(-x)=f(x)$，则称$f(x)$为\textbf{偶函数}．如果对于任一$x\in D$，恒有$f(-x)=-f(x)$，则称$f(x)$为\textbf{奇函数}．我们熟知的是，偶函数的图形关于$y$轴对称，奇函数的图形关于原点对称．\par
+\vspace{3.7mm}\begin{booknoteowner}{note-l01-parity}
+\begin{booknote}[top=1.7mm,bottom=1.55mm,before skip=1.30mm]\BookBodyPartReset\BookBodyPointReset
+\BookBodyPacing{18.35}\BookNoteFont
+那么，怎么做题呢？要想会做题需要有：\BookBodyPoint 原材料（我们正在学习的各种基础知识）；\BookBodyPoint 技术．\par
+我们继续来看原材料．\par
+\BookBodyPart 前提：定义域关于原点对称．\par
+\BookBodyPart 基本类型．\par
+\BookBodyPointReset
+\BookBodyPoint$f(x)+f(-x)$必是偶函数．\par
+如$\dfrac{\mathrm e^x+\mathrm e^{-x}}2$．\hspace{1mm}
+\input{pages/figures/figure-059-cosh.tex}\par
+\BookSmallHand{双曲余弦，记住图像}\par
+如$\sqrt[3]{(1+x)^2}+\sqrt[3]{(1-x)^2}$．\par
+\BookBodyPoint$f(x)-f(-x)$必是奇函数．\par
+如$\dfrac{\mathrm e^x-\mathrm e^{-x}}2$．\hspace{1mm}
+\input{pages/figures/figure-059-sinh.tex}\par
+\BookSmallHand{双曲正弦\quad\BookBodyArrow{}}%
+\BookSmallHand{反函数\qquad$y=\ln(x+\sqrt{x^2+1})$（反双曲正弦）}\par
+如$\ln\dfrac{1+x}{1-x}=\ln(1+x)-\ln(1-x)$．
+\hspace{1mm}\input{pages/figures/figure-059-logratio.tex}\par
+对任一函数$f(x)$，令$u(x)=\dfrac12[f(x)+f(-x)]$，
+$v(x)=\dfrac12[f(x)-f(-x)]$，则$u(x)$是偶函数，$v(x)$是奇函数．由
+\BookBodyDisplay{f(x)=\tfrac12[f(x)+f(-x)]+\tfrac12[f(x)-f(-x)]=u(x)+v(x)\text{，}}
+\noindent 可知任何一个函数都可以写成一个奇函数与一个偶函数之和的形式．（重要结论）\par
+\BookBodyPoint$f[\varphi(x)]$（内偶则偶，内奇同外）．
+\raisebox{-3.05mm}[0pt][0pt]{\BookBodyArrow{\shortstack[l]{若内层是偶，不管外面函数，复合起来一定是偶\\函数，这是内偶则偶；若内层是奇，则复合函数\\奇偶性与外层函数奇偶性一致，这是内奇同外}}}\par\vspace{2mm}
+\end{booknote}

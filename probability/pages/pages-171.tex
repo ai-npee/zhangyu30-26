@@ -1,0 +1,68 @@
+% Same normal-distribution note as 170, no duplicate note emblem.
+\bookbody{9.49}{16.6}\vspace*{-1.05mm}
+\probBSevPanel{210.4mm}{2.45mm}{15.7}
+\noindent 于是\(\displaystyle(\symbf x-\symbf\mu)^{\mathsf T}\symbf\Sigma^{-1}
+(\symbf x-\symbf\mu)
+ =[x-\mu_1,y-\mu_2]\cdot\frac1{1-\rho^2}\!
+ \begin{bmatrix}
+  \dfrac1{\sigma_1^2}&-\dfrac{\rho}{\sigma_1\sigma_2}\\[1mm]
+  -\dfrac{\rho}{\sigma_1\sigma_2}&\dfrac1{\sigma_2^2}
+ \end{bmatrix}\!
+ \begin{bmatrix}x-\mu_1\\y-\mu_2\end{bmatrix}\)，
+\vspace{6.05mm}
+\par\noindent 故\(\displaystyle f(x,y)=\frac1{2\pi\sigma_1\sigma_2\sqrt{1-\rho^2}}
+\mathrm e^{-\frac12\cdot\frac1{1-\rho^2}\left[
+ \left(\frac{x-\mu_1}{\sigma_1}\right)^2+\left(\frac{y-\mu_2}{\sigma_2}\right)^2-
+ 2\rho\,\frac{(x-\mu_1)(y-\mu_2)}{\sigma_1\sigma_2}\right]}\)．
+\vspace{2.5mm}
+\par 事实上，对于\(n\)元正态分布，其概率密度为
+\vspace{4.75mm}
+\probBSevRow{\hspace{4.5mm}\probBSevTxt{bsevnndensity}{\(\displaystyle
+ f(x_1,x_2,\cdots,x_n)=\frac{\mathrm e^{-\frac12(\symbf x-\symbf\mu)^{\mathsf T}
+  \symbf\Sigma^{-1}(\symbf x-\symbf\mu)}}{(2\pi)^{\frac n2}|\symbf\Sigma|^{\frac12}}\)}}
+\vspace{32.0mm}
+\probBSevRow{(2) 含参概率密度的结构：设函数}
+\vspace{1.1mm}
+\probBSevRow{\(f(x,y)=k_0\,\mathrm e^{-(ax^2+by^2+cxy+dx+ey+f)}\)，则}
+\vspace{2.0mm}
+\probDisplay{\begin{aligned}
+ &ax^2+by^2+cxy+dx+ey+f\\[1.15mm]
+ ={}&a(x+m)^2+b(y+n)^2+c(x+m)(y+n),
+ \end{aligned}}
+\vspace{2.0mm}
+\probEqPrefix{故}{\begin{cases}
+ 2am+cn=d,\\[1.75pt]
+ 2bn+cm=e,\\[1.75pt]
+ \mbox{\probBSevTxt{bsevncheck}{$am^2+bn^2+cmn=f$}}.
+ \end{cases}}
+\vspace{3.0mm}
+\probBSevRow{\(\displaystyle \text{且}\begin{cases}
+ a=\dfrac1{2(1-\rho^2)\sigma_1^2},\\[1.2mm]
+ b=\dfrac1{2(1-\rho^2)\sigma_2^2},\\[1.2mm]
+ c=\dfrac{-\rho}{(1-\rho^2)\sigma_1\sigma_2},\\[1.2mm]
+ k_0=\dfrac1{2\pi\sigma_1\sigma_2\sqrt{1-\rho^2}},
+ \end{cases}\quad\text{于是有}\ \rho=-\frac{c}{2\sqrt{ab}}\)．}
+\vspace{4.2mm}
+\probBSevRow{如\(\displaystyle f(x,y)=\frac1{2\pi}\mathrm e^{-\left(x^2+\frac{y^2}2+xy-11x-7y+\frac{65}2\right)}\)，则有}
+\vspace{1.65mm}
+\probDisplay{\begin{aligned}
+ &\mbox{\probBSevTxt{bsevnexpoly}{$\displaystyle x^2+\frac{y^2}2+xy-11x-7y+\frac{65}2$}}\\[2.25mm]
+ ={}&\mbox{\probBSevTxt{bsevnexend}{$\displaystyle (x+m)^2+\frac12(y+n)^2+(x+m)(y+n)$}}\,,
+ \end{aligned}}
+\probBSevEndPanel
+\probAside{\probAt{51.0mm}{156.0mm}{此式不独立}%
+ \probBSevIto{78.8}{159.5}{66.0}{158.6}{165}%
+ \probAt{133.5mm}{208.1mm}{\(\displaystyle\begin{cases}a=1,\\ b=\frac12,\\ c=1.\end{cases}\)}%
+ \probBSevIto{113}{215.0}{132.7}{215.9}{-53}%
+ \probAt{130.5mm}{226.35mm}{\(\displaystyle\rho=-\frac c{2\sqrt{ab}}=-\frac{\sqrt2}{2}\)}%
+ \probBSevIto{123.7}{226.7}{129.9}{230.45}{-27}}
+\probBFifteenArt{108.5mm}{27.4mm}{\input{pages/figures/b17-p171-b-c.tex}}
+\probBFifteenArt{76.2mm}{67mm}{%
+ \begin{tikzpicture}[x=1mm,y=-1mm,annotblue,line width=.46pt,>=Straight Barb]
+ \node[anchor=north west,inner sep=0pt,align=left]at(8.1,0){\bookannotation{\(\displaystyle
+  \symbf x=\begin{bmatrix}x_1\\x_2\\\vdots\\x_n\end{bmatrix},\
+  \symbf\mu=\begin{bmatrix}\mu_1\\\mu_2\\\vdots\\\mu_n\end{bmatrix}\)}};
+ \node[anchor=north west,inner sep=0pt,align=left]at(8.1,25){\bookannotation{\(\displaystyle
+  \symbf x-\symbf\mu=\begin{bmatrix}x_1-\mu_1\\x_2-\mu_2\\\vdots\\x_n-\mu_n\end{bmatrix}\)}};
+ \draw[->](0,5.4)to[out=-12,in=167](7,7.2);
+ \end{tikzpicture}}

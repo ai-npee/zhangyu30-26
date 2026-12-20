@@ -1,0 +1,46 @@
+% Original printed 194, with two true numbered vector plots in the cyan notes.
+\BookOStart{194}{21.0}{.85}
+\BookGeoMinor{二阶可导点是拐点的必要条件}{minor-l05-inflection-necessary}{inflection-necessary}{}
+\vspace{1.0mm}
+设 \(f''(x_0)\) 存在，且点 \((x_0,f(x_0))\) 为曲线的拐点，则 \(f''(x_0)=0\)．\par
+\begin{booknote}[before skip=1.65mm,after skip=3.15mm,top=2.55mm,bottom=2.20mm]
+\BookONotePace{18.7}
+事实上，若点 \((x_0,f(x_0))\) 为曲线 \(y=f(x)\) 的拐点，则只有以下两种情况：\par
+\vspace{.8mm}
+\indent(1)\ \BookOMeasure{o194Exists}{\(f''(x_0)=0\)}，如 \(y=x^3\) 在 \((0,0)\) 处的情形，如\BookOPanelFirst{fig-l05-004}{5-4}{a}所示．%
+\BookOCallout{o194Exists.south}{0}{-5.6}{north}{north}{270}{90}{二阶导数存在必为 \(0\)}\par
+\vspace{7.75mm}
+\indent(2)\ \BookOMeasure{o194Absent}{\(f''(x_0)\) 不存在}，如 \(y=\sqrt[3]{x}\) 在 \((0,0)\) 处的情形，如\BookOPanelOther{fig-l05-004}{5-4}{b}所示．%
+\BookOCallout{o194Absent.south}{0}{-5.75}{north}{north}{270}{90}{二阶导数不存在的点也有可能是拐点}\par
+\vspace{2.2mm}
+\BookOFig[1.25]{fig-l05-004}{\input{art/fig-l05-004}}
+\end{booknote}
+\BookGeoMinor{判别拐点的第一充分条件}{minor-l05-inflection-first}{inflection-first}
+ {\BookOArrowText{判别拐点最常用的方法．}}
+\vspace{1.1mm}
+设 \(f(x)\) 在点 \(x=x_0\) 处连续，在点 \(x=x_0\) 的某去心邻域 \(\mathring U(x_0,\delta)\) 内二阶导数存在，且在该点的左、右邻域内\BookOMeasure{o194Sign}{\(f''(x)\) 变号}（无论是由正变负，还是由负变正），则点 \((x_0,f(x_0))\) 为曲线的\textbf{拐点}．%
+\BookOCallout{o194Sign.south}{2.7}{-4.35}{north west}{north west}{285}{102}{需借助左、右邻域二阶导数的正负变化}\par
+\vspace{11.8mm}
+\begin{booknotetail}[top=3.6mm,bottom=5.65mm,after skip=4.05mm]
+\BookONotePace{24.2}
+\BookONoteFig{%
+ \noindent\hspace*{2em}\BookNoteBadge\,\((x_0,f(x_0))\) 为曲线 \(y=f(x)\) 的拐点，并不要求 \(f(x)\) 在点 \(x_0\) 的导数存在，如 \(y=\sqrt[3]{x}\) 在 \(x=0\) 的情形，如\BookKFigFirst{fig-l05-005}{5-5}所示，其中 \(y'=\dfrac13x^{-\frac23},\;y''=-\dfrac29x^{-\frac53}\)，当 \(x>0\) 时，\(y''<0\)；当 \(x<0\) 时，\(y''>0\)，故点 \((0,0)\) 为曲线 \(y=\sqrt[3]{x}\) 的拐点，但在该点的导数不存在．\par
+}{\BookOFig[.45]{fig-l05-005}{\BookOCubeRootPlot{.93}}}\par
+\end{booknotetail}
+\BookGeoMinor{判别拐点的第二充分条件}{minor-l05-inflection-second}{inflection-second}{}
+\vspace{.9mm}
+\BookOIndentLine{设 \(f(x)\) 在 \(x=x_0\) 的某邻域内三阶可导，且 \(f''(x_0)=0\)，\(f'''(x_0)\ne0\)，则点 \((x_0,f(x_0))\) 为曲线的\textbf{拐点}．}
+\vspace{2.9mm}
+\begin{bookOcontinuednote}{note-l05-second-sufficient}
+\begin{booknotetail}[before skip=2.3mm,after skip=0pt,top=2.9mm,bottom=2.4mm]
+\BookONotePace{19.6}
+\BookOIndentLine{\BookNoteBadge\,上述第二充分条件的证明如下：由于
+\(f'''(x_0)=\BookGeoQ{\lim_{x\to x_0}\frac{f''(x)-f''(x_0)}{x-x_0}
+ =\lim_{x\to x_0}\frac{f''(x)}{x-x_0}}\ne0\)，不妨设 \(f'''(x_0)>0\)．}
+\vspace{3.9mm}
+由保号性可知：\par
+\BookOItemGroup
+\indent\BookOItem{l05-inflection-second-left}当 \(x\in(x_0-\delta,x_0)\) 时，\(x-x_0<0\)，所以 \(f''(x)<0\)，即曲线在 \(x_0\) 的左邻域为凸的．\par
+\indent\BookOItem{l05-inflection-second-right}当 \(x\in(x_0,x_0+\delta)\) 时，\(x-x_0>0\)，所以 \(f''(x)>0\)，即曲线在 \(x_0\) 的右邻域为凹的．\par
+\end{booknotetail}
+% Thus the point is an inflection point: the original conclusion is on 195.

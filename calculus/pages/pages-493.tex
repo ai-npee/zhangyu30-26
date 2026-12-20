@@ -1,0 +1,59 @@
+% 同例16.36先续因式，再解与注。例16.37分析/解接入494。
+\BookASPage{493}{17.1}{.34}{18.3}
+\indent 由 \(1+x^3=(1+x)(1-x+x^2)\)，故当 \(x\ne-1\) 时，有 \BookASM{\dfrac{1+x^3}{1+x}=1-x+x^2}．\par
+\BookASG{3.15}
+\begin{booksolution}
+应填 \BookASM{\BookASS{(-1)^{n-1}\dfrac{x^{3n}-x^n}{n}}(-1<x\leqslant1)}．\par
+\BookASG{3.1}
+\indent 由于当 \(x\ne-1\) 时，
+ \BookASM{\ln(1-x+x^2)=\ln}\BookAQUnder{as493-logquot}{\BookASM{\dfrac{1+x^3}{1+x}}}%
+ \BookASM{{}=\ln\lvert1+x^3\rvert-\ln\lvert1+x\rvert}，且\par
+\BookNOverlay{%
+ \node[anchor=north west,inner sep=0pt](as493-logs)at([xshift=-47mm,yshift=-4.2mm]as493-logquot.south west)
+ {\BookASBlueBox{25}{利用对数公式：\\[.7mm]\(\displaystyle\ln\dfrac ba=\ln b-\ln a\)；\\[.6mm]\(\ln ab=\ln a+\ln b\)}};
+ \draw[aq arrow](as493-logquot.south west)to[out=185,in=38]([yshift=.55mm]as493-logs.north east);}
+\BookASG{2.35}
+\BookASD{\ln\lvert1+x^3\rvert=\BookASS{(-1)^{n-1}\dfrac{(x^3)^n}{n}}\
+ (-1<x^3\leqslant1\text{，即 }-1<x\leqslant1)\text{，}}
+\BookASG{1.80}
+\BookASD{\ln\lvert1+x\rvert=\BookASS{(-1)^{n-1}\dfrac{x^n}{n}}\ (-1<x\leqslant1)\text{，}}
+\BookASG{2.15}
+\noindent 于是\par
+\BookASG{1.58}
+\BookASD{\ln(1-x+x^2)=\BookASS{(-1)^{n-1}\dfrac{(x^3)^n}{n}}
+  -\BookASS{(-1)^{n-1}\dfrac{x^n}{n}}
+  =\BookASS{(-1)^{n-1}\dfrac{x^{3n}-x^n}{n}}\ (-1<x\leqslant1)\text{．}}
+\end{booksolution}
+\BookASG{3.9}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.35mm,bottom=2.35mm]
+\BookAQCyan{18.2}有的考生可能会把 \(\ln(1-x+x^2)\) 中的 \(-x+x^2\) 看成一个整体进行展开，这样是不对的，
+ 题干要的是关于 \(x\) 的展开式．
+\end{booknote}
+\end{bookexample}
+\BookASG{4.15}
+\begin{bookexample}{ex-l16-037}
+将函数 \BookASM{f(x)=\arctan\dfrac{1+x}{1-x}} 展开为 \(x\) 的幂级数．\par
+\BookASG{1.9}
+\BookAnalysis{因为所给函数和我们已知的幂级数相差甚远，无法通过简单恒等变形得到，所以需要想到先积后导或先导后积公式．}
+\BookASG{2.8}
+\begin{booksolution}
+\BookNFitAfterBadge{8.3mm}{\BookASM{f'(x)=}
+ \BookAQMathMark{as493-composite}{\left(\arctan\dfrac{1+x}{1-x}\right)'}
+ \BookASM{{}=\dfrac{1}{1+\left(\dfrac{1+x}{1-x}\right)^2}\cdot\dfrac{(1-x)+(1+x)}{(1-x)^2}
+ =\dfrac{(1-x)^2}{2(1+x^2)}\cdot\dfrac{2}{(1-x)^2}}}\par
+\BookASArrow{as493-composite.south west}{-1.55}{-4.3}{north east}{-128}{53}{%
+ \BookASBlueBox{27}{这个是复合函数求导，需要记住，它与 \(\arctan x\) 的导函数一样}}
+\BookASArrow{as493-composite.south}{.2}{-4.3}{north west}{-88}{90}{\(x=1\) 是跳跃间断点}
+\BookASG{8.85}
+\BookASD{{}=\dfrac1{1+x^2}=\dfrac1{1-(-x^2)}=\BookASS[0]{(-1)^n x^{2n}}\text{，}\ -1<x<1\text{．}}
+\BookASG{1.9}
+\indent 对 \(f'(x)\) 逐项积分，下限取在 \(x_0=0\) 处的变上限积分，得\par
+\BookASG{1.5}
+\BookASD{\BookASDT 0x{f'(t)}=\int_0^x\left[\BookASS[0]{(-1)^n t^{2n}}\right]\,\mathrm dt
+ =\BookASS[0]{(-1)^n\int_0^x t^{2n}\,\mathrm dt}}
+\BookASG{2.45}
+\BookASD{{}=\BookASS[0]{\dfrac{(-1)^n}{2n+1}x^{2n+1}}\text{，}\ -1<x<1\text{，}}
+\BookASG{1.9}
+\noindent 则 \BookASM{f(x)=f(0)+\BookASS[0]{\dfrac{(-1)^n}{2n+1}x^{2n+1}}
+ =\dfrac\pi4+\BookASS[0]{\dfrac{(-1)^n}{2n+1}x^{2n+1}}}\(,\ -1<x<1\)．\par
+% 原印494续同解的两个端点。

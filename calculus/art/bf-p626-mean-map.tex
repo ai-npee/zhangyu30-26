@@ -1,0 +1,32 @@
+% 选学三导图第一眼：左侧连续检索下箭头，四主支交错深入真实方法。
+\begin{tikzpicture}[x=1mm,y=-1.06mm]
+\path[use as bounding box](0,0)rectangle(149.2,84.8);
+\BookBESearchRail{6.0}{0}{84.0}
+\node[be target](bfmap-target)at(77.45,6.1){\BookBFJ{optional-mean-and-calculation}{用计算方法大观作证明}};
+\draw[be longarrow](32.7,6.1)--(bfmap-target.west);
+\node[be ink,anchor=south west]at(33.9,5.2){\BookBFJ{optional-rule-goal}{盯住目标}};
+\node[be heading](bfmap-n)at(41.2,21.9){\BookBFMeanMap{mean-newton}{1. 牛顿插值辅助法}};
+\node[be heading](bfmap-l)at(65.0,33.9){\BookBFMeanMap{mean-linear}{2. 直线近似法}};
+\node[be heading](bfmap-t)at(91.9,21.9){\BookBFMeanMap{mean-trapezoid}{3. 梯形近似法}};
+\node[be heading](bfmap-r)at(118.0,33.9){\BookBFMeanMap{mean-rectangle}{4. 矩形近似法}};
+\draw[be wire](bfmap-target.south)--(77.45,14.4)
+ (41.2,14.4)--(118.0,14.4)
+ (41.2,14.4)--(bfmap-n.north)
+ (65.0,14.4)--(bfmap-l.north)
+ (91.9,14.4)--(bfmap-t.north)
+ (118.0,14.4)--(bfmap-r.north);
+\node[be heading](bfmap-n2)at(33.2,46.1){\BookBFMeanMapDetail{mean-newton}{1. 牛顿插值辅助法}};
+\node[be heading](bfmap-l2)at(111.25,46.1){\BookBFMeanMapDetail{mean-linear}{2. 直线近似法}};
+\BookBEDetailArrow{bfmap-n2}
+\BookBEDetailArrow{bfmap-l2}
+\node[be detail,align=left,text width=47.8mm,anchor=north] (bfmap-nx)at(36.8,53.4)
+ {\BookBFJ{optional-mean-newton-case-one}{\BookCirc{1}给出三个点；}\\
+  \BookBFJ{optional-mean-newton-case-two}{\BookCirc{2}给出两个点和第三点的导数值 \(f'(x_3)=y_3\)；}\\
+  \BookBFJ{optional-mean-newton-case-three}{\BookCirc{3}给出两个点和一个积分值 \(\displaystyle\BookBFI{a_0}{b_0}{f(x)}=c_0\)}};
+\node[be detail,align=left,text width=72.7mm,anchor=north] (bfmap-lx)at(110.45,53.4)
+ {设 \(f(x)\) 在 \([a,b]\) 上连续，在 \((a,b)\) 内二阶可导，则存在 \(\xi\in(a,b)\)，使
+  \\[.7mm]\BookBFMaxWidth{72.0mm}{\(\displaystyle f(x)=\BookBFSegment+\)}\\[.7mm]
+  \(\displaystyle\BookBFMeanErr\)};
+\draw[be wire](bfmap-n2.south)|-(33.2,51.4)-|(bfmap-nx.north)
+ (bfmap-l2.south)|-(111.25,51.4)-|(bfmap-lx.north);
+\end{tikzpicture}

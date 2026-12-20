@@ -1,0 +1,59 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBthirteen}[2026/12/19 Original folios 122--131]
+\RequirePackage{foundationlinearBtwelve}
+\newcommand\BThirteenLoadChapterMap{\BTwelveLoadChapterMap
+ \BElevenChFourActivate{common}\BElevenChFourActivate{equivalent-systems}}
+% The complete right-column fit is independent of the neighboring pivot column.
+\newcommand\BThirteenAugThree[3]{%
+ \left[\vcenter{\hbox{\begin{tikzpicture}[inner sep=0pt,outer sep=0pt,ampersand replacement=\&]
+ \matrix[matrix of math nodes,nodes={anchor=center,inner xsep=.54mm,inner ysep=.42mm,minimum height=4.42mm},
+ row sep=.11mm,column sep=.50mm](#1){#2};
+ \node[overlay,fit={(#1-1-3)(#1-2-3)(#1-3-3)}](#1-left){};
+ \node[overlay,fit={(#1-1-4)(#1-2-4)(#1-3-4)}](#1-right){};
+ \coordinate[overlay](#1-mid)at($(#1-left.east)!.5!(#1-right.west)$);
+ \draw[overlay,black!79,dash pattern=on .33mm off .34mm,line width=.134mm](#1-mid|-#1.north)--(#1-mid|-#1.south);
+ #3\end{tikzpicture}}}\right]}
+\newcommand\BThirteenMathInk[3]{%
+ \node[inner sep=0pt,anchor=center,text=LinR3Pen,font=\booknotefont]at(#1,#2){\(\displaystyle #3\)};}
+\newcommand\BThirteenLocalEq[3]{\LinAt{btt-eq-#1}\LinGo{btt-firstref-#1}{#3}}
+\newcommand\BThirteenFirstRef[2]{\LinAt{btt-firstref-#1}\LinGo{btt-eq-#1}{#2}}
+\newcommand\BThirteenLocalRef[2]{\LinGo{btt-eq-#1}{#2}}
+\newcommand\BThirteenPart[3]{\BElevenPartMark{#1}{btt-#2}{#3}}
+\newcommand\BThirteenEta{\BS\eta}
+\newcommand\BThirteenXi{\BS\xi}
+\newcommand\BThirteenRn[1]{[#1]^{\mathrm T}}
+\newcommand\BThirteenExNineAns{k_1\BThirteenRn{-1,0,3,-4}+k_2\BThirteenRn{-1,4,3,-12}+
+ \left[\frac32,1,\frac12,-1\right]^{\mathrm T}}
+\newcommand\BThirteenExNineChange{\LinMat{1&1&0\\-1&1&2\\0&0&1}}
+\newcommand\BThirteenExNineCols{[\BElevenEta1,\BElevenEta2,\BElevenEta3]}
+\newcommand\BThirteenExNineCombine{[\BElevenEta1-\BElevenEta2,\BElevenEta1+\BElevenEta2,\BElevenEta3+2\BElevenEta2]}
+\newcommand\BThirteenI{\textup{（I）}}
+\newcommand\BThirteenII{\textup{（II）}}
+\newcommand\BThirteenPractice[2]{\let\BThirteenSavedAnchor\LinAt\let\BThirteenSavedBookmark\pdfbookmark
+ \def\LinAt##1{\BThirteenSavedAnchor{btt-ch4-practice}}
+ \def\pdfbookmark[##1]##2##3{\BThirteenSavedBookmark[##1]{##2}{btt-ch4-practice-bm}}
+ \BEPracticeBand{#1}{#2}
+ \let\LinAt\BThirteenSavedAnchor\let\pdfbookmark\BThirteenSavedBookmark}
+\newcounter{bttexercise}
+\newcounter{bttanswer}
+\newcommand\BThirteenEnableAnswer[1]{\csdef{BttAnswerAvailable@#1}{1}}
+\BThirteenEnableAnswer{1}\BThirteenEnableAnswer{2}\BThirteenEnableAnswer{3}
+\newcommand\BThirteenExQ[1]{%
+ \stepcounter{bttexercise}
+ \ifnum\value{bttexercise}=#1\relax\else\PackageError{foundationlinearBthirteen}{Exercise sequence drift}{Check Chapter 4 print sequence.}\fi
+ \LinAt{btt-exq-#1}\bookmark[level=2,dest=btt-exq-#1]{习题 4.#1}%
+ \ifcsdef{BttAnswerAvailable@#1}{\LinGo{btt-exa-#1}{\textbf{4.#1}}}{\textbf{4.#1}}\hspace{3.55mm}}
+\newcommand\BThirteenExA[1]{%
+ \stepcounter{bttanswer}
+ \ifnum\value{bttanswer}=#1\relax\else\PackageError{foundationlinearBthirteen}{Answer sequence drift}{Check Chapter 4 print sequence.}\fi
+ \LinAt{btt-exa-#1}\bookmark[level=2,dest=btt-exa-#1]{解答 4.#1}%
+ \LinGo{btt-exq-#1}{\textbf{4.#1}}\hspace{3.55mm}}
+\newcommand\BThirteenAnswerRole{\textbf{解}\hspace{3.33mm}}
+\newcommand\BThirteenNoteBox[4]{%
+ \path[draw=bookoutline,fill=LTNoteBG,rounded corners=1.85mm,line width=.185mm](#1,#2)rectangle(#1+#3,#4);}
+\newcommand\BThirteenSwap[4]{%
+ \path[overlay]([xshift=1.96mm]#1.east|-#1-#2-1.center)coordinate(#1-s1)
+ ([xshift=1.96mm]#1.east|-#1-#3-1.center)coordinate(#1-s2);
+ \draw[LinR3Pen,overlay,line width=.140mm,{Stealth[length=1.19mm,open]}-{Stealth[length=1.19mm,open]}]
+  (#1-s1)..controls([xshift=#4mm]#1-s1)and([xshift=#4mm]#1-s2)..(#1-s2);}
+\endinput

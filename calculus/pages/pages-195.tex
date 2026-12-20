@@ -1,0 +1,50 @@
+% Original printed 195; the conclusion still belongs to the previous blue proof.
+\BookOStart{195}{20.6}{.0}
+\begin{booknotetail}[top=2.7mm,bottom=2.72mm,after skip=3.6mm]
+\BookONotePace{19.2}
+\hspace*{2em}因此 \((x_0,f(x_0))\) 为拐点．\par
+\end{booknotetail}
+\end{bookOcontinuednote}
+\BookOPace{20.6}
+\BookGeoMinor{判别拐点的第三充分条件}{minor-l05-inflection-third}{inflection-third}{}
+\vspace{1.1mm}
+设 \(f(x)\) 在 \(x_0\) 处 \(n\) 阶\BookOMeasure{o195Der}{可导}，且 \(f^{(m)}(x_0)=0\)\BookOUnderline{o195m}{\((m=2,\cdots,n-1)\)}，\(f^{(n)}(x_0)\ne0\,(n\ge3)\)，则当 \(n\) 为奇数时，点 \((x_0,f(x_0))\) 为曲线的\textbf{拐点}．%
+\BookOCallout{o195m.north west}{13.2}{4.0}{west}{west}{49}{178}{对 \(m=1\) 无须求，故无须 \(f'(x_0)=0\)．}%
+\BookOCallout{o195Der.south east}{16.9}{-2.4}{west}{west}{343}{180}{证明可借助\BookJRef{l04-higher-taylor}{泰勒公式}或\BookJRef{lim-l01-lhopital}{洛必达法则}，无须掌握．}\par
+
+\vspace{6.8mm}
+\begin{bookjindexednote}[before skip=2.1mm,after skip=3.0mm,top=2.55mm,bottom=2.67mm]{1}
+\BookONotePace{23.0}
+上述第三充分条件的证明如下：由于 \(n\) 为奇数，因此令 \(n=2k+1\)，构造极限
+\vspace{2.9mm}
+\BookOMath{\lim_{x\to x_0}\frac{f''(x)}{(x-x_0)^{2k-1}}
+ \BookGeoHopRelation\cdots\BookGeoHopRelation\lim_{x\to x_0}
+ \frac{f^{(2k)}(x)}{(2k-1)!(x-x_0)}}
+\vspace{3.55mm}
+\BookGeoBlockMath{49.0mm}{=\lim_{x\to x_0}\frac{f^{(2k)}(x)-f^{(2k)}(x_0)}{(2k-1)!(x-x_0)}
+  =\frac1{(2k-1)!}f^{(2k+1)}(x_0)\ne0\text{．}}
+\vspace{3.15mm}
+上述\BookJRef{lim-l01-lhopital}{洛必达法则}成立的依据是最后的结果 \(\dfrac1{(2k-1)!}f^{(2k+1)}(x_0)\) 是存在的．\par
+不妨设 \(f^{(2k+1)}(x_0)>0\)，由函数极限的局部保号性知，存在 \(x_0\) 的某去心邻域，对于该邻域内的任意 \(x\)，有
+\vspace{1.85mm}
+\BookOMath{\frac{f''(x)}{(x-x_0)^{2k-1}}>0,}
+\vspace{1.85mm}
+\noindent 当 \(x\to x_0^+\) 时，\(f''(x)>0\)；当 \(x\to x_0^-\) 时，\(f''(x)<0\)，故点 \((x_0,f(x_0))\) 为曲线的拐点．\par
+\end{bookjindexednote}
+
+\begin{bookjindexednote}[before skip=2.65mm,after skip=3.0mm,top=2.75mm,bottom=2.65mm]{2}
+由上述证明过程可知，第三充分条件不需要 \(f'(x_0)=0\) 这个条件．
+\end{bookjindexednote}
+
+\begin{bookexample}{ex-l05-005}
+设函数 \(f(x)\) 满足关系式 \(f''(x)+[f'(x)]^2=\sin x\)，且 \(f'(0)=0\)，则 \(\BookJHalfOpen\) ．
+\BookOChoiceBlock{\(f(0)\) 是 \(f(x)\) 的极大值}{\(f(0)\) 是 \(f(x)\) 的极小值}
+ {点 \((0,f(0))\) 是曲线 \(y=f(x)\) 的拐点}{\(f(0)\) 不是 \(f(x)\) 的极值，点 \((0,f(0))\) 也不是曲线 \(y=f(x)\) 的拐点}
+\begin{booksolution}
+应选\BookCChoiceRef{C}．\par
+在等式 \(f''(x)+[f'(x)]^2=\sin x\) 中，令 \(x=0\)，得 \(f''(0)=0\)．\par
+在等式 \BookOMeasure{o195Sine}{\(f''(x)+[f'(x)]^2=\sin x\)} 两端对 \(x\) 求导，得%
+\BookOCallout{o195Sine.south west}{82.0}{-1.4}{west}{west}{350}{181}{\begin{tabular}{@{}l@{}}\(f''(x)=-[f'(x)]^2+\sin x\)，\(f'(x)\) 和\\\(\sin x\) 均可导，故 \(f''(x)\) 可导．\end{tabular}}\par
+\vspace{.9mm}
+\BookOMath{f'''(x)+2f'(x)f''(x)=\cos x,}
+% Same ex-l05-005 and solution continue on 196.

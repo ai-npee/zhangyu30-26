@@ -1,0 +1,57 @@
+% 核心计算原印 74，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{74}{17.3}{3.10}
+\gdef\CoreGapRatio{1.18}
+ \BookBORow[66mm]{=\sin x-\frac{\sin^3x}3-\BookBOI{2x\sin x}+2I}
+ \BookBOGap{3.825}
+ \BookBORow[66mm]{=\sin x-\frac{\sin^3x}3+\BookBODif{2x}{\cos x}+2I}
+ \BookBOGap{3.825}
+ \BookBORow[66mm]{=\sin x-\frac{\sin^3x}3+2x\cos x-2\sin x+2I\text{，}}
+ \BookBOGap{3.675}
+ \BookBOText[0pt]{故}
+ \BookBOGap{3.412}
+ \BookBOCenter{I=-x\cos x+\sin x+x\cos^3x-
+    \left[\sin x-\frac{\sin^3x}3-(-2x\cos x+2\sin x)+2I\right]\text{，}}
+ \BookBOGap{3.412}
+ \BookBOText[0pt]{解得}
+ \BookBOGap{3.338}
+ \BookBOCenter{I=\frac{x\cos^3x}{3}+\frac{\sin^3x}{9}-x\cos x+\frac23\sin x+C\text{，}}
+ \BookBOGap{3.412}
+ \BookBORow[0pt]{\text{于是，原式}=\frac{t\cos^3t}{3}+\frac{\sin^3t}{9}-t\cos t+\frac23\sin t+C
+   =\frac{\arcsin x\cdot(1-x^2)^{3/2}}{3}+\frac{x^3}9
+    -\arcsin x\cdot\BookBOrootOne+\frac23x+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.387}
+\begin{bookBJIntegralAnswer}{039}
+ 令\(\arcsin x=t,\ t\in\bigl(-\frac{\pi}2,\frac{\pi}2\bigr)\)，则
+ \(x=\sin t,\ 1-x^2=\cos^2t\)，\BookBOToNext{5}{39}{故}\par
+ \BookBORow[30mm]{\BookBOFromPrior{5}{39}{原式}=\BookBOT{\frac{t}{\cos^3t}\cdot\cos t}
+  =\BookBOT{\frac{t}{\cos^2t}}=\BookBOT{t\sec^2t}
+  =\BookBODif{t}{\tan t}=t\tan t-\BookBOT{\tan t}}
+ \BookBOGap{4.590}
+ \BookBORow[37.3mm]{=t\tan t+\ln\BookBOA{\cos t}+C
+  =\frac{x\arcsin x}{\BookBOrootOne}+\frac12\ln\BookBOA{1-x^2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{6.545}
+\begin{bookBJIntegralAnswer}{040}
+ 令\(\arcsin x=t,\ t\in\bigl(-\frac{\pi}2,\frac{\pi}2\bigr)\)，则
+ \(x=\sin t,\ 1-x^2=\cos^2t\)，故\par
+ \BookBOGap{4.803}
+ \BookBORow[22.1mm]{\BookBOOrigin=\BookBOT{\frac{\sin t\cdot t}{\cos^3t}\cdot\cos t}
+  =\BookBOT{\frac{t\sin t}{\cos^2t}}=\int t\,\BookBOD(\cos t)^{-1}
+  =\frac{t}{\cos t}-\BookBOT{\frac1{\cos t}}
+  =\frac{t}{\cos t}-\BookBOT{\frac{\cos t}{\cos^2t}}}
+ \BookBOGap{4.547}
+ \BookBORow[29.0mm]{=\frac{t}{\cos t}-\int\frac{\BookBOD(\sin t)}{1-\sin^2t}
+  =\frac{t}{\cos t}-\frac12\BookBODif{\left(\frac1{1-\sin t}+\frac1{1+\sin t}\right)}{\sin t}}
+ \BookBOGap{4.547}
+ \BookBORow[29.0mm]{=\frac{t}{\cos t}+\frac12\ln\BookBOA{\frac{1-\sin t}{1+\sin t}}
+   =\frac{\arcsin x}{\BookBOrootOne}+\frac12\ln\BookBOA{\frac{1-x}{1+x}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.567}
+\begin{bookBJIntegralAnswer}{041}
+ \BookBOLead{\BookBOOrigin=x\BookBOc-\BookBOI{x\left[\frac{\frac1a}{-\sqrt{1-\left(\frac xa\right)^2}}\right]}
+  =x\BookBOc+\BookBOmark{bo-717-one}{\BookBOI{\frac{x}{\BookBOroot}}}}
+ \BookBOrefArc{bo-717-one}{g02-014}{14}[-5.5][4.85][75][193]
+ \BookBOGap{4.633}
+ \BookBORow[29.4mm]{=x\BookBOc-\BookBOroot+C\text{．}}
+\end{bookBJIntegralAnswer}

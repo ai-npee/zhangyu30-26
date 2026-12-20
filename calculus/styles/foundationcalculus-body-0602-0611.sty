@@ -1,0 +1,108 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationcalculus-body-0602-0611}[2026/12/20 Editable folios 602--611; optional section begins]
+\RequirePackage{foundationcalculus-body-0592-0601}
+\newcommand\BookBDG[1]{\BookBBG{#1}}
+\newcommand\BookBDD[1]{\BookBBD{#1}}
+\newcommand\BookBDM[1]{\BookBBM{#1}}
+\newcommand\BookBDJ[2]{\BookBBJ{#1}{#2}}
+\newcommand\BookBDK[1]{\BookBBK{#1}}
+\newcommand\BookBDE{\mathrm e}
+\newcommand\BookBDAs{\operatorname{arsh}}
+\newcommand\BookBDAc{\operatorname{arch}}
+\newcommand\BookBDAt{\operatorname{arth}}
+\newcommand\BookBDSh{\BookBCSh}
+\newcommand\BookBDCh{\BookBCCh}
+\newcommand\BookBDTh{\BookBCTh}
+\newcounter{bookbdapequation}
+\providecommand\theHbookbdapequation{}
+\renewcommand\theHbookbdapequation{5.\arabic{bookbdapequation}}
+\newcommand\BookBDEq[2]{\par\refstepcounter{bookbdapequation}\label{eq-ap05-#1}%
+ \noindent\makebox[0pt][l]{\makebox[\linewidth][r]{(5-\arabic{bookbdapequation})}}%
+ \makebox[\linewidth][c]{\(\displaystyle#2\)}\par}
+\newcommand\BookBDEqRef[1]{\BookBDJ{eq-ap05-#1}{(5-\number\numexpr#1\relax)}}
+\newif\ifBookBDOptionalOpening
+\newcommand\BookBDOptionalPage[3]{%
+ \global\BookBDOptionalOpeningfalse\BookBBPage{#1}{#2}{#3}%
+ \ifodd#1\relax
+  \global\bookfirsttrue
+  \AddToHookNext{shipout/foreground}{\ifBookBDOptionalOpening\else
+   \ifdefined\ZYThirtyOddHeadNode
+    \ZYThirtyOverlay{\ZYThirtyOddHeadNode{}{\BookBDJ{calculus-optional}{选学内容}}}%
+   \else\BookRunHead{1}{选学内容}\fi\fi}%
+ \fi}
+\newcounter{bookbdoptmajor}
+\newcounter{bookbdoptminor}[bookbdoptmajor]
+\newcounter{bookbdoptexample}
+\newcounter{bookbdoptpart}
+\newcommand\BookBDArt[1]{\input{art/bd-#1.tex}}
+\makeatletter
+\newcommand\BookBDStartOptional{%
+ \global\BookBDOptionalOpeningtrue\global\bookfirsttrue
+ \BookBDK{calculus-optional}\label{\ZYFRBodyKey{elective}}\bookmark[level=0,dest=\@currentHref]{选学内容}%
+ \setcounter{bookbdoptmajor}{0}\setcounter{bookbdoptminor}{0}%
+ \setcounter{bookbdoptexample}{0}%
+ \BookBDG{13.0}\BookNCentre{\BookBDArt{p605-scroll}}\BookBDG{15.0}}
+\newcommand\BookBDTitle[2]{%
+ \par\BookBDK{optional-#1}\bookmark[level=1,dest=\@currentHref]{#2}%
+ \centerline{\bookhei\fontsize{17.0bp}{21.0bp}\selectfont\color{bookblue}\BookBDJ{optional-map-#1}{#2}}\par}
+\expandafter\def\csname BookBXXVIIContents@sequence\endcsname{e1}
+\expandafter\def\csname BookBXXVIIContents@antiderivative\endcsname{e2}
+\expandafter\def\csname BookBXXVIIContents@mean-and-calculation\endcsname{e3}
+\expandafter\def\csname BookBXXVIIContents@integral-drill\endcsname{e6}
+\expandafter\def\csname BookBXXVIIContents@intcomp-main\endcsname{e9}
+\expandafter\def\csname BookBXXVIIContents@sumformula\endcsname{e12}
+\expandafter\def\csname BookBXXVIIContents@series-combined\endcsname{e11}
+\expandafter\def\csname BookBXXVIIContents@homogeneous\endcsname{e10}
+\expandafter\def\csname BookBXXVIIContents@pappus\endcsname{e8}
+\expandafter\def\csname BookBXXVIIContents@geometry-overview\endcsname{e7}
+\expandafter\def\csname BookBXXVIIContents@improper-comprehensive\endcsname{e5}
+\expandafter\def\csname BookBXXVIIContents@sequence-sum-product\endcsname{e4}
+\newcommand\BookBDMajor[2]{%
+ \par\refstepcounter{bookbdoptmajor}\label{optional-#1}%
+ \@ifundefined{BookBXXVIIContents@#1}{}{\label{\ZYFRBodyKey{\csname BookBXXVIIContents@#1\endcsname}}}%
+ \bookmark[level=1,dest=\@currentHref]{#2}%
+ \noindent\tikz[x=1mm,y=1mm,baseline=(h.base)]{%
+   \node[anchor=base west,fill=booknotefill,draw=bookline,rounded corners=.55mm,text=bookteal,
+    font=\bookhei\fontsize{12.2bp}{13.4bp}\selectfont,inner ysep=.68mm,inner xsep=1.2mm](h)at(5.55mm,0)
+      {\BookBDJ{optional-map-#1}{#2}};
+   \node[anchor=east,fill=bookblue,text=white,inner xsep=.75mm,inner ysep=.6mm,minimum width=5.8mm,
+      font=\bookkai\fontsize{12.1bp}{14bp}\selectfont] (s)at([xshift=.1mm]h.west){\@ifundefined{BookBXXVIIContents@#1}{\chinese{bookbdoptmajor}}{\ZYBOneReturn{toc}{\chinese{bookbdoptmajor}}}};
+   \fill[bookblue](s.south west)--++(0,-.70mm)--(s.south)--([yshift=-.70mm]s.south east)--(s.south east)--cycle;}\par}
+\newcommand\BookBDMinor[3]{%
+ \par\refstepcounter{bookbdoptminor}\label{optional-#1}\bookmark[level=2,dest=\@currentHref]{#3}%
+ \indent\ZYThreeNumberHeading{\BookBDJ{optional-map-#1-map}{\arabic{bookbdoptminor}}}{\BookBDJ{optional-map-#1}{#2}}\par}
+\newcommand\BookBDPart[3]{%
+ \par\BookBDK{optional-#1}\bookmark[level=3,dest=\@currentHref]{#3}%
+ \indent\textbf{\BookBDJ{optional-map-#1}{#2}}\par}
+\NewDocumentEnvironment{bookBDexample}{m}{%
+ \par\refstepcounter{bookbdoptexample}\label{ex-optional-#1}%
+ \bookmark[level=4,dest=\@currentHref]{例 \arabic{bookbdoptexample}}%
+ \indent\BookBDJ{sol-ex-optional-#1}{\BookExampleBadge{\arabic{bookbdoptexample}}}%
+ \nobreak\hspace{.50em}\ignorespaces}{\par}
+\makeatother
+\newcommand\BookBDSolution[1]{%
+ \AddToHookNext{env/booksolution/begin}{%
+  \let\BookBDBareSolution\BookSolutionBadge
+  \renewcommand\BookSolutionBadge{\BookBDK{sol-ex-optional-#1}\BookBDJ{ex-optional-#1}{\BookBDBareSolution}}}}
+\newcommand\BookBDMapNode[5][]{%
+ \node[bd menu,#1](bd-#2) at(#3,#4){\BookBDK{optional-map-#2}\ifstrequal{#2}{antiderivative-three}{\label{optional-map-antiderivative-generation}}{}\BookBDJ{optional-#2}{#5}};}
+\newcommand\BookBDMapCell[5][]{%
+ \node[bd methods,#1](bd-#2) at(#3,#4){\BookBDK{optional-map-#2}\BookBDJ{optional-#2}{#5}};}
+\newcommand\BookBDMapBranch[3]{\draw[bd net](bd-#1.east)--++(#2,0)|-(bd-#3.west);}
+\newcommand\BookBDMapLead[3][]{\node[bd source,#1](bd-#2){#3};}
+\newcommand\BookBDAim[1]{\lim_{n\to\infty}#1}
+\newcommand\BookBDRepeat{(n=1,2,\cdots)}
+\newcommand\BookBDContraction{\BookBDJ{optional-sequence-contraction}{压缩映射原理}}
+\tikzset{
+ bd menu/.style={draw=bookline,line width=.74pt,densely dotted,fill=bookmapwash,
+  anchor=west,inner xsep=1.60mm,inner ysep=.93mm,outer sep=0pt,align=left,
+  font=\fontsize{10.1bp}{12.1bp}\selectfont},
+ bd net/.style={draw=bookline,line width=.53pt,line cap=round,line join=round},
+ bd methods/.style={rounded corners=2.55mm,draw=bookline,line width=.52pt,fill=booknotefill,
+   anchor=center,inner xsep=1.30mm,inner ysep=1.35mm,outer sep=0pt,align=center,
+   font=\fontsize{10.0bp}{15.3bp}\selectfont},
+ bd source/.style={text=bookteal,inner sep=.1mm,font=\bookkai\fontsize{9.2bp}{10.8bp}\selectfont},
+ bd saturated/.style={draw=bookblue,line width=.83pt,text=bookblue,font=\bookhei\fontsize{12.6bp}{16.7bp}\selectfont},
+ bd heavyarrow/.style={draw=bookblue,line width=.77pt,line cap=round,-{Stealth[length=2.19mm,width=1.53mm]}}
+}
+\endinput

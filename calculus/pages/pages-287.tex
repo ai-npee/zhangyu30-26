@@ -1,0 +1,58 @@
+% Source page: pages-287.
+\BookXTop{287}{19.85}{-.52}{17.35}
+比如\par
+\BookHGap{1.10}
+\BookXEq{\BookXI{\frac1{x+1}}x=\ln|x+1|+C\text{，}}
+\BookHGap{3.4}
+\BookXEq{\BookXI{\frac2{(2x-1)^2}}x=\int\frac1{(2x-1)^2}\BookXD(2x-1)
+ =-\frac1{2x-1}+C\text{，}}
+\BookHGap{3.10}
+\BookXEq{\BookXI{\frac{x-1}{x^2+1}}x
+ =\int\frac12\frac{2x}{x^2+1}\BookXD x-\BookXI{\frac1{x^2+1}}x
+ =\frac12\ln(x^2+1)-\arctan x+C\text{．}}
+\BookHGap{2.45}
+利用\BookXRef{minor-l09-parts}{分部积分}逆推 \(I=\displaystyle\int\frac{\BookXD x}{(1+x^2)^2}\)，由于\par
+\BookHGap{1.75}
+\BookXLeftEq{54.1}{\BookXI{\frac1{1+x^2}}x=\frac x{1+x^2}
+ +\int x\cdot\frac{2x}{(1+x^2)^2}\BookXD x}
+\BookHGap{2.50}
+\BookXLeftEq{68.6}{=\frac x{1+x^2}+2\BookXI{\frac{x^2+1-1}{(1+x^2)^2}}x}
+\BookHGap{2.48}
+\BookXLeftEq{68.6}{=\frac x{1+x^2}+2\arctan x-2I\text{，}}
+\BookHGap{1.45}
+\noindent 因此 \(I=\dfrac{x}{2(1+x^2)}+\dfrac12\arctan x+C\)．\par
+\BookHGap{2.3}
+\indent\BookXParenLabel{part-l09-rational-manipulation}方法．（如何拆）\par
+\BookICircStart
+\BookHGap{1.65}
+\indent\BookICirc[sub-l09-rational-simple-linear]\(Q_m(x)\) 的一次单因式 \(ax+b\) 产生一项 \(\dfrac A{ax+b}\)．\par
+\BookHGap{2.10}
+\noindent\BookIAlignedRow[\parindent]{\BookICirc[sub-l09-rational-multiple-linear]\(Q_m(x)\) 的 \(k\) 重一次因式 \((ax+b)^k\)
+ 产生 \(k\) 项，分别为 \(\dfrac{A_1}{ax+b}\)，\(\dfrac{A_2}{(ax+b)^2}\)，\(\ldots\)，
+ \(\dfrac{A_k}{(ax+b)^k}\ (k>0,\ k\ne1)\)．}\par
+\BookHGap{2.10}
+\indent\BookICirc[sub-l09-rational-simple-quadratic]\(Q_m(x)\) 的二次单因式 \(px^2+qx+r\) 产生一项
+ \BookNMark{x287quad1}{\(\dfrac{Ax+B}{px^2+qx+r}\)}．%
+ \BookXPointer{x287quad1}{north east}{20.8}{-5.25}{west}{8}{138}{\(q^2-4pr<0\)}\par
+\BookHGap{2.05}
+\indent\BookICirc[sub-l09-rational-multiple-quadratic]\(Q_m(x)\) 的 \(k\) 重二次因式 \((px^2+qx+r)^k\) 产生 \(k\) 项，分别为\par
+\BookHGap{1.15}
+\BookXEq{\frac{A_1x+B_1}{px^2+qx+r},\ \frac{A_2x+B_2}{(px^2+qx+r)^2},\ \ldots,\
+ \BookXCalcMark{x287quad2}{\frac{A_kx+B_k}{(px^2+qx+r)^k}}}
+\BookNOverlay{\draw[xvector]([xshift=.35mm]x287quad2.east)to[out=7,in=-95]([xshift=12.0mm,yshift=-.35mm]x287quad1-tip.south west);}
+\BookHGap{1.58}
+比如，\(Q_m(x)=(ax+b)^2(px^2+qx+r)^2\)，则有\par
+\BookHGap{1.75}
+\BookXEq{\frac PQ=\frac{A_1}{ax+b}+\frac{A_2}{(ax+b)^2}
+  +\frac{A_3x+B}{px^2+qx+r}+\frac{A_4x+C}{(px^2+qx+r)^2}\text{．}}
+\BookHGap{2.4}
+\begin{bookexample}{ex-l09-008}
+求 \(\displaystyle\BookXI{\frac{4x^2-6x-1}{(x+1)(2x-1)^2}}x\)．
+\BookHGap{.95}
+\begin{booksolution}
+本题主要考查\BookXRef{minor-l09-rational}{有理函数的积分}．\par
+先将被积函数分解为最简有理分式之和．这时应有分解式\par
+\BookHGap{1.1}
+\BookXEq{\frac{4x^2-6x-1}{(x+1)(2x-1)^2}
+ =\frac A{x+1}+\frac B{2x-1}+\frac C{(2x-1)^2}\text{，}}
+

@@ -1,0 +1,56 @@
+\BookBGPage{641}{17.85}{.22}
+\begin{bookBGShortNote}{note-opt-improper-001}
+\BookBGPanel{18.5}
+令 \(\ln x=t\)，\BookBGM{I=\int_0^{\ln2}\frac{\BookBGd t}{t^p}\BookBGCaseLess p}
+\end{bookBGShortNote}
+\BookBGG{1.70}
+\BookBGParamRow{002}{\BookBGM{\BookBGI{2}{+\infty}{\frac1{x\ln^p x}}} 与（仅数学一、数学三）
+ \BookBGM{\sum_{n=2}^{\infty}\frac1{n\ln^p n}} 同敛散\BookBGM{\BookBGCaseGreater p}}
+\BookBGG{1.45}
+\begin{bookBGShortNote}{note-opt-improper-002}
+\BookBGPanel{18.5}
+令 \(\ln x=t\)，\BookBGM{I=\int_{\ln2}^{+\infty}\frac{\BookBGd t}{t^p}\BookBGCaseGreater p}
+\end{bookBGShortNote}
+\BookBGG{1.50}
+\BookBGParamRow{003}{\BookBGM{\BookBGImproper{3}}．}
+\BookBGG{1.35}
+\begin{bookBGShortNote}{note-opt-improper-003}
+\BookBGPanel{18.4}
+\BookBGM{\BookBGI{1}{+\infty}{\frac1{x\ln^p x}}
+ =\BookBGI{1}{2}{\frac1{x\ln^p x}}+\BookBGI{2}{+\infty}{\frac1{x\ln^p x}}}，
+ 结合\BookBGParamRef{001}{1}、\BookBGParamRef{002}{2}，收敛域为空集，故必发散．
+\end{bookBGShortNote}
+\BookBGG{1.45}
+\BookBGParamRow{004}{\BookBGM{\BookBGI{A}{+\infty}{\BookBGe^{-ax}\cdot f(x)}}，其中%
+ \tikz[baseline=(term.base)]{\node[inner sep=0pt](term){\(f(x)\)};
+  \begin{scope}[overlay]
+   \node[bg ink,anchor=north west](p641ink)at([xshift=13mm,yshift=-3.2mm]term.south)
+    {\shortstack[l]{指 \(f(x)\) 为 \(\ln^p x,\,x^q\)\\[.47mm]
+     \((\ln^p x\ll x^q\ll a^x\ll x^x)\)\\[.35mm]\((p,q>0,a>1)\)}};
+   \draw[be arrow](term.south)to[out=-81,in=174]([yshift=-1.6mm]p641ink.north west);
+  \end{scope}}不是 \(\BookBGe^{ax}\) 在 \(x\to+\infty\) 时的同阶或高阶无穷大，则}
+\BookBGG{0.80}
+\indent a. 当 \(a>0\) 时，必收敛；\par
+\BookBGG{1.24}
+\indent b. 当 \(a<0\) 时，必发散．\par
+\BookBGG{1.22}
+\BookBGParamRow{005}{\BookBGM{\BookBGImproper{5}}}
+\BookBGG{3.64}
+\begin{bookBGShortNote}{note-opt-improper-005}
+\BookBGPanel{18.3}
+(1) 令 \(\ln x=t\)，则 \BookBGM{I=\BookBGT{0}{\ln2}{\BookBGe^{-(p-1)t}\cdot\frac1{t^q}}\BookBGCaseLess q}\par
+\BookBGG{0.95}
+\indent (2) 此积分的敛散性与 \(p\) 的取值无关．
+\end{bookBGShortNote}
+\BookBGG{0.61}
+\BookBGParamRow{006}{\BookBGM{\BookBGI{2}{+\infty}{\frac1{x^p\ln^q x}}} 与（仅数学一、数学三）
+ \BookBGM{\sum_{n=2}^{\infty}\frac1{n^p\ln^q n}} 同敛散\BookBGM{\BookBGCasePQ}}
+\BookBGG{1.76}
+\begin{bookBGShortNote}{note-opt-improper-006}
+\BookBGPanel{18.3}
+令 \(\ln x=t\)，\BookBGM{I=\BookBGT{\ln2}{+\infty}{\BookBGe^{-(p-1)t}\cdot\frac1{t^q}}}，故
+ \BookBGM{\begin{cases}p>1\Rightarrow\BookBGe^{-\infty}\to0\text{（与 \(q\) 无关），收敛，}\\
+ p<1\Rightarrow\BookBGe^{+\infty}\to+\infty\text{（与 \(q\) 无关），发散．}\end{cases}}
+ 与\BookBGParamRef{002}{2}结合，当 \(p=1,\,q>1\) 时，收敛，当 \(p=1,\,q\leqslant1\) 时，发散．
+\end{bookBGShortNote}
+% 原642续同列表第⑦，不带跨页环境或重复注徽。

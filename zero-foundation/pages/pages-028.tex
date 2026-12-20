@@ -1,0 +1,40 @@
+% Original printed folio 28. The actual solution to example 42 begins here.
+\ZeroPage{28}{21.8}{0.05}
+\begin{zerosolution}{042}
+应选 \ZeroAnswerChoice{B}．\par
+\ZeroCTight{\ZeroInd{令 $2^x=x+2(x>0)$，得 $x=2$．令 $x+2=8-x$，得 $x=3$．$f(x)$ 的图像如\ZeroFigRef{007}所示，\mbox{知 $\max\limits_{x\geqslant0}\{f(x)\}=5$}．}}
+\ZeroFigure{007}{\input{art/zero028-minimum.tex}}
+\end{zerosolution}
+\end{zeroexample}
+\ZeroPace{23.8}
+\begin{zeroexample}{043}
+已知函数 $f(x)=a\left(1-2\left\lvert x-\dfrac12\right\rvert\right)$，$a$ 为常数且 $a>0$．\par
+\ZeroGap{0.40}
+\ZeroInd{\ZeroMark{zeroEx043Q1}\ZeroRef{zeroProof043}{\ZeroPart{1}}证明：函数 $f(x)$ 的图像关于直线 $x=\dfrac12$ 对称；}
+\ZeroGap{1.60}
+\ZeroInd{\ZeroMark{zeroEx043Q2}\ZeroRef{zeroSol043}{\ZeroPart{2}}若 $x_0$ 满足 $f[f(x_0)]=x_0$，但 $f(x_0)\ne x_0$，则称 $x_0$ 为函数 $f(x)$ 的二阶周期点，若 $0<a<\dfrac12$，求 $f(x)$ 的二阶周期点的个数．}
+\ZeroGap{1.22}
+\ZeroCLead{\ZeroRef{zeroEx043Q1}{\ZeroPart{1}}}
+\begin{zeroproof}{043}
+由题设，有 $f\left(\dfrac12+x\right)=a(1-2\lvert x\rvert)$，$f\left(\dfrac12-x\right)=a(1-2\lvert x\rvert)$，于是 $f\left(\dfrac12+x\right)=f\left(\dfrac12-x\right)$，故 $f(x)$ 的图像关于直线 $x=\dfrac12$ 对称．\par
+\end{zeroproof}
+\ZeroGap{0.90}
+\ZeroCLead{\ZeroRef{zeroEx043Q2}{\ZeroPart{2}}}
+\begin{zerosolution}{043}
+当 $0<a<\dfrac12$ 时，\par
+\ZeroDisplay{f[f(x)]=\begin{cases}
+4a^2 x,&x\leqslant\dfrac12,\\[7pt]
+4a^2(1-x),&x>\dfrac12,
+\end{cases}}
+\ZeroNo{$f[f(x)]=x$ 的解为 $x=0$，且 $f(0)=0$，故 $f(x)$ 没有二阶周期点．}
+\end{zerosolution}
+\end{zeroexample}
+
+\begin{zeroexample}{044}
+若函数 $f(x)=\lvert2^x-1\rvert-a$ 有两个零点，则实数 $a$ 的取值范围是\ZeroCBlank．\par
+\begin{zerosolution}{044}
+应填 $0<a<1$．\par
+\ZeroInd{$y=\lvert2^x-1\rvert$ 的图像如\ZeroFigRef{008}所示，欲使 $y=a$ 与 $y=\lvert2^x-1\rvert$ 有两个交点，则 $0<a<1$．}
+\ZeroFigure{008}{\input{art/zero028-absolute-exp.tex}}
+\end{zerosolution}
+\end{zeroexample}

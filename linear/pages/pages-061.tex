@@ -1,0 +1,75 @@
+% Printed 61, physical 69. Closing row-transform recipe; column-transform recipe is print 62.
+\LinCanvasBegin{226}
+\LTLine{6.65}{10.63}{\LTDemoPlain}
+\LTMathFit{74.04}{10.25}{132.2}{%
+ \BSBlueUnder{\LinMat{0&1\\1&0}}\LinMat{1&2\\3&4}=\LinMat{3&4\\1&2}\text{，}\
+ \LinMat{1&2\\3&4}\BSBlueUnder{\LinMat{0&1\\1&0}}=\LinMat{2&1\\4&3}\text{，}}
+\LTPen{7.52}{16.55}{使右边矩阵的第1行与\\第2行互换}
+\LinBlueArrow(41.81,15.39)..controls(42.34,17.66)and(40.86,19.31)..(38.48,19.16);
+\LTPen{109.45}{16.02}{使左边矩阵的第1列\\与第2列互换}
+\LinBlueArrow(88.05,15.78)..controls(93.95,16.28)and(100.63,16.72)..(108.35,17.60);
+\LTMath{76.48}{26.26}{%
+ \LinMat{1&2&-4\\2&3&2\\-1&-2&0}\BSBlueUnder{\LinMat{1&0&0\\0&0&1\\0&1&0}}
+ =\LinMat{1&-4&2\\2&2&3\\-1&0&-2}\text{．}}
+\LTPen{77.35}{35.69}{使左边矩阵的第2列\\与第3列互换}
+\LinBlueArrow(73.20,33.95)..controls(72.61,36.34)and(74.35,37.67)..(76.83,37.82);
+\BFRichline{6.65}{45.87}{145.3}{(4) \(\displaystyle \BS E_{31}(k)=\LinMat{1&0&0\\0&1&0\\k&0&1}\)，
+ \(\BSId\) 的第1行的 \(k\) 倍加到第3行（或第3列的 \(k\) 倍加到第1列），称为倍加初}
+\LTLine{0}{58.32}{等矩阵．}
+\BFRichline{6.65}{65.63}{145.3}{定义：\(\BS E_{ij}(k)\) 表示单位矩阵 \(\BSId\) 的第 \(j\) 行的 \(k\) 倍加到第 \(i\) 行（或第 \(i\) 列的 \(k\) 倍加到第 \(j\) 列）所得的初等}
+\LTLine{0}{72.96}{矩阵．}
+\LTLine{6.65}{83.32}{\LTDemoPlain}
+\LTMath{73.01}{82.33}{\BSBlueUnder{\LinMat{1&0\\-1&1}}\LinMat{1&2\\3&4}=\LinMat{1&2\\2&2}\text{．}}
+\LTPen{65.81}{89.34}{使右边矩阵的第1行的\(-1\)倍加到第2行}
+\LinBlueArrow(60.63,86.93)..controls(60.03,89.33)and(61.40,90.58)..(64.60,90.84);
+\BSMinor{6.65}{97.93}{elem-prop}{初等矩阵的性质与重要公式}
+\LTLine{6.65}{109.57}{(1) 初等矩阵的转置仍是初等矩阵．}
+\LTPen{68.59}{103.81}{\(\BS E_{ij}^{\mathrm T}=\BS E_{ij},\quad \BS E_i^{\mathrm T}(k)=\BS E_i(k),\quad
+ \BS E_{ij}^{\mathrm T}(k)=\BS E_{ji}(k)\)．}
+\LinBlueArrow(55.13,110.73)..controls(59.35,111.17)and(65.43,108.42)..(68.24,105.62);
+\LTPen{35.88}{112.72}{如 \(\displaystyle
+ \LinMat{0&1\\1&0}^{\mathrm T}=\LinMat{0&1\\1&0}\text{，}\
+ \LinMat{1&0\\0&2}^{\mathrm T}=\LinMat{1&0\\0&2}\text{，}\
+ \LinMat{1&0\\1&1}^{\mathrm T}=\LinMat{1&1\\0&1}\)．}
+\LTLine{6.65}{121.79}{(2) 因}
+\LTMath{73.14}{128.23}{%
+ \BSBlueUnder{|\BS E_i(k)|}=k\ne0\text{，}\ \BSBlueUnder{|\BS E_{ij}|}=-1\ne0\text{，}\
+ \BSBlueUnder{|\BS E_{ij}(k)|}=1\ne0\text{，}}
+\LTPen{39.96}{136.09}{如 \(\displaystyle\LinDet{1&0\\0&k}=k\)}
+\LTPen{61.56}{136.09}{如 \(\displaystyle\LinDet{0&1\\1&0}=-1\)}
+\LTPen{83.12}{136.09}{如 \(\displaystyle\LinDet{1&0\\k&1}=1\)}
+\LTArrow{47.60,131.15}{47.60,134.65}
+\LTArrow{67.36,131.15}{67.36,134.65}
+\LTArrow{89.14,131.15}{89.14,134.65}
+\LTLine{0}{149.36}{故初等矩阵都是可逆矩阵，且}
+\LTMath{73.16}{158.36}{%
+ \BSBlueUnder{[\BS E_i(k)]^{-1}}=\BS E_i\Bigl(\frac1k\Bigr)\text{，}\
+ \BSBlueUnder{\BS E_{ij}^{-1}}=\BS E_{ij}\text{，}\
+ \BSBlueUnder{[\BS E_{ij}(k)]^{-1}}=\BS E_{ij}(-k)\text{，}}
+\LTPen{14.03}{164.81}{如 \(\displaystyle\LinMat{1&0\\0&2}^{-1}=
+ \frac12\LinMat{2&0\\0&1}=\LinMat{1&0\\0&\frac12}\)}
+\LTPen{59.48}{165.53}{如 \(\displaystyle \LinMat{0&1\\1&0}^{-1}=\LinMat{0&1\\1&0}\)}
+\LTPen{90.76}{165.26}{如 \(\displaystyle \LinMat{1&0\\k&1}^{-1}=\LinMat{1&0\\-k&1}\)}
+\LTArrow{43.39,161.11}{43.39,164.06}
+\LTArrow{68.48,161.31}{68.48,164.22}
+\LTArrow{87.50,161.31}{94.90,164.17}
+\LTLine{0}{179.96}{其逆矩阵仍是同一类型的初等矩阵．}
+\LTPen{84.43}{177.98}{\(\BS A\BS\alpha=\BS P_1\BS P_2\cdots\BS P_s\BS\alpha\)，其中 \(\BS P_i\) 结合，可产生对图形的各\\
+ 种变换手段，如剪切、旋转、平移、压缩}
+\BFRichline{6.65}{193.00}{145.3}{(3) 若 \(\BS A\) 是可逆矩阵，则 \LinUnderline{\(\BS A\) 可以表示成有限个初等矩阵的乘积}，即
+ \LinUnderline{\(\BS A=\BS P_1\BS P_2\cdots\BS P_s\)}，其中 \(\BS P_1,\BS P_2,\cdots,\)}
+\LTLine{0}{200.80}{\(\BS P_s\) 是初等矩阵．}
+\LTPen{68.10}{186.23}{矩阵分解}
+\LinBlueArrow(60.46,190.75)..controls(61.98,188.65)and(64.27,188.21)..(67.53,187.81);
+\LinBlueArrow(125.79,192.24)..controls(129.45,190.42)and(131.00,188.94)..(131.24,186.24);
+\LTPen{29.10}{196.85}{若 \(\BS A\) 可逆，则 \(\BS A\) 一定可以通过若干（有限）次初等行变换化为\\
+ 同阶单位矩阵 \(\BSId\)，即 \(\BS Q_s\cdots\BS Q_2\BS Q_1\BS A=\BSId\)．}
+\LinBlueArrow(12.65,203.55)..controls(18.46,204.91)and(23.46,205.03)..(28.12,202.59);
+\BSMinor{6.65}{206.92}{elem-inv}{用初等变换求逆矩阵的方法}
+\LTMath{73.49}{218.50}{[\BS A:\BSId]\BSRowArrow[\BSId:\BSInv{\BS A}]}
+\LTPen{121.12}{206.87}{\(\BS Q_s\cdots\BSBlueUnder{\BS Q_2}\BSBlueUnder{\BS Q_1}\BSBlueUnder{\BS A}=\BSBlueUnder{\BSId}\)}
+\LTPen{113.1}{211.94}{\(\Rightarrow\BS Q_s\cdots\BS Q_2\BS Q_1\BS A\BSInv{\BS A}=\BSInv{\BS A}\)}
+\LTPen{113.1}{216.95}{\(\Rightarrow\BS Q_s\cdots\BSBlueUnder{\BS Q_2}\BSBlueUnder{\BS Q_1}\BSBlueUnder{\BSId}=\BSInv{\BS A}\)}
+\LinBlueArrow(86.71,216.16)..controls(96.24,210.7)and(106.38,207.61)..(112.89,212.44);
+\LinBlueArrow(139.00,218.48)..controls(151.63,214.17)and(144.94,211.54)..(136.68,208.42);
+\LinCanvasEnd

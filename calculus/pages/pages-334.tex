@@ -1,0 +1,65 @@
+% 原印334：续同一11.6证明，二积分不等式/①单调性，11.7仅到导数。
+\BookACPage{334}{18.72}{.35}
+\BookACD{\begin{aligned}
+ &=\dfrac12\BookZZCut{x(x-1)f'(x)}01-\dfrac12\int_0^1 f'(x)\BookACMark{ac334-diff}{(2x-1)\mathrm dx}\\[4.65mm]
+ &=-\dfrac12\int_0^1(2x-1)\mathrm d[f(x)]\\[4.65mm]
+ &=-\dfrac12\BookZZCut{(2x-1)f(x)}01+\BookACX01{f(x)}\text{，}
+ \end{aligned}}
+\BookNOverlay{%
+ \node[anchor=south,inner sep=.18mm](ac334ChangeCue)at([xshift=2.4mm,yshift=4.75mm]ac334-diff.north){\BookACBlue{凑微分法}};
+ \draw[harr,{Straight Barb[length=.89mm]}-](ac334-diff.north)to[out=50,in=-82](ac334ChangeCue.south);}
+\BookACG{2.50}
+\noindent 由条件$f(0)=f(1)=0$，知结论成立．\par
+\BookACG{2.0}
+\indent (2) 记\BookACM{M=\max_{0\leqslant x\leqslant1}\{|f''(x)|\}}，则由\BookNRef{ex-l11-006-part-1}{(1)}有\par
+\BookACG{1.55}
+\BookACD{\BookACAbs{\BookACX01{f(x)}}=
+ \BookACUnderline{ac334-use-bound}{\dfrac12\BookACAbs{\BookACX01{x(x-1)f''(x)}}\leqslant
+ \dfrac12\BookACX01{|x(x-1)||f''(x)|}}
+ \leqslant\dfrac M2\BookACX01{x(1-x)}
+ =\dfrac M2\left(\dfrac12-\dfrac13\right)=\dfrac M{12}\text{．}}
+\BookACArrow{ac334-use-bound.south}{0}{-4.5}{north}{-90}{91}{\BookACSectionTheory{利用第8讲“二、3”的性质4}}
+\BookACG{2.60}
+\indent 得证．
+\end{bookACproof}
+\end{bookexample}
+\BookACG{7.2}
+\BookQMajor{积分不等式}{section-l11-integral-inequality}{map-l11-inequality}
+\BookACG{8.3}
+\BookQMinor{用函数的单调性}{minor-l11-ineq-monotonicity}{map-l11-ineq-monotonicity}
+\BookACG{2.20}
+\indent 通常的做法：首先将某一积分限（通常取上限）变量化，然后移项构造辅助函数，由辅助函数的单调性来证明不等式，
+此方法多用于所给条件为“$f(x)$在$[a,b]$上连续”的情形．\par
+\BookACG{1.80}
+\begin{bookYstarred}{ex-l11-007}{3}
+\BookZZWidth{\dimexpr\linewidth-2em-36.5mm\relax}{设函数$f(x)$，$g(x)$在区间$[a,b]$上连续，且$f(x)$单调增加，\BookACUnderline{ac334-bounded}{0\leqslant g(x)\leqslant1}．证明：}\par
+\BookACArrow{ac334-bounded.north}{3.4}{5.2}{west}{65}{181}{$g(x)$有界}
+\BookACG{2.0}
+\indent\phantomsection\label{ex-l11-007-part-1}(1)
+ \BookACM{0\leqslant\BookACI a x{g(t)}t\leqslant x-a}，$x\in[a,b]$；\par
+\BookACG{2.0}
+\indent\phantomsection\label{ex-l11-007-part-2}(2)
+ \BookACM{\BookACX a{a+\int_a^b g(t)\mathrm dt}{f(x)}\leqslant\BookACX a b{f(x)g(x)}}．\par
+\BookACG{2.0}
+\BookAnalysis{\BookNRef{ex-l11-007-part-1}{(1)}中，因为$a\leqslant x$，所以\BookACM{\BookACI a x{g(t)}t}是正向的积分，可直接用积分的保号性；\par
+ \BookNRef{ex-l11-007-part-2}{(2)}中，该题是考研以来较复杂的变限积分，做题时要注意形式的复杂性．}
+\BookACG{2.3}
+\begin{bookACproof}
+(1) 因为$0\leqslant g(x)\leqslant1$，所以当$x\in[a,b]$时，有
+ \BookACM{\BookACI a x0t\leqslant\BookACI a x{g(t)}t\leqslant\BookACI a x1t}，即\par
+\BookACG{2.15}
+\BookACD{0\leqslant\BookACI a x{g(t)}t\leqslant x-a\text{．}}
+\BookACG{3.03}
+\indent (2) 令\BookACM{F(x)=\BookACI a{a+\BookNMark{ac334-uvar}{\(\scriptstyle\int_a^x g(u)\mathrm du\)}}{\BookACMark{ac334-tvar}{f(t)}}t
+ -\BookACI a x{f(t)g(t)}t}，$x\in[a,b]$．\par
+\BookNOverlay{%
+ \node[acbluelabel,anchor=north](acThree)at([xshift=-1mm,yshift=-8.2mm]ac334-uvar.south){三个变量要区分开};
+ \draw[harr](ac334-uvar.south west)to[out=-80,in=95]([xshift=-2.3mm]acThree.north);
+ \draw[harr](ac334-uvar.south east)to[out=-116,in=82]([xshift=.3mm]acThree.north);
+ \draw[harr](ac334-tvar.south)to[out=-116,in=65]([xshift=4.7mm]acThree.north);
+}
+\BookACG{7.1}
+\indent 因为$f(x)$，$g(x)$在区间$[a,b]$上连续，所以$F(x)$在区间$[a,b]$上可导，且\par
+\BookACG{2.05}
+\BookACD{F'(x)=f\left[a+\BookACI a x{g(u)}u\right]g(x)-f(x)g(x)
+ =\left\{f\left[a+\BookACI a x{g(u)}u\right]-f(x)\right\}g(x)\text{．}}

@@ -1,0 +1,117 @@
+% 附录3-10至3-18：同一空间坐标基内的真实截交曲线，可分别编辑。
+\newcommand\BookBCSaddle[1]{%
+\begin{tikzpicture}[bc front-back]
+ \BookBCSpatialAxes{2.00}{2.02}{1.39}
+ \foreach \v in {-1.06,1.06}{
+  \draw[bc ink]plot[domain=-1.62:1.62,samples=56]
+   ({(.70710678*\x+.70710678*\v)},{(.70710678*\x-.70710678*\v)},{.50*(\x*\x-\v*\v)});
+ }
+ \foreach \u in {-1.62,1.62}{
+  \draw[bc ink]plot[domain=-1.06:1.06,samples=56]
+   ({(.70710678*\u+.70710678*\x)},{(.70710678*\u-.70710678*\x)},{.50*(\u*\u-\x*\x)});
+ }
+ \draw[bc dash]plot[domain=-1.06:1.06,samples=46]({.70710678*\x},{-.70710678*\x},{-.50*\x*\x});
+ \draw[bc ink]plot[domain=-1.55:1.55,samples=47]({.70710678*\x},{.70710678*\x},{.50*\x*\x});
+ \ifnum#1=1
+   \path[fill=black!20](0,0,0)--(1,0,0)--(1,1,0)--cycle;
+   \draw[bc ink](0,0,0)--(1,0,0)--(1,1,0)--cycle (1,0,0)--(1,1,1)--(1,1,0);
+   \draw[bc dash](1,.41,0)--(1,.41,.41);
+   \draw[bc ink]plot[domain=0:1,samples=31](\x,\x,{\x*\x});
+ \fi
+ \ifnum#1=2
+   \path[fill=black!20](0,0,0)--(1,0,0)--(0,1,0)--cycle;
+   \draw[bc ink](0,0,0)--(1,0,0)--(0,1,0)--cycle;
+   \draw[bc ink]plot[domain=0:1,samples=37](\x,{1-\x},{\x*(1-\x)});
+   \draw[bc dash](.48,.52,0)--(.48,.52,.2496);
+ \fi
+ \ifnum#1=3
+   \BookBCRing{.67}{.67}{1.2}{0}
+   \draw[bc ink](.47,.47,1.2)--(.47,.47,.22)
+    (-.47,-.47,1.2)--(-.47,-.47,.22)
+    (.47,-.47,1.2)--(.47,-.47,-.22);
+   \draw[bc ink]plot[domain=0:180,samples=56]
+    ({.67*cos(\x)},{.67*sin(\x)},{.4489*cos(\x)*sin(\x)});
+   \draw[bc dash]plot[domain=180:360,samples=56]
+    ({.67*cos(\x)},{.67*sin(\x)},{.4489*cos(\x)*sin(\x)});
+ \fi
+\end{tikzpicture}}
+\newcommand\BookBCParabolicCylinder[1]{%
+\begin{tikzpicture}[x={(-3.70mm,-3.12mm)},y={(6.70mm,0mm)},z={(0mm,10.8mm)}]
+ \ifnum#1=0 \BookBCSpatialAxes{1.71}{2.02}{1.45}\else \BookBCSpatialAxes{1.71}{2.02}{1.73}\fi
+ \foreach \v in {-1.40,1.62}{%
+  \draw[bc ink]plot[domain=-1.22:1.22,samples=63](\x,\v,{.72*(1-\x*\x)});}
+ \draw[bc ink](-1.22,-1.40,-.35165)--(-1.22,1.62,-.35165);
+ \draw[bc dash](1.22,-1.40,-.35165)--(1.22,1.62,-.35165)
+  (0,-1.4,.72)--(0,1.62,.72);
+ \ifnum#1=0
+  % Same coordinate scale: z=.72(x^2+y^2) and z=.72(1−x^2)
+  % meet along (cos(t)/sqrt(2),sin(t),.72*(1−cos(t)^2/2)).
+  \draw[bc ink]plot[domain=130:310,samples=69]
+   ({.70710678*cos(\x)},{sin(\x)},{.72*(1-.5*cos(\x)^2)});
+  \draw[bc dash]plot[domain=-50:130,samples=69]
+   ({.70710678*cos(\x)},{sin(\x)},{.72*(1-.5*cos(\x)^2)});
+  \foreach \a in {119,299}{%
+   \draw[bc ink]plot[domain=0:1.065,samples=44]
+    ({\x*cos(\a)},{\x*sin(\a)},{.72*\x*\x});}
+  \BookBCRing{1.065}{1.065}{.816642}{0}
+ \else
+  % The restored radius is 1 in these coordinates; the drawing is foreshortened.
+  \BookBCRing{1}{1}{1.36}{0}
+  \foreach \a in{119,299}{%
+   \draw[bc ink]({cos(\a)},{sin(\a)},1.36)--({cos(\a)},{sin(\a)},{.72*(1-cos(\a)^2)});}
+  \draw[bc dash](0,0,1.34)--(0,0,.72);
+  \draw[bc ink]plot[domain=130:310,samples=70]({cos(\x)},{sin(\x)},{.72*(1-cos(\x)^2)});
+  \draw[bc dash]plot[domain=-50:130,samples=70]({cos(\x)},{sin(\x)},{.72*(1-cos(\x)^2)});
+ \fi
+\end{tikzpicture}}
+\newcommand\BookBCTiltCone{%
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \coordinate(A)at(12.5,13.76);
+ \draw[bc axis](0,0)--(-11.8,-11.4)node[bc mark,right]{\(x\)};
+ \draw[bc axis](0,0)--(23.0,0)node[bc mark,below]{\(y\)};
+ \draw[bc axis](0,0)--(0,21.15)node[bc mark,right]{\(z\)};
+ \draw[bc ink](-12.5,0)--(A)--(12.5,0);
+ \draw[bc ink](-12.5,0)arc(180:360:12.5 and 2.43);
+ \draw[bc dash](-12.5,0)arc(180:0:12.5 and 2.43) (0,13.76)--(A) (0,6.88)--(12.5,6.88);
+ \draw[bc ink](0,6.88)arc(180:360:6.25 and 1.22);
+ \draw[bc dash](0,6.88)arc(180:0:6.25 and 1.22);
+ \node[bc mark,anchor=east]at(-.05,13.76){\(1\)};
+ \node[bc mark,anchor=east]at(-.05,8.17){\(\tfrac12\)};
+ \node[bc mark,anchor=north west]at(12.45,-.15){\(1\)};
+ \node[bc mark,anchor=south east]at(-.15,.08){\(O\)};
+\end{tikzpicture}}
+\newcommand\BookBCOffcentreParaboloid{%
+\begin{tikzpicture}[x={(-3.7mm,-2.20mm)},y={(5.85mm,0mm)},z={(0mm,3.22mm)}]
+ \BookBCSpatialAxes{2.01}{2.85}{5.38}
+ \path[fill=black!28]
+  plot[domain=0:360,samples=91]({cos(\x)},{1+sin(\x)},0)--cycle;
+ \draw[bc ink]plot[domain=0:360,samples=91]({cos(\x)},{1+sin(\x)},0);
+ \draw[bc ink]plot[domain=180:360,samples=97]({cos(\x)},{1+sin(\x)},{2+2*sin(\x)});
+ \draw[bc dash]plot[domain=0:180,samples=97]({cos(\x)},{1+sin(\x)},{2+2*sin(\x)});
+ \path[fill=black!22]
+  plot[domain=260:440,samples=61]({cos(\x)},{1+sin(\x)},{2+2*sin(\x)})
+  --plot[domain=440:260,samples=61]({cos(\x)},{1+sin(\x)},0)--cycle;
+ \draw[bc ink](0,2,0)--(0,2,4);
+ \draw[bc dash](0,0,0)--(0,0,0);
+ \BookBCRing{2}{2}{4.0}{0}
+ \draw[bc ink]plot[domain=-2:2,samples=71](0,\x,{\x*\x});
+ \node[bc mark,anchor=north west]at(0,2,0){\(2\)};
+ \draw[ba arrow](0,1.80,3.24)to[out=39,in=197](0,2.38,3.81)
+  node[ba text,right]{投影法更方便！};
+\end{tikzpicture}}
+\newcommand\BookBCParabolicLens{%
+\begin{tikzpicture}[x={(5.67mm,0mm)},y={(3.84mm,2.77mm)},z={(0mm,3.12mm)}]
+ \BookBCSpatialAxes{2.60}{1.73}{7.68}
+ \foreach \r in {.5,1}{
+  \draw[bc ink]plot[domain=0:360,samples=94]({\r*(1+cos(\x))},{\r*sin(\x)},0);
+  \draw[bc ink]plot[domain=180:360,samples=78]
+   ({\r*(1+cos(\x))},{\r*sin(\x)},{4*\r*\r*(1+cos(\x))});
+  \draw[bc dash]plot[domain=0:180,samples=78]
+   ({\r*(1+cos(\x))},{\r*sin(\x)},{4*\r*\r*(1+cos(\x))});
+  \draw[bc ink](2*\r,0,0)--(2*\r,0,{8*\r*\r});
+ }
+ \draw[bc dash]plot[domain=-1.9:1.9,samples=72](\x,0,{2*\x*\x});
+ \draw[bc dash]plot[domain=0:360,samples=78]({1.895*cos(\x)},{1.895*sin(\x)},7.182);
+ \draw[bc axis](2.30,-.72,.31)to[out=110,in=-23](1.64,-.41,1.05);
+ \node[bc mark,anchor=north west]at(2.30,-.64,.37){\(\Omega\)};
+\end{tikzpicture}}

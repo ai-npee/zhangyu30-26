@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=1mm,color=bookteal,bookline,>=Stealth,line width=.19mm,baseline=0mm]
+ \draw[->](45.0,0)--(65.6,0);
+ \draw[->](47.0,-2.0)--(47.0,6.1);
+ \draw[->](.2,.45)..controls(16.8,4.0)and(34.8,4.4)..(46.0,3.45);
+ \foreach \u in {50.1,53.7,57.3}{
+  \draw(\u,1.78)circle(1.66);
+  \fill(\u-.53,2.23)circle(.14); \fill(\u+.53,2.23)circle(.14);
+  \draw(\u-.67,1.58)..controls(\u-.45,.91)and(\u+.45,.91)..(\u+.67,1.58);
+ }
+ \foreach \u in {60.6,61.6,62.6}{\fill(\u,2.0)circle(.17);}
+\end{tikzpicture}

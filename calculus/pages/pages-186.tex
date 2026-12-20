@@ -1,0 +1,31 @@
+% 原印186：第5讲卷轴、基础知识结构前半。广告二维码矩阵不重绘。
+\BookGeoPage{186}{17.60}{0}
+\BookJLecture{lecturegeometric}{一元函数微分学的应用（一）——几何应用}%
+ {一元函数微分学的应用\\（一）——\BookGeoThinTitleBox{几何应用}}{33.35}
+\label{calculus-lecture-05}\ifdefined\ZYFRBodyKey\label{\ZYFRBodyKey{l5}}\fi
+\AddToHookNext{shipout/foreground}{\input{pages/figures/figure-186-reclined-portrait}}
+\AddToHookNext{shipout/foreground}{%
+ \begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm]
+  \coordinate(qtop)at([xshift=69.75mm,yshift=-54.75mm]current page.north west);
+  \begin{scope}[shift={(qtop)}]
+   \node[anchor=west,inner sep=.10mm](gplot)at(28.8,0){\BookGeoBlue{画出$f(x)$大致的图像．}};
+   \node[anchor=west,inner sep=.10mm](gthink)at(25.7,6.7){\BookGeoBlue{需要考虑}};
+   \node[anchor=west,inner sep=.10mm,align=left](gconsider)at(0,14.1){\BookGeoBlue{%
+     $\left\{\begin{array}{@{}l@{}}\text{定义域，对应法则“}f\text{”（奇偶性、周期性、有界性、单调性、凹凸性）．}\\
+     \text{极值点、拐点、渐近线、最值．}\end{array}\right.$}};
+   \draw[bookbluedir]([xshift=-.50mm]gplot.west)to[out=135,in=62]([xshift=20.7mm,yshift=.25mm]gconsider.north west);
+  \end{scope}
+ \end{tikzpicture}}
+\vspace{11.30mm}
+\BookGeoExamTable{极值点与单调性、拐点与凹凸性、最值等函数性态的分析，渐近线的求法}%
+ {选择题、填空题、解答题}%
+ {\BookGoal{理解函数的极值概念，掌握用导数判断函数的单调性和求函数极值的方法，掌握函数最大值和最小值的求法及其应用；}
+  \BookGoal{会用导数判断函数图形的凹凸性，会求函数图形的拐点以及水平、铅直和斜渐近线，会描绘函数的图像；}
+  \BookGoal{了解曲率、曲率圆与曲率半径的概念，会计算曲率和曲率半径（仅数学一、数学二）}}%
+ {\BookCirc{1}极值点的判别；\par \BookCirc{2}拐点的判别}
+\vspace{8.5mm}
+\BookJStructure{structure-l05}
+\vspace{7.45mm}
+\begin{bookstructure}
+\noindent\BookCBoundedLine{\linewidth}{\input{pages/figures/figure-186-l05-map-upper}}\par
+

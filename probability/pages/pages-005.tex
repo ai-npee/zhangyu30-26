@@ -1,0 +1,25 @@
+% The first three paragraphs continue the relations that began on the prior leaf.
+\bookbody{9.65}{19.45}
+\probtexthead{compatible}{相容：}若 \bookwordanchor{compatmath}{$AB\ne\varnothing$}，则称事件$A$和$B$\bookterm{\probback{mapcompat}{相容}}．
+\probAside{\probAt{51mm}{18.2mm}{里面是有元素的}\probArrow{compatmath.north}{49.5mm}{20.2mm}{71}{181}}
+\probtexthead{exclusive}{互斥：}若$AB=\varnothing$，则称事件$A$与$B$\bookterm{互不相容}，也叫\bookterm{互斥}．如果一些事件中任意两个事件都互斥，则称这些事件是\bookterm{两两互斥的}，或简称\bookwordmark{exclusiveword}{\bookterm{\probback{mapexclusive}{互斥}}}的．
+\probAside{\probAt{92.2mm}{35.5mm}{加法公式：$\ P(A\cup B)=P(A)+P(B)$}\probArrow{exclusiveword.north east}{91.3mm}{36.2mm}{24}{174}}
+\probtexthead{union}{和（并）：}称“事件$A$与$B$至少有一个发生”的事件为事件$A$与$B$的\bookterm{\probback{mapunion}{和事件}}（或\bookterm{并事件}），记为\linebreak[4]$A\cup B$．
+\begin{booknote}[before skip=4.1mm,after skip=3.9mm,top=3.7mm,bottom=4.0mm]
+ \bookbody{9.67}{27.6}
+ 称“有限个（或可列个）事件$A_1,\ A_2,\ \cdots,\ A_n(\cdots)$至少有一个发生”的事件为事件$A_1,\ A_2,\ \cdots,\ A_n(\cdots)$的和事件（或并事件），记为$\displaystyle\bigcup_{i=1}^{n}A_i$（或$\displaystyle\bigcup_{i=1}^{\infty}A_i$）．
+\end{booknote}
+\probtexthead{difference}{差：}称“事件$A$发生而事件$B$不发生”的事件为事件$A$与$B$的\bookterm{\probback{mapdiff}{差事件}}，记为$A-B$．
+\probtexthead{complement}{逆（对立）：}称“事件$A$不发生”的事件为事件$A$的\bookterm{逆事件}或\bookterm{\probback{mapinverse}{对立事件}}，记为\bookwordanchor{complementmath}{$\overline A$}．
+\par 由定义易知
+\probAside{\probArrow{complementmath.south}{148.4mm}{100.4mm}{-14}{117}}
+\probwide{\input{pages/figures/p005-partitions}}
+\probDisplay{A-B=A-AB=A\overline B,}
+\probDisplay{\bookwordmark{compb}{$B=\overline A\iff AB=\varnothing$ 且 $A\cup B=\Omega$} \text{．}}
+\probAside{\booklinkaside{compb.south east}{6.8mm}{-2.4mm}{-22}{对立事件}}
+\vspace{5.0mm}
+\par\indent\phantomsection\label{completeevents}完备事件组：如果$\displaystyle\bigcup_{i=1}^n A_i$（或$\displaystyle\bigcup_{i=1}^{\infty} A_i$）$=\Omega$，$A_iA_j=\varnothing$（对一切$i\ne j$；$i,\ j=1,\ 2,\ \cdots,\ n(\cdots)$），称有限个（或可列个）事件$A_1,\ A_2,\ \cdots,\ A_n(\cdots)$构成一个\bookwordmark{completefamily}{\bookterm{完备事件组}}．
+\probwide{\input{pages/figures/p005-allpartitions}}
+\begin{booknote}[before skip=4.35mm,top=1.6mm,bottom=1.7mm]
+ 完备事件组也称为对样本空间的一种划分，也叫全集分解．
+\end{booknote}

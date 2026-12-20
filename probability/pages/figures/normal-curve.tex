@@ -1,0 +1,19 @@
+% Real function with selectable labels, not a traced scan or cropped picture.
+\begin{tikzpicture}[x=1mm,y=1mm,>={Straight Barb[length=1.10mm]},
+ draw=pressblue,text=pressblue,line join=round,
+ every node/.style={font=\bookbrush\fontsize{8.1bp}{9.3bp}\selectfont}]
+\draw[dash pattern=on .35pt off .72pt,line width=.45pt] (13.5,-1.22)rectangle(36.8,15.1);
+\draw[->,line width=.63pt](-1.9,0)--(56.5,0);
+\draw[->,line width=.61pt](11.1,-3.68)--(11.1,16.08);
+\draw[line width=.72pt,smooth,domain=.50:45.80,samples=92]
+  plot(\x,{1.65+13.45*exp(-(\x-22)^2/(2*5.7^2))});
+\node[below left,inner sep=.6mm]at(11.1,0){$O$};
+\node[below,inner sep=.65mm]at(1.4,-.2){$-\infty$};
+\node[below,inner sep=.75mm]at(52.2,-.15){$+\infty$};
+\node[below right,inner sep=.25mm]at(55.65,-.28){$x$};
+\node[left,inner sep=.34mm]at(11.05,14.4){$y$};
+\node[anchor=west,align=left,inner sep=0pt]at(39.4,21.2){正态分布具有高度\\集中性，它实际上\\只研究此部分};
+\draw[->,line width=.5pt](37.95,21.25)to[out=192,in=55](30.6,17.15);
+\node[anchor=west,align=left,inner sep=0pt]at(61.2,3.48){两端几乎都不看，\\因为两端概率是极\\低的，只不过是把\\这个函数套到概率\\规律里来};
+\draw[->,line width=.49pt](42.4,4.43)to[out=18,in=145](60.2,3.59);
+\end{tikzpicture}

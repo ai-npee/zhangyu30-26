@@ -1,0 +1,42 @@
+% Source page: pages-282.
+\BookXTop{282}{18.15}{1.40}{17.55}
+\BookNLeft{34.95}{\BookXGraphic{substitution}}
+\BookHGap{1.05}
+\noindent\BookIAlignedRow[\parindent]{\BookICirc[sub-l09-substitution-quadratic]恒等变形后作三角函数代换——当被积函数含有根式 \(\sqrt{ax^2+bx+c}\) 时，可先化为以下三种形式：}\par
+\BookHGap{.95}
+\BookXEq{\sqrt{\varphi^2(x)+k^2},\ \sqrt{\varphi^2(x)-k^2},\ \sqrt{k^2-\varphi^2(x)}\text{，}}
+\BookHGap{.55}
+\noindent 再作三角函数代换．\par
+\BookHGap{13.35}
+\noindent\BookIAlignedRow[\parindent]{\BookXMarks\BookICirc[sub-l09-substitution-radical]\BookXWave{x282radical}{根式代换}——当被积函数含有根式
+ \(\sqrt[n]{ax+b}\)，\(\sqrt{\dfrac{ax+b}{cx+d}}\)，\(\sqrt{a\mathrm e^{bx}+c}\) 等时，一般令根式
+ \BookXWave{x282complex}{\(\sqrt{*}=t\)}}%
+\BookXPointer{x282radical}{north}{2.65}{7.4}{south}{100}{220}{“举重若轻”}%
+\BookXTip{x282complex}{north east}{-3.80}{8.4}{south east}{解题利器：“令复杂 \(=t\)”}%
+\BookNOverlay{\draw[xvector]([xshift=-9.1mm,yshift=-.8mm]x282complex.north east)
+ to[out=75,in=324](x282complex-tip.south east);}\par
+\BookHGap{3.25}
+\noindent（因为事实上，很难通过根号内换元的办法凑成平方，所以根号无法去掉）．对既含有 \(\sqrt[n]{ax+b}\)，也含有
+ \(\sqrt[m]{ax+b}\) 的函数，一般取 \(m,n\) 的\BookNMark{x282lcm}{最小公倍数 \(l\)}，令 \(\sqrt[l]{ax+b}=t\)．%
+\BookXPointer{x282lcm}{south}{0}{-5.45}{north}{271}{91}{比如，含有 \(\sqrt[2]{ax+b}\)、\(\sqrt[3]{ax+b}\) 的函数，令 \(t=\sqrt[6]{ax+b}\)．}\par
+\BookHGap{7.8}
+\indent\BookNMark{x282rec}{\BookICirc[sub-l09-substitution-reciprocal]倒代换}——当被积函数分母的幂次比分子高两次及两次以上时，作倒代换，令 \(x=\dfrac1t\)．\par
+\BookHGap{2.65}
+\noindent\hspace*{11mm}\BookXInk{\BookNMark{x282optional}{未必一定用．如}\(\displaystyle\int\frac{1}{x(x^3+1)}\BookXD x
+ =\int\frac{\BookXCalcMark{x282x2}{x^2}}{x^3(x^3+1)}\BookXD x
+ =\frac13\int\frac1{x^3(x^3+1)}\BookXD(x^3)\)}%
+ \BookNOverlay{\draw[xvector](x282rec.south) to[out=270,in=89] (x282optional.north);
+ \draw[xvector]([yshift=.45mm]x282x2.north west) to[out=9,in=160]
+     ([xshift=6.10mm,yshift=-.55mm]x282x2.north east);}\par
+\BookXBlue{43.6}{\(\displaystyle \BookTransformEquals{\(x^3=t\)}
+ \frac13\int\frac1{t(t+1)}\BookXD t=\frac13\int\left(\frac1t-\frac1{t+1}\right)\BookXD t\)}
+\BookXBlue{43.6}{\(\displaystyle =\frac13(\ln|t|-\ln|t+1|)+C\)}
+\BookXBlue{43.6}{\(\displaystyle =\frac13\ln\left|\frac{x^3}{x^3+1}\right|+C\)}
+\BookHGap{2.8}
+\indent\BookICirc[sub-l09-substitution-composite]复杂函数的直接代换——当被积函数中含有
+ \(a^x\)，\(\mathrm e^x\)，\(\ln x\)，\(\arcsin x\)，\(\arctan x\) 等时，可考虑直接令复杂函数等于 \(t\)，
+ 值得指出的是，当 \(\ln x\)，\(\arcsin x\)，\(\arctan x\) 与 \(P_n(x)\) 或 \(\mathrm e^{\alpha x}\) 作乘法时
+ （其中 \(P_n(x)\) 为 \(x\) 的 \(n\) 次多项式），优先考虑\BookXRef{minor-l09-parts}{分部积分法}．\par
+\begin{bookexample}{ex-l09-003}
+求不定积分 \(\BookXI{\sqrt{a^2-x^2}}x\,(a>0)\)．
+

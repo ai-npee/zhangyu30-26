@@ -1,0 +1,56 @@
+% 原印415：14.9~14.12、解答牌、14.1正文及整段青注。
+\BookAKPage{415}{18.1}{.45}
+\begin{bookAKquestion}{009}
+计算二重积分 \(\displaystyle\BookAKXY D{\BookYE^{\max\{x^2,y^2\}}}\)，其中
+ \(D=\{(x,y)\mid0\leqslant x\leqslant1,0\leqslant y\leqslant1\}\)．
+\end{bookAKquestion}
+\BookAKG{3.6}
+\begin{bookAKquestion}{010}
+计算二重积分 \(I=\displaystyle\BookAKDouble D{r^2\sin\theta\sqrt{1-r^2\cos2\theta}}{r\,\mathrm d\theta}\)，其中\par
+\BookAKG{2.7}
+\BookAKE{\BookAJTuple{r,\theta}{0\leqslant r\leqslant\sec\theta,0\leqslant\theta\leqslant\dfrac\pi4}\text{．}}
+\end{bookAKquestion}
+\BookAKG{3.15}
+\begin{bookAKquestion}{011}
+计算二重积分 \(I=\displaystyle\BookAKDouble D{r^2\BookYE^{-r^2\sin^2\theta}\cos\theta}{r\,\mathrm d\theta}\)，其中
+ \(\BookAJTuple{r,\theta}{r\geqslant0,\dfrac\pi4\leqslant\theta\leqslant\dfrac\pi2}\)．
+\end{bookAKquestion}
+\BookAKG{2.95}
+\begin{bookAKquestion}{012}
+\BookAAPin{exr-l14-012-p1}\BookNRef{ans-l14-012-p1}{(1)}~设积分区域 \(D\) 能使二重积分
+ \(\displaystyle\BookAKDouble D{(1-2x^2-y^2)}{\sigma}\) 的值达到最大，求出该积分区域 \(D\)；\par
+\BookAKG{2.75}
+\BookAKSubQ{2}{对 \BookNRef{exr-l14-012-p1}{(1)} 中的二重积分 \(\displaystyle\BookAKDouble D{(1-2x^2-y^2)}{\sigma}\)，求其最大值．}
+\end{bookAKquestion}
+\BookAKG{9.85}
+\BookAKAnswers
+\BookAKG{10.4}
+\begin{bookAKanswer}{001}[\BookAKAnsChoice{001}{D}]
+设 \(D=\{(x,y)\mid0<x\leqslant1,0<y\leqslant1\}\)，记
+ \(f(x,y)=\dfrac1{(1+x)(1+y^2)}\)．\par
+\BookAKG{2.25}
+\indent 用直线 \(x=x_i=\dfrac in\ (i=1,2,\ldots,n)\) 与 \(y=y_j=\dfrac jn\ (j=1,2,\ldots,n)\) 将 \(D\) 分成 \(n^2\) 等份，和式\par
+\BookAKG{3.0}
+\BookAKE{\BookAKSum\dfrac1{(1+x_i)(1+y_j^2)}\dfrac1{n^2}
+ =\BookAKSum\dfrac{1}{\left(1+\dfrac in\right)\left(1+\dfrac{j^2}{n^2}\right)}\dfrac1{n^2}
+ =\BookAKSum\dfrac{n}{(n+i)(n^2+j^2)}}
+\BookAKG{.85}
+\indent 是函数 \(f(x,y)\) 在 \(D\) 上的一个二重积分，所以\par
+\BookAKG{2.85}
+\BookAKEL{6.2}{\lim_{n\to\infty}\BookAKSum\dfrac{n}{(n+i)(n^2+j^2)}
+ =\BookAKXY D{\dfrac1{(1+x)(1+y^2)}}
+ =\BookAKTwoInt01x01{\dfrac1{(1+x)(1+y^2)}}y\text{．}}
+\BookAKG{4.35}
+\begin{booknote}[before skip=2.5mm,after skip=0mm,top=2.35mm,bottom=2.40mm]
+(1) 实际还可以用“配凑法”，直接从题干出发．\par
+\BookAKG{4.30}
+\BookAKE{\lim_{n\to\infty}\BookAKSum\dfrac{n}{(n+i)(n^2+j^2)}
+ =\lim_{n\to\infty}\BookAKSum\dfrac1{\left(1+\dfrac in\right)\left(1+\dfrac{j^2}{n^2}\right)}\cdot\dfrac1{n^2}}
+\BookAKG{3.65}
+\BookAKEL{68.6}{=\lim_{n\to\infty}\BookAKSum\dfrac1{1+\dfrac in}\cdot\dfrac1{1+\dfrac{j^2}{n^2}}\cdot\dfrac1n\cdot\dfrac1n}
+\BookAKG{4.15}
+\BookAKEL{68.6}{=\BookAKTwoInt01x01{\dfrac1{(1+x)(1+y^2)}}y\text{．}}
+\BookAKG{2.5}
+\indent(2) 此题结果为 \(\dfrac\pi4\ln2\)．\par
+\end{booknote}
+\end{bookAKanswer}

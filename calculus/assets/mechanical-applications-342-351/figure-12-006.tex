@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+\draw[adaxis](-22.3,0)--(23.7,0)node[adlabel,below]{$x$};
+\draw[adline](-19.1,0)--(-19.1,4.23) (0,0)--(0,3.80) (11.7,0)--(11.7,3.80);
+\draw[adline,{Stealth[length=1.65mm]}-{Stealth[length=1.65mm]}](-19.1,2.17)--(0,2.17)
+ node[adlabel,midway,fill=white,inner sep=.32mm]{$l$};
+\draw[adline,{Stealth[length=1.65mm]}-{Stealth[length=1.65mm]}](0,2.17)--(11.7,2.17)
+ node[adlabel,midway,fill=white,inner sep=.32mm]{$a$};
+\fill[black!90](0,0)circle(.67mm) (11.7,0)circle(.67mm);
+\node[adlabel,below]at(0,0){$O$}; \node[adlabel,below]at(11.7,0){$M$};
+\end{tikzpicture}

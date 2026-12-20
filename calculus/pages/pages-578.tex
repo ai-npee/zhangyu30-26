@@ -1,0 +1,58 @@
+% 原印578：同例18.26方法总结，后为高斯②③及例18.27和图18-24。
+\BookBAPage{578}{16.25}{.27}
+\BookMethod{计算三重积分时，利用好概念、对称性．}
+\end{bookexample}
+\BookBAPace{16.25}
+\BookBAG{7.4}
+\BookBACirc{part-l18-gauss-close-surface}{2}非封闭曲面，且
+ \BookBAM{\operatorname{div}\BookBAF=\BookBADiv PQR\ne0}，补面使其封闭（加面减面）．\par
+\BookBAG{4.6}
+\BookBAExample{027}
+\begin{bookexample}{ex-l18-027}
+计算\BookBAM{\BookBAII\Sigma{\frac{x\BookBAyz+(z+1)^2\BookBAxy}{(x^2+y^2+z^2)^{1/2}}}}，
+ 其中 \(\Sigma\) 为下半球面 \(z=-\sqrt{1-x^2-y^2}\) 的上侧．\par
+\BookAnalysis{利用第二型曲面积分的替代法，然后补面用\BookBAJ{formula-l18-gauss}{高斯公式}．}
+\BookBASolution{027}
+\begin{booksolution}
+先将 \((x^2+y^2+z^2)^{1/2}=1\) 代入被积函数．\par
+\BookBAFixed{143.9}{61.8}{\BookBAArt{p578-hemisphere}}
+\BookBAG{4.08}
+\BookBAD{I=\BookBAII\Sigma{\frac{x\BookBAyz+(z+1)^2\BookBAxy}{(x^2+y^2+z^2)^{1/2}}}
+ =\BookBAII\Sigma{x\BookBAyz+(z+1)^2\BookBAxy}\text{．}}
+\BookBAG{2.90}
+\indent 补充一块有向平面 \(\Sigma_1:\begin{cases}x^2+y^2\leqslant1,\\z=0,\end{cases}\)
+ 其法向量与 \(z\) 轴正向相反，从而得到\par
+\BookBAG{2.0}
+\BookBAD{\begin{aligned}
+ I&=\BookBAC{\Sigma+\Sigma_1}{x\BookBAyz+(z+1)^2\BookBAxy}
+ -\BookBAII{\Sigma_1}{x\BookBAyz+(z+1)^2\BookBAxy}\\[3.45mm]
+ &=-\BookBAIII\Omega{(3+2z)\BookBAdv}+\BookBAII D{1\BookBAxy}\text{，}
+ \end{aligned}}
+\BookBAG{2.95}
+\noindent 其中 \(\Omega\) 为 \(\Sigma+\Sigma_1\) 围成的空间区域，\(D\) 为 \(z=0\) 上的平面区域
+ \(x^2+y^2\leqslant1\)，于是\par
+\BookBAG{2.10}
+\BookBAD{I=-2\pi-2\BookBAIII\Omega{z\BookBAdv}+\pi
+ =-\pi-2\int_0^{2\pi}\BookBAd\theta\int_0^1r\BookBAd r\int_{-\sqrt{1-r^2}}^0z\BookBAz=-\frac{\pi}{2}\text{．}}
+\end{booksolution}
+\end{bookexample}
+\BookBAPace{16.20}
+\BookBAG{5.89}
+\noindent\hspace*{2em}{\fontsize{9.08bp}{16.25bp}\selectfont\BookBAK{part-l18-gauss-enclosed-singularity}\BookStar\BookCirc{3}封闭曲面，有奇点在其内部，且除奇点外
+ \BookBARect{ba578-no-source}{\(\operatorname{div}\BookBAF=0\)}，可换个面积分．（边界无须与原曲面重合）}\par
+\BookNOverlay{\node[ba text,anchor=south west]at([yshift=.25mm]ba578-no-source.north west){无“源”};}
+\BookBAG{7.87}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=3.25mm,bottom=5.52mm]
+\BookBANoteStyle{20.3}\BookBAK{note-l18-gauss-replace-surface}
+\begingroup\hangafter=0\hangindent=-30mm
+为什么可以换个面积分？ \(\operatorname{div}\BookBAF=0\) 是指所给场无“源”，于是通过任何封闭曲面
+ （且无奇点在其内部）的通量为0．如\BookBAFigRef{024}所示，由于
+ \BookBAM{\BookBAII{\Sigma+\Sigma_1^-}{}=0}，于是
+ \BookBAM{\BookBAII\Sigma{}=-\BookBAII{\Sigma_1^-}{}=\BookBAII{\Sigma_1}{}}（\(\Sigma\) 与 \(\Sigma_1\) 同向）．\par
+\endgroup
+\BookBAFixed{137.3}{172.0}{\begin{minipage}[t]{29.2mm}\BookBAFig{024}{fig-024}\end{minipage}}
+\end{booknote}
+\BookBAPace{19.35}
+\BookBAG{5.85}
+\indent 有时虽然所给的曲面是一张封闭曲面，法向量指的也是外侧，但“在 \(\Sigma\) 所包围的有界闭区域 \(\Omega\) 的内部有奇点，但除奇点外 \(P,Q,R\) 具有连续的一阶偏导数，且满足
+ \BookBAM{\BookBADiv PQR=0}”．此时，可以作一封闭曲面 \(\Sigma_1\subset\Omega\)，将上述使偏导数不连续的点都包含在 \(\Sigma_1\) 的内部，\(\Sigma_1\) 的法向量指向它所包围的有界区域的外侧，则有公式\par

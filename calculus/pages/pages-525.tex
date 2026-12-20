@@ -1,0 +1,43 @@
+% 17.12「本题的问题」独立青注，先结束该例；真新例17.13，原底留白。
+\BookAVPage{525}{18.35}{.56}
+\begin{booknote}[before skip=0mm,after skip=4.0mm,top=2.95mm,bottom=3.40mm]
+\BookAAPin{note-l17-directional-pair}\BookVNoteSpace{21.10}{.72}
+本题的问题可作如下推广：设 \(z=f(x,y)\) 可微，记任意一点 \(P_0(x_0,y_0)\)，从 \(P_0\) 出发，沿两条不共线的方向
+ \(\BookAVV l_1^\circ=(\cos\alpha_1,\cos\beta_1)\) 与 \(\BookAVV l_2^\circ=(\cos\alpha_2,\cos\beta_2)\) 的方向导数分别为\par
+\BookAVG{3.5}
+\BookAVD{\begin{cases}
+\displaystyle\BookAVAt f {\BookAVV l_1^\circ} {P_0}
+ =\BookAVAt f x {P_0}\cdot\cos\alpha_1+\BookAVAt f y {P_0}\cdot\cos\beta_1,\\[2.8mm]
+\displaystyle\BookAVAt f {\BookAVV l_2^\circ} {P_0}
+ =\BookAVAt f x {P_0}\cdot\cos\alpha_2+\BookAVAt f y {P_0}\cdot\cos\beta_2,
+\end{cases}}
+\BookAVG{3.65}
+\noindent 其中 \(\begin{vmatrix}\cos\alpha_1&\cos\beta_1\\\cos\alpha_2&\cos\beta_2\end{vmatrix}\ne0\)．\par
+\BookAVG{4.1}
+\indent\BookAAPin{note-l17-directional-pair-1}(1) 若 \(\displaystyle\BookAVAt f {\BookAVV l_1^\circ} {P_0},
+\BookAVAt f {\BookAVV l_2^\circ} {P_0}\) 不全为0，则该非齐次方程组有唯一解，如
+ \BookAVJ{ex-l17-012}{例17.12} 的解答过程．\par
+\BookAVG{3.45}
+\indent\BookAAPin{note-l17-directional-pair-2}(2) 若 \(\displaystyle\BookAVAt f {\BookAVV l_1^\circ} {P_0}
+ =\BookAVAt f {\BookAVV l_2^\circ} {P_0}=0\)，则该齐次方程组只有零解，即
+ \(\displaystyle\BookAVAt f x {P_0}=\BookAVAt f y {P_0}=0\)，故 \(\displaystyle\left.\mathrm df\right|_{P_0}
+ =\BookAVAt f x {P_0}\,\mathrm dx+\BookAVAt f y {P_0}\,\mathrm dy=0\)．由 \(P_0\) 的任意性，有 \(\mathrm df=0\)，故 \(f(x,y)\) 为一常数．\par
+\end{booknote}
+\end{bookexample}
+\BookATPace{18.35}
+\begin{bookexample}{ex-l17-013}
+ 设 \(\BookAVV F(x,y,z)=xy\BookAVV i-yz\BookAVV j+zx\BookAVV k\)，则 \(\BookAVRot\BookAVV F(1,1,0)=\)\BookWBlank．
+ \begin{booksolution}
+ 应填 \(\BookAVV i-\BookAVV k\)．\par
+ \indent 记三元向量函数 \(\BookAVV F(x,y,z)=(P,Q,R)\)，则\par
+ \BookAVG{1.6}
+ \BookAVD{\BookAVRot\BookAVV F(x,y,z)=\BookAVCurl PQR\text{，}}
+ \BookAVG{1.85}
+ \noindent 其中 \(P=xy,Q=-yz,R=zx\)，于是\par
+ \BookAVG{1.8}
+ \BookAVD{\BookAVRot\BookAVV F(1,1,0)=
+ \left.\BookAVCurl{xy}{-yz}{zx}\right|_{(1,1,0)}
+ =\left.(y\BookAVV i-z\BookAVV j-x\BookAVV k)\right|_{(1,1,0)}
+ =\BookAVV i-\BookAVV k\text{．}}
+ \end{booksolution}
+\end{bookexample}

@@ -1,0 +1,23 @@
+% Joint mass table of the two letters. True denominator target for Part (2).
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.52pt,every node/.style={font=\fontsize{9.45bp}{11bp}\selectfont,inner sep=.2mm}]
+ \useasboundingbox(0,0)rectangle(151,63.9);
+ \draw (0,63.55)--(150.6,63.55) (0,47.70)--(150.6,47.70) (0,10.9)--(150.6,10.9) (0,.25)--(150.6,.25)
+ (30.15,63.55)--(30.15,.25)(120.5,63.55)--(120.5,.25)(0,63.55)--(30.15,47.70);
+ \node at(20.9,59.5){$X_2$};\node at(6.8,51.40){$X_1$};
+ \node at(45.1,55.55){$0$};\node at(75.18,55.55){$1$};\node at(105.48,55.55){$2$};\node at(135.55,55.55){$p_{i\cdot}$};
+ \node at(15,42.4){$0$};\node at(15,29.95){$1$};\node at(15,17.60){$2$};\node at(15,5.45){$p_{\cdot j}$};
+ \node at(45.1,42.4){$\dfrac19$};\node at(75.18,42.4){$\dfrac29$};\node at(105.48,42.4){$\dfrac19$};\node at(135.55,42.4){$\dfrac49$};
+ \node at(45.1,29.95){$\dfrac29$};\node at(75.18,29.95){$\dfrac29$};\node at(105.48,29.95){$0$};\node at(135.55,29.95){$\dfrac49$};
+ \node at(45.1,17.60){$\dfrac19$};\node at(75.18,17.60){$0$};\node at(105.48,17.60){$0$};\node at(135.55,17.60){$\dfrac19$};
+ \node at(45.1,5.45){$\dfrac49$};\node at(75.18,5.45){\probFigurePoint{mail-table-pdotone}\hyperref[mail-cond-pdotone]{$\dfrac49$}};
+ \node at(105.48,5.45){$\dfrac19$};\node(mailnormalall)at(135.55,5.45){$1$};
+ \tikzset{mailblue/.style={draw=annotblue,line width=.37pt,-{Straight Barb[length=.90mm]}},
+ mailexplain/.style={text=annotblue,font=\bookbrush\fontsize{7.8bp}{9.45bp}\selectfont}}
+ \foreach \y in {42.35,29.95,17.60}{\draw[mailblue](115.5,\y)--(128.7,\y);}
+ \node[mailexplain]at(122.15,44.72){行相加};
+ \foreach \x in {45.10,75.18,105.48}{\draw[mailblue](\x,14.6)--(\x,9.65);}
+ \node[mailexplain,align=center]at(109.6,10.7){列\\[-.75mm]相\\[-.75mm]加};
+ \draw[annotblue,line width=.38pt,dash pattern=on .42pt off .52pt,rounded corners=.55mm]
+  ([xshift=-1.2mm,yshift=-.3mm]mailnormalall.south west)rectangle([xshift=1.2mm,yshift=.3mm]mailnormalall.north east);
+ \draw[mailblue](mailnormalall.east)--++(4.4mm,0)node[mailexplain,right]{归一性};
+\end{tikzpicture}

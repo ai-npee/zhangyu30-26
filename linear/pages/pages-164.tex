@@ -1,0 +1,69 @@
+% Printed 164, physical 172. Continue the same 5.18 statement, then analytical ellipse rotations and the first two eigenvalues.
+\LinCanvasBegin{226}
+\LTLine{0}{4.67}{求 \(a,\BS Q\)．}
+\BFNoteLimit{6.65}{13.07}{145.35}{\bookanalysis\bookwordspace 显然
+ \(\BS A^{\mathrm T}=\BS A\)．将对称矩阵 \(\BS A\) 进行 \(\BS Q^{\mathrm T}\BS A\BS Q\)
+ 这样的处理，在几何意义上实现了正交旋转．}
+\LinBlueArrow(40.46,35.00)--(66.81,35.00);
+\LinBlueArrow(53.38,48.25)--(53.38,21.58);
+\begin{scope}
+ \foreach \cx in {56.87,97.18}{
+  \draw[LinR3Pen,line width=.18mm,smooth,variable=\t,domain=0:360,samples=73]
+   plot ({\cx+10.54*cos(\t)*cos(40)-4.63*sin(\t)*sin(40)},
+   {32.36-10.54*cos(\t)*sin(40)-4.63*sin(\t)*cos(40)});
+ }
+\end{scope}
+\LinBlueArrow(84.00,43.04)--(108.49,22.66);
+\LinBlueArrow(103.96,47.62)--(84.43,22.22);
+\BThirteenMathInk{69.41}{35.18}{x_1}
+\BThirteenMathInk{53.50}{19.91}{x_2}
+\BThirteenMathInk{51.00}{37.32}{O}
+\BThirteenMathInk{110.42}{21.98}{y_1}
+\BThirteenMathInk{82.63}{20.76}{y_2}
+\BThirteenMathInk{93.76}{37.60}{O}
+\LinBlueArrow(72.72,35.28)--(83.81,35.28);
+\BThirteenMathInk{78.03}{32.75}{\BS x=\BS Q\BS y}
+\LTPen{45.53}{50.24}{原本的图形}
+\LTPen{84.73}{50.24}{旋转后的图形}
+\BFRichline{6.65}{59.17}{145.35}{\BFAnswer{b17-ex518}由于
+ \(\displaystyle\frac1{\sqrt6}\BSeventeenTri121\) 是正交矩阵 \(\BS Q\) 的第1列，因此 \(\BSeventeenTri121\) 是矩阵
+ \(\BS A\) 的一个特征向量．设其对应}
+\LTLine{0}{69.19}{的特征值为 \(\lambda_1\)，于是有}
+\LTPencil{20.42,63.91}{39.36,63.91}
+\LinBlueArrow(35.78,63.95)..controls(36.49,68.45)and(39.77,69.30)..(43.46,68.98);
+\LTPen{44.47}{66.32}{向量 \(\displaystyle\LinMat{1\\2\\1}\) 单位化后的形式}
+\LTMath{73.51}{85.68}{\BS A\LinMat{1\\2\\1}
+ =\LinMat{0&-1&4\\-1&3&a\\4&a&0}\LinMat{1\\2\\1}
+ =\lambda_1\LinMat{1\\2\\1}\text{，}}
+\LTLine{0}{104.66}{即}
+\LTMath{74.82}{104.48}{\BElevenSystem{-2+4=\lambda_1,\\5+a=2\lambda_1,\\4+2a=\lambda_1,}}
+\LTLine{0}{123.42}{解得 \(a=-1,\lambda_1=2\)．由此可知}
+\LTMath{74.82}{123.57}{\BS A=\BSeventeenOrthMatrix\text{，}}
+\LTLine{0}{145.98}{其特征多项式为}
+\LTMath{37.85}{145.96}{|\lambda\BFourteenEW-\BS A|=}
+\LTMath{59.55}{145.96}{\BFourteenDet{b17-164-m1}{\lambda\&1\&-4\\1\&\lambda-3\&1\\-4\&1\&\lambda\\}{%
+ \draw[LinR3Pen,overlay,-{Stealth[length=1.32mm]},line width=.14mm]([yshift=.50mm]b17-164-m1-1-3.north east)
+ ..controls([yshift=4.20mm]b17-164-m1-1-2.north) and ([xshift=1.5mm,yshift=3.65mm]b17-164-m1-1-1.north)..
+ ([yshift=.66mm]b17-164-m1-1-1.north west);
+ \node[overlay,text=LinR3Pen,font=\booknotefont,anchor=south,inner sep=.18mm]at([yshift=3.31mm]b17-164-m1-1-2.north)
+ {\((-1)\)倍加至};}}
+\LTMath{73.50}{145.96}{=}
+\LTMath{90.49}{145.96}{\BFourteenDet{b17-164-m2}{\lambda+4\&1\&-4\\0\&\lambda-3\&1\\-\lambda-4\&1\&\lambda\\}{%
+ \draw[LinR3Pen,overlay,-{Stealth[length=1.32mm]},line width=.14mm]([xshift=1.23mm]b17-164-m2-1-3.east)
+ ..controls([xshift=3.78mm]b17-164-m2-2-3.east) and ([xshift=3.96mm]b17-164-m2-2-3.east)..
+ ([xshift=1.23mm]b17-164-m2-3-3.east);
+ \node[overlay,text=LinR3Pen,align=left,font=\booknotefont,anchor=west,inner sep=.12mm]
+ at([xshift=3.26mm,yshift=1.38mm]b17-164-m2-2-3.east){1倍\\[.32mm]加至};}}
+\LTMath{114.00}{145.96}{=}
+\LTMath{130.09}{145.96}{\LinDet{\lambda+4&1&-4\\0&\lambda-3&1\\0&2&\lambda-4}}
+\LTMath{77.55}{159.01}{=(\lambda+4)(\lambda^2-7\lambda+10)=(\lambda-2)(\lambda-5)(\lambda+4)\text{，}}
+\LTLine{0}{167.50}{则 \(\BS A\) 的特征值为
+ \LinAt{b17-ex518-spectrum}\LinGo{b17-ex519-uses-spectrum}{\(\lambda_1=2,\lambda_2=5,\lambda_3=-4\)}．}
+\LTLine{6.65}{175.53}{当 \(\lambda_2=5\) 时，解齐次方程组}
+\LTMath{72.70}{189.60}{\LinMat{5&1&-4\\1&2&1\\-4&1&5}\BSeventeenXcol=\BNZeroVec\text{，}}
+\BSeventeenBlueTight{121.92}{178.25}{61.24}{\LinMat{5&1&-4\\1&2&1\\-4&1&5}
+ \to\LinMat{1&2&1\\0&-9&-9\\0&9&9}\to\LinMat{1&1&0\\0&1&1\\0&0&0}}
+\LinBlueArrow(69.68,180.77)..controls(76.25,176.57)and(86.57,175.33)..(93.89,178.54);
+\LTLine{0}{202.74}{得到属于 \(\lambda_2\) 的一个特征向量 \(\BElevenXi2=\BSeventeenTri{1}{-1}{1}\)；}
+\LTLine{6.65}{210.76}{当 \(\lambda_3=-4\) 时，解齐次方程组}
+\LinCanvasEnd

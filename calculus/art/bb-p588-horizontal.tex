@@ -1,0 +1,26 @@
+% 图1 平移。左右两板均以同一个二次曲线平移，不使用近似描点。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-47,-15)rectangle(47,20.0);
+\begin{scope}[shift={(-23.4,0)}]
+ \draw[bb axis](-11.0,0)--(20.2,0)node[bb small,below left]{\(x\)};
+ \draw[bb axis](0,-8.9)--(0,17.5)node[bb small,left]{\(y\)};
+ \node[bb small,above right]at(0,0){\(O\)};
+ \foreach \c in {-7.15,7.7}{
+  \draw[bb curve,domain=\c-3.72:\c+3.72,samples=29,variable=\p]
+    plot({\p},{6.36-.725*(\p-\c)^2});}
+ \node[bb small,below]at(-8.7,-5.0){\(y=f(x+x_0)\)};
+ \node[bb small,below]at(9.4,-5.0){\(y=f(x)\)};
+ \node[bb small,below]at(0,-10.4){\BookBBSubCaption{1}{a}};
+\end{scope}
+\begin{scope}[shift={(21.1,0)}]
+ \draw[bb axis](-11.0,0)--(20.2,0)node[bb small,below left]{\(x\)};
+ \draw[bb axis](0,-8.9)--(0,17.5)node[bb small,left]{\(y\)};
+ \node[bb small,below left]at(0,0){\(O\)};
+ \foreach \c in {-7.15,7.7}{
+  \draw[bb curve,domain=\c-3.72:\c+3.72,samples=29,variable=\p]
+    plot({\p},{6.36-.725*(\p-\c)^2});}
+ \node[bb small,below]at(-8.9,-5.0){\(y=f(x)\)};
+ \node[bb small,below]at(10.8,-5.0){\(y=f(x-x_0)\)};
+ \node[bb small,below]at(0,-10.4){\BookBBSubCaption{1}{b}};
+\end{scope}
+\end{tikzpicture}

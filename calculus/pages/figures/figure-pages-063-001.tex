@@ -1,0 +1,23 @@
+\par\noindent\hspace{12.8mm}%
+\begin{tikzpicture}[bookgraphtext]
+\begin{scope}[x=8.25mm,y=8.15mm]
+ \draw[bookax](-2.18,0)--(2.37,0)node[below]{$x$};
+ \draw[bookax](0,-.20)--(0,3.10)node[left]{$y$};
+ \node[below left]at(0,0){$O$};\node[left]at(0,1){$1$};
+ \draw[bookcurve,domain=-2.14:1.06,samples=50]plot(\x,{exp(\x)});
+ \draw[bookcurve,domain=-1.06:2.14,samples=50]plot(\x,{exp(-\x)});
+ \node[align=center,above left]at(-.96,2.38){$y=a^x$\\$(0<a<1)$};
+ \node[align=center,right]at(1.40,2.75){$y=a^x$\\$(a>1)$};
+ \node at(0,-.59){\BookBodyPanel};
+\end{scope}
+\begin{scope}[x=8mm,y=8.1mm,xshift=51mm]
+ \draw[bookax](-1.83,0)--(1.45,0)node[below]{$x$};
+ \draw[bookax](0,-.25)--(0,3.14)node[left]{$y$};
+ \node[below left]at(0,0){$O$};\node[left]at(0,1){$1$};
+ \draw[bookcurve,domain=-1.85:.98,samples=45]plot(\x,{exp(\x)});
+ \node[draw=bookline,line width=.17mm] (e-label) at(1.57,2.55){$y=\mathrm e^x$};
+ \draw[bookbluedir](.81,1.22)to[bend left=14]node[pos=1,right,bookbluegraph]{\BookSmallHand{很重要}\BookStar}(2.69,1.47);
+ \draw[bookbluedir](.48,-.22)to[bend right=21]node[pos=1,right,bookbluegraph]{\BookSmallHand{找对象．求 $\displaystyle\lim_{x\to\infty}\mathrm e^x$．}}(2.45,-.66);
+ \node at(0,-.59){\BookBodyPanel};
+\end{scope}
+\end{tikzpicture}\par

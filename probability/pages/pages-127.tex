@@ -1,0 +1,48 @@
+% Continue the real solution 5.5, complete Example 5.6, then practice heading and 5.1.
+\bookbody{9.54}{21.1}
+\par 由题设知$X_n\sim B\left(n,\ \dfrac12\right)$，根据\hyperref[l5laplace]{棣莫弗-拉普拉斯定理}，得
+\vspace{7.6mm}
+\probDisplay{\lim_{n\to\infty}P\left\{\frac{X_n-\frac12n}{\sqrt{\frac14n}}\leqslant x\right\}
+ =\lim_{n\to\infty}P\left\{\frac{2X_n-n}{\sqrt n}\leqslant x\right\}=\Phi(x),}
+\vspace{8.1mm}
+\par\noindent 故选择(B)．
+\end{booksolution}
+\end{bookexample}
+\vspace{1.65mm}
+\begin{bookexample}\probnewex{prob5-box-weights}\hypertarget{p5truck-problem}{}
+生产线生产的产品成箱包装，每箱质量是随机的．假设平均每箱重$50$千克，标准差为$5$千克，
+若用载重为$5$吨的汽车承运，试用中心极限定理说明每辆汽车最多可以装多少箱，才能保证不超载的概率大于$0.977$．
+（$\Phi(2)=0.977$）
+\vspace{1.65mm}
+\begin{booksolution}
+设$X_i(i=1,\ 2,\ \cdots,\ n)$为“第$i$箱产品的质量（千克）”，由题意，$X_i$独立同分布，且
+ \bookwordmark{p5boxmean}{$EX_i=50$}，
+\probAside{\probLeftAside{p5boxmean.south}{-1.85mm}{-6.6mm}{-14}{平均每箱重$50$千克}}
+\vspace{3.85mm}
+\par\noindent $\sqrt{DX_i}=5$，$n$箱总质量为$\displaystyle T_n=\sum_{i=1}^nX_i$，从而有
+\vspace{2.9mm}
+\probDisplay{ET_n=50n,\ \sqrt{DT_n}=5\sqrt n\text{．}}
+\vspace{2.65mm}
+\par 由\hyperref[l5lindeberg]{列维-林德伯格定理}，知$T_n\overset{\text{近似}}{\sim}N(50n,\ 25n)$，因此有
+\vspace{3.15mm}
+\probDisplay{P\{T_n\leqslant5000\}=P\left\{\frac{T_n-50n}{5\sqrt n}\leqslant
+ \frac{5000-50n}{5\sqrt n}\right\}\approx\Phi\left(\frac{1000-10n}{\sqrt n}\right)>0.977,}
+\vspace{3.15mm}
+\par\noindent 即$\displaystyle\frac{1000-10n}{\sqrt n}>2$，$n<98.0199$，所以每辆汽车最多可以装$98$箱，才能保证不超载的概率大于$0.977$．
+\end{booksolution}
+\end{bookexample}
+\vspace{8.3mm}
+\phantomsection\label{practice-five}\pdfbookmark[1]{基础习题精练}{prob-practice-5}
+\probRuleBand{\probpracticeicon}{10.8}{基础习题精练}
+\vspace{7.65mm}
+\probPracticeTab{problems-five}{2}{习题}
+\vspace{5.9mm}
+\begin{probexercise}
+设$X_1,\ X_2,\ \cdots,\ X_n,\ \cdots$为独立同分布随机变量序列，且均服从参数为$\lambda(\lambda>1)$的指数分布，
+记$\Phi(x)$为标准正态分布函数，则\probblankchoice．
+\vspace{2.1mm}
+\probTallChoices{3.15mm}{\probBTenFormula{\lim_{n\to\infty}P\left\{\frac{\displaystyle\sum_{i=1}^nX_i-n\lambda}{\lambda\sqrt n}\leqslant x\right\}=\Phi(x)}}
+ {\probBTenFormula{\lim_{n\to\infty}P\left\{\frac{\displaystyle\sum_{i=1}^nX_i-n\lambda}{\sqrt{\lambda n}}\leqslant x\right\}=\Phi(x)}}
+ {\probBTenFormula{\lim_{n\to\infty}P\left\{\frac{\displaystyle\lambda\sum_{i=1}^nX_i-n}{\sqrt n}\leqslant x\right\}=\Phi(x)}}
+ {\probBTenFormula{\lim_{n\to\infty}P\left\{\frac{\displaystyle\sum_{i=1}^nX_i-\lambda}{\sqrt{n\lambda}}\leqslant x\right\}=\Phi(x)}}
+\end{probexercise}

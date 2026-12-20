@@ -1,0 +1,62 @@
+% ③方向导数与梯度；④散度、⑤旋度；末例17.10同解跨524。
+\BookAVPage{523}{17.70}{.52}
+\BookATMinor{方向导数与梯度的关系}{directional-gradient}
+\BookAVG{2.7}
+\indent 由\BookAVJ{thm-l17-directional-derivative}{方向导数的计算公式}
+ \(\displaystyle\BookAVAt{u}{l}{P_0}=u'_x(P_0)\cos\alpha+u'_y(P_0)\cos\beta+u'_z(P_0)\cos\gamma\)
+ 与\BookAVJ{def-l17-gradient}{梯度的定义}\par
+\BookAVG{1.25}
+\BookAVD{\BookAVGradAt{u}{P_0}=(u'_x(P_0),u'_y(P_0),u'_z(P_0))\text{，}}
+\BookAVG{.9}
+\noindent 可得到\par
+\BookAAPin{formula-l17-directional-gradient}
+\BookAVD{\begin{aligned}
+ \BookAVAt{u}{l}{P_0}&=(u'_x(P_0),u'_y(P_0),u'_z(P_0))\cdot(\cos\alpha,\cos\beta,\cos\gamma)
+ =\BookAVGradAt{u}{P_0}\cdot\BookAVV l^\circ\\[1.45mm]
+ &=\bigl|\BookAVGradAt{u}{P_0}\bigr|\bigl|\BookAVV l^\circ\bigr|\cos\theta
+ =\bigl|\BookAVGradAt{u}{P_0}\bigr|\cos\theta\text{，}
+\end{aligned}}
+\BookAVG{1.2}
+\noindent 其中 \(\theta\) 为 \(\BookAVGradAt{u}{P_0}\) 与 \(\BookAVV l^\circ\) 的夹角．\par
+\BookAVG{5.35}
+\indent\BookAAPin{case-l17-directional-max}\BookCirc{1}当\BookNUnder{av523-max}{\(\cos\theta=1\)}时，
+ \(\displaystyle\BookAVAt{u}{l}{P_0}\) 有最大值．\par
+\BookNOverlay{
+ \node[at text,anchor=west](av523-direction)at([xshift=25.9mm,yshift=6.5mm]av523-max.north east)
+ {此时向量 \(l\) 与梯度同方向};
+ \draw[at arrow]([xshift=-2.15mm,yshift=1.0mm]av523-max.north east)to[out=22,in=181](av523-direction.west);}
+\BookAVG{4.25}
+\indent\BookAAPin{case-l17-directional-zero}\BookCirc{2}当 \(\cos\theta=0\)，即 \(\theta=\dfrac\pi2\) 时，向量 \(l\) 与梯度垂直，有
+ \(\displaystyle\BookAVAt{u}{l}{P_0}=0\)，即变化率为0．\par
+\BookAVG{2.5}
+\indent 于是有重要结论：函数在某点的梯度是一个向量，它的方向与取得最大方向导数的方向一致，而它的模为方向导数的最大值，为\par
+\BookAVD{\lvert\BookAVGrad u\rvert=\sqrt{(u'_x)^2+(u'_y)^2+(u'_z)^2}\text{．}}
+\BookAVG{4.4}
+\BookATMinor{散度}{divergence}
+\BookAVG{1.78}
+\indent\BookAAPin{def-l17-divergence}\BookAVRole{定义}设向量场 \(\BookAVV A(x,y,z)=P(x,y,z)\BookAVV i+Q(x,y,z)\BookAVV j+
+ R(x,y,z)\BookAVV k\)，则\par
+\BookAVD{\BookAVDiv\BookAVV A=\BookAVDiff Px+\BookAVDiff Qy+\BookAVDiff Rz}
+\noindent 叫作向量场 \(\BookAVV A\) 的\BookNUnder{av523-div}{\textbf{散度}}．\par
+\begingroup\sbox{\BookATArtBoxTmp}{\BookAVArt{p523-divergence}}
+\BookNOverlay{\node[inner sep=0pt,anchor=west](av523-source)
+ at([xshift=8.9mm,yshift=-4.55mm]av523-div.east){\usebox{\BookATArtBoxTmp}};
+ \draw[at arrow](av523-div.north east)to[out=22,in=171](av523-source.west);}\endgroup
+\BookAVG{5.35}
+\BookATMinor{旋度}{curl}
+\BookAVG{3.65}
+\indent\BookAAPin{def-l17-curl}\BookAVRole{定义}设向量场 \(\BookAVV A(x,y,z)=P(x,y,z)\BookAVV i+Q(x,y,z)\BookAVV j+
+ R(x,y,z)\BookAVV k\)，则\par
+\BookAVD{\BookAVRot\BookAVV A=\BookAVCurl PQR}
+\noindent 叫作向量场 \(\BookAVV A\) 的\BookNUnder{av523-curl}{\textbf{旋度}}．\par
+\BookNOverlay{
+ \node[at text,anchor=west](av523-rotate)at([xshift=6.4mm,yshift=.58mm]av523-curl.east)
+ {描述向量场中向量旋转量的强度};
+ \draw[at arrow](av523-curl.north east)to[out=18,in=170](av523-rotate.west);}
+\BookAVG{3.25}
+\begin{bookexample}{ex-l17-010}
+ {\fontsize{9.68bp}{17.70bp}\selectfont 函数 \(f(x,y,z)=x^2y+z^2\) 在点 \((1,2,0)\) 处沿向量 \(\BookAVV n=(1,2,2)\) 的方向导数为\BookHBlank．\par}
+ \BookAVFour{ex-l17-010}{12}{6}{4}{2}
+ \begin{booksolution}
+ 应选 \BookAVChoice{ex-l17-010}{D}．\par
+ \indent 因为函数可微分，且

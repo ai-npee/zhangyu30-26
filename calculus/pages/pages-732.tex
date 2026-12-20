@@ -1,0 +1,48 @@
+% 原印732／物理741。真承731例2解③的 I_1，随后闭解及例。
+\BookBRPage{732}{17.10}{2.00}{1.180}
+\BookBRAt{54.0}{%
+ \BookBGK{elect-polar-ex2-i1-resume}%
+ \BookBGJ{elect-polar-ex2-i1-lead}{\BookTransformEquals<10.0mm>{\(\sqrt2u=\sin\alpha\)}}%
+ \frac{\sqrt2}{2}\BookBRD{0}{\frac\pi2}{\cos^4\alpha}{\alpha}}
+\BookBRGap{4.65}
+\BookBRAt{54.0}{=\frac{\sqrt2}{2}\cdot\frac34\cdot\frac12\cdot\frac\pi2
+  =\frac{3\sqrt2\pi}{32}\text{，}}
+\BookBRGap{4.2}
+\BookBRRaw{故 \(\displaystyle V_y=\frac{4\pi a^3}{3}I_1=\frac{\sqrt2}{8}\pi^2a^3\)．}
+\end{bookBPsolution}
+\end{bookBPexample}
+% A paired owner from 730 may restore the preceding pace upon its true close.
+\BookBPPace{17.1}
+\BookBRGap{2.75}
+% 左侧红框为另印公众号广告，不转录、不重建被遮成分；有据的图文独立重建。
+\begingroup\renewcommand\BookHNoteLead{19.45}\BookBRNoteGeo{006}{006}{\BookBPFigCall{006}{图\,6}伯努利双纽线所围图形的面积为 \(a^2\)，
+ 曲线绕 \(Ox\) 轴旋转得到的旋转体的体积为 \(\displaystyle\frac{\pi^2a^3}{4}\)．}
+ {lem-d}{12.3}{r^2=a^2\sin2\theta\,(a>0)}\endgroup
+\BookBRGap{2.25}
+\begin{bookBPexample}{003}
+ \BookBRLead{如\BookBPFigCall{007}{图\,7}所示，求阿基米德螺线 \(r=a\theta(a>0,0\leqslant\theta\leqslant2\pi)\) 的弧长
+ \textbf{（仅数学一、数学二）}、}{与 \(Ox\) 轴所围图形的面积．}
+ \BookBRGap{1.55}
+ \BookBRGeoDraw[3.05]{007}{spiral-a}{14.45}{9.1}
+ \BookBRGap{1.15}
+ \begin{bookBPsolution}{003}
+ \BookBPStep{003}{1}弧长微元为\par
+ \BookBRGap{2.15}
+ \BookBRMath{\BookBRd s=\sqrt{a^2\theta^2+a^2}\,\BookBRd\theta
+    =a\sqrt{1+\theta^2}\,\BookBRd\theta\text{，}}
+ \BookBRGap{2.05}
+ \BookBRRaw{于是所求弧长为}
+ \BookBRGap{1.85}
+ \BookBRMath{s=a\BookBRD{0}{2\pi}{\sqrt{1+\theta^2}}{\theta}
+   =\frac a2\BookBRBracket{2\pi\sqrt{1+4\pi^2}+\ln\BookBRParen{2\pi+\sqrt{1+4\pi^2}}}\text{．}}
+ \BookBRGap{2.52}
+ \BookBRText{\BookBPStep{003}{2}在指定的这段螺线上，\(\theta\) 的变化区间为 \([0,2\pi]\)，面积微元为}
+ \BookBRGap{2.6}
+ \BookBRMath{\BookBRd S=\frac12(a\theta)^2\,\BookBRd\theta\text{，}}
+ \BookBRGap{2.6}
+ \BookBRRaw{于是所求面积为}
+ \BookBRGap{2.6}
+ \BookBRMath{S=\BookBRD{0}{2\pi}{\frac{a^2}{2}\theta^2}{\theta}
+  =\BookBREval{\frac{a^2}{2}\frac{\theta^3}{3}}{0}{2\pi}=\frac43 a^2\pi^3\text{．}}
+ \end{bookBPsolution}
+\end{bookBPexample}

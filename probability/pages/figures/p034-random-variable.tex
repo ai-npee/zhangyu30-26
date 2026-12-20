@@ -1,0 +1,12 @@
+% Original mapping from a sample point omega into the real line.
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.54pt,draw=annotblue,text=annotblue,
+ >=Latex,every node/.style={font=\fontsize{8.8bp}{9.8bp}\selectfont,inner sep=.48mm}]
+ \useasboundingbox(0,-.9)rectangle(31.15,19.6);
+ \draw(10.4,12.9)ellipse(9.12 and 6.17);
+ \node at(21.25,14.8){$\Omega$};
+ \fill[annotblue](10.6,12.3)circle[radius=.44mm];
+ \node[anchor=west]at(10.7,12.54){$\omega$};
+ \draw[->](4.25,3.05)--(31.0,3.05);
+ \draw[->](10.7,12.0)to[out=-48,in=97](13.9,3.15);
+ \node at(14.46,1.24){$X$};\node[anchor=west]at(15.6,6.02){$X(\omega)$};
+\end{tikzpicture}

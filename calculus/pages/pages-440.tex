@@ -1,0 +1,32 @@
+% Original 440. Close 15.20; then figures 15-1 through 15-3, and open 15.21.
+\BookAMPage{440}{16.55}{.35}{16.9}
+\BookAMLead{代入原方程，得}{\BookAMDD yt+3\BookAMD yt+2y=0\text{，}}
+\BookAMG{2.1}
+\noindent 解此方程得通解为 \(y=\)\BookAMUnder{am440-return}{\(\displaystyle C_1\BookAME^{-t}+C_2\BookAME^{-2t}=\dfrac{C_1}{x}+\dfrac{C_2}{x^2}\)}，\(C_1,C_2\) 为任意常数．\par
+\BookAMA{am440-return.north east}{24.4}{1.3}{west}{6}{174}{此处需注意：通解是 \(y\) 关于 \(x\) 的函数，需要把 \(t\) 还原成 \(x\)}
+\end{booksolution}
+\end{bookexample}
+\BookAMG{10.25}
+\BookAMMain{微分方程的几何应用}{geometric}
+\BookAMG{8.38}
+在\BookAMR{calculus-lecture-03}{第3讲}中，我们讲了切线——那把极速切过曲线上某点的锋利无比的刀，它是一个强大的工具，在几何上常常用来建立微分方程并求解运动轨迹．先看一张图（见\BookAMFigText{001}）．\par
+\BookAMG{4.59}
+\noindent\BookAMFig{001}{bicycle}\par
+\BookAMG{2.70}
+\BookAMAbs{138.7}{119.2}{north west}{\parbox{31.2mm}{\BookAMFig{002}{wheel-tracks}}}
+\BookAMAbs{138.0}{151.9}{north west}{\parbox{32.0mm}{\BookAMFig{003}{wheel-direction}}}
+\begingroup
+\setlength{\parindent}{0pt}
+\parshape 11 6.3mm 116.7mm 0mm 123.4mm 0mm 123.4mm 0mm 123.4mm 0mm 123.4mm 0mm 123.4mm 0mm 123.4mm 0mm 123.4mm 0mm 123.4mm 0mm 123.4mm 0mm \linewidth
+这是达·芬奇所画的最初的自行车，与现在的自行车几乎无异．若某嫌疑人（你以为我要讲福尔摩斯了吗？不，这里他犯了错误）骑车逃跑时在地面上留下了前后轮的局部运动轨迹（见\BookAMFigText{002}）．福尔摩斯犯难了，嫌疑人是向左逃跑还是向右逃跑了呢？首先，你得确定 \(L_1,L_2\) 哪一条轨迹是前轮留下的．事实上，对切线概念的深刻理解可以让你迅速得出答案．轨迹上每一点的切线方向都代表此刻轮子的前进方向．所以若一条曲线上存在一个点（如点 \(A\)）处的切线不会与此处另一条曲线相交，前者就是前轮的轨迹，因为它是前轮，前轮前进的方向可以没有后轮经过，但后轮每一刻的前进方向必然都指向前轮此刻的位置．好，那么 \(L_2\) 是前轮轨迹，\(L_1\) 是后轮轨迹，我们可以确定了．接下来是最关键的问题了，车是向左还是向右行驶？达·芬奇手稿中的自行车告诉我们，前后轮的轨迹连线必然是连接前后车轮轮毂的装置的投影，它的长度是不变的．\par
+\endgroup
+\BookAMG{1.10}
+如\BookAMFigText{003}所示，由于 \(\lvert B_2C_2\rvert\) 明显不等于 \(\lvert B_1D_1\rvert\)，即自行车不会向右行驶，故是从右往左行驶的．\par
+\BookAMG{3.35}
+\begin{bookexample}{ex-l15-021}
+\BookNExampleLine{\BookAMMark{am440-bike}{设}自行车前轮和后轮与地面的接触点分别为 \(P\) 和 \(Q\)，并设 \(\lvert PQ\rvert=1\)，初始时刻 \(P\) 在}\par
+\noindent 原点，\(Q\) 在 \((1,0)\) 点，若前轮沿 \(y\) 轴的正方向前进，求 \(Q\) 点的运动轨迹．\par
+\BookAMA{am440-bike.north east}{20.8}{3.7}{west}{12}{176}{追踪问题}
+\BookAMG{.60}
+\begin{booksolution}
+\BookNFitAfterBadge{10.2mm}{如\BookAMFigText{004}所示，当 \(P\) 点沿着 \(y\) 轴向上移动时，记 \(Q\) 点的轨迹形成曲线 \(y=y(x)\)．并设曲线上 \(Q\)}\par

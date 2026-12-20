@@ -1,0 +1,51 @@
+% Same p259 note, visually a complete continuation panel without a second note badge.
+\BookUTop{260}{20.8}{2.15}
+\begin{booknotetail}[top=3.50mm,bottom=3.10mm,after skip=3.65mm]
+\BookUNotePace{24.25}
+\noindent\hspace*{2em}\BookUNoteMethod 可用常数 \(k\) 来证明
+ \(\BookUF=f(\xi)(b-a)\)．\par
+\vspace{3.90mm}
+令 \(k=\dfrac{\BookUF}{b-a}\)，设 \(F(x)=\BookUI ax{f(t)}t-k(x-a)\)，则 \(F(b)=F(a)=0\)，故由\BookQMeanLink{006}{罗尔定理}知，存在 \(\xi\in(a,b)\)，使 \(F'(\xi)=0\)，故 \(\BookUF=f(\xi)(b-a)\)．\par
+\vspace{.85mm}
+考研真题中已经考过，可直接在大题中使用，不必证明．
+\end{booknotetail}
+\end{bookUcontinuednote}
+\end{bookexample}
+
+\BookUPace{22.95}
+\begin{bookexample}{ex-l08-009}
+设 \(I_1=\BookUI0{\frac\pi4}{\dfrac{\tan x}x}x,\ I_2=\BookUI0{\frac\pi4}{\dfrac{x}{\tan x}}x\)，则 \BookUBlank ．
+\vspace{.70mm}
+\BookUChoiceGrid{ex-l08-009}{\(I_1>I_2>1\)}{\(1>I_1>I_2\)}{\(I_2>I_1>1\)}{\(1>I_2>I_1\)}
+\begin{booksolution}
+应选\BookUSelect{ex-l08-009}{B}．\par
+\vspace{1.0mm}
+\textbf{方法一}\quad 当 \(x\in\left(0,\dfrac\pi4\right)\) 时，\(0<\sin x<x<\tan x\)，故 \(\dfrac{\tan x}{x}>\dfrac{x}{\tan x}\)，则
+\vspace{1.1mm}
+\BookUMath{I_1=\BookUI0{\frac\pi4}{\frac{\tan x}x}x>\BookUI0{\frac\pi4}{\frac{x}{\tan x}}x=I_2\text{．}}
+\vspace{1.0mm}
+这便排除了选项\BookUSelect{ex-l08-009}{C}和\BookUSelect{ex-l08-009}{D}．\par
+由第2讲 “\BookURef{seq-l02-squeeze-important-inqualities}{6. 注(2)\BookCirc{7}}” 重要不等式可知，当 \(0<x<\dfrac\pi4\) 时，
+\(\dfrac{\tan x}x<\dfrac4\pi\)，则有 \(I_1=\BookUI0{\frac\pi4}{\dfrac{\tan x}x}x<
+ \dfrac4\pi\BookUI0{\frac\pi4}{}x=1\)．\par
+故\BookUSelect{ex-l08-009}{B}正确．\par
+\vspace{2.65mm}
+\BookUPrompt{\hspace{2em}\textbf{方法二}}{I_2-I_1=\BookUI0{\frac\pi4}{\frac{x}{\tan x}-\frac{\tan x}x}x
+ =\BookUI0{\frac\pi4}{\frac{(x+\tan x)(x-\tan x)}{x\tan x}}x\text{．}}
+\vspace{1.1mm}
+由\BookURef{property-l08-order}{积分的保号性}，可知当 \(x\in\left(0,\dfrac\pi4\right)\) 时，\(x-\tan x<0\)，故 \(I_2-I_1<0\)，即 \(I_2<I_1\)．\par
+令 \(g(x)=\dfrac{\tan x}x\)，则
+ \(g'(x)=\dfrac{x\sec^2x-\tan x}{x^2}=\dfrac{x-\sin x\cdot\cos x}{x^2\cos^2x}\)．\par
+当 \(x\in\left(0,\dfrac\pi4\right)\) 时，\(g'(x)>0\)，故 \(g(x)\) 单调递增，则
+\vspace{2.75mm}
+\BookUMath{g(x)<g\!\left(\frac\pi4\right)=\frac4\pi,}
+\vspace{1.15mm}
+\noindent 即 \(I_1<1\)，故 \(I_2<I_1<1\)．因此选\BookUSelect{ex-l08-009}{B}．\par
+\end{booksolution}
+\end{bookexample}
+
+\begin{bookexample}{ex-l08-010}
+设 \(M=\BookUI0{\frac\pi2}{\sin(\sin x)}x,\ N=\BookUI0{\frac\pi2}{\cos(\cos x)}x\)，则 \BookUBlank ．
+\BookUChoiceStart{ex-l08-010}
+\BookUChoicePair{\(M<1<N\)}{\(M<N<1\)}
+% Choices C,D and solution follow on the same example on original 261.

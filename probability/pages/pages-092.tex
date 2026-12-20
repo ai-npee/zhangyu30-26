@@ -1,0 +1,29 @@
+% Exercise solutions 3.2–3.4, including the two distinct tables as printed.
+\bookbody{9.54}{20.85}
+\begin{probanswer}[(A)]
+首先，列出二维随机变量$(X_1,X_2)$的分布律及其边缘分布律中的部分数值．
+\vspace{3.35mm}
+\probwide{\input{pages/figures/p092-a32-symbols}}
+\vspace{2.05mm}
+\par 由于$P\{X_1X_2=0\}=1$，故$P\{X_1X_2\ne0\}=0$，因此$a=0,c=0,g=0,k=0$．根据边缘分布的性质
+\vspace{.55mm}
+\probDisplay{b=\frac14,\ h=\frac14,\ d=\frac14,\ f=\frac14,\ e=\frac12-(b+h)=\frac12-\frac12=0,}
+\vspace{2.65mm}
+\par\noindent 故$(X_1,\ X_2)$的\probBNineTextLink{ex32adist-text}{ex32adist}{分布律}为
+\probwide{\input{pages/figures/p092-a32-mass}}
+\vspace{.3mm}
+\par\noindent 可见$P\{X_1=X_2\}=P\{X_1=-1,X_2=-1\}+P\{X_1=0,X_2=0\}+P\{X_1=1,X_2=1\}=0$．
+\par 故应选(A)．
+\end{probanswer}
+\begin{probanswer}[(D)]
+因为$X,\ Y$相互独立，且均服从标准正态分布$N(0,\ 1)$，所以$U=X+Y\sim N(0,\ 2)$，
+$V=X-Y\sim N(0,\ 2)$，排除(A)、(B)．又
+\probDisplay{P\{\max\{X,\ Y\}\geqslant0\}=1-P\{\max\{X,\ Y\}<0\}=1-P\{X<0,\ Y<0\}=\frac34,}
+\vspace{1.4mm}
+\probDisplay{P\{\min\{X,\ Y\}\geqslant0\}=P\{X\geqslant0,\ Y\geqslant0\}=\frac14,}
+\par\noindent 故应选择(D)．
+\end{probanswer}
+\begin{probanswer}[(A)]
+由于$X$和$Y$独立同分布，且$X$的分布函数为$F(x)$，则$Z$的分布函数为
+\probDisplay{F_Z(z)=P\{Z\leqslant z\}=P\{\max\{X,\ Y\}\leqslant z\}=P\{X\leqslant z,\ Y\leqslant z\}=P\{X\leqslant z\}P\{Y\leqslant z\}=F^2(z),}
+% 3.4’s concluding choice is the first line of printed 93.

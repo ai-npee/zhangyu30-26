@@ -1,0 +1,73 @@
+% 原印393：续例14.5，图14-7；例14.6解与跨页青注(1)。
+\BookAIPage{393}{17.70}{.18}
+\begin{booksolution}
+应选\BookACChoiceRef{ex-l14-005}{B}．\par
+\BookAIG{2.3}
+\noindent\begin{minipage}[c]{.705\linewidth}\setlength\parindent{2em}
+ \BookZZFit{根据所给二次积分得到积分区域为$D$：
+ \BookAIM{\begin{cases}\sin x<y<1\text{，}\\[.6mm]\dfrac\pi2<x<\pi\text{，}\end{cases}}%
+ 如\BookAIFig{007}所示，则}
+ \BookAIG{2.2}
+ \BookAID{\BookAIIter{\frac\pi2}{\pi}{\sin x}1x{f(x,y)}y
+ =\int_0^1\!\mathrm dy\int_{\BookAIUnder{ai393-arcsin}{\pi-\arcsin y}}^{\pi}\!f(x,y)\,\mathrm dx\text{．}}
+\end{minipage}\hfill
+\begin{minipage}[c]{.286\linewidth}\BookAIPlot{007}{p393-sine-cap}\end{minipage}\par
+\BookAIArrow{ai393-arcsin.south}{9.05}{-5.35}{west}{-54}{169}{由\BookNRef{ex-l01-012}{例1.12}得，
+ 当\(\displaystyle\dfrac\pi2<x\leqslant\dfrac32\pi\)时，$x=\pi-\arcsin y$}
+\end{booksolution}
+\BookAIG{4.1}
+\BookNMethodLine{交换积分顺序的题目，应先确定积分区域，然后交换积分顺序写成相应的累次积分．}
+\BookAIG{1.50}
+\BookAID{\BookAIUnder{ai393-inverted}{\BookAIIter{\frac\pi2}{\pi}{1}{\sin x}x{f(x,y)}y}}
+\BookAIArrow{ai393-inverted.south east}{4.4}{3.3}{west}{-10}{182}{$\sin x<1$（不是二重积分，仅是累次积分形式）}
+\BookAIG{1.30}
+\BookAID{=-\BookAIUnder{ai393-correct}{\BookAIIter{\frac\pi2}{\pi}{\sin x}{1}x{f(x,y)}y}\text{．}}
+\BookAIArrow{ai393-correct.south east}{4.0}{2.6}{west}{-6}{181}{二重积分}
+\end{bookexample}
+\BookAIG{1.55}
+\begin{bookexample}{ex-l14-006}
+\BookZZWidth{\dimexpr\linewidth-2em-22.8mm\relax}{当$x\to0^+$时，
+ \BookAIM{f(x)=\BookAIIter0{x^2}{x}{\sqrt y}y{\sin\dfrac yt}t}与$g(x)=ax^b$是等价无穷小量，则$ab=\BookZZBlank$．}\par
+\BookAIG{1.40}
+\BookAnalysis{\BookAIM{\sin\dfrac yx}若对$x$积分，则没有初等函数形式的原函数表达，若对$y$积分，可用初等函数形式表示，
+所以先积$y$后积$x$，本题属于交换积分顺序的题目．\par
+ \indent 又因为$0\leqslant y\leqslant x^2$，所以$\sqrt y\leqslant x$，故
+ \BookAIM{\BookAIIter0{x^2}x{\sqrt y}y{\sin\dfrac yt}t}先添一个负号变为
+ \BookAIM{-\BookAIIter0{x^2}{\sqrt y}xy{\sin\dfrac yt}t}，变为二重积分后，画出积分区域图，再交换积分顺序．}
+\begin{booksolution}
+应填\BookAIM{-\dfrac12}．\par
+\BookAIG{3.10}
+\noindent\begin{minipage}[c]{.746\linewidth}
+\BookAID{\begin{aligned}
+ f(x)&=\int_0^{x^2}\!\mathrm dy\int_{\BookAIBox{ai393-up-1}{x}}^{\BookAIBox{ai393-low-1}{\sqrt y}}\!\sin\dfrac yt\,\mathrm dt
+     =-\int_0^{x^2}\!\mathrm dy\int_{\BookAIBox{ai393-up-2}{\sqrt y}}^{\BookAIBox{ai393-low-2}{x}}\!\sin\dfrac yt\,\mathrm dt\\[2.0mm]
+ &= -\BookAIDS D{\sin\dfrac yt}
+   =-\BookAIMark{ai393-new-limits}{\BookAIIter0x0{t^2}t{\sin\dfrac yt}y}\\[2.0mm]
+ &=\int_0^x t\cdot\left.\left(\cos\dfrac yt\right)\right|_{\BookAIBox{ai393-at-zero}{y=0}}^{\BookAIBox{ai393-at-parabola}{y=t^2}}\mathrm dt\\[2.1mm]
+ &=\BookAIInt0x{t(\cos t-1)}t\text{，}
+ \end{aligned}}
+\end{minipage}\hfill
+\begin{minipage}[c]{.245\linewidth}\raggedleft
+ \BookNMark{ai393-domain}{\BookZZWidth{\linewidth}{\BookAIArt{p393-t-parabolic}}}
+\end{minipage}\par
+\BookAIArrow{ai393-low-1.north}{-.2}{3.6}{west}{61}{185}{交换上下限，保证上限大于等于下限}
+\BookNOverlay{%
+ \draw[harr](ai393-new-limits.south east)to[out=-34,in=174](ai393-domain.west);
+ \coordinate(ai393-t-limit) at ([xshift=9.7mm,yshift=-1.3mm]ai393-at-parabola.south east);
+ \node[aibluelabel,anchor=west](ai393-t-limit-text)at(ai393-t-limit){注意给哪个变量代上下限．};
+ \draw[harr](ai393-at-zero.east)to[out=10,in=195](ai393-t-limit-text.west);
+ \draw[harr](ai393-at-parabola.east)to[out=-9,in=161](ai393-t-limit-text.west);}
+\BookAIG{2.9}
+\noindent 于是\BookAIM{\lim_{x\to0^+}\dfrac{f(x)}{g(x)}
+ =\lim_{x\to0^+}\dfrac{x\BookAIBox{ai393-cos-equivalent}{(\cos x-1)}}{abx^{b-1}}
+ =\lim_{x\to0^+}\dfrac{-\dfrac12 x^3}{abx^{b-1}}=1}，故\BookAIM{ab=-\dfrac12}．\par
+\BookNOverlay{\node[aibluelabel,anchor=south]at([yshift=.25mm]ai393-cos-equivalent.north){\(\displaystyle\sim-\tfrac12 x^2\)};}
+\BookAIG{1.85}
+\begin{bookhcontinuednote}{note-l14-006-antiderivatives}
+(1) \BookAIM{\int\dfrac{\sin x}{x}\mathrm dx}，\BookAIM{\int\dfrac{\cos x}{x}\mathrm dx}，
+ \BookAIM{\int\dfrac{\ln(1+x)}x\mathrm dx}，\BookAIM{\int\dfrac1{\ln x}\mathrm dx}，
+ \BookAIM{\int\sin x^2\,\mathrm dx}，\BookAIM{\int\cos x^2\,\mathrm dx}，
+ \BookAIM{\int\sin\dfrac1x\mathrm dx}，\BookAIM{\int\cos\dfrac1x\mathrm dx}，
+ \BookAIM{\int\dfrac{\tan x}{x}\mathrm dx}，\BookAIM{\int\dfrac{\mathrm e^x}{x}\mathrm dx}，
+ \BookAIM{\int\tan x^2\,\mathrm dx}，\BookAIM{\int\mathrm e^{ax^2+bx+c}\mathrm dx}$(a\ne0)$
+ 均没有初等函数形式的原函数，见到它们，一般都要交换积分次序．\par

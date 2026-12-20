@@ -1,0 +1,28 @@
+% Original folio 198. 6.7 conclusion, both methods for 6.8, last line continues on 199.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\BFRichline{6.65}{15.31}{145.35}{于是，\(\displaystyle f\text{正定}\iff\BS A\text{正定}\iff
+ \BElevenSystem{1-t^2>0,\\-t(5t+4)>0}\iff\BElevenSystem{-1<t<1,\\-\dfrac45<t<0}
+ \iff-\frac45<t<0\)．}
+\BFRichline{6.65}{28.17}{145.35}{\BTwentyA8\BSeventeenAnswerRole \(f\) 是关于 \(x_1,x_2,x_3\) 的二次型，但 \(\BS B\) 不是 \(f\) 的矩阵（因为
+ \(\BS B\) 不是对称矩阵）．求 \(f\) 的矩阵有以}
+\LTLine{0}{35.39}{下两种方法．}
+\LTLine{6.65}{41.79}{\BNineteenMethod1\quad 由于}
+\LTMath{73.84}{54.71}{\BEighteenThree=\BEighteenXrow\BTwentyBEight\BSeventeenXcol}
+\LTMath{79.72}{73.77}{=\BEighteenXrow\LinMat{x_1+2x_2+3x_3\\-2x_1+x_3\\4x_2+5x_3}}
+\LTMathFit{91.44}{87.46}{120}{=x_1^2+2x_1x_2+3x_1x_3-2x_1x_2+x_2x_3+4x_2x_3+5x_3^2}
+\LTMath{77.00}{96.03}{=x_1^2+5x_3^2+3x_1x_3+5x_2x_3\text{，}}
+\LTLine{0}{104.05}{因此 \(f\) 的矩阵为}
+\LTMath{74.44}{123.30}{\BS A=\BTwentySymEight\text{，}}
+\LTLine{0}{143.25}{即 \(f\) 的矩阵表达式为 \(f(\BS x)=\BS x^{\mathrm T}\BS A\BS x\)．}
+\LTLine{6.65}{151.29}{\BNineteenMethod2\quad 注意 \(\BS x^{\mathrm T}\BS B\BS x\) 是 \(1\times1\) 矩阵，故其转置不变，因而有}
+\LTMathFit{69.35}{161.03}{129}{f(\BS x)=\BS x^{\mathrm T}\BS B\BS x=(\BS x^{\mathrm T}\BS B\BS x)^{\mathrm T}
+ =\frac12\left[\BS x^{\mathrm T}\BS B\BS x+(\BS x^{\mathrm T}\BS B\BS x)^{\mathrm T}\right]}
+\LTMathFit{84.23}{172.94}{133}{=\frac12(\BS x^{\mathrm T}\BS B\BS x+\BS x^{\mathrm T}\BS B^{\mathrm T}\BS x)
+ =\frac12\BS x^{\mathrm T}(\BS B+\BS B^{\mathrm T})\BS x
+ =\BS x^{\mathrm T}\frac{\BS B+\BS B^{\mathrm T}}{2}\BS x\text{，}}
+\LTLine{0}{185.10}{由于 \(\dfrac12(\BS B+\BS B^{\mathrm T})\) 是对称矩阵，故 \(f\) 的矩阵为}
+\LTMath{84.34}{199.87}{\BS A=\frac12(\BS B+\BS B^{\mathrm T})=\frac12\left(\BTwentyBEight+\BTwentyBtEight\right)}
+\LTMath{65.49}{224.39}{=\BTwentySymEight\text{，}}
+\end{scope}
+\LinCanvasEnd

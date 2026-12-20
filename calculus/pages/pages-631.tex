@@ -1,0 +1,51 @@
+% 直线青注续(2)闭；③梯形近似公式；真实青注第一证明续632。
+\BookBFPage{631}{18.0}{.64}
+\BookBFPanel{17.85}
+\indent\BookBFK{note-optional-mean-linear-proof-2}(2) 直线近似法易于记忆，事实上，只需记住误差
+ \BookBFM{\BookBFMeanErr}，在这样雄厚的基础上，可便捷解决有一定难度的中值题，如\BookBFJ{ex-optional-mean-001}{例\,1}．\par
+\BookBFG{2.4}
+\indent\textbf{证}\enspace 由于 \(f(0)=0,\ f(1)=0\)，令\par
+\BookBFG{2.45}
+\BookBFD{\begin{aligned}
+ f(x)&=\frac{f(1)-f(0)}{1-0}(x-0)+f(0)+\frac{f''(\xi)}2(x-0)(x-1)\\[2.05mm]
+ &=\frac{f''(\xi)}2x(x-1),\quad \xi\in(0,1)\text{．}
+ \end{aligned}}
+\BookBFG{2.95}
+\indent 又 \BookBFM{\min_{x\in[0,1]}\{f(x)\}=-1}，记 \(f(x_0)=-1\)，有
+ \BookBFM{-1=f(x_0)=\frac{f''(\xi)}2x_0(x_0-1)}，即\par
+\BookBFG{2.8}
+\BookBFD{f''(\xi)=\frac2{x_0(1-x_0)}\geqslant\frac2{\dfrac14}=8\text{．}}
+\BookBFG{3.7}
+\end{bookhcontinuednote}
+\BookBFPace{18.0}
+\BookBFG{1.85}
+\BookBFMinor{mean-trapezoid}{梯形近似法}{梯形近似法}
+\BookBFG{3.0}
+\indent 设 \(f(x)\) 在 \([a,b]\) 上具有二阶连续导数，则存在 \(\xi\in(a,b)\)，使\par
+\BookBFG{2.45}
+\BookBFD{\BookBFTagMath{mean-trapezoid}{1}{\BookBFMeanInt}
+ =\BookBFTagMath{mean-trapezoid}{2}{\BookBFTrapMain}
+ -\BookBFTagMath{mean-trapezoid}{3}{\BookBFTrapErr}\text{，}}
+\BookBFG{2.45}
+\noindent 若 \(f(x)\) 恒正，则\BookBFTagText{mean-trapezoid}{1}为曲边梯形面积；\par
+\BookBFG{1.15}
+\indent\BookBFTagText{mean-trapezoid}{2}为梯形面积；\par
+\BookBFG{1.15}
+\indent\BookBFTagText{mean-trapezoid}{3}为\BookBFTagJump{mean-trapezoid}{1}与\BookBFTagJump{mean-trapezoid}{2}的误差．\par
+\BookBFG{2.25}
+\begin{bookhcontinuednote}{note-optional-mean-trapezoid-proof}
+ \BookBFPanel{18.05}
+ \BookBFK{note-optional-mean-trapezoid-proof-1}(1) \textbf{证}\enspace 用两次分部积分法，有\par
+ \BookBFG{2.2}
+ \BookBFD{\begin{aligned}
+ \BookBFMeanInt&=\BookBFI{a}{b}{f(x)\left(x-\frac{a+b}2\right)'}\\[3.55mm]
+ &=\left.f(x)\left(x-\frac{a+b}2\right)\right|_a^b-\BookBFI{a}{b}{\left(x-\frac{a+b}2\right)\cdot f'(x)}\\[3.55mm]
+ &=\frac{b-a}{2}[f(a)+f(b)]-\frac12\BookBFI{a}{b}{[(x-a)(x-b)]'f'(x)}\\[3.55mm]
+ &=\frac{b-a}{2}[f(a)+f(b)]+\frac12\BookBFI{a}{b}{f''(x)(x-a)(x-b)}\text{，}
+ \end{aligned}}
+ \BookBFG{2.95}
+ \noindent 由 \((x-a)(x-b)\) 不变号，对最后一项使用第一积分中值定理，有\par
+ \BookBFG{2.45}
+ \BookBFD{\frac12\BookBFI{a}{b}{f''(x)(x-a)(x-b)}}
+ \BookBFG{5.6}
+% 632同青注续等式，又讲(2)，再自然闭。不要额外闭蓝框或出现第二个注徽。

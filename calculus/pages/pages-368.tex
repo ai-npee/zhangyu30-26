@@ -1,0 +1,54 @@
+% 原印368：拉格朗日青证尾、情况(2)；三「多元函数的极值与最值」/①概念，最后一句续369。
+\BookAFPage{368}{18.1}{.10}
+\noindent 即$f(X_2)=f(X_1)$，同理可证$f(X_1)=f(X_2)=f(X_3)=\cdots=f(X_n)$，即$f(x,y)$为常数．\par
+\end{bookhcontinuednote}
+\BookAFG{2.55}
+\indent\phantomsection\label{thm-l13-two-variable-mean-value-cautions}(2) 注意事项．\par
+\BookAFG{2.80}
+\indent 设$f(x,y)$定义在区域$D$上，当\BookAFM{\BookAFP{[f(x,y)]}x=0}时，无法得到$f(x,y)$只是$y$的函数，
+即不能得到$f(x,y)=g(y)$．\par
+\BookAFG{2.35}
+\noindent\begin{minipage}[t]{.696\linewidth}\vspace{0pt}\setlength\parindent{2em}
+ \BookZZFit{反例：设\BookAFM{f(x,y)=\begin{cases}y^2,&x>0,y\geqslant0,\\0,&\text{其他，}\end{cases}}%
+ $\overline D=\{(x,y)\mid x=0,y\geqslant0\}$，$(x,y)\in D$．}
+ \BookAFG{1.6}
+ \indent 显然$f(x,y)$在$D$上有连续偏导数，\BookAFM{\BookAFP{[f(x,y)]}x=0}，但$f(1,1)=1$，
+ $f(-1,1)=0$，$f(x,y)$与$x$有关，不能写$f(x,y)=g(y)$．事实上，需增加
+ “对$D$内任意两点$(x_1,y)$，$(x_2,y)$，$x_1<x_2$，有$\{(x,y)\mid x_1<x<x_2\}\subset D$”，
+\end{minipage}\hfill%
+\begin{minipage}[t]{.288\linewidth}\vspace{1.1mm}
+ \noindent\makebox[\linewidth][c]{\BookAFArt{p368-slit-domain}}\par
+ \BookAFG{.50}
+ \noindent\raggedright\BookAFBlue{点$(0,1)$不在$D$内．固定$y$，在此线上的拉格朗日中值定理不成立．}
+\end{minipage}\par
+\BookAFG{1.15}
+\BookZZFit[0pt]{则$f(x,y)=g(y)$就成立了．因$f(x_2,y)-f(x_1,y)
+ = f'_x[x_1+\theta(x_2-x_1),y]\cdot(x_2-x_1)=0$，即$f(x,y)$与$x$无关．}
+\BookAFG{3.0}
+\indent 所以，设$f(x,y)$有二阶连续偏导数且\BookAFM{\BookAFP f y\equiv0\ \nRightarrow f(x,y)=g(x)}
+或设$u(r,\theta)$有二阶连续偏导数且\BookAFM{\BookAFP u \theta\equiv0\ \nRightarrow u(r,\theta)=g(r)}．\par
+\BookAFG{3.0}
+\indent 初学者往往将一元函数的\BookNRef{thm-l06-007}{拉格朗日定理}中“$f'(x)=0\Rightarrow f(x)=C$”的结论简单推广至二元函数，
+从而出现错误．\par
+\BookAFG{7.6}
+\BookAFStarMajor{多元函数的极值与最值}{extrema}
+% 同区无题签二维码不解码/不嵌入；保留节首周围正文与原有间隔。
+\BookAFG{8.6}
+\BookAFSub{概念}{extrema-definition}
+\BookAFG{2.6}
+\indent 若存在点$(x_0,y_0)$的某个\BookNUnder{af368-local}{邻域}，使得在该邻域内任意一点$(x,y)$，均有\par
+\BookAFArrow{af368-local.south}{-7.7}{-4.25}{east}{-128}{1}{局部}
+\BookAFG{2.95}
+\BookAFD{f(x,y)\leqslant f(x_0,y_0)\text{（或}f(x,y)\geqslant f(x_0,y_0)\text{）}}
+\BookAFG{1.95}
+\noindent 成立，则称点\BookAFUM{af368-maximum-point}{(x_0,y_0)}为$f(x,y)$的\textbf{极大值点}（或\textbf{极小值点}），
+$f(x_0,y_0)$为$f(x,y)$的\textbf{极大值}（或\textbf{极小值}）．\par
+\BookAFG{3.15}
+\noindent\BookAFInkMark{af368-peak-note}{\BookAFBlue{极值点并不要求在该点连续或可微．如}}\hspace{.15mm}%
+ \raisebox{-3.7mm}{\BookAFArt{p368-jump-peak}}\par
+\BookNOverlay{\draw[harr](af368-maximum-point.south)to[out=-88,in=88]([xshift=14.0mm]af368-peak-note.north);}
+\BookAFG{3.65}
+\indent 设点$(x_0,y_0)$为$f(x,y)$\BookNUnder{af368-global}{定义域}内一点，若对于$f(x,y)$的定义域内任意一点$(x,y)$，均有\par
+\BookAFArrow{af368-global.south}{-7.6}{-4.5}{east}{-134}{2}{整体}
+\BookAFG{2.65}
+\BookAFD{f(x,y)\leqslant f(x_0,y_0)\text{（或}f(x,y)\geqslant f(x_0,y_0)\text{）}}

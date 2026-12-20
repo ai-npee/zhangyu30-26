@@ -1,0 +1,68 @@
+% 原印394：例14.6同一青注(2)尾；14.7；②极坐标法、图14-8三分图及第一种情况。
+\BookAIPage{394}{16.18}{-.55}
+\indent (2) 事实上，\BookAIM{a=-\dfrac18}，$b=4$．\par
+\end{bookhcontinuednote}
+\end{booksolution}
+\BookAIG{1.55}
+\BookNMethodLine{当累次积分无法积分，即没有初等函数形式的原函数表达式时，可考虑交换积分顺序．}
+\BookAIG{.85}
+\BookFormula{\BookAIM{\int\sin\dfrac yt\,\mathrm dy=-t\cos\dfrac yt+C}．}
+\BookAIG{1.90}
+\indent 当$x\to0^+$时，$f(x)\sim g(x)$，则
+ \BookAIM{\BookAIInt0x{f(t)}t\sim\BookAIInt0x{g(t)}t}．（可用洛必达法则证明）\par
+\end{bookexample}
+\BookAIG{1.85}
+\begin{bookexample}{ex-l14-007}
+计算\BookAIM{\BookAIIter01y1y{\arcsin\sqrt{4x-4x^2}}x}．\par
+\BookAIG{1.10}
+\BookAnalysis{被积函数只含有$x$，而且先对$x$积分较困难，所以考虑交换积分顺序．}
+\begin{booksolution}
+先对$x$积分较困难，交换积分次序．\par
+\BookAIG{1.55}
+\noindent\begin{minipage}[c]{.765\linewidth}
+ \BookAID{\begin{aligned}
+  \text{原式}&=\BookAIIter010xx{\arcsin\sqrt{4x-4x^2}}y\\[2.7mm]
+  &=\BookAIInt01{x\arcsin\sqrt{4x-4x^2}}x=\BookAIMark{ai394-known-answer}{\dfrac12}\text{．}
+ \end{aligned}}
+\end{minipage}\hfill%
+\begin{minipage}[c]{.227\linewidth}\raggedleft\BookAIArt{p394-swap-triangle}\end{minipage}\par
+\BookAIArrow{ai394-known-answer.north east}{7.9}{1.4}{west}{43}{171}{由\BookNRef{ex-l09-015}{例9.15}知}
+\end{booksolution}
+\BookAIG{1.40}
+\BookNMethodLine{\BookAIM{\BookAIIter c d{x_1(y)}{x_2(y)}y{f(x,y)}x}对$x$积分比较困难时，可转化为先积$y$，即
+  \BookAIM{\BookAIIter a b{y_1(x)}{y_2(x)}x{f(x,y)}y}．}
+\BookAIG{1.35}
+\BookFormula{\BookAIM{\BookAIInt01{\arcsin\sqrt{1-x^2}}x=1}，
+ \BookAIM{\BookAIInt01{x\arcsin\sqrt{4x-4x^2}}x=\dfrac12}．}
+\end{bookexample}
+\BookAIG{2.20}
+\BookAITaggedSub{极坐标系下的计算方法}{polar}{ai394-polar-heading}
+\BookAIArrow{ai394-polar-heading.east}{6.8}{.12}{west}{0}{179}{因为是中心对称图像，一般先积$r$，后积$\theta$}
+\BookAIG{1.85}
+\noindent\begin{minipage}[c]{.578\linewidth}\setlength\parindent{2em}
+ \indent 极坐标系：与中心对称图像有关！\par
+ \BookAIG{1.75}
+ \indent 直角坐标与极坐标关系
+  \BookAIBox{ai394-polar-map}{\begin{cases}x=r\cos\theta\text{，}\\y=r\sin\theta\text{．}\end{cases}}\par
+ \BookAIArrow{ai394-polar-map.east}{4.65}{.15}{west}{0}{180}{转换桥梁}
+ \BookAIG{1.10}
+ \indent 用$r=r_0$，$\theta=\theta_0$来切分\BookNMark{ai394-polar-region}{区域$D$}，\par
+ \BookAIG{1.30}
+ \indent 则有$\mathrm d\sigma=\mathrm dr\cdot r\mathrm d\theta=r\mathrm dr\mathrm d\theta$近似看成矩形．
+\end{minipage}\hfill%
+\begin{minipage}[c]{.408\linewidth}\centering\BookNMark{ai394-polar-slices}{\scalebox{.90}{\BookAIArt{p394-polar-grid}}}\end{minipage}\par
+\BookNOverlay{\draw[harr](ai394-polar-region.east)to[out=0,in=180](ai394-polar-slices.west);}
+\BookAIG{1.35}
+\indent 在极坐标系下，按照积分区域与极点位置关系的不同，一般将二重积分的计算分为三种情况，如\BookAIFig{008}所示．\par
+\BookAIG{1.10}
+\BookAIBeginGroup{008}
+\noindent\begin{minipage}[c]{.326\linewidth}\centering\BookAISubGraph{008}{a}{p394-polar-exterior}\end{minipage}\hfill
+\begin{minipage}[c]{.326\linewidth}\centering\BookAISubGraph{008}{b}{p394-polar-boundary}\end{minipage}\hfill
+\begin{minipage}[c]{.326\linewidth}\centering\BookAISubGraph{008}{c}{p394-polar-interior}\end{minipage}\par
+\BookAIGroupCaption{008}
+\BookAIG{1.0}
+\noindent\BookAIBlue{从$Ox$轴逆时针出发，先碰到积分区域时，记$\theta=\alpha$，后离开区域时，记$\theta=\beta$，
+ 所以$\theta$的下限为$\alpha$，上限为$\beta$，然后限内画条线，先交内曲线记$r=r_1(\theta)$，然后交外曲线$r=r_2(\theta)$．}\par
+\BookAIG{.85}
+\BookAIPolarCase{a}{1}{\BookAIDS D{f(x,y)}=\BookAIPolar\alpha\beta{r_1(\theta)}{r_2(\theta)}{f(r\cos\theta,r\sin\theta)r}
+  \text{（极点$O$在区域$D$外部）；}}

@@ -1,0 +1,47 @@
+\gdef\BookVPlotHoleCurve{\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[qaxis](3,0)--(41.1,0)node[right,vlabel,text=bookteal]{$x$};
+ \draw[qaxis](13.2,-3.4)--(13.2,19.6)node[left,vlabel,text=bookteal]{$y$};
+ \node[below left,vlabel,text=bookteal]at(13.2,0){$O$};
+ \draw[qguide](21.5,0)--(21.5,18.1);
+ \draw[qcurve](0,5)..controls(5.3,5.54)and(11.9,6.65)..(21.5,11.9)
+  ..controls(27.25,15.11)and(32.36,16.69)..(37.85,17.75);
+ \draw[qaxis](14.05,8.12)--(15.8,9.00);\draw[qaxis](28.05,15.21)--(25.1,13.88);
+ \fill[bookteal](21.5,18.1)circle[radius=.43mm];
+ \draw[qcurve,fill=bookfaint](21.5,11.9)circle[radius=.53mm];
+ \node[below,vlabel,text=bookteal]at(21.5,0){$x_0$};
+ \end{tikzpicture}}
+\gdef\BookVPlotIntermediate{\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[qaxis](0,0)--(44.3,0)node[right,vlabel,text=bookteal]{$x$};
+ \draw[qaxis](9.0,-8.6)--(9.0,19.7)node[right,vlabel,text=bookteal]{$y$};
+ \node[below left,vlabel,text=bookteal]at(9.0,0){$O$};
+ \draw[qcurve](9.0,7.4)..controls(19.0,6.2)and(24.75,10.9)..(28.6,16.55);
+ \draw[qguide](15.8,0)--(15.8,7.63)(24.6,0)--(24.6,12.04)--(9,12.04)
+   (28.1,0)--(28.1,15.6)--(9,15.6);
+ \foreach \x/\s in {15.8/a,24.6/\xi,28.1/b}{\node[below,vlabel,text=bookteal]at(\x,0){$\s$};}
+ \foreach \y/\s in {7.4/A,12.04/u,15.6/B}{\node[left,vlabel,text=bookteal]at(9,\y){$\s$};}
+ \end{tikzpicture}}
+\gdef\BookVPlotRemovable{\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[qaxis](0,0)--(24.7,0)node[below,vlabel,text=bookteal]{$x$};
+ \draw[qaxis](3.1,-1.9)--(3.1,10.5)node[left,vlabel,text=bookteal]{$y$};
+ \node[below left,vlabel,text=bookteal]at(3.1,0){$O$};
+ \draw[qguide](3.1,3.6)--(10.6,3.6) (3.1,7.0)--(10.6,7.0) (10.6,0)--(10.6,7.0);
+ \draw[qcurve](.85,-.49)..controls(5.3,.75)and(7.7,2.00)..(10.6,3.6)
+  ..controls(12.7,4.74)and(14.1,6.85)..(15.74,8.7);
+ \draw[qaxis](5.55,.90)--(7.9,2.15);\draw[qaxis](14.6,7.45)--(13.00,5.50);
+ \fill[bookteal](10.6,7.0)circle[radius=.45mm];
+ \draw[qcurve,fill=bookfaint](10.6,3.6)circle[radius=.5mm];
+ \node[below,vlabel,text=bookteal]at(10.6,0){$x_0$};
+ \node[left,vlabel,text=bookteal]at(3.1,3.6){$A$};\node[left,vlabel,text=bookteal]at(3.1,7.0){$B$};
+ \node[right,vlabel,text=bookteal]at(15.5,9.4){$F'(x)$};
+ \end{tikzpicture}}
+\gdef\BookVPlotJump{\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \draw[qaxis](0,0)--(25.5,0)node[right,vlabel,text=bookteal]{$x$};
+ \draw[qaxis](3.8,-2)--(3.8,10.7)node[left,vlabel,text=bookteal]{$y$};
+ \node[below left,vlabel,text=bookteal]at(3.8,0){$O$};
+ \draw[qguide](3.8,4.25)--(11.0,4.25) (3.8,7.93)--(11.0,7.93) (11.0,0)--(11.0,7.93);
+ \draw[qaxis](2,1.06)..controls(5.30,1.28)and(8.56,2.34)..(10.96,4.25);
+ \draw[qaxis](14.96,11.41)..controls(14.4,9.80)and(12.8,8.72)..(11.02,7.94);
+ \node[below,vlabel,text=bookteal]at(11.0,0){$x_0$};
+ \node[left,vlabel,text=bookteal]at(3.8,4.25){$A_-$};\node[left,vlabel,text=bookteal]at(3.8,7.93){$A_+$};
+ \node[right,vlabel,text=bookteal]at(12.7,8.38){$F'(x)$};
+ \end{tikzpicture}}

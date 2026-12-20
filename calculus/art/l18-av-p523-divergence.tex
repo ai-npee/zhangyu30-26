@@ -1,0 +1,8 @@
+% 原散度“源”的七个放射箭头及同排蓝字。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-7,-7.15)rectangle(53,7.15);
+\node[at text]at(0,0){源};
+\foreach \a in {-140,-90,-44,0,44,90,140}
+ {\draw[at arrow](\a:2.55)--(\a:7.1);}
+\node[at text,anchor=west]at(9.0,-.05){表示向外（内）流的强度};
+\end{tikzpicture}

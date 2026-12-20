@@ -1,0 +1,54 @@
+% 原印793。例3、例4真闭；例5题及解启后续794。
+\BookBWPage{793}{18.50}{1.28}
+\BookBVT{于是可解决\(\BookBVmath{\BookBVS{n=0}{\dfrac{cn^2+dn+e}{(an+b)!}x^n}}\)的和函数问题．}
+\BookBWGap{5.56}
+\begin{bookBVsumExample}{003}
+求幂级数\(\BookBVmath{\BookBVS{n=0}{\dfrac{(n+1)^2}{n!}x^n}}\)的收敛域及和函数\(S(x)\)．
+\BookBWGap{4.26}
+\begin{bookBVsumSolution}{003}
+由\(\BookBVmath{\BookBVL\left|\dfrac{(n+2)^2\cdot x^{n+1}}{(n+1)!}\cdot
+ \dfrac{n!}{(n+1)^2\cdot x^n}\right|}=0\)，所以原幂级数的收敛域为\((-\infty,+\infty)\)．
+\BookBWGap{4.71}
+\BookBVT{由\(S(x)=\BookBVmath{\BookBVS{n=0}{\dfrac{(n+1)^2}{n!}x^n}
+ =\BookBVS{n=0}{\dfrac{n^2+2n+1}{n!}x^n}}\)，以及公式
+ \BookBVEqRef{10}{1}和\BookBVEqRef{13}{1}得}
+\BookBWGap{3.81}
+\BookBVC{S(x)=(x^2+3x+1)\BookBWe^x\text{，}\quad-\infty<x<+\infty\text{．}}
+\end{bookBVsumSolution}
+\end{bookBVsumExample}
+\BookBWGap{5.41}
+\begin{bookBVsumExample}{004}
+求幂级数\(\BookBVmath{\BookBVS{n=0}{\dfrac{(-4)^n+1}{4^n(2n+1)}x^{2n}}}\)的收敛域及和函数\(S(x)\)．
+\BookBWGap{3.56}
+\begin{bookBVsumSolution}{004}
+\BookBFMaxWidth{\dimexpr\linewidth-\parindent-7.02mm\relax}{因为\(\BookBVmath{\BookBVL\sqrt[n]{\dfrac{\lvert(-4)^n+1\rvert}{4^n(2n+1)}x^{2n}}}=x^2\)，
+所以当\(\lvert x\rvert<1\)时，幂级数绝对收敛；当\(\lvert x\rvert>1\)时，幂级数的通项}\par\noindent 是无穷大量，幂级数发散．因此收敛半径为\(R=1\)．\par
+\BookBWGap{2.76}
+\BookBVT{又因为级数\(\BookBVmath{\BookBVS{n=0}{\left[\dfrac{(-1)^n}{2n+1}+\dfrac1{4^n(2n+1)}\right]}}\)收敛，所以幂级数在\(\lvert x\rvert=1\)处收敛．}
+\BookBWGap{2.17}
+\BookBVT{综上，幂级数的收敛域为\([-1,1]\)．}
+\BookBVT{记}
+\BookBWGap{3.23}
+\BookBVC{S_1(x)=\BookBVS{n=0}{\frac{(-1)^n}{2n+1}x^{2n+1}}\text{，}\quad
+ S_2(x)=\BookBVS{n=0}{\frac1{4^n(2n+1)}x^{2n+1}}\text{，}}
+\BookBWGap{3.36}
+\BookBVN{由公式\BookBVEqRef{5}{1}和\BookBVEqRef{6}{1}，得 \(S_1(x)=\arctan x\)，
+ \(S_2(x)=\ln\dfrac{2+x}{2-x}\)．}
+\BookBWGap{2.21}
+\BookBVT{综上，}
+\BookBWGap{3.37}
+\BookBVC{S(x)=\begin{cases}
+ \dfrac{\arctan x}{x}+\dfrac1x\ln\dfrac{2+x}{2-x},&0<\lvert x\rvert\le1,\\[2.6mm]
+ 2,&x=0.
+ \end{cases}}
+\end{bookBVsumSolution}
+\end{bookBVsumExample}
+\BookBWGap{3.83}
+\begin{bookBVsumExample}{005}
+求幂级数\(\BookBVmath{\BookBVS{n=0}{\dfrac{x^{2n+2}}{(n+1)(2n+1)}}}\)的收敛域及和函数．
+\BookBWGap{3.61}
+\begin{bookBVsumSolution}{005}
+由\(\BookBVmath{\BookBVL\left|\dfrac{\dfrac{x^{2n+4}}{(n+2)(2n+3)}}{\dfrac{x^{2n+2}}{(n+1)(2n+1)}}\right|}=x^2\)，
+则当\(\lvert x\rvert<1\)时，幂级数绝对收敛；当\(\lvert x\rvert>1\)时，幂级数发散．
+\BookBWGap{2.86}
+\BookBVT{又当\(x=\pm1\)时，级数\(\BookBVmath{\BookBVS{n=0}{\dfrac1{(n+1)(2n+1)}}}\)收敛，所以幂级数的收敛域为\([-1,1]\)．}

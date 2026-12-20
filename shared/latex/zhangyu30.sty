@@ -1,0 +1,21 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{zhangyu30}[2026/12/18 v0.2 Source-calibrated Foundation 30 print]
+\RequirePackage{zhangyu}
+\ZYRegisterEdition{30}
+\providecommand\ZhangyuVolume{calculus}
+\DeclareOption{calculus}{\renewcommand\ZhangyuVolume{calculus}}
+\DeclareOption{linear}{\renewcommand\ZhangyuVolume{linear-algebra}}
+\DeclareOption{probability}{\renewcommand\ZhangyuVolume{probability}}
+\ProcessOptions\relax
+\def\ZYPaperWidth{185mm}\def\ZYPaperHeight{260mm}
+\input{\ZhangyuStyleRoot/profiles/30/cover-elements.tex}
+\input{\ZhangyuStyleRoot/profiles/30/volumes/\ZhangyuVolume.tex}
+\input{\ZhangyuStyleRoot/profiles/30/common-roles.tex}
+\input{\ZhangyuStyleRoot/profiles/30/printed-roles.tex}
+\input{\ZhangyuStyleRoot/profiles/30/printed-page.tex}
+\input{\ZhangyuStyleRoot/profiles/30/print-\ZhangyuVolume.tex}
+\newcommand\ZYEditionCover[1]{%
+  \ZYCoverCanvas{#1}{\ZYSeriesCoverLandscape[preset=\ZYLandscapePreset]}{%
+    \begin{scope}[x=1mm,y=-1mm]\FrontVolumeMarks\end{scope}}}
+\RequirePackage{zy30-column-bands}
+\endinput

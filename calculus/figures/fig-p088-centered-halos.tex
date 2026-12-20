@@ -1,0 +1,9 @@
+
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \draw[bookDaxis](-34,0)--(39.5,0)node[bookDlabel,right]{$x$};
+ \draw[bookDline](0,0)--(0,1.63);
+ \node[bookDlabel,below]at(0,0){$x_0$};
+ \foreach \x in {4.4,8.0,11.4}{
+  \draw[bookDline](-\x,1.65) to[out=-118,in=118] (-\x,-1.65)
+                (\x,1.65) to[out=-62,in=62] (\x,-1.65);}
+\end{tikzpicture}

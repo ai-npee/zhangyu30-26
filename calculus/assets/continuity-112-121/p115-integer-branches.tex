@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=3.35mm,y=3.40mm,baseline=0mm]
+ \draw[bookbluedir](-3.37,0)--(4.91,0)node[bookbluegraph,right]{$x$};
+ \draw[bookbluedir](0,-5.7)--(0,6.06)node[bookbluegraph,right]{$y$};
+ \node[bookbluegraph,below left]at(0,0){$O$};
+ \draw[bookbluecurve,domain=-2.0:3.00,samples=82,line width=.21mm]plot(\x,{\x*(1-\x)});
+ \foreach \x in {-2,-1,1,2}{%
+    \fill[bookteal](\x,{\x*\x})circle(.48mm);
+    \filldraw[bookbluecurve,fill=white](\x,{\x*(1-\x)})circle(.51mm);}
+ \fill[bookteal](0,0)circle(.40mm);
+\end{tikzpicture}

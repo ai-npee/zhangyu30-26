@@ -1,0 +1,78 @@
+% 原印472（物理481）：承471同一抽象数项级数青注(1)， 此叶只续(2)--(12)，不另起注签。
+\BookAQPage{472}{18.3}{.15}{20.0}
+\BookAQG{6.0}
+\BookAQNote{002}{设\BookAQMathMark{aq472-a}{\BookAQS{\lvert u_n\rvert}}收敛，则
+ \BookAQMathMark{aq472-conv}{\BookAQS{u_n}}收敛；设\BookAQMathMark{aq472-div}{\BookAQS{u_n}}发散，则
+ \BookNRect{aq472-box}{\BookAQM{\BookAQS{\lvert u_n\rvert}}发散}．}
+\BookAQFixed{aq472-why}{125.7}{30.6}{\BookAQBlueBlock{38.6}{%
+ 不可以直接用\(\lvert u_n\rvert\geqslant u_n\)．非正项级数不能直接用比较判别法．应使用
+ \(2\lvert u_n\rvert\geqslant u_n+\lvert u_n\rvert\geqslant0\)．假设
+ \BookAQM{\BookAQS{\lvert u_n\rvert}}收敛，则\BookAQM{\BookAQS{u_n}}收敛，矛盾，则假设不成立，原命题成立，即
+ \BookAQM{\BookAQS{\lvert u_n\rvert}}发散}}
+\BookNOverlay{%
+ \draw[aq arrow] ([xshift=-3.1mm,yshift=.28mm]aq472-conv.north west) to[out=21,in=146]
+ node[pos=.55,above=.55mm,aq text]{逆否命题}
+ ([yshift=.31mm]aq472-div.north);
+ \draw[aq arrow] ([xshift=-.45mm,yshift=.23mm]aq472-box.north east) to[out=18,in=153]
+ ([yshift=-1.35mm]aq472-why.north west);}
+\BookAQG{4.1}
+\BookAQNote{003}{设\BookAQM{\BookAQS{u_n^2}}收敛，则
+ \BookAQM{\BookAQS{\dfrac{u_n}{n}}}绝对收敛（提示：\BookAQM{\left|\dfrac{u_n}{n}\right|
+ \leqslant\dfrac12\left(u_n^2+\dfrac1{n^2}\right)}）．}
+\BookAQG{5.35}
+\BookAQNote{004}{\BookAQMark{aq472-pos}{设}\BookAQM{\BookAQS{u_n}}收敛，则
+ \BookAQM{\BookAQS{\lvert u_n\rvert}}不定（反例：\BookAQM{\BookAQS{(-1)^n\dfrac1n}}收敛，但
+ \BookAQM{\BookAQS{\dfrac1n}}发散）．}
+\BookAQArrow{aq472-pos.north west}{-.2}{4.95}{west}{65}{191}{看到收敛的级数，不要想当然认为是正项的}
+\BookAQG{4.65}
+\BookAQNote[ex-l16-020-ch-B]{005}{设\BookAQM{\BookAQS{u_n}}收敛，则
+ \BookAQM{\BookAQS{u_n^2}}不定（反例：\BookAQM{\BookAQS{(-1)^n\dfrac1{\sqrt n}}}收敛，但
+ \BookAQM{\BookAQS{\dfrac1n}}发散）．}
+\BookAQG{4.65}
+\BookAQNote{006}{设\BookAQM{\BookAQS{u_n}}收敛，则
+ \BookAQM{\BookAQS{(-1)^nu_n}}不定（反例：\BookAQM{\BookAQS{(-1)^n\dfrac1n}}收敛，但
+ \BookAQM{\BookAQS{\dfrac1n}}发散）．}
+\BookAQG{4.40}
+\BookAQNote[ex-l16-020-ch-A]{007}{设\BookAQM{\BookAQS{u_n}}收敛，则
+ \BookAQM{\BookAQS{(-1)^n\dfrac{u_n}{n}}}不定（反例：
+ \BookAQMathMark{aq472-leib}{\BookAQS[2]{(-1)^n\dfrac1{\ln n}}}收敛，但
+ \BookAQUnder{aq472-harm}{\BookAQM{\BookAQS[2]{\dfrac1{n\ln n}}}发散}）．}
+\BookAQArrow{aq472-leib.south west}{-6.05}{-4.75}{east}{-118}{0}{\BookAQRef{part-l16-leibniz}{莱布尼茨判别法}}
+\BookAQArrow{aq472-harm.north}{-.65}{5.2}{west}{62}{180}{\BookAQRef{part-l16-integral}{类比}\(\displaystyle\int_2^{+\infty}\frac{1}{x\ln x}\,\mathrm dx\)发散}
+\BookAQG{7.10}
+\BookAQNote{008}{设\BookAQM{\BookAQS{u_n}}收敛，则
+ \BookAQM{\BookAQS{u_{2n}}}（偶数项），\BookAQM{\BookAQS{u_{2n-1}}}（奇数项）不定（反例：
+ \BookAQM{1-\dfrac12+\dfrac13-\dfrac14+\dfrac15-\dfrac16+\cdots=
+  \BookAQS{(-1)^{n-1}\dfrac1n}}收敛，但是其奇数项和偶数项都发散）．}
+\BookAQG{4.85}
+\BookAQNote{009}{\begingroup\fontsize{9.32bp}{20.0bp}\selectfont\medmuskip=1.52mu\thickmuskip=1.95mu
+ 设\BookAQM{\BookAQS{u_n}}收敛，则\BookAQM{\BookAQS{(u_{2n-1}+u_{2n})}}收敛
+ （\BookAQRef{property-l16-grouping}{收敛级数任意加括号所得的新级数仍收敛，且和不变}）．\par\endgroup}
+\BookAQG{4.15}
+\BookAQNote[ex-l16-020-ch-C]{010}{设\BookAQM{\BookAQS{u_n}}收敛，则
+ \BookAQM{\BookAQS{(u_{2n-1}-u_{2n})}}不定（反例：
+ \BookAQM{u_1+u_2+u_3+u_4+u_5+u_6+\cdots=1-\dfrac12+\dfrac13-\dfrac14+\dfrac15-\dfrac16+\cdots}收敛，但
+ \BookAQM{1+\dfrac12+\dfrac13+\dfrac14+\dfrac15+\dfrac16+\cdots}发散）．}
+\BookAQG{3.80}
+\BookAQNote[ex-l16-020-ch-D]{011}{设\BookAQM{\BookAQS{u_n}}收敛，则
+ \BookAQMathMark{aq472-case}{
+ \left\{\begin{aligned}
+  &\BookAQS{(u_n+u_{n+1})}\text{收敛}\left(\BookAQS{u_n}+\BookAQS{u_{n+1}}\text{收敛}\right)\text{，}\\[1.00mm]
+  &\BookAQS{(u_n-u_{n+1})}\text{收敛}\left(\BookAQS{u_n}-\BookAQS{u_{n+1}}\text{收敛}\right)\text{．}
+ \end{aligned}\right.}}
+\BookNOverlay{%
+ \coordinate (aq472-c-top) at ([xshift=1.25mm]aq472-case.north east);
+ \coordinate (aq472-c-end) at ([xshift=1.25mm]aq472-case.south east);
+ \draw[aq blue] ([xshift=-.52mm]aq472-c-top)--(aq472-c-top)--(aq472-c-end)--([xshift=-.52mm]aq472-c-end);
+ \node[aq text,anchor=west] at($(aq472-c-top)!.50!(aq472-c-end)+(1.70mm,0)$){结论确定};}
+\BookAQG{5.25}
+\BookAQNote{012}{\BookAQUnder{aq472-similar}{设\BookAQM{\BookAQS{u_n}}收敛，则
+ \BookAQM{\BookAQS{u_nu_{n+1}}}不定}%
+ \BookZZWidth{74.1mm}{（反例：\BookAQM{u_n=(-1)^n\dfrac1{\sqrt n},\
+ u_nu_{n+1}=(-1)^n\dfrac1{\sqrt n}\cdot(-1)^{n+1}\dfrac1{\sqrt{n+1}}={}}}}
+\noindent \BookAQM{-\dfrac1{\sqrt{n(n+1)}}}，级数发散）．\par
+\BookNOverlay{%
+ \coordinate(aq472-sim-arrow)at($(aq472-similar.south west)!.80!(aq472-similar.south east)+(0,-.45mm)$);
+ \draw[aq arrow](aq472-sim-arrow)--++(0,-3.30mm)
+ node[aq text,anchor=north,yshift=-.17mm]{类似于\BookAQRef{note-l16-abstract-convergence-005}{(5)}};}
+\end{bookhcontinuednote}

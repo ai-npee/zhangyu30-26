@@ -1,0 +1,23 @@
+% 图11-1：小数部分的半开分段、积分区三角形。左右省略符不连线。
+\begin{tikzpicture}[x=1mm,y=1mm,remember picture,baseline=0pt]
+ \path[use as bounding box](-4,-5.9)rectangle(66.8,15.2);
+ \draw[acaxis](-3.8,0)--(65.5,0)node[aclabel,right]{$x$};
+ \draw[acaxis](22,-4.7)--(22,15.1)node[aclabel,left]{$y$};
+ \path[fill=black!21] (49.5,0)--(55.5,7.75)--(55.5,0)--cycle
+   (55.5,0)--(61.5,7.75)--(61.5,0)--cycle;
+ \foreach \a in {10,16,22,28,34,49.5,55.5}{
+   \pgfmathsetmacro\b{\a+6}
+   \draw[acpath](\a,0)--(\b,7.75);
+   \fill[black!89](\a,0)circle(.43mm);
+   \filldraw[draw=black!85,fill=white,line width=.17mm](\b,7.75)circle(.45mm);
+ }
+ \draw[acguide](28,.6)--(28,7.22)(55.5,.35)--(55.5,7.28)(61.5,.35)--(61.5,7.28);
+ \node[aclabel,below]at(10,0){$-2$};\node[aclabel,below]at(16,0){$-1$};
+ \node[aclabel,below right]at(22,0){$O$};\node[aclabel,below]at(28,0){$1$};
+ \node[aclabel,below]at(34,0){$2$};\node[aclabel,below]at(40,0){$3$};
+ \node[aclabel,below]at(55.5,0){$n$};\node[aclabel,below]at(61.5,0){$n+1$};
+ \node[aclabel]at(6.5,1.65){$\cdots$};\node[aclabel]at(43.2,1.65){$\cdots$};
+ \node[aclabel]at(10.1,5.3){$f(x)$};
+ \node[acbluelabel,anchor=west](j)at(35.7,13.95){跳跃间断点};
+ \draw[harr](29.1,9.1)to[out=38,in=170](j.west);
+\end{tikzpicture}

@@ -1,0 +1,78 @@
+% 核心计算原印 46，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{46}{17.3}{3.10}
+ \BookBJCarry[21mm]{=\frac2{a\cos ax}+\frac1{3a\cos^3 ax}
+ -\frac{\cos ax}{2a\sin^2 ax}+\frac5{2a}\ln\BookBJAbs{\tan\frac{ax}2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.77}
+\begin{bookBJIntegralAnswer}{040}
+ \BookBJLead{\BookBJInt{\frac1{1\pm\sin ax}}=\BookBJInt{\frac{1\mp\sin ax}{(1\pm\sin ax)(1\mp\sin ax)}}
+ =\BookBJInt{\frac1{1-\sin^2 ax}}\mp\BookBJInt{\frac{\sin ax}{1-\sin^2 ax}}}
+ \BookBJGap{4.32}
+ \BookBJCarry[39mm]{=\BookBJInt{\sec^2 ax}\mp\BookBJInt{\frac{\sin ax}{\cos^2 ax}}
+ =\frac1a\left(\tan ax\mp\frac1{\cos ax}\right)+C
+ =\mp\frac1a\tan\left(\frac\pi4\mp\frac{ax}2\right)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.77}
+\begin{bookBJIntegralAnswer}{041}
+ \BookBJLead{\BookBJInt{\frac{x}{1+\sin ax}}=\frac1a\BookBJVar{x}{(\tan ax-\sec ax)}
+  =\frac1a x(\tan ax-\sec ax)-\frac1a\BookBJInt{(\tan ax-\sec ax)}}
+ \BookBJGap{4.32}
+ \BookBJCarry[39mm]{=-\frac xa\tan\left(\frac\pi4-\frac{ax}2\right)
+ -\frac1{a^2}\left(-\ln\BookBJAbs{\cos ax}-\ln\BookBJAbs{\tan ax+\sec ax}\right)+C}
+ \BookBJGap{4.32}
+ \BookBJCarry[39mm]{=-\frac xa\tan\left(\frac\pi4-\frac{ax}2\right)
+ +\frac1{a^2}\ln\BookBJAbs{1+\sin ax}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\begin{bookBJIntegralAnswer}{042}
+ \BookBJLead{\BookBJInt{\frac{x}{1-\sin ax}}=\frac1a\BookBJVar{x}{(\tan ax+\sec ax)}
+   =\frac1a x(\tan ax+\sec ax)-\frac1a\BookBJInt{(\tan ax+\sec ax)}}
+ \BookBJGap{4.55}
+ \BookBJCarry[41mm]{=\frac xa\tan\left(\frac\pi4+\frac{ax}2\right)
+ -\frac1{a^2}\left(-\ln\BookBJAbs{\cos ax}+\ln\BookBJAbs{\tan ax+\sec ax}\right)+C}
+ \BookBJGap{4.55}
+ \BookBJCarry[41mm]{=\frac xa\tan\left(\frac\pi4+\frac{ax}2\right)
+ +\frac1{a^2}\ln\BookBJAbs{1-\sin ax}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{6.20}
+\begin{bookBJIntegralAnswer}{043}
+ \BookBJLead{\text{\BookCirc{1}}\BookBJInt{\frac{\sin ax}{1+\sin ax}}
+  =\BookBJInt{\left(1-\frac1{1+\sin ax}\right)}
+  =x-\BookBJInt{\frac1{1+\sin ax}}=x+
+   \BookBLMark{bl689-43-top}{\frac1a\tan\left(\frac\pi4-\frac{ax}2\right)}+C\text{．}}
+ \BookBLArc{bl689-43-top}{040}{40}{north}{20.2}{2.2}{30}{155}{west}
+ \BookBJGap{5.60}
+ \indent\BookBJMathFit{\BookCirc{2}\BookBJM{\BookBJInt{\frac{\sin ax}{1-\sin ax}}
+  =\BookBJInt{\left(-1+\frac1{1-\sin ax}\right)}
+  =-x+\BookBJInt{\frac1{1-\sin ax}}=-x+
+   \BookBLMark{bl689-43-bottom}{\frac1a\tan\left(\frac\pi4+\frac{ax}2\right)}+C}}．\par
+ \BookBLDoubleReturn{bl689-43-bottom}{bl689-43-top}
+ \BookBJGap{4.55}
+ \indent 故原式\BookBJM{=\pm x+\frac1a\tan\left(\frac\pi4\mp\frac{ax}2\right)+C}．\par
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.40}
+\begin{bookBJIntegralAnswer}{044}
+ \BookBJLead{\BookBJInt{\frac{\cos ax}{1\pm\sin ax}}=\frac1a\BookBJVar{\frac1{1\pm\sin ax}}{(\sin ax)}
+  =\pm\frac1a\BookBJVar{\frac1{1\pm\sin ax}}{(1\pm\sin ax)}
+  =\pm\frac1a\ln\BookBJAbs{1\pm\sin ax}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{6.15}
+\begin{bookBJIntegralAnswer}{045}
+ \BookBJLead{\text{\BookCirc{1}}\BookBJInt{\frac1{\sin ax(1+\sin ax)}}
+ =\BookBJInt{\left(\frac1{\sin ax}-\frac1{1+\sin ax}\right)}
+ =\frac1a\ln\BookBJAbs{\tan\frac{ax}2}
+   +\BookBLMark{bl689-45-top}{\frac1a\tan\left(\frac\pi4-\frac{ax}2\right)}+C\text{．}}
+ \BookBLArc{bl689-45-top}{040}{40}{north}{17.8}{2.4}{31}{154}{west}
+ \BookBJGap{5.65}
+ \indent\BookBJMathFit{\BookCirc{2}\BookBJM{\BookBJInt{\frac1{\sin ax(1-\sin ax)}}
+  =\BookBJInt{\left(\frac1{\sin ax}+\frac1{1-\sin ax}\right)}
+  =\frac1a\ln\BookBJAbs{\tan\frac{ax}2}
+   +\BookBLMark{bl689-45-bottom}{\frac1a\tan\left(\frac\pi4+\frac{ax}2\right)}+C}}．\par
+ \BookBLDoubleReturn{bl689-45-bottom}{bl689-45-top}
+ \BookBJGap{4.55}
+ \indent 故原式\BookBJM{=\frac1a\ln\BookBJAbs{\tan\frac{ax}2}+\frac1a\tan\left(\frac\pi4\mp\frac{ax}2\right)+C}．\par
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.80}
+\begin{bookBJIntegralAnswer}{046}
+ \BookBJLead{\BookBJInt{\frac1{\sin ax(1\pm\cos ax)}}
+  =\BookBJInt{\frac{1\mp\cos ax}{\sin ax(1\pm\cos ax)(1\mp\cos ax)}}
+  =\BookBJInt{\frac{1\mp\cos ax}{\sin^3 ax}}}

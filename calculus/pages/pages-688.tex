@@ -1,0 +1,70 @@
+% 先解37最后一行。38–41全；四回引、两条就地波浪线。
+\BookBLPage{688}{17.6}{1.10}
+\BookBJCarry[46mm]{=\frac1{a\cos ax}-\frac{\cos ax}{2a\sin^2 ax}
+ +\frac3{2a}\ln\BookBJAbs{\tan\frac{ax}2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.77}
+\begin{bookBJIntegralAnswer}{038}
+ \BookBJLead{\BookBJInt{\frac1{\sin^3 ax\cos^3 ax}}
+ =\BookBJInt{\frac{\sin^2 ax+\cos^2 ax}{\sin^3 ax\cdot\cos^3 ax}}
+ =\BookBJInt{\frac1{\sin ax\cdot\cos^3 ax}}+\BookBJInt{\frac1{\sin^3 ax\cdot\cos ax}}}
+ \BookBJGap{4.47}
+ \BookBJCarry[46mm]{=\BookBJInt{\frac{\sin^2 ax+\cos^2 ax}{\sin ax\cdot\cos^3 ax}}
+  \BookBLWaveMark{bl688-38-top}{-\frac1{2a\sin^2 ax}+\frac1a\ln\BookBJAbs{\tan ax}}}
+ \BookBLArc{bl688-38-top}{036}{36}{north east}{13}{1.15}{33}{151}{west}
+ 
+ \BookBJGap{4.47}
+ \BookBJCarry[46mm]{=\BookBJInt{\frac{\sin ax}{\cos^3 ax}}+\BookBJInt{\frac1{\sin ax\cdot\cos ax}}
+ -\frac1{2a\sin^2 ax}+\frac1a\ln\BookBJAbs{\tan ax}}
+ \BookBJGap{4.47}
+ \BookBJCarry[46mm]{=\frac1a\cdot\frac1{2\cos^2 ax}
+    +\BookBLMark{bl688-38-bottom}{\frac1a\ln\BookBJAbs{\tan ax}}
+    -\frac1{2a\sin^2 ax}+\frac1a\ln\BookBJAbs{\tan ax}+C}
+ \BookBLArc{bl688-38-bottom}{030}{30}{north}{-33}{1.55}{158}{7}{east}
+ \BookBJGap{4.47}
+ \BookBJCarry[46mm]{=-\frac{2\cos2ax}{a\sin^2 2ax}+\frac2a\ln\BookBJAbs{\tan ax}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.77}
+\begin{bookBJIntegralAnswer}{039}
+ \BookBJLead{\BookBJInt{\frac1{\sin^3 ax\cdot\cos^4 ax}}}
+ \BookBJGap{4.02}
+ \BookBJCarry[21mm]{=\BookBJInt{\frac{\sin^2 ax+\cos^2 ax}{\sin^3 ax\cdot\cos^4 ax}}
+  =\BookBJInt{\frac1{\sin ax\cdot\cos^4 ax}}+\BookBJInt{\frac1{\sin^3 ax\cdot\cos^2 ax}}}
+ \BookBJGap{4.42}
+ \BookBJCarry[21mm]{=\BookBJInt{\frac{\sin^2 ax+\cos^2 ax}{\sin ax\cdot\cos^4 ax}}
+ +\BookBLWaveMark{bl688-39-top}{\frac1{a\cos ax}-\frac{\cos ax}{2a\sin^2 ax}
+    +\frac3{2a}\ln\BookBJAbs{\tan\frac{ax}2}}}
+ \BookBLArc{bl688-39-top}{037}{37}{north}{20}{1.75}{30}{145}{west}
+ 
+ \BookBJGap{4.27}
+ \BookBJCarry[21mm]{=\BookBJInt{\frac{\sin ax}{\cos^4 ax}}+\BookBJInt{\frac1{\sin ax\cdot\cos^2 ax}}
+ +\frac1{a\cos ax}-\frac{\cos ax}{2a\sin^2 ax}+\frac3{2a}\ln\BookBJAbs{\tan\frac{ax}2}}
+ \BookBJGap{4.27}
+ \BookBJCarry[21mm]{=\frac1a\cdot\frac1{3\cos^3 ax}
+ +\BookBLMark{bl688-39-bottom}{\frac1a\left(\sec ax+\ln\BookBJAbs{\tan\frac{ax}2}\right)}
+ +\frac1{a\cos ax}-\frac{\cos ax}{2a\sin^2 ax}+\frac3{2a}\ln\BookBJAbs{\tan\frac{ax}2}+C}
+ \BookBLArc{bl688-39-bottom}{031}{31}{north west}{-26}{1.15}{153}{9}{east}
+ \BookBJGap{4.27}
+ \BookBJCarry[21mm]{=\frac2{a\cos ax}+\frac1{3a\cos^3 ax}
+ -\frac{\cos ax}{2a\sin^2 ax}+\frac5{2a}\ln\BookBJAbs{\tan\frac{ax}2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.77}
+\begin{bookBJIntegralAnswer}{040}
+ \BookBJLead{\BookBJInt{\frac1{1\pm\sin ax}}=\BookBJInt{\frac{1\mp\sin ax}{(1\pm\sin ax)(1\mp\sin ax)}}
+ =\BookBJInt{\frac1{1-\sin^2 ax}}\mp\BookBJInt{\frac{\sin ax}{1-\sin^2 ax}}}
+ \BookBJGap{4.32}
+ \BookBJCarry[39mm]{=\BookBJInt{\sec^2 ax}\mp\BookBJInt{\frac{\sin ax}{\cos^2 ax}}
+ =\frac1a\left(\tan ax\mp\frac1{\cos ax}\right)+C
+ =\mp\frac1a\tan\left(\frac\pi4\mp\frac{ax}2\right)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{4.77}
+\begin{bookBJIntegralAnswer}{041}
+ \BookBJLead{\BookBJInt{\frac{x}{1+\sin ax}}=\frac1a\BookBJVar{x}{(\tan ax-\sec ax)}
+  =\frac1a x(\tan ax-\sec ax)-\frac1a\BookBJInt{(\tan ax-\sec ax)}}
+ \BookBJGap{4.32}
+ \BookBJCarry[39mm]{=-\frac xa\tan\left(\frac\pi4-\frac{ax}2\right)
+ -\frac1{a^2}\left(-\ln\BookBJAbs{\cos ax}-\ln\BookBJAbs{\tan ax+\sec ax}\right)+C}
+ \BookBJGap{4.32}
+ \BookBJCarry[39mm]{=-\frac xa\tan\left(\frac\pi4-\frac{ax}2\right)
+ +\frac1{a^2}\ln\BookBJAbs{1+\sin ax}+C\text{．}}
+\end{bookBJIntegralAnswer}

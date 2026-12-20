@@ -1,0 +1,14 @@
+% Source page: pages-322, blue star-curve rotation sketch.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={abinklabel}]
+ \draw[abarrow](-11.75,0)--(15.25,0)node[below right]{$x$};
+ \draw[abarrow](0,-11.55)--(0,12.12)node[left]{$y$};
+ \draw[abblue,domain=0:360,samples=170]plot({10.4*cos(\x)^3},{9.1*sin(\x)^3});
+ \path[fill=bookteal!38!white](3.15,4.46)
+ ..controls(1.50,2.72)and(1.50,-2.67)..(3.15,-4.43)
+ --(3.84,-3.94)..controls(2.20,-2.45)and(2.20,2.45)..(3.84,3.94)--cycle;
+ \draw[abblue] (3.15,4.46)..controls(1.50,2.72)and(1.50,-2.67)..(3.15,-4.43)
+  (3.84,3.94)..controls(2.20,2.45)and(2.20,-2.45)..(3.84,-3.94);
+ \draw[abblueguide](3.84,3.94)..controls(5.10,2.43)and(5.10,-2.43)..(3.84,-3.94);
+ \node[below left]at(0,0){$O$};
+\end{tikzpicture}
+

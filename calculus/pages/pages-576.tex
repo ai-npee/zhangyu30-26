@@ -1,0 +1,52 @@
+% 原印576：投影定理青注内证明。例18.25真实跨到577继续其解。
+\BookBAPage{576}{16.85}{.27}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=3.2mm,bottom=2.8mm]
+\BookBANoteStyle{17.35}\BookBAK{proof-l18-projection-convert}
+\textbf{证}\quad 因为\hfill
+ \BookBAM{\BookBAN=\BookBAPM
+  \BookBAProj{\left(\BookBAP zx\right)^2+\left(\BookBAP zy\right)^2}
+  \left(-\BookBAP zx,-\BookBAP zy,1\right)\text{，}}\hfill\null\par
+\BookBAG{3.90}
+\BookBAD{\BookBads=\sqrt{1+\left(\BookBAP zx\right)^2+\left(\BookBAP zy\right)^2}\BookBAxy\text{，}}
+\BookBAG{4.65}
+\noindent 并记 \(\BookBAF=(P,Q,R)\)，\(\BookBAaS=(\BookBAyz,\BookBAzx,\BookBAxy)\)，则\par
+\BookBAG{5.72}
+\BookBAD{\BookBAII\Sigma{P\BookBAyz+Q\BookBAzx+R\BookBAxy}
+ =\BookBAII\Sigma{\BookBAF(x,y,z)\cdot\BookBAaS}
+ =\BookBAII\Sigma{\BookBAF(x,y,z)\cdot\BookBAN\BookBads}}
+\BookBAG{6.73}
+\noindent\hspace*{49.5mm}\BookBAM{{}=\BookBAII\Sigma{(P,Q,R)\cdot
+ \left[\BookBAPM\BookBAProj{\left(\BookBAP zx\right)^2+\left(\BookBAP zy\right)^2}
+ \left(-\BookBAP zx,-\BookBAP zy,1\right)\right]\BookBads}}\par
+\BookBAG{6.02}
+\noindent\hspace*{49.5mm}\BookBAM{{}=\BookBAPM\BookBAII D{\left(-P\BookBAP zx-Q\BookBAP zy+R\right)\BookBAxy}\text{，}}\par
+\BookBAG{7.10}
+\noindent 其中，“\(\pm\)”的选取显然就是前述\BookBAOrdinal{part-l18-surface-normal}{1}的情形．\par
+\end{booknote}
+\BookBAPace{16.85}
+\BookBAG{3.88}
+\BookBAExample{025}
+\begin{bookexample}{ex-l18-025}
+设 \(\Sigma\) 为曲面 \(z=x^2+y^2(z\leqslant1)\) 的上侧，计算曲面积分\par
+\BookBAG{3.61}
+\BookBAD{I=\BookBAII\Sigma{(x-1)^3\BookBAyz+(y-1)^3\BookBAzx+(z-1)\BookBAxy}\text{．}}
+\BookBASolution{025}
+\begin{booksolution}
+\BookBAShortStem{135.4}{曲面 \(\Sigma\) 在 \(xOy\) 坐标面上投影域为 \(D=\{(x,y)\mid x^2+y^2\leqslant1\}\)．因为
+ \BookBAM{\BookBAP zx=2x,\quad\BookBAP zy=2y}，所以}\par
+\BookBAG{3.14}
+\BookBAD{\begin{aligned}
+ I&=\BookBAII\Sigma{(x-1)^3\BookBAyz+(y-1)^3\BookBAzx+(z-1)\BookBAxy}\\[3.10mm]
+ &=\BookBAII D{\left[(x-1)^3\cdot(-2x)+(y-1)^3\cdot(-2y)+(x^2+y^2-1)\right]\BookBAxy}\\[3.88mm]
+ &=-\BookBAII D{(2x^4-6x^3+5x^2-2x+2y^4-6y^3+5y^2-2y+1)\BookBAxy}\text{．}
+ \end{aligned}}
+\BookBAG{3.10}
+\indent 因为区域 \(D\) 关于坐标轴对称，所以
+ \BookBAM{\BookBAII D{(-6x^3-2x-6y^3-2y)\BookBAxy}=0}，从而\par
+\BookBAG{3.71}
+\BookBAD{\begin{aligned}
+ I&=-\BookBAII D{(2x^4+5x^2+2y^4+5y^2+1)\BookBAxy}\\[4.65mm]
+ &=-\int_0^{2\pi}\BookBAd\theta\int_0^1
+ \bigl[2r^4(\cos^4\theta+\sin^4\theta)+5r^2+1\bigr]r\BookBAd r
+ \end{aligned}}
+% 577首仍同一积分、同一例和解，不重出牌。

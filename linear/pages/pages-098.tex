@@ -1,0 +1,45 @@
+% Printed 98, physical 106. Example 3.8 solution, note 3.7(5) back-link and Example 3.9.
+\LinCanvasBegin{226}
+\LTLine{6.65}{17.65}{\bookanalysis\bookwordspace
+ \(\displaystyle \BS A=[\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4]=
+ [\LinAt{bten-eight-basis}\BNAlpha3,\BNAlpha2]\BS C\)，{\bookrolefont 则} \(\displaystyle\BS C=\BTenC\)．}
+\BTDashed{(60.64,17.10)ellipse(5.68mm and 2.99mm)}
+\LTPen{65.17}{5.39}{4维空间中的2维子空间}
+\LinBlueArrow(60.63,14.11)..controls(60.51,10.77)and(61.98,7.48)..(64.62,6.56);
+\LTPen{66.89}{22.40}{\(\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4\) 在基 \(\BNAlpha3,\BNAlpha2\)\\[.55mm]
+ 下的坐标矩阵}
+\LinBlueArrow(64.85,19.09)..controls(63.47,21.59)and(64.96,23.55)..(66.44,24.13);
+\LTLine{6.65}{27.04}{\BTenA{8}应选 (D)．}
+\BFRichline{6.65}{41.74}{145.35}{\(\displaystyle \BS A\BookTransformEquals<5.55mm>{记}[\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4]
+ \xrightarrow{\text{初等行变换}}
+ \LinMat{1&0&-1&0\\0&1&0&-1\\0&0&0&0\\0&0&0&0}\)，
+ 由此可知 \(\BNAlpha3,\BNAlpha2\) 是 \(\BS A\) 的一个极大线性无关组，}
+\LTPen{111.58}{31.60}{选 \(\BNAlpha3,\BNAlpha2\) 的原因是 \(\BS B=[\BNAlpha3,\BNAlpha2]\)．}
+\LinBlueArrow(103.51,39.93)..controls(104.69,35.99)and(106.96,33.38)..(110.95,33.08);
+\LTLine{0}{57.24}{且 \(\BNAlpha3=-\BNAlpha1,\ \BNAlpha2=-\BNAlpha4\)．故}
+\LTMath{77.20}{68.12}{\BS A=[\BNAlpha1,\BNAlpha2,\BNAlpha3,\BNAlpha4]
+ =[\BNAlpha3,\BNAlpha2]\BTenC}
+\LTMath{76.58}{86.16}{=\BTenB\BTenC=\BS B\BS C\text{，}}
+\LTLine{0}{110.06}{于是 \(\displaystyle\BS C\BS B=\BTenC\BTenB=\BTenCprod\)，故选 (D)．}
+
+\BFNoteBG{0}{125.91}{152.01}{67.70}
+\BFNoteLimit{8.25}{132.19}{141.50}{\ZYThreeNoteBadge\enspace 本题的新意在于表面上给出矩阵方程
+ \(\BS A=\BS B\BS C\)，又告之 \(\BS A,\BS B\)，让考生求出 \(\BS C\)，由于形状 “怪}
+\BFNoteLimit{2.13}{140.31}{147.68}{异”，导致无从下手．但其实 \(\BS B\) 是由 \(\BS A\) 的极大线性无关组 \(\BNAlpha3,\BNAlpha2\) 组成的，
+ \(\BS C\) 的第 \(i(i=1,2,3,4)\) 列是}
+\BFNoteLimit{2.13}{148.52}{147.68}{\(\BNAlpha i\) 由 \(\BNAlpha3,\BNAlpha2\) 表示的系数．命题时未直接求 \(\BS C\)，
+ 是防止考生直接将选项代入，计算 \(\BS B\BS C\) 来排除，失去考}
+\BFNoteLine{2.13}{155.97}{查功能．更深层的，还可进一步考查}
+\LTMath{73.57}{163.05}{\BS A^9=(\BS B\BS C)^9=\BS B(\BS C\BS B)^8\BS C}
+\LTMath{76.53}{174.45}{=\BS B\BTenCprod^{8}\BS C\text{．}}
+\BFNoteLimit{8.75}{185.42}{141.0}{\LinAt{bten-ex8-note-return}至此，\BTenBquoteFive 你也应该看懂了．至于如何求 \(\displaystyle\BTenCprod^{8}\)，\LinGoInk{black}{bsixteen-power-note}{留到第5讲再研究}．}
+
+\LTLine{6.65}{200.23}{\bookstar\ \BTenQ{9}证明：\(r(\BS A\BS B)\le\min\{r(\BS A),r(\BS B)\}\)．}
+\LTPen{80.29}{197.68}{秩的不等式证明，结论要记住}
+\BFNoteLimit{6.65}{208.44}{145.35}{\bookanalysis\bookwordspace 证明秩的不等式，一般用向量组作为载体．
+ 对于向量组 \(\BNAlist s\) 及 \(\BNBlist t\)，\LinUnderline{若任一}}
+\BFNoteLimit{0}{215.68}{151.99}{\LinUnderline{\(\BNBeta i(i=1,2,\cdots,t)\) 均可由 \(\BNAlist s\) 线性表示，
+ 则 \(r(\BNBlist t)\le r(\BNAlist s)\)}．这是本题证明的依据．}
+\LTPen{43.91}{220.13}{两向量组，被表示的向量组秩小，即低维可用高维表示}
+\LinBlueArrow(35.04,217.14)..controls(36.83,222.03)and(42.66,225.00)..(48.53,224.32);
+\LinCanvasEnd

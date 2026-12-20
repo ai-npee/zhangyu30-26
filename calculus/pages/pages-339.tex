@@ -1,0 +1,63 @@
+% 原印339：11.2末句，11.3到11.5两种证明；11.5蓝注在340。
+\BookACPage{339}{17.15}{-1.30}\setlength\parskip{.25mm}
+\noindent 故原式得证．
+\end{bookACanswer}
+\BookACG{1.43}
+\begin{bookACanswer}{003}[分析]
+左端定积分的被积函数为变限积分，考虑分部积分法．\par
+\BookACG{2.17}
+\BookZZMathLead{\hspace*{2em}\textbf{证明}}{\begin{aligned}[t]
+ \BookACX01{\left[\BookACI0{f(x)}{\varphi(t)}t\right]}
+ &=\BookZZCut{x\BookACI0{f(x)}{\varphi(t)}t}01-\BookACX01{x\varphi[f(x)]\cdot f'(x)}\\[2.95mm]
+ &=-\BookACX01{x^2\cdot f'(x)}=-\int_0^1x^2\mathrm d[f(x)]\\[2.95mm]
+ &=-\BookZZCut{x^2f(x)}01+2\BookACX01{xf(x)}=2\BookACX01{xf(x)}\text{．}
+ \end{aligned}}
+\end{bookACanswer}
+\BookACG{2.09}
+\begin{bookACanswer}{004}[分析]
+\BookACM{(a+b)\BookACX a b{f(x)}<2\BookACX a b{xf(x)}
+ \Leftrightarrow(a+b)\BookACX a b{f(x)}-2\BookACX a b{xf(x)}<0}，可构造辅助函数，用单调性证明．\par
+\BookACG{1.84}
+\indent \textbf{证明}\quad
+令\BookACM{F(t)=(a+t)\BookACX a t{f(x)}-2\BookACX a t{xf(x)}}，$t\in[a,b]$，则\par
+\BookACG{1.72}
+\BookACD{\begin{aligned}
+ F'(t)&=\BookACX a t{f(x)}+(a+t)f(t)-2tf(t)
+ =\BookACX a t{f(x)}-(t-a)f(t)\\[3.05mm]
+ &=\BookACX a t{f(x)}-\BookACX a t{f(t)}=\BookACX a t{[f(x)-f(t)]}\text{．}
+ \end{aligned}}
+\BookACG{1.89}
+\indent 因为$f(x)$在$[a,b]$上严格单调增加，所以$f(x)-f(t)<0$，于是有\par
+\BookACG{1.68}
+\BookACD{F'(t)=\BookACX a t{[f(x)-f(t)]}<0\text{，}}
+\BookACG{1.93}
+\noindent 即$F(t)$严格单调减少，又$F(a)=0$，所以$F(b)<0$，即\par
+\BookACG{1.89}
+\BookACD{(a+b)\BookACX a b{f(x)}-2\BookACX a b{xf(x)}<0\text{，}}
+\BookACG{1.72}
+\BookZZMathLead{即}{(a+b)\BookACX a b{f(x)}<2\BookACX a b{xf(x)}\text{．}}
+\end{bookACanswer}
+\BookACG{2.09}
+\begin{bookACanswer}{005}
+\BookZZMethod{一}\quad 任取$x\in(0,a]$，由微分中值定理有\par
+\BookACG{1.68}
+\BookACD{f(x)-f(0)=f'(\xi)x\text{，}\ \xi\in(0,x)\text{．}}
+\BookACG{1.93}
+\indent 又因$f(0)=0$，故$f(x)=f'(\xi)x$，$x\in(0,a]$，于是\par
+\BookACG{1.93}
+\BookACD{\BookACAbs{\BookACX0a{f(x)}}=\BookACAbs{\BookACX0a{f'(\xi)x}}
+ \leqslant\BookACX0a{|f'(\xi)|x}\leqslant M\BookACX0a{x}=\dfrac M2a^2\text{．}}
+\BookACG{1.60}
+\indent\BookZZMethod{二}\quad 设$x\in[0,a]$，由$f(0)=0$知\par
+\BookACG{1.84}
+\BookACD{\BookACI0x{f'(t)}t=f(x)-f(0)=f(x)\text{，}}
+\BookACG{1.31}
+\noindent 于是\par
+\BookACG{1.68}
+\BookACD{|f(x)|=\BookACAbs{\BookACI0x{f'(t)}t}\leqslant\BookACI0x{|f'(t)|}t
+ \leqslant\BookACI0x M t=Mx\text{，}}
+\BookACG{1.52}
+\noindent 故\par
+\BookACG{1.35}
+\BookACD{\BookACAbs{\BookACX0a{f(x)}}\leqslant\BookACX0a{|f(x)|}\leqslant\BookACX0a{Mx}
+ =\dfrac{Ma^2}2\text{．}}

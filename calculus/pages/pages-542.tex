@@ -1,0 +1,70 @@
+% 541例18.1方法二的同解继续；柱面坐标、18.2、球坐标适用场合a。
+\BookAXPage{542}{17.60}{.52}
+\BookAXD{\begin{aligned}
+ \BookNMark{ax542-old}{\(\displaystyle\BookAXI{\Omega}{z\BookAXdv}\)}
+ &=\BookNUnder{ax542-iter}{\(\displaystyle\BookAXII{D_{xy}}{\left(\int_0^{1-x-y}z\BookAXd z\right)\BookAXd x\BookAXd y}\)}
+ =\BookAXII{D_{xy}}{\frac12(1-x-y)^2\BookAXd x\BookAXd y}\\[2.25mm]
+ &=\frac12\int_0^1\BookAXd x\int_0^{1-x}(1-x-y)^2\BookAXd y\\[2.25mm]
+ &=\frac12\int_0^1\left[-\frac13(1-x-y)^3\right]_{y=0}^{y=1-x}\BookAXd x\\[2.2mm]
+ &=\frac16\int_0^1(1-x)^3\BookAXd x=\frac1{24}\text{，}
+\end{aligned}}
+\BookNOverlay{\node[at text,anchor=east](ax542-alt)at([xshift=-9.75mm,yshift=1.4mm]ax542-old.west)
+ {\(\displaystyle\BookAXII{D_{xy}}{\BookAXd\sigma\int_0^{1-x-y}z\BookAXd z}\)};
+ \draw[at arrow](ax542-old.north west)to[out=170,in=30](ax542-alt.north);
+ \draw[at arrow](ax542-iter.south west)to[out=186,in=-32](ax542-alt.south east);}
+\BookAXG{1.35}
+\noindent 因此 \(I=6\times\dfrac1{24}=\dfrac14\)．\par
+\end{booksolution}
+\end{bookexample}
+\BookATPace{17.60}
+\BookAXG{4.35}
+\BookAXPart{triple-cylindrical}{(2) 柱面坐标系 \(=\) 极坐标系下二重积分与定积分．}\par
+\BookAXG{1.65}
+\indent 在直角坐标系的计算中，如若 \(\displaystyle\BookAXII{D_{xy}}{\BookAXd\sigma}\) 适用于极坐标系，则令
+ \(\begin{cases}x=r\cos\theta,\\y=r\sin\theta,\end{cases}\) 便有\par
+\BookAXG{1.3}
+\BookAAPin{formula-l18-triple-cylindrical}
+\BookAXD{\BookAXI{\Omega}{f(x,y,z)\BookAXd x\BookAXd y\BookAXd z}=
+ \BookAXI{\Omega}{f(r\cos\theta,r\sin\theta,z)r\BookAXd r\BookAXd\theta\BookAXd z}\text{，}}
+\noindent 此种计算方法称为\textbf{柱面坐标系下三重积分的计算}．\par
+\BookAXG{1.7}
+\begin{bookexample}{ex-l18-002}
+设 \(\Omega\) 是由圆柱面 \(x^2+(y-1)^2=1\)，旋转抛物面 \(8z=x^2+y^2\) 以及平面 \(z=0\) 所围成的区域，
+ 则 \(\displaystyle I=\BookAXI{\Omega}{\sqrt{x^2+y^2}\BookAXdv}=\)\BookWBlank．
+\begin{booksolution}
+应填 \(\dfrac{64}{75}\)．\par
+\BookAASpread{.72}{%
+ \indent 如\BookAXFigRef{007}{7} 所示，用先一后二法（\BookNRect{ax542-projection}{\BookAXJ{part-l18-triple-one-then-two}{投影穿线法}}），即\par
+ \BookAXG{1.5}
+ \BookAXD{\BookNUnder{ax542-polar-start}{\(\displaystyle I=\BookAXII{D_{xy}}{\BookAXd\sigma
+ \int_0^{\frac{x^2+y^2}8}\sqrt{x^2+y^2}\BookAXd z}\)}}
+}{\BookAXFigure{007}{p542-cylinder}}
+\BookAXG{.55}
+\BookAASpread{.663}{%
+ \BookAXD{\begin{aligned}
+ &=\BookNMark{ax542-polar}{\(\displaystyle\int_0^\pi\BookAXd\theta\int_0^{2\sin\theta}r\BookAXd r\int_0^{\frac{r^2}{8}}r\BookAXd z\)}
+ =\frac18\int_0^\pi\BookAXd\theta\int_0^{2\sin\theta}r^4\BookAXd r\\[1.85mm]
+ &=\frac45\BookNMark{ax542-sine}{\(\displaystyle\int_0^\pi\sin^5\theta\BookAXd\theta\)}
+ =\frac45\left(2\times\frac45\times\frac23\right)=\frac{64}{75}\text{．}
+ \end{aligned}}
+}{
+ \noindent\BookNMark{ax542-alt-polar}{\BookAXBlue{\(\begin{aligned}
+ &=\frac18\BookAXII{D_{xy}}{\sqrt{x^2+y^2}\cdot(x^2+y^2)\BookAXd\sigma}\\
+ &=\frac18\int_0^\pi\BookAXd\theta\int_0^{2\sin\theta}r^3r\BookAXd r\\
+ &=\frac1{40}\cdot2^5\int_0^\pi\sin^5\theta\BookAXd\theta=\frac{64}{75}\text{．}
+ \end{aligned}\)}}\par
+}
+\BookNOverlay{\draw[at arrow](ax542-polar-start.south east)to[out=-2,in=169](ax542-alt-polar.north west);}
+\BookAPPoint{ax542-polar}{-13.7}{-1.2}{east}{west}{25}{柱面坐标法}
+\BookAPPoint{ax542-sine}{5.4}{-8.0}{north west}{south}{28}{点火公式}
+\end{booksolution}
+\end{bookexample}
+\BookATPace{17.60}
+\BookAXG{6.20}
+\BookAASpread{.60}{%
+ \BookAXPart{triple-spherical}{(3) 球面坐标系．}\par
+ \BookAXG{1.25}
+ \indent\BookAXSpot{part-l18-spherical-application}{1}适用场合．\par
+ \BookAXG{1.25}
+ \indent a. 被积函数中含 \(\begin{cases}f(x^2+y^2+z^2),\\f(x^2+y^2).\end{cases}\)\par
+}{\BookNCentre{\BookAXArt{p542-polar-disk}}}

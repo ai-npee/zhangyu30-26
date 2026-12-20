@@ -1,0 +1,68 @@
+% 原印742开头承古鲁金例3，解题号与徽仍留在741；真开例4的题干跨743。
+\BookBSPage{742}{17.35}{2.00}
+\BookBGK{elect-pappus-ex3-resume}%
+\BookBSD{\mbox{\BookBGJ{sol-ex-optional-pappus-003}{\(V\)}}
+ =2\pi\cdot\frac{\pi\cdot2^2}{2}\cdot2
+ -2\pi\cdot\frac{\pi\cdot1^2}{2}\cdot1=7\pi^2\text{，}}
+\BookBSg{4.30}
+\BookBST{故\(D\)的形心到\(y\)轴的距离为
+ \(\displaystyle r(\bar x,\bar y)=\frac{V}{2\pi S}
+ =\frac{7\pi^2}{2\pi(\pi\cdot2^2-\pi\cdot1^2)\cdot\frac12}=\frac73\)．}
+\BookBSg{3.68}
+\BookBST[6.9mm]{显然，即\(\displaystyle\bar x=\frac73\)．同理可求得
+ \(\displaystyle\bar y=\frac{28}{9\pi}\)．}
+\BookBSCloseIncomingSolution
+\BookBSPace{17.35}
+\begin{booknote}[height=93.9mm,before skip=6.9mm,after skip=2.9mm,top=2.35mm,bottom=2.1mm]
+ \BookBSnfont{18.25}
+ \(\bar y\)的求解较\(\bar x\)稍微复杂一些，要先求出半圆域\((x-1)^2+y^2\leq1(y\geq0)\)与半圆域
+ \((x-2)^2+y^2\leq 2^2(y\geq0)\)的形心竖坐标\(\bar y_1,\bar y_2\)．
+ \BookBSg{4.90}
+ \BookBST[7.0mm]{\BookBFMaxWidth{\dimexpr\linewidth-7.15mm\relax}{由\(\displaystyle\bar y_1=\frac{\iint y\,\mathrm d\sigma}{\iint\mathrm d\sigma}
+ =\frac{\int_0^{\pi/2}\mathrm d\theta\int_0^{2\cos\theta}r\sin\theta\cdot r\,\mathrm dr}
+ {\pi\cdot1^2\cdot\frac12}=\frac4{3\pi}\)，得\(\displaystyle\bar y_1=\frac4{3\pi}\)，同理可得
+ \(\displaystyle\bar y_2=\frac8{3\pi}\)，则\(D\)绕\(x\)轴旋转一}}
+ \BookBSg{3.82}
+ \BookBST{周所成的旋转体的体积}
+ \BookBSg{4.15}
+ \BookBSD{V_x=2\pi\cdot\frac{\pi\cdot2^2}{2}\cdot\frac8{3\pi}
+            -2\pi\cdot\frac{\pi\cdot1^2}{2}\cdot\frac4{3\pi}=\frac{28\pi}{3}\text{，}}
+ \BookBSg{4.27}
+ \BookBST{故\(D\)的形心到\(x\)轴的距离为}
+ \BookBSg{4.24}
+ \BookBSD{r(\bar x,\bar y)=\frac{V_x}{2\pi S}
+ =\frac{\frac{28\pi}{3}}{2\pi(\pi\cdot2^2-\pi\cdot1^2)\cdot\frac12}
+ =\frac{28}{9\pi}\text{，}}
+ \BookBSg{5.05}
+ \BookBST{即\(\displaystyle\bar y=\frac{28}{9\pi}\)．}
+\end{booknote}
+
+\BookBSPace{17.0}
+\begin{bookBSPractice}{p742-a}
+ \BookBFMaxWidth{\dimexpr\linewidth-24mm\relax}{直线\(y=x\)与曲线\(y=x^2\)在第一象限所围区域\(D\)绕\(y=x\)旋转一周所成的旋转体的表面积为\BookBSblank．}
+\end{bookBSPractice}
+\BookBSg{1.5}
+\begin{bookBSPracticeAnalysis}{p742-a}
+ \BookCirc{1}\(A=2\pi\cdot l\cdot r(\bar x,\bar y)\)．\par
+ \BookBSg{1.75}
+ \BookBST[6.85mm]{\BookCirc{2}\(\displaystyle(\bar x,\bar y)=\left(\frac12,\frac25\right)\)．}
+\end{bookBSPracticeAnalysis}
+\BookBSfigureAt{139.1}{170.4}{p742-area}
+\BookBSg{1.55}
+\begin{bookBSPractice}{p742-b}
+ 上题中的\(D\)绕\(y=x\)旋转一周所成的旋转体的体积是\BookBSblank．
+\end{bookBSPractice}
+\BookBSg{1.58}
+\begin{bookBSPracticeAnalysis}{p742-b}
+ 由\(\displaystyle(\bar x,\bar y)=\left(\frac12,\frac25\right)\)，则
+ \BookBSg{3.35}
+ \BookBSD{\begin{aligned}
+ V&=2\pi\cdot S\cdot r(\bar x,\bar y)\\[1.75mm]
+ &=2\pi\cdot\BookBSI01{(x-x^2)}x\cdot\frac{\left|\frac12-\frac25\right|}{\sqrt2}\\[1.75mm]
+ &=\sqrt2\pi\cdot\left(\frac12-\frac13\right)\cdot\frac1{10}
+  =\frac{\sqrt2}{60}\pi\text{．}
+ \end{aligned}}
+\end{bookBSPracticeAnalysis}
+\BookBSg{2.4}
+\begin{bookBSPappusExample}{004}
+ \BookBFMaxWidth{\dimexpr\linewidth-38.15mm\relax}{曲线\(y=\sqrt x\)与\(y=x\)所围平面有界区域绕直线\(y=x\)旋转一周所得旋转体的体积}

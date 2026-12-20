@@ -1,0 +1,18 @@
+% 原青笔“实际两线应重合”，闭路绕开奇点。
+\begin{tikzpicture}[x=.90mm,y=.92mm]
+ \path[use as bounding box](-8.9,-12.0)rectangle(32.3,11);
+ \draw[az ink] (5.15,6.28)arc[start angle=50,end angle=388,radius=8.2];
+ \draw[az ink] (1.72,1.70)arc[start angle=45,end angle=376,radius=2.45];
+ \draw[az ink](1.68,1.7)--(5.15,6.28) (2.4,.675)--(7.24,3.82);
+ \fill[bookteal](0,0)circle(.32);
+ \draw[at arrow](-4.1,7.1)arc[start angle=120,end angle=153,radius=8.2];
+ \draw[at arrow](.7,-8.19)arc[start angle=275,end angle=306,radius=8.2];
+ \draw[at arrow](2.0,1.35)--(4.8,5.65);
+ \draw[at arrow](6.9,3.55)--(4.05,1.85);
+ \draw[at arrow](-1.65,-1.80)arc[start angle=227,end angle=262,radius=2.45];
+ \node[at text,anchor=west](az567-go-return)at(11.75,8.9){原路返回，};
+ \node[at text,anchor=west](az567-equal-paths)at(11.25,3.1){其实这两条\\线应重合};
+ \draw[at arrow](3.85,5.16)to[out=29,in=194](az567-go-return.west)
+ (6.2,3.4)to[out=8,in=184](az567-equal-paths.west);
+ \node[at text]at(0,-10.2){绕开了奇点};
+\end{tikzpicture}

@@ -1,0 +1,56 @@
+% Printed p116, physical p124. Example 4.1 back-substitution and first leaf of the note.
+\LinCanvasBegin{226}
+\LTLine{0}{7.44}{则 \(\BTwelveAx=\BNZeroVec\) 和 \(\BTwelveBx=\BNZeroVec\) 是同解方程组，且 \(r(\BS A)=r(\BS B)=3\)．}
+\BFRichline{6.65}{15.17}{145.35}{按列找出一个秩为3的子矩阵，可取第一、二、四列，则剩余第三、五列位置的元素 \(x_3,x_5\) 即设为}
+\LTLine{0}{22.32}{自由未知量．}
+\LTLine{6.65}{29.68}{取自由未知量 \(x_3=k_1,\ x_5=3k_2\)，代入方程组得}
+\LTPen{17.11}{36.64}{步骤3：\\[.61mm]求基础解系\\[.61mm]（\(\BElevenXi1,\BElevenXi2\)）}
+\LTPen{30.27}{35.86}{\(\displaystyle\BElevenSystem{
+ \text{\BFPointSmall1}\ s=n-r(\BS A)\\
+ \text{\BFPointSmall2 线性无关}\\
+ \text{\BFPointSmall3 是 }\BTwelveAx=\BNZeroVec\text{ 的解}} \)}
+\LTPen{65.54}{35.65}{确定基础解系中有几个向量\\[.85mm]
+ 取的 \(|\BS A_s|\)（\(s\) 阶子式）\(\ne0\)，即可确定线性无关的向量组\\[.85mm]
+ \(\BElevenXi1,\BElevenXi2\) 是与行向量垂直的向量}
+\LTArrow{58.51,37.69}{64.98,37.69}
+\LTArrow{58.51,41.76}{64.98,41.76}
+\LTArrow{58.51,46.20}{64.98,46.20}
+\LTMath{64.69}{55.47}{x_4=k_2\text{，}}
+\LTMath{79.09}{66.06}{x_2=x_3+x_4+\frac12x_5=k_1+\frac52k_2\text{，}}
+\LTMath{80.97}{77.43}{x_1=-x_2+3x_4+x_5=-k_1+\frac72k_2\text{．}}
+\LTLine{6.65}{86.35}{由此得通解}
+\LTMathFit{72.70}{107.30}{112.35}{%
+ \LinMat{x_1\\x_2\\x_3\\x_4\\x_5}
+ =\LinMat{-k_1+\dfrac72 k_2\\k_1+\dfrac52 k_2\\k_1+0\\0+k_2\\0+3k_2}
+ =k_1\BTwelveBaseOne+k_2\BTwelveBaseTwo\text{，}\ 
+ \LinUnderline{其中 \BTwelveInkBox{\(k_1,k_2\)} 是任意常数．}}
+\LTPen{64.37}{128.41}{\(\BElevenXi1\)}
+\LTPen{76.46}{128.42}{\(\BElevenXi2\)}
+\LTArrow{65.55,119.94}{65.55,127.52}
+\LTArrow{77.45,124.02}{77.45,127.57}
+\LTPen{123.70}{87.59}{自由变量的取值是随\\[.46mm]意的，但为保证基础\\[.46mm]
+ 解系是线性无关的，\\[.46mm]故 \(x_3,x_5\) 的两次取值\\[.46mm]
+ 须不成比例，且为方\\[.46mm]便求解其他未知量，\\[.46mm]
+ 一般先定一个为1，\\[.46mm]其余为0，如}
+\LTPen{114.48}{125.68}{\(\displaystyle{\renewcommand\arraystretch{.79}
+ \begin{array}{c@{\quad}ccccc}
+ &x_1&x_2&x_3&x_4&x_5\\
+ \BElevenXi1&-1&1&1&0&0\\
+ \BElevenXi2&\dfrac76&\dfrac56&0&\dfrac13&1
+ \end{array}}\)}
+\LinBlueArrow(138.39,120.34)--(133.92,125.11);
+\LinBlueArrow(138.39,120.34)--(142.78,124.96);
+\BFNoteBG{0}{147.33}{152.01}{63.92}
+\BFNoteLimit{8.62}{152.63}{141.08}{\ZYThreeNoteBadge\enspace (1) 由阶梯形矩阵 \(\BS B\) 知，未知量 \(x_2,x_3\) 地位等同，同样 \(x_4,x_5\) 的地位也等同，自由未知量也}
+\BFNoteLine{2.30}{160.59}{可以取为 \(x_2,x_4\) 或 \(x_2,x_5\) 或 \(x_3,x_4\)．}
+\BFNoteLimit{8.60}{167.92}{141.28}{(2) 方程组求解的回代过程也可以用初等行变换来实现，即对阶梯形矩阵 \(\BS B\) 继续作初等行变换，}
+\BFNoteLine{2.30}{174.32}{化成行最简阶梯形矩阵．}
+\LTLine{26.09}{193.97}{\(\BS B=\)}
+\LTMath{47.51}{193.55}{\BFTightMat{bt12-b116}{4.01}{1\&1\&0\&-3\&-1\\0\&-2\&2\&2\&1\\0\&0\&0\&3\&-1\\0\&0\&0\&0\&0\\}{%
+ \BElevenSideCalc{bt12-b116}{2}{5.40}{\times\left(-\frac12\right)}
+ \BElevenSideCalc{bt12-b116}{3}{5.61}{\times\frac13}}}
+\LTMath{74.89}{193.78}{\to}
+\LTMath{90.12}{193.55}{\BFTightMat{bt12-c116}{4.01}{1\&1\&0\&-3\&-1\\0\&1\&-1\&-1\&-\dfrac12\\
+ 0\&0\&0\&1\&-\dfrac13\\0\&0\&0\&0\&0\\}{\BElevenRowArrow{bt12-c116}{east}{2}{1}{2.83}}}
+\LTPen{110.60}{184.42}{\((-1)\)倍加至}
+\LinCanvasEnd

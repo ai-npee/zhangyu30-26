@@ -1,0 +1,52 @@
+% 原印773：接 f(a_n) 的(3)(4)(5)；真例25、26。
+\BookBUPage{773}{17.65}{1.30}{0.976}
+\BookBUItem{04}{3}{\textbf{若 \BookBUm{\BookBUL n^2a_n=a>0}，则}
+ \BookBUm{\begin{cases}|n^2a_n|\leqslant M,\\|a_n|\leqslant\dfrac M{n^2}.\end{cases}}}
+\BookBUG{4.8}
+\begin{bookBTseries}{025}
+ 设正项级数 \BookBUm{\BookBUone{a_n}} 满足 \BookBUm{\BookBUL n^2a_n=\frac12}，
+ 判断级数 \BookBUm{\BookBUone{a_n}} 的敛散性．\par
+ \BookBUG{3.5}
+ \begin{bookBTsolution}{025}
+ 由 \BookBUm{\BookBUL n^2a_n=\frac12} 知，存在 \(N>0\)，当 \(n>N\) 时，\(n^2a_n\leqslant1\)，
+ 因此当 \(n\to\infty\) 时，\par
+ \BookBUG{4.03}
+ \BookBUd{a_n\leqslant\frac1{n^2}\text{，}}
+ \BookBUG{4.19}
+ \BookBUr{由于级数 \BookBUm{\BookBUone{\frac1{n^2}}} 收敛，因此级数 \BookBUm{\BookBUone{a_n}} 收敛．}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBUG{7.35}
+\BookBUItem{04}{4}{\textbf{若 \BookBUm{\BookBUL n^2(a_n-b_n)=1}，
+ 则 \BookBUm{\sum(a_n-b_n)} 收敛．}}
+\BookBUG{9.70}
+\begin{bookBTseries}{026}
+ \BookBTProblemLine{设两个数列 \(\{a_n\},\ \{b_n\}\)，若 \BookBUm{\BookBUL n^2(a_n-b_n)=k}，\(k\) 为正常数，
+ 则 \BookBUm{\BookBUone{(a_n-b_n)}} \BookBUChoiceBlank．}
+ \BookBUG{2.1}
+ \BookBUChoicesVertical{026}{收敛}{发散}{当 \(k>1\) 时，发散；当 \(0<k<1\) 时，收敛}
+   {当 \(k>1\) 时，收敛；当 \(0<k<1\) 时，发散}
+ \BookBUG{1.85}
+ \begin{bookBTsolution}{026}
+ 应选 \BookBTChosen{026}{A}．\par
+ \BookBUG{3.22}
+ \BookBUt{\BookBFMaxWidth{\dimexpr\linewidth-\parindent-.50mm\relax}{由于 \BookBUm{\BookBUL n^2(a_n-b_n)=\BookBUL\frac{a_n-b_n}{\frac1{n^2}}=k}，
+ 又 \BookBUm{\BookBUone{\frac1{n^2}}} 收敛，由比较判别法的极限形式，有
+ \BookBUm{\BookBUone{(a_n-b_n)}} 收敛．}}
+ \end{bookBTsolution}
+\end{bookBTseries}
+\BookBUG{7.05}
+\BookBUItem{04}{5}{\textbf{对于“\BookBUm{\dfrac{x}{1\pm x}}”．}}
+\BookBUG{3.3}
+\BookBUt{\BookCirc{1}对于“\BookBUm{\frac{x}{1+x}}”（或“\BookBUm{\frac{\BookBUhole}{1+\BookBUhole}}”）．}
+\BookBUG{3.25}
+\BookBUt{当 \(x>1\) 时，则有 \BookBUm{2x>1+x\Rightarrow\dfrac{x}{1+x}>\dfrac12}．}
+\BookBUG{3.22}
+\BookBUt{当 \(0<x<1\) 时，则有
+ \BookBUm{1<1+x<2\Rightarrow\frac12<\frac1{1+x}<1\Rightarrow\frac x2<\frac{x}{1+x}<x}．}
+\BookBUG{3.23}
+\BookBUt{\BookCirc{2}对于“\BookBUm{\frac{x}{1-x}}”（或“\BookBUm{\frac{\BookBUhole}{1-\BookBUhole}}”）．}
+\BookBUG{3.03}
+\BookBUt{当 \BookBUm{0<x<\frac12} 时，则有
+ \BookBUm{\frac12<1-x<1\Rightarrow1<\frac1{1-x}<2\Rightarrow x<\frac{x}{1-x}<2x}．}
+

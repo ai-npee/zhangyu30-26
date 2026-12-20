@@ -1,0 +1,11 @@
+% Side annotation anchored to the containment formula, not to the section list.
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm,text=annotblue,draw=annotblue,
+ every node/.style={font=\bookbrush\fontsize{8.05bp}{9.2bp}\selectfont}]
+\begin{scope}[shift={([xshift=6.0mm,yshift=16.95mm]incword.center)}]
+ \node[align=left,anchor=east,inner sep=0pt]at(-15.95,-1.25){同时，还有概率\\的单调性，显然\\$P(B)\geqslant P(A)$};
+ \draw[line width=.69pt](0,0)ellipse[x radius=13.07mm,y radius=8.42mm];
+ \draw[line width=.63pt](-2.25,-.11)ellipse[x radius=7.25mm,y radius=4.80mm];
+ \node[inner sep=0pt] at(-1.8,-.11){$A$};\node[inner sep=0pt] at(7.18,2.8){$B$};
+ \draw[-{Straight Barb[length=1.02mm]},line width=.48pt]([xshift=.1mm,yshift=2.7mm]incword.east)to[out=78,in=-55](5.0,-9.05);
+\end{scope}
+\end{tikzpicture}

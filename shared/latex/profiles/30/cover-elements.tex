@@ -1,0 +1,40 @@
+% Publicly named Front primitives paint the verified title, publisher, and volume marks only.
+\RequirePackage{fontspec,xeCJK}
+\IfFontExistsTF{SimSun}{\newCJKfontfamily\FrontLabelFont{SimSun}}%
+  {\newCJKfontfamily\FrontLabelFont{FandolSong-Regular.otf}}
+\definecolor{FrontText}{HTML}{E6E8E8}
+\definecolor{FrontInk}{HTML}{17232B}
+\newcommand\FrontAsset[5]{\ZYCoverPlate{#1}{#2}{#3mm}{#4mm}{\ZhangyuStyleRoot/profiles/30/art/#5.pdf}}
+\newcommand\FrontTitle[4]{%
+  \begin{scope}[shift={(#1,#2)},xscale={#3/230},yscale={#4/912}]
+    \fill[white] (0,0) rectangle (230,912);
+    \shade[left color=FrontRuleLeft,middle color=FrontRuleMiddle,right color=FrontRuleRight]
+      (4,4) rectangle (226,908);
+    \fill[white] (8.1,8.1) rectangle (221.9,903.9);
+    \shade[left color=FrontRuleLeft,right color=FrontRuleRight]
+      (10,10) rectangle (220,902);
+    \fill[white] (11.1,11.1) rectangle (218.9,900.9);
+  \end{scope}
+  \BeginAccSupp{method=pdfstringdef,unicode,ActualText={考研数学基础30讲　张宇}}%
+  \FrontAsset{#1}{#2}{#3}{#4}{title-calligraphy}%
+  \EndAccSupp{}}
+\ExplSyntaxOn
+\tl_new:N \l_front_letters_tl
+\int_new:N \l_front_index_int
+\NewDocumentCommand{\FrontVertical}{m m m m m m}{%
+  \tl_set:Ne \l_front_letters_tl {#6}
+  \int_zero:N \l_front_index_int
+  \tl_map_inline:Nn \l_front_letters_tl
+    {
+      \node[anchor=center,inner~sep=0pt,outer~sep=0pt,text=#5,
+        font={\FrontLabelFont\fontsize{#3bp}{#3bp}\selectfont}]
+        at (#1,{\fp_eval:n {#2+\int_use:N\l_front_index_int*#4}}){##1};
+      \int_incr:N \l_front_index_int
+    }}
+\ExplSyntaxOff
+\newcommand\FrontCircle[3]{\draw[FrontText,line width=.21mm](#1,#2) circle[radius=#3mm];}
+\newcommand\FrontSeriesSeparator[3]{\fill[FrontText](#1,#2) circle[radius=.24mm];
+  \draw[FrontText,line width=.14mm]( {#1-1.65},#3)--( {#1+1.65},#3);}
+\newcommand\FrontMark[6]{\BeginAccSupp{method=pdfstringdef,unicode,ActualText={#6}}%
+  \FrontAsset{#1}{#2}{#3}{#4}{#5}\EndAccSupp{}}
+\newcommand\FrontPaintBackground{\fill[FrontBase](0,0)rectangle(185,260);}

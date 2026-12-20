@@ -1,0 +1,56 @@
+% 真二 第一型曲线积分，概念，两编号图及比较青注，②性质开。
+\BookAXPage{549}{16.25}{.45}
+\BookAXG{8.3}
+\BookAXMajor{第一型曲线积分}{curve-first}
+\BookAXG{8.95}
+\BookAXMinor{概念}{curve-first-concept}
+\BookNOverlay{
+ \node[at text,anchor=west](ax549-calculation-note)at([xshift=20.7mm,yshift=16.2mm]ax-minor-curve-first-concept.east){计算量不大};
+ \draw[at arrow]([xshift=-7.5mm]ax549-calculation-note.west)--(ax549-calculation-note.west);}
+\BookAXG{2.85}
+\begingroup\BookATPace{20.45}\indent\BookAAPin{def-l18-curve-first}设 \(L\) 为 \(xOy\) 面内的一条光滑曲线弧，函数 \(f(x,y)\) 在 \(L\) 上有界，在 \(L\) 上任意插入一系列点
+ \(M_1,M_2,\ldots,M_{n-1}\)\BookNMark{ax549-split}{把 \(L\) 分成 \(n\) 个小段}．设第 \(i\) 个小弧段的长度为 \(\Delta s_i\)，
+ 又 \((\xi_i,\eta_i)\) 为第 \(i\) 个小弧段上任意取定的一点，作乘积
+ \(\BookNMark{ax549-approx}{\(f(\xi_i,\eta_i)\Delta s_i\)}(i=1,2,\ldots,n)\)，并作和
+ \(\BookNMark{ax549-sum}{\(\displaystyle\sum_{i=1}^n f(\xi_i,\eta_i)\Delta s_i\)}\)，
+ 如果当各小弧段长度的最大值 \(\lambda\) 趋于零时，这和的\BookNMark{ax549-limit}{极限}总存在（与 \(\Delta s_i\) 的分法及
+ \((\xi_i,\eta_i)\) 的取法均无关），则称此极限为函数 \(f(x,y)\) 在曲线弧 \(L\) 上对弧长的曲线积分
+ 或\textbf{第一型曲线积分}，记作 \(\BookAXS L{f(x,y)\BookAXds}\)，即\par
+\endgroup
+\BookNOverlay{
+ \foreach \g/\t/\an/\x/\y in {split/分割/north/6.2/1.45,approx/近似/north east/5.6/1.40,sum/求和/north east/4.1/-.22,limit/取极限/north east/7.5/1.32}{
+  \node[at text,anchor=base west](ax549-pen-\g)at([xshift=\x mm,yshift=\y mm]ax549-\g.\an){\t};
+  \draw[at arrow]([xshift=.75mm,yshift=.55mm]ax549-\g.\an)
+    to[out=14,in=185](ax549-pen-\g.west);}}
+\BookAXG{2.35}
+\BookAASpread{.779}{%
+ \BookAAPin{formula-l18-curve-first-plane}
+ \BookAXD{\BookAXS L{f(x,y)\BookAXds}=\lim_{\lambda\to0}\sum_{i=1}^nf(\xi_i,\eta_i)\Delta s_i\text{，}}
+ \noindent 其中 \(f(x,y)\) 称为被积函数，\(f(x,y)\BookAXds\) 称为被积表达式，\(x\) 与 \(y\) 称为积分变量，\(L\) 称为积分弧段．\par
+ \BookAXG{1.5}
+ \indent 此定义可以类似地推广到积分弧段为空间曲线弧 \(\Gamma\) 的情形，即函数 \(f(x,y,z)\) 在曲线弧 \(\Gamma\) 上对弧长的曲线积分\par
+ \BookAXG{1.2}
+ \BookAAPin{formula-l18-curve-first-space}
+ \BookAXD{\BookAXS\Gamma{f(x,y,z)\BookAXds}=\lim_{\lambda\to0}\sum_{i=1}^nf(\xi_i,\eta_i,\zeta_i)\Delta s_i\text{．}}
+}{%
+ \BookAXArt{p549-space-arc}\par
+ \noindent\BookAXBlue{\(\displaystyle \BookAXds=\sqrt{(\BookAXd x)^2+(\BookAXd y)^2+(\BookAXd z)^2}\)\\[.45mm]
+ \(\displaystyle\qquad=\sqrt{1+(y'_x)^2+(z'_x)^2}\BookAXd x\)}\par
+ \BookAXG{1.85}
+ \noindent\BookNMark{ax549-difference-tip}{\BookAXBlue{\shortstack[l]{区别：\\
+ \BookCirc{1}底部直线变曲线；\\
+ \BookCirc{2}第一型曲线积分弧微分。\\[.55mm]\(\displaystyle\BookAXds=\sqrt{(\BookAXd x)^2+(\BookAXd y)^2}\)}}}\par
+}
+\begin{booknote}[before skip=2.25mm,after skip=3.5mm,top=2.95mm,bottom=2.6mm]
+\BookAAPin{note-l18-curve-comparison}\BookVNoteSpace{18.65}{.49}
+但事实上，如果仅理解到此，还是不够的．不妨把\BookNUnder{ax549-comparison}{定积分和第一型曲线积分}放在一起作个对比，
+ 加深我们对概念的理解．定积分定义在“直线段”上，而第一型曲线积分定义在“曲线段”上，如
+ \BookAXFigRef{009}{9}、\BookAXFigRef{010}{10} 所示，由于 \(f(x,y)\) 定义在 \(L:y=y(x)\) 上，故曲线方程 \(L\) 可代入被积函数，从而化简计算．\par
+\BookNOverlay{\draw[at arrow]([xshift=-1.05mm]ax549-comparison.north east)to[out=86,in=-88](ax549-difference-tip.south);}
+\BookAXG{1.5}
+\BookNCentre{\BookAXArt{p549-comparison}}\par
+\end{booknote}
+\BookATPace{16.25}
+\BookAXMinor{性质}{curve-first-properties}
+\BookAXG{.9}
+\indent 以下总假设 \(\Gamma\) 为空间有限长分段光滑曲线．\par

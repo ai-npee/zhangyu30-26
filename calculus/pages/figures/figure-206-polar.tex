@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x=10.2mm,y=10.7mm,line cap=round,font=\fontsize{9.7bp}{10.7bp}\selectfont]
+ \draw[-{Stealth[length=1.45mm]},line width=.21mm](0,0)--(1.0,0)node[below right,inner sep=.44mm]{$x$};
+ \node[below,inner sep=.56mm]at(0,0){$O$};
+ \draw[line width=.21mm,domain=0:180,samples=176,smooth,variable=\r]
+   plot({pow(sin(\r),2)*cos(\r)},{pow(sin(\r),3)});
+\end{tikzpicture}

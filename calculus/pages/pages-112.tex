@@ -1,0 +1,47 @@
+% 原印112，物理121。上页末无开放环境；新注重新从(1)计。
+\BookFPage{112}\vspace*{-3.62mm}
+\begin{booknote}[top=2.25mm,bottom=1.30mm]
+\BookBodyNoteFirst 当需要讨论左、右极限时，用以下结论：
+\vspace{1.20mm}
+\BookBodyMath{\lim_{x\to x_0^+}f(x)=\lim_{x\to x_0^-}f(x)=f(x_0)
+  \Leftrightarrow f(x)\text{在点 }x_0\text{ 处连续．}}
+\BookBodyNotePoint 连续性运算法则．
+\BookBodyNoteCircleStart
+\BookBodyNoteCircle （连续性的四则运算法则）设 $f(x)$ 与 $g(x)$ 都在点 $x=x_0$ 处连续，则 $f(x)\pm g(x)$ 与 $f(x)g(x)$ 在点 $x=x_0$ 处连续，当 $g(x_0)\ne0$ 时，\BookFMark{p112continuousop}$f(x)/g(x)$ 在点 $x=x_0$ 处也连续．
+\par\noindent\hspace*{18mm}\BookFMark{p112continuousopto}\BookSmallHand{两个函数如果在同一个点 $x_0$ 处连续，则它们的和差积商在这点也是连续的}\par
+\BookBodyNoteCircle （复合函数的连续性）设 $u=\varphi(x)$ 在点 $x=x_0$ 处连续，$y=f(u)$ 在点 $u=u_0$ 处连续，且 $u_0=\varphi(x_0)$，\BookFLine{p112comp}{则 $f[\varphi(x)]$ 在点 $x=x_0$ 处连续．}
+\par\noindent\BookSmallHand{容易理解，不做证明，有些不需要证明，有些可能是超纲的}\par
+\BookBodyNoteCircle （反函数的连续性）设 $y=f(x)$ 在区间 $I_x$ 上\BookFBox{p112monotone}{单调}且连续，则反函数 $x=\varphi(y)$ 在对应的区间 $I_y=\{y\,|\,y=f(x),x\in I_x\}$ 上连续且有相同的单调性．
+\par\vspace{.75mm}\stepcounter{booknotepoint}\indent\BookStar\,(\arabic{booknotepoint})\enspace
+设 $f(x)$ 在点 $x=x_0$ 处连续，且 $f(x_0)>0$（或 $f(x_0)<0$），则存在 $\delta>0$，使得当 $|x-x_0|<\delta$ 时，$f(x)>0$（或 $f(x)<0$）．这句话非常重要！
+\vspace{.50mm}
+\par\noindent\makebox[\linewidth][c]{\input{assets/continuity-112-121/p112-local-sign}}
+\tikz[remember picture,overlay]{%
+ \draw[bookbluedir](p112continuousop)to[out=-90,in=82]([xshift=25.3mm,yshift=2.8mm]p112continuousopto);
+ \node[anchor=west,inner sep=0pt](p112monotoneText)at([xshift=2.4mm,yshift=-3.9mm]p112monotone.south){\BookSmallHand{必有反函数}};
+ \draw[bookbluedir](p112monotone.south)to[bend right=22](p112monotoneText.west);}\par
+\end{booknote}
+\vspace{1.8mm}
+\BookMinorHeading{间断点的定义与分类}{lim-l01-discontinuity}
+\vspace{1.63mm}
+以下设函数 $f(x)$ 在点 $x_0$ 的\BookFLine{p112premise}{某去心邻域内有定义}．\BookFMark{p112discontgraph}
+\par
+\noindent\hspace*{2em}\begin{minipage}{104mm}\setlength{\parindent}{0pt}
+讨论间断点只看无定义点和分段点，一个初等函数在其定义区间内都是连续的．
+\end{minipage}\par\vspace{1.0mm}
+区间 $[a,b]$ 上连续，是指 $a$ 处（左端点）右连续，$b$ 处（右端点）左连续．
+\par
+在间断点中，无单侧间断的概念（考研数学中）．区间端点是不考虑间断的．
+\par\vspace{.22mm}
+\BookBodyDiagram{\input{assets/continuity-112-121/p112-endpoint}}
+\vspace{1.3mm}
+\BookFDiscont{lim-l01-removable}{可去间断点．}
+若 $\displaystyle\lim_{x\to x_0}f(x)=A\ne f(x_0)$（$f(x_0)$甚至可以无定义），则
+\BookFLine{p112remove}{$x=x_0$ 称为\textbf{可去间断点}．}\enspace\BookSmallHand{（可补间断点）}
+\par\vspace{2.0mm}
+\noindent\hspace*{4mm}\input{assets/continuity-112-121/p112-removable}%
+\tikz[remember picture,overlay]{%
+ \node[anchor=west,inner sep=0pt] (p112premiset) at([xshift=10.0mm,yshift=2.7mm]p112premise.north east){\BookSmallHand{这是讨论间断点的前提}};
+ \draw[bookbluedir](p112premise.north east)to[bend left=12](p112premiset.west);
+ \node[anchor=west,inner sep=0pt] at([xshift=30.4mm,yshift=-8.4mm]p112discontgraph){\input{assets/continuity-112-121/p112-undefined}};}\par
+% 右下纯宣传 QR 省略，不改图注或原印边界。

@@ -1,0 +1,48 @@
+% The original long note, actual covariance properties, shorter note, and Example 4.7's two input laws.
+\bookbody{9.54}{22.25}
+\begin{booknote}[before skip=0pt,after skip=4.1mm,top=3.05mm,bottom=2.85mm]
+ \bookbody{9.54}{21.8}\probresetsteps
+ \probstep 协方差$\operatorname{Cov}(X,\ Y)$是描述随机变量$X$与$Y$之间偏差的关联程度的特征，
+ 比如研究父亲身高$X$与孩子身高$Y$之间的偏差程度，便可用$\operatorname{Cov}(X,\ Y)$来刻画．
+ 相关系数$\rho_{XY}$描述随机变量$X$与$Y$之间的线性相关性，$|\rho_{XY}|$是刻画$X$与$Y$之间线性相关程度的一种度量．
+ $\rho_{XY}=0$表示$X$与$Y$之间不存在线性关系，故称$X$与$Y$不相关，
+ 但这并不意味着$X$与$Y$之间不存在相关关系，\bookwordanchor{nonlinearbetween}{它们之间还可能存在}某种非线性关系．
+ \probAside{\tikz[remember picture,overlay]{
+  \node[anchor=west,inner sep=.16mm,align=left](k4nonlinearnotemath)
+    at([xshift=76.8mm,yshift=-73.05mm]current page.north west)
+   {\bookannotation{\shortstack[l]{如$X\sim U(-1,\ 1),\ Y=\cos X$，则\\[1.1mm]
+    \hspace{12mm}$\displaystyle EX=0,\ E(XY)=E(X\cos X)=\int_{-1}^{1}x\cos x\cdot\frac12\,\mathrm dx=0$．\\[1.2mm]
+    故$\rho_{XY}=0$，说明$X$与$Y$之间没有线性关系，但它们有函数关系．}}};
+  \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}]([xshift=-1.7mm]nonlinearbetween.south east)
+   to[out=-77,in=73]([xshift=-12.2mm]k4nonlinearnotemath.north east);}}
+ \vspace{19.2mm}
+ \par\probstep 随机变量的矩．
+ \par 设$(X,\ Y)$是二维随机变量．如果$E(X^kY^l)$存在，则称$E(X^k)(k=1,\ 2,\ \cdots)$为$X$的$k$阶原点矩；
+ 称$E[(X-EX)^k](k=2,\ 3,\ \cdots)$为$X$的$k$阶中心矩；
+ 称$E(X^kY^l)(k,\ l=1,\ 2,\ \cdots)$为$X$与$Y$的$k+l$阶混合原点矩；
+ 称$E[(X-EX)^k(Y-EY)^l](k,\ l=1,\ 2,\ \cdots)$为$X$与$Y$的$k+l$阶混合中心矩．
+ \par 从上述定义看出：数学期望$EX$是$X$的一阶原点矩，方差$DX$是$X$的二阶中心矩，
+ 协方差$\operatorname{Cov}(X,\ Y)$是$X$与$Y$的二阶混合中心矩．
+\end{booknote}
+\setcounter{probstep}{1}
+\par\probBTenMapStep{l4covp}{性质}．
+\probresetcues
+\par\probcue[l4covswap]$\operatorname{Cov}(X,Y)=\operatorname{Cov}(Y,X)$．
+\par\probcue[l4covscale]$\operatorname{Cov}(aX,bY)=ab\operatorname{Cov}(X,Y)$．
+\par\probcue[l4covlinear]$\operatorname{Cov}(X_1+X_2,Y)=\operatorname{Cov}(X_1,Y)+\operatorname{Cov}(X_2,Y)$．
+\par\probcue[l4corrnorm]$|\rho_{XY}|\leqslant1$．
+\par\probcue[l4corrlin]$\rho_{XY}=1\Leftrightarrow P\{Y=aX+b\}=1(a>0)$．
+\par\hspace{1.1em}$\rho_{XY}=-1\Leftrightarrow P\{Y=aX+b\}=1(a<0)$．
+\begin{booknote}[before skip=3.3mm,after skip=3.85mm,top=2.45mm,bottom=2.95mm]
+ \bookbody{9.54}{22.35}
+ $Y=aX+b,\ a>0\Rightarrow \rho_{XY}=1$．
+ \par $Y=aX+b,\ a<0\Rightarrow\bookwordanchor{corrnegative}{$\rho_{XY}=-1$}$．
+ \probAside{\booklinkaside{corrnegative.east}{6.65mm}{.2mm}{8}{作为结论记住}}
+\end{booknote}
+\begin{bookexample}\probnewex{var4jointabsolute}
+设随机变量$X$与$Y$的\probBNineTextLink{var47inputs-text}{var47inputs-table}{概率分布}分别为
+\vspace{1.8mm}
+\probwide{\input{pages/figures/p109-ex47-marginals}}
+\vspace{.9mm}
+\par\noindent 且$P\{X^2=Y^2\}=1$．
+% The three actual questions occur at the start of p110.

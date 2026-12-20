@@ -1,0 +1,80 @@
+% End Pascal derivation; the Gamma waiting-time proof and definition continue on 168.
+\bookbody{9.45}{16.5}\vspace*{-1.35mm}
+\probwide{\probBSevStopBox{\begin{aligned}
+ &P\{X_1=k_1,X_2=k_2,\cdots,X_r=k_r\}\\[.4mm]
+ &=\prod_{i=1}^r P\{X_i=k_i\}=\prod_{i=1}^r p\cdot(1-p)^{k_i-1}\\[.4mm]
+ &=p^r(1-p)^{(k_1+\cdots+k_r)-r}=p^r(1-p)^{k-r}.
+\end{aligned}}}
+\vspace{1.25mm}
+\probEqPrefix{又}{\begin{aligned}
+ P\{X=k\}&=\sum_{k_1+\cdots+k_r=k}P\{X_1=k_1,X_2=k_2,\cdots,X_r=k_r\}\\[.23mm]
+ &=\mbox{\probboxed{bsevpascalslots}{\probC{k-1}{r-1}}}\cdot
+ P\{X_1=k_1,X_2=k_2,\cdots,X_r=k_r\},
+ \end{aligned}}
+\vspace{1.6mm}
+\par\noindent 故\(P\{X=k\}\)为帕斯卡分布．
+\probBFifteenArt{101mm}{64.05mm}{\input{pages/figures/b17-p167-balls.tex}}
+\probAside{\probBSevIto{81}{64.5}{99.2}{73.2}{-24}}
+\vspace{3.3mm}
+\par 于是我们可以知道，参数为\((r,p)\)的帕斯卡分布是\(r\)个独立同分布的几何分布的\(X_i\)之和的分布．
+\vspace{.7mm}
+\par 由\(\displaystyle EX_i=\frac1p,\ DX_i=\frac{1-p}{p^2}\)，得\(\displaystyle EX=\frac rp,\ DX=\frac{r(1-p)}{p^2}\)．这比用分析法计算\(EX,\ DX\)要简单得多！
+\probBSevRow{\probstep[elective-gamma]连续型第\(r\)次冲击分布（\(\Gamma\)分布）．}
+\par 当\(t>0\)时，\(A=\{T\le t\}\)表示第\(n\)个质点在不晚于时刻\(t\)到来；
+\par \(B=\{N_t\ge n\}\)表示在时间\([0,t]\)上，有不少于\(n\)个质点到来，即\(A\)与\(B\)是相等事件．
+\par 故\(P(A)=P(B)\)，即
+\vspace{.6mm}
+\probDisplay{F_T(t)=P\{T\le t\}=P\{N_t\ge n\}=\sum_{k=n}^{\infty}\frac{(\lambda t)^k}{k!}\,\mathrm e^{-\lambda t},\ t>0.}
+\vspace{.95mm}
+\probBSevRow{\probBSevBlue{\bookcircled{1}}又令\(\displaystyle I_2=\int_t^{+\infty}x^{2-1}\mathrm e^{-\lambda x}\mathrm{d}x
+ =\frac{\mathrm e^{-\lambda t}\cdot t}{\lambda}+\frac{\mathrm e^{-\lambda t}\cdot t^0}{\lambda^2}\)，且}
+\probDisplay{\begin{aligned}
+ \frac{\lambda^2}{\Gamma(2)}\cdot I_2&=\frac{\lambda^2}{1}\left(
+ \frac{\mathrm e^{-\lambda t}\cdot t}{\lambda}+\frac{\mathrm e^{-\lambda t}\cdot t^0}{\lambda^2}\right)
+ =\mathrm e^{-\lambda t}\bigl[(\lambda t)^1+(\lambda t)^0\bigr]\\[1.0mm]
+ &=\sum_{k=0}^{2-1}\frac{(\lambda t)^k}{k!}\mathrm e^{-\lambda t}.
+ \end{aligned}}
+\vspace{1.1mm}
+\probBSevRow{\probBSevBlue{\bookcircled{2}}设\(\displaystyle
+ \frac{\lambda^n}{\Gamma(n)}
+ \mbox{\probboxed{bsevgammain}{\int_t^{+\infty}x^{n-1}\mathrm e^{-\lambda x}\mathrm{d}x}}
+ =\sum_{k=0}^{n-1}\frac{(\lambda t)^k}{k!}\mathrm e^{-\lambda t}\)，则}
+\probDisplay{\begin{aligned}
+ \frac{\lambda^{n+1}}{\Gamma(n+1)}\int_t^{+\infty}x^n\mathrm e^{-\lambda x}\mathrm{d}x
+ &=\frac{\lambda^n\cdot\lambda}{\Gamma(n)\cdot n}
+   \left(-\frac1\lambda\right)\int_t^{+\infty}x^n\mathrm{d}(\mathrm e^{-\lambda x})\\[.7mm]
+ &=\frac{\lambda^n}{\Gamma(n)}\cdot\frac{\lambda}{n}
+   \left(-\frac1\lambda\right)(-t^n\mathrm e^{-\lambda t}-n\cdot I_n)\\[.7mm]
+ &=\frac{\lambda^n}{\Gamma(n)}I_n+\frac{\lambda^n}{\Gamma(n)}
+   \cdot\frac{t^n\mathrm e^{-\lambda t}}n
+   =\sum_{k=0}^n\frac{(\lambda t)^k}{k!}\mathrm e^{-\lambda t}.
+ \end{aligned}}
+\probBSevRow{证毕．}
+\probEqPrefix{于是}{\kern-18mm\begin{aligned}
+ F_T(t)&=\sum_{k=n}^\infty\frac{(\lambda t)^k}{k!}\mathrm e^{-\lambda t}
+ =\sum_{k=0}^\infty\frac{(\lambda t)^k}{k!}\mathrm e^{-\lambda t}
+   -\sum_{k=0}^{n-1}\frac{(\lambda t)^k}{k!}\mathrm e^{-\lambda t}\\[.7mm]
+ &=\mbox{\probBSevTxt{bsevgammanormal}{$\displaystyle\frac{\lambda^n}{\Gamma(n)}
+    \int_0^{+\infty}x^{n-1}\mathrm e^{-\lambda x}\mathrm{d}x$}}
+   -\frac{\lambda^n}{\Gamma(n)}\int_t^{+\infty}x^{n-1}\mathrm e^{-\lambda x}\mathrm{d}x
+   =\frac{\lambda^n}{\Gamma(n)}\int_0^t x^{n-1}\mathrm e^{-\lambda x}\mathrm{d}x,
+ \end{aligned}}
+\par\noindent 其中 \(\displaystyle\Gamma(n)=\int_0^{+\infty}x^{n-1}\mathrm e^{-x}\mathrm{d}x\)．
+\probAside{\probAt{21.0mm}{132.0mm}{验证$n=2$}%
+ \booklinkaside{bsevgammain.north east}{.45mm}{2.4mm}{44}{$=I_n$}%
+ \probAt{21.5mm}{166mm}{\bookcircled{3}证$n+1$成立}%
+ \probBSevWave{bsevgammanormal}%
+ \booklinkaside{bsevgammanormal.south}{3.5mm}{-2.0mm}{335}{$=1$}%
+ \probAt{48mm}{188.9mm}{具有归一性}\probBSevIto{45}{193.0}{47.6}{190.8}{-59}}
+\probBFifteenArt{143.1mm}{130mm}{%
+ \begin{tikzpicture}[x=1mm,y=-1mm,line width=.47pt]
+  \draw[annotblue,rounded corners=5mm](0,0)--(5,0)--(5,38)--(8,43)--(5,46)--(5,88)--(0,88);
+  \node[anchor=west,align=left,inner sep=0pt]at(9,48){\bookannotation{此过程作为对}\\%
+   \bookannotation{微积分学的计}\\\bookannotation{算训练，供学}\\%
+   \bookannotation{有余力的考生}\\\bookannotation{参考}};
+ \end{tikzpicture}}
+\vspace{1.1mm}
+\probBSevRow{\probBSevBlue{对比记忆，\(n=1\)时\(T\)服从指数分布，\(T\sim f(x)=\lambda\mathrm e^{-\lambda x},\ x\ge0\)}}
+\par\noindent \(\displaystyle \mbox{\probBSevStopBox{T\sim f_T(x)=\frac{\lambda^n}{\Gamma(n)}x^{n-1}\mathrm e^{-\lambda x}}},\
+  x\ge0\)．此称为\(\Gamma\)分布，记作\(T\sim Ga(n,\lambda)\)．如
+  \(X\sim f(x)=\begin{cases}\theta^2x\mathrm e^{-\theta x},&x>0,\\0,&\text{其他},\end{cases}\) 则\par

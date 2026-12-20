@@ -1,0 +1,70 @@
+% 真承781例43之题；原印782才开证牌，尾例45的解未闭。
+\BookBVPage{782}{16.65}{0}
+\begin{bookBVproof}{043}
+由题设可知，当\(n\geq2\)时，\par
+\BookBVg{2.55}
+\BookBVC{\frac{a_n}{S_n^2}=\frac{S_n-S_{n-1}}{S_n^2}
+ <\frac{S_n-S_{n-1}}{S_n\cdot S_{n-1}}
+ =\frac1{S_{n-1}}-\frac1{S_n}\text{．}}
+\BookBVg{2.95}
+\BookBVLR[20.55mm]{\hspace*{6.65mm}故}{\BookBVF{k=2}n\frac{a_k}{S_k^2}
+ <\frac1{S_1}-\frac1{S_2}+\frac1{S_2}-\frac1{S_3}
+ +\cdots+\frac1{S_{n-1}}-\frac1{S_n}
+ =\frac1{S_1}-\frac1{S_n}=\frac1{a_1}-\frac1{S_n}<\frac1{a_1}\text{，}}
+\BookBVg{3.2}
+\BookBVN{即级数的部分和 \BookBVmath{\BookBVF{k=2}n\frac{a_k}{S_k^2}} 单调增加且有上界，故其收敛．}
+\end{bookBVproof}
+\BookBVCloseIncoming
+\BookBVPace{16.65}
+\BookBVg{3.45}
+\BookBVKind{09}{\(f(n)\)，含 \((-1)^{n-1}\)}{含交错因子的 f(n) 型}
+\BookBVg{3.2}
+\BookBVSub{09}{1}{见到 \(f(n)\)（含 \((-1)^{n-1}\)），且 \(f\)（或可化）为基本展开型函数，作泰勒展开，分项讨论敛散性．}{基本函数泰勒展开，分项讨论敛散性}
+\BookBVg{5.65}
+\begin{bookBTseries}{044}
+设常数\(p>0\)，判别级数 \BookBVmath{\BookBVS{n=2}{\ln\left[1+\frac{(-1)^n}{n^p}\right]}} 的敛散性．\end{bookBTseries}
+\BookBVg{2.6}
+\begin{bookBTsolution}{044}
+当\(n\to\infty\)时，\par
+\BookBVg{2.67}
+\BookBVC{\ln\left[1+\frac{(-1)^n}{n^p}\right]
+ =\frac{(-1)^n}{n^p}-\frac1{2n^{2p}}
+  +\BookBVmark{little-o}{\frac{(-1)^{3n}}{3n^{3p}}}+\cdots\text{．}}
+\BookNOverlay{
+ \node[bv note ink,anchor=west](bv-o-small) at([xshift=1.35mm,yshift=-4.30mm]bv-little-o.south){\(o\!\left(\dfrac1{n^{2p}}\right)\)};
+ \draw[bv note arrow](bv-little-o.south east)to[out=-47,in=112](bv-o-small.north west);
+}
+\BookBVg{4.14}
+\BookBVT{对于 \BookBVmath{\BookBVS{n=2}{\frac{(-1)^n}{n^p}}}，有}
+\BookBVg{2.3}
+\BookBVC{\BookBVS{n=2}{\frac{(-1)^n}{n^p}}
+ \begin{cases}
+  \text{绝对收敛，}&p>1,\\
+  \text{条件收敛，}&0<p\leq1.
+ \end{cases}}
+\BookBVg{3.38}
+\BookBVLR[6.85mm]{}{\text{对于}\ \BookBVS{n=2}{\left[\frac1{n^{2p}}+o\!\left(\frac1{n^{2p}}\right)\right]}
+ \text{，有}\ \BookBVS{n=2}{\left[\frac1{n^{2p}}+o\!\left(\frac1{n^{2p}}\right)\right]}
+ \begin{cases}\text{收敛，}&p>\frac12,\\[.38mm]\text{发散，}&p\leq\frac12.\end{cases}}
+\BookBVg{3.15}
+\BookBVLR[49.15mm]{\hspace*{6.85mm}故}{\text{原级数}
+ \begin{cases}
+  \text{绝对收敛，}&p>1,\\[.3mm]
+  \text{条件收敛，}&\frac12<p\leq1,\\[.3mm]
+  \text{发散，}&0<p\leq\frac12.
+ \end{cases}}
+\end{bookBTsolution}
+\BookBVg{3.5}
+\begin{bookBTseries}{045}
+判别级数 \BookBVmath{\BookBVS{n=1}{(-1)^n\tan\frac{\pi}{3n}}} 的敛散性．\par
+\BookBVg{2.4}
+\begin{bookBTsolution}{045}
+当\(n\to\infty\)时，\par
+\BookBVg{2.3}
+\BookBVC{(-1)^n\tan\frac{\pi}{3n}
+ =(-1)^n\frac{\pi}{3n}+(-1)^n\cdot\frac13\cdot\left(\frac{\pi}{3n}\right)^3
+  +o\left(\left(\frac{\pi}{3n}\right)^3\right)\text{，}}
+\BookBVg{2.8}
+\BookBVN{\BookBVfit{\linewidth}{对于 \BookBVmath{\BookBVS{n=1}{(-1)^n\frac{\pi}{3n}}}，显然条件收敛；
+ 对于 \BookBVmath{\BookBVS{n=1}{\left[(-1)^n\cdot\frac13\left(\frac{\pi}{3n}\right)^3
+ +o\left(\left(\frac{\pi}{3n}\right)^3\right)\right]}}，显然绝对收敛，所以}}

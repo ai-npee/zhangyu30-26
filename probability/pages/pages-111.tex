@@ -1,0 +1,61 @@
+% Example 4.7's conclusion, the whole Example 4.8, and the exact real start of section III.
+\bookbody{9.54}{21.85}
+\probDisplay{E(XY)=-1\times\frac13+1\times\frac13=0,}
+\vspace{2.0mm}
+\par\noindent 因此
+\probDisplay{\rho_{XY}=\frac{E(XY)-EXEY}{\sqrt{DX}\sqrt{DY}}=0\text{．}}
+\end{booksolution}
+\end{bookexample}
+\vspace{2.05mm}
+\begin{bookexample}\probnewex{var4waitexpectation}
+甲、乙两人相约于某地在$12{:}00\sim13{:}00$会面，设$X,\ Y$分别是甲、乙到达超过$12{:}00$的时间（单位：小时），
+且假设$X$和$Y$相互独立，已知$X,\ Y$的概率密度分别为
+\vspace{.9mm}
+\probDisplay{f_X(x)=\begin{probcompactcases}3x^2,&0<x<1,\\0,&\text{其他},\end{probcompactcases}
+ \quad f_Y(y)=\begin{probcompactcases}2y,&0<y<1,\\0,&\text{其他}.\end{probcompactcases}}
+\par \bookwordmark{varwaitphrase}{求先到达者需要等待的时间的数学期望}．
+\probAside{\booklinkaside{varwaitphrase.south west}{10.25mm}{-5.85mm}{-11}{$|X-Y|$}}
+\vspace{5.4mm}
+\begin{booksolution}\bookwordmark{waitcause}{由题意可得}\quad
+ $\displaystyle f(x,y)=\begin{probcompactcases}6x^2y,&0<x<1,\ 0<y<1,\\0,&\text{其他}.\end{probcompactcases}$
+\probAside{\booklinkaside{waitcause.south west}{4.8mm}{-3.1mm}{-14}{由于$X,\ Y$相互独立}}
+\vspace{1.15mm}
+\par 根据题意可知，所求即为$|X-Y|$的数学期望，如
+ \probBNineTextLink{waitfig-text}{waitfig-41}{图4-1}所示，有
+\vspace{1.45mm}
+\probDisplay{\hspace{-15.5mm}\begin{aligned}[t]
+ E(|X-Y|)&=\int_0^1\int_0^1|x-y|6x^2y\,\mathrm dx\,\mathrm dy\\[1.4mm]
+ &=\iint_{D_1}[-(x-y)]6x^2y\,\mathrm dx\,\mathrm dy
+  +\iint_{D_2}(x-y)6x^2y\,\mathrm dx\,\mathrm dy\\[1.4mm]
+ &=\frac1{12}+\frac16=\frac14\text{（小时）．}
+ \end{aligned}}
+\probFloatArtTight{145.1mm}{112.35mm}{27.8mm}{pages/figures/p111-wait-domain}
+ {\probfigurelabel{waitfig-41}{waitfig-text}}
+\end{booksolution}
+\end{bookexample}
+\vspace{6.35mm}
+\probsection{l4ind}{mapl4ind}{独立性与不相关性的判定、切比雪夫不等式}
+\pdfbookmark[1]{独立性与不相关性的判定、切比雪夫不等式}{prob-l4-ind}
+\vspace{3.65mm}
+\bookbody{9.54}{19.9}
+\setcounter{bookconcept}{0}
+\probPlainConcept{l4indbase}{独立性与不相关性的判定}
+\probresetsteps
+\par\probBTenMapStep{l4inddist}{随机变量$X$与$Y$相互独立}，意指对任意实数$x,\ y$，
+事件$\{X\leqslant x\}$与$\{Y\leqslant y\}$相互独立，即$(X,Y)$的分布等于边缘分布相乘：$F(x,y)=F_X(x)\cdot F_Y(y)$．
+\par 若$(X,\ Y)$是离散的，则$X$与$Y$独立的充要条件是
+\probDisplay{P\{X=x_i,\ Y=y_j\}=P\{X=x_i\}\cdot P\{Y=y_j\}\text{；}}
+\par 若$(X,\ Y)$是连续型的，则$X$与$Y$独立的充要条件是
+\probDisplay{f(x,y)=f_X(x)\cdot f_Y(y)\text{．}}
+\probAside{\probAt{128.25mm}{189.6mm}{\shortstack[l]{存在$x_0,\ y_0$，使得\\[.9mm]
+ $F(x_0,y_0)\ne F_X(x_0)\cdot F_Y(y_0)$\\[.8mm]
+ \hspace{14mm}$\Downarrow$\\[.7mm]\hspace{8.5mm}$X,\ Y$不独立}}}
+\par 一般通过分布判定独立性．
+\vspace{.45mm}
+\par\probBTenMapStep{l4uncorr}{随机变量$X$与$Y$不相关}，意指$X$与$Y$之间不存在线性相关性，即$\rho_{XY}=0$，其充要条件是
+\probDisplay{\rho_{XY}=0\Leftrightarrow\operatorname{Cov}(X,Y)=0
+ \Leftrightarrow E(XY)=EX\cdot EY\Leftrightarrow\bookwordmark{corrvarindcue}{$D(X\pm Y)$}=DX+DY\text{．}}
+\probAside{\booklinkaside{corrvarindcue.south}{2.0mm}{-3.65mm}{-12}
+ {$D(X\pm Y)=DX+DY\pm2\operatorname{Cov}(X,Y)$}}
+\par 一般通过数字特征判定不相关性．
+% Section III's item (3) is at the top of printed 112.

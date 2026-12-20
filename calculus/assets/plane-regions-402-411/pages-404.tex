@@ -1,0 +1,35 @@
+% Editable coordinate charts, drawn from printed folio 404.
+\BookAJGraph{line}{15}{%
+\BookAJP{12.4}{12.4}{-1.22}{1.67}{-1.29}{1.59}{%
+\path[ajarea](-1,0)--(0,1)--(1,0)--(0,-1)--cycle;
+ \BookAJLabel{south east}{(0,0)}O\BookAJLabel{east}{(0,1.02)}1
+ \BookAJLabel{east}{(0,-1.1)}{-1}\BookAJLabel{north}{(-1.06,0)}{-1}\BookAJLabel{north}{(1.05,0)}1}}
+
+\BookAJGraph{line}{16}{%
+\BookAJP{18}{18}{-0.24}{1.4}{-0.23}{1.36}{%
+\path[ajarea](0,0)--(.5,0)--(1,.5)--(1,1)--(.5,1)--(0,.5)--cycle;
+ \draw[ajguide](0,1)--(.5,1) (1,0)--(1,.5);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}1
+ \BookAJLabel{east}{(0,.5)}{\dfrac12}\BookAJLabel{north}{(.5,0)}{\dfrac12}\BookAJLabel{north}{(1,0)}1}}
+
+\BookAJGraph{line}{17}{%
+\BookAJP{9.35}{9.35}{-1.63}{1.65}{-1.27}{1.68}{%
+\path[ajarea](-1,-1) rectangle (1,1);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1.15)}1
+ \BookAJLabel{east}{(0,-1.15)}{-1}\BookAJLabel{north}{(-1.2,0)}{-1}\BookAJLabel{north}{(1.13,0)}1}}
+
+\BookAJGraph{curve}{1}{%
+\BookAJP{14.8}{16}{-0.38}{1.65}{-0.26}{1.53}{%
+\path[ajarea](0,0)--(0,1)--(1,1) -- plot[samples=48,domain=1:0,variable=\t]({\t*\t*\t},{\t})--cycle;
+ \draw[ajguide](1,1)--(1,0);
+ \BookAJLabel{north east}{(0,0)}O\BookAJLabel{east}{(0,1)}1\BookAJLabel{north}{(1,0)}1
+ \BookAJLabel{west}{(1.06,1.00)}{y=\sqrt[3]x}}}
+
+\BookAJGraph{curve}{2}{%
+\BookAJP{15.6}{16.3}{-0.3}{1.48}{-0.29}{1.27}{%
+\path[ajarea](0,0)--(0,.785398)--(1,.785398) -- plot[samples=49,domain=1:0,variable=\t]({\t},{atan(\t)*pi/180})--cycle;
+ \draw[ajedge]plot[samples=14,domain=-.20:0,variable=\t]({\t},{atan(\t)*pi/180});
+ \draw[ajguide](1,.785398)--(1,0);
+ \BookAJLabel{north west}{(0,0)}O\BookAJLabel{east}{(0,.79)}{\dfrac\pi4}
+ \BookAJLabel{north}{(1,0)}1\BookAJLabel{west}{(.15,.14)}{y=\arctan x}}}
+

@@ -1,0 +1,15 @@
+% Verified source: calculus pp117/119/122, linear p40, probability p30.
+% The question number and optional answer value are supplied by the answer stream.
+\newcommand\ZYFoundationPlainCue[1]{{\color{black}\heiti #1}}
+\ZYRegisterBadge{exercise-solution}{\ZYFoundationPlainCue{解}}
+\ZYRegisterBadge{exercise-analysis}{\ZYFoundationPlainCue{分析}}
+% A demonstration is not an example: it has no book emblem and does not count it.
+% Source witnesses: linear pp10/12 and probability pp3/4, with and without numbers.
+\newcommand\ZYFoundationDemoText[1]{示例\if\relax\detokenize{#1}\relax\else\,#1\fi}
+\newcommand\ZYFoundationDemoPill[2]{\tikz[baseline=(t.base)]{%
+  \node[text=white,inner xsep=1.9mm,inner ysep=.65mm](t){\ZYFoundationDemoText{#2}};%
+  \begin{scope}[on background layer]
+    \fill[#1,rounded corners=1.9mm](t.north west)rectangle(t.south east);
+    \fill[#1](t.north west)rectangle([xshift=2mm]t.south west);
+  \end{scope}}}
+\endinput

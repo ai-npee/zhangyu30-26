@@ -1,0 +1,15 @@
+% Triangle OAM for the polar circle, with center A, true radius r and M on the circle.
+\begin{tikzpicture}[zero tail diagram]
+ \coordinate(o)at(0,0);
+ \coordinate(a)at(13.0,12.5);
+ \coordinate(m)at($(a)+(-40:6.15mm)$);
+ \draw[zero tail axis](o)--(28.4,0)node[right=.07mm]{$x$};
+ \draw[zero tail curve](a)circle[radius=6.15mm];
+ \draw[zero tail curve](o)--(a)--(m)--cycle;
+ \node[below left=.22mm and -.06mm]at(o){$O$};
+ \node[above=.54mm]at(a){$A(a,\alpha)$};
+ \node[right=.41mm]at(m){$M(\rho,\theta)$};
+ \node[below=.54mm]at($(a)!.40!(m)$){$r$};
+ \node[above left=.18mm and -.25mm]at(4.6,4.58){$a$};
+ \node[above=.16mm]at(6.7,2.7){$\rho$};
+\end{tikzpicture}

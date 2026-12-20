@@ -1,0 +1,55 @@
+% Printed 149, physical 157. The entire source note on similarities, necessity and the counterexample.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.976]
+\BThirteenNoteBox{0}{2.14}{152.00}{232.05}
+\BFNoteLimit{8.50}{7.16}{140.92}{\booknoteicon\bookwordspace (1) 若
+ \BElevenRefMark{b15-sim1}{list}{\bookpoint{1}}，\BElevenRefMark{b15-sim2}{list}{\bookpoint{2}}，
+ \BElevenRefMark{b15-sim3}{list}{\bookpoint{3}}，\BElevenRefMark{b15-sim4}{list}{\bookpoint{4}}，
+ \BElevenRefMark{b15-sim5}{list}{\bookpoint{5}}，\BElevenRefMark{b15-sim6}{list}{\bookpoint{6}}中至少有一个不成立，则 \(\BS A\) 不相似于 \(\BS B\)．}
+\BFNoteLine{8.50}{14.66}{(2) 性质\LinGo{bel-eqn-b15-sim5}{\bookpoint{5}}的证明方法如下．}
+\BFNoteLimit{8.50}{21.85}{140.92}{\BNTerm{证}\quad 若 \(\BS A\sim\BS B\)，则
+ \(\BFourteenChar\sim\lambda\BFourteenEW-\BS B\)，所以 \(r(\BFourteenChar)=r(\lambda\BFourteenEW-\BS B)\)．
+ 事实上，由 \(\BS A\sim\BS B\)，知存在可}
+\BFNoteLimit{2.45}{29.10}{147.17}{逆矩阵 \(\BS P\)，使得
+ \(\BFifteenSim\)，若 \(\BS A\) 属于 \(\lambda\) 的线性无关的特征向量是
+ \(\BElevenXi1,\BElevenXi2,\cdots,\BElevenXi s\)，则 \(\BS B\) 属于 \(\lambda\) 的线}
+\BFNoteLimit{2.45}{36.17}{147.17}{性无关的特征向量是
+ \(\BS P^{-1}\BElevenXi1,\BS P^{-1}\BElevenXi2,\cdots,\BS P^{-1}\BElevenXi s\)，
+ 故 \(\BS A\) 和 \(\BS B\) 对应于特征值 \(\lambda\) 的线性无关的特征向量的个}
+\BFNoteLimit{2.45}{43.25}{147.17}{数相同，即 \(n-r(\BFourteenChar)=n-r(\lambda\BFourteenEW-\BS B)\)，
+ 也即 \(r(\BFourteenChar)=r(\lambda\BFourteenEW-\BS B)\)．}
+\BFNoteLimit{8.50}{50.92}{140.92}{(3) 性质\LinGo{bel-eqn-b15-sim6}{\bookpoint{6}}的说明：
+ 在\LinGo{b15-principal-sum}{“三、1.(2)”}注中已经给出了 \(\BS A\) 的各阶主子式，由于
+ \(\BS A,\BS B\) 相似，因此\LinGo{bel-eqn-b15-sim4}{\bookpoint{4}}}
+\BFNoteLimit{2.45}{58.41}{147.17}{成立，故\LinGo{bel-eqn-b15-sim6}{\bookpoint{6}}成立．
+ 这里也说明了一个深刻的事实：相似变换的不变量是“各阶主子式之和”．如矩阵}
+\BFNoteLimit{2.45}{71.76}{147.17}{\(\displaystyle\BS A=\LinMat{1&1&0\\0&1&1\\1&0&1}\)，
+ 其2阶主子式之和为 \(A_{11}+A_{22}+A_{33}=1+1+1=3\)；
+ \(\displaystyle\BS B=\LinMat{1&1&-1\\0&1&0\\1&0&1}\)，其2阶主子式之和}
+\BFNoteLimit{2.45}{84.86}{147.17}{为 \(\widetilde A_{11}+\widetilde A_{22}+\widetilde A_{33}=1+2+1=4\)，故
+ \(\BS A\) 与 \(\BS B\) 不相似．}
+\BFNoteLine{8.50}{92.56}{但是，即使\LinGo{bel-eqn-b15-sim1}{\bookpoint{1}}\(\sim\)\LinGo{bel-eqn-b15-sim6}{\bookpoint{6}}全成立，
+ 也不能说 \(\BS A\) 相似于 \(\BS B\)．如：}
+\BFNoteLimit{8.50}{108.23}{140.92}{设 \(\displaystyle\BS A=\LinMat{1&0&0&0\\1&1&0&0\\0&0&1&0\\0&0&1&1}\)，
+ \(\displaystyle\BS B=\LinMat{1&0&0&0\\0&1&0&0\\0&1&1&0\\0&0&1&1}\)，可轻易验证
+ \LinGo{bel-eqn-b15-sim1}{\bookpoint{1}}\(\sim\)\LinGo{bel-eqn-b15-sim6}{\bookpoint{6}}均成立．}
+\BFNoteLine{8.50}{123.53}{现设 \(\BS A\sim\BS B\)，则 \(\BS A-\BFourteenEW\sim\BS B-\BFourteenEW\)．}
+\BFNoteLimit{8.50}{131.51}{140.92}{记 \(\BS A-\BFourteenEW=\BS A_1,\BS B-\BFourteenEW=\BS B_1\)，即
+ \(\BS A_1\sim\BS B_1\)，也即存在可逆矩阵 \(\BS P\)，使得 \(\BS P^{-1}\BS A_1\BS P=\BS B_1\)，于是
+ \(\BS A_1\BS P=\BS P\BS B_1\)．}
+\BFNoteLine{8.50}{140.19}{设 \(\BS P=(p_{ij}),1\le i,j\le4\)，故}
+\LTMathFit{73.64}{156.48}{139.8}{%
+ \LinMat{0&0&0&0\\1&0&0&0\\0&0&0&0\\0&0&1&0}
+ \LinMat{p_{11}&p_{12}&p_{13}&p_{14}\\p_{21}&p_{22}&p_{23}&p_{24}\\p_{31}&p_{32}&p_{33}&p_{34}\\p_{41}&p_{42}&p_{43}&p_{44}}
+ =\LinMat{p_{11}&p_{12}&p_{13}&p_{14}\\p_{21}&p_{22}&p_{23}&p_{24}\\p_{31}&p_{32}&p_{33}&p_{34}\\p_{41}&p_{42}&p_{43}&p_{44}}
+ \LinMat{0&0&0&0\\0&0&0&0\\0&1&0&0\\0&0&1&0}\text{，}}
+\BFNoteLine{2.45}{181.18}{即}
+\LTMath{73.64}{181.18}{\LinMat{0&0&0&0\\p_{11}&p_{12}&p_{13}&p_{14}\\0&0&0&0\\p_{31}&p_{32}&p_{33}&p_{34}}
+ =\LinMat{0&p_{13}&p_{14}&0\\0&p_{23}&p_{24}&0\\0&p_{33}&p_{34}&0\\0&p_{43}&p_{44}&0}\text{，}}
+\BFNoteLine{2.45}{205.80}{得}
+\LTMath{73.64}{205.80}{\BElevenSystem{p_{13}=p_{14}=0,\\p_{13}=p_{24},\\p_{33}=p_{34}=0,\\p_{33}=p_{44},}}
+\BFNoteLimit{2.45}{222.05}{147.17}{解得 \(p_{14}=0,p_{24}=0,p_{34}=0,p_{44}=0\)，即 \(\BS P\) 的第4列元素全为0，故
+ \(|\BS P|=0\)，\(\BS P\) 不可逆，矛盾．于是}
+\BFNoteLine{2.45}{228.43}{\(\BS A_1\) 与 \(\BS B_1\) 不相似，即 \(\BS A\) 与 \(\BS B\) 不相似．}
+\end{scope}
+\LinCanvasEnd

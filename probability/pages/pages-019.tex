@@ -1,0 +1,45 @@
+% Example 1.5 continued, including its original argument for the distractors.
+\bookbody{9.70}{21.6}
+\noindent 即$P(AB)+P(\overline A\overline B)\leqslant1$，同时有
+\vspace{2.6mm}
+\probDisplay{P(A\cup B)-P(AB)=P(A\cup B)+P(\overline{AB})-1=P(A\cup B)+P(\overline A\cup\overline B)-1\geqslant0,}
+\vspace{1.5mm}\par\noindent 即\hfill $\bookwordanchor{conjlower}{$P(A\cup B)+P(\overline A\cup\overline B)\geqslant1,$}$ \hfill\mbox{}
+\probAside{\booklinkaside{conjlower.east}{10.5mm}{.15mm}{0}{$1-P(\overline A\cup\overline B)=P(\overline{\overline A\cup\overline B})=P(AB)$}}
+\vspace{1.65mm}\par\noindent 知选项(B)，(D)不正确．又$AB\subset B$，有$P(AB)\leqslant P(B)$，从而有
+\probDisplay{P(A-B)=P(A)-P(AB)\geqslant P(A)-P(B),}
+\vspace{1.6mm}\noindent 知选项(C)不正确，故选择(A)．
+\end{booksolution}
+\end{bookexample}
+\vspace{5.0mm}
+\begin{bookexample}\probnewex{edgecases}
+设随机事件$A,\ B$满足$P(A)=P(B)=\dfrac12$和$P(A\cup B)=1$，则有\probblankchoice．
+\bookchoices[mode=four]{$A\cup B=\Omega$}{$AB=\varnothing$}{$P(\overline A\cup\overline B)=1$}{$P(A-B)=0$}
+\vspace{2.8mm}\begin{booksolution}应选(C)．
+\par \hyperref[notnulldeduction]{前面已经指出}，$P(A\cup B)=1$不能推出\bookwordmark{unionnotomega}{$A\cup B$}$=\Omega$，且$P(AB)=P(A)+P(B)-P(A\cup B)=0$不能推出\bookwordmark{productnotnull}{$AB$}$=\varnothing$．故选项(A)，(B)不正确．
+\probAside{\booklinkaside{unionnotomega.north}{5.2mm}{4.3mm}{22}{不代表它一定是必然事件，因为在几何概型上有可能测不到}
+ \booklinkaside{productnotnull.south}{9.65mm}{-4.55mm}{-19}{\shortstack[l]{不代表是不可能事件，比如$8{:}00$～$9{:}00$时段恰好在$8{:}30$进入教\\室，这个事情是可以发生的，但概率为$0$}}}
+\vspace{11.55mm}
+\par 又$P(A-B)=P(A)-P(AB)=\dfrac12$，选项(D)不正确．从而$P(\overline A\cup\overline B)=P(\overline{AB})=1-P(AB)=1$，选(C)．
+\end{booksolution}
+\end{bookexample}
+\vspace{4.6mm}
+\begin{bookexample}\probnewex{disjointab}
+设$A,\ B,\ C$是三个随机事件，$A$与$C$互斥，$P(AB)=\dfrac12,\ P(C)=\dfrac13$，则$P(AB\mid\overline C)=$\linebreak[4]\probblank．
+\vspace{1.0mm}\begin{bookanalysis}考查\hyperref[pfulllaw]{全概率公式}及\hyperref[monotone]{单调性}．\end{bookanalysis}
+\vspace{1.5mm}\begin{booksolution}应填$\dfrac34$．
+\par 因为$A$与$C$互斥，所以$P(AC)=0$．又$ABC\subset AC$，所以\bookwordanchor{abcnull}{$P(ABC)=0$}，故
+\probAside{\booklinkaside{abcnull.north east}{-24.4mm}{5.1mm}{19}{$0\leqslant P(ABC)\leqslant P(AC)=0$}}
+\vspace{4.45mm}
+\probDisplay{P(AB\mid\overline C)=\frac{P(\probboxed{pairasone}{AB}\overline C)}{P(\overline C)}
+=\frac{P(AB)-P(ABC)}{1-P(C)}=\frac{\tfrac12}{1-\tfrac13}=\frac34\text{．}}
+\probAside{\booklinkaside{pairasone.north east}{3.0mm}{3.3mm}{30}{$AB$看作一个事件}}
+\end{booksolution}
+\begin{booknote}[before skip=4.8mm,after skip=3.5mm,top=2.6mm,bottom=2.45mm]
+由于$AC=\varnothing$，则$ABC=\varnothing B=\varnothing$，得到$P(ABC)=0$．
+\end{booknote}
+\end{bookexample}
+\begin{bookexample}\probnewex{backcalc}
+已知$P(A)=\dfrac14,\ P(B\mid A)=\dfrac13,\ P(A\mid B)=\dfrac12$，则$P(A\cup B)=$\probblank．
+\begin{bookanalysis}从求解所需的条件出发，进行分析．\end{bookanalysis}
+\begin{booksolution}应填$\dfrac13$．
+\par 由\hyperref[pmullaw]{乘法公式}知

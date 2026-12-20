@@ -1,0 +1,51 @@
+% Printed 63, source physical 71. Echelon note, simple block inverse and 2.13/2.14.
+\LinCanvasBegin{226}
+\BFNoteBG{0}{5.12}{152.06}{15.58}
+\BFNoteLimit{8.25}{11.18}{141.65}{\ZYThreeNoteBadge\enspace 对于任何非零矩阵 \(\BS A\)，总可以经过有限次初等行变换把它化为行阶梯形矩阵和行最简阶梯形}
+\BFNoteLine{2.14}{17.81}{矩阵．对于可逆矩阵，它的行最简阶梯形矩阵为单位矩阵．}
+\BSMinor{6.65}{26.16}{elem-block}{简单分块矩阵的逆}
+\LTPen{50.95}{22.35}{考研要求较高}
+\LinBlueArrow(43.19,27.15)..controls(43.94,23.87)and(47.34,22.70)..(49.78,23.67);
+\LTLine{6.65}{38.81}{若 \(\BS A,\BS B\) 均是可逆方阵，则}
+\LTMathFit{73.17}{48.98}{75.0}{%
+ \LinMat{\BS A&\BSZero\\\BSZero&\BS B}^{-1}=\LinMat{\BSInv{\BS A}&\BSZero\\\BSZero&\BSInv{\BS B}}\text{，}\
+ \BSCross^{-1}=\LinMat{\BSZero&\BSInv{\BS B}\\\BSInv{\BS A}&\BSZero}\text{．}}
+\LTPen{56.10}{38.78}{副对角线注意换位置}
+\LinBlueArrow(97.86,44.93)..controls(94.20,42.18)and(89.21,39.86)..(85.20,40.20);
+\LTPen{109.41}{42.35}{验证 \(\displaystyle\BSCross\LinMat{\BSZero&\BSInv{\BS B}\\\BSInv{\BS A}&\BSZero}=\BTEyeBlocks\)}
+\LinBlueArrow(104.30,42.65)..controls(110.30,38.85)and(119.56,38.34)..(128.75,41.92);
+
+\BFRichline{6.65}{59.74}{145.56}{\BFQuestion{bf-ex-2-13}设 \(\BS A\) 是3阶可逆矩阵，将 \(\BS A\) 的第1行和第2行互换后得到矩阵 \(\BS B\)，其中 \(\BSInv{\BS A}=\)}
+\LTLine{0}{73.79}{\(\displaystyle\LinMat{a_{11}&a_{12}&a_{13}\\a_{21}&a_{22}&a_{23}\\a_{31}&a_{32}&a_{33}}\)，则 \(\BSInv{\BS B}=\LVblank\)．}
+\BFNoteLine{6.65}{87.24}{\bookanalysis\bookwordspace 左乘是行变换，右乘是列变换．}
+\LTLine{6.65}{100.06}{\BFAnswer{bf-ex-2-13}应填 \(\displaystyle\LinMat{a_{12}&a_{11}&a_{13}\\a_{22}&a_{21}&a_{23}\\a_{32}&a_{31}&a_{33}}\)．}
+\LTLine{6.65}{113.40}{因}
+\LTMath{73.46}{112.76}{\BS B=\BS E_{12}\BS A\text{，}}
+\LTLine{0}{126.97}{其中 \(\displaystyle\BS E_{12}=\BTSwap\)，故
+ \(\displaystyle\BFEllipse{\BSInv{\BS B}=(\BS E_{12}\BS A)^{-1}}=\BSInv{\BS A}\BS E_{12}^{-1}
+ =\BFEllipse{\BSInv{\BS A}\BS E_{12}}
+ =\LinMat{a_{12}&a_{11}&a_{13}\\a_{22}&a_{21}&a_{23}\\a_{32}&a_{31}&a_{33}}\)．}
+\LTPen{27.31}{115.52}{1行、2行互换}
+\draw[LinR3Pen,line width=.15mm,{Stealth[length=1.07mm]}-{Stealth[length=1.07mm]}]
+ (30.13,120.00)to[bend left=55](30.15,126.29);
+\LTPen{59.79}{104.35}{题目给了 \(\BSInv{\BS A}\)，要求 \(\BSInv{\BS B}\)，直接两边同时求逆}
+\LinBlueArrow(48.76,120.52)..controls(47.75,113.91)and(52.62,108.42)..(59.0,106.06);
+\LTPen{83.44}{114.57}{\(\BSInv{\BS A}\BS E_{12}\) 是 \(\BSInv{\BS A}\) 右乘 \(\BS E_{12}\)，所以是 \(\BSInv{\BS A}\) 的第1，2列互换}
+\LinBlueArrow(77.69,120.76)..controls(77.87,118.49)and(80.01,116.15)..(82.82,116.21);
+
+\BFRichline{6.65}{140.45}{145.56}{\BFQuestion{bf-ex-2-14}设 \(\BS A\) 是3阶矩阵，将 \(\BS A\) 的第1列与第2列互换得到 \(\BS B\)，再将 \(\BS B\) 的第2列加到第3列}
+\LTLine{0}{148.43}{得到 \(\BS C\)，则满足 \(\BS A\BS Q=\BS C\) 的可逆矩阵 \(\BS Q\) 为（\hspace{8.0mm}）．}
+\LTLine{6.65}{161.44}{(A) \(\displaystyle\LinMat{0&1&0\\1&0&0\\1&0&1}\)}
+\LTLine{43.0}{161.44}{(B) \(\displaystyle\LinMat{0&1&0\\1&0&1\\0&0&1}\)}
+\LTLine{79.4}{161.44}{(C) \(\displaystyle\LinMat{0&1&0\\1&0&0\\0&1&1}\)}
+\LTLine{115.90}{161.44}{(D) \(\displaystyle\BTFourteen\)}
+\LTLine{6.65}{173.87}{\BFAnswer{bf-ex-2-14}应选 (D)．}
+\LTLine{6.65}{180.18}{将 \(\BS A\) 的第1列与第2列互换得到 \(\BS B\)，即}
+\LTMath{73.44}{192.08}{\BS A\BS E_{12}=\BS A\BTSwap=\BS B\text{．}}
+\LTLine{6.65}{205.18}{再将 \(\BS B\) 的第2列加到第3列得到 \(\BS C\)，即}
+\LTMath{73.88}{217.11}{\BS B\BS E_{23}(1)=\BS B\BTShift=\BS C\text{，}}
+\LTPen{101.10}{211.17}{\(\BS E_{ij}(k)\)：第 \(i\) 列的 \(k\) 倍加\\[.7mm]
+ 到第 \(j\) 列，或第 \(j\) 行的 \(k\)\\[.7mm]
+ 倍加到第 \(i\) 行}
+\LinBlueArrow(90.61,215.13)..controls(93.22,211.93)and(96.68,212.04)..(99.89,213.23);
+\LinCanvasEnd

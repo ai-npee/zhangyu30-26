@@ -1,0 +1,72 @@
+% Three genuine laws of large numbers, their annotated assumptions, and the source empirical distribution note.
+\bookbody{9.54}{21.45}
+\probsection{l5law}{mapl5law}{大数定律}
+\pdfbookmark[1]{大数定律}{prob-l5-laws}
+\vspace{13.8mm}
+\par\noindent\hspace{1.98em}\probBNineTextLink{l5cheblaw}{mapl5cheblaw}
+ {\bookterm{定理1（\bookwordmark{cheblawtitle}{切比雪夫}大数定律）}}\enspace
+ 假设$\{X_n\}(n=1,\ 2,\ \cdots)$是\bookwordmark{cheblawi}{相互独立}的随机变量序列，
+ 如果\bookwordmark{cheblawvar}{方差$DX_i$}\\
+ \bookwordmark{cheblawii}{$(i\geqslant1)$存在且一致有上界}，即存在常数$C$，使$DX_i\leqslant C$对一切$i\geqslant1$均成立，
+ \bookwordmark{cheblawresult}{则$\{X_n\}$服从大数定律}：
+\probAside{\booklinkaside{cheblawtitle.north}{4.05mm}{7.0mm}{27}
+ {总而言之：$\overline X\probPto E\overline X$（$\overline X$依概率收敛到$E\overline X$）}
+ \probBTwelveCue{chebassum-i}{apply5chebi}{cheblawi.north}{.78mm}{1}
+ \probBTwelveCue{chebassum-ii}{apply5chebii}{cheblawii.south}{-5.2mm}{2}}
+\vspace{.7mm}
+\probDisplay{\bookwordmark{probcheblawaverage}{$\displaystyle\frac1n\sum_{i=1}^nX_i$}
+ \probPto \bookwordmark{probcheblawmean}{$\displaystyle\frac1n\sum_{i=1}^nEX_i$}\text{．}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=east,inner sep=.13mm](pcheblavg)at([xshift=-10.0mm,yshift=-.2mm]probcheblawaverage.west){\bookannotation{随机变量的平均值}};
+ \node[anchor=west,inner sep=.13mm](pcheblmean)at([xshift=12.0mm,yshift=-.2mm]probcheblawmean.east){\bookannotation{期望的均值}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](pcheblavg.east)
+  to[out=15,in=170]([xshift=-.9mm]probcheblawaverage.west);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}](pcheblmean.west)
+  to[out=170,in=10]([xshift=1.9mm]probcheblawmean.east);}}
+\vspace{2.35mm}
+\probBTwelveTheory{l5bernoulli}{2}{伯努利大数定律}
+假设$\mu_n$是$n$重伯努利试验中事件$A$发生的次数，在每次试验中事件$A$发生的概率为$p(0<p<1)$，
+则$\displaystyle\frac{\mu_n}{n}\probPto p$，\bookwordmark{probberniff}{即对任意$\varepsilon>0$，有}
+\vspace{7.1mm}
+\probDisplay{\hspace{-4.8mm}\lim_{n\to\infty}P\left\{\left|\frac{\mu_n}{n}-p\right|<\varepsilon\right\}=1\text{．}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=.08mm](probbernbasket)at([xshift=112.55mm,yshift=-103.35mm]current page.north west)
+ {\bookannotation{\shortstack[l]{若$\mu_n$表示投篮投中的次数，$n$表示投篮总\\[1.3mm]
+   次数，则$\displaystyle\frac{\mu_n}{n}$表示投中的频率．当$n$足够大\\[1.55mm]时，频率依概率收敛到概率本身}}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.9mm]}](probberniff.south west)
+  to[out=-2,in=146]([yshift=-1.2mm]probbernbasket.north west);}}
+\vspace{14.05mm}
+\begin{booknote}[before skip=4.0mm,after skip=4.65mm,top=3.05mm,bottom=3.05mm]
+ \bookbody{9.54}{22.55}
+ （仅数学三）在数理统计中，若$(x_1,\ x_2,\ \cdots,\ x_n)$为总体样本$(X_1,\ X_2,\ \cdots,\ X_n)$的一个观测值，
+ 按大小顺序排列为$x_{(1)}\leqslant x_{(2)}\leqslant\cdots\leqslant x_{(n)}$．对任意实数$x$，称函数
+ \vspace{1.6mm}
+ \probDisplay{\begin{aligned}[t]
+ F_n(x)&=\frac{x_1,\ x_2,\ \cdots,\ x_n\text{中小于等于}x\text{的样本值个数}}{n}\\[3.75mm]
+ &=\begin{probcompactcases}
+ 0,&x<x_{(1)},\\[1.2mm]
+ \dfrac kn,&x_{(k)}\leqslant x<x_{(k+1)}(k=1,\ 2,\ \cdots,\ n-1),\\[1.2mm]
+ 1,&x\geqslant x_{(n)}
+ \end{probcompactcases}
+ \end{aligned}}
+ \vspace{1.35mm}
+ \par\noindent 为样本$(X_1,\ X_2,\ \cdots,\ X_n)$的\probBNineTextLink{l5empirical}{l5empirical-ex}{\bookterm{经验分布函数}}．
+ \par 事实上，$F_n(x)$就是事件$\{X\leqslant x\}$在\bookwordanchor{probempiricaltimes}{$n$次试验中出现的频率}，
+ 而$P\{X\leqslant x\}=F(x)$是事件$\{X\leqslant x\}$出现的概率，
+ 由\hyperref[l5bernoulli]{伯努利大数定律}（即频率收敛于概率）可知，当$n$充分大时，$F_n(x)$可作为未知分布函数$F(x)$的一个近似，
+ $n$越大，近似效果越好．
+ \probAside{\booklinkaside{probempiricaltimes.north}{13.4mm}{9.3mm}{17}{这种考题是经常出现的}}
+\end{booknote}
+\par\noindent\hspace{1.98em}\probheadstars{1}%
+ \probBNineTextLink{l5khinchin}{mapl5khinchin}{\bookterm{\bookwordanchor{khinchintitle}{定理3}（辛钦大数定律）}}\enspace
+ 假设$\{X_n\}(n=1,\ 2,\ \cdots)$是\bookwordmark{khinchintInd}{独立}\bookwordmark{khinchintIdent}{同分布}的随机变量序列，
+ 如果\bookwordmark{khinchinexpect}{数学期望}\\
+ \bookwordmark{khinchinexpectnumber}{$EX_i=\mu(i=1,\ 2,\ \cdots)$存在}，
+ 则$\displaystyle\frac1n\sum_{i=1}^nX_i\probPto\mu$，即对任意$\varepsilon>0$，有
+\probAside{\booklinkaside{khinchintitle.north}{6.2mm}{2.30mm}{20}{考得比较多}
+ \probBTwelveCue{khassum-i}{apply5khi}{khinchintInd.north}{.54mm}{1}
+ \probBTwelveCue{khassum-ii}{apply5khii}{khinchintIdent.north}{.54mm}{2}
+ \probBTwelveCue{khassum-iii}{apply5khiii}{khinchinexpect.north}{.54mm}{3}}
+\probDisplay{\hspace{-2.3mm}\bookwordanchor{khinchinalimit}{$\displaystyle\lim_{n\to\infty}P
+ \left\{\left|\frac1n\sum_{i=1}^nX_i-\mu\right|<\varepsilon\right\}=1$}\text{．}}
+\probAside{\probAt{117.15mm}{234.4mm}{$\overline X\probPto E\overline X=\mu$}}

@@ -1,0 +1,46 @@
+% 图4：三对原函数/反函数按 y=x 交换坐标绘，两支 arch 和 th 双侧渐近线都在。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-47,-18.65)rectangle(47.5,18.85);
+\begin{scope}[shift={(-32.8,0)}]
+ \draw[bc axis](-14,0)--(14.7,0)node[bc mark,below left]{\(x\)};
+ \draw[bc axis](0,-12.7)--(0,17.0)node[bc mark,left]{\(y\)};
+ \draw[bc ink](-10.7,-10.7)--(11.65,11.65)node[bc mark,above right]{\(y=x\)};
+ \draw[bc dash,smooth,domain=-1.87:2.07,samples=81,variable=\p]
+  plot({4.4*\p},{2.2*(exp(\p)-exp(-\p))});
+ \draw[bc ink,smooth,domain=-1.84:1.89,samples=81,variable=\p]
+  plot({2.2*(exp(\p)-exp(-\p))},{4.4*\p});
+ \node[bc mark,right]at(2.05,14.56){\(y=\BookBDSh x\)};
+ \node[bc mark,right]at(8.4,4.45){\(y=\BookBDAs x\)};
+ \node[bc mark,below right]at(0,0){\(O\)};
+\end{scope}
+\begin{scope}[shift={(0,0)}]
+ \draw[bc axis](-14,0)--(14.7,0)node[bc mark,below left]{\(x\)};
+ \draw[bc axis](0,-12.7)--(0,17.0)node[bc mark,left]{\(y\)};
+ \draw[bc ink](-10.7,-10.7)--(11.4,11.4)node[bc mark,above right]{\(y=x\)};
+ \draw[bc dash,smooth,domain=-1.86:1.86,samples=89,variable=\p]
+  plot({4.65*\p},{2.325*(exp(\p)+exp(-\p))});
+ \draw[bc ink,smooth,domain=-1.90:1.90,samples=89,variable=\p]
+  plot({2.325*(exp(\p)+exp(-\p))},{4.65*\p});
+ \node[bc mark,right]at(2.1,15.15){\(y=\BookBDCh x\)};
+ \node[bc mark,anchor=north east]at(14.3,-9.55){\(y=\BookBDAc x\)};
+ \node[bc mark,below right]at(0,0){\(O\)};
+\end{scope}
+\begin{scope}[shift={(33.35,0)}]
+ \draw[bc axis](-14,0)--(15.8,0)node[bc mark,below left]{\(x\)};
+ \draw[bc axis](0,-12.9)--(0,18.05)node[bc mark,left]{\(y\)};
+ \draw[bc ink](-10.9,-10.9)--(11.4,11.4)node[bc mark,above right]{\(y=x\)};
+ \draw[bc dash](-12.2,4.75)--(14.1,4.75)(-12.2,-4.75)--(14.1,-4.75)
+   (-4.75,-11.75)--(-4.75,12.8)(4.75,-11.75)--(4.75,12.8);
+ \draw[bc dash,smooth,domain=-2.56:2.56,samples=83,variable=\p]
+  plot({4.85*\p},{4.75*(exp(\p)-exp(-\p))/(exp(\p)+exp(-\p))});
+ \draw[bc ink,smooth,domain=-2.31:2.34,samples=83,variable=\p]
+  plot({4.75*(exp(\p)-exp(-\p))/(exp(\p)+exp(-\p))},{4.85*\p});
+ \node[bc mark,below right]at(0,0){\(O\)};
+ \node[bc mark,above left]at(0,4.75){\(1\)};
+ \node[bc mark,above left]at(-4.75,0){\(-1\)};
+ \node[bc mark,below right]at(4.75,0){\(1\)};
+ \node[bc mark,below right]at(0,-4.75){\(-1\)};
+ \node[bc mark,anchor=west]at(7.1,2.0){\(y=\BookBDTh x\)};
+ \node[bc mark,anchor=north]at(-4.4,-11.45){\(y=\BookBDAt x\)};
+\end{scope}
+\end{tikzpicture}

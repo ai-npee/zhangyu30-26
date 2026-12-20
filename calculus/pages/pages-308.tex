@@ -1,0 +1,58 @@
+% 原印308：承9.15首条件，9.16及注，9.17到「又」，下一页仍同一题。
+\BookZZPage{308}{16.55}{.25}\setlength\parskip{.22mm}
+\BookZZDisplay{\text{原式}=\BookZZInt{-1}x{(1+t)}t
+ =\BookZZCut{\dfrac12(1+t)^2}{-1}x=\dfrac12(1+x)^2\text{；}}
+\BookZZRowGap{3.40}
+\indent 当$x\geqslant0$时，\par
+\BookZZRowGap{1.93}
+\BookZZDisplay{\text{原式}=\BookZZInt{-1}0{(1+t)}t+\BookZZInt0x{(1-t)}t
+ =1-\dfrac12(1-x)^2\text{．}}
+\end{bookZZanswer}
+\BookZZRowGap{4.07}
+\begin{bookZZanswer}{016}
+当$x\ne0$时，令$tx=u$，则原式\BookZZMath{=\dfrac1x\BookZZInt0x{f(u)}u=f(x)+x\sin x}，即\par
+\BookZZRowGap{2.86}
+\BookZZDisplay{\BookZZInt0x{f(u)}u=xf(x)+x^2\sin x\text{，}}
+\BookZZRowGap{1.89}
+\noindent 两边对$x$求导，得\par
+\BookZZRowGap{1.76}
+\BookZZDisplay{f(x)=f(x)+xf'(x)+2x\sin x+x^2\cos x\text{，}}
+\BookZZRowGap{1.85}
+\noindent 即\par
+\BookZZRowGap{-2.65}
+\BookZZDisplay{f'(x)=-2\sin x-x\cos x\text{，}}
+\BookZZRowGap{1.39}
+\noindent 积分，得\par
+\BookZZRowGap{-.60}
+\BookZZDisplay{\begin{aligned}
+ f(x)&=2\cos x-\int x\BookND(\sin x)=2\cos x-x\sin x-\cos x+C\\[1.25mm]
+ &=\cos x-x\sin x+C\text{．}
+ \end{aligned}}
+\BookZZRowGap{1.89}
+\indent 当$x=0$时，上式$f(0)$仍满足题干．
+\BookZZRowGap{1.45}
+\begin{booknote}[before skip=1.8mm,after skip=3.15mm,top=2.1mm,bottom=2.15mm]
+不要把\BookZZMath{\BookZZInt01{f(tx)}t}误认为定积分．
+\end{booknote}
+\end{bookZZanswer}
+\begin{bookZZanswer}{017}
+当$x\leqslant0$时，\par
+\BookZZRowGap{2.14}
+\BookZZDisplay{f(x)=\BookZZInt01{t(t-x)}t=\dfrac13-\dfrac x2\text{；}}
+\BookZZRowGap{3.07}
+\indent 当$0<x\leqslant1$时，\par
+\BookZZRowGap{1.76}
+\BookZZDisplay{\begin{aligned}
+ f(x)&=\BookZZInt0x{t(x-t)}t+\BookZZInt x1{t(t-x)}t\\[2.70mm]
+ &=\dfrac13-\dfrac x2+\dfrac{x^3}3\text{；}
+ \end{aligned}}
+\BookZZRowGap{2.90}
+\indent 当$x>1$时，\par
+\BookZZRowGap{1.89}
+\BookZZDisplay{f(x)=\BookZZInt01{t(x-t)}t=\dfrac x2-\dfrac13\text{，}}
+\BookZZRowGap{2.35}
+\BookZZMathLead{则}{f'(x)=\begin{cases}
+ -\dfrac12,&x<0,\\[1.35mm]x^2-\dfrac12,&0<x<1,\\[1.35mm]\dfrac12,&x>1.
+ \end{cases}}
+\BookZZRowGap{1.35}
+\indent 又\par

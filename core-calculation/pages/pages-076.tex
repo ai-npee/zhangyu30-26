@@ -1,0 +1,49 @@
+% 核心计算原印 76，从逐页原图确认的界线，无原书扫图文字层或外部 PDF 输入。
+\CorePage{76}{17.3}{3.10}
+\gdef\CoreGapRatio{1.1}
+ \BookBORow[27.7mm]{=-\frac{\BookBOt}{x}+\frac1a\BookBOI{\left(\frac1x-\frac{x}{\BookBOal}\right)}
+  =-\frac{\BookBOt}{x}+\frac1a\ln\BookBOA{x}-\frac1{2a}\ln(a^2+x^2)+C}
+ \BookBOGap{6.240}
+ \BookBORow[27.7mm]{=-\frac1x\BookBOt-\frac1a\ln\frac{\sqrt{a^2+x^2}}{\lvert x\rvert}+C
+  =-\frac1x\BookBOt-\frac1a\ln\sqrt{\frac{a^2}{x^2}+1}+C}
+ \BookBOGap{6.240}
+ \BookBORow[27.7mm]{=-\frac1x\BookBOt-\frac1a\ln\BookBOA{\frac ax\sqrt{1+\frac{x^2}{a^2}}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{8.216}
+\begin{bookBJIntegralAnswer}{047}
+ \BookBOLead{\BookBOOrigin=x\cdot\BookBOk+\BookBOI{x\cdot\frac{\frac1a}{\BookBOxi}}
+  =x\BookBOk+\BookBOI{\frac{ax}{a^2+x^2}}
+  =x\BookBOk+\frac a2\int\frac{\BookBOD(x^2)}{a^2+x^2}}
+ \BookBOGap{6.396}
+ \BookBORow[29.1mm]{=x\BookBOk+\frac a2\ln(a^2+x^2)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{8.164}
+\begin{bookBJIntegralAnswer}{048}
+ \BookBOLead{\mbox{\BookBOToNext{5}{48}{原式}}=\frac12\BookBODif{\BookBOk}{x^2}
+  =\frac{x^2}2\BookBOk-\frac12\BookBODif{x^2}{\BookBOk}
+  =\frac{x^2}2\BookBOk+\frac12\BookBOI{x^2\cdot\frac{\frac1a}{\BookBOxi}}}
+ \BookBORow[27.5mm]{\mathrel{\BookBOFromPrior{5}{48}{\(=\)}}\frac{x^2}2\BookBOk+\frac a2\BookBOI{\frac{x^2}{x^2+a^2}}
+  =\frac{x^2}2\BookBOk+\frac a2\BookBOI{\frac{x^2+a^2-a^2}{a^2+x^2}}}
+ \BookBOGap{4.860}
+ \BookBORow[27.5mm]{=\frac{x^2}2\BookBOk+\frac{ax}2-\frac{a^3}2\BookBOI{\frac1{\BookBOal}}
+  =\frac{x^2}2\BookBOk+\frac{ax}2-\frac{a^3}2\cdot\frac1a\cdot\BookBOt+C_1}
+ \BookBOGap{4.860}
+ \BookBORow[27.5mm]{=\frac{x^2}2\BookBOk+\frac{ax}2-\frac{a^2}2\BookBOt+C_1\text{，}}
+ \BookBOGap{4.275}
+ \BookBOLeft[51.8mm]{又}{\arctan x+\BookBOcot x=\frac{\pi}{2}\text{，}}
+ \BookBOGap{4.275}
+ \BookBOLeft[46mm]{故}{\BookBOOrigin=\frac{x^2+a^2}{2}\BookBOk+\frac{ax}2+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{7.470}
+\begin{bookBJIntegralAnswer}{049}
+ \BookBOLead{\BookBOOrigin=\frac13\BookBODif{\BookBOk}{x^3}
+  =\frac13x^3\BookBOk-\frac13\BookBODif{x^3}{\BookBOk}
+  =\frac13x^3\BookBOk+\frac13\BookBOI{x^3\cdot\frac{\frac1a}{\BookBOxi}}}
+ \BookBOGap{5.265}
+ \BookBORow[27.7mm]{=\frac13x^3\BookBOk+\frac a3\BookBOI{\frac{x^3}{\BookBOal}}
+  =\frac13x^3\BookBOk+\frac a3\BookBOI{\frac{x(x^2+a^2)-a^2x}{\BookBOal}}}
+ \BookBOGap{5.265}
+ \BookBORow[27.7mm]{=\frac13x^3\BookBOk+\frac a3\BookBOI{x}
+  -\frac{a^3}6\int\frac{\BookBOD(x^2)}{a^2+x^2}
+  =\frac{x^3}{3}\BookBOk-\frac{a^3}6\ln(a^2+x^2)+\frac{ax^2}6+C\text{．}}
+\end{bookBJIntegralAnswer}

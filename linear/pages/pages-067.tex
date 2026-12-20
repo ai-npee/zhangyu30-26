@@ -1,0 +1,55 @@
+% Printed 67, physical 75. Example 2.17 proof, then seven / matrix equivalence.
+\LinCanvasBegin{226}
+\LTMath{73.58}{15.40}{\BSAdj{\BS A}=\BTAdjEnd\text{，}}
+\LTLine{0}{30.85}{且 \(\BS A\BS B\BSInv{\BS A}=\BS B\BSInv{\BS A}+3\BSId\)，其中 \(\BSId\) 是4阶单位矩阵，求矩阵 \(\BS B\)．}
+\BFNoteLine{6.65}{38.21}{\bookanalysis\bookwordspace 先化简再计算．}
+\LTLine{6.65}{45.48}{\BFAnswer{bf-ex-2-17}由题设条件得}
+\LTMath{73.52}{45.08}{(\BS A-\BSId)\BS B\BSInv{\BS A}=3\BSId\text{，}}
+\LTLine{57.9}{53.45}{\(\BS B=3(\BS A-\BSId)^{-1}\BS A\)}
+\LTLine{148.22}{53.30}{\BTCircleTarget{1}}
+\LTPen{89.52}{47.69}{同时左乘 \((\BS A-\BSId)^{-1}\)，右乘 \((\BSInv{\BS A})^{-1}\)}
+\LinBlueArrow(62.0,51.56)..controls(69.42,47.54)and(80.49,46.43)..(88.50,48.65);
+\LTLine{61.09}{61.40}{\(=3(\BS A-\BSId)^{-1}(\BSInv{\BS A})^{-1}\)}
+\LTLine{61.09}{69.31}{\(=3[\BSInv{\BS A}(\BS A-\BSId)]^{-1}=3(\BSId-\BSInv{\BS A})^{-1}\)}
+\LTLine{148.22}{69.31}{\BTCircleTarget{2}}
+\LTLine{61.09}{80.30}{\(\displaystyle=3\left(\BSId-\frac{\BSAdj{\BS A}}{|\BS A|}\right)^{-1}\)，}
+\LTPen{94.67}{73.89}{\(\displaystyle\BSBlueUnder{\BSAdj{\BS A}=|\BS A|\BSInv{\BS A}}\)\\[1.55mm]
+ \(\displaystyle\BSInv{\BS A}=\frac{\BSAdj{\BS A}}{|\BS A|}\)}
+\LTArrow{82.89,78.11}{93.50,78.11}
+\LTPen{113.87}{73.49}{伴随矩阵和逆矩阵关系更紧密}
+\LinBlueArrow(109.35,76.95)..controls(111.59,78.39)and(114.56,78.68)..(116.13,76.34);
+\LTLine{0}{95.48}{由 \(\displaystyle\BS A\BSAdj{\BS A}=|\BS A|\BSId,\ |\BSAdj{\BS A}|=|\BS A|^{n-1}\)，
+ 得 \(|\BS A|^3=|\BSAdj{\BS A}|=8\)，即 \(|\BS A|=2\)，故
+ \(\displaystyle\BS B=3\left(\BSId-\frac{\BSAdj{\BS A}}{|\BS A|}\right)^{-1}
+ =6(2\BSId-\BSAdj{\BS A})^{-1}\)．}
+\LTLine{6.65}{116.83}{由}
+\LTMathFit{73.64}{115.92}{142.40}{%
+ 2\BSId-\BSAdj{\BS A}=\LinMat{1&0&0&0\\0&1&0&0\\-1&0&1&0\\0&3&0&-6}\text{，}\
+ (2\BSId-\BSAdj{\BS A})^{-1}=\LinMat{1&0&0&0\\0&1&0&0\\1&0&1&0\\0&\dfrac12&0&-\dfrac16}\text{，}}
+\LTLine{0}{142.32}{可得}
+\LTMath{73.66}{141.5}{\BS B=\LinMat{6&0&0&0\\0&6&0&0\\6&0&6&0\\0&3&0&-1}\text{．}}
+\BFNoteBG{0}{158.36}{152.01}{18.42}
+\BFNoteLimit{8.25}{164.60}{142.25}{\ZYThreeNoteBadge\enspace 化简到表达式\BTCircleRef{1}或\BTCircleRef{2}，即可直接计算 \(\BS B\)，但要先求出 \(\BS A\) 或 \(\BSInv{\BS A}\)，此时还必须利用
+ \(\BS A\BSAdj{\BS A}=|\BS A|\BSId\)}
+\BFNoteLine{2.13}{173.27}{及 \(|\BS A|^3=|\BSAdj{\BS A}|\) 求出 \(|\BS A|\)，并由 \(\BSAdj{\BS A}\) 求出 \(\BS A\) 或 \(\BSInv{\BS A}\)．}
+\LTLine{.13}{192.72}{\bookstar}
+\BSMain{3.46}{188.51}{equivalence}{等价矩阵和矩阵的等价标准形}
+\LTOriginalQRMark{135.10}{183.10}
+\LTPen{71.12}{196.73}{\(\BS A\) 经过初等变换后得到 \(\BS B\)，则 \(\BS A,\BS B\) 等价}
+\BFRichline{6.65}{206.15}{145.33}{设 \(\BS A,\BS B\) 均是 \(m\times n\) 矩阵，若存在可逆矩阵
+ \(\BS P_{m\times m},\ \BS Q_{n\times n}\)，使得 \(\BS P\BS A\BS Q=\BS B\)，
+ 则称 \(\BS A,\BS B\) 是\BSInlineMap{eq-def}{等价矩阵}，记作}
+\LTLine{0}{213.41}{\(\BS A\cong\BS B\)．}
+\BTDashed{(93.91,204.91)ellipse(1.55mm and 1.65mm)(98.86,204.91)ellipse(1.55mm and 1.65mm)}
+\LTPen{85.11}{213.17}{行变换}
+\LTPen{98.11}{213.17}{列变换}
+\LTArrow{93.30,206.57}{90.04,212.67}
+\LTArrow{99.31,206.57}{102.42,212.53}
+\LTPen{42.65}{213.70}{等价标准形}
+\BTDashed{(50.0,215.08)ellipse(10.3mm and 3.59mm)}
+\LinBlueArrow(60.05,215.70)..controls(62.55,216.23)and(67.21,217.14)..(69.72,218.34);
+\BFRichline{6.65}{223.11}{145.33}{\(\BS A\) 是一个 \(m\times n\) 矩阵，则 \(\BS A\) 等价于形如
+ \(\displaystyle\LinMat{\BSId_r&\BSZero\\\BSZero&\BSZero}\) 的矩阵（\(\BSId_r\) 中的 \LinUnderline{\(r\) 恰是 \(r(\BS A)\)}），后者称为 \(\BS A\) 的等价}
+\LTPen{71.91}{228.09}{关于秩，在前面讲过}
+\LinBlueArrow(109.25,224.34)..controls(107.66,227.23)and(104.58,229.21)..(100.12,229.30);
+\LinCanvasEnd

@@ -1,0 +1,27 @@
+\bookbody{9.59}{21.45}
+\noindent 值$f(\mu)=\dfrac1{\sqrt{2\pi}\sigma}$．如\probFigurePoint{genNormal-text}\probFigureText{genNormal}所示．
+\probwide{\input{pages/figures/p043-normal-general}}
+\probwide{\probfigurelabel{genNormal}{genNormal-text}}
+\vspace{1.5mm}\par 称$\mu=0,\ \sigma=1$时的正态分布$N(0,\ 1)$为\bookterm{标准正态分布}，通常记标准正态分布的概率密度为$\varphi(x)=\dfrac1{\sqrt{2\pi}}\mathrm e^{-\frac12x^2}$，分布函数为$\Phi(x)=\dfrac1{\sqrt{2\pi}}\int_{-\infty}^{x}\mathrm e^{-\frac{t^2}2}\,\mathrm dt$．显然$\varphi(x)$为偶函数，则
+\probDisplay{\Phi(0)=\frac12,\quad \Phi(-x)=1-\Phi(x)\text{．}}
+\par 如\probFigurePoint{stdNormal-text}\probFigureText{stdNormal}所示．
+\vspace{2.85mm}
+\probwide{\input{pages/figures/p043-normal-standard}}
+\probwide{\probfigurelabel{stdNormal}{stdNormal-text}}
+\par 若$X\sim N(0,\ 1),\ P\{X>\mu_\alpha\}=\alpha$，则称$\mu_\alpha$为标准正态分布的\bookterm{上侧$\alpha$分位数}（\bookterm{上$\alpha$分位点}）．
+\par 如果$X\sim N(\mu,\ \sigma^2)$，则
+\probDisplay{\bookwordanchor{normalstandard}{$\displaystyle F(x)=P\{X\leqslant x\}=\Phi\left(\frac{x-\mu}{\sigma}\right)$},}
+\probAside{\tikz[remember picture,overlay]{%
+ \node[anchor=west,inner sep=0pt](normalcaption)at([xshift=-37.5mm,yshift=8.0mm]normalstandard.north east){\bookannotation{为了查表方便，所以将正态分布标准化}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.92mm]}]([xshift=-10.2mm]normalstandard.north east)to[out=112,in=-73]([xshift=2.4mm,yshift=-.43mm]normalcaption.south);}}
+\probDisplay{F(\mu-x)+F(\mu+x)=1,}
+\probDisplay{\bookwordanchor{normalinterval}{$\displaystyle P\{a<X<b\}=\Phi\left(\frac{b-\mu}{\sigma}\right)-\Phi\left(\frac{a-\mu}{\sigma}\right)$},}
+\probAside{\booklinkaside{normalinterval.south west}{48.9mm}{-8.15mm}{-18}
+ {$P\left\{\dfrac{a-\mu}{\sigma}<\dfrac{X-\mu}{\sigma}<\dfrac{b-\mu}{\sigma}\right\}$}}
+\vspace{8.85mm}
+\probDisplay{aX+b\sim N(a\mu+b,\ a^2\sigma^2)(a\ne0)\text{．}}
+\begin{bookexample}\probnewex{one-minute-poisson}
+通过某交叉路口的汽车流可以看作服从泊松分布．已知在$1$分钟内有汽车通过的概率为$0.7$，则$1$分钟内最多有$1$辆汽车通过的概率为\probblankchoice．
+\bookchoices[mode=four]{$0.7(1-\ln0.7)$}{$0.3(1-\ln0.7)$}{$0.3(1-\ln0.3)$}{$0.7(1-\ln0.3)$}
+\begin{booksolution}应选(C)．
+% The solution body continues on 44 with no duplicated badge.

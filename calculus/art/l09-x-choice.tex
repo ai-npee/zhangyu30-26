@@ -1,0 +1,19 @@
+% Original pages-283: mnemonic for choosing u and v.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={xsketch}]
+ \path[use as bounding box](0,-.5)rectangle(100,18.0);
+ \node[anchor=west]at(0,10.10){如 \(\arcsin x,\ \ln x,\ x^2,\ \mathrm e^x,\ \sin x\)};
+ \node[text=black,font=\booknotefang\fontsize{10.15bp}{12.3bp}\selectfont] (rev)at(45.75,9.0){反};
+ \node[text=black,font=\booknotefang\fontsize{10.15bp}{12.3bp}\selectfont]at(56.0,9.0){对};
+ \node[text=black,font=\booknotefang\fontsize{10.15bp}{12.3bp}\selectfont]at(66.2,9.0){幂};
+ \node[text=black,font=\booknotefang\fontsize{10.15bp}{12.3bp}\selectfont]at(76.75,7.60){\shortstack{指\\（三）}};
+ \node[text=black,font=\booknotefang\fontsize{10.15bp}{12.3bp}\selectfont]at(87.25,7.60){\shortstack{三\\（指）}};
+ \draw[xblue](81.95,6.25)ellipse(10.95mm and 5.08mm);
+ \draw[xvector](82.0,11.4)to[out=87,in=216](83.1,15.1);
+ \node[above]at(83.3,15.25){指、三均可为 \(u\)};
+ \draw[xvector](rev.west)to[out=150,in=-6](33.4,10.3);
+ \draw[xvector](13.35,7.9)--(2.35,7.9);\draw[xvector](23.0,7.9)--(33.19,7.9);
+ \node[below]at(8.5,7.25){$\int u\BookXD v$};\node[below]at(28.75,7.25){$\int v\BookXD u$};
+ \draw[xvector](56.5,6.12)--(45.45,6.12)node[left]{$u$};
+ \draw[xvector](81.75,.65)--(93.0,.65)node[right]{$v$};
+\end{tikzpicture}
+

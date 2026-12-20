@@ -1,0 +1,70 @@
+% Printed 143, physical 151. Real formula pair from 142, true eigenvector results, and the first half of the geometry extension.
+\LinCanvasBegin{226}
+\BThirteenNoteBox{0}{.48}{152.00}{53.03}
+\BFNoteLine{8.56}{5.38}{设}
+\LTLine{35.72}{5.36}{\(|\BFourteenChar|=(\lambda-\lambda_1)(\lambda-\lambda_2)(\lambda-\lambda_3)\)}
+\LTLine{47.95}{14.33}{\(=\lambda^3-(\BFifteenLamSum)\lambda^2+(\BFifteenLamPair)\lambda-\BFifteenLamProd\)．}
+\LTLine{147.75}{14.32}{\BElevenEqMark{b15-char2}{compare}{\bookpoint{2}}}
+\BFNoteLine{8.56}{21.74}{比较\BElevenRefMark{b15-char1}{compare}{\bookpoint{1}}，
+ \BElevenRefMark{b15-char2}{compare}{\bookpoint{2}}两式，得}
+\LTMathFit{82.75}{35.55}{139.80}{\BElevenSystem{a_{11}+a_{22}+a_{33}=\BFifteenLamSum,\\
+ A_{11}+A_{22}+A_{33}=\BFifteenLamPair,\text{\bookrolefont （\(k\) 阶主子式之和 = 任意 \(k\) 个特征值乘积之和）}\\
+ |\BS A|=\BFifteenLamProd.}}
+\BFNoteLine{8.56}{48.82}{以后会经常用到这里的结论．}
+\LTSubTitle{6.65}{58.20}{b15-eigenvector-property}{特征向量的性质与重要结论}
+\LTLine{6.65}{70.72}{(1) \(\BFifteenXi(\ne\BNZeroVec)\) 是 \(\BS A\) 的属于 \(\lambda_0\) 的特征向量
+ \(\Leftrightarrow\BFifteenXi\) 是 \((\lambda_0\BFourteenEW-\BS A)\BS x=\BNZeroVec\) 的非零解．}
+\LTLine{6.65}{78.38}{(2) 重要结论．}
+\LTPen{46.31}{73.31}{举个例子来说明．\\[.56mm]
+ 设 \(\BS A_{3\times3}\)，\(|\BFourteenChar|=0\Rightarrow\lambda_1=\lambda_2=3,\lambda_3=7\)，\\[.56mm]
+ \((3\BFourteenEW-\BS A)\BS x=\BNZeroVec\)．\\[.56mm]
+ 由 \(s=n-r(3\BFourteenEW-\BS A)\)．因为 \(3\BFourteenEW-\BS A\) 的\LinUnderline{秩有可能为2或1}，\\[.56mm]
+ 所以无关特征向量可能有1个或2个．}
+\LTPen{111.82}{74.94}{不可能为3，行列式为0，\\[.52mm]
+ 说明不满秩．\\[.52mm]不可能为0：否则是3重根．}
+\LinBlueArrow(40.01,96.79)..controls(36.34,90.30)and(36.55,86.41)..(45.60,84.80);
+\LinBlueArrow(102.94,88.31)..controls(101.88,84.43)and(105.63,81.21)..(111.22,81.67);
+\LTLine{6.65}{98.47}{\LinAt{b15-evec-multiplicity}\bookpoint{1} \(k\) 重特征值 \(\lambda\) 至多只有
+ \(k\) 个线性无关的特征向量（不用证明）．}
+\BFRichline{6.65}{106.36}{145.35}{\BFifteenEigenVectorNote{2}{geom}若 \(\BElevenXi1,\BElevenXi2\) 是 \(\BS A\) 的属于
+ 不同特征值 \(\lambda_1,\lambda_2\) 的特征向量，则 \(\BElevenXi1,\BElevenXi2\) 线性无关．}
+\LTPen{95.94}{113.57}{矩阵 \(\BS A\)}
+\BThirteenMathInk{126.01}{116.28}{\BElevenSystem{%
+ \lambda_1\ne\lambda_2\Rightarrow\BElevenXi1,\BElevenXi2\text{\booknotefont 线性无关}\\[.35em]
+ \lambda_1=\lambda_2\Rightarrow\BElevenXi1,\BElevenXi2\text{\booknotefont 可能 }
+  \BElevenSystem{\text{\booknotefont 线性相关}\\\text{\booknotefont 线性无关}}}}
+\LTPen{135.20}{125.10}{（可能2维）}
+\LinBlueArrow(79.59,108.62)..controls(83.55,113.40)and(89.16,115.18)..(95.97,114.75);
+\BThirteenNoteBox{0}{128.55}{152.00}{208.63}
+\BFNoteLimit{8.41}{133.66}{140.91}{\booknoteicon\bookwordspace 证明：\(n\) 阶方阵 \(\BS A\) 的任意两个不同特征值
+ \(\lambda_1,\lambda_2\) 对应的两个特征向量线性无关．}
+\BFNoteLimit{8.41}{141.99}{140.91}{\BNTerm{证}\quad 设 \(\BS A\) 的特征值
+ \(\lambda_1,\lambda_2(\lambda_1\ne\lambda_2)\) 对应的特征向量分别是
+ \(\BElevenXi1,\BElevenXi2(\BElevenXi i\ne\BNZeroVec,i=1,2)\)，即}
+\LTMath{72.83}{150.56}{\BS A\BElevenXi1=\lambda_1\BElevenXi1\text{，}\ \BS A\BElevenXi2=\lambda_2\BElevenXi2\text{．}}
+\BFNoteLine{8.41}{158.27}{考查}
+\LTMath{72.83}{158.27}{\BFifteenXPair=\BNZeroVec\text{．}}
+\LTLine{147.75}{158.27}{\BElevenEqMark{b15-evproof1}{multiply}{\bookpoint{1}}}
+\BFNoteLine{8.41}{165.73}{式\BElevenRefMark{b15-evproof1}{multiply}{\bookpoint{1}}两端左边乘 \(\BS A\)，得}
+\LTMath{72.83}{173.43}{\BS A(\BFifteenXPair)=k_1\BS A\BElevenXi1+k_2\BS A\BElevenXi2
+ =k_1\lambda_1\BElevenXi1+k_2\lambda_2\BElevenXi2=\BNZeroVec\text{．}}
+\LTLine{147.75}{173.43}{\BElevenEqMark{b15-evproof2}{subtract}{\bookpoint{2}}}
+\BFNoteLine{8.41}{181.45}{式\LinGo{bel-eqn-b15-evproof1}{\bookpoint{1}}两边乘 \(\lambda_1\)，得}
+\LTMath{72.83}{189.80}{k_1\lambda_1\BElevenXi1+k_2\lambda_1\BElevenXi2=\BNZeroVec\text{．}}
+\LTLine{147.75}{189.80}{\BElevenEqMark{b15-evproof3}{subtract}{\bookpoint{3}}}
+\BFNoteLimit{8.41}{197.49}{140.91}{式\BElevenRefMark{b15-evproof3}{subtract}{\bookpoint{3}}减式
+ \BElevenRefMark{b15-evproof2}{subtract}{\bookpoint{2}}，得 \(k_2(\lambda_1-\lambda_2)\BElevenXi2=\BNZeroVec\)．
+ 因 \(\lambda_1\ne\lambda_2,\BElevenXi2\ne\BNZeroVec\)，故 \(k_2=0\)．}
+\BFNoteLimit{8.41}{205.79}{140.91}{将 \(k_2=0\) 代入式\LinGo{bel-eqn-b15-evproof1}{\bookpoint{1}}，
+ 因 \(\BElevenXi1\ne\BNZeroVec\)，得 \(k_1=0\)，故不同特征值 \(\lambda_1,\lambda_2\) 对应的特征向量线性无关．}
+\LTLine{6.65}{214.41}{\LinExtension\bookwordspace{\bookrolefont 从几何上来理解性质\BFifteenEigenVectorRef{2}{geom}．}}
+\BFNoteLimit{6.65}{221.84}{126.23}{(1) 若特征值 \(\lambda\) 对应有2个线性无关的特征向量
+ \(\BElevenXi1,\BElevenXi2\)，则由 \(\BElevenXi1,\BElevenXi2\) 张成的平面 \(\pi\) 上的所有向量}
+\BFNoteLimit{0}{228.74}{129.89}{都是 \(\lambda\) 对应的特征向量，即 \(\BFifteenXi=\BFifteenXPair\) 也是 \(\lambda\) 对应的特征向量．}
+\begin{scope}[shift={(0,-5.0)}]
+\draw[LinR3Pen,-{Stealth[length=1.96mm]},line width=.17mm](133.58,228.46)--(143.68,219.62);
+\draw[LinR3Pen,-{Stealth[length=1.96mm]},line width=.17mm](133.58,228.46)--(147.62,228.46);
+\LTPen{138.10}{216.69}{\(\BElevenXi1\)}
+\LTPen{148.35}{226.57}{\(\BElevenXi2\)}
+\end{scope}
+\LinCanvasEnd

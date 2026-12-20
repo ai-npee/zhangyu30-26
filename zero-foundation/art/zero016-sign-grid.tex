@@ -1,0 +1,24 @@
+% Source page: pages-016. Original unnumbered sign-of-quadratic table.
+\begingroup
+\setlength{\tabcolsep}{1.4mm}
+\setlength{\arrayrulewidth}{.42pt}
+\renewcommand{\arraystretch}{1.08}
+\begin{tabular}{|m{10.9mm}|m{35.7mm}|>{\centering\arraybackslash}m{33.4mm}|>{\centering\arraybackslash}m{27.5mm}|>{\centering\arraybackslash}m{27.5mm}|}
+\hline
+\multicolumn{2}{|l|}{\rule[-2mm]{0pt}{6.2mm}判别式 \(\Delta=b^2-4ac\)}
+ & \(\Delta>0\) & \(\Delta=0\) & \(\Delta<0\)\\ \hline
+\multicolumn{2}{|>{\raggedright\arraybackslash}m{49.8mm}|}{二次函数 \(y=ax^2+bx+c(a>0)\) 的图像}
+ & \ZeroBSignPlot{1} & \ZeroBSignPlot{2} & \ZeroBSignPlot{3}\\ \hline
+\multicolumn{2}{|>{\raggedright\arraybackslash}m{49.8mm}|}{一元二次方程 \(ax^2+bx+c=0(a\ne0)\) 的根}
+ & \ZeroBCellPad{.95mm}{\shortstack{有两个相异实根\\[1.4mm]\(\displaystyle x_{1,2}=\frac{-b\pm\sqrt{b^2-4ac}}{2a}\)}}
+ & \shortstack{有两个相等实根\\[1.4mm]\(\displaystyle x_1=x_2=-\frac b{2a}\)}
+ & 无实根\\ \hline
+\multirow[c]{2}[7]{10.9mm}{\shortstack[l]{一元二\\[.8mm]次不等\\[.8mm]式的解\\[.8mm]集}}
+ & \rule[-9mm]{0pt}{23.2mm}\mbox{\(ax^2+bx+c>0(a>0)\)}
+ & \(\{x\mid x<x_1\text{或}x>x_2\}\)
+ & \(\left\{x\,\left|\begin{array}{@{}l@{}} x\in\mathbf R\text{且}\\[2.4mm] x\ne-\dfrac b{2a}\end{array}\right.\right\}\)
+ & \(\mathbf R\)\\ \cline{2-5}
+ & \rule[-2.4mm]{0pt}{7.2mm}\mbox{\(ax^2+bx+c<0(a>0)\)}
+ & \(\{x\mid x_1<x<x_2\}\) & \(\varnothing\) & \(\varnothing\)\\ \hline
+\end{tabular}
+\endgroup

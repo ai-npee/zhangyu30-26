@@ -1,0 +1,44 @@
+% 4.12 computation, repeated source answer table, and 4.13 first item's four masses.
+\bookbody{9.54}{20.0}
+\probDisplay{\operatorname{Cov}(X,\ Y)=E(XY)-EXEY=E(XY)-\frac38=\frac18,}
+\vspace{3.9mm}
+\par\noindent 得$E(XY)=\dfrac12$，即有
+\vspace{3.4mm}
+\probDisplay{E(XY)=\frac12=P\{X=1,\ Y=1\},}
+\vspace{3.45mm}
+\probDisplay{P\{X=0,\ Y=1\}=P\{Y=1\}-P\{X=1,\ Y=1\}=0,}
+\vspace{3.45mm}
+\probDisplay{P\{X=0,\ Y=0\}=P\{X=0\}-P\{X=0,\ Y=1\}=\frac14,}
+\vspace{3.45mm}
+\probDisplay{P\{X=1,\ Y=0\}=1-\frac14-\frac12-0=\frac14\text{．}}
+\vspace{2.9mm}
+\par 因此，$X$与$Y$的\probBNineTextLink{a412table-text}{a412table-coda}{联合分布律}为
+\vspace{1.45mm}
+\probwide{\input{pages/figures/p119-ex412-result-in-derivation}}
+\end{probBareAnswer}
+\vspace{.75mm}
+\probresetsteps
+\begin{probanswer}
+\probPairedStep{a413one}{q413one}$(X,\ Y)$的所有取值为$(0,\ 0),\ (0,\ 1),\ (1,\ 0),\ (1,\ 1)$，并有
+\probDisplay{\begin{aligned}[t]
+ P\{X=0,\ Y=0\}&=P(\overline A\overline B)=P(\overline{A\cup B})\\[1.65mm]
+ &=1-P(A)-P(B)+P(AB),
+ \end{aligned}}
+\vspace{1.25mm}
+\par\noindent 其中，$\displaystyle P(AB)=P(A)P(B\mid A)=\frac1{12}$，
+$\displaystyle P(B)=\frac{P(AB)}{P(A\mid B)}=\frac{\frac1{12}}{\frac12}=\frac16$，因此
+\vspace{1.35mm}
+\probDisplay{P\{X=0,\ Y=0\}=1-\frac14-\frac16+\frac1{12}=\frac23,}
+\vspace{.95mm}
+\probDisplay{\begin{aligned}[t]
+ P\{X=0,\ Y=1\}&=P(\overline AB)=P(B)-P(AB)\\[1.65mm]
+ &=\frac16-\frac1{12}=\frac1{12},
+ \end{aligned}}
+\vspace{.7mm}
+\probDisplay{\begin{aligned}[t]
+ P\{X=1,\ Y=0\}&=P(A\overline B)=P(A)-P(AB)\\[1.65mm]
+ &=\frac14-\frac1{12}=\frac16,
+ \end{aligned}}
+\vspace{2.1mm}
+\probDisplay{P\{X=1,\ Y=1\}=P(AB)=\frac1{12},}
+% The actual joint table and item (2) follow on printed 120.

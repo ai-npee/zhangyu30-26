@@ -1,0 +1,29 @@
+\begin{tikzpicture}[x=.99mm,y=.91mm,every node/.style=abinklabel]
+ \path[use as bounding box](0,-1.1)rectangle(103,23.25);
+ \begin{scope}[shift={(13.2,5.75)}]
+  \draw[abarrow](-10.2,0)--(24.7,0)node[right]{\(x\)};
+  \draw[abarrow](0,-5.4)--(0,13.9)node[above]{\(y\)};
+  \node[below left]at(0,0){\(O\)};
+  \node[above right]at(-13.0,11.0){可微};
+  \draw[abblue]plot[domain=5.5:22.7,samples=35](\x,{4.2*ln(\x-4.8)+4.7});
+  \draw[abblue](3.1,7.01)--(24.6,18.5);
+  \draw[abblueguide](10.1,0)--(10.1,11.57)--(17.85,11.57)--(17.85,15.37);
+  \node[below]at(10.1,0){\(x\)};
+  \node[below]at(18.3,0){\(x+\Delta x\)};
+  \draw[abarrow](17.65,14.65)to[out=125,in=8](13.45,15.5)node[left]{\(\mathrm dy\)};
+  \draw[abarrow](17.85,15.95)to[out=29,in=159](27.75,15.55)node[right]{\(\Delta y-\mathrm dy=o(\Delta x)\)};
+  \draw[abarrow](18.25,13.45)to[out=-15,in=169](27.8,9.75)node[right]{\(\Delta y=\mathrm dy+o(\Delta x)\)};
+ \end{scope}
+ \begin{scope}[shift={(81.6,8.5)}]
+  \draw[abarrow](-14.8,0)--(24.1,0)node[right]{\(x\)};
+  \draw[abarrow](0,-7.6)--(0,17.0)node[above]{\(y\)};
+  \node[below left]at(0,0){\(O\)};
+  \node[above right]at(-16.5,11.0){不可微};
+  \draw[abblue](6.6,5.7)--(12.25,12.55)..controls(16,14.1)and(20.9,14.7)..(23.05,15.0);
+  \draw[abblue](12.25,12.55)--(20.13,6.92)(5.98,10.09)--(12.25,12.55);
+  \draw[abblueguide](12.25,0)--(12.25,12.55);
+  \draw[abarrow](8.40,10.78)--(8.50,8.0)(15.95,13.79)--(15.95,10.03);
+  \node[below]at(12.25,0){\(x\)};
+ \end{scope}
+\end{tikzpicture}
+

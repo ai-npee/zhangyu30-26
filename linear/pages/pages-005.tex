@@ -1,0 +1,30 @@
+% Original folio 5, PDF page 13. Continuing the reflection letter counter.
+\LinGap{4mm}
+\LinCanvasBegin{214.5}
+\node[anchor=west]at(6.65,5.5){\LinAlpha{lin-reflect-diag}{\LinMat{0&1\\1&0}}};
+\LinTransformArt{3.0}{0&1\\1&0}{1&1&0&0\\0&1&1&0}{0/1/1/0}{paired}{d}
+\begin{scope}[shift={(112,26.2)},x=7.1mm,y=7.1mm]
+ \LinBlueArrow (1,.22)to[bend left=13](1.66,.60);
+ \LinPointCaption{(1.69,.60)}{原来的图像}
+\end{scope}
+\node[anchor=north,font=\fontsize{8.55bp}{9bp}\selectfont]at(113.4,54.0){关于\(y=x\)对称};
+\node[anchor=west]at(6.65,63.75){\LinAlpha{lin-reflect-antidiag}{\LinMat{0&-1\\-1&0}}};
+\LinTransformArt{62.0}{0&-1\\-1&0}{-1&-1&0&0\\0&-1&-1&0}{0/-1/-1/0}{overlay}{e}
+\begin{scope}[shift={(112,85.2)},x=7.1mm,y=7.1mm]
+ \draw[LinR3Pen,line width=.16mm](-1.19,1.22)--(1.16,-1.17);
+ \LinBlueArrow (.58,1.28)to[bend left=27](1.16,1.75);
+ \LinPointCaption{(1.22,1.72)}{原来的图像}
+ \LinBlueArrow (-1.14,-.70)to[bend right=22](-2.65,-1.14);
+ \node[align=left,anchor=east,font=\booknotefont,text=LinR3Pen]at(-1.70,-1.56){经过变换后\\的图像};
+ \node[anchor=north,font=\fontsize{8.55bp}{9bp}\selectfont]at(.24,-1.46){关于\(y=-x\)对称};
+\end{scope}
+\LinTransformBrace{139}{9}{99.5}{对称\\变换}
+\node[anchor=base west]at(6.65,103.4){\LinScenario{lin-stretch}{伸缩变换．}};
+\node[anchor=west]at(6.65,112.6){\LinAlpha{lin-stretch-x}{\LinMat{2&0\\0&1}}};
+\LinTransformArt{110.3}{2&0\\0&1}{0&2&2&0\\1&1&0&0}{2/0/0/1}{paired}{hx}
+\LinTransformBrace{139}{119.3}{160.8}{拉伸变换\\（横向）}
+\node[anchor=west]at(6.65,169.0){\LinAlpha{lin-stretch-y}{\LinMat{1&0\\0&2}}};
+\LinTransformArt{166.9}{1&0\\0&2}{0&1&1&0\\2&2&0&0}{1/0/0/2}{paired}{vy}
+\LinTransformBrace{139}{176}{217.3}{拉伸变换\\（纵向）}
+\LinCanvasEnd
+

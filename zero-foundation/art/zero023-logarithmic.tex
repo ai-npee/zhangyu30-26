@@ -1,0 +1,20 @@
+\begin{tikzpicture}[zeroCplot,x=6.95mm,y=10.10mm]
+  \begin{scope}
+    \ZeroCAxes{-.68}{3.74}{-1.77}{1.98}
+    \node[below left=-.48mm] at (0,0) {$O$};
+    \ZeroCTickX{1}{$1$}
+    \draw[zeroCcurve,domain=.095:3.53,samples=95,smooth] plot(\x,{.86*ln(\x)});
+    \draw[zeroCcurve,domain=.116:3.55,samples=95,smooth] plot(\x,{-.86*ln(\x)});
+    \node[above,align=center] at (2.52,.94) {$y=\log_a x$\\[-.38mm]$(a>1)$};
+    \node[below,align=center] at (2.61,-.97) {$y=\log_a x$\\[-.38mm]$(0<a<1)$};
+    \node at (1.0,-2.02) {\ZeroCSubCaption{003}{a}};
+  \end{scope}
+  \begin{scope}[xshift=36.7mm]
+    \ZeroCAxes{-.70}{3.70}{-1.77}{1.99}
+    \node[below left=-.48mm] at (0,0) {$O$};
+    \ZeroCTickX{1}{$1$}
+    \draw[zeroCcurve,domain=.182:3.54,samples=100,smooth] plot(\x,{ln(\x)});
+    \node[above] at (3.34,1.18) {$y=\ln x$};
+    \node at (2.15,-2.02) {\ZeroCSubCaption{003}{b}};
+  \end{scope}
+\end{tikzpicture}

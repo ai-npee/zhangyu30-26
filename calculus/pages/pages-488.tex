@@ -1,0 +1,61 @@
+% p487同例公式签后结束，另开跨页大青注，n次幂组公式①至④。
+\BookARPage{488}{17.85}{1.0}
+\BookARFormula{formula-l16-n-series}{\(\BookARZ[1]{nx^n}=\dfrac{x}{(1-x)^2}\)，\(\lvert x\rvert<1\)．}
+\end{bookexample}
+\BookAPPace{17.85}
+\BookAPGap{1.1}
+\begin{bookhcontinuednote}{note-l16-sum-technique}
+\BookNNotePartStart
+\BookAAPin{note-l16-sum-technique-001}\BookNNotePart 幂级数求和函数的突破口：\par
+\BookAPGap{2.42}
+\indent\BookCirc{1}当 \((an+b)^c\) 在分母上时，先导后积，见\BookARJ{ex-l16-030}{例16.30}．\par
+\BookAPGap{2.42}
+\indent\BookCirc{2}当 \((an+b)^c\) 在分子上时，先积后导，见\BookARJ{ex-l16-031}{例16.31}．\par
+\BookAPGap{2.12}
+\BookAPNotePart{note-l16-sum-technique}{002}{对于先积后导、先导后积的处理办法：}
+\BookAPGap{2.47}
+\indent\BookCirc{1}先积后导：\(\displaystyle\left[\int S(x)\,\mathrm dx\right]'=S(x)\)．\par
+\BookAPGap{2.72}
+\indent\BookCirc{2}先导后积．由于 \(\displaystyle\int_a^xS'(t)\,\mathrm dt=\left.S(t)\right|_a^x=S(x)-S(a)\)，故
+ \(S(x)=\displaystyle\int_a^x S'(t)\,\mathrm dt+S(a)\)．\par
+\BookAPGap{2.52}
+\indent 又由于当 \(a\) 为中心点时，
+ \(\displaystyle\begin{cases}
+ \BookARS{a_nx^n}\BookTransformEquals{\(x=0\)}a_0,\\[1.8mm]
+ \BookARS{a_n(x-x_0)^n}\BookTransformEquals{\(x=x_0\)}a_0
+ \end{cases}\)
+ 都收敛，故下限通常取中心点．\par
+\BookAPGap{2.47}
+\BookAPNotePart{note-l16-sum-technique}{003}{在解题过程中始终不要忘记标注收敛域．}
+\BookAPGap{2.32}
+\BookAPNotePart{note-l16-sum-technique}{004}{建议大家记住由这两个例题所得到的结果．}
+\BookAPGap{2.27}
+\BookARD{\BookARS[1]{\frac{x^n}{n}}=-\ln(1-x),\ -1\leqslant x<1;\quad
+ \BookARS[1]{nx^{n-1}}=\BookNMark{ar488-geoder}{\(\dfrac1{(1-x)^2}\)},\ -1<x<1\text{．}}
+\BookAPPoint{ar488-geoder}{7.1}{11.4}{south west}{north}{54}{\(\BookARZ[1]{nx^n}=\dfrac{x}{(1-x)^2},\ -1<x<1\)}
+\BookAPGap{2.42}
+\indent 利用这两个公式可直接得到如下常数项级数的和．\par
+\BookAPGap{2.32}
+\BookARD{\begin{aligned}
+ \BookARS[1]{\frac1{n\cdot2^n}}&=\BookARS[1]{\frac1n\cdot\left(\frac12\right)^n}
+ =-\ln\left(1-\frac12\right)=\ln2\text{，}\\[1.65mm]
+ \BookARS[1]{\frac n{2^n}}&=\frac12\BookARS[1]{n\left(\frac12\right)^{n-1}}
+ =\frac12\times\frac1{\left(1-\frac12\right)^2}=2\text{．}
+ \end{aligned}}
+\BookAPGap{2.82}
+\BookAPNotePart{note-l16-sum-technique}{005}{当 \(\lvert x\rvert<1\) 时，}
+\BookARRightTag{eq-l16-geometric-n0}{\frac1{1-x}=\BookNMark{ar488-n0}{\(\displaystyle\BookARS{x^n}\)}}{1}
+\BookAPPoint{ar488-n0}{8.2}{-4.6}{west}{south east}{36}{首项为 \(n=0\)}
+\BookAPGap{2.37}
+\BookARRightTag{eq-l16-geometric-n1}{\Rightarrow\frac1{(1-x)^2}=\BookNMark{ar488-n1}{\(\displaystyle\BookARS{nx^{n-1}}\)}
+ \left(\frac x{(1-x)^2}=\BookARS{nx^n}\right)}{2}
+\BookAPPoint{ar488-n1}{8.0}{-5.5}{west}{south east}{64}{实际为 \(n=1\)，常数求导为0}
+\BookAPGap{2.52}
+\BookARRightTag{eq-l16-geometric-n2}{\Rightarrow\frac2{(1-x)^3}=\BookNMark{ar488-n2}{\(\displaystyle\BookARS{n(n-1)x^{n-2}}\)}}{3}
+\BookAPPoint{ar488-n2}{3.7}{-5.3}{west}{south}{38}{实际为 \(n=2\)}
+\BookAPGap{2.47}
+\BookARRightTag{eq-l16-geometric-n3}{\Rightarrow\frac6{(1-x)^4}=\BookARS[3]{n(n-1)(n-2)x^{n-3}}\text{．}}{4}
+\BookAPGap{2.37}
+\indent 对于一个幂级数，它的系数为 \(n\) 的3次幂，可通过
+ \BookARJ{eq-l16-geometric-n0}{\BookCirc{1}}\BookARJ{eq-l16-geometric-n1}{\BookCirc{2}}%
+ \BookARJ{eq-l16-geometric-n2}{\BookCirc{3}}\BookARJ{eq-l16-geometric-n3}{\BookCirc{4}}的线性组合求得．\par

@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.48pt,>=Latex,draw=annotblue,text=annotblue,
+ every node/.style={font=\fontsize{8.15bp}{9.5bp}\selectfont,inner sep=.27mm}]
+ \useasboundingbox(0,0)rectangle(23.6,24.1);
+ \draw[->](.1,8.5)--(23.0,8.5)node[below right]{$x$};
+ \draw[->](5.0,.06)--(5.0,23.14)node[right]{$F(x)$};
+ \node at(6.64,6.54){$O$};\node at(3.48,17.6){$1$};
+ \draw[dashed,line width=.4pt](5.0,17.65)--(15.75,17.65);
+ \draw plot[domain=0:11,samples=40,variable=\t]({5+\t},{8.5+9.15*(1-exp(-\t/3.2))});
+\end{tikzpicture}

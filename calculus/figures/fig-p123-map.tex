@@ -1,0 +1,31 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+\node[htile] (concept) at (28,0) {\BookHMapNode{concept}{seq-l02-concept}{数列的概念}};
+\node[htile] (def) at (28,-9) {\BookHMapNode{definition}{seq-l02-definition}{用定义}};
+\node[htile] (prop) at (28,-26.6) {\BookHMapNode{properties}{seq-l02-properties}{用性质}};
+\node[htile] (unique) at (47.6,-17.95) {\BookHMapNode{uniqueness}{seq-l02-theorem-2}{唯一性}};
+\node[htile] (bounded) at (47.6,-26.6) {\BookHMapNode{boundedness}{seq-l02-theorem-3}{有界性}};
+\node[htile] (sign) at (47.6,-35.4) {\BookHMapNode{sign}{seq-l02-theorem-4}{保号性}};
+\node[htile] (rule) at (28,-45.4) {\BookHMapNode{rules}{seq-l02-rules}{用四则运算规则}};
+\node[htile] (heine) at (28,-54.5) {\BookHMapNode{heine}{seq-l02-heine}{\BookStar\ 用海涅定理（归结原则）}};
+\node[htile] (squeeze) at (28,-63.7) {\BookHMapNode{squeeze}{seq-l02-squeeze}{\BookStar\ 用夹逼准则}};
+\node[htile] (mono) at (28,-72.8) {\BookHMapNode{monotonic}{seq-l02-monotonic}{\BookStar\ 用单调有界准则}};
+\node[htile] (speed) at (28,-81.9) {\BookHMapNode{speed}{seq-l02-speed}{\BookHM{\{x_n\}}收敛于\BookHM a的速度问题}};
+\node[htile] (goal) at (78.6,-39.8) {求极限（或证明极限的存在性）};
+\draw[hline] (concept.west)--(24.7,0)--(24.7,-81.9)--(speed.west);
+\coordinate (post) at (24.7,0);
+\foreach \v in {def,prop,rule,heine,squeeze,mono}{\draw[hline](\v.west)--(\v.west-|post);}
+\draw[hline] (prop.east)--(44.5,-26.6)--(44.5,-17.95)--(unique.west)
+ (prop.east)--(44.5,-26.6)--(44.5,-35.4)--(sign.west)
+ (44.5,-26.6)--(bounded.west);
+\draw[hline] (72.9,-7.5)--(75.9,-7.5)--(75.9,-82.2)--(72.9,-82.2)
+ (75.9,-39.8)--(goal.west);
+\draw[harr](concept.east)--++(6.1,0)node[hleft,right,text width=42mm]
+ {数列是一种特殊的函数，可以理解\\为\BookHM{f(x)}中\BookHM x取正整数的函数};
+\draw[harr](def.west)--++(-7.4,1.3)node[hlabel,left]{卷面上不考};
+\draw[harr](prop.west)--++(-7.3,1.25)node[hleft,left,text width=24.1mm]{注意与函数极限的\\区别与联系};
+\draw[harr](heine.west)--++(-7.3,1.1)node[hleft,left,text width=24.1mm]{联系数列极限与函\\数极限};
+\draw[hline,opacity=.76] (77.5,-52.1)to[out=-5,in=90](78.1,-54.1)--(78.1,-61.6)
+ to[out=-90,in=180](79.0,-64.4)
+ to[out=180,in=90](78.1,-66.9)--(78.1,-73.9)to[out=-90,in=0](77.4,-75.0);
+\node[hlabel,anchor=west] at(79.1,-64.4){命题高峰，可出大题};
+\end{tikzpicture}

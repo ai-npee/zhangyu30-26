@@ -1,0 +1,19 @@
+% 图18-17：半径2的四分之一圆，半径1、圆心(1,0)的半圆，补线L_1。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-14.3,-7.6)rectangle(30.3,32);
+ \draw[az axis](-5,0)--(28.9,0)node[az label,right]{\(x\)};
+ \draw[az axis](0,-7.1)--(0,29.6)node[az label,right]{\(y\)};
+ \draw[az line](22.6,0)arc[start angle=0,end angle=90,radius=22.6mm];
+ \draw[az line](22.6,0)arc[start angle=0,end angle=180,radius=11.3mm];
+ \draw[az arrow](18.3,13.25)to[out=124,in=-48](15.4,16.5);
+ \draw[az arrow](7.05,10.47)to[out=12,in=166](10.7,11.27);
+ \draw[az arrow](0,16.1)--(0,10.3);
+ \node[az label,below left]at(0,0){\(O\)};
+ \node[az label,below]at(22.6,0){\(2\)};\node[az label,left]at(0,22.6){\(2\)};
+ \node[az label,anchor=west]at(13.6,21.1){\(x^2+y^2=4\)};
+ \node[az label]at(11.2,6.25){\(x^2+y^2=2x\)};
+ \node[az label,anchor=west]at(21.65,8.4){\(L\)};
+ \node[az label,align=left,anchor=east](az566-extra-path)at(-1.45,11.1){\(L_1:x=0\)，\\\(y:2\to0\)};
+ \node[at text,align=left,anchor=east](az566-extra-work)at(-4.75,25.65){多做的功\\减去即可};
+ \draw[at arrow](az566-extra-path.north)to[out=100,in=-80](az566-extra-work.south);
+\end{tikzpicture}

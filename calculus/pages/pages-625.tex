@@ -1,0 +1,55 @@
+% 青注续公式后闭，真例4/5/6及证明；先偏积后推广中值定理。
+\BookBFPage{625}{19.35}{.52}
+\BookBFPanel{23.3}
+\BookBFIntro{故}{F=uv=f(x)\BookBFE^{\int(\frac1x-1)\,\BookBFd x}
+ =f(x)\cdot x\cdot\BookBFE^{-x}\text{．}}
+\end{bookhcontinuednote}
+\BookBFPace{19.35}
+\BookBFG{3.95}
+\begin{bookBEanti}{004}
+\BookBFAntiFit{设 \(f(x)\) 在 \([0,1]\) 上连续，在 \((0,1)\) 内可导，且 \(f(1)=0\)，证明存在 \(\xi\in(0,1)\)，使得}\par
+\BookBFG{2.5}
+\BookBFD{(\xi+1)f(\xi)+\xi f'(\xi)=0\text{．}}
+\BookBFG{2.25}
+\begin{bookBFproof}{ex-optional-anti-004}
+\BookBFM{(\xi+1)f(\xi)+\xi f'(\xi)=0\Leftrightarrow f'(\xi)+\left(1+\frac1\xi\right)f(\xi)=0}．\par
+\BookBFG{2.25}
+\indent 令 \(F(x)=f(x)\cdot\BookBFE^x\cdot x\)，则 \(F(x)\) 在 \([0,1]\) 上连续，在 \((0,1)\) 内可导，且 \(F(0)=F(1)=0\)，
+ 所以存在 \(\xi\in(0,1)\)，使得 \(F'(\xi)=0\)，即 \(\BookBFE^\xi[\xi f'(\xi)+\xi f(\xi)+f(\xi)]=0\)，也即\par
+\BookBFG{1.8}
+\BookBFD{(\xi+1)f(\xi)+\xi f'(\xi)=0\text{．}}
+\end{bookBFproof}
+\end{bookBEanti}
+\BookBFG{6.0}
+\BookBFDetail{antiderivative-integrals-3}{3}{令\(\displaystyle F(x)=\BookBFt{a}{x}{f(t)}\)或\(\displaystyle\BookBFt{x}{b}{f(t)}\)．}
+\BookBFG{3.7}
+\begin{bookBEanti}{005}
+\BookBFAntiFit{设正值函数 \(f(x),\,g(x)\) 在 \([a,b]\) 上连续，证明存在 \(\xi\in(a,b)\)，使得 \BookBFM{\frac{f(\xi)}{g(\xi)}=\frac{\BookBFI{a}{\xi}{f(x)}}{\BookBFI{\xi}{b}{g(x)}}}．}\par
+\BookBFG{2.65}
+\begin{bookBFproof}{ex-optional-anti-005}
+令 \BookBFM{F(x)=\BookBFt{a}{x}{f(t)}\BookBFt{x}{b}{g(t)}}，则 \(F(x)\) 在 \([a,b]\) 上连续，在 \((a,b)\) 内可导，且 \(F(a)=F(b)=0\)，
+ 所以存在 \(\xi\in(a,b)\)，使得 \(F'(\xi)=0\)，即
+ \BookBFM{f(\xi)\BookBFt{\xi}{b}{g(t)}-g(\xi)\BookBFt{a}{\xi}{f(t)}=0}，也即\par
+\BookBFG{4.20}
+\BookBFD{\frac{f(\xi)}{g(\xi)}=\frac{\BookBFI{a}{\xi}{f(x)}}{\BookBFI{\xi}{b}{g(x)}}\text{．}}
+\end{bookBFproof}
+\end{bookBEanti}
+\BookBFG{7.9}
+\BookBFDetail{antiderivative-integrals-4}{4}{用推广的积分中值定理．}
+\BookBFG{2.5}
+\BookBFD{\BookBFI{a}{b}{f(x)}=f(\xi)(b-a),\quad\xi\in(a,b)\text{，}}
+\BookBFG{3.50}
+\noindent 这里要求 \(f(x)\) 在 \([a,b]\) 上连续．\par
+\BookBFG{3.8}
+\begin{bookBEanti}{006}
+证明：若 \(f(x)\) 连续且满足 \BookBFM{\BookBFI{0}{\frac{\pi}{2}}{f(x)\cos x}=0}，
+ 则存在 \BookBFM{\xi\in\left(0,\frac{\pi}{2}\right)}，使得 \(f(\xi)=0\)．\par
+\BookBFG{3.8}
+\begin{bookBFproof}{ex-optional-anti-006}
+由推广的积分中值定理，得
+ \BookBFM{\BookBFI{0}{\frac{\pi}{2}}{f(x)\cos x}=f(\xi)\cos\xi\cdot\left(\frac{\pi}{2}-0\right)=0}，
+ \BookBFM{\xi\in\left(0,\frac{\pi}{2}\right)}，则 \(f(\xi)\cos\xi=0\)．\par
+\BookBFG{4.20}
+\noindent 由于 \BookBFM{\xi\in\left(0,\frac{\pi}{2}\right)}，故 \(\cos\xi\ne0\)，因此 \(f(\xi)=0\)．\par
+\end{bookBFproof}
+\end{bookBEanti}

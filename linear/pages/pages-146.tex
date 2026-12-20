@@ -1,0 +1,50 @@
+% Printed 146, physical 154. Remainder of the table proof and Example 5.2's statement and analysis.
+\LinCanvasBegin{226}
+\BThirteenNoteBox{0}{3.18}{152.00}{173.48}
+\BFNoteLimit{8.54}{7.28}{141.18}{(3) 第6，7，8列的证明．设 \(n\) 阶可逆矩阵 \(\BS A\) 有特征值 \(\lambda\)，
+ 对应的特征向量为 \(\BFifteenXi\)．求 \(\BS A^{-1},\BFifteenAdj A,\BS P^{-1}\BS A\BS P\)（\(\BS P\)}
+\BFNoteLine{2.48}{14.99}{为可逆矩阵）的特征值和特征向量．}
+\BFNoteLine{8.54}{21.80}{\BNTerm{解}\quad 由题设条件知，}
+\LTMath{73.38}{29.31}{\BS A\BFifteenXi=\lambda\BFifteenXi\text{，}\ \BFifteenXi\ne\BNZeroVec\text{．}}
+\LTLine{146.87}{29.31}{\BElevenEqMark{b15-inverse-star}{inv}{(*)}}
+\BFNoteLine{8.54}{37.20}{\BElevenRefMark{b15-inverse-star}{inv}{(*)} 式两端左边乘 \(\BS A^{-1}\)，
+ 且由 \(|\BS A|=\lambda_1\lambda_2\cdots\lambda_n\ne0\)，知 \(\lambda\ne0\)，得}
+\LTMath{73.38}{46.28}{\BS A^{-1}\BS A\BFifteenXi=\BFifteenXi=\lambda\BS A^{-1}\BFifteenXi\text{，}}
+\LTMath{73.38}{56.78}{\BS A^{-1}\BFifteenXi=\frac1\lambda\BFifteenXi\text{，}}
+\BFNoteLine{2.48}{68.95}{故 \(\BS A^{-1}\) 有特征值 \(\displaystyle\frac1\lambda\)，对应的特征向量仍是 \(\BFifteenXi\)．}
+\BFNoteLine{8.54}{78.46}{\LinGo{bel-eqn-b15-inverse-star}{(*)} 式两端左边乘 \(\BFifteenAdj A\)，得}
+\LTMath{73.38}{86.90}{\BFifteenAdj A\BS A\BFifteenXi=|\BS A|\BFourteenEW\BFifteenXi=\lambda\BFifteenAdj A\BFifteenXi\text{，}}
+\LTMath{73.38}{97.90}{\BFifteenAdj A\BFifteenXi=\frac{|\BS A|}{\lambda}\BFifteenXi\text{，}}
+\BFNoteLimit{2.48}{110.70}{147.40}{故 \(\BFifteenAdj A\) 有特征值 \(\displaystyle\frac{|\BS A|}{\lambda}\)，对应的特征向量仍是
+ \(\BFifteenXi\)．（若 \(\BS A\) 有特征值 \(\lambda_1,\lambda_2,\cdots,\lambda_n\)，因
+ \(\displaystyle|\BS A|=\prod_{i=1}^n\lambda_i\)，故 \(\BFifteenAdj A\) 的特}
+\BFNoteLine{2.48}{121.26}{征值为 \(\lambda_2\lambda_3\cdots\lambda_n,\lambda_1\lambda_3\cdots\lambda_n,\cdots,
+ \lambda_1\lambda_2\cdots\lambda_{n-1}\)．）}
+\BFNoteLimit{8.54}{129.27}{140.77}{因为 \(\BS P^{-1}\BS A\BS P\BS P^{-1}\BFifteenXi=\lambda\BS P^{-1}\BFifteenXi\)，即
+ \(\BS P^{-1}\BS A\BS P(\BS P^{-1}\BFifteenXi)=\lambda(\BS P^{-1}\BFifteenXi)\)，故 \(\lambda\) 是
+ \(\BS P^{-1}\BS A\BS P\) 的特征值，对应的特征向量}
+\BFNoteLine{2.48}{137.66}{是 \(\BS P^{-1}\BFifteenXi\)．}
+\LTPen{45.77}{134.52}{这是把单位矩阵 \(\BFourteenEW\) 变成了 \(\BS P\BS P^{-1}\)}
+\LinBlueArrow(25.10,132.00)..controls(31.11,137.69)and(39.69,138.47)..(45.25,136.67);
+\BFNoteLimit{8.54}{145.41}{140.80}{\LinAt{b15-note-polymatrix}\LinGo{b15-ex53-note-cite}{(4)}
+ \(f(x)\) 为多项式，若矩阵 \(\BS A\) 满足 \(f(\BS A)=\BSZero\)，\(\lambda\) 是 \(\BS A\) 的任一特征值，则 \(\lambda\) 满足 \(f(\lambda)=0\)．}
+\LTPen{52.57}{151.76}{\(|\lambda\BFourteenEW-\BS A^{\mathrm T}|=|(\lambda\BFourteenEW-\BS A)^{\mathrm T}|=|\BFourteenChar|\)，
+ 故特征值相同，但 \((\BFourteenChar)\BS x=\BNZeroVec\) 与\\[.62mm]
+ \((\lambda\BFourteenEW-\BS A^{\mathrm T})\BS x=\BNZeroVec\) 是不同的方程组，故特征向量要单独计算才能得出．}
+\LinBlueArrow(70.34,169.02)..controls(70.33,165.91)and(72.22,164.02)..(75.41,162.12);
+\BFNoteLine{8.54}{169.48}{(5) 虽然 \(\BS A^{\mathrm T}\) 的特征值与 \(\BS A\) 相同，但特征向量不再是 \(\BFifteenXi\)．}
+\BFRichline{6.65}{180.04}{145.35}{\BFQuestion{b15-ex52}证明：对于秩为1的 \(n\) 阶矩阵 \(\BS A\) 或
+ \(\BS A=\BS\alpha\BS\beta^{\mathrm T}\)（或 \(\BS\beta\BS\alpha^{\mathrm T}\)）（\(\BS\alpha,\BS\beta\) 都是 \(n\) 维非零列向量），}
+\BFRichline{0}{190.44}{151.99}{其特征值为 \(\displaystyle\lambda_1=\lambda_2=\cdots=\lambda_{n-1}=0,\ 
+ \lambda_n=\sum_{i=1}^n a_{ii}=\BS\beta^{\mathrm T}\BS\alpha\)（或 \(\BS\alpha^{\mathrm T}\BS\beta\)）．}
+\LTPen{98.01}{193.08}{\BTwelveInkOval{\(\BS A_{n\times n}=\BS\alpha\BS\beta^{\mathrm T}\)}\hspace{.55mm}与\hspace{.55mm}%
+ \BTwelveInkOval{\(r(\BS A_{n\times n})=1\)}\hspace{.20mm}互为充要条件．}
+\LinBlueArrow(101.13,182.70)..controls(103.97,184.08)and(104.60,187.21)..(104.02,189.27);
+\BFNoteLimit{6.65}{201.61}{145.35}{\bookanalysis\bookwordspace 因为 \(r(\BS A)=1\)，所以 \(|\BS A|=0\)，
+ 则 \(|0\BFourteenEW-\BS A|=0\)，故0为 \(\BS A\) 的特征值．}
+\BFNoteLimit{6.65}{209.31}{145.35}{\(s=n-r(0\BFourteenEW-\BS A)=n-1\)，运用前面
+ \LinGo{b15-evec-multiplicity}{特征向量的性质}，可知0至少为 \(n-1\) 重特征值．又
+ \(\lambda_1+\lambda_2+\cdots+\lambda_{n-1}+\)}
+\BFNoteLine{0}{217.14}{\(\lambda_n=\BS\beta^{\mathrm T}\BS\alpha\)，假设前面 \(n-1\) 个特征值为0，
+ 则 \(\lambda_n\) 是否为0取决于 \(\BS\beta^{\mathrm T}\BS\alpha\)．}
+\LinCanvasEnd

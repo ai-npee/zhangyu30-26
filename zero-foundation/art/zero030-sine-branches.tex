@@ -1,0 +1,16 @@
+\begin{tikzpicture}[zeroCplot,x=4.14mm,y=4.10mm]
+  \ZeroCAxes{-6.50}{12.0}{-2.02}{2.64}
+  \node[below right=-.47mm] at (0,0) {$O$};
+  \ZeroCTickY{-1}{$-1$}\ZeroCTickY{1}{$1$}
+  \draw[zeroCcurve,domain=-6.2832:11.35,samples=165,smooth] plot(\x,{sin(deg(\x))});
+  \ZeroCTickX{-4.712}{$-\dfrac{3\pi}{2}$}
+  \ZeroCTickX{-3.142}{$-\pi$}
+  \ZeroCTickAbove{-1.571}{$-\dfrac{\pi}2$}
+  \ZeroCTickX{1.571}{$\dfrac\pi2$}
+  \ZeroCTickAbove{3.142}{$\pi$}
+  \ZeroCTickAbove{4.712}{$\dfrac{3\pi}2$}
+  \ZeroCTickAbove{6.283}{$2\pi$}
+  \ZeroCTickX{7.854}{$\dfrac{5\pi}2$}
+  \ZeroCTickAbove{10.996}{$\dfrac{7\pi}2$}
+  \node[anchor=south west] at (1.20,1.00) {$y=\sin x$};
+\end{tikzpicture}

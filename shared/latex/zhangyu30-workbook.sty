@@ -1,0 +1,229 @@
+% Pure-question layout layer. The volume, not this package, owns the visual theme.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesExplPackage{zhangyu30-workbook}{2026-12-20}{1.0}{Zhang Yu series question-only layout}
+\RequirePackage{xparse}
+\RequirePackage{needspace}
+\RequirePackage{hyperref}
+\RequirePackage{refcount}
+\ExplSyntaxOn
+\prop_new:N \g__zwt_ids_prop
+\prop_const_from_keyval:Nn \c__zwt_weights_prop {short=2,normal=3,long=6}
+\tl_new:N \g__zwt_chapter_tl
+\tl_new:N \g__zwt_order_tl
+\tl_new:N \g__zwt_title_tl
+\tl_new:N \g__zwt_group_tl
+\tl_new:N \g__zwt_group_title_tl
+\bool_new:N \g__zwt_chapter_pending_bool
+\bool_new:N \g__zwt_group_pending_bool
+\bool_new:N \g__zwt_rendering_bool
+\int_new:N \g__zwt_sheet_int
+\int_new:N \g__zwt_units_int
+\int_new:N \g__zwt_total_int
+\int_new:N \l__zwt_units_int
+\int_new:N \l__zwt_level_int
+\int_new:N \l__zwt_from_int
+\dim_new:N \g__zwt_budget_dim
+\dim_new:N \l__zwt_room_dim
+\dim_new:N \l__zwt_need_dim
+\dim_new:N \l__zwt_stem_dim
+\dim_new:N \l__zwt_space_dim
+\dim_new:N \l__zwt_min_dim
+\dim_new:N \l__zwt_line_dim
+\box_new:N \l__zwt_stem_box
+\msg_new:nnn {zhangyu30-workbook}{key}{Invalid~or~duplicate~workbook~key~'#1'.}
+\msg_new:nnn {zhangyu30-workbook}{chapter}{A~group~or~problem~occurs~outside~a~chapter.}
+\msg_new:nnn {zhangyu30-workbook}{empty}{A~workbook~chapter~or~group~has~no~problems.}
+\msg_new:nnn {zhangyu30-workbook}{weight}{Unknown~workbook~weight~'#1'.}
+\msg_new:nnn {zhangyu30-workbook}{kind}{Unknown~workbook~problem~kind~'#1'.}
+\msg_new:nnn {zhangyu30-workbook}{reentrant}{Problem~records~may~not~be~nested.}
+\msg_new:nnn {zhangyu30-workbook}{choices}{Unknown~workbook~choice~layout~'#1'.}
+\AddToHook{shipout/after}{%
+  \int_gincr:N \g__zwt_sheet_int
+  \int_gzero:N \g__zwt_units_int
+  \dim_gzero:N \g__zwt_budget_dim
+}
+\cs_new_protected:Npn \__zwt_key:n #1
+  {
+    \regex_match:nnF {\A [A-Za-z] [A-Za-z0-9_.:\-]* \Z}{#1}
+      {\msg_fatal:nnn {zhangyu30-workbook}{key}{#1}}
+    \prop_if_in:NnT \g__zwt_ids_prop {#1}
+      {\msg_fatal:nnn {zhangyu30-workbook}{key}{#1}}
+    \prop_gput:Nnn \g__zwt_ids_prop {#1}{used}
+  }
+\cs_new_protected:Npn \__zwt_outer:
+  {\bool_if:NT \g__zwt_rendering_bool {\msg_fatal:nn {zhangyu30-workbook}{reentrant}}}
+\cs_new_protected:Npn \__zwt_require_chapter:
+  {\tl_if_empty:NT \g__zwt_chapter_tl {\msg_fatal:nn {zhangyu30-workbook}{chapter}}}
+\cs_new_protected:Npn \__zwt_room:
+  {
+    \dim_compare:nNnTF {\pagegoal} < {\maxdimen}
+      {\dim_set:Nn \l__zwt_room_dim {\pagegoal-\pagetotal-\pagedepth}}
+      {\dim_set_eq:NN \l__zwt_room_dim \textheight}
+  }
+\cs_new_protected:Npn \__zwt_anchor:nnn #1#2#3
+  {\phantomsection\label{zy30wb:#2}\pdfbookmark[#1]{#3}{zy30wb-outline-#2}}
+\NewDocumentCommand \WBRef {m m}
+  {\IfRefUndefinedExpandable{zy30wb:#1}{#2}{\hyperref[zy30wb:#1]{#2}}}
+\NewDocumentCommand \WBPage {m}
+  {\IfRefUndefinedExpandable{zy30wb:#1}{\textemdash}{\pageref*{zy30wb:#1}}}
+\NewExpandableDocumentCommand \WBQuestionCount {} {\int_use:N \g__zwt_total_int}
+\NewDocumentCommand \WBFrontmatter {} {}
+\NewDocumentCommand \WBChapterTitle {m m m}
+  {\par\noindent{\Large\bfseries#3}\par\medskip}
+\NewDocumentCommand \WBChapterOutlineTitle {m m m} {#3}
+\NewDocumentCommand \WBGroupTitle {m m} {}
+\NewDocumentCommand \WBQuestionMark {m m}
+  {\tl_if_blank:nF {#2}{\textbf{\WBQuestionOutlineTitle{#1}{#2}}\enspace}}
+\NewExpandableDocumentCommand \WBQuestionOutlineTitle {m m}
+  {
+    \str_case:nnF {#1}{{example}{例}{exercise}{习题}{calculation}{}} {}
+    \c_space_tl #2
+  }
+\NewDocumentCommand \WBChapter {m m m}
+  {
+    \__zwt_outer:
+    \bool_if:NT \g__zwt_chapter_pending_bool {\msg_fatal:nn {zhangyu30-workbook}{empty}}
+    \bool_if:NT \g__zwt_group_pending_bool {\msg_fatal:nn {zhangyu30-workbook}{empty}}
+    \__zwt_key:n {#1}
+    \tl_gset:Nn \g__zwt_chapter_tl {#1}
+    \tl_gset:Nn \g__zwt_order_tl {#2}
+    \tl_gset:Nn \g__zwt_title_tl {#3}
+    \tl_gclear:N \g__zwt_group_tl
+    \bool_gset_true:N \g__zwt_chapter_pending_bool
+  }
+\NewDocumentCommand \WBGroup {m m}
+  {
+    \__zwt_outer:\__zwt_require_chapter:
+    \bool_if:NT \g__zwt_group_pending_bool {\msg_fatal:nn {zhangyu30-workbook}{empty}}
+    \__zwt_key:n {#1}
+    \tl_gset:Nn \g__zwt_group_tl {#1}
+    \tl_gset:Nn \g__zwt_group_title_tl {#2}
+    \bool_gset_true:N \g__zwt_group_pending_bool
+  }
+\NewDocumentCommand \WBEndGroup {}
+  {
+    \__zwt_outer:\__zwt_require_chapter:
+    \bool_if:NT \g__zwt_group_pending_bool {\msg_fatal:nn {zhangyu30-workbook}{empty}}
+    \tl_gclear:N \g__zwt_group_tl
+    \tl_gclear:N \g__zwt_group_title_tl
+  }
+\cs_new_protected:Npn \__zwt_print_chapter:nnn #1#2#3
+  {
+    \par\clearpage
+    \__zwt_anchor:nnn {0}{#1}{\WBChapterOutlineTitle{#1}{#2}{#3}}
+    \WBChapterTitle{#1}{#2}{#3}\par
+    \bool_gset_false:N \g__zwt_chapter_pending_bool
+  }
+\cs_generate_variant:Nn \__zwt_print_chapter:nnn {VVV}
+\cs_new_protected:Npn \__zwt_print_group:nn #1#2
+  {\__zwt_anchor:nnn {1}{#1}{#2}\WBGroupTitle{#1}{#2}}
+\cs_generate_variant:Nn \__zwt_print_group:nn {VV}
+\NewDocumentCommand \WBQuestion {m m m m m}
+  {
+    \__zwt_outer:\__zwt_require_chapter:\__zwt_key:n{#1}
+    \str_case:nnF {#2} {{example}{}{exercise}{}{calculation}{}}
+      {\msg_fatal:nnn {zhangyu30-workbook}{kind}{#2}}
+    \prop_get:NnNTF \c__zwt_weights_prop {#4}\l_tmpa_tl
+      {\int_set:Nn \l__zwt_units_int {\l_tmpa_tl}}
+      {\msg_fatal:nnn {zhangyu30-workbook}{weight}{#4}}
+    \bool_if:NT \g__zwt_chapter_pending_bool
+      {\__zwt_print_chapter:VVV \g__zwt_chapter_tl\g__zwt_order_tl\g__zwt_title_tl}
+    \int_set:Nn \l__zwt_level_int {1}
+    \tl_if_empty:NF \g__zwt_group_tl {\int_set:Nn \l__zwt_level_int {2}}
+    \par
+    % Exactly one real typesetting pass. TeX writes and destinations travel inside the
+    % box that is put on the actual final leaf. No token replay or fake labels.
+    \bool_gset_true:N \g__zwt_rendering_bool
+    \vbox_set:Nn \l__zwt_stem_box
+      {
+        \hsize=\linewidth\relax
+        \dim_set_eq:NN \linewidth \hsize
+        \bool_if:NT \g__zwt_group_pending_bool
+          {\__zwt_print_group:VV \g__zwt_group_tl \g__zwt_group_title_tl}
+        \__zwt_anchor:nnn {\int_use:N \l__zwt_level_int}{#1}
+          {\WBQuestionOutlineTitle{#2}{#3}}
+        \noindent\WBQuestionMark{#2}{#3}\ignorespaces
+        \file_input:n {#5}\par
+      }
+    \bool_gset_false:N \g__zwt_rendering_bool
+    \bool_gset_false:N \g__zwt_group_pending_bool
+    \dim_set:Nn \l__zwt_stem_dim {\box_ht:N \l__zwt_stem_box + \box_dp:N \l__zwt_stem_box}
+    \dim_set:Nn \l__zwt_min_dim
+      {\dim_eval:n {\baselineskip * \l__zwt_units_int}}
+    \dim_set:Nn \l__zwt_need_dim {\l__zwt_stem_dim+\l__zwt_min_dim+\baselineskip}
+    \__zwt_room:
+    \int_compare:nNnT {\g__zwt_units_int} > {0}
+      {
+        \bool_lazy_or:nnT
+          {\int_compare_p:n {\g__zwt_units_int+\l__zwt_units_int>6}}
+          {\dim_compare_p:n {\l__zwt_need_dim>\l__zwt_room_dim}}
+          {\newpage\__zwt_room:}
+      }
+    \dim_compare:nNnT {\g__zwt_budget_dim} = {0pt}
+      {\dim_gset:Nn \g__zwt_budget_dim
+         {\dim_max:nn{0pt}{\l__zwt_room_dim-2\baselineskip}}}
+    \int_gadd:Nn \g__zwt_units_int {\l__zwt_units_int}
+    \int_set_eq:NN \l__zwt_from_int \g__zwt_sheet_int
+    \iow_term:x {ZY30WB~QUESTION~#1~#2~#4~
+      sheet=\int_eval:n{\g__zwt_sheet_int+1}~
+      stem=\dim_use:N\l__zwt_stem_dim}
+    \dim_compare:nNnTF {\l__zwt_stem_dim} > {\l__zwt_room_dim}
+      {
+        \iow_term:x {ZY30WB~STEM-SPANS~#1}
+        \tex_unvbox:D \l__zwt_stem_box \scan_stop:
+      }
+      {\nointerlineskip\box_use_drop:N \l__zwt_stem_box}
+    \__zwt_room:
+    \dim_set_eq:NN \l__zwt_space_dim \l__zwt_min_dim
+    \int_compare:nNnTF {\l__zwt_from_int} = {\g__zwt_sheet_int}
+      {
+        \dim_set:Nn \l__zwt_space_dim
+          {
+            \dim_max:nn {\l__zwt_min_dim}
+              { \fp_to_dim:n {\g__zwt_budget_dim*\l__zwt_units_int/6} - \l__zwt_stem_dim }
+          }
+      }
+      {\int_gset:Nn \g__zwt_units_int {6}}
+    \dim_set:Nn \l__zwt_space_dim
+      {\dim_max:nn{0pt}{\dim_min:nn{\l__zwt_room_dim-.8\baselineskip}{\l__zwt_space_dim}}}
+    \nobreak\vskip \l__zwt_space_dim\scan_stop:
+    \int_gincr:N \g__zwt_total_int
+  }
+\NewDocumentCommand \WBChoiceLabel {m} {\textup{(#1)}\nobreak\hspace{.42em}}
+\cs_new_protected:Npn \__zwt_option:nn #1#2
+  {\vtop{\hsize=\l__zwt_line_dim\relax\parindent=0pt\raggedright\noindent
+    \WBChoiceLabel{#1}#2\par}}
+\cs_new_protected:Npn \__zwt_row:nnnn #1#2#3#4
+  {\noindent\hbox to \linewidth
+      {\__zwt_option:nn{#1}{#2}\hfil\__zwt_option:nn{#3}{#4}}\par}
+\NewDocumentCommand \WBChoices {O{twoby} m m m m}
+  {
+    \par\smallskip
+    \str_case:nnF {#1}
+      {
+        {four}{
+          \dim_set:Nn \l__zwt_line_dim {.238\linewidth}
+          \noindent\hbox to \linewidth
+           {\__zwt_option:nn{A}{#2}\hfil\__zwt_option:nn{B}{#3}\hfil
+            \__zwt_option:nn{C}{#4}\hfil\__zwt_option:nn{D}{#5}}\par}
+        {twoby}{
+          \dim_set:Nn \l__zwt_line_dim {.484\linewidth}
+          \__zwt_row:nnnn{A}{#2}{B}{#3}
+          \__zwt_row:nnnn{C}{#4}{D}{#5}}
+        {vertical}{
+          \dim_set_eq:NN \l__zwt_line_dim \linewidth
+          \noindent\__zwt_option:nn{A}{#2}\par
+          \noindent\__zwt_option:nn{B}{#3}\par
+          \noindent\__zwt_option:nn{C}{#4}\par
+          \noindent\__zwt_option:nn{D}{#5}\par}
+      }
+      {\msg_fatal:nnn {zhangyu30-workbook}{choices}{#1}}
+  }
+\AtEndDocument
+  {
+    \bool_if:NT \g__zwt_chapter_pending_bool {\msg_fatal:nn {zhangyu30-workbook}{empty}}
+    \bool_if:NT \g__zwt_group_pending_bool {\msg_fatal:nn {zhangyu30-workbook}{empty}}
+    \iow_term:x {ZY30WB~TOTAL~\WBQuestionCount}
+  }
+\ExplSyntaxOff
+\endinput

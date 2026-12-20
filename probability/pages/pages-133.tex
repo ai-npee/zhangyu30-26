@@ -1,0 +1,72 @@
+% Five exact sample statistics, the starred order-statistic component, and the initial property statement.
+\bookbody{9.54}{21.3}
+\probresetcues
+\par\probFigurePoint{l6sampmean}\probback{mapl6sampmean}{\probcue\bookwordmark{l6inkMean}{\bookterm{样本均值}}}
+ \enspace $\displaystyle\overline X=\frac1n\sum_{i=1}^nX_i$；
+\probAside{\probAt{68.75mm}{26.75mm}{（将所有的随机变量加起来再除以$n$）}
+ \booklinkaside{l6inkMean.south}{6.45mm}{-7.0mm}{-14}{就是\hyperref[l6rawmoment]{样本一阶（原点）矩}}}
+\vspace{7.55mm}
+\par\probFigurePoint{l6sampvar}\probback{mapl6sampvar}{\probcue\bookwordmark{l6inkVar}{\bookterm{样本方差}}}
+ \enspace $\displaystyle S^2=\frac1{\bookwordanchor{l6inkVarDen}{$n-1$}}\sum_{i=1}^n(X_i-\bookwordmark{l6inkBar}{$\overline X$})^2$；
+\probAside{\booklinkaside{l6inkVar.south}{3.7mm}{-9.3mm}{-16}
+   {\shortstack[l]{是样本二阶中\\心矩的修正值}}
+ \booklinkaside{l6inkVarDen.south}{3.2mm}{-8.7mm}{-13}
+   {注意是“$n-1$”，而不是“$n$”．因$\displaystyle\frac1n\sum_{i=1}^n(X_i-\overline X)^2$不满足无偏性}
+ \booklinkaside{l6inkBar.south east}{1.8mm}{-4.4mm}{-13}{样本均值}
+ \tikz[remember picture,overlay]{
+  \draw[annotblue,dashed,line width=.40pt,rounded corners=.36mm]
+   ([xshift=-.32mm,yshift=.27mm]l6inkVarDen.north west)
+   rectangle([xshift=.34mm,yshift=-.25mm]l6inkVarDen.south east);
+  \node[anchor=west,inner sep=.05mm](l6vnote)at([xshift=101.25mm,yshift=-42.95mm]current page.north west)
+    {\bookannotation{$E(X-EX)^2=DX$}};
+  \node[anchor=west,inner sep=.04mm](l6vwhat)at([xshift=95.55mm,yshift=-48.8mm]current page.north west)
+    {\bookannotation{取的值}};
+  \node[anchor=west,inner sep=.04mm](l6vcenter)at([xshift=117.75mm,yshift=-49.3mm]current page.north west)
+    {\bookannotation{自己的波动中心}};
+  \node[anchor=west,inner sep=.04mm](l6vvar)at([xshift=128.15mm,yshift=-41.85mm]current page.north west)
+    {\bookannotation{随机变量的方差}};
+  \draw[probsixarrow]([xshift=3.1mm]l6vnote.south west)--([xshift=.05mm,yshift=.45mm]l6vwhat.north east);
+  \draw[probsixarrow]([xshift=-6.7mm]l6vnote.south east)--([xshift=-.55mm]l6vcenter.west);
+  \draw[probsixarrow](l6vnote.east)--([xshift=-.65mm]l6vvar.west);}}
+\vspace{11.65mm}
+\par\hspace{.85em}\probBNineTextLink{l6sampstd}{mapl6sampstd}{\bookterm{样本标准差}}\enspace
+ $\displaystyle S=\sqrt{\frac1{n-1}\sum_{i=1}^n(X_i-\overline X)^2}$；
+\vspace{5.05mm}
+\par\probFigurePoint{l6rawmoment}\probback{mapl6rawmoment}{\probcue\bookwordanchor{l6inkRaw}{\bookterm{样本$k$阶（原点）矩}}}
+ \enspace $\displaystyle A_k=\frac1n\sum_{i=1}^nX_i^k(k=1,\ 2,\ \cdots)$；
+\probAside{\probAt{104.5mm}{75.2mm}{$\displaystyle\frac1n\sum_{i=1}^n(X_i-0)^k$}}
+\vspace{3.5mm}
+\par\probFigurePoint{l6centralmoment}\probback{mapl6centralmoment}{\probcue\bookwordanchor{l6inkCentral}{\bookterm{样本$k$阶中心矩}}}
+ \enspace $\displaystyle B_k=\frac1n\sum_{i=1}^n(X_i-\bookwordmark{l6inkCenter}{$\overline X$})^k(k=2,\ 3,\ \cdots)$．
+\probAside{\booklinkaside{l6inkCenter.south}{5.5mm}{-4.1mm}{-15}{减去中心值}
+ \tikz[remember picture,overlay]{
+  \draw[probsixarrow]([xshift=-2.0mm,yshift=-.4mm]l6inkMean.south west)
+   to[out=-119,in=108,looseness=1.15]([xshift=-.65mm,yshift=.95mm]l6inkRaw.north west);
+  \draw[probsixarrow]([xshift=-2.0mm,yshift=-.65mm]l6inkVar.south west)
+   to[out=-120,in=107,looseness=1.1]([xshift=-.65mm,yshift=.95mm]l6inkCentral.north west);}}
+\vspace{4.65mm}
+\par\probheadstars{1}\probBTenMapStep{l6order}{顺序统计量}．
+\par 将样本$X_1,\ X_2,\ \cdots,\ X_n$的$n$个观测值按其取值从小到大的顺序排列，得
+\vspace{2.05mm}
+\probDisplay{X_{(1)}\leqslant X_{(2)}\leqslant\cdots\leqslant X_{(n)}\text{．}}
+\par 随机变量$X_{(k)}(k=1,\ 2,\ \cdots,\ n)$称作第$k$\bookterm{顺序统计量}，其中$X_{(1)}$是最小顺序统计量，
+而$X_{(n)}$是最大顺序统计量：
+\vspace{1.45mm}
+\probDisplay{X_{(1)}=\min\{X_1,\ X_2,\ \cdots,\ X_n\},\quad X_{(n)}=\max\{X_1,\ X_2,\ \cdots,\ X_n\}\text{．}}
+\begin{booknote}[before skip=4.4mm,after skip=3.65mm,top=3.05mm,bottom=3.15mm]
+ \bookbody{9.54}{22.4}\probresetsteps
+ \probstep $X_{(n)}=\max\{X_1,\ X_2,\ \cdots,\ X_n\}$的分布函数为
+ \probAside{\probAt{107.5mm}{158.8mm}{$X_i\probSixIID F$}}
+ \vspace{1.45mm}
+ \probDisplay{F_{(n)}(x)=[F(x)]^n}
+ \par\noindent （概率密度为$f_{(n)}(x)=n[F(x)]^{n-1}f(x)$）．
+ \par\probstep $X_{(1)}=\min\{X_1,\ X_2,\ \cdots,\ X_n\}$的分布函数为
+ \vspace{1.45mm}
+ \probDisplay{F_{(1)}(x)=1-[1-F(x)]^n}
+ \par\noindent （概率密度为$f_{(1)}(x)=n[1-F(x)]^{n-1}f(x)$）．
+\end{booknote}
+\setcounter{probstep}{2}
+\par\probBTenMapStep{l6statproperties}{性质}．
+\par 设总体$X$的期望$EX=\mu$，方差$DX=\sigma^2$，$X_1,\ X_2,\ \cdots,\ X_n$是取自总体$X$、容量为$n$的一个样本，
+$\overline X,\ S^2$分别为样本均值和样本方差，则
+% The moments themselves are first printed on 134.

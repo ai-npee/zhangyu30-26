@@ -1,0 +1,58 @@
+% 原印真标号(12-1)及十二中的例1/2，两题各自闭合。
+\BookBVPage{789}{17.2}{.8}
+\BookBVLR[51.35mm]{\BookBVSumNumberRef{1}{4}式两边同乘以\(x^3\)，得}
+ {\frac{6x^3}{(1-x)^4}=\BookBVS{n=3}{n(n-1)(n-2)x^n}\text{．}}
+\BookBVg{4.45}
+\BookBVT{\BookBVfit{\dimexpr\linewidth-\parindent\relax}{又
+ \(an^3+bn^2+cn+d=an(n-1)(n-2)+(3a+b)n(n-1)+(a+b+c)n+d\)，故有}}
+\BookBVg{3.45}
+\BookBVLR[20.15mm]{\hspace*{6.9mm}\BookBVSumNumber{1}{5}}{\BookBVS{n=0}{(an^3+bn^2+cn+d)x^n}}
+\BookBVg{3.73}
+\BookBVR[17.35mm]{=ax^3\BookBVS{n=3}{n(n-1)(n-2)x^{n-3}}
+ +(3a+b)x^2\BookBVcont{bv-sumformula-call-1-3}{bv-sumformula-circ-1-3}{\(\displaystyle\BookBVS{n=2}{n(n-1)x^{n-2}}\)}
+ +(a+b+c)x\BookBVcont{bv-sumformula-call-1-2}{bv-sumformula-circ-1-2}{\(\displaystyle\BookBVS{n=1}{nx^{n-1}}\)}
+ +d\BookBVcont{bv-sumformula-call-1-1}{bv-sumformula-circ-1-1}{\(\displaystyle\BookBVS{n=0}{x^n}\)}}
+\BookBVg{3.75}
+\BookBVTagged[17.35mm]{1}{=\frac{6ax^3}{(1-x)^4}+\frac{2(3a+b)x^2}{(1-x)^3}
+ +\frac{(a+b+c)x}{(1-x)^2}+\frac d{1-x}\text{．}}
+\BookBVg{4.5}
+\BookBVT{若\(a=0\)，则 \BookBVmath{\BookBVS{n=0}{(bn^2+cn+d)x^n}
+ =\frac{2bx^2}{(1-x)^3}+\frac{(b+c)x}{(1-x)^2}+\frac d{1-x}}．}
+\BookBVg{4.12}
+\BookBVT{若\(a=b=0\)，则 \BookBVmath{\BookBVS{n=0}{(cn+d)x^n}
+ =\frac{cx}{(1-x)^2}+\frac d{1-x}}．}
+\BookBVg{4.25}
+\BookBVT{若\(a=c=0\)，则 \BookBVmath{\BookBVS{n=0}{(bn^2+d)x^n}
+ =\frac{2bx^2}{(1-x)^3}+\frac{bx}{(1-x)^2}+\frac d{1-x}}，等等．}
+\BookBVg{4.25}
+\begin{bookBVsumExample}{001}
+幂级数 \BookBVmath{\BookBVS{n=0}{(n^3-1)x^{2n}}} 在区间\((-1,1)\)内的和函数\(S(x)=\BookBVBlank\)．
+\end{bookBVsumExample}
+\BookBVg{3.42}
+\begin{bookBVsumSolution}{001}
+应填 \BookBVmath{\frac{2x^6+x^4+4x^2-1}{(1-x^2)^4}}．\par
+\BookBVg{4.55}
+\BookBVT{由公式 \BookBVEqRef{1}{1} 可知，\(a=1,\ b=c=0,\ d=-1\)，所以}
+\BookBVg{3.75}
+\BookBVC{S(x)=\frac{6(x^2)^3}{(1-x^2)^4}+\frac{6(x^2)^2}{(1-x^2)^3}
+ +\frac{x^2}{(1-x^2)^2}-\frac1{1-x^2}
+ =\frac{2x^6+x^4+4x^2-1}{(1-x^2)^4}\text{．}}
+\end{bookBVsumSolution}
+\BookBVg{4.25}
+\begin{bookBVsumExample}{002}
+幂级数 \BookBVmath{\BookBVS{n=0}{(n^2+2n-1)x^{2n+1}}} 在区间\((-1,1)\)内的和函数\(S(x)=\BookBVBlank\)．
+\end{bookBVsumExample}
+\BookBVg{3.8}
+\begin{bookBVsumSolution}{002}
+应填 \BookBVmath{\frac{-2x^5+5x^3-x}{(1-x^2)^3}}．\par
+\BookBVg{4.15}
+\BookBVT{由于 \BookBVmath{\BookBVS{n=0}{(n^2+2n-1)x^{2n+1}}=x\BookBVS{n=0}{(n^2+2n-1)x^{2n}}}，
+ 又对于 \BookBVmath{\BookBVS{n=0}{(n^2+2n-1)x^{2n}}}，由公式 \BookBVEqRef{1}{2} 可知
+ \(a=0,\ b=1,\ c=2,\ d=-1\)，所以}
+\BookBVg{3.70}
+\BookBVC{\BookBVS{n=0}{(n^2+2n-1)x^{2n}}
+ =\frac{2x^4}{(1-x^2)^3}+\frac{3x^2}{(1-x^2)^2}-\frac1{1-x^2}
+ =\frac{-2x^4+5x^2-1}{(1-x^2)^3}\text{，}}
+\BookBVg{3.2}
+\BookBVN{故 \(S(x)=\BookBVmath{\frac{-2x^5+5x^3-x}{(1-x^2)^3}}\)．}
+\end{bookBVsumSolution}

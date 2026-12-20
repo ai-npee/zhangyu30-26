@@ -1,0 +1,60 @@
+% Printed p115, physical p123. Schematic echelon form and full Example 4.1 first steps.
+\LinCanvasBegin{226}
+\LTMath{73.83}{22.96}{\BS A\xrightarrow{\text{初等行变换}}\BS B=
+ \BFTightMat{bt12-genericech}{4.25}{\BTwelveGenericRows}{%
+  \BTwelveColumnsBox{bt12-genericech}{1}{4}{7}\BTwelveColumnsBox{bt12-genericech}{5}{6}{7}\BTwelveGenericStair{bt12-genericech}}_{m\times n}\text{，}}
+\LTPen{115.70}{17.94}{理解：矩阵的行向量组的\\[.59mm]秩与列向量组的秩是相等\\[.59mm]的，也等于矩阵的秩}
+\LTPen{62.32}{44.08}{系数为非自由变量}
+\LTPen{91.62}{44.08}{系数为自由变量}
+\LTArrow{76.64,38.52}{76.64,43.28}
+\LTArrow{97.46,38.52}{97.46,43.28}
+\LTLine{0}{52.45}{其中，\(m\) 是原方程组中方程个数，\(n\) 是未知量个数．}
+\LTLine{6.65}{59.41}{\bookpoint{2}按列找出一个秩为 \(r\) 的子矩阵，剩余列位置的未知数设为自由变量．}
+\LTPen{113.33}{57.23}{\(n-r(\BS A)\) 个自由变量}
+\LTLine{6.65}{66.84}{\bookpoint{3}按基础解系定义求出 \(\BTwelveBasis\)，并写出\BTwelveInkBox{通解}．}
+\LTPen{73.23}{71.93}{即 \(\BS x=\BTwelveAllSol\quad(\BTwelveConst\) 为任意常数）}
+\LTArrow{79.21,69.07}{79.21,71.74}
+\LTLine{6.65}{81.38}{\BTwelveQ{1}求齐次线性方程组}
+\LTMath{73.28}{96.53}{\BElevenSystem{%
+ x_1+x_2-3x_4-x_5=0,\\x_1-x_2+2x_3-x_4=0,\\
+ 4x_1-2x_2+6x_3+3x_4-4x_5=0,\\2x_1+4x_2-2x_3+4x_4-7x_5=0}}
+\LTPen{97.72}{92.51}{注重掌握思路和方法，切忌用中学的\\[.53mm]消元代入法来做．}
+\LTLine{0}{112.22}{的通解．}
+\LTLine{6.65}{118.79}{\BTwelveA{1}将系数矩阵作初等行变换，化成行阶梯形矩阵．}
+\LTLine{34.23}{134.34}{\(\BS A=\)}
+\LTMath{56.23}{134.02}{\BFTightMat{bt12-firstA}{4.09}{1\&1\&0\&-3\&-1\\1\&-1\&2\&-1\&0\\
+ 4\&-2\&6\&3\&-4\\2\&4\&-2\&4\&-7\\}{\BElevenRowArrow{bt12-firstA}{west}{1}{2}{-1.79}
+ \BElevenRowArrow{bt12-firstA}{east}{1}{3}{2.61}\BElevenRowArrow{bt12-firstA}{east}{1}{4}{10.98}}}
+\LTMath{90.26}{134.23}{\to}
+\LTMath{109.14}{134.02}{\BFTightMat{bt12-firstB}{4.09}{1\&1\&0\&-3\&-1\\0\&-2\&2\&2\&1\\
+ 0\&-6\&6\&15\&0\\0\&2\&-2\&10\&-5\\}{%
+ \BElevenRowArrow{bt12-firstB}{east}{2}{3}{2.91}\BElevenRowArrow{bt12-firstB}{east}{2}{4}{9.38}}}
+\LTPen{22.95}{126.61}{\((-1)\)倍加至}
+\LTPen{74.60}{128.44}{\((-4)\)倍\\[-.37mm]加至}
+\LTPen{83.08}{137.59}{\((-2)\)倍\\[-.37mm]加至}
+\LTPen{126.28}{130.49}{\((-3)\)倍\\[-.37mm]加至}
+\LTPen{136.31}{137.13}{1倍\\[-.36mm]加至}
+\LTMath{40.38}{157.36}{\to}
+\LTMath{57.29}{157.16}{\BFTightMat{bt12-firstC}{4.09}{1\&1\&0\&-3\&-1\\0\&-2\&2\&2\&1\\
+ 0\&0\&0\&9\&-3\\0\&0\&0\&12\&-4\\}{\BElevenRowArrow{bt12-firstC}{east}{3}{4}{2.80}}}
+\LTPen{76.36}{157.93}{\(\displaystyle\left(-\frac43\right)\)倍加至}
+\draw[LinR3Pen,line width=.17mm] (33.97,132.26)--(33.97,181.21);
+\LTPen{3.69}{154.00}{步骤1：初等行变换，\\[.46mm]化为行阶梯形矩阵}
+\LTPen{105.46}{152.25}{目的：化成行阶梯形矩阵后，\\[.47mm]方便看出矩阵的秩和判断哪些\\[.47mm]向量前的系数为自由变量}
+\LTMath{40.38}{180.48}{\to}
+\LTMath{57.55}{180.28}{\BFTightMat{bt12-firstD}{4.09}{1\&1\&0\&-3\&-1\\0\&-2\&2\&2\&1\\
+ 0\&0\&0\&9\&-3\\0\&0\&0\&0\&0\\}{\BTwelveStair{bt12-firstD}}}
+\LTPen{82.17}{175.43}{\(\displaystyle\times\frac13\)}
+\LinBlueArrow(81.38,178.89)--(70.32,182.27);
+\LTPen{74.29}{184.73}{阶梯数为3，即为真实约束的个数，矩阵的秩．}
+\LTMath{40.38}{215.72}{\to}
+\LTMath{57.35}{215.61}{\BFTightMat{bt12-firstE}{4.09}{1\&1\&0\&-3\&-1\\0\&-2\&2\&2\&1\\
+ 0\&0\&0\&3\&-1\\0\&0\&0\&0\&0\\}{\BTwelveStair{bt12-firstE}\BTwelvePivots{bt12-firstE}\BTwelveFreeCols{bt12-firstE}}}
+\LTLine{73.44}{216.44}{\(=\BS B\)，}
+\LTPen{28.02}{214.11}{步骤2}
+\LTPen{58.97}{198.37}{自由变量}
+\LTPen{86.89}{207.90}{确定秩为3后，按列找出一个秩为3的子矩阵，\\[.61mm]
+ 而其余列位置的未知数为自由变量．\\[.61mm]
+ 此阶梯数为3，为行向量的秩，也等于矩阵的秩．\\[.61mm]
+ 故自由变量的个数为 \(5-r(\BS A)=5-3=2\)}
+\LinCanvasEnd

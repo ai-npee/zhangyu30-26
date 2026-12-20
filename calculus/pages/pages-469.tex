@@ -1,0 +1,64 @@
+% 续同一注2，(5)(6)并闭。例16.17完；例16.18分析尾跨470。
+\BookAPPage{469}{17.2}{0}
+\BookVNoteSpace{18.3}{.47}
+\BookAPGap{2.6}
+\BookAPNotePart{note-l16-combinations}{005}{如果级数 \(\BookAPM{\BookAPS{\lvert u_n\rvert}}\) 发散，我们不能断定级数
+ \(\BookAPM{\BookAPS{u_n}}\) 也发散．但是，如果我们是用\BookAPJ{part-l16-ratio}{比值判别法}或\BookAPJ{part-l16-root}{根值判别法}根据
+ \BookHBoxed{\(\displaystyle\BookAPLim\left|\frac{u_{n+1}}{u_n}\right|=\rho>1\)} 或
+ \(\displaystyle\BookAPLim\sqrt[n]{\lvert u_n\rvert}=\rho>1\) 而判定级数 \(\BookAPM{\BookAPS{\lvert u_n\rvert}}\) 发散的，那么我们可以断定级数
+ \BookHBoxed{\BookNMark{ap469-dive}{\(\BookAPM{\BookAPS{u_n}}\) 也必定发散}}．这是因为从 \(\rho>1\) 可推知
+ \(\BookAPM{\BookAPLim\lvert u_n\rvert}\ne0\)，从而 \(\BookAPM{\BookAPLim u_n}\ne0\)，因此级数 \(\BookAPM{\BookAPS{u_n}}\) 是发散的．}
+\BookAPGap{.7}
+\noindent\hspace*{37mm}\begin{minipage}{100mm}\BookAPBlue{\BookNMark{ap469-proof-clean}{证明：}存在 \(N>0\)，当 \(n>N\) 时，
+ \(\dfrac{\lvert u_{n+1}\rvert}{\lvert u_n\rvert}>\dfrac{1+\rho}2\)，记为 \(k\)，\(k>1\)，故\\[.8mm]
+ \(\lvert u_{n+1}\rvert>k\cdot\lvert u_n\rvert>\lvert u_n\rvert\Rightarrow\lvert u_{n+1}\rvert>\lvert u_n\rvert\)\\[1mm]
+ \hspace*{20mm}\(\Rightarrow\BookAPLim\lvert u_n\rvert\ne0\)（绝对值只和正负号有关）\\[.8mm]
+ \hspace*{20mm}\(\Rightarrow\BookAPLim u_n\ne0\)．\\[.8mm]
+ 故 \(\BookAPM{\BookAPS{u_n}}\) 发散}\end{minipage}\par
+\BookNOverlay{\draw[harr] ([xshift=-13.15mm,yshift=-.86mm]ap469-dive.south east)
+   to[out=-82,in=95]([xshift=-3mm,yshift=2.5mm]ap469-proof-clean.west)
+   to[out=-48,in=164]([xshift=-.65mm]ap469-proof-clean.west);}
+\BookAPGap{1.45}
+\indent 例如，级数 \(\BookAPM{\BookAPS{(-1)^n\frac1{2^n}\left(1+\frac1n\right)^{n^2}}}\)，若记
+ \(u_n=\dfrac1{2^n}\left(1+\dfrac1n\right)^{n^2}\)，有
+ \(\displaystyle\BookAPLim\sqrt[n]{u_n}=\BookAPLim\frac12\left(1+\frac1n\right)^n=\frac{\BookYE}2>1\)，则原级数
+ \(\BookAPM{\BookAPS{(-1)^n\frac1{2^n}\left(1+\frac1n\right)^{n^2}}}\) 发散．\par
+\BookAPGap{1.5}
+\BookAPNotePart{note-l16-combinations}{006}{交错 \(p\) 级数
+ \BookHUnderline{\BookNMark{ap469-pseries}{\(\BookAPM{\BookAPS{(-1)^{n-1}\frac1{n^p}}}\)}}
+ \(\begin{cases}\text{绝对收敛，}&p>1,\\\text{条件收敛，}&0<p\leqslant1\text{．}\end{cases}\)}
+\BookAPPoint{ap469-pseries}{11}{10.2}{south west}{north}{45}{加绝对值后变成 \(\BookAPM{\BookAPS{\tfrac1{n^p}}}\)}
+\end{bookhcontinuednote}
+\endgroup
+\BookAPPace{17.2}
+\BookAPGap{2.2}
+\begin{bookexample}{ex-l16-017}
+已知级数 \(\BookAPM{\BookAPS{(-1)^{n-1}u_n}}\) 条件收敛，\(u_n>0\)，则级数
+ \(\BookAPM{\BookAPS{(u_{2n}-2u_{2n-1})}}\)（\BookNOpenAnswer）．
+\BookNFour{ex-l16-017}{发散}{绝对收敛}{条件收敛}{敛散性无法判断}
+\begin{booknanalysis}
+交错级数条件收敛，故其全体正项构成的级数和全体负项构成的级数均发散．
+\end{booknanalysis}
+\begin{booksolution}
+应选 \BookNChoiceRef{ex-l16-017}{A}．\par
+\BookAPGap{.8}
+\indent 由 \(\BookAPM{\BookAPS{(-1)^{n-1}u_n}}\) 条件收敛，可知 \(\BookAPM{\BookAPS{u_{2n-1}}}\) 发散，且由
+ “\BookAPJ{note-l16-leibniz-003}{二、2.注(3)}”知，
+ \(\BookAPM{\BookAPS{(-1)^{n-1}u_n}=\BookAPS{(u_{2n-1}-u_{2n})}}\) 收敛，故
+ \(\BookAPM{\BookAPS{(u_{2n}-\BookNMark{ap469-odd}{\(2u_{2n-1}\)})}
+ =\BookAPS{[\BookNMark{ap469-split}{\((u_{2n}-u_{2n-1})\)}-u_{2n-1}]}}\) 发散．选 \BookNChoiceRef{ex-l16-017}{A}．\par
+\BookAPPoint{ap469-odd}{-17}{-7.6}{north west}{south}{37}{偶数项减2倍的奇数项}
+\BookAPPoint{ap469-split}{-7}{-7.6}{north west}{south}{52}{拆开处理（学会这种方法）}
+\end{booksolution}
+\end{bookexample}
+\BookAPPace{17.2}
+\BookAPGap{4.5}
+\begin{bookexample}{ex-l16-018}
+级数 \(\BookAPM{\BookAPS{\left(\frac1{\sqrt n}-\frac1{\sqrt{n+1}}\right)\sin\BookNMark{ap469-k}{\( (n+k)\)}}}\)
+（\(k\) 为常数）（\BookNOpenAnswer）．
+\BookNNoteText{ap469-k}{-43}{-8.80}{north west}{\parbox{42mm}{\BookAPBlue{无穷大量＋有界量还是无穷大量}}}
+\BookNOverlay{\draw[harr] (ap469-k.south) -- ([yshift=-5.40mm]ap469-k.south)
+  to[out=-157,in=15] ([xshift=-5.45mm]ap469-k-text.north east);}
+\BookAKHTwo{ex-l16-018}{绝对收敛}{条件收敛}{发散}{敛散性与 \(k\) 有关}
+\begin{booknanalysis}
+当 \(n\to\infty\) 时，\(\lvert\sin(n+k)\rvert\leqslant1\)，而\par

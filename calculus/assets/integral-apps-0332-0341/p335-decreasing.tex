@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0pt,remember picture]
+ \path[use as bounding box](-8,-8.2)rectangle(34.8,12.9);
+ \draw[zzaxis](-7.3,0)--(18.9,0)node[acbluelabel,right]{$x$};
+ \draw[zzaxis](0,-8.2)--(0,12.4)node[acbluelabel,left]{$y$};
+ \draw[zzdraw](3.85,0)..controls(6.4,-2.8)and(9.8,-4.74)..(13.6,-5.7);
+ \draw[zzdraw](3.85,-.9)--(3.85,1.65)(13.6,-.8)--(13.6,1.6);
+ \node[acbluelabel,below left]at(0,0){$O$};\node[acbluelabel,below]at(3.85,0){$a$};
+ \node[acbluelabel,below]at(13.6,0){$b$};
+ \node[acbluelabel,align=left,anchor=west]at(19.25,-.45){$F(x)$单调递\\减且$F(a)=0$};
+ \draw[harr,overlay](-46.2,5.95)--(-6.4,5.95);
+\end{tikzpicture}

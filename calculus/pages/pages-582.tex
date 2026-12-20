@@ -1,0 +1,56 @@
+% 原印582：例18.30解跨叶接行，不重印徽记；图18-27在583。
+\BookBBPage{582}{18.12}{.37}
+\BookBBD{\begin{aligned}
+ I&=\BookBAI L{\BookBBF{}}\\[3.65mm]
+ &=\int_{\frac\pi2}^{-\frac\pi2}
+ [(\sqrt2\sin t+\cos t)\cdot(-\sin t)
+ +\sqrt2\sin t\cdot\sqrt2\cos t+\cos^2t\cdot2\sin^2t\cdot(-\sin t)]\BookBAd t\\[3.25mm]
+ &=\int_{\frac\pi2}^{-\frac\pi2}(-\sqrt2\sin^2t)\BookBAd t
+ =\int_{-\frac\pi2}^{\frac\pi2}\sqrt2\sin^2t\BookBAd t\\[3.25mm]
+ &=2\sqrt2\int_0^{\frac\pi2}\sin^2t\BookBAd t
+ =2\sqrt2\cdot\frac12\cdot\frac{\pi}{2}=\frac{\sqrt2}{2}\pi\text{．}
+\end{aligned}}
+\BookBBG{3.4}
+\indent\BookBBMethod{method-l18-ex30-second}{方法二}设 \(L_1\) 是从点 \(B\) 到点 \(A\) 的直线段，\(\Sigma\) 为平面 \(z=x\) 上由 \(L\) 与 \(L_1\) 围成的半圆面下侧，其法向量
+的方向余弦为 \(\displaystyle\left(\frac1{\sqrt2},0,-\frac1{\sqrt2}\right)\)，且在 \(L\) 与 \(L_1\) 上，均有 \(z^2-x^2=0\)．\par
+\BookBBG{2.2}
+\indent 由\BookBBJ{formula-l18-stokes}{斯托克斯公式}，\par
+\BookBBG{2.0}
+\BookBBD{\begin{aligned}
+ &\BookBAO{L+L_1}{\BookBBF{}}\\[1.9mm]
+ &=\BookBAII\Sigma{
+ \begin{vmatrix}
+  \dfrac1{\sqrt2}&0&-\dfrac1{\sqrt2}\\[2mm]
+  \BookBBDiff{y+z}{y}{x^2y^2}
+ \end{vmatrix}\BookBads}
+ =\frac1{\sqrt2}\BookBAII\Sigma{(2x^2y+1)\BookBads}\text{．}
+\end{aligned}}
+\BookBBG{4.25}
+\indent 因为曲面 \(\Sigma\) 关于 \(xOz\) 平面对称，所以 \BookBBM{\BookBAII\Sigma{2x^2y\BookBads}=0}，故\par
+\BookBBG{1.65}
+\BookBBD{\BookBAO{L+L_1}{\BookBBF{}}
+ =\frac1{\sqrt2}\BookBAII\Sigma{\BookBads}=\frac{\sqrt2}{2}\pi\text{．}}
+\BookBBG{2.70}
+\indent 又 \(L_1\) 的参数方程为 \(x=0\)，\(y=y\)，\(z=0\)（\(y\) 从 \(-\sqrt2\) 到 \(\sqrt2\)），所以\par
+\BookBBG{1.40}
+\BookBBD{\BookBAI{L_1}{\BookBBF{}}=\int_{-\sqrt2}^{\sqrt2}y\BookBAy=0\text{．}}
+\BookBBG{2.1}
+\indent 因此 \BookBBM{I=\oint_{L+L_1}-\int_{L_1}=\frac{\sqrt2}{2}\pi}．\par
+\BookBBG{1.55}
+\indent\BookBBMethod{method-l18-ex30-third}{方法三}如\BookBAFigRef{027}所示，在点 \((x,y,z)\) 和 \((x,-y,z)\) 处的三个方向的通量分别为\par
+\BookBBG{.90}
+\BookBBD{\begin{gathered}
+ (y+z)\BookBAx,\ (-y+z)(-\BookBAx),\\[1.5mm]
+ y(-\BookBAy),\ (-y)(-\BookBAy),\\[1.5mm]
+ x^2y^2\BookBAz,\ x^2y^2(-\BookBAz)\text{．}
+\end{gathered}}
+\BookBBG{1.65}
+\indent 于是\par
+\BookBBG{.75}
+\BookBBD{I=\BookBAI L{y\BookBAx}
+ \BookTransformEquals{\BookBBJ{method-l18-ex30-first}{由方法一}}
+ \int_{\frac\pi2}^{-\frac\pi2}\sqrt2\sin t\BookBAd(\cos t)
+ =2\sqrt2\int_0^{\frac\pi2}\sin^2t\BookBAd t
+ =2\sqrt2\cdot\frac12\cdot\frac{\pi}{2}
+ =\frac{\sqrt2}{2}\pi\text{．}}
+% 图18-27真在下一叶，仍属当前例。

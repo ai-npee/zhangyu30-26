@@ -1,0 +1,44 @@
+\bookbody{9.64}{23.15}
+\probDisplay{{} = P\{X=1\}+P\{X=-1\}=\frac14+\frac14=\frac12,}
+\vspace{1.65mm}
+\probEqPrefix{或}{P\{Y=1\}=1-P\{Y=0\}=\frac12,}
+\vspace{1.45mm}
+\probEqPrefix{即有}{Y\sim\begin{pmatrix}0&1\\[.9mm]\frac12&\frac12\end{pmatrix}\text{．}}
+\end{booksolution}
+\end{bookexample}
+\vspace{3.05mm}
+\begin{probstarexample}{3}\probnewex{cdf-uniform-limit}
+设随机变量$X$的分布函数$F_X(x)$是严格单调增加函数，其反函数$F_X^{-1}(y)$存在，\linebreak[4]
+$Y=F_X(X)$．证明：$Y$服从区间$(0,\ 1)$上的均匀分布．
+\begin{probbookproof}
+$Y=F_X(X)$是在区间$(0,\ 1)$上取值的随机变量，故
+\par 当$y<0$时，$F_Y(y)=0$；
+\par 当$y\geqslant1$时，$F_Y(y)=1$；
+\par 当$0\leqslant y<1$时，
+\vspace{1.4mm}
+\probDisplay{F_Y(y)=P\{Y\leqslant y\}=P\{F_X(X)\leqslant y\}
+ =P\{X\leqslant F_X^{-1}(y)\}=F_X[F_X^{-1}(y)]=y\text{．}}
+\par 综上所述，$Y=F_X(X)$的分布函数为
+\probDisplay{F_Y(y)=\begin{probcompactcases}0,&y<0,\\y,&\probboxed{uniformtransformdomain}{0\leqslant y<1},\\1,&y\geqslant1,\end{probcompactcases}}
+\probAside{\booklinkaside{uniformtransformdomain.north east}{2.6mm}{4.3mm}{32}{\shortstack[l]{注意到分布函数\\处处右连续}}}
+\par\noindent 这是在区间$(0,\ 1)$上的均匀分布函数，所以$Y\sim U(0,\ 1)$．
+\end{probbookproof}
+\begin{booknote}[before skip=4.2mm,after skip=4.55mm,top=2.75mm,bottom=4.0mm]
+\bookbody{9.57}{21.4}\probresetsteps
+\probstep 题设条件中的“$F_X(x)$严格单调增加”是充分条件，事实上只需要$F_X(x)$在$X$的正概率密度区间上严格单调增加即可．
+\par\probstep 本题是一个重要结论，即在满足$F_X(x)$在$X$的正概率密度区间上严格单调增加时，若$X\sim F_X(x)$，则$Y=F_X(X)\sim U(0,\ 1)$．这一结论考研中常用．
+\end{booknote}
+\end{probstarexample}
+\begin{bookexample}\probnewex{segmentlength}
+在区间$(0,\ 2)$上随机取一点，将该区间分成两段，较短一段的长度记为$X$，较长一段的长度记为$Y$．令$Z=\dfrac YX$．\probresetsteps
+\par\probPairedStep{seglengthqone}{seglengthaone}求$X$的概率密度；
+\par\probPairedStep{seglengthqtwo}{seglengthatwo}求$Z$的概率密度．
+\begin{booksolution}\probresetsteps\probPairedStep{seglengthaone}{seglengthqone}
+设随机取的点的坐标记为$V$，则\bookwordanchor{knownuniformv}{$V\sim U(0,\ 2)$}，\bookwordanchor{unknownminx}{$X=\min\{V,\ 2-V\}$}，$X$的分布函数记为\linebreak[4]
+$F_X(x)$．由于$P\{0\leqslant X\leqslant1\}=1$，故
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=south,inner sep=0pt](known2unsure)at([xshift=11.0mm,yshift=6.65mm]knownuniformv.north){\bookannotation{用已知来表示未知}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.91mm]}](knownuniformv.north)to[bend left=48](unknownminx.north west);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.91mm]}](knownuniformv.south west)--++(0,-4.05mm)node[below,inner sep=.65mm]{\bookannotation{已知}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.91mm]}](unknownminx.south west)--++(0,-4.05mm)node[below right,inner sep=.52mm]{\bookannotation{未知，且$Y=2-X$}};}}
+\probBlueArt{139.75mm}{233.7mm}{pages/figures/p049-segment}

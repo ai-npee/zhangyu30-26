@@ -1,0 +1,56 @@
+% Original folio 192. Continuation of 191's actual Example 6.10, no new answer badge here.
+\LinCanvasBegin{226}
+\begin{scope}[yscale=.971]
+\LTLine{0}{8.34}{故方程组 \LinAt{b20-continued-verify}\BTwentySeamRef{bel-eqn-b19-verify-positive}{(*)} 只有零解，故 \(f=0\iff x_1=x_2=x_3=0\)．}
+\LTLine{6.65}{16.64}{因此，当 \(\BS x=\BSeventeenTri{x_1}{x_2}{x_3}\ne\BS 0\) 时，恒有 \(\BEighteenThree>0\)，从而知 \(f\) 是正定二次型．}
+\LTLine{6.65}{25.21}{\BNineteenMethod5\quad 由\BTwentySeamRef{b19-ex610-method-four}{方法四}知，\(\BEighteenThree\) 可配完全平方和}
+\LTMath{73.34}{33.65}{\BEighteenThree=(x_1+x_2)^2+(x_2+x_3)^2+(x_3+x_1)^2\text{，}}
+\LTLine{0}{40.92}{且利用内积可表示成如下矩阵形式}
+\LTMathFit{74.84}{54.17}{86.30}{\BEighteenThree=
+ \BNineteenTermMark{[x_1+x_2,x_2+x_3,x_3+x_1]}
+ \BNineteenTermMark{\LinMat{x_1+x_2\\x_2+x_3\\x_3+x_1}}}
+\LTPen{110.18}{51.54}{（写成内积的形式）}
+\LTMathFit{86.67}{73.84}{88.10}{=
+ \BNineteenTermMark{\BEighteenXrow\LinMat{1&0&1\\1&1&0\\0&1&1}}
+ \BNineteenTermMark{\LinMat{1&1&0\\0&1&1\\1&0&1}\BSeventeenXcol}}
+\LinBlueArrow(83.65,56.20)..controls(87.29,59.36)and(85.55,63.02)..(81.84,65.60);
+\LinBlueArrow(109.74,56.16)..controls(113.15,57.35)and(116.12,61.23)..(111.91,64.49);
+\LTMath{77.20}{87.34}{\BookTransformEquals<6.65mm>{记}\BS x^{\mathrm T}\BS D^{\mathrm T}\BS D\BS x
+ \BookTransformEquals<6.65mm>{记}\BS x^{\mathrm T}\BS A\BS x\text{，}}
+\BFRichline{0}{100.92}{152}{其中 \(\displaystyle\BS A=\BS D^{\mathrm T}\BS D,\ |\BS D|=\LinDet{1&1&0\\0&1&1\\1&0&1}=2\ne0\)，
+ \(\BS D\) 可逆，故 \(\BS A\) 合同于单位矩阵，是正定矩阵，即\(\BEighteenThree\) 是正}
+\LTLine{0}{113.27}{定二次型．}
+\BThirteenNoteBox{0}{120.25}{152}{141.89}
+\BFNoteLimit{8.64}{125.99}{141.69}{\booknoteicon\bookwordspace 以上五种方法利用定义及4个充要条件判别二次型是否正定．对具体的数值二次型（或实}
+\BFNoteLimit{2.37}{133.40}{147.63}{对称矩阵）主要用方法一，即判别顺序主子式是否全部大于零，其他问题要具体分析并根据对这些}
+\BFNoteLimit{2.37}{139.86}{147.63}{充要条件的熟练程度作出选择．}
+\LTPen{41.20}{144.39}{有些学生看到这个式子觉得 \(f\) 一定正定，这个是错误的，必须用拉\\[.41mm]
+ 格朗日配方法配方成标准形式，才能说 \(f\) 正定，该式显然不是由拉\\[.41mm]
+ 格朗日配方法得到的，所以不能说它一定正定．}
+\LinBlueArrow(91.27,157.84)..controls(90.38,157.41)and(89.87,155.31)..(90.06,154.65);
+\BFRichline{6.65}{161.77}{145.35}{\BFQuestion{b20-ex611}设二次型 \(\BEighteenThree=\BNineteenTermMark{(x_1+x_2)^2+(x_2+x_3)^2+(ax_3+x_1)^2}\) 正定，则 \(a\) 的取值范围是}
+\LTLine{0}{170.28}{\BTwentyBlank}
+\LTLine{6.65}{176.30}{\BFAnswer{b20-ex611}应填 \(a\ne-1\)．}
+\LTLine{6.65}{184.33}{如\BTwentySeamRef{b19-ex610-method-four}{例6.10的方法四}，由于 \(\BEighteenThree\ge0\)，且}
+\LTMathFit{73.11}{197.47}{56.4}{\BEighteenThree=0\iff\BElevenSystem{x_1+x_2=0,\\x_2+x_3=0,\\ax_3+x_1=0,}}
+\LTLine{0}{209.55}{因方程组的系数行列式为}
+\LTMathFit{72.26}{221.28}{75.04}{\LinDet{1&1&0\\0&1&1\\1&0&a}
+ =\LinDet{1&1&0\\0&1&1\\0&-1&a}=a+1\text{，}}
+\LTPen{34.65}{219.76}{\((-1)\)倍加至}
+\LinBlueArrow(50.82,216.22)..controls(48.87,218.20)and(48.53,222.61)..(50.62,225.04);
+\LTPen{100.96}{166.68}{当 \(a=-1\) 时，}
+\LTPen{103.56}{171.31}{\(f=(\LinUnderline{\(x_1+x_2\)})^2+(\LinUnderline{\(x_2+x_3\)})^2+
+ (\LinUnderline{\(x_1-x_3\)})^2\text{，}\)}
+\BThirteenMathInk{113.13}{176.34}{y_1}\BThirteenMathInk{126.03}{176.34}{y_2}
+\BThirteenMathInk{139.19}{176.34}{y_3}
+\BNineteenBlueMatrix{115.52}{186.44}{43.00}{\text{令}\BElevenSystem{x_1+x_2=y_1,\\x_2+x_3=y_2,\\x_1-x_3=y_3}\text{，即}}
+\BNineteenBlueMatrix{124.25}{201.29}{46.79}{\LinMat{1&1&0\\0&1&1\\1&0&-1}\BSeventeenXcol=\LinMat{y_1\\y_2\\y_3}\text{，}}
+\BSixteenWave{110.55,208.42}{123.22,208.42}
+\LTPen{100.96}{210.34}{因为其行列式为0，所以此矩阵不可\\[.38mm]
+ 逆，故此变换为不可逆线性变换，会\\[.38mm]
+ 改变原图形的性质，也即原图形为非\\[.38mm]
+ 封闭的图形，但是通过这种不可逆的\\[.38mm]
+ 线性变换使图形变成封闭的了，也就\\[.38mm]
+ 是把整个问题的性质改变了．}
+\end{scope}
+\LinCanvasEnd

@@ -1,0 +1,7 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0mm]
+ \node[afblabel](lf)at(0,0){$f$};\node[afblabel,draw=bookteal,inner sep=.48mm](ux)at(7.9,4.0){$x$};
+ \node[afblabel,draw=bookteal,inner sep=.39mm](ue)at(7.9,-4.0){$\mathrm e^x$};
+ \node[afblabel](vx)at(16.4,0){$x$};
+ \draw[afpathblue](lf.east)--(ux.west)(lf.east)--(ue.west)(ux.east)--(vx.west)(ue.east)--(vx.west);
+ \node[afblabel,anchor=south]at(ux.north){1号位置};\node[afblabel,anchor=north]at(ue.south){2号位置};
+\end{tikzpicture}

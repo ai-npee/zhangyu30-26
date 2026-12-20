@@ -1,0 +1,26 @@
+% 左：跳跃间断的被积函数；右：连续 f 面积函数的两纵截点对齐。
+\begin{tikzpicture}[remember picture,x=1mm,y=1mm,baseline=-.55mm]
+ \begin{scope}[shift={(0,5)}]
+ \draw[rva](-3.8,0)--(26.3,0)node[rvtext,right]{$x$};
+ \draw[rva](0,-3.55)--(0,10.0)node[rvtext,left]{$y$};
+ \draw[rvs](4.3,0)--(4.3,2.97)..controls(6.7,4.6)and(10.3,5.34)..(13.4,5.72)
+  --(13.4,13.7)--(23.15,13.7)--(23.15,0)--cycle;
+ \draw[rvg](13.4,0)--(13.4,13.7);
+ \filldraw[fill=white,draw=bookteal,line width=.20mm](13.4,5.72)circle(.46mm);
+ \node[rvtext,below left]at(0,0){$O$};
+ \node[rvtext,below]at(4.3,0){$a$};
+ \node[rvtext,below]at(13.4,0){$x_0$};
+ \node[rvtext,below]at(23.15,0){$b$};\coordinate(rv262-graph-J)at(23.45,-2.4);
+ \end{scope}
+ \begin{scope}[shift={(43,1.2)}]
+  \draw[rva](-1.2,0)--(18.0,0)node[rvtext,right]{$x$};
+  \draw[rva](0,-4.0)--(0,11.4)node[rvtext,left]{$y$};
+  \draw[rva](-1.2,12.96)--(18.0,12.96)node[rvtext,right]{$x$};
+  \draw[rva](0,10.1)--(0,27.2)node[rvtext,right]{$y$};
+  \draw[rvc](0,12.96)..controls(4.2,18.4)and(7.9,20.9)..(13.15,20.75)node[rvtext,right]{$F(x)$};\coordinate(rv262-graph-F)at(21.6,19.85);
+  \draw[rvc](0,7.1)..controls(4.22,5.9)and(7.25,2.55)..(8.97,0);
+  \draw[rvg](4.16,3.76)--(4.16,17.18) (8.97,0)--(8.97,20.08);
+  \node[rvtext,below left]at(0,0){$O$};\node[rvtext,below left]at(0,12.96){$O$};
+  \node[rvtext]at(15.65,4.65){$f(x)$};
+ \end{scope}
+\end{tikzpicture}

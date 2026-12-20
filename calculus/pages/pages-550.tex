@@ -1,0 +1,81 @@
+% 第一型曲线积分七性质、原蓝简图和对称性；尾(2)往551。
+\BookAXPage{550}{16.75}{.43}
+\indent\BookAAPin{property-l18-curve-length}\BookAVRole{性质1（求空间曲线的长度（弧长））}
+ \(\BookAXS\Gamma{1\BookAXds}=l_\Gamma\)，其中 \(l_\Gamma\) 为 \(\Gamma\) 的长度．\par
+\BookAXG{2.7}
+\indent\BookAAPin{property-l18-curve-bounded}\BookNMark{ax550-two}{\textbf{性质2}}\textbf{（可积函数必有界）}\quad
+ 设 \(f(x,y,z)\) 在 \(\Gamma\) 上可积，则其在 \(\Gamma\) 上必有界．\par
+\BookAXG{5.05}
+\indent\BookAAPin{property-l18-curve-linear}\BookNMark{ax550-three}{\textbf{性质3}}\textbf{（积分的线性性质）}\quad
+ 设 \(k_1,k_2\) 为常数，则\par
+\BookNOverlay{\node[at text,anchor=west](ax550-same)at([xshift=.34mm,yshift=-4.30mm]ax550-two.south west){同定积分};
+ \draw[at arrow]([xshift=2.25mm]ax550-two.south)--(ax550-same.north);
+ \draw[at arrow]([xshift=2.25mm]ax550-three.north)--(ax550-same.south);}
+\BookAXG{1.15}
+\BookAXD{\BookAXS\Gamma{[k_1f(x,y,z)\pm k_2g(x,y,z)]\BookAXds}
+ =k_1\BookAXS\Gamma{f(x,y,z)\BookAXds}\pm k_2\BookAXS\Gamma{g(x,y,z)\BookAXds}\text{．}}
+\BookAXG{1.5}
+\indent\BookAAPin{property-l18-curve-add}\BookAVRole{性质4（积分的可加性）}
+ 设 \(f(x,y,z)\) 在 \(\Gamma\) 上可积，且 \(\Gamma_1\cup\Gamma_2=\Gamma,\ \Gamma_1\cap\Gamma_2=\varnothing\)，则\par
+\BookAXG{1.45}
+\BookAXD{\BookNMark{ax550-add}{\(\displaystyle
+ \BookAXS\Gamma{f(x,y,z)\BookAXds}=\BookAXS{\Gamma_1}{f(x,y,z)\BookAXds}+\BookAXS{\Gamma_2}{f(x,y,z)\BookAXds}\)}\text{．}}
+\begingroup\sbox{\BookATArtBoxTmp}{\BookAXArt{p550-additivity}}
+\BookNOverlay{\node[inner sep=0pt,anchor=west]at([xshift=7.35mm,yshift=1.1mm]ax550-add.east){\usebox{\BookATArtBoxTmp}};}\endgroup
+\BookAXG{1.95}
+\indent\BookAAPin{property-l18-curve-positive}\BookAVRole{性质5（积分的保号性）}
+ 设 \(f(x,y,z),g(x,y,z)\) 在 \(\Gamma\) 上可积，且在 \(\Gamma\) 上 \(f(x,y,z)\leqslant g(x,y,z)\)，则有\par
+\BookAXG{1.65}
+\BookAASpread{.737}{%
+ \BookAXD{\BookAXS\Gamma{f(x,y,z)\BookNUnder{ax550-ds}{\(\BookAXds\)}}\leqslant\BookAXS\Gamma{g(x,y,z)\BookAXds}\text{．}}
+ \BookAPPoint{ax550-ds}{7.4}{6.2}{south west}{north}{25}{\(\BookAXds>0\)}
+ \BookAXG{2.15}
+ \indent 特殊地，有\par
+ \BookAXG{.95}
+ \BookAXD{\BookNMark{ax550-order}{\(\displaystyle\left|\BookAXS\Gamma{f(x,y,z)\BookAXds}\right|
+ \leqslant\BookAXS\Gamma{|f(x,y,z)|\BookAXds}\)}\text{．}}
+}{\noindent\BookNMark{ax550-positivity}{\BookAXBlue{\shortstack[l]{
+ \BookCirc{1}定积分 \(\int_a^b f(x)\BookAXd x\)．\\
+ 若 \(a<b\Rightarrow\BookAXd x>0\)；\\
+ 若 \(a>b\Rightarrow\BookAXd x<0\)．\\[1.15mm]
+ \BookCirc{2}二重积分 \(\iint_D f(x,y)\BookAXd\sigma\)．\\
+ 注意：\(\BookAXd\sigma>0\)．\\[1.15mm]
+ \BookCirc{3}三重积分 \(\iiint_\Omega f(x,y,z)\BookAXdv\)．\\
+ 注意：\(\BookAXdv>0\)．}}}\par}
+\BookNOverlay{
+ \draw[at blue]([xshift=-.45mm]ax550-positivity.north west)--([xshift=-1.35mm]ax550-positivity.north west)
+ --([xshift=-1.35mm]ax550-positivity.south west)--([xshift=-.45mm]ax550-positivity.south west);
+ \node[at text,anchor=east]at([xshift=-1.7mm]ax550-positivity.west){积分的保号性};}
+\BookAXG{2.0}
+\indent\BookAAPin{property-l18-curve-estimate}\BookAVRole{性质6（第一型曲线积分的估值定理）}
+ 设 \(M,m\) 分别是 \(f(x,y,z)\) 在 \(\Gamma\) 上的最大值和最小值，\(l_\Gamma\) 为 \(\Gamma\) 的长度，则有\par
+\BookAXG{1.4}
+\BookAXD{ml_\Gamma\leqslant\BookAXS\Gamma{f(x,y,z)\BookAXds}\leqslant Ml_\Gamma\text{．}}
+\BookAXG{2.65}
+\indent\BookAAPin{property-l18-curve-mean}\BookNMark{ax550-mean}{\textbf{性质7}}\textbf{（第一型曲线积分的中值定理）}\quad
+ 设 \(f(x,y,z)\) 在 \(\Gamma\) 上连续，\(l_\Gamma\) 为 \(\Gamma\) 的长度，则在 \(\Gamma\) 上至少存在一点 \((\xi,\eta,\zeta)\)，使得\par
+\BookAPPoint{ax550-mean}{-9.15}{8.05}{south west}{north}{58}{与定积分、二重积分、三重积分类似}
+\BookAXG{1.3}
+\BookAXD{\BookAXS\Gamma{f(x,y,z)\BookAXds}=f(\xi,\eta,\zeta)l_\Gamma\text{．}}
+\BookAXG{2.2}
+\BookAXMinor{普通对称性与轮换对称性}{curve-first-symmetry}
+\BookAXG{1.55}
+\indent 分析方法与二重积分、三重积分完全一样．\par
+\BookAXG{1.1}
+\BookAXPart{curve-first-ordinary-symmetry}{(1) 普通对称性．}\par
+\BookAXG{.85}
+\indent\BookNMark{ax550-symm-source}{假设 \(\Gamma\) 关于 \(xOz\) 面对称，则}\par
+\begingroup\sbox{\BookATArtBoxTmp}{\BookAXArt{p550-symmetry}}
+\BookNOverlay{\node[inner sep=0pt,anchor=south west]
+ at([xshift=61.3mm,yshift=-4.4mm]ax550-symm-source.east){\usebox{\BookATArtBoxTmp}};}\endgroup
+\BookAXG{.65}
+\BookAXD{\BookAXS\Gamma{f(x,y,z)\BookAXds}=
+ \begin{cases}
+ \displaystyle 2\BookAXS{\Gamma_1}{f(x,y,z)\BookAXds}\text{，}&f(x,y,z)=f(x,-y,z)\text{，}\\[1.4mm]
+ 0\text{，}&f(x,y,z)=-f(x,-y,z)\text{，}
+ \end{cases}}
+\noindent 其中 \(\Gamma_1\) 是 \(\Gamma\) 在 \(xOz\) 面右边的部分．\par
+\BookAXG{.7}
+\indent 关于其他坐标面对称的情形与此类似．\par
+\BookAXG{.6}
+\BookAXPart{curve-first-cyclic-symmetry}{(2) 轮换对称性．}\par

@@ -1,0 +1,59 @@
+% 原印 70。补完例1.12的解和注；反正切/反余切图见下一印页。
+\vspace*{3.3mm}
+\par\indent 综上所述，\quad $\displaystyle x=
+ \begin{cases}
+  \arcsin y,&0\leq x\leq\dfrac\pi2,\\[1.2ex]
+  \pi-\arcsin y,&\dfrac\pi2<x\leq\dfrac{3\pi}{2},\\[1.2ex]
+  2\pi+\arcsin y,&\dfrac32\pi<x\leq2\pi.
+ \end{cases}$\par
+\end{booksolution}
+\vspace{1.9mm}
+\BookMethod{$\arcsin x$ 的主值区间是 $\left[-\dfrac\pi2,\dfrac\pi2\right]$．}
+\vspace{2.3mm}
+\BookFormula{若 $y=\sin x$，$x\in\left(\dfrac\pi2,\pi\right)$，则 $x=\pi-\arcsin y$．}
+\vspace{.4mm}
+\begin{booknote}[top=2.25mm,bottom=2.1mm]
+\BookBodyNoteFirst 用处：如二重积分中，
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+\begin{scope}[shift={(55.8,-11)},x=5.0mm,y=6.8mm,bookbluegraph]
+ \fill[bookline!64!cyan!55!booknotefill](pi,0)plot[domain=pi:2*pi,samples=52](\x,{sin(deg(\x))})--cycle;
+ \draw[bookbluedir](-2.12,0)--(6.7,0)node[right]{$x$};
+ \draw[bookbluedir](-.59,-.54)--(7.54,-.54);
+ \draw[bookbluedir](0,-1.52)--(0,1.60)node[right]{$y$};
+ \draw[bookbluecurve,dashed,domain=0:pi,samples=52]plot(\x,{sin(deg(\x))});
+ \draw[bookbluecurve,domain=pi:2*pi,samples=52]plot(\x,{sin(deg(\x))});
+ \node[below left]at(0,0){$O$};\node[above right]at(pi,0){$\pi$};\node[above left]at(2*pi,0){$2\pi$};
+\end{scope}
+\end{tikzpicture}
+\BookBodyMath{\int_{-1}^{0}\mathrm dy\int_{\pi-\arcsin y}^{2\pi+\arcsin y}f(x,y)\,\mathrm dx\text{．}}
+\par\indent 后面我们讲二重积分时再讲．
+\vspace{1.55mm}
+\BookBodyNotePoint 现在来回答大家：为什么不把字母换一下呢？换字母会出现以下情况．
+\BookBodyDiagram{%
+ \begin{tikzpicture}[baseline=(mb.base),x=1mm,y=1mm]
+  \node[inner sep=0pt] (mb) at (0,0){$\displaystyle y=
+   \begin{cases}
+    \arcsin x,&0\leq y\leq\dfrac{\pi}{2},\\[1.3ex]
+    \pi-\arcsin x,&\dfrac{\pi}{2}<y\leq\dfrac32\pi,\\[1.3ex]
+    2\pi+\arcsin x,&\dfrac32\pi<y\leq2\pi.
+   \end{cases}$};
+  \begin{scope}[overlay]
+   \draw[bookbluecurve]([xshift=-22.70mm,yshift=-.80mm]mb.north east)rectangle([xshift=.31mm,yshift=.05mm]mb.south east);
+   \draw[bookbluedir]([xshift=.33mm,yshift=-3.0mm]mb.north east)--([xshift=4.43mm,yshift=-3.0mm]mb.north east);
+   \node[anchor=north west,align=left,bookbluegraph]at([xshift=4.49mm,yshift=-1.6mm]mb.north east){
+    \BookSmallHand{一般习惯写自变量：}\\
+    \(x\in[0,1]\)；\\\(x\in[-1,1)\)；\\\(x\in(-1,0]\)．};
+  \end{scope}
+ \end{tikzpicture}}
+\par\indent 这样的图形是什么呢？如\BookBodyFigRef{fig-l01-reflectsine}{}所示．
+\vspace{3.8mm}
+\begin{bookbodyfigure}{fig-l01-reflectsine}
+\input{pages/figures/figure-pages-070-001}
+\end{bookbodyfigure}
+\vspace{1.1mm}
+\par\indent 这个图就是 $y=\sin x$ 在 $[0,2\pi]$ 的沿 $y=x$ 镜像的函数，就变成多值函数了．
+\end{booknote}
+\end{bookexample}
+\vspace{4.5mm}
+\BookTrigItem{反正切函数与反余切函数．\BookStar\BookStar\BookBodyBlueInline{非常重要的函数}}
+\par\indent 反正切函数 $y=\arctan x$［见\BookBodyFigRef{fig-l01-atancot}{a}］，反余切函数 $y=\BookBodyArcCot x$［见\BookBodyFigRef{fig-l01-atancot}{b}］．

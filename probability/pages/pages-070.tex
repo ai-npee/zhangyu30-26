@@ -1,0 +1,40 @@
+% Remaining property of the real bivariate normal, then Example 3.1.
+\bookbody{9.56}{22.05}
+\par c.\enspace $(X_1,\ X_2)\sim N\Rightarrow
+ \bookwordanchor{normalcomb}{$k_1X_1+k_2X_2\sim N$}\ (k_1,\ k_2\text{是不全为}0\text{的常数})$．
+\probAside{\booklinkaside{normalcomb.south}{4.0mm}{-5.5mm}{-17}{线性组合依然服从正态分布}}
+\vspace{15.5mm}
+\begin{bookexample}\probnewex{twomails}
+\bookwordanchor{mailquestionstart}{将两封信投入$3$个信箱}，设$X_1,\ X_2$分别表示第一个和第二个信箱投进的信的数量，求：\probresetsteps
+\probAside{\booklinkaside{mailquestionstart.north west}{-5.3mm}{7.2mm}{-30}
+ {\shortstack[l]{此类题几乎不考大题，如果考大题可学习本题的过程。本题\\是基本问题，在传统考研题中会出现，第\hyperref[mailone-q]{（1）}问是随机事\\件与概率，属于\hyperref[conceptclassical]{古典概型}问题}}}
+\par\probPairedStep{mailone-q}{mailone-a}$(X_1,\ X_2)$的分布律、边缘分布；
+\par\probPairedStep{mailtwo-q}{mailtwo-a}在条件$X_2=1$下，$X_1$的条件分布．
+\begin{bookanalysis}不限定每个信箱放入信的数量，\bookwordanchor{mailpossible}{$X_1$与$X_2$的可能取值为$0,\ 1,\ 2$}．\end{bookanalysis}
+\probBlueArt{101.15mm}{56.9mm}{pages/figures/p070-three-mailboxes}
+\probAside{\probArrow{mailpossible.north west}{100.1mm}{60.05mm}{34}{175}}
+\vspace{5.7mm}
+\begin{booksolution}\probresetsteps\probPairedStep{mailone-a}{mailone-q}$X_1$与$X_2$可能取值为$0,\ 1,\ 2$，样本点总数为
+ \bookwordanchor{mailsamplenine}{$3^2=9$}，则
+\probAside{\booklinkaside{mailsamplenine.north}{-40.9mm}{5.9mm}{12}
+ {第一封信投入$3$个信箱有$3$种可能，第二封信投入$3$个信箱也有$3$种可能}}
+\vspace{1.8mm}
+\probDisplay{p_{00}=P\{\bookwordmark{mailbothzero}{$X_1=0,\ X_2=0$}\}=\frac19,}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=east,inner sep=.2mm,align=left](mailbothword)at([xshift=1mm,yshift=-8.5mm]mailbothzero.south east){\bookannotation{\shortstack[l]{第1个、第2个信箱没有信，\\即信都在第3个信箱中}}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}]([xshift=-2.2mm]mailbothzero.south east)to[out=-55,in=0]([xshift=.65mm]mailbothword.east);}}
+\vspace{9.7mm}
+\probDisplay{p_{01}=P\{\bookwordmark{mailzeroone}{$X_1=0,\ X_2=1$}\}=\frac29,}
+\probAside{\booklinkaside{mailzeroone.south}{5.2mm}{-7.55mm}{-20}
+ {\shortstack[l]{第1个信箱中没有，第2个信箱有1封，\\第3个信箱有1封，$\probC21\probC11$种可能}}}
+\vspace{8.0mm}
+\probDisplay{p_{02}=P\{X_1=0,\ X_2=2\}=\frac19,}
+\probDisplay{p_{10}=P\{X_1=1,\ X_2=0\}=\frac29,}
+\probDisplay{p_{11}=P\{X_1=1,\ X_2=1\}=\frac29,}
+\probDisplay{p_{12}=P\{X_1=1,\ X_2=2\}=0,}
+\probDisplay{p_{20}=P\{X_1=2,\ X_2=0\}=\frac19,}
+\probDisplay{p_{21}=p_{22}=0,}
+\par\noindent 于是$(X_1,\ X_2)$的分布律与边缘分布为
+\vspace{1.45mm}
+\probwide{\input{pages/figures/p070-mail-law-table}}
+% Do not close/reopen this Example; solution (2) is the top of printed 71.

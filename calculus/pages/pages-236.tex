@@ -1,0 +1,58 @@
+% 原印236：续例7.2分析、解、方法；经济函数(1)–(5)，(5)的式到237。
+\BookSPage{236}{19.55}{.05}
+\BookAnalysis{碰到应用题，找到关系式、定义式、约束式，先写定义式（现值），再代入关系式$R=R_0\BookSe^{\frac25\sqrt t}$，最后按照一元函数求最值的方法，找到驻点即为所求．}
+\begin{booksolution}
+应填11．\par
+\indent 根据\BookJRef{section-l07-compounding}{连续复利公式}，这批酒在窖藏$t$年末售出时总收入$R$的现值为
+ \BookSLine{define236}{$A(t)=R\BookSe^{-rt}$}，而\BookSLine{rel236}{$R=R_0\BookSe^{\frac25\sqrt t}$}，%
+ \BookSNotes{\node[inner sep=0pt,anchor=south](def)at([xshift=-2.1mm,yshift=5.2mm]define236.north){\BookSBlue{定义式}};
+  \node[inner sep=0pt,anchor=south](rel)at([xshift=.32mm,yshift=5.1mm]rel236.north){\BookSBlue{关系式}};
+  \draw[bookbluedir]([xshift=-3.85mm]define236.north)to[out=82,in=-111](def.south west);
+  \draw[bookbluedir](rel236.north)to[out=95,in=-94](rel.south west);
+ }\par
+\vspace{3.25mm}
+\noindent 故$A(t)=R_0\BookSe^{\frac25\sqrt t-rt}$．令$\dfrac{\BookSd A}{\BookSd t}
+ =R_0\BookSe^{\frac25\sqrt t-rt}\left(\dfrac1{5\sqrt t}-r\right)=0$，得驻点$t_0=\dfrac1{25r^2}$．当$0<t_0<\dfrac1{25r^2}$时，$\dfrac{\BookSd A}{\BookSd t}>0$；当$t_0>\dfrac1{25r^2}$时，$\dfrac{\BookSd A}{\BookSd t}<0$．\par
+\vspace{4.7mm}
+\indent 于是，$t_0=\dfrac1{25r^2}$是\BookSLine{max236}{极大值点亦是最大值点}，故窖藏$t_0=\dfrac1{25r^2}$年售出可使总收入的现值最大．当
+ \BookSLine{constraint236}{$r=6\%$}时，$t_0=\dfrac{100}9\approx11$（年）．%
+ \BookSNotes{\node[anchor=west,inner sep=0pt](idea)at([xshift=-1.0mm,yshift=7.1mm]max236.north)
+   {\BookSBlue{一元连续函数中唯一极值点就是最值点}};
+  \draw[bookbluedir]([xshift=-8.0mm]max236.north)to[out=61,in=180](idea.west);
+  \node[anchor=south west,inner sep=0pt](c)at([xshift=.20mm,yshift=8.10mm]constraint236.north west)
+   {\BookSBlue{约束式}};
+  \draw[bookbluedir](constraint236.north west)to[out=73,in=182](c.west);
+ }\par
+\end{booksolution}
+\BookMethod{用好定义式与关系式，利用求导工具找最值即可．}
+\end{bookexample}
+\vspace{4.6mm}
+\BookSMain{导数的经济应用（仅数学三）}{section-l07-economics}{economics}
+\vspace{7.7mm}
+\BookSMinor{经济学中常见的函数}{minor-l07-economic-functions}{economic-functions}{%
+  \hspace{8.7mm}\tikz[baseline=(e.base),x=1mm,y=1mm]{
+   \node[anchor=base west,inner sep=0pt](e)at(0,0){\BookSBlue{需求：欲望与能力的统一}};
+   \begin{scope}[overlay]
+   \node[anchor=north,inner sep=0pt](p)at(8.8,-5.0){\BookSBlue{价格增加}};
+   \node[anchor=north,inner sep=0pt](q)at(22.0,-5.0){\BookSBlue{购买力下降}};
+   \draw[bookbluedir](13.0,-.25)to[out=-134,in=67](p.north);
+   \draw[bookbluedir](17.6,-.25)to[out=-43,in=122](q.north);
+   \end{scope}}}
+\vspace{.85mm}
+\BookJPacing{18.1}
+\indent (1) 需求函数．\par
+\indent 设某产品的需求量为$Q$，价格为$p$，则$Q=Q(p)$称为\textbf{需求函数}，且$Q$一般为单调减少函数．\par
+\indent (2) 供给函数．\par
+\indent 设某产品的供给量为$q$，价格为$p$，则$q=q(p)$称为\textbf{供给函数}，且$q$一般为单调增加函数．\par
+\indent (3) 成本函数．\par
+\indent 设生产产品的总投入为$C$，它由固定成本$C_1$（常量）和可变成本$C_2(Q)$两部分组成，其中$Q$表示产量．成本函数为$C=C(Q)=C_1+C_2(Q)$，称$\dfrac CQ$为\textbf{平均成本}，记为$\bar C$或$AC$，即\par
+\vspace{1.35mm}
+\BookPDisplay{AC=\bar C=\dfrac CQ=\dfrac{C_1}Q+\dfrac{C_2(Q)}Q\text{．}}
+\vspace{1.3mm}
+\indent (4) 收益（入）函数．\par
+\indent 设产品售出后所得的收益为$R$，则\par
+\vspace{1.35mm}
+\BookPDisplay{R=R(Q)=pQ\text{，}}
+\noindent 其中$p$是价格，$Q$是销售量．\par
+\indent (5) 利润函数．\par
+\indent 设收益扣除成本后的利润为$L$，则\par

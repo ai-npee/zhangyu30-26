@@ -1,0 +1,23 @@
+\BookBodyDiagram{%
+\begin{tikzpicture}[bookgraphtext]
+\begin{scope}[x=9.1mm,y=8.2mm]
+ \draw[bookax](-.48,0)--(3.17,0)node[below]{$x$};
+ \draw[bookax](0,-2.05)--(0,2.11)node[left]{$y$};
+ \node[below left]at(0,0){$O$};
+ \node[below]at(1,0){$1$};
+ \draw[bookcurve,domain=.13:3.02,samples=75]plot(\x,{ln(\x)});
+ \draw[bookcurve,domain=.13:3.02,samples=75]plot(\x,{-ln(\x)});
+ \node[align=center,above]at(2.19,1.16){$y=\log_a x$\\$(a>1)$};
+ \node[align=center,below]at(2.25,-1.08){$y=\log_a x$\\$(0<a<1)$};
+ \node at(1.64,-2.42){\BookBodyPanel};
+\end{scope}
+\begin{scope}[x=9.1mm,y=8.2mm,xshift=42.2mm,yshift=.65mm]
+ \draw[bookax](-.49,0)--(3.27,0)node[below]{$x$};
+ \draw[bookax](0,-2.05)--(0,2.12)node[left]{$y$};
+ \node[below left]at(0,0){$O$};
+ \node[below]at(1,0){$1$};
+ \draw[bookcurve,domain=.137:3.09,samples=75]plot(\x,{ln(\x)});
+ \node[above]at(2.69,1.15){$y=\ln x$};
+ \node at(1.70,-2.48){\BookBodyPanel};
+\end{scope}
+\end{tikzpicture}}

@@ -1,0 +1,70 @@
+% 第五组解25–31，31计算未闭，原印714的首式才给结果。
+\BookBOPage{713}{16.85}{1.9}
+\begin{bookBJIntegralAnswer}{025}
+ 令\(\BookBOsec ax=t,\ ax=\sec t\)，\par
+ \BookBOGap{3.337}
+ \BookBORow[21.5mm]{\BookBOOrigin=\BookBODif{\frac{ta^2}{\sec^2t}}{\frac{\sec t}a}
+  =-a\BookBODif{t}{\cos t}=-a\!\left(t\cos t-\BookBOT{\cos t}\right)
+  =-at\cos t+a\sin t+C\text{．}}
+ \BookBOGap{2.840}
+ \BookBOText{回代\(t=\BookBOsec ax\)，可得}
+ \BookBOGap{2.840}
+ \BookBOCenter{\BookBOOrigin=-\frac{a\BookBOsec ax}{ax}+a\sqrt{1-\frac1{a^2x^2}}+C
+  =-\frac{\BookBOsec ax}{x}+\frac{\sqrt{a^2x^2-1}}{x}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.047}
+\begin{bookBJIntegralAnswer}{026}
+ 令\(\BookBOcsc ax=t,\ \csc t=ax\)．\par
+ \BookBOGap{3.088}
+ \BookBORow[44.3mm]{\BookBOOrigin=\BookBODif{\frac{ta^2}{\csc^2 t}}{\frac{\csc t}a}
+  =-a\BookBOT{\frac{t}{\csc^2 t}\cdot\csc t\cdot\cot t}}
+ \BookBOGap{3.266}
+ \BookBORow[51.4mm]{=-a\BookBOT{t\cos t}=-a(t\sin t+\cos t)+C\text{．}}
+ \BookBOGap{3.088}
+ \BookBOText{回代\(t=\BookBOcsc ax\)，得}
+ \BookBOGap{2.875}
+ \BookBOCenter{\BookBOOrigin=-a\!\left(\BookBOcsc ax\cdot\frac1{ax}
+   +\frac{\sqrt{a^2x^2-1}}{ax}\right)+C
+   =-\frac{\BookBOcsc ax}{x}-\frac{\sqrt{a^2x^2-1}}{x}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.011}
+\begin{bookBJIntegralAnswer}{027}
+ 凑微分\(\displaystyle \BookBOD(\arcsin ax)=\frac{a}{\sqrt{1-(ax)^2}}\,\BookBOD x\)，故\par
+ \BookBOGap{3.266}
+ \BookBOCenter{\BookBOOrigin=\frac1a\BookBODif{\arcsin ax}{\arcsin ax}
+  =\frac1{2a}(\arcsin ax)^2+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.970}
+\begin{bookBJIntegralAnswer}{028}
+ 凑微分\(\displaystyle\BookBOD(\arccos ax)=\frac{a}{-\sqrt{1-(ax)^2}}\,\BookBOD x\)，\par
+ \BookBOGap{3.266}
+ \BookBOCenter{\BookBOOrigin=-\frac1a\BookBODif{\arccos ax}{\arccos ax}
+   =-\frac1{2a}(\arccos ax)^2+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.686}
+\begin{bookBJIntegralAnswer}{029}
+ 凑微分\(\displaystyle\BookBOD(\arctan ax)=\frac{a}{1+a^2x^2}\,\BookBOD x\)，故\par
+ \BookBOGap{3.301}
+ \BookBOCenter{\BookBOOrigin=\frac1a\BookBODif{\arctan ax}{\arctan ax}
+   =\frac1{2a}(\arctan ax)^2+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.508}
+\begin{bookBJIntegralAnswer}{030}
+ 凑微分\(\displaystyle\BookBOD(\BookBOcot ax)=-\frac{a}{1+a^2x^2}\,\BookBOD x\)，故\par
+ \BookBOGap{3.301}
+ \BookBOCenter{\BookBOOrigin=\frac1{-a}\BookBODif{\BookBOcot ax}{\BookBOcot ax}
+   =-\frac1{2a}(\BookBOcot ax)^2+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{4.295}
+\begin{bookBJIntegralAnswer}{031}
+ \BookBGJ{electint-g5-call-31}{分部积分法．}\par
+ \BookBOGap{4.189}
+ \BookBORow[8.0mm]{\mbox{\BookBGK{electint-g5-sol-31-endcall}\BookBGJ{electint-g5-sol-31-result}{原式}}=x\cdot\BookBOs-\BookBODif{x}{\BookBOs}
+  =x\cdot\BookBOs-\BookBOI{x\BookBOfac}
+  =x\cdot\BookBOs-\BookBOmark{bo-713-ref}{\BookBOI{\frac{x}{\BookBOroot}}}}
+ \BookNOverlay{%
+  \node[book bl note,anchor=west](bo-713-ref-tip)
+   at([xshift=-19.5mm,yshift=5.4mm]bo-713-ref.north east)
+   {\BookBGK{bo-713-ref-call}\BookBGJ{integral-opt-solve-g02-014}{由第二组14式}};
+  \draw[book bl arc]([yshift=.76mm]bo-713-ref.north)
+   to[out=85,in=-47]([xshift=6.50mm,yshift=-1.03mm]bo-713-ref-tip.south west); }

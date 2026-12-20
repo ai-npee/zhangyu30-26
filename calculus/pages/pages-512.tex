@@ -1,0 +1,87 @@
+% 原印512：二维点线距离注、点面距离和位置关系(3)–(5)。
+\BookAUPage{512}{17.9}{.39}{17.8}
+\begin{booknote}[before skip=0pt,after skip=0pt,top=2.65mm,bottom=2.40mm]
+\BookAQCyan{20.95}更为简单的是平面的情形：设在二维平面上直线 \(L\) 的方程为 \(Ax+By+C=0\)，点 \(P_0\) 的坐标为
+ \((x_0,y_0)\)，则点 \(P_0\) 到直线 \(L\) 的距离公式为
+ \BookAUKey{formula-l17-point-line-distance-2d}\BookAQMark{au512-dist2}{\BookAURef{diagram-l17-point-line-2d}{\BookAUM{d=\dfrac{\lvert Ax_0+By_0+C\rvert}{\sqrt{A^2+B^2}}}}}\,．
+\end{booknote}
+\BookAUFixed{au512-two-proof}{32.6}{45.6}{\BookAUKey{note-l17-point-line-distance-2d}\parbox[t]{75.5mm}{%
+ \raggedright\BookAUBL{\noindent\BookIAlignedRow{若 \(B\ne0\)，\(\displaystyle\begin{cases}
+   S_{\BookAUSquare}=\lvert\overrightarrow{P_0P}\times\BookAUV\tau\rvert,\\
+   S_{\BookAUSquare}=\lvert\BookAUV\tau\rvert\cdot d,
+  \end{cases}\) 则
+  \(\displaystyle d=\dfrac{\left|\begin{vmatrix}x-x_0&y-y_0\\1&-\dfrac AB\end{vmatrix}\right|}
+  {\sqrt{1+\left(-\dfrac AB\right)^2}}
+  =\dfrac{\lvert Ax_0+By_0+C\rvert}{\sqrt{A^2+B^2}}\)．}\par
+ \vspace{2.1mm}
+ \BookAURef{diagram-l17-vertical-distance}{若 \(A\ne0,\ B=0\)}，则 \(Ax+C=0\)，\(\displaystyle x=-\dfrac CA\)，于是\par
+ \vspace{.5mm}\hspace*{19mm}\(\displaystyle d=\lvert x-x_0\rvert=\left|x_0+\dfrac CA\right|
+ =\dfrac{\lvert Ax_0+0y_0+C\rvert}{\sqrt{A^2+0^2}}\)．\par
+ \vspace{.9mm}综上，成立\par}}}
+\BookAUFixed{au512-point-line}{108.2}{49.3}{\BookAUKey{diagram-l17-point-line-2d}%
+ \BookAURef{formula-l17-point-line-distance-2d}{\BookAUArt{point-line-diag}}}
+\BookAUFixed{au512-vertical}{108.2}{69.9}{\BookAUKey{diagram-l17-vertical-distance}%
+ \BookAURef{formula-l17-point-line-distance-2d}{\BookAUArt{point-vertical}}}
+\BookNOverlay{\draw[au arrow]([xshift=.70mm,yshift=6.65mm]au512-dist2.south east)to[out=-48,in=77]([xshift=-2.55mm,yshift=-4.35mm]au512-two-proof.north east);}
+\BookAUFlow{512}{17.9}
+\BookAUG{45.2}
+\BookAUPosition{point-plane-distance}{点到平面的距离．}
+\BookAUG{1.55}
+\indent 点 \(P_0(x_0,y_0,z_0)\) 到平面 \(Ax+By+Cz+D=0\) 的距离
+ \BookAUKey{formula-l17-point-plane-distance}\BookAQMark{au512-dist3}{\BookAURef{diagram-l17-point-plane-distance}{\BookAUM{d=
+  \dfrac{\lvert Ax_0+By_0+Cz_0+D\rvert}{\sqrt{A^2+B^2+C^2}}}}}\,．\par
+\BookAUFixed{au512-plane-drawing}{134.25}{92.0}{\BookAUKey{diagram-l17-point-plane-distance}%
+ \BookAURef{formula-l17-point-plane-distance}{\BookAUArt{point-plane}}}
+\BookAUFixed{au512-plane-proof}{125.4}{114.5}{\BookAUBLBox{44.5}{%
+ \(\displaystyle\begin{aligned}
+ d&=\dfrac{\lvert\overrightarrow{P_0P}\cdot\BookAUV n\rvert}{\lvert\BookAUV n\rvert}
+   =\dfrac{\lvert\overrightarrow{P_0P}\rvert\lvert\BookAUV n\rvert\cos\theta}{\lvert\BookAUV n\rvert}\\[.8mm]
+  &=\lvert\overrightarrow{P_0P}\rvert\cos\theta\\[.8mm]
+  &=\dfrac{\big|A(x-x_0)+B(y-y_0)+C(z-z_0)\big|}{\sqrt{A^2+B^2+C^2}}\\[.8mm]
+  &=\dfrac{\lvert Ax_0+By_0+Cz_0+D\rvert}{\sqrt{A^2+B^2+C^2}}
+ \end{aligned}\)}}
+\BookNOverlay{\draw[au arrow]([xshift=-10.0mm,yshift=-.75mm]au512-dist3.south east)
+ to[out=-54,in=77]([xshift=5.15mm,yshift=-2.25mm]au512-plane-proof.north west);}
+\BookAUG{2.0}
+\BookAUPosition{line-line}{直线与直线．}
+\BookAUG{1.65}
+\indent 设 \(\BookAUV\tau_1=(l_1,m_1,n_1),\ \BookAUV\tau_2=(l_2,m_2,n_2)\) 分别为直线 \(L_1,L_2\) 的方向向量．\par
+\BookAUG{1.40}
+\BookAUCriterion{line-line-perpendicular}\(L_1\perp L_2\Leftrightarrow\BookAUV\tau_1\perp\BookAUV\tau_2
+ \Leftrightarrow l_1l_2+m_1m_2+n_1n_2=0\)．\par
+\BookAUG{1.35}
+\BookAUCriterion{line-line-parallel}\BookAUM{L_1\parallel L_2\Leftrightarrow
+ \BookAUV\tau_1\parallel\BookAUV\tau_2\Leftrightarrow\dfrac{l_1}{l_2}=\dfrac{m_1}{m_2}=\dfrac{n_1}{n_2}}．\par
+\BookAUG{10.15}
+\BookAUCriterion{line-line-angle}直线 \(L_1,L_2\) 的夹角
+ \BookAUM{\theta=\arccos\dfrac{\lvert\BookAUV\tau_1\cdot\BookAUV\tau_2\rvert}{\BookAUN{\BookAUV\tau_1}{\BookAUV\tau_2}}}，
+ 其中 \BookAUM{\theta=\min\{\BookAUAngle{\BookAUV\tau_1}{\BookAUV\tau_2},\,
+ \pi-\BookAUAngle{\BookAUV\tau_1}{\BookAUV\tau_2}\}\in\left[0,\dfrac\pi2\right]}．\par
+\BookAUG{3.10}
+\BookAUPosition{plane-plane}{平面与平面．}
+\BookAUG{1.55}
+\indent 设平面 \(\pi_1,\pi_2\) 的法向量分别为 \(\BookAUV n_1=(A_1,B_1,C_1),\ \BookAUV n_2=(A_2,B_2,C_2)\)．\par
+\BookAUG{1.45}
+\BookAUCriterion{plane-plane-perpendicular}\(\pi_1\perp\pi_2\Leftrightarrow\BookAUV n_1\perp\BookAUV n_2
+ \Leftrightarrow A_1A_2+B_1B_2+C_1C_2=0\)．\par
+\BookAUG{1.55}
+\BookAUCriterion{plane-plane-parallel}\BookAUM{\pi_1\parallel\pi_2\Leftrightarrow\BookAUV n_1\parallel\BookAUV n_2
+ \Leftrightarrow\dfrac{A_1}{A_2}=\dfrac{B_1}{B_2}=\dfrac{C_1}{C_2}}．\par
+\BookAUG{1.45}
+\BookAUCriterion{plane-plane-angle}平面 \(\pi_1,\pi_2\) 的夹角
+ \BookAUM{\theta=\arccos\dfrac{\lvert\BookAUV n_1\cdot\BookAUV n_2\rvert}{\BookAUN{\BookAUV n_1}{\BookAUV n_2}}}，
+ 其中 \BookAUM{\theta=\min\{\BookAUAngle{\BookAUV n_1}{\BookAUV n_2},\,
+ \pi-\BookAUAngle{\BookAUV n_1}{\BookAUV n_2}\}\in\left[0,\dfrac\pi2\right]}．\par
+\BookAUG{3.40}
+\BookAUPosition{plane-vs-line}{平面与直线．}
+\BookAUG{1.1}
+\indent 设直线 \(L\) 的方向向量为 \(\BookAUV\tau=(l,m,n)\)，平面 \(\pi\) 的法向量为 \(\BookAUV n=(A,B,C)\)．\par
+\BookAUG{1.18}
+\BookAUCriterion{line-plane-perpendicular}\BookAUM{L\perp\pi\Leftrightarrow\BookAUV\tau\parallel\BookAUV n
+ \Leftrightarrow}\BookAQUnder{au512-par}{\BookAUM{\dfrac lA=\dfrac mB=\dfrac nC}}．\par
+\BookAUArrow{au512-par.south east}{4.45}{.82}{west}{-13}{230}{平行方程}
+\BookAUG{1.25}
+\BookAUCriterion{line-plane-parallel}\(L\parallel\pi\Leftrightarrow\BookAUV\tau\perp\BookAUV n\Leftrightarrow\)
+ \BookAQUnder{au512-ortho}{\(Al+Bm+Cn=0\)}．\par
+\BookAUArrow{au512-ortho.south east}{5.25}{.62}{west}{-14}{227}{垂直方程}
+% 同一线面小目在513续第三条。

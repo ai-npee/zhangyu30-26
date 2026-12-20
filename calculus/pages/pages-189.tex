@@ -1,0 +1,73 @@
+% 原印189：必要条件、第一/第二充分条件，真锚落在各徽标。第二条件推导跨190。
+\BookGeoPage{189}{18.95}{-.23}
+\BookGeoMinor{一阶可导点是极值点的必要条件}{minor-l05-necessary-extremum}{necessary-extremum}{}
+\vspace{2.15mm}
+设$f(x)$在$x=x_0$处可导，且在点$x_0$处取得极值，则必有$f'(x_0)=0$\BookDMark{k189fermat}．%
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=base west,inner sep=.07mm](kfermat)at([xshift=8.65mm,yshift=3.45mm]k189fermat)
+  {\BookGeoBlue{费马定理，此处不证明．}};
+ \draw[bookbluedir]([xshift=-2.35mm,yshift=2.48mm]k189fermat)to[out=22,in=178](kfermat.west);
+\end{tikzpicture}\par
+\begin{booknoteowner}{note-l05-extremum-necessary-stationary}
+\begin{booknotetail}[top=2.0mm,bottom=5.95mm,before skip=2.3mm,after skip=4.4mm]
+\fontsize{9.69bp}{17.1bp}\selectfont\setlength\parindent{2em}\BookKResetNoteItems
+\noindent\begin{minipage}[c]{.735\linewidth}\setlength\parindent{2em}
+ \indent\BookJNoteIndexBadge{1}\,事实上，若$x=x_0$为曲线$y=f(x)$的极值点，则只有以下两种情况：\par
+ \advance\parindent by 5.15mm\BookKNoteItem{minor-l05-extremum-stationary-smooth}\BookDMark{g189bracea}$f'(x_0)=0$，如$y=x^2$在$(0,0)$处的情形，如\BookKPanelFirst{fig-l05-stationary-vs-corner}{5-1}{a}所示．\par
+ \BookKNoteItem{minor-l05-extremum-stationary-corner}\BookDMark{g189braceb}$f'(x_0)$不存在，如$y=|x|$在$(0,0)$处的情形，如\BookKFigPanelRef{fig-l05-stationary-vs-corner}{5-1}{b}所示．%
+ \begin{tikzpicture}[overlay,remember picture]
+  \coordinate(bracea)at([xshift=-5.1mm,yshift=2.5mm]g189bracea);
+  \coordinate(braceb)at([xshift=-5.1mm,yshift=-1.4mm]g189braceb);
+  \coordinate(bracemid)at($(bracea)!.5!(braceb)$);
+  \draw[bookbluecurve] (bracea)..controls++(-1.1mm,0)and++(1.05mm,3.22mm)..([xshift=-.85mm]bracemid)
+    ..controls++(1.05mm,-3.22mm)and++(-1.1mm,0)..(braceb);
+  \node[anchor=east,inner sep=.05mm,align=left]at([xshift=-1.25mm]bracemid){\BookGeoBlue{驻点与}\\[-.35mm]\BookGeoBlue{不可导点}};
+ \end{tikzpicture}\par
+\end{minipage}\hfill
+\begin{minipage}[c]{.255\linewidth}
+ \BookKFig{fig-l05-stationary-vs-corner}{\input{pages/figures/figure-189-stationary-vs-corner}}
+\end{minipage}\par
+\end{booknotetail}
+\end{booknoteowner}
+\begin{booknoteowner}{note-l05-extremum-necessary-only}
+\begin{bookjindexednote}[top=3.0mm,bottom=3.0mm,before skip=2.35mm,after skip=3.6mm]{2}
+\fontsize{9.75bp}{24.15bp}\selectfont$f'(x_0)=\lim\limits_{x\to x_0}\dfrac{f(x)-f(x_0)}{x-x_0}=0$仅能说明在$x\to x_0$时，$f(x)-f(x_0)$为$x-x_0$的高阶无穷小，不能说明$f(x)=f(x_0)$，即当$f'(x_0)=0$时，$f(x)$仍然可能是单调的，所以$f'(x_0)=0$仅为$f(x)$在$x=x_0$处取得极值的必要条件．\par
+\end{bookjindexednote}
+\end{booknoteowner}
+找极值时的两种情况：\BookJRef{minor-l05-extremum-stationary-smooth}{\BookCirc{1}驻点}；\BookJRef{minor-l05-extremum-stationary-corner}{\BookCirc{2}不可导点}．\par
+\vspace{1.15mm}
+\BookGeoMinor{判别极值的第一充分条件}{minor-l05-first-extremum}{first-extremum}{}
+\vspace{1.65mm}
+设$f(x)$在$x=x_0$处\BookDMark{k189nocut}连续，且在$x_0$的\BookDBlueUnderline{k189leftright}{某去心邻域$\mathring U(x_0,\delta)$}（$\delta>0$）内可导．%
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=base west,inner sep=.06mm](k189nocutnote)at([xshift=27mm,yshift=7.8mm]k189nocut)
+  {\BookGeoBlue{排除了间断的情况．}};
+ \node[anchor=south west,inner sep=.06mm,align=left](k189leftrightnote)at([xshift=24.6mm,yshift=6.5mm]k189leftright.north)
+  {\BookGeoBlue{需借助左、右邻域的一阶导数的正}\\[-.24mm]\BookGeoBlue{负来判断这一点处的极值情况}};
+ \draw[bookbluedir]([xshift=8.4mm,yshift=2.50mm]k189nocut)to[out=15,in=202](k189nocutnote.west);
+ \draw[bookbluedir]([xshift=3mm]k189leftright.north east)to[out=48,in=178](k189leftrightnote.west);
+\end{tikzpicture}\par
+\BookCItemReset
+\vspace{1.35mm}\BookCItem{\BookCBoundedLine{\dimexpr\linewidth-2em-4.2mm\relax}{若$x\in(x_0-\delta,x_0)$时，$f'(x)<0$，而$x\in(x_0,x_0+\delta)$时，$f'(x)>0$，则$f(x)$在$x=x_0$处取得极小值；}}{minor-l05-first-minimum}
+\vspace{1.75mm}\BookCItem{\BookCBoundedLine{\dimexpr\linewidth-2em-4.2mm\relax}{若$x\in(x_0-\delta,x_0)$时，$f'(x)>0$，而$x\in(x_0,x_0+\delta)$时，$f'(x)<0$，则$f(x)$在$x=x_0$处取得极大值；}}{minor-l05-first-maximum}
+\vspace{1.60mm}\BookCItem{若$f'(x)$在$(x_0-\delta,x_0)$和$(x_0,x_0+\delta)$内不变号，则点$x_0$不是极值点．}{minor-l05-first-no-extremum}
+\begin{booknote}[top=1.55mm,bottom=1.75mm,before skip=4.6mm,after skip=4.5mm]
+$f(x)$在$x=x_0$处不一定可导，可能出现角点．\hspace{7.55mm}%
+\raisebox{-6.05mm}{\input{pages/figures/figure-189-undifferentiable-turn}}\par
+\end{booknote}
+\BookGeoMinor{判别极值的第二充分条件}{minor-l05-second-extremum}{second-extremum}{}
+\vspace{1.15mm}
+设$f(x)$在$x=x_0$处二阶可导，且\BookDBlueUnderline{k189second}{$f'(x_0)=0$，$f''(x_0)\ne0$}．%
+\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=base west,inner sep=.05mm](k189secondbl)at([xshift=4.5mm,yshift=7.0mm]k189second.north)
+  {\bookkai\color{bookteal}\fontsize{6.9bp}{10.04bp}\selectfont 需借助$x=x_0$一点处的二阶导数的正负，当一点处的信息较强时使用};
+ \draw[bookbluedir](k189second.north)to[out=72,in=188](k189secondbl.west);
+\end{tikzpicture}\par
+\BookCItemReset
+\BookCItem{若$f''(x_0)<0$，则$f(x)$在$x_0$处取得极大值；}{minor-l05-second-maximum}
+\BookCItem{若$f''(x_0)>0$，则$f(x)$在$x_0$处取得极小值．}{minor-l05-second-minimum}
+\vspace{2.35mm}\begin{booknoteowner}{proof-l05-extremum-second}
+借助保号性推导：\par
+设$f''(x_0)=\lim\limits_{x\to x_0}\dfrac{f'(x)-f'(x_0)}{x-x_0}
+=\lim\limits_{x\to x_0}\dfrac{f'(x)}{x-x_0}>0$，由保号性可知：\par
+

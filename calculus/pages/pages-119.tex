@@ -1,0 +1,50 @@
+% 原印119，物理128。首注属解1.7；解1.11到120完。
+\BookFPage{119}\vspace*{-2.10mm}
+\begin{booknote}[top=4.15mm,bottom=4.35mm]
+若想到了\BookFLink{lim-l01-ex-lhopital-pairs}{例1.22}的“当 $x\to0$ 时，$1-\cos^a x\sim\dfrac a2x^2$，$a\ne0$”，则解题就更简单了．
+\end{booknote}
+\end{bookpracticeanswer}
+\vspace{4.1mm}
+\begin{bookpracticeanswer}{008}[$\mathrm e^3$]
+\BookFAnswerCue{解}$\displaystyle\lim_{x\to\infty}\left(\dfrac{x+2}{x-1}\right)^x
+=\lim_{x\to\infty}\left(\dfrac{1+\dfrac2x}{1-\dfrac1x}\right)^x
+=\dfrac{\displaystyle\lim_{x\to\infty}\left(1+\dfrac2x\right)^x}{\displaystyle\lim_{x\to\infty}\left(1-\dfrac1x\right)^x}
+=\dfrac{\mathrm e^2}{\mathrm e^{-1}}=\mathrm e^3$．
+\par\vspace{2.9mm}\begin{booknote}[top=3.05mm,bottom=3.35mm]
+$\displaystyle\lim_{x\to\infty}\left(1+\dfrac a x\right)^{bx+d}=\mathrm e^{ab}$ 是常用的公式．
+\vspace{7.55mm}
+\BookFLeadMath{\hspace{2em}相仿，}{\lim_{x\to\infty}\left(\dfrac{x+a}{x-a}\right)^x
+=\lim_{x\to\infty}\left(\dfrac{1+\dfrac a x}{1-\dfrac a x}\right)^x
+=\dfrac{\displaystyle\lim_{x\to\infty}\left(1+\dfrac a x\right)^x}{\displaystyle\lim_{x\to\infty}\left(1-\dfrac a x\right)^x}
+=\mathrm e^{2a}\text{．}}
+\par\vspace{7.55mm}\indent 上述两种表达式变形是求极限运算的常见技巧，为固定模式的求解方法，应熟记．
+\end{booknote}
+\end{bookpracticeanswer}
+\vspace{2.68mm}
+\begin{bookpracticeanswer}{009}[$\ln\dfrac a b$]
+\BookFAnswerCue{解}利用变量代换．令 $\dfrac1x=t$，则
+\vspace{2.95mm}
+\BookBodyMath{\lim_{x\to+\infty}x\left(a^{\frac1x}-b^{\frac1x}\right)
+ =\lim_{t\to0^+}\dfrac{a^t-b^t}{t}
+ =\lim_{t\to0^+}(a^t\ln a-b^t\ln b)=\ln\dfrac a b(a>0,b>0)\text{．}}
+\end{bookpracticeanswer}
+\vspace{3.95mm}
+\begin{bookpracticeanswer}{010}[$-2$]
+\BookFAnswerCue{解}因为 $f(x)$ 在 $x=0$ 处连续，所以 $\displaystyle\lim_{x\to0^+}f(x)=\lim_{x\to0^-}f(x)=f(0)$．又
+\vspace{3.35mm}
+\BookBodyMath{\lim_{x\to0^+}f(x)=\lim_{x\to0^+}\dfrac{1-\mathrm e^{\tan x}}{\arcsin\dfrac x2}
+  =\lim_{x\to0^+}\dfrac{-\tan x}{\dfrac x2}=-2\text{，}}
+\vspace{3.10mm}
+\BookBodyMath{\lim_{x\to0^-}f(x)=\lim_{x\to0^-}a\mathrm e^{2x}=a\text{，}}
+\par\vspace{2.75mm}\noindent 所以 $a=-2$．
+\end{bookpracticeanswer}
+\vspace{2.76mm}
+\begin{bookpracticeanswer}{011}
+\BookFAnswerCue{解}$f(x+2\pi)=\arcsin[\sin(x+2\pi)]=\arcsin(\sin x)=f(x)$，故 $f(x)$ 以 $2\pi$ 为周期．
+\par\vspace{3.90mm}\indent 当 $x\in\left[-\dfrac\pi2,\dfrac\pi2\right)$ 时，有 $\arcsin(\sin x)=x$；
+\par\vspace{3.45mm}\indent 当 $x\in\left[\dfrac\pi2,\pi\right)$ 时，有 $\pi-x\in\left(0,\dfrac\pi2\right]$，则
+\vspace{2.55mm}
+\BookBodyMath{\arcsin(\sin x)=\arcsin[\sin(\pi-x)]=\pi-x\text{；}}
+\par\vspace{3.36mm}\indent 当 $x\in\left[\pi,\dfrac32\pi\right)$ 时，有 $x-\pi\in\left[0,\dfrac\pi2\right)$，则
+\vspace{3.00mm}
+\BookBodyMath{\arcsin(\sin x)=\arcsin[-\sin(x-\pi)]=\pi-x\text{．}}

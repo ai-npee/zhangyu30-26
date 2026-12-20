@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0mm]
+ \foreach \b in {0,27.3}{
+  \begin{scope}[xshift=\b mm]
+   \draw[bookbluedir](-8.1,0)--(15.1,0)node[bookbluegraph,below]{$x$};
+   \draw[bookbluedir](0,-6.05)--(0,11.7)node[bookbluegraph,left]{$y$};
+   \draw[bookbluecurve,dashed](7.25,-6.0)--(7.25,10.55);
+   \draw[bookbluecurve](0,.40)..controls(4.90,1.76)and(6.42,5.15)..(6.49,9.44);
+   \node[bookbluegraph,below left]at(0,0){$O$};
+   \node[bookbluegraph,below right]at(7.27,0){$x_0$};
+  \end{scope}}
+ \draw[bookbluecurve](9.45,-6.30)..controls(9.97,-2.1)and(11.0,1.0)..(13.7,2.8);
+ \draw[bookbluecurve](34.67,2.8)--(43.0,8.1);
+\end{tikzpicture}

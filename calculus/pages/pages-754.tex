@@ -1,0 +1,51 @@
+% 原印754真正先完结例12证明，子标题③后大青注跨755。
+\BookBTPage{754}{18.55}{.65}
+\BookBSLeft[27.8mm]{\hspace{\parindent}因为}{\frac{7m}{6}
+ =m\BookBTI01{x(3-x)}x\le\BookBTI01{x(3-x)f'(x)}x\le
+ M\BookBTI01{x(3-x)}x=\frac{7M}{6}\text{，}}
+\BookBTGap{4.58}
+\BookBST{所以\(m\le-\dfrac67\le M\)．对\(f'(x)\)利用介值定理，知存在\(\eta\in[0,1]\)，使得\(f'(\eta)=-\dfrac67\)．}
+\end{bookBSSolution}
+\end{bookBSExample}
+\BookBTPace{18.55}
+\BookBTGap{3.75}
+\BookBTIntMinor
+\BookBTGap{2.33}
+对于积分等式与积分不等式，总结来说，有一个核心的处理思想，我把它称为\textbf{黎曼思想}：“分割、近似、求和、取极限”．
+\par\BookBTGap{1.17}
+如证明\(\lim\BookBTM{\BookBTI ab{f(x)}x}=A\)．
+\par\BookBTGap{1.69}
+\BookBScall{optional-intcomp-partition}{bs-map-partition}{\textbf{分割：}}将积分区间分割成若干子区间，这是黎曼思想的出发点，不要试图在整段区间上作近似，而要根据问题分割成若干段，分段作近似．
+\par
+\BookBScall{optional-intcomp-approximation}{bs-map-approx}{\textbf{近似：}}在各个子区间上，构造\(f(x)\)的近似（拟合）对象\(g(x)\)，只要\(g(x)\)的积分极限也为\(A\)，则任务就转化成了证明\(f(x)-g(x)\)的积分极限为\(0\)．
+\par
+\BookBScall{optional-intcomp-summation}{bs-map-sum}{\textbf{求和：}}再将若干积分加回去．
+\par
+\BookBScall{optional-intcomp-limit}{bs-map-limit}{\textbf{取极限：}}取极限即可得证．
+\par\BookBTGap{1.13}
+\begin{bookhcontinuednote}{note-optional-intcomp-riemann-approximation}
+\BookBSnfont{19.65}在近似环节，一般考虑如下方法：
+\par
+\BookBScall{optional-intcomp-fitting}{bs-map-fitting}{(1) 用拟合法：}\(g(x)\)是\(f(x)\)的替身或近似对象，则\(f(x)-g(x)\)的放缩就在掌握之中了，目标明确，放缩两边都是趋于\(0\)即可．
+\par
+如果题设未告知结果\(A\)，或者是不等关系，那就利用题设条件，采取以下办法解决问题．
+\par
+\BookBScall{optional-intcomp-mean-value}{bs-map-mean}{(2) 用中值定理法．}
+\par
+\textbf{注例}\quad 设\(f(x)\)在\([0,1]\)上可导，任意\(x\in(0,1)\)，\(\lvert f'(x)\rvert\le M\)．证明：对于任意的正整数\(n\)，都有
+\BookBTGap{2.32}
+\BookBTR[0pt]{\left|\BookBTI01{f(x)}x-\frac1n\sum_{k=1}^n f\left(\frac{k-1}n\right)\right|\le\frac M{2n}\text{．}}
+\BookBTGap{4.7}
+\BookBSintro{\textbf{证}\quad\(\BookBTM{\BookBTI01{f(x)}x=\sum_{k=1}^n\BookBTI{\frac{k-1}n}{\frac kn}{f(x)}x}\)，记
+ \(S_n=\BookBTM{\dfrac1n\sum_{k=1}^n f\left(\frac{k-1}n\right)}\)．则}
+\BookBTGap{4.23}
+\BookBTR[22.0mm]{0\le\left|\BookBTI01{f(x)}x-S_n\right|
+ =\left|\sum_{k=1}^n\BookBTI{\frac{k-1}n}{\frac kn}{f(x)}x
+ -\sum_{k=1}^n f\left(\frac{k-1}n\right)\cdot\frac1n\right|}
+\BookBTGap{4.25}
+\BookBTR[48.4mm]{\le\sum_{k=1}^n\int_{\frac{k-1}n}^{\frac kn}
+ \left|f(x)-f\left(\frac{k-1}n\right)\right|\BookBTd x}
+\BookBTGap{4.3}
+\BookBTR[48.4mm]{=\sum_{k=1}^n\int_{\frac{k-1}n}^{\frac kn}
+ \big|f'(\xi_k)\big|\left|\left(x-\frac{k-1}n\right)\right|\BookBTd x
+ \ \text{（\(\xi_k\)介于\(\dfrac{k-1}n\)，\(\dfrac kn\)之间）}}

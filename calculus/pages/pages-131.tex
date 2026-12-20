@@ -1,0 +1,52 @@
+% Original printed 131. Note introducing the Heine criterion; Example 2.7; second note continues into 132.
+\BookHPace{18.8}\vspace*{-1.75mm}
+\begin{bookhcontinuednote}{seq-l02-note-heine}
+众所周知，虽然数列极限与函数极限是分别独立定义的，但是海涅定理是联系数列极限与函数极限的桥梁．它指出：在极限存在的条件下，函数极限和数列极限可以相互转化．有些考生可能没有听说过这个定理，但是在不知不觉中我们已经使用它了．
+\BookHGap{1.35}
+\noindent\begin{minipage}[t]{.712\linewidth}\vspace{0pt}\setlength\parindent{2em}
+ \indent 常考\BookCirc{1}当\BookHM{x\to0}时，取\BookHM{x_n=\frac1n}，
+ 即若\BookHM{\lim_{x\to0}f(x)=A}，则\BookHM{\BookHLN f\!\left(\frac1n\right)=A}．\par
+ \BookHGap{.95}
+ \indent\BookHBoxed{\BookCirc{2}当\BookHM{x\to+\infty}时，取\BookHM{x_n=n}，
+ 即若\BookHM{\lim_{x\to+\infty}f(x)=A}，则\BookHM{\BookHLN f(n)=A}．}\par
+ \BookHGap{.75}
+ \indent\BookCirc{3}当\BookHM{x_n\to a}，且\BookHM{x_n\ne a}时，若\BookHM{\lim_{x\to a}f(x)=A}，则\BookHM{\BookHLN f(x_n)=A}．\par
+\end{minipage}\hfill
+\begin{minipage}[t]{.267\linewidth}\vspace{0pt}\centering
+ \input{figures/fig-p131-heine-note.tex}
+\end{minipage}\par
+\end{bookhcontinuednote}
+
+\begin{bookexample}{ex-l02-007}
+当\BookHM{x\to0}时，\BookHM{\frac1x\sin\frac1x}是\BookHBlank．
+\BookHChoiceGrid{无穷大量}{无界量，但不是无穷大量}{有界量，但不是无穷小量}{无穷小量}
+\BookAnalysis{\BookHM{\infty\cdot\sin\infty}型，使用归结原则．}
+\begin{booksolution}
+应选\BookHChoiceRef{B}．
+
+设\BookHM{f(x)=\frac1x\sin\frac1x}，若取\BookHM{x_n=\frac1{n\pi}\to0}，\BookHM{n\to\infty}，
+则\BookHM{f(x_n)=n\pi\cdot\sin(n\pi)=0}，于是\BookHM{\BookHLN f(x_n)=0}；若取
+\BookHM{x'_n=\frac1{(2n+\frac12)\pi}\to0}，\BookHM{n\to\infty}，
+则\BookHM{f(x'_n)=(2n+\frac12)\pi\to+\infty}，\BookHM{n\to\infty}．
+根据归结原则，极限\BookHM{\lim_{x\to0}\frac1x\sin\frac1x}不存在，且当\BookHM{x\to0}时，\BookHM{\frac1x\sin\frac1x}是无界量，但不是无穷大量．
+\end{booksolution}
+\end{bookexample}
+
+\begin{bookhcontinuednote}{seq-l02-note-dirichlet}
+令\BookHM{f(x)=\begin{cases}x^2,&x\text{ 是有理数，}\\0,&x\text{ 是无理数，}\end{cases}}
+事实上，\BookHM{f(x)=x^2D(x)}，其中
+\BookHM{D(x)=\begin{cases}1,&x\text{ 是有理数，}\\0,&x\text{ 是无理数}\end{cases}}
+为狄利克雷函数．有如下结论：
+\BookHNotePart{1}\BookHM{f(x)}在\BookHM{x=0}处连续．
+
+\textbf{证}\quad\textbf{方法一}\quad \BookHM{|D(x)|\le1}，即\BookHM{D(x)}为有界量，
+故\BookHM{\lim_{x\to0}f(x)=\lim_{x\to0}\mathord{\BookBodyHandMark{\BookHM{x^2}}{无穷小量\(\times\)有界量\(=\)无穷小量}D(x)}=0}．
+
+因为\BookHM{f(0)=0}，所以\BookHM{f(x)}在\BookHM{x=0}处连续．
+
+\textbf{方法二}\quad\BookHSqueezeToZero{0}{|f(x)|}{|x^2|+|0|}{x^2}\par
+由夹逼准则得\BookHM{\lim_{x\to0}f(x)=0}，且\BookHM{f(0)=0}，故\BookHM{f(x)}在\BookHM{x=0}处连续．
+\BookHNotePart{2}当\BookHM{x_0\ne0}时，\BookHM{f(x)}一定不连续．
+
+{\fontsize{9.05bp}{16.5bp}\selectfont\xeCJKsetup{CJKecglue=\hskip .047em plus .013em}\textbf{证}\hspace{.75em}使用归结原则：对于\BookHM{\lim_{x\to x_0}f(x)}，当\BookHM x分别取有理数列和无理数列时，极限不同，故极限不存在．\par}
+% The printed last sentence of this same blue note is owned by p132.

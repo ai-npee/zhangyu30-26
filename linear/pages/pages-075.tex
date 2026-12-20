@@ -1,0 +1,30 @@
+% Printed 75, physical 83. Answer 2.1 note continues; answers 2.2 to 2.5.
+\LinCanvasBegin{226}
+\BFNoteBG{0}{3.72}{152.00}{31.98}
+\LTMath{73.85}{8.35}{\BS A^2-\BSId=(\BS A-\BSId)(\BS A+\BSId)\text{，}}
+\LTMath{73.85}{16.42}{(\BS A\pm\BSId)^2=\BS A^2\pm2\BS A+\BSId\text{，}}
+\LTMath{73.85}{24.29}{(\BS A\pm\BSId)^3=\BS A^3\pm3\BS A^2+3\BS A\pm\BSId\text{．}}
+\BFNoteLimit{8.75}{32.37}{140.4}{可见当且仅当矩阵乘积可交换时，我们学习过的代数公式才可扩展到矩阵的情况．}
+\BFRichline{6.65}{42.26}{145.35}{\BEAnswer{2}{(C)}矩阵 \(\BS A\) 的多项式是将多项式 \(f(x)\) 中变量 \(x\) 用矩阵 \(\BS A\) 置换得到，注意其中常数项改为}
+\LTLine{0}{49.72}{\(3\BS A^0=3\BSId\)，计算要严格按照先做幂和数乘运算，再做加法运算的顺序．}
+\LTMathFit{79.23}{60.51}{137.0}{f(\BS A)=\BEAtwo\BEAtwo-5\BEAtwo+3\LinMat{1&0\\0&1}}
+\LTMathFit{79.23}{73.63}{137.0}{=\LinMat{7&-5\\-15&12}-\LinMat{10&-5\\-15&15}+\LinMat{3&0\\0&3}
+ =\LinMat{0&0\\0&0}\text{，}}
+\LTLine{0}{83.34}{故选 (C)．}
+\BFRichline{6.65}{90.56}{145.35}{\BEAnswer{3}{(D)}因为 \(\BS A\BS B\BS C=\BSId\)，即 \(\BS A(\BS B\BS C)=\BSId\)，故方阵 \(\BS A\)
+ 与 \(\BS B\BS C\) 互为逆矩阵，从而有 \((\BS B\BS C)\BS A=\BSId\)，}
+\LTLine{0}{98.18}{即 \(\BS B\BS C\BS A=\BSId\)．}
+\BFNoteBG{0}{106.08}{152.04}{15.69}
+\BFNoteLimit{8.25}{111.76}{141.5}{\ZYThreeNoteBadge\enspace 实际上，\(\BS A\BS B\BS C=\BSId\Leftrightarrow\BS B\BS C\BS A=\BSId
+ \Leftrightarrow\BS C\BS A\BS B=\BSId\)，把 \(\BS A,\BS B,\BS C\) 顺时针围成一圈，任意三者顺时}
+\BFNoteLine{2.13}{119.17}{针相乘都等于 \(\BSId\)．}
+
+\LTLine{6.65}{128.91}{\BEAnswer{4}{(B)}将 \(\BS A\) 的第2行加到第1行得到 \(\BS B\)，即}
+\LTMath{73.63}{141.41}{\BS B=\BEPfour\BS A=\BS P\BS A\text{．}}
+\LTLine{6.65}{154.11}{将 \(\BS B\) 的第1列的 \(-1\) 倍加到第2列得到 \(\BS C\)，即}
+\LTMath{73.63}{166.65}{\BS C=\BS B\BEQfour\BookTransformEquals<6.35mm>{记}\BS B\BS Q\text{．}}
+\LTLine{6.65}{178.84}{因}
+\LTMath{73.63}{191.74}{\BS P\BS Q=\BEPfour\BEQfour=\BEeyeIII=\BSId\text{，}}
+\LTLine{0}{204.42}{故 \(\BS Q=\BSInv{\BS P}\)，从而有 \(\BS C=\BS B\BS Q=\BS B\BSInv{\BS P}=\BS P\BS A\BSInv{\BS P}\)，故应选 (B)．}
+\LTLine{6.65}{212.48}{\BEAnswer{5}{(B)}由 \(r(\BSAdj{\BS A})=1\)，则 \(r(\BS A)=2\)．对 \(\BS A\) 作初等变换，有}
+\LinCanvasEnd

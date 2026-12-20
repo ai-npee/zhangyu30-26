@@ -1,0 +1,24 @@
+% Probability lecture-six vector map/figure helpers.
+\tikzset{
+ probsixtag/.style={anchor=west,zy30 map plate,line width=.28pt,inner xsep=1.43mm,inner ysep=.88mm,
+  minimum height=5.88mm,text=black,font=\ZYThirtyMapTextFace\fontsize{9.15bp}{10.4bp}\selectfont},
+ probsixroot/.style={font=\ZYThirtyMapPrimaryFace\fontsize{9.15bp}{10.4bp}\selectfont},
+ probsixnote/.style={anchor=west,text=annotblue,font=\bookbrush\fontsize{8.05bp}{10.7bp}\selectfont,align=left,inner sep=.12mm},
+ probsixbranch/.style={draw=ruleblue,line width=.48pt},
+ probsixarrow/.style={draw=annotblue,line width=.43pt,-{Straight Barb[length=.90mm]}}}
+\newcommand\probSixBranch[4]{%
+ \draw[zy30 map branch=.48pt](#1.east)--(#2,0|-#1.east) (#2,0|-#3.west)--(#2,0|-#4.west);}
+\newcommand\probSixLeaf[2]{\draw[zy30 map branch=.48pt](#1,0|-#2.west)--(#2.west);}
+\newcommand\probSixNode[4]{\node[probsixtag](#1)at(#2,#3){\probBNineTextLink{map#1}{#1}{#4}};}
+\newcommand\probSixMapRoot[4]{\node[probsixtag,probsixroot](#1)at(#2,#3){\probBNineTextLink{map#1}{#1}{#4}};}
+\newcommand\probSixIID{\overset{\mathrm{iid}}{\sim}}
+\newcommand\probSixMapCircle[3]{\probFigurePoint{#1}\probback{map#1}{\probcue\bookterm{#2}}\enspace#3}
+% Explicit gap for the pairs of printed choices that contain tall displayed limits.
+\newcommand\probTallChoices[5]{%
+ \par\setcounter{probchoice}{0}\noindent\hspace{1.96em}%
+ \probchoicecell{\dimexpr(\linewidth-1.96em)/2\relax}{}{#2}%
+ \probchoicecell{\dimexpr(\linewidth-1.96em)/2\relax}{}{#3}\par
+ \vspace{#1}\noindent\hspace{1.96em}%
+ \probchoicecell{\dimexpr(\linewidth-1.96em)/2\relax}{}{#4}%
+ \probchoicecell{\dimexpr(\linewidth-1.96em)/2\relax}{}{#5}\par}
+\endinput

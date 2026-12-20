@@ -1,0 +1,20 @@
+% A polar line through A with line direction beta; the projection construction is vector.
+\begin{tikzpicture}[zero tail diagram,scale=.94]
+ \coordinate(o)at(0,0);
+ \coordinate(b)at(-10.3,0);
+ \coordinate(a)at(6.0,14.45);
+ \coordinate(m)at($(b)!.545!(a)$);
+ \draw[zero tail axis](o)--(29.5,0)node[below left=.11mm and -.13mm]{$x$};
+ \draw[zero tail curve](b)--($(b)!1.30!(a)$) (a)--(o)--(m);
+ \draw[zero tail dash](b)--(o);
+ \draw[zero tail dash](m)--($(o)!.545!(a)$);
+ \node[below=.26mm]at(o){$O$};
+ \node[above left=.16mm and .13mm]at(m){$M(\rho,\theta)$};
+ \node[right=.46mm]at(a){$A(a,\alpha)$};
+ \node[inner sep=.03mm]at(4.10,1.98){$\alpha$};
+ \node[inner sep=.03mm]at(1.3,5.4){$\alpha$};
+ \node[inner sep=.03mm]at(4.95,7.15){$a$};
+ \node[inner sep=.03mm]at(-7.38,1.84){$\beta$};
+ \node[inner sep=.03mm]at(2.40,9.55){$\beta$};
+ \node[inner sep=.03mm,left=.24mm]at(-.56,3.56){$\rho$};
+\end{tikzpicture}

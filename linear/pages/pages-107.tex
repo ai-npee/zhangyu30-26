@@ -1,0 +1,50 @@
+% Printed 107, physical 115. Exercises 3.2–3.4 answers; the final conclusion continues on 108.
+\LinCanvasBegin{226}
+\BFRichline{6.65}{8.60}{145.35}{\BElevenExerciseA{2}{(C)}首先，当 \(c_1=1\) 时，行列式
+ \(|\BNAlpha1,\BNAlpha2,\BNAlpha3|=-1,\ |\BNAlpha1,\BNAlpha2,\BNAlpha4|=1\)，所以此时向量组 \(\BNAlpha1,\BNAlpha2,\)}
+\LTLine{0}{16.49}{\(\BNAlpha3\) 与 \(\BNAlpha1,\BNAlpha2,\BNAlpha4\) 都线性无关，即选项 (A) 与 (B) 排除．}
+\BFRichline{6.65}{24.56}{145.35}{其次，当 \(c_2=0,\ c_3=c_4=1\) 时，行列式 \(|\BNAlpha2,\BNAlpha3,\BNAlpha4|=-2\)，
+ 即此时向量组 \(\BNAlpha2,\BNAlpha3,\BNAlpha4\) 也是线性无关的，}
+\LTLine{0}{32.29}{选项 (D) 排除，故选 (C)．}
+\BFRichline{6.65}{39.56}{145.35}{事实上，当 \(c_1=0\) 时，知 \(\BNAlpha1\) 为零向量，故 \(\BNAlpha1,\BNAlpha3,\BNAlpha4\) 线性相关；当 \(c_1\ne0\) 时，有}
+\LTMath{75.81}{47.40}{(c_3+c_4)\BNAlpha1-c_1(\BNAlpha3+\BNAlpha4)=\BNZeroVec\text{，}}
+\LTLine{0}{55.57}{所以，对任意的常数 \(c_1,c_3,c_4\) 而言，\(\BNAlpha1,\BNAlpha3,\BNAlpha4\) 都是线性相关的．选 (C)．}
+\BFRichline{6.65}{63.58}{145.35}{\BElevenExerciseA{3}{(C)}若向量组 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 可由 \(\BNAlpha1,\BNAlpha2,\BNAlpha4\) 线性表示，
+ 可知 \(\BNAlpha3\) 可由 \(\BNAlpha1,\BNAlpha2,\BNAlpha4\) 线性表示，所}
+\LTLine{0}{71.67}{以方程组 \(x_1\BNAlpha1+x_2\BNAlpha2+x_3\BNAlpha4=\BNAlpha3\) 有解，其系数行列式}
+\LTMath{73.60}{84.81}{|\BNAlpha1,\BNAlpha2,\BNAlpha4|=\LinDet{\lambda&1&1\\1&\lambda&\lambda\\1&1&\lambda^2}=(\lambda^2-1)^2\text{，}}
+\LTLine{0}{98.25}{当 \(|\BNAlpha1,\BNAlpha2,\BNAlpha4|=(\lambda^2-1)^2\ne0\)，即 \(\lambda\ne1,\ \lambda\ne-1\) 时，
+ \(\BNAlpha3\) 可由 \(\BNAlpha1,\BNAlpha2,\BNAlpha4\) 线性表示．}
+\LTLine{6.65}{111.84}{当 \(\lambda=1\) 时，有
+ \(\displaystyle\BNAlpha1=\BNAlpha2=\BNAlpha3=\BNAlpha4=\LinMat{1\\1\\1}\)，可知 \(\BNAlpha3\) 仍可由 \(\BNAlpha1,\BNAlpha2,\BNAlpha4\) 线性表示；}
+\LTLine{6.65}{124.97}{当 \(\lambda=-1\) 时，对增广矩阵 \(\overline{\BS A}\) 作初等行变换：}
+\LTLine{6.65}{137.44}{\(\overline{\BS A}=[\BNAlpha1,\BNAlpha2,\BNAlpha4:\BNAlpha3]=\)}
+\LTMath{48.65}{137.21}{\BElevenAug{bel-lam0}{3}{3}{4}{-1\&1\&1\&1\\1\&-1\&-1\&1\\1\&1\&1\&-1\\}{%
+ \BElevenRowRule{bel-lam0}{1}{4}\BElevenRowRule{bel-lam0}{2}{4}
+ \BElevenRowArrow{bel-lam0}{east}{1}{2}{1.23}\BElevenRowArrow{bel-lam0}{east}{2}{1}{2.23}}}
+\LTMath{65.88}{137.28}{\to}
+\LTMath{80.20}{137.21}{\BElevenAug{bel-lam1}{3}{3}{4}{1\&-1\&-1\&1\\-1\&1\&1\&1\\1\&1\&1\&-1\\}{%
+ \BElevenRowArrow{bel-lam1}{east}{1}{2}{2.25}\BElevenRowArrow{bel-lam1}{east}{1}{3}{8.35}}}
+\LTMath{104.88}{137.28}{\to}
+\LTMath{119.02}{137.21}{\BElevenAug{bel-lam2}{3}{3}{4}{1\&-1\&-1\&1\\0\&0\&0\&2\\0\&2\&2\&-2\\}{%
+ \BElevenRowRule{bel-lam2}{2}{4}\BElevenRowRule{bel-lam2}{3}{4}
+ \BElevenRowArrow{bel-lam2}{east}{2}{3}{2.12}
+ \BElevenSideCalc{bel-lam2}{2}{12.75}{\times\frac12}\BElevenSideCalc{bel-lam2}{3}{12.75}{\times\frac12}} \text{．}}
+\LTPen{62.05}{129.49}{互\\[-.46mm]换}
+\LTPen{92.25}{125.70}{\((-1)\)倍加至}
+\LTPen{93.12}{130.78}{1倍\\[-.30mm]加至}
+\LTPen{132.14}{135.30}{互\\[-.40mm]换}
+\LTMath{13.22}{156.10}{\to}
+\LTMath{26.96}{156.01}{\BElevenAug{bel-lam3}{3}{3}{4}{1\&-1\&-1\&1\\0\&1\&1\&-1\\0\&0\&0\&1\\}{%
+ \BElevenRowArrow{bel-lam3}{east}{2}{1}{2.62}\BElevenRowArrow{bel-lam3}{east}{3}{2}{2.62}}}
+\LTMath{50.01}{156.10}{\to}
+\LTMath{62.15}{156.01}{\BElevenAug{bel-lam4}{3}{3}{4}{1\&0\&0\&0\\0\&1\&1\&0\\0\&0\&0\&1\\}{}\text{，}}
+\LTPen{40.13}{149.70}{1倍加至}
+\LTPen{40.13}{159.46}{1倍加至}
+\LTLine{0}{169.01}{可知 \(r(\overline{\BS A})=3,\ r(\BS A)=2\)，此时 \(\BNAlpha3\) 不能由 \(\BNAlpha1,\BNAlpha2,\BNAlpha4\) 线性表示．}
+\LTLine{6.65}{182.36}{\BElevenExerciseA{4}{(A)}\(\displaystyle
+ [l\BNAlpha2-\BNAlpha1,m\BNAlpha3-2\BNAlpha2,\BNAlpha1-3\BNAlpha3]=[\BNAlpha1,\BNAlpha2,\BNAlpha3]\BElevenExThirtyFourM\)．}
+\LTLine{6.65}{195.17}{因为 \(\BNAlpha1,\BNAlpha2,\BNAlpha3\) 线性无关，所以 \(r([\BNAlpha1,\BNAlpha2,\BNAlpha3])=3\)，则}
+\LTMathFit{73.16}{208.65}{147.89}{r([l\BNAlpha2-\BNAlpha1,m\BNAlpha3-2\BNAlpha2,\BNAlpha1-3\BNAlpha3])
+ =r\left(\BElevenExThirtyFourM\right)<3\text{（相关），}}
+\LinCanvasEnd

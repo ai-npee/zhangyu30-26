@@ -1,0 +1,83 @@
+% True note continuation: full expectation, conditional properties, then conditional variance.
+\begingroup\let\sfdefault\rmdefault
+\bookbody{9.48}{16.65}\vspace*{-1.0mm}
+\probBSevPanel{25.65mm}{2.55mm}{16.1}
+\noindent 这样便于同学们记忆了．国内外尚无此表述及称呼（确有国外文献提及“eve's law”，但亚当公式多次被称为迭代期望，
+ 且未将“亚当\(\xrightarrow[\text{形成}]{\text{肋骨}}\)夏娃”作为联系两个公式的记忆方法），仅为作者方便记忆而造此称呼，
+ 考生在考场上勿写“亚当”“夏娃”二词，而代以“全期望”“全方差”即可．
+\probBSevEndPanel
+\vspace{6.05mm}
+\probBSevConcept{elective-cond-expectation}{条件数学期望的性质}
+\probAside{\probAt{65.5mm}{55.15mm}{（证明过程不超纲，需要掌握证明，也是最好的习题）}}
+\vspace{1.22mm}
+\probresetcues
+\probBSevRow{\probcue[elect-cond-one]\(E(a\mid Y)=a\)，\(a\)为常数．\quad
+ \probBSevBlue{（\(Y=y\)的条件下，常数的期望还是常数）}}
+\probBSevRow{\probcue[elect-cond-two]\(E[(aX_1+bX_2)\mid Y]=aE(X_1\mid Y)+bE(X_2\mid Y)\)，
+ \(a,\ b\)为常数．\quad\probBSevBlue{（线性性质）}}
+\probBSevRow{\llap{\probBSevStu\probBSevStu\kern.2em}\probPairedCue{elect-cond-three}{elect-cond-proof3}%
+ \probBSevTxt{bsevcondg}{\(E[g(Y)\mid Y]=g(Y)\)}．\quad
+ \probBSevBlue{（重要性质）如：\(E(Y^2\mid Y)=Y^2\)}}
+\probBSevRow{\probcue[elect-cond-four]\(X,\ Y\)独立时，\(E(X\mid Y)=EX\)．}
+\probBSevRow{\probcue[elect-cond-five]\(EX=E[E(X\mid Y)]\)（\hyperref[elective-adam]{亚当公式}）．}
+\probBSevRow{\probPairedCue{elect-cond-six}{elect-cond-proof6}\probBSevTxt{bsevcondgconst}{\(E[g(Y)\cdot X\mid Y]=g(Y)E(X\mid Y)\)}．
+ \probBSevBlue{如：\(E(XY^2\mid Y)=Y^2E(X\mid Y)\)}}
+\probBSevRow{\probPairedCue{elect-cond-seven}{elect-cond-proof7}\probBSevTxt{bsevcondgeq}{\(E[g(Y)\cdot X]=E[g(Y)\cdot E(X\mid Y)]\)}．
+ \probBSevBlue{如：\(E(Y^2X)=E[Y^2\cdot E(X\mid Y)]\)}}
+\probBSevRow{\llap{\probBSevStu\probBSevStu\probBSevStu\kern.2em}\probPairedCue{elect-cond-eight}{elect-cond-proof8}
+ \(E\{[X-E(X\mid Y)]^2\}\le E\{[X-g(Y)]^2\}\)，其中\(g(y)\)取遍所有函数．}
+\probAside{\probBSevWave{bsevcondg}\probBSevWave{bsevcondgconst}\probBSevWave{bsevcondgeq}%
+ \probAt{24.3mm}{112.1mm}{非常重要}}
+\begin{booknote}[height=101.4mm,before skip=3.4mm,after skip=3.8mm,top=1.7mm,bottom=1.5mm]
+\bookbody{9.43}{15.6}
+\probBNineTextLink{elect-cond-proof3}{elect-cond-three}{\bookcircled{3}}的证明，以离散型为例．
+\vspace{.3mm}
+\probBSevRow{当\(Y=y_i\)时，\quad
+ \(h(y_i)=E[g(y_i)\mid Y=y_i]=g(y_i)\cdot\mbox{\probBSevTxt{bsevcondone}{$E(1\mid Y=y_i)$}}=g(y_i),\ i=1,2,\cdots\)，}
+\vspace{.15mm}
+\par\noindent 故\(h(Y)=E[g(Y)\mid Y]=g(Y)\)．
+\vspace{.3mm}
+\probBSevRow{\probBNineTextLink{elect-cond-proof6}{elect-cond-six}{\bookcircled{6}}的证明：
+ \(E[g(Y)\cdot X\mid Y=y]=\mbox{\probBSevTxt{bsevcondtake}{$E[g(y)\cdot X\mid Y=y]$}}=g(y)E(X\mid Y=y)\)，}
+\par\noindent 故
+\probDisplay{E[g(Y)\cdot X\mid Y]=g(Y)E(X\mid Y).}
+\probBSevRow{如\(E(Y\cdot X\mid Y)=YE(X\mid Y)\)．}
+\vspace{.75mm}
+\probBSevRow{\probBNineTextLink{elect-cond-proof7}{elect-cond-seven}{\bookcircled{7}}的证明：
+ \(\mbox{\probBSevTxt{bsevadamproper}{$E[g(Y)\cdot X]=E\{E[g(Y)\cdot X\mid Y]\}$}}
+  \BookTransformEquals{\hyperref[elect-cond-six]{\bookcircled{6}}}E[g(Y)\cdot E(X\mid Y)]\)．}
+\probBSevRow{如\(E(YX)=E[Y\cdot E(X\mid Y)]\)．}
+\vspace{1.04mm}
+\probBSevRow{\probBNineTextLink{elect-cond-proof8}{elect-cond-eight}{\bookcircled{8}}的证明：
+ \(E(X\mid Y)\)表示在已知\(Y\)的条件下，对\(X\)作出的“最好”预测，称为\(X\)关于\(Y\)的回归．}
+\vspace{.68mm}
+\probBSevRow{\(\displaystyle
+ \begin{aligned}
+ E\{[X-g(Y)]^2\}
+ &=E\{[X-E(X\mid Y)+E(X\mid Y)-g(Y)]^2\}\\[1.75mm]
+ &=E\{[X-E(X\mid Y)]^2\}+E\{[E(X\mid Y)-g(Y)]^2\}\\[-.14mm]
+ &\quad+\mbox{\probBSevTxt{bsevcondcross}{$2E\{[X-E(X\mid Y)][E(X\mid Y)-g(Y)]\}$}}\\[1.35mm]
+ &=E\{[X-E(X\mid Y)]^2\}+\mbox{\probBSevTxt{bsevcondnonneg}{$E\{[E(X\mid Y)-g(Y)]^2\}$}}\\[1.6mm]
+ &\ge E\{[X-E(X\mid Y)]^2\}.
+ \end{aligned}\)}
+\end{booknote}
+\probAside{\probBSevAbsWave{93.3}{116.0}{128.8}%
+ \probAt{96.0mm}{129.45mm}{\(=1\)}%
+ \probAt{70mm}{129.1mm}{常数提出来}%
+ \probBSevIto{76}{128.0}{90.8}{129.6}{-12}%
+ \probBSevAbsWave{71.0}{99.2}{139.8}%
+ \probAt{68.2mm}{141.05mm}{常数可以直接提出}%
+ \probBSevAbsWave{32.4}{84.6}{162.5}%
+ \probAt{69mm}{164.1mm}{\hyperref[elective-adam]{亚当公式}\(E\probBSevSlot=E[E(\probBSevSlot\mid Y)]\)}%
+ \probBSevIto{64.6}{162.8}{68.8}{165.05}{-19}%
+ \probBSevAbsWave{50.2}{104.7}{195.3}%
+ \probAt{112mm}{188.0mm}{\(E[g(Y)\cdot E(X\mid Y)]=E[Xg(Y)]\)}%
+ \probBSevIto{103.1}{191.8}{111.8}{189.8}{-25}%
+ \probBSevAbsWave{84.0}{111.7}{203.05}%
+ \probAt{98mm}{203.6mm}{\(\ge0\)}}
+\probBSevConcept{elective-cond-variance}{条件方差}
+\probAside{\probAt{46.3mm}{225.8mm}{（有条件的数字特征）}}
+\vspace{2.0mm}
+\probDisplay{D(X\mid Y)=E(X^2\mid Y)-[E(X\mid Y)]^2\text{．}\quad
+ \text{\bookannotation{（平方的期望－期望的平方）}}}
+\endgroup

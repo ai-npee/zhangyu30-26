@@ -1,0 +1,15 @@
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-15.5,-15.2)rectangle(17.5,17.85);
+\draw[at arrow](-12,0)--(13.8,0)node[at text,below]{\(y\)};
+\draw[at arrow](0,0)--(0,13.05)node[at text,right]{\(z\)};
+\draw[at arrow](0,0)--(-8.85,-8.7)node[at text,below]{\(x\)};
+\node[at text,below right]at(0,0){\(O\)};
+\draw[at blue](-11,-4.05)..controls(-3.0,0.15)and(-9.16,7.85)..(0,7.85)
+ ..controls(9.16,7.85)and(3.0,.15)..(11,-4.05);
+\node[at text,anchor=south](ax550-symL)at(-10.9,8.2){\((x,-y,z)\)};
+\node[at text,anchor=south](ax550-symR)at(12.1,6.55){\((x,y,z)\)};
+\draw[at blue](-6.1,5.6)--(-7.8,8.0) (6.1,5.65)--(8.7,7.3);
+\draw[at blue,{Stealth[length=1.07mm]}-{Stealth[length=1.07mm]}](ax550-symL.north)to[out=32,in=145](ax550-symR.north);
+\node[at text,anchor=south]at(1.25,15.4){左右对称，变的是\(y\)};
+\node[at text,anchor=north]at(1.2,-12.6){同理：上下对称，变的是\\\(z\)；前后对称，变的是\(x\)};
+\end{tikzpicture}

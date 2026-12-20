@@ -1,0 +1,17 @@
+% 原注四象限正负。第一列独宽，上行斜格。
+\begin{tikzpicture}[x=1mm,y=-1mm,inner sep=0pt,
+ every node/.style={font=\BookNoteFont\fontsize{9.65bp}{11.3bp}\selectfont}]
+ \path[use as bounding box](0,0)rectangle(145.2,37.6);
+ \foreach \yy in {0,12.45,18.73,25.02,31.31,37.60}{\draw[bc grid](0,\yy)--(145.2,\yy);}
+ \foreach \xx in {36.35,63.55,90.75,117.95}{\draw[bc grid](\xx,0)--(\xx,37.60);}
+ \draw[bc grid](0,0)--(36.35,12.45);
+ \node[anchor=east]at(34.05,3.22){角 \(\theta\) 所在象限};
+ \node[anchor=west]at(7.80,9.95){函数};
+ \foreach \xx/\w in {49.95/第一象限,77.15/第二象限,104.35/第三象限,131.55/第四象限}{\node at(\xx,6.27){\w};}
+ \foreach \y/\f/\a/\b/\c/\d in {15.60/\sin/+/+/-/-,21.87/\cos/+/-/-/+,28.16/\tan/+/-/+/-,
+                                  34.45/\cot/+/-/+/-}{
+  \node at(18.18,\y){\(\f\theta\)};
+  \node at(49.95,\y){\(\a\)}; \node at(77.15,\y){\(\b\)};
+  \node at(104.35,\y){\(\c\)}; \node at(131.55,\y){\(\d\)};
+ }
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-15,-13.2)rectangle(17.7,18.7);
+ \draw[bookDaxis](-13,0)--(14,0)node[bookDlabel,right]{$x$};
+ \draw[bookDaxis](0,-13)--(0,17.5)node[bookDlabel,above left]{$y$};
+ \draw[bookDline,dashed](-10.5,6.6)--(5.4,6.6);
+ \draw[bookDline] plot[domain=-1.43:.91,samples=40]({8.2*\x},{6.6*exp(\x)});
+ \node[bookDlabel,below left] at (0,0){$O$};
+ \node[bookDlabel,right]at(4.4,16.2){$y=\mathrm e^x$};
+\end{tikzpicture}

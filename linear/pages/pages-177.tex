@@ -1,0 +1,66 @@
+% Printed 177, physical 185. 6.1 and the exact (*) systems beneath the Section II opening.
+\LinCanvasBegin{226}
+\BFRichline{6.65}{4.51}{145.35}{这样，代表二次型的矩阵就不唯一了，不利于研究二次型问题．现在我们立了“规矩”，规定二次}
+\BFRichline{0}{11.29}{151.99}{型的矩阵必须是对称矩阵，代表二次型的矩阵就是唯一的．所以只有对称矩阵才是二次型的矩阵，也只}
+\BFRichline{0}{18.21}{151.99}{有用对称矩阵表达的式子才是二次型的矩阵表达式，上面第
+ \BElevenRefMark{b18-qm3}{real}{\bookpoint{3}} 种形式是按“规矩”写的．}
+\BFRichline{6.65}{25.88}{145.35}{\BFQuestion{b18-ex61}写出三元二次型
+ \(\BEighteenThree=2x_1^2+2x_2^2+2x_3^2-2x_1x_2-2x_2x_3+2x_1x_3\) 的二次型矩阵 \(\BS A\)．}
+\BFRichline{6.65}{34.34}{145.35}{\BFAnswer{b18-ex61}将二次型表示成矩阵形式是基本要求，方法：
+ \(\BS A\) 的主对角线元素 \(a_{ii}\) 是平方项 \(x_i^2\) 的系数，\(a_{ij}\) 是}
+\LTLine{0}{44.98}{混合项 \(x_ix_j\) 的系数的 \(\displaystyle\frac12\)，即}
+\LTMath{72.62}{60.51}{\BEighteenThree=\BEighteenXrow
+ \BFTightMat{b18-177-A}{4.88}{2\&-1\&1\\-1\&2\&-1\\1\&-1\&2\\}{%
+ \draw[overlay,LinR3Pen,dash pattern=on .53mm off .33mm,line width=.14mm,rounded corners=.62mm]
+ ([xshift=-1.46mm,yshift=.14mm]b18-177-A-1-1.center)--
+ ([xshift=-.15mm,yshift=1.43mm]b18-177-A-1-1.center)--
+ ([xshift=1.46mm,yshift=-.14mm]b18-177-A-3-3.center)--
+ ([xshift=.16mm,yshift=-1.46mm]b18-177-A-3-3.center)--cycle;}
+ \BSeventeenXcol\text{，}}
+\LTPen{81.90}{46.06}{平方项前的系数}
+\LinBlueArrow(80.82,51.14)..controls(77.71,48.98)and(78.85,47.33)..(80.87,47.22);
+\LTLine{0}{78.94}{得}
+\LTMath{73.34}{79.01}{\BS A=\BEighteenExampleMatrix\text{．}}
+\LTPen{91.45}{76.59}{\(\BS A\) 的秩即为 \(f\) 的秩}
+\LinBlueArrow(85.95,78.18)--(90.65,78.18);
+\BThirteenMathInk{60.48}{90.98}{f}
+\BThirteenMathInk{82.13}{90.98}{\BS A(=\BS A^{\mathrm T})}
+\draw[LinR3Pen,line width=.128mm,double,{Stealth[length=1.01mm]}-{Stealth[length=1.01mm]}](62.03,91.05)--(75.63,91.05);
+\LTPen{63.02}{93.68}{一一对应}
+\LinBlueArrow(77.11,93.05)--(77.11,96.47);
+\LTPen{71.10}{97.56}{对称矩阵}
+\BThirteenNoteBox{0}{104.84}{152.00}{130.37}
+\BFNoteLimit{8.53}{114.55}{140.88}{\booknoteicon\bookwordspace 系数矩阵 \(\BS A\) 的秩即为二次型 \(f(\BS x)\) 的秩．
+ 比如本题中，\(\displaystyle\BS A=\BEighteenExampleMatrix\)，其秩 \(r(\BS A)=3\)，}
+\BFNoteLine{2.46}{126.03}{故其对应的二次型的秩也是3．}
+\LTSection{0}{141.32}{b18-section-ii}{合同变换，二次型的合同标准形、规范形}
+\LTOriginalQRMark{134.19}{136.37}
+\LTSubTitle{6.65}{158.60}{b18-linear-def}{线性变换的定义}
+\BFRichline{6.65}{170.66}{145.35}{对于 \BEighteenDashMath{n\text{元}}二次型 \(\BEighteenF\)，若令}
+\LTPen{14.72}{165.22}{即 \(n\) 元函数}
+\LTPen{21.31}{174.16}{特殊的 \(n\) 元函数，每一项\\[.52mm]都是二次的}
+\LTPen{64.81}{174.01}{把所有 \(x\) 换成 \(y\)，\(x\) 可以用\\[.54mm]
+ \(y_1,y_2,\ldots,y_n\) 的线性组合表示}
+\LTMath{74.64}{192.94}{\BElevenSystem{x_1=c_{11}y_1+c_{12}y_2+\cdots+c_{1n}y_n,\\
+ x_2=c_{21}y_1+c_{22}y_2+\cdots+c_{2n}y_n,\\
+ \hphantom{x_2=c_{21}y_1+}\cdots\cdots\\
+ x_n=c_{n1}y_1+c_{n2}y_2+\cdots+c_{nn}y_n,}}
+\LTLine{148.61}{192.85}{\BElevenEqMark{b18-lin-x}{linear}{(*)}}
+\BEighteenDashed{52.58}{183.36}{56.45}{204.39}
+\BEighteenDashed{64.18}{183.36}{67.92}{204.39}
+\BEighteenDashed{75.43}{183.36}{79.17}{204.39}
+\BEighteenDashed{93.47}{183.36}{97.09}{204.39}
+\BEighteenDashed{52.58}{183.36}{98.28}{193.51}
+\LTPen{13.97}{184.70}{[补充] 想到二重积分换元\\[.49mm]法中的线性变换}
+\LinBlueArrow(52.01,188.38)--(49.23,188.38);
+\LTPen{13.25}{192.67}{\scalebox{.91}{\(\displaystyle\BElevenSystem{x=au+bv,\\y=cu+dv,}\quad
+ \text{\booknotefont 并且}\quad\LinDet{a&b\\c&d}\ne0\)．}}
+\LTPen{7.90}{204.00}{若 \(\displaystyle\BElevenSystem{x=au+bv,\\y=uv,}\quad\)
+ 则不属于\LinUnderline{线性变换}}
+\LTPen{12.27}{216.27}{这里是乘法}
+\LinBlueArrow(19.12,211.58)..controls(19.40,213.70)and(20.56,215.24)..(21.39,216.16);
+\LTPen{29.68}{214.95}{（只能有加法和数乘）}
+\LTPen{42.51}{220.40}{实数乘变量}
+\LinBlueArrow(48.29,209.96)..controls(48.03,212.68)and(47.13,213.32)..(46.07,214.58);
+\LinBlueArrow(58.93,216.94)..controls(60.19,218.45)and(59.42,221.64)..(58.04,222.20);
+\LinCanvasEnd

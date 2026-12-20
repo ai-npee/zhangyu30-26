@@ -1,0 +1,86 @@
+% p507下半图：真原书独有语义结点，三处附画矢量。
+\begin{tikzpicture}[x=1mm,y=-1mm]
+\path[use as bounding box](0,0)rectangle(151,182);
+\newcommand{\atbranch}[5]{%
+ \coordinate (p-\detokenize{#1})at(#2,0);
+ \draw[at trunk](#1.east)--(#1.east-|p-\detokenize{#1})
+ (#3.west-|p-\detokenize{#1})--(#4.west-|p-\detokenize{#1});
+ \foreach \w in {#5}{\draw[at trunk](\w.west-|p-\detokenize{#1})--(\w.west);}}
+\node[at map,anchor=west](pl)at(14,15){\BookAAPin{map-l17-plane-line-position}\BookATJ{section-l17-plane-line}{空间平面与直线}};
+\node[at map,anchor=west](pos)at(47,15){\BookATMap{position}{minor}{位置关系}};
+\foreach \k/\t/\y in {{point-line-distance}/点到直线的距离/3,{point-plane-distance}/点到平面的距离/11,
+ {line-line}/直线与直线/19,{plane-plane}/平面与平面/27,{plane-vs-line}/平面与直线/35}{
+ \node[at map,anchor=west](\k)at(72,\y){\BookATMap{\k}{part}{\t}};}
+\node[at map,anchor=west](curve)at(14,74){\BookATMap{curves-surfaces}{section}{空间曲线与曲面}};
+\node[at map,anchor=west](curve1)at(47,50){\BookATMap{space-curve}{minor}{空间曲线}};
+\node[at map,anchor=west](sur)at(47,79){\BookATMap{space-surface}{minor}{空间曲面}};
+\foreach \k/\t/\y in {{space-curve-general}/一般式/42,{space-curve-parametric}/参数方程/50,
+ {space-projection}/在坐标面上的投影/58,{surface-equation}/曲面方程/68,{quadrics}/二次曲面/76,
+ {cylinder}/柱面/84,{surface-revolution}/旋转曲面/92}{
+ \node[at map,anchor=west](\k)at(72,\y){\BookATMap{\k}{part}{\t}};}
+\node[at map,anchor=west](geom)at(14,114){\BookATMap{geometry}{section}{\shortstack[l]{多元函数微分学\\的几何应用}}};
+\node[at map,anchor=west](tan)at(47,104){\BookATMap{curve-tangent-normal-plane}{minor}{空间曲线的切线与法平面}};
+\node[at map,anchor=west](surtn)at(47,124){\BookATMap{surface-tangent-normal}{minor}{空间曲面的切平面与法线}};
+\foreach \k/\t/\y in {{curve-tangent-parametric}/参数方程给出/99,{curve-tangent-equations}/方程组给出/107,
+ {surface-tangent-implicit}/隐式给出/120,{surface-tangent-explicit}/显式给出/128}{
+ \node[at map,anchor=west](\k)at(99,\y){\BookATMap{\k}{part}{\t}};}
+\node[at map,anchor=west](field)at(14,154){\BookATMap{field}{section}{场论初步}};
+\foreach \k/\t/\y in {{directional-derivative}/方向导数/138,{gradient}/梯度/146,
+ {directional-gradient}/方向导数与梯度的关系/154,{divergence}/散度/162,{curl}/旋度/170}{
+ \node[at map,anchor=west](\k)at(35,\y){\BookATMap{\k}{minor}{\t}};}
+\draw[at trunk](pl.west)--(10,15)--(10,154)--(field.west);
+\draw[at trunk](10,74)--(curve.west)(10,114)--(geom.west)(pl.east)--(pos.west);
+\atbranch{pos}{68}{point-line-distance}{plane-vs-line}{point-line-distance,point-plane-distance,line-line,plane-plane,plane-vs-line}
+\atbranch{curve}{43}{curve1}{sur}{curve1,sur}
+\atbranch{curve1}{67}{space-curve-general}{space-projection}{space-curve-general,space-curve-parametric,space-projection}
+\atbranch{sur}{67}{surface-equation}{surface-revolution}{surface-equation,quadrics,cylinder,surface-revolution}
+\atbranch{geom}{43}{tan}{surtn}{tan,surtn}
+\atbranch{tan}{95}{curve-tangent-parametric}{curve-tangent-equations}{curve-tangent-parametric,curve-tangent-equations}
+\atbranch{surtn}{95}{surface-tangent-implicit}{surface-tangent-explicit}{surface-tangent-implicit,surface-tangent-explicit}
+\atbranch{field}{32}{directional-derivative}{curl}{directional-derivative,gradient,directional-gradient,divergence,curl}
+\draw[at blue] (100,17)--(101,17)--(101,37)--(100,37);
+\node[at text,anchor=west]at(103,27){主要算向量的夹角};
+\begin{scope}[shift={(23,42)}]
+ \draw[at blue,densely dashed] (-8.2,9.4)--(-8.2,19.4) (8.2,9.4)--(8.2,19.4);
+ \filldraw[fill=bookpaper!74!bookteal,draw=bookteal] (0,19.4) ellipse(8.2 and 3.1);
+ \draw[at blue](-8.2,9.4)arc(180:360:8.2 and 7.4)
+ (8.2,9.4)arc(0:180:8.2 and 3);
+ \draw[at blue,densely dashed](-8.2,9.4)arc(180:360:8.2 and 3);
+ \draw[at arrow](6.8,21.2)--(15.1,23);\draw[at arrow](.5,20.1)--(5.7,27);
+ \node[at text,anchor=west]at(15.2,23){\(\partial D\)};
+ \node[at text,anchor=west]at(6.2,27){\(D\)（平面区域 \(D\)\\的边界线）};
+ \node[at text,anchor=east]at(-10,3.1){找投影：};
+\end{scope}
+\node[at text,anchor=west](down)at(106,46){“投下来”};
+\draw[at arrow](space-projection.north east)to[out=-62,in=105](down.south west);
+\draw[at arrow](space-projection.south east)to[out=153,in=4](47,69);
+\node[at text,anchor=west](curvehint)at(13,82){学会画函数图像};
+\draw[at arrow](curve.south west)--(curvehint.north west);
+\node[at text,anchor=west](cylhint)at(34,88){缺哪个字母就是平行\\于哪个轴的柱面};
+\draw[at arrow](cylinder.west)to[out=169,in=0](cylhint.east);
+\node[at text,anchor=west](spin)at(104,84){“转一圈”};
+\draw[at arrow](surface-revolution.north)to[out=-44,in=164](spin.west);
+\draw[at blue,line width=.46pt]
+ ([xshift=-5.6mm]space-projection.east)ellipse(4.8mm and 2.2mm)
+ ([xshift=5.25mm]surface-revolution.west)ellipse(4.0mm and 2.2mm)
+ ([xshift=-.6mm]tan.center)ellipse(4.5mm and 2.2mm)
+ ([xshift=.9mm]surtn.center)ellipse(5.35mm and 2.25mm);
+\node[at text,anchor=west](cut)at(70,115){“切一刀”};
+\draw[at arrow](tan.south)to[out=34,in=102](cut.north) (surtn.north)to[out=-52,in=91](cut.south);
+\begin{scope}[shift={(134,113)}]
+ \draw[at blue](-8.6,10.9).. controls(-6.5,1)and(1.2,-5.4)..(14.0,-6.7);
+ \draw[at blue](-10.2,8.3)--(8.8,-9.7);
+ \draw[at blue](-5.4,-3)--(-1.3,-5.9)--(1.4,.4)--(-1.4,5.1)--cycle;
+ \draw[at arrow](-2.5,.6)--(4.5,-5.8);
+ \node[at text]at(3.5,-7.3){\(\tau\)};
+\end{scope}
+\draw[at arrow](tan.south east)to[out=20,in=189](124,111);
+\begin{scope}[shift={(117,153)}]
+ \draw[at blue](-13,-2).. controls(-4.3,-13.2)and(4.6,-10.5)..(9,-8.8)
+ --(12.4,-.8)..controls(2.9,-2.8)and(-5.2,-.5)..(-8.1,3.3)--cycle;
+ \draw[at blue](-6.2,-10.7)--(1.5,-12.1)--(4.6,.3)--(-1.3,1.5)--cycle;
+ \draw[at arrow](.6,-6.2)--(2.1,-15.2);
+ \node[at text]at(5,-13.2){\(\symbfit{n}\)};
+\end{scope}
+\draw[at arrow](surtn.south east)to[out=48,in=183](104.5,144.9);
+\end{tikzpicture}

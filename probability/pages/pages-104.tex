@@ -1,0 +1,30 @@
+% Complete the one-dimensional variance facts, followed by the actual reference table and its footnote.
+\bookbody{9.54}{22.15}
+\par 一般地，如果$X_1,\ X_2,\ \cdots,\ X_n$相互独立，$g_i(x)(i=1,\ 2,\ \cdots,\ n)$为$x$的连续函数，则
+\vspace{1.9mm}
+\probDisplay{D\left(\sum_{i=1}^n a_iX_i\right)=\sum_{i=1}^n a_i^2 DX_i,}
+\vspace{4.6mm}
+\probDisplay{D\left[\sum_{i=1}^n g_i(X_i)\right]=\sum_{i=1}^n D[g_i(X_i)]\text{．}}
+\vspace{3.85mm}
+\setcounter{probcue}{5}
+\par\probcue[l4varcenterineq]对任意常数$c$，有$\bookwordanchor{scorevariance}{$DX=E[(X-EX)^2]\leqslant E[(X-c)^2]$}$．
+\probAside{\booklinkaside{scorevariance.south east}{5.4mm}{2.2mm}{-14}{关于$c$的函数}}
+\begin{booknote}[before skip=6.85mm,after skip=5.8mm,top=2.75mm,bottom=2.74mm]
+ \bookbody{9.54}{22.1}
+ \bookterm{证}\hspace{2.5mm}%
+ \makebox[\dimexpr\linewidth-22mm\relax][c]{$\displaystyle\begin{aligned}[t]
+ E[(X-c)^2]&=E(X^2-2cX+c^2)\\[1.5mm]
+ &=E(X^2)-2cEX+c^2\\[1.5mm]
+ &\BookTransformEquals{令}g(c)\text{．}
+ \end{aligned}$}\par
+ \vspace{1.45mm}
+ \probEqPrefix{\hspace{2em}由}{g'(c)=-2EX+2c\BookTransformEquals{令}0,}
+ \vspace{.75mm}
+ \par\noindent 得$c=EX$，又$g''(c)=2>0$，故$c=EX$是$g(c)$的最小值点．
+\end{booknote}
+\par 我们将常用分布的数学期望和方差\probBNineTextLink{l4moment-table-text}{l4moment-table}{列表如下}．
+ \enspace\bookannotation{要记住}
+\vspace{.75mm}
+\probwide{\input{pages/figures/p104-moments-table}}
+\par 注：表中仅列出各分布概率密度的非零区域．
+% Printed 105 starts the new Example 4.1, not part of the present leaf.

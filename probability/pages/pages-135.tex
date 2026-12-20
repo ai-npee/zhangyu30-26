@@ -1,0 +1,54 @@
+% Original subsections t then F, with source Figures 6-2 and 6-3; not a second \chi^2 subsection.
+\bookbody{9.54}{20.45}
+\par\probBTenMapStep{l6t}{$t$分布}．
+\probresetcues
+\par\probcue[p6tconcept]概念．
+\par 设随机变量$X\sim N(0,\ 1)$，$Y\sim\chi^2(n)$，且$X$与$Y$相互独立，则随机变量
+ $t=\bookwordanchor{p6tquot}{$\displaystyle\frac{X}{\sqrt{Y/n}}$}$服从自由度为$n$的$t$分布，记为$t\sim t(n)$．
+\probAside{\probShapeMark{p6tquot}\booklinkaside{p6tquot.south}{2.2mm}{-6.9mm}{-15}{保证上下“公平”}}
+\par\probcue[p6tquantile]上$\alpha$分位数．
+\par 对于给定的$\alpha(0<\alpha<1)$，称满足
+\vspace{1.6mm}
+\probDisplay{P\{t>t_\alpha(n)\}=\alpha}
+\vspace{1.25mm}
+\par\noindent 的$t_\alpha(n)$为$t(n)$分布的上$\alpha$分位数（见\probBNineTextLink{t6-2-text}{t6-2}{图6-2}）．
+\par\probcue[p6tproperties]性质．
+\par a. $t$分布的概率密度$f(x)$的图形关于$x=0$对称（见\probBNineTextLink{t6-3-text}{t6-3}{图6-3}），因此
+\vspace{1.4mm}
+\probDisplay{\bookwordmark{p6tmean}{$Et=0$}(n\geqslant2)\text{．}}
+\probAside{\booklinkaside{p6tmean.south}{4.7mm}{-4.75mm}{-13}{因为$f(x)$为偶函数．}}
+\vspace{3.3mm}
+\par b. 由$t$分布的概率密度$f(x)$图形的对称性，知$P\{t>-t_\alpha(n)\}=P\{t>t_{1-\alpha}(n)\}$，
+故\bookwordanchor{p6tsym}{$t_{1-\alpha}(n)=-t_\alpha(n)$}．
+\probAside{\probShapeMark{p6tsym}\booklinkaside{p6tsym.north}{1.1mm}{6.65mm}{19}{\probheadstars{1}}}
+\par 当$\alpha$值在表中没有时，可用此式求得上$\alpha$分位数．
+\vspace{1.25mm}
+\par\noindent\hspace{23.0mm}%
+ \begin{minipage}[t]{42.7mm}\centering
+  \probStudentDiagram{1}\par\vspace{-.9mm}\probfigurelabel{t6-2}{t6-2-text}
+ \end{minipage}\hspace{22.5mm}%
+ \begin{minipage}[t]{42.7mm}\centering
+  \probStudentDiagram{0}\par\vspace{-.9mm}\probfigurelabel{t6-3}{t6-3-text}
+ \end{minipage}\par
+\probAside{\probAt{69.85mm}{136.1mm}{与标准正态分布类似}
+ \probAt{76.0mm}{159.55mm}{需要查$2$个数：$\alpha,n$}
+ \tikz[remember picture,overlay]{
+  \draw[probsixarrow]([xshift=71.95mm,yshift=-156.7mm]current page.north west)
+   to[out=-62,in=161]([xshift=75.6mm,yshift=-161.0mm]current page.north west);}}
+\vspace{1.35mm}
+\par\probBTenMapStep{l6f}{$F$分布}．
+\probresetcues
+\par\probcue[p6fconcept]概念．
+\par 设随机变量$X\sim\chi^2(n_1)$，$Y\sim\chi^2(n_2)$，且$X$与$Y$相互独立，则
+ $\displaystyle F=\frac{X/n_1}{Y/n_2}$服从自由度为$(n_1,\ n_2)$的$F$分布，
+记为$F\sim F(\bookwordmark{p6fnumerator}{$n_1$},\ \bookwordmark{p6fdenominator}{$n_2$})$，其中$n_1$称为第一自由度，
+$n_2$称为第二自由度．$F$分布的概率密度$f(x)$的图形如\mbox{\probBNineTextLink{f6-4-text}{f6-4}{图6-4}}所示．
+\probAside{\booklinkaside{p6fnumerator.south}{4.15mm}{-8.25mm}{-16}{\shortstack[l]{分子的\\自由度}}
+ \booklinkaside{p6fdenominator.south}{8.15mm}{-5.6mm}{-11}{\shortstack[l]{分母的\\自由度}}}
+\vspace{4.4mm}
+\par\probcue[p6fquantile]上$\alpha$分位数．
+\par 对于给定的$\alpha(0<\alpha<1)$，称满足
+\vspace{1.8mm}
+\probDisplay{P\{F>F_\alpha(n_1,\ n_2)\}=\alpha}
+\vspace{1.45mm}
+\par\noindent 的$F_\alpha(n_1,\ n_2)$为$F(n_1,\ n_2)$分布的上$\alpha$分位数（见\probBNineTextLink{f6-5-text}{f6-5}{图6-5}）．

@@ -1,0 +1,26 @@
+\newcommand\BookRVOptionPlot[1]{%
+\begin{tikzpicture}[x=7.0mm,y=5.30mm,line cap=round,line join=round,font=\fontsize{8.05bp}{9.55bp}\selectfont,baseline=-.65mm]
+ \draw[-{Stealth[length=1.40mm]},line width=.19mm](-1.82,0)--(4.06,0)node[below left,inner sep=.24mm]{$x$};
+ \draw[-{Stealth[length=1.40mm]},line width=.19mm](0,-1.60)--(0,3.72)node[left,inner sep=.36mm]{$F(x)$};
+ \foreach \u in {-1,1,2,3}{\draw[line width=.16mm](\u,0)--(\u,.18);\node[below,inner sep=.49mm]at(\u,0){$\u$};}
+ \node[below left,inner sep=.46mm]at(0,0){$O$};
+ \ifcase#1
+ \or
+  \node[left,inner sep=.38mm]at(0,1){$1$};\draw[line width=.15mm](0,1)--(.17,1);
+  \draw[line width=.21mm](-.77,.88)..controls(-.35,.35)and(-.18,.18)..(0,0)
+   ..controls(.64,-.72)and(1.49,-1.35)..(2,.60)--(3.06,.60);
+ \or
+  \node[left,inner sep=.38mm]at(0,-1){$-1$};\draw[line width=.15mm](0,-1)--(.20,-1);
+  \draw[line width=.21mm](-.91,-.95)--(0,0)..controls(.53,-.60)and(1.57,-2.23)..(1.99,1.77);
+  \draw[line width=.39mm](2,0)--(3,0);
+  \filldraw[fill=white,line width=.18mm](0,0)circle(.45mm) (2,0)circle(.45mm);
+ \or
+  \node[left,inner sep=.38mm]at(0,1){$1$};\draw[line width=.15mm](0,1)--(.17,1);
+  \node[left,inner sep=.38mm]at(0,-1){$-1$};\draw[line width=.15mm](0,-1)--(.17,-1);
+  \draw[line width=.21mm](-1.02,0)--(0,1)..controls(.60,.38)and(1.25,-.13)..(2.17,1.28)--(3.32,1.28);
+ \or
+  \node[left,inner sep=.38mm]at(0,-1){$-1$};\draw[line width=.15mm](0,-1)--(.17,-1);
+  \draw[line width=.21mm](-1.1,-1.02)--(0,0)..controls(.52,-.69)and(.95,-1.13)..(1.62,-.36)
+   ..controls(1.82,-.12)and(2.04,.33)..(2.28,.69)--(3.36,.69);
+ \fi
+\end{tikzpicture}}

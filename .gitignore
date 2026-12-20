@@ -1,0 +1,23 @@
+# Published books and generated output are untracked.
+/dist/
+/编译输出/
+*.pdf
+*.aux
+*.fls
+*.log
+*.out
+*.toc
+*.xdv
+*.synctex*
+__pycache__/
+*.pyc
+
+# Vector illustrations required by XeLaTeX (not full-volume PDFs).
+!/shared/cover/art/course-badge.pdf
+!/shared/cover/art/series-brands.pdf
+!/shared/cover/art/title-calligraphy.pdf
+!/shared/cover/art/volume-cartouche-long.pdf
+!/shared/latex/profiles/30/art/title-leaf-blue-ink.pdf
+!/shared/latex/profiles/30/art/title-leaf-brands.pdf
+!/shared/latex/profiles/30/art/title-leaf-course.pdf
+!/shared/latex/profiles/30/art/title-leaf-publisher.pdf

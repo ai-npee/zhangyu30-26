@@ -1,0 +1,83 @@
+% 第3讲的联合分布函数性质（续），正方象限图与边缘分布。
+\bookbody{9.56}{21.05}
+\setcounter{probcue}{1}
+\par\probcue[l3cdfright]\bookwordanchor{jointrightword}{\bookterm{右连续性}}\quad $F(x,\ y)$是$x,\ y$的右连续函数：
+\probDisplay{\lim_{x\to x_0^+}F(x,\ \bookwordanchor{jointfixedy}{$y$})
+ =F(x_0+0,\ y)=\bookwordanchor{cdfxrightend}{$F(x_0,\ y)$}\text{；}}
+\probDisplay{\lim_{y\to y_0^+}F(x,\ y)=F(x,\ y_0+0)=\bookwordanchor{cdfyrightend}{$F(x,\ y_0)$}\text{．}}
+\probAside{\booklinkaside{jointrightword.south west}{5.2mm}{-7.9mm}{-22}
+ {\shortstack[l]{\hyperref[cdfcontinuous]{一维中$F(x)$}\\也是右连续}}
+ \booklinkaside{jointfixedy.north}{.8mm}{3.78mm}{-26}{固定$y$}
+ \tikz[remember picture,overlay]{
+  \draw[annotblue,line width=.44pt]([xshift=3.9mm,yshift=1.3mm]cdfxrightend.north east)--++(1.4mm,0)
+   coordinate(jointlimitbracetop)--([xshift=5.30mm,yshift=-1.3mm]cdfyrightend.south east)--++(-1.4mm,0);
+  \node[anchor=west,inner sep=0pt]at([xshift=1.0mm,yshift=-.6mm]$(jointlimitbracetop)!.50!([xshift=5.30mm]cdfyrightend.south east)$)
+   {\bookannotation{右极限值$=$函数值，故右连续}};}}
+\par\probcue[l3cdfbounded]\bookterm{有界性}\quad
+ $F(\bookwordmark{jointneginfa}{$-\infty$},\ y)=F(x,\ \bookwordmark{jointneginfb}{$-\infty$})
+ =F(\bookwordmark{jointneginfc}{$-\infty,\ -\infty$})=0$，
+ \bookwordanchor{jointcertain}{$F(+\infty,\ +\infty)=1$}．
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=.05mm](notpossiblejoint)at([xshift=-3.5mm,yshift=-10.8mm]jointneginfa.south)
+ {\bookannotation{\shortstack[l]{有一个负无穷，为不可能事\\件。不可能事件交任何事件都\\是不可能事件}}};
+ \coordinate(negjointcenter)at([yshift=.7mm]notpossiblejoint.north);
+ \foreach \a in {jointneginfa,jointneginfb,jointneginfc}{
+  \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](negjointcenter)to[out=91,in=-63](\a.south);}
+ \node[anchor=west,inner sep=.05mm](certainprobjoint)at([xshift=-.9mm,yshift=-7.1mm]jointcertain.south west)
+ {\bookannotation{$P(X\leqslant+\infty,\ Y\leqslant+\infty)$}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](jointcertain.south west)to[out=-111,in=120](certainprobjoint.north west);
+ \node[anchor=north,inner sep=0pt](certaineventxa)at([xshift=7.30mm,yshift=-5.3mm]certainprobjoint.south west){\bookannotation{必然事件}};
+ \node[anchor=north,inner sep=0pt](certaineventyb)at([xshift=-6.50mm,yshift=-5.3mm]certainprobjoint.south east){\bookannotation{必然事件}};
+ \node[anchor=west,inner sep=0pt](certainintersection)at([xshift=-16.40mm,yshift=-5.1mm]certaineventxa.south)
+ {\bookannotation{必然事件的交集也是必然事件，必然事件的概率为$1$}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](certaineventxa.north)--++(.90mm,3.5mm);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](certaineventyb.north)--++(-.90mm,3.5mm);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](certaineventxa.south)--++(0,-3.3mm);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](certaineventyb.south)--++(0,-3.3mm);}}
+\vspace{23.3mm}
+\begin{booknote}[before skip=3.4mm,after skip=4.75mm,top=2.65mm,bottom=1.75mm]
+ \bookbody{9.52}{20.15}
+ $F(x,\ y)$关于某一个自变量单调不减；$F(x,\ y)$关于某一个自变量右连续；$F(x,\ y)$的两个自变量都趋于正无穷时，概率是$1$．性质\probcircleref{l3cdfmonotone}、\probcircleref{l3cdfright}、\probcircleref{l3cdfbounded}与一维类似．
+\end{booknote}
+\par\probcue[l3cdfnonnegative]\bookterm{非负性}\quad 对任意的
+ \bookwordmark{jointcorners}{$x_1<x_2,\ y_1<y_2$}，\bookwordanchor{cornerifword}{有}
+\probAside{\booklinkaside{cornerifword.east}{4.9mm}{-2.9mm}{0}{点$(x_2,y_2)$在点$(x_1,y_1)$的右上方}}
+\probDisplay{\bookwordmark{fourcornprob}{$P\{x_1<X\leqslant x_2,\ y_1<Y\leqslant y_2\}$}
+ =\bookwordanchor{fourcornFa}{$F(x_2,\ y_2)$}-\bookwordanchor{fourcornFd}{$F(x_2,\ y_1)$}
+ -\bookwordanchor{fourcornFb}{$F(x_1,\ y_2)$}+\bookwordanchor{fourcornFc}{$F(x_1,\ y_1)$}\geqslant0\text{．}}
+\probAside{\booklinkaside{fourcornFa.south west}{3.0mm}{-4.9mm}{-16}{\probFigurePoint{cornerA-text}\hyperref[cornerA-graph]{$F(A)$}}
+ \booklinkaside{fourcornFd.south west}{3.0mm}{-4.9mm}{-16}{\probFigurePoint{cornerD-text}\hyperref[cornerD-graph]{$F(D)$}}
+ \booklinkaside{fourcornFb.south west}{3.0mm}{-4.9mm}{-16}{\probFigurePoint{cornerB-text}\hyperref[cornerB-graph]{$F(B)$}}
+ \booklinkaside{fourcornFc.south west}{3.0mm}{-4.9mm}{-16}{\probFigurePoint{cornerC-text}\hyperref[cornerC-graph]{$F(C)$}}}
+\vspace{8.0mm}
+\probwide{\input{pages/figures/p063-cdf-rectangles}}
+\probAside{\tikz[remember picture,overlay]{
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}]([xshift=8.2mm]fourcornprob.south west)to[out=-53,in=180]([xshift=31.0mm,yshift=-9.05mm]fourcornprob.south west);}}
+\vspace{1.55mm}
+\bookconcept{l3marginal}{边缘分布函数}
+\par 设二维随机变量$(X,\ Y)$的分布函数为$F(x,\ y)$，随机变量\bookwordanchor{margsinglex}{$X$}与\bookwordanchor{margsingley}{$Y$}的分布函数
+ \bookwordanchor{margnamex}{$F_X(x)$}与\bookwordanchor{margnamey}{$F_Y(y)$}分别称为$(X,\ Y)$关于$X$和关于$Y$的\bookterm{边缘分布函数}．由概率性质得
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=west,inner sep=0pt]at([xshift=-1.65mm,yshift=6.5mm]margsinglex.north west){\bookannotation{单独看}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](margsingley.north)to[out=31,in=158](margnamey.north);
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](margsinglex.south)to[out=-32,in=-142](margnamex.south);}}
+\vspace{6.05mm}
+\probDisplay{\begin{aligned}
+ \probboxed{margdefx}{F_X(x)}&=P\{X\leqslant x\}
+ =\bookwordanchor{margprodprob}{$P\{X\leqslant x,$}\ \bookwordmark{margomega}{$Y<+\infty$}\}\\[.85mm]
+ &=\lim_{y\to+\infty}P\{X\leqslant x,\ Y\leqslant y\}\\[.85mm]
+ &=\lim_{y\to+\infty}F(x,\ y)=\probboxed{margshortcut}{F(x,\ +\infty)}\text{．}
+ \end{aligned}}
+\probAside{\tikz[remember picture,overlay]{
+ \node[anchor=east,inner sep=0pt](marprodnote)at([xshift=-4.45mm,yshift=4.12mm]margprodprob.north west)
+ {\bookannotation{即$P(A)=P(A\Omega),\ A=A\Omega$}};
+ \draw[annotblue,line width=.44pt,-{Straight Barb[length=.91mm]}](margprodprob.north west)to[out=140,in=-1](marprodnote.east);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.91mm]}](margdefx.south west)to[out=168,in=10]++(-7.4mm,-1.55mm)
+ node[left,inner sep=.35mm]{\bookannotation{定义没有变}};
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.91mm]}](margomega.south)to[out=-87,in=176]++(4.8mm,-4.1mm)
+ node[right,inner sep=.45mm]{\bookannotation{$\Omega$}};
+ \coordinate(margaltbase)at([yshift=-4.8mm]margshortcut.south);
+ \draw[annotblue,line width=.43pt,-{Straight Barb[length=.91mm]}](margdefx.south)|-(margaltbase)--(margshortcut.south);
+ \node[anchor=north west,inner sep=.10mm]at([xshift=1mm,yshift=-1.25mm]margdefx.south|-margaltbase)
+ {\bookannotation{直接写，不需要中间的过程}};}}
+% 印64以 F_Y 的对应关系继续。

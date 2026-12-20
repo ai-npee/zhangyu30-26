@@ -1,0 +1,46 @@
+% Example 6.10 is genuinely new; Mathematics I and III retain both authentic versions.
+\bookbody{9.54}{17.9}
+\begin{bookexample}\probnewex{prob6-sample-difference}
+\probBFifteenVariant{p610one-q}{p610one-a}{一}设$X_1,\ X_2,\ \cdots,\ X_n$是来自正态总体$X\sim N(\mu,\ \sigma^2)$的简单随机样本，为使
+\vspace{3.7mm}
+\probDisplay{D=k\sum_{i=1}^{n-1}(X_{i+1}-X_i)^2}
+\vspace{3.1mm}
+\par\noindent 成为\bookwordmark{p610unb}{总体方差$\sigma^2$的无偏估计量}，则$k=~(\qquad)$．
+\probAside{\booklinkaside{p610unb.south}{5.2mm}{-4.0mm}{-12}{即$ED=\sigma^2$}}
+\vspace{3.05mm}
+\bookchoices[mode=four]{$\dfrac1{n-1}$}{$\dfrac1n$}{$\dfrac1{2(n-1)}$}{$\dfrac1{2n}$}
+\vspace{3.4mm}
+\probBFifteenAnswer{p610one-a}{p610one-q}应选(C)．
+\vspace{1.25mm}
+\par 由条件知$E(X^2)=\sigma^2+\mu^2$．假如统计量$D$是总体方差$\sigma^2$的无偏估计量，则
+\vspace{3.8mm}
+\probDisplay{\probBFifteenDiffFirst}
+\vspace{3.8mm}
+\par\noindent 于是$k=\dfrac1{2(n-1)}$，故选(C)．
+\vspace{3.1mm}
+\par\probBFifteenVariant{p610three-q}{p610three-a}{三}设$X_1,\ X_2,\ \cdots,\ X_n$是来自正态总体$X\sim N(\mu,\ \sigma^2)$的简单随机样本，记
+\vspace{3.8mm}
+\probDisplay{D=k\sum_{i=1}^{n-1}(X_{i+1}-X_i)^2,}
+\vspace{3.45mm}
+\par\noindent 若$ED=\sigma^2$，则$k=~(\qquad)$．
+\vspace{2.3mm}
+\bookchoices[mode=four]{$\dfrac1{n-1}$}{$\dfrac1n$}{$\dfrac1{2(n-1)}$}{$\dfrac1{2n}$}
+\vspace{4.2mm}
+\probBFifteenAnswer{p610three-a}{p610three-q}应选(C)．
+\vspace{1.25mm}
+\par 由条件知$E(X^2)=\sigma^2+\mu^2$，又$ED=\sigma^2$，则
+\vspace{3.45mm}
+\probDisplay{\probBFifteenDiffFirst}
+\probAside{\probAt{25.55mm}{198.55mm}{$E(X_i^2)=DX_i+(EX_i)^2$}
+ \tikz[remember picture,overlay]{\draw[probsixarrow]
+ ([xshift=83.1mm,yshift=-196.7mm]current page.north west)to[out=161,in=21]
+ ([xshift=32.0mm,yshift=-198.0mm]current page.north west);}}
+\vspace{3.55mm}
+\par\noindent 于是$k=\dfrac1{2(n-1)}$，故选(C)．
+\end{bookexample}
+\vspace{1.9mm}
+\begin{bookexample}\probnewex{prob6-unbiased-weighted}
+设总体$X\sim N(\mu,\ \sigma^2)$，$X_1,\ X_2,\ X_3$是来自总体$X$的简单随机样本，记
+\vspace{1.25mm}
+\probDisplay{\widehat\mu_1=\frac15X_1+\frac3{10}X_2+\frac12X_3,}
+% Example 6.11 continues with the second and third estimate on the next print leaf.

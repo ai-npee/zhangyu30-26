@@ -1,0 +1,59 @@
+% 第一组解5–10。
+\BookBJPage{664}{17.4}{.62}
+\begin{bookBJIntegralAnswer}{005}
+ \BookBJLead{\BookBJInt{\frac{x}{(ax+b)^2}}=\frac1a\BookBJInt{\frac{ax+b-b}{(ax+b)^2}}
+ =\frac1a\BookBJInt{\left[\frac1{ax+b}-\frac b{(ax+b)^2}\right]}}
+ \BookBJGap{4.10}
+ \BookBJCarry[35.8mm]{=\frac1a\cdot\frac1a\BookBJVar{\left[\frac1{ax+b}-\frac b{(ax+b)^2}\right]}{(ax+b)}
+ =\frac1{a^2}\left(\ln\BookBJAbs{ax+b}+\frac b{ax+b}\right)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{7.40}
+\begin{bookBJIntegralAnswer}{006}
+ 当 \(a>0,\ b>0\) 时，\BookBJM{\BookBJDen{ax^2+b}=\frac1{\sqrt{ab}}
+ \BookBJFVar{\left(\sqrt{\frac ab}x\right)}{\left(\sqrt{\frac ab}x\right)^2+1}
+ =\frac1{\sqrt{ab}}\arctan\sqrt{\frac ab}x+C}；\par
+ \BookBJGap{5.40}
+ \indent\BookBJMathFit{当 \(a>0,\ b<0\) 时，\BookBJM{\BookBJDen{ax^2+b}
+ =\BookBJDen{(\sqrt a x+\sqrt{-b})(\sqrt a x-\sqrt{-b})}
+ =\frac1{2\sqrt{-b}}\BookBJInt{\left(\frac1{\sqrt a x-\sqrt{-b}}-\frac1{\sqrt a x+\sqrt{-b}}\right)}}}\par
+ \BookBJGap{5.05}
+ \BookBJCarry[37.3mm]{=\frac1{2\sqrt{-b}}\cdot\frac1{\sqrt a}\left[\BookBJFVar{(\sqrt a x-\sqrt{-b})}{\sqrt a x-\sqrt{-b}}
+ -\BookBJFVar{(\sqrt a x+\sqrt{-b})}{\sqrt a x+\sqrt{-b}}\right]}
+ \BookBJGap{4.80}
+ \BookBJCarry[37.3mm]{=\frac1{2\sqrt{-ab}}\ln\BookBJAbs{\frac{\sqrt a x-\sqrt{-b}}{\sqrt a x+\sqrt{-b}}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.55}
+\begin{bookBJIntegralAnswer}{007}
+ \BookBJLead{\BookBJInt{\frac{x}{ax^2+b}}=\frac1{2a}\BookBJFVar{(ax^2+b)}{ax^2+b}
+ =\frac1{2a}\ln\BookBJAbs{ax^2+b}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.15}
+\begin{bookBJIntegralAnswer}{008}
+ \BookBJLead{\BookBJDen{1-x^2}=\BookBJDen{(1+x)(1-x)}=\frac12\BookBJInt{\left(\frac1{1+x}+\frac1{1-x}\right)}}
+ \BookBJGap{4.40}
+ \BookBJCarry[30.3mm]{=\frac12\BookBJFVar{(1+x)}{1+x}-\frac12\BookBJFVar{(1-x)}{1-x}
+ =\frac12\ln\BookBJAbs{\frac{1+x}{1-x}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.15}
+\begin{bookBJIntegralAnswer}{009}
+ \BookBJLead{\BookBJInt{\frac{x}{1+x^2}}=\frac12\BookBJFVar{(1+x^2)}{1+x^2}=\frac12\ln(1+x^2)+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBJGap{5.55}
+\begin{bookBJIntegralAnswer}{010}
+ \BookBJLead{\BookBJDen{1+x^3}
+ =\BookBJDen{(1+x)(\BookBJqMinus)}
+ =\frac13\BookBJInt{\left(\frac1{1+x}+\frac{2-x}{\BookBJqMinus}\right)}
+ =\frac13\ln\BookBJAbs{1+x}+\frac13\BookBJInt{\frac{-\tfrac12(2x-1)+\tfrac32}{\BookBJqMinus}}}
+ \BookBJGap{4.15}
+ \BookBJCarry[35mm]{=\frac13\ln\BookBJAbs{1+x}-\frac16\BookBJFVar{(\BookBJqMinus)}{\BookBJqMinus}
+ +\frac12\BookBJDen{\BookBJqMinus}}
+ \BookBJGap{4.15}
+ \BookBJCarry[35mm]{=\frac13\ln\BookBJAbs{1+x}-\frac16\ln(\BookBJqMinus)
+ +\frac12\BookBJFVar{\left(x-\frac12\right)}{\left(x-\frac12\right)^2+\left(\frac{\sqrt3}{2}\right)^2}}
+ \BookBJGap{4.15}
+ \BookBJCarry[35mm]{=\frac13\ln\BookBJAbs{1+x}-\frac13\ln\sqrt{\BookBJqMinus}
+ +\frac12\times\frac2{\sqrt3}\arctan\frac{x-\frac12}{\frac{\sqrt3}2}+C}
+ \BookBJGap{4.15}
+ \BookBJCarry[35mm]{=\frac13\ln\frac{\lvert1+x\rvert}{\sqrt{\BookBJqMinus}}+
+ \frac1{\sqrt3}\arctan\frac{2x-1}{\sqrt3}+C\text{．}}
+\end{bookBJIntegralAnswer}

@@ -1,0 +1,64 @@
+% 39续首；40–43完整。本页两小蓝字分别指真第二组14式、16式。
+\BookBOPage{717}{17.1}{3.4}
+ \BookBORow[30mm]{\BookBOFromPrior{5}{39}{原式}=\BookBOT{\frac{t}{\cos^3t}\cdot\cos t}
+  =\BookBOT{\frac{t}{\cos^2t}}=\BookBOT{t\sec^2t}
+  =\BookBODif{t}{\tan t}=t\tan t-\BookBOT{\tan t}}
+ \BookBOGap{4.590}
+ \BookBORow[37.3mm]{=t\tan t+\ln\BookBOA{\cos t}+C
+  =\frac{x\arcsin x}{\BookBOrootOne}+\frac12\ln\BookBOA{1-x^2}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{6.545}
+\begin{bookBJIntegralAnswer}{040}
+ 令\(\arcsin x=t,\ t\in\bigl(-\frac{\pi}2,\frac{\pi}2\bigr)\)，则
+ \(x=\sin t,\ 1-x^2=\cos^2t\)，故\par
+ \BookBOGap{4.803}
+ \BookBORow[22.1mm]{\BookBOOrigin=\BookBOT{\frac{\sin t\cdot t}{\cos^3t}\cdot\cos t}
+  =\BookBOT{\frac{t\sin t}{\cos^2t}}=\int t\,\BookBOD(\cos t)^{-1}
+  =\frac{t}{\cos t}-\BookBOT{\frac1{\cos t}}
+  =\frac{t}{\cos t}-\BookBOT{\frac{\cos t}{\cos^2t}}}
+ \BookBOGap{4.547}
+ \BookBORow[29.0mm]{=\frac{t}{\cos t}-\int\frac{\BookBOD(\sin t)}{1-\sin^2t}
+  =\frac{t}{\cos t}-\frac12\BookBODif{\left(\frac1{1-\sin t}+\frac1{1+\sin t}\right)}{\sin t}}
+ \BookBOGap{4.547}
+ \BookBORow[29.0mm]{=\frac{t}{\cos t}+\frac12\ln\BookBOA{\frac{1-\sin t}{1+\sin t}}
+   =\frac{\arcsin x}{\BookBOrootOne}+\frac12\ln\BookBOA{\frac{1-x}{1+x}}+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.567}
+\begin{bookBJIntegralAnswer}{041}
+ \BookBOLead{\BookBOOrigin=x\BookBOc-\BookBOI{x\left[\frac{\frac1a}{-\sqrt{1-\left(\frac xa\right)^2}}\right]}
+  =x\BookBOc+\BookBOmark{bo-717-one}{\BookBOI{\frac{x}{\BookBOroot}}}}
+ \BookBOrefArc{bo-717-one}{g02-014}{14}[-5.5][4.85][75][193]
+ \BookBOGap{4.633}
+ \BookBORow[29.4mm]{=x\BookBOc-\BookBOroot+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.312}
+\begin{bookBJIntegralAnswer}{042}
+ \BookBOLead{\BookBOOrigin=\frac12\BookBODif{\BookBOc}{x^2}
+  =\frac12x^2\left(\BookBOc\right)-\frac12\BookBODif{x^2}{\BookBOc}}
+ \BookBOGap{4.547}
+ \BookBORow[28.9mm]{=\frac12x^2\BookBOc+
+  \frac12\BookBOmark{bo-717-two}{\BookBOI{x^2\frac1{\BookBOroot}}}}
+ \BookBOrefArc{bo-717-two}{g02-016}{16}[11.4][3.2][22][181]
+ \BookBOGap{4.633}
+ \BookBORow[28.9mm]{=\frac12x^2\BookBOc-
+   \frac12\left(\frac{x}{2}\BookBOroot-\frac{a^2}{2}\BookBOs\right)+C}
+ \BookBOGap{4.633}
+ \BookBORow[28.9mm]{=\frac{x^2}{2}\BookBOc-\frac x4\BookBOroot+\frac{a^2}4\BookBOs+C\text{．}}
+\end{bookBJIntegralAnswer}
+\BookBOGap{5.270}
+\begin{bookBJIntegralAnswer}{043}
+ 令\(\displaystyle t=\BookBOc,\ t\in(0,\pi)\)，则
+ \(\displaystyle\cos t=\frac xa,\ x=a\cos t\)，故\par
+ \BookBOGap{4.292}
+ \BookBORow[13mm]{\BookBOOrigin=\BookBODif{a^2\cos^2t\cdot t}{a\cos t}
+   =-a^3\BookBOT{t\cos^2t\cdot\sin t}
+   =\frac{a^3}{3}\BookBODif{t}{\cos^3t}
+   =\frac{a^3}3t\cos^3t-\frac{a^3}{3}\BookBOT{\cos^3t}}
+ \BookBOGap{4.335}
+ \BookBORow[21.8mm]{=\frac{a^3}3t\cos^3t-\frac{a^3}3\left(\sin t-\frac{\sin^3t}{3}\right)+C
+   =\frac{a^3}3\cdot\BookBOc\cdot\left(\frac xa\right)^3-
+    \frac{a^3}3\cdot\frac{\BookBOroot}a+
+    \frac{a^3}9\frac{(a^2-x^2)^{3/2}}{a^3}+C}
+ \BookBOGap{4.335}
+ \BookBORow[21.8mm]{=\frac{x^3}{3}\BookBOc-\frac{x^2+2a^2}{9}\BookBOroot+C\text{．}}
+\end{bookBJIntegralAnswer}

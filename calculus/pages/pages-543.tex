@@ -1,0 +1,45 @@
+% 球面坐标适用场合b、计算方法、三动作和原“球系太极拳”蓝注。
+\BookAXPage{543}{15.95}{.42}
+\begingroup\renewcommand{\arraystretch}{.89}
+\indent b. 积分区域为 \(\begin{cases}\text{球或球的部分，}\\\text{锥或锥的部分．}\end{cases}\)\par
+\BookAXG{.85}
+\BookAASpread{.46}{%
+ \indent\BookAXSpot{part-l18-spherical-method}{2}计算方法．\par
+ \BookAXG{.45}
+ \indent 令\par
+ \BookAXG{1.8}
+ \BookAXD{\BookNRect{ax543-xyz}{\(\displaystyle\begin{cases}
+ x=r\sin\varphi\cos\theta,\\y=r\sin\varphi\sin\theta,\\z=r\cos\varphi,
+ \end{cases}\)}}
+ \BookNOverlay{
+ \node[at text,anchor=east](ax543-remember)at([xshift=-1.5mm]ax543-xyz.west){记！};
+ \node[at text,anchor=south west](ax543-derive)at([xshift=-7.9mm,yshift=2.05mm]ax543-xyz.north east)
+ {\(x^2+y^2+z^2=r^2\)\\\(z=r\cos\varphi\)\\故 \(x^2+y^2=r^2\sin^2\varphi\)};
+ \draw[at arrow](ax543-xyz.north)to[out=73,in=192](ax543-derive.west);}
+ \BookAXG{1.0}
+ \noindent 则 \(\BookAXdv=\BookNRect{ax543-coeff}{\(r^2\sin\varphi\)}\BookAXd r\BookAXd\varphi\BookAXd\theta\)．\par
+ \BookNOverlay{\node[at text,anchor=north west]at([yshift=-1.4mm]ax543-coeff.south west){测度的倍数};}
+}{
+ \noindent\BookAAPin{note-l18-spherical-three-actions}\BookNMark{ax543-taiji}{\parbox[t]{.997\linewidth}{\raggedright
+ {\bookkai\color{bookteal}\fontsize{7.25bp}{10.25bp}\selectfont 球面坐标系应该是整个高等数学或者说微积分里最复杂的一种计算方法，我们打一套拳来把这个问题解决。\\
+ 第一步，转：从 \(xOz\) 面出发，拉着一扇门绕 \(z\) 轴（从 \(z\) 轴正向向下看）逆时针旋转一周，见\BookAXJ{part-l18-spherical-theta}{a}．\\
+ 第二步，开：从 \(z\) 轴出发，喇叭花开花，伸展运动，从 \(0^\circ\) 开到 \(180^\circ\)，见\BookAXJ{part-l18-spherical-phi}{b}．\\
+ 第三步，穿：从原点发出一条射线，至无穷远处，见\BookAXJ{part-l18-spherical-radius}{c}．\\
+ 这套拳可称为“球系太极拳”，在解决积分问题的同时，舒展筋骨，强身健体。\par}}}\par
+}
+\BookNOverlay{\draw[at arrow](ax543-xyz.east)to[out=41,in=186](ax543-taiji.west);}
+\BookAXG{2.35}
+\indent\BookAAPin{part-l18-spherical-theta}\BookAXJ{diagram-l18-spherical-theta}{a.} 过 \(z\) 轴的半平面与 \(xOz\) 面正向夹角为 \(\theta\)（取值范围 \([0,2\pi]\)）
+ \(\begin{cases}\text{先碰到 }\Omega\text{，记 }\theta_1\text{，}\\\text{后离开 }\Omega\text{，记 }\theta_2\text{．}\end{cases}\)\par
+\BookAXG{1.25}
+\BookNCentre{\BookAAPin{diagram-l18-spherical-theta}\BookAXJ{part-l18-spherical-theta}{\def\BookAXPose{1}\BookAXArt{p543-spherical-actions}}}\par
+\BookAXG{1.35}
+\indent\BookAAPin{part-l18-spherical-phi}{\fontsize{9.70bp}{15.95bp}\selectfont \BookAXJ{diagram-l18-spherical-phi}{b.} 顶点在原点，以 \(z\) 轴为中心轴的圆锥面半顶角为 \(\varphi\)（取值范围 \([0,\pi]\)）
+ \(\begin{cases}\text{先碰到 }\Omega\text{，记 }\varphi_1(\theta)\text{，}\\\text{后离开 }\Omega\text{，记 }\varphi_2(\theta)\text{．}\end{cases}\)\par}
+\BookAXG{.9}
+\BookNCentre{\BookAAPin{diagram-l18-spherical-phi}\BookAXJ{part-l18-spherical-phi}{\def\BookAXPose{2}\BookAXArt{p543-spherical-actions}}}\par
+\BookAXG{1.20}
+\indent\BookAAPin{part-l18-spherical-radius}\BookAXJ{diagram-l18-spherical-radius}{c.} 从原点出发画一条长为 \(r\) 的线（取值范围 \([0,+\infty)\)）
+ \(\begin{cases}\text{先碰到 }\Omega\text{，记 }r_1(\varphi,\theta)\text{，}\\\text{后离开 }\Omega\text{，记 }r_2(\varphi,\theta)\text{．}\end{cases}\)\par
+\BookAXG{.9}
+\BookNCentre{\BookAAPin{diagram-l18-spherical-radius}\BookAXJ{part-l18-spherical-radius}{\def\BookAXPose{3}\BookAXArt{p543-spherical-actions}}}\par\endgroup

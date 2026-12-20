@@ -1,0 +1,53 @@
+% 原印 69。承反正弦 / 反余弦蓝注；例1.12 的解延至印70。
+\BookBodyNotePoint 反三角函数的恒等式有
+\par\noindent\hspace{13.8mm}%
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+ \draw[bookbluedir](60.2,5.1)to[bend left=11](106.5,6.65);
+ \node[anchor=north west,align=left,bookbluegraph]at(92.4,4.05){%
+ \BookSmallHand{$\sin(\arccos x)=\sqrt{1-x^2}$，$x\in[-1,1]$．}\\
+ \BookSmallHand{令 $t=\arccos x\in[0,\pi]$．}\\
+ \BookSmallHand{则 $x=\cos t$，$\sin t\geq0$．}\\
+ \BookSmallHand{又 $\sin^2t+\cos^2t=1$．}\\
+ \BookSmallHand{因此 $\sin t=\sqrt{1-x^2}$．}\\
+ \BookSmallHand{即 $\sin(\arccos x)=\sqrt{1-x^2}$．}};
+\end{tikzpicture}
+\resizebox{90.9mm}{!}{$\sin(\arcsin x)=x\text{，}\ x\in[-1,1]\text{，}\ \sin(\arccos x)=\sqrt{1-x^2}\text{，}\ x\in[-1,1]\text{；}$}\par
+\vspace{2.2mm}
+\noindent\hspace{13.8mm}\resizebox{90.9mm}{!}{$\cos(\arccos x)=x\text{，}\ x\in[-1,1]\text{，}\ \cos(\arcsin x)=\sqrt{1-x^2}\text{，}\ x\in[-1,1]\text{；}$}\par
+\vspace{2.5mm}
+\BookBodyMath{\arcsin(\sin x)=x,\ x\in\left[-\dfrac\pi2,\dfrac\pi2\right]\text{；}}
+\vspace{2.6mm}
+\BookBodyMath{\arccos(\cos x)=x,\ x\in[0,\pi]\text{；}}
+\vspace{2.7mm}
+\BookBodyMath{\arcsin x+\arccos x=\dfrac\pi2(-1\leq x\leq1)\text{．}}
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=1mm]
+ \draw[bookbluedir](88.9,6.3)to[bend left=15]node[pos=1,right,bookbluegraph]{\BookSmallHand{这个结论记住，证明中值定理处讲．}}(99,8.45);
+\end{tikzpicture}%
+\vspace{2.15mm}
+\BookBodyNotePoint 特殊函数值：
+\BookBodyMath{\arcsin0=0,\ \arcsin\dfrac12=\dfrac\pi6,\ \arcsin\dfrac{\sqrt2}{2}=\dfrac\pi4,\
+ \arcsin\dfrac{\sqrt3}{2}=\dfrac\pi3,\ \arcsin1=\dfrac\pi2\text{，}}
+\vspace{2.3mm}
+\BookBodyMath{\arccos1=0,\ \arccos\dfrac{\sqrt3}{2}=\dfrac\pi6,\ \arccos\dfrac{\sqrt2}{2}=\dfrac\pi4,\
+ \arccos\dfrac12=\dfrac\pi3,\ \arccos0=\dfrac\pi2\text{．}}
+\end{bookbodycontinuednote}
+\begin{bookexample}{ex-l01-invsine}
+设 $y=\sin x$，$0\leq x\leq2\pi$，求其所有单调区间上的反函数．
+\BookAnalysis{分单调区间，分别讨论反函数（用诱导公式）．}
+\par\noindent\hspace{61mm}\BookBodyBlueInline{只有当 $x$ 落在 $\left[-\dfrac\pi2,\dfrac\pi2\right]$ 上时，才有反函数 $x=\arcsin y$，$y\in[-1,1]$．}
+\vspace{1.15mm}
+\begin{booksolution}
+当 $0\leq x\leq\dfrac\pi2$ 时，对 $y=\sin x$，有 $x=\arcsin y$，$y\in[0,1]$；
+\vspace{1.6mm}
+\par\indent 当 $\dfrac\pi2<x\leq\dfrac{3\pi}{2}$ 时（见\BookBodyFigRef{fig-l01-inv-sine}{}），有
+ $-\dfrac\pi2<x-\pi\leq\dfrac\pi2$，此时
+ $\sin(x-\pi)=-\sin(\pi-x)=-\sin x=-y$，于是有 $x-\pi=-\arcsin y$，故 $x=\pi-\arcsin y$，$y\in[-1,1)$；
+\par\noindent\hspace{81mm}\BookBodyBlueInline{放到主值区间中}
+\vspace{1.45mm}
+\par\indent 当 $\dfrac{3\pi}{2}<x\leq2\pi$ 时（见\BookBodyFigRef{fig-l01-inv-sine}{}），有
+ $-\dfrac\pi2<x-2\pi\leq0$，此时 $\sin(x-2\pi)=\sin x=y$，于是有 $x-2\pi=\arcsin y$，故
+\BookBodyMath{x=2\pi+\arcsin y,\ y\in(-1,0]\text{．}}
+\vspace{1.35mm}
+\begin{bookbodyfigure}{fig-l01-inv-sine}
+\input{pages/figures/figure-pages-069-001}
+\end{bookbodyfigure}

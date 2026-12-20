@@ -1,0 +1,54 @@
+% 原印580：例18.29同一分析和解，后新六“空间第二型曲线积分的计算”。
+\BookBAPage{580}{16.65}{.26}
+\BookBAG{3.25}
+\BookBAD{{}=4\BookBAII{\substack{x^2+y^2\leqslant1\\x,y\geqslant0}}
+ {\BookBARect{ba580-xy}{\(xy\)}\BookBAxy}
+ +\BookBAII{\substack{x^2+y^2\leqslant1\\x,y\geqslant0}}{xy(x^2+y^2)^2(-\BookBAxy)}
+ =\frac14\text{，}}
+\BookBAArrow{ba580-xy.north east}{19.3}{4.55}{west}{25}{199}
+ {\(\displaystyle|xy|z^2\xrightarrow[x,y\geqslant0]{z=1}xy\)}
+\BookBAG{1.72}
+\noindent 其中 \(\Sigma_1\) 为\BookBAFigRef{025}所示卦限的上面，\(\Sigma_2\) 为\BookBAFigMention{025}所示卦限的侧面．\par
+\BookBAG{1.12}
+\indent 本题也可利用\BookBAJ{formula-l18-gauss}{高斯公式}去解题．方法见解．\par
+\BookBASolution{029}
+\begin{booksolution}
+由题设得，
+ \BookBAM{I=\BookBAC\Sigma{|xy|z^2\BookBAxy}+\BookBAC\Sigma{|x|y^2z\BookBAyz}
+ \BookTransformEquals{记} I_1+I_2}，如\BookBAFigMention{025}所示，则\par
+\BookBAG{2.1}
+\BookBAIn{110}{\BookBAD{\begin{aligned}
+ I_1&\BookTransformEquals[\BookBAJ{formula-l18-gauss}{公式}]{\BookBAJ{formula-l18-gauss}{高斯}}
+ \BookBAIII\Omega{|xy|\cdot2z\BookBAdv}=\BookBAIII\Omega{2|xy|z\BookBAdv}\\[4mm]
+ &=8\BookBAIII{\substack{\Omega\\x,y\geqslant0}}{xyz\BookBAdv}
+ =8\BookBAII{\substack{x^2+y^2\leqslant1\\x,y\geqslant0}}
+ {\BookBAd\sigma}\int_{x^2+y^2}^1xyz\BookBAz\\[3.2mm]
+ &=4\BookBAII{\substack{x^2+y^2\leqslant1\\x,y\geqslant0}}{xy[1-(x^2+y^2)^2]\BookBAd\sigma}\\[3.0mm]
+ &=4\int_0^{\pi/2}\BookBAd\theta\int_0^1r^2\cos\theta\sin\theta(1-r^4)r\BookBAd r=\frac14\text{．}
+ \end{aligned}}}
+\BookBAFixed{130.5}{81.1}{\begin{minipage}[t]{39mm}\BookBAFig{025}{fig-025}\end{minipage}}
+\BookBAG{3.13}
+\indent \(I_2\) 不能用\BookBAJ{formula-l18-gauss}{高斯公式}，因 \BookBAM{\frac{\partial}{\partial x}(|x|y^2z)} 在 \(x=0\) 处不存在．而在点 \((x,y,z)\) 与点 \((-x,y,z)\) 处的通量分别为
+ \(|x|y^2z\BookBAyz\) 与 \(|x|y^2z(-\BookBAyz)\)，又在面 \(z=1\) 上 \(\BookBAz=0\)，故
+ \BookBAM{I_2=\BookBAC\Sigma{|x|y^2z\BookBAyz}=0}．于是 \BookBAM{I=\frac14}．\par
+\end{booksolution}
+\end{bookexample}
+\BookBAPace{16.9}
+\BookBAG{5.65}
+\BookBAMajor{空间第二型曲线积分的计算}{curve-second-space}
+\BookBAG{6.50}
+\BookBACirc{part-l18-curve-second-space-parametric}{1}一投二代三计算．（基本方法）\par
+\BookBAG{2.08}
+\indent 设 \(\Gamma:\begin{cases}x=x(t),\\y=y(t),\\ z=z(t),\end{cases}\ t:\alpha\to\beta\)，则有\par
+\BookBAG{2.85}
+\BookBAD{\begin{aligned}
+ &\BookBAI{\Gamma}{P\BookBAx+Q\BookBAy+R\BookBAz}\\[1.80mm]
+ &\quad=\int_\alpha^\beta\{P[x(t),y(t),z(t)]x'(t)+Q[x(t),y(t),z(t)]y'(t)
+       +R[x(t),y(t),z(t)]z'(t)\}\BookBAd t\text{．}
+ \end{aligned}}
+\BookBAG{2.30}
+\BookBACirc{part-l18-stokes-formula}{2}\BookBAMark{ba580-stokes}{用\BookBAJ{formula-l18-stokes}{斯托克斯公式}．}\par
+\BookBAArrow{ba580-stokes.east}{7.15}{-.27}{west}{-1}{180}{实现边界与内部的转换}
+\BookBAG{1.09}
+\indent 设 \(\Omega\) 为某空间区域，\(\Sigma\) 为 \(\Omega\) 内的分片光滑有向曲面片，\(\Gamma\) 为逐段光滑的 \(\Sigma\) 的边界，它的方向与 \(\Sigma\) 的法向量成右手系，函数 \(P(x,y,z),Q(x,y,z)\) 与 \(R(x,y,z)\) 在 \(\Omega\) 内具有连续的一阶偏导数，则有斯托克斯公式：\par
+% 右侧推广二维码不复刻；真实公式从581起，无体裁处于未闭。

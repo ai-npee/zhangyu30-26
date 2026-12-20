@@ -1,0 +1,29 @@
+% Original second map on folio 212, independent of the theorem map on 211.
+\begin{tikzpicture}[x=1mm,y=1mm,qlink/.style={draw=bookline!85!bookteal,line width=.27mm},
+ qmap/.style={anchor=west,inner xsep=1.18mm,inner ysep=1.02mm,fill=booknotefill!66!white,
+ draw=bookline!85!bookteal,dash pattern=on .27mm off .27mm,line width=.20mm,
+ font=\bookhei\fontsize{9.1bp}{10.4bp}\selectfont}]
+ \path[use as bounding box](0,-55.5)rectangle(139,1.2);
+ \node[qmap](eqroot)at(9.7,-14.0){\BookQMapNode{eq-root}{section-l06-differential-equality}{微分等式}};
+ \node[qmap](ineqroot)at(9.7,-43.4){\BookQMapNode{ineq-root}{section-l06-differential-inequality}{微分不等式}};
+ \node[qmap](eq1)at(32.5,-2.0){\BookQMapNode{eq-existence}{minor-l06-roots-existence}{零点定理（存在性）}};
+ \node[qmap](eq2)at(32.5,-10.1){\BookQMapNode{eq-uniqueness}{minor-l06-roots-uniqueness}{单调性（证唯一性）}};
+ \node[qmap](eq3)at(32.5,-18.2){\BookQMapNode{eq-rolle}{minor-l06-rolle-words}{罗尔原话}};
+ \node[qmap](eq4)at(32.5,-26.3){\BookQMapNode{eq-odd}{minor-l06-odd-real-root}{实系数奇次方程至少有一个实根}};
+ \node[qmap](in1)at(36.0,-36.5){\BookQMapNode{ineq-properties}{minor-l06-inequality-properties}{用函数性态证明}};
+ \node[qmap](in2)at(36.0,-44.6){\BookQMapNode{ineq-constants}{minor-l06-inequality-constant}{用常数变量化证明}};
+ \node[qmap](in3)at(36.0,-52.7){\BookQMapNode{ineq-mean}{minor-l06-inequality-mean}{用中值定理证明}};
+ \draw[qlink](eqroot.west)--(5.9,-14.0)--(5.9,-43.4)--(ineqroot.west);
+ \draw[qlink](eqroot.east)--(29.4,-14.0) (29.4,-2.0)--(29.4,-26.3)
+ foreach \s in {eq1,eq2,eq3,eq4}{ (29.4,-2.0 |- \s.west)--(\s.west)};
+ \draw[qlink](ineqroot.east)--(33.2,-43.4) (33.2,-36.5)--(33.2,-52.7)
+ foreach \s in {in1,in2,in3}{(33.2,-36.5 |- \s.west)--(\s.west)};
+ \node[n-blue-note,anchor=north west]at([xshift=.12mm,yshift=-1.5mm]eqroot.south west){\BookHCyan{方程的根、函}\\\BookHCyan{数的零点、曲}\\\BookHCyan{线的交点}};
+ \node[n-blue-note,anchor=north west]at([xshift=.12mm,yshift=-.75mm]ineqroot.south west){\BookHCyan{数学一综合题中}\\\BookHCyan{的一个小步骤}};
+ \draw[hline,rounded corners=.24mm]([xshift=1.22mm]eq1.east)--++(.69mm,0)--++(0,-8.1mm)--++(-.69mm,0);
+ \node[n-blue-note,anchor=west]at([xshift=3.1mm,yshift=-4.15mm]eq1.east){\BookHCyan{配合起来考}};
+ \node[n-blue-note,anchor=west]at([xshift=2.2mm]eq3.east){\BookHCyan{\BookStar\,罗尔定理的推论}};
+ \node[n-blue-note,anchor=west]at([xshift=1.25mm]eq4.east){\BookHCyan{结论}};
+ \node[n-blue-note,anchor=west]at([xshift=1.2mm]in1.east){\BookHCyan{\BookStar\,首先考虑研究辅助函数 $F(x)$ 的凹凸性、最值、正负}};
+ \node[n-blue-note,anchor=west]at([xshift=1.2mm]in3.east){\BookHCyan{\BookStar\,中值 $\xi$，$a<\xi<b$，$f(a)\underset{(>)}{<} f(\xi)\underset{(>)}{<} f(b)$}};
+\end{tikzpicture}

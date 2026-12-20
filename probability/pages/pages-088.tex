@@ -1,0 +1,35 @@
+% Example 3.11 method two concludes before the genuine third practice divider.
+\bookbody{9.54}{21.75}
+\probDisplay{f(x)=\begin{probcompactcases}\dfrac1{b-a},&a\leqslant x\leqslant b,\\0,&\text{其他},\end{probcompactcases}}
+\vspace{2.7mm}
+\probDisplay{f(y)=\begin{probcompactcases}\dfrac1{b-a},&a\leqslant y\leqslant b,\\0,&\text{其他},\end{probcompactcases}}
+\par\noindent 所以$(X,\ Y)$的概率密度为
+\vspace{2.4mm}
+\probDisplay{f(x,y)=\begin{probcompactcases}\dfrac1{(b-a)^2},&a\leqslant x\leqslant b,\ a\leqslant y\leqslant b,\\0,&\text{其他}.\end{probcompactcases}}
+\vspace{1.9mm}
+\par 由$(X,\ Y)$的取值区域$\{(x,y)\mid a\leqslant x\leqslant b,\ a\leqslant y\leqslant b\}$，可知$Z=\max\{X,\ Y\}$的取值区间为$[a,\ b]$．
+\par 当$z<a$或$z>b$时，有$f_Z(z)=0$．
+\par 当$a\leqslant z\leqslant b$时，有
+\probDisplay{\begin{aligned}
+ F_Z(z)&=P\{Z\leqslant z\}=P\{\max\{X,\ Y\}\leqslant z\}=P\{X\leqslant z,\ Y\leqslant z\}\\[4.8mm]
+ &=\iint_{x\leqslant z,\ y\leqslant z}f(x,y)\,\mathrm dx\,\mathrm dy=\int_a^z\mathrm dx\int_a^z\frac1{(b-a)^2}\,\mathrm dy\\[4.8mm]
+ &=\frac{(z-a)^2}{(b-a)^2},
+ \end{aligned}}
+\vspace{1.8mm}
+\par\noindent 所以
+\probDisplay{f_Z(z)=F'_Z(z)=\frac{2(z-a)}{(b-a)^2}\text{．}}
+\vspace{1.9mm}
+\par 综上，$Z=\max\{X,\ Y\}$的概率密度为
+\probDisplay{f_Z(z)=\begin{probcompactcases}\dfrac{2(z-a)}{(b-a)^2},&a\leqslant z\leqslant b,\\0,&\text{其他}.\end{probcompactcases}}
+\end{booksolution}
+\end{bookexample}
+\vspace{10.85mm}
+\phantomsection\label{practice-three}\pdfbookmark[1]{基础习题精练}{prob-practice-3}
+\probRuleBand{\probpracticeicon}{10.8}{基础习题精练}
+\vspace{8.3mm}
+\probPracticeTab{problems-three}{2}{习题}
+\vspace{5.95mm}
+\begin{probexercise}
+设二维随机变量$(X_1,\ Y_1)$和$(X_2,\ Y_2)$的概率密度分别为$f_1(x,\ y)$与$f_2(x,\ y)$，令
+\probDisplay{f(x,\ y)=af_1(x,\ y)+bf_2(x,\ y),}
+% Original printed 89 finishes this same exercise 3.1.

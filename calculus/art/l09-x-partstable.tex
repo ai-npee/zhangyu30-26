@@ -1,0 +1,19 @@
+% Original pages-284: two-row symbolic differentiation/integration table.
+\begin{tikzpicture}[x=1mm,y=1mm,every node/.style={font=\booknotefang\fontsize{9.8bp}{11.3bp}\selectfont,inner sep=.16mm}]
+ \path[use as bounding box](0,0)rectangle(142.3,15.1);
+ \draw[line width=.22mm](0,0)--(142.3,0)(0,7.54)--(142.3,7.54)(0,15.08)--(142.3,15.08);
+ \foreach \x in {37.72,58.64,79.56,100.48,121.40}{\draw[line width=.16mm](\x,0)--(\x,15.08);}
+ \node at(18.65,11.32){\(u\) 的各阶导数};
+ \node at(18.65,3.74){\(v^{(4)}\) 的各阶原函数};
+ \node at(48.18,11.32){$u$};\node at(48.18,3.74){$v^{(4)}$};
+ \node at(69.10,11.32){$u'$};\node at(69.10,3.74){$v^{(3)}$};
+ \node at(90.01,11.32){$u''$};\node at(90.01,3.74){$v''$};
+ \node at(110.94,11.32){$u^{(3)}$};\node at(110.94,3.74){$v'$};
+ \node at(131.86,11.32){$u^{(4)}$};\node at(131.86,3.74){$v$};
+ \foreach \x/\sig in {58.64/\oplus,79.56/\ominus,100.48/\oplus,121.40/\ominus}{
+  \draw[{Stealth[length=.64mm]}-{Stealth[length=.64mm]},line width=.14mm](\x-2.1,8.48)--(\x+.91,5.56);
+  \node[anchor=west]at(\x+.72,7.95){$\sig$};}
+ \draw[{Stealth[length=.64mm]}-{Stealth[length=.64mm]},line width=.14mm](131.9,9.46)--(131.9,5.76);
+ \node[anchor=west]at(132.53,8.34){$\oplus$};
+\end{tikzpicture}
+

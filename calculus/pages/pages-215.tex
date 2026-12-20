@@ -1,0 +1,65 @@
+% 原印215定理6，注2公式组仍开放至216。
+\BookQTop{215}{16.55}{-.63}
+\BookQTheorem{罗尔定理}{006}\BookIMark{p215-heading}\par
+\BookQPortrait{p215-heading}{100.3}{1.15}{p215-rolle-portrait}{}
+\BookHGap{.68}
+\BookICircStart
+设 $f(x)$ 满足 $\begin{cases}
+ \BookQCaseCirc \text{在 }[a,b]\text{ 上连续，}\\[1.12mm]
+ \BookQCaseCirc \text{在 }(a,b)\text{ 内可导，}\\[1.12mm]
+ \BookQCaseCirc f(a)=f(b),
+ \end{cases}$则存在 $\xi\in(a,b)$，使得 \BookNMark{p215-rolle-claim}{$f'(\xi)=0$}．\par
+\BookNAttachedText{p215-rolle-claim}{p215-allthree}{east}{1.05}{8.90}{south east}{\BookHCyan{三个条件同时满足才可以}}
+\BookNArrow{p215-rolle-claim.north}{p215-allthree.south}{18}
+\BookHGap{.70}
+\BookNLeft{38.3}{\BookNMark{p215-rolle-graph}{\BookQAsset{p215-rolle-limits}}}
+\BookQResetNotes
+\begin{bookqnumberednote}{note-l06-rolle-extension}
+推广的罗尔定理．
+\BookHGap{.58}
+设 $f(x)$ 在 $(a,b)$ 内可导，
+\BookNMark{p215-rolle-limit}{$\displaystyle\lim_{x\to a^+}f(x)=\lim_{x\to b^-}f(x)=A$}，
+则在 $(a,b)$ 内至少存在一点 $\xi$，使 $f'(\xi)=0$，
+其中区间 $(a,b)$ 可以是有限区间也可以是无穷区间，$A$ 可以是有限数也可以是无穷大．
+\BookNOverlay{\draw[harr](p215-rolle-limit.north)to[out=90,in=270]([xshift=-26mm]p215-rolle-graph.south);}
+\end{bookqnumberednote}
+\BookHGap{2.05}
+\begin{bookqnumberednote}{note-l06-rolle-methods}
+罗尔定理的使用往往需要构造辅助函数，其方法总结如下．
+\BookNNotePartStart
+\BookHGap{.25}
+\indent\BookNNotePart 简单情形：题设 $f(x)$ 即为辅助函数（研究对象）．\par
+\BookHGap{.35}
+\indent\BookNNotePart \BookNMark{p215-complex}{复杂情形}．\par
+\BookNArrowNote{p215-complex}{46.0}{-.6}{west}{east}{\BookHCyan{一般不用 $f$，而用一个神秘的“$F$”——辅助函数．}}
+\BookICircStart
+\indent\BookICirc[rolle-l06-product]乘积求导公式 $(uv)'=u'v+uv'$ 的逆用．\par
+\BookQLetters
+\BookHGap{.37}
+\indent\BookQLetter[rolle-l06-product-square]$[f(x)f(x)]'=[f^2(x)]'=2f(x)\cdot f'(x)$．\par
+\BookHGap{.35}
+见到 \BookNUnder{p215-see-square}{$f(x)f'(x)$}，令 \BookNUnder{p215-set-square}{$F(x)=f^2(x)$}．\BookHCyan{逆运算}
+\BookHGap{.37}
+\indent\BookQLetter[rolle-l06-product-derivative]$[f(x)\cdot f'(x)]'=[f'(x)]^2+f(x)f''(x)$．\par
+\BookHGap{.32}
+见到 $[f'(x)]^2+f(x)f''(x)$，令 $F(x)=f(x)f'(x)$．
+\BookHGap{.32}
+\indent\BookQLetter[rolle-l06-product-exp]$[f(x)\BookNE^{\varphi(x)}]'=f'(x)\BookNE^{\varphi(x)}+f(x)\BookNE^{\varphi(x)}\cdot\varphi'(x)=[f'(x)+f(x)\varphi'(x)]\BookNE^{\varphi(x)}$．\par
+\BookHGap{.33}
+见到 $f'(x)+f(x)\varphi'(x)$，令 $F(x)=f(x)\BookNE^{\varphi(x)}$．
+\BookHGap{.3}
+常考以下情形．
+\BookHGap{.3}
+$\varphi(x)=x\Rightarrow$ 见到 $f'(x)+f(x)$，令 $F(x)=f(x)\BookNE^x$．
+\BookHGap{.3}
+$\varphi(x)=-x\Rightarrow$ 见到 $f'(x)-f(x)$，令 $F(x)=f(x)\BookNE^{-x}$．
+\BookHGap{.3}
+$\varphi(x)=kx\Rightarrow$ 见到 $f'(x)+kf(x)$，令 $F(x)=f(x)\BookNE^{kx}$．
+\BookHGap{.3}
+$(uv)''=u''v+2u'v'+uv''$ 亦有可能考到．
+\BookHGap{.58}
+\indent\BookICirc[rolle-l06-quotient]商的求导公式 $\displaystyle\left(\dfrac uv\right)'=\dfrac{u'v-uv'}{v^2}$ 的逆用．\par
+\BookQLetters
+\BookHGap{.9}
+\indent\BookQLetter[rolle-l06-quotient-x]$\displaystyle\left[\dfrac{f(x)}x\right]'=\dfrac{f'(x)x-f(x)}{x^2}$．\par
+% 原印216续同一注、同一商 a 子项，继而 b/c。

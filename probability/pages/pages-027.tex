@@ -1,0 +1,25 @@
+\bookbody{9.64}{21.8}
+\vspace*{-3.5mm}
+\probPracticeTab{answers-one}{2}{解答}
+\vspace{7.6mm}
+\begin{probanswer}[(D)]
+\bookterm{方法一}（直接法）\enspace 对于选项(D)，由事件运算的\hyperref[demorgan]{对偶律}，有$\overline{\overline A\overline B}=A\cup B=\overline{\varnothing}=\Omega$．
+\par\noindent 而由$A\cup B=\Omega$且$AB=\varnothing$，可见$A$和$B$互为对立事件，即$\overline A=B$，因此(D)正确．
+\par\bookterm{方法二}（排除法）\enspace 前三个选项都不成立，只需分别举出反例．例如，由于$A,\ B,\ C$是任意三个事件，若取$A\ne B$，而$C=\Omega$是必然事件，则$A\cup C=B\cup C$且$A-C=B-C$，但$A\ne B$，从而(A)和(B)不成立．取$A\ne B,\ C=\varnothing$，则$AC=BC$，但$A\ne B$，因此(C)不成立．从而选(D)．
+\begin{booknote}[before skip=3.45mm,after skip=3.25mm,top=2.1mm,bottom=2.2mm]
+本题的结果反映了事件的运算与数的运算的不同之处．
+\end{booknote}
+\end{probanswer}
+\begin{probanswer}[(D)]
+考虑向区间$[0,2]$上掷一随机点的试验．令$A=\{$随机点落入区间$[0,1]$上$\}$，$B=\{$随机点落入区间$[1,2]$上$\}$．显然$P(A)=P(B),\ P(AB)=0$，然而$A\ne B,\ AB\ne\varnothing$．故两个命题均不正确，选(D)．
+\end{probanswer}
+\begin{probanswer}[(A)]
+本题属于\hyperref[conceptclassical]{古典概型}．由于很难套用现有概型模式或公式求解，一个最简单也是最直接的做法是数出总样本数和事件所含样本点数并计算比值，给出答案．事件所含样本点数可借助列表等手段列出各种可能的结果，然后数出事件所含样本点数．由于接连抛两次，每次都可能出现$6$个点数，因此其总样本数为$6^2$．
+\par 方程有实根，即事件$\{B^2-4C\geqslant0\}$，列表如下．
+\vspace{3.15mm}\probwide{\input{pages/figures/p027-root-testing}}
+\vspace{.7mm}
+\par\noindent 其中事件$\{B^2-4C\geqslant0\}$所含样本点数为$19$，则$p=\dfrac{19}{36}$，故本题应选择(A)．
+\end{probanswer}
+\begin{probanswer}[(A)]
+从两个口袋中各取一个球，共有$\probC81\probC{10}{1}$种等可能取法，而两个球颜色相同有两种情况：第一种是从甲口袋取出白球，从乙口袋也取出白球；第二种是从甲口袋取出黑球，从乙口袋也取出黑球，共有$\probC51\probC41+\probC31\probC61$种取法．于是$P\{$取到的两个球颜色相同$\}=\dfrac{5\times4+3\times6}{8\times10}=\dfrac{19}{40}$．
+\end{probanswer}

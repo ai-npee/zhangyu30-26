@@ -1,0 +1,80 @@
+\NeedsTeXFormat{LaTeX2e}[2020/10/01]
+\ProvidesPackage{zhangyu30-workbook-linear}[2026/12/20 Foundation30 linear practice typography]
+\ZYFRUseVolume{linear-workbook}{lawb}
+\newcommand\ZYBOneReturn[2]{\ZYFRLink{#1}{#2}}
+\ExplSyntaxOn
+\NewDocumentCommand\LinWBTocElective{m m m}
+ {\int_set:Nn \l__zyfr_toc_option_int {#1-1}\ZYFRTocElective{#2}{#3}}
+\ExplSyntaxOff
+\newcommand\LinWBTocAlias[2]{\expandafter\def\csname linwbToc@#1\endcsname{#2}}
+\LinWBTocAlias{l1}{lin-ch1}\LinWBTocAlias{l2}{lin-ch2}\LinWBTocAlias{l3}{lin-ch3}
+\LinWBTocAlias{l4}{lin-ch4}\LinWBTocAlias{l5}{lin-ch5}\LinWBTocAlias{l6}{lin-ch6}
+\LinWBTocAlias{elective}{lin-elective}
+\LinWBTocAlias{e1}{lin-opt-section-1}\LinWBTocAlias{e2}{lin-opt-section-2}
+\LinWBTocAlias{e6}{lin-opt-section-6}\LinWBTocAlias{e7}{lin-opt-section-7}
+\LinWBTocAlias{e9}{lin-opt-section-9}\LinWBTocAlias{e10}{lin-opt-section-10}
+\newcommand\LinWBTocRef[2]{%
+ \ifcsname linwbToc@#1\endcsname
+ \edef\LinWBTocTarget{\csname linwbToc@#1\endcsname}\expandafter\WBRef\expandafter{\LinWBTocTarget}{#2}%
+ \else #2\fi}
+\renewcommand\WBFrontmatter{%
+ \pagenumbering{roman}%
+ \ZYUJFrontCover{30-linear}[{\pdfbookmark[0]{封面}{wb-linear-cover}}]%
+ \begingroup\let\ZYFRLink\LinWBTocRef\ZYFRTableOfContents\endgroup%
+ \clearpage\pagenumbering{arabic}\global\ZYBOneBodytrue\bookopeningfalse}
+\renewcommand\WBChapterOutlineTitle[3]{\if\relax\detokenize{#2}\relax#3\else 第#2讲\space #3\fi}
+\newcommand\LinWBChapterCanvas[1]{\par\noindent
+ \begin{tikzpicture}[x=1mm,y=-1mm]
+  \path (0,0) rectangle (\linewidth,22);
+  #1
+ \end{tikzpicture}\par\smallskip}
+\newif\ifLinWBElective
+% The workbook engine already owns the elective bookmark and its children.
+\newcommand\LinWBIgnoreNativeBookmark[2][]{}
+\renewcommand\WBChapterTitle[3]{%
+ \if\relax\detokenize{#2}\relax
+  \global\LinWBElectivetrue\gdef\booktitletext{选学内容}%
+  \LinWBChapterCanvas{\begingroup\let\bookmark\LinWBIgnoreNativeBookmark\BTwentyOneScroll\endgroup}%
+ \else
+  \global\LinWBElectivefalse\setcounter{booklecture}{#2}%
+  \gdef\booktitletext{第#2讲\hspace{.70em}#3}%
+  \ifcase#2\relax\or\LinLectureOneHead
+  \or\LinWBChapterCanvas{\begin{scope}[shift={(0,-17)}]\BFRollHere\end{scope}}%
+  \or\LinWBChapterCanvas{\begin{scope}[shift={(0,-17)}]\BEThirdRoll\end{scope}}%
+  \or\LinWBChapterCanvas{\begin{scope}[shift={(0,-14.5)}]\input{sty-art/lecture-4.tex}\end{scope}}%
+  \or\LinWBChapterCanvas{\input{sty-art/lecture-5.tex}}%
+  \or\LinWBChapterCanvas{\input{sty-art/lecture-6.tex}}%
+  \fi
+ \fi}
+\newcommand\LinWBKind{}
+\newcommand\LinWBNumber{}
+% The question marker stays inline within the first actual stem node.
+\renewcommand\WBQuestionMark[2]{\def\LinWBKind{#1}\def\LinWBNumber{#2}}
+\newcommand\LinWBStemMark{%
+ \ifdefstring{\LinWBKind}{exercise}{\textbf{\LinWBNumber}\hspace{3.55mm}}{%
+ \ifdefstring{\LinWBKind}{calculation}{}{\ifLinWBElective
+   \BTwentyOneShortBadge{\LinWBNumber}\hspace{1.82mm}%
+   \else\ZYThreeExampleBadge{\LinWBNumber}\hspace{1.9mm}\fi}}}
+% Bookmarks are attached to exact groups; no printed question list or separator lines.
+% The printed "基础习题精练" and elective subsection remain with their first real question.
+\renewcommand\WBGroupTitle[2]{%
+ \ifstrequal{#2}{例题}{}{\par\noindent{\bookbannerfont\color{booklabelblue}#2}\par\smallskip}}
+\newsavebox\LinWBSliceBox
+\newcommand\LinWBSlice[3]{\par\noindent
+ \sbox\LinWBSliceBox{\begin{tikzpicture}[x=1mm,y=-1mm]
+  \path (0,#1) rectangle (151.85,#2);
+  #3
+ \end{tikzpicture}}%
+ \ifdim\wd\LinWBSliceBox>\linewidth
+   \resizebox{\linewidth}{!}{\usebox\LinWBSliceBox}%
+ \else\usebox\LinWBSliceBox\fi\par}
+\newcommand\LinWBAlias[2]{\expandafter\def\csname linwbTarget@#1\endcsname{#2}}
+\input{question-aliases.tex}
+\newcommand\LinWBKeepPrintedRef[2]{%
+ \ifcsname linwbTarget@#1\endcsname
+   \edef\LinWBTarget{\csname linwbTarget@#1\endcsname}\expandafter\WBRef\expandafter{\LinWBTarget}{#2}%
+ \else #2\fi}
+\renewcommand\LinAt[1]{}
+\renewcommand\LinGo[2]{\LinWBKeepPrintedRef{#1}{#2}}
+\renewcommand\LinGoInk[3]{\LinWBKeepPrintedRef{#2}{\textcolor{#1}{#3}}}
+\endinput

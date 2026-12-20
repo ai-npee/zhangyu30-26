@@ -1,0 +1,43 @@
+% 原印99。前一页（5）展开原则继续，首组示例不另设例题徽章。底部导流广告不印。
+\BookDPageAnchor{099}%
+\vspace*{2.6mm}
+\noindent\hspace*{2em}\scalebox{.93}{\input{assets/limits-92-101/p099-recurrence}}
+\par\vspace{2.0mm}
+数学题的最高境界就是那些最简单的地方，不是庞然大物或者是用非常复杂的技巧．大道至简才是考研数学的本质．
+\par
+这种题是考研的压轴题，但是大家也不要急．在命题老师眼里，他给的东西，他想的东西最简单，最朴素的 $\cos x$ 在 $\left(0,\dfrac\pi2\right)$ 内递减，一个中学生也知道啊！但几百万考生，大部分考生都没想到．
+\par
+而且命题老师又说“不定积分”大家少做啊！因为在命题老师的知识体系中，他是深刻知道世界上能做出来的积分是寥寥无几的，世界上不能做出的积分，多得想象不到．再换句话说，几乎不定积分都没法做，那我们就把他喜欢出的那几个思想、方法掌握了，最基本的东西把握好了，那么考试就成功了，这就叫方向，不做无用功．
+\par\vspace{1.7mm}\indent
+\BookDCircleStart\BookDCircle[lim-l01-taylor-order-common] $\dfrac AB$型，适用“上下同阶”原则．
+\par\vspace{1.0mm}
+具体说来，如果分母（或分子）是 $x$ 的 $k$ 次幂，则应把分子（或分母）展开到 $x$ 的 $k$ 次幂，可称为“上下同阶”原则．
+\par\vspace{2.2mm}
+例如，计算 $\displaystyle\lim_{x\to0}\dfrac{x-\ln(1+x)}{x^2}$．
+\par\vspace{4.9mm}\noindent\hspace*{2em}由于
+\hfill\BookDBlueBox{d99short}{$\displaystyle\ln(1+x)=x+o(x)$}，
+\BookDBlueBox{d99enough}{$\displaystyle\ln(1+x)=x-\dfrac{x^2}2+o(x^2)$}，\hfill\hfill\mbox{}
+\par\vspace{2.1mm}
+\BookBodyMath{\mathord{\hbox{\BookDBlueBox{d99long}{$\displaystyle\ln(1+x)=x-\dfrac{x^2}2+\dfrac{x^3}3+o(x^3)$}}}\text{，}}
+\BookBodyMath{\ldots\ldots}
+\par\vspace{1.4mm}\noindent 因此\hfill
+$\displaystyle\lim_{x\to0}\dfrac{x-\ln(1+x)}{x^2}
+=\lim_{x\to0}\dfrac{x-\left[x-\dfrac{x^2}2+o(x^2)\right]}{x^2}
+=\lim_{x\to0}\dfrac{\dfrac{x^2}2}{x^2}=\dfrac12$，\hfill\hfill\mbox{}
+\par\vspace{3.2mm}\noindent 这里顺便得到了一个重要的等价代换式%
+\BookDBlueUnderline{d99eq}{$\displaystyle x-\ln(1+x)\sim\dfrac12x^2(x\to0)$}．
+\par\vspace{1.2mm}
+\BookBodyDiagram{\BookSmallHand{$x-\ln(1+x)\sim1-\cos x\sim\dfrac12x^2\quad(x\to0)$}}
+\noindent\begin{tikzpicture}[overlay,remember picture]
+ \node[anchor=south west,inner sep=.15mm] (d99shortt) at([xshift=3.3mm,yshift=1.05mm]d99short.north){\BookSmallHand{不够}};
+ \node[anchor=south west,inner sep=.15mm] (d99enought) at([xshift=4.3mm,yshift=1.05mm]d99enough.north){\BookSmallHand{恰到好处}};
+ \node[anchor=west,inner sep=.15mm] (d99longt) at([xshift=2.8mm,yshift=1.0mm]d99long.north east){\BookSmallHand{多了}};
+ \draw[bookbluedir](d99short.north)to[bend left=22](d99shortt.west);
+ \draw[bookbluedir](d99enough.north)to[bend left=23](d99enought.west);
+ \draw[bookbluedir](d99long.east|-d99longt.west)--(d99longt.west);
+\end{tikzpicture}%
+\vspace{3.85mm}
+\noindent\hspace*{2em}同理\hfill $\displaystyle x-\sin x\sim\dfrac{x^3}6(x\to0)$，\hfill\hfill\mbox{}\par
+\vspace{5.25mm}\BookBodyMath{\arcsin x-x\sim\dfrac{x^3}6(x\to0)\text{，}}
+\vspace{5.25mm}\BookBodyMath{\tan x-x\sim\dfrac{x^3}3(x\to0)\text{，}}
+% 同组第四式在原印100第一行。没有 move/浮动图。

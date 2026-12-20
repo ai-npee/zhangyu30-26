@@ -1,0 +1,8 @@
+
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \draw[bookDline](-14.7,0)--(14.7,0) (0,0)--(0,1);
+ \node[bookDlabel,below]at(0,0){$0$};
+ \node[bookDlabel,above]at(1.95,5.0){0的右边是有光晕的};
+ \foreach \a in {-31,-16,16,31}{
+  \draw[bookDline,dashed](0,0)--(\a:9.5mm);}
+\end{tikzpicture}

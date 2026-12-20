@@ -1,0 +1,52 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{foundationlinearBseven}[2026/12/19 Original folios 62--71]
+\RequirePackage{foundationlinearBsix}
+\RequirePackage{zy30-transform-equals}
+\newcommand\BTColArrow{\xrightarrow{\text{初等列变换}}}
+\newcommand\BTAaug[3]{%
+ \left[\vcenter{\hbox{\begin{tikzpicture}[inner sep=0pt,outer sep=0pt,ampersand replacement=\&]
+ \matrix[matrix of math nodes,nodes={anchor=center,inner xsep=.85mm,inner ysep=.43mm,minimum height=4.30mm},
+   row sep=.14mm,column sep=.53mm](#1){#2};
+ \draw[black!79,dash pattern=on .36mm off .34mm,line width=.136mm]
+ ($(#1-1-3.north east)!.5!(#1-1-4.north west)$)--($(#1-3-3.south east)!.5!(#1-3-4.south west)$);
+ #3
+ \end{tikzpicture}}}\right]}
+% All annotations in a matrix use local anchors and do not change its line box.
+\newcommand\BTRule[3]{\draw[LinR3Pen,line width=.135mm,overlay]
+ ($(#1-#2-1.south west)!.55!(#1-#3-1.north west)$)--($(#1-#2-6.south east)!.55!(#1-#3-6.north east)$);}
+\newcommand\BTSwapLeft[3]{%
+ \draw[LinR3Pen,overlay,line width=.147mm,{Stealth[length=1.00mm]}-{Stealth[length=1.00mm]}]
+   ([xshift=-3.0mm]#1-#2-1.west)to[bend right=31]([xshift=-3.0mm]#1-#3-1.west);
+ \node[overlay,anchor=east,font=\booknotefont,text=LinR3Pen,inner sep=0]
+  at([xshift=-4.0mm]$(#1-#2-1.west)!.5!(#1-#3-1.west)$){互换};}
+\newcommand\BTFromRight[4]{%
+ \draw[LinR3Pen,overlay,line width=.147mm,-{Stealth[length=1.00mm]}]
+ ([xshift=3.15mm]#1-#2-6.east)to[bend left=23]([xshift=3.15mm]#1-#3-6.east);
+ \node[overlay,anchor=west,align=left,font=\booknotefont,text=LinR3Pen,inner sep=0]
+ at([xshift=5.1mm]$(#1-#2-6.east)!.5!(#1-#3-6.east)$){#4};}
+\newcommand\BTRankName[1]{\ensuremath{r(#1)}}
+\newcommand\BTZeroBlocks{\LinMat{\BSZero&\BS B\\\BS C&\BSZero}}
+\newcommand\BTZeroInverse{\LinMat{\BSZero&\BSInv{\BS C}\\\BSInv{\BS B}&\BSZero}}
+\newcommand\BTEyeBlocks{\LinMat{\BSId&\BSZero\\\BSZero&\BSId}}
+\newcommand\BTLowBlocks{\LinMat{\BS B&\BSZero\\\BS D&\BS C}}
+\newcommand\BTXYBlocks{\LinMat{\BS X&\BS Y\\\BS Z&\BS W}}
+\newcommand\BTFive{\LinMat{0&0&0&2&-1\\0&0&1&1&2\\0&0&-1&-1&-1\\1&3&0&0&0\\-1&2&0&0&0}}
+\newcommand\BTEleven{\LinMat{0&2&-1\\1&1&2\\-1&-1&-1}}
+\newcommand\BTElevenInv{\LinMat{-\dfrac12&-\dfrac32&-\dfrac52\\
+ \dfrac12&\dfrac12&\dfrac12\\0&1&1}}
+\newcommand\BTAdjEnd{\LinMat{1&0&0&0\\0&1&0&0\\1&0&1&0\\0&-3&0&8}}
+\newcommand\BTSwap{\LinMat{0&1&0\\1&0&0\\0&0&1}}
+\newcommand\BTShift{\LinMat{1&0&0\\0&1&1\\0&0&1}}
+\newcommand\BTFourteen{\LinMat{0&1&1\\1&0&0\\0&0&1}}
+\newcommand\BTVarMatrix[1]{\LinMat{1&0&1\\-1&-1&1\\0&2&#1}}
+\newcommand\BTRankB{\LinMat{1&0&1\\0&-1&2\\0&0&0}}
+\newcommand\BTRefE{\LinAt{bt-ref-212}\LinGo{bt-result-212}{例~2.12}}
+\newcommand\BTResE{\mathord{\text{\LinAt{bt-result-212}\LinGo{bt-ref-212}{\(\BSInv{\BS A}\)}}}}
+\newcommand\BTCircleTarget[1]{\LinAt{bt-form-217-#1}\LinGo{bt-ref-217-#1}{\bookpoint{#1}}}
+\newcommand\BTCircleRef[1]{\LinAt{bt-ref-217-#1}\LinGo{bt-form-217-#1}{\bookpoint{#1}}}
+\newcommand\BTAntiDots{%
+ \mathinner{\tikz[baseline=-.47mm,x=1mm,y=1mm]{\foreach \x/\y in {.31/.08,1.43/1.14,2.64/2.22}{\fill(\x,\y)circle(.225mm);}}}}
+\newcommand\BTSubQ[1]{\LinAt{bt-q218-#1}\LinGo{bt-a218-#1}{(#1)}}
+\newcommand\BTSubA[1]{\LinAt{bt-a218-#1}\LinGo{bt-q218-#1}{(#1)}}
+\newcommand\BTDashed[2][]{\draw[LinR3Pen,dash pattern=on .40mm off .36mm,line width=.149mm,#1] #2;}
+\endinput

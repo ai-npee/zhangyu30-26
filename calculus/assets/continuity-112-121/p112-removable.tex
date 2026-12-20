@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=0mm]
+ \draw[bookbluecurve] (0,0)..controls(7,1.6)and(16,7.35)..(30,17.9);
+ \draw[bookbluecurve,dashed] (17.5,1.0)--(17.5,13.2);
+ \draw[bookbluedir](10.4,4.73)--(14.2,7.20);
+ \draw[bookbluedir](24.8,13.73)--(21.3,11.15);
+ \filldraw[bookbluecurve,fill=white](17.5,8.72)circle(.56);
+ \fill[bookteal](17.5,13.15)circle(.56) (17.5,1.03)circle(.56);
+ \node[bookbluegraph,right]at(18.1,13.2){$x$};
+ \node[bookbluegraph,right]at(18.1,1.0){$x$};
+ \node[bookbluegraph,anchor=west]at(32.2,8.55){\BookSmallHand{%
+ $f(x)=\left\{\begin{array}{@{}ll@{}}
+ \dfrac{\sin x}x,&x\ne0,\\[1.0mm]1,&x=0,
+ \end{array}\right.$则 $f(x)$ 在 $x=0$ 处就连续}};
+\end{tikzpicture}

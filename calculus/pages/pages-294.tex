@@ -1,0 +1,60 @@
+% 原印294：续9.14方法二；例9.17的证明首式起而未终。
+\BookVPage{294}{19.65}{.65}{19.1}
+\BookNMathLeft{27.7}{\begin{aligned}
+ \BookYI01{\BookYArcsine x}x&\BookTransformEquals{\(x=\cos t\)}\BookYI{-\frac\pi2}0{\arcsin(-\sin t)\cdot(-\sin t)}t\\[2.55mm]
+ &=\BookYI{-\frac\pi2}0{t\sin t}t=-\BookYAt{t\cos t}{-\frac\pi2}0+\BookYAt{\sin t}{-\frac\pi2}0=1\text{．}
+ \end{aligned}}
+\end{booksolution}
+\end{bookexample}
+\BookHGap{4.90}
+\begin{bookexample}{ex-l09-015}
+\BookHM{\BookYI01{x\arcsin\sqrt{4x-4x^2}}x=\BookWBlank}\,．\enspace\BookHCyan{（重要题源）}
+\begin{booknanalysis}
+\BookHM{\sqrt{4x-4x^2}=\sqrt{1^2-(1-2x)^2}}\,$\Rightarrow$ \BookNRef{sub-l09-substitution-trig}{三角函数代换}，令 $1-2x=\cos t$（从头开始）\par
+\BookNLeft{53.1}{$\Rightarrow$ 令 $1-2x=t$（利用例\BookNRef{ex-l09-014-method-a}{9.14 方法一}的结论）．}
+\end{booknanalysis}
+\begin{booksolution}
+应填 \BookHM{\dfrac12}．\par
+\BookHGap{2.80}
+\BookNMathLeft{26.1}{\BookYI01{x\arcsin\sqrt{4x-4x^2}}x=\BookYI01{x\arcsin\sqrt{1-(1-2x)^2}}x}
+\BookHGap{3.7}
+\BookNMathLeft{22.6}{\BookTransformEquals[\(x=\frac12(1-t)\)]{令 \(1-2x=t\)}
+ \dfrac12\int_1^{-1}(1-t)\BookYArcsine t\left(-\dfrac12\,\BookWD t\right)
+ =\dfrac14\BookYI{-1}1{(1-t)\BookYArcsine t}t}
+\BookHGap{3.2}
+\BookNMathLeft{22.6}{=\dfrac14\BookYI{-1}1{\BookYArcsine t}t-\dfrac14\BookYI{-1}1{t\BookYArcsine t}t}
+\BookHGap{2.9}
+\BookNMathLeft{22.6}{=\dfrac12\BookYI01{\BookYArcsine t}t\text{，}}
+\BookHGap{1.60}
+\noindent 由\BookYExRef{014}{14}知，\BookHM{\BookYI01{\BookYArcsine t}t=1}，故原式 $=\dfrac12$．
+\end{booksolution}
+\end{bookexample}
+\BookHGap{2.30}
+\begin{bookexample}{ex-l09-016}
+\BookNRef{note-l09-def-periodic-cont}{证明：}若函数 $f(x)$ 是以 $T$ 为周期的连续函数，则对任意的实数 $a$，都有\par
+\BookHGap{1.25}
+\BookNMathCentre{\BookYI a{a+T}{f(x)}x=\BookYI0T{f(x)}x\text{．}}
+\begin{bookYproof}
+\BookHM{\BookYI a{a+T}{f(x)}x=\BookYI a0{f(x)}x+\BookYI0T{f(x)}x+\BookYI T{a+T}{f(x)}x\text{．}}\par
+\BookHGap{1.20}
+设 $t=x-T$，则\par
+\BookHGap{.90}
+\BookNMathCentre{\BookYI T{a+T}{f(x)}x=\BookYI0a{f(t+T)}t=\BookYI0a{f(t)}t=\BookYI0a{f(x)}x\text{，}}
+\BookHGap{.85}
+\noindent 所以\par
+\BookHGap{.80}
+\BookNMathCentre{\BookYI a{a+T}{f(x)}x=\BookYI a0{f(x)}x+\BookYI0T{f(x)}x+\BookYI0a{f(x)}x=\BookYI0T{f(x)}x\text{．}}
+\end{bookYproof}
+\BookHGap{3.15}
+\begin{bookhcontinuednote}{note-l09-periodic-odd-definite}
+若函数 $f(x)$ 是连续且以 $T$ 为周期的奇函数，则 \BookHM{\BookYI0T{f(x)}x=0}．
+\end{bookhcontinuednote}
+\end{bookexample}
+\BookHGap{1.45}
+\begin{bookexample}{ex-l09-017}
+设 $f(x)$ 为连续函数，\BookNRef{note-l09-def-interval-recurrence}{证明} \BookHM{\BookYI a b{f(x)}x=\BookYI a b{f(a+b-x)}x}．
+\begin{bookYproof}
+作变量代换，令 $x=a+b-t$，则\par
+\BookHGap{.95}
+\BookNMathCentre{\BookYI a b{f(x)}x=\int_b^a f(a+b-t)(-\BookWD t)}
+% 295承同一证明链，例9.17与证仍开。

@@ -1,0 +1,11 @@
+% Source's small curve/region sketch: exact sqrt and line, with the crossed chords.
+\begin{tikzpicture}[x=14mm,y=13mm,draw=bookline!68!bookblue,text=bookline!68!bookblue,line cap=round]
+ \draw[bs axis](-.20,0)--(1.52,0)node[right,bs label]{\(x\)};
+ \draw[bs axis](0,-.55)--(0,1.45)node[left,bs label]{\(y\)};
+ \fill[bookline!65!white] plot[domain=0:1,samples=71,variable=\t]({(\t)^2},{\t})--cycle;
+ \draw[line width=.54pt,domain=0:1,samples=71,variable=\t]plot({(\t)^2},{\t});
+ \draw[line width=.54pt](0,0)--(1.47,1.47)node[right,bs label,xshift=-1.9mm]{\(y=x\)};
+ \draw[bookline!72!bookblue,line width=.35pt](.12,.43)--(.50,.50) (.18,.46)--(.47,.72);
+ \node[bs label,anchor=south west]at(.07,.92){\(y=\sqrt x\)};
+ \node[bs label,anchor=north east]at(0,-.03){\(O\)};
+\end{tikzpicture}

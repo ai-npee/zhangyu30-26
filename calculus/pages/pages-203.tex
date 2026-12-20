@@ -1,0 +1,36 @@
+% 原印203（物理212）：例5.10续及两条编号注，节八，例5.11解始。
+\BookPPage{203}{21.85}{-1.7}
+\BookAnalysis{将数列连续化为函数后，观察其单调性．}
+\begin{booksolution}
+\AddToHookNext{shipout/foreground}{%
+ \begin{tikzpicture}[remember picture,overlay]
+ \node[anchor=north east,inner sep=0pt]at([xshift=-13.9mm,yshift=-29.90mm]current page.north east)
+   {\input{pages/figures/figure-203-sequence}};
+ \end{tikzpicture}}
+设$f(x)=$\BookPArcInk{$x^{\frac1x}$}{幂指函数．}$(x>0)$，则\par
+\vspace{2.0mm}
+\BookPDisplay{f'(x)=x^{\frac1x}\cdot\dfrac{1-\ln x}{x^2}\text{，}}
+\vspace{2.2mm}
+\noindent 令$f'(x)=0$，得唯一驻点$x=\mathrm e$．当$x\in(0,\mathrm e)$时，$f'(x)>0$，当$x\in(\mathrm e,+\infty)$时，$f'(x)<0$，所以$f(x)$在$x=\mathrm e$处取得极大值，即最大值为$f(\mathrm e)=\mathrm e^{\frac1{\mathrm e}}$，又因为$\sqrt2<\sqrt[3]3$（利用$(\sqrt2)^6<(\sqrt[3]3)^6$得出），故$\sqrt[3]3$是数列$\left\{\sqrt[n]n\right\}$的最大项．
+\end{booksolution}
+\begin{bookjindexednote}[top=2.92mm,bottom=2.42mm,before skip=3.6mm,after skip=5.25mm]{1}$\mathrm e\approx2.718$，介于2与3之间，而$x_n=n^{\frac1n}$中的$n$无法取到$\mathrm e$，故就近取$n=2$与$n=3$，比较大小即可．\end{bookjindexednote}
+\begin{bookjindexednote}[top=2.64mm,bottom=2.25mm,after skip=13.1mm]{2}如果遇到最小值和最大值的实际问题，首先建立目标函数（即欲求其最值的那个函数），然后确定其定义区间，将它转化为函数的最值问题．特别地，如果所考虑的实际问题存在最小值或最大值，并且所建立的目标函数$f(x)$有唯一的极值点$x_0$，则$f(x_0)$即为所求的最小值或最大值．\end{bookjindexednote}
+\end{bookexample}
+\BookGeoSection{作函数图像}{l05-function-graph}{function-graph}
+\vspace{7.8mm}
+\BookJPacing{18.2}
+\indent (1) 给出函数$f(x)$，作图的一般步骤：\par
+\indent \BookCirc{1}确定定义域，考查函数是否有奇偶性，周期性，并用好\BookPUnderArrow{图像变换}{\BookJRef{appendix-l01}{见附录1}}；\par
+\noindent\hspace*{2em}\BookCBoundedLine{\dimexpr\linewidth-2em\relax}{\BookCirc{2}用导数工具（一阶导数确定函数的单调区间、极值点；二阶导数确定曲线的凹凸区间、拐点）；}\par
+\indent \BookCirc{3}考查渐近线；\par
+\indent \BookCirc{4}作出函数图像．\par
+\indent 这是基本功，一定要重视．\par
+\indent 通常不会直接考查作图，但应学会分析函数性态．\par
+\begin{booknote}[before skip=4.2mm,after skip=3.55mm,top=1.82mm,bottom=1.82mm]
+\BookCBoundedLine{\dimexpr\linewidth-2em-7.25mm\relax}{常用曲线的图形见\BookJRef{appendix-l02}{附录2}，考生需熟练画出这些图形．（重点记忆心形线，星形线及平摆线）}
+\end{booknote}
+\begin{bookexample}{ex-l05-011}
+画出$y^2=(1-x^2)^3$的图像．
+\BookAnalysis{用好图像变换，借助对称性仅需画出第一象限的部分即可．}
+\begin{booksolution}
+\begingroup\fontsize{9.8bp}{17.30bp}\selectfont\medmuskip=2.57mu plus .7mu minus .6mu\thickmuskip=3.1mu plus .8mu minus .5mu 首先，代入点$(x,y),(-x,y)$知$y^2=(1-x^2)^3$关于$y$轴对称；代入点$(x,y),(x,-y)$知$y^2=(1-x^2)^3$关于$x$轴对称，于是只需研究$x\geqslant0,y\geqslant0$时的情形．由于$y^2\geqslant0$，知$0\leqslant x\leqslant1$，故$0\leqslant y\leqslant1$．\par\endgroup

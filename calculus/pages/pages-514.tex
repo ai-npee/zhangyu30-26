@@ -1,0 +1,51 @@
+% 原印514：例17.4尾选项/分析/解；开空间曲线与曲面。右推广码省去。
+\BookAUPage{514}{16.40}{.39}{18.0}
+\BookAUSplitCD
+\BookAUG{4.17}
+\BookAnalysis{先求出直线 \(L_1,L_2\) 的方向向量 \(\BookAUV\tau_1,\BookAUV\tau_2\)，再利用公式
+ \BookAUM{\varphi=\arccos\dfrac{\lvert\BookAUV\tau_1\cdot\BookAUV\tau_2\rvert}
+ {\BookAUN{\BookAUV\tau_1}{\BookAUV\tau_2}}} 求出其夹角．}
+\BookAUG{2.00}
+\begin{booksolution}
+\BookAUKey{sol-ex-l17-004}应选\BookACChoiceRef{ex-l17-004}{C}．\par
+\BookAUG{1.55}
+\indent 直线 \(L_1\) 的方向向量为 \(\BookAUV\tau_1=(1,-2,1)\)，直线 \(L_2\) 的方向向量为\par
+\BookAUG{1.42}
+\BookAUD{\BookAUV\tau_2=\begin{vmatrix}\BookAUV i&\BookAUV j&\BookAUV k\\
+ 1&-1&0\\0&2&1\end{vmatrix}=-\BookAUV i-\BookAUV j+2\BookAUV k\text{，}}
+\BookAUG{2.30}
+\noindent 从而直线 \(L_1\) 和 \(L_2\) 的夹角 \(\varphi\) 的余弦为
+ \BookAUM{\cos\varphi=\dfrac{\lvert\BookAUV\tau_1\cdot\BookAUV\tau_2\rvert}
+ {\BookAUN{\BookAUV\tau_1}{\BookAUV\tau_2}}=\dfrac3{\sqrt6\cdot\sqrt6}=\dfrac12}，
+ 因此 \BookAUM{\varphi=\dfrac\pi3}．\par
+\end{booksolution}
+\end{bookexample}
+\BookAUFlow{514}{16.40}
+\BookAUG{9.15}
+\BookATMajor{空间曲线与曲面}{curves-surfaces}
+\BookAUG{9.7}
+\BookATMinor{空间曲线}{space-curve}
+\BookAUStartParts
+\BookAUG{2.55}
+\BookAUPart{space-curve-general}{一般式 \(\Gamma:\)
+ \BookAQMathMark{au514-surface-pair}{\begin{cases}F(x,y,z)=0,\\G(x,y,z)=0.\end{cases}}}
+\BookAUFixed{au514-curve-picture}{76.7}{113.9}{\BookAUKey{diagram-l17-space-curve-general}%
+ \BookAURef{part-l17-space-curve-general}{\scalebox{.92}{\BookAUArt{curve-intersection}}}}
+\BookNOverlay{\draw[au arrow]([xshift=-6mm]au514-surface-pair.north east)to[out=26,in=176]
+ ([yshift=3.1mm,xshift=-.8mm]au514-curve-picture.west);}
+\begin{booknote}[before skip=4.0mm,after skip=0pt,top=2.10mm,bottom=2.55mm]
+\BookAUNPace{16.20}其几何背景为两个曲面的交线．
+\end{booknote}
+\BookAUFlow{514}{16.40}
+\BookAUG{5.1}
+\BookAUPart{space-curve-parametric}{参数方程 \(\Gamma:\ \begin{cases}
+  x=\varphi(t),\\y=\psi(t),\\z=\omega(t),
+ \end{cases}\ t\in[\alpha,\beta]\)．}
+\begin{booknote}[before skip=4.95mm,after skip=0pt,top=2.35mm,bottom=2.45mm]
+\BookAUNPace{16.05}\fontsize{9.66bp}{16.05bp}\selectfont 在 \(\begin{bookaucases}[.98]F(x,y,z)=0,\\G(x,y,z)=0\end{bookaucases}\) 中选取某直角坐标变量为自变量（看作参数），
+ 解出其他两变量为此变量的函数，即得参数式．如曲线 \(\begin{bookaucases}[.98]z=f(x,y),\\y=0,\end{bookaucases}\)
+ 令 \(x=t\)，则可写成参数式方程：\(\begin{bookaucases}[.98]x=t,\\y=0,\\z=f(t,0).\end{bookaucases}\)
+ 当然，有时由于后两变量解出为第一变量的函数表达式带来多值或根式等麻烦事，或者甚至“解不出”，
+ 故一般用新的变量作参数再写参数方程，如下面的\BookAURef{note-l17-space-projection}{注}；亦或题设直接给出参数方程，如\BookAURef{ex-l17-006}{例17.6}．
+\end{booknote}
+% 515新开原印注，再到(3)投影。

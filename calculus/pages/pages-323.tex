@@ -1,0 +1,57 @@
+% Source page: pages-323.
+\BookABPage{323}{19.15}{-.15}{18.7}
+\noindent 为\BookABBlank ．\par
+\BookABGap{.65}
+\BookAnalysis{\(r=\dfrac{\sqrt x-x}{\sqrt2}\)．}
+\BookABGap{1.9}
+取微元：\(\BookABD V=\BookABMathMark{ab323area}{\pi\cdot\left(\dfrac{\sqrt x-x}{\sqrt2}\right)^2\cdot\sqrt2}\BookABD x\)．\par
+\BookNOverlay{%
+ \draw[abblue]([yshift=-.65mm]ab323area.south west)--([yshift=-.65mm]ab323area.south east);
+ \node[abinklabel,anchor=north](ab323areaText)at([xshift=-5.8mm,yshift=-4.20mm]ab323area.south east){$A(x)$};
+ \draw[abarrow]([xshift=-5.8mm,yshift=-.67mm]ab323area.south east)--(ab323areaText.north);}
+\BookABGap{5.0}
+\begin{booksolution}
+应填 \(\dfrac{\sqrt2}{60}\pi\)．\par
+\BookABGap{2.6}
+\(y=\sqrt x\) 与 \(y=x\) 交于点 \((0,0),(1,1)\)，如\BookABFig{012}{12}所示，曲线 \(y=\sqrt x\) 上的点到 \(y=x\) 的距离
+ 为 \(r=\dfrac{\sqrt x-x}{\sqrt2}\)，故垂直于 \(x\) 轴的平面截“该旋转体”所得的截面面积为\par
+\BookABGap{.95}
+\BookABLeftEq{.05}{\BookABMathMark{ab323cross}{A(x)=\sqrt2\pi\left(\frac{\sqrt x-x}{\sqrt2}\right)^2}
+ \text{．因此，旋转体的体积为}}
+\BookABInset{ab323cross}{east}{111.3}{-2.25}{east}
+ {\BookABSideFig{012}{diagonal-spin}{33.9}}{}
+\BookABGap{3}
+\noindent\BookIAlignedRow[29.1mm]{\scalebox{.905}[1]{\(\displaystyle V=\BookABIX01{\sqrt2\pi\left(\frac{\sqrt x-x}{\sqrt2}\right)^2}
+ =\BookABIX01{\frac{\pi}{\sqrt2}(x-2x^{\frac32}+x^2)}=\frac{\sqrt2}{60}\pi\text{．}\)}}\par
+\end{booksolution}
+\BookABGap{4.65}
+\begin{bookhcontinuednote}{note-l10-oblique-volume}
+\BookVNoteSpace{17.65}{.82}
+\BookICircStart
+\BookICirc[note-l10-oblique-generalization]事实上，\(V=\BookABIX ab{A(x)}\) 就是
+ \(V=\BookABIX ab{\pi f^2(x)}\) 的一般化．\par
+\BookABGap{2.1}
+\indent\BookICirc[note-l10-oblique-why]为什么 \(A(x)=\sqrt2\cdot\pi\left(\dfrac{\sqrt x-x}{2}\right)^2\)？\par
+\BookABGap{1.8}
+\noindent\begin{minipage}[t]{.683\linewidth}
+\setlength{\parindent}{2em}
+设 \(\alpha\) 为曲线 \(y=\sqrt x\) 任一点的切线与 \(x\) 轴正方向的夹角，\(\beta\) 为直线 \(y=x\) 与 \(x\) 轴正方向的夹角．\par
+\BookABGap{1.1}
+由于此题的对称性，视任一点处 \(\alpha=\beta\)，误差抵消，为 \(0\)．\phantomsection\label{eq-l10-oblique-star}(*)\par
+\BookABGap{1.3}
+如\BookABFig{013}{13}所示，在曲线 \(y=\sqrt x\) 上的任一点 \((x_i,\sqrt{x_i})\) 处均作平行于 \(y=x\) 的直线，则
+\end{minipage}\hfill\BookABMark{ab323incline}{}\par
+\BookABInset{ab323incline}{east}{-.75}{-9.15}{east}{\BookABSideFig{013}{inclined-elements}{46.0}}{}
+\BookABGap{5.70}
+\BookABEq{\Delta u=\sqrt2\Delta x,\quad
+ r(x_i)=[f(x_i)-x_i]\cdot\frac1{\sqrt2}=\frac{\sqrt{x_i}-x_i}{\sqrt2}\text{，}}
+\BookABGap{4.05}
+\noindent\BookIAlignedRow{故\quad
+ \(\displaystyle V=\lim_{n\to\infty}\sum_{i=1}^n\pi\cdot r^2(x_i)\cdot\Delta u
+ =\lim_{n\to\infty}\sum_{i=1}^n\pi\cdot
+ \left(\frac{\sqrt{x_i}-x_i}{\sqrt2}\right)^2\cdot\sqrt2\Delta x
+ =\int_0^1\pi\left(\frac{\sqrt{x}-x}{\sqrt2}\right)^2\cdot\sqrt2\BookABD x=\frac{\sqrt2}{60}\pi\)．}\par
+\BookABGap{3.15}
+事实上，这种处理作了等价变换．\par
+\indent\BookABRef{eq-l10-oblique-star}{(*)}处的解释如\BookABFig{014}{14}所示：
+

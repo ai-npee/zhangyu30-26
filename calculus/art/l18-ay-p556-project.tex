@@ -1,0 +1,14 @@
+% 第一型曲面积分投影：上部Σ与底部D_xy。
+\begin{tikzpicture}[remember picture,x=1mm,y=.80mm]
+\path[use as bounding box](-3,-4)rectangle(29.1,41.2);
+\fill[ay wash](4,32)..controls(13,46)and(25,42.1)..(26,35.0)
+ ..controls(24.3,42.1)and(12.8,36.8)..(4,32);
+\draw[ay ink](4,32)..controls(13,46)and(25,42.1)..(26,35.0)
+ ..controls(24.3,42.1)and(12.8,36.8)..(4,32);
+\node[at text]at(18.4,39.0){\(\Sigma\)};
+\fill[ay wash](15.0,3.35)ellipse(11 and 3.32);
+\draw[ay ink](15.0,3.35)ellipse(11 and 3.32);
+\draw[ay guide](4,3.35)--(4,32) (26,3.35)--(26,35.0);
+\node[at text]at(15,3.35){\(D_{xy}\)};
+\coordinate(ay556-project-marker)at(26.8,23.1);
+\end{tikzpicture}

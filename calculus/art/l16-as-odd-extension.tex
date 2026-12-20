@@ -1,0 +1,15 @@
+% 原印496周期奇延拓：给定一支，另一支严格中心反射，端点开闭按原图。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-15.6,-10.1) rectangle (27.2,10.5);
+ \draw[aq arrow](-15,0)--(26.5,0);
+ \draw[aq blue,densely dashed](0,-8.95)--(0,8.95);
+ \draw[aq blue](0,8.55)..controls(3.55,5.82)and(6.80,4.24)..(11.2,3.22);
+ \draw[aq blue](0,-8.55)..controls(-3.55,-5.82)and(-6.80,-4.24)..(-11.2,-3.22);
+ \draw[aq blue](11.2,0)--(11.2,1.6) (-11.2,0)--(-11.2,1.6);
+ \fill[bookteal](-11.2,-3.22)circle(.52mm) (0,0)circle(.52mm) (11.2,3.22)circle(.52mm);
+ \filldraw[aq blue,fill=white](0,-8.55)circle(.53mm) (0,8.55)circle(.53mm);
+ \node[aq text,below=.38mm]at(-11.17,0){\(-l\)};
+ \node[aq text,below right=-.12mm]at(0,0){\(O\)};
+ \node[aq text,below=.48mm]at(11.2,0){\(l\)};
+ \node[aq text,anchor=west]at(12.4,-3.9){奇延拓};
+\end{tikzpicture}

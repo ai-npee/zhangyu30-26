@@ -1,0 +1,13 @@
+% 图3：th x由指数差商绘，虚线严格位于 y=±1。
+\begin{tikzpicture}[x=1mm,y=1mm]
+\path[use as bounding box](-25,-17.7)rectangle(25,20.9);
+\draw[bc axis](-22.55,0)--(25.4,0)node[bc mark,below left]{\(x\)};
+\draw[bc axis](0,-16.3)--(0,19.3)node[bc mark,right]{\(y\)};
+\draw[bc dash](-20.9,9.45)--(20.9,9.45)(-20.9,-9.45)--(20.9,-9.45);
+\draw[bc ink,smooth,domain=-3.20:3.20,samples=94,variable=\p]
+ plot({6.42*\p},{9.45*(exp(\p)-exp(-\p))/(exp(\p)+exp(-\p))});
+\node[bc mark,below left]at(0,9.45){\(1\)};
+\node[bc mark,below left]at(0,-9.45){\(-1\)};
+\node[bc mark,below right]at(0,0){\(O\)};
+\node[bc mark,right]at(7.3,3.35){\(y=\BookBDTh x\)};
+\end{tikzpicture}

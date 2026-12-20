@@ -1,0 +1,48 @@
+% 原印118，物理127。承解1.3，末解1.7对应蓝注在119首。
+\BookFPage{118}\vspace*{-.05mm}
+\BookBodyMath{\lim_{x\to0}f(x)=\lim_{x\to0}\BookFRecipExp=\infty\text{，}}
+\vspace{5.55mm}
+\BookBodyMath{\lim_{x\to1^+}f(x)=\lim_{x\to1^+}\BookFRecipExp=0\text{，}\
+ \lim_{x\to1^-}f(x)=\lim_{x\to1^-}\BookFRecipExp=-1\text{，}}
+\par\vspace{1.65mm}\noindent 故 $x=0$ 是 $f(x)$ 的第二类间断点，$x=1$ 是 $f(x)$ 的第一类间断点．故选(D).
+\end{bookpracticeanswer}
+\vspace{2.46mm}
+\begin{bookpracticeanswer}{004}[(B)]
+\BookFAnswerCue{解}这是“$1^\infty$”型未定式，于是
+\vspace{2.25mm}
+\BookBodyMath{f(x)=\lim_{t\to0}\left(1+\dfrac{\sin t}{x}\right)^{\frac{x^2}{t}}
+ =\mathrm e^{\lim_{t\to0}\frac{x^2}{t}\cdot\left(1+\frac{\sin t}{x}-1\right)}
+ =\mathrm e^{\lim_{t\to0}x\cdot\frac{\sin t}{t}}=\mathrm e^x\text{，}\quad x\ne0\text{．}}
+\vspace{3.85mm}\par\indent 又 $f(x)$ 在 $x=0$ 处无定义，且 $\displaystyle\lim_{x\to0}f(x)=\lim_{x\to0}\mathrm e^x=1$，故 $x=0$ 是 $f(x)$ 的可去间断点．选(B).
+\end{bookpracticeanswer}
+\vspace{1.75mm}
+\begin{bookpracticeanswer}{005}[(B)]
+\BookFAnswerCue{分析}函数 $\displaystyle f(x)=\lim_{n\to\infty}\dfrac{1+x}{1+x^{2n}}$ 是以 $x$ 为自变量的函数，但是当 $n\to\infty$ 求极限时，$x$ 则被看成一个常数（参数），根据 $x$ 的不同取值求出极限，求完极限后 $x$ 又恢复变量的本来身份．
+\par
+因为分式中有 $x^{2n}$，所以应先把 $x=-1$ 和 $x=1$ 作为分段点将函数写成分段函数，然后讨论函数的间断点．
+\par\vspace{2.00mm}\indent \BookFAnswerCue{解}当 $|x|<1$ 时，$\displaystyle\lim_{n\to\infty}x^{2n}=0$，所以 $f(x)=1+x$；当 $|x|>1$ 时，$\displaystyle f(x)=\lim_{n\to\infty}\dfrac{1+x}{1+x^{2n}}=0$．
+\par\vspace{2.35mm}\indent 又 $f(1)=1$，$f(-1)=0$，所以
+\vspace{1.85mm}
+\BookBodyMath{f(x)=\lim_{n\to\infty}\dfrac{1+x}{1+x^{2n}}
+=\begin{cases}
+ 0,&x\le-1,\\[.9mm]
+ 1+x,&-1<x<1,\\[.9mm]
+ 1,&x=1,\\[.9mm]
+ 0,&x>1.
+\end{cases}}
+\vspace{1.64mm}\par\indent 由此可知 $x=1$ 为间断点．故选(B).
+\end{bookpracticeanswer}
+\vspace{2.28mm}
+\begin{bookpracticeanswer}{006}[$\dfrac{x}{1+nx}(n=1,2,3,\ldots)$]
+\BookFAnswerCue{解}$\displaystyle f_2(x)=f[f_1(x)]=\dfrac{f_1(x)}{1+f_1(x)}
+ =\dfrac{\dfrac{x}{1+x}}{1+\dfrac{x}{1+x}}=\dfrac{x}{1+2x}$．
+\vspace{3.66mm}
+\BookBodyMath{f_3(x)=f[f_2(x)]=\dfrac{f_2(x)}{1+f_2(x)}
+ =\dfrac{\dfrac{x}{1+2x}}{1+\dfrac{x}{1+2x}}=\dfrac{x}{1+3x}\text{，}}
+\BookBodyMath{\ldots\ldots}
+\par\vspace{3.12mm}\noindent 由数学归纳法得 $\displaystyle f_n(x)=\dfrac{x}{1+nx}(n=1,2,3,\ldots)$．
+\end{bookpracticeanswer}
+\vspace{5.40mm}
+\begin{bookpracticeanswer}{007}[$\dfrac12$]
+\BookFAnswerCue{解}原式 $=\displaystyle\lim_{x\to0^+}\dfrac{1-\cos x}{x(1-\cos\sqrt x)(1+\sqrt{\cos x})}
+ =\lim_{x\to0^+}\dfrac{\frac12x^2}{x\cdot\frac12x\cdot(1+\sqrt{\cos x})}=\dfrac12$．

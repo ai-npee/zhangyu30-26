@@ -1,0 +1,38 @@
+% 自744换元定理续断。注（3）③在745开列，746承「则令」无第二枚注牌。
+\BookBSPage{745}{15.72}{.0}
+\BookBST{\([\beta,\alpha]\)）上有连续的导数，且其值域为\(R_\varphi=[a,b]\)，则有}
+\BookBSg{3.17}
+\BookBSD{\BookBSI ab{f(x)}x=\BookBSI\alpha\beta{f[\varphi(t)]\varphi'(t)}t\text{．}}
+\BookBSg{2.2}
+\begin{bookhcontinuednote}{note-opt-intcomp-transform}
+\BookBSnfont{17.85}
+(1) 当\(\varphi(t)\)的值域\(R_\varphi\)超出\([a,b]\)，但\(\varphi(t)\)满足其余条件时，只要\(f(x)\)在\(R_\varphi\)上连续，则上述结论仍成立．
+\par\indent
+(2) 要知道，我们有了不定积分的换元积分法和分部积分法，又有了牛顿—莱布尼茨公式，那定积分的换元积分法和分部积分法是不是必须要掌握？因为如果只从求定积分值的角度来考虑，可以这样去想：利用不定积分的换元积分法和分部积分法求出原函数，再用牛顿—莱布尼茨公式，不就能求出积分值了吗？实际上，大家一定要知道，定积分的换元积分法和分部积分法，主要不是用来求积分值的，它主要是用来讨论不同定积分之间的相互关系的．也就是说，我们在处理定积分问题时，能够求出积分大小的这样的问题毕竟是少数，而一般的积分问题，都是讨论积分之间的相互关系，那关系是什么呢？就是把不同的定积分联系起来，实际上把一个定积分想办法变成另外一个定积分的形式，这是换元积分法和分部积分法最主要的目的．当然，如果积分区间发生了变化，那一定是用了换元积分法，因为只有当积分变量不同时，它的积分区间才可能发生变化，所以大家一定要掌握常用的换元积分法．变成另外一个区间，是一个线性化的平移或者伸缩，所以如果区间相同，只是被积函数不一样，一般用分部积分法，有时候也会用换元积分法，因为并不是所有的换元都改变积分区间．
+\par\indent
+(3) 定积分中常用的换元法．\par\indent
+\BookCirc1 诱导公式．
+\BookBSg{3.4}
+\BookBSR[6.7mm]{\sin(\pi\pm t)=\mp\sin t\ ;\
+ \cos(\pi\pm t)=-\cos t\ ;\
+ \sin\!\left(\frac\pi2\pm t\right)=\cos t\ ;\
+ \cos\!\left(\frac\pi2\pm t\right)=\mp\sin t\text{．}}
+\BookBSg{4.1}
+\BookBST[6.4mm]{\BookCirc2 被积函数是复合函数\(f[g(x,t)]\)等，令\(g(x,t)=u\)，如}
+\BookBSg{3.9}
+\BookBSD{\BookBSe^{-x^2}\BookBSI01{f(t\BookBSe^{-x^2})}t
+ \BookBSeq{\(t\BookBSe^{-x^2}=u\)}\BookBSI0{\BookBSe^{-x^2}}{f(u)}u\text{，}\quad
+ \BookBSI02{f(x-1)}x\BookBSeq{\(x-1=u\)}\BookBSI{-1}{1}{f(u)}u\text{．}}
+\BookBSg{4.0}
+\BookBST[6.4mm]{\BookCirc3 被积函数由三角有理式\(R(\sin x,\cos x)\)与其他函数组成．}
+\BookBSg{3.6}
+\BookBSR[6.7mm]{\text{若为}\ \BookBSI0{\frac\pi4}{f(x)R(\sin x,\cos x)}x
+ \text{，则令}\frac\pi4-x=t\text{；}}
+\BookBSg{4.5}
+\BookBSR[6.7mm]{\text{若为}\ \BookBSI0{\frac\pi2}{f(x)R(\sin x,\cos x)}x
+ \text{，则令}\frac\pi2-x=t\text{；}}
+\BookBSg{4.5}
+\BookBSR[6.7mm]{\text{若为}\ \BookBSI0\pi{f(x)R(\sin x,\cos x)}x
+ \text{，则令}\pi-x=t\text{；}}
+\BookBSg{4.5}
+\BookBSR[6.7mm]{\text{若为}\ \BookBSI0{2\pi}{f(x)R(\sin x,\cos x)}x\text{，则令}}

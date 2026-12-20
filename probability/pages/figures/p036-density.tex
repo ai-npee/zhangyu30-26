@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1mm,y=1mm,line width=.52pt,>=Latex,draw=annotblue,text=annotblue,
+ every node/.style={font=\fontsize{8.05bp}{9bp}\selectfont,inner sep=.35mm}]
+ \useasboundingbox(0,0)rectangle(27,17);
+ \def\curve{(4.8,8.0)to[out=74,in=179](10.15,14.1)to[out=-10,in=144](14.45,12.0)to[out=-24,in=171](19.54,11.55)}
+ \begin{scope}
+  \clip \curve --(19.54,2.95)--(4.8,2.95)--cycle;
+  \foreach \x in {5.75,10.6,16.7}{\fill[wash](\x,2.95)rectangle({\x+1.57},15.17);\draw(\x,2.95)rectangle({\x+1.57},15.17);}
+ \end{scope}
+ \draw \curve;
+ \draw[->](.12,2.95)--(26.6,2.95)node[below left]{$t$};
+ \node at(11.5,1.36){$\mathrm dt$};\node at(15.1,15.4){$f(t)$};
+\end{tikzpicture}

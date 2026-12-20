@@ -1,0 +1,9 @@
+\begin{tikzpicture}[baseline=(row.base),x=1mm,y=1mm,>=Stealth,line width=.18mm,
+ font=\fontsize{8.8bp}{10.5bp}\selectfont]
+  \node[inner sep=.38mm](row)at(0,0){$0\cdot\infty$};
+  \node[anchor=west,inner sep=.28mm](up)at(12,7.5){$\displaystyle\frac{0}{\frac1\infty}=\frac00,$};
+  \node[anchor=west,inner sep=.28mm](down)at(12,-7.65){$\displaystyle\frac{\infty}{\frac10}=\frac\infty\infty$};
+  \draw[->](row.east)--(up.west);
+  \draw[->](row.east)--(down.west);
+\end{tikzpicture}
+

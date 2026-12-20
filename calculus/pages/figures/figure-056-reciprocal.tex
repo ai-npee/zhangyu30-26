@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=1mm,y=1.105mm,>=Stealth,line width=.19mm,color=bookteal,font=\fontsize{7.5bp}{9bp}\selectfont]
+ \draw[->](-8.7,0)--(25.8,0)node[right,inner sep=.1mm]{$x$};
+ \draw[->](0,-7.8)--(0,18.5)node[left,inner sep=.18mm]{$y$};
+ \draw[dashed]( -3.3,7.3)--(23.3,7.3)node[right,inner sep=.15mm]{$y=3$};
+ \draw[dashed]( -3.3,-7.3)--(23.3,-7.3)node[right,inner sep=.15mm]{$y=-3$};
+ \draw[domain=2.55:19,samples=65]plot(\x,{45/\x});
+ \draw(9.4,0)--(9.4,.85);\node[below,inner sep=.35mm]at(9.4,0){$2$};
+ \node[below left,inner sep=.1mm]at(0,0){$O$};
+ \node[right,inner sep=.2mm]at(19.6,3.1){$y=\dfrac1x$};
+ \node[right,inner sep=.2mm]at(3.75,18.1){$+\infty$};
+\end{tikzpicture}

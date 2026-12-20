@@ -1,0 +1,59 @@
+% 737 true overview: complete retrieval spine, orthogonal branches, no background scan.
+\begin{tikzpicture}[x=1mm,y=-1mm,
+ wire/.style={draw=bookline!85!bookblue,line width=.55pt,line join=round,line cap=round},
+ rail/.style={draw=bookblue,line width=.88pt,line join=round,line cap=round,-{Stealth[length=2.0mm,width=1.30mm]}},
+ top/.style={fill=booknotefill,draw=bookblue,line width=.67pt,rounded corners=2.1mm,
+   font=\bookhei\fontsize{13.3bp}{15bp}\selectfont,text=bookteal,minimum width=54mm,minimum height=12mm,inner sep=.3mm},
+ primary/.style={fill=booknotefill,draw=bookblue,line width=.63pt,rounded corners=2.0mm,
+   font=\bookhei\fontsize{10.8bp}{13bp}\selectfont,text=bookteal,minimum width=23mm,minimum height=8.25mm,inner sep=.4mm},
+ mid/.style={fill=booknotefill,draw=bookline!62!white,line width=.51pt,rounded corners=1.7mm,
+   font=\fontsize{9.25bp}{12.6bp}\selectfont,align=left,minimum height=11.55mm,inner xsep=1.7mm,inner ysep=.52mm},
+ end/.style={fill=white,draw=bookline!65!white,line width=.52pt,rounded corners=2.0mm,
+   font=\fontsize{8.8bp}{12.15bp}\selectfont,align=left,inner xsep=1.30mm,inner ysep=.9mm},
+ side/.style={font=\bookkai\fontsize{9.65bp}{11.9bp}\selectfont,text=bookteal,inner sep=.10mm}]
+ \path[use as bounding box](0,0)rectangle(150,91.5);
+ \node[top](br-map-root)at(77.5,8.8){\BookBGK{optional-map-pappus}\BookBGJ{optional-pappus}{古鲁金定理及其应用}};
+ \node[primary](br-map-left)at(49.2,25.0){\BookBRMap{physical}{物理应用}};
+ \node[primary](br-map-right)at(113.7,25.0){\BookBRMap{theory}{古鲁金定理}};
+ \node[mid](br-m-c)at(28.8,40.3){\BookBRMap{centres}{\shortstack[l]{三心\\概念}}};
+ \node[mid](br-m-cent)at(49.5,40.3){\BookBRMap{centroid-formula}{\shortstack[l]{质心计\\算公式}}};
+ \node[mid](br-m-mom)at(72.7,40.3){\BookBRMap{moment-formula}{\shortstack[l]{力矩计\\算公式}}};
+ \node[mid](br-m-one)at(101.5,40.3){\BookBRMap{first}{\shortstack[l]{古鲁金第\\一定理}}};
+ \node[mid](br-m-two)at(132.7,40.3){\BookBRMap{second}{\shortstack[l]{古鲁金第\\二定理}}};
+ \node[end](br-leaf-g)at(14.9,57.4){\BookBRMap{gravity}{重心}};
+ \node[end](br-leaf-m)at(26.7,57.4){\BookBRMap{centroidmass}{质心}};
+ \node[end](br-leaf-c)at(38.45,57.4){\BookBRMap{centroidarea}{形心}};
+ \node[end](br-leaf-t)at(55.0,58.85){力是平移\\趋势大小};
+ \node[end](br-leaf-M)at(78.2,58.85){\BookBRMap{moment-meaning}{\shortstack[l]{力矩是旋转\\趋势大小}}};
+ \node[end](br-leaf-A)at(101.5,55.65){\BookBRMap{first-eq}{\(A=2\pi l\cdot\BookBRr\)}};
+ \node[end](br-leaf-V)at(132.7,55.65){\BookBRMap{second-eq}{\(V=2\pi\cdot S\cdot\BookBRr\)}};
+ \node[end,anchor=north west,text width=53.4mm](br-leaf-pages)at(10.1,67.3)
+   {平面上的曲边梯形的形心坐标公\\式见\BookBGJ{formula-l10-centroid-x}{P\BookEditionRefFolio{formula-l10-centroid-x}{319}}；空间光滑曲线的形心\\
+    坐标公式见\BookBGJ{part-l18-curve-first-centroid}{P\BookEditionRefFolio{part-l18-curve-first-centroid}{553}}；光滑曲面薄片\\的形心坐标公式见\BookBGJ{part-l18-surface-first-centroid}{P\BookEditionRefFolio{part-l18-surface-first-centroid}{559}}};
+ \node[end,minimum width=57.6mm,minimum height=12.25mm](br-leaf-eq)at(101.0,77.0)
+   {\BookBRMap{moment-eq}{\(\displaystyle M_{L_0}=\BookBRD ab{\BookBRR\rho(x)\BookBRs}x\)}};
+ \draw[wire](br-map-root.south)--(77.5,17.68)
+   (49.2,17.68)--(113.7,17.68) (49.2,17.68)--(br-map-left.north)
+   (113.7,17.68)--(br-map-right.north);
+ % Distinct buses: lead wires do not double up inside the boxes.
+ \draw[wire](br-map-left.south)--(49.2,32.45) (28.8,32.45)--(72.7,32.45)
+    (28.8,32.45)--(br-m-c.north) (49.5,32.45)--(br-m-cent.north) (72.7,32.45)--(br-m-mom.north);
+ \draw[wire](br-map-right.south)--(113.7,32.7) (101.5,32.7)--(132.7,32.7)
+    (101.5,32.7)--(br-m-one.north) (132.7,32.7)--(br-m-two.north);
+ \draw[wire](br-m-one.south)--(br-leaf-A.north) (br-m-two.south)--(br-leaf-V.north);
+ \draw[wire](br-m-c.south)--(28.8,49.8) (14.9,49.8)--(38.45,49.8)
+    (14.9,49.8)--(br-leaf-g.north) (26.7,49.8)--(br-leaf-m.north) (38.45,49.8)--(br-leaf-c.north);
+ \draw[wire](br-m-mom.south)--(72.7,50.2) (55.0,50.2)--(78.2,50.2)
+    (55.0,50.2)--(br-leaf-t.north) (78.2,50.2)--(br-leaf-M.north);
+ \draw[wire](br-leaf-g.south)--(14.9,67.3) (br-leaf-m.south)--(26.7,67.3) (br-leaf-c.south)--(38.45,67.3)
+   (br-leaf-M.south)--(78.2,70.875);
+ \node[side,anchor=east](br-target)at(32.5,8.8){盯住目标};
+ \draw[rail,line width=.52pt]([xshift=1.35mm]br-target.east)--([xshift=-.4mm]br-map-root.west);
+ \node[side,anchor=east](br-detail1)at(79.4,22.65){细节处理};
+ \node[side,anchor=east](br-detail2)at(147.0,22.65){细节处理};
+ \draw[rail,line width=.50pt](79.5,25.25)--([xshift=.42mm]br-map-left.east);
+ \draw[rail,line width=.50pt](147.1,25.25)--([xshift=.42mm]br-map-right.east);
+ \draw[rail](7.1,.8) ..controls (7.45,20) and (7.02,50)..(7.1,88.8);
+ \foreach \l/\y in {检/28.2,索/41.0,思/54.1,路/66.7}{\node[side,font=\bookkai\bfseries\fontsize{11bp}{12bp}\selectfont]at(2.15,\y){\l};}
+\end{tikzpicture}
+

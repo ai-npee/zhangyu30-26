@@ -1,0 +1,70 @@
+% 原印554：弧长惯量式续，例18.11完，三第一型曲面积分和同青注(1)(2)。
+\BookAYPage{554}{16.90}{.42}
+\BookAYK{formula-l18-curve-first-inertia}
+\BookAYD{\begin{gathered}
+ I_x=\BookAYS L{(y^2+z^2)\rho(x,y,z)\BookAYds},\quad
+ I_y=\BookAYS L{(z^2+x^2)\rho(x,y,z)\BookAYds}\text{，}\\[1.1mm]
+ I_z=\BookAYS L{(x^2+y^2)\rho(x,y,z)\BookAYds},\quad
+ I_O=\BookAYS L{(x^2+y^2+z^2)\rho(x,y,z)\BookAYds}\text{．}
+\end{gathered}}
+\BookAYG{1.7}
+\begin{bookexample}{ex-l18-011}
+设 \(C\) 是曲线 \(x^2+y^2=2(x+y)\)，则
+ \(\displaystyle\BookAYCircInt C{(2x^2+3y^2)\BookAYds}=\)\BookWBlank．
+\begin{booknanalysis}
+将曲线中 \(x\) 与 \(y\) 对调，此时曲线不变，故可以考虑用\BookAYJ{part-l18-curve-first-cyclic-symmetry}{轮换对称性}解题．
+\end{booknanalysis}
+\begin{booksolution}
+应填 \(20\sqrt2\pi\)．\par
+\BookAYG{.9}
+\indent \(C\) 是圆 \((x-1)^2+(y-1)^2=2\)，关于 \(y=x\) 对称，由轮换对称性知\par
+\BookAYG{1.0}
+\BookAYD{\BookAYCircInt C{x^2\BookAYds}=\BookAYCircInt C{y^2\BookAYds}\text{，}}
+\BookAYG{.8}
+\noindent 故\par
+\BookAYD{\begin{aligned}
+ \BookAYCircInt C{(2x^2+3y^2)\BookAYds}
+ &=\tfrac52\BookAYCircInt C{(x^2+y^2)\BookAYds}=5\BookAYCircInt C{(x+y)\BookAYds}\\[1.65mm]
+ &=5\BookNUnder{ay554-center}{\(\bar x\)}\cdot\BookNUnder{ay554-length}{\(l_C\)}+5\bar y\cdot l_C
+    =\BookNUnder{ay554-area}{\(10l_C\)}=20\sqrt2\pi\text{．}
+\end{aligned}}
+\BookNOverlay{
+ \node[at text,anchor=north]at([xshift=-5.35mm,yshift=-1.55mm]ay554-center.south){\BookAYJ{note-l18-curve-first-centroid-3}{形心坐标}};
+ \node[at text,anchor=north]at([xshift=2.85mm,yshift=-1.55mm]ay554-length.south){\BookAYJ{formula-l18-curve-first-arc-length}{长度}};
+ \node[at text,anchor=north]at([yshift=-1.55mm]ay554-area.south){\(10\cdot2\pi\cdot\sqrt2\)};}
+\end{booksolution}
+\end{bookexample}
+\BookATPace{16.90}
+\BookAYG{5.15}
+\BookAYMajor{第一型曲面积分}{surface-first}
+\BookAYRightNote{ay-major-surface-first}{9.4}{.04}{“从二重积分来，回到二重积分去”}
+\BookAYG{3.9}
+\BookAYMinor{概念}{surface-first-concept}\label{minor-l18-surface-first-concepts}
+\BookAYG{2.85}
+\begingroup\BookATPace{20.55}\indent\BookAYK{def-l18-surface-first}
+ 设曲面 \(\Sigma\) 是光滑的，函数 \(f(x,y,z)\) 在 \(\Sigma\) 上有界，
+ \BookNMark{ay554-partition}{把 \(\Sigma\) 任意分成 \(n\) 个小块 \(\Delta S_i\)}（\(\Delta S_i\) 同时也代表第 \(i\) 个小块曲面的面积），
+ 设 \((\xi_i,\eta_i,\zeta_i)\) 是 \(\Delta S_i\) 上任意取定的一点，
+ \BookNMark{ay554-approx}{作乘积} \(f(\xi_i,\eta_i,\zeta_i)\Delta S_i(i=1,2,\dots,n)\)，
+ 并作和 \(\BookNMark{ay554-sum}{\(\displaystyle\sum_{i=1}^n\)} f(\xi_i,\eta_i,\zeta_i)\Delta S_i\)．\BookHBreak
+ 如果当各小块曲面的直径的最大值 \(\lambda\) 趋于零时，
+ 该和的\BookNMark{ay554-limit}{极限}总存在（与 \(\Delta S_i\) 的分法及 \((\xi_i,\eta_i,\zeta_i)\) 的取法均无关），
+ 则称此极限值为函数 \(f(x,y,z)\) 在曲面 \(\Sigma\) 上对面积的曲面积分或第一型曲面积分，
+ 记作 \(\displaystyle \BookAYSurf\Sigma{f(x,y,z)\BookAYdS}\)，即\par
+\endgroup
+\BookNOverlay{
+ \foreach \g/\n/\t/\an/\x/\y in {partition/1/分割/north/10.2/1.5,approx/2/近似/north east/6.8/1.55,sum/3/求和/north east/5.8/-.2,limit/4/取极限/north east/6.0/1.45}{
+  \node[at text,anchor=base west](ay554-pen-\g)at([xshift=\x mm,yshift=\y mm]ay554-\g.\an){\BookCirc{\n}\t};
+  \draw[at arrow]([xshift=.55mm,yshift=.6mm]ay554-\g.\an)
+    to[out=14,in=189](ay554-pen-\g.west);}}
+\BookAYG{4.3}
+\BookAYK{formula-l18-surface-first-definition}
+\BookAYD{\BookAYSurf\Sigma{f(x,y,z)\BookAYdS}=\lim_{\lambda\to0}
+ \sum_{i=1}^n f(\xi_i,\eta_i,\zeta_i)\mathop{}\!\Delta S_i\text{，}}
+\BookAYG{1.1}
+\noindent 其中 \(f(x,y,z)\) 称为被积函数，\(\Sigma\) 称为积分曲面．\par
+\begin{bookhcontinuednote}{note-l18-surface-first-comparison}
+ \BookAYPanelSpace{17.15}{.42}{2}\BookNNotePartStart
+ \BookAYK{note-l18-surface-first-physical}\BookNNotePart
+ 第一型曲面积分的物理背景是以 \(f(x,y,z)\) 为面密度的\textbf{空间物质曲面的质量}．\par
+ \indent\BookNNotePart 把二重积分和第一型曲面积分放在一起作个对比，如\BookAYFign{011}{11} 所示．\par

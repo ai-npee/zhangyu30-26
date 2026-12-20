@@ -1,0 +1,21 @@
+% 图18-15：真正以x=cos^3t,y=sin^3t绘制，A→B正向完整边界。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](-22,-9.0)rectangle(24,28);
+ \draw[az axis](-23,0)--(23.0,0)node[az label,right]{\(x\)};
+ \draw[az axis](0,-5.75)--(0,25.1)node[az label,right]{\(y\)};
+ \draw[az line,domain=0:180,samples=86,variable=\t]
+  plot({17.9*cos(\t)^3},{19.2*sin(\t)^3});
+ \draw[az arrow](5.74,10.61)--(4.04,12.11);
+ \draw[az arrow](-9.28,5.21)--(-11.22,3.94);
+ \draw[az arrow](2.1,0)--(5.75,0);
+ \node[az label,below]at(-17.9,0){\(-1\)};\node[az label,below]at(17.9,0){\(1\)};
+ \node[az label,right]at(0,19.2){\(1\)};\node[az label,below left]at(0,0){\(O\)};
+ \node[az label,above right]at(5.1,12.3){\(L_1\)};
+ \node[az label,above left]at(-6.0,12.3){\(L_2\)};
+ \node[az label,below]at(-5.1,0){\(L_3\)};
+ \draw[az arrow](-8.65,5.55)--(-13.65,5.55)node[az label,above left]{\(\BookAZvx(-\BookAZV i)\)};
+ \draw[az arrow](-8.65,5.55)--(-8.65,2.0)node[az label,below right]{\(\BookAZvy(-\BookAZV j)\)};
+ \draw[az arrow](8.65,5.55)--(4.12,5.55)node[az label,below]{\(\BookAZvx(-\BookAZV i)\)};
+ \draw[az arrow](8.65,5.55)--(8.65,9.15)node[az label,above right]{\(\BookAZvy(\BookAZV j)\)};
+ \draw[ax soft](4.12,5.55)--(4.12,9.15)--(8.65,9.15);
+\end{tikzpicture}

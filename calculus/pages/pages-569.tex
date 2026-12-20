@@ -1,0 +1,65 @@
+% 原印569：同青注六项等价、路径无关计算及图18-20；例18.20解跨至570。
+\BookAZPage{569}{14.63}{.30}
+\BookAYPanelSpace{15.7}{.38}{2}
+\indent \(D\) 是单连通区域，且 \(P,Q\) 具有一阶连续偏导数，则以下 \(6\) 个命题等价．\par
+\BookAYResetItems
+\BookAZG{1.5}
+\indent\BookAYCircStep{note-l18-path-equivalent-irrotational}{condition-l18-curve-second-path-independent}
+ \(\displaystyle\BookNMark{az569-condition}{\(\displaystyle\BookAZq=\BookAZp\)}\)（旋度为零的等式）在 \(D\) 内处处成立；\par
+\BookAPPoint{az569-condition}{14.7}{-3.9}{north west}{south}{47}{绝大多数的题都用它}
+\BookAZG{2.7}
+\indent\BookAYCircStep{note-l18-path-equivalent-loop}{formula-l18-curve-second-null-loop}
+ 沿 \(D\) 内任意分段光滑闭曲线 \(L\) 都有 \(\displaystyle\BookAZo L{\BookAZPQ}=0\)；\par
+\BookAZG{1.3}
+\indent\BookAYCircStep{note-l18-path-equivalent-path}{def-l18-curve-second-path-independent}
+ \(\displaystyle\BookAZs{L_1}{\BookAZPQ}=\BookAZs{L_2}{\BookAZPQ}\)（积分与路径无关）；\par
+\BookAZG{1.3}
+\indent\BookAYCircStep{note-l18-path-equivalent-differential}{formula-l18-path-potential}
+ \(\BookAZd u=\BookAZPQ\)（\(\BookAZPQ\) 为某二元函数 \(u(x,y)\) 的全微分）；\par
+\BookAZG{1.3}
+\indent\BookAYCircStep{note-l18-path-equivalent-equation}{note-l18-path-equivalent-differential}
+ \(\BookAZPQ=0\) 是全微分方程；\par
+\BookAZG{1.3}
+\indent\BookAYCircStep{note-l18-path-equivalent-gradient}{def-l17-gradient}
+ \((P,Q)\) 是某二元函数 \(u\) 的梯度．\par
+\end{bookhcontinuednote}
+\BookATPace{14.63}
+\BookAZG{1.85}
+\indent\BookAZCondition{calc-l18-curve-second-path-independent}计算．\par
+\BookAZG{1.55}
+\indent a. 按折线 \((x_0,y_0)\to(x,y_0)\to(x,y)\)［见\BookAZSubRef{020}{20}{a}］\BookHBreak 或按折线
+ \((x_0,y_0)\to(x_0,y)\to(x,y)\)［见\BookAZSubRef{020}{20}{b}］计算 \(u\)．计算公式分别为\par
+\BookAZG{1.7}
+\BookAASpread{.53}{%
+ \BookAZK{formula-l18-path-potential}
+ \BookAZD{\BookNMark{az569-potential}{\(\displaystyle u(x,y)=\int_{x_0}^xP(x,y_0)\BookAZvx+\int_{y_0}^yQ(x,y)\BookAZvy\)}}
+ \BookAZG{1.85}\noindent 或\par
+}{%
+ \noindent\BookNMark{az569-potential-blue}{\parbox[t]{.97\linewidth}{\BookAYPanelSpace{10.5}{0}{0}\BookAZBlue{\(\displaystyle\int_{(x_0,y_0)}^{(x,y)}\BookAZd u
+ =\int_{(x_0,y_0)}^{(x,y)}\BookAZPQ\)\\[.75mm]
+ \(\displaystyle\Rightarrow u(x,y)-u(x_0,y_0)=\int_{x_0}^xP(x,y_0)\BookAZvx+\int_{y_0}^yQ(x,y)\BookAZvy\)\\[.65mm]
+ \(\displaystyle\Rightarrow u(x,y)=\int_{x_0}^xP(x,y_0)\BookAZvx+\int_{y_0}^yQ(x,y)\BookAZvy+u(x_0,y_0)\)（其中 \(1\) 个原函数）\\
+ \hfill\( + C\)（所有原函数）}\par}}\par}
+\BookNOverlay{\draw[at arrow](az569-potential.north east)to[out=30,in=175](az569-potential-blue.north west);}
+\BookAZG{1.1}
+\BookAZD{u(x,y)=\int_{x_0}^xP(x,y)\BookAZvx+\int_{y_0}^yQ(x_0,y)\BookAZvy\text{．}}
+\BookAZG{1.1}
+\BookAZPair{020}{p569-potential-paths}{a}
+\BookAZG{1.5}
+\indent 这里要求折线的路径应在 \(D\) 内．以上公式得出的 \(u(x,y)\) 再加任意常数 \(C\) 就得到了所有原函数．\par
+\BookAZG{1.45}
+\indent b. 按折线或用 \(u\)（终点）\(-u\)（起点）计算积分 \(\displaystyle\BookAZs L{\BookAZPQ}\)．\par
+\BookAZG{1.5}
+\indent 比如： \(u(1,1)-u(0,0)=\displaystyle\int_{(0,0)}^{(1,1)}\BookAZPQ\)．\par
+\BookAZG{1.75}
+\begin{bookexample}{ex-l18-020}
+若曲线积分 \(\displaystyle\int_L\frac{x\BookAZvx-ay\BookAZvy}{x^2+y^2-1}\) 在区域
+ \(D=\{(x,y)\mid x^2+y^2<1\}\) 内与路径无关，则 \(a=\)\BookWBlank．
+\begin{booknanalysis}
+{\fontsize{9.44bp}{14.63bp}\selectfont \(D\) 为单连通区域，且 \(P,Q\) 一阶偏导连续，则在 \(D\) 内曲线积分与路径无关
+ \mbox{\(\Leftrightarrow\displaystyle\BookAZq=\BookAZp\Rightarrow\)}解出参数 \(a\)．\par}
+\end{booknanalysis}
+\begin{booksolution}
+应填 \(-1\)．\par
+\BookAZG{1.05}
+\BookNPromptMath{由题设知}{P=\frac{x}{x^2+y^2-1},\quad Q=\frac{-ay}{x^2+y^2-1}\text{，}}

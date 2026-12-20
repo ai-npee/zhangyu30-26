@@ -1,0 +1,37 @@
+\bookbody{9.58}{21.55}
+\probDisplay{F(x)=\begin{probcompactcases}0,&x<1,\\[.55mm]\dfrac19+\dfrac5{36}x,&1\leqslant x<4,\\[.65mm]1,&x\geqslant4.\end{probcompactcases}}
+\probBlueArt{141.0mm}{22.5mm}{pages/figures/p047-mixture-cdf}
+\end{booksolution}
+\begin{booknote}[before skip=1.0mm,after skip=6.3mm,top=2.75mm,bottom=5.75mm]
+\bookbody{9.61}{21.7}\probresetsteps
+\probstep 将$\{1<X\leqslant x\}$写成$\{1<X\leqslant x,\ \Omega\}$，然后作\hyperref[pfulllaw]{全集分解}，是解决本题的关键．
+\par\probstep 由图可知，$X$既不是离散型随机变量，也不是连续型随机变量，称为混合型随机变量．
+\par\probstep 还可知，当$1<x<4$时，记$A=\{1<X<4\}$，则
+\probDisplay{f(x)=f(x\mid A)P(A)+f(x\mid\probboxed{mixthebar}{\overline A})P(\overline A)
+ =\frac13\times\frac5{12}+0\times\frac7{12}=\frac5{36}\text{．}}
+\probAside{\booklinkaside{mixthebar.south}{-6.7mm}{-6.45mm}{-18}{对立事件，所以概率为$0$}}
+\par\noindent 或在$1<x<4$时，$f(x)=F'(x)=\dfrac5{36}$．
+\end{booknote}
+\end{bookexample}
+\vspace{4.65mm}
+\probsection{l2transform}{mapl2transform}{一维随机变量函数的分布}
+\pdfbookmark[1]{一维随机变量函数的分布}{prob-l2-transform}
+\setcounter{bookconcept}{0}
+\vspace{9.0mm}
+\probPlainConcept{l2transformdefinition}{概念}
+\par 设$X$为随机变量，函数$y=g(x)$，则以随机变量$X$作为自变量的函数$Y=g(X)$也是随机变量，称为\bookterm{随机变量$X$的函数}．例如：$Y=aX^2+bX+c,\ Y=|X-a|,\ Y=\begin{probcompactcases}X,&X\leqslant1,\\1,&X>1,\end{probcompactcases}$等等．
+\begin{bookillustration}
+设随机变量$\displaystyle X\sim\begin{pmatrix}1&2&5\\[.9mm]\frac12&\frac13&\frac16\end{pmatrix}$，令$Y=10\,000X+8$，则$\displaystyle Y\sim\begin{pmatrix}10\,008&20\,008&50\,008\\[.9mm]\frac12&\frac13&\frac16\end{pmatrix}$．
+\end{bookillustration}
+\vspace{2.05mm}
+\vspace{.75mm}
+\probPlainConcept{l2transformrules}{随机变量函数的分布}
+\probresetsteps
+\par\probstep[l2funcdiscrete]\probback{mapl2funcdiscrete}{离散型$\to$离散型}．
+\par 设$X$为离散型随机变量，其概率分布为$P\{X=x_i\}=p_i(i=1,\ 2,\ \cdots)$，则$X$的函数$Y=g(X)$也是离散型随机变量，其概率分布为$P\{Y=g(x_i)\}=p_i(i=1,\ 2,\ \cdots)$，即
+\probDisplay{Y\sim\begin{pmatrix}g(x_1)&g(x_2)&\cdots\\p_1&p_2&\cdots\end{pmatrix}\text{．}}
+\par 如果有若干个$g(x_i)$值相同，则合并诸项为一项$g(x_k)$，并将相应概率相加作为$Y$取$g(x_k)$值的概率．
+\begin{bookillustration}
+设随机变量$\displaystyle X\sim\begin{pmatrix}-1&0&1\\[.9mm]\frac13&\frac13&\frac13\end{pmatrix}$，令$Y=X^2$，则$\displaystyle
+ Y\sim\begin{pmatrix}0&1\\[.9mm]\frac13&\frac23\end{pmatrix}$．
+\end{bookillustration}

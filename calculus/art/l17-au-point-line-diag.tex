@@ -1,0 +1,16 @@
+% 原印512：二维 B\ne0 时的距离，轴与平行四边形均为矢量。
+\begin{tikzpicture}[x=1mm,y=1mm]
+ \path[use as bounding box](0,0)rectangle(25.8,19.7);
+ \coordinate (p) at(4.2,4.2);\coordinate (q) at(4.2,13.5);
+ \coordinate (r) at(16.1,17.5);\coordinate (s) at(16.1,8.2);
+ \draw[au blue](.5,3)--(22.4,10.3);
+ \draw[au arrow](q)--(p)node[au text,pos=.51,right=.17mm]{\(d\)};
+ \draw[au arrow](q)--(r)node[au text,anchor=west]{\(\BookAUV\tau\)};
+ \draw[au dash](r)--(s);
+ \coordinate (h) at(6.85,5.11);
+ \draw[au blue](q)--(h)++(.94,.30)--++(-.27,1.02)--++(-.96,-.31);
+ \draw[au arrow](7.2,4.18)--(13.8,6.5);
+ \node[au text,anchor=south east]at(15.05,17.2){\(P_0(x_0,y_0)\)};
+ \node[au text,anchor=north west]at(.18,2.6){\(P(x,y)\)};
+ \node[au text,anchor=west]at(13.7,4.9){\(\BookAUV\tau\left(1,-\dfrac AB\right)\)};
+\end{tikzpicture}

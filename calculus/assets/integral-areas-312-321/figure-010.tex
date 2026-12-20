@@ -1,0 +1,9 @@
+% Archimedean spiral. The slight continuation past 2pi is present in the source sketch.
+\begin{tikzpicture}[x=2.92mm,y=2.92mm,baseline=(current bounding box.center)]
+\draw[vaxis](0,0)--(9.1,0)node[vlabel,right]{$x$};
+\draw[aablack] plot[variable=\g,domain=0:401,samples=170]
+ ({\g*pi/180*cos(\g)},{\g*pi/180*sin(\g)});
+\node[vlabel,below left]at(0,0){$O$};
+\node[vlabel,below right]at(2*pi,0){$2\pi$};
+\node[vlabel,anchor=west]at(4.27,-3.94){$r=\theta$};
+\end{tikzpicture}

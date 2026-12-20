@@ -1,0 +1,14 @@
+\begin{tikzpicture}[x=1mm,y=1mm,baseline=(current bounding box.center)]
+ \path[use as bounding box](-2,-14)rectangle(54,15.8);
+ \node[n-blue-note,anchor=west]at(0,13.9){\BookHCyan{$a,b$ 为无定义点，可直接用}};
+ \draw[qaxis](-.4,0)--(24.3,0)node[qplottext,right]{$x$};\draw[qaxis](5.1,-13.6)--(5.1,10.45)node[qplottext,left]{$y$};
+ \draw[qguide](5.1,4.35)--(17,4.35) (8.5,-3.85)--(17,-3.85) (8.5,-3.85)--(8.5,6.75) (17,-3.85)--(17,6.75);
+ \draw[qcurve](8.5,-3.85)..controls(13,-3.65)and(12.05,3.4)..(17,4.35);
+ \foreach \x/\y in {8.5/-3.85,17/4.35}{\draw[qcurve,fill=white](\x,\y)circle(.67);}
+ \node[qplottext,below left]at(5.1,0){$O$};\node[qplottext,below left]at(8.5,0){$a$};\node[qplottext,below right]at(17,0){$b$};
+ \draw[qaxis](25.9,0)--(50.4,0)node[qplottext,right]{$x$};\draw[qaxis](30.6,-13.6)--(30.6,10.45)node[qplottext,left]{$y$};
+ \draw[qguide](34.2,-7.4)--(34.2,13.0) (46.9,-8.2)--(46.9,13.0);
+ \draw[qcurve](34.72,-6.4)..controls(34.6,-1.65)and(35.1,-1.6)..(38.9,1.25)
+  ..controls(43.7,4.5)and(45.9,7.9)..(46.4,12.4);
+ \node[qplottext,below left]at(30.6,0){$O$};\node[qplottext,above right]at(34.2,0){$a$};\node[qplottext,above right]at(46.9,0){$b$};
+\end{tikzpicture}

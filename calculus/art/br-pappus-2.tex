@@ -1,0 +1,33 @@
+\begin{tikzpicture}[x=1mm,y=1mm,font=\fontsize{8.3bp}{9.3bp}\selectfont,
+ every node/.style={inner sep=.18mm,outer sep=0pt}]
+ \path[use as bounding box](-2,-5)rectangle(89,41.5);
+ \begin{scope}[shift={(14,13.5)}]
+  \draw[br openaxis](-11.0,0)--(22.9,0)node[right]{$x$};
+  \draw[br openaxis](0,-8.2)--(0,13.2)node[above right]{$y$};
+  \node[above right]at(0,0){$O$};
+  \draw[br thin](-11,8.3)--(12.7,-15.2)
+    (0,-2.61)--(12.6,10.60);
+  \fill(6.72,4.46)circle[radius=.70pt];
+  \node[right]at(7.7,5.5){$m_i(x_i,y_i)$};
+  \node[below]at(6.6,-.7){$r_i$};
+  \node[right]at(13.5,-15.5){$L_0\colon ax+by+c=0$};
+  \node at(2.1,-16.8){\BookBRSubLabel{002}{a}{(a)}};
+ \end{scope}
+ \begin{scope}[shift={(59.4,16)}]
+  \draw[br openaxis](-8.4,0)--(24.0,0)node[right]{$x$};
+  \draw[br openaxis](0,-7.1)--(0,19.6)node[above left]{$y$};
+  \draw[br thin](-11.5,10.9)--(12.3,-15.7);
+  \draw[br thin](4.7,12.9)..controls(8,10.2)and(11,14.4)..(15.3,12.8)
+   ..controls(19.9,12.8)and(19.6,11.2)..(20.6,10.0);
+  \draw[br coord](4.7,0)--(4.7,12.9) (20.6,0)--(20.6,10.0);
+  \node[below,yshift=-.43mm]at(4.7,0){$a$};\node[below,yshift=-.43mm]at(20,0){$b$};
+  \node[above right]at(.78,18.45){$L\!:\,y=f(x)$};
+  \draw[br thin](-3.18,1.52)--(10.17,12.45);
+  \node[left]at(-1.10,8.0){$r_i$};
+  \draw[br thin](10.2,11.8)..controls(11.8,15.1)and(12.2,18.1)..(15.5,19.05);
+  \node[right]at(15.75,19.75){$(\xi_i,\eta_i)$}; \node at(10.7,8.24){$\Delta s_i$};
+  \node[right]at(12.7,-17.1){$L_0\colon ax+by+c=0$};
+  \node at(3.9,-19.3){\BookBRSubLabel{002}{b}{(b)}};
+ \end{scope}
+\end{tikzpicture}
+

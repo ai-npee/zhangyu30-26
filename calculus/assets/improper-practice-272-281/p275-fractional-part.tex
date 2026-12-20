@@ -1,0 +1,14 @@
+% 原图8-7：实心左端，空心右端；整点不是线段闭区间。
+\begin{tikzpicture}[x=5.45mm,y=6.75mm]
+ \draw[vaxis](-3.1,0)--(4.37,0)node[right,vlabel]{$x$};
+ \draw[vaxis](0,-.72)--(0,2.20)node[left,vlabel]{$f(x)$};
+ \foreach \i in {-2,-1,0,1,2}{
+   \draw[vink](\i,0)--({\i+1},1);
+   \fill[black](\i,0)circle[radius=.42mm];
+   \draw[vink,fill=white]({\i+1},1)circle[radius=.48mm];
+ }
+ \foreach \i in {-2,-1,1,2,3}{\node[below,vlabel]at(\i,0){$\i$};}
+ \node[below right,vlabel]at(0,0){$O$};
+ \node[above,vlabel]at(-2.42,0){$\cdots$};
+ \node[above,vlabel]at(3.51,0){$\cdots$};
+\end{tikzpicture}

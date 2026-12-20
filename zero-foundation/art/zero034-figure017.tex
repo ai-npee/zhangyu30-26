@@ -1,0 +1,19 @@
+\begin{tikzpicture}[x=9.55mm,y=9.55mm,zpt math]
+ \path[use as bounding box](-1.30,-1.26)rectangle(1.63,1.50);
+ \coordinate(O)at(0,0);
+ \coordinate(C)at(1,0);
+ \coordinate(A)at(1,1);
+ \coordinate(B)at(45:1);
+ \coordinate(D)at(B |- O);
+ \draw[zpt curve](O)circle[radius=1];
+ \draw[zpt axis](-1.29,0)--(1.54,0)node[below]{\(x\)};
+ \draw[zpt axis](0,-1.25)--(0,1.49)node[left]{\(y\)};
+ \draw[zpt curve](O)--(A)--(C)--(B)--(D);
+ \draw[zpt curve](.21,0)arc[start angle=0,end angle=45,radius=.21];
+ \node[anchor=west]at(.22,.095){\(x\)};
+ \node[anchor=north east]at(O){\(O\)};
+ \node[anchor=north]at(D){\(D\)};
+ \node[anchor=north west]at(C){\(C\)};
+ \node[anchor=south east]at(B){\(B\)};
+ \node[anchor=south]at(A){\(A\)};
+\end{tikzpicture}

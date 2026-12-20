@@ -1,0 +1,54 @@
+% New examples start exactly here, after the reference table on p104.
+\bookbody{9.54}{21.8}
+\begin{bookexample}\probnewex{var4maxbinomial}
+设一次试验成功的概率为$p$，进行$100$次独立重复试验，则成功次数的标准差的最大值为\probblank．
+\vspace{.85mm}
+\begin{booksolution}应填$5$．
+\par 设成功次数为$X$，则$X\sim B(100,\ p)$，$X$的标准差为$\sqrt{DX}=\sqrt{100p(1-p)}$．
+\vspace{2.5mm}
+\par 由于$p(1-p)\leqslant\dfrac14$，当且仅当$p=\dfrac12$时等号成立，故当$p=\dfrac12$时成功次数的标准差最大，
+且其最大值为$\sqrt{100\times\dfrac14}=5$．
+\end{booksolution}
+\end{bookexample}
+\vspace{5.55mm}
+\begin{bookexample}\probnewex{var4countsecondmoment}
+设随机变量$X$的概率密度为
+\vspace{2.8mm}
+\probDisplay{f(x)=\begin{probcompactcases}\frac12\cos\dfrac x2,&0\leqslant x<\pi,\\0,&\text{其他},\end{probcompactcases}}
+\vspace{3.15mm}
+\par\noindent 对$X$独立观察$4$次，用$Y$表示观察值大于$\dfrac\pi3$的次数，求$Y^2$的数学期望．
+\vspace{4.3mm}
+\begin{booksolution}
+由题意知$\displaystyle P\left\{X>\frac\pi3\right\}=\int_{\frac\pi3}^{+\infty}f(x)\,\mathrm dx
+ =\int_{\frac\pi3}^{\pi}\frac12\cos\frac x2\,\mathrm dx=\frac12$，所以$Y\sim B\left(4,\dfrac12\right)$，于是
+\vspace{2.85mm}
+\probDisplay{EY=4\times\frac12=2,\quad DY=4\times\frac12\times\left(1-\frac12\right)=1,}
+\vspace{3.15mm}
+\probEqPrefix{所以}{E(Y^2)=DY+(EY)^2=1+4=5\text{．}}
+\end{booksolution}
+\end{bookexample}
+\vspace{1.25mm}
+\begin{bookexample}\probnewex{var4cauchynoexpectation}
+设连续型随机变量$X$的概率密度为
+\vspace{1.75mm}
+\probDisplay{f(x)=\frac1{\pi(1+x^2)}(-\infty<x<+\infty),}
+\par\noindent 则$EX$\probblankchoice．
+\bookchoices[mode=four]{等于$0$}{等于$1$}{等于$\pi$}{不存在}
+\vspace{1.5mm}
+\begin{booksolution}应选(D)．
+\par 由连续型随机变量数学期望的定义，有
+\vspace{1.1mm}
+\probDisplay{\int_{-\infty}^{+\infty}\frac{x}{\pi(1+x^2)}\,\mathrm dx
+ =\left.\frac1{2\pi}\ln(1+x^2)\right|_{-\infty}^{+\infty},}
+\vspace{1.2mm}
+\par\noindent 由于该积分发散，因此$EX$不存在．
+\end{booksolution}
+\end{bookexample}
+\vspace{1.65mm}
+\begin{bookexample}\probnewex{var4normalidentify}
+设连续型随机变量$X$的概率密度为
+\vspace{1.75mm}
+\probDisplay{f(x)=\frac1{\sqrt{\pi}}\mathrm e^{-x^2+2x-1}(-\infty<x<+\infty),}
+\vspace{1.1mm}
+\par\noindent 则$EX\cdot\sqrt{DX}=$\probblank．
+% The solution for this same example starts on printed 106.
