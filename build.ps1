@@ -1,10 +1,11 @@
-﻿# 张宇基础30讲。普通版与做题本使用 dist 同名的正式文件名。
+# 张宇基础30讲。普通版与做题本使用 dist 同名的正式文件名。
 # 输出名由 shared/build/build-edition.py 定义；编译写入独立运行目录，不覆盖 dist。
 [CmdletBinding()]
 param(
     [ValidateSet('book','workbook')][string]$Mode='book',
     [Alias('Volume')][ValidateSet('calculus','linear','probability','zero-foundation','core-calculation','all')][string]$Book='all',
-    [string]$OutputDirectory
+    [string]$OutputDirectory,
+    [switch]$WithoutProjectInformation
 )
 Set-StrictMode -Version Latest
 $ErrorActionPreference='Stop'
@@ -18,5 +19,7 @@ if (-not $OutputDirectory) {
     $OutputDirectory=$ExecutionContext.SessionState.Path.GetUnresolvedProviderPathFromPSPath($OutputDirectory)
 }
 $Program=Join-Path $Root 'shared/build/build-edition.py'
-& $Python.Source -X utf8 -u -B $Program --mode $Mode.ToLowerInvariant() --book $Book.ToLowerInvariant() --output $OutputDirectory
+$Extra=@()
+if ($WithoutProjectInformation) { $Extra += "--without-project-information" }
+& $Python.Source -X utf8 -u -B $Program --mode $Mode.ToLowerInvariant() --book $Book.ToLowerInvariant() --output $OutputDirectory @Extra
 if ($LASTEXITCODE -ne 0) { throw "编译失败（退出码 $LASTEXITCODE）。正式 dist 未变；请看上面的日志路径。" }

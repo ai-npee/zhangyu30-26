@@ -15,6 +15,7 @@ try:
     import fitz
     import pikepdf
     from pdf_packets import assemble
+    from project_information import compile_information, insert_information
 except ImportError as error:
     raise SystemExit(f"Python dependency missing: {error}. Install shared/build/requirements.txt.")
 
@@ -264,6 +265,8 @@ def start():
     p.add_argument("--mode",choices=["book","workbook"],default="book")
     p.add_argument("--book",choices=["all",*BOOKS],default="all")
     p.add_argument("--output",type=Path,required=True)
+    p.add_argument("--without-project-information", action="store_true",
+                   help="rebuild the old edition without the project information page")
     args = p.parse_args()
     if os.name != "nt":
         raise SystemExit("This edition was verified with Windows XeLaTeX and the original system fonts.")
@@ -315,6 +318,17 @@ def start():
         require(any(x.startswith(b+"/pages/") for x in actual), f"No recorded leaf inputs for {b}")
         (work/"recorded-sources.json").write_text(json.dumps(actual,ensure_ascii=False,indent=2)+"\n","utf8")
         finished[b] = (pdf,pdfname,{**data,"sha256":sha(pdf),"file":pdfname,"passes":passes,"packets":chunks,"recorded_project_inputs":len(actual)})
+    if not args.without_project_information:
+        leaf = compile_information(PROJECT, run / "work" / "project-information")
+        for b, (pdf, name, data) in list(finished.items()):
+            with_information = run / "work" / b / "with-project-information.pdf"
+            inserted_at = insert_information(pdf, leaf, with_information, mode=args.mode, book=b)
+            data["original_physical"] = data["physical"]
+            data["physical"] += 1
+            data["project_information_page"] = inserted_at
+            data["project_information_uri_regions"] = 3
+            data["sha256"] = sha(with_information)
+            finished[b] = (with_information, name, data)
     # No normal release PDF is copied to the new output root until all requested books build.
     for source,name,r in finished.values():
         shutil.copyfile(source,run/name)

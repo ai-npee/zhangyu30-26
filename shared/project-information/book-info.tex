@@ -1,0 +1,41 @@
+\documentclass[10pt]{article}
+\usepackage{fontspec,xeCJK}
+\usepackage{geometry,xcolor,tikz,xurl}
+\usepackage[hidelinks,unicode,pdfpagelabels]{hyperref}
+\input{book-info-settings.tex}
+\geometry{paperwidth=\BookInfoPaperWidth,paperheight=\BookInfoPaperHeight,left=23mm,right=23mm,top=68mm,bottom=24mm}
+\IfFontExistsTF{SimSun}{\setCJKmainfont{SimSun}}{\setCJKmainfont{FandolSong-Regular.otf}}
+\IfFontExistsTF{SimHei}{\newCJKfontfamily\InfoHeadingFamily{SimHei}}{\newCJKfontfamily\InfoHeadingFamily{FandolHei-Regular.otf}}
+\IfFontExistsTF{Times New Roman}{\setmainfont{Times New Roman}}{\setmainfont{TeX Gyre Termes}}
+\setmonofont{Latin Modern Mono}
+\definecolor{InfoText}{HTML}{243039}
+\definecolor{InfoLabel}{HTML}{515C66}
+\definecolor{InfoLink}{HTML}{1B5777}
+\pagestyle{empty}
+\hypersetup{pdftitle={开源信息与交流},pdfsubject={书末项目信息}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0pt}
+\newcommand\InfoBareURL[1]{\edef\InfoShowBare{\noexpand\nolinkurl{#1}}\InfoShowBare}
+\newcommand\InfoURLLink[1]{\edef\InfoShowLink{\noexpand\href{#1}{\noexpand\nolinkurl{#1}}}\InfoShowLink}
+\begin{document}
+\ifdefined\thispdfpagelabel\thispdfpagelabel{开源信息与交流}\fi
+\centering
+{\color{InfoText}\InfoHeadingFamily\fontsize{21bp}{26bp}\selectfont 开源信息与交流\par}
+\vspace{10.0mm}
+\newsavebox{\InfoRepoBlock}
+\begin{lrbox}{\InfoRepoBlock}
+\begin{minipage}[t]{.99\linewidth}
+  \centering
+  {\color{InfoLabel}\InfoHeadingFamily\fontsize{13.0bp}{17bp}\selectfont GitHub 源码\par}
+  \vspace{1.1mm}
+  {\color{InfoLink}\fontsize{10.5bp}{14bp}\selectfont\InfoBareURL{\BookInfoRepoURL}\par}
+\end{minipage}
+\end{lrbox}
+\href{\BookInfoRepoURL}{\XeTeXLinkBox{\usebox{\InfoRepoBlock}}}\par
+\vspace{10.0mm}
+\href{\BookInfoJoinURL}{\XeTeXLinkBox{\input{book-info-qq-vector.tex}}}\par
+\vspace{2.6mm}
+{\color{InfoText}\fontsize{12bp}{16bp}\selectfont QQ群号：\BookInfoQQGroup\par}
+\vspace{1.4mm}
+{\color{InfoLink}\fontsize{10.5bp}{14bp}\selectfont\InfoURLLink{\BookInfoJoinURL}\par
+\end{document}
