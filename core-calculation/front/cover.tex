@@ -1,38 +1,14 @@
-% Common scene remains the signed Zhang Yu 30 vector source. This volume adds its own factual subtitle.
-\newcommand\CoreJacketForeground{%
- \begin{scope}[x=1mm,y=-1mm]
-  \ZYUJFrontTitle
-  % 裁去通用素材里的旧年份；本册实拍小标明确为「2027版」，以下独立可选字矢量重建。
-  \node[anchor=north west,inner sep=0pt,outer sep=0pt] at(12.7312,16.9974)
-   {\includegraphics[trim=0bp 0bp 122bp 0bp,clip,width=45.402mm,height=10.0439mm]{\ZYUJRoot/art/series-brands.pdf}};
-  \node[text opacity=0,anchor=base west,inner sep=0pt,font=\ZYUJSong\fontsize{9bp}{10bp}\selectfont]
-    at(13.2,23.9){启航书课包\quad 云图};
-
-  \fill[bookblue!56!ZYUJInk,rounded corners=.85mm](60.0,20.00)rectangle(72.75,24.79);
-  \draw[ZYUJSoft,line width=.26mm,rounded corners=.56mm](60.39,20.39)rectangle(72.36,24.39);
-  \node[text=ZYUJText,inner sep=0pt,font=\ZYUJSong\fontsize{7.0bp}{7.3bp}\selectfont]at(66.38,22.43){2027版};
-  \node[text=ZYUJText,inner sep=0pt,font=\ZYUJHei\fontsize{6.9bp}{7.2bp}\selectfont]at(77.05,22.43){新版};
-  \ZYUJPlate{160.4659}{98.4238}{11.7366mm}{21.4315mm}{course-badge}
-  \ZYUJPlate{100.457}{114.25}{11.2061mm}{64.34mm}{volume-cartouche-long}
-  \ZYUJCenteredVertical{106.08}{146.35}{15.40}{5.02}{ZYUJInk}{高等数学分册}
-  \draw[ZYUJText,line width=.21mm](105.6622,47.7)circle[radius=1.4256mm];
-  \draw[ZYUJText,line width=.21mm](105.6622,80.7)circle[radius=1.0444mm];
-  \ZYUJVertical{105.6622}{54.1}{12}{4.8036}{ZYUJText}{主编}
-  \ZYUJVertical{105.6622}{67.6}{12}{4.8708}{ZYUJText}{张宇}
-  \ZYUJVertical{105.6622}{85.8}{9.3}{3.6615}{ZYUJText}{副主编}
-  \ZYUJVertical{105.6622}{99.4}{9.3}{3.7623}{ZYUJText}{高昆轮}
-  \ZYUJVertical{166.2016}{27.7804}{12}{5.4587}{ZYUJText}{张宇考研数学系列}
-  \fill[ZYUJText](166.2016,69.9044)circle[radius=.24mm];
-  \draw[ZYUJText,line width=.14mm](164.55,74.9096)--(167.85,74.9096);
-  \shade[left color=bookblue!78!ZYUJRearBase,right color=ZYUJRearBase]
-    (14.05,150.2)rectangle(84.8,162.48);
-  \draw[bookline!77!ZYUJText,line width=.20mm](14.05,150.2)--(14.05,162.48);
-  \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=white,
-    font=\ZYUJHei\fontsize{15.35bp}{16.2bp}\selectfont]at(18.35,158.45)
-      {\CoreCoverJump{核心计算通关讲义}};
-  \ZYUJPublisher{92.5}{239.9}{ZYUJText}{1}
- \end{scope}}
+% Same calibrated 2026 front vector composition as the ordinary Higher Mathematics
+% volume. The Core edition differs only in the six-letter cartouche and its true link.
 \begingroup
 \hypersetup{pageanchor=false}
-\ZYUJCanvas{\thispdfpagelabel{封面}\pdfbookmark[0]{封面}{coreFrontCover}}{\ZYUJThirtyFrontScene}{\CoreJacketForeground}
+\let\CoreCalcCoverBaseForeground\ZYUJFrontForeground
+\renewcommand\ZYUJFrontForeground{%
+  \def\ZYUJVolumeName{计算通关讲义}%
+  \CoreCalcCoverBaseForeground
+  \begin{scope}[x=1mm,y=-1mm]
+   \node[anchor=center,inner sep=0pt,outer sep=0pt]at(106.08,146.35)
+    {\CoreCoverJump{\setlength{\XeTeXLinkMargin}{0pt}\XeTeXLinkBox{\phantom{\rule{7.4mm}{36.5mm}}}}};
+  \end{scope}}
+\ZYUJFrontCover{30-calculus}[{\thispdfpagelabel{封面}\pdfbookmark[0]{封面}{coreFrontCover}}]
 \endgroup

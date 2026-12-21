@@ -88,21 +88,32 @@ def _preserve_page_labels(pdf, insert_at, original_count):
 
 
 def insert_information(source: Path, information: Path, dest: Path, *, mode: str, book: str) -> int:
-    """Insert one leaf; do not rebuild old page objects or create an outline entry."""
+    """Insert before original front matter; preserve every original page object and outline target."""
     if dest.exists() or dest.resolve() in {source.resolve(), information.resolve()}:
         raise RuntimeError("The information-page merge never overwrites a PDF.")
     with fitz.open(source) as before, fitz.open(information) as leaf:
         n = len(before)
-        cover = [row[2] for row in before.get_toc() if row[1].strip() == "封底"]
+        outline = before.get_toc()
+        front = [row[2] for row in outline if row[1].strip() == "封面"]
+        if n < 2 or front != [1]:
+            raise RuntimeError(f"Expected the unique front cover on physical page 1: {book}/{mode}, {front!r}")
+        dedication = [row[2] for row in outline if row[1].strip() in ("献词", "献辞")]
+        has_dedication = mode == "book" or book not in ("linear", "probability")
+        if dedication != ([2] if has_dedication else []):
+            raise RuntimeError(f"Unexpected original dedication in {book}/{mode}: {dedication!r}")
+        cover = [row[2] for row in outline if row[1].strip() == "封底"]
         scheduled = [n] if book in BACK_COVERS[mode] else []
         if cover != scheduled:
             raise RuntimeError(f"Unexpected terminal cover in {book}/{mode}: {cover!r}")
-        if len(leaf) != 1 or any(abs(a - b) > .03 for a, b in zip(leaf[0].rect, before[-1].rect)):
+        if len(leaf) != 1 or any(abs(a - b) > .03 for a, b in zip(leaf[0].rect, before[0].rect)):
             raise RuntimeError("The information page is not the correct paper size.")
-        at = n - 1 if cover else n
+        at = 1  # immediately after the original front cover, before any dedication or contents
     with pikepdf.open(source) as document, pikepdf.open(information) as leaf:
         if document.Root.get("/AcroForm") or document.Root.get("/Perms"):
             raise RuntimeError("Unexpected signed or interactive form booklet.")
+        if any(str(d.get("/P", "")) == TITLE
+               for _, d in _page_label_rules(document.Root.get("/PageLabels", {}))):
+            raise RuntimeError("The source already has its project information page.")
         document.pages.insert(at, leaf.pages[0])
         _preserve_page_labels(document, at, n)
         document.save(dest, fix_metadata_version=False)
