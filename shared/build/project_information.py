@@ -8,7 +8,7 @@ import pikepdf
 
 TITLE = "开源信息与交流"
 REPO = "https://github.com/ai-npee/zhangyu30-26"
-JOIN = "https://qm.qq.com/q/aqbX3nQoWA"
+JOIN = "https://qm.qq.com/q/saxNRxmHaC"
 GROUP = "496182293"
 
 # A back cover is a real terminal book page, pointing to the unique "封底" bookmark.
